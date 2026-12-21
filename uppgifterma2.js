@@ -81538,7 +81538,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Utveckla och förenkla \\((x+6)(x+1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(x+6)(x+1)=x\\cdot x+x\\cdot1+6\\cdot x+6\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(x\\)-termerna \\(x+6x=7x\\)</p><div class=\"facit-matte\">\\[x^2+7x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+7x+6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 6 med båda termerna i \\((x+1)\\)</p><div class=\"facit-matte\">\\[(x+6)(x+1)\\]</div><div class=\"facit-matte\">\\[=x\\cdot x+x\\cdot1+6\\cdot x+6\\cdot1\\]</div><div class=\"facit-matte\">\\[=x^2+x+6x+6\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(x\\) och \\(6x\\)</p><div class=\"facit-matte\">\\[x+6x=7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+7x+6\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81553,8 +81553,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Multiplicera båda termerna i den första parentesen med båda termerna i den andra.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "ledtrad": "<p>Multiplicera \\(x\\) med båda termerna i \\((x+1)\\) och sedan 6 med båda termerna.</p>",
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1306",
@@ -81568,7 +81569,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Utveckla och förenkla \\((y-5)(y+8)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(y-5)(y+8)=y^2+8y-5y-40\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(8y-5y=3y\\)</p><div class=\"facit-matte\">\\[y^2+3y-40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y^2+3y-40\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(y\\) och \\(-5\\) med båda termerna i \\((y+8)\\)</p><div class=\"facit-matte\">\\[(y-5)(y+8)\\]</div><div class=\"facit-matte\">\\[=y^2+8y-5y-40\\]</div></li><li><p class=\"facit-rubrik\">Minus gånger plus: \\((-5)\\cdot8=-40\\)</p><p>Slå ihop \\(8y\\) och \\(-5y\\):</p><div class=\"facit-matte\">\\[8y-5y=3y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y^2+3y-40\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81584,7 +81585,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Tänk på tecknen: vad blir \\(-5\\) gånger \\(8\\)?</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1307",
@@ -81598,7 +81600,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ta bort parenteserna i \\((3x+2)(x+4)\\) och förenkla.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(3x+2)(x+4)=3x^2+12x+2x+8\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(12x+2x=14x\\)</p><div class=\"facit-matte\">\\[3x^2+14x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2+14x+8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(3x\\) och 2 med båda termerna i \\((x+4)\\)</p><div class=\"facit-matte\">\\[(3x+2)(x+4)\\]</div><div class=\"facit-matte\">\\[=3x^2+12x+2x+8\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(12x\\) och \\(2x\\)</p><div class=\"facit-matte\">\\[12x+2x=14x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2+14x+8\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81614,7 +81616,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Börja med \\(3x\\cdot x\\). Fyra produkter ska bli av, sedan slår du ihop \\(x\\)-termerna.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1308",
@@ -81628,7 +81631,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\((a+1)(a-9)\\) som ett polynom utan parenteser.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(a+1)(a-9)=a^2-9a+a-9\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(-9a+a=-8a\\)</p><div class=\"facit-matte\">\\[a^2-8a-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^2-8a-9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(a\\) och 1 med båda termerna i \\((a-9)\\)</p><div class=\"facit-matte\">\\[(a+1)(a-9)\\]</div><div class=\"facit-matte\">\\[=a^2-9a+a-9\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(-9a\\) och \\(a\\)</p><div class=\"facit-matte\">\\[-9a+a=-8a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^2-8a-9\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81644,7 +81647,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Multiplicera varje term med varje term. Hur många \\(a\\) blir det totalt?</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1309",
@@ -81657,8 +81661,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Figuren visar en rektangel som är uppdelad i fyra mindre rektanglar. Teckna arean av varje del och skriv sedan hela arean som ett förenklat polynom.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 285\" width=\"300\" height=\"285\" role=\"img\" aria-label=\"En rektangel uppdelad i fyra delar. Överkanten är 2x och 1, vänsterkanten är x och 5.\" style=\"max-width:100%;height:auto\"><title>En rektangel uppdelad i fyra delar. Överkanten är 2x och 1, vänsterkanten är x och 5.</title><rect width=\"300\" height=\"285\" fill=\"#fff\"/><rect x=\"50\" y=\"30\" width=\"225\" height=\"240\" fill=\"#dbe9f4\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"270\" stroke=\"#0b6fa4\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"120\" x2=\"275\" y2=\"120\" stroke=\"#0b6fa4\" stroke-width=\"1.5\"/><text x=\"140.0\" y=\"21\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">2x</text><text x=\"252.5\" y=\"21\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">1</text><text x=\"41\" y=\"80.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"41\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">5</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delarnas areor, bredd gånger höjd</p><div class=\"facit-matte\">\\[2x\\cdot x=2x^2,\\quad 1\\cdot x=x,\\quad 2x\\cdot5=10x,\\quad 1\\cdot5=5\\]</div></li><li><p class=\"facit-rubrik\">Hela arean är \\((2x+1)(x+5)\\), summan av delarna</p><div class=\"facit-matte\">\\[2x^2+x+10x+5=2x^2+11x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+11x+5\\)</p></div>",
+    "t": "<p>Figuren visar en rektangel som är uppdelad i fyra mindre rektanglar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 285\" width=\"300\" height=\"285\" role=\"img\" aria-label=\"En rektangel uppdelad i fyra delar. Överkanten är 2x och 1, vänsterkanten är x och 5.\" style=\"max-width:100%;height:auto\"><title>En rektangel uppdelad i fyra delar. Överkanten är 2x och 1, vänsterkanten är x och 5.</title><rect width=\"300\" height=\"285\" fill=\"#fff\"/><rect x=\"50\" y=\"30\" width=\"225\" height=\"240\" fill=\"#dbe9f4\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"270\" stroke=\"#0b6fa4\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"120\" x2=\"275\" y2=\"120\" stroke=\"#0b6fa4\" stroke-width=\"1.5\"/><text x=\"140.0\" y=\"21\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">2x</text><text x=\"252.5\" y=\"21\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">1</text><text x=\"41\" y=\"80.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"41\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">5</text></svg></span><p>Teckna arean av varje del och skriv sedan hela arean som ett förenklat polynom.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean av varje del är bredd gånger höjd</p><p>Övre raden har höjden \\(x\\):</p><div class=\"facit-matte\">\\[2x\\cdot x=2x^2\\]</div><div class=\"facit-matte\">\\[1\\cdot x=x\\]</div><p>Nedre raden har höjden 5:</p><div class=\"facit-matte\">\\[2x\\cdot5=10x\\]</div><div class=\"facit-matte\">\\[1\\cdot5=5\\]</div></li><li><p class=\"facit-rubrik\">Hela arean är summan av delarna; slå ihop \\(x\\) och \\(10x\\)</p><div class=\"facit-matte\">\\[2x^2+x+10x+5\\]</div><div class=\"facit-matte\">\\[=2x^2+11x+5\\]</div></li><li><p class=\"facit-rubrik\">Samma resultat som \\((2x+1)(x+5)\\)</p><p>Hela rektangeln är \\(2x+1\\) bred och \\(x+5\\) hög, och de fyra delarna är de fyra produkterna när parenteserna multipliceras ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+11x+5\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "begrepp",
@@ -81675,7 +81679,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Varje del är en rektangel. Multiplicera kanten ovanför delen med kanten till vänster om den.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1310",
@@ -81689,7 +81694,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken av utvecklingarna är rätt för \\((2x-1)(x+3)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(2x-1)(x+3)=2x^2+6x-x-3\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(6x-x=5x\\)</p><div class=\"facit-matte\">\\[2x^2+5x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2x-1)(x+3)=2x^2+5x-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(2x\\) och \\(-1\\) med båda termerna i \\((x+3)\\)</p><div class=\"facit-matte\">\\[(2x-1)(x+3)\\]</div><div class=\"facit-matte\">\\[=2x^2+6x-x-3\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(6x\\) och \\(-x\\)</p><div class=\"facit-matte\">\\[6x-x=5x\\]</div></li><li><p class=\"facit-rubrik\">Jämför med alternativen</p><p>\\(2x^2-3\\) saknar \\(x\\)-termerna, \\(2x^2+6x-3\\) saknar \\(-x\\) och \\(2x^2+5x+3\\) har fel tecken på konstanttermen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2x-1)(x+3)=2x^2+5x-3\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81726,7 +81731,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Räkna ut alla fyra produkterna och jämför sedan med alternativen.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1311",
@@ -81740,7 +81746,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förenkla \\((x+5)(x+2)-x^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(x+5)(x+2)=x^2+2x+5x+10=x^2+7x+10\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) och \\(-x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2+7x+10-x^2=7x+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x+10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 5 med båda termerna i \\((x+2)\\)</p><div class=\"facit-matte\">\\[(x+5)(x+2)\\]</div><div class=\"facit-matte\">\\[=x^2+2x+5x+10\\]</div><div class=\"facit-matte\">\\[=x^2+7x+10\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) och \\(-x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2+7x+10-x^2\\]</div><div class=\"facit-matte\">\\[=7x+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x+10\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur"
@@ -81756,7 +81762,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Utveckla produkten först. Vad händer sedan med \\(x^2\\)-termerna?</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1312",
@@ -81770,7 +81777,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Utveckla och förenkla \\((2-x)(4+x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(2-x)(4+x)=8+2x-4x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(2x-4x=-2x\\) och ordna termerna</p><div class=\"facit-matte\">\\[-x^2-2x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2-2x+8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera 2 och \\(-x\\) med båda termerna i \\((4+x)\\)</p><div class=\"facit-matte\">\\[(2-x)(4+x)\\]</div><div class=\"facit-matte\">\\[=8+2x-4x-x^2\\]</div></li><li><p class=\"facit-rubrik\">\\((-x)\\cdot x=-x^2\\) och \\(2x-4x=-2x\\)</p><div class=\"facit-matte\">\\[=8-2x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Skriv termerna med högsta potensen först</p><div class=\"facit-matte\">\\[-x^2-2x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2-2x+8\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81786,7 +81793,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vad blir \\(-x\\) gånger \\(x\\)? Ordna svaret med \\(x^2\\)-termen först.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1313",
@@ -81800,7 +81808,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal står framför \\(x^2\\) när du utvecklar \\((4x-1)(3x+2)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara produkten av \\(x\\)-termerna ger en \\(x^2\\)-term: \\(4x\\cdot3x=12x^2\\)</p><p>De andra tre produkterna ger \\(x\\)-termer eller en konstant.</p></li><li><p class=\"facit-rubrik\">Hela utvecklingen: \\((4x-1)(3x+2)=12x^2+8x-3x-2\\)</p><div class=\"facit-matte\">\\[12x^2+5x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet framför \\(x^2\\) är 12.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara \\(4x\\cdot3x\\) ger en \\(x^2\\)-term</p><div class=\"facit-matte\">\\[4x\\cdot3x=12x^2\\]</div><p>De andra tre produkterna ger \\(x\\)-termer eller en konstant.</p></li><li><p class=\"facit-rubrik\">Kontroll med hela utvecklingen</p><div class=\"facit-matte\">\\[(4x-1)(3x+2)\\]</div><div class=\"facit-matte\">\\[=12x^2+8x-3x-2\\]</div><div class=\"facit-matte\">\\[=12x^2+5x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet framför \\(x^2\\) är 12.</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "begrepp"
@@ -81816,7 +81824,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilka två termer måste multipliceras för att det ska bli en \\(x^2\\)-term?</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1314",
@@ -81830,7 +81839,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Multiplicera \\((5a+2)\\) med \\((a-1)\\) och förenkla.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(5a+2)(a-1)=5a^2-5a+2a-2\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(-5a+2a=-3a\\)</p><div class=\"facit-matte\">\\[5a^2-3a-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5a^2-3a-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(5a\\) och 2 med båda termerna i \\((a-1)\\)</p><div class=\"facit-matte\">\\[(5a+2)(a-1)\\]</div><div class=\"facit-matte\">\\[=5a^2-5a+2a-2\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(-5a\\) och \\(2a\\)</p><div class=\"facit-matte\">\\[-5a+2a=-3a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5a^2-3a-2\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81846,7 +81855,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Fyra produkter: \\(5a\\cdot a\\), \\(5a\\cdot(-1)\\), \\(2\\cdot a\\) och \\(2\\cdot(-1)\\).</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1315",
@@ -81860,7 +81870,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förenkla \\(2(x+3)+(x+1)(x+2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Distributiva lagen och varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2(x+3)=2x+6\\\\&(x+1)(x+2)=x^2+2x+x+2=x^2+3x+2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop termer av samma slag</p><div class=\"facit-matte\">\\[2x+6+x^2+3x+2=x^2+5x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+5x+8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 i \\((x+3)\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 1 med båda termerna i \\((x+2)\\)</p><div class=\"facit-matte\">\\[(x+1)(x+2)\\]</div><div class=\"facit-matte\">\\[=x^2+2x+x+2\\]</div><div class=\"facit-matte\">\\[=x^2+3x+2\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop: \\(2x+3x=5x\\) och \\(6+2=8\\)</p><div class=\"facit-matte\">\\[2x+6+x^2+3x+2\\]</div><div class=\"facit-matte\">\\[=x^2+5x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+5x+8\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur"
@@ -81876,7 +81886,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Gör en del i taget. Lägg sedan ihop \\(x\\)-termerna och konstanterna var för sig.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1316",
@@ -81890,7 +81901,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangulär trädgård är \\(x+7\\) meter lång och \\(x-2\\) meter bred. Skriv trädgårdens area som ett förenklat polynom.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=\\text{längd}\\cdot\\text{bredd}\\)</p><div class=\"facit-matte\">\\[A=(x+7)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[x^2-2x+7x-14=x^2+5x-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\(x^2+5x-14\\) m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=\\text{längd}\\cdot\\text{bredd}\\)</p><div class=\"facit-matte\">\\[A=(x+7)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 7 med båda termerna i \\((x-2)\\)</p><div class=\"facit-matte\">\\[A=x^2-2x+7x-14\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(-2x\\) och \\(7x\\)</p><div class=\"facit-matte\">\\[A=x^2+5x-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\(x^2+5x-14\\) m².</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur",
@@ -81907,7 +81918,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Arean är längden gånger bredden. Multiplicera parenteserna.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1317",
@@ -81921,7 +81933,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Utveckla och förenkla \\((2x+3)(3x-4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(2x+3)(3x-4)=6x^2-8x+9x-12\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(-8x+9x=x\\)</p><div class=\"facit-matte\">\\[6x^2+x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x^2+x-12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(2x\\) och 3 med båda termerna i \\((3x-4)\\)</p><div class=\"facit-matte\">\\[(2x+3)(3x-4)\\]</div><div class=\"facit-matte\">\\[=6x^2-8x+9x-12\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(-8x\\) och \\(9x\\)</p><div class=\"facit-matte\">\\[-8x+9x=x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x^2+x-12\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81937,7 +81949,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Var noga med tecknen när du multiplicerar med \\(-4\\).</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1318",
@@ -81951,7 +81964,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Utveckla och förenkla \\(-2(x-4)(x+1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(x-4)(x+1)=x^2+x-4x-4=x^2-3x-4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med \\(-2\\)</p><div class=\"facit-matte\">\\[-2\\left(x^2-3x-4\\right)=-2x^2+6x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2x^2+6x+8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera först ihop \\((x-4)\\) och \\((x+1)\\)</p><div class=\"facit-matte\">\\[(x-4)(x+1)\\]</div><div class=\"facit-matte\">\\[=x^2+x-4x-4\\]</div><div class=\"facit-matte\">\\[=x^2-3x-4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med \\(-2\\); tecknen byts</p><div class=\"facit-matte\">\\[-2(x^2-3x-4)\\]</div><div class=\"facit-matte\">\\[=-2x^2+6x+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2x^2+6x+8\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -81967,7 +81980,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Multiplicera ihop parenteserna först. Multiplicera sedan varje term med \\(-2\\).</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1319",
@@ -81981,7 +81995,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Förenkla så långt som möjligt: \\[(x+2)(x+6)-(x+3)(x+4).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+2)(x+6)=x^2+8x+12\\\\&(x+3)(x+4)=x^2+7x+12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på varje term i den andra produkten</p><div class=\"facit-matte\">\\[x^2+8x+12-x^2-7x-12=x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut den första produkten</p><div class=\"facit-matte\">\\[(x+2)(x+6)\\]</div><div class=\"facit-matte\">\\[=x^2+6x+2x+12\\]</div><div class=\"facit-matte\">\\[=x^2+8x+12\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut den andra produkten</p><div class=\"facit-matte\">\\[(x+3)(x+4)\\]</div><div class=\"facit-matte\">\\[=x^2+4x+3x+12\\]</div><div class=\"facit-matte\">\\[=x^2+7x+12\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på alla termer i den andra produkten</p><div class=\"facit-matte\">\\[x^2+8x+12-(x^2+7x+12)\\]</div><div class=\"facit-matte\">\\[=x^2+8x+12-x^2-7x-12\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\)-termerna och konstanterna tar ut varandra</p><div class=\"facit-matte\">\\[8x-7x=x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur"
@@ -81997,7 +82011,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Sätt den andra produkten inom en parentes innan du tar bort minustecknet.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1320",
@@ -82011,7 +82026,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Utveckla och förenkla \\(x(x+2)(x-5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(x+2)(x-5)=x^2-5x+2x-10=x^2-3x-10\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[x\\left(x^2-3x-10\\right)=x^3-3x^2-10x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3-3x^2-10x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera först ihop \\((x+2)\\) och \\((x-5)\\)</p><div class=\"facit-matte\">\\[(x+2)(x-5)\\]</div><div class=\"facit-matte\">\\[=x^2-5x+2x-10\\]</div><div class=\"facit-matte\">\\[=x^2-3x-10\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[x(x^2-3x-10)\\]</div><div class=\"facit-matte\">\\[=x^3-3x^2-10x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3-3x^2-10x\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -82027,7 +82042,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Multiplicera ihop två av faktorerna först och sedan med den tredje.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1321",
@@ -82041,7 +82057,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Utveckla och förenkla \\(\\left(x^2+1\\right)(x-3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[\\left(x^2+1\\right)(x-3)=x^2\\cdot x-3x^2+x-3\\]</div></li><li><p class=\"facit-rubrik\">Termerna har olika grad, så inget kan läggas ihop</p><div class=\"facit-matte\">\\[x^3-3x^2+x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3-3x^2+x-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x^2\\) och 1 med båda termerna i \\((x-3)\\)</p><div class=\"facit-matte\">\\[(x^2+1)(x-3)\\]</div><div class=\"facit-matte\">\\[=x^2\\cdot x-3x^2+x-3\\]</div><div class=\"facit-matte\">\\[=x^3-3x^2+x-3\\]</div></li><li><p class=\"facit-rubrik\">Alla fyra termerna har olika grad</p><p>\\(x^3\\), \\(x^2\\), \\(x\\) och konstanten kan inte slås ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3-3x^2+x-3\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -82057,7 +82073,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad blir \\(x^2\\cdot x\\)? Kontrollera sedan om några termer är av samma slag.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1322",
@@ -82071,7 +82088,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\((x+5)(x-1)=x^2+11\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(x+5)(x-1)=x^2-x+5x-5=x^2+4x-5\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+4x-5=x^2+11\\\\&4x=16\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 5 med båda termerna i \\((x-1)\\)</p><div class=\"facit-matte\">\\[(x+5)(x-1)\\]</div><div class=\"facit-matte\">\\[=x^2-x+5x-5\\]</div><div class=\"facit-matte\">\\[=x^2+4x-5\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[x^2+4x-5=x^2+11\\]</div><div class=\"facit-matte\">\\[4x-5=11\\]</div><div class=\"facit-matte\">\\[4x=16\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 4</p><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir 27 när \\(x=4\\)</p><div class=\"facit-matte\">\\[(4+5)(4-1)=9\\cdot3=27\\]</div><div class=\"facit-matte\">\\[4^2+11=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur"
@@ -82087,7 +82104,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Utveckla vänsterledet. Vad händer med \\(x^2\\) när du jämför leden?</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1323",
@@ -82101,7 +82119,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm konstanten \\(b\\) så att \\[(x-3)(x+b)=x^2+2x-15\\] gäller för alla \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(x-3)(x+b)=x^2+bx-3x-3b=x^2+(b-3)x-3b\\]</div></li><li><p class=\"facit-rubrik\">Identiska polynom har samma koefficienter: \\(x^2\\)-, \\(x\\)- och konstanttermer jämförs var för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&b-3=2\\quad\\Rightarrow\\quad b=5\\\\&\\text{Kontroll: }-3b=-15\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut vänsterledet med \\(b\\) kvar</p><div class=\"facit-matte\">\\[(x-3)(x+b)\\]</div><div class=\"facit-matte\">\\[=x^2+bx-3x-3b\\]</div><div class=\"facit-matte\">\\[=x^2+(b-3)x-3b\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-koefficienterna ska vara lika: \\(b-3=2\\)</p><div class=\"facit-matte\">\\[b-3=2\\]</div><div class=\"facit-matte\">\\[b=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av konstanttermen: \\(-3b\\) ska vara \\(-15\\)</p><div class=\"facit-matte\">\\[-3\\cdot5=-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=5\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur",
@@ -82118,7 +82136,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Utveckla vänsterledet och jämför \\(x\\)-termen eller konstanttermen med högerledet.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1324",
@@ -82132,7 +82151,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En kvadratisk gräsmatta har sidan \\(x\\) meter. Den görs om så att den blir 3 m längre och 2 m smalare. Skriv den nya gräsmattans area som ett förenklat polynom.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nya sidor: \\(x+3\\) och \\(x-2\\). Rektangelns area: \\(A=\\text{längd}\\cdot\\text{bredd}\\)</p><div class=\"facit-matte\">\\[A=(x+3)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[x^2-2x+3x-6=x^2+x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\(x^2+x-6\\) m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya gräsmattan är \\(x+3\\) lång och \\(x-2\\) bred</p><p>Den blir 3 m längre och 2 m smalare än kvadraten med sidan \\(x\\).</p><div class=\"facit-matte\">\\[A=(x+3)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och 3 med båda termerna i \\((x-2)\\)</p><div class=\"facit-matte\">\\[A=x^2-2x+3x-6\\]</div></li><li><p class=\"facit-rubrik\">Slå ihop \\(-2x\\) och \\(3x\\)</p><div class=\"facit-matte\">\\[A=x^2+x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\(x^2+x-6\\) m².</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur",
@@ -82149,7 +82168,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv först de nya sidlängderna med \\(x\\). Multiplicera dem sedan.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1325",
@@ -82163,7 +82183,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Utveckla och förenkla \\((a+2b)(3a-b)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(a+2b)(3a-b)=3a^2-ab+6ab-2b^2\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(-ab+6ab=5ab\\)</p><div class=\"facit-matte\">\\[3a^2+5ab-2b^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^2+5ab-2b^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(a\\) och \\(2b\\) med båda termerna i \\((3a-b)\\)</p><div class=\"facit-matte\">\\[(a+2b)(3a-b)\\]</div><div class=\"facit-matte\">\\[=3a^2-ab+6ab-2b^2\\]</div></li><li><p class=\"facit-rubrik\">\\(-ab\\) och \\(6ab\\) är termer av samma slag</p><div class=\"facit-matte\">\\[-ab+6ab=5ab\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^2+5ab-2b^2\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -82179,7 +82199,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>\\(ab\\) och \\(ba\\) är termer av samma slag. Lägg ihop dem.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1326",
@@ -82193,7 +82214,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Förenkla \\((3x-1)(x+2)-3\\left(x^2+1\\right)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(3x-1)(x+2)=3x^2+6x-x-2=3x^2+5x-2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\) och lägg ihop</p><div class=\"facit-matte\">\\[3x^2+5x-2-3x^2-3=5x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x-5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(3x\\) och \\(-1\\) med båda termerna i \\((x+2)\\)</p><div class=\"facit-matte\">\\[(3x-1)(x+2)\\]</div><div class=\"facit-matte\">\\[=3x^2+6x-x-2\\]</div><div class=\"facit-matte\">\\[=3x^2+5x-2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\) i \\((x^2+1)\\)</p><div class=\"facit-matte\">\\[-3(x^2+1)=-3x^2-3\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop; \\(3x^2\\) och \\(-3x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[3x^2+5x-2-3x^2-3\\]</div><div class=\"facit-matte\">\\[=5x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x-5\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur"
@@ -82209,7 +82230,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Utveckla den första produkten. Glöm inte att \\(-3\\) ska multipliceras med båda termerna i den sista parentesen.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1327",
@@ -82223,7 +82245,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Bestäm konstanten \\(a\\) så att \\((x+a)(x+4)\\) får lika stor \\(x\\)-koefficient som konstantterm när den utvecklas.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(x+a)(x+4)=x^2+4x+ax+4a=x^2+(a+4)x+4a\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-koefficienten \\(a+4\\) ska vara lika med konstanttermen \\(4a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a+4=4a\\\\&4=3a\\quad\\Rightarrow\\quad a=\\frac43\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\frac43\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut med \\(a\\) kvar</p><div class=\"facit-matte\">\\[(x+a)(x+4)\\]</div><div class=\"facit-matte\">\\[=x^2+4x+ax+4a\\]</div><div class=\"facit-matte\">\\[=x^2+(a+4)x+4a\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-koefficienten \\(a+4\\) ska vara lika med konstanttermen \\(4a\\)</p><div class=\"facit-matte\">\\[a+4=4a\\]</div><div class=\"facit-matte\">\\[4=3a\\]</div><div class=\"facit-matte\">\\[a=\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda blir \\(\\frac{16}{3}\\)</p><div class=\"facit-matte\">\\[a+4=\\frac{4}{3}+\\frac{12}{3}=\\frac{16}{3}\\]</div><div class=\"facit-matte\">\\[4a=4\\cdot\\frac{4}{3}=\\frac{16}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\frac{4}{3}\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "problemlösning",
@@ -82240,7 +82262,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Utveckla och samla \\(x\\)-termerna. Vilket uttryck står framför \\(x\\), och vilket är konstanttermen?</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1328",
@@ -82254,7 +82277,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\((2x+1)(x-3)=(2x-1)(x+2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\) i båda leden</p><div class=\"facit-matte\">\\[\\begin{aligned}&(2x+1)(x-3)=2x^2-6x+x-3=2x^2-5x-3\\\\&(2x-1)(x+2)=2x^2+4x-x-2=2x^2+3x-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(2x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5x-3=3x-2\\\\&-8x=1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-8\\)</p><div class=\"facit-matte\">\\[x=-\\frac18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut vänsterledet</p><div class=\"facit-matte\">\\[(2x+1)(x-3)\\]</div><div class=\"facit-matte\">\\[=2x^2-6x+x-3\\]</div><div class=\"facit-matte\">\\[=2x^2-5x-3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut högerledet</p><div class=\"facit-matte\">\\[(2x-1)(x+2)\\]</div><div class=\"facit-matte\">\\[=2x^2+4x-x-2\\]</div><div class=\"facit-matte\">\\[=2x^2+3x-2\\]</div></li><li><p class=\"facit-rubrik\">\\(2x^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[2x^2-5x-3=2x^2+3x-2\\]</div><div class=\"facit-matte\">\\[-5x-3=3x-2\\]</div><div class=\"facit-matte\">\\[-8x=1\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(-8\\)</p><div class=\"facit-matte\">\\[x=-\\frac{1}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac{1}{8}\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur"
@@ -82270,7 +82293,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Utveckla båda leden. Vad händer med \\(2x^2\\)?</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1329",
@@ -82284,7 +82308,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En kvadrat har sidan \\(x+4\\) cm och en rektangel har sidorna \\(x+3\\) cm och \\(x+5\\) cm. Hur mycket större är kvadratens area än rektangelns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\((x+4)(x+4)\\)</p><div class=\"facit-matte\">\\[x^2+4x+4x+16=x^2+8x+16\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns area: \\((x+3)(x+5)\\)</p><div class=\"facit-matte\">\\[x^2+5x+3x+15=x^2+8x+15\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[x^2+8x+16-\\left(x^2+8x+15\\right)=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvadratens area är 1 cm² större, oavsett \\(x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\((x+4)(x+4)\\)</p><div class=\"facit-matte\">\\[(x+4)(x+4)\\]</div><div class=\"facit-matte\">\\[=x^2+4x+4x+16\\]</div><div class=\"facit-matte\">\\[=x^2+8x+16\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns area: \\((x+3)(x+5)\\)</p><div class=\"facit-matte\">\\[(x+3)(x+5)\\]</div><div class=\"facit-matte\">\\[=x^2+5x+3x+15\\]</div><div class=\"facit-matte\">\\[=x^2+8x+15\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden: \\(x^2\\)-termerna och \\(x\\)-termerna tar ut varandra</p><div class=\"facit-matte\">\\[x^2+8x+16-(x^2+8x+15)\\]</div><div class=\"facit-matte\">\\[=16-15=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=1\\)</p><div class=\"facit-matte\">\\[5^2-4\\cdot6=25-24=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvadratens area är 1 cm² större, oavsett \\(x\\).</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "problemlösning",
@@ -82302,7 +82326,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Teckna båda areorna och utveckla. Subtrahera sedan.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1330",
@@ -82316,7 +82341,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Bestäm konstanterna \\(a\\) och \\(b\\) så att \\[(ax-2)(x+b)=4x^2+10x-6\\] gäller för alla \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(ax-2)(x+b)=ax^2+abx-2x-2b=ax^2+(ab-2)x-2b\\]</div></li><li><p class=\"facit-rubrik\">Identiska polynom har samma koefficienter: \\(x^2\\)-, \\(x\\)- och konstanttermer jämförs var för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2:\\quad a=4\\\\&\\text{konstant}:\\quad -2b=-6\\quad\\Rightarrow\\quad b=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av \\(x\\)-termen</p><div class=\"facit-matte\">\\[ab-2=4\\cdot3-2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\) och \\(b=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut vänsterledet med \\(a\\) och \\(b\\) kvar</p><div class=\"facit-matte\">\\[(ax-2)(x+b)\\]</div><div class=\"facit-matte\">\\[=ax^2+abx-2x-2b\\]</div><div class=\"facit-matte\">\\[=ax^2+(ab-2)x-2b\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\)-termerna ska vara lika</p><div class=\"facit-matte\">\\[a=4\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermerna ska vara lika: \\(-2b=-6\\)</p><div class=\"facit-matte\">\\[-2b=-6\\]</div><div class=\"facit-matte\">\\[b=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av \\(x\\)-termen: \\(ab-2\\) ska vara 10</p><div class=\"facit-matte\">\\[4\\cdot3-2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\) och \\(b=3\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur",
@@ -82348,7 +82373,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "b"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1331",
@@ -82362,7 +82388,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Multiplicera ihop de tre parenteserna i \\((x+1)(x+2)(x-3)\\) och förenkla.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(x+1)(x+2)=x^2+2x+x+2=x^2+3x+2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term i \\(x^2+3x+2\\) med \\(x\\) och med \\(-3\\)</p><div class=\"facit-matte\">\\[x^3-3x^2+3x^2-9x+2x-6\\]</div></li><li><p class=\"facit-rubrik\">\\(-3x^2+3x^2=0\\) och \\(-9x+2x=-7x\\)</p><div class=\"facit-matte\">\\[x^3-7x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3-7x-6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera först ihop \\((x+1)\\) och \\((x+2)\\)</p><div class=\"facit-matte\">\\[(x+1)(x+2)\\]</div><div class=\"facit-matte\">\\[=x^2+2x+x+2\\]</div><div class=\"facit-matte\">\\[=x^2+3x+2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(x^2+3x+2\\) med \\(x\\)</p><div class=\"facit-matte\">\\[(x^2+3x+2)\\cdot x\\]</div><div class=\"facit-matte\">\\[=x^3+3x^2+2x\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(x^2+3x+2\\) med \\(-3\\)</p><div class=\"facit-matte\">\\[(x^2+3x+2)\\cdot(-3)\\]</div><div class=\"facit-matte\">\\[=-3x^2-9x-6\\]</div></li><li><p class=\"facit-rubrik\">\\(3x^2-3x^2=0\\) och \\(2x-9x=-7x\\)</p><div class=\"facit-matte\">\\[x^3+3x^2+2x-3x^2-9x-6\\]</div><div class=\"facit-matte\">\\[=x^3-7x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3-7x-6\\)</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "procedur"
@@ -82378,7 +82404,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Multiplicera ihop två parenteser först. Varje term i resultatet ska sedan gånger både \\(x\\) och \\(-3\\).</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1332",
@@ -82391,8 +82418,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Bestäm konstanterna \\(a\\) och \\(b\\) så att \\[(x+a)\\left(x^2-2x+b\\right)=x^3+3x^2-7x+15\\] gäller för alla \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[x^3-2x^2+bx+ax^2-2ax+ab=x^3+(a-2)x^2+(b-2a)x+ab\\]</div></li><li><p class=\"facit-rubrik\">Identiska polynom har samma koefficienter: \\(x^2\\)-, \\(x\\)- och konstanttermer jämförs var för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2:\\quad a-2=3\\quad\\Rightarrow\\quad a=5\\\\&x:\\quad b-2a=-7\\quad\\Rightarrow\\quad b=-7+10=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av konstanttermen</p><div class=\"facit-matte\">\\[ab=5\\cdot3=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(b=3\\)</p></div>",
+    "t": "<p>Bestäm konstanterna \\(a\\) och \\(b\\) så att \\((x+a)\\left(x^2-2x+b\\right)=x^3+3x^2-7x+15\\) gäller för alla \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x\\) och \\(a\\) med alla tre termerna i \\((x^2-2x+b)\\)</p><div class=\"facit-matte\">\\[x(x^2-2x+b)=x^3-2x^2+bx\\]</div><div class=\"facit-matte\">\\[a(x^2-2x+b)=ax^2-2ax+ab\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna efter grad</p><div class=\"facit-matte\">\\[x^3+(a-2)x^2+(b-2a)x+ab\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\)-termerna ska vara lika: \\(a-2=3\\)</p><div class=\"facit-matte\">\\[a-2=3\\]</div><div class=\"facit-matte\">\\[a=5\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-termerna ska vara lika: \\(b-2a=-7\\)</p><div class=\"facit-matte\">\\[b-2\\cdot5=-7\\]</div><div class=\"facit-matte\">\\[b=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av konstanttermen: \\(ab\\) ska vara 15</p><div class=\"facit-matte\">\\[5\\cdot3=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(b=3\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur",
@@ -82424,7 +82451,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "b"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1333",
@@ -82437,8 +82465,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett rektangulärt papper är 30 cm långt och 20 cm brett. I varje hörn klipps en kvadrat med sidan \\(x\\) cm bort. Kanterna viks sedan upp till en öppen låda. Skriv lådans volym som ett förenklat polynom.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 265\" width=\"390\" height=\"265\" role=\"img\" aria-label=\"Ett papper som är 30 cm långt och 20 cm brett. I varje hörn är en kvadrat med sidan x streckad.\" style=\"max-width:100%;height:auto\"><title>Ett papper som är 30 cm långt och 20 cm brett. I varje hörn är en kvadrat med sidan x streckad.</title><rect width=\"390\" height=\"265\" fill=\"#fff\"/><rect x=\"60\" y=\"30\" width=\"300\" height=\"200\" fill=\"#dbe9f4\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><rect x=\"60\" y=\"30\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><rect x=\"320\" y=\"30\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><rect x=\"60\" y=\"190\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><rect x=\"320\" y=\"190\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><line x1=\"100\" y1=\"70\" x2=\"320\" y2=\"70\" stroke=\"#0b6fa4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"100\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#0b6fa4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"100\" y1=\"70\" x2=\"100\" y2=\"190\" stroke=\"#0b6fa4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"320\" y1=\"70\" x2=\"320\" y2=\"190\" stroke=\"#0b6fa4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"210.0\" y=\"252\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">30 cm</text><text x=\"51\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">20 cm</text><text x=\"80.0\" y=\"23\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"53\" y=\"55.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-style=\"italic\">x</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lådans mått: botten \\((30-2x)\\) gånger \\((20-2x)\\) och höjden \\(x\\). Volym: \\(V=\\text{längd}\\cdot\\text{bredd}\\cdot\\text{höjd}\\)</p><div class=\"facit-matte\">\\[V=x(30-2x)(20-2x)\\]</div></li><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[(30-2x)(20-2x)=600-60x-40x+4x^2=4x^2-100x+600\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[V=4x^3-100x^2+600x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är \\(4x^3-100x^2+600x\\) cm³.</p></div>",
+    "t": "<p>Ett rektangulärt papper är 30 cm långt och 20 cm brett. I varje hörn klipps en kvadrat med sidan \\(x\\) cm bort. Kanterna viks sedan upp till en öppen låda.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 265\" width=\"390\" height=\"265\" role=\"img\" aria-label=\"Ett papper som är 30 cm långt och 20 cm brett. I varje hörn är en kvadrat med sidan x streckad.\" style=\"max-width:100%;height:auto\"><title>Ett papper som är 30 cm långt och 20 cm brett. I varje hörn är en kvadrat med sidan x streckad.</title><rect width=\"390\" height=\"265\" fill=\"#fff\"/><rect x=\"60\" y=\"30\" width=\"300\" height=\"200\" fill=\"#dbe9f4\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><rect x=\"60\" y=\"30\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><rect x=\"320\" y=\"30\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><rect x=\"60\" y=\"190\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><rect x=\"320\" y=\"190\" width=\"40\" height=\"40\" fill=\"#ffffff\" stroke=\"#203746\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><line x1=\"100\" y1=\"70\" x2=\"320\" y2=\"70\" stroke=\"#0b6fa4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"100\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#0b6fa4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"100\" y1=\"70\" x2=\"100\" y2=\"190\" stroke=\"#0b6fa4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"320\" y1=\"70\" x2=\"320\" y2=\"190\" stroke=\"#0b6fa4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"210.0\" y=\"252\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">30 cm</text><text x=\"51\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">20 cm</text><text x=\"80.0\" y=\"23\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"53\" y=\"55.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-style=\"italic\">x</text></svg></span><p>Skriv lådans volym som ett förenklat polynom.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lådans botten är \\(30-2x\\) lång och \\(20-2x\\) bred, och höjden är \\(x\\)</p><p>En kvadrat klipps bort i båda ändarna av varje sida, och kanterna som viks upp blir \\(x\\) höga.</p></li><li><p class=\"facit-rubrik\">Volym: \\(V=\\text{längd}\\cdot\\text{bredd}\\cdot\\text{höjd}\\)</p><div class=\"facit-matte\">\\[V=x(30-2x)(20-2x)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 30 och \\(-2x\\) med båda termerna i \\((20-2x)\\)</p><div class=\"facit-matte\">\\[(30-2x)(20-2x)\\]</div><div class=\"facit-matte\">\\[=600-60x-40x+4x^2\\]</div><div class=\"facit-matte\">\\[=4x^2-100x+600\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[V=x(4x^2-100x+600)\\]</div><div class=\"facit-matte\">\\[V=4x^3-100x^2+600x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=5\\): lådan är \\(20\\cdot10\\cdot5\\) cm</p><div class=\"facit-matte\">\\[20\\cdot10\\cdot5=1000\\]</div><div class=\"facit-matte\">\\[4\\cdot125-100\\cdot25+600\\cdot5=1000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är \\(4x^3-100x^2+600x\\) cm³.</p></div>",
     "familj": "Utveckla produkter av parenteser",
     "formaga": [
       "modellering",
@@ -82455,7 +82483,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Hur mycket kortare blir varje sida när en kvadrat klipps bort i båda ändarna? Vad blir lådans höjd?</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1334",
@@ -82469,7 +82498,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen \\((x+2)(x+3)-(x-1)(x+4)=3x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+2)(x+3)=x^2+5x+6\\\\&(x-1)(x+4)=x^2+3x-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på varje term i den andra produkten</p><div class=\"facit-matte\">\\[x^2+5x+6-x^2-3x+4=2x+10\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(2x+10=3x\\)</p><div class=\"facit-matte\">\\[x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut \\((x+2)(x+3)\\)</p><div class=\"facit-matte\">\\[(x+2)(x+3)\\]</div><div class=\"facit-matte\">\\[=x^2+3x+2x+6\\]</div><div class=\"facit-matte\">\\[=x^2+5x+6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut \\((x-1)(x+4)\\)</p><div class=\"facit-matte\">\\[(x-1)(x+4)\\]</div><div class=\"facit-matte\">\\[=x^2+4x-x-4\\]</div><div class=\"facit-matte\">\\[=x^2+3x-4\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på alla termer i den andra produkten</p><div class=\"facit-matte\">\\[x^2+5x+6-(x^2+3x-4)\\]</div><div class=\"facit-matte\">\\[=x^2+5x+6-x^2-3x+4\\]</div><div class=\"facit-matte\">\\[=2x+10\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(2x+10=3x\\)</p><div class=\"facit-matte\">\\[2x+10=3x\\]</div><div class=\"facit-matte\">\\[10=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: vänsterledet blir 30 när \\(x=10\\)</p><div class=\"facit-matte\">\\[12\\cdot13-9\\cdot14=156-126=30\\]</div><div class=\"facit-matte\">\\[3\\cdot10=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "procedur"
@@ -82485,7 +82514,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Förenkla vänsterledet först. Sätt den andra produkten inom parentes innan du tar bort minustecknet.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1335",
@@ -82499,7 +82529,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Fyra på varandra följande heltal är \\(n\\), \\(n+1\\), \\(n+2\\) och \\(n+3\\). Produkten av de två största är 98 större än produkten av de två minsta. Bestäm \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna skillnaden mellan produkterna</p><div class=\"facit-matte\">\\[(n+2)(n+3)-n(n+1)=98\\]</div></li><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(n+2)(n+3)=n^2+5n+6\\\\&n(n+1)=n^2+n\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(n^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&n^2+5n+6-n^2-n=4n+6\\\\&4n+6=98\\quad\\Rightarrow\\quad n=23\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=23\\). Talen är 23, 24, 25 och 26.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkten av de två största minus produkten av de två minsta är 98</p><div class=\"facit-matte\">\\[(n+2)(n+3)-n(n+1)=98\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut de två produkterna</p><div class=\"facit-matte\">\\[(n+2)(n+3)=n^2+5n+6\\]</div><div class=\"facit-matte\">\\[n(n+1)=n^2+n\\]</div></li><li><p class=\"facit-rubrik\">\\(n^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[n^2+5n+6-(n^2+n)\\]</div><div class=\"facit-matte\">\\[=4n+6\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(4n+6=98\\)</p><div class=\"facit-matte\">\\[4n=92\\]</div><div class=\"facit-matte\">\\[n=23\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med talen 23, 24, 25 och 26</p><div class=\"facit-matte\">\\[25\\cdot26-23\\cdot24\\]</div><div class=\"facit-matte\">\\[=650-552=98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=23\\). Talen är 23, 24, 25 och 26.</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "problemlösning",
@@ -82516,7 +82546,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Teckna de två produkterna med \\(n\\) och ställ upp en ekvation för skillnaden.</p>",
-    "tillagd": "ma2 multiplicera parenteser 2026-12-09"
+    "tillagd": "ma2 multiplicera parenteser 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1336",
@@ -82529,8 +82560,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Bestäm konstanterna \\(a\\), \\(b\\) och \\(c\\) så att \\[\\left(x^2+ax+2\\right)(x+b)=x^3+5x^2+cx+6\\] gäller för alla \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term gånger varje term: \\((a+b)(c+d)=ac+ad+bc+bd\\)</p><div class=\"facit-matte\">\\[x^3+bx^2+ax^2+abx+2x+2b=x^3+(a+b)x^2+(ab+2)x+2b\\]</div></li><li><p class=\"facit-rubrik\">Identiska polynom har samma koefficienter: \\(x^2\\)-, \\(x\\)- och konstanttermer jämförs var för sig. Börja med konstanttermen</p><div class=\"facit-matte\">\\[\\begin{aligned}&2b=6\\quad\\Rightarrow\\quad b=3\\\\&a+b=5\\quad\\Rightarrow\\quad a=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-termen ger \\(c\\)</p><div class=\"facit-matte\">\\[c=ab+2=2\\cdot3+2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\), \\(b=3\\) och \\(c=8\\)</p></div>",
+    "t": "<p>Bestäm konstanterna \\(a\\), \\(b\\) och \\(c\\) så att \\(\\left(x^2+ax+2\\right)(x+b)=x^3+5x^2+cx+6\\) gäller för alla \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x^2\\), \\(ax\\) och 2 med båda termerna i \\((x+b)\\)</p><div class=\"facit-matte\">\\[(x^2+ax+2)(x+b)\\]</div><div class=\"facit-matte\">\\[=x^3+bx^2+ax^2+abx+2x+2b\\]</div><div class=\"facit-matte\">\\[=x^3+(a+b)x^2+(ab+2)x+2b\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermen innehåller bara \\(b\\): \\(2b=6\\)</p><div class=\"facit-matte\">\\[2b=6\\]</div><div class=\"facit-matte\">\\[b=3\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\)-termerna ger \\(a\\): \\(a+b=5\\)</p><div class=\"facit-matte\">\\[a+3=5\\]</div><div class=\"facit-matte\">\\[a=2\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-termerna ger \\(c\\): \\(c=ab+2\\)</p><div class=\"facit-matte\">\\[c=2\\cdot3+2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\), \\(b=3\\) och \\(c=8\\)</p></div>",
     "familj": "Förenkla och bestämma konstanter",
     "formaga": [
       "problemlösning",
@@ -82566,7 +82597,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "b",
       "c"
     ],
-    "antalSvar": 3
+    "antalSvar": 3,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1838",

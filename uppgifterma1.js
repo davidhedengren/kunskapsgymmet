@@ -46362,7 +46362,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En linjär funktion har riktningskoefficienten 6. Hur mycket måste \\(x\\) öka för att funktionsvärdet ska öka med 24?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Riktningskoefficienten 6 betyder att funktionsvärdet ökar med 6 när \\(x\\) ökar med 1.</p></li><li><p>Om ökningen i \\(x\\) är \\(\\Delta x\\), gäller \\(6\\Delta x=24\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\) måste öka med <strong>4</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten 6: \\(y\\) ökar med 6 när \\(x\\) ökar med 1</p></li><li><p class=\"facit-rubrik\">Hur många steg om 6 behövs för att nå 24?</p><div class=\"facit-matte\">\\[6\\cdot\\Delta x=24\\]</div><div class=\"facit-matte\">\\[\\Delta x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\) måste öka med 4.</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -46379,7 +46379,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.07",
@@ -47473,7 +47474,7 @@ window.BANKMA1 = [
       "b",
       "c"
     ],
-    "ledtrad": "<p>Vilket belopp betalar du bara en gång?</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket belopp betalar du bara en gång?</p><p><strong>b)</strong> Dra först bort den fasta avgiften.</p><p><strong>c)</strong> Jämför priset för två och tre lektioner. Vad ändras?</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -47519,7 +47520,7 @@ window.BANKMA1 = [
       "lektioner",
       null
     ],
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.30",
@@ -47532,7 +47533,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Tabellen visar ett samband.</p><table class='data'><tr><th>x</th><th>0</th><th>2</th><th>4</th><th>6</th></tr><tr><th>y</th><td>3</td><td>9</td><td>15</td><td>21</td></tr></table><p>Är sambandet linjärt? Bestäm i så fall riktningskoefficienten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> När \\(x\\) ökar med 2 ökar \\(y\\) hela tiden med 6.</p></li><li><p>Kvoten är konstant:</p><div class=\"facit-matte\">\\[k=\\frac{6}{2}=3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Ja, sambandet är linjärt och \\(k=3\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) ökar med 2 mellan kolumnerna</p><p>\\(y\\) ökar då med \\(9-3=6\\), \\(15-9=6\\) och \\(21-15=6\\).</p></li><li><p class=\"facit-rubrik\">Lika stor ökning varje gång betyder ett linjärt samband</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{6}{2}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, sambandet är linjärt och \\(k=3\\).</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -47562,7 +47563,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.31",
@@ -47598,7 +47600,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Hur många kilometer betalar du extra för om du kör 150 km?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många kilometer betalar du extra för om du kör 150 km?</p><p><strong>b)</strong> Tänk på både den kortaste och den längsta tillåtna sträckan.</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
@@ -47638,7 +47640,7 @@ window.BANKMA1 = [
       "Tolka linjära modeller i en situation"
     ],
     "spelIntro": "<p>Du hyr en bil i ett dygn för 420 kr. I priset ingår 120 km. Varje kilometer därutöver kostar 2,80 kr.</p>",
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.32",
@@ -51398,7 +51400,7 @@ window.BANKMA1 = [
       "a",
       "b"
     ],
-    "ledtrad": "<p>Hur mycket minskar djupet på 9 timmar? Räkna sedan bakåt från klockan 06.00.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur mycket minskar djupet på 9 timmar? Räkna sedan bakåt från klockan 06.00.</p><p><strong>b)</strong> Hur lång tid tar det att gå från 2,9 m till 2,5 m?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -51433,7 +51435,7 @@ window.BANKMA1 = [
       null,
       "h"
     ],
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.108",
@@ -51446,7 +51448,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm riktningskoefficienten för \\(y=-2x+7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I \\(y=kx+m\\) är riktningskoefficienten talet framför \\(x\\).</p></li><li><p>Här är det \\(-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y=kx+m\\)</p><p>Riktningskoefficienten är talet framför \\(x\\), med sitt tecken.</p><div class=\"facit-matte\">\\[k=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -51464,7 +51466,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.109",
@@ -51477,7 +51480,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En tabell ska visa en linjär funktion, men ett av funktionsvärdena är fel.</p><table class=\"data\"><tr><th>\\(x\\)</th><td>−2</td><td>1</td><td>4</td><td>7</td></tr><tr><th>\\(f(x)\\)</th><td>13</td><td>7</td><td>0</td><td>−5</td></tr></table><ol type=\"a\"><li>Vilket funktionsvärde är fel?</li><li>Vilket värde ska stå där?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x ökar med 3 mellan varje kolumn</p><p>Då ska \\(f(x)\\) ändras lika mycket varje gång.</p></li><li><p class=\"facit-rubrik\">Jämför ändringarna</p><div class=\"facit-matte\">\\[13\\to7:\\ -6,\\qquad 7\\to0:\\ -7,\\qquad 0\\to-5:\\ -5\\]</div></li><li><p class=\"facit-rubrik\">Båda ändringarna runt \\(x=4\\) avviker</p><p>Om bara ett värde är fel måste det vara funktionsvärdet vid \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet 0 (vid \\(x=4\\)) är fel.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen från de två första kolumnerna</p><div class=\"facit-matte\">\\[k=\\frac{7-13}{1-(-2)}=\\frac{-6}{3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Gå tre steg från \\(x=1\\) till \\(x=4\\)</p><div class=\"facit-matte\">\\[f(4)=7+3\\cdot(-2)=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll mot sista kolumnen</p><div class=\"facit-matte\">\\[f(7)=1+3\\cdot(-2)=-5\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(4)=1\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x ökar med 3 mellan varje kolumn</p><p>Då ska \\(f(x)\\) ändras lika mycket varje gång.</p></li><li><p class=\"facit-rubrik\">Jämför ändringarna</p><div class=\"facit-matte\">\\[13\\to7:\\ -6\\]</div><div class=\"facit-matte\">\\[7\\to0:\\ -7\\]</div><div class=\"facit-matte\">\\[0\\to-5:\\ -5\\]</div></li><li><p class=\"facit-rubrik\">Båda ändringarna runt \\(x=4\\) avviker</p><p>Om bara ett värde är fel måste det vara funktionsvärdet vid \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet 0 (vid \\(x=4\\)) är fel.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen från de två första kolumnerna</p><div class=\"facit-matte\">\\[k=\\frac{7-13}{1-(-2)}=\\frac{-6}{3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Gå tre steg från \\(x=1\\) till \\(x=4\\)</p><div class=\"facit-matte\">\\[f(4)=7+3\\cdot(-2)=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll mot sista kolumnen</p><div class=\"facit-matte\">\\[f(7)=1+3\\cdot(-2)=-5\\ \\checkmark\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(4)=1\\)</p></div></div></div></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -51502,7 +51505,7 @@ window.BANKMA1 = [
       "b"
     ],
     "manuellKomplettering": false,
-    "ledtrad": "<p>I en linjär funktion ändras \\(f(x)\\) lika mycket varje gång \\(x\\) ökar lika mycket. Var bryts mönstret?</p>",
+    "ledtrad": "<p><strong>a)</strong> \\(x\\) ökar med 3 mellan kolumnerna. Ändras \\(f(x)\\) lika mycket varje gång?</p><p><strong>b)</strong> Bestäm lutningen från två värden som stämmer, till exempel \\(x=-2\\) och \\(x=1\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -51516,8 +51519,8 @@ window.BANKMA1 = [
         "etikett": "a",
         "fraga": "Vilket funktionsvärde är fel?",
         "t": "<p>En tabell ska visa en linjär funktion, men ett av funktionsvärdena är fel.</p><table class=\"data\"><tr><th>\\(x\\)</th><td>−2</td><td>1</td><td>4</td><td>7</td></tr><tr><th>\\(f(x)\\)</th><td>13</td><td>7</td><td>0</td><td>−5</td></tr></table><p>Vilket funktionsvärde i tabellen är fel?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x ökar med 3 mellan varje kolumn</p><p>Då ska \\(f(x)\\) ändras lika mycket varje gång.</p></li><li><p class=\"facit-rubrik\">Jämför ändringarna</p><div class=\"facit-matte\">\\[13\\to7:\\ -6,\\qquad 7\\to0:\\ -7,\\qquad 0\\to-5:\\ -5\\]</div></li><li><p class=\"facit-rubrik\">Båda ändringarna runt \\(x=4\\) avviker</p><p>Om bara ett värde är fel måste det vara funktionsvärdet vid \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet 0 (vid \\(x=4\\)) är fel.</p></div>",
-        "ledtrad": "<p>I en linjär funktion ändras \\(f(x)\\) lika mycket varje gång \\(x\\) ökar lika mycket. Var bryts mönstret?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x ökar med 3 mellan varje kolumn</p><p>Då ska \\(f(x)\\) ändras lika mycket varje gång.</p></li><li><p class=\"facit-rubrik\">Jämför ändringarna</p><div class=\"facit-matte\">\\[13\\to7:\\ -6\\]</div><div class=\"facit-matte\">\\[7\\to0:\\ -7\\]</div><div class=\"facit-matte\">\\[0\\to-5:\\ -5\\]</div></li><li><p class=\"facit-rubrik\">Båda ändringarna runt \\(x=4\\) avviker</p><p>Om bara ett värde är fel måste det vara funktionsvärdet vid \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet 0 (vid \\(x=4\\)) är fel.</p></div>",
+        "ledtrad": "<p>\\(x\\) ökar med 3 mellan kolumnerna. Ändras \\(f(x)\\) lika mycket varje gång?</p>",
         "niva": "C",
         "traningsniva": 3,
         "arbetsinsats": 2,
@@ -51534,7 +51537,8 @@ window.BANKMA1 = [
         "arbetsinsats": 2,
         "poang": "0/1/0"
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.110",
@@ -51581,8 +51585,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Två mobilabonnemang har kostnaderna</p><p>\\[A=129+0{,}40i+3{,}90u\\qquad B=279+0{,}40i+0{,}55u,\\]</p><p>där \\(i\\) och \\(u\\) är samtalsminuter.</p><p>a) Vilket abonnemang är billigast vid \\(i=180\\) och \\(u=90\\)?</p><p>b) För vilket värde på \\(u\\) kostar abonnemangen lika mycket? Förklara varför värdet på \\(i\\) inte påverkar svaret.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[A=129+0{,}40\\cdot180+3{,}90\\cdot90=552\\]</p></li><li><p>\\[B=279+0{,}40\\cdot180+0{,}55\\cdot90=400{,}5\\]</p></li><li><p>Alltså är <strong>abonnemang B billigast</strong>.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Abonnemangen kostar lika mycket när</p></li><li><p>\\[129+0{,}40i+3{,}90u=279+0{,}40i+0{,}55u.\\]</p></li><li><p>Termen \\(0{,}40i\\) finns på båda sidor.</p></li><li><p>Subtrahera därför \\(0{,}40i\\) från båda leden:</p></li><li><p>\\[129+3{,}90u=279+0{,}55u\\]</p></li><li><p>\\[3{,}35u=150\\]</p></li><li><p>\\[u\\approx44{,}8\\]</p></li><li><p>Värdet på \\(i\\) påverkar inte när kostnaderna är lika, eftersom båda abonnemangen ökar med exakt samma kostnad, \\(0{,}40\\) kr, för varje extra \\(i\\)-minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(u\\approx44{,}8\\) minuter.</strong></p></div>",
+    "t": "<p>Två mobilabonnemang har kostnaderna</p><p>\\[A=129+0{,}40i+3{,}90u\\]</p><p>\\[B=279+0{,}40i+0{,}55u\\]</p><p>där \\(i\\) och \\(u\\) är samtalsminuter.</p><p>a) Vilket abonnemang är billigast vid \\(i=180\\) och \\(u=90\\)?</p><p>b) För vilket värde på \\(u\\) kostar abonnemangen lika mycket? Förklara varför värdet på \\(i\\) inte påverkar svaret.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(i=180\\) och \\(u=90\\) i A</p><div class=\"facit-matte\">\\[A=129+0{,}40\\cdot180+3{,}90\\cdot90\\]</div><div class=\"facit-matte\">\\[A=552\\]</div></li><li><p class=\"facit-rubrik\">Sätt in samma minuter i B</p><div class=\"facit-matte\">\\[B=279+0{,}40\\cdot180+0{,}55\\cdot90\\]</div><div class=\"facit-matte\">\\[B=400{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Abonnemang B är billigast (400,50 kr mot 552 kr).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma kostnad: sätt uttrycken lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&129+0{,}40i+3{,}90u\\\\&=279+0{,}40i+0{,}55u\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Termen \\(0{,}40i\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[129+3{,}90u=279+0{,}55u\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(u\\) i vänstra ledet</p><div class=\"facit-matte\">\\[3{,}35u=150\\]</div><div class=\"facit-matte\">\\[u=\\frac{150}{3{,}35}\\approx44{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(u\\approx44{,}8\\) minuter. Värdet på \\(i\\) spelar ingen roll, eftersom båda abonnemangen kostar lika mycket, 0,40 kr, för varje \\(i\\)-minut.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -51614,7 +51618,7 @@ window.BANKMA1 = [
       false,
       true
     ],
-    "ledtrad": "<p>I b) kan du sätta abonnemangens uttryck lika. Lägg särskilt märke till att samma \\(0{,}40i\\)-term finns på båda sidor.</p>",
+    "ledtrad": "<p><strong>a)</strong> Räkna ut kostnaden för båda abonnemangen med samma antal minuter och jämför.</p><p><strong>b)</strong> Sätt kostnaderna lika. Vad händer med termen \\(0{,}40i\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
@@ -51622,28 +51626,29 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Två mobilabonnemang har kostnaderna</p><p>\\[A=129+0{,}40i+3{,}90u\\qquad B=279+0{,}40i+0{,}55u,\\]</p><p>där \\(i\\) och \\(u\\) är samtalsminuter.</p><p>Vilket abonnemang är billigast vid \\(i=180\\) och \\(u=90\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[A=129+0{,}40\\cdot180+3{,}90\\cdot90=552\\]</p></li><li><p>\\[B=279+0{,}40\\cdot180+0{,}55\\cdot90=400{,}5\\]</p></li><li><p>Alltså är <strong>abonnemang B billigast</strong>.</p></li><li><p><strong></strong></p></li></ol></div>",
+        "t": "<p>Två mobilabonnemang har kostnaderna</p><p>\\[A=129+0{,}40i+3{,}90u\\]</p><p>\\[B=279+0{,}40i+0{,}55u\\]</p><p>där \\(i\\) och \\(u\\) är samtalsminuter.</p><p>Vilket abonnemang är billigast vid \\(i=180\\) och \\(u=90\\)?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(i=180\\) och \\(u=90\\) i A</p><div class=\"facit-matte\">\\[A=129+0{,}40\\cdot180+3{,}90\\cdot90\\]</div><div class=\"facit-matte\">\\[A=552\\]</div></li><li><p class=\"facit-rubrik\">Sätt in samma minuter i B</p><div class=\"facit-matte\">\\[B=279+0{,}40\\cdot180+0{,}55\\cdot90\\]</div><div class=\"facit-matte\">\\[B=400{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Abonnemang B är billigast (400,50 kr mot 552 kr).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I b) kan du sätta abonnemangens uttryck lika. Lägg särskilt märke till att samma \\(0{,}40i\\)-term finns på båda sidor.</p>",
+        "ledtrad": "<p>Räkna ut kostnaden för båda abonnemangen med samma antal minuter och jämför.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Två mobilabonnemang har kostnaderna</p><p>\\[A=129+0{,}40i+3{,}90u\\qquad B=279+0{,}40i+0{,}55u,\\]</p><p>där \\(i\\) och \\(u\\) är samtalsminuter.</p><p>För vilket värde på \\(u\\) kostar abonnemangen lika mycket? Förklara varför värdet på \\(i\\) inte påverkar svaret.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Abonnemangen kostar lika mycket när</p></li><li><p>\\[129+0{,}40i+3{,}90u=279+0{,}40i+0{,}55u.\\]</p></li><li><p>Termen \\(0{,}40i\\) finns på båda sidor.</p></li><li><p>Subtrahera därför \\(0{,}40i\\) från båda leden:</p></li><li><p>\\[129+3{,}90u=279+0{,}55u\\]</p></li><li><p>\\[3{,}35u=150\\]</p></li><li><p>\\[u\\approx44{,}8\\]</p></li><li><p>Värdet på \\(i\\) påverkar inte när kostnaderna är lika, eftersom båda abonnemangen ökar med exakt samma kostnad, \\(0{,}40\\) kr, för varje extra \\(i\\)-minut.</p></li></ol></div>",
+        "t": "<p>Två mobilabonnemang har kostnaderna</p><p>\\[A=129+0{,}40i+3{,}90u\\]</p><p>\\[B=279+0{,}40i+0{,}55u\\]</p><p>där \\(i\\) och \\(u\\) är samtalsminuter.</p><p>För vilket värde på \\(u\\) kostar abonnemangen lika mycket? Förklara varför värdet på \\(i\\) inte påverkar svaret.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma kostnad: sätt uttrycken lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&129+0{,}40i+3{,}90u\\\\&=279+0{,}40i+0{,}55u\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Termen \\(0{,}40i\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[129+3{,}90u=279+0{,}55u\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(u\\) i vänstra ledet</p><div class=\"facit-matte\">\\[3{,}35u=150\\]</div><div class=\"facit-matte\">\\[u=\\frac{150}{3{,}35}\\approx44{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(u\\approx44{,}8\\) minuter. Värdet på \\(i\\) spelar ingen roll, eftersom båda abonnemangen kostar lika mycket, 0,40 kr, för varje \\(i\\)-minut.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I b) kan du sätta abonnemangens uttryck lika. Lägg särskilt märke till att samma \\(0{,}40i\\)-term finns på båda sidor.</p>",
+        "ledtrad": "<p>Sätt kostnaderna lika. Vad händer med termen \\(0{,}40i\\)?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.112",
@@ -51656,7 +51661,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En linjär funktion har startvärdet 12 och minskar med 2,5 när \\(x\\) ökar med 1.</p><p>a) Skriv funktionen.<br>b) Bestäm funktionsvärdet när \\(x=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Minskningen ger \\(k=-2{,}5\\) och startvärdet ger \\(m=12\\).</p></li><li><div class=\"facit-matte\">\\[f(x)=12-2{,}5x\\]</div></li><li><div class=\"facit-matte\">\\[f(4)=12-2{,}5\\cdot4=2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(x)=12-2{,}5x\\) och \\(f(4)=2\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är värdet när \\(x=0\\)</p><div class=\"facit-matte\">\\[m=12\\]</div></li><li><p class=\"facit-rubrik\">Funktionen minskar med 2,5 per steg, så \\(k\\) är negativt</p><div class=\"facit-matte\">\\[k=-2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i \\(f(x)=kx+m\\)</p><div class=\"facit-matte\">\\[f(x)=-2{,}5x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=12-2{,}5x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(f(x)=12-2{,}5x\\)</p><div class=\"facit-matte\">\\[f(4)=12-2{,}5\\cdot4\\]</div><div class=\"facit-matte\">\\[f(4)=12-10=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(4)=2\\)</p></div></div></div></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -51680,7 +51685,7 @@ window.BANKMA1 = [
       "a) funktion",
       "b) f(4)"
     ],
-    "ledtrad": "<p>Startvärdet är funktionens värde vid \\(x=0\\). Minskningen 2,5 per steg avgör tecknet och värdet på \\(k\\).</p>",
+    "ledtrad": "<p><strong>a)</strong> Startvärdet är \\(m\\). Ökar eller minskar funktionen när \\(x\\) ökar?</p><p><strong>b)</strong> Byt ut \\(x\\) mot 4 och räkna multiplikationen först.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -51689,27 +51694,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En linjär funktion har startvärdet 12 och minskar med 2,5 när \\(x\\) ökar med 1.</p><p>Skriv funktionen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Startvärdet är 12, alltså</p><div class=\"facit-matte\">\\[m=12\\].</div></div></li><li><div class=\"facit-berakning\"><p>Funktionen minskar med 2,5 per steg, alltså</p><div class=\"facit-matte\">\\[k=-2{,}5\\].</div></div></li><li><div class=\"facit-berakning\"><p>Funktionen är</p><div class=\"facit-matte\">\\[f(x)=12-2{,}5x\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är värdet när \\(x=0\\)</p><div class=\"facit-matte\">\\[m=12\\]</div></li><li><p class=\"facit-rubrik\">Funktionen minskar med 2,5 per steg, så \\(k\\) är negativt</p><div class=\"facit-matte\">\\[k=-2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i \\(f(x)=kx+m\\)</p><div class=\"facit-matte\">\\[f(x)=-2{,}5x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=12-2{,}5x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Startvärdet är funktionens värde vid \\(x=0\\). Minskningen 2,5 per steg avgör tecknet och värdet på \\(k\\).</p>",
+        "ledtrad": "<p>Startvärdet är \\(m\\). Ökar eller minskar funktionen när \\(x\\) ökar?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En linjär funktion har startvärdet 12 och minskar med 2,5 när \\(x\\) ökar med 1.</p><p>Bestäm funktionsvärdet när \\(x=4\\).</p><p><em>Du kan använda \\(f(x)=12-2{,}5x\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[f(x)=12-2{,}5x\\].</div></div></li><li><div class=\"facit-matte\">\\[f(4)=12-2{,}5\\cdot4=2\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(f(x)=12-2{,}5x\\)</p><div class=\"facit-matte\">\\[f(4)=12-2{,}5\\cdot4\\]</div><div class=\"facit-matte\">\\[f(4)=12-10=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(4)=2\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Startvärdet är funktionens värde vid \\(x=0\\). Minskningen 2,5 per steg avgör tecknet och värdet på \\(k\\).</p>",
+        "ledtrad": "<p>Byt ut \\(x\\) mot 4 och räkna multiplikationen först.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.113",
@@ -51739,7 +51745,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Dra bort kostnaden för lokal och DJ från biljettintäkterna.</p>",
+    "ledtrad": "<p><strong>a)</strong> Dra bort kostnaden för lokal och DJ från biljettintäkterna.</p><p><strong>b)</strong> Hur mycket får klassen in på x biljetter?</p><p><strong>c)</strong> Hur många biljetter täcker precis utgifterna?</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": true,
@@ -51795,7 +51801,7 @@ window.BANKMA1 = [
       "b",
       "c"
     ],
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.114",
@@ -51864,7 +51870,7 @@ window.BANKMA1 = [
       "a",
       "b"
     ],
-    "ledtrad": "<p>Börja med att räkna ut hur mycket som rinner ut på 5 minuter.</p>",
+    "ledtrad": "<p><strong>a)</strong> Börja med att räkna ut hur mycket som rinner ut på 5 minuter.</p><p><strong>b)</strong> Hur många liter fanns i tanken när x var noll?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -51899,7 +51905,7 @@ window.BANKMA1 = [
       null,
       "min"
     ],
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.116",
@@ -53026,7 +53032,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken funktion är <strong>linjär men inte proportionell</strong>?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En linjär funktion har formen</p><div class=\"facit-matte\">\\[y=kx+m\\].</div></div></li><li><div class=\"facit-berakning\"><p>En proportionell funktion är det särskilda fallet</p><div class=\"facit-matte\">\\[m=0\\].</div></div></li><li><p>Alternativet \\(y=4x+2\\) är linjärt och har \\(m=2\\), medan \\(y=4x\\) är proportionellt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x+2\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjära funktioner kan skrivas \\(y=kx+m\\)</p><p>\\(y=4\\cdot2^x\\) har \\(x\\) i exponenten och \\(y=4x^2+2\\) har \\(x^2\\). De är inte linjära.</p></li><li><p class=\"facit-rubrik\">Proportionella funktioner går genom origo, alltså \\(m=0\\)</p><p>\\(y=4x\\) har \\(m=0\\) och är proportionell. \\(y=4x+2\\) har \\(m=2\\) och går inte genom origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x+2\\)</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -53044,7 +53050,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
     ],
-    "alternativ": [{"txt": "\\(y=4x+2\\)", "ratt": true}, {"txt": "\\(y=4x\\)", "ratt": false, "kommentar": "y = 4x är proportionell, eftersom den går genom origo."}, {"txt": "\\(y=4\\cdot2^x\\)", "ratt": false, "kommentar": "x står i exponenten, så funktionen är exponentiell."}, {"txt": "\\(y=4x^2+2\\)", "ratt": false, "kommentar": "x² gör att grafen inte är en rät linje."}]
+    "alternativ": [
+      {
+        "txt": "\\(y=4x+2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=4x\\)",
+        "ratt": false,
+        "kommentar": "y = 4x är proportionell, eftersom den går genom origo."
+      },
+      {
+        "txt": "\\(y=4\\cdot2^x\\)",
+        "ratt": false,
+        "kommentar": "x står i exponenten, så funktionen är exponentiell."
+      },
+      {
+        "txt": "\\(y=4x^2+2\\)",
+        "ratt": false,
+        "kommentar": "x² gör att grafen inte är en rät linje."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.147",
@@ -53056,8 +53083,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En kostnad påstås beskrivas av en linjär modell \\(K(x)=kx+m\\).</p><p>För två olika positiva mängder \\(p\\) och \\(q\\) påstås att en fördubbling av mängden ökar kostnaden med exakt 50 %:</p><p>\\[K(2p)=1{,}5K(p)\\qquad\\text{och}\\qquad K(2q)=1{,}5K(q).\\]</p><p>Visa att detta är omöjligt för en positiv kostnadsmodell.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Det första villkoret ger</p></li><li><div class=\"facit-matte\">\\[2kp+m=1{,}5(kp+m)\\Rightarrow kp=m\\].</div></li><li><div class=\"facit-berakning\"><p>På samma sätt ger det andra villkoret</p><div class=\"facit-matte\">\\[kq=m\\].</div></div></li><li><p>Därför är \\(kp=kq\\), alltså \\(k(p-q)=0\\).</p></li><li><p>Eftersom \\(p\\ne q\\) måste \\(k=0\\).</p></li><li><div class=\"facit-berakning\"><p>Då är</p><div class=\"facit-matte\">\\[K(x)=m\\].</div></div></li><li><p>Villkoret \\(K(2p)=1{,}5K(p)\\) blir \\(m=1{,}5m\\), vilket ger \\(m=0\\).</p></li><li><p>Den enda linjära funktion som uppfyller båda villkoren är alltså nollfunktionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Ingen positiv linjär kostnadsmodell kan uppfylla påståendet för två olika positiva mängder.</strong></p></div>",
+    "t": "<p>En kostnad påstås beskrivas av en linjär modell \\(K(x)=kx+m\\).</p><p>För två olika positiva mängder \\(p\\) och \\(q\\) påstås att en fördubbling av mängden ökar kostnaden med exakt 50 %:</p><p>\\[K(2p)=1{,}5K(p)\\]</p><p>och</p><p>\\[K(2q)=1{,}5K(q)\\]</p><p>Visa att detta är omöjligt för en positiv kostnadsmodell.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första villkoret: \\(K(2p)=1{,}5K(p)\\)</p><div class=\"facit-matte\">\\[2kp+m=1{,}5(kp+m)\\]</div><div class=\"facit-matte\">\\[2kp+m=1{,}5kp+1{,}5m\\]</div><div class=\"facit-matte\">\\[0{,}5kp=0{,}5m\\]</div><div class=\"facit-matte\">\\[kp=m\\]</div></li><li><p class=\"facit-rubrik\">Det andra villkoret ger på samma sätt</p><div class=\"facit-matte\">\\[kq=m\\]</div></li><li><p class=\"facit-rubrik\">Då är \\(kp=kq\\)</p><div class=\"facit-matte\">\\[k(p-q)=0\\]</div><p>Eftersom \\(p\\ne q\\) måste \\(k=0\\).</p></li><li><p class=\"facit-rubrik\">Med \\(k=0\\) blir \\(K(x)=m\\)</p><p>Villkoret \\(K(2p)=1{,}5K(p)\\) blir \\(m=1{,}5m\\), så \\(m=0\\). Kostnaden blir då 0 för alla mängder, och det är ingen positiv kostnadsmodell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen positiv linjär kostnadsmodell kan uppfylla påståendet för två olika positiva mängder.</p></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -53076,7 +53103,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.148",
@@ -53123,7 +53151,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två säljare har olika löneavtal för en månad.</p><p>Anna får \\(A(s)=700+0{,}04s\\) kronor.<br>Bilal får \\(B(s)=0{,}07s\\) kronor.</p><p>Här är \\(s\\) försäljningen i kronor.</p><p>a) Vid vilken försäljning får de lika stor lön?<br>b) Vem får högst lön vid större försäljning än denna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Sätt lönerna lika:</p><div class=\"facit-matte\">\\[700+0{,}04s=0{,}07s\\Rightarrow700=0{,}03s\\].</div></li><li><div class=\"facit-matte\">\\[s=23333{,}33\\ldots\\].</div></li><li><p>Bilals lön har större riktningskoefficient, 0,07 jämfört med 0,04, och växer därför snabbare efter skärningspunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>De får lika lön vid en försäljning på cirka 23 333 kr. Vid större försäljning får Bilal högst lön.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma lön: sätt uttrycken lika</p><div class=\"facit-matte\">\\[700+0{,}04s=0{,}07s\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(s\\) i högra ledet</p><div class=\"facit-matte\">\\[700=0{,}03s\\]</div><div class=\"facit-matte\">\\[s=\\frac{700}{0{,}03}\\approx23\\,333\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid en försäljning på cirka 23 333 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför riktningskoefficienterna</p><p>Bilals lön ökar med 0,07 kr för varje krona i försäljning, Annas med 0,04 kr.</p></li><li><p class=\"facit-rubrik\">Efter skärningspunkten drar Bilals lön ifrån</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilal får högst lön vid större försäljning.</p></div></div></div></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -53149,7 +53177,7 @@ window.BANKMA1 = [
       "a) försäljning (kr)",
       "b) högst lön därefter"
     ],
-    "ledtrad": "<p>I skärningspunkten är lönerna lika. Efter skärningspunkten avgör den större riktningskoefficienten vilket avtal som växer snabbast.</p>",
+    "ledtrad": "<p><strong>a)</strong> Sätt de två lönerna lika och lös ut \\(s\\).</p><p><strong>b)</strong> Vems lön ökar mest för varje extra krona i försäljning?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -53158,27 +53186,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Två säljare har olika löneavtal för en månad.</p><p>Anna får \\(A(s)=700+0{,}04s\\) kronor.<br>Bilal får \\(B(s)=0{,}07s\\) kronor.</p><p>Här är \\(s\\) försäljningen i kronor.</p><p>Vid vilken försäljning får de lika stor lön?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt lönerna lika:</p><div class=\"facit-matte\">\\[700+0{,}04s=0{,}07s\\].</div></div></li><li><p>\\(700=0{,}03s\\Rightarrow s\\approx23\\,333{,}33\\) kr.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma lön: sätt uttrycken lika</p><div class=\"facit-matte\">\\[700+0{,}04s=0{,}07s\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(s\\) i högra ledet</p><div class=\"facit-matte\">\\[700=0{,}03s\\]</div><div class=\"facit-matte\">\\[s=\\frac{700}{0{,}03}\\approx23\\,333\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid en försäljning på cirka 23 333 kr.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I skärningspunkten är lönerna lika. Efter skärningspunkten avgör den större riktningskoefficienten vilket avtal som växer snabbast.</p>",
+        "ledtrad": "<p>Sätt de två lönerna lika och lös ut \\(s\\).</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Två säljare har olika löneavtal för en månad.</p><p>Anna får \\(A(s)=700+0{,}04s\\) kronor.<br>Bilal får \\(B(s)=0{,}07s\\) kronor.</p><p>Här är \\(s\\) försäljningen i kronor.</p><p>Vem får högst lön vid en försäljning större än cirka 23 333 kr?</p><p><em>De två lönerna är lika vid en försäljning på cirka 23 333 kr.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter skärningspunkten växer Bilals lön snabbare eftersom hans riktningskoefficient är 0,07 jämfört med Annas 0,04.</p></li><li><p>Alltså får Bilal högst lön vid större försäljning.</p></li></ol></div>",
+        "t": "<p>Två säljare har olika löneavtal för en månad.</p><p>Anna får \\(A(s)=700+0{,}04s\\) kronor.<br>Bilal får \\(B(s)=0{,}07s\\) kronor.</p><p>Här är \\(s\\) försäljningen i kronor.</p><p>Vem får högst lön vid en försäljning större än cirka 23 333 kr?</p><p><em>De två lönerna är lika vid en försäljning på cirka 23 333 kr.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför riktningskoefficienterna</p><p>Bilals lön ökar med 0,07 kr för varje krona i försäljning, Annas med 0,04 kr.</p></li><li><p class=\"facit-rubrik\">Efter skärningspunkten drar Bilals lön ifrån</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilal får högst lön vid större försäljning.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I skärningspunkten är lönerna lika. Efter skärningspunkten avgör den större riktningskoefficienten vilket avtal som växer snabbast.</p>",
+        "ledtrad": "<p>Vems lön ökar mest för varje extra krona i försäljning?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.150",
@@ -53191,7 +53220,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken funktion har riktningskoefficient \\(-3\\) och skär \\(y\\)-axeln vid 5?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En linjär funktion med \\(k=-3\\) och \\(m=5\\) skrivs direkt som \\(y=kx+m\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-3x+5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(k=-3\\) och \\(m=5\\) i \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=-3x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-3x+5\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -53208,7 +53237,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.151",
@@ -53221,7 +53251,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Två linjära funktioner \\(f\\) och \\(g\\) har samma nollställe. Det gäller att \\(f(2)=9\\) och \\(f(5)=3\\). Grafen till \\(g\\) är vinkelrät mot grafen till \\(f\\).</p><p>Bestäm \\(g(8)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> För \\(f\\): \\(k=(-6)/3=-2\\).</p></li><li><p>Från \\(f(5)=3\\) fås \\(3=-10+m\\Rightarrow m=13\\), så nollstället är \\(x=6{,}5\\).</p></li><li><p>En vinkelrät linje har \\(k_g=\\frac{1}{2}\\), eftersom \\(-2\\cdot\\frac12=-1\\).</p></li><li><div class=\"facit-berakning\"><p>Den ska ha samma nollställe, så</p><div class=\"facit-matte\">\\[g(x)=\\frac12(x-6{,}5)\\].</div></div></li><li><div class=\"facit-matte\">\\[g(8)=\\frac12\\cdot1{,}5=0{,}75\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(g(8)=0{,}75\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten för \\(f\\): \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{3-9}{5-2}=-2\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(m\\) med \\(f(5)=3\\)</p><div class=\"facit-matte\">\\[3=-2\\cdot5+m\\]</div><div class=\"facit-matte\">\\[m=13\\]</div></li><li><p class=\"facit-rubrik\">Nollstället för \\(f\\)</p><div class=\"facit-matte\">\\[-2x+13=0\\]</div><div class=\"facit-matte\">\\[x=6{,}5\\]</div></li><li><p class=\"facit-rubrik\">Vinkelräta linjer: \\(k_f\\cdot k_g=-1\\)</p><div class=\"facit-matte\">\\[-2\\cdot k_g=-1\\]</div><div class=\"facit-matte\">\\[k_g=\\frac{1}{2}\\]</div></li><li><p class=\"facit-rubrik\">\\(g\\) har också nollstället \\(x=6{,}5\\)</p><div class=\"facit-matte\">\\[0=\\frac{1}{2}\\cdot6{,}5+m\\]</div><div class=\"facit-matte\">\\[m=-3{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(g(8)\\)</p><div class=\"facit-matte\">\\[g(8)=\\frac{1}{2}\\cdot8-3{,}25=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(8)=0{,}75\\)</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -53239,7 +53269,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.152",
@@ -53252,7 +53283,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=-4x+19\\). Beräkna \\(f(8)-f(3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(x\\) ökar från 3 till 8 är \\(\\Delta x=5\\).</p></li><li><p>Med \\(k=-4\\) blir förändringen \\(\\Delta y=-4\\cdot5=-20\\).</p></li><li><p>Direkt kontroll: \\(f(8)=-13\\) och \\(f(3)=7\\), så \\(f(8)-f(3)=-20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-20\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) ökar från 3 till 8, alltså 5 steg</p><div class=\"facit-matte\">\\[\\Delta x=5\\]</div></li><li><p class=\"facit-rubrik\">Varje steg ändrar \\(f(x)\\) med \\(k=-4\\)</p><div class=\"facit-matte\">\\[\\Delta y=-4\\cdot5=-20\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f(8)=-4\\cdot8+19=-13\\]</div><div class=\"facit-matte\">\\[f(3)=-4\\cdot3+19=7\\]</div><div class=\"facit-matte\">\\[-13-7=-20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-20\\)</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": false,
@@ -53270,7 +53301,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.153",
@@ -53311,7 +53343,7 @@ window.BANKMA1 = [
       false,
       true
     ],
-    "ledtrad": "<p>Sätt de två priserna lika.</p>",
+    "ledtrad": "<p><strong>a)</strong> Sätt de två priserna lika.</p><p><strong>b)</strong> Jämför vad ytterligare en minut kostar.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -53346,7 +53378,7 @@ window.BANKMA1 = [
       "min",
       null
     ],
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.154",
@@ -53359,7 +53391,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En linjär funktion är \\(f(x)=7-0{,}5x\\).</p><p>Bestäm funktionens nollställe.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Sätt</p><div class=\"facit-matte\">\\[f(x)=0\\]:</div></div></li><li><div class=\"facit-matte\">\\[7-0{,}5x=0\\Rightarrow0{,}5x=7\\Rightarrow x=14\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Nollstället är \\(x=14\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollstället: där \\(f(x)=0\\)</p><div class=\"facit-matte\">\\[7-0{,}5x=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[7=0{,}5x\\]</div><div class=\"facit-matte\">\\[x=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollstället är \\(x=14\\).</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": false,
@@ -53377,7 +53409,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.155",
@@ -53390,7 +53423,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Låt \\(f\\) vara en linjär funktion.</p><p>a) Visa att om \\(a+b=c+d\\), så gäller</p><p>\\[f(a)+f(b)=f(c)+f(d).\\]</p><p>b) Det är känt att \\(f(2)=7\\) och \\(f(9)=21\\). Bestäm \\(f(4)+f(7)\\) utan att först bestämma funktionsuttrycket.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv</p><div class=\"facit-matte\">\\[f(x)=kx+m\\].</div></div></li><li><p>Då är</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f(a)+f(b)=k(a+b)+2m.\\]</p></li><li><p>Eftersom \\(a+b=c+d\\) blir detta</p></li><li><p>\\[k(c+d)+2m=f(c)+f(d).\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[4+7=2+9\\].</div></div></li><li><p>Resultatet i</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>ger därför</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f(4)+f(7)=f(2)+f(9)=7+21=28.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(4)+f(7)=28\\)</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(f(x)=kx+m\\) och lägg ihop</p><div class=\"facit-matte\">\\[f(a)+f(b)=ka+m+kb+m\\]</div><div class=\"facit-matte\">\\[=k(a+b)+2m\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(a+b\\) mot \\(c+d\\)</p><div class=\"facit-matte\">\\[k(c+d)+2m\\]</div><div class=\"facit-matte\">\\[=kc+m+kd+m\\]</div><div class=\"facit-matte\">\\[=f(c)+f(d)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(a)+f(b)=f(c)+f(d)\\) när \\(a+b=c+d\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av x-värdena är densamma</p><div class=\"facit-matte\">\\[4+7=11=2+9\\]</div></li><li><p class=\"facit-rubrik\">Använd resultatet i a)</p><div class=\"facit-matte\">\\[f(4)+f(7)=f(2)+f(9)\\]</div><div class=\"facit-matte\">\\[=7+21=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(4)+f(7)=28\\)</p></div></div></div></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -53409,7 +53442,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.156",
@@ -56976,7 +57010,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En linjär funktion har riktningskoefficienten \\(k=-3\\). Vilken beskrivning stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Riktningskoefficienten är</p><div class=\"facit-matte\">\\[\\Delta y/\\Delta x=-3\\].</div></div></li><li><p>För \\(\\Delta x=1\\) blir därför \\(\\Delta y=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När \\(x\\) ökar med 1 minskar \\(y\\) med 3.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Med \\(\\Delta x=1\\) blir \\(\\Delta y=-3\\cdot1=-3\\).</p></li><li><p class=\"facit-rubrik\">Negativt \\(k\\) betyder att \\(y\\) minskar</p><p>När \\(x\\) ökar med 1 minskar \\(y\\) med 3. Ökar \\(x\\) med 3 minskar \\(y\\) med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När \\(x\\) ökar med 1 minskar \\(y\\) med 3.</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -56994,7 +57028,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
     ],
-    "alternativ": [{"txt": "När \\(x\\) ökar med 3 ökar \\(y\\) med 1.", "ratt": false, "kommentar": "När x ökar med 3 ändras y med −3·3=−9."}, {"txt": "När \\(x\\) ökar med 1 ökar \\(y\\) med 3.", "ratt": false, "kommentar": "En negativ riktningskoefficient betyder att y minskar när x ökar."}, {"txt": "När \\(x\\) ökar med 3 minskar \\(y\\) med 1.", "ratt": false, "kommentar": "När x ökar med 3 minskar y med 9, inte med 1."}, {"txt": "När \\(x\\) ökar med 1 minskar \\(y\\) med 3.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "När \\(x\\) ökar med 3 ökar \\(y\\) med 1.",
+        "ratt": false,
+        "kommentar": "När x ökar med 3 ändras y med −3·3=−9."
+      },
+      {
+        "txt": "När \\(x\\) ökar med 1 ökar \\(y\\) med 3.",
+        "ratt": false,
+        "kommentar": "En negativ riktningskoefficient betyder att y minskar när x ökar."
+      },
+      {
+        "txt": "När \\(x\\) ökar med 3 minskar \\(y\\) med 1.",
+        "ratt": false,
+        "kommentar": "När x ökar med 3 minskar y med 9, inte med 1."
+      },
+      {
+        "txt": "När \\(x\\) ökar med 1 minskar \\(y\\) med 3.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.237",
@@ -57073,7 +57128,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Tabellen visar ett linjärt samband.</p><table class='data'><tr><th>x</th><td>1</td><td>3</td><td>6</td><td>9</td></tr><tr><th>y</th><td>6</td><td>10</td><td>16</td><td>22</td></tr></table><p>Bestäm formeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">y ökar med 2 när x ökar med 1</p><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in en punkt i \\(y=kx+m\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[6=2\\cdot1+m\\quad\\Rightarrow\\quad m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x+4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">y ökar med 2 när x ökar med 1</p><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in en punkt i \\(y=kx+m\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[6=2\\cdot1+m\\]</div><div class=\"facit-matte\">\\[m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x+4\\)</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -57091,7 +57146,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.240",
@@ -57440,7 +57496,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En linjär funktion har definitionsmängden \\(-3\\le x\\le5\\) och värdemängden \\(2\\le f(x)\\le18\\).</p><p>Bestäm alla möjliga funktionsuttryck. Motivera varför det inte finns fler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> En icke-konstant linjär funktion är antingen växande eller avtagande, så extremvärdena måste ligga i intervallets ändpunkter.</p></li><li><p><strong>Växande fall:</strong> Grafen går genom \\((-3,2)\\) och \\((5,18)\\).</p></li><li><div class=\"facit-matte\">\\[k=(18-2)/(5-(-3))=\\frac{16}{8}=2\\].</div></li><li><p>Med \\(2=2\\cdot(-3)+m\\) fås \\(m=8\\), alltså \\(f(x)=2x+8\\).</p></li><li><p><strong>Avtagande fall:</strong> Grafen går genom \\((-3,18)\\) och \\((5,2)\\).</p></li><li><div class=\"facit-matte\">\\[k=(2-18)/8=-2\\].</div></li><li><p>Med \\(18=-2\\cdot(-3)+m\\) fås \\(m=12\\), alltså \\(f(x)=-2x+12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>De två möjligheterna är \\(f(x)=2x+8\\) och \\(f(x)=-2x+12\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En linjär funktion som inte är konstant är växande eller avtagande</p><p>Därför ligger det minsta och det största värdet i definitionsmängdens ändpunkter. Det ger två möjligheter.</p></li><li><p class=\"facit-rubrik\">Växande: grafen går genom \\((-3,\\ 2)\\) och \\((5,\\ 18)\\)</p><div class=\"facit-matte\">\\[k=\\frac{18-2}{5-(-3)}=2\\]</div><div class=\"facit-matte\">\\[2=2\\cdot(-3)+m\\]</div><div class=\"facit-matte\">\\[m=8\\]</div></li><li><p class=\"facit-rubrik\">Avtagande: grafen går genom \\((-3,\\ 18)\\) och \\((5,\\ 2)\\)</p><div class=\"facit-matte\">\\[k=\\frac{2-18}{5-(-3)}=-2\\]</div><div class=\"facit-matte\">\\[18=-2\\cdot(-3)+m\\]</div><div class=\"facit-matte\">\\[m=12\\]</div></li><li><p class=\"facit-rubrik\">Fler möjligheter finns inte</p><p>En konstant funktion har bara ett värde, men värdemängden har två olika gränser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2x+8\\) och \\(f(x)=-2x+12\\)</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -57472,7 +57528,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.249",
@@ -57760,7 +57817,7 @@ window.BANKMA1 = [
       "b"
     ],
     "manuellKomplettering": false,
-    "ledtrad": "<p>Börja med priset för själva sträckan och lägg till startavgiften.</p>",
+    "ledtrad": "<p><strong>a)</strong> Börja med priset för själva sträckan och lägg till startavgiften.</p><p><strong>b)</strong> Vilket tal står framför x? Vad står kvar när x är noll?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -57817,7 +57874,7 @@ window.BANKMA1 = [
         "poang": "1/0/0"
       }
     ],
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.256",
@@ -57831,7 +57888,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Antalet registrerade användare för en tjänst var 48 tusen år 2018 och 63 tusen år 2023. Antag en linjär utveckling.</p><p>a) Uppskatta antalet användare år 2027.<br>b) Ange en tydlig begränsning hos uppskattningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Ökningen är \\(63-48=15\\) tusen på 5 år, alltså 3 tusen per år.</p></li><li><p>Från 2023 till 2027 går 4 år:</p></li><li><p>\\(63+4\\cdot3=75\\) tusen.</p></li><li><p>Modellen antar att ökningen fortsätter med exakt samma takt.</p></li><li><p>Marknaden, konkurrensen eller tjänstens kapacitet kan göra att utvecklingen förändras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Modellen ger cirka 75 000 användare år 2027, men extrapoleringen är osäker.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen per år mellan 2018 och 2023</p><div class=\"facit-matte\">\\[\\frac{63-48}{5}=3\\]</div><p>Det blir 3 tusen användare per år.</p></li><li><p class=\"facit-rubrik\">Fyra år till, från 2023 till 2027</p><div class=\"facit-matte\">\\[63+4\\cdot3=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 75 000 användare.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen antar samma ökning varje år</p><p>I verkligheten kan ökningen avta eller öka, till exempel om tjänsten får konkurrens eller om nästan alla som vill redan använder den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uppskattningen förutsätter att lika många användare tillkommer varje år, och det är inte säkert.</p></div></div></div></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -57857,7 +57914,7 @@ window.BANKMA1 = [
       "a) användare",
       "b) begränsning"
     ],
-    "ledtrad": "<p>Bestäm först den genomsnittliga ökningen per år mellan 2018 och 2023. I b) funderar du på vad antagandet “linjär utveckling” bortser från.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många tusen användare tillkommer varje år mellan 2018 och 2023?</p><p><strong>b)</strong> Vad antar du om ökningen efter 2023 när du räknar med en linjär utveckling?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -57866,27 +57923,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Antalet registrerade användare för en tjänst var 48 tusen år 2018 och 63 tusen år 2023. Antag en linjär utveckling.</p><p>Uppskatta antalet användare år 2027.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ökningen från 2018 till 2023 är 15 tusen användare på 5 år, alltså 3 tusen per år.</p></li><li><p>Fyra år efter 2023 ger \\(63+4\\cdot3=75\\) tusen, alltså cirka 75 000 användare.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen per år mellan 2018 och 2023</p><div class=\"facit-matte\">\\[\\frac{63-48}{5}=3\\]</div><p>Det blir 3 tusen användare per år.</p></li><li><p class=\"facit-rubrik\">Fyra år till, från 2023 till 2027</p><div class=\"facit-matte\">\\[63+4\\cdot3=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 75 000 användare.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Bestäm först den genomsnittliga ökningen per år mellan 2018 och 2023. I b) funderar du på vad antagandet “linjär utveckling” bortser från.</p>",
+        "ledtrad": "<p>Hur många tusen användare tillkommer varje år mellan 2018 och 2023?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Antalet registrerade användare för en tjänst var 48 tusen år 2018 och 63 tusen år 2023. Antag en linjär utveckling.</p><p>Ange en tydlig begränsning hos uppskattningen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En begränsning är att modellen antar samma konstanta ökning även efter 2023.</p></li><li><p>Verklig tillväxt kan ändras på grund av exempelvis marknad, konkurrens eller mättnad.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen antar samma ökning varje år</p><p>I verkligheten kan ökningen avta eller öka, till exempel om tjänsten får konkurrens eller om nästan alla som vill redan använder den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uppskattningen förutsätter att lika många användare tillkommer varje år, och det är inte säkert.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Bestäm först den genomsnittliga ökningen per år mellan 2018 och 2023. I b) funderar du på vad antagandet “linjär utveckling” bortser från.</p>",
+        "ledtrad": "<p>Vad antar du om ökningen efter 2023 när du räknar med en linjär utveckling?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.257",
@@ -58010,7 +58068,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En behållare innehåller 72 liter från början och fylls sedan med 6,5 liter per minut.</p><p>Skriv en linjär funktion \\(V(t)\\) för volymen efter \\(t\\) minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><p>Startvärdet är 72 liter och ökningen 6,5 liter per minut.</p><div class=\"facit-matte\">\\[V(t)=72+6{,}5t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=72+6{,}5t\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvolymen 72 liter är \\(m\\) och påfyllningen 6,5 liter per minut är \\(k\\)</p><p>Startvärdet är 72 liter och ökningen 6,5 liter per minut.</p><div class=\"facit-matte\">\\[V(t)=72+6{,}5t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=72+6{,}5t\\)</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -58027,7 +58085,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.260",
@@ -58255,7 +58314,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En linjär funktion \\(f\\) uppfyller \\(f(a)=b\\) och \\(f(b)=a\\), där \\(a\\) och \\(b\\) är olika tal.</p><p>Visa att funktionen måste vara</p><p>\\[f(x)=a+b-x.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Grafen går genom punkterna \\((a,b)\\) och \\((b,a)\\).</p></li><li><p>Eftersom \\(a\\ne b\\) kan riktningskoefficienten bestämmas:</p></li><li><p>\\[k=\\frac{a-b}{b-a}=-1.\\]</p></li><li><div class=\"facit-berakning\"><p>Skriv därför</p><div class=\"facit-matte\">\\[f(x)=-x+m\\].</div></div></li><li><p>Villkoret \\(f(a)=b\\) ger</p></li><li><div class=\"facit-matte\">\\[-a+m=b\\Rightarrow m=a+b\\].</div></li><li><p>Alltså är <strong>\\(f(x)=a+b-x\\)</strong>.</p></li><li><p>Funktionen uppfyller också \\(f(b)=a+b-b=a\\), så båda villkoren är kontrollerade.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen går genom \\((a,\\ b)\\) och \\((b,\\ a)\\)</p><div class=\"facit-matte\">\\[k=\\frac{a-b}{b-a}=-1\\]</div><p>Det går att räkna så eftersom \\(a\\ne b\\).</p></li><li><p class=\"facit-rubrik\">Bestäm \\(m\\) med \\(f(a)=b\\)</p><div class=\"facit-matte\">\\[-a+m=b\\]</div><div class=\"facit-matte\">\\[m=a+b\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av det andra villkoret</p><div class=\"facit-matte\">\\[f(b)=-b+a+b=a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-x+a+b=a+b-x\\)</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -58273,7 +58332,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.267",
@@ -60945,7 +61005,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För den linjära funktionen \\(f(x)=4x-7\\), bestäm riktningskoefficienten k.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Så läser du av det:</strong> Jämför med standardformen</p><div class=\"facit-matte\">\\[y=kx+m\\].</div></div></li><li><p>Talet som multiplicerar \\(x\\) är riktningskoefficienten \\(k\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(f(x)=kx+m\\)</p><p>Talet framför \\(x\\) är 4.</p><div class=\"facit-matte\">\\[k=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -60963,7 +61023,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.321",
@@ -60976,7 +61037,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För den linjära funktionen \\(g(x)=-3x+5\\), bestäm m-värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Så läser du av det:</strong> I \\(y=kx+m\\) är \\(m\\) konstanttermen, alltså funktionsvärdet när \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=5\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(m\\) är värdet när \\(x=0\\)</p><div class=\"facit-matte\">\\[g(0)=-3\\cdot0+5=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=5\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -60994,7 +61055,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.322",
@@ -61007,7 +61069,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För den linjära funktionen \\(h(x)=8+0{,}5x\\), bestäm riktningskoefficienten \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv gärna om som</p><div class=\"facit-matte\">\\[h(x)=0{,}5x+8\\].</div></div></li><li><p>Talet framför \\(x\\) är riktningskoefficienten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om med \\(x\\)-termen först</p><div class=\"facit-matte\">\\[h(x)=0{,}5x+8\\]</div></li><li><p class=\"facit-rubrik\">Talet framför \\(x\\) är \\(k\\)</p><div class=\"facit-matte\">\\[k=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -61025,7 +61087,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.323",
@@ -61038,7 +61101,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För \\(p(x)=-2x-6\\): hur mycket förändras funktionsvärdet när \\(x\\) ökar med 3?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Riktningskoefficienten är \\(-2\\), alltså ändras funktionsvärdet med \\(-2\\) per steg i x.</p></li><li><div class=\"facit-berakning\"><p>Tre steg ger</p><div class=\"facit-matte\">\\[-2\\cdot3=-6\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten är \\(-2\\)</p><p>För varje steg i \\(x\\) ändras \\(p(x)\\) med \\(-2\\).</p></li><li><p class=\"facit-rubrik\">Tre steg</p><div class=\"facit-matte\">\\[\\Delta y=-2\\cdot3=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -61057,7 +61120,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.324",
@@ -61070,7 +61134,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För \\(y=7-4x\\): hur mycket förändras \\(y\\) när \\(x\\) ökar med 2,5?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Riktningskoefficienten är \\(-4\\).</p></li><li><div class=\"facit-berakning\"><p>Därför blir</p><div class=\"facit-matte\">\\[\\Delta y=-4\\cdot2{,}5=-10\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(7-4x\\) har \\(k=-4\\)</p><p>Talet framför \\(x\\) är \\(-4\\), fast det står sist.</p></li><li><p class=\"facit-rubrik\">\\(x\\) ökar med 2,5</p><div class=\"facit-matte\">\\[\\Delta y=-4\\cdot2{,}5=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -61089,7 +61153,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.325",
@@ -61102,7 +61167,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För den linjära funktionen \\(y=3x\\), bestäm m-värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Så läser du av det:</strong> I \\(y=kx+m\\) är \\(m\\) konstanttermen, alltså funktionsvärdet när \\(x=0\\).</p></li><li><div class=\"facit-berakning\"><p>Här saknas en separat konstantterm, vilket betyder att</p><div class=\"facit-matte\">\\[m=0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=0\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(m\\) är värdet när \\(x=0\\)</p><div class=\"facit-matte\">\\[y=3\\cdot0=0\\]</div></li><li><p class=\"facit-rubrik\">Ingen konstantterm betyder \\(m=0\\)</p><p>Grafen går genom origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=0\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -61120,7 +61185,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.326",
@@ -61133,7 +61199,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En linjär funktion uppfyller \\(f(0)=12\\) och \\(f(2)=15\\). Bestäm riktningskoefficienten \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mellan punkterna \\((0,12)\\) och \\((2,15)\\) är \\(\\Delta y=3\\) och \\(\\Delta x=2\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[k=3/2=1{,}5\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=1{,}5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkterna \\((0,\\ 12)\\) och \\((2,\\ 15)\\)</p><div class=\"facit-matte\">\\[\\Delta y=15-12=3\\]</div><div class=\"facit-matte\">\\[\\Delta x=2-0=2\\]</div></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{3}{2}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=1{,}5\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -61152,7 +61218,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.327",
@@ -61165,7 +61232,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En linjär funktion har riktningskoefficienten \\(-0{,}25\\) och \\(g(4)=8\\). Bestäm \\(m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv</p><div class=\"facit-matte\">\\[g(x)=-0{,}25x+m\\].</div></div></li><li><p>Då ger \\(g(4)=8\\) ekvationen \\(8=-0{,}25\\cdot4+m=-1+m\\), så \\(m=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=9\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(k=-0{,}25\\) och punkten \\((4,\\ 8)\\) i \\(g(x)=kx+m\\)</p><div class=\"facit-matte\">\\[8=-0{,}25\\cdot4+m\\]</div><div class=\"facit-matte\">\\[8=-1+m\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=9\\)</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -61183,7 +61250,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.328",
@@ -61228,7 +61296,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hanna säger att \\(m=2{,}4\\) i funktionen \\(y=2{,}4x-3\\), eftersom 2,4 står först. Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I formen \\(y=kx+m\\) är \\(k\\) talet framför \\(x\\), medan \\(m\\) är konstanttermen.</p></li><li><p>Här är \\(k=2{,}4\\) och \\(m=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=-3\\), eftersom konstanttermen är värdet när \\(x=0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(y=kx+m\\) är \\(m\\) konstanttermen</p><p>Talet 2,4 står först, men det står framför \\(x\\) och är \\(k\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=2{,}4\\cdot0-3=-3\\]</div><p>Minustecknet hör till konstanttermen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=-3\\), eftersom konstanttermen är värdet när \\(x=0\\).</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -61246,7 +61314,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
     ],
-    "alternativ": [{"txt": "\\(m=2{,}4\\), eftersom första talet alltid är \\(m\\).", "ratt": false, "kommentar": "m är konstanttermen, inte det tal som står först."}, {"txt": "\\(m=-2{,}4\\), eftersom riktningskoefficienten är negativ.", "ratt": false, "kommentar": "2,4 är riktningskoefficienten k, och den är positiv."}, {"txt": "\\(m=3\\), eftersom tecknet framför konstanttermen inte räknas.", "ratt": false, "kommentar": "Minuset hör till konstanttermen, så m = −3."}, {"txt": "\\(m=-3\\), eftersom konstanttermen är värdet när \\(x=0\\).", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(m=2{,}4\\), eftersom första talet alltid är \\(m\\).",
+        "ratt": false,
+        "kommentar": "m är konstanttermen, inte det tal som står först."
+      },
+      {
+        "txt": "\\(m=-2{,}4\\), eftersom riktningskoefficienten är negativ.",
+        "ratt": false,
+        "kommentar": "2,4 är riktningskoefficienten k, och den är positiv."
+      },
+      {
+        "txt": "\\(m=3\\), eftersom tecknet framför konstanttermen inte räknas.",
+        "ratt": false,
+        "kommentar": "Minuset hör till konstanttermen, så m = −3."
+      },
+      {
+        "txt": "\\(m=-3\\), eftersom konstanttermen är värdet när \\(x=0\\).",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.330",

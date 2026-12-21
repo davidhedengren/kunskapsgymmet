@@ -8264,23 +8264,24 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Gör ett överslag av 49 · 21 genom att avrunda båda faktorerna till närmaste tiotal. Svara med produkten av de avrundade talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[49\\cdot21\\approx50\\cdot20=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000</p></div>",
+    "t": "<p>En stenlagd gång består av 38 rader med 22 plattor i varje rad. Gör ett överslag av antalet plattor genom att avrunda båda talen till närmaste tiotal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">38 blir 40 och 22 blir 20</p><div class=\"facit-matte\">\\[38\\approx40\\]</div><div class=\"facit-matte\">\\[22\\approx20\\]</div></li><li><p class=\"facit-rubrik\">Överslaget: \\(40\\cdot20\\) plattor</p><div class=\"facit-matte\">\\[40\\cdot20=800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 plattor</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 1000,
+    "rättSvar": 800,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilka tiotal ligger närmast 49 respektive 21?</p>",
+    "ledtrad": "<p>Vilka tiotal ligger närmast 38 respektive 22?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.195",
@@ -8294,7 +8295,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av 198 + 403 genom att avrunda båda talen till närmaste hundratal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[198+403\\approx200+400=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">198 blir 200 och 403 blir 400</p><div class=\"facit-matte\">\\[198+403\\approx200+400=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -8309,7 +8310,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.196",
@@ -8323,7 +8325,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av 612 − 297 genom att avrunda båda talen till närmaste hundratal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[612-297\\approx600-300=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">612 blir 600 och 297 blir 300</p><div class=\"facit-matte\">\\[612-297\\approx600-300=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -8338,7 +8340,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.197",
@@ -8352,7 +8355,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En klass köper 79 biljetter för 51 kr styck. Uppskatta vad biljetterna kostar totalt genom att avrunda både antalet och priset till närmaste tiotal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[79\\cdot51\\approx80\\cdot50=4\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">79 biljetter blir 80 och 51 kr blir 50 kr</p><div class=\"facit-matte\">\\[79\\cdot51\\approx80\\cdot50=4\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 000 kr</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -8368,7 +8371,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.198",
@@ -8381,8 +8385,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Gör ett överslag av 1 498 + 2 503 genom att avrunda varje term till närmaste hundratal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[1\\,498+2\\,503\\approx1\\,500+2\\,500=4\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 000</p></div>",
+    "t": "<p>Gör ett överslag av 1 498 + 2 503 genom att avrunda varje term till närmaste hundratal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 498 blir 1 500 och 2 503 blir 2 500</p><div class=\"facit-matte\">\\[1\\,498+2\\,503\\]</div><div class=\"facit-matte\">\\[\\approx1\\,500+2\\,500=4\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 000</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -8397,7 +8401,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.199",
@@ -8411,7 +8416,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av 398 ÷ 19 genom att avrunda 398 till närmaste hundratal och 19 till närmaste tiotal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[398\\div19\\approx400\\div20=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">398 blir 400 och 19 blir 20</p><div class=\"facit-matte\">\\[398\\div19\\approx400\\div20=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -8426,7 +8431,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.200",
@@ -8440,7 +8446,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal ligger närmast värdet av 6,1 · 19,8? Använd ett överslag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: 120.</strong> 6,1 ligger nära 6 och 19,8 nära 20. Produkten ligger därför nära 6 · 20 = 120. De andra alternativen har fel storleksordning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6,1 är nära 6 och 19,8 nära 20</p><div class=\"facit-matte\">\\[6{,}1\\cdot19{,}8\\approx6\\cdot20\\]</div></li><li><p class=\"facit-rubrik\">Överslaget ger 120</p><div class=\"facit-matte\">\\[6\\cdot20=120\\]</div><p>12, 1 200 och 12 000 har fel storleksordning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8458,7 +8464,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "12", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 6 · 20 = 120."}, {"txt": "12 000", "ratt": false, "kommentar": "Det är hundra gånger för stort. Överslaget blir 6 · 20 = 120."}, {"txt": "1 200", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 6 · 20 = 120."}, {"txt": "120", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "12",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 6 · 20 = 120."
+      },
+      {
+        "txt": "12 000",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för stort. Överslaget blir 6 · 20 = 120."
+      },
+      {
+        "txt": "1 200",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 6 · 20 = 120."
+      },
+      {
+        "txt": "120",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.201",
@@ -8472,7 +8499,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket överslag är bäst lämpat för en snabb uppskattning av 303 · 0,49?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: 300 · 0,5 = 150.</strong> 300 ligger nära 303 och 0,5 nära 0,49. De andra förslagen ändrar någon faktor ungefär tio gånger, vilket ger fel storleksordning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">303 ligger nära 300 och 0,49 nära 0,5</p><p>Båda ersättningstalen ligger nära de ursprungliga talen.</p></li><li><p class=\"facit-rubrik\">Halva 300 är 150</p><div class=\"facit-matte\">\\[300\\cdot0{,}5=150\\]</div><p>De andra förslagen ändrar en faktor ungefär tio gånger och får fel storleksordning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 · 0,5 = 150</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8490,7 +8517,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "300 · 0,5 = 150", "ratt": true}, {"txt": "300 · 5 = 1 500", "ratt": false, "kommentar": "0,49 avrundas till 0,5, inte till 5."}, {"txt": "300 · 0,05 = 15", "ratt": false, "kommentar": "0,49 avrundas till 0,5, inte till 0,05."}, {"txt": "30 · 0,5 = 15", "ratt": false, "kommentar": "303 avrundas till 300, inte till 30."}]
+    "alternativ": [
+      {
+        "txt": "300 · 0,5 = 150",
+        "ratt": true
+      },
+      {
+        "txt": "300 · 5 = 1 500",
+        "ratt": false,
+        "kommentar": "0,49 avrundas till 0,5, inte till 5."
+      },
+      {
+        "txt": "300 · 0,05 = 15",
+        "ratt": false,
+        "kommentar": "0,49 avrundas till 0,5, inte till 0,05."
+      },
+      {
+        "txt": "30 · 0,5 = 15",
+        "ratt": false,
+        "kommentar": "303 avrundas till 300, inte till 30."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.202",
@@ -8503,8 +8551,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Gör ett överslag av 2 980 ÷ 61. Välj själv lättberäknade tal och visa vilka tal du använder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett lämpligt val är 3 000 ÷ 60 = <strong>50</strong>, så 2 980 ÷ 61 ≈ 50.</p></li><li><p>Båda ersättningstalen ligger nära ursprungstalen och divisionen går att göra i huvudet.</p></li><li><p>Andra val godtas om de ger ett rimligt överslag och redovisas.</p></li></ol></div>",
+    "t": "<p>Gör ett överslag av 2 980 ÷ 61. Välj själv lättberäknade tal och visa vilka tal du använder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj 3 000 i stället för 2 980 och 60 i stället för 61</p><p>Båda talen ändras lite, och 3 000 går jämnt att dela med 60.</p></li><li><p class=\"facit-rubrik\">Överslaget: \\(3\\,000\\div60\\)</p><div class=\"facit-matte\">\\[3\\,000\\div60=50\\]</div></li><li><p class=\"facit-rubrik\">Andra lättberäknade tal går också</p><p>Andra val godtas om de ger ett rimligt överslag och redovisas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,980\\div61\\approx3\\,000\\div60=50\\)</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8523,7 +8571,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.203",
@@ -8537,7 +8586,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du har 500 kr och vill köpa tre varor för 74 kr, 128 kr och 203 kr. Vilket överslag avrundar varje pris så att inget pris underskattas och visar därmed säkert att pengarna räcker?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: 80 + 130 + 210 = 420 kr, där alla priser avrundas uppåt.</strong> När alla priser avrundas uppåt blir summan större än den verkliga kostnaden. Även den övre uppskattningen 420 kr är under 500 kr. Därför räcker pengarna säkert. Blandade avrundningsriktningar ger inte i sig en garanterad övre gräns.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppåt avrundade priser: 80 + 130 + 210 = 420 kr</p><p>74 kr blir 80 kr, 128 kr blir 130 kr och 203 kr blir 210 kr.</p><div class=\"facit-matte\">\\[80+130+210=420\\]</div></li><li><p class=\"facit-rubrik\">420 kr är mer än den verkliga summan men under 500 kr</p><p>Inget pris är underskattat, så den verkliga summan är högst 420 kr. Pengarna räcker säkert.</p></li><li><p class=\"facit-rubrik\">Blandade avrundningar ger ingen säker gräns</p><p>Om något pris avrundas nedåt kan den verkliga summan bli större än överslaget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 + 130 + 210 = 420 kr, där alla priser avrundas uppåt.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8556,7 +8605,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "70 + 120 + 200 = 390 kr, där alla priser avrundas nedåt.", "ratt": false, "kommentar": "Om priserna avrundas nedåt kan den verkliga summan bli större än överslaget."}, {"txt": "70 + 130 + 210 = 410 kr, där priserna avrundas åt olika håll.", "ratt": false, "kommentar": "74 kr avrundas nedåt, så det priset underskattas."}, {"txt": "70 + 130 + 200 = 400 kr, där priserna avrundas åt olika håll.", "ratt": false, "kommentar": "74 kr och 203 kr avrundas nedåt, så de priserna underskattas."}, {"txt": "80 + 130 + 210 = 420 kr, där alla priser avrundas uppåt.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "70 + 120 + 200 = 390 kr, där alla priser avrundas nedåt.",
+        "ratt": false,
+        "kommentar": "Om priserna avrundas nedåt kan den verkliga summan bli större än överslaget."
+      },
+      {
+        "txt": "70 + 130 + 210 = 410 kr, där priserna avrundas åt olika håll.",
+        "ratt": false,
+        "kommentar": "74 kr avrundas nedåt, så det priset underskattas."
+      },
+      {
+        "txt": "70 + 130 + 200 = 400 kr, där priserna avrundas åt olika håll.",
+        "ratt": false,
+        "kommentar": "74 kr och 203 kr avrundas nedåt, så de priserna underskattas."
+      },
+      {
+        "txt": "80 + 130 + 210 = 420 kr, där alla priser avrundas uppåt.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.204",
@@ -8570,7 +8640,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Leo får 965,3 när han räknar ut 19,7 · 4,9. Vad säger ett överslag om hans svar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: Svaret är för stort eftersom produkten ska ligga nära 100.</strong> 20 · 5 = 100. Eftersom båda ursprungliga faktorerna är lite mindre måste produkten vara lite mindre än 100. Svaret 965,3 är ungefär tio gånger för stort.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19,7 är nära 20 och 4,9 nära 5</p><div class=\"facit-matte\">\\[19{,}7\\cdot4{,}9\\approx20\\cdot5=100\\]</div></li><li><p class=\"facit-rubrik\">965,3 är ungefär tio gånger för stort</p><p>Båda faktorerna är lite mindre än 20 och 5, så produkten är lite mindre än 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är för stort eftersom produkten ska ligga nära 100.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8589,7 +8659,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Svaret är rimligt eftersom produkten ska ligga nära 1 000.", "ratt": false, "kommentar": "19,7 · 4,9 är ungefär 20 · 5 = 100, inte 1 000."}, {"txt": "Svaret är för stort eftersom produkten ska ligga nära 100.", "ratt": true}, {"txt": "Svaret är rimligt eftersom produkten ska ligga nära 900.", "ratt": false, "kommentar": "19,7 · 4,9 är ungefär 20 · 5 = 100, inte 900."}, {"txt": "Svaret är för litet eftersom produkten ska ligga nära 10 000.", "ratt": false, "kommentar": "Hans svar är för stort, inte för litet. Produkten ska ligga nära 20 · 5 = 100."}]
+    "alternativ": [
+      {
+        "txt": "Svaret är rimligt eftersom produkten ska ligga nära 1 000.",
+        "ratt": false,
+        "kommentar": "19,7 · 4,9 är ungefär 20 · 5 = 100, inte 1 000."
+      },
+      {
+        "txt": "Svaret är för stort eftersom produkten ska ligga nära 100.",
+        "ratt": true
+      },
+      {
+        "txt": "Svaret är rimligt eftersom produkten ska ligga nära 900.",
+        "ratt": false,
+        "kommentar": "19,7 · 4,9 är ungefär 20 · 5 = 100, inte 900."
+      },
+      {
+        "txt": "Svaret är för litet eftersom produkten ska ligga nära 10 000.",
+        "ratt": false,
+        "kommentar": "Hans svar är för stort, inte för litet. Produkten ska ligga nära 20 · 5 = 100."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.205",
@@ -8602,8 +8693,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett överslag för 998 − 487 är 1 000 − 500 = 500. Hur förhåller sig överslaget till den exakta differensen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: Det är 11 mindre, eftersom första talet ökas med 2 och det subtraherade talet med 13.</strong> Överslaget ändrar differensen med +2 − 13 = −11. Det exakta värdet är 511, så överslaget 500 är 11 mindre.</p></div>",
+    "t": "<p>Ett överslag för 998 − 487 är 1 000 − 500 = 500. Hur förhåller sig överslaget till den exakta differensen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslaget ökar 998 med 2</p><p>Det gör differensen 2 större.</p></li><li><p class=\"facit-rubrik\">Överslaget ökar 487 med 13</p><p>Ett större tal att dra bort gör differensen 13 mindre.</p></li><li><p class=\"facit-rubrik\">Sammanlagt blir överslaget 11 mindre</p><div class=\"facit-matte\">\\[+2-13=-11\\]</div><div class=\"facit-matte\">\\[998-487=511\\]</div><p>Överslaget 500 är alltså 11 mindre än 511.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 11 mindre, eftersom första talet ökas med 2 och det subtraherade talet med 13.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8622,7 +8713,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Det är 15 mindre, eftersom första talet ökas med 2 och det subtraherade talet med 13.", "ratt": false, "kommentar": "Ändringarna drar åt olika håll: +2 ökar differensen och +13 minskar den. Totalt blir det 13 − 2 = 11."}, {"txt": "Det är 11 större, eftersom första talet ökas med 2 och det subtraherade talet med 13.", "ratt": false, "kommentar": "Det subtraherade talet ökar mest, så överslaget blir mindre än den exakta differensen, inte större."}, {"txt": "Det är 11 mindre, eftersom första talet ökas med 2 och det subtraherade talet med 13.", "ratt": true}, {"txt": "Det är 15 större, eftersom första talet ökas med 2 och det subtraherade talet med 13.", "ratt": false, "kommentar": "Ändringarna drar åt olika håll, och det subtraherade talet ökar mest. Överslaget blir 11 mindre."}]
+    "alternativ": [
+      {
+        "txt": "Det är 15 mindre, eftersom första talet ökas med 2 och det subtraherade talet med 13.",
+        "ratt": false,
+        "kommentar": "Ändringarna drar åt olika håll: +2 ökar differensen och +13 minskar den. Totalt blir det 13 − 2 = 11."
+      },
+      {
+        "txt": "Det är 11 större, eftersom första talet ökas med 2 och det subtraherade talet med 13.",
+        "ratt": false,
+        "kommentar": "Det subtraherade talet ökar mest, så överslaget blir mindre än den exakta differensen, inte större."
+      },
+      {
+        "txt": "Det är 11 mindre, eftersom första talet ökas med 2 och det subtraherade talet med 13.",
+        "ratt": true
+      },
+      {
+        "txt": "Det är 15 större, eftersom första talet ökas med 2 och det subtraherade talet med 13.",
+        "ratt": false,
+        "kommentar": "Ändringarna drar åt olika håll, och det subtraherade talet ökar mest. Överslaget blir 11 mindre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.206",
@@ -8635,8 +8747,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilket tal ligger närmast värdet av 1 995 · 0,051? Använd ett överslag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: 100.</strong> 1 995 · 0,051 ≈ 2 000 · 0,05 = 100. En hundradel av 2 000 är 20 och fem hundradelar är 100.</p></div>",
+    "t": "<p>Vilket tal ligger närmast värdet av 1 995 · 0,051? Använd ett överslag.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 995 är nära 2 000 och 0,051 nära 0,05</p><div class=\"facit-matte\">\\[1\\,995\\cdot0{,}051\\approx2\\,000\\cdot0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Fem hundradelar av 2 000</p><p>En hundradel av 2 000 är 20, så fem hundradelar är 100.</p><div class=\"facit-matte\">\\[2\\,000\\cdot0{,}05=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8654,7 +8766,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "1", "ratt": false, "kommentar": "Det är hundra gånger för litet. Överslaget blir 2 000 · 0,05 = 100."}, {"txt": "100", "ratt": true}, {"txt": "10", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 2 000 · 0,05 = 100."}, {"txt": "1 000", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 2 000 · 0,05 = 100."}]
+    "alternativ": [
+      {
+        "txt": "1",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för litet. Överslaget blir 2 000 · 0,05 = 100."
+      },
+      {
+        "txt": "100",
+        "ratt": true
+      },
+      {
+        "txt": "10",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 2 000 · 0,05 = 100."
+      },
+      {
+        "txt": "1 000",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 2 000 · 0,05 = 100."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.207",
@@ -8667,8 +8800,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Utan att dividera exakt: vad gäller för 4 980 ÷ 0,99?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: Kvoten är lite större än 4 980 eftersom divisorn är strax under 1.</strong> Att dela ett positivt tal med ett tal strax under 1 ger en något större kvot. Här är kvoten ungefär 5 030; överslaget 5 000 ger rätt storleksordning.</p></div>",
+    "t": "<p>Utan att dividera exakt: vad gäller för 4 980 ÷ 0,99?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med 1 ger samma tal</p><div class=\"facit-matte\">\\[4\\,980\\div1=4\\,980\\]</div></li><li><p class=\"facit-rubrik\">0,99 är strax under 1, så kvoten blir lite större</p><p>Ju mindre divisorn är, desto fler gånger får den plats. Kvoten är ungefär 5 030.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är lite större än 4 980 eftersom divisorn är strax under 1.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8686,7 +8819,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Kvoten är lite större än 4 980 eftersom divisorn är strax under 1.", "ratt": true}, {"txt": "Kvoten är exakt lika med 4 980 eftersom divisorn är strax under 1.", "ratt": false, "kommentar": "Kvoten blir bara exakt 4 980 om divisorn är exakt 1."}, {"txt": "Kvoten är ungefär 100 gånger 4 980 eftersom divisorn har två decimaler.", "ratt": false, "kommentar": "Att divisorn har två decimaler säger inget om storleken. 0,99 är nästan 1."}, {"txt": "Kvoten är lite mindre än 4 980 eftersom divisorn är strax under 1.", "ratt": false, "kommentar": "Den som delar med ett tal mindre än 1 får ett större svar, inte ett mindre."}]
+    "alternativ": [
+      {
+        "txt": "Kvoten är lite större än 4 980 eftersom divisorn är strax under 1.",
+        "ratt": true
+      },
+      {
+        "txt": "Kvoten är exakt lika med 4 980 eftersom divisorn är strax under 1.",
+        "ratt": false,
+        "kommentar": "Kvoten blir bara exakt 4 980 om divisorn är exakt 1."
+      },
+      {
+        "txt": "Kvoten är ungefär 100 gånger 4 980 eftersom divisorn har två decimaler.",
+        "ratt": false,
+        "kommentar": "Att divisorn har två decimaler säger inget om storleken. 0,99 är nästan 1."
+      },
+      {
+        "txt": "Kvoten är lite mindre än 4 980 eftersom divisorn är strax under 1.",
+        "ratt": false,
+        "kommentar": "Den som delar med ett tal mindre än 1 får ett större svar, inte ett mindre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.208",
@@ -8699,8 +8853,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Tim gör överslaget 250 · 40 = 10 000 för att uppskatta 247 · 39. Är överslaget för stort eller för litet? Hur mycket skiljer det, utan att du först räknar ut 247 · 39? Visa hur du tänker.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Överslaget är för stort, eftersom båda positiva faktorerna har ökats.</p></li><li><p>Från 250 · 40 minskar vi först 250 till 247.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Produkten minskar då med</p><div class=\"facit-matte\">\\[3\\cdot 40=120\\]</div></div></li><li><p>Sedan minskar vi 40 till 39; produkten minskar med ytterligare 247.</p></li><li><p>Överslaget är alltså <strong>120 + 247 = 367 för stort</strong>.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[10\\,000-367=9\\,633\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ett annat korrekt sätt är att först minska 40 till 39 och därefter 250 till 247:</p><div class=\"facit-matte\">\\[250+3\\cdot 39=367\\]</div></div></li></ol></div>",
+    "t": "<p>Tim gör överslaget 250 · 40 = 10 000 för att uppskatta 247 · 39. Är överslaget för stort eller för litet? Hur mycket skiljer det, utan att du först räknar ut 247 · 39? Visa hur du tänker.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda faktorerna har höjts, så överslaget är för stort</p><p>250 är större än 247 och 40 är större än 39.</p></li><li><p class=\"facit-rubrik\">Sänk 250 till 247: produkten minskar med \\(3\\cdot40\\)</p><div class=\"facit-matte\">\\[3\\cdot40=120\\]</div></li><li><p class=\"facit-rubrik\">Sänk 40 till 39: produkten minskar med 247</p><div class=\"facit-matte\">\\[247\\cdot1=247\\]</div></li><li><p class=\"facit-rubrik\">Sammanlagt är överslaget 367 för stort</p><div class=\"facit-matte\">\\[120+247=367\\]</div><div class=\"facit-matte\">\\[10\\,000-367=9\\,633\\]</div><p>Man kan också ändra 40 först: \\(250+3\\cdot39=367\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Överslaget är 367 för stort. Det exakta värdet är 9 633.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8719,7 +8873,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.209",
@@ -8733,7 +8888,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Gör ett överslag av 8,03 · 1,98. Visa hur du väljer lättberäknade tal och förklara varför ditt svar har rimlig storleksordning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>8,03 ligger nära 8 och 1,98 nära 2.</p></li><li><p>Därför är 8,03 · 1,98 ≈ 8 · 2 = <strong>16</strong>.</p></li><li><p>Multiplikation med nästan 2 ger nästan en fördubbling av ett tal nära 8, så storleksordningen är rimlig.</p></li><li><p>Andra väl motiverade överslag kan godtas.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8,03 är nära 8 och 1,98 nära 2</p><div class=\"facit-matte\">\\[8{,}03\\cdot1{,}98\\approx8\\cdot2=16\\]</div></li><li><p class=\"facit-rubrik\">Gånger nästan 2 är nästan en fördubbling</p><p>Ett tal nära 8 som nästan fördubblas blir ungefär 16, så storleksordningen är rimlig.</p><p>Andra väl motiverade överslag godtas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}03\\cdot1{,}98\\approx16\\)</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8752,7 +8907,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.210",
@@ -8765,8 +8921,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En förening har 59 800 kr. Den får in 20 300 kr och betalar 9 900 kr. Gör ett överslag av hur mycket pengar föreningen har nu genom att avrunda varje belopp till närmaste tusental.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[59\\,800+20\\,300-9\\,900\\approx60\\,000+20\\,000-10\\,000=70\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 000 kr</p></div>",
+    "t": "<p>En förening har 59 800 kr. Den får in 20 300 kr och betalar 9 900 kr. Gör ett överslag av hur mycket pengar föreningen har nu genom att avrunda varje belopp till närmaste tusental.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">59 800 blir 60 000, 20 300 blir 20 000 och 9 900 blir 10 000</p><div class=\"facit-matte\">\\[59\\,800\\approx60\\,000\\]</div><div class=\"facit-matte\">\\[20\\,300\\approx20\\,000\\]</div><div class=\"facit-matte\">\\[9\\,900\\approx10\\,000\\]</div></li><li><p class=\"facit-rubrik\">Lägg till intäkten och dra bort utgiften</p><div class=\"facit-matte\">\\[60\\,000+20\\,000=80\\,000\\]</div><div class=\"facit-matte\">\\[80\\,000-10\\,000=70\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 000 kr</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8785,7 +8941,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.211",
@@ -8798,8 +8955,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Två belopp är 3 980 kr och 3 975 kr. Ella avrundar båda till 4 000 kr och får skillnaden 0 kr. Beräkna den exakta skillnaden. Förklara varför små fel i beloppen kan ge ett stort fel i skillnaden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den exakta skillnaden är 3 980 − 3 975 = <strong>5 kr</strong>.</p></li><li><p>Överslaget 0 kr avviker med 5 kr, alltså hela den verkliga skillnaden.</p></li><li><p>Beloppen ändras med bara 20 respektive 25 kr, vilket är litet jämfört med belopp nära 4 000 kr.</p></li><li><p>Men skillnaden mellan beloppen är mycket mindre.</p></li><li><p>Avrundningarna tar bort just den information som behövs för att bestämma skillnaden.</p></li><li><p>Små fel i två stora, nästan lika tal behöver därför inte ge ett litet relativt fel i deras differens.</p></li></ol></div>",
+    "t": "<p>Två belopp är 3 980 kr och 3 975 kr. Ella avrundar båda till 4 000 kr och får skillnaden 0 kr. Beräkna den exakta skillnaden. Förklara varför små fel i beloppen kan ge ett stort fel i skillnaden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den exakta skillnaden är 5 kr</p><div class=\"facit-matte\">\\[3\\,980-3\\,975=5\\]</div></li><li><p class=\"facit-rubrik\">Ellas avrundning tar bort hela skillnaden</p><p>Överslaget 0 kr är fel med 5 kr, alltså lika mycket som hela den verkliga skillnaden.</p></li><li><p class=\"facit-rubrik\">Felen är små jämfört med beloppen men stora jämfört med skillnaden</p><p>Beloppen ändras bara 20 kr och 25 kr, vilket är lite jämfört med 4 000 kr. Men skillnaden är bara 5 kr, så felen är stora jämfört med den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den exakta skillnaden är 5 kr. När två nästan lika stora belopp avrundas kan felen bli större än själva skillnaden, så överslaget av skillnaden blir mycket osäkert.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -8818,7 +8975,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.212",
@@ -21880,7 +22038,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(49\\cdot21\\). Avrunda båda faktorerna till närmaste tiotal.</p><p>Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda enligt instruktionen</p><div class=\"facit-matte\">\\[49\\approx50,\\qquad21\\approx20.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med de avrundade talen</p><div class=\"facit-matte\">\\[50\\cdot20=1\\,000.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">49 blir 50 och 21 blir 20</p><div class=\"facit-matte\">\\[49\\approx50\\]</div><div class=\"facit-matte\">\\[21\\approx20\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir \\(50\\cdot20\\)</p><div class=\"facit-matte\">\\[50\\cdot20=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -21892,10 +22050,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför varje faktor med de två närmaste tiotalen. Vilket ligger närmast?</p>",
+    "ledtrad": "<p>Ligger 49 närmast 40 eller 50? Och 21?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.733",
@@ -21909,7 +22068,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(398+603\\). Avrunda båda termerna till närmaste hundratal.</p><p>Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda enligt instruktionen</p><div class=\"facit-matte\">\\[398\\approx400,\\qquad603\\approx600.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med de avrundade talen</p><div class=\"facit-matte\">\\[400+600=1\\,000.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">398 blir 400 och 603 blir 600</p><div class=\"facit-matte\">\\[398\\approx400\\]</div><div class=\"facit-matte\">\\[603\\approx600\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir \\(400+600\\)</p><div class=\"facit-matte\">\\[400+600=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -21924,7 +22083,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>För avrundning till hundratal tittar du på tiotalssiffran.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.734",
@@ -21938,7 +22098,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(7{,}9\\cdot5{,}1\\). Avrunda båda faktorerna till närmaste heltal.</p><p>Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda enligt instruktionen</p><div class=\"facit-matte\">\\[7{,}9\\approx8,\\qquad5{,}1\\approx5.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med de avrundade talen</p><div class=\"facit-matte\">\\[8\\cdot5=40.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7,9 blir 8 och 5,1 blir 5</p><div class=\"facit-matte\">\\[7{,}9\\approx8\\]</div><div class=\"facit-matte\">\\[5{,}1\\approx5\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir \\(8\\cdot5\\)</p><div class=\"facit-matte\">\\[8\\cdot5=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -21953,7 +22113,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vilket heltal ligger närmast vart och ett av decimaltalen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.735",
@@ -21967,7 +22128,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(612/19\\). Avrunda täljaren till närmaste hundratal och nämnaren till närmaste tiotal.</p><p>Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda enligt instruktionen</p><div class=\"facit-matte\">\\[612\\approx600,\\qquad19\\approx20.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med de avrundade talen</p><div class=\"facit-matte\">\\[\\frac{600}{20}=30.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">612 blir 600 och 19 blir 20</p><div class=\"facit-matte\">\\[612\\approx600\\]</div><div class=\"facit-matte\">\\[19\\approx20\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir 600 delat med 20</p><div class=\"facit-matte\">\\[\\frac{600}{20}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -21982,7 +22143,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>För täljaren tittar du på tiotalssiffran. För nämnaren tittar du på entalssiffran.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.736",
@@ -21996,7 +22158,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(2\\,980-1\\,010\\). Avrunda båda termerna till närmaste tusental.</p><p>Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda enligt instruktionen</p><div class=\"facit-matte\">\\[2\\,980\\approx3\\,000,\\qquad1\\,010\\approx1\\,000.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med de avrundade talen</p><div class=\"facit-matte\">\\[3\\,000-1\\,000=2\\,000.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2000</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2 980 blir 3 000 och 1 010 blir 1 000</p><div class=\"facit-matte\">\\[2\\,980\\approx3\\,000\\]</div><div class=\"facit-matte\">\\[1\\,010\\approx1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir \\(3\\,000-1\\,000\\)</p><div class=\"facit-matte\">\\[3\\,000-1\\,000=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -22011,7 +22173,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>För avrundning till tusental tittar du på hundratalssiffran.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.737",
@@ -22025,7 +22188,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(0{,}48\\cdot62\\). Avrunda den första faktorn till en decimal och den andra till närmaste tiotal.</p><p>Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda enligt instruktionen</p><div class=\"facit-matte\">\\[0{,}48\\approx0{,}5,\\qquad62\\approx60.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med de avrundade talen</p><div class=\"facit-matte\">\\[0{,}5\\cdot60=30.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,48 blir 0,5 och 62 blir 60</p><div class=\"facit-matte\">\\[0{,}48\\approx0{,}5\\]</div><div class=\"facit-matte\">\\[62\\approx60\\]</div></li><li><p class=\"facit-rubrik\">Hälften av 60</p><div class=\"facit-matte\">\\[0{,}5\\cdot60=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -22040,7 +22203,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>För den första faktorn tittar du på hundradelssiffran. För den andra faktorn tittar du på entalssiffran.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.738",
@@ -22054,7 +22218,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(3\\,120/4{,}9\\). Avrunda täljaren till närmaste tusental och nämnaren till närmaste heltal.</p><p>Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda enligt instruktionen</p><div class=\"facit-matte\">\\[3\\,120\\approx3\\,000,\\qquad4{,}9\\approx5.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med de avrundade talen</p><div class=\"facit-matte\">\\[\\frac{3\\,000}{5}=600.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 120 blir 3 000 och 4,9 blir 5</p><div class=\"facit-matte\">\\[3\\,120\\approx3\\,000\\]</div><div class=\"facit-matte\">\\[4{,}9\\approx5\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir 3 000 delat med 5</p><div class=\"facit-matte\">\\[\\frac{3\\,000}{5}=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -22069,7 +22233,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>För täljaren tittar du på hundratalssiffran. För nämnaren tittar du på tiondelssiffran.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.739",
@@ -22083,7 +22248,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(19{,}8\\cdot49{,}7\\). Avrunda båda faktorerna till närmaste tiotal.</p><p>Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda enligt instruktionen</p><div class=\"facit-matte\">\\[19{,}8\\approx20,\\qquad49{,}7\\approx50.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med de avrundade talen</p><div class=\"facit-matte\">\\[20\\cdot50=1\\,000.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19,8 blir 20 och 49,7 blir 50</p><div class=\"facit-matte\">\\[19{,}8\\approx20\\]</div><div class=\"facit-matte\">\\[49{,}7\\approx50\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir \\(20\\cdot50\\)</p><div class=\"facit-matte\">\\[20\\cdot50=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -22095,10 +22260,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför varje faktor med de två närmaste tiotalen. Vilket ligger närmast?</p>",
+    "ledtrad": "<p>Vilket tiotal ligger närmast 19,8? Vilket ligger närmast 49,7?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.740",
@@ -22111,9 +22277,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ida har räknat ut 38,5 · 4,1 och fått svaret 1 578,5. Vilket påstående stämmer?</p>",
+    "t": "<p>Ida har räknat ut 38,5 · 4,1 och fått svaret 1 578,5. Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Överslaget 40 · 4 = 160 visar att svaret borde vara ungefär 160.</p></li><li><p>Kommat har hamnat fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt eftersom ungefär 40 · 4 = 160.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">38,5 är nära 40 och 4,1 nära 4</p><div class=\"facit-matte\">\\[38{,}5\\cdot4{,}1\\approx40\\cdot4=160\\]</div></li><li><p class=\"facit-rubrik\">1 578,5 är ungefär tio gånger för stort</p><p>Decimaltecknet har hamnat på fel plats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt eftersom ungefär 40 · 4 = 160.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -22125,14 +22291,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
+    "ledtrad": "<p>Vilka jämna tal ligger nära 38,5 och 4,1?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Svaret är orimligt eftersom ungefär 40 · 4 = 160.", "ratt": true}, {"txt": "Svaret är orimligt eftersom det borde vara mindre än 38,5.", "ratt": false, "kommentar": "Faktorn 4,1 är större än 1, så produkten är större än 38,5."}, {"txt": "Svaret är rimligt eftersom båda talen har en decimal.", "ratt": false, "kommentar": "Antalet decimaler visar inte att storleken är rimlig. Ett överslag ger cirka 160."}, {"txt": "Svaret är rimligt eftersom 38 · 41 ≈ 1 600.", "ratt": false, "kommentar": "38·41 motsvarar inte 38,5·4,1; den andra faktorn är ungefär 4, inte 40."}]
+    "alternativ": [
+      {
+        "txt": "Svaret är orimligt eftersom ungefär 40 · 4 = 160.",
+        "ratt": true
+      },
+      {
+        "txt": "Svaret är orimligt eftersom det borde vara mindre än 38,5.",
+        "ratt": false,
+        "kommentar": "Faktorn 4,1 är större än 1, så produkten är större än 38,5."
+      },
+      {
+        "txt": "Svaret är rimligt eftersom båda talen har en decimal.",
+        "ratt": false,
+        "kommentar": "Antalet decimaler visar inte att storleken är rimlig. Ett överslag ger cirka 160."
+      },
+      {
+        "txt": "Svaret är rimligt eftersom 38 · 41 ≈ 1 600.",
+        "ratt": false,
+        "kommentar": "38·41 motsvarar inte 38,5·4,1; den andra faktorn är ungefär 4, inte 40."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.741",
@@ -22146,7 +22333,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket är det bästa överslaget av 197 · 5,2?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[197\\cdot5{,}2\\approx200\\cdot5=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200\\cdot5=1\\,000\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">197 blir 200 och 5,2 blir 5</p><div class=\"facit-matte\">\\[197\\cdot5{,}2\\approx200\\cdot5=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200\\cdot5=1\\,000\\)</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -22158,14 +22345,35 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
+    "ledtrad": "<p>Vilket jämnt hundratal ligger närmast 197? Vilket heltal ligger närmast 5,2?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "190 · 5 = 950 exakt", "ratt": false, "kommentar": "Ett överslag är aldrig exakt. Dessutom ligger 197 närmare 200 än 190."}, {"txt": "100 · 5 = 500", "ratt": false, "kommentar": "197 ligger mycket närmare 200 än 100."}, {"txt": "200 · 5 = 1 000", "ratt": true}, {"txt": "200 · 6 = 1 200", "ratt": false, "kommentar": "5,2 ligger närmare 5 än 6."}]
+    "alternativ": [
+      {
+        "txt": "190 · 5 = 950 exakt",
+        "ratt": false,
+        "kommentar": "Ett överslag är aldrig exakt. Dessutom ligger 197 närmare 200 än 190."
+      },
+      {
+        "txt": "100 · 5 = 500",
+        "ratt": false,
+        "kommentar": "197 ligger mycket närmare 200 än 100."
+      },
+      {
+        "txt": "200 · 5 = 1 000",
+        "ratt": true
+      },
+      {
+        "txt": "200 · 6 = 1 200",
+        "ratt": false,
+        "kommentar": "5,2 ligger närmare 5 än 6."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.742",
@@ -22178,8 +22386,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Sex personer delar på en nota på 1 187 kr. Ungefär hur mycket betalar var och en?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[\\frac{1\\,187}{6}\\approx\\frac{1\\,200}{6}=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 200 kr</p></div>",
+    "t": "<p>Sex personer delar på en nota på 1 187 kr. Ungefär hur mycket betalar var och en?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 187 kr blir 1 200 kr, som delas på sex</p><div class=\"facit-matte\">\\[\\frac{1\\,187}{6}\\approx\\frac{1\\,200}{6}=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 200 kr</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -22191,14 +22399,35 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
+    "ledtrad": "<p>Vilket jämnt tal nära 1 187 är lätt att dela med 6?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Ungefär 20 kr", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 1 200 / 6 = 200."}, {"txt": "Ungefär 200 kr", "ratt": true}, {"txt": "Ungefär 2 000 kr", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 1 200 / 6 = 200."}, {"txt": "Ungefär 600 kr", "ratt": false, "kommentar": "Det blir 1 200 / 6 = 200. Du har kanske delat med 2 i stället för 6."}]
+    "alternativ": [
+      {
+        "txt": "Ungefär 20 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 1 200 / 6 = 200."
+      },
+      {
+        "txt": "Ungefär 200 kr",
+        "ratt": true
+      },
+      {
+        "txt": "Ungefär 2 000 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 1 200 / 6 = 200."
+      },
+      {
+        "txt": "Ungefär 600 kr",
+        "ratt": false,
+        "kommentar": "Det blir 1 200 / 6 = 200. Du har kanske delat med 2 i stället för 6."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.743",
@@ -22212,7 +22441,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vara kostar 49,90 kr. Ungefär vad kostar 38 st?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda priset och antalet</p><div class=\"facit-matte\">\\[49{,}90\\,\\mathrm{kr}\\approx50\\,\\mathrm{kr},\\qquad38\\approx40.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna ett överslag</p><div class=\"facit-matte\">\\[50\\cdot40=2000\\,\\mathrm{kr}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär \\(2000\\,\\mathrm{kr}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">49,90 kr blir 50 kr och 38 st blir 40 st</p><div class=\"facit-matte\">\\[49{,}90\\approx50\\]</div><div class=\"facit-matte\">\\[38\\approx40\\]</div></li><li><p class=\"facit-rubrik\">Överslaget: \\(50\\cdot40\\) kr</p><div class=\"facit-matte\">\\[50\\cdot40=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2 000 kr</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -22224,14 +22453,35 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
+    "ledtrad": "<p>Avrunda priset till hela tiotal kronor och antalet till tiotal.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Ungefär 1 200 kr", "ratt": false, "kommentar": "Det är nästan två gånger för litet. Överslaget blir 50 · 40 = 2 000."}, {"txt": "Ungefär 20 000 kr", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 50 · 40 = 2 000."}, {"txt": "Ungefär 200 kr", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 50 · 40 = 2 000."}, {"txt": "Ungefär 2 000 kr", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Ungefär 1 200 kr",
+        "ratt": false,
+        "kommentar": "Det är nästan två gånger för litet. Överslaget blir 50 · 40 = 2 000."
+      },
+      {
+        "txt": "Ungefär 20 000 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 50 · 40 = 2 000."
+      },
+      {
+        "txt": "Ungefär 200 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 50 · 40 = 2 000."
+      },
+      {
+        "txt": "Ungefär 2 000 kr",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.744",
@@ -22246,7 +22496,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Omar räknar ut 0,52 · 810 och får 42,12. Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,52 är ungefär en halv, och hälften av 800 är 400.</p></li><li><p>Svaret 42,12 är tio gånger för litet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt; ungefär hälften av 800 är 400.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,52 är ungefär en halv</p><div class=\"facit-matte\">\\[0{,}52\\cdot810\\approx0{,}5\\cdot800=400\\]</div></li><li><p class=\"facit-rubrik\">42,12 är ungefär tio gånger för litet</p><p>Hälften av drygt 800 är drygt 400, inte drygt 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt; ungefär hälften av 800 är 400.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -22258,14 +22508,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
+    "ledtrad": "<p>Vilket enkelt bråk ligger nära 0,52?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Svaret är orimligt; det borde vara större än 810.", "ratt": false, "kommentar": "Eftersom 0,52 är mindre än 1 är produkten mindre än 810, men ungefär hälften av 810."}, {"txt": "Svaret är orimligt; ungefär hälften av 800 är 400.", "ratt": true}, {"txt": "Svaret är rimligt eftersom 0,52 är mindre än 1.", "ratt": false, "kommentar": "Produkten ska visserligen vara mindre än 810, men den bör vara ungefär hälften av 810."}, {"txt": "Svaret är rimligt eftersom 52 · 81 ≈ 4 200.", "ratt": false, "kommentar": "52·81 ≈ 4 200 bortser från decimalfaktorn; 0,52 är ungefär en halv."}]
+    "alternativ": [
+      {
+        "txt": "Svaret är orimligt; det borde vara större än 810.",
+        "ratt": false,
+        "kommentar": "Eftersom 0,52 är mindre än 1 är produkten mindre än 810, men ungefär hälften av 810."
+      },
+      {
+        "txt": "Svaret är orimligt; ungefär hälften av 800 är 400.",
+        "ratt": true
+      },
+      {
+        "txt": "Svaret är rimligt eftersom 0,52 är mindre än 1.",
+        "ratt": false,
+        "kommentar": "Produkten ska visserligen vara mindre än 810, men den bör vara ungefär hälften av 810."
+      },
+      {
+        "txt": "Svaret är rimligt eftersom 52 · 81 ≈ 4 200.",
+        "ratt": false,
+        "kommentar": "52·81 ≈ 4 200 bortser från decimalfaktorn; 0,52 är ungefär en halv."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.745",
@@ -22279,7 +22550,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket överslag passar bäst för 0,31 · 897?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[0{,}31\\cdot897\\approx0{,}3\\cdot900=270\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}3\\cdot900=270\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,31 blir 0,3 och 897 blir 900</p><div class=\"facit-matte\">\\[0{,}31\\cdot897\\approx0{,}3\\cdot900=270\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}3\\cdot900=270\\)</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -22291,14 +22562,35 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Avrunda talen till jämna tal och räkna i huvudet. Hur stort borde svaret ungefär vara?</p>",
+    "ledtrad": "<p>Avrunda 0,31 till en decimal och 897 till hundratal. Hur många nollor får produkten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "0,3 · 900 = 270", "ratt": true}, {"txt": "0,31 · 1 000 = 31", "ratt": false, "kommentar": "0,31 · 1 000 = 310, inte 31."}, {"txt": "0,3 · 900 = 2 700", "ratt": false, "kommentar": "0,3 · 900 = 270, inte 2 700."}, {"txt": "3 · 900 = 2 700", "ratt": false, "kommentar": "0,31 är ungefär 0,3, inte 3."}]
+    "alternativ": [
+      {
+        "txt": "0,3 · 900 = 270",
+        "ratt": true
+      },
+      {
+        "txt": "0,31 · 1 000 = 31",
+        "ratt": false,
+        "kommentar": "0,31 · 1 000 = 310, inte 31."
+      },
+      {
+        "txt": "0,3 · 900 = 2 700",
+        "ratt": false,
+        "kommentar": "0,3 · 900 = 270, inte 2 700."
+      },
+      {
+        "txt": "3 · 900 = 2 700",
+        "ratt": false,
+        "kommentar": "0,31 är ungefär 0,3, inte 3."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.746",
@@ -144901,7 +145193,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>28 elever betalar 195 kr var för en skolresa. Ungefär hur mycket betalar de tillsammans?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[28\\cdot195\\approx30\\cdot200=6\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 6 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">28 elever blir 30 och 195 kr blir 200 kr</p><div class=\"facit-matte\">\\[28\\cdot195\\approx30\\cdot200=6\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 6 000 kr</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -144917,7 +145209,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "6 000 kr", "ratt": true}, {"txt": "600 kr", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 30 · 200 = 6 000."}, {"txt": "60 000 kr", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 30 · 200 = 6 000."}, {"txt": "2 000 kr", "ratt": false, "kommentar": "Det blir 30 · 200 = 6 000. Kontrollera antalet nollor."}]
+    "alternativ": [
+      {
+        "txt": "6 000 kr",
+        "ratt": true
+      },
+      {
+        "txt": "600 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 30 · 200 = 6 000."
+      },
+      {
+        "txt": "60 000 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 30 · 200 = 6 000."
+      },
+      {
+        "txt": "2 000 kr",
+        "ratt": false,
+        "kommentar": "Det blir 30 · 200 = 6 000. Kontrollera antalet nollor."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.916",
@@ -144931,7 +145244,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(4{,}9+7{,}1+2{,}98\\) genom att avrunda varje tal till heltal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[4{,}9+7{,}1+2{,}98\\approx5+7+3=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">4,9 blir 5, 7,1 blir 7 och 2,98 blir 3</p><div class=\"facit-matte\">\\[4{,}9+7{,}1+2{,}98\\approx5+7+3=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -144946,7 +145259,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.917",
@@ -144960,7 +145274,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ost kostar 98,50 kr per kilogram. Gör ett överslag av priset för 3 kg ost genom att avrunda kilopriset till hundratal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[3\\cdot98{,}50\\approx3\\cdot100=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">98,50 kr blir 100 kr per kilogram</p><div class=\"facit-matte\">\\[3\\cdot98{,}50\\approx3\\cdot100=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -144976,7 +145290,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.918",
@@ -144990,7 +145305,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lina handlar varor för 23,90 kr, 48,50 kr, 9,95 kr och 61,20 kr. Gör ett överslag genom att avrunda varje pris till närmaste tiotal. Vilken summa ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[23{,}90+48{,}50+9{,}95+61{,}20\\approx20+50+10+60=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priserna blir 20, 50, 10 och 60 kr</p><div class=\"facit-matte\">\\[23{,}90+48{,}50+9{,}95+61{,}20\\]</div><div class=\"facit-matte\">\\[\\approx20+50+10+60=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 kr</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -145006,7 +145321,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.919",
@@ -145019,8 +145335,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Wilma beräknar \\(0{,}48\\cdot5\\,200\\) och får svaret 24 960. Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Överslag:</p><div class=\"facit-matte\">\\[0{,}5\\cdot5\\,000=2\\,500\\].</div></div></li><li><p>Elevens svar är ungefär tio gånger för stort.</p></li><li><p>Det exakta svaret är 2 496.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret ska vara ungefär 2 500.</p></div></div>",
+    "t": "<p>Wilma beräknar \\(0{,}48\\cdot5\\,200\\) och får svaret 24 960. Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,48 är ungefär en halv och 5 200 ungefär 5 000</p><div class=\"facit-matte\">\\[0{,}5\\cdot5\\,000=2\\,500\\]</div></li><li><p class=\"facit-rubrik\">Wilmas svar är ungefär tio gånger för stort</p><p>Det exakta svaret är 2 496.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt. Det ska vara ungefär 2 500.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -145039,7 +145355,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Svaret är rimligt.", "ratt": false, "kommentar": "Svaret är tio gånger för stort. 0,48 är ungefär en halv, och hälften av 5 200 är ungefär 2 500."}, {"txt": "Svaret är orimligt. Det ska vara ungefär 2 500.", "ratt": true}, {"txt": "Svaret är orimligt. Det ska vara ungefär 250.", "ratt": false, "kommentar": "0,48 är ungefär en halv, och hälften av 5 200 är ungefär 2 500, inte 250."}, {"txt": "Svaret är orimligt. Det ska vara ungefär 250 000.", "ratt": false, "kommentar": "0,48 är ungefär en halv, och hälften av 5 200 är ungefär 2 500, inte 250 000."}]
+    "alternativ": [
+      {
+        "txt": "Svaret är rimligt.",
+        "ratt": false,
+        "kommentar": "Svaret är tio gånger för stort. 0,48 är ungefär en halv, och hälften av 5 200 är ungefär 2 500."
+      },
+      {
+        "txt": "Svaret är orimligt. Det ska vara ungefär 2 500.",
+        "ratt": true
+      },
+      {
+        "txt": "Svaret är orimligt. Det ska vara ungefär 250.",
+        "ratt": false,
+        "kommentar": "0,48 är ungefär en halv, och hälften av 5 200 är ungefär 2 500, inte 250."
+      },
+      {
+        "txt": "Svaret är orimligt. Det ska vara ungefär 250 000.",
+        "ratt": false,
+        "kommentar": "0,48 är ungefär en halv, och hälften av 5 200 är ungefär 2 500, inte 250 000."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.920",
@@ -145053,7 +145390,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ungefär hur stort är \\(612\\div0{,}98\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,98 är nästan 1.</p></li><li><p>Att dela med nästan 1 ändrar inte talet mycket, så kvoten är ungefär 600. (Exakt: cirka 624,5.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,98 är nästan 1</p><p>Att dela med 1 ändrar inte talet.</p></li><li><p class=\"facit-rubrik\">Kvoten blir ungefär 600</p><div class=\"facit-matte\">\\[612\\div0{,}98\\approx600\\div1=600\\]</div><p>Exakt är kvoten ungefär 624,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -145071,7 +145408,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "6", "ratt": false, "kommentar": "Det är hundra gånger för litet. Överslaget blir 600 / 1 = 600."}, {"txt": "60", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 600 / 1 = 600."}, {"txt": "600", "ratt": true}, {"txt": "6 000", "ratt": false, "kommentar": "0,98 är nästan 1, så kvoten är ungefär 600, inte 6 000."}]
+    "alternativ": [
+      {
+        "txt": "6",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för litet. Överslaget blir 600 / 1 = 600."
+      },
+      {
+        "txt": "60",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 600 / 1 = 600."
+      },
+      {
+        "txt": "600",
+        "ratt": true
+      },
+      {
+        "txt": "6 000",
+        "ratt": false,
+        "kommentar": "0,98 är nästan 1, så kvoten är ungefär 600, inte 6 000."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.921",
@@ -145084,8 +145442,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En tankbil rymmer 32 000 liter bensin. En bensinstation säljer ungefär 4 800 liter om dagen. Ungefär hur många dagar räcker en full tankbil?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Överslag: \\(30\\,000\\div5\\,000=6\\), eller \\(35\\,000\\div5\\,000=7\\).</p></li></ol><p class=\"facit-svar\">Svaret är några dagar, cirka 7. (Exakt: \\(32\\,000\\div4\\,800\\approx6{,}7\\).)</p><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 7 dagar</p></div></div>",
+    "t": "<p>En tankbil rymmer 32 000 liter bensin. En bensinstation säljer ungefär 4 800 liter om dagen. Ungefär hur många dagar räcker en full tankbil?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">32 000 liter är nära 30 000 och 4 800 liter nära 5 000</p><div class=\"facit-matte\">\\[30\\,000\\div5\\,000=6\\]</div></li><li><p class=\"facit-rubrik\">Tankbilen räcker knappt en vecka</p><p>Alternativen skiljer sig med faktorn 10, och 7 dagar har rätt storleksordning. Exakt: \\(32\\,000\\div4\\,800\\approx6{,}7\\) dagar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 7 dagar</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -145100,7 +145458,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "0,7 dagar", "ratt": false, "kommentar": "Tankbilen rymmer mer än en dags försäljning, så den räcker mer än en dag."}, {"txt": "700 dagar", "ratt": false, "kommentar": "Det är hundra gånger för stort. Överslaget blir 35 000 / 5 000 = 7."}, {"txt": "70 dagar", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 35 000 / 5 000 = 7."}, {"txt": "7 dagar", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "0,7 dagar",
+        "ratt": false,
+        "kommentar": "Tankbilen rymmer mer än en dags försäljning, så den räcker mer än en dag."
+      },
+      {
+        "txt": "700 dagar",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för stort. Överslaget blir 35 000 / 5 000 = 7."
+      },
+      {
+        "txt": "70 dagar",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 35 000 / 5 000 = 7."
+      },
+      {
+        "txt": "7 dagar",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.922",
@@ -145114,7 +145493,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bil kör 18,3 mil och drar 0,72 liter bensin per mil. Gör ett överslag av bensinförbrukningen genom att avrunda sträckan till tiotal mil och förbrukningen till en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[18{,}3\\cdot0{,}72\\approx20\\cdot0{,}7=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">18,3 mil blir 20 mil och 0,72 liter blir 0,7 liter</p><div class=\"facit-matte\">\\[18{,}3\\cdot0{,}72\\approx20\\cdot0{,}7=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 liter</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -145130,7 +145509,8 @@ window.BANKMA1 = [
     "svarEnhet": "liter",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.923",
@@ -145144,7 +145524,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett hushåll använder ungefär 18 kWh el per dag. Elen kostar 1,95 kr per kWh. Ungefär hur mycket kostar elen under ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Överslag: \\(20\\cdot2=40\\) kr per dag och \\(40\\cdot400=16\\,000\\) kr per år, eller \\(18\\cdot2\\cdot365\\approx13\\,000\\) kr.</p></li></ol><p class=\"facit-svar\">Svaret är några tiotusentals kronor, alltså cirka 13 000 kr. (Exakt: 12 811,50 kr.)</p><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 13 000 kr</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Per dag: ungefär \\(20\\cdot2\\) kr</p><div class=\"facit-matte\">\\[20\\cdot2=40\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Per år: ungefär \\(40\\cdot365\\) kr</p><div class=\"facit-matte\">\\[40\\cdot365\\approx15\\,000\\ \\text{kr}\\]</div><p>Överslaget är lite för stort, eftersom 18 och 1,95 avrundades uppåt.</p></li><li><p class=\"facit-rubrik\">13 000 kr har rätt storleksordning</p><p>Exakt: \\(18\\cdot1{,}95\\cdot365=12\\,811{,}50\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 13 000 kr</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -145162,7 +145542,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "1 300 kr", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 20 · 2 · 365 ≈ 15 000."}, {"txt": "13 000 kr", "ratt": true}, {"txt": "130 000 kr", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 20 · 2 · 365 ≈ 15 000."}, {"txt": "1 300 000 kr", "ratt": false, "kommentar": "Det är hundra gånger för stort. Överslaget blir 20 · 2 · 365 ≈ 15 000."}]
+    "alternativ": [
+      {
+        "txt": "1 300 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 20 · 2 · 365 ≈ 15 000."
+      },
+      {
+        "txt": "13 000 kr",
+        "ratt": true
+      },
+      {
+        "txt": "130 000 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 20 · 2 · 365 ≈ 15 000."
+      },
+      {
+        "txt": "1 300 000 kr",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för stort. Överslaget blir 20 · 2 · 365 ≈ 15 000."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.924",
@@ -145176,7 +145577,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ungefär hur många sekunder är ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(60\\cdot60=3\\,600\\) sekunder per timme, \\(3\\,600\\cdot24\\approx90\\,000\\) sekunder per dygn och \\(90\\,000\\cdot365\\approx30\\,000\\,000\\) sekunder per år. (Exakt: 31 536 000.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 30 miljoner</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timme är \\(60\\cdot60\\) sekunder</p><div class=\"facit-matte\">\\[60\\cdot60=3\\,600\\]</div></li><li><p class=\"facit-rubrik\">Ett dygn är ungefär 90 000 sekunder</p><div class=\"facit-matte\">\\[3\\,600\\cdot24\\approx90\\,000\\]</div></li><li><p class=\"facit-rubrik\">Ett år är ungefär 30 miljoner sekunder</p><div class=\"facit-matte\">\\[90\\,000\\cdot365\\approx30\\,000\\,000\\]</div><p>Exakt: 31 536 000 sekunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 30 miljoner</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -145194,7 +145595,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "30 miljoner", "ratt": true}, {"txt": "3 miljoner", "ratt": false, "kommentar": "Ett år har 365 · 24 · 3 600 ≈ 31 miljoner sekunder, alltså tio gånger fler."}, {"txt": "300 miljoner", "ratt": false, "kommentar": "Ett år har 365 · 24 · 3 600 ≈ 31 miljoner sekunder, alltså tio gånger färre."}, {"txt": "3 miljarder", "ratt": false, "kommentar": "Ett år har 365 · 24 · 3 600 ≈ 31 miljoner sekunder, alltså hundra gånger färre."}]
+    "alternativ": [
+      {
+        "txt": "30 miljoner",
+        "ratt": true
+      },
+      {
+        "txt": "3 miljoner",
+        "ratt": false,
+        "kommentar": "Ett år har 365 · 24 · 3 600 ≈ 31 miljoner sekunder, alltså tio gånger fler."
+      },
+      {
+        "txt": "300 miljoner",
+        "ratt": false,
+        "kommentar": "Ett år har 365 · 24 · 3 600 ≈ 31 miljoner sekunder, alltså tio gånger färre."
+      },
+      {
+        "txt": "3 miljarder",
+        "ratt": false,
+        "kommentar": "Ett år har 365 · 24 · 3 600 ≈ 31 miljoner sekunder, alltså hundra gånger färre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.925",
@@ -145208,7 +145630,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag av \\(38{,}2\\cdot0{,}51\\) genom att avrunda 38,2 till tiotal och 0,51 till en decimal. Vilket värde ger överslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[38{,}2\\cdot0{,}51\\approx40\\cdot0{,}5=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">38,2 blir 40 och 0,51 blir 0,5</p><div class=\"facit-matte\">\\[38{,}2\\cdot0{,}51\\approx40\\cdot0{,}5=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -145226,7 +145648,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.926",
@@ -145240,7 +145663,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett överslag av \\(47\\cdot83\\) görs som \\(50\\cdot80=4\\,000\\). Är överslaget större eller mindre än det exakta värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den ena faktorn har avrundats uppåt och den andra nedåt, så det går inte att se direkt.</p></li><li><p>Räkna ut det exakta värdet:</p></li><li><p>\\[47\\cdot83=3\\,901\\]</p></li><li><p>Överslaget 4 000 är alltså större än det exakta värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Överslaget är större (exakt 3 901).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">47 höjs till 50 men 83 sänks till 80</p><p>Faktorerna avrundas åt olika håll, så det syns inte direkt.</p></li><li><p class=\"facit-rubrik\">Sänk 83 till 80: produkten minskar med \\(3\\cdot47\\)</p><div class=\"facit-matte\">\\[3\\cdot47=141\\]</div></li><li><p class=\"facit-rubrik\">Höj 47 till 50: produkten ökar med \\(3\\cdot80\\)</p><div class=\"facit-matte\">\\[3\\cdot80=240\\]</div></li><li><p class=\"facit-rubrik\">Ökningen är störst, så överslaget är större</p><div class=\"facit-matte\">\\[240-141=99\\]</div><div class=\"facit-matte\">\\[47\\cdot83=4\\,000-99=3\\,901\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Överslaget är större (exakt 3 901).</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -145259,7 +145682,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Det går inte att avgöra.", "ratt": false, "kommentar": "Det går att avgöra. Att höja 47 till 50 ger 3 · 80 = 240 extra, men att sänka 83 till 80 tar bara bort 3 · 47 = 141."}, {"txt": "Överslaget är mindre.", "ratt": false, "kommentar": "Att höja 47 till 50 ger 3 · 80 = 240 extra, men att sänka 83 till 80 tar bara bort 3 · 47 = 141. Överslaget blir större."}, {"txt": "De är lika stora.", "ratt": false, "kommentar": "Båda talen har avrundats, så produkterna blir inte lika. Exakt är 47 · 83 = 3 901."}, {"txt": "Överslaget är större.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Det går inte att avgöra.",
+        "ratt": false,
+        "kommentar": "Det går att avgöra. Att höja 47 till 50 ger 3 · 80 = 240 extra, men att sänka 83 till 80 tar bara bort 3 · 47 = 141."
+      },
+      {
+        "txt": "Överslaget är mindre.",
+        "ratt": false,
+        "kommentar": "Att höja 47 till 50 ger 3 · 80 = 240 extra, men att sänka 83 till 80 tar bara bort 3 · 47 = 141. Överslaget blir större."
+      },
+      {
+        "txt": "De är lika stora.",
+        "ratt": false,
+        "kommentar": "Båda talen har avrundats, så produkterna blir inte lika. Exakt är 47 · 83 = 3 901."
+      },
+      {
+        "txt": "Överslaget är större.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.927",
@@ -145273,7 +145717,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket överslag passar bäst för \\(7{,}8\\div0{,}39\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avrunda till \\(8\\div0{,}4\\).</p></li><li><p>Eftersom 0,4 får plats 20 gånger i 8 är \\(8\\div0{,}4=20\\). (Exakt: \\(7{,}8\\div0{,}39=20\\).)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\div0{,}4=20\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7,8 blir 8 och 0,39 blir 0,4</p><div class=\"facit-matte\">\\[7{,}8\\div0{,}39\\approx8\\div0{,}4\\]</div></li><li><p class=\"facit-rubrik\">0,4 får plats 20 gånger i 8</p><div class=\"facit-matte\">\\[8\\div0{,}4=20\\]</div><p>Division med ett tal mindre än 1 ger ett större svar. Exakt är \\(7{,}8\\div0{,}39=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\div0{,}4=20\\)</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -145292,7 +145736,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "\\(8\\div4=2\\)", "ratt": false, "kommentar": "0,39 avrundas till 0,4, inte till 4."}, {"txt": "\\(8\\div0{,}4=2\\)", "ratt": false, "kommentar": "8 / 0,4 = 20, inte 2. Den som delar med ett tal mindre än 1 får ett större svar."}, {"txt": "\\(8\\div0{,}4=20\\)", "ratt": true}, {"txt": "\\(7\\div0{,}3\\approx2\\)", "ratt": false, "kommentar": "7 / 0,3 är ungefär 23, inte 2. Dessutom är 8 / 0,4 ett bättre överslag."}]
+    "alternativ": [
+      {
+        "txt": "\\(8\\div4=2\\)",
+        "ratt": false,
+        "kommentar": "0,39 avrundas till 0,4, inte till 4."
+      },
+      {
+        "txt": "\\(8\\div0{,}4=2\\)",
+        "ratt": false,
+        "kommentar": "8 / 0,4 = 20, inte 2. Den som delar med ett tal mindre än 1 får ett större svar."
+      },
+      {
+        "txt": "\\(8\\div0{,}4=20\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(7\\div0{,}3\\approx2\\)",
+        "ratt": false,
+        "kommentar": "7 / 0,3 är ungefär 23, inte 2. Dessutom är 8 / 0,4 ett bättre överslag."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.928",
@@ -145305,8 +145770,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Maria har 1 000 kr och vill köpa så många konsertbiljetter som möjligt för 47 kr styck. Hon gör ett överslag med 50 kr per biljett och tror att hon kan köpa 20 biljetter. Hur många biljetter kan hon egentligen köpa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{1\\,000}{47}\\approx21{,}3\\]</p></li><li><p>Hon kan köpa 21 biljetter.</p></li><li><p>Överslaget avrundade priset uppåt och gav därför för få biljetter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 biljetter</p></div></div>",
+    "t": "<p>Maria har 1 000 kr och vill köpa så många konsertbiljetter som möjligt för 47 kr styck. Hon gör ett överslag med 50 kr per biljett och tror att hon kan köpa 20 biljetter. Hur många biljetter kan hon egentligen köpa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela 1 000 kr med det exakta priset 47 kr</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{47}\\approx21{,}3\\]</div></li><li><p class=\"facit-rubrik\">Bara hela biljetter: 21 stycken</p><div class=\"facit-matte\">\\[21\\cdot47=987\\ \\text{kr}\\]</div><p>22 biljetter skulle kosta 1 034 kr.</p></li><li><p class=\"facit-rubrik\">Överslaget gav för få biljetter</p><p>Maria avrundade priset uppåt till 50 kr, så varje biljett verkade dyrare än den är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 biljetter</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": true,
@@ -145322,7 +145787,8 @@ window.BANKMA1 = [
     "svarEnhet": "biljetter",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.929",
@@ -145336,7 +145802,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett hjärta slår ungefär 70 gånger per minut. Gör ett överslag i huvudet: ungefär hur många gånger slår det under ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per timme: \\(70\\cdot60\\approx4\\,000\\).</p></li><li><p>Per dygn: \\(4\\,000\\cdot24\\approx100\\,000\\).</p></li><li><p>Per år: \\(100\\,000\\cdot365\\approx40\\,000\\,000\\).</p></li><li><p>Det blir ungefär 40 miljoner slag. (Exakt: \\(70\\cdot60\\cdot24\\cdot365=36\\,792\\,000\\).)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 40 miljoner</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Per timme: ungefär 4 000 slag</p><div class=\"facit-matte\">\\[70\\cdot60=4\\,200\\approx4\\,000\\]</div></li><li><p class=\"facit-rubrik\">Per dygn: ungefär 100 000 slag</p><div class=\"facit-matte\">\\[4\\,000\\cdot24\\approx100\\,000\\]</div></li><li><p class=\"facit-rubrik\">Per år: ungefär 40 miljoner slag</p><div class=\"facit-matte\">\\[100\\,000\\cdot365\\approx40\\,000\\,000\\]</div><p>Exakt: \\(70\\cdot60\\cdot24\\cdot365=36\\,792\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 40 miljoner</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -145354,7 +145820,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "40 miljoner", "ratt": true}, {"txt": "4 miljoner", "ratt": false, "kommentar": "Ett år har ungefär 500 000 minuter. 70 · 500 000 = 35 miljoner, alltså tio gånger fler."}, {"txt": "400 miljoner", "ratt": false, "kommentar": "Ett år har ungefär 500 000 minuter. 70 · 500 000 = 35 miljoner, alltså tio gånger färre."}, {"txt": "4 miljarder", "ratt": false, "kommentar": "Ett år har ungefär 500 000 minuter. 70 · 500 000 = 35 miljoner, alltså hundra gånger färre."}]
+    "alternativ": [
+      {
+        "txt": "40 miljoner",
+        "ratt": true
+      },
+      {
+        "txt": "4 miljoner",
+        "ratt": false,
+        "kommentar": "Ett år har ungefär 500 000 minuter. 70 · 500 000 = 35 miljoner, alltså tio gånger fler."
+      },
+      {
+        "txt": "400 miljoner",
+        "ratt": false,
+        "kommentar": "Ett år har ungefär 500 000 minuter. 70 · 500 000 = 35 miljoner, alltså tio gånger färre."
+      },
+      {
+        "txt": "4 miljarder",
+        "ratt": false,
+        "kommentar": "Ett år har ungefär 500 000 minuter. 70 · 500 000 = 35 miljoner, alltså hundra gånger färre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.930",
@@ -147879,7 +148366,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ungefär hur mycket väger 12 mjölkpaket som väger 1,03 kg vart och ett?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje paket väger ungefär 1 kg, så 12 paket väger ungefär 12 kg. (Exakt: 12,36 kg.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 kg</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett paket väger ungefär 1 kg</p><p>1,03 kg ligger mycket nära 1 kg.</p></li><li><p class=\"facit-rubrik\">12 paket väger ungefär 12 kg</p><div class=\"facit-matte\">\\[12\\cdot1=12\\]</div><p>Exakt: 12,36 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 kg</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -147894,7 +148381,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "1,2 kg", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 12 · 1 = 12 kg."}, {"txt": "120 kg", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 12 · 1 = 12 kg."}, {"txt": "12 kg", "ratt": true}, {"txt": "1 200 kg", "ratt": false, "kommentar": "Det är hundra gånger för stort. Överslaget blir 12 · 1 = 12 kg."}]
+    "alternativ": [
+      {
+        "txt": "1,2 kg",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 12 · 1 = 12 kg."
+      },
+      {
+        "txt": "120 kg",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 12 · 1 = 12 kg."
+      },
+      {
+        "txt": "12 kg",
+        "ratt": true
+      },
+      {
+        "txt": "1 200 kg",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för stort. Överslaget blir 12 · 1 = 12 kg."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1007",
@@ -147907,8 +148415,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Gör ett överslag av \\(3\\,980\\div21\\) genom att avrunda 3 980 till tusental och 21 till tiotal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[3\\,980\\div21\\approx4\\,000\\div20=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200</p></div>",
+    "t": "<p>Gör ett överslag av \\(3\\,980\\div21\\) genom att avrunda 3 980 till tusental och 21 till tiotal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 980 blir 4 000 och 21 blir 20</p><div class=\"facit-matte\">\\[3\\,980\\div21\\approx4\\,000\\div20=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
     "miniräknare": false,
@@ -147923,7 +148431,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1008",
@@ -147936,8 +148445,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Jesper räknar ut \\(0{,}25\\cdot824\\) och får 2 060. Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,25 är en fjärdedel.</p></li><li><p>En fjärdedel av ungefär 800 är ungefär 200.</p></li><li><p>Elevens svar är tio gånger för stort. (Exakt: 206.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret ska vara ungefär 200.</p></div></div>",
+    "t": "<p>Jesper räknar ut \\(0{,}25\\cdot824\\) och får 2 060. Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,25 är en fjärdedel</p><div class=\"facit-matte\">\\[0{,}25\\cdot824\\approx\\frac{800}{4}=200\\]</div></li><li><p class=\"facit-rubrik\">Jespers svar 2 060 är tio gånger för stort</p><p>Det exakta svaret är 206.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret ska vara ungefär 200.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -147956,7 +148465,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Svaret är rimligt.", "ratt": false, "kommentar": "Svaret är tio gånger för stort. 0,25 är en fjärdedel, och en fjärdedel av 800 är 200."}, {"txt": "Svaret ska vara ungefär 200.", "ratt": true}, {"txt": "Svaret ska vara ungefär 20.", "ratt": false, "kommentar": "0,25 är en fjärdedel, och en fjärdedel av 800 är 200, inte 20."}, {"txt": "Svaret ska vara ungefär 20 000.", "ratt": false, "kommentar": "0,25 är en fjärdedel, och en fjärdedel av 800 är 200, inte 20 000."}]
+    "alternativ": [
+      {
+        "txt": "Svaret är rimligt.",
+        "ratt": false,
+        "kommentar": "Svaret är tio gånger för stort. 0,25 är en fjärdedel, och en fjärdedel av 800 är 200."
+      },
+      {
+        "txt": "Svaret ska vara ungefär 200.",
+        "ratt": true
+      },
+      {
+        "txt": "Svaret ska vara ungefär 20.",
+        "ratt": false,
+        "kommentar": "0,25 är en fjärdedel, och en fjärdedel av 800 är 200, inte 20."
+      },
+      {
+        "txt": "Svaret ska vara ungefär 20 000.",
+        "ratt": false,
+        "kommentar": "0,25 är en fjärdedel, och en fjärdedel av 800 är 200, inte 20 000."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1009",
@@ -147970,7 +148500,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett flygplan flyger med farten 880 km/h i 5 h 50 min. Ungefär hur lång är flygningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Överslag: \\(900\\cdot6=5\\,400\\) km.</p></li><li><p>Svaret ligger alltså i storleksordningen 5 000 km. (Exakt: cirka 5 130 km.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 5 000 km</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">880 km/h är nära 900 km/h och 5 h 50 min nära 6 h</p><div class=\"facit-matte\">\\[900\\cdot6=5\\,400\\]</div></li><li><p class=\"facit-rubrik\">Flygningen är ungefär 5 000 km</p><p>Alternativen skiljer sig med faktorn 10, så 5 000 km har rätt storleksordning. Exakt: cirka 5 130 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 5 000 km</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -147985,7 +148515,28 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "500 km", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 900 · 6 ≈ 5 000 km."}, {"txt": "50 000 km", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 900 · 6 ≈ 5 000 km."}, {"txt": "5 000 km", "ratt": true}, {"txt": "500 000 km", "ratt": false, "kommentar": "Det är hundra gånger för stort. Överslaget blir 900 · 6 ≈ 5 000 km."}]
+    "alternativ": [
+      {
+        "txt": "500 km",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 900 · 6 ≈ 5 000 km."
+      },
+      {
+        "txt": "50 000 km",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 900 · 6 ≈ 5 000 km."
+      },
+      {
+        "txt": "5 000 km",
+        "ratt": true
+      },
+      {
+        "txt": "500 000 km",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för stort. Överslaget blir 900 · 6 ≈ 5 000 km."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1010",
@@ -147999,7 +148550,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ungefär hur många gånger får 0,048 plats i 24?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avrunda 0,048 till 0,05.</p></li><li><p>Talet 0,05 får plats 20 gånger i 1, alltså \\(20\\cdot24=480\\) gånger i 24.</p></li></ol><p class=\"facit-svar\">Svaret är ungefär 500. (Exakt: 500.)</p><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 500</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,048 är nära 0,05</p><p>0,05 får plats 20 gånger i 1.</p></li><li><p class=\"facit-rubrik\">I 24 får 0,05 plats \\(24\\cdot20\\) gånger</p><div class=\"facit-matte\">\\[24\\cdot20=480\\approx500\\]</div><p>Exakt: \\(24\\div0{,}048=500\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 500</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -148018,7 +148569,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "5", "ratt": false, "kommentar": "0,048 är ungefär 0,05. Det går 20 sådana på 1, så i 24 går det 24 · 20 = 480 ≈ 500."}, {"txt": "50", "ratt": false, "kommentar": "0,048 är ungefär 0,05. Det går 20 sådana på 1, så i 24 går det 24 · 20 = 480 ≈ 500, inte 50."}, {"txt": "5 000", "ratt": false, "kommentar": "0,048 är ungefär 0,05. Det går 20 sådana på 1, så i 24 går det 24 · 20 = 480 ≈ 500, inte 5 000."}, {"txt": "500", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "5",
+        "ratt": false,
+        "kommentar": "0,048 är ungefär 0,05. Det går 20 sådana på 1, så i 24 går det 24 · 20 = 480 ≈ 500."
+      },
+      {
+        "txt": "50",
+        "ratt": false,
+        "kommentar": "0,048 är ungefär 0,05. Det går 20 sådana på 1, så i 24 går det 24 · 20 = 480 ≈ 500, inte 50."
+      },
+      {
+        "txt": "5 000",
+        "ratt": false,
+        "kommentar": "0,048 är ungefär 0,05. Det går 20 sådana på 1, så i 24 går det 24 · 20 = 480 ≈ 500, inte 5 000."
+      },
+      {
+        "txt": "500",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1011",
@@ -148032,7 +148604,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett golv är 4,85 m × 6,12 m. Parkett kostar 389 kr per m². Ungefär vad kostar parketten till golvet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Överslag: arean är ungefär \\(5\\cdot6=30\\) m², och \\(30\\cdot400=12\\,000\\) kr. (Exakt: cirka 11 550 kr.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 12 000 kr</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golvets area är ungefär \\(5\\cdot6\\) m²</p><div class=\"facit-matte\">\\[5\\cdot6=30\\ \\text{m}^2\\]</div></li><li><p class=\"facit-rubrik\">30 m² parkett för ungefär 400 kr/m²</p><div class=\"facit-matte\">\\[30\\cdot400=12\\,000\\ \\text{kr}\\]</div><p>Exakt: cirka 11 550 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 12 000 kr</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -148047,7 +148619,28 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "1 200 kr", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 5 · 6 · 400 = 12 000 kr."}, {"txt": "120 000 kr", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 5 · 6 · 400 = 12 000 kr."}, {"txt": "12 000 kr", "ratt": true}, {"txt": "1,2 miljoner kr", "ratt": false, "kommentar": "Det är hundra gånger för stort. Överslaget blir 5 · 6 · 400 = 12 000 kr."}]
+    "alternativ": [
+      {
+        "txt": "1 200 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 5 · 6 · 400 = 12 000 kr."
+      },
+      {
+        "txt": "120 000 kr",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 5 · 6 · 400 = 12 000 kr."
+      },
+      {
+        "txt": "12 000 kr",
+        "ratt": true
+      },
+      {
+        "txt": "1,2 miljoner kr",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för stort. Överslaget blir 5 · 6 · 400 = 12 000 kr."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1012",
@@ -148061,7 +148654,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Kim gör överslaget \\(60\\cdot30=1\\,800\\) för att uppskatta \\(58{,}4\\cdot31{,}7\\). Är överslaget större eller mindre än det exakta värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den ena faktorn avrundades uppåt (58,4 → 60) och den andra nedåt (31,7 → 30).</p></li><li><p>Det går inte att se direkt, så räkna exakt:</p></li><li><p>\\[58{,}4\\cdot31{,}7=1\\,851{,}28\\]</p></li><li><p>Överslaget 1 800 är mindre än det exakta värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Överslaget är mindre.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">58,4 höjs till 60 men 31,7 sänks till 30</p><p>Faktorerna avrundas åt olika håll, så det syns inte direkt.</p></li><li><p class=\"facit-rubrik\">Sänk 31,7 till 30: produkten minskar med \\(1{,}7\\cdot58{,}4\\)</p><div class=\"facit-matte\">\\[1{,}7\\cdot58{,}4\\approx99\\]</div></li><li><p class=\"facit-rubrik\">Höj 58,4 till 60: produkten ökar med \\(1{,}6\\cdot30\\)</p><div class=\"facit-matte\">\\[1{,}6\\cdot30=48\\]</div></li><li><p class=\"facit-rubrik\">Minskningen är störst, så överslaget är mindre</p><p>Exakt: \\(58{,}4\\cdot31{,}7=1\\,851{,}28\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Överslaget är mindre.</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -148080,7 +148673,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Överslaget är större.", "ratt": false, "kommentar": "Att höja 58,4 till 60 ger bara 1,6 · 30 = 48 extra, men att sänka 31,7 till 30 tar bort 1,7 · 58,4 ≈ 99. Överslaget blir mindre."}, {"txt": "Överslaget är mindre.", "ratt": true}, {"txt": "De är lika stora.", "ratt": false, "kommentar": "Båda talen har avrundats, så produkterna blir inte lika. Exakt är 58,4 · 31,7 ≈ 1 851."}]
+    "alternativ": [
+      {
+        "txt": "Överslaget är större.",
+        "ratt": false,
+        "kommentar": "Att höja 58,4 till 60 ger bara 1,6 · 30 = 48 extra, men att sänka 31,7 till 30 tar bort 1,7 · 58,4 ≈ 99. Överslaget blir mindre."
+      },
+      {
+        "txt": "Överslaget är mindre.",
+        "ratt": true
+      },
+      {
+        "txt": "De är lika stora.",
+        "ratt": false,
+        "kommentar": "Båda talen har avrundats, så produkterna blir inte lika. Exakt är 58,4 · 31,7 ≈ 1 851."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1013",
@@ -148094,7 +148703,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En familj med fyra personer duschar en gång var per dag. En dusch tar 8 minuter och duschen ger 12 liter vatten per minut. Ungefär hur mycket vatten går åt till duschar under ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En dusch: \\(8\\cdot12\\approx100\\) liter.</p></li><li><p>Per dag: \\(4\\cdot100=400\\) liter.</p></li><li><p>Per år: \\(400\\cdot365\\approx150\\,000\\) liter.</p></li><li><p>Det blir i storleksordningen 140 000 liter. (Exakt: 140 160 liter.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 140 000 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En dusch: ungefär 100 liter</p><div class=\"facit-matte\">\\[8\\cdot12=96\\approx100\\]</div></li><li><p class=\"facit-rubrik\">Per dag: fyra duschar</p><div class=\"facit-matte\">\\[4\\cdot100=400\\ \\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Per år: ungefär 150 000 liter</p><div class=\"facit-matte\">\\[400\\cdot365\\approx150\\,000\\]</div><p>Närmast bland alternativen är 140 000 liter. Exakt: 140 160 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 140 000 liter</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -148109,7 +148718,28 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "14 000 liter", "ratt": false, "kommentar": "Det är tio gånger för litet. Överslaget blir 4 · 8 · 12 · 365 ≈ 140 000 liter."}, {"txt": "14 miljoner liter", "ratt": false, "kommentar": "Det är hundra gånger för stort. Överslaget blir 4 · 8 · 12 · 365 ≈ 140 000 liter."}, {"txt": "1,4 miljoner liter", "ratt": false, "kommentar": "Det är tio gånger för stort. Överslaget blir 4 · 8 · 12 · 365 ≈ 140 000 liter."}, {"txt": "140 000 liter", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "14 000 liter",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för litet. Överslaget blir 4 · 8 · 12 · 365 ≈ 140 000 liter."
+      },
+      {
+        "txt": "14 miljoner liter",
+        "ratt": false,
+        "kommentar": "Det är hundra gånger för stort. Överslaget blir 4 · 8 · 12 · 365 ≈ 140 000 liter."
+      },
+      {
+        "txt": "1,4 miljoner liter",
+        "ratt": false,
+        "kommentar": "Det är tio gånger för stort. Överslaget blir 4 · 8 · 12 · 365 ≈ 140 000 liter."
+      },
+      {
+        "txt": "140 000 liter",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1014",
@@ -149458,7 +150088,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett A4-papper är ungefär 0,1 mm tjockt. Ungefär hur många papper behövs för en trave som är 1 m hög?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 m är 1 000 mm.</p></li><li><p>Varje millimeter rymmer 10 papper:</p></li><li><p>\\[1\\,000\\cdot10=10\\,000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 10 000</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m är 1 000 mm</p><div class=\"facit-matte\">\\[1\\ \\text{m}=1\\,000\\ \\text{mm}\\]</div></li><li><p class=\"facit-rubrik\">10 papper på varje millimeter</p><div class=\"facit-matte\">\\[1\\,000\\cdot10=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 10 000</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -149473,7 +150103,28 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "1 000", "ratt": false, "kommentar": "1 m = 1 000 mm, och det går tio papper på varje millimeter. Det blir 10 000 papper."}, {"txt": "1 000 000", "ratt": false, "kommentar": "1 m = 1 000 mm, och det går tio papper på varje millimeter. Det blir 10 000 papper, inte en miljon."}, {"txt": "100 000", "ratt": false, "kommentar": "1 m = 1 000 mm, och det går tio papper på varje millimeter. Det blir 10 000 papper, inte 100 000."}, {"txt": "10 000", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "1 000",
+        "ratt": false,
+        "kommentar": "1 m = 1 000 mm, och det går tio papper på varje millimeter. Det blir 10 000 papper."
+      },
+      {
+        "txt": "1 000 000",
+        "ratt": false,
+        "kommentar": "1 m = 1 000 mm, och det går tio papper på varje millimeter. Det blir 10 000 papper, inte en miljon."
+      },
+      {
+        "txt": "100 000",
+        "ratt": false,
+        "kommentar": "1 m = 1 000 mm, och det går tio papper på varje millimeter. Det blir 10 000 papper, inte 100 000."
+      },
+      {
+        "txt": "10 000",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1056",
@@ -149487,7 +150138,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ungefär hur många tandborstar köps i Sverige varje år? Antag att Sverige har 10 miljoner invånare och att alla byter tandborste var tredje månad.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Var tredje månad betyder 4 tandborstar per person och år.</p></li><li><p>\\[4\\cdot10\\,000\\,000=40\\,000\\,000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 40 miljoner</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Var tredje månad: 4 tandborstar per person och år</p><div class=\"facit-matte\">\\[\\frac{12}{3}=4\\]</div></li><li><p class=\"facit-rubrik\">10 miljoner invånare</p><div class=\"facit-matte\">\\[4\\cdot10\\,000\\,000=40\\,000\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 40 miljoner</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -149502,7 +150153,28 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "4 miljoner", "ratt": false, "kommentar": "Var och en köper fyra tandborstar per år, inte bara en var tredje person."}, {"txt": "40 miljoner", "ratt": true}, {"txt": "400 miljoner", "ratt": false, "kommentar": "10 miljoner · 4 = 40 miljoner, inte 400 miljoner."}, {"txt": "4 miljarder", "ratt": false, "kommentar": "10 miljoner · 4 = 40 miljoner, inte 4 miljarder."}]
+    "alternativ": [
+      {
+        "txt": "4 miljoner",
+        "ratt": false,
+        "kommentar": "Var och en köper fyra tandborstar per år, inte bara en var tredje person."
+      },
+      {
+        "txt": "40 miljoner",
+        "ratt": true
+      },
+      {
+        "txt": "400 miljoner",
+        "ratt": false,
+        "kommentar": "10 miljoner · 4 = 40 miljoner, inte 400 miljoner."
+      },
+      {
+        "txt": "4 miljarder",
+        "ratt": false,
+        "kommentar": "10 miljoner · 4 = 40 miljoner, inte 4 miljarder."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1057",
@@ -149516,7 +150188,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett klassrum är 8 m långt, 7 m brett och 3 m högt. Ungefär hur många liter luft finns i rummet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymen är \\(8\\cdot7\\cdot3=168\\) m³.</p></li><li><p>En kubikmeter är 1 000 liter, så det blir 168 000 liter, alltså ungefär 170 000 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 170 000 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rummets volym i m³</p><div class=\"facit-matte\">\\[8\\cdot7\\cdot3=168\\ \\text{m}^3\\]</div></li><li><p class=\"facit-rubrik\">1 m³ är 1 000 liter</p><div class=\"facit-matte\">\\[168\\cdot1\\,000=168\\,000\\approx170\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 170 000 liter</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -149531,7 +150203,28 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "1 700 liter", "ratt": false, "kommentar": "Rummet är 8 · 7 · 3 ≈ 170 m³, och 1 m³ = 1 000 liter. Det blir 170 000 liter."}, {"txt": "17 000 liter", "ratt": false, "kommentar": "Rummet är 8 · 7 · 3 ≈ 170 m³, och 1 m³ = 1 000 liter, inte 100 liter."}, {"txt": "170 000 liter", "ratt": true}, {"txt": "1,7 miljoner liter", "ratt": false, "kommentar": "Rummet är 8 · 7 · 3 ≈ 170 m³, och 1 m³ = 1 000 liter. Det blir 170 000 liter, inte 1,7 miljoner."}]
+    "alternativ": [
+      {
+        "txt": "1 700 liter",
+        "ratt": false,
+        "kommentar": "Rummet är 8 · 7 · 3 ≈ 170 m³, och 1 m³ = 1 000 liter. Det blir 170 000 liter."
+      },
+      {
+        "txt": "17 000 liter",
+        "ratt": false,
+        "kommentar": "Rummet är 8 · 7 · 3 ≈ 170 m³, och 1 m³ = 1 000 liter, inte 100 liter."
+      },
+      {
+        "txt": "170 000 liter",
+        "ratt": true
+      },
+      {
+        "txt": "1,7 miljoner liter",
+        "ratt": false,
+        "kommentar": "Rummet är 8 · 7 · 3 ≈ 170 m³, och 1 m³ = 1 000 liter. Det blir 170 000 liter, inte 1,7 miljoner."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1058",
@@ -149545,7 +150238,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Det är ungefär 600 km från Malmö till Stockholm. Ungefär hur många steg tar det att gå hela vägen, om ett steg är 70 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>600 km är 600 000 m.</p></li><li><p>Ett steg är 0,7 m:</p></li><li><p>\\[\\frac{600\\,000}{0{,}7}\\approx860\\,000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 860 000 steg</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">600 km är 600 000 m och ett steg 0,7 m</p><div class=\"facit-matte\">\\[600\\ \\text{km}=600\\,000\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Antal steg: \\(600\\,000\\div0{,}7\\)</p><div class=\"facit-matte\">\\[\\frac{600\\,000}{0{,}7}\\approx860\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 860 000 steg</p></div>",
     "familj": "Överslag i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -149560,7 +150253,28 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "860 000", "ratt": true}, {"txt": "86 000", "ratt": false, "kommentar": "600 km = 600 000 m. Med 0,7 m per steg blir det ungefär 860 000 steg, alltså tio gånger fler."}, {"txt": "8,6 miljoner", "ratt": false, "kommentar": "600 km = 600 000 m. Med 0,7 m per steg blir det ungefär 860 000 steg, alltså tio gånger färre."}, {"txt": "86 miljoner", "ratt": false, "kommentar": "600 km = 600 000 m. Med 0,7 m per steg blir det ungefär 860 000 steg, alltså hundra gånger färre."}]
+    "alternativ": [
+      {
+        "txt": "860 000",
+        "ratt": true
+      },
+      {
+        "txt": "86 000",
+        "ratt": false,
+        "kommentar": "600 km = 600 000 m. Med 0,7 m per steg blir det ungefär 860 000 steg, alltså tio gånger fler."
+      },
+      {
+        "txt": "8,6 miljoner",
+        "ratt": false,
+        "kommentar": "600 km = 600 000 m. Med 0,7 m per steg blir det ungefär 860 000 steg, alltså tio gånger färre."
+      },
+      {
+        "txt": "86 miljoner",
+        "ratt": false,
+        "kommentar": "600 km = 600 000 m. Med 0,7 m per steg blir det ungefär 860 000 steg, alltså hundra gånger färre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1059",
@@ -149574,7 +150288,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ungefär hur många sekunder har man levt när man fyller 16 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett år är ungefär 30 miljoner sekunder (\\(365\\cdot24\\cdot3\\,600\\approx31{,}5\\) miljoner).</p></li><li><p>\\[16\\cdot30\\,000\\,000\\approx500\\,000\\,000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 500 miljoner</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett år är ungefär 30 miljoner sekunder</p><div class=\"facit-matte\">\\[365\\cdot24\\cdot3\\,600\\approx31{,}5\\ \\text{miljoner}\\]</div></li><li><p class=\"facit-rubrik\">16 år</p><div class=\"facit-matte\">\\[16\\cdot30\\,000\\,000\\approx500\\,000\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 500 miljoner</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": false,
@@ -149592,7 +150306,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "5 miljoner", "ratt": false, "kommentar": "Ett år är ungefär 30 miljoner sekunder. 16 · 30 miljoner ≈ 500 miljoner."}, {"txt": "500 miljoner", "ratt": true}, {"txt": "50 miljoner", "ratt": false, "kommentar": "Ett år är ungefär 30 miljoner sekunder. 16 · 30 miljoner ≈ 500 miljoner, inte 50 miljoner."}, {"txt": "5 miljarder", "ratt": false, "kommentar": "Ett år är ungefär 30 miljoner sekunder. 16 · 30 miljoner ≈ 500 miljoner, inte 5 miljarder."}]
+    "alternativ": [
+      {
+        "txt": "5 miljoner",
+        "ratt": false,
+        "kommentar": "Ett år är ungefär 30 miljoner sekunder. 16 · 30 miljoner ≈ 500 miljoner."
+      },
+      {
+        "txt": "500 miljoner",
+        "ratt": true
+      },
+      {
+        "txt": "50 miljoner",
+        "ratt": false,
+        "kommentar": "Ett år är ungefär 30 miljoner sekunder. 16 · 30 miljoner ≈ 500 miljoner, inte 50 miljoner."
+      },
+      {
+        "txt": "5 miljarder",
+        "ratt": false,
+        "kommentar": "Ett år är ungefär 30 miljoner sekunder. 16 · 30 miljoner ≈ 500 miljoner, inte 5 miljarder."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1060",
@@ -149607,7 +150342,7 @@ window.BANKMA1 = [
     "poang": "0/0/1",
     "t": "<p>Kim uppskattar \\(396\\cdot0{,}248\\) med överslaget \\(400\\cdot0{,}25=100\\). Hur många procent för stort är överslaget jämfört med det exakta värdet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[396\\cdot0{,}248=98{,}208\\]</p></li><li><p>\\[\\frac{100-98{,}208}{98{,}208}\\approx0{,}018=1{,}8\\,\\%\\]</p></li><li><p>Båda faktorerna avrundades uppåt, 396 med ungefär 1 % och 0,248 med ungefär 0,8 %.</p></li><li><p>Därför blir överslaget ungefär 1,8 % för stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,8 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt: \\(396\\cdot0{,}248\\)</p><div class=\"facit-matte\">\\[396\\cdot0{,}248=98{,}208\\]</div></li><li><p class=\"facit-rubrik\">Överslaget är 1,792 för stort</p><div class=\"facit-matte\">\\[100-98{,}208=1{,}792\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i procent av det exakta värdet</p><div class=\"facit-matte\">\\[\\frac{1{,}792}{98{,}208}\\approx0{,}018=1{,}8\\ \\%\\]</div><p>Båda faktorerna avrundades uppåt, 396 med ungefär 1 % och 0,248 med ungefär 0,8 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,8 %</p></div>",
     "familj": "Överslag och rimlighet",
     "geogebra": false,
     "miniräknare": true,
@@ -149626,7 +150361,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1074",
@@ -149641,7 +150377,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Ett människohjärta slår i genomsnitt 70 gånger per minut. Gör ett överslag av hur många gånger det slår under ett liv som är 80 år långt.</p>",
     "kgInstruktion": "Svara i grundpotensform med en värdesiffra.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avrunda för att kunna räkna i huvudet:</p></li></ol><ul><li>slag per timme: \\(70\\cdot60\\approx4\\,000\\)</li><li>timmar per år: \\(24\\cdot365\\approx9\\,000\\)</li><li>år: 80</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[4\\,000\\cdot9\\,000\\cdot80=2\\,880\\,000\\,000\\approx3\\cdot10^9.\\]</p></li><li><p>En exakt beräkning med de givna antagandena ger \\(70\\cdot60\\cdot24\\cdot365\\cdot80\\approx2{,}94\\cdot10^9\\).</p></li><li><p>Överslaget stämmer alltså bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär \\(3\\cdot10^9\\) slag</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slag per timme: ungefär 4 000</p><div class=\"facit-matte\">\\[70\\cdot60=4\\,200\\approx4\\,000\\]</div></li><li><p class=\"facit-rubrik\">Timmar per år: ungefär 9 000</p><div class=\"facit-matte\">\\[24\\cdot365=8\\,760\\approx9\\,000\\]</div></li><li><p class=\"facit-rubrik\">Under 80 år</p><div class=\"facit-matte\">\\[4\\,000\\cdot9\\,000\\cdot80\\]</div><div class=\"facit-matte\">\\[=2\\,880\\,000\\,000\\approx3\\cdot10^9\\]</div><p>Exakt med samma antaganden blir det ungefär \\(2{,}94\\cdot10^9\\). Överslaget stämmer bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär \\(3\\cdot10^9\\) slag</p></div>",
     "familj": "Överslag och rimlighet",
     "formaga": [
       "procedur"
@@ -149655,7 +150391,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 3000000000.0,
-    "tolerans": 400000000.0
+    "tolerans": 400000000.0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1061",
@@ -150850,7 +151587,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>En meter rör kostar 59,9 kr. Gör ett överslag av vad 31 meter kostar. Avrunda båda talen till tiotal.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Priset avrundas till 60 kr per meter och längden till 30 meter.</p>\\[60\\cdot30=1800\\]<p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1800 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">59,9 kr blir 60 kr och 31 m blir 30 m</p><div class=\"facit-matte\">\\[59{,}9\\approx60\\]</div><div class=\"facit-matte\">\\[31\\approx30\\]</div></li><li><p class=\"facit-rubrik\">Överslaget: \\(60\\cdot30\\) kr</p><div class=\"facit-matte\">\\[60\\cdot30=1\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1 800 kr</p></div>",
   "familj": "Överslag i vardagen",
   "formaga": [
     "begrepp",
@@ -150863,7 +151600,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Avrunda priset och längden var för sig innan du multiplicerar.</p>",
+  "ledtrad": "<p>Vilka tiotal ligger närmast 59,9 och 31?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150872,7 +151609,8 @@ window.BANKMA1 = [
     "uppgift": 5,
     "variant": 0
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1092",
@@ -150886,7 +151624,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>En meter list kostar 28,8 kr. Gör ett överslag av vad 42 meter kostar. Avrunda båda talen till tiotal.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Priset avrundas till 30 kr per meter och längden till 40 meter.</p>\\[30\\cdot40=1200\\]<p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1200 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">28,8 kr blir 30 kr och 42 m blir 40 m</p><div class=\"facit-matte\">\\[28{,}8\\approx30\\]</div><div class=\"facit-matte\">\\[42\\approx40\\]</div></li><li><p class=\"facit-rubrik\">Överslaget: \\(30\\cdot40\\) kr</p><div class=\"facit-matte\">\\[30\\cdot40=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1 200 kr</p></div>",
   "familj": "Överslag i vardagen",
   "formaga": [
     "begrepp",
@@ -150899,7 +151637,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Avrunda priset och längden var för sig innan du multiplicerar.</p>",
+  "ledtrad": "<p>Ligger 28,8 närmare 20 eller 30? Och 42 närmare 40 eller 50?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150908,7 +151646,8 @@ window.BANKMA1 = [
     "uppgift": 5,
     "variant": 1
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1093",
@@ -150922,7 +151661,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>En meter kabel kostar 19,5 kr. Gör ett överslag av vad 18 meter kostar. Avrunda båda talen till tiotal.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Priset avrundas till 20 kr per meter och längden till 20 meter.</p>\\[20\\cdot20=400\\]<p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 400 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19,5 kr blir 20 kr och 18 m blir 20 m</p><div class=\"facit-matte\">\\[19{,}5\\approx20\\]</div><div class=\"facit-matte\">\\[18\\approx20\\]</div></li><li><p class=\"facit-rubrik\">Överslaget: \\(20\\cdot20\\) kr</p><div class=\"facit-matte\">\\[20\\cdot20=400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 400 kr</p></div>",
   "familj": "Överslag i vardagen",
   "formaga": [
     "begrepp",
@@ -150935,7 +151674,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Avrunda priset och längden var för sig innan du multiplicerar.</p>",
+  "ledtrad": "<p>Vad blir 19,5 och 18 avrundade till tiotal?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150944,7 +151683,8 @@ window.BANKMA1 = [
     "uppgift": 5,
     "variant": 2
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1094",

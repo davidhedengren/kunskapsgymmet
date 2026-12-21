@@ -126,7 +126,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Hur stor del av rektangeln är blå? Svara med ett bråk i enklaste form.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 64\" width=\"360\" height=\"64\" role=\"img\" aria-label=\"En rektangel delad i sex lika stora delar, fyra blå och två vita\"><rect x=\"10\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"66\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"122\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"178\" y=\"8\" width=\"56\" height=\"48\" fill=\"#78abd8\" stroke=\"#253c50\"/><rect x=\"234\" y=\"8\" width=\"56\" height=\"48\" fill=\"white\" stroke=\"#253c50\"/><rect x=\"290\" y=\"8\" width=\"56\" height=\"48\" fill=\"white\" stroke=\"#253c50\"/></svg>",
     "kgInstruktion": "Skriv täljaren och nämnaren i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de blå delarna och alla delar</p><p>Fyra av sex lika stora delar är blå.</p><div class=\"facit-matte\">\\[\\frac46\\]</div></li><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac46=\\frac{4/2}{6/2}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de blå delarna och alla delar</p><p>Fyra av sex lika stora delar är blå.</p><div class=\"facit-matte\">\\[\\frac46\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2: både 4 och 6 är jämna</p><div class=\"facit-matte\">\\[\\frac46=\\frac{4/2}{6/2}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
     "ledtrad": "<p>Vad räknar täljaren och vad räknar nämnaren? Kan båda talen delas med samma heltal?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -153,7 +153,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 2,
     "spel": true,
-    "omrTidigare": "brakrakning"
+    "omrTidigare": "brakrakning",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.04",
@@ -381,7 +382,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Vilket tal markerar P? Markeringarna ligger på lika stora avstånd.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 85\" width=\"440\" height=\"85\" role=\"img\" aria-label=\"Tallinje från noll till två, indelad i åtta lika stora steg. Punkten P är på sjunde markeringen efter noll\"><line x1=\"30\" y1=\"42\" x2=\"410\" y2=\"42\" stroke=\"#253c50\"/><line x1=\"30.0\" y1=\"35\" x2=\"30.0\" y2=\"49\" stroke=\"#253c50\"/><line x1=\"77.5\" y1=\"35\" x2=\"77.5\" y2=\"49\" stroke=\"#253c50\"/><line x1=\"125.0\" y1=\"35\" x2=\"125.0\" y2=\"49\" stroke=\"#253c50\"/><line x1=\"172.5\" y1=\"35\" x2=\"172.5\" y2=\"49\" stroke=\"#253c50\"/><line x1=\"220.0\" y1=\"35\" x2=\"220.0\" y2=\"49\" stroke=\"#253c50\"/><line x1=\"267.5\" y1=\"35\" x2=\"267.5\" y2=\"49\" stroke=\"#253c50\"/><line x1=\"315.0\" y1=\"35\" x2=\"315.0\" y2=\"49\" stroke=\"#253c50\"/><line x1=\"362.5\" y1=\"35\" x2=\"362.5\" y2=\"49\" stroke=\"#253c50\"/><line x1=\"410.0\" y1=\"35\" x2=\"410.0\" y2=\"49\" stroke=\"#253c50\"/><text x=\"30\" y=\"73\" text-anchor=\"middle\">0</text><text x=\"220\" y=\"73\" text-anchor=\"middle\">1</text><text x=\"410\" y=\"73\" text-anchor=\"middle\">2</text><circle cx=\"362.5\" cy=\"42\" r=\"5\" fill=\"#154e86\"/><text x=\"362.5\" y=\"24\" text-anchor=\"middle\">P</text></svg>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mellan 0 och 1 finns fyra steg.</p></li><li><p>Varje steg är \\(\\frac14\\).</p></li><li><p>P ligger sju steg från 0, alltså vid \\(\\frac74\\) = 1,75.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan 0 och 1 finns fyra lika steg, så varje steg är \\(\\frac14\\)</p></li><li><p class=\"facit-rubrik\">P ligger sju steg från 0</p><div class=\"facit-matte\">\\[7\\cdot\\frac14=\\frac74=1{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac74\\)</p></div>",
     "ledtrad": "<p>Räkna mellanrummen mellan 0 och 1 innan du räknar stegen fram till P.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -400,7 +401,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.10",
@@ -513,7 +515,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Fyll i täljaren: \\(\\frac35=\\frac{\\square}{20}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nämnaren multipliceras med 4.</p></li><li><div class=\"facit-berakning\"><p>Då måste även täljaren multipliceras med 4:</p><div class=\"facit-matte\">\\[\\frac35=\\frac{12}{20}\\].</div></div></li></ol><p class=\"facit-svar\">Svaret är 12.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren 5 multipliceras med 4 och blir 20</p></li><li><p class=\"facit-rubrik\">Täljaren 3 multipliceras också med 4</p><div class=\"facit-matte\">\\[\\frac35=\\frac{3\\cdot4}{5\\cdot4}=\\frac{12}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "ledtrad": "<p>Hur förändras nämnaren från 5 till 20?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -533,7 +535,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Likvärdiga bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.13",
@@ -1323,7 +1326,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv 0,125 som ett bråk i enklaste form.</p>",
     "kgInstruktion": "Skriv täljaren och nämnaren i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv decimaltalet som tiondelar, hundradelar eller tusendelar och förkorta</p><p>Förkorta med 125.</p><div class=\"facit-matte\">\\[0{,}125=\\frac{125}{1\\,000}=\\frac18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,125 är 125 tusendelar. Förkorta med 125</p><div class=\"facit-matte\">\\[0{,}125=\\frac{125}{1\\,000}=\\frac18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac18\\)</p></div>",
     "ledtrad": "<p>Skriv decimalen som tusendelar. Vilken faktor kan du förkorta med?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -1354,7 +1357,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.31",
@@ -3585,7 +3589,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Två positiva bråk har nämnarna 6 respektive 4 och är båda mindre än 1. Täljarna är heltal. Hur många olika täljarpar ger summan \\(\\frac{11}{12}\\)? Bråken behöver inte vara förkortade.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{a}{6}+\\frac{b}{4}=\\frac{11}{12}\\) ger \\(2a+3b=11\\), där a är 1–5 och b är 1–3. b måste vara udda. b = 1 ger a = 4; b = 3 ger a = 1.</p></li><li><p>Det finns alltså två lösningar: (4; 1) och (1; 3).</p></li></ol><p class=\"facit-svar\">Svar: 2 täljarpar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken som tolftedelar</p><div class=\"facit-matte\">\\[\\frac a6+\\frac b4=\\frac{2a}{12}+\\frac{3b}{12}=\\frac{11}{12}\\]</div><div class=\"facit-matte\">\\[2a+3b=11\\]</div></li><li><p class=\"facit-rubrik\">Bråken är mindre än 1, så \\(1\\le a\\le5\\) och \\(1\\le b\\le3\\)</p><p>\\(2a\\) är jämnt och 11 är udda, så \\(3b\\) måste vara udda. Då är \\(b\\) udda.</p></li><li><p class=\"facit-rubrik\">Pröva \\(b=1\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[b=1:\\ 2a=8,\\ a=4\\]</div><div class=\"facit-matte\">\\[b=3:\\ 2a=2,\\ a=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 täljarpar: \\(\\frac46+\\frac14\\) och \\(\\frac16+\\frac34\\).</p></div>",
     "ledtrad": "<p>Skriv båda bråken som tolftedelar. Vilka täljare är tillåtna?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -3605,7 +3609,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk med heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.82",
@@ -3751,7 +3756,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Två olika positiva heltal a och b uppfyller \\(\\frac1a+\\frac1b=\\frac34\\). Vilket är det större av heltalen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta att a är det mindre talet. a = 1 ger redan mer än \\(\\frac34\\).</p></li><li><p>Om a är minst 3 är båda bråken högst \\(\\frac13\\) och summan högst \\(\\frac23\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför är</p><div class=\"facit-matte\">\\[a=2\\]</div></div></li><li><p>Då är \\(\\frac1b=\\frac34-\\frac12=\\frac14\\), så b = 4.</p></li></ol><p class=\"facit-svar\">Svar: 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det mindre talet \\(a\\). Med \\(a=1\\) blir summan för stor</p><div class=\"facit-matte\">\\[\\frac11=1\\gt\\frac34\\]</div></li><li><p class=\"facit-rubrik\">Med \\(a\\ge3\\) blir summan för liten</p><p>Då är \\(b\\ge4\\), och summan blir högst</p><div class=\"facit-matte\">\\[\\frac13+\\frac14=\\frac7{12}\\lt\\frac34\\]</div></li><li><p class=\"facit-rubrik\">Alltså är \\(a=2\\). Bestäm \\(b\\)</p><div class=\"facit-matte\">\\[\\frac1b=\\frac34-\\frac12=\\frac14\\]</div><p>Då är \\(b=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "ledtrad": "<p>Vilka värden på den mindre nämnaren gör summan för stor eller för liten?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -3771,7 +3776,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Söka bråk under villkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.85",
@@ -4184,7 +4190,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Använd siffrorna 1, 2, 3 och 4 en gång var i \\(\\frac{a}{b}+\\frac{c}{d}\\). Hur stort kan värdet bli?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För en bestämd uppdelning i två täljare och två nämnare maximeras summan genom att sätta den större täljaren över den mindre nämnaren.</p></li><li><p>Om täljarna är u &gt; v och nämnarna r &lt; s blir skillnaden mellan placeringarna \\((u-v)(\\frac1r-\\frac1s)&gt;0\\).</p></li><li><p>De sex möjliga nämnarparen (1; 2), (1; 3), (1; 4), (2; 3), (2; 4), (3; 4) ger därför högst \\(\\frac{11}{2},\\frac{14}{3},\\frac72,\\frac73,\\frac74,\\frac{11}{12}\\).</p></li><li><div class=\"facit-berakning\"><p>Störst är</p><div class=\"facit-matte\">\\[\\frac41+\\frac32=\\frac{11}{2}\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den större täljaren ska stå över den mindre nämnaren</p><p>Om täljarna är \\(u\\gt v\\) och nämnarna \\(r\\lt s\\) ger det placeringen</p><div class=\"facit-matte\">\\[\\frac ur+\\frac vs-\\left(\\frac us+\\frac vr\\right)\\]</div><div class=\"facit-matte\">\\[=(u-v)\\left(\\frac1r-\\frac1s\\right)\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Pröva de sex sätten att välja nämnare</p><p>Nämnarparen (1; 2), (1; 3), (1; 4), (2; 3), (2; 4) och (3; 4) ger som mest \\(\\frac{11}{2}\\), \\(\\frac{14}{3}\\), \\(\\frac72\\), \\(\\frac73\\), \\(\\frac74\\) och \\(\\frac{11}{12}\\).</p></li><li><p class=\"facit-rubrik\">Störst är \\(\\frac41+\\frac32\\)</p><div class=\"facit-matte\">\\[\\frac41+\\frac32=\\frac82+\\frac32=\\frac{11}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{2}\\)</p></div>",
     "ledtrad": "<p>Hur kan du ordna prövningen så att du inte missar någon placering?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -4204,7 +4210,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Största värde med givna siffror"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.94",
@@ -5685,7 +5692,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Bestäm två olika positiva bråk som har summan \\(\\frac5{12}\\). Bråken ska ha <strong>olika nämnare</strong> och båda ska vara skrivna i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Ett exempel är</p><div class=\"facit-matte\">\\[\\frac14+\\frac16=\\frac3{12}+\\frac2{12}=\\frac5{12}\\].</div></div></li><li><p>Bråken är olika, har olika nämnare och är i enklaste form.</p></li><li><p>Flera svar är möjliga.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela fem tolftedelar i två delar</p><div class=\"facit-matte\">\\[\\frac5{12}=\\frac3{12}+\\frac2{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta båda delarna</p><div class=\"facit-matte\">\\[\\frac3{12}=\\frac14\\]</div><div class=\"facit-matte\">\\[\\frac2{12}=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera villkoren</p><p>\\(\\frac14\\) och \\(\\frac16\\) är olika, har olika nämnare och är i enklaste form. Flera svar är möjliga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(\\frac14\\) och \\(\\frac16\\).</p></div>",
     "ledtrad": "<p>Börja med att dela fem tolftedelar i två positiva delar. Kontrollera sedan nämnarna efter förkortning.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -5704,7 +5711,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Konstruera bråk med villkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.124",
@@ -5782,7 +5790,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Ett bråk kan förkortas till \\(\\frac7{12}\\). Summan av bråkets täljare och nämnare är 57.</p><p>Vilket är bråket?</p>",
     "kgInstruktion": "Skriv täljaren och nämnaren i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv täljaren som 7k och nämnaren som 12k.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Summan ger 19k = 57, så</p><div class=\"facit-matte\">\\[k=3\\]</div></div></li><li><p>Ursprungsbråket är \\(\\frac{21}{36}\\).</p></li><li><p>Kontroll: 21 + 36 = 57 och förkortning med 3 ger \\(\\frac7{12}\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren och nämnaren är \\(7k\\) och \\(12k\\)</p><p>Bråket har förkortats med ett heltal \\(k\\).</p></li><li><p class=\"facit-rubrik\">Summan \\(19k=57\\) ger \\(k=3\\)</p><div class=\"facit-matte\">\\[7k+12k=19k=57\\]</div><div class=\"facit-matte\">\\[k=\\frac{57}{19}=3\\]</div></li><li><p class=\"facit-rubrik\">Bråket är \\(\\frac{21}{36}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\cdot3}{12\\cdot3}=\\frac{21}{36}\\]</div><p>Kontroll: 21 + 36 = 57.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{21}{36}\\)</p></div>",
     "ledtrad": "<p>Täljare och nämnare har multiplicerats med samma faktor. Hur påverkas deras summa?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -5812,7 +5820,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Likvärdiga bråk med villkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.127",
@@ -5928,7 +5937,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Ange ett bråk i enklaste form som ligger mellan \\(\\frac{11}{13}\\) och \\(\\frac67\\). Visa att ditt bråk verkligen ligger mellan de två givna talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> \\(\\frac{11}{13}&lt;\\frac{17}{20}\\) eftersom \\(11\\cdot20=220&lt;221=17\\cdot13\\).</p></li><li><p>\\(\\frac{17}{20}&lt;\\frac67\\) eftersom \\(17\\cdot7=119&lt;120=6\\cdot20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Ett möjligt svar är alltså \\(\\frac{17}{20}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj \\(\\frac{17}{20}\\): täljarna och nämnarna lagda ihop</p><div class=\"facit-matte\">\\[\\frac{11+6}{13+7}=\\frac{17}{20}\\]</div><p>Ett sådant bråk ligger alltid mellan de två bråken, men det behöver kontrolleras.</p></li><li><p class=\"facit-rubrik\">\\(\\frac{11}{13}\\lt\\frac{17}{20}\\): skriv båda med nämnaren 260</p><div class=\"facit-matte\">\\[\\frac{11}{13}=\\frac{220}{260}\\lt\\frac{221}{260}=\\frac{17}{20}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{17}{20}\\lt\\frac67\\): skriv båda med nämnaren 140</p><div class=\"facit-matte\">\\[\\frac{17}{20}=\\frac{119}{140}\\lt\\frac{120}{140}=\\frac67\\]</div><p>17 och 20 har ingen gemensam faktor, så bråket är i enklaste form.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(\\frac{17}{20}\\).</p></div>",
     "ledtrad": "<p>Skriv gränserna med samma nämnare. Kan du sedan förlänga för att få plats med en täljare mellan dem?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -5948,7 +5957,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk mellan två tal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.130",
@@ -6049,7 +6059,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilket av bråken \\(\\frac{17}{23}\\) och \\(\\frac{20}{27}\\) är störst? Motivera ditt svar utan att skriva bråken i decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{17}{23}=\\frac{459}{621}\\) och \\(\\frac{20}{27}=\\frac{460}{621}\\).</p></li><li><p>Det andra bråket är alltså störst, med skillnaden \\(\\frac1{621}\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken med nämnaren 23 · 27 = 621</p><div class=\"facit-matte\">\\[\\frac{17}{23}=\\frac{17\\cdot27}{621}=\\frac{459}{621}\\]</div><div class=\"facit-matte\">\\[\\frac{20}{27}=\\frac{20\\cdot23}{621}=\\frac{460}{621}\\]</div></li><li><p class=\"facit-rubrik\">Jämför täljarna: 460 är större än 459</p><p>Skillnaden är bara \\(\\frac1{621}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{20}{27}\\) är störst.</p></div>",
     "ledtrad": "<p>Hur kan du jämföra bråken med lika stora delar?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -6069,7 +6079,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Jämföra bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.133",
@@ -6542,7 +6553,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Bestäm heltalen \\(a\\) och \\(b\\) om</p><p>\\[\\frac{a}{12}+\\frac{b}{18}=\\frac7{12}\\]</p><p>och \\(1\\le a\\le5\\), \\(1\\le b\\le5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Med nämnaren 36 fås</p><div class=\"facit-matte\">\\[3 a+2 b=21\\]</div></div></li><li><p>Eftersom 2b är jämnt måste a vara udda: 1, 3 eller 5.</p></li><li><p>Dessa ger b = 9, 6 respektive 3.</p></li><li><p>Bara a = 5, b = 3 uppfyller båda gränserna.</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[\\frac5{12}+\\frac3{18}=\\frac5{12}+\\frac2{12}=\\frac7{12}\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv alla bråk med nämnaren 36</p><div class=\"facit-matte\">\\[\\frac{3a}{36}+\\frac{2b}{36}=\\frac{21}{36}\\]</div><div class=\"facit-matte\">\\[3a+2b=21\\]</div></li><li><p class=\"facit-rubrik\">\\(2b\\) är jämnt, så \\(a\\) måste vara udda</p><p>\\(a=1\\), 3 och 5 ger \\(b=9\\), 6 respektive 3.</p></li><li><p class=\"facit-rubrik\">Bara \\(a=5\\) och \\(b=3\\) ligger inom gränserna</p><div class=\"facit-matte\">\\[\\frac5{12}+\\frac3{18}=\\frac5{12}+\\frac2{12}=\\frac7{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(b=3\\)</p></div>",
     "ledtrad": "<p>Skriv bråken med samma nämnare och använd sedan gränserna för heltalen.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -6573,7 +6584,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk med heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.146",
@@ -6587,7 +6599,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Vilket är störst: \\(\\frac{n}{n+1}\\) eller \\(\\frac{n+1}{n+2}\\), där \\(n\\) är ett positivt heltal? Motivera utan att välja ett särskilt värde på \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac n{n+1}=1-\\frac1{n+1}\\) och \\(\\frac{n+1}{n+2}=1-\\frac1{n+2}\\).</p></li><li><p>Eftersom n är positivt är \\(\\frac1{n+2}&lt;\\frac1{n+1}\\).</p></li><li><p>Det andra bråket saknar därför mindre till 1 och är alltid störst.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken som 1 minus ett stambråk</p><div class=\"facit-matte\">\\[\\frac n{n+1}=1-\\frac1{n+1}\\]</div><div class=\"facit-matte\">\\[\\frac{n+1}{n+2}=1-\\frac1{n+2}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac1{n+2}\\) är mindre än \\(\\frac1{n+1}\\), eftersom nämnaren är större</p></li><li><p class=\"facit-rubrik\">Det andra bråket saknar mindre till 1</p><p>Därför är det andra bråket störst, för alla positiva heltal n.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{n+1}{n+2}\\) är störst.</p></div>",
     "ledtrad": "<p>Hur mycket fattas från varje bråk till 1?</p>",
     "niva": "A",
     "poang": "0/0/2",
@@ -6607,7 +6619,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Generella bråkjämförelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.147",
@@ -6669,7 +6682,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Låt 0 &lt; a &lt; b och k &gt; 0. Jämför \\(\\frac ab\\) med \\(\\frac{a+k}{b+k}\\). Blir värdet större, mindre eller oförändrat? Visa att din slutsats gäller för alla tal som uppfyller villkoren.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta 0 &lt; a &lt; b och k &gt; 0.</p></li><li><p>Avståndet till 1 är från början \\(\\frac{b-a}{b}\\) och efter ändringen \\(\\frac{b-a}{b+k}\\).</p></li><li><p>Täljaren är samma positiva tal, men nämnaren har ökat.</p></li><li><p>Avståndet till 1 minskar därför, så bråkets värde ökar.</p></li><li><p>Värdet är fortfarande mindre än 1 eftersom a + k &lt; b + k.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till 1 före ändringen är \\(\\frac{b-a}{b}\\)</p><div class=\"facit-matte\">\\[1-\\frac ab=\\frac{b-a}{b}\\]</div></li><li><p class=\"facit-rubrik\">Efter ändringen är avståndet \\(\\frac{b-a}{b+k}\\)</p><div class=\"facit-matte\">\\[1-\\frac{a+k}{b+k}=\\frac{b-a}{b+k}\\]</div></li><li><p class=\"facit-rubrik\">Samma positiva täljare men större nämnare: avståndet till 1 minskar</p><p>Bråket kommer närmare 1 och blir alltså större. Det är fortfarande mindre än 1, eftersom \\(a+k\\lt b+k\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet blir större, men fortfarande mindre än 1.</p></div>",
     "ledtrad": "<p>Jämför avståndet till 1 före och efter förändringen.</p>",
     "niva": "A",
     "poang": "0/0/2",
@@ -6689,7 +6702,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Generella bråkjämförelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.149",
@@ -6917,7 +6931,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En sträcka består av tre delar. Den första delen är \\(\\frac25\\) av hela sträckan. Den andra delen är \\(\\frac34\\) så lång som den första. Den tredje delen är 42 m.</p><p>Hur lång är hela sträckan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den första delen är \\(\\frac25\\) av hela sträckan.</p></li><li><p>Den andra är \\(\\frac34\\) av den första, alltså</p></li><li><p>\\[\\frac34\\cdot\\frac25=\\frac3{10}\\]</p></li><li><p>av hela sträckan.</p></li><li><div class=\"facit-berakning\"><p>De två första delarna utgör då</p><div class=\"facit-matte\">\\[\\frac25+\\frac3{10}=\\frac7{10}\\].</div></div></li><li><p>Den tredje delen är resten, \\(\\frac3{10}\\), och den är 42 m.</p></li><li><p>Hela sträckan är därför \\(42\\div\\frac3{10}=140\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den andra delen är \\(\\frac34\\) av \\(\\frac25\\) av sträckan</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac25=\\frac6{20}=\\frac3{10}\\]</div></li><li><p class=\"facit-rubrik\">De två första delarna är \\(\\frac7{10}\\) av sträckan</p><div class=\"facit-matte\">\\[\\frac25+\\frac3{10}=\\frac4{10}+\\frac3{10}=\\frac7{10}\\]</div></li><li><p class=\"facit-rubrik\">Den tredje delen, \\(\\frac3{10}\\), är 42 m</p><div class=\"facit-matte\">\\[\\frac1{10}\\ \\text{av sträckan}=\\frac{42}{3}=14\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[10\\cdot14=140\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 m</p></div>",
     "ledtrad": "<p>Vilken andel av hela sträckan är den andra delen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -6938,7 +6952,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Delar av olika helheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.156",
@@ -17651,7 +17666,7 @@ window.BANKMA1 = [
     "poang": "0/0/4",
     "familj": "Jämföra och ordna bråk",
     "t": "<p>Amir säger: ”Om man lägger samma positiva tal till täljaren och nämnaren blir bråket större.”</p><p>Undersök påståendet för \\(\\frac{a}{b}\\) och \\(\\frac{a+k}{b+k}\\), där \\(a\\), \\(b\\) och \\(k\\) är positiva tal. När ökar värdet, när minskar det och när är det oförändrat?</p><p>Johanna säger: ”Det nya värdet ligger alltid mellan det gamla värdet och 1.” Formulera ett påstående som stämmer, även när värdena är lika, och bevisa det. Det räcker inte med exempel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden är</p></li><li><p>\\[\\frac{a+k}{b+k}-\\frac{a}{b}=\\frac{k(b-a)}{b(b+k)}.\\]</p></li><li><p>Nämnaren och \\(k\\) är positiva.</p></li><li><p>Värdet ökar därför om \\(a&lt;b\\), minskar om \\(a&gt;b\\) och är oförändrat om \\(a=b\\).</p></li><li><p>Det första påståendet gäller alltså inte generellt.</p></li><li><p>Dessutom är</p></li><li><p>\\[\\frac{a+k}{b+k}-1=\\frac{a-b}{b+k}.\\]</p></li><li><p>Det nya värdet ligger på samma sida om 1 som det gamla.</p></li><li><p>Tillsammans med skillnaden ovan ger det:</p></li><li><p>Om \\(a&lt;b\\): \\(\\frac{a}{b}&lt;\\frac{a+k}{b+k}&lt;1\\).<br>Om \\(a&gt;b\\): \\(1&lt;\\frac{a+k}{b+k}&lt;\\frac{a}{b}\\).<br>Om \\(a=b\\) är båda värdena 1.</p></li><li><p>Det nya värdet ligger alltså mellan det gamla värdet och 1 när \\(a\\ne b\\).</p></li><li><p>När \\(a=b\\) är alla tre lika.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du bevisat båda jämförelserna och skiljt mellan alla tre fallen?</p></li></ol></div><p><strong>Kommunikation (1 A-poäng).</strong> Eleven använder tydliga beteckningar och redovisar hur de avgörande leden leder fram till slutsatsen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan det nya och det gamla värdet</p><div class=\"facit-matte\">\\[\\frac{a+k}{b+k}-\\frac ab=\\frac{k(b-a)}{b(b+k)}\\]</div><p>Nämnaren och \\(k\\) är positiva, så tecknet bestäms av \\(b-a\\).</p></li><li><p class=\"facit-rubrik\">Amirs påstående stämmer bara när \\(a\\lt b\\)</p><p>Värdet ökar om \\(a\\lt b\\), minskar om \\(a\\gt b\\) och är oförändrat om \\(a=b\\).</p></li><li><p class=\"facit-rubrik\">Jämför det nya värdet med 1</p><div class=\"facit-matte\">\\[\\frac{a+k}{b+k}-1=\\frac{a-b}{b+k}\\]</div><p>Det nya värdet ligger på samma sida om 1 som det gamla.</p></li><li><p class=\"facit-rubrik\">Ett påstående som alltid stämmer</p><p>Om \\(a\\lt b\\): \\(\\frac ab\\lt\\frac{a+k}{b+k}\\lt1\\).</p><p>Om \\(a\\gt b\\): \\(1\\lt\\frac{a+k}{b+k}\\lt\\frac ab\\).</p><p>Om \\(a=b\\) är båda värdena 1.</p></li><li><p class=\"facit-rubrik\">Kontrollera ditt resonemang</p><p>Har du bevisat båda jämförelserna och skiljt mellan alla tre fallen?</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Amirs påstående gäller bara när a &lt; b. Det nya värdet ligger mellan det gamla värdet och 1, och när a = b är alla tre lika.</p></div><p><strong>Kommunikation (1 A-poäng).</strong> Lösningen använder tydliga beteckningar och redovisar hur de avgörande leden leder fram till slutsatsen.</p>",
     "ledtrad": "<p>Vilka två skillnader behöver du undersöka för att jämföra det nya värdet med både det gamla värdet och 1?</p>",
     "geogebra": false,
     "miniräknare": false,
@@ -17671,7 +17686,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Samma tillägg i täljare och nämnare"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.592",
@@ -22356,7 +22372,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(\\frac{7}{20}\\) i decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac{7}{20}=\\frac{7\\cdot5}{20\\cdot5}=\\frac{35}{100}=0{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,35</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 5 så att nämnaren blir 100</p><div class=\"facit-matte\">\\[\\frac{7}{20}=\\frac{7\\cdot5}{20\\cdot5}=\\frac{35}{100}=0{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,35</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -22375,7 +22391,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.711",
@@ -146943,7 +146960,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(2\\frac13\\) i bråkform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två hela är \\(\\frac63\\).</p></li><li><p>Lägg till en tredjedel:</p></li><li><p>\\[2\\frac13=\\frac63+\\frac13=\\frac73\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7/3</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två hela är sex tredjedelar</p><div class=\"facit-matte\">\\[2=\\frac63\\]</div></li><li><p class=\"facit-rubrik\">Lägg till en tredjedel</p><div class=\"facit-matte\">\\[2\\frac13=\\frac63+\\frac13=\\frac73\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac73\\)</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -146962,7 +146979,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Blandad form och bråkform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.932",
@@ -146976,7 +146994,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv 0,6 som ett bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv decimaltalet som tiondelar, hundradelar eller tusendelar och förkorta</p><div class=\"facit-matte\">\\[0{,}6=\\frac{6}{10}=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac35\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,6 är sex tiondelar. Förkorta med 2</p><div class=\"facit-matte\">\\[0{,}6=\\frac{6}{10}=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac35\\)</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -146995,7 +147013,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.933",
@@ -147362,7 +147381,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv 0,375 som ett bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv decimaltalet som tiondelar, hundradelar eller tusendelar och förkorta</p><p>Förkorta med 125.</p><div class=\"facit-matte\">\\[0{,}375=\\frac{375}{1\\,000}=\\frac38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac38\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,375 är 375 tusendelar. Förkorta med 125</p><div class=\"facit-matte\">\\[0{,}375=\\frac{375}{1\\,000}=\\frac38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac38\\)</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -147382,7 +147401,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.944",
@@ -147595,7 +147615,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många bråk med nämnaren 20 och ett positivt heltal i täljaren ligger mellan \\(\\frac14\\) och \\(\\frac12\\)? Bråken \\(\\frac14\\) och \\(\\frac12\\) räknas inte med.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv gränserna med nämnaren 20: \\(\\frac14=\\frac5{20}\\) och \\(\\frac12=\\frac{10}{20}\\).</p></li><li><p>Emellan ligger \\(\\frac6{20}\\),</p></li><li><div class=\"facit-matte\">\\[\\frac7{20}\\],</div></li><li><p>\\(\\frac8{20}\\) och \\(\\frac9{20}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna som tjugondelar</p><div class=\"facit-matte\">\\[\\frac14=\\frac5{20}\\]</div><div class=\"facit-matte\">\\[\\frac12=\\frac{10}{20}\\]</div></li><li><p class=\"facit-rubrik\">Täljarna 6, 7, 8 och 9 ligger mellan 5 och 10</p><div class=\"facit-matte\">\\[\\frac5{20}\\lt\\frac6{20},\\ \\frac7{20},\\ \\frac8{20},\\ \\frac9{20}\\lt\\frac{10}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Jämföra och ordna bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -147614,7 +147634,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Jämföra bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.951",
@@ -147628,7 +147649,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Vilket tal ligger mitt emellan \\(\\frac13\\) och \\(\\frac12\\)? Svara i bråkform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mittpunkten är medelvärdet av talen:</p></li><li><p>\\[\\frac{\\frac13+\\frac12}{2}=\\frac{\\frac56}{2}=\\frac5{12}\\]</p></li><li><p>Kontroll med tolftedelar: \\(\\frac13=\\frac4{12}\\) och \\(\\frac12=\\frac6{12}\\).</p></li><li><p>Mitt emellan ligger \\(\\frac5{12}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5/12</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken som tolftedelar</p><div class=\"facit-matte\">\\[\\frac13=\\frac4{12}\\]</div><div class=\"facit-matte\">\\[\\frac12=\\frac6{12}\\]</div></li><li><p class=\"facit-rubrik\">Mitt emellan 4 och 6 tolftedelar ligger 5 tolftedelar</p><div class=\"facit-matte\">\\[\\frac4{12}\\lt\\frac5{12}\\lt\\frac6{12}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med medelvärdet</p><div class=\"facit-matte\">\\[\\frac{\\frac13+\\frac12}{2}=\\frac{\\frac56}{2}=\\frac5{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{12}\\)</p></div>",
     "familj": "Jämföra och ordna bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -147648,7 +147669,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Jämföra bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.952",
@@ -147760,7 +147782,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Hur mycket större är \\(\\frac{99}{100}\\) än \\(\\frac{98}{99}\\)? Svara i bråkform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv båda bråken med nämnaren</p><div class=\"facit-matte\">\\[100\\cdot99=9\\,900\\]:</div></div></li><li><p>\\[\\frac{99}{100}-\\frac{98}{99}=\\frac{99\\cdot99-98\\cdot100}{9\\,900}=\\frac{9\\,801-9\\,800}{9\\,900}=\\frac{1}{9\\,900}\\]</p></li><li><p>En genväg: \\(\\frac{99}{100}=1-\\frac1{100}\\) och \\(\\frac{98}{99}=1-\\frac1{99}\\).</p></li><li><div class=\"facit-berakning\"><p>Skillnaden är</p><div class=\"facit-matte\">\\[\\frac1{99}-\\frac1{100}=\\frac1{9\\,900}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1/9900</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken som 1 minus ett stambråk</p><div class=\"facit-matte\">\\[\\frac{99}{100}=1-\\frac1{100}\\]</div><div class=\"facit-matte\">\\[\\frac{98}{99}=1-\\frac1{99}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är \\(\\frac1{99}-\\frac1{100}\\), med nämnaren 9 900</p><div class=\"facit-matte\">\\[\\frac1{99}-\\frac1{100}=\\frac{100-99}{9\\,900}=\\frac1{9\\,900}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{9\\,900}\\)</p></div>",
     "familj": "Jämföra och ordna bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -147780,7 +147802,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Jämföra bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.956",
@@ -150758,7 +150781,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Hur många av bråken \\(\\frac12,\\ \\frac13,\\ \\frac14,\\ \\ldots,\\ \\frac1{20}\\) blir ett decimaltal med ändligt många decimaler (som \\(\\frac14=0{,}25\\), men inte som \\(\\frac13=0{,}333\\ldots\\))?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett bråk \\(\\frac1n\\) har ändligt många decimaler om det kan förlängas till en nämnare som är 10, 100, 1 000 och så vidare.</p></li><li><p>Det går bara om nämnaren inte har några andra primfaktorer än 2 och 5.</p></li><li><p>Bland 2–20 gäller det för 2, 4, 5, 8, 10, 16 och 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändligt många decimaler när nämnaren kan förlängas till 10, 100, 1 000 …</p><p>Till exempel är \\(\\frac14=\\frac{25}{100}=0{,}25\\).</p></li><li><p class=\"facit-rubrik\">Det går bara när nämnaren har primfaktorerna 2 och 5 och inga andra</p><p>10 = 2 · 5, så nämnaren måste gå jämnt upp i någon tiopotens.</p></li><li><p class=\"facit-rubrik\">Bland 2–20 gäller det 2, 4, 5, 8, 10, 16 och 20</p><p>Till exempel har 6 = 2 · 3 och 12 = 2² · 3 primfaktorn 3, så \\(\\frac16\\) och \\(\\frac1{12}\\) får oändligt många decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -150779,7 +150802,8 @@ window.BANKMA1 = [
     "omrTidigare": "brakrakning",
     "familjTidigare": [
       "Bråk och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1044",
@@ -154550,7 +154574,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Ge ett bråktal som är större än \\(\\frac{3}{5}\\) och mindre än \\(\\frac{2}{3}\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Förläng gränserna till den gemensamma nämnaren 30:</p>\\[\\frac35=\\frac{18}{30},\\qquad\\frac23=\\frac{20}{30}\\]<p>Välj en täljare mellan 18 och 20. Talet \\(\\frac{19}{30}\\) ligger mellan gränserna eftersom 18 &lt; 19 &lt; 20. Andra bråktal mellan gränserna är också rätt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(\\frac{19}{30}\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna med nämnaren 30</p><div class=\"facit-matte\">\\[\\frac35=\\frac{18}{30}\\]</div><div class=\"facit-matte\">\\[\\frac23=\\frac{20}{30}\\]</div></li><li><p class=\"facit-rubrik\">Välj täljaren 19, som ligger mellan 18 och 20</p><div class=\"facit-matte\">\\[\\frac{18}{30}\\lt\\frac{19}{30}\\lt\\frac{20}{30}\\]</div><p>Andra bråk mellan gränserna är också rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(\\frac{19}{30}\\).</p></div>",
   "familj": "Jämföra och välja bråktal",
   "formaga": [
     "begrepp",
@@ -154563,7 +154587,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "brak_i_intervall",
-  "ledtrad": "<p>Skriv gränserna med en gemensam nämnare. Förläng igen om du behöver fler tal mellan dem.</p>",
+  "ledtrad": "<p>Vilken gemensam nämnare har 5 och 3? Finns det en täljare mellan gränserna?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -154575,7 +154599,8 @@ window.BANKMA1 = [
   "svarVillkor": {
     "min": "3/5",
     "max": "2/3"
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1134",
@@ -154589,7 +154614,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Ge ett bråktal som är större än \\(\\frac{1}{4}\\) och mindre än \\(\\frac{1}{2}\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv gränserna med samma nämnare och välj ett tal mellan dem. Ett möjligt val är \\(\\frac{1}{3}\\). Med nämnaren 12 ser vi att</p>\\[\\frac{3}{12}<\\frac{4}{12}<\\frac{6}{12}\\]<p>Andra tal mellan gränserna är också rätt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(\\frac{1}{3}\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna med nämnaren 12</p><div class=\"facit-matte\">\\[\\frac14=\\frac3{12}\\]</div><div class=\"facit-matte\">\\[\\frac12=\\frac6{12}\\]</div></li><li><p class=\"facit-rubrik\">Välj \\(\\frac4{12}=\\frac13\\), som ligger mellan</p><div class=\"facit-matte\">\\[\\frac3{12}\\lt\\frac4{12}\\lt\\frac6{12}\\]</div><p>Andra bråk mellan gränserna är också rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(\\frac13\\).</p></div>",
   "familj": "Jämföra och välja bråktal",
   "formaga": [
     "begrepp",
@@ -154602,7 +154627,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "brak_i_intervall",
-  "ledtrad": "<p>Skriv gränserna med en gemensam nämnare. Förläng igen om du behöver fler tal mellan dem.</p>",
+  "ledtrad": "<p>Skriv \\(\\frac14\\) och \\(\\frac12\\) som tolftedelar.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -154614,7 +154639,8 @@ window.BANKMA1 = [
   "svarVillkor": {
     "min": "1/4",
     "max": "1/2"
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1135",
@@ -154628,7 +154654,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Ge ett bråktal som är större än \\(\\frac{5}{6}\\) och mindre än \\(\\frac{7}{8}\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv gränserna med samma nämnare och välj ett tal mellan dem. Ett möjligt val är \\(\\frac{41}{48}\\). Med nämnaren 48 ser vi att</p>\\[\\frac{40}{48}<\\frac{41}{48}<\\frac{42}{48}\\]<p>Andra tal mellan gränserna är också rätt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(\\frac{41}{48}\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna med nämnaren 24</p><div class=\"facit-matte\">\\[\\frac56=\\frac{20}{24}\\]</div><div class=\"facit-matte\">\\[\\frac78=\\frac{21}{24}\\]</div></li><li><p class=\"facit-rubrik\">Det finns inget heltal mellan 20 och 21, så förläng med 2 till 48</p><div class=\"facit-matte\">\\[\\frac{20}{24}=\\frac{40}{48}\\]</div><div class=\"facit-matte\">\\[\\frac{21}{24}=\\frac{42}{48}\\]</div></li><li><p class=\"facit-rubrik\">Välj täljaren 41, som ligger mellan 40 och 42</p><div class=\"facit-matte\">\\[\\frac{40}{48}\\lt\\frac{41}{48}\\lt\\frac{42}{48}\\]</div><p>Andra bråk mellan gränserna är också rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(\\frac{41}{48}\\).</p></div>",
   "familj": "Jämföra och välja bråktal",
   "formaga": [
     "begrepp",
@@ -154641,7 +154667,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "brak_i_intervall",
-  "ledtrad": "<p>Skriv gränserna med en gemensam nämnare. Förläng igen om du behöver fler tal mellan dem.</p>",
+  "ledtrad": "<p>Skriv bråken som tjugofjärdedelar. Om det inte finns plats mellan täljarna, förläng en gång till.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -154653,7 +154679,8 @@ window.BANKMA1 = [
   "svarVillkor": {
     "min": "5/6",
     "max": "7/8"
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1136",
@@ -166228,7 +166255,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Rektangeln är indelad i lika stora rutor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"196\" viewBox=\"0 0 230 196\" role=\"img\" aria-label=\"Rektangel med 4 gånger 5 rutor, varav 6 är färgade.\"><title>Rektangel med 4 gånger 5 rutor, varav 6 är färgade.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"194\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"30\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"30\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"30\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"64\" width=\"34\" height=\"34\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"64\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"64\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"98\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"132\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/></svg></span><p>Hur stor del av rektangeln är färgad? Svara med ett bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de färgade rutorna av alla rutor</p><div class=\"facit-matte\">\\[\\frac{6}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac{6}{20}=\\frac{3}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{10}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de färgade rutorna av alla rutor</p><div class=\"facit-matte\">\\[\\frac{6}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2: både 6 och 20 är jämna</p><div class=\"facit-matte\">\\[\\frac{6}{20}=\\frac{3}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{10}\\)</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
       "begrepp"
@@ -166243,7 +166270,8 @@ window.BANKMA1 = [
     "svarstyp": "bråk",
     "svarFormat": "bråk",
     "rättSvar": "3/10",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1202",
@@ -166257,7 +166285,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tallinjen är delad i lika stora delar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"120\" viewBox=\"0 0 420 120\" role=\"img\" aria-label=\"Tallinje från 0 till 2 där varje heltal är delat i fem delar. Punkten P ligger på den andra markeringen efter 1.\"><title>Tallinje från 0 till 2 där varje heltal är delat i fem delar. Punkten P ligger på den andra markeringen efter 1.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"118\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"394.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M400 70 l-10 -5 v10 z\" fill=\"#172b3a\"/><line x1=\"40.0\" y1=\"60.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"40.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">0</text><line x1=\"74.0\" y1=\"64.0\" x2=\"74.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"108.0\" y1=\"64.0\" x2=\"108.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"142.0\" y1=\"64.0\" x2=\"142.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"176.0\" y1=\"64.0\" x2=\"176.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"210.0\" y1=\"60.0\" x2=\"210.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"210.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><line x1=\"244.0\" y1=\"64.0\" x2=\"244.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"278.0\" y1=\"64.0\" x2=\"278.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"312.0\" y1=\"64.0\" x2=\"312.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"346.0\" y1=\"64.0\" x2=\"346.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"380.0\" y1=\"60.0\" x2=\"380.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"380.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><circle cx=\"278.0\" cy=\"70\" r=\"6\" fill=\"#c2410c\"/><text x=\"278.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">P</text></svg></span><p>Vilket tal markerar P? Skriv talet i decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje del är \\(\\frac15=0{,}2\\). P ligger två delar efter 1.</p></li><li><div class=\"facit-matte\">\\[1+2\\cdot0{,}2=1{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,4</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan 0 och 1 finns fem delar, så varje del är \\(\\frac15=0{,}2\\)</p></li><li><p class=\"facit-rubrik\">P ligger två delar efter 1</p><div class=\"facit-matte\">\\[1+2\\cdot0{,}2=1{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,4</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "formaga": [
       "begrepp"
@@ -166272,7 +166300,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1.4,
-    "tolerans": 1e-09
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1203",
@@ -166286,7 +166315,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En pizza är delad i 12 lika stora bitar. Efter middagen finns de bitar kvar som visas i figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"200\" viewBox=\"0 0 220 200\" role=\"img\" aria-label=\"Cirkel delad i 12 lika stora sektorer, varav 3 är färgade och finns kvar.\"><title>Cirkel delad i 12 lika stora sektorer, varav 3 är färgade och finns kvar.</title><rect x=\"1\" y=\"1\" width=\"218\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"110.0,100.0 110.0,30.0 113.1,30.1 116.1,30.3 119.1,30.6 122.2,31.1 125.2,31.7 128.1,32.4 131.0,33.2 133.9,34.2 136.8,35.3 139.6,36.6 142.3,37.9 145.0,39.4\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 145.0,39.4 147.6,41.0 150.2,42.7 152.6,44.5 155.0,46.4 157.3,48.4 159.5,50.5 161.6,52.7 163.6,55.0 165.5,57.4 167.3,59.8 169.0,62.4 170.6,65.0\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 170.6,65.0 172.1,67.7 173.4,70.4 174.7,73.2 175.8,76.1 176.8,79.0 177.6,81.9 178.3,84.8 178.9,87.8 179.4,90.9 179.7,93.9 179.9,96.9 180.0,100.0\" fill=\"#cde8d3\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 180.0,100.0 179.9,103.1 179.7,106.1 179.4,109.1 178.9,112.2 178.3,115.2 177.6,118.1 176.8,121.0 175.8,123.9 174.7,126.8 173.4,129.6 172.1,132.3 170.6,135.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 170.6,135.0 169.0,137.6 167.3,140.2 165.5,142.6 163.6,145.0 161.6,147.3 159.5,149.5 157.3,151.6 155.0,153.6 152.6,155.5 150.2,157.3 147.6,159.0 145.0,160.6\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 145.0,160.6 142.3,162.1 139.6,163.4 136.8,164.7 133.9,165.8 131.0,166.8 128.1,167.6 125.2,168.3 122.2,168.9 119.1,169.4 116.1,169.7 113.1,169.9 110.0,170.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 110.0,170.0 106.9,169.9 103.9,169.7 100.9,169.4 97.8,168.9 94.8,168.3 91.9,167.6 89.0,166.8 86.1,165.8 83.2,164.7 80.4,163.4 77.7,162.1 75.0,160.6\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 75.0,160.6 72.4,159.0 69.8,157.3 67.4,155.5 65.0,153.6 62.7,151.6 60.5,149.5 58.4,147.3 56.4,145.0 54.5,142.6 52.7,140.2 51.0,137.6 49.4,135.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 49.4,135.0 47.9,132.3 46.6,129.6 45.3,126.8 44.2,123.9 43.2,121.0 42.4,118.1 41.7,115.2 41.1,112.2 40.6,109.1 40.3,106.1 40.1,103.1 40.0,100.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 40.0,100.0 40.1,96.9 40.3,93.9 40.6,90.9 41.1,87.8 41.7,84.8 42.4,81.9 43.2,79.0 44.2,76.1 45.3,73.2 46.6,70.4 47.9,67.7 49.4,65.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 49.4,65.0 51.0,62.4 52.7,59.8 54.5,57.4 56.4,55.0 58.4,52.7 60.5,50.5 62.7,48.4 65.0,46.4 67.4,44.5 69.8,42.7 72.4,41.0 75.0,39.4\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 75.0,39.4 77.7,37.9 80.4,36.6 83.2,35.3 86.1,34.2 89.0,33.2 91.9,32.4 94.8,31.7 97.8,31.1 100.9,30.6 103.9,30.3 106.9,30.1 110.0,30.0\" fill=\"#fff\" stroke=\"#2f7d4a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg></span><p>Hur stor del av pizzan har ätits? Svara med ett bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de uppätna bitarna av alla bitar</p><div class=\"facit-matte\">\\[\\frac{9}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac{9}{12}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac34\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de uppätna bitarna av alla bitar</p><div class=\"facit-matte\">\\[\\frac{9}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3: både 9 och 12 finns i treans tabell</p><div class=\"facit-matte\">\\[\\frac{9}{12}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac34\\)</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
       "begrepp"
@@ -166301,7 +166330,8 @@ window.BANKMA1 = [
     "svarstyp": "bråk",
     "svarFormat": "bråk",
     "rättSvar": "3/4",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1204",
@@ -166345,7 +166375,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två lika långa stänger är delade i lika stora delar. Den färgade delen visar \\(\\frac35\\) respektive \\(\\frac58\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"160\" viewBox=\"0 0 400 160\" role=\"img\" aria-label=\"Två lika långa stänger: A är delad i 5 delar med 3 färgade, B är delad i 8 delar med 5 färgade.\"><title>Två lika långa stänger: A är delad i 5 delar med 3 färgade, B är delad i 8 delar med 5 färgade.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"40\" width=\"64\" height=\"30\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"104\" y=\"40\" width=\"64\" height=\"30\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"168\" y=\"40\" width=\"64\" height=\"30\" fill=\"#cfe0f6\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"232\" y=\"40\" width=\"64\" height=\"30\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"296\" y=\"40\" width=\"64\" height=\"30\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"100\" width=\"40\" height=\"30\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"80\" y=\"100\" width=\"40\" height=\"30\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"120\" y=\"100\" width=\"40\" height=\"30\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"160\" y=\"100\" width=\"40\" height=\"30\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"100\" width=\"40\" height=\"30\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"240\" y=\"100\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"280\" y=\"100\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"320\" y=\"100\" width=\"40\" height=\"30\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><text x=\"30.0\" y=\"61.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><text x=\"30.0\" y=\"121.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">B</text></svg></span><p>Vilket bråk är störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac35=\\frac{24}{40},\\qquad\\frac58=\\frac{25}{40}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac58\\) är störst</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken som fyrtiondelar och jämför täljarna</p><div class=\"facit-matte\">\\[\\frac35=\\frac{24}{40}\\]</div><div class=\"facit-matte\">\\[\\frac58=\\frac{25}{40}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac58\\) är störst</p></div>",
     "familj": "Jämföra och ordna bråk",
     "formaga": [
       "begrepp"
@@ -166375,7 +166405,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Figuren visar en liten skillnad."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1206",
@@ -166418,7 +166449,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en skylt står det att 0,65 av alla besökare kommer med buss. Skriv andelen som ett bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv decimaltalet som tiondelar, hundradelar eller tusendelar och förkorta</p><p>Förkorta med 5.</p><div class=\"facit-matte\">\\[0{,}65=\\frac{65}{100}=\\frac{13}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{13}{20}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,65 är 65 hundradelar. Förkorta med 5</p><div class=\"facit-matte\">\\[0{,}65=\\frac{65}{100}=\\frac{13}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{13}{20}\\)</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "formaga": [
       "procedur"
@@ -166433,7 +166464,8 @@ window.BANKMA1 = [
     "svarstyp": "bråk",
     "svarFormat": "bråk",
     "rättSvar": "13/20",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1208",
@@ -166447,7 +166479,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På tallinjen är fyra punkter markerade.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"120\" viewBox=\"0 0 420 120\" role=\"img\" aria-label=\"Tallinje från 0 till 1 delad i tolv delar med punkterna A, B, C och D.\"><title>Tallinje från 0 till 1 delad i tolv delar med punkterna A, B, C och D.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"118\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"394.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M400 70 l-10 -5 v10 z\" fill=\"#172b3a\"/><line x1=\"40.0\" y1=\"60.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"40.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">0</text><line x1=\"68.3\" y1=\"64.0\" x2=\"68.3\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"96.7\" y1=\"64.0\" x2=\"96.7\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"125.0\" y1=\"64.0\" x2=\"125.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"153.3\" y1=\"64.0\" x2=\"153.3\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"181.7\" y1=\"64.0\" x2=\"181.7\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"210.0\" y1=\"64.0\" x2=\"210.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"238.3\" y1=\"64.0\" x2=\"238.3\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"266.7\" y1=\"64.0\" x2=\"266.7\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"295.0\" y1=\"64.0\" x2=\"295.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"323.3\" y1=\"64.0\" x2=\"323.3\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"351.7\" y1=\"64.0\" x2=\"351.7\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"380.0\" y1=\"60.0\" x2=\"380.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"380.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><circle cx=\"125.0\" cy=\"70\" r=\"6\" fill=\"#2f6fca\"/><text x=\"125.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><circle cx=\"210.0\" cy=\"70\" r=\"6\" fill=\"#2f6fca\"/><text x=\"210.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><circle cx=\"266.7\" cy=\"70\" r=\"6\" fill=\"#2f6fca\"/><text x=\"266.7\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">C</text><circle cx=\"295.0\" cy=\"70\" r=\"6\" fill=\"#2f6fca\"/><text x=\"295.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">D</text></svg></span><p>Vilken punkt markerar \\(\\frac23\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><p>\\(\\frac23=\\frac{8}{12}\\). Tallinjen är delad i tolv delar, och C ligger på den åttonde markeringen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac23\\) med 4, eftersom tallinjen har tolftedelar</p><p>\\(\\frac23=\\frac{8}{12}\\). Tallinjen är delad i tolv delar, och C ligger på den åttonde markeringen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C</p></div>",
     "familj": "Jämföra och ordna bråk",
     "formaga": [
       "begrepp"
@@ -166482,7 +166514,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "A är 3/12 = 1/4."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1209",
@@ -166496,7 +166529,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal ska stå i rutan? \\(\\frac46=\\frac{\\square}{15}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac46=\\frac23=\\frac{2\\cdot5}{3\\cdot5}=\\frac{10}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förkorta \\(\\frac46\\) till \\(\\frac23\\) och förläng sedan med 5</p><div class=\"facit-matte\">\\[\\frac46=\\frac23=\\frac{2\\cdot5}{3\\cdot5}=\\frac{10}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "formaga": [
       "procedur"
@@ -166511,7 +166544,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 10,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1210",
@@ -166525,7 +166559,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En chokladkaka har 18 rutor. Lina äter \\(\\frac13\\) av kakan. Omar äter sedan en tredjedel av det som finns kvar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"264\" height=\"162\" viewBox=\"0 0 264 162\" role=\"img\" aria-label=\"Chokladkaka med 3 gånger 6 rutor.\"><title>Chokladkaka med 3 gånger 6 rutor.</title><rect x=\"1\" y=\"1\" width=\"262\" height=\"160\" rx=\"10\" fill=\"#e8d3bf\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"30\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"64\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"64\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"132\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/><rect x=\"200\" y=\"98\" width=\"34\" height=\"34\" fill=\"#e8d3bf\" stroke=\"#7a4b2a\" stroke-width=\"1.6\"/></svg></span><p>Hur stor del av hela kakan finns kvar till sist? Svara med ett bråk.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lina äter \\(18\\cdot\\frac13=6\\) rutor, så 12 finns kvar.</p></li><li><p>Omar äter en tredjedel av 12, alltså 4 rutor. Då finns 8 rutor kvar.</p></li><li><div class=\"facit-matte\">\\[\\frac8{18}=\\frac49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac49\\) av kakan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lina äter \\(\\frac13\\) av 18 rutor</p><div class=\"facit-matte\">\\[\\frac{18}{3}=6\\]</div><p>Då finns 12 rutor kvar.</p></li><li><p class=\"facit-rubrik\">Omar äter en tredjedel av de 12 rutorna som är kvar</p><div class=\"facit-matte\">\\[\\frac{12}{3}=4\\]</div><p>Då finns 8 rutor kvar.</p></li><li><p class=\"facit-rubrik\">8 av 18 rutor är kvar. Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac8{18}=\\frac49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac49\\) av kakan.</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
       "problemlösning"
@@ -166540,7 +166574,8 @@ window.BANKMA1 = [
     "svarstyp": "bråk",
     "svarFormat": "bråk",
     "rättSvar": "4/9",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1211",
@@ -166584,7 +166619,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Den stora triangeln är delad i lika stora trianglar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"220\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Stor triangel delad i fyra lika stora trianglar. Den mittersta, upp och ned vända triangeln är färgad.\"><title>Stor triangel delad i fyra lika stora trianglar. Den mittersta, upp och ned vända triangeln är färgad.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,190 280,190 160,30\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"100,110 220,110 160,190\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\"/><polygon points=\"40,190 100,110 160,190\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"160,190 220,110 280,190\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/></svg></span><p>Hur stor del av den stora triangeln är färgad? Svara med ett bråk.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den stora triangeln består av 4 lika stora trianglar, och 1 är färgad.</p></li><li><div class=\"facit-matte\">\\[\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den stora triangeln består av 4 lika stora trianglar, och 1 är färgad</p><div class=\"facit-matte\">\\[\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\)</p></div>",
     "familj": "Bråk som del av en helhet",
     "formaga": [
       "begrepp"
@@ -166599,7 +166634,8 @@ window.BANKMA1 = [
     "svarstyp": "bråk",
     "svarFormat": "bråk",
     "rättSvar": "1/4",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1213",
@@ -188980,7 +189016,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "4/0/0",
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Förkorta \\(\\frac{6}{8}\\) så långt som möjligt.</div><div>b) Förkorta \\(\\frac{12}{18}\\) så långt som möjligt.</div><div>c) Förkorta \\(\\frac{40}{64}\\) så långt som möjligt.</div><div>d) Förkorta \\(\\frac{84}{120}\\) så långt som möjligt.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 6 och 8 är 2</p><div class=\"facit-matte\">\\[6=2\\cdot 3\\qquad 8=2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 2</p><div class=\"facit-matte\">\\[\\frac{6}{8}=\\frac{6/2}{8/2}=\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{4}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 6</p><div class=\"facit-matte\">\\[\\frac{12}{18}=\\frac{12/6}{18/6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 40 och 64 är 8</p><div class=\"facit-matte\">\\[40=8\\cdot 5\\qquad 64=8\\cdot 8\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 8</p><div class=\"facit-matte\">\\[\\frac{40}{64}=\\frac{40/8}{64/8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 84 och 120 är 12</p><div class=\"facit-matte\">\\[84=12\\cdot 7\\qquad 120=12\\cdot 10\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 12</p><div class=\"facit-matte\">\\[\\frac{84}{120}=\\frac{84/12}{120/12}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 6 och 8 är 2</p><div class=\"facit-matte\">\\[6=2\\cdot 3,\\]</div><div class=\"facit-matte\">\\[8=2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera 6 och 8 med 2</p><div class=\"facit-matte\">\\[\\frac{6}{8}=\\frac{6/2}{8/2}=\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{4}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2,\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera 12 och 18 med 6</p><div class=\"facit-matte\">\\[\\frac{12}{18}=\\frac{12/6}{18/6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 40 och 64 är 8</p><div class=\"facit-matte\">\\[40=8\\cdot 5,\\]</div><div class=\"facit-matte\">\\[64=8\\cdot 8\\]</div></li><li><p class=\"facit-rubrik\">Dividera 40 och 64 med 8</p><div class=\"facit-matte\">\\[\\frac{40}{64}=\\frac{40/8}{64/8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 84 och 120 är 12</p><div class=\"facit-matte\">\\[84=12\\cdot 7,\\]</div><div class=\"facit-matte\">\\[120=12\\cdot 10\\]</div></li><li><p class=\"facit-rubrik\">Dividera 84 och 120 med 12</p><div class=\"facit-matte\">\\[\\frac{84}{120}=\\frac{84/12}{120/12}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\)</p></div></div></div></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -189009,7 +189045,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Förkorta \\(\\frac{6}{8}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 6 och 8 är 2</p><div class=\"facit-matte\">\\[6=2\\cdot 3\\qquad 8=2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 2</p><div class=\"facit-matte\">\\[\\frac{6}{8}=\\frac{6/2}{8/2}=\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{4}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 6 och 8 är 2</p><div class=\"facit-matte\">\\[6=2\\cdot 3,\\]</div><div class=\"facit-matte\">\\[8=2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera 6 och 8 med 2</p><div class=\"facit-matte\">\\[\\frac{6}{8}=\\frac{6/2}{8/2}=\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{4}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 6 och 8 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189018,7 +189054,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Förkorta \\(\\frac{12}{18}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 6</p><div class=\"facit-matte\">\\[\\frac{12}{18}=\\frac{12/6}{18/6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2,\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera 12 och 18 med 6</p><div class=\"facit-matte\">\\[\\frac{12}{18}=\\frac{12/6}{18/6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 12 och 18 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189027,7 +189063,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Förkorta \\(\\frac{40}{64}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 40 och 64 är 8</p><div class=\"facit-matte\">\\[40=8\\cdot 5\\qquad 64=8\\cdot 8\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 8</p><div class=\"facit-matte\">\\[\\frac{40}{64}=\\frac{40/8}{64/8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 40 och 64 är 8</p><div class=\"facit-matte\">\\[40=8\\cdot 5,\\]</div><div class=\"facit-matte\">\\[64=8\\cdot 8\\]</div></li><li><p class=\"facit-rubrik\">Dividera 40 och 64 med 8</p><div class=\"facit-matte\">\\[\\frac{40}{64}=\\frac{40/8}{64/8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 40 och 64 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189036,7 +189072,7 @@ window.BANKMA1 = [
       {
         "etikett": "d",
         "t": "<p>Förkorta \\(\\frac{84}{120}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 84 och 120 är 12</p><div class=\"facit-matte\">\\[84=12\\cdot 7\\qquad 120=12\\cdot 10\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 12</p><div class=\"facit-matte\">\\[\\frac{84}{120}=\\frac{84/12}{120/12}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 84 och 120 är 12</p><div class=\"facit-matte\">\\[84=12\\cdot 7,\\]</div><div class=\"facit-matte\">\\[120=12\\cdot 10\\]</div></li><li><p class=\"facit-rubrik\">Dividera 84 och 120 med 12</p><div class=\"facit-matte\">\\[\\frac{84}{120}=\\frac{84/12}{120/12}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 84 och 120 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189045,7 +189081,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 6 och 8 är delbara med?</p><p><strong>b)</strong> Vilket är det största tal som både 12 och 18 är delbara med?</p><p><strong>c)</strong> Vilket är det största tal som både 40 och 64 är delbara med?</p><p><strong>d)</strong> Vilket är det största tal som både 84 och 120 är delbara med?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1374",
@@ -189059,7 +189096,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förkorta \\(\\frac{30}{42}\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 30 och 42 är 6</p><div class=\"facit-matte\">\\[30=6\\cdot 5\\qquad 42=6\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 6</p><div class=\"facit-matte\">\\[\\frac{30}{42}=\\frac{30/6}{42/6}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 30 och 42 är 6</p><div class=\"facit-matte\">\\[30=6\\cdot 5,\\]</div><div class=\"facit-matte\">\\[42=6\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Dividera 30 och 42 med 6</p><div class=\"facit-matte\">\\[\\frac{30}{42}=\\frac{30/6}{42/6}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\)</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -189074,7 +189111,8 @@ window.BANKMA1 = [
     "svarFormat": "forkortat_brak",
     "ledtrad": "<p>Vilket är det största tal som både 30 och 42 är delbara med?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1375",
@@ -189088,7 +189126,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Förkorta \\(\\frac{9}{12}\\) så långt som möjligt.</div><div>b) Förkorta \\(\\frac{35}{49}\\) så långt som möjligt.</div><div>c) Förkorta \\(\\frac{72}{90}\\) så långt som möjligt.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 9 och 12 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\qquad 12=3\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 3</p><div class=\"facit-matte\">\\[\\frac{9}{12}=\\frac{9/3}{12/3}=\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{4}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 35 och 49 är 7</p><div class=\"facit-matte\">\\[35=7\\cdot 5\\qquad 49=7\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 7</p><div class=\"facit-matte\">\\[\\frac{35}{49}=\\frac{35/7}{49/7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 72 och 90 är 18</p><div class=\"facit-matte\">\\[72=18\\cdot 4\\qquad 90=18\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 18</p><div class=\"facit-matte\">\\[\\frac{72}{90}=\\frac{72/18}{90/18}=\\frac{4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{5}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 9 och 12 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3,\\]</div><div class=\"facit-matte\">\\[12=3\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera 9 och 12 med 3</p><div class=\"facit-matte\">\\[\\frac{9}{12}=\\frac{9/3}{12/3}=\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{4}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 35 och 49 är 7</p><div class=\"facit-matte\">\\[35=7\\cdot 5,\\]</div><div class=\"facit-matte\">\\[49=7\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Dividera 35 och 49 med 7</p><div class=\"facit-matte\">\\[\\frac{35}{49}=\\frac{35/7}{49/7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 72 och 90 är 18</p><div class=\"facit-matte\">\\[72=18\\cdot 4,\\]</div><div class=\"facit-matte\">\\[90=18\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera 72 och 90 med 18</p><div class=\"facit-matte\">\\[\\frac{72}{90}=\\frac{72/18}{90/18}=\\frac{4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{5}\\)</p></div></div></div></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -189115,7 +189153,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Förkorta \\(\\frac{9}{12}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 9 och 12 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\qquad 12=3\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 3</p><div class=\"facit-matte\">\\[\\frac{9}{12}=\\frac{9/3}{12/3}=\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{4}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 9 och 12 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3,\\]</div><div class=\"facit-matte\">\\[12=3\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera 9 och 12 med 3</p><div class=\"facit-matte\">\\[\\frac{9}{12}=\\frac{9/3}{12/3}=\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{4}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 9 och 12 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189124,7 +189162,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Förkorta \\(\\frac{35}{49}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 35 och 49 är 7</p><div class=\"facit-matte\">\\[35=7\\cdot 5\\qquad 49=7\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 7</p><div class=\"facit-matte\">\\[\\frac{35}{49}=\\frac{35/7}{49/7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 35 och 49 är 7</p><div class=\"facit-matte\">\\[35=7\\cdot 5,\\]</div><div class=\"facit-matte\">\\[49=7\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Dividera 35 och 49 med 7</p><div class=\"facit-matte\">\\[\\frac{35}{49}=\\frac{35/7}{49/7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 35 och 49 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189133,7 +189171,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Förkorta \\(\\frac{72}{90}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 72 och 90 är 18</p><div class=\"facit-matte\">\\[72=18\\cdot 4\\qquad 90=18\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 18</p><div class=\"facit-matte\">\\[\\frac{72}{90}=\\frac{72/18}{90/18}=\\frac{4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{5}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 72 och 90 är 18</p><div class=\"facit-matte\">\\[72=18\\cdot 4,\\]</div><div class=\"facit-matte\">\\[90=18\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera 72 och 90 med 18</p><div class=\"facit-matte\">\\[\\frac{72}{90}=\\frac{72/18}{90/18}=\\frac{4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{5}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 72 och 90 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189142,7 +189180,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 9 och 12 är delbara med?</p><p><strong>b)</strong> Vilket är det största tal som både 35 och 49 är delbara med?</p><p><strong>c)</strong> Vilket är det största tal som både 72 och 90 är delbara med?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1376",
@@ -189156,7 +189195,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Förkorta \\(\\frac{15}{25}\\) så långt som möjligt.</div><div>b) Förkorta \\(\\frac{56}{64}\\) så långt som möjligt.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 5</p><div class=\"facit-matte\">\\[\\frac{15}{25}=\\frac{15/5}{25/5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 56 och 64 är 8</p><div class=\"facit-matte\">\\[56=8\\cdot 7\\qquad 64=8\\cdot 8\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 8</p><div class=\"facit-matte\">\\[\\frac{56}{64}=\\frac{56/8}{64/8}=\\frac{7}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{8}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3,\\]</div><div class=\"facit-matte\">\\[25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera 15 och 25 med 5</p><div class=\"facit-matte\">\\[\\frac{15}{25}=\\frac{15/5}{25/5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 56 och 64 är 8</p><div class=\"facit-matte\">\\[56=8\\cdot 7,\\]</div><div class=\"facit-matte\">\\[64=8\\cdot 8\\]</div></li><li><p class=\"facit-rubrik\">Dividera 56 och 64 med 8</p><div class=\"facit-matte\">\\[\\frac{56}{64}=\\frac{56/8}{64/8}=\\frac{7}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{8}\\)</p></div></div></div></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -189181,7 +189220,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Förkorta \\(\\frac{15}{25}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 5</p><div class=\"facit-matte\">\\[\\frac{15}{25}=\\frac{15/5}{25/5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3,\\]</div><div class=\"facit-matte\">\\[25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera 15 och 25 med 5</p><div class=\"facit-matte\">\\[\\frac{15}{25}=\\frac{15/5}{25/5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 15 och 25 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189190,7 +189229,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Förkorta \\(\\frac{56}{64}\\) så långt som möjligt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 56 och 64 är 8</p><div class=\"facit-matte\">\\[56=8\\cdot 7\\qquad 64=8\\cdot 8\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljare och nämnare med 8</p><div class=\"facit-matte\">\\[\\frac{56}{64}=\\frac{56/8}{64/8}=\\frac{7}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{8}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn till 56 och 64 är 8</p><div class=\"facit-matte\">\\[56=8\\cdot 7,\\]</div><div class=\"facit-matte\">\\[64=8\\cdot 8\\]</div></li><li><p class=\"facit-rubrik\">Dividera 56 och 64 med 8</p><div class=\"facit-matte\">\\[\\frac{56}{64}=\\frac{56/8}{64/8}=\\frac{7}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{8}\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 56 och 64 är delbara med?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189199,7 +189238,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 15 och 25 är delbara med?</p><p><strong>b)</strong> Vilket är det största tal som både 56 och 64 är delbara med?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1377",

@@ -46432,7 +46432,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En linjär funktion går genom \\((0,3)\\) och \\((2,9)\\).</p><p>Bestäm \\(k\\) och skriv funktionen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Punkten \\((0,3)\\) ger direkt \\(m=3\\).</p></li><li><div class=\"facit-berakning\"><p>Lutningen är</p><div class=\"facit-matte\">\\[k=(9-3)/(2-0)=3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(y=3x+3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((0,3)\\) ligger på \\(y\\)-axeln</p><div class=\"facit-matte\">\\[m=3\\]</div></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{9-3}{2-0}=\\dfrac62=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=3\\) och \\(m=3\\) i \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=3x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(y=3x+3\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -46459,10 +46459,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Punkten \\((0,3)\\) ger startvärdet direkt. Jämför sedan hur y ändras från 3 till 9 när x går från 0 till 2.</p>",
+    "ledtrad": "<p>Punkten \\((0,3)\\) ger startvärdet direkt. Jämför sedan hur \\(y\\) ändras från 3 till 9 när \\(x\\) går från 0 till 2.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.09",
@@ -47759,7 +47760,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En linje går genom punkterna \\((1,5)\\) och \\((4,14)\\). Bestäm linjens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Två steg:</strong> Bestäm först</p><div class=\"facit-matte\">\\[k=(y_2-y_1)/(x_2-x_1)\\].</div></div></li><li><p>Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[k=(14-5)/(4-1)=3\\].</div></div></li><li><div class=\"facit-matte\">\\[5=3\\cdot1+m\\Rightarrow m=2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(y=3x+2\\)</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{14-5}{4-1}=\\dfrac93=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((1,5)\\) i \\(y=3x+m\\)</p><div class=\"facit-matte\">\\[5=3\\cdot1+m\\]</div><div class=\"facit-matte\">\\[m=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med den andra punkten \\((4,14)\\)</p><div class=\"facit-matte\">\\[3\\cdot4+2=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+2\\)</p></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -47770,13 +47771,14 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna \\(k=(14-5)/(4-1)\\). Sätt sedan in exempelvis punkten \\((1,5)\\) i \\(y=kx+m\\) för att hitta \\(m\\).</p>",
+    "ledtrad": "<p>Hur mycket ökar \\(y\\) när \\(x\\) ökar från 1 till 4? Använd sedan en av punkterna för att hitta \\(m\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.35",
@@ -47788,8 +47790,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Tabellen tillhör en linjär funktion.</p><table class='data'><tr><th>x</th><td>0</td><td>2</td><td>4</td></tr><tr><th>y</th><td>5</td><td>11</td><td>17</td></tr></table><p>Bestäm funktionen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>När x ökar från 0 till 2 ökar y med 6, så</p><div class=\"facit-matte\">\\[k=6/2=3\\].</div></div></li><li><p>Tabellen ger \\(m=5\\) eftersom \\(y=5\\) när \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+5\\).</p></div>",
+    "t": "<p>Tabellen tillhör en linjär funktion.</p><table class='data'><tr><th>\\(x\\)</th><td>0</td><td>2</td><td>4</td></tr><tr><th>\\(y\\)</th><td>5</td><td>11</td><td>17</td></tr></table><p>Bestäm funktionen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(x\\) ökar med 2 ökar \\(y\\) med 6</p><p>Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac62=3\\]</div></li><li><p class=\"facit-rubrik\">I kolumnen \\(x=0\\) står \\(y=5\\)</p><div class=\"facit-matte\">\\[m=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=4\\)</p><div class=\"facit-matte\">\\[3\\cdot4+5=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+5\\)</p></div>",
     "familj": "Linjär funktion från tabell",
     "geogebra": false,
     "miniräknare": true,
@@ -47800,13 +47802,14 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>När x går från 0 till 2 ökar y från 5 till 11. Använd den förändringen för \\(k\\); tabellen visar också \\(m\\) direkt vid x=0.</p>",
+    "ledtrad": "<p>När \\(x\\) går från 0 till 2 ökar \\(y\\) från 5 till 11. Använd den förändringen för \\(k\\); tabellen visar också \\(m\\) direkt vid \\(x=0\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Läsa och använda funktioner från tabell"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.36",
@@ -48429,7 +48432,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En rät linje går genom punkterna \\((2,3a)\\) och \\((7,8a)\\). Bestäm linjens ekvation uttryckt med \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[k=\\frac{8a-3a}{7-2}=a\\].</div></div></li><li><p>Sätt in punkten \\((2,3a)\\): \\(3a=2a+m\\), alltså \\(m=a\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(y=ax+a\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{8a-3a}{7-2}=\\dfrac{5a}{5}=a\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((2,3a)\\) i \\(y=ax+m\\)</p><div class=\"facit-matte\">\\[3a=a\\cdot2+m\\]</div><div class=\"facit-matte\">\\[m=a\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\((7,8a)\\)</p><div class=\"facit-matte\">\\[a\\cdot7+a=8a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=ax+a\\)</p></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -48447,7 +48450,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.47",
@@ -48492,7 +48496,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rät linje går genom punkterna \\((-1,0)\\) och \\((0,2)\\).</p><p>Bestäm den tillhörande linjära funktionen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Riktningskoefficienten är</p></li><li><div class=\"facit-matte\">\\[k=(2-0)/(0-(-1))=2\\].</div></li><li><p>Punkten \\((0,2)\\) ger \\(m=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(x)=2x+2\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((0,2)\\) ligger på \\(y\\)-axeln</p><div class=\"facit-matte\">\\[m=2\\]</div></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{2-0}{0-(-1)}=\\dfrac21=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2x+2\\)</p></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -48503,13 +48507,14 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Punkten \\((0,2)\\) ger \\(m\\). Bestäm sedan hur mycket y ökar när x går från −1 till 0.</p>",
+    "ledtrad": "<p>Punkten \\((0,2)\\) ger \\(m\\). Bestäm sedan hur mycket \\(y\\) ökar när \\(x\\) går från −1 till 0.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.49",
@@ -48551,7 +48556,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>En linjär funktion uppfyller \\(f(4)=1\\) och \\(f(10)=16\\).</p>\n<p>a) Bestäm funktionen.<br>b) Bestäm \\(f(0)\\).<br>c) Bestäm skärningspunkten mellan grafen till \\(f\\) och linjen \\(y=x+7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[k=(16-1)/(10-4)=2{,}5\\].</div></div></li><li><div class=\"facit-matte\">\\[1=2{,}5\\cdot4+m\\Rightarrow m=-9\\].</div></li></ol>\n<div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f(x)=2{,}5x-9\\].</div></li></ol></div></div>\n<div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(f(0)=-9\\)</strong>.</p></li></ol></div></div>\n<div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2{,}5x-9=x+7\\Rightarrow1{,}5x=16\\Rightarrow x=\\frac{32}{3}\\].</div></li></ol></div></div>\n<ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=x+7=\\frac{53}{3}\\].</div></li></ol>\n<p class=\"facit-svar\"><strong>Svar:</strong> <strong>Skärningspunkten är \\((\\frac{32}{3},\\frac{53}{3})\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{16-1}{10-4}=\\dfrac{15}{6}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f(4)=1\\) i \\(f(x)=2{,}5x+m\\)</p><div class=\"facit-matte\">\\[1=2{,}5\\cdot4+m\\]</div><div class=\"facit-matte\">\\[1=10+m\\]</div><div class=\"facit-matte\">\\[m=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2{,}5x-9\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)\\) ökar med 2,5 för varje steg åt höger</p><div class=\"facit-matte\">\\[k=\\dfrac{16-1}{10-4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Gå fyra steg åt vänster från \\(x=4\\) till \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=f(4)-4\\cdot2{,}5\\]</div><div class=\"facit-matte\">\\[f(0)=1-10=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(0)=-9\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen genom \\((4,1)\\) och \\((10,16)\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{15}{6}=2{,}5\\]</div><div class=\"facit-matte\">\\[f(x)=2{,}5x-9\\]</div></li><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[2{,}5x-9=x+7\\]</div><div class=\"facit-matte\">\\[1{,}5x=16\\]</div><div class=\"facit-matte\">\\[x=\\dfrac{16}{1{,}5}=\\dfrac{32}{3}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\dfrac{32}{3}\\) i \\(y=x+7\\)</p><div class=\"facit-matte\">\\[y=\\dfrac{32}{3}+\\dfrac{21}{3}=\\dfrac{53}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\left(\\dfrac{32}{3},\\dfrac{53}{3}\\right)\\)</p></div></div></div></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -48582,32 +48587,33 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En linjär funktion uppfyller \\(f(4)=1\\) och \\(f(10)=16\\).</p>\n<div class=\"spel-en-del\">Bestäm funktionen.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Om två punkter är kända kan du använda formelbladets</p><div class=\"facit-matte\">\\[k=\\frac{y_2-y_1}{x_2-x_1}\\].</div></div></li><li><p>Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p></li><li><div class=\"facit-matte\">\\[k=(16-1)/(10-4)=2{,}5\\].</div></li><li><div class=\"facit-matte\">\\[1=2{,}5\\cdot4+m\\Rightarrow m=-9\\].</div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2{,}5x-9\\).</p></div></div>",
-        "ledtrad": "<p>Om två punkter är kända kan du använda formelbladets \\(k=\\frac{y_2-y_1}{x_2-x_1}\\). Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{16-1}{10-4}=\\dfrac{15}{6}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f(4)=1\\) i \\(f(x)=2{,}5x+m\\)</p><div class=\"facit-matte\">\\[1=2{,}5\\cdot4+m\\]</div><div class=\"facit-matte\">\\[1=10+m\\]</div><div class=\"facit-matte\">\\[m=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=2{,}5x-9\\)</p></div>",
+        "ledtrad": "<p>Se \\(f(4)=1\\) och \\(f(10)=16\\) som punkterna \\((4,1)\\) och \\((10,16)\\).</p>",
         "niva": "C"
       },
       {
         "etikett": "b",
         "t": "<p>En linjär funktion uppfyller \\(f(4)=1\\) och \\(f(10)=16\\).</p>\n<div class=\"spel-en-del\">Bestäm \\(f(0)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Om två punkter är kända kan du använda formelbladets</p><div class=\"facit-matte\">\\[k=\\frac{y_2-y_1}{x_2-x_1}\\].</div></div></li><li><p>Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p></li><li><div class=\"facit-matte\">\\[k=(16-1)/(10-4)=2{,}5\\].</div></li><li><div class=\"facit-matte\">\\[1=2{,}5\\cdot4+m\\Rightarrow m=-9\\].</div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(0)=-9\\)</strong>.</p></div></div>",
-        "ledtrad": "<p>Om två punkter är kända kan du använda formelbladets \\(k=\\frac{y_2-y_1}{x_2-x_1}\\). Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)\\) ökar med 2,5 för varje steg åt höger</p><div class=\"facit-matte\">\\[k=\\dfrac{16-1}{10-4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Gå fyra steg åt vänster från \\(x=4\\) till \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=f(4)-4\\cdot2{,}5\\]</div><div class=\"facit-matte\">\\[f(0)=1-10=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(0)=-9\\)</p></div>",
+        "ledtrad": "<p>Hur mycket ändras \\(f(x)\\) när \\(x\\) minskar från 4 till 0?</p>",
         "niva": "C"
       },
       {
         "etikett": "c",
         "t": "<p>En linjär funktion uppfyller \\(f(4)=1\\) och \\(f(10)=16\\).</p>\n<div class=\"spel-en-del\">Bestäm skärningspunkten mellan grafen till \\(f\\) och linjen \\(y=x+7\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Om två punkter är kända kan du använda formelbladets</p><div class=\"facit-matte\">\\[k=\\frac{y_2-y_1}{x_2-x_1}\\].</div></div></li><li><p>Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p></li><li><div class=\"facit-matte\">\\[k=(16-1)/(10-4)=2{,}5\\].</div></li><li><div class=\"facit-matte\">\\[1=2{,}5\\cdot4+m\\Rightarrow m=-9\\].</div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5x-9=x+7\\Rightarrow1{,}5x=16\\Rightarrow x=\\frac{32}{3}\\).</p></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=x+7=\\frac{53}{3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Skärningspunkten är \\((\\frac{32}{3},\\frac{53}{3})\\).</strong></p></div>",
-        "ledtrad": "<p>Om två punkter är kända kan du använda formelbladets \\(k=\\frac{y_2-y_1}{x_2-x_1}\\). Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen genom \\((4,1)\\) och \\((10,16)\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{15}{6}=2{,}5\\]</div><div class=\"facit-matte\">\\[f(x)=2{,}5x-9\\]</div></li><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[2{,}5x-9=x+7\\]</div><div class=\"facit-matte\">\\[1{,}5x=16\\]</div><div class=\"facit-matte\">\\[x=\\dfrac{16}{1{,}5}=\\dfrac{32}{3}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=\\dfrac{32}{3}\\) i \\(y=x+7\\)</p><div class=\"facit-matte\">\\[y=\\dfrac{32}{3}+\\dfrac{21}{3}=\\dfrac{53}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\left(\\dfrac{32}{3},\\dfrac{53}{3}\\right)\\)</p></div>",
+        "ledtrad": "<p>Sätt \\(f(x)\\) lika med \\(x+7\\) och lös ut \\(x\\).</p>",
         "niva": "C"
       }
     ],
-    "ledtrad": "<p>Börja med linjen genom de två givna funktionsvärdena. När formeln är klar kan både \\(f(0)\\) och skärningen med \\(y=x+7\\) bestämmas direkt.</p>",
+    "ledtrad": "<p><strong>a)</strong> Se \\(f(4)=1\\) och \\(f(10)=16\\) som punkterna \\((4,1)\\) och \\((10,16)\\).</p><p><strong>b)</strong> Hur mycket ändras \\(f(x)\\) när \\(x\\) minskar från 4 till 0?</p><p><strong>c)</strong> Sätt \\(f(x)\\) lika med \\(x+7\\) och lös ut \\(x\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.51",
@@ -48799,7 +48805,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En linjär funktion ökar med 7 när \\(x\\) ökar med 1. Dessutom är \\(f(3)=25\\).</p><p>Bestäm funktionen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Ökningen ger</p><div class=\"facit-matte\">\\[k=7\\].</div></div></li><li><p>Skriv \\(f(x)=7x+m\\) och använd \\(f(3)=25\\):</p><div class=\"facit-matte\">\\[25=7\\cdot3+m\\Rightarrow m=4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(x)=7x+4\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)\\) ökar med 7 när \\(x\\) ökar med 1</p><div class=\"facit-matte\">\\[k=7\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f(3)=25\\) i \\(f(x)=7x+m\\)</p><div class=\"facit-matte\">\\[25=7\\cdot3+m\\]</div><div class=\"facit-matte\">\\[25=21+m\\]</div><div class=\"facit-matte\">\\[m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=7x+4\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -48814,10 +48820,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>”Ökar med 7 när x ökar med 1” bestämmer lutningen. Använd sedan \\(f(3)=25\\) för att hitta startvärdet.</p>",
+    "ledtrad": "<p>”Ökar med 7 när \\(x\\) ökar med 1” bestämmer lutningen. Använd sedan \\(f(3)=25\\) för att hitta startvärdet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.56",
@@ -49454,8 +49461,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Tabellen visar ett linjärt samband.</p><table class='data'><tr><th>x</th><th>0</th><th>2</th><th>4</th></tr><tr><th>y</th><td>1</td><td>7</td><td>13</td></tr></table><p>Skriv sambandet som ett funktionsuttryck.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ökningen är 6 när \\(x\\) ökar med 2, alltså \\(k=3\\).</p></li><li><p>Vid \\(x=0\\) är \\(y=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(x)=3x+1\\)</strong></p></div>",
+    "t": "<p>Tabellen visar ett linjärt samband.</p><table class='data'><tr><th>\\(x\\)</th><th>0</th><th>2</th><th>4</th></tr><tr><th>\\(y\\)</th><td>1</td><td>7</td><td>13</td></tr></table><p>Skriv sambandet som ett funktionsuttryck.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) ökar med 6 varje gång \\(x\\) ökar med 2</p><div class=\"facit-matte\">\\[k=\\dfrac62=3\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=0\\) är \\(y=1\\)</p><div class=\"facit-matte\">\\[m=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=3x+1\\)</p></div>",
     "familj": "Linjär funktion från tabell",
     "geogebra": false,
     "miniräknare": true,
@@ -49466,13 +49473,14 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>När x ökar från 0 till 2 ökar y från 1 till 7. Vad blir förändringen per x-enhet?</p>",
+    "ledtrad": "<p>När \\(x\\) ökar från 0 till 2 ökar \\(y\\) från 1 till 7. Vad blir förändringen per \\(x\\)-enhet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Växla mellan tabell och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.67",
@@ -49533,8 +49541,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Tabellen visar en linjär funktion.</p><table class=\"data\"><tr><th>x</th><td>−3</td><td>0</td><td>5</td></tr><tr><th>y</th><td>14</td><td>8</td><td>−2</td></tr></table><p>Bestäm funktionsuttrycket och beräkna det \\(x\\) där \\(y=20\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=(-2-8)/(5-0)=-2\\],</div></li><li><div class=\"facit-matte\">\\[m=8\\].</div></li><li><div class=\"facit-berakning\"><p>Funktionen är</p><div class=\"facit-matte\">\\[y=-2x+8\\].</div></div></li><li><p>\\(20=-2x+8\\Rightarrow\\)<strong>\\(x=-6\\)</strong>.</p></li></ol></div>",
+    "t": "<p>Tabellen visar en linjär funktion.</p><table class=\"data\"><tr><th>\\(x\\)</th><td>−3</td><td>0</td><td>5</td></tr><tr><th>\\(y\\)</th><td>14</td><td>8</td><td>−2</td></tr></table><p>Bestäm funktionsuttrycket och beräkna det \\(x\\) där \\(y=20\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I kolumnen \\(x=0\\) står \\(y=8\\)</p><div class=\"facit-matte\">\\[m=8\\]</div></li><li><p class=\"facit-rubrik\">Från \\(x=0\\) till \\(x=5\\) minskar \\(y\\) från 8 till \\(-2\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-2-8}{5-0}=\\dfrac{-10}{5}=-2\\]</div><div class=\"facit-matte\">\\[y=-2x+8\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=20\\) och lös ekvationen</p><div class=\"facit-matte\">\\[-2x+8=20\\]</div><div class=\"facit-matte\">\\[-2x=12\\]</div><div class=\"facit-matte\">\\[x=-6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i formeln med \\(x=-6\\)</p><div class=\"facit-matte\">\\[-2\\cdot(-6)+8=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+8\\) och \\(x=-6\\)</p></div>",
     "familj": "Linjär funktion från tabell",
     "geogebra": false,
     "miniräknare": true,
@@ -49563,7 +49571,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan tabell och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.69",
@@ -49620,7 +49629,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>a) Hur många liter rinner ut per minut under de första 4 minuterna?</p><p>b) Skriv två formler för hur många liter y som finns kvar efter x minuter. En ska gälla de första 4 minuterna och en de följande 6 minuterna.</p><p>c) Gör en tabell som visar hur många liter y som finns kvar efter 0, 4 och 10 minuter.</p>",
+    "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>a) Hur många liter rinner ut per minut under de första 4 minuterna?</p><p>b) Skriv två formler för hur många liter \\(y\\) som finns kvar efter \\(x\\) minuter. En ska gälla de första 4 minuterna och en de följande 6 minuterna.</p><p>c) Gör en tabell som visar hur många liter \\(y\\) som finns kvar efter 0, 4 och 10 minuter.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet som har runnit ut</p><div class=\"facit-matte\">\\[600-320=280\\ \\mathrm{liter}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till minuter med den högre takten</p><div class=\"facit-matte\">\\[4+6/2=7\\]</div><div class=\"facit-matte\">\\[280/7=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter per minut.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De första 4 minuterna</p><div class=\"facit-matte\">\\[y=600-40x\\]</div><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">Sedan rinner det ut 20 liter per minut</p><div class=\"facit-matte\">\\[y=440-20(x-4)\\]</div><div class=\"facit-matte\">\\[y=520-20x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=600-40x\\) under de första 4 minuterna och \\(y=520-20x\\) under de följande 6 minuterna.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 4 minuter</p><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">x i minuter och y i liter</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>10</td></tr><tr><th scope=\"row\">y</th><td>600</td><td>440</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 liter, 440 liter och 320 liter.</p></div></div></div></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
@@ -49679,7 +49688,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>De första 4 minuterna rinner det ut 40 liter per minut. Skriv två formler för hur många liter y som finns kvar efter x minuter. En ska gälla de första 4 minuterna och en de följande 6 minuterna.</p>",
+        "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>De första 4 minuterna rinner det ut 40 liter per minut. Skriv två formler för hur många liter \\(y\\) som finns kvar efter \\(x\\) minuter. En ska gälla de första 4 minuterna och en de följande 6 minuterna.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De första 4 minuterna</p><div class=\"facit-matte\">\\[y=600-40x\\]</div><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">Sedan rinner det ut 20 liter per minut</p><div class=\"facit-matte\">\\[y=440-20(x-4)\\]</div><div class=\"facit-matte\">\\[y=520-20x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=600-40x\\) under de första 4 minuterna och \\(y=520-20x\\) under de följande 6 minuterna.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -49694,7 +49703,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>De första 4 minuterna rinner det ut 40 liter per minut. Gör en tabell som visar hur många liter y som finns kvar efter 0, 4 och 10 minuter.</p>",
+        "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>De första 4 minuterna rinner det ut 40 liter per minut. Gör en tabell som visar hur många liter \\(y\\) som finns kvar efter 0, 4 och 10 minuter.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 4 minuter</p><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">x i minuter och y i liter</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>10</td></tr><tr><th scope=\"row\">y</th><td>600</td><td>440</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 liter, 440 liter och 320 liter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -49713,7 +49722,7 @@ window.BANKMA1 = [
       "Växla mellan tabell och formel"
     ],
     "spelIntro": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p>",
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.71",
@@ -52289,7 +52298,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>En linjär funktion går genom punkterna \\((-2,8)\\) och \\((4,-1)\\).</p><p>a) Bestäm funktionen.<br>b) Beräkna \\(f(10)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Riktningskoefficienten är</p></li><li><p>\\[k=\\frac{-1-8}{4-(-2)}=\\frac{-9}{6}=-1{,}5.\\]</p></li><li><p>Sätt in \\((4,-1)\\) i \\(f(x)=-1{,}5x+m\\):</p><div class=\"facit-matte\">\\[-1=-1{,}5\\cdot4+m\\Rightarrow m=5\\].</div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[f(x)=-1{,}5x+5\\].</div></div></li><li><div class=\"facit-matte\">\\[f(10)=-15+5=-10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(x)=-1{,}5x+5\\) och \\(f(10)=-10\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-1-8}{4-(-2)}=\\dfrac{-9}{6}=-1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((4,-1)\\) i \\(f(x)=-1{,}5x+m\\)</p><div class=\"facit-matte\">\\[-1=-1{,}5\\cdot4+m\\]</div><div class=\"facit-matte\">\\[-1=-6+m\\]</div><div class=\"facit-matte\">\\[m=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-1{,}5x+5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\) i \\(f(x)=-1{,}5x+5\\)</p><div class=\"facit-matte\">\\[f(10)=-1{,}5\\cdot10+5\\]</div><div class=\"facit-matte\">\\[f(10)=-15+5=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(10)=-10\\)</p></div></div></div></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -52312,7 +52321,7 @@ window.BANKMA1 = [
       "a) funktion",
       "b) f(10)"
     ],
-    "ledtrad": "<p>Bestäm först funktionen från de två punkterna. Del b är sedan bara en insättning i den färdiga formeln.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur mycket ändras \\(y\\) när \\(x\\) går från \\(-2\\) till 4?</p><p><strong>b)</strong> Byt ut \\(x\\) mot 10 i funktionen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -52321,27 +52330,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En linjär funktion går genom punkterna \\((-2,8)\\) och \\((4,-1)\\).</p><p>Bestäm funktionen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Riktningskoefficienten är</p><div class=\"facit-matte\">\\[k=\\frac{-1-8}{4-(-2)}=-\\frac96=-1{,}5\\].</div></div></li><li><p>Sätt in \\((4,-1)\\): \\(-1=-1{,}5\\cdot4+m\\Rightarrow m=5\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[f(x)=-1{,}5x+5\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-1-8}{4-(-2)}=\\dfrac{-9}{6}=-1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((4,-1)\\) i \\(f(x)=-1{,}5x+m\\)</p><div class=\"facit-matte\">\\[-1=-1{,}5\\cdot4+m\\]</div><div class=\"facit-matte\">\\[-1=-6+m\\]</div><div class=\"facit-matte\">\\[m=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-1{,}5x+5\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Bestäm först funktionen från de två punkterna. Del b är sedan bara en insättning i den färdiga formeln.</p>",
+        "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) går från \\(-2\\) till 4?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En linjär funktion går genom punkterna \\((-2,8)\\) och \\((4,-1)\\).</p><p>Beräkna \\(f(10)\\).</p><p><em>Du kan använda \\(f(x)=-1{,}5x+5\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[f(x)=-1{,}5x+5\\].</div></div></li><li><div class=\"facit-matte\">\\[f(10)=-1{,}5\\cdot10+5=-10\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\) i \\(f(x)=-1{,}5x+5\\)</p><div class=\"facit-matte\">\\[f(10)=-1{,}5\\cdot10+5\\]</div><div class=\"facit-matte\">\\[f(10)=-15+5=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(10)=-10\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Bestäm först funktionen från de två punkterna. Del b är sedan bara en insättning i den färdiga formeln.</p>",
+        "ledtrad": "<p>Byt ut \\(x\\) mot 10 i funktionen.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.127",
@@ -52353,8 +52363,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En linjär modell har startvärdet 120 och ökar med 15 per tidsenhet. Skriv modellen som en funktion \\(f(t)\\), där \\(t\\) är antalet tidsenheter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Startvärdet är 120 och förändringen per tidsenhet är +15.</p></li><li><p>Därför är modellen <strong>\\(f(t)=120+15t\\)</strong>.</p></li></ol></div>",
+    "t": "<p>Ett nytt konto i sociala medier har 120 följare när det startar. Antalet följare ökar med 15 per dag.</p><p>Skriv en funktion \\(f(t)\\) för antalet följare efter \\(t\\) dagar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid start, \\(t=0\\), finns 120 följare</p><p>Det blir konstanttermen i funktionen.</p></li><li><p class=\"facit-rubrik\">Varje dag tillkommer 15 följare</p><p>Efter \\(t\\) dagar har det tillkommit \\(15t\\) följare.</p><div class=\"facit-matte\">\\[f(t)=120+15t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(t)=120+15t\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -52370,10 +52380,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>I en linjär modell står startvärdet som konstantterm och förändringen per tidsenhet som koefficient framför tiden.</p>",
+    "ledtrad": "<p>Hur många följare finns vid \\(t=0\\)? Hur många fler blir de varje dag?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.128",
@@ -52385,8 +52396,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En linjär funktion går genom punkterna \\((p,4)\\) och \\((6,19)\\). Grafen skär y-axeln vid −5.</p><p>Bestäm \\(p\\) och funktionens uttryck.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Skärningen med y-axeln ger</p><div class=\"facit-matte\">\\[m=-5\\].</div></div></li><li><p>Punkten \\((6,19)\\) ger</p></li><li><div class=\"facit-matte\">\\[19=6k-5\\Rightarrow6k=24\\Rightarrow k=4\\].</div></li><li><div class=\"facit-berakning\"><p>Funktionen är alltså</p><div class=\"facit-matte\">\\[f(x)=4x-5\\].</div></div></li><li><p>Punkten \\((p,4)\\) ligger på grafen:</p><div class=\"facit-matte\">\\[4=4p-5\\Rightarrow4p=9\\Rightarrow p=\\frac{9}{4}=2{,}25\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(p=2{,}25\\) och \\(f(x)=4x-5\\).</strong></p></div></div>",
+    "t": "<p>En linjär funktion går genom punkterna \\((p,4)\\) och \\((6,19)\\). Grafen skär \\(y\\)-axeln vid −5.</p><p>Bestäm \\(p\\) och funktionens uttryck.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär \\(y\\)-axeln vid \\(-5\\)</p><div class=\"facit-matte\">\\[m=-5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((6,19)\\) i \\(y=kx-5\\)</p><div class=\"facit-matte\">\\[19=6k-5\\]</div><div class=\"facit-matte\">\\[6k=24\\]</div><div class=\"facit-matte\">\\[k=4\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((p,4)\\) ligger på grafen till \\(f(x)=4x-5\\)</p><div class=\"facit-matte\">\\[4=4p-5\\]</div><div class=\"facit-matte\">\\[4p=9\\]</div><div class=\"facit-matte\">\\[p=\\dfrac94=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=2{,}25\\) och \\(f(x)=4x-5\\)</p></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -52409,13 +52420,14 @@ window.BANKMA1 = [
       "numeriskt",
       "uttryck"
     ],
-    "ledtrad": "<p>Skärningen med y-axeln ger \\(m=-5\\). Använd punkten \\((6,19)\\) för att hitta lutningen och därefter punkten \\((p,4)\\).</p>",
+    "ledtrad": "<p>Vilket värde har \\(m\\)? Använd sedan punkten \\((6,19)\\) för att bestämma \\(k\\), och sist punkten \\((p,4)\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.129",
@@ -52429,7 +52441,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rät linje går genom punkterna \\((0,-2)\\) och \\((4,6)\\). Bestäm linjens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(m=-2\\) eftersom linjen går genom \\((0,-2)\\).</p></li><li><div class=\"facit-berakning\"><p>Vidare är</p><div class=\"facit-matte\">\\[k=(6-(-2))/(4-0)=2\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((0,-2)\\) ligger på \\(y\\)-axeln</p><div class=\"facit-matte\">\\[m=-2\\]</div></li><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{6-(-2)}{4-0}=\\dfrac84=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-2\\)</p></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -52446,7 +52458,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.130",
@@ -52459,7 +52472,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>En linjär funktion går genom punkterna \\((-3,7)\\) och \\((5,-1)\\).</p>\n<p>a) Bestäm funktionen.<br>b) Bestäm linjens nollställe.<br>c) Bestäm skärningspunkten med linjen \\(y=2x-5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[k=(-1-7)/(5-(-3))=-1\\].</div></div></li><li><p>Med \\((-3,7)\\): \\(7=3+m\\Rightarrow m=4\\).</p></li></ol>\n<div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=-x+4\\].</div></li></ol></div></div>\n<div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0=-x+4\\Rightarrow x=4\\].</div></li></ol></div></div>\n<div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(-x+4=2x-5\\Rightarrow3x=9\\Rightarrow x=3\\), och \\(y=1\\).</p></li></ol></div></div>\n<p class=\"facit-svar\"><strong>Svar:</strong> <strong>Funktionen är \\(y=-x+4\\), nollstället 4 och skärningspunkten \\((3,1)\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-1-7}{5-(-3)}=\\dfrac{-8}{8}=-1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((-3,7)\\) i \\(y=-x+m\\)</p><div class=\"facit-matte\">\\[7=-(-3)+m\\]</div><div class=\"facit-matte\">\\[7=3+m\\]</div><div class=\"facit-matte\">\\[m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-x+4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen genom \\((-3,7)\\) och \\((5,-1)\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-8}{8}=-1\\]</div><div class=\"facit-matte\">\\[y=-x+4\\]</div></li><li><p class=\"facit-rubrik\">Nollstället är det \\(x\\) där \\(y=0\\)</p><div class=\"facit-matte\">\\[-x+4=0\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollstället är \\(x=4\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen genom punkterna är \\(y=-x+4\\)</p><p>Den bestäms med \\(k=\\dfrac{-1-7}{5-(-3)}=-1\\) och punkten \\((-3,7)\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y\\)-uttrycken lika</p><div class=\"facit-matte\">\\[-x+4=2x-5\\]</div><div class=\"facit-matte\">\\[9=3x\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=2x-5\\)</p><div class=\"facit-matte\">\\[y=2\\cdot3-5=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,1)\\)</p></div></div></div></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -52490,32 +52503,33 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En linjär funktion går genom punkterna \\((-3,7)\\) och \\((5,-1)\\).</p>\n<div class=\"spel-en-del\">Bestäm funktionen.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Om två punkter är kända kan du använda formelbladets</p><div class=\"facit-matte\">\\[k=\\frac{y_2-y_1}{x_2-x_1}\\].</div></div></li><li><p>Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p></li><li><div class=\"facit-matte\">\\[k=(-1-7)/(5-(-3))=-1\\].</div></li><li><p>Med \\((-3,7)\\): \\(7=3+m\\Rightarrow m=4\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-x+4\\).</p></div></div>",
-        "ledtrad": "<p>Om två punkter är kända kan du använda formelbladets \\(k=\\frac{y_2-y_1}{x_2-x_1}\\). Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-1-7}{5-(-3)}=\\dfrac{-8}{8}=-1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((-3,7)\\) i \\(y=-x+m\\)</p><div class=\"facit-matte\">\\[7=-(-3)+m\\]</div><div class=\"facit-matte\">\\[7=3+m\\]</div><div class=\"facit-matte\">\\[m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-x+4\\)</p></div>",
+        "ledtrad": "<p>Både \\(x\\) och \\(y\\) ändras med 8 mellan punkterna. Vilket tecken får \\(k\\)?</p>",
         "niva": "C"
       },
       {
         "etikett": "b",
         "t": "<p>En linjär funktion går genom punkterna \\((-3,7)\\) och \\((5,-1)\\).</p>\n<div class=\"spel-en-del\">Bestäm linjens nollställe.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Om två punkter är kända kan du använda formelbladets</p><div class=\"facit-matte\">\\[k=\\frac{y_2-y_1}{x_2-x_1}\\].</div></div></li><li><p>Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p></li><li><div class=\"facit-matte\">\\[k=(-1-7)/(5-(-3))=-1\\].</div></li><li><p>Med \\((-3,7)\\): \\(7=3+m\\Rightarrow m=4\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(0=-x+4\\Rightarrow x=4\\).</p></div></div>",
-        "ledtrad": "<p>Om två punkter är kända kan du använda formelbladets \\(k=\\frac{y_2-y_1}{x_2-x_1}\\). Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen genom \\((-3,7)\\) och \\((5,-1)\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-8}{8}=-1\\]</div><div class=\"facit-matte\">\\[y=-x+4\\]</div></li><li><p class=\"facit-rubrik\">Nollstället är det \\(x\\) där \\(y=0\\)</p><div class=\"facit-matte\">\\[-x+4=0\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollstället är \\(x=4\\).</p></div>",
+        "ledtrad": "<p>Nollstället är det \\(x\\) där grafen skär \\(x\\)-axeln.</p>",
         "niva": "C"
       },
       {
         "etikett": "c",
         "t": "<p>En linjär funktion går genom punkterna \\((-3,7)\\) och \\((5,-1)\\).</p>\n<div class=\"spel-en-del\">Bestäm skärningspunkten med linjen \\(y=2x-5\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Om två punkter är kända kan du använda formelbladets</p><div class=\"facit-matte\">\\[k=\\frac{y_2-y_1}{x_2-x_1}\\].</div></div></li><li><p>Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p></li><li><div class=\"facit-matte\">\\[k=(-1-7)/(5-(-3))=-1\\].</div></li><li><p>Med \\((-3,7)\\): \\(7=3+m\\Rightarrow m=4\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x+4=2x-5\\Rightarrow3x=9\\Rightarrow x=3\\), och \\(y=1\\).</p></div><p class=\"facit-svar\"><strong>Funktionen är \\(y=-x+4\\), nollstället 4 och skärningspunkten \\((3,1)\\).</strong></p></div>",
-        "ledtrad": "<p>Om två punkter är kända kan du använda formelbladets \\(k=\\frac{y_2-y_1}{x_2-x_1}\\). Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen genom punkterna är \\(y=-x+4\\)</p><p>Den bestäms med \\(k=\\dfrac{-1-7}{5-(-3)}=-1\\) och punkten \\((-3,7)\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y\\)-uttrycken lika</p><div class=\"facit-matte\">\\[-x+4=2x-5\\]</div><div class=\"facit-matte\">\\[9=3x\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=2x-5\\)</p><div class=\"facit-matte\">\\[y=2\\cdot3-5=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,1)\\)</p></div>",
+        "ledtrad": "<p>I skärningspunkten har linjerna samma \\(y\\). Sätt deras uttryck lika.</p>",
         "niva": "C"
       }
     ],
-    "ledtrad": "<p>Bestäm funktionen först. Nollstället fås genom \\(y=0\\); skärningen med den andra linjen fås genom att sätta linjernas y-uttryck lika.</p>",
+    "ledtrad": "<p><strong>a)</strong> Både \\(x\\) och \\(y\\) ändras med 8 mellan punkterna. Vilket tecken får \\(k\\)?</p><p><strong>b)</strong> Nollstället är det \\(x\\) där grafen skär \\(x\\)-axeln.</p><p><strong>c)</strong> I skärningspunkten har linjerna samma \\(y\\). Sätt deras uttryck lika.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.131",
@@ -52528,7 +52542,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En linjär funktion uppfyller \\(f(0)=-2\\) och \\(f(1)=3\\).</p><p>Bestäm funktionen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Om två punkter är kända kan du använda formelbladets</p><div class=\"facit-matte\">\\[k=\\frac{y_2-y_1}{x_2-x_1}\\].</div></div></li><li><p>Sätt sedan in en av punkterna i \\(y=kx+m\\) för att bestämma \\(m\\).</p></li><li><p>\\(f(0)=-2\\) ger \\(m=-2\\).</p></li><li><p>När x ökar från 0 till 1 ökar funktionsvärdet med \\(3-(-2)=5\\), så \\(k=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(x)=5x-2\\)</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=-2\\) är värdet där grafen skär \\(y\\)-axeln</p><div class=\"facit-matte\">\\[m=-2\\]</div></li><li><p class=\"facit-rubrik\">Från \\(x=0\\) till \\(x=1\\) ökar \\(f(x)\\) från \\(-2\\) till 3</p><div class=\"facit-matte\">\\[k=3-(-2)=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=5x-2\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -52543,10 +52557,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Om du behöver bestämma en linje från två punkter: hitta först riktningskoefficienten som förändring i y delat med förändring i x. Använd sedan en punkt för att bestämma startvärdet.</p>",
+    "ledtrad": "<p>Vad säger \\(f(0)\\) om \\(m\\)? Hur mycket ökar \\(f(x)\\) på ett steg åt höger?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.132",
@@ -52559,8 +52574,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Två företag hyr ut maskiner. Båda tar en fast avgift och ett timpris. Hos företag A kostar 4 timmar 610 kr och 10 timmar 970 kr. Företag B tar 250 kr i fast avgift och 75 kr per timme. För vilka tider x i timmar är A billigare än B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timpriset hos A</p><div class=\"facit-matte\">\\[(970-610)/(10-4)=60\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften hos A</p><div class=\"facit-matte\">\\[610-4\\cdot60=370\\]</div></li><li><p class=\"facit-rubrik\">När är priset hos A lägre?</p><div class=\"facit-matte\">\\[370+60x&lt;250+75x\\]</div><div class=\"facit-matte\">\\[120&lt;15x\\]</div><div class=\"facit-matte\">\\[x&gt;8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är billigare när \\(x&gt;8\\), alltså vid mer än 8 timmar.</p></div>",
+    "t": "<p>Två företag hyr ut maskiner. Båda tar en fast avgift och ett timpris. Hos företag A kostar 4 timmar 610 kr och 10 timmar 970 kr. Företag B tar 250 kr i fast avgift och 75 kr per timme. För vilka tider \\(x\\) i timmar är A billigare än B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timpriset hos A</p><div class=\"facit-matte\">\\[(970-610)/(10-4)=60\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften hos A</p><div class=\"facit-matte\">\\[610-4\\cdot60=370\\]</div></li><li><p class=\"facit-rubrik\">När är priset hos A lägre?</p><div class=\"facit-matte\">\\[370+60x\\lt 250+75x\\]</div><div class=\"facit-matte\">\\[120\\lt 15x\\]</div><div class=\"facit-matte\">\\[x\\gt 8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är billigare när \\(x\\gt 8\\), alltså vid mer än 8 timmar.</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -52580,7 +52595,7 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.133",
@@ -52592,8 +52607,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Tabellen visar en linjär funktion.</p><table class='data'><tr><th>x</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><th>f(x)</th><td>5</td><td>8</td><td>11</td><td>14</td></tr></table><p>Bestäm funktionsuttrycket.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Funktionsvärdet ökar med 3 när x ökar med 1, alltså är</p><div class=\"facit-matte\">\\[k=3\\].</div></div></li><li><p>Sätt in \\((1,5)\\):</p><div class=\"facit-matte\">\\[5=3\\cdot1+m\\Rightarrow m=2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(x)=3x+2\\)</strong></p></div></div>",
+    "t": "<p>Tabellen visar en linjär funktion.</p><table class='data'><tr><th>\\(x\\)</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><th>\\(f(x)\\)</th><td>5</td><td>8</td><td>11</td><td>14</td></tr></table><p>Bestäm funktionsuttrycket.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)\\) ökar med 3 för varje steg i \\(x\\)</p><div class=\"facit-matte\">\\[k=3\\]</div></li><li><p class=\"facit-rubrik\">Gå ett steg bakåt från \\(x=1\\) till \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=5-3=2\\]</div><div class=\"facit-matte\">\\[m=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=3x+2\\)</p></div>",
     "familj": "Linjär funktion från tabell",
     "geogebra": false,
     "miniräknare": true,
@@ -52604,13 +52619,14 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Funktionsvärdet ökar med 3 när x ökar med 1. Använd sedan exempelvis punkten \\((1,5)\\) för att hitta konstanttermen.</p>",
+    "ledtrad": "<p>Tabellen börjar vid \\(x=1\\). Vilket värde skulle stå vid \\(x=0\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Läsa och använda funktioner från tabell"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.134",
@@ -52622,10 +52638,10 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En linjär funktion \\(f\\) uppfyller</p><p>\\[f(0)=2,\\qquad f(a)=a+2,\\qquad f(a+2)=3a+2.\\]</p><p>Bestäm alla möjliga värden på \\(a\\) och alla motsvarande funktionsuttryck.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Eftersom \\(f(0)=2\\) kan funktionen skrivas \\(f(x)=kx+2\\).</p></li><li><p>Mellan x-värdena \\(a\\) och \\(a+2\\) är ökningen i funktionsvärde</p></li><li><div class=\"facit-matte\">\\[(3a+2)-(a+2)=2a\\].</div></li><li><p>Därför är riktningskoefficienten \\(k=2a/2=a\\), så \\(f(x)=ax+2\\).</p></li><li><p>Villkoret \\(f(a)=a+2\\) ger</p></li><li><div class=\"facit-matte\">\\[a^2+2=a+2\\Rightarrow a^2-a=0\\Rightarrow a(a-1)=0\\].</div></li><li><p>Alltså är \\(a=0\\) eller \\(a=1\\).</p></li><li><p>Kontroll:</p></li><li><p>Om \\(a=0\\) fås \\(f(x)=2\\), och samtliga tre villkor gäller.<br>Om \\(a=1\\) fås \\(f(x)=x+2\\), och samtliga tre villkor gäller.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(a=0\\) ger \\(f(x)=2\\), och \\(a=1\\) ger \\(f(x)=x+2\\).</strong></p></div>",
+    "t": "<p>En linjär funktion \\(f\\) uppfyller \\(f(0)=2\\), \\(f(a)=a+2\\) och \\(f(a+2)=3a+2\\).</p><p>Bestäm alla möjliga värden på \\(a\\) och alla motsvarande funktionsuttryck.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=2\\) ger konstanttermen 2</p><div class=\"facit-matte\">\\[f(x)=kx+2\\]</div></li><li><p class=\"facit-rubrik\">Från \\(x=a\\) till \\(x=a+2\\) ökar \\(f(x)\\) med \\(2a\\)</p><div class=\"facit-matte\">\\[(3a+2)-(a+2)=2a\\]</div><div class=\"facit-matte\">\\[k=\\dfrac{2a}{2}=a\\]</div><div class=\"facit-matte\">\\[f(x)=ax+2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(a)=a+2\\)</p><div class=\"facit-matte\">\\[a\\cdot a+2=a+2\\]</div><div class=\"facit-matte\">\\[a^2-a=0\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(a^2-a=0\\) grafiskt</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Grafen till y = a² − a skär a-axeln där a = 0 och a = 1\" style=\"max-width:100%;height:auto\"><title>Grafen till y = a² − a skär a-axeln där a = 0 och a = 1</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"151.3\" y1=\"260.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"256.7\" y1=\"260.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"362.0\" y1=\"260.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"362.0\" y2=\"260.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"362.0\" y2=\"179.3\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"362.0\" y2=\"98.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"363.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,179.3 363.0,183.4 363.0,175.3\" fill=\"#203746\"/><line x1=\"151.3\" y1=\"260.0\" x2=\"151.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"151.3,8.0 155.4,17.0 147.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"175.3\" x2=\"46.0\" y2=\"183.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"151.3\" y1=\"175.3\" x2=\"151.3\" y2=\"183.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"256.7\" y1=\"175.3\" x2=\"256.7\" y2=\"183.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"362.0\" y1=\"175.3\" x2=\"362.0\" y2=\"183.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"147.3\" y1=\"260.0\" x2=\"155.3\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"147.3\" y1=\"179.3\" x2=\"155.3\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"98.7\" x2=\"155.3\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"147.3\" y1=\"18.0\" x2=\"155.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"370.0\" y=\"170.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">a</text><text x=\"160.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,18.0 47.3,21.0 48.6,24.0 49.9,27.0 51.3,29.9 52.6,32.8 53.9,35.7 55.2,38.6 56.5,41.4 57.9,44.2 59.2,47.0 60.5,49.7 61.8,52.5 63.1,55.2 64.4,57.9 65.8,60.5 67.1,63.2 68.4,65.8 69.7,68.4 71.0,70.9 72.3,73.5 73.6,76.0 75.0,78.4 76.3,80.9 77.6,83.3 78.9,85.7 80.2,88.1 81.6,90.5 82.9,92.8 84.2,95.1 85.5,97.4 86.8,99.7 88.1,101.9 89.4,104.1 90.8,106.3 92.1,108.4 93.4,110.6 94.7,112.7 96.0,114.7 97.3,116.8 98.7,118.8 100.0,120.8 101.3,122.8 102.6,124.8 103.9,126.7 105.2,128.6 106.6,130.5 107.9,132.3 109.2,134.2 110.5,136.0 111.8,137.7 113.1,139.5 114.5,141.2 115.8,142.9 117.1,144.6 118.4,146.2 119.7,147.9 121.1,149.5 122.4,151.0 123.7,152.6 125.0,154.1 126.3,155.6 127.6,157.1 128.9,158.5 130.3,160.0 131.6,161.4 132.9,162.7 134.2,164.1 135.5,165.4 136.9,166.7 138.2,168.0 139.5,169.2 140.8,170.5 142.1,171.7 143.4,172.8 144.8,174.0 146.1,175.1 147.4,176.2 148.7,177.3 150.0,178.3 151.3,179.3 152.6,180.3 154.0,181.3 155.3,182.2 156.6,183.2 157.9,184.1 159.2,184.9 160.6,185.8 161.9,186.6 163.2,187.4 164.5,188.2 165.8,188.9 167.1,189.6 168.4,190.3 169.8,191.0 171.1,191.6 172.4,192.2 173.7,192.8 175.0,193.4 176.4,193.9 177.7,194.5 179.0,194.9 180.3,195.4 181.6,195.9 182.9,196.3 184.2,196.7 185.6,197.0 186.9,197.4 188.2,197.7 189.5,198.0 190.8,198.2 192.1,198.5 193.5,198.7 194.8,198.9 196.1,199.0 197.4,199.2 198.7,199.3 200.0,199.4 201.4,199.4 202.7,199.5 204.0,199.5 205.3,199.5 206.6,199.4 208.0,199.4 209.3,199.3 210.6,199.2 211.9,199.0 213.2,198.9 214.5,198.7 215.8,198.5 217.2,198.2 218.5,198.0 219.8,197.7 221.1,197.4 222.4,197.0 223.8,196.7 225.1,196.3 226.4,195.9 227.7,195.4 229.0,194.9 230.3,194.5 231.7,193.9 233.0,193.4 234.3,192.8 235.6,192.2 236.9,191.6 238.2,191.0 239.5,190.3 240.9,189.6 242.2,188.9 243.5,188.2 244.8,187.4 246.1,186.6 247.5,185.8 248.8,184.9 250.1,184.1 251.4,183.2 252.7,182.2 254.0,181.3 255.3,180.3 256.7,179.3 258.0,178.3 259.3,177.3 260.6,176.2 261.9,175.1 263.2,174.0 264.6,172.8 265.9,171.7 267.2,170.5 268.5,169.2 269.8,168.0 271.1,166.7 272.5,165.4 273.8,164.1 275.1,162.7 276.4,161.4 277.7,160.0 279.0,158.5 280.4,157.1 281.7,155.6 283.0,154.1 284.3,152.6 285.6,151.0 287.0,149.5 288.3,147.9 289.6,146.2 290.9,144.6 292.2,142.9 293.5,141.2 294.9,139.5 296.2,137.7 297.5,136.0 298.8,134.2 300.1,132.3 301.4,130.5 302.8,128.6 304.1,126.7 305.4,124.8 306.7,122.8 308.0,120.8 309.3,118.8 310.7,116.8 312.0,114.7 313.3,112.7 314.6,110.6 315.9,108.4 317.2,106.3 318.5,104.1 319.9,101.9 321.2,99.7 322.5,97.4 323.8,95.1 325.1,92.8 326.5,90.5 327.8,88.1 329.1,85.7 330.4,83.3 331.7,80.9 333.0,78.4 334.3,76.0 335.7,73.5 337.0,70.9 338.3,68.4 339.6,65.8 340.9,63.2 342.2,60.5 343.6,57.9 344.9,55.2 346.2,52.5 347.5,49.7 348.8,47.0 350.2,44.2 351.5,41.4 352.8,38.6 354.1,35.7 355.4,32.8 356.7,29.9 358.0,27.0 359.4,24.0 360.7,21.0 362.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"151.3\" cy=\"179.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"143.3\" y=\"215.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 0)</text><circle cx=\"256.7\" cy=\"179.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"264.7\" y=\"215.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 0)</text></svg></span></span><p>Grafen till \\(y=a^2-a\\) skär den vågräta axeln där \\(a=0\\) och \\(a=1\\).</p></li><li><p class=\"facit-rubrik\">Alternativ: bryt ut \\(a\\)</p><div class=\"facit-matte\">\\[a(a-1)=0\\]</div><p>En produkt är 0 när en faktor är 0, så \\(a=0\\) eller \\(a=1\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera båda värdena i alla tre villkoren</p><p>\\(a=0\\): \\(f(x)=2\\) ger \\(f(0)=2\\) och \\(f(2)=2\\), som villkoren kräver.</p><p>\\(a=1\\): \\(f(x)=x+2\\) ger \\(f(0)=2\\), \\(f(1)=3\\) och \\(f(3)=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=0\\) ger \\(f(x)=2\\), och \\(a=1\\) ger \\(f(x)=x+2\\).</p></div>",
     "familj": "Linjär funktion från villkor",
-    "geogebra": false,
+    "geogebra": true,
     "miniräknare": true,
     "svarstyp": "uttryck",
     "rättSvar": null,
@@ -52643,7 +52659,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
-    "manuellKomplettering": true
+    "manuellKomplettering": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.135",
@@ -52656,7 +52673,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Temperaturen i en kylbox antas minska linjärt. Vid start är den 22 °C och efter 4 timmar är den 14 °C.</p><p>Bestäm en funktion \\(T(t)\\), där \\(t\\) är antal timmar efter start.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Startvärdet är 22.</p></li><li><p>Förändringen under 4 timmar är \\(14-22=-8\\) grader, så</p></li><li><div class=\"facit-matte\">\\[k=\\frac{-8}{4}=-2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(T(t)=22-2t\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid start, \\(t=0\\), är temperaturen 22 °C</p><div class=\"facit-matte\">\\[m=22\\]</div></li><li><p class=\"facit-rubrik\">Temperaturen sjunker 8 grader på 4 timmar</p><div class=\"facit-matte\">\\[k=\\dfrac{14-22}{4-0}=\\dfrac{-8}{4}=-2\\]</div><p>Temperaturen sjunker alltså 2 grader per timme.</p></li><li><p class=\"facit-rubrik\">Skriv \\(T(t)\\) med starttemperaturen först</p><div class=\"facit-matte\">\\[T(t)=22-2t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T(t)=22-2t\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -52675,7 +52692,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Starttemperaturen ger konstanttermen. Beräkna temperaturförändringen per timme från 22 °C till 14 °C på fyra timmar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.136",
@@ -53869,7 +53887,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En behållare innehåller 84 liter efter 3 minuter och 60 liter efter 7 minuter. Antag att volymen förändras linjärt.</p><p>a) Bestäm en modell \\(V(t)\\).<br>b) Vad betyder riktningskoefficienten?<br>c) När är behållaren tom enligt modellen? I vilket tidsintervall är det då rimligt att använda modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringen är \\(60-84=-24\\) liter på \\(7-3=4\\) minuter, så \\(k=-24/4=-6\\).</p></li><li><p>Eftersom \\(84=-6\\cdot3+m\\) fås \\(m=102\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(V(t)=102-6t\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Riktningskoefficienten \\(-6\\) betyder att vattenmängden minskar med 6 liter per minut.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0=102-6t\\Rightarrow t=17\\].</div></li><li><p>Om modellen beskriver tömningen från start tills behållaren är tom är det rimliga intervallet <strong>\\(0\\le t\\le17\\)</strong>.</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen minskar 24 liter på 4 minuter</p><div class=\"facit-matte\">\\[k=\\dfrac{60-84}{7-3}=\\dfrac{-24}{4}=-6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((3,84)\\) i \\(V(t)=-6t+m\\)</p><div class=\"facit-matte\">\\[84=-6\\cdot3+m\\]</div><div class=\"facit-matte\">\\[84=-18+m\\]</div><div class=\"facit-matte\">\\[m=102\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=102-6t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten är förändringen per minut</p><div class=\"facit-matte\">\\[k=\\dfrac{60-84}{7-3}=-6\\]</div><p>Talet är negativt, så volymen minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen minskar med 6 liter per minut.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behållaren är tom när \\(V(t)=0\\)</p><div class=\"facit-matte\">\\[102-6t=0\\]</div><div class=\"facit-matte\">\\[6t=102\\]</div><div class=\"facit-matte\">\\[t=17\\]</div></li><li><p class=\"facit-rubrik\">Modellen gäller från start tills behållaren är tom</p><p>Efter \\(t=17\\) skulle volymen bli negativ.</p><div class=\"facit-matte\">\\[0\\le t\\le17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 17 minuter. Modellen är rimlig för \\(0\\le t\\le17\\).</p></div></div></div></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -53917,7 +53935,7 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Använd de två mätpunkterna för att bestämma förändringen i liter per minut. När modellen är klar, lös \\(V(t)=0\\) och fundera på när en vattenmängd kan vara fysisk.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många liter försvinner mellan minut 3 och minut 7?</p><p><strong>b)</strong> Vilken enhet får \\(k\\) när volymen mäts i liter och tiden i minuter?</p><p><strong>c)</strong> Lös \\(V(t)=0\\). Kan volymen bli negativ?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -53926,36 +53944,40 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En behållare innehåller 84 liter efter 3 minuter och 60 liter efter 7 minuter. Antag att volymen förändras linjärt.</p><p>Bestäm en modell \\(V(t)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(V(t)=102-6t\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen minskar 24 liter på 4 minuter</p><div class=\"facit-matte\">\\[k=\\dfrac{60-84}{7-3}=\\dfrac{-24}{4}=-6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((3,84)\\) i \\(V(t)=-6t+m\\)</p><div class=\"facit-matte\">\\[84=-6\\cdot3+m\\]</div><div class=\"facit-matte\">\\[84=-18+m\\]</div><div class=\"facit-matte\">\\[m=102\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=102-6t\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Använd de två mätpunkterna för att bestämma förändringen i liter per minut. När modellen är klar, lös \\(V(t)=0\\) och fundera på när en vattenmängd kan vara fysisk.</p>",
+        "ledtrad": "<p>Hur många liter försvinner mellan minut 3 och minut 7?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En behållare innehåller 84 liter efter 3 minuter och 60 liter efter 7 minuter. Antag att volymen förändras linjärt.</p><p>Vad betyder riktningskoefficienten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Riktningskoefficienten \\(-6\\) betyder att vattenmängden minskar med 6 liter per minut.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten är förändringen per minut</p><div class=\"facit-matte\">\\[k=\\dfrac{60-84}{7-3}=-6\\]</div><p>Talet är negativt, så volymen minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen minskar med 6 liter per minut.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Använd de två mätpunkterna för att bestämma förändringen i liter per minut. När modellen är klar, lös \\(V(t)=0\\) och fundera på när en vattenmängd kan vara fysisk.</p>",
+        "ledtrad": "<p>Vilken enhet får \\(k\\) när volymen mäts i liter och tiden i minuter?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>En behållare innehåller 84 liter efter 3 minuter och 60 liter efter 7 minuter. Antag att volymen förändras linjärt.</p><p>När är behållaren tom enligt modellen? I vilket tidsintervall är det då rimligt att använda modellen?</p><p><em>Du kan använda modellen \\(V(t)=102-6t\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0=102-6t\\Rightarrow t=17\\].</div></li><li><p>Om modellen beskriver tömningen från start tills behållaren är tom är det rimliga intervallet <strong>\\(0\\le t\\le17\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behållaren är tom när \\(V(t)=0\\)</p><div class=\"facit-matte\">\\[102-6t=0\\]</div><div class=\"facit-matte\">\\[6t=102\\]</div><div class=\"facit-matte\">\\[t=17\\]</div></li><li><p class=\"facit-rubrik\">Modellen gäller från start tills behållaren är tom</p><p>Efter \\(t=17\\) skulle volymen bli negativ.</p><div class=\"facit-matte\">\\[0\\le t\\le17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 17 minuter. Modellen är rimlig för \\(0\\le t\\le17\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Använd de två mätpunkterna för att bestämma förändringen i liter per minut. När modellen är klar, lös \\(V(t)=0\\) och fundera på när en vattenmängd kan vara fysisk.</p>",
+        "ledtrad": "<p>Lös \\(V(t)=0\\). Kan volymen bli negativ?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Tid till tom behållare", "Tidsintervall"]
+        "svarEtiketter": [
+          "Tid till tom behållare",
+          "Tidsintervall"
+        ]
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.167",
@@ -53968,7 +53990,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En linjär funktion går genom \\((0,-4)\\) och \\((5,6)\\). Bestäm funktionen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skärningen med y-axeln</p><div class=\"facit-matte\">\\[m=-4\\]</div></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{6-(-4)}{5-0}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((0,-4)\\) ger skärningen med \\(y\\)-axeln</p><div class=\"facit-matte\">\\[m=-4\\]</div></li><li><p class=\"facit-rubrik\">Från \\((0,-4)\\) till \\((5,6)\\) ökar \\(y\\) med 10: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{6-(-4)}{5-0}=\\dfrac{10}{5}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-4\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -53983,10 +54005,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Punkten \\((0,-4)\\) ger startvärdet. Från x=0 till x=5 ökar funktionsvärdet med 10.</p>",
+    "ledtrad": "<p>Punkten \\((0,-4)\\) ger startvärdet. Från \\(x=0\\) till \\(x=5\\) ökar funktionsvärdet med 10.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.168",
@@ -53998,8 +54021,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En linjär funktion \\(f\\) uppfyller</p><p>\\[f(0)=a,\\qquad f(a)=0,\\qquad f(2)=2.\\]</p><p>Bestäm alla möjliga värden på \\(a\\) och alla motsvarande funktionsuttryck. Var noga med fallet \\(a=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fall 1: \\(a=0\\).</strong> Då är \\(f(0)=0\\).</p></li><li><p>Tillsammans med \\(f(2)=2\\) bestämmer punkterna \\((0,0)\\) och \\((2,2)\\) funktionen \\(f(x)=x\\).</p></li><li><p>Villkoret \\(f(a)=f(0)=0\\) är uppfyllt.</p></li><li><p><strong>Fall 2: \\(a\\ne0\\).</strong> Punkten \\((0,a)\\) och punkten \\((a,0)\\) ligger på grafen.</p></li><li><p>Riktningskoefficienten blir</p></li><li><p>\\[k=\\frac{0-a}{a-0}=-1.\\]</p></li><li><div class=\"facit-berakning\"><p>Alltså är</p><div class=\"facit-matte\">\\[f(x)=-x+a\\].</div></div></li><li><p>Villkoret \\(f(2)=2\\) ger</p></li><li><div class=\"facit-matte\">\\[-2+a=2\\Rightarrow a=4\\].</div></li><li><p>Då är \\(f(x)=-x+4\\), och \\(f(4)=0\\) stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>De två möjligheterna är \\(a=0,\\quad f(x)=x\\) och \\(a=4,\\quad f(x)=-x+4\\).</strong></p></div></div>",
+    "t": "<p>En linjär funktion \\(f\\) uppfyller \\(f(0)=a\\), \\(f(a)=0\\) och \\(f(2)=2\\).</p><p>Bestäm alla möjliga värden på \\(a\\) och alla motsvarande funktionsuttryck. Var noga med fallet \\(a=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fallet \\(a=0\\): då är \\(f(0)=0\\)</p><p>Grafen går genom \\((0,0)\\) och \\((2,2)\\).</p><div class=\"facit-matte\">\\[k=\\dfrac{2-0}{2-0}=1\\]</div><div class=\"facit-matte\">\\[f(x)=x\\]</div><p>Villkoret \\(f(a)=0\\) blir \\(f(0)=0\\), som stämmer.</p></li><li><p class=\"facit-rubrik\">Fallet \\(a\\ne0\\): punkterna \\((0,a)\\) och \\((a,0)\\) ger \\(k\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{0-a}{a-0}=-1\\]</div><div class=\"facit-matte\">\\[f(x)=-x+a\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(2)=2\\)</p><div class=\"facit-matte\">\\[-2+a=2\\]</div><div class=\"facit-matte\">\\[a=4\\]</div><div class=\"facit-matte\">\\[f(x)=-x+4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av \\(a=4\\)</p><p>\\(f(0)=4\\), \\(f(4)=0\\) och \\(f(2)=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=0\\) med \\(f(x)=x\\), och \\(a=4\\) med \\(f(x)=-x+4\\).</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -54019,7 +54042,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
-    "manuellKomplettering": true
+    "manuellKomplettering": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.169",
@@ -54032,7 +54056,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En linjär funktion uppfyller \\(f(-2)=7\\) och \\(f(3)=-3\\).</p><p>a) Bestäm funktionen.<br>b) Bestäm \\(x\\) så att \\(f(x)=11\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Riktningskoefficienten är</p></li><li><p>\\[k=\\frac{-3-7}{3-(-2)}=\\frac{-10}{5}=-2.\\]</p></li><li><p>Sätt in \\((-2,7)\\):</p><div class=\"facit-matte\">\\[7=-2\\cdot(-2)+m\\Rightarrow m=3\\].</div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[f(x)=-2x+3\\].</div></div></li><li><div class=\"facit-matte\">\\[-2x+3=11\\Rightarrow-2x=8\\Rightarrow x=-4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(f(x)=-2x+3\\) och \\(x=-4\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-3-7}{3-(-2)}=\\dfrac{-10}{5}=-2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f(-2)=7\\) i \\(f(x)=-2x+m\\)</p><div class=\"facit-matte\">\\[7=-2\\cdot(-2)+m\\]</div><div class=\"facit-matte\">\\[7=4+m\\]</div><div class=\"facit-matte\">\\[m=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2x+3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(-2x+3\\) lika med 11</p><div class=\"facit-matte\">\\[-2x+3=11\\]</div><div class=\"facit-matte\">\\[-2x=8\\]</div><div class=\"facit-matte\">\\[x=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-4\\)</p><div class=\"facit-matte\">\\[-2\\cdot(-4)+3=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\)</p></div></div></div></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -54059,7 +54083,7 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Bestäm först linjen genom punkterna \\((-2,7)\\) och \\((3,-3)\\). Lös sedan ekvationen \\(f(x)=11\\).</p>",
+    "ledtrad": "<p><strong>a)</strong> Se villkoren som punkterna \\((-2,7)\\) och \\((3,-3)\\).</p><p><strong>b)</strong> Vilket \\(x\\) ger värdet 11? Ställ upp en ekvation.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -54068,24 +54092,25 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En linjär funktion uppfyller \\(f(-2)=7\\) och \\(f(3)=-3\\).</p><p>Bestäm funktionen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\frac{-3-7}{3-(-2)}=-2\\].</div></li><li><p>Sätt in \\((-2,7)\\): \\(7=-2(-2)+m\\Rightarrow m=3\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[f(x)=-2x+3\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-3-7}{3-(-2)}=\\dfrac{-10}{5}=-2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f(-2)=7\\) i \\(f(x)=-2x+m\\)</p><div class=\"facit-matte\">\\[7=-2\\cdot(-2)+m\\]</div><div class=\"facit-matte\">\\[7=4+m\\]</div><div class=\"facit-matte\">\\[m=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2x+3\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Bestäm först linjen genom punkterna \\((-2,7)\\) och \\((3,-3)\\). Lös sedan ekvationen \\(f(x)=11\\).</p>",
+        "ledtrad": "<p>Se villkoren som punkterna \\((-2,7)\\) och \\((3,-3)\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En linjär funktion uppfyller \\(f(-2)=7\\) och \\(f(3)=-3\\).</p><p>Bestäm \\(x\\) så att \\(f(x)=11\\).</p><p><em>Du kan använda \\(f(x)=-2x+3\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[f(x)=-2x+3\\].</div></div></li><li><div class=\"facit-matte\">\\[-2x+3=11\\Rightarrow -2x=8\\Rightarrow x=-4\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(-2x+3\\) lika med 11</p><div class=\"facit-matte\">\\[-2x+3=11\\]</div><div class=\"facit-matte\">\\[-2x=8\\]</div><div class=\"facit-matte\">\\[x=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-4\\)</p><div class=\"facit-matte\">\\[-2\\cdot(-4)+3=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Bestäm först linjen genom punkterna \\((-2,7)\\) och \\((3,-3)\\). Lös sedan ekvationen \\(f(x)=11\\).</p>",
+        "ledtrad": "<p>Vilket \\(x\\) ger värdet 11? Ställ upp en ekvation.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.170",
@@ -54097,8 +54122,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En taxiresa kostar 45 kr i startavgift. En resa på 5 km kostar totalt 125 kr. Antag att priset är en linjär funktion av sträckan.</p><p>Bestäm kostnadsfunktionen \\(K(x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Startavgiften ger</p><div class=\"facit-matte\">\\[m=45\\].</div></div></li><li><p>Kilometerpriset bestäms av</p></li><li><div class=\"facit-matte\">\\[125=5k+45\\Rightarrow5k=80\\Rightarrow k=16\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(K(x)=16x+45\\)</strong></p></div></div>",
+    "t": "<p>En taxiresa kostar 45 kr i startavgift. En resa på 5 km kostar totalt 125 kr. Antag att priset är en linjär funktion av sträckan.</p><p>Bestäm kostnadsfunktionen \\(K(x)\\), där \\(x\\) är sträckan i kilometer.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften är priset för 0 km</p><div class=\"facit-matte\">\\[m=45\\]</div></li><li><p class=\"facit-rubrik\">Resten av priset gäller de 5 kilometerna</p><div class=\"facit-matte\">\\[125-45=80\\]</div><div class=\"facit-matte\">\\[k=\\dfrac{80}{5}=16\\]</div></li><li><p class=\"facit-rubrik\">Kilometerpris och startavgift ger \\(K(x)\\)</p><div class=\"facit-matte\">\\[K(x)=16x+45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(x)=16x+45\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -54116,7 +54141,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Startavgiften är värdet vid \\(x=0\\). Skillnaden mellan totalpriset vid 5 km och startavgiften fördelas över 5 km.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.171",
@@ -54129,7 +54155,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>För en linjär funktion \\(f(x)=kx+m\\) gäller</p><p>\\(f(a)=7\\), \\(f(a+3)=1\\) och \\(f(0)=13\\).</p><p>Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> \\(f(0)=13\\) ger \\(m=13\\).</p></li><li><div class=\"facit-berakning\"><p>På tre steg i x-led minskar funktionsvärdet med 6, alltså</p><div class=\"facit-matte\">\\[k=-2\\].</div></div></li><li><div class=\"facit-matte\">\\[-2a+13=7\\Rightarrow a=3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(a=3\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=13\\) ger konstanttermen</p><div class=\"facit-matte\">\\[m=13\\]</div></li><li><p class=\"facit-rubrik\">När \\(x\\) ökar med 3 minskar \\(f(x)\\) från 7 till 1</p><div class=\"facit-matte\">\\[k=\\dfrac{1-7}{(a+3)-a}=\\dfrac{-6}{3}=-2\\]</div><div class=\"facit-matte\">\\[f(x)=-2x+13\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(a)=7\\)</p><div class=\"facit-matte\">\\[-2a+13=7\\]</div><div class=\"facit-matte\">\\[-2a=-6\\]</div><div class=\"facit-matte\">\\[a=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(f(3)=7\\) och \\(f(6)=1\\)</p><div class=\"facit-matte\">\\[-2\\cdot6+13=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -54144,10 +54170,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Skillnaden \\(f(a+3)-f(a)\\) bestämmer lutningen eftersom x ökar med 3. Använd sedan \\(f(0)=13\\) och \\(f(a)=7\\).</p>",
+    "ledtrad": "<p>Skillnaden \\(f(a+3)-f(a)\\) bestämmer lutningen eftersom \\(x\\) ökar med 3. Använd sedan \\(f(0)=13\\) och \\(f(a)=7\\).</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.172",
@@ -54161,7 +54188,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm ekvationen för linjen genom punkterna \\((1,7)\\) och \\((6,22)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=(22-7)/(6-1)=3\\].</div></li><li><p>Med punkten \\((1,7)\\): \\(7=3\\cdot1+m\\), alltså \\(m=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{22-7}{6-1}=\\dfrac{15}{5}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((1,7)\\) i \\(y=3x+m\\)</p><div class=\"facit-matte\">\\[7=3\\cdot1+m\\]</div><div class=\"facit-matte\">\\[m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+4\\)</p></div>",
     "familj": "Linjär funktion från två punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -54172,13 +54199,14 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Börja med \\(k=(22-7)/(6-1)\\). Sätt därefter in någon av punkterna i \\(y=kx+m\\).</p>",
+    "ledtrad": "<p>Hur mycket ökar \\(y\\) från den första punkten till den andra? Dela med ökningen i \\(x\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjär funktion från två punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.173",
@@ -54190,8 +54218,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En planta är 18 cm hög efter 4 dagar och 33 cm efter 14 dagar. Antag linjär tillväxt. Bestäm \\(h(x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mätningarna ger punkterna \\((4,18)\\) och \\((14,33)\\).</p></li><li><div class=\"facit-matte\">\\[k=\\frac{33-18}{14-4}=\\frac{15}{10}=1{,}5\\].</div></li><li><div class=\"facit-matte\">\\[18=1{,}5\\cdot4+m=6+m\\Rightarrow m=12\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(h(x)=1{,}5x+12\\)</strong></p></div></div>",
+    "t": "<p>En planta är 18 cm hög efter 4 dagar och 33 cm efter 14 dagar. Antag att den växer linjärt.</p><p>Bestäm en funktion \\(h(x)\\) för plantans höjd i cm efter \\(x\\) dagar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mätningarna som punkter \\((x,h)\\)</p><p>\\((4,18)\\) och \\((14,33)\\)</p></li><li><p class=\"facit-rubrik\">Plantan växer 15 cm på 10 dagar</p><div class=\"facit-matte\">\\[k=\\dfrac{33-18}{14-4}=\\dfrac{15}{10}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((4,18)\\) i \\(h(x)=1{,}5x+m\\)</p><div class=\"facit-matte\">\\[18=1{,}5\\cdot4+m\\]</div><div class=\"facit-matte\">\\[18=6+m\\]</div><div class=\"facit-matte\">\\[m=12\\]</div><p>Plantan var alltså 12 cm hög när \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h(x)=1{,}5x+12\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -54209,7 +54237,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Se mätningarna som två punkter \\((4,18)\\) och \\((14,33)\\). Bestäm lutningen och därefter startvärdet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.174",
@@ -54221,10 +54250,10 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En linjär funktion \\(f\\) uppfyller</p><p>\\[f(0)=1,\\qquad f(p)=p+1,\\qquad f(p+2)=3p+5.\\]</p><p>Bestäm alla möjliga värden på \\(p\\) och alla motsvarande funktionsuttryck.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Eftersom \\(f(0)=1\\) kan funktionen skrivas \\(f(x)=kx+1\\).</p></li><li><p>Mellan x-värdena \\(p\\) och \\(p+2\\) är förändringen i funktionsvärde</p></li><li><div class=\"facit-matte\">\\[(3p+5)-(p+1)=2p+4\\].</div></li><li><p>Därför är</p></li><li><p>\\[k=\\frac{2p+4}{2}=p+2.\\]</p></li><li><p>Villkoret \\(f(p)=p+1\\) ger</p></li><li><div class=\"facit-matte\">\\[(p+2)p+1=p+1\\Rightarrow p^2+p=0\\Rightarrow p(p+1)=0\\].</div></li><li><p>Alltså är \\(p=0\\) eller \\(p=-1\\).</p></li><li><p>Om \\(p=0\\) blir \\(k=2\\), så \\(f(x)=2x+1\\).<br>Om \\(p=-1\\) blir \\(k=1\\), så \\(f(x)=x+1\\).</p></li><li><p>Båda funktionerna uppfyller samtliga villkor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(p=0\\) ger \\(f(x)=2x+1\\), och \\(p=-1\\) ger \\(f(x)=x+1\\).</strong></p></div>",
+    "t": "<p>En linjär funktion \\(f\\) uppfyller \\(f(0)=1\\), \\(f(p)=p+1\\) och \\(f(p+2)=3p+5\\).</p><p>Bestäm alla möjliga värden på \\(p\\) och alla motsvarande funktionsuttryck.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=1\\) ger konstanttermen 1</p><div class=\"facit-matte\">\\[f(x)=kx+1\\]</div></li><li><p class=\"facit-rubrik\">Från \\(x=p\\) till \\(x=p+2\\) ökar \\(f(x)\\) med \\(2p+4\\)</p><div class=\"facit-matte\">\\[(3p+5)-(p+1)=2p+4\\]</div><div class=\"facit-matte\">\\[k=\\dfrac{2p+4}{2}=p+2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in villkoret \\(f(p)=p+1\\)</p><div class=\"facit-matte\">\\[(p+2)\\cdot p+1=p+1\\]</div><div class=\"facit-matte\">\\[p^2+2p=p\\]</div><div class=\"facit-matte\">\\[p^2+p=0\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(p^2+p=0\\) grafiskt</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Grafen till y = p² + p skär p-axeln där p = −1 och p = 0\" style=\"max-width:100%;height:auto\"><title>Grafen till y = p² + p skär p-axeln där p = −1 och p = 0</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"151.3\" y1=\"260.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"256.7\" y1=\"260.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"362.0\" y1=\"260.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"362.0\" y2=\"260.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"362.0\" y2=\"179.3\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"98.7\" x2=\"362.0\" y2=\"98.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"179.3\" x2=\"363.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,179.3 363.0,183.4 363.0,175.3\" fill=\"#203746\"/><line x1=\"256.7\" y1=\"260.0\" x2=\"256.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"256.7,8.0 260.7,17.0 252.6,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"175.3\" x2=\"46.0\" y2=\"183.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"151.3\" y1=\"175.3\" x2=\"151.3\" y2=\"183.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"256.7\" y1=\"175.3\" x2=\"256.7\" y2=\"183.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"362.0\" y1=\"175.3\" x2=\"362.0\" y2=\"183.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"252.7\" y1=\"260.0\" x2=\"260.7\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"248.7\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"252.7\" y1=\"179.3\" x2=\"260.7\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"252.7\" y1=\"98.7\" x2=\"260.7\" y2=\"98.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"248.7\" y=\"103.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"252.7\" y1=\"18.0\" x2=\"260.7\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"248.7\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"370.0\" y=\"170.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">p</text><text x=\"265.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,18.0 47.3,21.0 48.6,24.0 50.0,27.0 51.3,29.9 52.6,32.8 53.9,35.7 55.2,38.6 56.5,41.4 57.9,44.2 59.2,47.0 60.5,49.7 61.8,52.5 63.1,55.2 64.4,57.9 65.8,60.5 67.1,63.2 68.4,65.8 69.7,68.4 71.0,70.9 72.3,73.5 73.6,76.0 75.0,78.4 76.3,80.9 77.6,83.3 78.9,85.7 80.2,88.1 81.5,90.5 82.9,92.8 84.2,95.1 85.5,97.4 86.8,99.7 88.1,101.9 89.5,104.1 90.8,106.3 92.1,108.4 93.4,110.6 94.7,112.7 96.0,114.7 97.3,116.8 98.7,118.8 100.0,120.8 101.3,122.8 102.6,124.8 103.9,126.7 105.2,128.6 106.6,130.5 107.9,132.3 109.2,134.2 110.5,136.0 111.8,137.7 113.1,139.5 114.5,141.2 115.8,142.9 117.1,144.6 118.4,146.2 119.7,147.9 121.0,149.5 122.4,151.0 123.7,152.6 125.0,154.1 126.3,155.6 127.6,157.1 128.9,158.5 130.3,160.0 131.6,161.4 132.9,162.7 134.2,164.1 135.5,165.4 136.9,166.7 138.2,168.0 139.5,169.2 140.8,170.5 142.1,171.7 143.4,172.8 144.8,174.0 146.1,175.1 147.4,176.2 148.7,177.3 150.0,178.3 151.3,179.3 152.6,180.3 154.0,181.3 155.3,182.2 156.6,183.2 157.9,184.1 159.2,184.9 160.6,185.8 161.9,186.6 163.2,187.4 164.5,188.2 165.8,188.9 167.1,189.6 168.4,190.3 169.8,191.0 171.1,191.6 172.4,192.2 173.7,192.8 175.0,193.4 176.4,193.9 177.7,194.5 179.0,194.9 180.3,195.4 181.6,195.9 182.9,196.3 184.2,196.7 185.6,197.0 186.9,197.4 188.2,197.7 189.5,198.0 190.8,198.2 192.1,198.5 193.5,198.7 194.8,198.9 196.1,199.0 197.4,199.2 198.7,199.3 200.0,199.4 201.4,199.4 202.7,199.5 204.0,199.5 205.3,199.5 206.6,199.4 208.0,199.4 209.3,199.3 210.6,199.2 211.9,199.0 213.2,198.9 214.5,198.7 215.8,198.5 217.2,198.2 218.5,198.0 219.8,197.7 221.1,197.4 222.4,197.0 223.8,196.7 225.1,196.3 226.4,195.9 227.7,195.4 229.0,194.9 230.3,194.5 231.7,193.9 233.0,193.4 234.3,192.8 235.6,192.2 236.9,191.6 238.2,191.0 239.5,190.3 240.9,189.6 242.2,188.9 243.5,188.2 244.8,187.4 246.1,186.6 247.5,185.8 248.8,184.9 250.1,184.1 251.4,183.2 252.7,182.2 254.0,181.3 255.3,180.3 256.7,179.3 258.0,178.3 259.3,177.3 260.6,176.2 261.9,175.1 263.2,174.0 264.6,172.8 265.9,171.7 267.2,170.5 268.5,169.2 269.8,168.0 271.1,166.7 272.5,165.4 273.8,164.1 275.1,162.7 276.4,161.4 277.7,160.0 279.0,158.5 280.4,157.1 281.7,155.6 283.0,154.1 284.3,152.6 285.6,151.0 287.0,149.5 288.3,147.9 289.6,146.2 290.9,144.6 292.2,142.9 293.5,141.2 294.9,139.5 296.2,137.7 297.5,136.0 298.8,134.2 300.1,132.3 301.4,130.5 302.8,128.6 304.1,126.7 305.4,124.8 306.7,122.8 308.0,120.8 309.3,118.8 310.7,116.8 312.0,114.7 313.3,112.7 314.6,110.6 315.9,108.4 317.2,106.3 318.5,104.1 319.9,101.9 321.2,99.7 322.5,97.4 323.8,95.1 325.1,92.8 326.5,90.5 327.8,88.1 329.1,85.7 330.4,83.3 331.7,80.9 333.0,78.4 334.3,76.0 335.7,73.5 337.0,70.9 338.3,68.4 339.6,65.8 340.9,63.2 342.2,60.5 343.6,57.9 344.9,55.2 346.2,52.5 347.5,49.7 348.8,47.0 350.2,44.2 351.5,41.4 352.8,38.6 354.1,35.7 355.4,32.8 356.7,29.9 358.0,27.0 359.4,24.0 360.7,21.0 362.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"151.3\" cy=\"179.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"143.3\" y=\"215.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(−1, 0)</text><circle cx=\"256.7\" cy=\"179.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"264.7\" y=\"215.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 0)</text></svg></span></span><p>Grafen till \\(y=p^2+p\\) skär den vågräta axeln där \\(p=-1\\) och \\(p=0\\).</p></li><li><p class=\"facit-rubrik\">Alternativ: bryt ut \\(p\\)</p><div class=\"facit-matte\">\\[p(p+1)=0\\]</div><p>\\(p=0\\) eller \\(p=-1\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(p\\) i \\(k=p+2\\)</p><p>\\(p=0\\) ger \\(k=2\\) och \\(f(x)=2x+1\\).</p><p>\\(p=-1\\) ger \\(k=1\\) och \\(f(x)=x+1\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera båda funktionerna</p><p>\\(f(x)=2x+1\\): \\(f(0)=1\\) och \\(f(2)=5\\).</p><p>\\(f(x)=x+1\\): \\(f(-1)=0\\) och \\(f(1)=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0\\) ger \\(f(x)=2x+1\\), och \\(p=-1\\) ger \\(f(x)=x+1\\).</p></div>",
     "familj": "Linjär funktion från villkor",
-    "geogebra": false,
+    "geogebra": true,
     "miniräknare": true,
     "svarstyp": "uttryck",
     "rättSvar": null,
@@ -54242,7 +54271,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
-    "manuellKomplettering": true
+    "manuellKomplettering": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.175",
@@ -54255,7 +54285,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En linjär funktion har \\(f(1)=8\\) och \\(f(2)=12\\). Bestäm funktionen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{12-8}{2-1}=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in en punkt i \\(y=kx+m\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[8=4\\cdot1+m\\quad\\Rightarrow\\quad m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=4x+4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se villkoren som punkterna \\((1,8)\\) och \\((2,12)\\)</p><p>Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{12-8}{2-1}=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((1,8)\\) i \\(f(x)=4x+m\\)</p><div class=\"facit-matte\">\\[8=4\\cdot1+m\\]</div><div class=\"facit-matte\">\\[m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=4x+4\\)</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -54273,7 +54303,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Se \\(f(1)=8\\) och \\(f(2)=12\\) som punkterna \\((1,8)\\) och \\((2,12)\\). Skillnaden mellan dem ger först lutningen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.176",

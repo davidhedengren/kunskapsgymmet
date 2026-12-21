@@ -23391,7 +23391,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "välj system för biljettköp",
   "t": "<p>En klass köper 10 biljetter. Vuxenbiljetter kostar 100 kr och barnbiljetter 50 kr. Totalt kostar biljetterna 700 kr. Låt \\(x\\) vara antalet vuxenbiljetter och \\(y\\) antalet barnbiljetter.</p><p>Vilket ekvationssystem beskriver köpet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><p>Den första ekvationen räknar biljetterna och den andra kostnaden.</p><div class=\"facit-matte\">\\[x+y=10,\\qquad100x+50y=700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=10\\) och \\(100x+50y=700\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet biljetter är 10</p><div class=\"facit-matte\">\\[x+y=10\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) vuxenbiljetter kostar \\(100x\\) kr och \\(y\\) barnbiljetter \\(50y\\) kr</p><div class=\"facit-matte\">\\[100x+50y=700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=10\\) och \\(100x+50y=700\\)</p></div>",
   "familj": "Ställa upp ekvationssystem",
   "formaga": [
     "modellering"
@@ -23402,7 +23402,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>En ekvation för antalet och en för priset.</p>",
+  "ledtrad": "<p>Skriv en ekvation för antalet biljetter och en för priset. Vilket pris hör till \\(x\\)?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -23426,7 +23426,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Det står inget om att antalen är lika."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.952",
@@ -23441,7 +23442,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "kaffe och bullar",
   "t": "<p>Ett kaffe och en bulle kostar 50 kr. Ett kaffe och två bullar kostar 70 kr. Vad kostar ett kaffe och vad kostar en bulle?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k+b=50\\]</div></li><li><div class=\"facit-matte\">\\[k+2b=70\\]</div></li><li><p>Skillnaden mellan köpen är en bulle:</p></li><li><div class=\"facit-matte\">\\[b=70-50=20,\\ k=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kaffet kostar 30 kr och bullen 20 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt kaffet kosta \\(k\\) kr och bullen \\(b\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}k+b=50\\\\k+2b=70\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Det andra köpet har en bulle mer</p><div class=\"facit-matte\">\\[b=70-50=20\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=20\\) i \\(k+b=50\\)</p><div class=\"facit-matte\">\\[k=50-20=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kaffet kostar 30 kr och bullen 20 kr.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "modellering",
@@ -23478,7 +23479,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kr",
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.953",
@@ -23493,7 +23495,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "pennor och sudd",
   "t": "<p>Tre pennor och ett sudd kostar 35 kr. Två pennor och ett sudd kostar 25 kr. Vad kostar en penna och vad kostar ett sudd?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3p+s=35\\]</div></li><li><div class=\"facit-matte\">\\[2p+s=25\\]</div></li><li><div class=\"facit-matte\">\\[p=35-25=10\\]</div></li><li><div class=\"facit-matte\">\\[s=25-20=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pennan kostar 10 kr och suddet 5 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt en penna kosta \\(p\\) kr och ett sudd \\(s\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}3p+s=35\\\\2p+s=25\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Det första köpet har en penna mer, så \\(s\\) försvinner vid subtraktion</p><div class=\"facit-matte\">\\[p=35-25=10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(p=10\\) i \\(2p+s=25\\)</p><div class=\"facit-matte\">\\[20+s=25\\]</div><div class=\"facit-matte\">\\[s=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pennan kostar 10 kr och suddet 5 kr.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "modellering",
@@ -23530,7 +23532,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kr",
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.954",
@@ -23545,7 +23548,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "glass med kulor",
   "t": "<p>En glass med två kulor kostar 34 kr. En glass med tre kulor kostar 46 kr. Priset är en strut plus ett pris per kula. Vad kostar en kula och vad kostar struten?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s+2k=34\\]</div></li><li><div class=\"facit-matte\">\\[s+3k=46\\]</div></li><li><div class=\"facit-matte\">\\[k=46-34=12\\]</div></li><li><div class=\"facit-matte\">\\[s=34-24=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En kula kostar 12 kr och struten 10 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt struten kosta \\(s\\) kr och en kula \\(k\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}s+2k=34\\\\s+3k=46\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Den tredje kulan står för prisskillnaden</p><div class=\"facit-matte\">\\[k=46-34=12\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=12\\) i \\(s+2k=34\\)</p><div class=\"facit-matte\">\\[s+24=34\\]</div><div class=\"facit-matte\">\\[s=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En kula kostar 12 kr och struten 10 kr.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "modellering",
@@ -23582,7 +23585,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kr",
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.955",
@@ -23597,7 +23601,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "taxans grundavgift och kilometerpris",
   "t": "<p>En taxiresa på 5 km kostar 150 kr och en resa på 10 km kostar 250 kr. Priset är en grundavgift plus ett pris per km. Bestäm priset per km och grundavgiften.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a+5k=150\\]</div></li><li><div class=\"facit-matte\">\\[a+10k=250\\]</div></li><li><div class=\"facit-matte\">\\[5k=100\\Rightarrow k=20\\]</div></li><li><div class=\"facit-matte\">\\[a=150-100=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 kr per km och grundavgiften 50 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt grundavgiften vara \\(a\\) kr och priset per km \\(k\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}a+5k=150\\\\a+10k=250\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">De extra 5 km kostar \\(250-150=100\\) kr</p><div class=\"facit-matte\">\\[5k=100\\]</div><div class=\"facit-matte\">\\[k=20\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=20\\) i \\(a+5k=150\\)</p><div class=\"facit-matte\">\\[a+100=150\\]</div><div class=\"facit-matte\">\\[a=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset är 20 kr per km och grundavgiften 50 kr.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "modellering",
@@ -23612,7 +23616,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>De extra 5 km kostar 100 kr.</p>",
+  "ledtrad": "<p>Vad kostar de extra 5 kilometrarna?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     20,
@@ -23634,7 +23638,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kr",
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.956",
@@ -23649,7 +23654,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "två tal med summa och skillnad",
   "t": "<p>Summan av två tal är 50 och skillnaden är 10. Vilka är talen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><div class=\"facit-matte\">\\[x+y=50,\\qquad x-y=10\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[2x=60\\quad\\Rightarrow\\quad x=30\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[y=50-30=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 och 20</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt det större talet vara \\(x\\) och det mindre \\(y\\)</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=50\\\\x-y=10\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna, så försvinner \\(y\\)</p><div class=\"facit-matte\">\\[2x=60\\]</div><div class=\"facit-matte\">\\[x=30\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=30\\) i \\(x+y=50\\)</p><div class=\"facit-matte\">\\[y=50-30=20\\]</div><p>Kontroll: \\(30-20=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 och 20</p></div>",
   "familj": "Blandnings-, rörelse- och talproblem",
   "formaga": [
     "procedur"
@@ -23663,7 +23668,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Addera ekvationerna.</p>",
+  "ledtrad": "<p>Skriv en ekvation för summan och en för skillnaden. Vad händer om du adderar dem?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     30,
@@ -23681,7 +23686,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "Det större talet",
     "Det mindre talet"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.957",
@@ -23696,7 +23702,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "syskons åldrar",
   "t": "<p>Lisa är 3 år äldre än Max. Tillsammans är de 21 år. Hur gamla är de?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><div class=\"facit-matte\">\\[l=m+3,\\qquad l+m=21\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen</p><div class=\"facit-matte\">\\[(m+3)+m=21\\quad\\Rightarrow\\quad2m=18\\quad\\Rightarrow\\quad m=9\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[l=9+3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lisa är 12 år och Max 9 år.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Lisa vara \\(l\\) år och Max \\(m\\) år</p><div class=\"facit-matte\">\\[\\begin{cases}l=m+3\\\\l+m=21\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(l\\) mot \\(m+3\\) i summan</p><div class=\"facit-matte\">\\[(m+3)+m=21\\]</div><div class=\"facit-matte\">\\[2m+3=21\\]</div><div class=\"facit-matte\">\\[2m=18\\]</div><div class=\"facit-matte\">\\[m=9\\]</div></li><li><p class=\"facit-rubrik\">Lisa är 3 år äldre</p><div class=\"facit-matte\">\\[l=9+3=12\\]</div><p>Kontroll: \\(12+9=21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lisa är 12 år och Max 9 år.</p></div>",
   "familj": "Blandnings-, rörelse- och talproblem",
   "formaga": [
     "modellering",
@@ -23711,7 +23717,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ersätt l med m + 3 i summan.</p>",
+  "ledtrad": "<p>Ersätt \\(l\\) med \\(m+3\\) i summan.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     12,
@@ -23733,7 +23739,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "år",
     "år"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.958",
@@ -23748,7 +23755,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "välj system: ett tal är fem större",
   "t": "<p>Ett tal är 5 större än ett annat tal. Summan av talen är 23. Vilket system beskriver det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><div class=\"facit-matte\">\\[x=y+5,\\qquad x+y=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=y+5\\) och \\(x+y=23\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”5 större än” betyder att man lägger till 5</p><p>Om \\(x\\) är det större talet gäller</p><div class=\"facit-matte\">\\[x=y+5\\]</div></li><li><p class=\"facit-rubrik\">Summan av talen är 23</p><div class=\"facit-matte\">\\[x+y=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=y+5\\) och \\(x+y=23\\)</p></div>",
   "familj": "Ställa upp ekvationssystem",
   "formaga": [
     "begrepp",
@@ -23760,7 +23767,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Skriv en ekvation för skillnaden och en för summan.</p>",
+  "ledtrad": "<p>Skriv en ekvation för hur talen skiljer sig åt och en för summan.</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -23784,7 +23791,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Summan och skillnaden har bytt plats."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.959",
@@ -23799,7 +23807,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "äpplen och päron",
   "t": "<p>Två äpplen och ett päron kostar 13 kr. Ett äpple och ett päron kostar 9 kr. Vad kostar ett äpple och vad kostar ett päron?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><div class=\"facit-matte\">\\[2a+p=13,\\qquad a+p=9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[a=13-9=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[p=9-4=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett äpple kostar 4 kr och ett päron 5 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt ett äpple kosta \\(a\\) kr och ett päron \\(p\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}2a+p=13\\\\a+p=9\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Det första köpet har ett äpple mer, så \\(p\\) försvinner vid subtraktion</p><div class=\"facit-matte\">\\[a=13-9=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=4\\) i \\(a+p=9\\)</p><div class=\"facit-matte\">\\[p=9-4=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett äpple kostar 4 kr och ett päron 5 kr.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "modellering",
@@ -23836,7 +23844,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kr",
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.960",
@@ -23851,7 +23860,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "två gym med olika priser",
   "t": "<p>På gym A kostar ett besök 100 kr. Gym B har en årsavgift på 300 kr och tar 50 kr per besök. Kostnaden \\(y\\) kr för \\(x\\) besök ges av</p><p>\\[\\begin{cases}y=100x\\\\y=300+50x\\end{cases}\\]</p><p>Lös systemet. Vid hur många besök kostar gymmen lika mycket, och vad kostar det då?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[100x=300+50x\\]</div></li><li><div class=\"facit-matte\">\\[50x=300\\Rightarrow x=6\\]</div></li><li><div class=\"facit-matte\">\\[y=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 6 besök, då kostar båda 600 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda uttrycken är lika med \\(y\\), så de är lika med varandra</p><div class=\"facit-matte\">\\[100x=300+50x\\]</div><div class=\"facit-matte\">\\[50x=300\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\) i \\(y=100x\\)</p><div class=\"facit-matte\">\\[y=100\\cdot6=600\\]</div><p>Kontroll i gym B: \\(300+50\\cdot6=600\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 6 besök. Då kostar båda 600 kr.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "procedur"
@@ -23865,7 +23874,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt uttrycken för y lika med varandra.</p>",
+  "ledtrad": "<p>Sätt uttrycken för \\(y\\) lika med varandra.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     6,
@@ -23887,7 +23896,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     null,
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.961",
@@ -23901,8 +23911,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "typ": "saft och vatten",
-  "t": "<p>Malte blandar 10 liter saft av koncentrat och vatten. Han använder fyra gånger så mycket vatten som koncentrat. Hur mycket koncentrat och hur mycket vatten använder han?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k+v=10\\]</div></li><li><div class=\"facit-matte\">\\[v=4k\\]</div></li><li><div class=\"facit-matte\">\\[5k=10\\Rightarrow k=2,\\ v=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 liter koncentrat och 8 liter vatten.</p></div>",
+  "t": "<p>Malte blandar 10 liter saft av koncentrat och vatten. Malte använder fyra gånger så mycket vatten som koncentrat. Hur mycket koncentrat och hur mycket vatten använder han?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Malte använda \\(k\\) liter koncentrat och \\(v\\) liter vatten</p><div class=\"facit-matte\">\\[\\begin{cases}k+v=10\\\\v=4k\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(v\\) mot \\(4k\\) i \\(k+v=10\\)</p><div class=\"facit-matte\">\\[k+4k=10\\]</div><div class=\"facit-matte\">\\[5k=10\\]</div><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Fyra gånger så mycket vatten</p><div class=\"facit-matte\">\\[v=4\\cdot2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 liter koncentrat och 8 liter vatten.</p></div>",
   "familj": "Blandnings-, rörelse- och talproblem",
   "formaga": [
     "modellering",
@@ -23917,7 +23927,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Kalla mängden koncentrat k och mängden vatten v.</p>",
+  "ledtrad": "<p>Kalla mängden koncentrat \\(k\\) och mängden vatten \\(v\\). Hur skriver du att vattnet är fyra gånger så mycket?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     2,
@@ -23939,7 +23949,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "liter",
     "liter"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.962",
@@ -23954,7 +23965,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "stora och små lådor",
   "t": "<p>Fyra stora och två små lådor väger 26 kg. Två stora och två små lådor väger 16 kg. Hur mycket väger en stor låda och en liten låda?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4s+2l=26\\]</div></li><li><div class=\"facit-matte\">\\[2s+2l=16\\]</div></li><li><div class=\"facit-matte\">\\[2s=10\\Rightarrow s=5\\]</div></li><li><div class=\"facit-matte\">\\[10+2l=16\\Rightarrow l=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En stor låda väger 5 kg och en liten 3 kg.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt en stor låda väga \\(s\\) kg och en liten \\(l\\) kg</p><div class=\"facit-matte\">\\[\\begin{cases}4s+2l=26\\\\2s+2l=16\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den undre ekvationen från den övre, så försvinner \\(l\\)</p><div class=\"facit-matte\">\\[2s=10\\]</div><div class=\"facit-matte\">\\[s=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(s=5\\) i \\(2s+2l=16\\)</p><div class=\"facit-matte\">\\[10+2l=16\\]</div><div class=\"facit-matte\">\\[2l=6\\]</div><div class=\"facit-matte\">\\[l=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En stor låda väger 5 kg och en liten 3 kg.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "modellering",
@@ -23969,7 +23980,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Subtrahera ekvationerna.</p>",
+  "ledtrad": "<p>Båda vägningarna har två små lådor. Vad händer om du subtraherar dem?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     5,
@@ -23991,7 +24002,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kg",
     "kg"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.963",
@@ -24006,7 +24018,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "läsa av skärningspunkt mellan abonnemang",
   "t": "<p>Graferna visar månadskostnaden \\(y\\) kr för två mobilabonnemang när man använder \\(x\\) GB data.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"330\" viewBox=\"0 0 420 330\" role=\"img\" aria-label=\"Två linjer: A börjar på 50 kr och stiger 2 kr per GB, B börjar på 10 kr och stiger 6 kr per GB. De skär varandra vid 10 GB och 70 kr.\"><title>Två linjer: A börjar på 50 kr och stiger 2 kr per GB, B börjar på 10 kr och stiger 6 kr per GB. De skär varandra vid 10 GB och 70 kr.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"26\" x2=\"40.0\" y2=\"295\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"213.0\" y1=\"26\" x2=\"213.0\" y2=\"295\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"386.0\" y1=\"26\" x2=\"386.0\" y2=\"295\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"295.0\" x2=\"386\" y2=\"295.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"275.8\" x2=\"386\" y2=\"275.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"256.6\" x2=\"386\" y2=\"256.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"237.4\" x2=\"386\" y2=\"237.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"218.1\" x2=\"386\" y2=\"218.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"198.9\" x2=\"386\" y2=\"198.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"179.7\" x2=\"386\" y2=\"179.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"160.5\" x2=\"386\" y2=\"160.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"141.3\" x2=\"386\" y2=\"141.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"122.1\" x2=\"386\" y2=\"122.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"102.9\" x2=\"386\" y2=\"102.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"83.6\" x2=\"386\" y2=\"83.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"64.4\" x2=\"386\" y2=\"64.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"45.2\" x2=\"386\" y2=\"45.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"26.0\" x2=\"386\" y2=\"26.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"295.0\" x2=\"394\" y2=\"295.0\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"295\" x2=\"40.0\" y2=\"18\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"198.9\" x2=\"386.0\" y2=\"122.1\" stroke=\"#216d87\" stroke-width=\"2.6\"/><rect x=\"343.2\" y=\"103.7\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"355.2\" y=\"116.7\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">A</text><line x1=\"40.0\" y1=\"275.8\" x2=\"386.0\" y2=\"45.2\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><rect x=\"343.2\" y=\"36.0\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"355.2\" y=\"49.0\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">B</text><rect x=\"204.4\" y=\"301.0\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"213.0\" y=\"311.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><rect x=\"377.4\" y=\"301.0\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"386.0\" y=\"311.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">20</text><rect x=\"18.8\" y=\"269.8\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"279.8\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">10</text><rect x=\"18.8\" y=\"250.6\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"260.6\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">20</text><rect x=\"18.8\" y=\"231.4\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"241.4\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">30</text><rect x=\"18.8\" y=\"212.1\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"222.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">40</text><rect x=\"18.8\" y=\"192.9\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"202.9\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">50</text><rect x=\"18.8\" y=\"173.7\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"183.7\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">60</text><rect x=\"18.8\" y=\"154.5\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"164.5\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">70</text><rect x=\"18.8\" y=\"135.3\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"145.3\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">80</text><rect x=\"18.8\" y=\"116.1\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"126.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">90</text><rect x=\"12.2\" y=\"96.9\" width=\"23.8\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"106.9\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">100</text><rect x=\"12.2\" y=\"77.6\" width=\"23.8\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"87.6\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">110</text><rect x=\"12.2\" y=\"58.4\" width=\"23.8\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"68.4\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">120</text><rect x=\"12.2\" y=\"39.2\" width=\"23.8\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"49.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">130</text><rect x=\"12.2\" y=\"20.0\" width=\"23.8\" height=\"14\" fill=\"#fff\"/><text x=\"34.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">140</text><text x=\"398.0\" y=\"300.0\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">GB</text><text x=\"47.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">kr</text></svg></span><p>Vid hur många GB kostar abonnemangen lika mycket, och vad kostar de då?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Linjerna skär varandra i punkten \\((10,\\ 70)\\).</p></li><li><div class=\"facit-matte\">\\[50+2\\cdot10=70=10+6\\cdot10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 10 GB, då kostar båda 70 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjerna skär varandra i punkten \\((10,\\ 70)\\)</p><p>Där har båda abonnemangen samma \\(x\\) och samma \\(y\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med linjernas ekvationer</p><p>Linje A börjar på 50 kr och stiger 2 kr per GB. Linje B börjar på 10 kr och stiger 6 kr per GB.</p><div class=\"facit-matte\">\\[50+2\\cdot10=70\\]</div><div class=\"facit-matte\">\\[10+6\\cdot10=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 10 GB. Då kostar båda 70 kr.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "begrepp",
@@ -24043,7 +24055,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "GB",
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.964",
@@ -24057,8 +24070,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "typ": "hotellrum",
-  "t": "<p>Ett dubbelrum och ett enkelrum kostar tillsammans 1 500 kr per natt. Två dubbelrum och ett enkelrum kostar 2 400 kr. Vad kostar ett dubbelrum och vad kostar ett enkelrum?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d+e=1500\\]</div></li><li><div class=\"facit-matte\">\\[2d+e=2400\\]</div></li><li><div class=\"facit-matte\">\\[d=900\\]</div></li><li><div class=\"facit-matte\">\\[e=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dubbelrummet kostar 900 kr och enkelrummet 600 kr.</p></div>",
+  "t": "<p>Ett dubbelrum och ett enkelrum kostar tillsammans 1 500 kr per natt. Två dubbelrum och ett enkelrum kostar 2 400 kr. Vad kostar ett dubbelrum och vad kostar ett enkelrum?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt ett dubbelrum kosta \\(d\\) kr och ett enkelrum \\(e\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}d+e=1500\\\\2d+e=2400\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Det andra köpet har ett dubbelrum mer, så \\(e\\) försvinner vid subtraktion</p><div class=\"facit-matte\">\\[d=2400-1500=900\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(d=900\\) i \\(d+e=1500\\)</p><div class=\"facit-matte\">\\[e=1500-900=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dubbelrummet kostar 900 kr och enkelrummet 600 kr.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "modellering",
@@ -24095,7 +24108,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kr",
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.965",
@@ -24110,7 +24124,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "två rep",
   "t": "<p>Två rep är tillsammans 14 m. Det ena repet är 2 m längre än det andra. Hur långa är repen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><div class=\"facit-matte\">\\[a+b=14,\\qquad a=b+2\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen</p><div class=\"facit-matte\">\\[(b+2)+b=14\\quad\\Rightarrow\\quad b=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[a=6+2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m och 6 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt det längre repet vara \\(a\\) m och det kortare \\(b\\) m</p><div class=\"facit-matte\">\\[\\begin{cases}a+b=14\\\\a=b+2\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(a\\) mot \\(b+2\\) i summan</p><div class=\"facit-matte\">\\[(b+2)+b=14\\]</div><div class=\"facit-matte\">\\[2b=12\\]</div><div class=\"facit-matte\">\\[b=6\\]</div></li><li><p class=\"facit-rubrik\">Det längre repet</p><div class=\"facit-matte\">\\[a=6+2=8\\]</div><p>Kontroll: \\(8+6=14\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m och 6 m</p></div>",
   "familj": "Blandnings-, rörelse- och talproblem",
   "formaga": [
     "modellering",
@@ -24125,7 +24139,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Kalla det längre repet a och det kortare b.</p>",
+  "ledtrad": "<p>Kalla det längre repet \\(a\\) och det kortare \\(b\\).</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     8,
@@ -24147,7 +24161,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "m",
     "m"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.966",
@@ -24162,7 +24177,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "tolka variablerna",
   "t": "<p>Ett problem om biobiljetter leder till systemet</p><p>\\[\\begin{cases}x+y=8\\\\120x+80y=800\\end{cases}\\]</p><p>där en vuxenbiljett kostar 120 kr och en barnbiljett 80 kr. Vad betyder \\(x\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I den andra ekvationen multipliceras x med vuxenpriset 120 kr, så x är antalet vuxenbiljetter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet vuxenbiljetter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I den andra ekvationen multipliceras \\(x\\) med 120</p><p>120 kr är priset för en vuxenbiljett, så \\(120x\\) är vad vuxenbiljetterna kostar. Då är \\(x\\) antalet vuxenbiljetter.</p></li><li><p class=\"facit-rubrik\">Den första ekvationen räknar biljetterna</p><p>\\(x+y=8\\): vuxenbiljetterna och barnbiljetterna är 8 tillsammans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet vuxenbiljetter.</p></div>",
   "familj": "Ställa upp ekvationssystem",
   "formaga": [
     "begrepp",
@@ -24174,7 +24189,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilket pris multipliceras x med?</p>",
+  "ledtrad": "<p>Vilket pris multipliceras \\(x\\) med?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -24198,7 +24213,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Den är 800 kr."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.967",
@@ -24213,7 +24229,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "kulor i två burkar",
   "t": "<p>I två burkar finns sammanlagt 40 kulor. I den ena burken finns tre gånger så många kulor som i den andra. Hur många kulor finns i varje burk?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><div class=\"facit-matte\">\\[a+b=40,\\qquad a=3b\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen</p><div class=\"facit-matte\">\\[3b+b=40\\quad\\Rightarrow\\quad b=10\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[a=3\\cdot10=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 och 10 kulor</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt den större burken ha \\(a\\) kulor och den mindre \\(b\\)</p><div class=\"facit-matte\">\\[\\begin{cases}a+b=40\\\\a=3b\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(a\\) mot \\(3b\\) i summan</p><div class=\"facit-matte\">\\[3b+b=40\\]</div><div class=\"facit-matte\">\\[4b=40\\]</div><div class=\"facit-matte\">\\[b=10\\]</div></li><li><p class=\"facit-rubrik\">Tre gånger så många i den större burken</p><div class=\"facit-matte\">\\[a=3\\cdot10=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kulor i den ena burken och 10 i den andra.</p></div>",
   "familj": "Blandnings-, rörelse- och talproblem",
   "formaga": [
     "modellering",
@@ -24228,7 +24244,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Kalla antalen a och b, där a är den större burken.</p>",
+  "ledtrad": "<p>Kalla antalen \\(a\\) och \\(b\\), där \\(a\\) är den större burken.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     30,
@@ -24250,7 +24266,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kulor",
     "kulor"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.968",
@@ -24264,8 +24281,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "typ": "lönekostnad, två slags timmar",
-  "t": "<p>Sara arbetade sammanlagt 10 timmar på helgen, vissa timmar på lördagen och vissa på söndagen. På lördagen arbetade hon 2 timmar mer än på söndagen. Hur många timmar arbetade hon varje dag?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[l+s=10\\]</div></li><li><div class=\"facit-matte\">\\[l=s+2\\]</div></li><li><div class=\"facit-matte\">\\[2s+2=10\\Rightarrow s=4,\\ l=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 timmar på lördagen och 4 på söndagen.</p></div>",
+  "t": "<p>Sara arbetade sammanlagt 10 timmar under helgen, 2 timmar mer på lördagen än på söndagen. Hur många timmar arbetade Sara varje dag?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Sara arbeta \\(l\\) timmar på lördagen och \\(s\\) timmar på söndagen</p><div class=\"facit-matte\">\\[\\begin{cases}l+s=10\\\\l=s+2\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(l\\) mot \\(s+2\\) i summan</p><div class=\"facit-matte\">\\[(s+2)+s=10\\]</div><div class=\"facit-matte\">\\[2s=8\\]</div><div class=\"facit-matte\">\\[s=4\\]</div></li><li><p class=\"facit-rubrik\">Två timmar mer på lördagen</p><div class=\"facit-matte\">\\[l=4+2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 timmar på lördagen och 4 på söndagen.</p></div>",
   "familj": "Ekonomiska problem med ekvationssystem",
   "formaga": [
     "modellering",
@@ -24302,7 +24319,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "h",
     "h"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.969",
@@ -25586,8 +25604,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "självrättning": true,
     "t": "<p>I ett förråd står sammanlagt 17 tvåhjuliga cyklar och trehjuliga cyklar. De har tillsammans 42 hjul. Hur många finns det av varje sort?</p>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Använd både antalet cyklar och antalet hjul.</strong></p><div class=\"facit-matte\">\\[x+y=17,\\qquad2x+3y=42\\]</div><p>Dubbla den första ekvationen och jämför med den andra:</p><div class=\"facit-matte\">\\[y=42-34=8,\\qquad x=17-8=9\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 9 tvåhjuliga och 8 trehjuliga cyklar.</p></div>",
-    "ledtrad": "<p>Två uppgifter om samma förråd ger två ekvationer.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt det finnas \\(x\\) tvåhjuliga och \\(y\\) trehjuliga cyklar</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=17\\\\2x+3y=42\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Om alla 17 vore tvåhjuliga skulle de ha \\(2\\cdot17=34\\) hjul</p><p>Varje trehjuling har ett hjul extra. Det är \\(42-34=8\\) hjul för många, alltså 8 trehjulingar.</p><p>Med ekvationerna: dubbla \\(x+y=17\\) och subtrahera från \\(2x+3y=42\\).</p><div class=\"facit-matte\">\\[y=42-34=8\\]</div></li><li><p class=\"facit-rubrik\">Antalet tvåhjuliga cyklar</p><div class=\"facit-matte\">\\[x=17-8=9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av antalet hjul</p><div class=\"facit-matte\">\\[2\\cdot9+3\\cdot8=18+24=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 tvåhjuliga och 8 trehjuliga cyklar.</p></div>",
+    "ledtrad": "<p>Två uppgifter om samma förråd ger två ekvationer. Hur många hjul hade det varit om alla var tvåhjuliga?</p>",
     "rättSvar": [
       9,
       8
@@ -25613,7 +25631,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "Trehjuliga cyklar"
     ],
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Algebra och ekvationer"
+    "familjTidigare": "Algebra och ekvationer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.05",
@@ -47478,7 +47497,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "hyrbilar som kostar lika",
     "t": "<p>Hyrbil A kostar 400 kr plus 2 kr per km. Hyrbil B kostar 250 kr plus 3 kr per km. Vid vilken körsträcka kostar bilarna lika mycket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><div class=\"facit-matte\">\\[400+2x=250+3x\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna på ena sidan</p><div class=\"facit-matte\">\\[x=150\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt körsträckan vara \\(x\\) km</p><p>A kostar \\(400+2x\\) kr och B kostar \\(250+3x\\) kr.</p></li><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><div class=\"facit-matte\">\\[400+2x=250+3x\\]</div><div class=\"facit-matte\">\\[150=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda bilarna kostar 700 kr vid 150 km</p><div class=\"facit-matte\">\\[400+2\\cdot150=700\\]</div><div class=\"facit-matte\">\\[250+3\\cdot150=700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 km</p></div>",
     "familj": "Ekonomiska problem med ekvationssystem",
     "formaga": [
       "procedur",
@@ -47490,12 +47509,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Teckna kostnaden för x km för båda bilarna.</p>",
+    "ledtrad": "<p>Teckna kostnaden för \\(x\\) km för båda bilarna.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 150,
     "tolerans": 0,
-    "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1201",
@@ -47510,7 +47530,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "blanda saft",
     "t": "<p>Saft A innehåller 40 % koncentrat och saft B 10 %. Hur många liter av varje ska blandas för att få 6 liter med 20 % koncentrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för volymen och en för mängden koncentrat</p><div class=\"facit-matte\">\\[\\begin{gathered}x+y=6,\\\\0{,}40x+0{,}10y=0{,}20\\cdot6=1{,}2\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=6-x\\) i koncentratekvationen</p><div class=\"facit-matte\">\\[0{,}4x+0{,}1(6-x)=1{,}2\\Rightarrow0{,}3x=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Lös ut x och räkna ut y</p><div class=\"facit-matte\">\\[x=2,\\quad y=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 liter A och 4 liter B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt \\(x\\) liter av A och \\(y\\) liter av B blandas</p><p>Blandningen ska innehålla \\(0{,}20\\cdot6=1{,}2\\) liter koncentrat.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=6\\\\0{,}40x+0{,}10y=1{,}2\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=6-x\\) i koncentratekvationen</p><div class=\"facit-matte\">\\[0{,}40x+0{,}10(6-x)=1{,}2\\]</div><div class=\"facit-matte\">\\[0{,}30x+0{,}6=1{,}2\\]</div><div class=\"facit-matte\">\\[0{,}30x=0{,}6\\]</div><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)</p><div class=\"facit-matte\">\\[y=6-2=4\\]</div><p>Kontroll: \\(0{,}40\\cdot2+0{,}10\\cdot4=0{,}8+0{,}4=1{,}2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 liter A och 4 liter B</p></div>",
     "familj": "Blandnings-, rörelse- och talproblem",
     "formaga": [
       "procedur",
@@ -47525,7 +47545,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>En ekvation för volymen och en för mängden koncentrat.</p>",
+    "ledtrad": "<p>Skriv en ekvation för volymen och en för mängden koncentrat.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       2,
@@ -47547,7 +47567,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "liter",
       "liter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1202",
@@ -47562,7 +47583,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "flygplan med och mot vinden",
     "t": "<p>Ett flygplan flyger med farten 600 km/h med vinden och 480 km/h mot vinden. Planets fart i stilla luft är \\(v\\) och vindens fart är \\(u\\). Vilket ekvationssystem stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med vinden adderas farterna, mot vinden subtraheras vindens fart</p><p>Med vinden adderas farterna, mot vinden subtraheras de.</p><div class=\"facit-matte\">\\[v+u=600,\\quad v-u=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v+u=600\\) och \\(v-u=480\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med vinden hjälper vinden till: farterna adderas</p><div class=\"facit-matte\">\\[v+u=600\\]</div></li><li><p class=\"facit-rubrik\">Mot vinden bromsar vinden: vindens fart subtraheras</p><div class=\"facit-matte\">\\[v-u=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v+u=600\\) och \\(v-u=480\\)</p></div>",
     "familj": "Ställa upp ekvationssystem",
     "formaga": [
       "begrepp",
@@ -47574,7 +47595,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hjälper eller stjälper vinden?</p>",
+    "ledtrad": "<p>Hjälper eller bromsar vinden när planet flyger med den?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -47598,7 +47619,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Farterna ska adderas, inte multipliceras."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1203",
@@ -47613,7 +47635,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "smörgåsar och juice",
     "t": "<p>Tre smörgåsar och två juice kostar 165 kr. Två smörgåsar och tre juice kostar 145 kr. Vad kostar en smörgås och en juice?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna de två köpen</p><div class=\"facit-matte\">\\[3s+2j=165,\\quad 2s+3j=145\\]</div></li><li><p class=\"facit-rubrik\">Addera och subtrahera ekvationerna för att få summan och skillnaden av priserna</p><p>Addera: \\(5s+5j=310\\), alltså \\(s+j=62\\). Subtrahera: \\(s-j=20\\).</p></li><li><p class=\"facit-rubrik\">Addera \\(s+j=62\\) och \\(s-j=20\\)</p><div class=\"facit-matte\">\\[s=41,\\quad j=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Smörgås 41 kr, juice 21 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt en smörgås kosta \\(s\\) kr och en juice \\(j\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}3s+2j=165\\\\2s+3j=145\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera köpen: fem av varje</p><div class=\"facit-matte\">\\[5s+5j=310\\]</div><div class=\"facit-matte\">\\[s+j=62\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera det andra köpet från det första</p><div class=\"facit-matte\">\\[s-j=20\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(s+j=62\\) och \\(s-j=20\\)</p><div class=\"facit-matte\">\\[2s=82\\]</div><div class=\"facit-matte\">\\[s=41\\]</div><div class=\"facit-matte\">\\[j=62-41=21\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av det första köpet</p><div class=\"facit-matte\">\\[3\\cdot41+2\\cdot21=123+42=165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En smörgås kostar 41 kr och en juice 21 kr.</p></div>",
     "familj": "Ekonomiska problem med ekvationssystem",
     "formaga": [
       "procedur",
@@ -47650,7 +47672,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "kr",
       "kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1204",
@@ -47665,7 +47688,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "båt med och mot strömmen",
     "t": "<p>En båt kör 30 km med strömmen på 1,5 h och samma sträcka mot strömmen på 2,5 h. Bestäm båtens fart i stilla vatten och strömmens fart.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten med och mot strömmen är sträckan delad med tiden</p><div class=\"facit-matte\">\\[v+u=\\frac{30}{1{,}5}=20,\\quad v-u=\\frac{30}{2{,}5}=12\\]</div></li><li><p class=\"facit-rubrik\">Addera och subtrahera ekvationerna</p><div class=\"facit-matte\">\\[v=16,\\quad u=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båten 16 km/h, strömmen 4 km/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten med och mot strömmen</p><div class=\"facit-matte\">\\[\\frac{30}{1{,}5}=20\\text{ km/h}\\]</div><div class=\"facit-matte\">\\[\\frac{30}{2{,}5}=12\\text{ km/h}\\]</div></li><li><p class=\"facit-rubrik\">Låt båtens fart i stilla vatten vara \\(v\\) och strömmens \\(u\\)</p><div class=\"facit-matte\">\\[\\begin{cases}v+u=20\\\\v-u=12\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna, så försvinner \\(u\\)</p><div class=\"facit-matte\">\\[2v=32\\]</div><div class=\"facit-matte\">\\[v=16\\]</div></li><li><p class=\"facit-rubrik\">Strömmens fart</p><div class=\"facit-matte\">\\[u=20-16=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart i stilla vatten är 16 km/h och strömmens fart 4 km/h.</p></div>",
     "familj": "Blandnings-, rörelse- och talproblem",
     "formaga": [
       "procedur",
@@ -47702,7 +47725,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "km/h",
       "km/h"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1205",
@@ -47716,8 +47740,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "typ": "två sparkonton",
-    "t": "<p>Elsa har 50 000 kr fördelat på två konton med räntan 2 % och 3 %. Efter ett år har hon fått 1 300 kr i ränta sammanlagt. Hur mycket finns på varje konto?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för beloppet och en för räntan</p><div class=\"facit-matte\">\\[\\begin{gathered}x+y=50\\,000,\\\\0{,}02x+0{,}03y=1300\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=50\\,000-x\\) i ränteekvationen</p><div class=\"facit-matte\">\\[\\begin{gathered}0{,}02x+0{,}03(50\\,000-x)=1300\\\\\\Rightarrow-0{,}01x=-200\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut x och räkna ut y</p><div class=\"facit-matte\">\\[x=20\\,000,\\quad y=30\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 000 kr på 2 %-kontot och 30 000 kr på 3 %-kontot</p></div>",
+    "t": "<p>Elsa har 50 000 kr fördelat på två konton med räntan 2 % och 3 %. Efter ett år har hon fått 1 300 kr i ränta sammanlagt. Hur mycket finns på varje konto?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt \\(x\\) kr stå på 2 %-kontot och \\(y\\) kr på 3 %-kontot</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=50\\,000\\\\0{,}02x+0{,}03y=1300\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=50\\,000-x\\) i ränteekvationen</p><div class=\"facit-matte\">\\[0{,}02x+0{,}03(50\\,000-x)=1300\\]</div><div class=\"facit-matte\">\\[1500-0{,}01x=1300\\]</div><div class=\"facit-matte\">\\[0{,}01x=200\\]</div><div class=\"facit-matte\">\\[x=20\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)</p><div class=\"facit-matte\">\\[y=50\\,000-20\\,000=30\\,000\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av räntan</p><div class=\"facit-matte\">\\[0{,}02\\cdot20\\,000+0{,}03\\cdot30\\,000\\]</div><div class=\"facit-matte\">\\[=400+900=1300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 000 kr på 2 %-kontot och 30 000 kr på 3 %-kontot</p></div>",
     "familj": "Ekonomiska problem med ekvationssystem",
     "formaga": [
       "procedur",
@@ -47732,7 +47756,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>En ekvation för beloppet och en för räntan.</p>",
+    "ledtrad": "<p>Skriv en ekvation för beloppet och en för räntan.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       20000,
@@ -47754,7 +47778,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "kr",
       "kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1206",
@@ -47769,7 +47794,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "priser före och efter höjning",
     "t": "<p>Två vuxenbiljetter och tre barnbiljetter kostar 700 kr. Vuxenbiljetten höjs med 10 % och barnbiljetten med 20 %. Efter höjningen kostar samma köp 800 kr. Vad kostade biljetterna före höjningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Köpet före höjningen</p><div class=\"facit-matte\">\\[2v+3b=700\\]</div></li><li><p class=\"facit-rubrik\">Efter höjningen multipliceras priserna med förändringsfaktorerna 1,1 och 1,2</p><div class=\"facit-matte\">\\[\\begin{gathered}2\\cdot1{,}1v+3\\cdot1{,}2b=800\\\\\\Rightarrow2{,}2v+3{,}6b=800\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Eliminera v: multiplicera den första ekvationen med 1,1 och subtrahera</p><p>Multiplicera den första med 1,1 och subtrahera: \\(0{,}3b=30\\).</p></li><li><p class=\"facit-rubrik\">Lös ut b och räkna ut v</p><div class=\"facit-matte\">\\[b=100,\\quad v=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vuxen 200 kr, barn 100 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt vuxenbiljetten ha kostat \\(v\\) kr och barnbiljetten \\(b\\) kr</p><div class=\"facit-matte\">\\[2v+3b=700\\]</div></li><li><p class=\"facit-rubrik\">Efter höjningen är priserna \\(1{,}1v\\) och \\(1{,}2b\\)</p><div class=\"facit-matte\">\\[2\\cdot1{,}1v+3\\cdot1{,}2b=800\\]</div><div class=\"facit-matte\">\\[2{,}2v+3{,}6b=800\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(2v+3b=700\\) med 1,1, så får \\(v\\) samma koefficient</p><div class=\"facit-matte\">\\[2{,}2v+3{,}3b=770\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera från \\(2{,}2v+3{,}6b=800\\), så försvinner \\(v\\)</p><div class=\"facit-matte\">\\[0{,}3b=30\\]</div><div class=\"facit-matte\">\\[b=100\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=100\\) i \\(2v+3b=700\\)</p><div class=\"facit-matte\">\\[2v+300=700\\]</div><div class=\"facit-matte\">\\[v=200\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med de nya priserna 220 kr och 120 kr</p><div class=\"facit-matte\">\\[2\\cdot220+3\\cdot120=440+360\\]</div><div class=\"facit-matte\">\\[=800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vuxenbiljetten kostade 200 kr och barnbiljetten 100 kr.</p></div>",
     "familj": "Ekonomiska problem med ekvationssystem",
     "formaga": [
       "procedur",
@@ -47784,7 +47809,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Ett nytt pris är det gamla gånger förändringsfaktorn.</p>",
+    "ledtrad": "<p>Ett nytt pris är det gamla priset gånger förändringsfaktorn.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       200,
@@ -47806,7 +47831,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "kr",
       "kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1207",
@@ -47821,7 +47847,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "tåg som möts",
     "t": "<p>Två tåg startar samtidigt från två städer som ligger 360 km från varandra och kör mot varandra. De möts efter 2 h. Det ena tåget kör 20 km/h fortare än det andra. Bestäm tågens farter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillsammans kör tågen hela sträckan på 2 h</p><div class=\"facit-matte\">\\[2v_1+2v_2=360\\Rightarrow v_1+v_2=180\\]</div></li><li><p class=\"facit-rubrik\">Det ena tåget kör 20 km/h fortare</p><div class=\"facit-matte\">\\[v_1-v_2=20\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(2v_1=200\\)</p><div class=\"facit-matte\">\\[v_1=100,\\quad v_2=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 km/h och 80 km/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt det snabbare tåget köra \\(v_1\\) km/h och det långsammare \\(v_2\\) km/h</p><p>Tillsammans kör tågen hela sträckan på 2 h.</p><div class=\"facit-matte\">\\[2v_1+2v_2=360\\]</div><div class=\"facit-matte\">\\[v_1+v_2=180\\]</div></li><li><p class=\"facit-rubrik\">Det ena tåget kör 20 km/h fortare</p><div class=\"facit-matte\">\\[v_1-v_2=20\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna, så försvinner \\(v_2\\)</p><div class=\"facit-matte\">\\[2v_1=200\\]</div><div class=\"facit-matte\">\\[v_1=100\\]</div><div class=\"facit-matte\">\\[v_2=180-100=80\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av sträckan</p><div class=\"facit-matte\">\\[2\\cdot100+2\\cdot80=360\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 km/h och 80 km/h</p></div>",
     "familj": "Blandnings-, rörelse- och talproblem",
     "formaga": [
       "procedur",
@@ -47858,7 +47884,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "km/h",
       "km/h"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1208",

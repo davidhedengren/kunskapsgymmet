@@ -26354,7 +26354,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(8-x\\le2\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[8-x\\le2\\quad\\Rightarrow\\quad-x\\le-6\\]</div></li><li><p class=\"facit-rubrik\">Olikheter löses som ekvationer, men tecknet vänds vid multiplikation eller division med ett negativt tal</p><div class=\"facit-matte\">\\[x\\ge6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 8 från båda leden</p><div class=\"facit-matte\">\\[-x\\le-6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med −1: tecknet vänds</p><div class=\"facit-matte\">\\[x\\ge6\\]</div><p>Alternativ: addera \\(x\\) och subtrahera 2 i båda leden, så får du \\(6\\le x\\) utan att vända tecknet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge6\\)</p></div>",
     "ledtrad": "<p>Hur kan du få en positiv x-term genom att addera x i båda leden?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -26372,7 +26372,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.08",
@@ -28365,7 +28366,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Du har 300 kr. Inträdet kostar 90 kr och varje åk 35 kr. Hur många åk kan du som mest köpa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter inträdet återstår 210 kr.</p></li><li><p>Villkoret 35x ≤ 210 ger x ≤ 6.</p></li><li><p>Sex åk kostar totalt 300 kr och sju kostar 335 kr.</p></li></ol><p class=\"facit-svar\">Svaret är 6 åk.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som finns kvar till åken efter inträdet</p><div class=\"facit-matte\">\\[300-90=210\\,\\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Åken får kosta högst 210 kr</p><p>Kalla antalet åk \\(x\\).</p><div class=\"facit-matte\">\\[35x\\le210\\]</div><div class=\"facit-matte\">\\[x\\le6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sex och sju åk</p><div class=\"facit-matte\">\\[90+6\\cdot35=300\\,\\mathrm{kr}\\]</div><div class=\"facit-matte\">\\[90+7\\cdot35=335\\,\\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 åk.</p></div>",
     "ledtrad": "<p>Hur mycket av budgeten finns kvar till åken?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -28384,7 +28385,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.59",
@@ -28398,7 +28400,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Vilka tre av talen 1, 2, 3, 4 och 5 uppfyller inte \\(3x-2&gt;7\\)?</p>",
     "kgInstruktion": "Skriv talen i storleksordning, det minsta först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Olikheten ger 3x &gt; 9 och x &gt; 3.</p></li><li><p>Talen 1, 2 och 3 uppfyller alltså inte villkoret.</p></li><li><p>Vid x = 3 blir vänsterledet 7, men likhet räcker inte.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 2 och dela med 3</p><div class=\"facit-matte\">\\[3x\\gt9\\]</div><div class=\"facit-matte\">\\[x\\gt3\\]</div></li><li><p class=\"facit-rubrik\">Talen som inte uppfyller olikheten</p><p>4 och 5 är större än 3, men 1, 2 och 3 är det inte. Vid \\(x=3\\) blir vänsterledet 7, och 7 är inte större än 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1, 2 och 3.</p></div>",
     "ledtrad": "<p>Vilka tal gör olikheten sann, och vilka blir då kvar?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28430,7 +28432,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.60",
@@ -28442,9 +28445,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Mira har fått 12 och 17 poäng på två prov. På det tredje provet kan hon få ett helt antal poäng mellan 0 och 30. Medelvärdet för de tre proven ska vara minst 15 men mindre än 18. Vilken är den lägsta och den högsta poäng hon kan få på det tredje provet?</p>",
+    "t": "<p>Mira har fått 12 och 17 poäng på två prov. På det tredje provet kan Mira få ett helt antal poäng mellan 0 och 30. Medelvärdet för de tre proven ska vara minst 15 men mindre än 18. Vilken är den lägsta och den högsta poäng Mira kan få på det tredje provet?</p>",
     "kgInstruktion": "Skriv den lägsta poängen först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Villkoret är 15 ≤ (29 + x)/3 &lt; 18.</p></li><li><p>Det ger 45 ≤ 29 + x &lt; 54 och därmed 16 ≤ x &lt; 25.</p></li><li><p>Bland de möjliga heltalspoängen är minsta 16 och största 24.</p></li><li><p>Vid 25 skulle medelvärdet vara 18, som inte är tillåtet.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärdet av de tre proven</p><p>Kalla poängen på det tredje provet \\(x\\).</p><div class=\"facit-matte\">\\[\\frac{12+17+x}{3}=\\frac{29+x}{3}\\]</div></li><li><p class=\"facit-rubrik\">Minst 15 men mindre än 18</p><div class=\"facit-matte\">\\[15\\le\\frac{29+x}{3}\\lt18\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera alla led med 3 och subtrahera 29</p><div class=\"facit-matte\">\\[45\\le29+x\\lt54\\]</div><div class=\"facit-matte\">\\[16\\le x\\lt25\\]</div></li><li><p class=\"facit-rubrik\">Poängen är ett heltal</p><p>Den lägsta poängen är 16 och den högsta 24. Med 25 poäng blir medelvärdet precis 18, och det är inte tillåtet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lägst 16 och högst 24 poäng.</p></div>",
     "ledtrad": "<p>Skriv medelvärdet av alla tre poäng och beakta sedan att poängen är heltal.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -28474,7 +28477,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.61",
@@ -28488,7 +28492,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(7x-2&gt;3x+10\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Subtrahera 3x och addera 2: 4x &gt; 12.</p></li><li><p>Dividera med 4: x &gt; 3.</p></li><li><p>Gränsen 3 ger likhet och ingår inte.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) från båda leden</p><div class=\"facit-matte\">\\[4x-2\\gt10\\]</div></li><li><p class=\"facit-rubrik\">Addera 2 och dela med 4</p><div class=\"facit-matte\">\\[4x\\gt12\\]</div><div class=\"facit-matte\">\\[x\\gt3\\]</div><p>Vid \\(x=3\\) är båda leden 19, och likhet räcker inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\gt3\\)</p></div>",
     "ledtrad": "<p>Samla x-termerna i samma led.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -28506,7 +28510,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.62",
@@ -28520,7 +28525,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(4-3(2x-1)\\le13\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Utveckla parentesen: 7 − 6x ≤ 13.</p></li><li><p>Då är −6x ≤ 6.</p></li><li><p>Division med −6 ger x ≥ −1.</p></li><li><p>Kontroll vid −1 ger 13 i vänsterledet.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in −3 i parentesen</p><div class=\"facit-matte\">\\[4-6x+3\\le13\\]</div><div class=\"facit-matte\">\\[7-6x\\le13\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 7</p><div class=\"facit-matte\">\\[-6x\\le6\\]</div></li><li><p class=\"facit-rubrik\">Dela med −6: tecknet vänds</p><div class=\"facit-matte\">\\[x\\ge-1\\]</div><p>Kontroll: vid \\(x=-1\\) är vänsterledet \\(4-3\\cdot(-3)=13\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge-1\\)</p></div>",
     "ledtrad": "<p>Minustecknet framför parentesen påverkar båda termerna.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -28538,7 +28543,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.63",
@@ -28552,7 +28558,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(4x-3&lt;17\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[4x<20\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x<5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x<5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 3 till båda leden</p><div class=\"facit-matte\">\\[4x\\lt20\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x\\lt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt5\\)</p></div>",
     "ledtrad": "<p>Vilken operation tar bort termen −3?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28570,7 +28576,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.64",
@@ -28583,7 +28590,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Bestäm a så att \\(3x-a&lt;8\\) har exakt lösningsmängden \\(x&lt;5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Omskrivning ger x &lt; (8 + a)/3.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gränsen ska vara 5, så 8 + a = 15 och</p><div class=\"facit-matte\">\\[a=7\\]</div></div></li><li><p>Kontroll: 3x − 7 &lt; 8 ger x &lt; 5.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös olikheten med a kvar</p><div class=\"facit-matte\">\\[3x\\lt8+a\\]</div><div class=\"facit-matte\">\\[x\\lt\\frac{8+a}{3}\\]</div></li><li><p class=\"facit-rubrik\">Gränsen ska vara 5</p><div class=\"facit-matte\">\\[\\frac{8+a}{3}=5\\]</div><div class=\"facit-matte\">\\[8+a=15\\]</div><div class=\"facit-matte\">\\[a=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=7\\)</p><div class=\"facit-matte\">\\[3x-7\\lt8\\]</div><div class=\"facit-matte\">\\[3x\\lt15\\ \\Rightarrow\\ x\\lt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=7\\)</p></div>",
     "ledtrad": "<p>Vilken gräns får du om du löser med a kvar?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -28602,7 +28609,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.65",
@@ -28616,7 +28624,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(9x+2&lt;2\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[9x<0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 9</p><div class=\"facit-matte\">\\[x<0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x<0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 2 från båda leden</p><div class=\"facit-matte\">\\[9x\\lt0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 9</p><div class=\"facit-matte\">\\[x\\lt0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt0\\)</p></div>",
     "ledtrad": "<p>Vad återstår när tvåan tas bort från båda leden?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28634,7 +28642,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.66",
@@ -28647,8 +28656,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Elsa löser \\(-3x&lt;12\\) och skriver \\(x&lt;-4\\). Förklara vad som är fel. Vilka x uppfyller olikheten? Ge ett tal som visar att Elsas svar inte kan stämma.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid division med −3 måste riktningen vändas.</p></li><li><p>Rätt svar är x &gt; −4.</p></li><li><p>Till exempel x = 0 uppfyller ursprungsuppgiften, eftersom 0 &lt; 12, men ingår inte i elevens svar.</p></li><li><p>Alternativt ger x = −5 ett tal i elevens svar som inte fungerar: 15 &lt; 12 är falskt.</p></li></ol></div>",
-    "ledtrad": "<p>Pröva ett lätt tal i både ursprungsuppgiften och elevens svar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid division med −3 ska tecknet vändas</p><div class=\"facit-matte\">\\[-3x\\lt12\\]</div><div class=\"facit-matte\">\\[x\\gt-4\\]</div></li><li><p class=\"facit-rubrik\">Pröva ett tal i Elsas svar</p><p>\\(x=-5\\) uppfyller \\(x\\lt-4\\), men \\(-3\\cdot(-5)=15\\) är inte mindre än 12.</p></li><li><p class=\"facit-rubrik\">Pröva ett tal utanför Elsas svar</p><p>\\(x=0\\) uppfyller olikheten, eftersom \\(0\\lt12\\), men finns inte med i Elsas svar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tecknet ska vändas vid division med −3, så lösningen är \\(x\\gt-4\\). Till exempel \\(x=-5\\) ingår i Elsas svar men uppfyller inte olikheten.</p></div>",
+    "ledtrad": "<p>Vad händer med olikhetstecknet när båda leden delas med ett negativt tal? Pröva sedan \\(x=-5\\) i \\(-3x\\lt12\\).</p>",
     "niva": "C",
     "poang": "0/2/0",
     "arbetsinsats": 2,
@@ -28666,7 +28675,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.67",
@@ -31037,7 +31047,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(7x+4&lt;-10\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Subtrahera 4: 7x &lt; −14.</p></li><li><p>Dividera med 7: x &lt; −2.</p></li><li><p>Det negativa högerledet vänder inte tecknet; divisorn är positiv.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[7x\\lt-14\\]</div></li><li><p class=\"facit-rubrik\">Dela med det positiva talet 7: tecknet står kvar</p><div class=\"facit-matte\">\\[x\\lt-2\\]</div><p>Att högerledet är negativt spelar ingen roll. Det är talet man delar med som avgör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt-2\\)</p></div>",
     "ledtrad": "<p>Är talet du dividerar med positivt eller negativt?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31055,7 +31065,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.128",
@@ -31068,7 +31079,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Bestäm a så att \\(ax+4\\le3(x-2)\\) har exakt lösningsmängden \\(x\\ge5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Omskrivning ger (a − 3)x ≤ −10.</p></li><li><p>För den önskade riktningen krävs a &lt; 3.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gränsen ska uppfylla −10/(a − 3) = 5, vilket ger</p><div class=\"facit-matte\">\\[a=1\\]</div></div></li><li><p>Kontroll: x + 4 ≤ 3x − 6 ger x ≥ 5.</p></li><li><p>Att bara passa in gränsen utan att kontrollera riktningen hade inte räckt.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och samla x-termerna i vänsterledet</p><div class=\"facit-matte\">\\[ax+4\\le3x-6\\]</div><div class=\"facit-matte\">\\[(a-3)x\\le-10\\]</div></li><li><p class=\"facit-rubrik\">Lösningen \\(x\\ge5\\) kräver att tecknet vänds</p><p>Tecknet vänds bara när man delar med ett negativt tal, så \\(a-3\\lt0\\), alltså \\(a\\lt3\\).</p><div class=\"facit-matte\">\\[x\\ge\\frac{-10}{a-3}\\]</div></li><li><p class=\"facit-rubrik\">Gränsen ska vara 5</p><div class=\"facit-matte\">\\[\\frac{-10}{a-3}=5\\]</div><div class=\"facit-matte\">\\[a-3=-2\\]</div><div class=\"facit-matte\">\\[a=1\\]</div><p>\\(a=1\\) uppfyller \\(a\\lt3\\), så både gränsen och riktningen stämmer.</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=1\\)</p><div class=\"facit-matte\">\\[x+4\\le3x-6\\]</div><div class=\"facit-matte\">\\[10\\le2x\\ \\Rightarrow\\ x\\ge5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\)</p></div>",
     "ledtrad": "<p>Både gränsvärdet och riktningen behöver stämma.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -31087,7 +31098,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.129",
@@ -31101,7 +31113,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(-5x&gt;20\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dividera med −5 och vänd tecknet: x &lt; −4.</p></li><li><p>Exempelvis x = −5 ger 25 &gt; 20, medan x = 0 inte fungerar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med −5: tecknet vänds</p><div class=\"facit-matte\">\\[x\\lt-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med två tal</p><p>\\(x=-5\\) ger \\(25\\gt20\\), som stämmer. \\(x=0\\) ger \\(0\\gt20\\), som inte stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt-4\\)</p></div>",
     "ledtrad": "<p>Pröva ett negativt x för att kontrollera riktningen.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31119,7 +31131,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.130",
@@ -31132,7 +31145,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Du vet att \\(x\\ge3\\) och \\(y\\ge-2\\). Bestäm minsta möjliga värdet av \\(4x+y^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom x ≥ 3 är 4x ≥ 12.</p></li><li><p>En kvadrat är minst 0, och y = 0 är tillåtet.</p></li><li><p>Värdet 12 uppnås vid x = 3 och y = 0 och är därför minimum.</p></li><li><p>Att sätta y = −2 skulle ge ett större värde.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Termen \\(4x\\) är minst när x är minst</p><div class=\"facit-matte\">\\[x\\ge3\\ \\Rightarrow\\ 4x\\ge12\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är minst 0</p><p>\\(y=0\\) är tillåtet eftersom \\(0\\ge-2\\), och då är \\(y^2=0\\). Med \\(y=-2\\) blir \\(y^2=4\\), som är större.</p></li><li><p class=\"facit-rubrik\">Det minsta värdet, vid \\(x=3\\) och \\(y=0\\)</p><div class=\"facit-matte\">\\[4\\cdot3+0^2=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "ledtrad": "<p>Behöver y:s minsta tillåtna värde ge det minsta värdet av y²?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -31151,7 +31164,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.131",
@@ -31165,7 +31179,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(-4(x+1)\\ge12\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikheter löses som ekvationer, men tecknet vänds vid multiplikation eller division med ett negativt tal</p><div class=\"facit-matte\">\\[-4(x+1)\\ge12\\quad\\Rightarrow\\quad x+1\\le-3\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x\\le-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med −4: tecknet vänds</p><div class=\"facit-matte\">\\[x+1\\le-3\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1</p><div class=\"facit-matte\">\\[x\\le-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le-4\\)</p></div>",
     "ledtrad": "<p>Kan du börja med att dividera hela båda leden?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -31183,7 +31197,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.132",
@@ -31197,7 +31212,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Aktivitet A kostar 90 + 6x kr och aktivitet B kostar 30 + 9x kr, där x är antalet deltagare. A ska vara billigare än B, och båda priserna ska vara högst 270 kr. Hur många deltagare kan det som minst och som mest vara?</p>",
     "kgInstruktion": "Skriv det minsta antalet först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A är billigare när 90 + 6x &lt; 30 + 9x, alltså x &gt; 20.</p></li><li><p>Budgeten för A ger x ≤ 30 och för B x ≤ 80/3.</p></li><li><p>Samtliga villkor ger heltalen 21 till 26.</p></li><li><p>Vid x = 20 är priserna lika; vid x = 27 kostar B 273 kr.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är billigare än B</p><div class=\"facit-matte\">\\[90+6x\\lt30+9x\\]</div><div class=\"facit-matte\">\\[60\\lt3x\\ \\Rightarrow\\ x\\gt20\\]</div></li><li><p class=\"facit-rubrik\">A kostar högst 270 kr</p><div class=\"facit-matte\">\\[90+6x\\le270\\ \\Rightarrow\\ x\\le30\\]</div></li><li><p class=\"facit-rubrik\">B kostar högst 270 kr</p><div class=\"facit-matte\">\\[30+9x\\le270\\]</div><div class=\"facit-matte\">\\[9x\\le240\\ \\Rightarrow\\ x\\le26{,}7\\]</div></li><li><p class=\"facit-rubrik\">Alla villkor gäller, och antalet är ett heltal</p><p>Antalet deltagare är 21–26. Vid 20 deltagare kostar båda 210 kr, och vid 27 kostar B 273 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 21 och högst 26 deltagare.</p></div>",
     "ledtrad": "<p>Vilka tre villkor måste antalet uppfylla samtidigt?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -31227,7 +31242,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.133",
@@ -31241,7 +31257,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(x+7\\ge1\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x\\ge1-7=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge-6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 7 från båda leden</p><div class=\"facit-matte\">\\[x\\ge1-7\\]</div><div class=\"facit-matte\">\\[x\\ge-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge-6\\)</p></div>",
     "ledtrad": "<p>Vilken operation tar bort +7?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -31259,7 +31275,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.134",
@@ -31272,7 +31289,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett fraktföretag tar 85 kr i fast avgift och 12 kr per kilogram. Avgiften beräknas på paketets exakta massa. Frakten får kosta högst 265 kr. Hur tungt får paketet som mest vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Villkoret 85 + 12m ≤ 265 ger 12m ≤ 180 och m ≤ 15.</p></li><li><p>Ett paket på 15 kg kostar precis 265 kr.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fast avgift plus 12 kr per kilogram</p><p>Kalla massan \\(m\\) kg.</p><div class=\"facit-matte\">\\[85+12m\\le265\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 85 och dela med 12</p><div class=\"facit-matte\">\\[12m\\le180\\]</div><div class=\"facit-matte\">\\[m\\le15\\]</div><p>Ett paket på 15 kg kostar precis 265 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 kg.</p></div>",
     "ledtrad": "<p>Hur stor del av budgeten får användas till avgiften per kilogram?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -31291,7 +31308,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.135",
@@ -31304,7 +31322,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Lös \\(3-4x\\le15\\) på två sätt: ett med division med ett negativt tal och ett utan. Förklara varför svaren måste bli samma.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första sättet: −4x ≤ 12, sedan division med −4 ger x ≥ −3.</p></li><li><p>Andra sättet: addera 4x och subtrahera 15, så −12 ≤ 4x.</p></li><li><p>Division med 4 ger −3 ≤ x.</p></li><li><p>Detta är samma villkor som x ≥ −3.</p></li><li><p>Alla steg bevarar lösningsmängden när tecknet hanteras rätt.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första sättet: dela med −4 och vänd tecknet</p><div class=\"facit-matte\">\\[-4x\\le12\\]</div><div class=\"facit-matte\">\\[x\\ge-3\\]</div></li><li><p class=\"facit-rubrik\">Andra sättet: addera \\(4x\\) så att x-termen blir positiv</p><div class=\"facit-matte\">\\[3\\le15+4x\\]</div><div class=\"facit-matte\">\\[-12\\le4x\\]</div><div class=\"facit-matte\">\\[-3\\le x\\]</div></li><li><p class=\"facit-rubrik\">Båda sätten ger samma villkor</p><p>\\(-3\\le x\\) och \\(x\\ge-3\\) betyder samma sak. Varje steg behåller lösningarna när tecknet vänds vid division med ett negativt tal, så svaren måste bli lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge-3\\) med båda sätten.</p></div>",
     "ledtrad": "<p>På vilken sida kan du samla x-termen för att dess koefficient ska bli positiv?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -31323,7 +31341,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.136",
@@ -31336,7 +31355,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Lös \\((a-2)x&lt;a-2\\) för alla reella a. Redovisa samtliga fall och förklara vad som ändras om &lt; byts mot ≤.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om a &gt; 2 ger division med a − 2 lösningen x &lt; 1.</p></li><li><p>Om a &lt; 2 vänds tecknet och x &gt; 1.</p></li><li><p>Om a = 2 blir 0 &lt; 0 falskt, så ingen lösning finns.</p></li><li><p>Med ≤ blir svaren x ≤ 1 respektive x ≥ 1 i de två första fallen.</p></li><li><p>När a = 2 blir 0 ≤ 0 sant för alla reella x.</p></li><li><p>Kontrollera att du inte dividerar med noll och att skillnaden mellan ingen och alla lösningar framgår.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om \\(a\\gt2\\): faktorn \\(a-2\\) är positiv och tecknet står kvar</p><div class=\"facit-matte\">\\[x\\lt1\\]</div></li><li><p class=\"facit-rubrik\">Om \\(a\\lt2\\): faktorn är negativ och tecknet vänds</p><div class=\"facit-matte\">\\[x\\gt1\\]</div></li><li><p class=\"facit-rubrik\">Om \\(a=2\\): båda leden blir 0</p><div class=\"facit-matte\">\\[0\\lt0\\]</div><p>Det är falskt, så ingen lösning finns.</p></li><li><p class=\"facit-rubrik\">Med \\(\\le\\) i stället för \\(\\lt\\)</p><p>Då blir svaren \\(x\\le1\\) för \\(a\\gt2\\) och \\(x\\ge1\\) för \\(a\\lt2\\). För \\(a=2\\) blir det \\(0\\le0\\), som är sant, så alla reella x är lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\gt2\\): \\(x\\lt1\\). \\(a\\lt2\\): \\(x\\gt1\\). \\(a=2\\): ingen lösning. Med \\(\\le\\) blir det \\(x\\le1\\), \\(x\\ge1\\) respektive alla x.</p></div>",
     "ledtrad": "<p>När är faktorn a − 2 positiv, negativ eller noll?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -31355,7 +31374,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.137",
@@ -33491,7 +33511,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(x/2\\ge7\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplicera båda leden med 2: x ≥ 14.</p></li><li><p>Multiplikation med ett positivt tal bevarar riktningen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med det positiva talet 2</p><div class=\"facit-matte\">\\[x\\ge14\\]</div><p>Multiplikation med ett positivt tal behåller olikhetens riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge14\\)</p></div>",
     "ledtrad": "<p>Vilken operation tar bort divisionen med 2?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33509,7 +33529,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.193",
@@ -34196,7 +34217,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Undersök för vilka reella a påståendet \\(ax+3\\le x+7\\) gäller för alla x i intervallet \\(-2\\le x\\le4\\). Motivera varför det räcker att kontrollera de x-värden du väljer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Villkoret är (a − 1)x ≤ 4.</p></li><li><p>Vänsterledet är linjärt i x.</p></li><li><p>Om a ≥ 1 är största värdet vid x = 4, så 4(a − 1) ≤ 4 ger a ≤ 2.</p></li><li><p>Om a &lt; 1 är största värdet vid x = −2, så −2(a − 1) ≤ 4 ger a ≥ −1.</p></li><li><p>Sammantaget −1 ≤ a ≤ 2.</p></li><li><p>Alternativt ger båda ändpunktsvillkoren samma gränser; alla mellanliggande värden fungerar eftersom ett linjärt uttrycks största värde på intervallet ligger i en ändpunkt.</p></li><li><p>Kontrollera att du motiverar både nödvändighet och att villkoren räcker.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet</p><div class=\"facit-matte\">\\[(a-1)x\\le4\\]</div></li><li><p class=\"facit-rubrik\">Ett linjärt uttryck är störst i en ändpunkt</p><p>\\((a-1)x\\) är linjärt i x. Gäller olikheten i båda ändpunkterna \\(x=-2\\) och \\(x=4\\), gäller den i hela intervallet.</p></li><li><p class=\"facit-rubrik\">Ändpunkten \\(x=4\\)</p><div class=\"facit-matte\">\\[4(a-1)\\le4\\ \\Rightarrow\\ a\\le2\\]</div></li><li><p class=\"facit-rubrik\">Ändpunkten \\(x=-2\\)</p><div class=\"facit-matte\">\\[-2(a-1)\\le4\\ \\Rightarrow\\ a\\ge-1\\]</div></li><li><p class=\"facit-rubrik\">Båda villkoren behövs och räcker</p><div class=\"facit-matte\">\\[-1\\le a\\le2\\]</div><p>Bryter a mot ett av villkoren är olikheten falsk i den ändpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\le a\\le2\\)</p></div>",
     "ledtrad": "<p>Var på intervallet är ett linjärt uttryck störst? Kan det bero på koefficientens tecken?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -34215,7 +34236,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.212",
@@ -34228,7 +34250,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Du har 299 kr. Varje vara kostar 28 kr och dessutom betalar du en fast avgift i hela kronor. Med din budget ska du kunna köpa som mest åtta varor. Bestäm den minsta och största möjliga fasta avgiften.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Åtta varor ska rymmas: f + 224 ≤ 299, alltså f ≤ 75.</p></li><li><p>Nio varor ska inte rymmas: f + 252 &gt; 299, alltså f &gt; 47.</p></li><li><p>Eftersom avgiften är i hela kronor är minsta 48 kr och största 75 kr.</p></li><li><p>Vid 47 kr skulle även nio varor gå att köpa.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Åtta varor ska rymmas i budgeten</p><p>Kalla den fasta avgiften \\(f\\) kr.</p><div class=\"facit-matte\">\\[f+8\\cdot28\\le299\\]</div><div class=\"facit-matte\">\\[f\\le75\\]</div></li><li><p class=\"facit-rubrik\">Nio varor ska inte rymmas</p><div class=\"facit-matte\">\\[f+9\\cdot28\\gt299\\]</div><div class=\"facit-matte\">\\[f\\gt47\\]</div></li><li><p class=\"facit-rubrik\">Avgiften är ett helt antal kronor</p><p>Minsta avgiften är 48 kr och största 75 kr. Med 47 kr kostar nio varor precis 299 kr och går att köpa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 48 kr och högst 75 kr.</p></div>",
     "ledtrad": "<p>Vilka villkor måste gälla för både åtta och nio varor?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -34262,7 +34284,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.213",
@@ -34308,8 +34331,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En förening betalar 1 200 kr för ett evenemang och får 85 kr per såld biljett. Inga andra intäkter eller kostnader finns. Hur många biljetter måste säljas minst för att vinsten ska bli minst 2 500 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv vinsten och kravet</p><p>Låt x vara antalet sålda biljetter. Intäkten är 85x kr och kostnaden är 1 200 kr. Vinsten ska vara minst 2 500 kr:</p><div class=\"facit-matte\">\\[85x-1200\\ge2500.\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten</p><p>Addera 1 200 och dividera med det positiva talet 85:</p><div class=\"facit-matte\">\\[85x\\ge3700\\quad\\Rightarrow\\quad x\\ge\\frac{3700}{85}\\approx43{,}53.\\]</div></li><li><p class=\"facit-rubrik\">Välj ett helt antal och kontrollera gränsen</p><p>Antalet biljetter måste vara ett heltal. Välj därför 44, det minsta heltalet som uppfyller kravet.</p><div class=\"facit-matte\">\\[85\\cdot43-1200=2455\\,\\mathrm{kr}.\\]</div><div class=\"facit-matte\">\\[85\\cdot44-1200=2540\\,\\mathrm{kr}.\\]</div><p>43 biljetter räcker inte, medan 44 räcker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 44 biljetter.</p></div>",
+    "t": "<p>En förening betalar 1 200 kr för ett evenemang och får 85 kr per såld biljett. Inga andra intäkter eller kostnader finns. Hur många biljetter måste säljas minst för att vinsten ska bli minst 2 500 kr?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinsten är intäkten minus kostnaden</p><p>Låt x vara antalet sålda biljetter. Intäkten är 85x kr och kostnaden är 1 200 kr. Vinsten ska vara minst 2 500 kr:</p><div class=\"facit-matte\">\\[85x-1200\\ge2500.\\]</div></li><li><p class=\"facit-rubrik\">Addera 1 200 och dela med det positiva talet 85</p><div class=\"facit-matte\">\\[85x\\ge3700\\]</div><div class=\"facit-matte\">\\[x\\ge\\frac{3700}{85}\\approx43{,}53\\]</div></li><li><p class=\"facit-rubrik\">Välj ett helt antal och kontrollera gränsen</p><p>Antalet biljetter måste vara ett heltal. Välj därför 44, det minsta heltalet som uppfyller kravet.</p><div class=\"facit-matte\">\\[85\\cdot43-1200=2455\\,\\mathrm{kr}.\\]</div><div class=\"facit-matte\">\\[85\\cdot44-1200=2540\\,\\mathrm{kr}.\\]</div><p>43 biljetter räcker inte, medan 44 räcker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 44 biljetter.</p></div>",
     "ledtrad": "<p>Är intäkten per biljett samma sak som evenemangets totala vinst?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -34329,7 +34352,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.215",
@@ -34545,7 +34569,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilken omskrivning av \\(3(2-x)\\le9\\) bevarar exakt samma lösningar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rätt svar: \\(2-x\\le3\\). Hela båda leden har dividerats med det positiva talet 3.</p></li><li><p>Därifrån ger −x ≤ 1 lösningen x ≥ −1.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med det positiva talet 3</p><div class=\"facit-matte\">\\[2-x\\le3\\]</div><p>Tecknet står kvar eftersom 3 är positivt, så lösningarna är desamma. Båda leden ska delas, även 9.</p></li><li><p class=\"facit-rubrik\">Lös vidare för att se lösningarna</p><div class=\"facit-matte\">\\[-x\\le1\\]</div><div class=\"facit-matte\">\\[x\\ge-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-x\\le3\\)</p></div>",
     "ledtrad": "<p>Vilken operation kan göras på hela båda leden?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34564,7 +34588,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära olikheter"
     ],
-    "alternativ": [{"txt": "\\(2-x\\ge3\\)", "ratt": false, "kommentar": "Att dela med ett positivt tal vänder inte olikheten."}, {"txt": "\\(2-x\\le3\\)", "ratt": true}, {"txt": "\\(6-x\\le9\\)", "ratt": false, "kommentar": "3 ska multipliceras med båda termerna: 6 − 3x."}, {"txt": "\\(2-x\\le9\\)", "ratt": false, "kommentar": "Båda leden ska delas med 3, även 9."}]
+    "alternativ": [
+      {
+        "txt": "\\(2-x\\ge3\\)",
+        "ratt": false,
+        "kommentar": "Att dela med ett positivt tal vänder inte olikheten."
+      },
+      {
+        "txt": "\\(2-x\\le3\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(6-x\\le9\\)",
+        "ratt": false,
+        "kommentar": "3 ska multipliceras med båda termerna: 6 − 3x."
+      },
+      {
+        "txt": "\\(2-x\\le9\\)",
+        "ratt": false,
+        "kommentar": "Båda leden ska delas med 3, även 9."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.222",
@@ -35072,7 +35117,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(3x+5&lt;20\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x<15\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x<5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x<5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 5 från båda leden</p><div class=\"facit-matte\">\\[3x\\lt15\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x\\lt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt5\\)</p></div>",
     "ledtrad": "<p>Ta bort femman innan du delar med tre.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35090,7 +35135,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.237",
@@ -35104,7 +35150,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(4x-7\\ge9\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[4x\\ge16\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x\\ge4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 7 till båda leden</p><div class=\"facit-matte\">\\[4x\\ge16\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x\\ge4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge4\\)</p></div>",
     "ledtrad": "<p>Vilket värde måste 4x minst ha?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35122,7 +35168,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.238",
@@ -35168,7 +35215,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(5x+2\\le3x+14\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[5x-3x\\le14-2\\quad\\Rightarrow\\quad2x\\le12\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x\\le6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och 2 från båda leden</p><div class=\"facit-matte\">\\[2x\\le12\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x\\le6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le6\\)</p></div>",
     "ledtrad": "<p>Vilka termer innehåller x och vilka saknar x?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -35186,7 +35233,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.240",
@@ -35200,7 +35248,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(7-3x\\le16\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[-3x\\le9\\]</div></li><li><p class=\"facit-rubrik\">Olikheter löses som ekvationer, men tecknet vänds vid multiplikation eller division med ett negativt tal</p><div class=\"facit-matte\">\\[x\\ge-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 7 från båda leden</p><div class=\"facit-matte\">\\[-3x\\le9\\]</div></li><li><p class=\"facit-rubrik\">Dela med −3: tecknet vänds</p><div class=\"facit-matte\">\\[x\\ge-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge-3\\)</p></div>",
     "ledtrad": "<p>Kontrollera tecknet på divisorn i sista steget.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35218,7 +35266,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.241",
@@ -35232,7 +35281,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(2(x+4)&gt;14\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x+4>7\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x>3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x>3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x+4\\gt7\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4</p><div class=\"facit-matte\">\\[x\\gt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\gt3\\)</p></div>",
     "ledtrad": "<p>Behöver du utveckla parentesen för att komma vidare?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35250,7 +35299,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.242",
@@ -35296,7 +35346,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(3(x-2)&lt;2x+5\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[3x-6<2x+5\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x<11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x<11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3</p><div class=\"facit-matte\">\\[3x-6\\lt2x+5\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och addera 6</p><div class=\"facit-matte\">\\[x\\lt11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt11\\)</p></div>",
     "ledtrad": "<p>När du förenklat parentesen, hur många x blir kvar efter att 2x subtraherats?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -35314,7 +35364,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.244",
@@ -35328,7 +35379,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(4(2x-1)\\ge3x+11\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[8x-4\\ge3x+11\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[5x\\ge15\\quad\\Rightarrow\\quad x\\ge3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4</p><div class=\"facit-matte\">\\[8x-4\\ge3x+11\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och addera 4</p><div class=\"facit-matte\">\\[5x\\ge15\\]</div></li><li><p class=\"facit-rubrik\">Dela med 5</p><div class=\"facit-matte\">\\[x\\ge3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge3\\)</p></div>",
     "ledtrad": "<p>Förenkla vänsterledet först.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -35346,7 +35397,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.245",
@@ -35358,8 +35410,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Oliver påstår att lösningen till \\(6-2(3x+1)&gt;-8\\) är x &lt; 2. Han testar x = 0 och säger att testet bevisar svaret. Bedöm både hans svar och hans motivering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös olikheten med ekvivalenta steg</p><div class=\"facit-matte\">\\[6-2(3x+1)\\gt-8\\quad\\Rightarrow\\quad4-6x\\gt-8.\\]</div><div class=\"facit-matte\">\\[-6x\\gt-12\\quad\\Rightarrow\\quad x\\lt2.\\]</div><p>Vid sista divisionen med −6 vänds olikhetstecknet. Alla omskrivningar bevarar precis samma lösningar.</p></li><li><p class=\"facit-rubrik\">Bedöm elevens test</p><p>Insättning av x = 0 visar att ett enda tal fungerar. Den bevisar varken att alla tal mindre än 2 fungerar eller att inga tal större än eller lika med 2 fungerar.</p></li><li><p class=\"facit-rubrik\">Skilj slutsvaret från beviset</p><p>Elevens svar är korrekt, men testet bevisar inte hela lösningsmängden. De ekvivalenta omskrivningarna ovan gör det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret \\(x\\lt2\\) är korrekt. Motiveringen med ett enda provvärde är otillräcklig.</p></div>",
+    "t": "<p>Oliver påstår att lösningen till \\(6-2(3x+1)&gt;-8\\) är x &lt; 2. Oliver testar x = 0 och säger att testet bevisar svaret. Bedöm både svaret och motiveringen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in −2 och förenkla</p><div class=\"facit-matte\">\\[6-6x-2\\gt-8\\]</div><div class=\"facit-matte\">\\[4-6x\\gt-8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4 och dela med −6: tecknet vänds</p><div class=\"facit-matte\">\\[-6x\\gt-12\\]</div><div class=\"facit-matte\">\\[x\\lt2\\]</div></li><li><p class=\"facit-rubrik\">Vad Olivers test visar</p><p>x = 0 visar att ett tal fungerar. Det visar inte att alla tal mindre än 2 fungerar, och inte heller att inga andra tal gör det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret \\(x\\lt2\\) är rätt, men motiveringen räcker inte. Ett enda provvärde bevisar inte hela lösningsmängden.</p></div>",
     "ledtrad": "<p>Vad kan ett enda lyckat test säga om alla andra tal?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -35378,7 +35430,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.246",
@@ -35422,8 +35475,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Tindra får x ≤ 3 som lösning till \\(3-4(x-1)\\ge2x-11\\). Sedan skriver hon att det största tillåtna talet är 2, eftersom ”gränsen aldrig räknas”. Bedöm båda delarna av hennes lösning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förenkling ger 7 − 4x ≥ 2x − 11, alltså 18 ≥ 6x och x ≤ 3.</p></li><li><p>Olikhetslösningen är korrekt.</p></li><li><p>Gränsen 3 ingår eftersom likhet tillåts: vid x = 3 är båda leden −5.</p></li><li><p>Största tillåtna talet är därför 3, både bland reella tal och bland heltal.</p></li></ol></div>",
+    "t": "<p>Tindra får x ≤ 3 som lösning till \\(3-4(x-1)\\ge2x-11\\). Sedan skriver Tindra att det största tillåtna talet är 2, eftersom ”gränsen aldrig räknas”. Bedöm båda delarna av Tindras lösning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in −4 och förenkla</p><div class=\"facit-matte\">\\[3-4x+4\\ge2x-11\\]</div><div class=\"facit-matte\">\\[7-4x\\ge2x-11\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna i högerledet</p><div class=\"facit-matte\">\\[18\\ge6x\\]</div><div class=\"facit-matte\">\\[x\\le3\\]</div><p>Olikhetslösningen är alltså rätt.</p></li><li><p class=\"facit-rubrik\">Gränsen 3 ingår, eftersom tecknet är \\(\\le\\)</p><p>Vid \\(x=3\\) är båda leden −5, och likhet är tillåten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen \\(x\\le3\\) är rätt, men det största tillåtna talet är 3, inte 2.</p></div>",
     "ledtrad": "<p>Vad händer om x sätts exakt lika med gränsvärdet?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -35442,7 +35495,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.248",
@@ -36552,7 +36606,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(-2&lt;x+3\\le7\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort 3 i alla tre led</p><div class=\"facit-matte\">\\[-2-3<x\\le7-3\\quad\\Rightarrow\\quad-5<x\\le4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5<x\\le4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 3 i alla tre led</p><div class=\"facit-matte\">\\[-2-3\\lt x\\le7-3\\]</div><div class=\"facit-matte\">\\[-5\\lt x\\le4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\lt x\\le4\\)</p></div>",
     "ledtrad": "<p>Vilken operation behöver göras i alla tre led?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36570,7 +36624,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.279",
@@ -36584,7 +36639,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(1\\le2x-3&lt;9\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg till 3 i alla led</p><div class=\"facit-matte\">\\[4\\le2x<12\\]</div></li><li><p class=\"facit-rubrik\">Dela alla led med 2</p><div class=\"facit-matte\">\\[2\\le x<6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\le x<6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 3 i alla tre led</p><div class=\"facit-matte\">\\[4\\le2x\\lt12\\]</div></li><li><p class=\"facit-rubrik\">Dela alla led med 2</p><div class=\"facit-matte\">\\[2\\le x\\lt6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\le x\\lt6\\)</p></div>",
     "ledtrad": "<p>Behandla båda gränserna när du förändrar mittledet.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -36602,7 +36657,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.280",
@@ -36616,7 +36672,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös \\(-7&lt;3x+2\\le11\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort 2 i alla led</p><div class=\"facit-matte\">\\[-9<3x\\le9\\]</div></li><li><p class=\"facit-rubrik\">Dela alla led med 3</p><div class=\"facit-matte\">\\[-3<x\\le3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3<x\\le3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 2 i alla tre led</p><div class=\"facit-matte\">\\[-9\\lt3x\\le9\\]</div></li><li><p class=\"facit-rubrik\">Dela alla led med 3</p><div class=\"facit-matte\">\\[-3\\lt x\\le3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\lt x\\le3\\)</p></div>",
     "ledtrad": "<p>Samma operation ska göras vid båda gränserna.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -36634,7 +36690,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.281",
@@ -36681,7 +36738,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Ett tal x ligger högst 4 enheter från 3 på tallinjen. Beskriv alla möjliga x.</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Fyra enheter åt vänster ger 3 − 4 = −1 och åt höger</p><div class=\"facit-matte\">\\[3+4=7\\]</div></div></li><li><p>Högst tar med båda gränserna: −1 ≤ x ≤ 7.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra enheter åt båda hållen från 3</p><div class=\"facit-matte\">\\[3-4=-1\\]</div><div class=\"facit-matte\">\\[3+4=7\\]</div></li><li><p class=\"facit-rubrik\">Högst 4 enheter: båda gränserna ingår</p><div class=\"facit-matte\">\\[-1\\le x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\le x\\le7\\)</p></div>",
     "ledtrad": "<p>Finns de tillåtna talen bara på en sida om 3?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36699,7 +36756,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.283",
@@ -36712,7 +36770,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Du har 350 kr. En aktivitet kostar 80 kr i fast avgift och 45 kr per timme. Hur många hela timmar kan du som mest delta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter avgiften återstår 270 kr.</p></li><li><p>270/45 = 6, så högst 6 timmar ryms i budgeten.</p></li><li><p>Sex timmar kostar totalt 350 kr.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som finns kvar efter den fasta avgiften</p><div class=\"facit-matte\">\\[350-80=270\\,\\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Timmarna får kosta högst 270 kr</p><p>Kalla antalet timmar \\(t\\).</p><div class=\"facit-matte\">\\[45t\\le270\\]</div><div class=\"facit-matte\">\\[t\\le6\\]</div><p>Sex timmar kostar totalt \\(80+270=350\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 timmar.</p></div>",
     "ledtrad": "<p>Ta bort den fasta avgiften från budgeten först.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -36731,7 +36789,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.284",
@@ -36744,7 +36803,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En buss har plats för 52 passagerare och 19 platser är upptagna. Hur många hela grupper om fyra personer kan som mest stiga på?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det finns 52 − 19 = 33 platser kvar.</p></li><li><p>Åtta grupper tar 32 platser, men nio tar 36.</p></li><li><p>Därför kan högst 8 hela grupper stiga på.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lediga platser</p><div class=\"facit-matte\">\\[52-19=33\\]</div></li><li><p class=\"facit-rubrik\">Grupperna får ta högst 33 platser</p><p>Kalla antalet grupper \\(g\\).</p><div class=\"facit-matte\">\\[4g\\le33\\]</div><div class=\"facit-matte\">\\[g\\le8{,}25\\]</div></li><li><p class=\"facit-rubrik\">Bara hela grupper</p><p>Åtta grupper tar 32 platser. Nio grupper skulle behöva 36 platser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 grupper.</p></div>",
     "ledtrad": "<p>Kan den sista lediga platsen räcka till en hel grupp?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -36763,7 +36822,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.285",
@@ -36776,7 +36836,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>För fri frakt krävs ett varuvärde på minst 500 kr. Du har varor för 275 kr och lägger till varor som kostar 45 kr styck. Hur många behöver du minst lägga till?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal varor x ska ge minst 500 kr</p><div class=\"facit-matte\">\\[275+45x\\ge500\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[45x\\ge225\\quad\\Rightarrow\\quad x\\ge5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 varor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varuvärdet ska bli minst 500 kr</p><p>Kalla antalet varor \\(x\\).</p><div class=\"facit-matte\">\\[275+45x\\ge500\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 275 och dela med 45</p><div class=\"facit-matte\">\\[45x\\ge225\\]</div><div class=\"facit-matte\">\\[x\\ge5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 varor.</p></div>",
     "ledtrad": "<p>Hur mycket saknas till gränsen för fri frakt?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -36795,7 +36855,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.286",
@@ -36808,7 +36869,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Batteriets laddning är 92 % klockan 9 och 78 % klockan 11. En modell antar att laddningen minskar med lika många procentenheter varje timme. Minst 50 % ska vara kvar. Hur många hela timmar från klockan 9 kan batteriet som mest användas enligt modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På två timmar sjunker laddningen med 92 − 78 = 14 procentenheter, alltså 7 per timme.</p></li><li><p>Efter t timmar från klockan 9 är laddningen 92 − 7t procent.</p></li><li><p>Kravet 92 − 7t ≥ 50 ger t ≤ 6.</p></li><li><p>Efter 6 timmar återstår 50 %, men efter 7 timmar bara 43 %.</p></li></ol><p class=\"facit-svar\">Svaret är 6 timmar, alltså till klockan 15.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[\\frac{92-78}{2}=7\\ \\text{procentenheter}\\]</div></li><li><p class=\"facit-rubrik\">Laddningen \\(t\\) timmar efter klockan 9</p><div class=\"facit-matte\">\\[92-7t\\]</div></li><li><p class=\"facit-rubrik\">Minst 50 % ska vara kvar</p><div class=\"facit-matte\">\\[92-7t\\ge50\\]</div><div class=\"facit-matte\">\\[-7t\\ge-42\\]</div><div class=\"facit-matte\">\\[t\\le6\\]</div><p>Tecknet vänds vid division med −7.</p></li><li><p class=\"facit-rubrik\">Kontroll: laddningen efter 6 och 7 timmar</p><p>Efter 6 timmar är den 50 % och efter 7 timmar 43 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 timmar, alltså till klockan 15.</p></div>",
     "ledtrad": "<p>Vilken minskning per timme följer av de två mätningarna?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -36827,7 +36888,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.287",
@@ -36839,8 +36901,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En förening har 1 500 kr och får 120 kr per såld biljett. Inga kostnader dras från biljettintäkterna. Hur många biljetter måste säljas minst för att kassan ska nå 4 500 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det behövs</p><div class=\"facit-matte\">\\[4500-1500=3000\\,\\mathrm{kr}\\]</div></div></li><li><p>Villkoret 120x ≥ 3000 ger x ≥ 25.</p></li><li><p>Alltså behövs minst 25 biljetter.</p></li></ol></div>",
+    "t": "<p>En förening har 1 500 kr och får 120 kr per såld biljett. Inga kostnader dras från biljettintäkterna. Hur många biljetter måste säljas minst för att kassan ska nå 4 500 kr?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som behövs utöver det kassan redan har</p><div class=\"facit-matte\">\\[4\\,500-1\\,500=3\\,000\\,\\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Biljetterna ska ge minst 3 000 kr</p><p>Kalla antalet biljetter \\(x\\).</p><div class=\"facit-matte\">\\[120x\\ge3\\,000\\]</div><div class=\"facit-matte\">\\[x\\ge25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 25 biljetter.</p></div>",
     "ledtrad": "<p>Hur mycket behöver kassan öka?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -36860,7 +36922,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.401",
@@ -41143,7 +41206,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilken olikhet är sann?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det tal som ligger längst till höger på tallinjen är störst</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3>-8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det tal som ligger längst till höger på tallinjen är störst</p><p>−3 ligger närmare noll än −8, alltså till höger om −8. Ett positivt tal är alltid större än ett negativt.</p><div class=\"facit-matte\">\\[-3\\gt-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\gt-8\\)</p></div>",
     "ledtrad": "<p>Talet närmast noll är störst när båda talen är negativa.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -41161,7 +41224,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära olikheter"
     ],
-    "alternativ": [{"txt": "\\(-3&lt;-8\\)", "ratt": false, "kommentar": "−3 ligger till höger om −8 på tallinjen, så −3 är större."}, {"txt": "\\(-3&gt;-8\\)", "ratt": true}, {"txt": "\\(-8&gt;3\\)", "ratt": false, "kommentar": "Ett negativt tal är alltid mindre än ett positivt."}, {"txt": "\\(3&lt;-8\\)", "ratt": false, "kommentar": "Ett positivt tal är alltid större än ett negativt."}]
+    "alternativ": [
+      {
+        "txt": "\\(-3&lt;-8\\)",
+        "ratt": false,
+        "kommentar": "−3 ligger till höger om −8 på tallinjen, så −3 är större."
+      },
+      {
+        "txt": "\\(-3&gt;-8\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(-8&gt;3\\)",
+        "ratt": false,
+        "kommentar": "Ett negativt tal är alltid mindre än ett positivt."
+      },
+      {
+        "txt": "\\(3&lt;-8\\)",
+        "ratt": false,
+        "kommentar": "Ett positivt tal är alltid större än ett negativt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.951",
@@ -41174,7 +41258,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Utgå från en sann olikhet a &lt; b. Malte säger: ”Om båda talen kvadreras är a² &lt; b² fortfarande sant.” Undersök påståendet när båda talen är positiva, när båda är negativa och när de har olika tecken. När är a² mindre än, lika med eller större än b²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför avstånden till noll</p><p>Kvadraten är större för det tal som har större absolutbelopp:</p><div class=\"facit-matte\">\\[a^2\\lt b^2\\iff |a|\\lt|b|,\\qquad a^2=b^2\\iff |a|=|b|.\\]</div><p>Om \\(|a|\\gt|b|\\) blir i stället \\(a^2\\gt b^2\\).</p></li><li><p class=\"facit-rubrik\">Undersök de tre fallen</p><p>Om \\(0\\lt a\\lt b\\) bevaras ordningen. Om \\(a\\lt b\\lt0\\) ligger \\(a\\) längre från noll, så ordningen vänds.</p><p>Om \\(a\\lt0\\lt b\\) kan kvadraterna ha alla tre ordningarna. Exempel:</p><div class=\"facit-matte\">\\[(-1)^2\\lt2^2,\\qquad(-2)^2=2^2,\\qquad(-3)^2\\gt2^2.\\]</div></li><li><p class=\"facit-rubrik\">Motivera en regel som gäller för alla a och b</p><div class=\"facit-matte\">\\[b^2-a^2=(b-a)(b+a).\\]</div><p>Eftersom \\(a\\lt b\\) är faktorn \\(b-a\\) positiv. Tecknet på \\(a+b\\) avgör därför ordningen. Detta gäller även om ett tal är noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^2\\lt b^2\\) om \\(a+b\\gt0\\), \\(a^2=b^2\\) om \\(a+b=0\\), och \\(a^2\\gt b^2\\) om \\(a+b\\lt0\\), när \\(a\\lt b\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför avstånden till noll</p><p>Kvadraten är större för det tal som har större absolutbelopp:</p><div class=\"facit-matte\">\\[a^2\\lt b^2\\iff |a|\\lt|b|\\]</div><div class=\"facit-matte\">\\[a^2=b^2\\iff |a|=|b|.\\]</div><p>Om \\(|a|\\gt|b|\\) blir i stället \\(a^2\\gt b^2\\).</p></li><li><p class=\"facit-rubrik\">Undersök de tre fallen</p><p>Om \\(0\\lt a\\lt b\\) bevaras ordningen. Om \\(a\\lt b\\lt0\\) ligger \\(a\\) längre från noll, så ordningen vänds.</p><p>Om \\(a\\lt0\\lt b\\) kan kvadraterna ha alla tre ordningarna. Exempel:</p><div class=\"facit-matte\">\\[(-1)^2\\lt2^2\\]</div><div class=\"facit-matte\">\\[(-2)^2=2^2\\]</div><div class=\"facit-matte\">\\[(-3)^2\\gt2^2.\\]</div></li><li><p class=\"facit-rubrik\">Motivera en regel som gäller för alla a och b</p><div class=\"facit-matte\">\\[b^2-a^2=(b-a)(b+a).\\]</div><p>Eftersom \\(a\\lt b\\) är faktorn \\(b-a\\) positiv. Tecknet på \\(a+b\\) avgör därför ordningen. Detta gäller även om ett tal är noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^2\\lt b^2\\) om \\(a+b\\gt0\\), \\(a^2=b^2\\) om \\(a+b=0\\), och \\(a^2\\gt b^2\\) om \\(a+b\\lt0\\), när \\(a\\lt b\\).</p></div>",
     "ledtrad": "<p>Vad säger kvadraten om talets avstånd till noll?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -41193,7 +41277,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.952",
@@ -41333,8 +41418,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Rut prövar x = 6 i \\(2x+1&gt;9\\) och säger sedan att lösningen är x = 6. Vad visar hennes prövning? Bestäm alla lösningar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka elevens test</p><div class=\"facit-matte\">\\[2\\cdot6+1=13\\gt9.\\]</div><p>Testet visar att 6 är en lösning. Det visar inte att inga andra tal fungerar.</p></li><li><p class=\"facit-rubrik\">Bestäm hela lösningsmängden</p><p>Subtrahera 1 i båda leden och dividera sedan med 2. Eftersom 2 är positivt bevaras olikhetens riktning:</p><div class=\"facit-matte\">\\[2x+1\\gt9\\quad\\Rightarrow\\quad2x\\gt8\\quad\\Rightarrow\\quad x\\gt4.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla tal \\(x\\gt4\\) är lösningar. Talet 6 är bara ett exempel.</p></div>",
+    "t": "<p>Rut prövar x = 6 i \\(2x+1&gt;9\\) och säger sedan att lösningen är x = 6. Vad visar Ruts prövning? Bestäm alla lösningar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad Ruts prövning visar</p><div class=\"facit-matte\">\\[2\\cdot6+1=13\\gt9\\]</div><p>6 är en lösning, men prövningen visar inte att inga andra tal fungerar.</p></li><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med det positiva talet 2</p><div class=\"facit-matte\">\\[2x\\gt8\\]</div><div class=\"facit-matte\">\\[x\\gt4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla tal \\(x\\gt4\\) är lösningar. Talet 6 är bara ett exempel.</p></div>",
     "ledtrad": "<p>Skilj mellan en lösning och hela lösningsmängden.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -41353,7 +41438,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.957",
@@ -41367,7 +41453,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En aktivitet har åldersgränsen 18 år. Alla som fyllt 18 får delta. Skriv villkoret för åldern x.</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Den som har fyllt 18 får delta, så gränsen ingår.</p><div class=\"facit-matte\">\\[x\\ge18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den som har fyllt 18 får delta, så 18 ingår</p><div class=\"facit-matte\">\\[x\\ge18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge18\\)</p></div>",
     "ledtrad": "<p>Ingår någon på sin artonårsdag?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -41385,7 +41471,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.958",
@@ -41397,8 +41484,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Arvid säger att det minsta talet som uppfyller x &gt; 2 är 2,1. Har han rätt om x är ett heltal? Har han rätt om x får vara vilket tal som helst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om x är ett heltal</p><p>Heltalen större än 2 börjar med 3. Talet 2,1 är inte ett heltal.</p></li><li><p class=\"facit-rubrik\">Om x är ett reellt tal</p><p>Talet 2,1 är en lösning men 2,05 är en mindre lösning. Samma idé fungerar för varje föreslagen minsta lösning \\(x\\gt2\\). Välj talet mitt emellan 2 och \\(x\\):</p><div class=\"facit-matte\">\\[m=\\frac{2+x}{2}.\\]</div></li><li><p class=\"facit-rubrik\">Visa varför det alltid finns en mindre lösning</p><div class=\"facit-matte\">\\[m-2=\\frac{x-2}{2}\\gt0,\\qquad x-m=\\frac{x-2}{2}\\gt0.\\]</div><p>Alltså gäller \\(2\\lt m\\lt x\\). Talet \\(m\\) är en tillåten lösning som är mindre än \\(x\\), oavsett vilket \\(x\\gt2\\) som föreslås.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bland heltal är minsta lösningen 3. Bland reella tal finns ingen minsta lösning.</p></div>",
+    "t": "<p>Arvid säger att det minsta talet som uppfyller x &gt; 2 är 2,1. Har Arvid rätt om x är ett heltal? Har Arvid rätt om x får vara vilket tal som helst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om x är ett heltal</p><p>Heltalen större än 2 börjar med 3. Talet 2,1 är inte ett heltal.</p></li><li><p class=\"facit-rubrik\">Om x är ett reellt tal</p><p>Talet 2,1 är en lösning men 2,05 är en mindre lösning. Samma idé fungerar för varje föreslagen minsta lösning \\(x\\gt2\\). Välj talet mitt emellan 2 och \\(x\\):</p><div class=\"facit-matte\">\\[m=\\frac{2+x}{2}.\\]</div></li><li><p class=\"facit-rubrik\">Visa varför det alltid finns en mindre lösning</p><div class=\"facit-matte\">\\[m-2=\\frac{x-2}{2}\\gt0\\]</div><div class=\"facit-matte\">\\[x-m=\\frac{x-2}{2}\\gt0.\\]</div><p>Alltså gäller \\(2\\lt m\\lt x\\). Talet \\(m\\) är en tillåten lösning som är mindre än \\(x\\), oavsett vilket \\(x\\gt2\\) som föreslås.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bland heltal är minsta lösningen 3. Bland reella tal finns ingen minsta lösning.</p></div>",
     "ledtrad": "<p>Kan du hitta ett tillåtet tal mellan 2 och varje föreslagen minsta lösning?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -41417,7 +41504,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.959",
@@ -45538,7 +45626,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös \\(2x+3&gt;11\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2x>8\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x>4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x>4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 3 från båda leden</p><div class=\"facit-matte\">\\[2x\\gt8\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x\\gt4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\gt4\\)</p></div>",
     "familj": "Lösa linjära olikheter",
     "geogebra": false,
     "miniräknare": false,
@@ -45550,13 +45638,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Lös som en ekvation, men tänk på att tecknet vänds om du multiplicerar eller dividerar med ett negativt tal.</p>",
+    "ledtrad": "<p>Vilket tal ska bort från vänsterledet först?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1071",
@@ -45570,7 +45659,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös \\(x-7\\le2\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x\\le2+7=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 7 till båda leden</p><div class=\"facit-matte\">\\[x\\le9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le9\\)</p></div>",
     "familj": "Lösa linjära olikheter",
     "geogebra": false,
     "miniräknare": false,
@@ -45582,13 +45671,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Lös som en ekvation, men tänk på att tecknet vänds om du multiplicerar eller dividerar med ett negativt tal.</p>",
+    "ledtrad": "<p>Vilken operation tar bort −7 i vänsterledet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1072",
@@ -45602,7 +45692,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös \\(5x\\ge-15\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med det positiva talet 5</p><div class=\"facit-matte\">\\[x\\ge-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med det positiva talet 5: tecknet står kvar</p><div class=\"facit-matte\">\\[x\\ge-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge-3\\)</p></div>",
     "familj": "Lösa linjära olikheter",
     "geogebra": false,
     "miniräknare": false,
@@ -45614,13 +45704,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Lös som en ekvation, men tänk på att tecknet vänds om du multiplicerar eller dividerar med ett negativt tal.</p>",
+    "ledtrad": "<p>Ändras tecknet när du delar med ett positivt tal, även om högerledet är negativt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1073",
@@ -45634,7 +45725,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös \\(-3x&lt;12\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikheter löses som ekvationer, men tecknet vänds vid multiplikation eller division med ett negativt tal</p><div class=\"facit-matte\">\\[-3x<12\\quad\\Rightarrow\\quad x>-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x>-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med −3: tecknet vänds</p><div class=\"facit-matte\">\\[x\\gt-4\\]</div><p>Kontroll: \\(x=0\\) ger \\(0\\lt12\\), som stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\gt-4\\)</p></div>",
     "familj": "Lösa linjära olikheter",
     "geogebra": false,
     "miniräknare": false,
@@ -45646,13 +45737,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Lös som en ekvation, men tänk på att tecknet vänds om du multiplicerar eller dividerar med ett negativt tal.</p>",
+    "ledtrad": "<p>Vad händer med olikhetstecknet när du delar båda leden med −3?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1074",
@@ -45666,7 +45758,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös \\(4x-1\\le2x+9\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[2x\\le10\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x\\le5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och addera 1</p><div class=\"facit-matte\">\\[2x\\le10\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x\\le5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le5\\)</p></div>",
     "familj": "Lösa linjära olikheter",
     "geogebra": false,
     "miniräknare": false,
@@ -45678,13 +45770,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Lös som en ekvation, men tänk på att tecknet vänds om du multiplicerar eller dividerar med ett negativt tal.</p>",
+    "ledtrad": "<p>Samla x-termerna i vänsterledet och talen i högerledet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1075",
@@ -45698,7 +45791,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös \\(6-2x&gt;0\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[-2x>-6\\]</div></li><li><p class=\"facit-rubrik\">Olikheter löses som ekvationer, men tecknet vänds vid multiplikation eller division med ett negativt tal</p><div class=\"facit-matte\">\\[x<3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x<3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 6 från båda leden</p><div class=\"facit-matte\">\\[-2x\\gt-6\\]</div></li><li><p class=\"facit-rubrik\">Dela med −2: tecknet vänds</p><div class=\"facit-matte\">\\[x\\lt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt3\\)</p></div>",
     "familj": "Lösa linjära olikheter",
     "geogebra": false,
     "miniräknare": false,
@@ -45710,13 +45803,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Lös som en ekvation, men tänk på att tecknet vänds om du multiplicerar eller dividerar med ett negativt tal.</p>",
+    "ledtrad": "<p>Du kan också addera \\(2x\\) i båda leden. Vilket sätt ger en positiv x-term?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära olikheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.01",
@@ -164251,7 +164345,7 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Det kostar 95 kr att hämta ut en hyrvagn och sedan 18 kr per hel timme. Du får använda högst 240 kr. Hur många hela timmar kan du som mest hyra vagnen?</p>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Hitta gränsen och kontrollera hela timmar.</strong></p><div class=\"facit-matte\">\\[95+18t\\le240\\]</div><div class=\"facit-matte\">\\[t\\le145/18\\approx8{,}06\\]</div><p>Åtta timmar kostar 239 kr. Nio timmar kostar 257 kr och är för dyrt.</p><p class=\"facit-svar\"><strong>Svar:</strong> 8 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avgiften plus 18 kr per timme får vara högst 240 kr</p><div class=\"facit-matte\">\\[95+18t\\le240\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 95 och dela med 18</p><div class=\"facit-matte\">\\[18t\\le145\\]</div><div class=\"facit-matte\">\\[t\\le8{,}06\\]</div></li><li><p class=\"facit-rubrik\">Bara hela timmar</p><div class=\"facit-matte\">\\[95+18\\cdot8=239\\,\\mathrm{kr}\\]</div><div class=\"facit-matte\">\\[95+18\\cdot9=257\\,\\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 timmar.</p></div>",
     "ledtrad": "<p>Räkna först bort den fasta avgiften.</p>",
     "rättSvar": 8,
     "svarFormat": "numeriskt",
@@ -164264,7 +164358,8 @@ window.BANKMA1 = [
       "underlag": "Ma1a/b/c VT22, delprov B"
     },
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Algebra och ekvationer"
+    "familjTidigare": "Algebra och ekvationer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.15",

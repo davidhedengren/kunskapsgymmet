@@ -14,7 +14,7 @@ const kod = (n) => { const i = html.indexOf('function ' + n + '('); assert.ok(i 
 
 test('kvFacit provar fysikfacit med rekommenderat antal värdesiffror', () => {
   const k = kod('kvFacit');
-  assert.match(k, /fysikVardesiffror\(q,d\.i\)/);
+  assert.match(k, /fysikVardesiffror\(d\.q\|\|q,d\.i\)/);
   assert.match(k, /toPrecision\(nVs\)/);
 });
 

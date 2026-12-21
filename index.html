@@ -4339,7 +4339,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION = "2026-12-21-ma1-overslag-ma3-deriverbarhet";
+const BANK_VERSION = "2026-12-21-fy1-rubriker-1";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -20678,14 +20678,17 @@ function kvFacit(q){
      rättSvar utan LaTeX gav 145 falsklarm (kvalitetsrapporten 2026-12-15). Kontrollera i stället att minst ett
      alternativ är rätt. rättSvar används inte i rättningen; äldre kort har där en bokstav eller en kortform. */
   if(arAlt(q)) return altRader(q).some(a=>a.ratt) ? [] : ["inget alternativ är markerat som rätt"];
-  const prova=(anv,f,enh,tol,i,fmt,vad)=>{
+  const prova=(anv,f,enh,tol,i,fmt,vad,u=q)=>{
     let ok=false;
-    try{ ok=delSvarRatt(anv,f,enh,tol,q,i,fmt); }catch(e){ fel.push(`${vad}: fel i rättningen (${e.message})`); return; }
+    try{ ok=delSvarRatt(anv,f,enh,tol,u,i,fmt); }catch(e){ fel.push(`${vad}: fel i rättningen (${e.message})`); return; }
     if(!ok) fel.push(`${vad}: "${String(anv).slice(0,60)}" godkänns inte`);
   };
   const delar=[];
   if(layout.plan){
-    layout.plan.delar.forEach((d,di)=>{ if(d.auto) d.svar.forEach((v,j)=>delar.push({v,enh:d.enhet[j],tol:d.tol[j],fmt:d.format[j],i:j,namn:"del "+String.fromCharCode(97+di)})); });
+    layout.plan.delar.forEach((d,di)=>{ if(d.auto) d.svar.forEach((v,j)=>delar.push({v,enh:d.enhet[j],tol:d.tol[j],fmt:d.format[j],i:j,namn:"del "+String.fromCharCode(97+di),
+      /* Samma uppgift som eleven rättas mot, med delens egna värdesiffror. Annars prövades varje del med antalet från del a. */
+      q:{...q,rättSvar273:d.svar273,svarTabell:d.svarTabell,svarVardesiffror:Array.isArray(q.svarVardesiffror)?q.svarVardesiffror[di]:q.svarVardesiffror,
+        t:q.spelDelar?.[di]?.t||q.spelDelar?.[di]?.fraga||q.t,spelDelar:undefined}})); });
   }else{
     info.answers.forEach((v,i)=>{
       if(layout.delAuto && !layout.delAuto[i]) return;
@@ -20702,27 +20705,27 @@ function kvFacit(q){
     /* Fysik med svarVardesiffror: rättSvar lagras oavrundat (122.75, 8.253850129198966) och rättningen
        godtar n−2 till n+2 värdesiffror. Pröva därför facit avrundat till det rekommenderade antalet, så
        som eleven skriver det, inte maskinvärdet med 16 siffror (granskning 2026-11-27). */
-    const nVs=d.fmt!=="grundpotensform" && typeof d.v==="number" && Number.isFinite(d.v) && d.v!==0 ? fysikVardesiffror(q,d.i) : null;
+    const nVs=d.fmt!=="grundpotensform" && typeof d.v==="number" && Number.isFinite(d.v) && d.v!==0 ? fysikVardesiffror(d.q||q,d.i) : null;
     if(nVs) v=String(Number(d.v.toPrecision(nVs))).replace(".",",");
     /* Namnlistor med alternativ ("R, B, E, L6|R, B, E, 5"): pröva det första alternativet. */
     if(typeof d.v==="string" && ["namnordning","namnmangd"].includes(d.fmt) && d.v.includes("|")) v=d.v.split("|")[0].trim();
     // Eleven skriver inte LaTeX: ett LaTeX-facit provas i den vanliga text eleven skriver.
     if(/\\[a-zA-Z(]/.test(v)){
       const plain=latexToPlain(v);
-      prova(plain||v,d.v,d.enh,d.tol,d.i,d.fmt,d.namn+" (utan LaTeX)");
-    }else prova(v,d.v,d.enh,d.tol,d.i,d.fmt,d.namn);
+      prova(plain||v,d.v,d.enh,d.tol,d.i,d.fmt,d.namn+" (utan LaTeX)",d.q);
+    }else prova(v,d.v,d.enh,d.tol,d.i,d.fmt,d.namn,d.q);
     // Med enheten utskriven. Är svaret en bokstav eller en skala är det enheten som ser felaktig ut.
     if(d.enh && typeof d.enh==="string"){
       if(/^[A-Za-zÅÄÖåäö]$/.test(v.trim()) || /^\d+\s*:\s*\d+$/.test(v.trim()) || ["kort_text","val","text"].includes(d.fmt))
         fel.push(`${d.namn}: enheten "${d.enh}" är angiven men svaret är "${v.slice(0,30)}"`);
-      else prova(v+" "+d.enh,d.v,d.enh,d.tol,d.i,d.fmt,d.namn+" med enhet");
+      else prova(v+" "+d.enh,d.v,d.enh,d.tol,d.i,d.fmt,d.namn+" med enhet",d.q);
     }
     // Lösningsmängder i omkastad ordning. Namnlistor (köer, vägar, mängder) rättas med egna regler.
     if(!["namnordning","namnmangd"].includes(d.fmt)) try{
       const l=rotListor(d.v);
       if(l.length && l.every(x=>x.length>1)){
         const omv="x = "+[...l[0]].reverse().map(x=>String(+x.toFixed(6)).replace(".",",")).join(", ");
-        prova(omv,d.v,d.enh,d.tol,d.i,d.fmt,d.namn+" omkastad");
+        prova(omv,d.v,d.enh,d.tol,d.i,d.fmt,d.namn+" omkastad",d.q);
       }
     }catch(_){}
   });

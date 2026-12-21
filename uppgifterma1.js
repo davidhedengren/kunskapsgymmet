@@ -26321,7 +26321,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Skriv ett villkor för alla tal x som är större än 1 och högst 7.</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Större än 1 utesluter 1, högst 7 tar med 7.</p><div class=\"facit-matte\">\\[1<x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1<x\\le7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större än 1: gränsen 1 ingår inte</p><div class=\"facit-matte\">\\[x\\gt1\\]</div></li><li><p class=\"facit-rubrik\">Högst 7: gränsen 7 ingår</p><div class=\"facit-matte\">\\[x\\le7\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[1\\lt x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\lt x\\le7\\)</p></div>",
     "ledtrad": "<p>Vilken av gränserna får x vara lika med?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -26339,7 +26339,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.07",
@@ -28085,7 +28086,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Trycket p i en modell ska vara minst 12 bar och samtidigt uppfylla \\(3p+4&lt;52\\). Bestäm de tillåtna trycken.</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det andra villkoret ger 3p &lt; 48, alltså p &lt; 16.</p></li><li><p>Tillsammans med p ≥ 12 fås \\(12\\le p&lt;16\\).</p></li><li><p>Trycket 16 bar är uteslutet eftersom det skulle ge 52, inte ett tal mindre än 52.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 4 och dela med 3 i \\(3p+4\\lt52\\)</p><div class=\"facit-matte\">\\[3p\\lt48\\]</div><div class=\"facit-matte\">\\[p\\lt16\\]</div></li><li><p class=\"facit-rubrik\">Trycket ska också vara minst 12 bar</p><div class=\"facit-matte\">\\[p\\ge12\\]</div></li><li><p class=\"facit-rubrik\">Båda villkoren gäller samtidigt</p><div class=\"facit-matte\">\\[12\\le p\\lt16\\]</div><p>16 bar är inte tillåtet, eftersom \\(3\\cdot16+4=52\\) och 52 inte är mindre än 52.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\le p\\lt16\\)</p></div>",
     "ledtrad": "<p>Lös först villkoret med uttrycket 3p + 4.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -28103,7 +28104,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.51",
@@ -28116,7 +28118,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x är minst −5 men mindre än 2. Skriv detta som en olikhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Minst tar med −5, mindre än utesluter 2.</p><div class=\"facit-matte\">\\[-5\\le x<2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\le x<2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst −5: gränsen −5 ingår</p><div class=\"facit-matte\">\\[x\\ge-5\\]</div></li><li><p class=\"facit-rubrik\">Mindre än 2: gränsen 2 ingår inte</p><div class=\"facit-matte\">\\[x\\lt2\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[-5\\le x\\lt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\le x\\lt2\\)</p></div>",
     "ledtrad": "<p>Kan x vara precis −5? Kan x vara precis 2?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28134,7 +28136,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.52",
@@ -28148,7 +28151,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>x ska samtidigt uppfylla \\(-3\\le x&lt;5\\) och \\(1&lt;x\\le8\\). Bestäm alla möjliga x.</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda villkoren kräver att x ligger över 1 och under 5: \\(1&lt;x&lt;5\\).</p></li><li><p>Varken 1 eller 5 uppfyller båda ursprungsvillkoren.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undre gräns: det strängaste av \\(x\\ge-3\\) och \\(x\\gt1\\)</p><p>Tal som är större än 1 är också minst −3.</p><div class=\"facit-matte\">\\[x\\gt1\\]</div></li><li><p class=\"facit-rubrik\">Övre gräns: det strängaste av \\(x\\lt5\\) och \\(x\\le8\\)</p><p>Tal som är mindre än 5 är också högst 8.</p><div class=\"facit-matte\">\\[x\\lt5\\]</div></li><li><p class=\"facit-rubrik\">Talen som finns i båda intervallen</p><div class=\"facit-matte\">\\[1\\lt x\\lt5\\]</div><p>1 uppfyller inte det andra villkoret och 5 inte det första.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\lt x\\lt5\\)</p></div>",
     "ledtrad": "<p>Vilka tal finns med i båda intervallen?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -28166,7 +28169,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.53",
@@ -28179,7 +28183,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x är större än −4 och mindre än eller lika med 6. Skriv detta som en olikhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><div class=\"facit-matte\">\\[-4<x\\le6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4<x\\le6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större än −4: gränsen −4 ingår inte</p><div class=\"facit-matte\">\\[x\\gt-4\\]</div></li><li><p class=\"facit-rubrik\">Mindre än eller lika med 6: gränsen 6 ingår</p><div class=\"facit-matte\">\\[x\\le6\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[-4\\lt x\\le6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\lt x\\le6\\)</p></div>",
     "ledtrad": "<p>Vilket uttryck i texten tillåter likhet?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28197,7 +28201,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.54",
@@ -28210,7 +28215,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Bilen får stå på en parkering längre än 0 timmar men högst 12 timmar. Beskriv alla tillåtna tider t med olikhetstecken.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Tiden är större än 0 och får vara precis 12 timmar.</p><div class=\"facit-matte\">\\[0<t\\le12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0<t\\le12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längre än 0 timmar: 0 ingår inte</p><div class=\"facit-matte\">\\[t\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Högst 12 timmar: precis 12 timmar går bra</p><div class=\"facit-matte\">\\[t\\le12\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[0\\lt t\\le12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\lt t\\le12\\)</p></div>",
     "ledtrad": "<p>Skilj mellan längre än och minst.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28228,7 +28233,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.55",
@@ -28242,7 +28248,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Tallinjen visar ett intervall. Beskriv vilka x som ingår.</p><svg width=\"430\" height=\"145\" viewBox=\"0 0 430 145\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"428\" height=\"143\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n\n<line x1=\"45\" y1=\"77\" x2=\"390\" y2=\"77\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<path d=\"M390 77 l-9 -5 v10 z\" fill=\"#2B2527\"/>\n<line x1=\"121.7\" y1=\"77\" x2=\"313.3\" y2=\"77\" stroke=\"#B43123\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<line x1=\"45.0\" y1=\"72\" x2=\"45.0\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"45.0\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"83.3\" y1=\"72\" x2=\"83.3\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"83.3\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">1</text><line x1=\"121.7\" y1=\"72\" x2=\"121.7\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"121.7\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"160.0\" y1=\"72\" x2=\"160.0\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"160.0\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">3</text><line x1=\"198.3\" y1=\"72\" x2=\"198.3\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"198.3\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"236.7\" y1=\"72\" x2=\"236.7\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"236.7\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">5</text><line x1=\"275.0\" y1=\"72\" x2=\"275.0\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"275.0\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"313.3\" y1=\"72\" x2=\"313.3\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"313.3\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">7</text><line x1=\"351.7\" y1=\"72\" x2=\"351.7\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"351.7\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"390.0\" y1=\"72\" x2=\"390.0\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"390.0\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">9</text><circle cx=\"121.7\" cy=\"77\" r=\"6\" fill=\"#B43123\" stroke=\"#B43123\" stroke-width=\"2\"/><circle cx=\"313.3\" cy=\"77\" r=\"6\" fill=\"#B43123\" stroke=\"#B43123\" stroke-width=\"2\"/>\n<text x=\"397\" y=\"60\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">x</text>\n\n</svg>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Markeringen går från 2 till 7.</p></li><li><p>Båda ändpunkterna är fyllda och ingår därför: \\(2\\le x\\le7\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Markeringen går från 2 till 7</p><p>x ligger mellan 2 och 7.</p></li><li><p class=\"facit-rubrik\">Fyllda punkter: båda gränserna ingår</p><div class=\"facit-matte\">\\[2\\le x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\le x\\le7\\)</p></div>",
     "ledtrad": "<p>Vad berättar de fyllda punkterna om gränserna?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28260,7 +28266,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.56",
@@ -28273,7 +28280,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Intervallet I består av talen \\(a-2\\le x\\le a+3\\) och J av talen \\(4\\le x\\le8\\). Bestäm samtliga a som ger ingen, exakt en respektive mer än en gemensam punkt. Motivera att indelningen täcker alla a.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ingen gemensam punkt fås när I ligger helt till vänster om J: a + 3 &lt; 4, alltså a &lt; 1, eller helt till höger: a − 2 &gt; 8, alltså a &gt; 10.</p></li><li><p>Exakt en gemensam punkt fås vid a = 1 eller a = 10, då slutna ändpunkter möts.</p></li><li><p>För 1 &lt; a &lt; 10 finns överlappning med positiv längd och därför oändligt många gemensamma punkter.</p></li><li><p>Dessa fall täcker alla reella a.</p></li><li><p>Kontrollera att du har båda fallen med en enda punkt och att likhet hanteras separat.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I ligger helt till vänster om J</p><div class=\"facit-matte\">\\[a+3\\lt4\\]</div><div class=\"facit-matte\">\\[a\\lt1\\]</div></li><li><p class=\"facit-rubrik\">I ligger helt till höger om J</p><div class=\"facit-matte\">\\[a-2\\gt8\\]</div><div class=\"facit-matte\">\\[a\\gt10\\]</div></li><li><p class=\"facit-rubrik\">Ändpunkterna möts: exakt en gemensam punkt</p><p>Vid \\(a=1\\) är I talen \\(-1\\le x\\le4\\), som bara har 4 gemensamt med J. Vid \\(a=10\\) är I talen \\(8\\le x\\le13\\), som bara har 8 gemensamt med J.</p></li><li><p class=\"facit-rubrik\">Annars överlappar intervallen</p><p>För \\(1\\lt a\\lt10\\) har I och J en gemensam sträcka, alltså oändligt många gemensamma punkter.</p></li><li><p class=\"facit-rubrik\">Fallen täcker alla a</p><p>Varje reellt a är mindre än 1, lika med 1, mellan 1 och 10, lika med 10 eller större än 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen gemensam punkt för \\(a\\lt1\\) eller \\(a\\gt10\\), exakt en för \\(a=1\\) eller \\(a=10\\) och fler än en för \\(1\\lt a\\lt10\\).</p></div>",
     "ledtrad": "<p>Flytta I längs tallinjen. Vid vilka lägen börjar respektive slutar intervallen överlappa?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -28292,7 +28299,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.57",
@@ -28305,7 +28313,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett batteri får användas från och med −15 °C upp till, men inte inklusive, 45 °C. Vilket villkor gäller för temperaturen T?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rätt svar: \\(-15\\le T&lt;45\\). −15 ingår men 45 gör det inte.</p></li><li><p>Likhetsstrecket behövs bara vid den undre gränsen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från och med −15 °C: gränsen −15 ingår</p><div class=\"facit-matte\">\\[T\\ge-15\\]</div></li><li><p class=\"facit-rubrik\">Upp till, men inte inklusive, 45 °C: gränsen 45 ingår inte</p><div class=\"facit-matte\">\\[T\\lt45\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[-15\\le T\\lt45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15\\le T\\lt45\\)</p></div>",
     "ledtrad": "<p>Vilken formulering tar med en gräns och vilken utesluter den?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28323,7 +28331,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "\\(-15&lt;T&lt;45\\)", "ratt": false, "kommentar": "−15 °C ingår, så det ska stå ≤ vid −15."}, {"txt": "\\(-15\\le T&lt;45\\)", "ratt": true}, {"txt": "\\(-15&lt;T\\le45\\)", "ratt": false, "kommentar": "Det är omvänt: −15 ingår och 45 ingår inte."}, {"txt": "\\(-15\\le T\\le45\\)", "ratt": false, "kommentar": "45 °C ingår inte, så det ska stå < vid 45."}]
+    "alternativ": [
+      {
+        "txt": "\\(-15&lt;T&lt;45\\)",
+        "ratt": false,
+        "kommentar": "−15 °C ingår, så det ska stå ≤ vid −15."
+      },
+      {
+        "txt": "\\(-15\\le T&lt;45\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(-15&lt;T\\le45\\)",
+        "ratt": false,
+        "kommentar": "Det är omvänt: −15 ingår och 45 ingår inte."
+      },
+      {
+        "txt": "\\(-15\\le T\\le45\\)",
+        "ratt": false,
+        "kommentar": "45 °C ingår inte, så det ska stå < vid 45."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.58",
@@ -30609,7 +30638,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Variabeln x uppfyller \\(-1\\le x&lt;4\\). Beskriv med olikhetstecken alla möjliga värden av y = 3 − 2x. Finns ett minsta respektive största värde? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När x ökar minskar y.</p></li><li><p>Vid x = −1 är y = 5, och detta värde uppnås.</p></li><li><p>När x närmar sig 4 underifrån närmar sig y värdet −5 ovanifrån.</p></li><li><p>Men x = 4 är uteslutet, så −5 uppnås inte.</p></li><li><p>Alla värden −5 &lt; y ≤ 5 är möjliga.</p></li><li><p>Största värdet är 5, men något minsta värde finns inte.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">y minskar när x ökar</p><p>I \\(y=3-2x\\) multipliceras x med −2, så ett större x ger ett mindre y.</p></li><li><p class=\"facit-rubrik\">Den undre gränsen \\(x=-1\\) ingår</p><div class=\"facit-matte\">\\[y=3-2\\cdot(-1)=5\\]</div><p>Det största värdet 5 uppnås.</p></li><li><p class=\"facit-rubrik\">Den övre gränsen \\(x=4\\) ingår inte</p><div class=\"facit-matte\">\\[3-2\\cdot4=-5\\]</div><p>y kommer godtyckligt nära −5 men blir aldrig −5. Något minsta värde finns därför inte.</p></li><li><p class=\"facit-rubrik\">Alla möjliga y</p><div class=\"facit-matte\">\\[-5\\lt y\\le5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\lt y\\le5\\). Största värdet är 5, men något minsta värde finns inte.</p></div>",
     "ledtrad": "<p>Vilken x-gräns ger lägst y, och får x vara lika med den gränsen?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -30629,7 +30658,8 @@ window.BANKMA1 = [
     "svarFormat": "intervall",
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.118",
@@ -30643,7 +30673,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Vilka två av talen −2, 0, 5 och 7 uppfyller \\(-2&lt;x\\le5\\)?</p>",
     "kgInstruktion": "Skriv talen i storleksordning, det minsta först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0 och 5 uppfyller båda gränserna.</p></li><li><p>−2 utesluts eftersom tecknet vid −2 är &lt; och inte ≤, och 7 är för stort.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva gränstalen −2 och 5</p><p>−2 ingår inte, eftersom tecknet vid −2 är \\(\\lt\\). 5 ingår, eftersom tecknet vid 5 är \\(\\le\\).</p></li><li><p class=\"facit-rubrik\">Pröva 0 och 7</p><p>0 ligger mellan −2 och 5. 7 är större än 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0 och 5.</p></div>",
     "ledtrad": "<p>Pröva även talen som ligger exakt på en gräns.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30672,7 +30702,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.119",
@@ -30685,7 +30716,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Intervallet består av alla tal \\(a\\le x\\le2a+3\\). Det ska innehålla heltalen 1, 2, 3 och 4, men inga andra heltal. Bestäm alla möjliga a och visa att dina villkor både behövs och räcker.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att 1 och 4 ska ingå behövs a ≤ 1 och 2a + 3 ≥ 4, det vill säga a ≥ 1/2.</p></li><li><p>För att 0 och 5 ska vara uteslutna behövs a &gt; 0 och 2a + 3 &lt; 5, det vill säga a &lt; 1.</p></li><li><p>Tillsammans blir det 1/2 ≤ a &lt; 1.</p></li><li><p>För varje sådant a ligger vänster gräns över 0 och högst vid 1, och höger gräns minst vid 4 men under 5.</p></li><li><p>Därför ingår precis de fyra önskade heltalen.</p></li><li><p>Kontrollera att du både har uteslutit grannheltalen och visat att alla tillåtna a fungerar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heltalen 1 och 4 ska ingå</p><div class=\"facit-matte\">\\[a\\le1\\]</div><div class=\"facit-matte\">\\[2a+3\\ge4\\ \\Leftrightarrow\\ a\\ge\\tfrac12\\]</div></li><li><p class=\"facit-rubrik\">Grannheltalen 0 och 5 ska inte ingå</p><div class=\"facit-matte\">\\[a\\gt0\\]</div><div class=\"facit-matte\">\\[2a+3\\lt5\\ \\Leftrightarrow\\ a\\lt1\\]</div></li><li><p class=\"facit-rubrik\">Alla villkor tillsammans</p><div class=\"facit-matte\">\\[\\tfrac12\\le a\\lt1\\]</div><p>Villkoren \\(a\\le1\\) och \\(a\\gt0\\) ingår redan.</p></li><li><p class=\"facit-rubrik\">Villkoren räcker</p><p>För sådana a ligger vänstra gränsen mellan 0 och 1, så 1 ingår men inte 0. Högra gränsen \\(2a+3\\) ligger mellan 4 och 5, så 4 ingår men inte 5. Därför ingår precis heltalen 1, 2, 3 och 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\le a\\lt1\\)</p></div>",
     "ledtrad": "<p>Vilka två heltal närmast utanför de önskade måste du utesluta?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -30704,7 +30735,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.120",
@@ -30749,7 +30781,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En givare fungerar när \\(-20&lt;T\\le50\\), där T är temperaturen i °C. Vilken beskrivning stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rätt svar: 50 °C är tillåtet men inte −20 °C. </p></li><li><p>Tecknet vid −20 saknar likhetsstreck.</p></li><li><p>Tecknet vid 50 tillåter likhet.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid −20 står \\(\\lt\\): −20 ingår inte</p><p>Givaren fungerar bara vid temperaturer över −20 °C.</p></li><li><p class=\"facit-rubrik\">Vid 50 står \\(\\le\\): 50 ingår</p><p>Givaren fungerar också vid precis 50 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 °C är tillåtet men inte −20 °C.</p></div>",
     "ledtrad": "<p>Läs ett olikhetstecken i taget.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30768,7 +30800,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "Varken −20 °C eller 50 °C är tillåtet.", "ratt": false, "kommentar": "Tecknet ≤ betyder att 50 ingår i intervallet."}, {"txt": "Både −20 °C och 50 °C är tillåtet.", "ratt": false, "kommentar": "−20 ingår inte eftersom tecknet där är &lt; och inte ≤."}, {"txt": "−20 °C är tillåtet men inte 50 °C.", "ratt": false, "kommentar": "−20 ingår inte, men 50 ingår eftersom tecknet där är ≤."}, {"txt": "50 °C är tillåtet men inte −20 °C.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Varken −20 °C eller 50 °C är tillåtet.",
+        "ratt": false,
+        "kommentar": "Tecknet ≤ betyder att 50 ingår i intervallet."
+      },
+      {
+        "txt": "Både −20 °C och 50 °C är tillåtet.",
+        "ratt": false,
+        "kommentar": "−20 ingår inte eftersom tecknet där är &lt; och inte ≤."
+      },
+      {
+        "txt": "−20 °C är tillåtet men inte 50 °C.",
+        "ratt": false,
+        "kommentar": "−20 ingår inte, men 50 ingår eftersom tecknet där är ≤."
+      },
+      {
+        "txt": "50 °C är tillåtet men inte −20 °C.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.122",
@@ -30781,7 +30834,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett transportband får gå med hastigheten \\(30\\le v\\le70\\) meter per minut. Vilken är den största tillåtna hastigheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Gränsen 70 ingår.</p><div class=\"facit-matte\">\\[v\\le70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 m/min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet \\(\\le\\) vid 70 betyder att 70 ingår</p><div class=\"facit-matte\">\\[v\\le70\\]</div><p>Hastigheten får vara precis 70 m/min men inte mer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 m/min.</p></div>",
     "ledtrad": "<p>Är den övre gränsen tillåten?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30800,7 +30853,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.123",
@@ -30812,8 +30866,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En våg ger tillförlitliga mätningar för \\(80\\le m\\le600\\) gram. Hampus påstår: ”Om en massa inte kan mätas tillförlitligt så är den större än 600 gram.” Har han rätt? Beskriv alla positiva massor utanför mätområdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Påståendet är falskt: exempelvis 50 gram ligger också utanför området.</p></li><li><p>För positiva massor gäller 0 &lt; m &lt; 80 eller m &gt; 600.</p></li><li><p>Massorna 80 och 600 gram ligger inom området.</p></li><li><p>Både den undre och den övre sidan måste tas med.</p></li></ol></div>",
+    "t": "<p>En våg ger tillförlitliga mätningar för \\(80\\le m\\le600\\) gram. Hampus påstår: ”Om en massa inte kan mätas tillförlitligt så är den större än 600 gram.” Har Hampus rätt? Beskriv alla positiva massor utanför mätområdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massor utanför området kan ligga på två sidor</p><p>En massa under 80 g kan inte heller mätas tillförlitligt, till exempel 50 g. Påståendet stämmer alltså inte.</p></li><li><p class=\"facit-rubrik\">Gränserna 80 g och 600 g ingår i mätområdet</p><p>Tecknen är \\(\\le\\), så 80 och 600 ligger inom området.</p></li><li><p class=\"facit-rubrik\">Alla positiva massor utanför mätområdet</p><div class=\"facit-matte\">\\[0\\lt m\\lt80\\]</div><p>eller</p><div class=\"facit-matte\">\\[m\\gt600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Massorna utanför mätområdet är \\(0\\lt m\\lt80\\) eller \\(m\\gt600\\).</p></div>",
     "ledtrad": "<p>Kan en massa ligga utanför området på mer än ett sätt?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -30832,7 +30886,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.124",
@@ -30845,7 +30900,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x ligger från och med −3 till och med 5. Skriv detta som en olikhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Från och med och till och med: båda gränserna ingår.</p><div class=\"facit-matte\">\\[-3\\le x\\le5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\le x\\le5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från och med −3: gränsen −3 ingår</p><div class=\"facit-matte\">\\[x\\ge-3\\]</div></li><li><p class=\"facit-rubrik\">Till och med 5: gränsen 5 ingår</p><div class=\"facit-matte\">\\[x\\le5\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[-3\\le x\\le5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\le x\\le5\\)</p></div>",
     "ledtrad": "<p>Vad betyder från och med respektive till och med?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30863,7 +30918,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.125",
@@ -30876,7 +30932,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilket villkor beskriver samma tal som ”x är minst −2 och mindre än 6”?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rätt svar: \\(6&gt;x\\ge-2\\). 6 &gt; x betyder x &lt; 6 och x ≥ −2 tar med den undre gränsen.</p></li><li><p>De andra alternativen ändrar minst en ändpunkt.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt orden till gränser</p><div class=\"facit-matte\">\\[\\text{minst }-2:\\ x\\ge-2\\]</div><div class=\"facit-matte\">\\[\\text{mindre än }6:\\ x\\lt6\\]</div></li><li><p class=\"facit-rubrik\">Läs olikheten från höger till vänster</p><p>\\(6\\gt x\\) betyder samma sak som \\(x\\lt6\\).</p><div class=\"facit-matte\">\\[6\\gt x\\ge-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\gt x\\ge-2\\)</p></div>",
     "ledtrad": "<p>Olikheten kan läsas från höger till vänster också.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30894,7 +30950,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "\\(-2&lt;x\\le6\\)", "ratt": false, "kommentar": "Det är omvänt: −2 ingår och 6 ingår inte."}, {"txt": "\\(-2\\le x\\le6\\)", "ratt": false, "kommentar": "”Mindre än 6” betyder att 6 inte ingår."}, {"txt": "\\(6&gt;x\\ge-2\\)", "ratt": true}, {"txt": "\\(6&gt;x&gt;-2\\)", "ratt": false, "kommentar": "”Minst −2” betyder att −2 ingår."}]
+    "alternativ": [
+      {
+        "txt": "\\(-2&lt;x\\le6\\)",
+        "ratt": false,
+        "kommentar": "Det är omvänt: −2 ingår och 6 ingår inte."
+      },
+      {
+        "txt": "\\(-2\\le x\\le6\\)",
+        "ratt": false,
+        "kommentar": "”Mindre än 6” betyder att 6 inte ingår."
+      },
+      {
+        "txt": "\\(6&gt;x\\ge-2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(6&gt;x&gt;-2\\)",
+        "ratt": false,
+        "kommentar": "”Minst −2” betyder att −2 ingår."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.126",
@@ -30907,7 +30984,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Tallinjen har en öppen punkt vid 1 och en fylld punkt vid 10. Vilket villkor beskriver markeringen?</p><svg width=\"430\" height=\"145\" viewBox=\"0 0 430 145\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"428\" height=\"143\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n\n<line x1=\"45\" y1=\"77\" x2=\"390\" y2=\"77\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<path d=\"M390 77 l-9 -5 v10 z\" fill=\"#2B2527\"/>\n<line x1=\"98.1\" y1=\"77\" x2=\"336.9\" y2=\"77\" stroke=\"#B43123\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<line x1=\"45.0\" y1=\"72\" x2=\"45.0\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"45.0\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">-1</text><line x1=\"71.5\" y1=\"72\" x2=\"71.5\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"71.5\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"98.1\" y1=\"72\" x2=\"98.1\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"98.1\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">1</text><line x1=\"124.6\" y1=\"72\" x2=\"124.6\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"124.6\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"151.2\" y1=\"72\" x2=\"151.2\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"151.2\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">3</text><line x1=\"177.7\" y1=\"72\" x2=\"177.7\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"177.7\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"204.2\" y1=\"72\" x2=\"204.2\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"204.2\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">5</text><line x1=\"230.8\" y1=\"72\" x2=\"230.8\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"230.8\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"257.3\" y1=\"72\" x2=\"257.3\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"257.3\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">7</text><line x1=\"283.8\" y1=\"72\" x2=\"283.8\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"283.8\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"310.4\" y1=\"72\" x2=\"310.4\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"310.4\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">9</text><line x1=\"336.9\" y1=\"72\" x2=\"336.9\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"336.9\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">10</text><line x1=\"363.5\" y1=\"72\" x2=\"363.5\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"363.5\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">11</text><line x1=\"390.0\" y1=\"72\" x2=\"390.0\" y2=\"82\" stroke=\"#5C575E\"/><text x=\"390.0\" y=\"101\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">12</text><circle cx=\"98.1\" cy=\"77\" r=\"6\" fill=\"#fff\" stroke=\"#B43123\" stroke-width=\"2\"/><circle cx=\"336.9\" cy=\"77\" r=\"6\" fill=\"#B43123\" stroke=\"#B43123\" stroke-width=\"2\"/>\n<text x=\"397\" y=\"60\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.39\" fill=\"#2B2527\">x</text>\n\n</svg>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppen punkt: gränsen ingår inte. Fylld punkt: gränsen ingår</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1<x\\le10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppen punkt vid 1: gränsen 1 ingår inte</p><div class=\"facit-matte\">\\[x\\gt1\\]</div></li><li><p class=\"facit-rubrik\">Fylld punkt vid 10: gränsen 10 ingår</p><div class=\"facit-matte\">\\[x\\le10\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[1\\lt x\\le10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\lt x\\le10\\)</p></div>",
     "ledtrad": "<p>Vilken punkt visar att gränsvärdet ingår?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30925,7 +31002,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "\\(1&lt;x\\le10\\)", "ratt": true}, {"txt": "\\(1\\le x&lt;10\\)", "ratt": false, "kommentar": "Det är omvänt: 1 ingår inte och 10 ingår."}, {"txt": "\\(1&lt;x&lt;10\\)", "ratt": false, "kommentar": "Den fyllda punkten vid 10 betyder att 10 ingår."}, {"txt": "\\(1\\le x\\le10\\)", "ratt": false, "kommentar": "Den öppna punkten vid 1 betyder att 1 inte ingår."}]
+    "alternativ": [
+      {
+        "txt": "\\(1&lt;x\\le10\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(1\\le x&lt;10\\)",
+        "ratt": false,
+        "kommentar": "Det är omvänt: 1 ingår inte och 10 ingår."
+      },
+      {
+        "txt": "\\(1&lt;x&lt;10\\)",
+        "ratt": false,
+        "kommentar": "Den fyllda punkten vid 10 betyder att 10 ingår."
+      },
+      {
+        "txt": "\\(1\\le x\\le10\\)",
+        "ratt": false,
+        "kommentar": "Den öppna punkten vid 1 betyder att 1 inte ingår."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.127",
@@ -34616,7 +34714,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x är större än 2 men högst 7. Skriv detta som en olikhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><div class=\"facit-matte\">\\[2<x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2<x\\le7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större än 2: talet 2 är inte med</p><div class=\"facit-matte\">\\[x\\gt2\\]</div></li><li><p class=\"facit-rubrik\">Högst 7: talet 7 är med</p><div class=\"facit-matte\">\\[x\\le7\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[2\\lt x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\lt x\\le7\\)</p></div>",
     "ledtrad": "<p>Vilket av orden större än och högst utesluter gränsen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34634,7 +34732,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.227",
@@ -34647,7 +34746,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Lisa skriver att motsatsen till \\(-3\\le x&lt;5\\) är \\(-3&gt;x\\ge5\\). Förklara vad som är fel och beskriv de tal som inte uppfyller det första villkoret.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett tal ligger utanför intervallet när x &lt; −3 eller x ≥ 5.</p></li><li><p>Elevens kedja kräver både x &lt; −3 och x ≥ 5 samtidigt, vilket inget tal uppfyller.</p></li><li><p>Ordet eller behövs mellan de två skilda delarna.</p></li><li><p>−3 ingår i ursprungsintervallet men 5 gör det inte.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal ligger utanför intervallet om det bryter mot en av gränserna</p><div class=\"facit-matte\">\\[x\\lt-3\\]</div><p>eller</p><div class=\"facit-matte\">\\[x\\ge5\\]</div></li><li><p class=\"facit-rubrik\">Lisas kedja kräver båda samtidigt</p><p>\\(-3\\gt x\\ge5\\) betyder att x är mindre än −3 och samtidigt minst 5. Inget tal uppfyller det.</p></li><li><p class=\"facit-rubrik\">Gränserna byter roll i motsatsen</p><p>−3 ingår i det första villkoret och ingår därför inte i motsatsen. 5 ingår inte i det första villkoret och ingår därför i motsatsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen som inte uppfyller villkoret är \\(x\\lt-3\\) eller \\(x\\ge5\\). Lisas kedja beskriver inga tal alls, eftersom delarna ska bindas ihop med ”eller”.</p></div>",
     "ledtrad": "<p>Behöver ett tal bryta mot båda gränserna för att hamna utanför intervallet?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -34666,7 +34765,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.228",
@@ -34679,7 +34779,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilket är det största heltal som uppfyller \\(-6&lt;x&lt;1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Heltalet 1 är uteslutet.</p></li><li><p>Nästa heltal åt vänster är 0, och 0 är större än −6.</p></li></ol><p class=\"facit-svar\">Svaret är 0.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet \\(\\lt\\) vid 1: talet 1 ingår inte</p><p>Det sökta heltalet måste vara mindre än 1.</p></li><li><p class=\"facit-rubrik\">Närmaste heltal under 1</p><p>0 är mindre än 1 och större än −6, så 0 ingår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
     "ledtrad": "<p>Sök närmast under den övre gränsen.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34697,7 +34797,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.229",
@@ -34710,8 +34811,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Viggo säger: ”Intervallet \\(0\\le x\\le12\\) innehåller 13 tal.” När stämmer påståendet och när stämmer det inte?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det finns 13 heltal: 0 till 12.</p></li><li><p>Men intervallet innehåller alla reella tal mellan gränserna, exempelvis 0,5 och 0,25.</p></li><li><p>Det finns oändligt många sådana tal; redan talen 1/2, 1/3, 1/4 och så vidare ger oändligt många olika exempel.</p></li><li><p>Påståendet är korrekt bara om eleven avser heltal.</p></li></ol></div>",
-    "ledtrad": "<p>Vilken sorts tal har eleven räknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heltalen i intervallet</p><p>Heltalen 0, 1, 2, …, 12 är 13 stycken.</p></li><li><p class=\"facit-rubrik\">Intervallet innehåller också tal som inte är heltal</p><p>Till exempel 0,5 och 0,25. Talen \\(\\frac12,\\ \\frac13,\\ \\frac14,\\ \\ldots\\) ligger alla i intervallet, så det finns oändligt många tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet stämmer bara om Viggo menar heltal. Intervallet innehåller oändligt många tal.</p></div>",
+    "ledtrad": "<p>Vilken sorts tal har Viggo räknat? Finns det andra tal mellan 0 och 12?</p>",
     "niva": "C",
     "poang": "0/2/0",
     "arbetsinsats": 2,
@@ -34729,7 +34830,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.230",
@@ -34743,7 +34845,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Beskriv alla tal x som ligger till höger om 4 på tallinjen. Punkten 4 ingår inte.</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Till höger innebär större än.</p></li><li><p>Eftersom 4 inte ingår blir villkoret \\(x&gt;4\\).</p></li><li><p>Någon övre gräns finns inte.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Till höger om 4 betyder större än 4</p><p>Punkten 4 ingår inte, så tecknet blir \\(\\gt\\).</p><div class=\"facit-matte\">\\[x\\gt4\\]</div></li><li><p class=\"facit-rubrik\">Någon övre gräns finns inte</p><p>Alla tal som är större än 4 ligger till höger om 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\gt4\\)</p></div>",
     "ledtrad": "<p>Vilket tecken uttrycker större än?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34761,7 +34863,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.231",
@@ -34774,7 +34877,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x är högst −2. Skriv detta som en olikhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Högst −2 betyder −2 eller mindre.</p><div class=\"facit-matte\">\\[x\\le-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högst −2 betyder −2 eller mindre</p><div class=\"facit-matte\">\\[x\\le-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\le-2\\)</p></div>",
     "ledtrad": "<p>Vilka negativa tal ligger till vänster om −2?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34792,7 +34895,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.232",
@@ -34806,7 +34910,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Vilka två heltal uppfyller \\(1{,}5\\le x&lt;3{,}5\\)?</p>",
     "kgInstruktion": "Skriv talen i storleksordning, det minsta först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Heltalen 2 och 3 ligger mellan gränserna.</p></li><li><p>1 ligger för långt åt vänster och 4 för långt åt höger.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränserna 1,5 och 3,5 är inte heltal</p><p>Heltalen mellan dem är 2 och 3. 1,5 ingår men är inget heltal.</p></li><li><p class=\"facit-rubrik\">Pröva heltalen just utanför</p><p>1 är mindre än 1,5 och 4 är större än 3,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 och 3.</p></div>",
     "ledtrad": "<p>Heltalen behöver inte sammanfalla med intervallets gränser.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34835,7 +34939,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.233",
@@ -34848,7 +34953,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x ska uppfylla både \\(-4\\le x\\le1\\) och \\(1\\le x&lt;6\\). Vilket är det enda möjliga värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det första villkoret kräver x ≤ 1 och det andra x ≥ 1.</p></li><li><p>Endast x = 1 fungerar.</p></li><li><p>Ett gemensamt område kan alltså bestå av en enda punkt.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första villkoret ger \\(x\\le1\\) och det andra \\(x\\ge1\\)</p><p>Intervallen möts precis vid 1, och 1 ingår i båda.</p></li><li><p class=\"facit-rubrik\">Bara talet 1 uppfyller båda</p><div class=\"facit-matte\">\\[x=1\\]</div><p>Ett gemensamt område kan alltså bestå av en enda punkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
     "ledtrad": "<p>Undersök gränsen där intervallen möts.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -34866,7 +34971,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.234",
@@ -34879,7 +34985,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x ska uppfylla både \\(x\\ge5\\) och \\(x&lt;5\\). Vilken slutsats stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rätt svar: Inget reellt x fungerar. </p></li><li><p>Ett tal kan inte samtidigt vara minst 5 och mindre än 5.</p></li><li><p>Även gränsvärdet 5 bryter mot det andra villkoret.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\ge5\\) och \\(x\\lt5\\) ligger på var sin sida om 5</p><p>Ett tal kan inte samtidigt vara minst 5 och mindre än 5.</p></li><li><p class=\"facit-rubrik\">Gränsen 5 själv</p><p>5 uppfyller \\(x\\ge5\\) men inte \\(x\\lt5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inget reellt x fungerar.</p></div>",
     "ledtrad": "<p>Pröva gränsen och var sida om den.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34898,7 +35004,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "Bara x = 5 fungerar.", "ratt": false, "kommentar": "x = 5 uppfyller inte x < 5."}, {"txt": "Alla x &lt; 5 fungerar.", "ratt": false, "kommentar": "Tal mindre än 5 uppfyller inte x ≥ 5."}, {"txt": "Inget reellt x fungerar.", "ratt": true}, {"txt": "Alla x ≥ 5 fungerar.", "ratt": false, "kommentar": "Tal som är 5 eller större uppfyller inte x < 5."}]
+    "alternativ": [
+      {
+        "txt": "Bara x = 5 fungerar.",
+        "ratt": false,
+        "kommentar": "x = 5 uppfyller inte x < 5."
+      },
+      {
+        "txt": "Alla x &lt; 5 fungerar.",
+        "ratt": false,
+        "kommentar": "Tal mindre än 5 uppfyller inte x ≥ 5."
+      },
+      {
+        "txt": "Inget reellt x fungerar.",
+        "ratt": true
+      },
+      {
+        "txt": "Alla x ≥ 5 fungerar.",
+        "ratt": false,
+        "kommentar": "Tal som är 5 eller större uppfyller inte x < 5."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.235",
@@ -34912,7 +35039,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>x ska uppfylla både \\(-7&lt;x\\le3\\) och \\(-2\\le x&lt;8\\). Bestäm alla möjliga x.</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den starkaste undre gränsen är −2 och den starkaste övre är 3.</p></li><li><p>Båda uppfyller båda villkoren: \\(-2\\le x\\le3\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undre gräns: det strängaste av \\(x\\gt-7\\) och \\(x\\ge-2\\)</p><div class=\"facit-matte\">\\[x\\ge-2\\]</div></li><li><p class=\"facit-rubrik\">Övre gräns: det strängaste av \\(x\\le3\\) och \\(x\\lt8\\)</p><div class=\"facit-matte\">\\[x\\le3\\]</div></li><li><p class=\"facit-rubrik\">Gränspunkterna −2 och 3 ingår i båda intervallen</p><div class=\"facit-matte\">\\[-2\\le x\\le3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\le x\\le3\\)</p></div>",
     "ledtrad": "<p>En gränspunkt måste vara tillåten i båda intervallen för att ingå.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -34930,7 +35057,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.236",
@@ -38069,7 +38197,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett intervall innehåller exakt heltalen −3, −2, −1, 0, 1, 2, 3 och 4. Båda ändpunkterna ingår. Kalla dem a och b, där a &lt; b. Beskriv alla möjliga a och b och motivera dina villkor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att −3 ska ingå men −4 uteslutas krävs −4 &lt; a ≤ −3.</p></li><li><p>För att 4 ska ingå men 5 uteslutas krävs 4 ≤ b &lt; 5.</p></li><li><p>Dessa två villkor räcker också: varje intervall med sådana ändpunkter innehåller alla heltalen från −3 till 4 och inga andra.</p></li><li><p>Villkoret a &lt; b följer automatiskt.</p></li><li><p>Kontrollera att du skiljer mellan intervallets ändpunkter och dess minsta och största heltal.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">−3 ska ingå men inte −4</p><div class=\"facit-matte\">\\[-4\\lt a\\le-3\\]</div></li><li><p class=\"facit-rubrik\">4 ska ingå men inte 5</p><div class=\"facit-matte\">\\[4\\le b\\lt5\\]</div></li><li><p class=\"facit-rubrik\">Villkoren räcker</p><p>Med sådana ändpunkter ingår alla heltal från −3 till 4, medan −4 och 5 ligger utanför. Villkoret \\(a\\lt b\\) gäller då automatiskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\lt a\\le-3\\) och \\(4\\le b\\lt5\\).</p></div>",
     "ledtrad": "<p>Vilka heltal ska ligga precis utanför intervallet?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -38088,7 +38216,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.448",
@@ -38101,7 +38230,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Alla tal som uppfyller \\(x\\le2\\) ska även uppfylla \\(kx\\le6\\). Bestäm alla möjliga k och motivera varför inga andra fungerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om k &lt; 0 blir kx hur stort som helst när x blir allt mer negativt, så inget negativt k fungerar.</p></li><li><p>Om k = 0 är 0 ≤ 6 alltid sant.</p></li><li><p>Om k &gt; 0 är största kx för x ≤ 2 lika med 2k.</p></li><li><p>Kravet är då 2k ≤ 6, alltså k ≤ 3.</p></li><li><p>Samtliga k är därför 0 ≤ k ≤ 3.</p></li><li><p>För k &gt; 3 ger x = 2 ett motexempel.</p></li><li><p>Kontrollera att även k = 0 och negativa k har behandlats.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativt k fungerar inte</p><p>Om \\(k\\lt0\\) blir \\(kx\\) hur stort som helst när x blir allt mer negativt, till exempel för \\(x=-1\\,000\\).</p></li><li><p class=\"facit-rubrik\">\\(k=0\\) fungerar</p><div class=\"facit-matte\">\\[0\\cdot x=0\\le6\\]</div></li><li><p class=\"facit-rubrik\">Positivt k: kx är störst vid \\(x=2\\)</p><div class=\"facit-matte\">\\[2k\\le6\\]</div><div class=\"facit-matte\">\\[k\\le3\\]</div><p>För \\(k\\gt3\\) ger \\(x=2\\) ett motexempel, eftersom \\(2k\\gt6\\).</p></li><li><p class=\"facit-rubrik\">Alla möjliga k</p><div class=\"facit-matte\">\\[0\\le k\\le3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le k\\le3\\)</p></div>",
     "ledtrad": "<p>Vilken ände av området x ≤ 2 är viktig beror på tecknet på k.</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -38121,7 +38250,8 @@ window.BANKMA1 = [
     "svarFormat": "intervall",
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.449",
@@ -38134,7 +38264,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett tal x uppfyller \\(2\\le x\\le7\\) men får inte uppfylla \\(3&lt;x&lt;5\\). Beskriv alla tillåtna x med olikheter och förklara vad som händer med 3 och 5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det förbjudna området utesluter bara tal mellan 3 och 5.</p></li><li><p>Kvar är 2 ≤ x ≤ 3 eller 5 ≤ x ≤ 7.</p></li><li><p>Både 3 och 5 är tillåtna, eftersom inget av dem uppfyller 3 &lt; x &lt; 5.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort talen mellan 3 och 5</p><p>Det förbjudna området \\(3\\lt x\\lt5\\) innehåller inte 3 och 5.</p></li><li><p class=\"facit-rubrik\">Kvar blir två delar</p><div class=\"facit-matte\">\\[2\\le x\\le3\\]</div><p>eller</p><div class=\"facit-matte\">\\[5\\le x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\le x\\le3\\) eller \\(5\\le x\\le7\\). Både 3 och 5 är tillåtna.</p></div>",
     "ledtrad": "<p>Ingår gränserna i det område som ska tas bort?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -38153,7 +38283,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.450",
@@ -38166,7 +38297,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>I består av talen \\(0\\le x\\le4\\) och J av talen \\(a&lt;x&lt;a+2\\). För vilka a har I och J gemensamma punkter? Kan de ha exakt en gemensam punkt? Motivera och jämför med fallet där båda ändpunkterna i J ingår.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med öppet J krävs att dess högra gräns ligger över 0 och dess vänstra under 4: a + 2 &gt; 0 och a &lt; 4.</p></li><li><p>Alltså −2 &lt; a &lt; 4.</p></li><li><p>För varje sådant a finns överlappning med positiv längd, så exakt en gemensam punkt är omöjligt.</p></li><li><p>Vid a = −2 respektive a = 4 skulle intervallen bara mötas i en utesluten ändpunkt.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om J i stället är a ≤ x ≤ a + 2 finns gemensamma punkter för −2 ≤ a ≤ 4, och exakt en vid a = −2 eller</p><div class=\"facit-matte\">\\[a=4\\]</div></div></li><li><p>Kontrollera att du förklarar varför öppna ändpunkter ändrar just gränsfallen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensamma punkter med öppet J</p><p>J:s högra gräns ska ligga till höger om 0 och dess vänstra gräns till vänster om 4.</p><div class=\"facit-matte\">\\[a+2\\gt0\\ \\text{och}\\ a\\lt4\\]</div><div class=\"facit-matte\">\\[-2\\lt a\\lt4\\]</div></li><li><p class=\"facit-rubrik\">Exakt en gemensam punkt är omöjlig med öppet J</p><p>När intervallen överlappar gör de det på en sträcka. Vid \\(a=-2\\) och \\(a=4\\) möts de bara i en ändpunkt som inte ingår i J.</p></li><li><p class=\"facit-rubrik\">Om båda ändpunkterna i J ingår</p><div class=\"facit-matte\">\\[-2\\le a\\le4\\]</div><p>Vid \\(a=-2\\) är 0 den enda gemensamma punkten och vid \\(a=4\\) är det 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med öppet J finns gemensamma punkter för \\(-2\\lt a\\lt4\\), men aldrig exakt en. Med slutet J gäller \\(-2\\le a\\le4\\), med exakt en punkt vid \\(a=-2\\) och \\(a=4\\).</p></div>",
     "ledtrad": "<p>Undersök särskilt när en ändpunkt i J ligger precis vid 0 eller 4.</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -38185,7 +38316,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.451",
@@ -40405,7 +40537,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Vilken beskrivning betyder att x är minst 7?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Minst 7 tar med 7 och alla större tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x är större än eller lika med 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst 7 betyder 7 och alla större tal</p><div class=\"facit-matte\">\\[x\\ge7\\]</div><p>Med ord: x är större än eller lika med 7. Alternativen med ”mindre än” pekar åt fel håll, och ”större än men inte lika med 7” utesluter själva talet 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x är större än eller lika med 7.</p></div>",
     "ledtrad": "<p>Vilket håll på tallinjen motsvarar minst?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40423,7 +40555,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "x är mindre än eller lika med 7.", "ratt": false, "kommentar": "Minst 7 betyder 7 eller större, inte mindre."}, {"txt": "x är större än eller lika med 7.", "ratt": true}, {"txt": "x är mindre än men inte lika med 7.", "ratt": false, "kommentar": "Minst 7 inkluderar 7 och alla större tal."}, {"txt": "x är större än men inte lika med 7.", "ratt": false, "kommentar": "Minst 7 inkluderar även själva talet 7."}]
+    "alternativ": [
+      {
+        "txt": "x är mindre än eller lika med 7.",
+        "ratt": false,
+        "kommentar": "Minst 7 betyder 7 eller större, inte mindre."
+      },
+      {
+        "txt": "x är större än eller lika med 7.",
+        "ratt": true
+      },
+      {
+        "txt": "x är mindre än men inte lika med 7.",
+        "ratt": false,
+        "kommentar": "Minst 7 inkluderar 7 och alla större tal."
+      },
+      {
+        "txt": "x är större än men inte lika med 7.",
+        "ratt": false,
+        "kommentar": "Minst 7 inkluderar även själva talet 7."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.934",
@@ -40436,7 +40589,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilket tal ligger mitt emellan 2 och 8?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avståndet är 6.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Halva avståndet är 3, så mittpunkten är</p><div class=\"facit-matte\">\\[2+3=5\\]</div></div></li><li><p>Avståndet från 5 till vardera ändpunkten är 3.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet mellan 2 och 8</p><div class=\"facit-matte\">\\[8-2=6\\]</div></li><li><p class=\"facit-rubrik\">Gå halva avståndet från 2</p><div class=\"facit-matte\">\\[2+3=5\\]</div><p>Det är samma sak som medelvärdet \\(\\frac{2+8}{2}=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "ledtrad": "<p>Hur långt är det mellan ändpunkterna?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40454,7 +40607,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.935",
@@ -40467,7 +40621,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x är större än 5. Skriv detta som en olikhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><div class=\"facit-matte\">\\[x>5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x>5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större än 5: gränsen 5 ingår inte</p><div class=\"facit-matte\">\\[x\\gt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\gt5\\)</p></div>",
     "ledtrad": "<p>Tecknets öppna sida ska vara vänd mot det större talet.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40485,7 +40639,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.936",
@@ -40498,7 +40653,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x är minst 10. Skriv detta som en olikhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Minst 10 betyder 10 eller mer.</p><div class=\"facit-matte\">\\[x\\ge10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst 10 betyder 10 eller mer</p><div class=\"facit-matte\">\\[x\\ge10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge10\\)</p></div>",
     "ledtrad": "<p>Får x vara precis 10?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40516,7 +40671,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.937",
@@ -40560,13 +40716,15 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>x är negativt. Vilket villkor måste gälla?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativa tal är mindre än noll</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x<0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativa tal är mindre än noll, och 0 är inte negativt</p><div class=\"facit-matte\">\\[x\\lt0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt0\\)</p></div>",
     "ledtrad": "<p>Var ligger negativa tal på tallinjen?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
     "familj": "Skriva intervall med olikhetstecken",
-    "formaga": ["begrepp"],
+    "formaga": [
+      "begrepp"
+    ],
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -40576,7 +40734,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "\\(x&gt;0\\)", "ratt": false, "kommentar": "x > 0 betyder att x är positivt."}, {"txt": "\\(x\\ge0\\)", "ratt": false, "kommentar": "x ≥ 0 betyder att x är 0 eller positivt."}, {"txt": "\\(x=0\\)", "ratt": false, "kommentar": "0 är varken positivt eller negativt."}, {"txt": "\\(x&lt;0\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(x&gt;0\\)",
+        "ratt": false,
+        "kommentar": "x > 0 betyder att x är positivt."
+      },
+      {
+        "txt": "\\(x\\ge0\\)",
+        "ratt": false,
+        "kommentar": "x ≥ 0 betyder att x är 0 eller positivt."
+      },
+      {
+        "txt": "\\(x=0\\)",
+        "ratt": false,
+        "kommentar": "0 är varken positivt eller negativt."
+      },
+      {
+        "txt": "\\(x&lt;0\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.939",
@@ -40590,13 +40769,15 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Du har fått lösningen \\(x\\ge5\\) till en olikhet. Vilket påstående beskriver lösningen?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rätt svar: Talet 5 och alla större tal är lösningar. </p></li><li><p>Likhetsstrecket tar med 5 och riktningen tar med större tal.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likhetsstrecket i \\(\\ge\\) tar med 5</p><p>Talet 5 är en lösning.</p></li><li><p class=\"facit-rubrik\">Tecknet pekar mot större tal</p><p>Alla tal som är större än 5 är också lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet 5 och alla större tal är lösningar.</p></div>",
     "ledtrad": "<p>Vad betyder likhetsstrecket i tecknet \\(\\ge\\)?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
     "familj": "Skriva intervall med olikhetstecken",
-    "formaga": ["begrepp"],
+    "formaga": [
+      "begrepp"
+    ],
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -40606,7 +40787,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "Bara talet 5 är en lösning.", "ratt": false, "kommentar": "Även alla tal som är större än 5 ingår."}, {"txt": "Alla tal större än 5 är lösningar, men inte 5.", "ratt": false, "kommentar": "Likhetstecknet i ≥ betyder att 5 också ingår."}, {"txt": "Talet 5 och alla större tal är lösningar.", "ratt": true}, {"txt": "Talet 5 och alla mindre tal är lösningar.", "ratt": false, "kommentar": "Tecknet ≥ anger 5 och större tal, inte mindre tal."}]
+    "alternativ": [
+      {
+        "txt": "Bara talet 5 är en lösning.",
+        "ratt": false,
+        "kommentar": "Även alla tal som är större än 5 ingår."
+      },
+      {
+        "txt": "Alla tal större än 5 är lösningar, men inte 5.",
+        "ratt": false,
+        "kommentar": "Likhetstecknet i ≥ betyder att 5 också ingår."
+      },
+      {
+        "txt": "Talet 5 och alla större tal är lösningar.",
+        "ratt": true
+      },
+      {
+        "txt": "Talet 5 och alla mindre tal är lösningar.",
+        "ratt": false,
+        "kommentar": "Tecknet ≥ anger 5 och större tal, inte mindre tal."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.940",
@@ -45082,7 +45284,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många heltal uppfyller \\(-2&lt;x\\le3\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Heltalen är −1, 0, 1, 2, 3.</p></li><li><p>Kontrollera om ändpunkterna ska vara med: ≤ betyder att talet är med, &lt; att det inte är med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>5</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid −2 står \\(\\lt\\), så −2 ingår inte</p><p>Det första heltalet är −1.</p></li><li><p class=\"facit-rubrik\">Vid 3 står \\(\\le\\), så 3 ingår</p><p>Det sista heltalet är 3.</p></li><li><p class=\"facit-rubrik\">Räkna heltalen från −1 till 3</p><div class=\"facit-matte\">\\[-1,\\ 0,\\ 1,\\ 2,\\ 3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Tal i ett intervall",
     "geogebra": false,
     "miniräknare": true,
@@ -45094,13 +45296,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv upp heltalen ett i taget. Är ändpunkterna med eller inte?</p>",
+    "ledtrad": "<p>Vilket är det minsta heltalet som är större än −2? Får x vara 3?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1065",
@@ -45113,7 +45316,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många heltal uppfyller \\(0\\le x&lt;4\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Heltalen är 0, 1, 2, 3.</p></li><li><p>Kontrollera om ändpunkterna ska vara med: ≤ betyder att talet är med, &lt; att det inte är med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid 0 står \\(\\le\\), så 0 ingår</p><p>Det första heltalet är 0.</p></li><li><p class=\"facit-rubrik\">Vid 4 står \\(\\lt\\), så 4 ingår inte</p><p>Det sista heltalet är 3.</p></li><li><p class=\"facit-rubrik\">Räkna heltalen från 0 till 3</p><div class=\"facit-matte\">\\[0,\\ 1,\\ 2,\\ 3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Tal i ett intervall",
     "geogebra": false,
     "miniräknare": true,
@@ -45125,13 +45328,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv upp heltalen ett i taget. Är ändpunkterna med eller inte?</p>",
+    "ledtrad": "<p>Börja med 0. Vilket är det sista heltalet före 4, och får x vara 4?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1066",
@@ -45144,7 +45348,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många heltal uppfyller \\(-3\\le x\\le1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Heltalen är −3, −2, −1, 0, 1.</p></li><li><p>Kontrollera om ändpunkterna ska vara med: ≤ betyder att talet är med, &lt; att det inte är med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>5</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda gränserna har tecknet \\(\\le\\) och ingår</p><p>Både −3 och 1 räknas med.</p></li><li><p class=\"facit-rubrik\">Räkna heltalen från −3 till 1, även 0</p><div class=\"facit-matte\">\\[-3,\\ -2,\\ -1,\\ 0,\\ 1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Tal i ett intervall",
     "geogebra": false,
     "miniräknare": true,
@@ -45156,13 +45360,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv upp heltalen ett i taget. Är ändpunkterna med eller inte?</p>",
+    "ledtrad": "<p>Båda gränserna ingår. Glöm inte noll när du räknar från −3 till 1.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Intervall och gränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1067",
@@ -45176,7 +45381,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket av talen tillhör intervallet \\(2&lt;x\\le5\\)?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>x ska vara större än 2 och högst 5.</p></li><li><p>Talet 5 är med eftersom ≤ inkluderar gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret: större än 2 och högst 5</p><p>2 ingår inte, men 5 ingår eftersom tecknet vid 5 är \\(\\le\\).</p></li><li><p class=\"facit-rubrik\">Pröva alternativen mot båda gränserna</p><p>2 är inte större än 2, 1,9 är mindre än 2 och 5,5 är större än 5. Bara 5 uppfyller båda villkoren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Tal i ett intervall",
     "geogebra": false,
     "miniräknare": true,
@@ -45187,14 +45392,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Betyder orden att gränsvärdet ska vara med eller inte?</p>",
+    "ledtrad": "<p>Pröva varje tal mot båda gränserna. Får x vara lika med 2? Får x vara lika med 5?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "2", "ratt": false, "kommentar": "Gränsen 2 ingår inte eftersom olikheten kräver att x är större än 2."}, {"txt": "5,5", "ratt": false, "kommentar": "5,5 är större än den övre gränsen 5."}, {"txt": "1,9", "ratt": false, "kommentar": "1,9 är mindre än den undre gränsen 2."}, {"txt": "5", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "2",
+        "ratt": false,
+        "kommentar": "Gränsen 2 ingår inte eftersom olikheten kräver att x är större än 2."
+      },
+      {
+        "txt": "5,5",
+        "ratt": false,
+        "kommentar": "5,5 är större än den övre gränsen 5."
+      },
+      {
+        "txt": "1,9",
+        "ratt": false,
+        "kommentar": "1,9 är mindre än den undre gränsen 2."
+      },
+      {
+        "txt": "5",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1068",
@@ -45207,7 +45433,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket villkor beskriver ”x är minst 10”?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><p>Minst 10 betyder 10 eller mer.</p><div class=\"facit-matte\">\\[x\\ge10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst 10: talet 10 och alla större tal</p><div class=\"facit-matte\">\\[x\\ge10\\]</div><p>\\(x\\gt10\\) skulle utesluta själva talet 10, och \\(x\\le10\\) och \\(x\\lt10\\) pekar åt fel håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge10\\)</p></div>",
     "familj": "Skriva intervall med olikhetstecken",
     "geogebra": false,
     "miniräknare": true,
@@ -45218,14 +45444,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Betyder orden att gränsvärdet ska vara med eller inte?</p>",
+    "ledtrad": "<p>Får x vara precis 10 när x är minst 10? Ska x vara större eller mindre än 10?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "\\(x\\le10\\)", "ratt": false, "kommentar": "”Minst 10” betyder 10 eller mer, inte högst 10."}, {"txt": "\\(x&lt;10\\)", "ratt": false, "kommentar": "”Minst 10” betyder 10 eller mer."}, {"txt": "\\(x&gt;10\\)", "ratt": false, "kommentar": "”Minst 10” betyder att 10 också ingår."}, {"txt": "\\(x\\ge10\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(x\\le10\\)",
+        "ratt": false,
+        "kommentar": "”Minst 10” betyder 10 eller mer, inte högst 10."
+      },
+      {
+        "txt": "\\(x&lt;10\\)",
+        "ratt": false,
+        "kommentar": "”Minst 10” betyder 10 eller mer."
+      },
+      {
+        "txt": "\\(x&gt;10\\)",
+        "ratt": false,
+        "kommentar": "”Minst 10” betyder att 10 också ingår."
+      },
+      {
+        "txt": "\\(x\\ge10\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1069",
@@ -45238,7 +45485,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket villkor beskriver ”t är högst 3 men större än 0”?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olikhetstecken: < och > utesluter gränsen, ≤ och ≥ tar med den</p><div class=\"facit-matte\">\\[0<t\\le3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0<t\\le3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större än 0: gränsen 0 ingår inte</p><div class=\"facit-matte\">\\[t\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Högst 3: gränsen 3 ingår</p><div class=\"facit-matte\">\\[t\\le3\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[0\\lt t\\le3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\lt t\\le3\\)</p></div>",
     "familj": "Skriva intervall med olikhetstecken",
     "geogebra": false,
     "miniräknare": true,
@@ -45249,14 +45496,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Betyder orden att gränsvärdet ska vara med eller inte?</p>",
+    "ledtrad": "<p>Vilken av gränserna 0 och 3 får t vara lika med?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Intervall och gränser"
     ],
-    "alternativ": [{"txt": "\\(0&lt;t\\le3\\)", "ratt": true}, {"txt": "\\(0\\le t&lt;3\\)", "ratt": false, "kommentar": "Det är omvänt: 0 ingår inte och 3 ingår."}, {"txt": "\\(t\\le3\\)", "ratt": false, "kommentar": "t ska också vara större än 0."}, {"txt": "\\(0&lt;t&lt;3\\)", "ratt": false, "kommentar": "”Högst 3” betyder att 3 ingår."}]
+    "alternativ": [
+      {
+        "txt": "\\(0&lt;t\\le3\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(0\\le t&lt;3\\)",
+        "ratt": false,
+        "kommentar": "Det är omvänt: 0 ingår inte och 3 ingår."
+      },
+      {
+        "txt": "\\(t\\le3\\)",
+        "ratt": false,
+        "kommentar": "t ska också vara större än 0."
+      },
+      {
+        "txt": "\\(0&lt;t&lt;3\\)",
+        "ratt": false,
+        "kommentar": "”Högst 3” betyder att 3 ingår."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1070",
@@ -179530,7 +179798,7 @@ window.BANKMA1 = [
     "typ": "union av två intervall på tallinjen",
     "t": "<p>Tallinjerna visar intervallen A och B. En ifylld ring betyder att talet ingår, och en ofylld ring att det inte ingår.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"190\" viewBox=\"0 0 460 190\" role=\"img\" aria-label=\"Två tallinjer. A går från −3 (ofylld ring) till 4 (ifylld ring). B går från −1 (ifylld ring) till 6 (ofylld ring).\"><title>Två tallinjer. A går från −3 (ofylld ring) till 4 (ifylld ring). B går från −1 (ifylld ring) till 6 (ofylld ring).</title><rect x=\"1\" y=\"1\" width=\"458\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40\" y1=\"50\" x2=\"442\" y2=\"50\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"45\" x2=\"50.0\" y2=\"55\" stroke=\"#34495e\"/><text x=\"50.0\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−5</text><line x1=\"79.2\" y1=\"45\" x2=\"79.2\" y2=\"55\" stroke=\"#34495e\"/><text x=\"79.2\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−4</text><line x1=\"108.5\" y1=\"45\" x2=\"108.5\" y2=\"55\" stroke=\"#34495e\"/><text x=\"108.5\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−3</text><line x1=\"137.7\" y1=\"45\" x2=\"137.7\" y2=\"55\" stroke=\"#34495e\"/><text x=\"137.7\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−2</text><line x1=\"166.9\" y1=\"45\" x2=\"166.9\" y2=\"55\" stroke=\"#34495e\"/><text x=\"166.9\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−1</text><line x1=\"196.2\" y1=\"45\" x2=\"196.2\" y2=\"55\" stroke=\"#34495e\"/><text x=\"196.2\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"225.4\" y1=\"45\" x2=\"225.4\" y2=\"55\" stroke=\"#34495e\"/><text x=\"225.4\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"254.6\" y1=\"45\" x2=\"254.6\" y2=\"55\" stroke=\"#34495e\"/><text x=\"254.6\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"283.8\" y1=\"45\" x2=\"283.8\" y2=\"55\" stroke=\"#34495e\"/><text x=\"283.8\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"313.1\" y1=\"45\" x2=\"313.1\" y2=\"55\" stroke=\"#34495e\"/><text x=\"313.1\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"342.3\" y1=\"45\" x2=\"342.3\" y2=\"55\" stroke=\"#34495e\"/><text x=\"342.3\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"371.5\" y1=\"45\" x2=\"371.5\" y2=\"55\" stroke=\"#34495e\"/><text x=\"371.5\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"400.8\" y1=\"45\" x2=\"400.8\" y2=\"55\" stroke=\"#34495e\"/><text x=\"400.8\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"430.0\" y1=\"45\" x2=\"430.0\" y2=\"55\" stroke=\"#34495e\"/><text x=\"430.0\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"108.5\" y1=\"50\" x2=\"313.1\" y2=\"50\" stroke=\"#216d87\" stroke-width=\"6\"/><circle cx=\"108.5\" cy=\"50\" r=\"6.5\" fill=\"#fff\" stroke=\"#216d87\" stroke-width=\"2.5\"/><circle cx=\"313.1\" cy=\"50\" r=\"6.5\" fill=\"#216d87\" stroke=\"#216d87\" stroke-width=\"2.5\"/><text x=\"18.0\" y=\"55.0\" font-family=\"Arial,sans-serif\" font-size=\"20.13\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">A</text><line x1=\"40\" y1=\"110\" x2=\"442\" y2=\"110\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"105\" x2=\"50.0\" y2=\"115\" stroke=\"#34495e\"/><text x=\"50.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−5</text><line x1=\"79.2\" y1=\"105\" x2=\"79.2\" y2=\"115\" stroke=\"#34495e\"/><text x=\"79.2\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−4</text><line x1=\"108.5\" y1=\"105\" x2=\"108.5\" y2=\"115\" stroke=\"#34495e\"/><text x=\"108.5\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−3</text><line x1=\"137.7\" y1=\"105\" x2=\"137.7\" y2=\"115\" stroke=\"#34495e\"/><text x=\"137.7\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−2</text><line x1=\"166.9\" y1=\"105\" x2=\"166.9\" y2=\"115\" stroke=\"#34495e\"/><text x=\"166.9\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">−1</text><line x1=\"196.2\" y1=\"105\" x2=\"196.2\" y2=\"115\" stroke=\"#34495e\"/><text x=\"196.2\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"225.4\" y1=\"105\" x2=\"225.4\" y2=\"115\" stroke=\"#34495e\"/><text x=\"225.4\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"254.6\" y1=\"105\" x2=\"254.6\" y2=\"115\" stroke=\"#34495e\"/><text x=\"254.6\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"283.8\" y1=\"105\" x2=\"283.8\" y2=\"115\" stroke=\"#34495e\"/><text x=\"283.8\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"313.1\" y1=\"105\" x2=\"313.1\" y2=\"115\" stroke=\"#34495e\"/><text x=\"313.1\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"342.3\" y1=\"105\" x2=\"342.3\" y2=\"115\" stroke=\"#34495e\"/><text x=\"342.3\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"371.5\" y1=\"105\" x2=\"371.5\" y2=\"115\" stroke=\"#34495e\"/><text x=\"371.5\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"400.8\" y1=\"105\" x2=\"400.8\" y2=\"115\" stroke=\"#34495e\"/><text x=\"400.8\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"430.0\" y1=\"105\" x2=\"430.0\" y2=\"115\" stroke=\"#34495e\"/><text x=\"430.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"166.9\" y1=\"110\" x2=\"371.5\" y2=\"110\" stroke=\"#c2410c\" stroke-width=\"6\"/><circle cx=\"166.9\" cy=\"110\" r=\"6.5\" fill=\"#c2410c\" stroke=\"#c2410c\" stroke-width=\"2.5\"/><circle cx=\"371.5\" cy=\"110\" r=\"6.5\" fill=\"#fff\" stroke=\"#c2410c\" stroke-width=\"2.5\"/><text x=\"18.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"20.13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">B</text></svg></span><p>Vilka x ligger i <strong>minst ett</strong> av intervallen?</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv intervallen</p><div class=\"facit-matte\">\\[A:\\ -3\\lt x\\le4,\\qquad B:\\ -1\\le x\\lt 6\\]</div></li><li><p class=\"facit-rubrik\">Intervallen överlappar, så tillsammans täcker de ett sammanhängande intervall</p><p>Den vänstra gränsen kommer från A (−3 ingår inte) och den högra från B (6 ingår inte).</p><div class=\"facit-matte\">\\[-3\\lt x\\lt 6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3&lt;x&lt;6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av intervallen: en ofylld ring utesluter talet</p><div class=\"facit-matte\">\\[A:\\ -3\\lt x\\le4\\]</div><div class=\"facit-matte\">\\[B:\\ -1\\le x\\lt 6\\]</div></li><li><p class=\"facit-rubrik\">Intervallen överlappar, så tillsammans täcker de ett sammanhängande intervall</p><p>Den vänstra gränsen kommer från A (−3 ingår inte) och den högra från B (6 ingår inte).</p><div class=\"facit-matte\">\\[-3\\lt x\\lt 6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3&lt;x&lt;6\\)</p></div>",
     "familj": "Kombinera intervall och villkor",
     "formaga": [
       "begrepp"
@@ -179545,7 +179813,8 @@ window.BANKMA1 = [
     "svarstyp": "intervall",
     "svarFormat": "intervall",
     "rättSvar": "-3<x<6",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1556",

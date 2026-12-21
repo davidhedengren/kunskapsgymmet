@@ -24735,7 +24735,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förhållandet mellan röda och gröna pärlor är 3:5. Det finns 15 röda pärlor. Hur många gröna pärlor finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>3 delar motsvarar 15 pärlor, alltså är en del</p><div class=\"facit-matte\">\\[15/3=5.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Gröna pärlor:</p><div class=\"facit-matte\">\\[5\\cdot5=25.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De röda är 3 delar, så en del är 5 pärlor</p><div class=\"facit-matte\">\\[15\\div3=5\\]</div></li><li><p class=\"facit-rubrik\">De gröna är 5 delar</p><div class=\"facit-matte\">\\[5\\cdot5=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 gröna pärlor.</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -24753,7 +24753,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka och förenkla förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.766",
@@ -24766,7 +24767,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>84 kr ska delas mellan två personer i förhållandet 3:4. Hur många kronor får den som får den större delen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt är det \\(3+4=7\\) delar.</p></li><li><p>En del är \\(84/7=12\\) kr.</p></li><li><p>Den större delen är \\(4\\cdot12=48\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 3:4 har 7 delar</p><div class=\"facit-matte\">\\[3+4=7\\]</div></li><li><p class=\"facit-rubrik\">En del av 84 kr</p><div class=\"facit-matte\">\\[84\\div7=12\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Den större delen är 4 delar</p><div class=\"facit-matte\">\\[4\\cdot12=48\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kr</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -24777,7 +24778,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna först hur många delar förhållandet består av sammanlagt.</p>",
+    "ledtrad": "<p>Hur många lika stora delar ska 84 kr delas i?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -24785,7 +24786,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
     ],
-      "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.767",
@@ -24798,7 +24800,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangels längd och bredd är i förhållandet 5:3. Bredden är 12 cm. Hur lång är rektangeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre delar motsvarar 12 cm, så en del är \\(12/3=4\\) cm.</p></li><li><p>Längden är fem delar: \\(5\\cdot4=20\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden är 3 delar, så en del är 4 cm</p><div class=\"facit-matte\">\\[12\\div3=4\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Längden är 5 delar</p><div class=\"facit-matte\">\\[5\\cdot4=20\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -24817,7 +24819,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
     ],
-      "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.768",
@@ -24830,7 +24833,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Blandning A har förhållandet koncentrat : vatten = 2:7. Blandning B har förhållandet 3:11. Vilken blandning innehåller störst andel koncentrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv koncentratets andel av varje blandning</p><div class=\"facit-matte\">\\[A:\\ \\frac2{2+7}=\\frac29,\\qquad B:\\ \\frac3{3+11}=\\frac3{14}.\\]</div></li><li><p class=\"facit-rubrik\">Jämför exakt med gemensam nämnare</p><div class=\"facit-matte\">\\[\\frac29=\\frac{28}{126},\\qquad\\frac3{14}=\\frac{27}{126}.\\]</div><p>28 delar av 126 är mer än 27 delar av 126. Det behövs ingen miniräknare eller avrundning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv koncentratets andel av varje blandning</p><div class=\"facit-matte\">\\[A:\\ \\frac2{2+7}=\\frac29\\]</div><div class=\"facit-matte\">\\[B:\\ \\frac3{3+11}=\\frac3{14}\\]</div></li><li><p class=\"facit-rubrik\">Jämför exakt med gemensam nämnare</p><div class=\"facit-matte\">\\[\\frac29=\\frac{28}{126}\\]</div><div class=\"facit-matte\">\\[\\frac3{14}=\\frac{27}{126}\\]</div><p>28 delar av 126 är mer än 27 delar av 126. Det behövs ingen miniräknare eller avrundning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A.</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -24849,7 +24852,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra förhållanden"
     ],
-    "alternativ": [{"txt": "Blandning A", "ratt": true}, {"txt": "Blandning B", "ratt": false, "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."}]
+    "alternativ": [
+      {
+        "txt": "Blandning A",
+        "ratt": true
+      },
+      {
+        "txt": "Blandning B",
+        "ratt": false,
+        "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.769",
@@ -24862,7 +24876,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en låda är förhållandet mellan vita, svarta och grå kulor 2:3:5. Det finns 18 svarta kulor. Hur många kulor finns det totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Tre delar motsvarar 18 kulor, alltså är en del</p><div class=\"facit-matte\">\\[18/3=6.\\]</div></div></li><li><p>Totalt finns \\(2+3+5=10\\) delar.</p></li><li><div class=\"facit-matte\">\\[10\\cdot6=60.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 kulor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De svarta är 3 delar, så en del är 6 kulor</p><div class=\"facit-matte\">\\[18\\div3=6\\]</div></li><li><p class=\"facit-rubrik\">Förhållandet 2:3:5 har 10 delar</p><div class=\"facit-matte\">\\[2+3+5=10\\]</div></li><li><p class=\"facit-rubrik\">Alla kulor</p><div class=\"facit-matte\">\\[10\\cdot6=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 kulor.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -24877,7 +24891,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.770",
@@ -25408,7 +25423,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar gröna och blå markeringar. Skriv förhållandet gröna : blå i enklaste form.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 110\" width=\"430\" height=\"110\" role=\"img\" aria-label=\"Åtta gröna och tolv blå markeringar\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"108\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g transform=\"translate(35,28)\"><circle cx=\"18\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"54\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"90\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"126\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"162\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"198\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"234\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"270\" cy=\"18\" r=\"11\" fill=\"#79B892\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"306\" cy=\"18\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"342\" cy=\"18\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"18\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"54\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"90\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"126\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"162\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"198\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"234\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"270\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"306\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/><circle cx=\"342\" cy=\"54\" r=\"11\" fill=\"#78abd8\" stroke=\"#375566\" stroke-width=\"1.2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det finns 8 gröna och 12 blå markeringar.</p></li><li><p>Förhållandet är \\(8:12\\).</p></li><li><div class=\"facit-berakning\"><p>Dividera båda leden med 4:</p><div class=\"facit-matte\">\\[8:12=2:3.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2:3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna markeringarna</p><p>Det finns 8 gröna och 12 blå markeringar, alltså 8:12.</p></li><li><p class=\"facit-rubrik\">Dela båda talen med 4</p><div class=\"facit-matte\">\\[8:12=2:3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2:3</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -25431,7 +25446,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Tolka och förenkla förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.787",
@@ -25444,7 +25460,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En låda innehåller endast röda och vita kulor. Förhållandet mellan dem är 4:7. Hur stor del av alla kulor är röda? Svara som bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt finns \\(4+7=11\\) lika stora delar.</p></li><li><p>De röda kulorna motsvarar 4 av delarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac4{11}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 4:7 har 11 lika stora delar</p><div class=\"facit-matte\">\\[4+7=11\\]</div></li><li><p class=\"facit-rubrik\">De röda är 4 av de 11 delarna</p><div class=\"facit-matte\">\\[\\frac{4}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac4{11}\\)</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": false,
@@ -25462,7 +25478,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "familjTidigare": [
       "Andel från ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.788",
@@ -25510,7 +25527,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förhållandet mellan röda och blå pärlor är 5:8. Det finns 52 pärlor totalt. Hur många är röda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förhållandet består av \\(5+8=13\\) delar.</p></li><li><p>En del motsvarar \\(52/13=4\\) pärlor.</p></li><li><div class=\"facit-berakning\"><p>De röda är</p><div class=\"facit-matte\">\\[5\\cdot4=20.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 pärlor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 5:8 har 13 delar</p><div class=\"facit-matte\">\\[5+8=13\\]</div></li><li><p class=\"facit-rubrik\">En del av 52 pärlor</p><div class=\"facit-matte\">\\[52\\div13=4\\]</div></li><li><p class=\"facit-rubrik\">De röda är 5 delar</p><div class=\"facit-matte\">\\[5\\cdot4=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 röda pärlor.</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -25528,7 +25545,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.790",
@@ -25573,7 +25591,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tre grupper A, B och C har storlekar i förhållandet 2:3:5. Tillsammans är de 200 personer. Hur många personer finns i grupp B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt är det \\(2+3+5=10\\) delar.</p></li><li><p>En del är \\(200/10=20\\) personer.</p></li><li><div class=\"facit-berakning\"><p>Grupp B är tre delar:</p><div class=\"facit-matte\">\\[3\\cdot20=60.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 personer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 2:3:5 har 10 delar</p><div class=\"facit-matte\">\\[2+3+5=10\\]</div></li><li><p class=\"facit-rubrik\">En del av 200 personer</p><div class=\"facit-matte\">\\[200\\div10=20\\]</div></li><li><p class=\"facit-rubrik\">Grupp B är 3 delar</p><div class=\"facit-matte\">\\[3\\cdot20=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 personer.</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -25591,7 +25609,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Treledade förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.792",
@@ -25670,7 +25689,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Tre mängder A, B och C uppfyller \\(A:B=2:3\\) och \\(B:C=4:5\\). Bestäm förhållandet A:C i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gör B lika stort i båda förhållandena.</p></li><li><p>Minsta gemensamma multipel av 3 och 4 är 12.</p></li><li><p>\\(A:B=2:3=8:12\\) och \\(B:C=4:5=12:15\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså är</p><div class=\"facit-matte\">\\[A:C=8:15.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8:15.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B ska få samma tal i båda förhållandena: 12 är minsta gemensamma multipel av 3 och 4</p><div class=\"facit-matte\">\\[A:B=2:3=8:12\\]</div><div class=\"facit-matte\">\\[B:C=4:5=12:15\\]</div></li><li><p class=\"facit-rubrik\">Läs av A och C</p><div class=\"facit-matte\">\\[A:C=8:15\\]</div><p>8 och 15 har ingen gemensam faktor, så förhållandet är i enklaste form.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8:15</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": false,
@@ -25693,7 +25712,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Kombinera förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.795",
@@ -25706,7 +25726,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en grupp är förhållandet flickor : pojkar = 5:4. När 6 flickor lämnar gruppen blir det lika många flickor som pojkar. Hur många pojkar fanns det från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt en förhållandedel vara \\(x\\).</p></li><li><p>Från början finns \\(5x\\) flickor och \\(4x\\) pojkar.</p></li><li><p>När 6 flickor lämnar gäller \\(5x-6=4x\\), alltså \\(x=6\\).</p></li><li><div class=\"facit-berakning\"><p>Antalet pojkar är</p><div class=\"facit-matte\">\\[4\\cdot6=24.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 pojkar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antalen med en förhållandedel \\(x\\)</p><p>Från början finns \\(5x\\) flickor och \\(4x\\) pojkar.</p></li><li><p class=\"facit-rubrik\">Efter att 6 flickor lämnat är antalen lika</p><div class=\"facit-matte\">\\[5x-6=4x\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Antalet pojkar</p><div class=\"facit-matte\">\\[4\\cdot6=24\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>30 flickor och 24 pojkar ger 30:24 = 5:4, och 30 − 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 pojkar.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -25722,7 +25742,8 @@ window.BANKMA1 = [
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 3,
-    "svarFormat": "heltal"
+    "svarFormat": "heltal",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.796",
@@ -143315,7 +143336,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förenkla förhållandet 1,5 m : 60 cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skriv först båda längderna i samma enhet:</p><div class=\"facit-matte\">\\[1{,}5 m=150\\, \\mathrm{cm}\\]</div></div></li><li><div class=\"facit-matte\">\\[150:60=5:2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5:2.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda längderna i centimeter</p><div class=\"facit-matte\">\\[1{,}5\\,\\text{m}=150\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Dela båda talen med 30</p><div class=\"facit-matte\">\\[150:60=5:2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5:2</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -143336,7 +143357,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Förhållanden med olika enheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.820",
@@ -143349,7 +143371,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förhållandet mellan pojkar och flickor i en grupp är 3:5. Hur många procent av gruppen är pojkar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt motsvarar gruppen \\(3+5=8\\) delar.</p></li><li><p>Pojkarna är 3 av de 8 delarna.</p></li><li><div class=\"facit-matte\">\\[3/8=0{,}375=37{,}5\\,\\%\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,5 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 3:5 har 8 delar</p><div class=\"facit-matte\">\\[3+5=8\\]</div></li><li><p class=\"facit-rubrik\">Pojkarna är 3 av de 8 delarna</p><div class=\"facit-matte\">\\[\\frac38=0{,}375=37{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,5 %</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": false,
@@ -143368,7 +143390,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Andel från ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.821",
@@ -143381,7 +143404,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar lika stora rutor i tre färger. Skriv förhållandet orange : blå i enklaste form.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 110\" width=\"440\" height=\"110\" role=\"img\" aria-label=\"Fem orange, tre blå och två grå lika stora rutor\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"108\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g transform=\"translate(36,31)\" stroke=\"#2B2527\" stroke-width=\"1.2\"><rect x=\"0\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"36\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"72\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"108\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"144\" y=\"0\" width=\"34\" height=\"34\" fill=\"#E9A45F\"/><rect x=\"198\" y=\"0\" width=\"34\" height=\"34\" fill=\"#7FA7D8\"/><rect x=\"234\" y=\"0\" width=\"34\" height=\"34\" fill=\"#7FA7D8\"/><rect x=\"270\" y=\"0\" width=\"34\" height=\"34\" fill=\"#7FA7D8\"/><rect x=\"324\" y=\"0\" width=\"34\" height=\"34\" fill=\"#D9DCE2\"/><rect x=\"360\" y=\"0\" width=\"34\" height=\"34\" fill=\"#D9DCE2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det finns 5 orange och 3 blå rutor.</p></li><li><p>De har redan ingen gemensam faktor större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5:3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutorna i frågans ordning</p><p>Det finns 5 orange och 3 blå rutor, alltså 5:3.</p></li><li><p class=\"facit-rubrik\">Förhållandet går inte att förenkla</p><p>5 och 3 har ingen gemensam faktor större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5:3</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -143402,7 +143425,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Tolka förhållande i en figur"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.822",
@@ -143415,7 +143439,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>960 kr ska delas mellan A, B och C i förhållandet 2:3:7. Hur många kronor får B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt finns \\(2+3+7=12\\) delar.</p></li><li><p>En del är \\(960/12=80\\) kr.</p></li><li><p>B får 3 delar: \\(3\\cdot80=240\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 2:3:7 har 12 delar</p><div class=\"facit-matte\">\\[2+3+7=12\\]</div></li><li><p class=\"facit-rubrik\">En del av 960 kr</p><div class=\"facit-matte\">\\[960\\div12=80\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">B får 3 delar</p><div class=\"facit-matte\">\\[3\\cdot80=240\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 kr</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -143426,14 +143450,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna först hur många delar förhållandet består av sammanlagt.</p>",
+    "ledtrad": "<p>Hur många delar ska 960 kr delas i när förhållandet har tre tal?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarFormat": "heltal",
     "familjTidigare": [
       "Dela en mängd i ett treledat förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.823",
@@ -143446,7 +143471,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Blandning A har förhållandet koncentrat : vatten = 2:7. Blandning B har förhållandet 3:11. Vilken blandning har störst andel koncentrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I A är koncentratet</p><div class=\"facit-matte\">\\[2/(2+7)=2/9\\approx22{,}2\\,\\%\\].</div></div></li><li><div class=\"facit-berakning\"><p>I B är koncentratet</p><div class=\"facit-matte\">\\[3/(3+11)=3/14\\approx21{,}4\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel koncentrat i A: 2 av 9 delar</p><div class=\"facit-matte\">\\[\\frac{2}{2+7}=\\frac29\\approx22{,}2\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Andel koncentrat i B: 3 av 14 delar</p><div class=\"facit-matte\">\\[\\frac{3}{3+11}=\\frac3{14}\\approx21{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -143468,7 +143493,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra förhållanden som andelar"
     ],
-    "alternativ": [{"txt": "Blandning A", "ratt": true}, {"txt": "Blandning B", "ratt": false, "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."}]
+    "alternativ": [
+      {
+        "txt": "Blandning A",
+        "ratt": true
+      },
+      {
+        "txt": "Blandning B",
+        "ratt": false,
+        "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.824",
@@ -143481,7 +143517,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I ett recept är förhållandet mjöl : socker = 7:2. Om 180 g socker används, hur mycket mjöl behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två delar motsvarar 180 g, så en del är 90 g.</p></li><li><p>Mjölet är 7 delar: \\(7\\cdot90=630\\) g.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 630 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sockret är 2 delar, så en del är 90 g</p><div class=\"facit-matte\">\\[180\\div2=90\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Mjölet är 7 delar</p><div class=\"facit-matte\">\\[7\\cdot90=630\\,\\text{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 630 g</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -143499,7 +143535,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Skala upp ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.825",
@@ -143511,8 +143548,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En lastbils framaxel får bära högst 7 500 kg och bakaxeln högst 15 500 kg. Skriv förhållandet mellan den största tillåtna vikten på framaxeln och på bakaxeln i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förhållandet är \\(7500:15500\\).</p></li><li><p>Dividera båda talen med 500:</p><div class=\"facit-matte\">\\[7500:15500=15:31\\].</div></li><li><p>Förhållandet kan också skrivas som bråket \\(\\tfrac{15}{31}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15:31.</p></div>",
+    "t": "<p>En lastbils framaxel får bära högst 7 500 kg och bakaxeln högst 15 500 kg. Skriv förhållandet mellan den största tillåtna vikten på framaxeln och på bakaxeln i enklaste form.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp förhållandet</p><div class=\"facit-matte\">\\[7\\,500:15\\,500\\]</div></li><li><p class=\"facit-rubrik\">Dela båda talen med 500</p><div class=\"facit-matte\">\\[7\\,500:15\\,500=15:31\\]</div><p>15 och 31 har ingen gemensam faktor. Förhållandet kan också skrivas som bråket \\(\\tfrac{15}{31}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15:31</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -143533,7 +143570,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Förenkla förhållanden med stora tal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.826",
@@ -143546,7 +143584,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Tre mängder A, B och C uppfyller \\(A:B=3:4\\) och \\(B:C=5:7\\). Bestäm förhållandet A:C i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gör B lika stort i båda förhållandena.</p></li><li><p>Minsta gemensamma multipel av 4 och 5 är 20.</p></li><li><p>\\(A:B=15:20\\) och \\(B:C=20:28\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[A:C=15:28\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15:28.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B ska få samma tal i båda förhållandena: 20 är minsta gemensamma multipel av 4 och 5</p><div class=\"facit-matte\">\\[A:B=3:4=15:20\\]</div><div class=\"facit-matte\">\\[B:C=5:7=20:28\\]</div></li><li><p class=\"facit-rubrik\">Läs av A och C</p><div class=\"facit-matte\">\\[A:C=15:28\\]</div><p>15 och 28 har ingen gemensam faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15:28</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -143567,7 +143605,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Kombinera två förhållanden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.827",
@@ -143580,7 +143619,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en grupp är förhållandet flickor : pojkar = 5:4. När 6 flickor lämnar gruppen blir det lika många flickor som pojkar. Hur många pojkar fanns från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt en förhållandedel vara \\(k\\).</p></li><li><p>Då finns \\(5k\\) flickor och \\(4k\\) pojkar.</p></li><li><p>När 6 flickor lämnar gäller \\(5k-6=4k\\), alltså \\(k=6\\).</p></li><li><div class=\"facit-berakning\"><p>Antalet pojkar var</p><div class=\"facit-matte\">\\[4\\cdot6=24\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 pojkar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antalen med en förhållandedel \\(k\\)</p><div class=\"facit-matte\">\\[\\text{flickor: }5k\\]</div><div class=\"facit-matte\">\\[\\text{pojkar: }4k\\]</div></li><li><p class=\"facit-rubrik\">När 6 flickor har gått är grupperna lika stora</p><div class=\"facit-matte\">\\[5k-6=4k\\]</div><div class=\"facit-matte\">\\[k=6\\]</div></li><li><p class=\"facit-rubrik\">Pojkarna från början</p><div class=\"facit-matte\">\\[4k=4\\cdot6=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 pojkar.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143599,7 +143638,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Förhållande som förändras"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.828",
@@ -143612,7 +143652,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en legering är förhållandet koppar : zink = 7:3. Sedan tillsätts 6 kg zink. Efter tillsatsen utgör kopparn 56 % av legeringen. Hur mycket vägde legeringen före tillsatsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt en förhållandedel vara \\(k\\) kg.</p></li><li><p>Från början är kopparmassan \\(7k\\) och totalmassan \\(10k\\).</p></li><li><p>Efter tillsatsen är totalmassan \\(10k+6\\), medan kopparmassan fortfarande är \\(7k\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{7k}{10k+6}=0{,}56\\].</div></li><li><div class=\"facit-matte\">\\[7k=5{,}6k+3{,}36\\Rightarrow1{,}4k=3{,}36\\Rightarrow k=2{,}4\\].</div></li><li><p>Ursprunglig massa: \\(10k=24\\) kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv legeringen med en förhållandedel \\(k\\) kg</p><p>Koppar \\(7k\\) kg och zink \\(3k\\) kg, totalt \\(10k\\) kg.</p></li><li><p class=\"facit-rubrik\">Kopparn är oförändrad, men massan ökar med 6 kg</p><div class=\"facit-matte\">\\[\\frac{7k}{10k+6}=0{,}56\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[7k=5{,}6k+3{,}36\\]</div><div class=\"facit-matte\">\\[1{,}4k=3{,}36\\]</div><div class=\"facit-matte\">\\[k=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Massan före tillsatsen</p><div class=\"facit-matte\">\\[10k=24\\,\\text{kg}\\]</div><p>Kontroll: 16,8 kg koppar av 30 kg är 56 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kg</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143631,7 +143671,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Kombinera förhållande och andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.829",
@@ -143644,7 +143685,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en fruktskål är förhållandet äpplen : päron = 2 : 3. Sex päron byts ut mot sex äpplen. Då blir förhållandet 4 : 3. Hur många frukter finns i skålen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt det från början finnas \\(2k\\) äpplen och \\(3k\\) päron.</p></li><li><p>Efter omflyttningen är antalen \\(2k+6\\) och \\(3k-6\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{2k+6}{3k-6}=\\frac43\\].</div></li><li><div class=\"facit-matte\">\\[3(2k+6)=4(3k-6)\\Rightarrow6k+18=12k-24\\Rightarrow k=7\\].</div></li><li><p>Från början fanns \\(5k=35\\) frukter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antalen med en förhållandedel \\(k\\)</p><p>Från början \\(2k\\) äpplen och \\(3k\\) päron.</p></li><li><p class=\"facit-rubrik\">Efter bytet är förhållandet 4:3</p><div class=\"facit-matte\">\\[\\frac{2k+6}{3k-6}=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[3(2k+6)=4(3k-6)\\]</div><div class=\"facit-matte\">\\[6k+18=12k-24\\]</div><div class=\"facit-matte\">\\[k=7\\]</div></li><li><p class=\"facit-rubrik\">Antalet frukter ändras inte vid bytet</p><div class=\"facit-matte\">\\[2k+3k=5k=35\\]</div><p>Kontroll: 14 äpplen och 21 päron blir 20 och 15, och 20:15 = 4:3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 frukter.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143663,7 +143704,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Förhållande före och efter en förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.830",
@@ -148583,7 +148625,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Betong blandas av cement, sand och grus i förhållandet 1 : 2 : 3. Hur många kilogram sand finns i 90 kg torr betongblandning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Blandningen består av \\(1+2+3=6\\) delar.</p></li><li><p>En del är \\(90\\div6=15\\) kg.</p></li><li><p>\\[\\text{Sand: }2\\cdot15=30\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kg</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1:2:3 har 6 delar</p><div class=\"facit-matte\">\\[1+2+3=6\\]</div></li><li><p class=\"facit-rubrik\">En del av 90 kg</p><div class=\"facit-matte\">\\[90\\div6=15\\,\\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Sanden är 2 delar</p><div class=\"facit-matte\">\\[2\\cdot15=30\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kg</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -148602,7 +148644,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.971",
@@ -148614,8 +148657,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två syskon delar 1 200 kr i förhållandet 5 : 3. Det äldre syskonet får den större delen. Hur mycket får det yngre?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt \\(5+3=8\\) delar.</p></li><li><p>En del är \\(1\\,200\\div8=150\\) kr.</p></li><li><p>\\[\\text{Yngre: }3\\cdot150=450\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kr</p></div></div>",
+    "t": "<p>Två syskon delar 1 200 kr i förhållandet 5 : 3. Det äldre syskonet får den större delen. Hur mycket får det yngre?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 5:3 har 8 delar</p><div class=\"facit-matte\">\\[5+3=8\\]</div></li><li><p class=\"facit-rubrik\">En del av 1 200 kr</p><div class=\"facit-matte\">\\[1\\,200\\div8=150\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Det yngre syskonet får 3 delar</p><div class=\"facit-matte\">\\[3\\cdot150=450\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kr</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -148626,7 +148669,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många delar är det totalt?</p>",
+    "ledtrad": "<p>Vilket syskon får 3 delar? Hur mycket är en del av 1 200 kr?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "kr",
     "traningsniva": 2,
@@ -148634,7 +148677,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.972",
@@ -148679,7 +148723,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en cykel har det främre drevet 48 kuggar och det bakre 16 kuggar. Hur många varv snurrar bakhjulet när pedalerna snurrar ett varv?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När pedalerna snurrar ett varv drar kedjan fram 48 kuggar.</p></li><li><p>Det bakre drevet har 16 kuggar och snurrar då</p></li><li><p>\\[\\frac{48}{16}=3\\]</p></li><li><p>varv.</p></li><li><p>Bakhjulet sitter fast på det bakre drevet och snurrar lika många varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 varv</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett pedalvarv drar kedjan 48 kuggar framåt</p><p>Lika många kuggar passerar det bakre drevet.</p></li><li><p class=\"facit-rubrik\">Det bakre drevet har 16 kuggar</p><div class=\"facit-matte\">\\[\\frac{48}{16}=3\\,\\text{varv}\\]</div><p>Bakhjulet sitter fast på det bakre drevet och snurrar lika många varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 varv</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": false,
@@ -148698,7 +148742,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala upp och ned ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.974",
@@ -148743,7 +148788,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två tal förhåller sig som 3 : 7. Deras summa är 250. Hur stor är skillnaden mellan talen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Summan består av \\(3+7=10\\) delar.</p></li><li><p>En del är 25.</p></li><li><p>Talen är \\(3\\cdot25=75\\) och \\(7\\cdot25=175\\).</p></li><li><p>\\[175-75=100\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan är 10 delar</p><div class=\"facit-matte\">\\[3+7=10\\]</div><div class=\"facit-matte\">\\[250\\div10=25\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är 4 delar</p><div class=\"facit-matte\">\\[7-3=4\\]</div><div class=\"facit-matte\">\\[4\\cdot25=100\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Talen är 75 och 175. Summan är 250 och skillnaden 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -148762,7 +148807,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.976",
@@ -148775,7 +148821,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en kör är förhållandet sopraner : altar : tenorer : basar = 5 : 4 : 2 : 3. Det finns 6 fler sopraner än basar. Hur många sångare finns i kören?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sopranerna är 2 delar fler än basarna.</p></li><li><p>Två delar är alltså 6 personer, och en del är 3 personer.</p></li><li><p>\\[(5+4+2+3)\\cdot3=14\\cdot3=42\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 sångare</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sopranerna är 2 delar fler än basarna</p><div class=\"facit-matte\">\\[5-3=2\\]</div></li><li><p class=\"facit-rubrik\">Två delar är 6 sångare, så en del är 3</p><div class=\"facit-matte\">\\[6\\div2=3\\]</div></li><li><p class=\"facit-rubrik\">Kören har 14 delar</p><div class=\"facit-matte\">\\[5+4+2+3=14\\]</div><div class=\"facit-matte\">\\[14\\cdot3=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 sångare.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148792,7 +148838,8 @@ window.BANKMA1 = [
     "svarEnhet": "sångare",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.977",
@@ -148805,7 +148852,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Blandning A består av saft och vatten i förhållandet 1 : 3, och det finns 2 liter av den. Blandning B har förhållandet 1 : 4, och det finns 5 liter av den. Blandningarna hälls ihop. Skriv förhållandet saft : vatten i den nya blandningen i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A: \\(\\frac14\\) av 2 liter är saft, alltså 0,5 liter saft och 1,5 liter vatten.</p></li><li><p>B: \\(\\frac15\\) av 5 liter är saft, alltså 1 liter saft och 4 liter vatten.</p></li><li><p>\\[(0{,}5+1):(1{,}5+4)=1{,}5:5{,}5=3:11\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3:11</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Blandning A: en fjärdedel av 2 liter är saft</p><div class=\"facit-matte\">\\[0{,}5\\,\\text{liter saft och }1{,}5\\,\\text{liter vatten}\\]</div></li><li><p class=\"facit-rubrik\">Blandning B: en femtedel av 5 liter är saft</p><div class=\"facit-matte\">\\[1\\,\\text{liter saft och }4\\,\\text{liter vatten}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop och förenkla</p><div class=\"facit-matte\">\\[(0{,}5+1):(1{,}5+4)=1{,}5:5{,}5\\]</div><div class=\"facit-matte\">\\[1{,}5:5{,}5=3:11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3:11</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148825,7 +148872,8 @@ window.BANKMA1 = [
     "rättSvarAlternativ": [
       "3:11",
       "3 : 11"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.978",
@@ -148838,7 +148886,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Grön färg blandas av blå och gul färg i förhållandet 2 : 3. Du har 1,2 liter blå och 1,5 liter gul färg. Hur många liter grön färg kan du som mest blanda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om all blå färg används behövs \\(1{,}2\\cdot\\frac32=1{,}8\\) liter gul.</p></li><li><p>Det räcker inte.</p></li><li><p>Använd därför all gul färg: då behövs \\(1{,}5\\cdot\\frac23=1{,}0\\) liter blå.</p></li><li><p>\\[1{,}0+1{,}5=2{,}5\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räcker den gula om all blå används?</p><div class=\"facit-matte\">\\[1{,}2\\cdot\\frac32=1{,}8\\,\\text{liter gul}\\]</div><p>Det finns bara 1,5 liter gul, så den gula tar slut först.</p></li><li><p class=\"facit-rubrik\">Använd all gul färg</p><div class=\"facit-matte\">\\[1{,}5\\cdot\\frac23=1{,}0\\,\\text{liter blå}\\]</div></li><li><p class=\"facit-rubrik\">Grön färg</p><div class=\"facit-matte\">\\[1{,}0+1{,}5=2{,}5\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 liter</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148855,7 +148903,8 @@ window.BANKMA1 = [
     "svarEnhet": "liter",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.979",
@@ -148868,7 +148917,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Förhållandet mellan Adams och Bellas åldrar är 3 : 5. Om 8 år blir förhållandet 5 : 7. Hur gammal är Adam nu?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv åldrarna som \\(3k\\) och \\(5k\\).</p></li><li><p>Om 8 år är de \\(3k+8\\) och \\(5k+8\\):</p></li><li><p>\\[\\frac{3k+8}{5k+8}=\\frac57\\quad\\Longrightarrow\\quad7(3k+8)=5(5k+8)\\quad\\Longrightarrow\\quad21k+56=25k+40\\quad\\Longrightarrow\\quad k=4\\]</p></li><li><p>Adam är \\(3\\cdot4=12\\) år och Bella 20 år.</p></li><li><div class=\"facit-berakning\"><p>Kontroll: om 8 år är de 20 och 28 år, och</p><div class=\"facit-matte\">\\[20:28=5:7\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 år</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Åldrarna nu och om 8 år</p><div class=\"facit-matte\">\\[3k\\ \\text{och}\\ 5k\\]</div><div class=\"facit-matte\">\\[3k+8\\ \\text{och}\\ 5k+8\\]</div></li><li><p class=\"facit-rubrik\">Om 8 år är förhållandet 5:7</p><div class=\"facit-matte\">\\[\\frac{3k+8}{5k+8}=\\frac57\\]</div><div class=\"facit-matte\">\\[7(3k+8)=5(5k+8)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[21k+56=25k+40\\]</div><div class=\"facit-matte\">\\[k=4\\]</div></li><li><p class=\"facit-rubrik\">Adams ålder och kontroll</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div><p>Om 8 år är de 20 och 28 år, och 20:28 = 5:7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 år</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -148885,7 +148934,8 @@ window.BANKMA1 = [
     "svarEnhet": "år",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.980",
@@ -150551,7 +150601,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lag har spelat 40 matcher utan oavgjorda resultat. Förhållandet vinster : förluster är 7 : 3. Hur många matcher har laget vunnit?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt \\(7+3=10\\) delar.</p></li><li><p>En del är \\(40\\div10=4\\) matcher.</p></li><li><p>\\[7\\cdot4=28\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 matcher</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 7:3 har 10 delar</p><div class=\"facit-matte\">\\[7+3=10\\]</div></li><li><p class=\"facit-rubrik\">En del av 40 matcher</p><div class=\"facit-matte\">\\[40\\div10=4\\]</div></li><li><p class=\"facit-rubrik\">Vinsterna är 7 delar</p><div class=\"facit-matte\">\\[7\\cdot4=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 matcher.</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -150562,7 +150612,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur många delar är det totalt?</p>",
+    "ledtrad": "<p>Laget har spelat 40 matcher. Hur många matcher är en tiondel av dem?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "matcher",
     "traningsniva": 2,
@@ -150570,7 +150620,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1027",
@@ -150583,7 +150634,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En fotbollsplan har längd och bredd i förhållandet 3 : 2. Omkretsen är 350 m. Hur lång är planen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längd \\(3k\\) och bredd \\(2k\\).</p></li><li><p>Omkretsen är</p></li><li><p>\\[2(3k+2k)=10k=350\\quad\\Longrightarrow\\quad k=35\\]</p></li><li><p>\\[\\text{Längd: }3\\cdot35=105\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 m</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längd \\(3k\\) och bredd \\(2k\\)</p><div class=\"facit-matte\">\\[2(3k+2k)=10k\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen är 350 m</p><div class=\"facit-matte\">\\[10k=350\\]</div><div class=\"facit-matte\">\\[k=35\\]</div></li><li><p class=\"facit-rubrik\">Längden</p><div class=\"facit-matte\">\\[3\\cdot35=105\\,\\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 m</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
@@ -150603,7 +150654,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Dela en mängd i ett givet förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1028",
@@ -150652,7 +150704,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Mässing består av koppar och zink i förhållandet 3 : 2. Du ska tillverka 15 kg mässing och har redan 4 kg zink. Hur många kilogram zink behöver du köpa till?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mässingen består av 5 delar, och zinken är 2 av dem:</p></li><li><p>\\[\\frac25\\cdot15=6\\ \\text{kg}\\]</p></li><li><p>\\[6-4=2\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 kg</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 3:2 har 5 delar, och zinken är 2 av dem</p><div class=\"facit-matte\">\\[\\frac25\\cdot15=6\\,\\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Det som fattas</p><div class=\"facit-matte\">\\[6-4=2\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 kg</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -150663,7 +150715,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Hur stor del av mässingen är zink?</p>",
+    "ledtrad": "<p>Hur många kilogram zink behövs till 15 kg mässing? Jämför med det du redan har.</p>",
     "svarFormat": "heltal",
     "svarEnhet": "kg",
     "traningsniva": 3,
@@ -150671,7 +150723,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala upp och ned ett förhållande"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1030",
@@ -150684,7 +150737,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>På en skola är förhållandet elever : lärare 15 : 1. Skolan har 420 elever. Hur många fler lärare behövs för att förhållandet ska bli 12 : 1?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nu: \\(420\\div15=28\\) lärare.</p></li><li><p>Med 12 : 1 behövs \\(420\\div12=35\\) lärare.</p></li><li><p>\\[35-28=7\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 lärare</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lärare nu: en lärare per 15 elever</p><div class=\"facit-matte\">\\[420\\div15=28\\]</div></li><li><p class=\"facit-rubrik\">Lärare med en lärare per 12 elever</p><div class=\"facit-matte\">\\[420\\div12=35\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[35-28=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 lärare.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150701,7 +150754,8 @@ window.BANKMA1 = [
     "svarEnhet": "lärare",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1031",
@@ -150715,7 +150769,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Två kvadrater har sidorna i förhållandet 2 : 3. Vilket är förhållandet mellan kvadraternas areor?</p>",
     "kgInstruktion": "Svara i enklaste form.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt sidorna till \\(2k\\) och \\(3k\\).</p></li><li><p>Areorna är \\((2k)^2=4k^2\\) och \\((3k)^2=9k^2\\).</p></li><li><p>\\[4k^2:9k^2=4:9\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4:9</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna är \\(2k\\) och \\(3k\\)</p><div class=\"facit-matte\">\\[(2k)^2=4k^2\\]</div><div class=\"facit-matte\">\\[(3k)^2=9k^2\\]</div></li><li><p class=\"facit-rubrik\">Areornas förhållande</p><div class=\"facit-matte\">\\[4k^2:9k^2=4:9\\]</div><p>Areorna förhåller sig som kvadraterna på sidornas förhållande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4:9</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -150735,7 +150789,8 @@ window.BANKMA1 = [
     "rättSvarAlternativ": [
       "4:9",
       "4 : 9"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1032",
@@ -150747,8 +150802,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/0/1",
-    "t": "<p>Tre vänner, A, B och C, driver ett företag och har gjort en vinst på 18 000 kr. Först får A 2 000 kr för extra arbete. Resten delas i förhållandet 2 : 3 : 5. Hur mycket får A totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvar att dela: \\(18\\,000-2\\,000=16\\,000\\) kr.</p></li><li><p>Totalt 10 delar, alltså 1 600 kr per del.</p></li><li><p>\\[\\text{A: }2\\,000+2\\cdot1\\,600=5\\,200\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5200 kr</p></div></div>",
+    "t": "<p>Tre vänner, A, B och C, driver ett företag och har gjort en vinst på 18 000 kr. Först får A 2 000 kr för extra arbete. Resten delas i förhållandet 2 : 3 : 5. Hur mycket får A totalt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som delas i förhållandet 2:3:5</p><div class=\"facit-matte\">\\[18\\,000-2\\,000=16\\,000\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Förhållandet har 10 delar</p><div class=\"facit-matte\">\\[16\\,000\\div10=1\\,600\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">A får 2 000 kr och 2 delar</p><div class=\"facit-matte\">\\[2\\,000+2\\cdot1\\,600=5\\,200\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 200 kr</p></div>",
     "familj": "Förhållanden i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150765,7 +150820,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1033",
@@ -155866,7 +155922,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Cement och sand blandas i volymförhållandet 1:3. Blandningen ska bli 14 liter. Hur många liter sand behövs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Blandningen består av 1 + 3 = 4 lika stora delar. En del är</p>\\[14/4=3{,}5\\text{ liter}\\]<p>Sand utgör 3 av delarna:</p>\\[3\\cdot3{,}5=10{,}5\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 10,5 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1:3 har 4 delar</p><div class=\"facit-matte\">\\[1+3=4\\]</div></li><li><p class=\"facit-rubrik\">En del av 14 liter</p><div class=\"facit-matte\">\\[14\\div4=3{,}5\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Sanden är 3 delar</p><div class=\"facit-matte\">\\[3\\cdot3{,}5=10{,}5\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,5 liter</p></div>",
   "familj": "Blanda i ett givet förhållande",
   "formaga": [
     "procedur"
@@ -155878,7 +155934,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många delar består hela blandningen av?</p>",
+  "ledtrad": "<p>Sanden är 3 av 4 delar. Hur många liter är en fjärdedel av 14 liter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155887,7 +155943,8 @@ window.BANKMA1 = [
     "uppgift": 26,
     "variant": 0
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1143",
@@ -155900,7 +155957,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Saftkoncentrat och vatten blandas i förhållandet 1:4. Det ska bli 15 liter saft. Hur många liter vatten behövs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Blandningen består av 1 + 4 = 5 lika stora delar. En del är</p>\\[15/5=3\\text{ liter}\\]<p>Vatten utgör 4 av delarna:</p>\\[4\\cdot3=12\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1:4 har 5 delar</p><div class=\"facit-matte\">\\[1+4=5\\]</div></li><li><p class=\"facit-rubrik\">En del av 15 liter</p><div class=\"facit-matte\">\\[15\\div5=3\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet är 4 delar</p><div class=\"facit-matte\">\\[4\\cdot3=12\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
   "familj": "Blanda i ett givet förhållande",
   "formaga": [
     "procedur"
@@ -155912,7 +155969,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många delar består hela blandningen av?</p>",
+  "ledtrad": "<p>Hur många delar har förhållandet 1:4? Vattnet är de flesta av dem.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155921,7 +155978,8 @@ window.BANKMA1 = [
     "uppgift": 26,
     "variant": 1
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1144",
@@ -155934,7 +155992,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Vit och blå färg blandas i förhållandet 2:3. Det ska bli 20 liter färg. Hur många liter blå färg behövs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Blandningen består av 2 + 3 = 5 lika stora delar. En del är</p>\\[20/5=4\\text{ liter}\\]<p>Blå färg utgör 3 av delarna:</p>\\[3\\cdot4=12\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 2:3 har 5 delar</p><div class=\"facit-matte\">\\[2+3=5\\]</div></li><li><p class=\"facit-rubrik\">En del av 20 liter</p><div class=\"facit-matte\">\\[20\\div5=4\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Den blå färgen är 3 delar</p><div class=\"facit-matte\">\\[3\\cdot4=12\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
   "familj": "Blanda i ett givet förhållande",
   "formaga": [
     "procedur"
@@ -155946,7 +156004,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många delar består hela blandningen av?</p>",
+  "ledtrad": "<p>Hur många liter är en femtedel av 20 liter? Hur många femtedelar är blå?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155955,7 +156013,8 @@ window.BANKMA1 = [
     "uppgift": 26,
     "variant": 2
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1145",
@@ -171218,7 +171277,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>72 kr ska delas mellan Ella och Omar i förhållandet 4 : 5.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"366\" height=\"112\" viewBox=\"0 0 366 112\" role=\"img\" aria-label=\"Stapelmodell med nio lika rutor: fyra för Ella och fem för Omar. Hela stapeln är 72 kr.\"><title>Stapelmodell med nio lika rutor: fyra för Ella och fem för Omar. Hela stapeln är 72 kr.</title><rect x=\"1\" y=\"1\" width=\"364\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><rect x=\"64\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><rect x=\"98\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><rect x=\"132\" y=\"40\" width=\"34\" height=\"34\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><text x=\"98.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">Ella</text><rect x=\"166\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><rect x=\"200\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><rect x=\"234\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><rect x=\"268\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><rect x=\"302\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><text x=\"251.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">Omar</text><line x1=\"30.0\" y1=\"26.0\" x2=\"336.0\" y2=\"26.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"30.0\" y1=\"20.0\" x2=\"30.0\" y2=\"32.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"336.0\" y1=\"20.0\" x2=\"336.0\" y2=\"32.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"159.5\" y=\"8.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"183.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">72 kr</text></svg></span><p>Hur många kronor får Omar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[4+5=9\\ \\text{delar},\\qquad\\text{en del}=\\frac{72}{9}=8\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Omar får fem delar</p><div class=\"facit-matte\">\\[5\\cdot8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[4+5=9\\ \\text{delar}\\]</div><div class=\"facit-matte\">\\[\\text{en del}=\\frac{72}{9}=8\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Omar får fem delar</p><div class=\"facit-matte\">\\[5\\cdot8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kr</p></div>",
     "familj": "Dela i ett givet förhållande",
     "formaga": [
       "procedur"
@@ -171234,7 +171293,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 40,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1222",
@@ -171305,7 +171365,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En målare blandar vit, gul och röd färg i förhållandet 1 : 2 : 5. Blandningen ska bli 16 liter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"332\" height=\"112\" viewBox=\"0 0 332 112\" role=\"img\" aria-label=\"Stapelmodell med åtta rutor: en vit, två gula och fem röda. Hela stapeln är 16 liter.\"><title>Stapelmodell med åtta rutor: en vit, två gula och fem röda. Hela stapeln är 16 liter.</title><rect x=\"1\" y=\"1\" width=\"330\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"40\" width=\"34\" height=\"34\" fill=\"#e9ebee\" stroke=\"#9aa5b1\" stroke-width=\"1.8\"/><text x=\"47.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#9aa5b1\" font-weight=\"bold\">vit</text><rect x=\"64\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f6eacc\" stroke=\"#d4a017\" stroke-width=\"1.8\"/><rect x=\"98\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f6eacc\" stroke=\"#d4a017\" stroke-width=\"1.8\"/><text x=\"98.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d4a017\" font-weight=\"bold\">gul</text><rect x=\"132\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><rect x=\"166\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><rect x=\"200\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><rect x=\"234\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><rect x=\"268\" y=\"40\" width=\"34\" height=\"34\" fill=\"#f1d3d0\" stroke=\"#c0392b\" stroke-width=\"1.8\"/><text x=\"217.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c0392b\" font-weight=\"bold\">röd</text><line x1=\"30.0\" y1=\"26.0\" x2=\"302.0\" y2=\"26.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"30.0\" y1=\"20.0\" x2=\"30.0\" y2=\"32.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"302.0\" y1=\"20.0\" x2=\"302.0\" y2=\"32.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"130.8\" y=\"8.0\" width=\"70.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"166.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">16 liter</text></svg></span><p>Hur många liter röd färg behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[1+2+5=8\\ \\text{delar},\\qquad\\text{en del}=\\frac{16}{8}=2\\ \\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Röd färg är fem delar</p><div class=\"facit-matte\">\\[5\\cdot2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[1+2+5=8\\ \\text{delar}\\]</div><div class=\"facit-matte\">\\[\\text{en del}=\\frac{16}{8}=2\\ \\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Röd färg är fem delar</p><div class=\"facit-matte\">\\[5\\cdot2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 liter</p></div>",
     "familj": "Blanda i ett givet förhållande",
     "formaga": [
       "procedur"
@@ -171321,7 +171381,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
-    "svarEnhet": "liter"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1225",
@@ -171334,7 +171395,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Det stora kugghjulet driver det lilla.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" height=\"200\" viewBox=\"0 0 290 200\" role=\"img\" aria-label=\"Ett stort kugghjul med 36 kuggar som driver ett litet kugghjul med 12 kuggar.\"><title>Ett stort kugghjul med 36 kuggar som driver ett litet kugghjul med 12 kuggar.</title><rect x=\"1\" y=\"1\" width=\"288\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"198.0,110.0 191.7,116.3 196.8,123.5 189.5,128.6 193.3,136.7 185.3,140.4 187.5,149.0 179.0,151.3 179.8,160.1 170.9,160.9 170.1,169.8 161.3,169.0 159.0,177.5 150.4,175.3 146.7,183.3 138.6,179.5 133.5,186.8 126.3,181.7 120.0,188.0 113.7,181.7 106.5,186.8 101.4,179.5 93.3,183.3 89.6,175.3 81.0,177.5 78.7,169.0 69.9,169.8 69.1,160.9 60.2,160.1 61.0,151.3 52.5,149.0 54.7,140.4 46.7,136.7 50.5,128.6 43.2,123.5 48.3,116.3 42.0,110.0 48.3,103.7 43.2,96.5 50.5,91.4 46.7,83.3 54.7,79.6 52.5,71.0 61.0,68.7 60.2,59.9 69.1,59.1 69.9,50.2 78.7,51.0 81.0,42.5 89.6,44.7 93.3,36.7 101.4,40.5 106.5,33.2 113.7,38.3 120.0,32.0 126.3,38.3 133.5,33.2 138.6,40.5 146.7,36.7 150.4,44.7 159.0,42.5 161.3,51.0 170.1,50.2 170.9,59.1 179.8,59.9 179.0,68.7 187.5,71.0 185.3,79.6 193.3,83.3 189.5,91.4 196.8,96.5 191.7,103.7\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"110\" r=\"6\" fill=\"#2f6fca\"/><polygon points=\"258.0,110.0 251.1,116.7 253.7,126.0 244.4,128.4 242.0,137.7 232.7,135.1 226.0,142.0 219.3,135.1 210.0,137.7 207.6,128.4 198.3,126.0 200.9,116.7 194.0,110.0 200.9,103.3 198.3,94.0 207.6,91.6 210.0,82.3 219.3,84.9 226.0,78.0 232.7,84.9 242.0,82.3 244.4,91.6 253.7,94.0 251.1,103.3\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"226\" cy=\"110\" r=\"6\" fill=\"#c2410c\"/><rect x=\"80.9\" y=\"104.0\" width=\"78.2\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"120.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">36 kuggar</text><rect x=\"186.9\" y=\"148.0\" width=\"78.2\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"226.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">12 kuggar</text></svg></span><p>Hur många varv snurrar det lilla hjulet när det stora snurrar 7 varv?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förhållandet mellan kuggarna är \\(36:12=3:1\\). Det lilla hjulet snurrar 3 varv för varje varv på det stora.</p></li><li><div class=\"facit-matte\">\\[3\\cdot7=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 varv.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika många kuggar passerar båda hjulen</p><p>Kuggarna förhåller sig som \\(36:12=3:1\\), så det lilla hjulet snurrar 3 varv för varje varv på det stora.</p></li><li><p class=\"facit-rubrik\">Sju varv på det stora hjulet</p><div class=\"facit-matte\">\\[3\\cdot7=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 varv.</p></div>",
     "familj": "Förhållanden i problemlösning",
     "formaga": [
       "begrepp",
@@ -171351,7 +171412,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 21,
     "tolerans": 0,
-    "svarEnhet": "varv"
+    "svarEnhet": "varv",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1226",
@@ -171394,7 +171456,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>I en klass med 30 elever är förhållandet tjejer : killar = 3 : 2. Sedan börjar 5 nya killar i klassen.</p><p>Vilket är det nya förhållandet tjejer : killar?</p>",
     "kgInstruktion": "Svara på formen a:b.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tjejer: \\(\\frac35\\cdot30=18\\). Killar: 12.</p></li><li><p>Efter förändringen: 18 tjejer och 17 killar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 : 17</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 3:2 har 5 delar, och en del är 6 elever</p><div class=\"facit-matte\">\\[30\\div5=6\\]</div><div class=\"facit-matte\">\\[3\\cdot6=18\\ \\text{tjejer}\\]</div><div class=\"facit-matte\">\\[2\\cdot6=12\\ \\text{killar}\\]</div></li><li><p class=\"facit-rubrik\">Fem nya killar</p><div class=\"facit-matte\">\\[12+5=17\\]</div><p>18 och 17 har ingen gemensam faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18:17</p></div>",
     "familj": "Förhållanden i problemlösning",
     "formaga": [
       "problemlösning"
@@ -171409,7 +171471,8 @@ window.BANKMA1 = [
     "svarstyp": "kort_text",
     "svarFormat": "kort_text",
     "rättSvar": "18:17",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1228",
@@ -171422,7 +171485,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tre glas med saft och vatten blandas i olika förhållanden saft : vatten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"200\" viewBox=\"0 0 350 200\" role=\"img\" aria-label=\"Tre glas: A har saft och vatten i förhållandet 1 : 3, B i förhållandet 2 : 5 och C i förhållandet 3 : 8.\"><title>Tre glas: A har saft och vatten i förhållandet 1 : 3, B i förhållandet 2 : 5 och C i förhållandet 3 : 8.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"130.0\" width=\"70\" height=\"30.0\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"30\" y=\"40.0\" width=\"70\" height=\"90.0\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"100.0\" y2=\"130.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"100.0\" x2=\"100.0\" y2=\"100.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"100.0\" y2=\"70.0\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M30 36 V160 H100 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"65.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A: 1 : 3</text><rect x=\"140\" y=\"125.7\" width=\"70\" height=\"34.3\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"140\" y=\"40.0\" width=\"70\" height=\"85.7\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"140.0\" y1=\"142.9\" x2=\"210.0\" y2=\"142.9\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"125.7\" x2=\"210.0\" y2=\"125.7\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"108.6\" x2=\"210.0\" y2=\"108.6\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"91.4\" x2=\"210.0\" y2=\"91.4\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"74.3\" x2=\"210.0\" y2=\"74.3\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"57.1\" x2=\"210.0\" y2=\"57.1\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M140 36 V160 H210 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"175.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B: 2 : 5</text><rect x=\"250\" y=\"127.3\" width=\"70\" height=\"32.7\" fill=\"#b03a6b\" stroke=\"none\"/><rect x=\"250\" y=\"40.0\" width=\"70\" height=\"87.3\" fill=\"#cfe6f7\" stroke=\"none\"/><line x1=\"250.0\" y1=\"149.1\" x2=\"320.0\" y2=\"149.1\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"138.2\" x2=\"320.0\" y2=\"138.2\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"127.3\" x2=\"320.0\" y2=\"127.3\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"116.4\" x2=\"320.0\" y2=\"116.4\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"105.5\" x2=\"320.0\" y2=\"105.5\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"94.5\" x2=\"320.0\" y2=\"94.5\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"83.6\" x2=\"320.0\" y2=\"83.6\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"72.7\" x2=\"320.0\" y2=\"72.7\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"61.8\" x2=\"320.0\" y2=\"61.8\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"250.0\" y1=\"50.9\" x2=\"320.0\" y2=\"50.9\" stroke=\"#ffffff\" stroke-width=\"1\"/><path d=\"M250 36 V160 H320 V36\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"285.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C: 3 : 8</text></svg></span><p>Vilket glas har starkast saft?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Andel saft: A \\(\\frac14=0{,}25\\), B \\(\\frac27\\approx0{,}286\\), C \\(\\frac3{11}\\approx0{,}273\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen saft är saft genom hela glaset</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{1}{4}=0{,}25\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{2}{7}\\approx0{,}286\\]</div><div class=\"facit-matte\">\\[\\text{C: }\\frac{3}{11}\\approx0{,}273\\]</div></li><li><p class=\"facit-rubrik\">Störst andel saft</p><p>Glas B har störst andel saft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Blanda i ett givet förhållande",
     "formaga": [
       "begrepp",
@@ -171453,7 +171516,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "C har cirka 27 % saft, B cirka 29 %."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1229",
@@ -171477,12 +171541,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Hur stor del av mässingen är zink?</p>",
+    "ledtrad": "<p>Förhållandet 3:2 har 5 delar. Hur många av dem är zink?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3.2,
     "tolerans": 1e-09,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1230",
@@ -171495,7 +171560,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Två tal förhåller sig som 4 : 7. Skillnaden mellan talen är 27. Vilket är det större talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden motsvarar \\(7-4=3\\) delar, så en del är \\(\\frac{27}3=9\\).</p></li><li><div class=\"facit-matte\">\\[7\\cdot9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden är 3 delar, så en del är 9</p><div class=\"facit-matte\">\\[7-4=3\\]</div><div class=\"facit-matte\">\\[27\\div3=9\\]</div></li><li><p class=\"facit-rubrik\">Det större talet är 7 delar</p><div class=\"facit-matte\">\\[7\\cdot9=63\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Det mindre talet är 36, och 63 − 36 = 27.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63</p></div>",
     "familj": "Förhållanden i problemlösning",
     "formaga": [
       "problemlösning"
@@ -171510,7 +171575,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 63,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1231",

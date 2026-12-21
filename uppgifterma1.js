@@ -9667,9 +9667,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Skriv 4 500 i grundpotensform.</p>",
+    "t": "<p>Skriv 4 500 i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundpotensform: \\(a\\cdot10^n\\) med \\(1\\le a<10\\)</p><div class=\"facit-matte\">\\[4\\,500=4{,}5\\cdot1\\,000=4{,}5\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\cdot10^3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt vänster i 4 500, så att talfaktorn blir 4,5</p><p>Talfaktorn 4,5 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">4 500 är 1 000 gånger så stort som 4,5, så exponenten blir 3</p><div class=\"facit-matte\">\\[4{,}5\\cdot1\\,000=4\\,500\\]</div><div class=\"facit-matte\">\\[4\\,500=4{,}5\\cdot10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\cdot10^{3}\\)</p></div>",
     "ledtrad": "<p>Vilken tiopotens multiplicerar 4,5 till ett tal i tusental?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9695,7 +9695,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.233",
@@ -9710,7 +9711,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv 0,0032 i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundpotensform: \\(a\\cdot10^n\\) med \\(1\\le a<10\\)</p><div class=\"facit-matte\">\\[0{,}0032=3{,}2\\cdot0{,}001=3{,}2\\cdot10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}2\\cdot10^{-3}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger i 0,0032, så att talfaktorn blir 3,2</p><p>Talfaktorn 3,2 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">0,0032 är 3,2 delat med 1 000, så exponenten blir −3</p><div class=\"facit-matte\">\\[\\frac{3{,}2}{1\\,000}=0{,}0032\\]</div><div class=\"facit-matte\">\\[0{,}0032=3{,}2\\cdot10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}2\\cdot10^{-3}\\)</p></div>",
     "ledtrad": "<p>Ska tiopotensen göra talfaktorn större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9736,7 +9737,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.234",
@@ -9749,9 +9751,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Skriv 78 000 000 i grundpotensform.</p>",
+    "t": "<p>Skriv 78 000 000 i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundpotensform: \\(a\\cdot10^n\\) med \\(1\\le a<10\\)</p><div class=\"facit-matte\">\\[78\\,000\\,000=7{,}8\\cdot10\\,000\\,000=7{,}8\\cdot10^7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}8\\cdot10^7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 7 steg åt vänster i 78 000 000, så att talfaktorn blir 7,8</p><p>Talfaktorn 7,8 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">Decimaltecknet flyttades 7 steg åt vänster, så exponenten blir 7</p><div class=\"facit-matte\">\\[78\\,000\\,000=7{,}8\\cdot10^{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}8\\cdot10^{7}\\)</p></div>",
     "ledtrad": "<p>Mellan vilka två tiopotenser ligger 78 miljoner?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9777,7 +9779,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.235",
@@ -9792,7 +9795,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv 0,000045 i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundpotensform: \\(a\\cdot10^n\\) med \\(1\\le a<10\\)</p><div class=\"facit-matte\">\\[0{,}000045=4{,}5\\cdot0{,}00001=4{,}5\\cdot10^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\cdot10^{-5}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg åt höger i 0,000045, så att talfaktorn blir 4,5</p><p>Talfaktorn 4,5 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">0,000045 är 4,5 delat med 100 000, så exponenten blir −5</p><div class=\"facit-matte\">\\[\\frac{4{,}5}{100\\,000}=0{,}000045\\]</div><div class=\"facit-matte\">\\[0{,}000045=4{,}5\\cdot10^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\cdot10^{-5}\\)</p></div>",
     "ledtrad": "<p>Vilket värde har tiopotensen om talfaktorn är 4,5?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9818,7 +9821,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.236",
@@ -9832,7 +9836,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(6{,}02\\cdot10^4\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[6{,}02\\cdot10^4=6{,}02\\cdot10\\,000=60\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 200</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(6{,}02\\cdot10^{4}\\) betyder 6,02 · 10 000</p><div class=\"facit-matte\">\\[10^{4}=10\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 10 000: decimaltecknet i 6,02 flyttas 4 steg åt höger</p><div class=\"facit-matte\">\\[6{,}02\\cdot10\\,000=60\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 200</p></div>",
     "ledtrad": "<p>Vad betyder exponenten 4 för värdet på tiopotensen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9850,7 +9854,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.237",
@@ -9864,7 +9869,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(3{,}5\\cdot10^{-3}\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[3{,}5\\cdot10^{-3}=\\frac{3{,}5}{1\\,000}=0{,}0035\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0035</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3{,}5\\cdot10^{-3}\\) betyder 3,5 delat med 1 000</p><p>\\(10^{-3}\\) är en tusendel:</p><div class=\"facit-matte\">\\[10^{-3}=\\frac{1}{1\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 1 000: decimaltecknet i 3,5 flyttas 3 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{3{,}5}{1\\,000}=0{,}0035\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0035</p></div>",
     "ledtrad": "<p>En negativ exponent betyder ett omvänt tal, inte ett negativt tal.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9882,7 +9887,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.238",
@@ -9896,7 +9902,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(1{,}2\\cdot10^6\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[1{,}2\\cdot10^6=1{,}2\\cdot1\\,000\\,000=1\\,200\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 000</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(1{,}2\\cdot10^{6}\\) betyder 1,2 · 1 000 000</p><div class=\"facit-matte\">\\[10^{6}=1\\,000\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 1 000 000: decimaltecknet i 1,2 flyttas 6 steg åt höger</p><div class=\"facit-matte\">\\[1{,}2\\cdot1\\,000\\,000=1\\,200\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 000</p></div>",
     "ledtrad": "<p>Hur mycket är en miljon multiplicerat med 1,2?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9914,7 +9920,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.239",
@@ -9928,7 +9935,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(8{,}4\\cdot10^{-5}\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[8{,}4\\cdot10^{-5}=\\frac{8{,}4}{100\\,000}=0{,}000084\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,000084</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(8{,}4\\cdot10^{-5}\\) betyder 8,4 delat med 100 000</p><p>\\(10^{-5}\\) är en hundratusendel:</p><div class=\"facit-matte\">\\[10^{-5}=\\frac{1}{100\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 100 000: decimaltecknet i 8,4 flyttas 5 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{8{,}4}{100\\,000}=0{,}000084\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,000084</p></div>",
     "ledtrad": "<p>Vilken decimal motsvarar en hundratusendel?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9946,7 +9953,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.240",
@@ -13125,7 +13133,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Två positiva tal har summan 0,0055. Det ena talet är tio gånger så stort som det andra.</p><p>Skriv det större talet i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla det mindre talet \\(x\\).</p></li><li><p>Då är det större talet \\(10x\\), och \\(x+10x=11x=0{,}0055\\).</p></li><li><p>\\(x=0{,}0055/11=0{,}0005\\), så det större talet är \\(10x=0{,}005=5\\cdot10^{-3}\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[0{,}005+0{,}0005=0{,}0055\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\), \\(n=-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det mindre talet \\(x\\): då är det större \\(10x\\)</p><div class=\"facit-matte\">\\[x+10x=11x=0{,}0055\\]</div></li><li><p class=\"facit-rubrik\">Dividera 0,0055 med 11</p><div class=\"facit-matte\">\\[x=\\frac{0{,}0055}{11}=0{,}0005\\]</div></li><li><p class=\"facit-rubrik\">Det större talet är \\(10x=0{,}005\\), alltså 5 tusendelar</p><div class=\"facit-matte\">\\[0{,}005=5\\cdot10^{-3}\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[0{,}005+0{,}0005=0{,}0055\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot10^{-3}\\)</p></div>",
     "ledtrad": "<p>Kalla det mindre talet x. Vad blir då det större talet, och vad blir summan uttryckt i x?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -13152,7 +13160,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.327",
@@ -13200,7 +13209,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Talen \\(a\\cdot10^m\\) och \\(b\\cdot10^n\\) är positiva och skrivna i grundpotensform. Vilken exponent får deras produkt när även den skrivs i grundpotensform?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(m+n\\) om ab &lt; 10; \\(m+n+1\\) om ab ≥ 10. Produkten är \\(ab\\cdot10^{m+n}\\). Eftersom 1 ≤ a,b &lt; 10 gäller 1 ≤ ab &lt; 100. Om ab ≥ 10 delas talfaktorn med 10 och exponenten ökas med 1. Vid ab = 10 blir talfaktorn 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera talfaktorerna för sig och tiopotenserna för sig</p><div class=\"facit-matte\">\\[a\\cdot10^m\\cdot b\\cdot10^n=ab\\cdot10^{m+n}\\]</div></li><li><p class=\"facit-rubrik\">Eftersom \\(1\\le a\\lt10\\) och \\(1\\le b\\lt10\\) ligger \\(ab\\) mellan 1 och 100</p><div class=\"facit-matte\">\\[1\\le ab\\lt100\\]</div><p>Om \\(ab\\lt10\\) är produkten redan i grundpotensform, med exponenten \\(m+n\\).</p></li><li><p class=\"facit-rubrik\">Om \\(ab\\ge10\\): dela talfaktorn med 10 och öka exponenten med 1</p><p>Till exempel ger \\(2\\cdot10^3\\cdot6\\cdot10^4\\) talfaktorn 12:</p><div class=\"facit-matte\">\\[12\\cdot10^{7}=1{,}2\\cdot10^{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m+n\\) om ab &lt; 10; \\(m+n+1\\) om ab ≥ 10.</p></div>",
     "ledtrad": "<p>Vilka gränser har produkten av de två talfaktorerna?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -13219,7 +13228,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Villkor vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(m+n+1\\) om ab &lt; 10; \\(m+n\\) om ab ≥ 10.", "ratt": false, "kommentar": "Villkoren är omvända. Exponenten ökar med 1 när ab ≥ 10, till exempel 2 · 6 = 12 = 1,2 · 10¹."}, {"txt": "\\(m+n\\) om ab &lt; 10; \\(m+n-1\\) om ab ≥ 10.", "ratt": false, "kommentar": "Exponenten ska öka, inte minska, när ab ≥ 10. Till exempel 2 · 6 = 12 = 1,2 · 10¹."}, {"txt": "\\(mn\\) om ab &lt; 10; \\(mn+1\\) om ab ≥ 10.", "ratt": false, "kommentar": "Vid multiplikation adderas exponenterna. De multipliceras inte."}, {"txt": "\\(m+n\\) om ab &lt; 10; \\(m+n+1\\) om ab ≥ 10.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(m+n+1\\) om ab &lt; 10; \\(m+n\\) om ab ≥ 10.",
+        "ratt": false,
+        "kommentar": "Villkoren är omvända. Exponenten ökar med 1 när ab ≥ 10, till exempel 2 · 6 = 12 = 1,2 · 10¹."
+      },
+      {
+        "txt": "\\(m+n\\) om ab &lt; 10; \\(m+n-1\\) om ab ≥ 10.",
+        "ratt": false,
+        "kommentar": "Exponenten ska öka, inte minska, när ab ≥ 10. Till exempel 2 · 6 = 12 = 1,2 · 10¹."
+      },
+      {
+        "txt": "\\(mn\\) om ab &lt; 10; \\(mn+1\\) om ab ≥ 10.",
+        "ratt": false,
+        "kommentar": "Vid multiplikation adderas exponenterna. De multipliceras inte."
+      },
+      {
+        "txt": "\\(m+n\\) om ab &lt; 10; \\(m+n+1\\) om ab ≥ 10.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "0.329",
@@ -13278,8 +13308,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lina skriver \\(48\\cdot10^4=4{,}8\\cdot10^3\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(4{,}8\\cdot10^5\\). Talfaktorn har delats med 10. Tiopotensen måste då multipliceras med 10: \\(48\\cdot10^4=4{,}8\\cdot10^5\\).</p></div>",
-    "ledtrad": "<p>Hur måste den andra faktorn ändras när den första delas med 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 48 till 4,8, alltså 10 gånger mindre</p><div class=\"facit-matte\">\\[48=4{,}8\\cdot10\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 10 gånger större: exponenten 4 ökar med 1</p><div class=\"facit-matte\">\\[48\\cdot10^{4}=4{,}8\\cdot10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\cdot10^5\\).</p></div>",
+    "ledtrad": "<p>Om 48 delas med 10, vad måste då hända med tiopotensen för att produkten ska vara densamma?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -13296,7 +13326,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(4{,}8\\cdot10^2\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 48 till 4,8, alltså 10 gånger mindre. Då ska exponenten öka med 1, från 4 till 5."}, {"txt": "\\(4{,}8\\cdot10^4\\)", "ratt": false, "kommentar": "Exponenten kan inte stå kvar när talfaktorn ändras. Talfaktorn går från 48 till 4,8, alltså 10 gånger mindre. Då ska exponenten öka med 1, från 4 till 5."}, {"txt": "\\(4{,}8\\cdot10^6\\)", "ratt": false, "kommentar": "Talfaktorn går från 48 till 4,8, alltså 10 gånger mindre. Då ska exponenten öka med 1, från 4 till 5."}, {"txt": "\\(4{,}8\\cdot10^5\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(4{,}8\\cdot10^2\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 48 till 4,8, alltså 10 gånger mindre. Då ska exponenten öka med 1, från 4 till 5."
+      },
+      {
+        "txt": "\\(4{,}8\\cdot10^4\\)",
+        "ratt": false,
+        "kommentar": "Exponenten kan inte stå kvar när talfaktorn ändras. Talfaktorn går från 48 till 4,8, alltså 10 gånger mindre. Då ska exponenten öka med 1, från 4 till 5."
+      },
+      {
+        "txt": "\\(4{,}8\\cdot10^6\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 48 till 4,8, alltså 10 gånger mindre. Då ska exponenten öka med 1, från 4 till 5."
+      },
+      {
+        "txt": "\\(4{,}8\\cdot10^5\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.331",
@@ -13310,7 +13361,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(2{,}6\\cdot10^{-3}\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[2{,}6\\cdot10^{-3}=\\frac{2{,}6}{1\\,000}=0{,}0026\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0026</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2{,}6\\cdot10^{-3}\\) betyder 2,6 delat med 1 000</p><p>\\(10^{-3}\\) är en tusendel:</p><div class=\"facit-matte\">\\[10^{-3}=\\frac{1}{1\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 1 000: decimaltecknet i 2,6 flyttas 3 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{2{,}6}{1\\,000}=0{,}0026\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0026</p></div>",
     "ledtrad": "<p>Vad betyder tiopotensen med exponent −3?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -13328,7 +13379,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.332",
@@ -13375,7 +13427,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(7{,}25\\cdot10^{-5}\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[7{,}25\\cdot10^{-5}=\\frac{7{,}25}{100\\,000}=0{,}0000725\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0000725</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(7{,}25\\cdot10^{-5}\\) betyder 7,25 delat med 100 000</p><p>\\(10^{-5}\\) är en hundratusendel:</p><div class=\"facit-matte\">\\[10^{-5}=\\frac{1}{100\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 100 000: decimaltecknet i 7,25 flyttas 5 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{7{,}25}{100\\,000}=0{,}0000725\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0000725</p></div>",
     "ledtrad": "<p>Hur stort är talet jämfört med en tusendel?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -13393,7 +13445,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.334",
@@ -13407,7 +13460,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Vilket tal motsvarar \\(3{,}1\\cdot10^{-2}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[3{,}1\\cdot10^{-2}=\\frac{3{,}1}{100}=0{,}031\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,031</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3{,}1\\cdot10^{-2}\\) betyder 3,1 delat med 100</p><p>\\(10^{-2}\\) är en hundradel:</p><div class=\"facit-matte\">\\[10^{-2}=\\frac{1}{100}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 100: decimaltecknet i 3,1 flyttas 2 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{3{,}1}{100}=0{,}031\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,031</p></div>",
     "ledtrad": "<p>Vad innebär multiplikation med en hundradel?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -13425,7 +13478,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
     ],
-    "alternativ": [{"txt": "0,31", "ratt": false, "kommentar": "0,31 = 3,1 · 10⁻¹. Exponenten −2 betyder att decimaltecknet flyttas två steg."}, {"txt": "0,0031", "ratt": false, "kommentar": "0,0031 = 3,1 · 10⁻³. Exponenten −2 betyder att decimaltecknet flyttas två steg."}, {"txt": "0,031", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "0,31",
+        "ratt": false,
+        "kommentar": "0,31 = 3,1 · 10⁻¹. Exponenten −2 betyder att decimaltecknet flyttas två steg."
+      },
+      {
+        "txt": "0,0031",
+        "ratt": false,
+        "kommentar": "0,0031 = 3,1 · 10⁻³. Exponenten −2 betyder att decimaltecknet flyttas två steg."
+      },
+      {
+        "txt": "0,031",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "0.401",
@@ -13920,9 +13989,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Skriv 12 300 000 i grundpotensform.</p>",
+    "t": "<p>Skriv 12 300 000 i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[12\\,300\\,000=1{,}23\\cdot10^7\\].</div></li><li><p>Talfaktorn 12,3 skulle vara för stor för grundpotensform.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 7 steg åt vänster i 12 300 000, så att talfaktorn blir 1,23</p><p>Talfaktorn 1,23 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">Decimaltecknet flyttades 7 steg åt vänster, så exponenten blir 7</p><div class=\"facit-matte\">\\[12\\,300\\,000=1{,}23\\cdot10^{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}23\\cdot10^{7}\\)</p></div>",
     "ledtrad": "<p>Vilken talfaktor ligger mellan 1 och 10?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -13948,7 +14017,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.414",
@@ -13963,7 +14033,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv 0,000000056 i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundpotensform: \\(a\\cdot10^n\\) med \\(1\\le a<10\\)</p><p>Kommat flyttas åtta steg åt höger för att få 5,6.</p><div class=\"facit-matte\">\\[0{,}000000056=5{,}6\\cdot10^{-8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}6\\cdot10^{-8}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 8 steg åt höger i 0,000000056, så att talfaktorn blir 5,6</p><p>Talfaktorn 5,6 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">Decimaltecknet flyttades 8 steg åt höger, så exponenten blir −8</p><p>Talet är mindre än 1, så exponenten är negativ.</p><div class=\"facit-matte\">\\[0{,}000000056=5{,}6\\cdot10^{-8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}6\\cdot10^{-8}\\)</p></div>",
     "ledtrad": "<p>Hur kan du kontrollera exponentens tecken genom att multiplicera tillbaka?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -13989,7 +14059,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.415",
@@ -14003,7 +14074,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(3{,}4\\cdot10^5\\) i decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[3{,}4\\cdot10^5=3{,}4\\cdot100\\,000=340\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 340 000</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3{,}4\\cdot10^{5}\\) betyder 3,4 · 100 000</p><div class=\"facit-matte\">\\[10^{5}=100\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 100 000: decimaltecknet i 3,4 flyttas 5 steg åt höger</p><div class=\"facit-matte\">\\[3{,}4\\cdot100\\,000=340\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 340 000</p></div>",
     "ledtrad": "<p>Vilket tal är tio upphöjt till fem?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14021,7 +14092,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.416",
@@ -14035,7 +14107,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(7{,}2\\cdot10^{-3}\\) i decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[7{,}2\\cdot10^{-3}=\\frac{7{,}2}{1\\,000}=0{,}0072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0072</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(7{,}2\\cdot10^{-3}\\) betyder 7,2 delat med 1 000</p><p>\\(10^{-3}\\) är en tusendel:</p><div class=\"facit-matte\">\\[10^{-3}=\\frac{1}{1\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 1 000: decimaltecknet i 7,2 flyttas 3 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{7{,}2}{1\\,000}=0{,}0072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0072</p></div>",
     "ledtrad": "<p>Ska svaret vara större eller mindre än 7,2?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14053,7 +14125,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.417",
@@ -17591,10 +17664,10 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Skriv <strong>62 000</strong> i grundpotensform.</p>",
+    "t": "<p>Skriv <strong>62 000</strong> i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[62\\,000=6{,}2\\cdot10^{4}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 6,2 och</p><div class=\"facit-matte\">\\[n=4\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 4 steg åt vänster i 62 000, så att talfaktorn blir 6,2</p><p>Talfaktorn 6,2 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">62 000 är 10 000 gånger så stort som 6,2, så exponenten blir 4</p><div class=\"facit-matte\">\\[6{,}2\\cdot10\\,000=62\\,000\\]</div><div class=\"facit-matte\">\\[62\\,000=6{,}2\\cdot10^{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot10^{4}\\)</p></div>",
+    "ledtrad": "<p>Var ska decimaltecknet stå för att talet framför tiopotensen ska bli 6,2?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17619,7 +17692,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.594",
@@ -17634,8 +17708,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv <strong>0,00047</strong> i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[0{,}00047=4{,}7\\cdot10^{-4}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 4,7 och</p><div class=\"facit-matte\">\\[n=-4\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 4 steg åt höger i 0,00047, så att talfaktorn blir 4,7</p><p>Talfaktorn 4,7 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">0,00047 är 4,7 delat med 10 000, så exponenten blir −4</p><div class=\"facit-matte\">\\[\\frac{4{,}7}{10\\,000}=0{,}00047\\]</div><div class=\"facit-matte\">\\[0{,}00047=4{,}7\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}7\\cdot10^{-4}\\)</p></div>",
+    "ledtrad": "<p>Talet är mindre än 1. Blir exponenten då positiv eller negativ?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17660,7 +17734,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.595",
@@ -17673,10 +17748,10 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Avståndet mellan två städer är <strong>9 300 000</strong> m. Skriv avståndet i grundpotensform.</p>",
+    "t": "<p>Avståndet mellan två städer är <strong>9 300 000</strong> m. Skriv avståndet i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[9\\,300\\,000=9{,}3\\cdot10^{6}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 9,3 och</p><div class=\"facit-matte\">\\[n=6\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 6 steg åt vänster i 9 300 000, så att talfaktorn blir 9,3</p><p>Talfaktorn 9,3 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">9 300 000 är 1 000 000 gånger så stort som 9,3, så exponenten blir 6</p><div class=\"facit-matte\">\\[9{,}3\\cdot1\\,000\\,000=9\\,300\\,000\\]</div><div class=\"facit-matte\">\\[9\\,300\\,000\\,\\mathrm{m}=9{,}3\\cdot10^{6}\\,\\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}3\\cdot10^{6}\\) m</p></div>",
+    "ledtrad": "<p>9 300 000 är 9,3 miljoner. Vilken tiopotens är en miljon?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17701,7 +17776,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.596",
@@ -17716,8 +17792,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv <strong>0,0812</strong> i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[0{,}0812=8{,}12\\cdot10^{-2}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 8,12 och</p><div class=\"facit-matte\">\\[n=-2\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 2 steg åt höger i 0,0812, så att talfaktorn blir 8,12</p><p>Talfaktorn 8,12 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">0,0812 är 8,12 delat med 100, så exponenten blir −2</p><div class=\"facit-matte\">\\[\\frac{8{,}12}{100}=0{,}0812\\]</div><div class=\"facit-matte\">\\[0{,}0812=8{,}12\\cdot10^{-2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}12\\cdot10^{-2}\\)</p></div>",
+    "ledtrad": "<p>Hur många steg åt höger måste decimaltecknet flyttas för att du ska få 8,12?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17742,7 +17818,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.597",
@@ -17755,10 +17832,10 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Skriv <strong>154 000 000</strong> i grundpotensform.</p>",
+    "t": "<p>Skriv <strong>154 000 000</strong> i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[154\\,000\\,000=1{,}54\\cdot10^{8}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 1,54 och</p><div class=\"facit-matte\">\\[n=8\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 8 steg åt vänster i 154 000 000, så att talfaktorn blir 1,54</p><p>Talfaktorn 1,54 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">Decimaltecknet flyttades 8 steg åt vänster, så exponenten blir 8</p><div class=\"facit-matte\">\\[154\\,000\\,000=1{,}54\\cdot10^{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}54\\cdot10^{8}\\)</p></div>",
+    "ledtrad": "<p>Räkna siffrorna efter den första siffran 1. Hur många är de?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17783,7 +17860,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.598",
@@ -17798,8 +17876,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv <strong>0,000006</strong> i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[0{,}000006=6\\cdot10^{-6}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 6 och</p><div class=\"facit-matte\">\\[n=-6\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 6 steg åt höger i 0,000006, så att talfaktorn blir 6</p><p>Talfaktorn 6 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">0,000006 är 6 delat med 1 000 000, så exponenten blir −6</p><div class=\"facit-matte\">\\[\\frac{6}{1\\,000\\,000}=0{,}000006\\]</div><div class=\"facit-matte\">\\[0{,}000006=6\\cdot10^{-6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\cdot10^{-6}\\)</p></div>",
+    "ledtrad": "<p>Talet är sex miljondelar. Vilken tiopotens är en miljondel?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17824,7 +17902,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.599",
@@ -17837,10 +17916,10 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Det bor <strong>38 500</strong> människor i en stad. Skriv invånarantalet i grundpotensform.</p>",
+    "t": "<p>Det bor <strong>38 500</strong> människor i en stad. Skriv invånarantalet i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[38\\,500=3{,}85\\cdot10^{4}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 3,85 och</p><div class=\"facit-matte\">\\[n=4\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 4 steg åt vänster i 38 500, så att talfaktorn blir 3,85</p><p>Talfaktorn 3,85 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">38 500 är 10 000 gånger så stort som 3,85, så exponenten blir 4</p><div class=\"facit-matte\">\\[3{,}85\\cdot10\\,000=38\\,500\\]</div><div class=\"facit-matte\">\\[38\\,500=3{,}85\\cdot10^{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}85\\cdot10^{4}\\)</p></div>",
+    "ledtrad": "<p>Var ska decimaltecknet stå för att talet framför tiopotensen ska ligga mellan 1 och 10?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17865,7 +17944,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.600",
@@ -17880,8 +17960,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Skriv <strong>0,00205</strong> i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[0{,}00205=2{,}05\\cdot10^{-3}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 2,05 och</p><div class=\"facit-matte\">\\[n=-3\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger i 0,00205, så att talfaktorn blir 2,05</p><p>Talfaktorn 2,05 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">0,00205 är 2,05 delat med 1 000, så exponenten blir −3</p><div class=\"facit-matte\">\\[\\frac{2{,}05}{1\\,000}=0{,}00205\\]</div><div class=\"facit-matte\">\\[0{,}00205=2{,}05\\cdot10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}05\\cdot10^{-3}\\)</p></div>",
+    "ledtrad": "<p>Flytta decimaltecknet förbi den första siffran som inte är noll. Hur många steg blir det?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17906,7 +17986,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.601",
@@ -17919,10 +18000,10 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Skriv <strong>720 000 000 000</strong> i grundpotensform.</p>",
+    "t": "<p>Skriv <strong>720 000 000 000</strong> i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[720\\,000\\,000\\,000=7{,}2\\cdot10^{11}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 7,2 och</p><div class=\"facit-matte\">\\[n=11\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 11 steg åt vänster i 720 000 000 000, så att talfaktorn blir 7,2</p><p>Talfaktorn 7,2 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">Decimaltecknet flyttades 11 steg åt vänster, så exponenten blir 11</p><div class=\"facit-matte\">\\[720\\,000\\,000\\,000=7{,}2\\cdot10^{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}2\\cdot10^{11}\\)</p></div>",
+    "ledtrad": "<p>Räkna siffrorna efter 7 i 720 000 000 000. Hur många steg ska decimaltecknet flyttas?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17947,7 +18028,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.602",
@@ -17962,8 +18044,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>En partikel har diametern <strong>0,0000000094</strong> m. Skriv diametern i grundpotensform.</p>",
     "kgInstruktion": "Skriv talfaktorn a och exponenten n i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Flytta decimaltecknet så att talfaktorn hamnar mellan 1 och 10:</p><div class=\"facit-matte\">\\[0{,}0000000094=9{,}4\\cdot10^{-9}\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså a = 9,4 och</p><div class=\"facit-matte\">\\[n=-9\\]</div></div></li></ol></div>",
-    "ledtrad": "<p>Hur många steg måste decimaltecknet flyttas för att talfaktorn ska hamna mellan 1 och 10?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 9 steg åt höger i 0,0000000094, så att talfaktorn blir 9,4</p><p>Talfaktorn 9,4 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">Decimaltecknet flyttades 9 steg åt höger, så exponenten blir −9</p><p>Talet är mindre än 1, så exponenten är negativ.</p><div class=\"facit-matte\">\\[0{,}0000000094\\,\\mathrm{m}=9{,}4\\cdot10^{-9}\\,\\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}4\\cdot10^{-9}\\) m</p></div>",
+    "ledtrad": "<p>Räkna stegen från decimaltecknet fram till efter siffran 9. Blir exponenten positiv eller negativ?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Skriva tal i grundpotensform",
@@ -17988,7 +18070,8 @@ window.BANKMA1 = [
       "talfaktor a",
       "exponent n"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.603",
@@ -18002,8 +18085,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(3{,}4\\cdot10^{3}\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[3{,}4\\cdot10^3=3{,}4\\cdot1\\,000=3\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 400</p></div>",
-    "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är positiv?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(3{,}4\\cdot10^{3}\\) betyder 3,4 · 1 000</p><div class=\"facit-matte\">\\[10^{3}=1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 1 000: decimaltecknet i 3,4 flyttas 3 steg åt höger</p><div class=\"facit-matte\">\\[3{,}4\\cdot1\\,000=3\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 400</p></div>",
+    "ledtrad": "<p>Hur många nollor har tusen? Ska 3,4 bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Grundpotensform och decimalform",
@@ -18020,7 +18103,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.604",
@@ -18034,8 +18118,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(7{,}25\\cdot10^{-3}\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Exponenten är negativ, så decimaltecknet flyttas 3 steg åt vänster:</p><div class=\"facit-matte\">\\[7{,}25\\cdot10^{-3}=0{,}00725\\].</div></div></li></ol></div>",
-    "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är negativ?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(7{,}25\\cdot10^{-3}\\) betyder 7,25 delat med 1 000</p><p>\\(10^{-3}\\) är en tusendel:</p><div class=\"facit-matte\">\\[10^{-3}=\\frac{1}{1\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 1 000: decimaltecknet i 7,25 flyttas 3 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{7{,}25}{1\\,000}=0{,}00725\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00725</p></div>",
+    "ledtrad": "<p>Exponenten −3 betyder en tusendel. Hur skriver du 7,25 tusendelar som decimaltal?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Grundpotensform och decimalform",
@@ -18052,7 +18136,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.605",
@@ -18066,8 +18151,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(1{,}08\\cdot10^{5}\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[1{,}08\\cdot10^5=1{,}08\\cdot100\\,000=108\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 108 000</p></div>",
-    "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är positiv?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(1{,}08\\cdot10^{5}\\) betyder 1,08 · 100 000</p><div class=\"facit-matte\">\\[10^{5}=100\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 100 000: decimaltecknet i 1,08 flyttas 5 steg åt höger</p><div class=\"facit-matte\">\\[1{,}08\\cdot100\\,000=108\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 108 000</p></div>",
+    "ledtrad": "<p>Hur många nollor har talet \\(10^5\\)? Tänk på att 1,08 redan har två decimaler.</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Grundpotensform och decimalform",
@@ -18084,7 +18169,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.606",
@@ -18098,8 +18184,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv \\(9{,}6\\cdot10^{-5}\\) i vanlig decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Exponenten är negativ, så decimaltecknet flyttas 5 steg åt vänster:</p><div class=\"facit-matte\">\\[9{,}6\\cdot10^{-5}=0{,}000096\\].</div></div></li></ol></div>",
-    "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är negativ?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(9{,}6\\cdot10^{-5}\\) betyder 9,6 delat med 100 000</p><p>\\(10^{-5}\\) är en hundratusendel:</p><div class=\"facit-matte\">\\[10^{-5}=\\frac{1}{100\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 100 000: decimaltecknet i 9,6 flyttas 5 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{9{,}6}{100\\,000}=0{,}000096\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,000096</p></div>",
+    "ledtrad": "<p>Svaret är ett mycket litet tal. Hur många nollor står efter decimaltecknet före siffran 9?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Grundpotensform och decimalform",
@@ -18116,200 +18202,207 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "0.607",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Skriv \\(2{,}5\\cdot10^{6}\\) som ett vanligt tal utan potenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[2{,}5\\cdot10^6=2{,}5\\cdot1\\,000\\,000=2\\,500\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 500 000</p></div>",
-  "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är positiv?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Grundpotensform och decimalform",
-  "formaga": [
-    "procedur"
-  ],
-  "svarstyp": "numeriskt",
-  "rättSvar": 2500000,
-  "tolerans": 2.4999999999999998e-06,
-  "självrättning": true,
-  "svarFormat": "decimalform",
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Växla mellan grundpotensform och decimalform"
-  ]
-},
+    "id": "0.607",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Skriv \\(2{,}5\\cdot10^{6}\\) som ett vanligt tal utan potenser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2{,}5\\cdot10^{6}\\) betyder 2,5 · 1 000 000</p><div class=\"facit-matte\">\\[10^{6}=1\\,000\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 1 000 000: decimaltecknet i 2,5 flyttas 6 steg åt höger</p><div class=\"facit-matte\">\\[2{,}5\\cdot1\\,000\\,000=2\\,500\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 500 000</p></div>",
+    "ledtrad": "<p>Tiopotensen \\(10^6\\) är en miljon. Hur mycket är två och en halv miljon?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Grundpotensform och decimalform",
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "rättSvar": 2500000,
+    "tolerans": 2.4999999999999998e-06,
+    "självrättning": true,
+    "svarFormat": "decimalform",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Växla mellan grundpotensform och decimalform"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
-  "id": "0.608",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Skriv \\(4{,}03\\cdot10^{-2}\\) som ett vanligt tal utan potenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Exponenten är negativ, så decimaltecknet flyttas 2 steg åt vänster:</p><div class=\"facit-matte\">\\[4{,}03\\cdot10^{-2}=0{,}0403\\].</div></div></li></ol></div>",
-  "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är negativ?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Grundpotensform och decimalform",
-  "formaga": [
-    "procedur"
-  ],
-  "svarstyp": "numeriskt",
-  "rättSvar": 0.0403,
-  "tolerans": 1e-13,
-  "självrättning": true,
-  "svarFormat": "decimalform",
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Växla mellan grundpotensform och decimalform"
-  ]
-},
+    "id": "0.608",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Skriv \\(4{,}03\\cdot10^{-2}\\) som ett vanligt tal utan potenser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(4{,}03\\cdot10^{-2}\\) betyder 4,03 delat med 100</p><p>\\(10^{-2}\\) är en hundradel:</p><div class=\"facit-matte\">\\[10^{-2}=\\frac{1}{100}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 100: decimaltecknet i 4,03 flyttas 2 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{4{,}03}{100}=0{,}0403\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0403</p></div>",
+    "ledtrad": "<p>Exponenten −2 betyder en hundradel. Ska svaret vara större eller mindre än 4,03?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Grundpotensform och decimalform",
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.0403,
+    "tolerans": 1e-13,
+    "självrättning": true,
+    "svarFormat": "decimalform",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Växla mellan grundpotensform och decimalform"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
-  "id": "0.609",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Skriv \\(8{,}1\\cdot10^{4}\\) som ett vanligt tal utan potenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[8{,}1\\cdot10^4=8{,}1\\cdot10\\,000=81\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81 000</p></div>",
-  "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är positiv?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Grundpotensform och decimalform",
-  "formaga": [
-    "procedur"
-  ],
-  "svarstyp": "numeriskt",
-  "rättSvar": 81000,
-  "tolerans": 8.1e-08,
-  "självrättning": true,
-  "svarFormat": "decimalform",
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Växla mellan grundpotensform och decimalform"
-  ]
-},
+    "id": "0.609",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Skriv \\(8{,}1\\cdot10^{4}\\) som ett vanligt tal utan potenser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(8{,}1\\cdot10^{4}\\) betyder 8,1 · 10 000</p><div class=\"facit-matte\">\\[10^{4}=10\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 10 000: decimaltecknet i 8,1 flyttas 4 steg åt höger</p><div class=\"facit-matte\">\\[8{,}1\\cdot10\\,000=81\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81 000</p></div>",
+    "ledtrad": "<p>Vad är \\(10^4\\) skrivet som vanligt tal?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Grundpotensform och decimalform",
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "rättSvar": 81000,
+    "tolerans": 8.1e-08,
+    "självrättning": true,
+    "svarFormat": "decimalform",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Växla mellan grundpotensform och decimalform"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
-  "id": "0.610",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Skriv \\(6{,}7\\cdot10^{-6}\\) som ett vanligt tal utan potenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Exponenten är negativ, så decimaltecknet flyttas 6 steg åt vänster:</p><div class=\"facit-matte\">\\[6{,}7\\cdot10^{-6}=0{,}0000067\\].</div></div></li></ol></div>",
-  "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är negativ?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Grundpotensform och decimalform",
-  "formaga": [
-    "procedur"
-  ],
-  "svarstyp": "numeriskt",
-  "rättSvar": 6.7e-06,
-  "tolerans": 1e-13,
-  "självrättning": true,
-  "svarFormat": "decimalform",
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Växla mellan grundpotensform och decimalform"
-  ]
-},
+    "id": "0.610",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Skriv \\(6{,}7\\cdot10^{-6}\\) som ett vanligt tal utan potenser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(6{,}7\\cdot10^{-6}\\) betyder 6,7 delat med 1 000 000</p><p>\\(10^{-6}\\) är en miljondel:</p><div class=\"facit-matte\">\\[10^{-6}=\\frac{1}{1\\,000\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 1 000 000: decimaltecknet i 6,7 flyttas 6 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{6{,}7}{1\\,000\\,000}=0{,}0000067\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0000067</p></div>",
+    "ledtrad": "<p>Exponenten −6 betyder en miljondel. Hur många steg ska decimaltecknet flyttas, och åt vilket håll?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Grundpotensform och decimalform",
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.7e-06,
+    "tolerans": 1e-13,
+    "självrättning": true,
+    "svarFormat": "decimalform",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Växla mellan grundpotensform och decimalform"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
-  "id": "0.611",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Skriv \\(1{,}25\\cdot10^{7}\\) som ett vanligt tal utan potenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><div class=\"facit-matte\">\\[1{,}25\\cdot10^7=1{,}25\\cdot10\\,000\\,000=12\\,500\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 500 000</p></div>",
-  "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är positiv?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Grundpotensform och decimalform",
-  "formaga": [
-    "procedur"
-  ],
-  "svarstyp": "numeriskt",
-  "rättSvar": 12500000,
-  "tolerans": 1.2499999999999999e-05,
-  "självrättning": true,
-  "svarFormat": "decimalform",
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Växla mellan grundpotensform och decimalform"
-  ]
-},
+    "id": "0.611",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Skriv \\(1{,}25\\cdot10^{7}\\) som ett vanligt tal utan potenser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(1{,}25\\cdot10^{7}\\) betyder 1,25 · 10 000 000</p><div class=\"facit-matte\">\\[10^{7}=10\\,000\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 10 000 000: decimaltecknet i 1,25 flyttas 7 steg åt höger</p><div class=\"facit-matte\">\\[1{,}25\\cdot10\\,000\\,000=12\\,500\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 500 000</p></div>",
+    "ledtrad": "<p>Talet \\(10^7\\) är tio miljoner. Hur mycket är 1,25 gånger tio miljoner?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Grundpotensform och decimalform",
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "rättSvar": 12500000,
+    "tolerans": 1.2499999999999999e-05,
+    "självrättning": true,
+    "svarFormat": "decimalform",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Växla mellan grundpotensform och decimalform"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
-  "id": "0.612",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Skriv \\(5{,}04\\cdot10^{-4}\\) som ett vanligt tal utan potenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Exponenten är negativ, så decimaltecknet flyttas 4 steg åt vänster:</p><div class=\"facit-matte\">\\[5{,}04\\cdot10^{-4}=0{,}000504\\].</div></div></li></ol></div>",
-  "ledtrad": "<p>Åt vilket håll flyttas decimaltecknet när exponenten är negativ?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Grundpotensform och decimalform",
-  "formaga": [
-    "procedur"
-  ],
-  "svarstyp": "numeriskt",
-  "rättSvar": 0.000504,
-  "tolerans": 1e-13,
-  "självrättning": true,
-  "svarFormat": "decimalform",
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Växla mellan grundpotensform och decimalform"
-  ]
-},
+    "id": "0.612",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Skriv \\(5{,}04\\cdot10^{-4}\\) som ett vanligt tal utan potenser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(5{,}04\\cdot10^{-4}\\) betyder 5,04 delat med 10 000</p><p>\\(10^{-4}\\) är en tiotusendel:</p><div class=\"facit-matte\">\\[10^{-4}=\\frac{1}{10\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 10 000: decimaltecknet i 5,04 flyttas 4 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{5{,}04}{10\\,000}=0{,}000504\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,000504</p></div>",
+    "ledtrad": "<p>Dividera 5,04 med 10 fyra gånger. Hur många nollor hamnar efter decimaltecknet?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Grundpotensform och decimalform",
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.000504,
+    "tolerans": 1e-13,
+    "självrättning": true,
+    "svarFormat": "decimalform",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Växla mellan grundpotensform och decimalform"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "0.613",
     "kap": 0,
@@ -19332,7 +19425,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Talen \\(a\\cdot10^m\\) och \\(b\\cdot10^n\\) är positiva och skrivna i grundpotensform. Vilken exponent får deras kvot \\(\\frac{a\\cdot10^m}{b\\cdot10^n}\\) när även den skrivs i grundpotensform?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(m-n\\) om a/b ≥ 1; \\(m-n-1\\) om a/b &lt; 1. Kvoten är \\(\\frac{a}{b}\\cdot10^{m-n}\\). Eftersom \\(1\\le a,b&lt;10\\) ligger a/b mellan 0,1 och 10. Är a/b minst 1 är formen redan klar. Är a/b mindre än 1 måste talfaktorn multipliceras med 10, och exponenten minskas med 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera talfaktorerna för sig och tiopotenserna för sig</p><div class=\"facit-matte\">\\[\\frac{a\\cdot10^m}{b\\cdot10^n}=\\frac{a}{b}\\cdot10^{m-n}\\]</div></li><li><p class=\"facit-rubrik\">Eftersom \\(1\\le a\\lt10\\) och \\(1\\le b\\lt10\\) ligger \\(\\frac ab\\) mellan 0,1 och 10</p><p>Om \\(\\frac ab\\ge1\\) är kvoten redan i grundpotensform, med exponenten \\(m-n\\).</p></li><li><p class=\"facit-rubrik\">Om \\(\\frac ab\\lt1\\): multiplicera talfaktorn med 10 och minska exponenten med 1</p><p>Till exempel ger \\(\\frac{2\\cdot10^7}{5\\cdot10^3}\\) talfaktorn 0,4:</p><div class=\"facit-matte\">\\[0{,}4\\cdot10^{4}=4\\cdot10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m-n\\) om a/b ≥ 1; \\(m-n-1\\) om a/b &lt; 1.</p></div>",
     "ledtrad": "<p>Vad händer med exponenten om talfaktorn måste multipliceras med 10?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -19351,61 +19444,83 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Villkor vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(m-n\\) om a/b ≥ 1; \\(m-n-1\\) om a/b &lt; 1.", "ratt": true}, {"txt": "\\(m-n\\) om a/b ≥ 1; \\(m-n+1\\) om a/b &lt; 1.", "ratt": false, "kommentar": "Om a/b < 1 multipliceras talfaktorn med 10. Då ska exponenten minska med 1, inte öka."}, {"txt": "\\(m/n\\) i båda fallen.", "ratt": false, "kommentar": "Vid division subtraheras exponenterna. De divideras inte."}, {"txt": "\\(m-n\\) i båda fallen.", "ratt": false, "kommentar": "Om a/b < 1 är talfaktorn mindre än 1, och då måste exponenten minska med 1."}]
+    "alternativ": [
+      {
+        "txt": "\\(m-n\\) om a/b ≥ 1; \\(m-n-1\\) om a/b &lt; 1.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(m-n\\) om a/b ≥ 1; \\(m-n+1\\) om a/b &lt; 1.",
+        "ratt": false,
+        "kommentar": "Om a/b < 1 multipliceras talfaktorn med 10. Då ska exponenten minska med 1, inte öka."
+      },
+      {
+        "txt": "\\(m/n\\) i båda fallen.",
+        "ratt": false,
+        "kommentar": "Vid division subtraheras exponenterna. De divideras inte."
+      },
+      {
+        "txt": "\\(m-n\\) i båda fallen.",
+        "ratt": false,
+        "kommentar": "Om a/b < 1 är talfaktorn mindre än 1, och då måste exponenten minska med 1."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "0.644",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Vilket av talen är <strong>inte</strong> skrivet i grundpotensform?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10\\cdot10^{3}\\). Talfaktorn måste uppfylla \\(1\\le a&lt;10\\). I \\(10\\cdot10^{3}\\) är talfaktorn 10, vilket är för stort. Talet skrivs i stället \\(1\\cdot10^4\\).</p></div>",
-  "ledtrad": "<p>Vilket villkor gäller för talfaktorn?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Normalisera och jämföra i grundpotensform",
-  "formaga": [
-    "begrepp"
-  ],
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Villkor vid normalisering"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(1\\cdot10^{-4}\\)",
-      "ratt": false,
-      "kommentar": "Talfaktorn får vara 1, så \\(1\\cdot10^{-4}\\) är i grundpotensform."
-    },
-    {
-      "txt": "\\(9{,}99\\cdot10^{12}\\)",
-      "ratt": false,
-      "kommentar": "Talfaktorn 9,99 är mindre än 10, så talet är i grundpotensform."
-    },
-    {
-      "txt": "\\(10\\cdot10^{3}\\)",
-      "ratt": true
-    },
-    {
-      "txt": "\\(3{,}05\\cdot10^{0}\\)",
-      "ratt": false,
-      "kommentar": "Exponenten får vara 0, och talfaktorn 3,05 ligger mellan 1 och 10."
-    }
-  ]
-},
+    "id": "0.644",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Vilket av talen är <strong>inte</strong> skrivet i grundpotensform?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I grundpotensform gäller \\(1\\le a\\lt10\\) för talfaktorn</p><p>Talfaktorn får vara 1, som i \\(1\\cdot10^{-4}\\), och 9,99 och 3,05 ligger också i intervallet. Exponenten får vara vilket heltal som helst, även 0.</p></li><li><p class=\"facit-rubrik\">I \\(10\\cdot10^{3}\\) är talfaktorn 10, som är för stor</p><p>Dela talfaktorn med 10 och öka exponenten med 1:</p><div class=\"facit-matte\">\\[10\\cdot10^{3}=1\\cdot10^{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\cdot10^{3}\\).</p></div>",
+    "ledtrad": "<p>Vilket villkor gäller för talfaktorn?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Normalisera och jämföra i grundpotensform",
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Villkor vid normalisering"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(1\\cdot10^{-4}\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn får vara 1, så \\(1\\cdot10^{-4}\\) är i grundpotensform."
+      },
+      {
+        "txt": "\\(9{,}99\\cdot10^{12}\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn 9,99 är mindre än 10, så talet är i grundpotensform."
+      },
+      {
+        "txt": "\\(10\\cdot10^{3}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3{,}05\\cdot10^{0}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten får vara 0, och talfaktorn 3,05 ligger mellan 1 och 10."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "0.645",
     "kap": 0,
@@ -19418,12 +19533,14 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Vilket villkor måste talfaktorn a uppfylla för att ett positivt tal \\(a\\cdot10^n\\) ska vara skrivet i grundpotensform, när n är ett heltal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(1\\le a&lt;10\\). Grundpotensform kräver att talfaktorn är minst 1 och mindre än 10. Då blir skrivsättet entydigt: varje positivt tal har exakt en sådan form.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn får vara 1 men inte 10</p><p>\\(1\\cdot10^{3}\\) är i grundpotensform. Talet \\(10\\cdot10^{3}\\) skrivs i stället \\(1\\cdot10^{4}\\).</p></li><li><p class=\"facit-rubrik\">Talfaktorn får inte vara mindre än 1</p><p>\\(0{,}5\\cdot10^{3}\\) skrivs i stället \\(5\\cdot10^{2}\\). Med villkoret \\(1\\le a\\lt10\\) får varje positivt tal exakt en grundpotensform.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\le a&lt;10\\).</p></div>",
     "ledtrad": "<p>Får talfaktorn vara exakt 1? Får den vara exakt 10?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
-    "formaga": ["begrepp"],
+    "formaga": [
+      "begrepp"
+    ],
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -19434,7 +19551,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Villkor vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(0&lt;a&lt;10\\)", "ratt": false, "kommentar": "Talfaktorn får inte vara mindre än 1. Till exempel är 0,5 · 10³ inte i grundpotensform."}, {"txt": "\\(1&lt;a\\le10\\)", "ratt": false, "kommentar": "Talfaktorn får vara 1 men inte 10."}, {"txt": "\\(0\\le a&lt;1\\)", "ratt": false, "kommentar": "Talfaktorn ska vara minst 1, inte mindre än 1."}, {"txt": "\\(1\\le a&lt;10\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(0&lt;a&lt;10\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn får inte vara mindre än 1. Till exempel är 0,5 · 10³ inte i grundpotensform."
+      },
+      {
+        "txt": "\\(1&lt;a\\le10\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn får vara 1 men inte 10."
+      },
+      {
+        "txt": "\\(0\\le a&lt;1\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn ska vara minst 1, inte mindre än 1."
+      },
+      {
+        "txt": "\\(1\\le a&lt;10\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.646",
@@ -19448,7 +19586,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Talet \\(a\\cdot10^n\\) är skrivet i grundpotensform. Det multipliceras med \\(10^4\\). Vad gäller för resultatet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Det är \\(a\\cdot10^{n+4}\\) och är i grundpotensform. Talfaktorn a är oförändrad, så villkoret \\(1\\le a&lt;10\\) gäller fortfarande. Bara exponenten ändras: \\(a\\cdot10^n\\cdot10^4=a\\cdot10^{n+4}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera tiopotenserna genom att addera exponenterna</p><div class=\"facit-matte\">\\[a\\cdot10^n\\cdot10^4=a\\cdot10^{n+4}\\]</div></li><li><p class=\"facit-rubrik\">Talfaktorn a ändras inte</p><p>Villkoret \\(1\\le a\\lt10\\) gäller fortfarande, så resultatet är redan i grundpotensform.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är \\(a\\cdot10^{n+4}\\) och är i grundpotensform.</p></div>",
     "ledtrad": "<p>Ändras talfaktorn när du multiplicerar med en ren tiopotens?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -19466,7 +19604,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Villkor vid normalisering"
     ],
-    "alternativ": [{"txt": "Det är \\(a\\cdot10^{n+4}\\) och är i grundpotensform.", "ratt": true}, {"txt": "Det är \\(a\\cdot10^{4n}\\) och är i grundpotensform.", "ratt": false, "kommentar": "Vid multiplikation adderas exponenterna: n + 4, inte 4n."}, {"txt": "Det är \\(4a\\cdot10^{n}\\) och är i grundpotensform.", "ratt": false, "kommentar": "Talfaktorn ändras inte när man multiplicerar med en tiopotens."}, {"txt": "Det är \\(a\\cdot10^{n+4}\\) men måste normaliseras om.", "ratt": false, "kommentar": "Talfaktorn a är oförändrad, så talet är fortfarande i grundpotensform."}]
+    "alternativ": [
+      {
+        "txt": "Det är \\(a\\cdot10^{n+4}\\) och är i grundpotensform.",
+        "ratt": true
+      },
+      {
+        "txt": "Det är \\(a\\cdot10^{4n}\\) och är i grundpotensform.",
+        "ratt": false,
+        "kommentar": "Vid multiplikation adderas exponenterna: n + 4, inte 4n."
+      },
+      {
+        "txt": "Det är \\(4a\\cdot10^{n}\\) och är i grundpotensform.",
+        "ratt": false,
+        "kommentar": "Talfaktorn ändras inte när man multiplicerar med en tiopotens."
+      },
+      {
+        "txt": "Det är \\(a\\cdot10^{n+4}\\) men måste normaliseras om.",
+        "ratt": false,
+        "kommentar": "Talfaktorn a är oförändrad, så talet är fortfarande i grundpotensform."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.647",
@@ -19480,12 +19639,14 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En beräkning ger \\(10\\cdot10^{6}\\). Hur skrivs samma tal i grundpotensform?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(1\\cdot10^{7}\\). Talfaktorn 10 delas med 10 och blir 1. Tiopotensen måste då multipliceras med 10: \\(10\\cdot10^6=1\\cdot10^7\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn delas med 10, vad måste hända med tiopotensen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 10 till 1, alltså 10 gånger mindre</p><div class=\"facit-matte\">\\[10=1\\cdot10\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 10 gånger större: exponenten 6 ökar med 1</p><div class=\"facit-matte\">\\[10\\cdot10^{6}=1\\cdot10^{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\cdot10^{7}\\).</p></div>",
+    "ledtrad": "<p>Talfaktorn 10 är för stor. Om den delas med 10, vad måste hända med tiopotensen?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
-    "formaga": ["begrepp"],
+    "formaga": [
+      "begrepp"
+    ],
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -19496,116 +19657,139 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Villkor vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(1\\cdot10^{6}\\)", "ratt": false, "kommentar": "1 · 10⁶ är tio gånger mindre än 10 · 10⁶."}, {"txt": "\\(1\\cdot10^{7}\\)", "ratt": true}, {"txt": "\\(10\\cdot10^{7}\\)", "ratt": false, "kommentar": "Talfaktorn 10 är inte tillåten, och 10 · 10⁷ är tio gånger för stort."}, {"txt": "\\(1{,}0\\cdot10^{60}\\)", "ratt": false, "kommentar": "Vid multiplikation adderas exponenterna. 10 · 10⁶ = 10¹ · 10⁶ = 10⁷."}]
+    "alternativ": [
+      {
+        "txt": "\\(1\\cdot10^{6}\\)",
+        "ratt": false,
+        "kommentar": "1 · 10⁶ är tio gånger mindre än 10 · 10⁶."
+      },
+      {
+        "txt": "\\(1\\cdot10^{7}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10\\cdot10^{7}\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn 10 är inte tillåten, och 10 · 10⁷ är tio gånger för stort."
+      },
+      {
+        "txt": "\\(1{,}0\\cdot10^{60}\\)",
+        "ratt": false,
+        "kommentar": "Vid multiplikation adderas exponenterna. 10 · 10⁶ = 10¹ · 10⁶ = 10⁷."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "0.648",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Vilket påstående om talet 0 stämmer?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: 0 kan inte skrivas i grundpotensform. Grundpotensform kräver en talfaktor med \\(1\\le a&lt;10\\). En sådan talfaktor är aldrig 0, och \\(a\\cdot10^n\\) blir därför aldrig 0.</p></div>",
-  "ledtrad": "<p>Kan produkten \\(a\\cdot10^n\\) bli noll om a är minst 1?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Normalisera och jämföra i grundpotensform",
-  "formaga": [
-    "begrepp",
-    "resonemang"
-  ],
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Villkor vid normalisering"
-  ],
-  "alternativ": [
-    {
-      "txt": "0 skrivs som \\(0\\cdot10^0\\) i grundpotensform.",
-      "ratt": false,
-      "kommentar": "Talfaktorn måste vara minst 1, så 0 kan inte användas."
-    },
-    {
-      "txt": "0 skrivs som \\(1\\cdot10^{-\\infty}\\) i grundpotensform.",
-      "ratt": false,
-      "kommentar": "−∞ är inget tal, och exponenten måste vara ett heltal."
-    },
-    {
-      "txt": "0 kan inte skrivas i grundpotensform.",
-      "ratt": true
-    },
-    {
-      "txt": "0 skrivs som \\(10^0\\) i grundpotensform.",
-      "ratt": false,
-      "kommentar": "10⁰ = 1, inte 0."
-    }
-  ]
-},
+    "id": "0.648",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Vilket påstående om talet 0 stämmer?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I grundpotensform är talfaktorn minst 1</p><p>Både \\(a\\) och \\(10^n\\) är då positiva, så produkten \\(a\\cdot10^n\\) är aldrig 0.</p></li><li><p class=\"facit-rubrik\">Därför finns ingen grundpotensform för 0</p><p>\\(10^0=1\\), så \\(10^0\\) är inte 0, och \\(0\\cdot10^0\\) har talfaktorn 0, som är för liten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0 kan inte skrivas i grundpotensform.</p></div>",
+    "ledtrad": "<p>Kan produkten \\(a\\cdot10^n\\) bli noll om a är minst 1?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Normalisera och jämföra i grundpotensform",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Villkor vid normalisering"
+    ],
+    "alternativ": [
+      {
+        "txt": "0 skrivs som \\(0\\cdot10^0\\) i grundpotensform.",
+        "ratt": false,
+        "kommentar": "Talfaktorn måste vara minst 1, så 0 kan inte användas."
+      },
+      {
+        "txt": "0 skrivs som \\(1\\cdot10^{-\\infty}\\) i grundpotensform.",
+        "ratt": false,
+        "kommentar": "−∞ är inget tal, och exponenten måste vara ett heltal."
+      },
+      {
+        "txt": "0 kan inte skrivas i grundpotensform.",
+        "ratt": true
+      },
+      {
+        "txt": "0 skrivs som \\(10^0\\) i grundpotensform.",
+        "ratt": false,
+        "kommentar": "10⁰ = 1, inte 0."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
-  "id": "0.649",
-  "kap": 0,
-  "omr": "tiopotenser_prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Vilket påstående stämmer om det negativa talet \\(-3{,}4\\cdot10^5\\)?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv först det positiva talet i grundpotensform. Talet 3,4 är minst 1 och mindre än 10, så \\(3{,}4\\cdot10^5\\) är i grundpotensform.</p><p>För att ange det negativa talet sätter vi ett minustecken framför. Exponenten ska inte ändras.</p><p class=\"facit-svar\"><strong>Svar:</strong> Det är redan skrivet i grundpotensform.</p></div>",
-  "ledtrad": "<p>Börja med att betrakta det positiva talet. Minustecknet visar sedan att talet är negativt.</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Normalisera och jämföra i grundpotensform",
-  "formaga": [
-    "begrepp",
-    "resonemang"
-  ],
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Villkor vid normalisering"
-  ],
-  "alternativ": [
-    {
-      "txt": "Det måste skrivas \\(6{,}6\\cdot10^{5}\\).",
-      "ratt": false,
-      "kommentar": "Minustecknet står kvar framför talet. Talfaktorn är 3,4, inte 6,6."
-    },
-    {
-      "txt": "Det måste skrivas \\(3{,}4\\cdot10^{-5}\\).",
-      "ratt": false,
-      "kommentar": "Minustecknet hör till talet, inte till exponenten. 3,4 · 10⁻⁵ är ett litet positivt tal."
-    },
-    {
-      "txt": "Negativa tal kan inte skrivas i grundpotensform.",
-      "ratt": false,
-      "kommentar": "Negativa tal skrivs i grundpotensform med minustecknet framför."
-    },
-    {
-      "txt": "Det är redan skrivet i grundpotensform.",
-      "ratt": true
-    }
-  ]
-},
+    "id": "0.649",
+    "kap": 0,
+    "omr": "tiopotenser_prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Vilket påstående stämmer om det negativa talet \\(-3{,}4\\cdot10^5\\)?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta först på talet utan minustecken: \\(3{,}4\\cdot10^5\\)</p><p>Talfaktorn 3,4 är minst 1 och mindre än 10, så det talet är i grundpotensform.</p></li><li><p class=\"facit-rubrik\">Minustecknet står framför hela talet</p><p>Ett negativt tal skrivs med minustecknet först. Exponenten 5 ändras inte, eftersom den anger storleken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är redan skrivet i grundpotensform.</p></div>",
+    "ledtrad": "<p>Börja med att betrakta det positiva talet. Minustecknet visar sedan att talet är negativt.</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Normalisera och jämföra i grundpotensform",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Villkor vid normalisering"
+    ],
+    "alternativ": [
+      {
+        "txt": "Det måste skrivas \\(6{,}6\\cdot10^{5}\\).",
+        "ratt": false,
+        "kommentar": "Minustecknet står kvar framför talet. Talfaktorn är 3,4, inte 6,6."
+      },
+      {
+        "txt": "Det måste skrivas \\(3{,}4\\cdot10^{-5}\\).",
+        "ratt": false,
+        "kommentar": "Minustecknet hör till talet, inte till exponenten. 3,4 · 10⁻⁵ är ett litet positivt tal."
+      },
+      {
+        "txt": "Negativa tal kan inte skrivas i grundpotensform.",
+        "ratt": false,
+        "kommentar": "Negativa tal skrivs i grundpotensform med minustecknet framför."
+      },
+      {
+        "txt": "Det är redan skrivet i grundpotensform.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "0.650",
     "kap": 0,
@@ -19618,7 +19802,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Talen \\(4{,}5\\cdot10^{8}\\) och \\(7{,}2\\cdot10^{8}\\) adderas. Vilket påstående om summan stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(1{,}17\\cdot10^{9}\\). Summan är \\((4{,}5+7{,}2)\\cdot10^8=11{,}7\\cdot10^8\\). Talfaktorn är för stor, så den delas med 10 och exponenten ökas med 1: \\(1{,}17\\cdot10^9\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenterna är lika, så talfaktorerna kan adderas</p><div class=\"facit-matte\">\\[4{,}5\\cdot10^{8}+7{,}2\\cdot10^{8}=11{,}7\\cdot10^{8}\\]</div></li><li><p class=\"facit-rubrik\">Talfaktorn 11,7 är för stor: dela med 10 och öka exponenten med 1</p><div class=\"facit-matte\">\\[11{,}7\\cdot10^{8}=1{,}17\\cdot10^{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}17\\cdot10^{9}\\).</p></div>",
     "ledtrad": "<p>Uppfyller talfaktorn 11,7 villkoret för grundpotensform?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -19637,7 +19821,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Villkor vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(11{,}7\\cdot10^{8}\\), som redan är i grundpotensform.", "ratt": false, "kommentar": "Talfaktorn 11,7 är större än 10, så det är inte grundpotensform."}, {"txt": "\\(1{,}17\\cdot10^{9}\\)", "ratt": true}, {"txt": "\\(11{,}7\\cdot10^{16}\\)", "ratt": false, "kommentar": "Vid addition adderas inte exponenterna."}, {"txt": "\\(1{,}17\\cdot10^{8}\\)", "ratt": false, "kommentar": "1,17 · 10⁸ är tio gånger för litet. Summan är 11,7 · 10⁸."}]
+    "alternativ": [
+      {
+        "txt": "\\(11{,}7\\cdot10^{8}\\), som redan är i grundpotensform.",
+        "ratt": false,
+        "kommentar": "Talfaktorn 11,7 är större än 10, så det är inte grundpotensform."
+      },
+      {
+        "txt": "\\(1{,}17\\cdot10^{9}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(11{,}7\\cdot10^{16}\\)",
+        "ratt": false,
+        "kommentar": "Vid addition adderas inte exponenterna."
+      },
+      {
+        "txt": "\\(1{,}17\\cdot10^{8}\\)",
+        "ratt": false,
+        "kommentar": "1,17 · 10⁸ är tio gånger för litet. Summan är 11,7 · 10⁸."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.651",
@@ -19651,7 +19856,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Det positiva talet \\(a\\cdot10^n\\) är i grundpotensform och kvadreras. När behöver resultatet normaliseras om?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: När \\(a\\ge\\sqrt{10}\\). Kvadraten är \\(a^2\\cdot10^{2n}\\). Talfaktorn \\(a^2\\) är för stor när \\(a^2\\ge10\\), alltså när \\(a\\ge\\sqrt{10}\\approx3{,}16\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera talfaktorn och tiopotensen för sig</p><div class=\"facit-matte\">\\[(a\\cdot10^n)^2=a^2\\cdot10^{2n}\\]</div></li><li><p class=\"facit-rubrik\">Talfaktorn \\(a^2\\) är för stor när \\(a^2\\ge10\\)</p><div class=\"facit-matte\">\\[a\\ge\\sqrt{10}\\approx3{,}16\\]</div><p>Till exempel ger \\(4\\cdot10^2\\) i kvadrat \\(16\\cdot10^4=1{,}6\\cdot10^5\\), men \\(2\\cdot10^2\\) i kvadrat ger \\(4\\cdot10^4\\), som redan är i grundpotensform.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När \\(a\\ge\\sqrt{10}\\).</p></div>",
     "ledtrad": "<p>För vilka a blir \\(a^2\\) minst 10?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -19670,7 +19875,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Villkor vid normalisering"
     ],
-    "alternativ": [{"txt": "Aldrig.", "ratt": false, "kommentar": "Till exempel ger 4 · 10² i kvadrat 16 · 10⁴, som måste skrivas om."}, {"txt": "Alltid.", "ratt": false, "kommentar": "Till exempel ger 2 · 10² i kvadrat 4 · 10⁴, som redan är i grundpotensform."}, {"txt": "När \\(a\\ge\\sqrt{10}\\).", "ratt": true}, {"txt": "När \\(a&lt;\\sqrt{10}\\).", "ratt": false, "kommentar": "Det är omvänt. När a < √10 blir a² mindre än 10, och då behövs ingen omskrivning."}]
+    "alternativ": [
+      {
+        "txt": "Aldrig.",
+        "ratt": false,
+        "kommentar": "Till exempel ger 4 · 10² i kvadrat 16 · 10⁴, som måste skrivas om."
+      },
+      {
+        "txt": "Alltid.",
+        "ratt": false,
+        "kommentar": "Till exempel ger 2 · 10² i kvadrat 4 · 10⁴, som redan är i grundpotensform."
+      },
+      {
+        "txt": "När \\(a\\ge\\sqrt{10}\\).",
+        "ratt": true
+      },
+      {
+        "txt": "När \\(a&lt;\\sqrt{10}\\).",
+        "ratt": false,
+        "kommentar": "Det är omvänt. När a < √10 blir a² mindre än 10, och då behövs ingen omskrivning."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.652",
@@ -19684,7 +19910,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Två positiva tal är skrivna i grundpotensform. Hur avgör man vilket som är störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Jämför exponenterna först, talfaktorerna bara vid lika exponent. Talfaktorn ligger alltid mellan 1 och 10, så en högre exponent ger alltid ett större tal. Först vid lika exponent avgör talfaktorn.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En högre exponent ger alltid ett större tal</p><p>Talfaktorn är mindre än 10, så även \\(9{,}9\\cdot10^{5}\\) är mindre än \\(1\\cdot10^{6}\\):</p><div class=\"facit-matte\">\\[9{,}9\\cdot10^{5}=990\\,000\\lt1\\,000\\,000\\]</div></li><li><p class=\"facit-rubrik\">Vid lika exponent avgör talfaktorn</p><div class=\"facit-matte\">\\[3{,}2\\cdot10^{4}\\lt5{,}1\\cdot10^{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jämför exponenterna först, talfaktorerna bara vid lika exponent.</p></div>",
     "ledtrad": "<p>Kan ett tal med exponent 5 någonsin vara större än ett med exponent 6?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -19702,7 +19928,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Villkor vid normalisering"
     ],
-    "alternativ": [{"txt": "Jämför talfaktorerna först, exponenterna bara vid lika talfaktor.", "ratt": false, "kommentar": "Exponenten väger tyngst. Till exempel är 9 · 10² mindre än 1 · 10³."}, {"txt": "Jämför produkten av talfaktor och exponent.", "ratt": false, "kommentar": "En sådan produkt säger inget om talets storlek."}, {"txt": "Jämför summan av talfaktor och exponent.", "ratt": false, "kommentar": "En sådan summa säger inget om talets storlek."}, {"txt": "Jämför exponenterna först, talfaktorerna bara vid lika exponent.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Jämför talfaktorerna först, exponenterna bara vid lika talfaktor.",
+        "ratt": false,
+        "kommentar": "Exponenten väger tyngst. Till exempel är 9 · 10² mindre än 1 · 10³."
+      },
+      {
+        "txt": "Jämför produkten av talfaktor och exponent.",
+        "ratt": false,
+        "kommentar": "En sådan produkt säger inget om talets storlek."
+      },
+      {
+        "txt": "Jämför summan av talfaktor och exponent.",
+        "ratt": false,
+        "kommentar": "En sådan summa säger inget om talets storlek."
+      },
+      {
+        "txt": "Jämför exponenterna först, talfaktorerna bara vid lika exponent.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.653",
@@ -19716,8 +19963,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hassan skriver \\(320\\cdot10^5=3{,}2\\cdot10^5\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(3{,}2\\cdot10^7\\). Talfaktorn har delats med 100. Tiopotensen måste då multipliceras med 100: \\(320\\cdot10^5=3{,}2\\cdot10^7\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre</p><div class=\"facit-matte\">\\[320=3{,}2\\cdot100\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 100 gånger större: exponenten 5 ökar med 2</p><div class=\"facit-matte\">\\[320\\cdot10^{5}=3{,}2\\cdot10^{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}2\\cdot10^7\\).</p></div>",
+    "ledtrad": "<p>Hur många gånger mindre än 320 är 3,2?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19734,7 +19981,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(3{,}2\\cdot10^7\\)", "ratt": true}, {"txt": "\\(3{,}2\\cdot10^8\\)", "ratt": false, "kommentar": "Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."}, {"txt": "\\(3{,}2\\cdot10^3\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."}, {"txt": "\\(3{,}2\\cdot10^6\\)", "ratt": false, "kommentar": "Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."}]
+    "alternativ": [
+      {
+        "txt": "\\(3{,}2\\cdot10^7\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3{,}2\\cdot10^8\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."
+      },
+      {
+        "txt": "\\(3{,}2\\cdot10^3\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."
+      },
+      {
+        "txt": "\\(3{,}2\\cdot10^6\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 320 till 3,2, alltså 100 gånger mindre. Då ska exponenten öka med 2, från 5 till 7."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.654",
@@ -19748,8 +20016,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Tilda skriver \\(0{,}45\\cdot10^6=4{,}5\\cdot10^6\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(4{,}5\\cdot10^5\\). Talfaktorn har multiplicerats med 10. Tiopotensen måste då delas med 10: \\(0{,}45\\cdot10^6=4{,}5\\cdot10^5\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 0,45 till 4,5, alltså 10 gånger större</p><div class=\"facit-matte\">\\[4{,}5=0{,}45\\cdot10\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 10 gånger mindre: exponenten 6 minskar med 1</p><div class=\"facit-matte\">\\[0{,}45\\cdot10^{6}=4{,}5\\cdot10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\cdot10^5\\).</p></div>",
+    "ledtrad": "<p>Talfaktorn har blivit större. Hur måste tiopotensen ändras för att talet ska behålla sitt värde?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19766,7 +20034,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(4{,}5\\cdot10^5\\)", "ratt": true}, {"txt": "\\(4{,}5\\cdot10^4\\)", "ratt": false, "kommentar": "Talfaktorn går från 0,45 till 4,5, alltså 10 gånger större. Då ska exponenten minska med 1, från 6 till 5."}, {"txt": "\\(4{,}5\\cdot10^6\\)", "ratt": false, "kommentar": "Exponenten kan inte stå kvar när talfaktorn ändras. Talfaktorn går från 0,45 till 4,5, alltså 10 gånger större. Då ska exponenten minska med 1, från 6 till 5."}, {"txt": "\\(4{,}5\\cdot10^7\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,45 till 4,5, alltså 10 gånger större. Då ska exponenten minska med 1, från 6 till 5."}]
+    "alternativ": [
+      {
+        "txt": "\\(4{,}5\\cdot10^5\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(4{,}5\\cdot10^4\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 0,45 till 4,5, alltså 10 gånger större. Då ska exponenten minska med 1, från 6 till 5."
+      },
+      {
+        "txt": "\\(4{,}5\\cdot10^6\\)",
+        "ratt": false,
+        "kommentar": "Exponenten kan inte stå kvar när talfaktorn ändras. Talfaktorn går från 0,45 till 4,5, alltså 10 gånger större. Då ska exponenten minska med 1, från 6 till 5."
+      },
+      {
+        "txt": "\\(4{,}5\\cdot10^7\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,45 till 4,5, alltså 10 gånger större. Då ska exponenten minska med 1, från 6 till 5."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.655",
@@ -19780,8 +20069,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Noah skriver \\(76\\cdot10^{-3}=7{,}6\\cdot10^{-3}\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(7{,}6\\cdot10^{-2}\\). Talfaktorn har delats med 10, så exponenten ska ökas med 1: \\(76\\cdot10^{-3}=7{,}6\\cdot10^{-2}\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre</p><div class=\"facit-matte\">\\[76=7{,}6\\cdot10\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 10 gånger större: exponenten −3 ökar med 1</p><div class=\"facit-matte\">\\[76\\cdot10^{-3}=7{,}6\\cdot10^{-2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}6\\cdot10^{-2}\\).</p></div>",
+    "ledtrad": "<p>Vilket tal är större, −3 eller −2? Vilken exponent ger en tio gånger större tiopotens?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19798,7 +20087,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(7{,}6\\cdot10^{-5}\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."}, {"txt": "\\(7{,}6\\cdot10^{-2}\\)", "ratt": true}, {"txt": "\\(7{,}6\\cdot10^{-4}\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."}, {"txt": "\\(7{,}6\\cdot10^{-1}\\)", "ratt": false, "kommentar": "Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."}]
+    "alternativ": [
+      {
+        "txt": "\\(7{,}6\\cdot10^{-5}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."
+      },
+      {
+        "txt": "\\(7{,}6\\cdot10^{-2}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(7{,}6\\cdot10^{-4}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."
+      },
+      {
+        "txt": "\\(7{,}6\\cdot10^{-1}\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 76 till 7,6, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −3 till −2."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.656",
@@ -19812,8 +20122,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Maja skriver \\(0{,}08\\cdot10^4=8\\cdot10^4\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(8\\cdot10^2\\). Talfaktorn har multiplicerats med 100, så exponenten ska minskas med 2: \\(0{,}08\\cdot10^4=8\\cdot10^2\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 0,08 till 8, alltså 100 gånger större</p><div class=\"facit-matte\">\\[8=0{,}08\\cdot100\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 100 gånger mindre: exponenten 4 minskar med 2</p><div class=\"facit-matte\">\\[0{,}08\\cdot10^{4}=8\\cdot10^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\cdot10^2\\).</p></div>",
+    "ledtrad": "<p>Hur många gånger större än 0,08 är 8?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19830,7 +20140,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(8\\cdot10^3\\)", "ratt": false, "kommentar": "Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."}, {"txt": "\\(8\\cdot10^6\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."}, {"txt": "\\(8\\cdot10^2\\)", "ratt": true}, {"txt": "\\(8\\cdot10^1\\)", "ratt": false, "kommentar": "Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."}]
+    "alternativ": [
+      {
+        "txt": "\\(8\\cdot10^3\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."
+      },
+      {
+        "txt": "\\(8\\cdot10^6\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."
+      },
+      {
+        "txt": "\\(8\\cdot10^2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(8\\cdot10^1\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 0,08 till 8, alltså 100 gånger större. Då ska exponenten minska med 2, från 4 till 2."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.657",
@@ -19844,8 +20175,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Viktor skriver \\(1250\\cdot10^2=1{,}25\\cdot10^2\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(1{,}25\\cdot10^5\\). Talfaktorn har delats med 1 000, så exponenten ska ökas med 3: \\(1250\\cdot10^2=1{,}25\\cdot10^5\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 1250 till 1,25, alltså 1 000 gånger mindre</p><div class=\"facit-matte\">\\[1\\,250=1{,}25\\cdot1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 1 000 gånger större: exponenten 2 ökar med 3</p><div class=\"facit-matte\">\\[1\\,250\\cdot10^{2}=1{,}25\\cdot10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}25\\cdot10^5\\).</p></div>",
+    "ledtrad": "<p>Hur många steg flyttas decimaltecknet när 1250 blir 1,25?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19862,7 +20193,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(1{,}25\\cdot10^4\\)", "ratt": false, "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."}, {"txt": "\\(1{,}25\\cdot10^6\\)", "ratt": false, "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."}, {"txt": "\\(1{,}25\\cdot10^3\\)", "ratt": false, "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."}, {"txt": "\\(1{,}25\\cdot10^5\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(1{,}25\\cdot10^4\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."
+      },
+      {
+        "txt": "\\(1{,}25\\cdot10^6\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."
+      },
+      {
+        "txt": "\\(1{,}25\\cdot10^3\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 1 250 till 1,25, alltså 1 000 gånger mindre. Då ska exponenten öka med 3, från 2 till 5."
+      },
+      {
+        "txt": "\\(1{,}25\\cdot10^5\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.658",
@@ -19876,8 +20228,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Ebba skriver \\(0{,}0031\\cdot10^8=3{,}1\\cdot10^8\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(3{,}1\\cdot10^5\\). Talfaktorn har multiplicerats med 1 000, så exponenten ska minskas med 3: \\(0{,}0031\\cdot10^8=3{,}1\\cdot10^5\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större</p><div class=\"facit-matte\">\\[3{,}1=0{,}0031\\cdot1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 1 000 gånger mindre: exponenten 8 minskar med 3</p><div class=\"facit-matte\">\\[0{,}0031\\cdot10^{8}=3{,}1\\cdot10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}1\\cdot10^5\\).</p></div>",
+    "ledtrad": "<p>Hur många steg åt höger flyttas decimaltecknet när 0,0031 blir 3,1?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19894,7 +20246,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(3{,}1\\cdot10^4\\)", "ratt": false, "kommentar": "Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."}, {"txt": "\\(3{,}1\\cdot10^5\\)", "ratt": true}, {"txt": "\\(3{,}1\\cdot10^6\\)", "ratt": false, "kommentar": "Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."}, {"txt": "\\(3{,}1\\cdot10^{11}\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."}]
+    "alternativ": [
+      {
+        "txt": "\\(3{,}1\\cdot10^4\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."
+      },
+      {
+        "txt": "\\(3{,}1\\cdot10^5\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3{,}1\\cdot10^6\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."
+      },
+      {
+        "txt": "\\(3{,}1\\cdot10^{11}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,0031 till 3,1, alltså 1 000 gånger större. Då ska exponenten minska med 3, från 8 till 5."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.659",
@@ -19908,8 +20281,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Liam skriver \\(95\\cdot10^{-7}=9{,}5\\cdot10^{-7}\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(9{,}5\\cdot10^{-6}\\). Talfaktorn har delats med 10, så exponenten ska ökas med 1: \\(95\\cdot10^{-7}=9{,}5\\cdot10^{-6}\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre</p><div class=\"facit-matte\">\\[95=9{,}5\\cdot10\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 10 gånger större: exponenten −7 ökar med 1</p><div class=\"facit-matte\">\\[95\\cdot10^{-7}=9{,}5\\cdot10^{-6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}5\\cdot10^{-6}\\).</p></div>",
+    "ledtrad": "<p>Talfaktorn har delats med 10. Ska exponenten −7 då bli −8 eller −6?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19926,7 +20299,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(9{,}5\\cdot10^{-9}\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."}, {"txt": "\\(9{,}5\\cdot10^{-8}\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."}, {"txt": "\\(9{,}5\\cdot10^{-6}\\)", "ratt": true}, {"txt": "\\(9{,}5\\cdot10^{-5}\\)", "ratt": false, "kommentar": "Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."}]
+    "alternativ": [
+      {
+        "txt": "\\(9{,}5\\cdot10^{-9}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."
+      },
+      {
+        "txt": "\\(9{,}5\\cdot10^{-8}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."
+      },
+      {
+        "txt": "\\(9{,}5\\cdot10^{-6}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(9{,}5\\cdot10^{-5}\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 95 till 9,5, alltså 10 gånger mindre. Då ska exponenten öka med 1, från −7 till −6."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.660",
@@ -19940,8 +20334,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Selma skriver \\(0{,}7\\cdot10^{-2}=7\\cdot10^{-2}\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(7\\cdot10^{-3}\\). Talfaktorn har multiplicerats med 10, så exponenten ska minskas med 1: \\(0{,}7\\cdot10^{-2}=7\\cdot10^{-3}\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 0,7 till 7, alltså 10 gånger större</p><div class=\"facit-matte\">\\[7=0{,}7\\cdot10\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 10 gånger mindre: exponenten −2 minskar med 1</p><div class=\"facit-matte\">\\[0{,}7\\cdot10^{-2}=7\\cdot10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cdot10^{-3}\\).</p></div>",
+    "ledtrad": "<p>Talfaktorn har multiplicerats med 10. Ska exponenten −2 då bli −1 eller −3?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19958,7 +20352,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(7\\cdot10^{-4}\\)", "ratt": false, "kommentar": "Talfaktorn går från 0,7 till 7, alltså 10 gånger större. Då ska exponenten minska med 1, från −2 till −3."}, {"txt": "\\(7\\cdot10^{-2}\\)", "ratt": false, "kommentar": "Exponenten kan inte stå kvar när talfaktorn ändras. Talfaktorn går från 0,7 till 7, alltså 10 gånger större. Då ska exponenten minska med 1, från −2 till −3."}, {"txt": "\\(7\\cdot10^{-1}\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,7 till 7, alltså 10 gånger större. Då ska exponenten minska med 1, från −2 till −3."}, {"txt": "\\(7\\cdot10^{-3}\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(7\\cdot10^{-4}\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 0,7 till 7, alltså 10 gånger större. Då ska exponenten minska med 1, från −2 till −3."
+      },
+      {
+        "txt": "\\(7\\cdot10^{-2}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten kan inte stå kvar när talfaktorn ändras. Talfaktorn går från 0,7 till 7, alltså 10 gånger större. Då ska exponenten minska med 1, från −2 till −3."
+      },
+      {
+        "txt": "\\(7\\cdot10^{-1}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,7 till 7, alltså 10 gånger större. Då ska exponenten minska med 1, från −2 till −3."
+      },
+      {
+        "txt": "\\(7\\cdot10^{-3}\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.661",
@@ -19972,8 +20387,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Oscar skriver \\(640\\cdot10^{-4}=6{,}4\\cdot10^{-4}\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(6{,}4\\cdot10^{-2}\\). Talfaktorn har delats med 100, så exponenten ska ökas med 2: \\(640\\cdot10^{-4}=6{,}4\\cdot10^{-2}\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre</p><div class=\"facit-matte\">\\[640=6{,}4\\cdot100\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 100 gånger större: exponenten −4 ökar med 2</p><div class=\"facit-matte\">\\[640\\cdot10^{-4}=6{,}4\\cdot10^{-2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}4\\cdot10^{-2}\\).</p></div>",
+    "ledtrad": "<p>Hur många gånger mindre än 640 är 6,4? Hur ändras då exponenten −4?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -19990,7 +20405,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(6{,}4\\cdot10^{-2}\\)", "ratt": true}, {"txt": "\\(6{,}4\\cdot10^{-1}\\)", "ratt": false, "kommentar": "Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."}, {"txt": "\\(6{,}4\\cdot10^{-6}\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."}, {"txt": "\\(6{,}4\\cdot10^{-3}\\)", "ratt": false, "kommentar": "Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."}]
+    "alternativ": [
+      {
+        "txt": "\\(6{,}4\\cdot10^{-2}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(6{,}4\\cdot10^{-1}\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."
+      },
+      {
+        "txt": "\\(6{,}4\\cdot10^{-6}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."
+      },
+      {
+        "txt": "\\(6{,}4\\cdot10^{-3}\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 640 till 6,4, alltså 100 gånger mindre. Då ska exponenten öka med 2, från −4 till −2."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.662",
@@ -20004,8 +20440,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Alice skriver \\(0{,}025\\cdot10^9=2{,}5\\cdot10^9\\). Likheten stämmer inte. Vad ska det stå i högerledet för att talet ska få samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(2{,}5\\cdot10^7\\). Talfaktorn har multiplicerats med 100, så exponenten ska minskas med 2: \\(0{,}025\\cdot10^9=2{,}5\\cdot10^7\\).</p></div>",
-    "ledtrad": "<p>Om talfaktorn ändras med en viss faktor, hur måste tiopotensen ändras för att produkten ska bli densamma?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större</p><div class=\"facit-matte\">\\[2{,}5=0{,}025\\cdot100\\]</div></li><li><p class=\"facit-rubrik\">Tiopotensen ska då bli 100 gånger mindre: exponenten 9 minskar med 2</p><div class=\"facit-matte\">\\[0{,}025\\cdot10^{9}=2{,}5\\cdot10^{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\cdot10^7\\).</p></div>",
+    "ledtrad": "<p>Hur många gånger större än 0,025 är 2,5?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Normalisera och jämföra i grundpotensform",
@@ -20022,7 +20458,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bevara värdet vid normalisering"
     ],
-    "alternativ": [{"txt": "\\(2{,}5\\cdot10^6\\)", "ratt": false, "kommentar": "Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."}, {"txt": "\\(2{,}5\\cdot10^{11}\\)", "ratt": false, "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."}, {"txt": "\\(2{,}5\\cdot10^8\\)", "ratt": false, "kommentar": "Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."}, {"txt": "\\(2{,}5\\cdot10^7\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(2{,}5\\cdot10^6\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."
+      },
+      {
+        "txt": "\\(2{,}5\\cdot10^{11}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten ändras åt fel håll. Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."
+      },
+      {
+        "txt": "\\(2{,}5\\cdot10^8\\)",
+        "ratt": false,
+        "kommentar": "Talfaktorn går från 0,025 till 2,5, alltså 100 gånger större. Då ska exponenten minska med 2, från 9 till 7."
+      },
+      {
+        "txt": "\\(2{,}5\\cdot10^7\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.663",
@@ -23078,7 +23535,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(4{,}5\\cdot10^3\\) i decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><p>Kommat flyttas tre steg åt höger.</p><div class=\"facit-matte\">\\[4{,}5\\cdot10^3=4\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 500</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(4{,}5\\cdot10^{3}\\) betyder 4,5 · 1 000</p><div class=\"facit-matte\">\\[10^{3}=1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 1 000: decimaltecknet i 4,5 flyttas 3 steg åt höger</p><div class=\"facit-matte\">\\[4{,}5\\cdot1\\,000=4\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 500</p></div>",
     "familj": "Grundpotensform och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -23090,13 +23547,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "decimalform",
-    "ledtrad": "<p>Vilken tiopotens står prefixet eller exponenten för? Åt vilket håll flyttas kommat?</p>",
+    "ledtrad": "<p>Hur mycket är 4,5 tusen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.753",
@@ -23110,7 +23568,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(7{,}2\\cdot10^{-4}\\) i decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från grundpotensform: \\(10^n\\) flyttar kommat \\(n\\) steg (åt höger om \\(n>0\\), åt vänster om \\(n<0\\))</p><p>Kommat flyttas fyra steg åt vänster.</p><div class=\"facit-matte\">\\[7{,}2\\cdot10^{-4}=0{,}00072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00072</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(7{,}2\\cdot10^{-4}\\) betyder 7,2 delat med 10 000</p><p>\\(10^{-4}\\) är en tiotusendel:</p><div class=\"facit-matte\">\\[10^{-4}=\\frac{1}{10\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 10 000: decimaltecknet i 7,2 flyttas 4 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{7{,}2}{10\\,000}=0{,}00072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,00072</p></div>",
     "familj": "Grundpotensform och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -23122,13 +23580,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "decimalform",
-    "ledtrad": "<p>Vilken tiopotens står prefixet eller exponenten för? Åt vilket håll flyttas kommat?</p>",
+    "ledtrad": "<p>Exponenten −4 betyder en tiotusendel. Ska svaret vara större eller mindre än 1?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Växla mellan grundpotensform och decimalform"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "0.1073",
@@ -152373,7 +152832,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv \\(5{,}3\\cdot10^{3}\\) utan tiopotenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tiopotensen betyder att decimaltecknet flyttas 3 steg åt höger.</p>\\[5{,}3\\cdot10^{3}=5300\\]<p class=\"facit-svar\"><strong>Svar:</strong> 5300</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(5{,}3\\cdot10^{3}\\) betyder 5,3 · 1 000</p><div class=\"facit-matte\">\\[10^{3}=1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 1 000: decimaltecknet i 5,3 flyttas 3 steg åt höger</p><div class=\"facit-matte\">\\[5{,}3\\cdot1\\,000=5\\,300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 300</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "procedur"
@@ -152385,7 +152844,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "decimalform",
-  "ledtrad": "<p>Är exponenten positiv eller negativ? Åt vilket håll flyttas decimaltecknet?</p>",
+  "ledtrad": "<p>Hur mycket är 5,3 tusen?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -152393,7 +152852,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 7,
     "variant": 0
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1101",
@@ -152407,7 +152867,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv \\(4{,}2\\cdot10^{4}\\) utan tiopotenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tiopotensen betyder att decimaltecknet flyttas 4 steg åt höger.</p>\\[4{,}2\\cdot10^{4}=42000\\]<p class=\"facit-svar\"><strong>Svar:</strong> 42000</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(4{,}2\\cdot10^{4}\\) betyder 4,2 · 10 000</p><div class=\"facit-matte\">\\[10^{4}=10\\,000\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 10 000: decimaltecknet i 4,2 flyttas 4 steg åt höger</p><div class=\"facit-matte\">\\[4{,}2\\cdot10\\,000=42\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 000</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "procedur"
@@ -152419,7 +152879,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "decimalform",
-  "ledtrad": "<p>Är exponenten positiv eller negativ? Åt vilket håll flyttas decimaltecknet?</p>",
+  "ledtrad": "<p>Talet \\(10^4\\) är tiotusen. Hur mycket är 4,2 gånger tiotusen?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -152427,7 +152887,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 7,
     "variant": 1
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1102",
@@ -152441,7 +152902,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv \\(7{,}6\\cdot10^{-3}\\) utan tiopotenser.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tiopotensen betyder att decimaltecknet flyttas 3 steg åt vänster.</p>\\[7{,}6\\cdot10^{-3}=0{,}0076\\]<p class=\"facit-svar\"><strong>Svar:</strong> 0,0076</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(7{,}6\\cdot10^{-3}\\) betyder 7,6 delat med 1 000</p><p>\\(10^{-3}\\) är en tusendel:</p><div class=\"facit-matte\">\\[10^{-3}=\\frac{1}{1\\,000}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 1 000: decimaltecknet i 7,6 flyttas 3 steg åt vänster</p><div class=\"facit-matte\">\\[\\frac{7{,}6}{1\\,000}=0{,}0076\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0076</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "procedur"
@@ -152453,7 +152914,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "decimalform",
-  "ledtrad": "<p>Är exponenten positiv eller negativ? Åt vilket håll flyttas decimaltecknet?</p>",
+  "ledtrad": "<p>Exponenten −3 betyder en tusendel. Hur skriver du 7,6 tusendelar som decimaltal?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "spel": true,
@@ -152461,7 +152922,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 7,
     "variant": 2
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1103",
@@ -152763,7 +153225,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv 0,00062 i grundpotensform.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>I grundpotensform står ett tal mellan 1 och 10 framför tiopotensen.</p><p>Decimaltecknet flyttas 4 steg åt höger, så exponenten blir negativ.</p>\\[0{,}00062=6{,}2\\cdot10^{-4}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot10^{-4}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 4 steg åt höger i 0,00062, så att talfaktorn blir 6,2</p><p>Talfaktorn 6,2 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">0,00062 är 6,2 delat med 10 000, så exponenten blir −4</p><div class=\"facit-matte\">\\[\\frac{6{,}2}{10\\,000}=0{,}00062\\]</div><div class=\"facit-matte\">\\[0{,}00062=6{,}2\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot10^{-4}\\)</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "begrepp",
@@ -152776,7 +153238,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "grundpotensform",
-  "ledtrad": "<p>Placera decimaltecknet så att talet framför tiopotensen blir minst 1 och mindre än 10.</p>",
+  "ledtrad": "<p>Talet är mindre än 1. Hur många steg åt höger flyttas decimaltecknet till 6,2?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152784,7 +153246,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 11,
     "variant": 0
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1110",
@@ -152798,7 +153261,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv 62000000 i grundpotensform.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>I grundpotensform står ett tal mellan 1 och 10 framför tiopotensen.</p><p>Decimaltecknet flyttas 7 steg åt vänster, så exponenten blir positiv.</p>\\[62000000=6{,}2\\cdot10^{7}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot10^{7}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 7 steg åt vänster i 62 000 000, så att talfaktorn blir 6,2</p><p>Talfaktorn 6,2 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">Decimaltecknet flyttades 7 steg åt vänster, så exponenten blir 7</p><div class=\"facit-matte\">\\[62\\,000\\,000=6{,}2\\cdot10^{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot10^{7}\\)</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "begrepp",
@@ -152811,7 +153274,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "grundpotensform",
-  "ledtrad": "<p>Placera decimaltecknet så att talet framför tiopotensen blir minst 1 och mindre än 10.</p>",
+  "ledtrad": "<p>Talet är 62 miljoner. Hur många steg åt vänster flyttas decimaltecknet till 6,2?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152819,7 +153282,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 11,
     "variant": 1
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1111",
@@ -152833,7 +153297,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv 0,0084 i grundpotensform.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>I grundpotensform står ett tal mellan 1 och 10 framför tiopotensen.</p><p>Decimaltecknet flyttas 3 steg åt höger, så exponenten blir negativ.</p>\\[0{,}0084=8{,}4\\cdot10^{-3}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}4\\cdot10^{-3}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger i 0,0084, så att talfaktorn blir 8,4</p><p>Talfaktorn 8,4 är minst 1 och mindre än 10.</p></li><li><p class=\"facit-rubrik\">0,0084 är 8,4 delat med 1 000, så exponenten blir −3</p><div class=\"facit-matte\">\\[\\frac{8{,}4}{1\\,000}=0{,}0084\\]</div><div class=\"facit-matte\">\\[0{,}0084=8{,}4\\cdot10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}4\\cdot10^{-3}\\)</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "begrepp",
@@ -152846,7 +153310,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "grundpotensform",
-  "ledtrad": "<p>Placera decimaltecknet så att talet framför tiopotensen blir minst 1 och mindre än 10.</p>",
+  "ledtrad": "<p>Talet är 8,4 tusendelar. Vilken tiopotens är en tusendel?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152854,7 +153318,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 11,
     "variant": 2
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1112",
@@ -155024,9 +155489,9 @@ window.BANKMA1 = [
   ],
   "niva": "C",
   "poang": "0/2/0",
-  "t": "<p>Avståndet från solen till jorden är \\(1{,}496\\cdot10^{11}\\text{ m}\\), och ljusets hastighet är \\(2{,}998\\cdot10^{8}\\text{ m/s}\\). Hur lång tid tar det för ljuset från solen att nå jorden? Svara i minuter och sekunder.</p>",
+  "t": "<p>Avståndet från solen till jorden är \\(1{,}496\\cdot10^{11}\\text{ m}\\), och ljusets hastighet är \\(2{,}998\\cdot10^{8}\\text{ m/s}\\). Hur lång tid, i minuter och sekunder, tar det för ljuset från solen att nå jorden?</p>",
   "kgInstruktion": "Avrunda till hela sekunder och skriv minuter och sekunder i var sitt fält.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tiden är sträckan dividerad med hastigheten:</p>\\[t=\\frac{1{,}496\\cdot10^{11}}{2{,}998\\cdot10^{8}}\\approx 498{,}999\\text{ s}\\]<p>Avrunda den totala tiden till 499 sekunder. 8 minuter är 480 sekunder, så 499 − 480 = 19 sekunder återstår.</p><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter och 19 sekunder</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid är sträcka delat med fart: \\(t=\\frac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{1{,}496\\cdot10^{11}}{2{,}998\\cdot10^{8}}\\]</div></li><li><p class=\"facit-rubrik\">Dividera talfaktorerna och tiopotenserna för sig</p><div class=\"facit-matte\">\\[t=\\frac{1{,}496}{2{,}998}\\cdot10^{3}\\,\\mathrm{s}\\]</div><div class=\"facit-matte\">\\[t\\approx0{,}4990\\cdot10^{3}\\,\\mathrm{s}\\approx499\\,\\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp 499 s i hela minuter och sekunder</p><div class=\"facit-matte\">\\[8\\cdot60\\,\\mathrm{s}=480\\,\\mathrm{s}\\]</div><div class=\"facit-matte\">\\[499-480=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter och 19 sekunder</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "procedur"
@@ -155044,7 +155509,7 @@ window.BANKMA1 = [
     "numeriskt",
     "numeriskt"
   ],
-  "ledtrad": "<p>Dividera avståndet med hastigheten. Omvandla den totala tiden i sekunder till minuter och sekunder.</p>",
+  "ledtrad": "<p>Räkna först ut tiden i sekunder. Hur många hela minuter ryms i den tiden?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -155061,7 +155526,8 @@ window.BANKMA1 = [
   "svarEtiketter": [
     "Minuter",
     "Sekunder"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1152",
@@ -155074,9 +155540,9 @@ window.BANKMA1 = [
   ],
   "niva": "C",
   "poang": "0/2/0",
-  "t": "<p>Avståndet från solen till Mars är \\(2{,}28\\cdot10^{11}\\text{ m}\\), och ljusets hastighet är \\(3\\cdot10^{8}\\text{ m/s}\\). Hur lång tid tar det för ljuset från solen att nå Mars? Svara i minuter och sekunder.</p>",
+  "t": "<p>Avståndet från solen till Mars är \\(2{,}28\\cdot10^{11}\\text{ m}\\), och ljusets hastighet är \\(3\\cdot10^{8}\\text{ m/s}\\). Hur lång tid, i minuter och sekunder, tar det för ljuset från solen att nå Mars?</p>",
   "kgInstruktion": "Avrunda till hela sekunder och skriv minuter och sekunder i var sitt fält.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tiden är sträckan dividerad med hastigheten:</p>\\[t=\\frac{2{,}28\\cdot10^{11}}{3\\cdot10^{8}}\\approx 760\\text{ s}\\]<p>Avrunda den totala tiden till 760 sekunder. 12 minuter är 720 sekunder, så 760 − 720 = 40 sekunder återstår.</p><p class=\"facit-svar\"><strong>Svar:</strong> 12 minuter och 40 sekunder</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid är sträcka delat med fart: \\(t=\\frac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{2{,}28\\cdot10^{11}}{3\\cdot10^{8}}\\]</div></li><li><p class=\"facit-rubrik\">Dividera talfaktorerna och tiopotenserna för sig</p><div class=\"facit-matte\">\\[t=\\frac{2{,}28}{3}\\cdot10^{3}\\,\\mathrm{s}\\]</div><div class=\"facit-matte\">\\[t=0{,}76\\cdot10^{3}\\,\\mathrm{s}=760\\,\\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp 760 s i hela minuter och sekunder</p><div class=\"facit-matte\">\\[12\\cdot60\\,\\mathrm{s}=720\\,\\mathrm{s}\\]</div><div class=\"facit-matte\">\\[760-720=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 minuter och 40 sekunder</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "procedur"
@@ -155094,7 +155560,7 @@ window.BANKMA1 = [
     "numeriskt",
     "numeriskt"
   ],
-  "ledtrad": "<p>Dividera avståndet med hastigheten. Omvandla den totala tiden i sekunder till minuter och sekunder.</p>",
+  "ledtrad": "<p>Dividera 2,28 med 3 och \\(10^{11}\\) med \\(10^{8}\\) för sig. Hur många hela minuter ryms sedan i tiden?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -155111,7 +155577,8 @@ window.BANKMA1 = [
   "svarEtiketter": [
     "Minuter",
     "Sekunder"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1153",
@@ -155125,7 +155592,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Avståndet från jorden till månen är \\(3{,}84\\cdot10^8\\text{ m}\\). En radiosignal färdas med farten \\(3{,}0\\cdot10^8\\text{ m/s}\\). Hur lång tid tar det för signalen att nå månen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tiden är sträckan dividerad med hastigheten:</p>\\[t=\\frac{3{,}84\\cdot10^8}{3{,}0\\cdot10^8}=\\frac{3{,}84}{3{,}0}=1{,}28\\text{ s}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 1,28 s</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid är sträcka delat med fart: \\(t=\\frac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{3{,}84\\cdot10^8}{3{,}0\\cdot10^8}\\]</div></li><li><p class=\"facit-rubrik\">Tiopotenserna är lika och tar ut varandra</p><div class=\"facit-matte\">\\[t=\\frac{3{,}84}{3{,}0}\\,\\mathrm{s}=1{,}28\\,\\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,28 s</p></div>",
   "familj": "Tiopotenser och grundpotensform",
   "formaga": [
     "procedur"
@@ -155146,7 +155613,8 @@ window.BANKMA1 = [
     "uppgift": 29,
     "variant": 2
   },
-  "svarEnhet": "s"
+  "svarEnhet": "s",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1154",
@@ -188970,7 +189438,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "4/0/0",
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Skriv \\(5000\\) i grundpotensform.</div><div>b) Skriv \\(340\\ 000\\) i grundpotensform.</div><div>c) Skriv \\(0{,}007\\) i grundpotensform.</div><div>d) Skriv \\(0{,}000062\\) i grundpotensform.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[5000=5\\cdot 10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot 10^{3}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[340\\ 000=3{,}4\\cdot 10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}4\\cdot 10^{5}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[0{,}007=7\\cdot 10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cdot 10^{-3}\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[0{,}000062=6{,}2\\cdot 10^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot 10^{-5}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt vänster: 5000 = 5 · 1000</p><div class=\"facit-matte\">\\[5000=5\\cdot 10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot 10^{3}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg åt vänster: 340 000 = 3,4 · 100 000</p><div class=\"facit-matte\">\\[340\\ 000=3{,}4\\cdot 10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}4\\cdot 10^{5}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger: 0,007 = 7 · 0,001</p><div class=\"facit-matte\">\\[0{,}007=7\\cdot 10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cdot 10^{-3}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg åt höger: 0,000062 = 6,2 · 0,00001</p><div class=\"facit-matte\">\\[0{,}000062=6{,}2\\cdot 10^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot 10^{-5}\\)</p></div></div></div></div>",
     "familj": "Skriva tal i grundpotensform",
     "geogebra": false,
     "miniräknare": false,
@@ -188999,8 +189467,8 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv \\(5000\\) i grundpotensform.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[5000=5\\cdot 10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot 10^{3}\\)</p></div>",
-        "ledtrad": "<p>Talet framför tiopotensen ska vara minst 1 och mindre än 10.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt vänster: 5000 = 5 · 1000</p><div class=\"facit-matte\">\\[5000=5\\cdot 10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot 10^{3}\\)</p></div>",
+        "ledtrad": "<p>Hur många nollor har 5000? Vilken tiopotens är tusen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189008,8 +189476,8 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Skriv \\(340\\ 000\\) i grundpotensform.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[340\\ 000=3{,}4\\cdot 10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}4\\cdot 10^{5}\\)</p></div>",
-        "ledtrad": "<p>Talet framför tiopotensen ska vara minst 1 och mindre än 10.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg åt vänster: 340 000 = 3,4 · 100 000</p><div class=\"facit-matte\">\\[340\\ 000=3{,}4\\cdot 10^{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}4\\cdot 10^{5}\\)</p></div>",
+        "ledtrad": "<p>Var ska decimaltecknet stå för att talet framför tiopotensen ska bli 3,4?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -189017,8 +189485,8 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Skriv \\(0{,}007\\) i grundpotensform.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[0{,}007=7\\cdot 10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cdot 10^{-3}\\)</p></div>",
-        "ledtrad": "<p>Talet framför tiopotensen ska vara minst 1 och mindre än 10.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger: 0,007 = 7 · 0,001</p><div class=\"facit-matte\">\\[0{,}007=7\\cdot 10^{-3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cdot 10^{-3}\\)</p></div>",
+        "ledtrad": "<p>0,007 är sju tusendelar. Vilken tiopotens är en tusendel?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -189026,16 +189494,17 @@ window.BANKMA1 = [
       {
         "etikett": "d",
         "t": "<p>Skriv \\(0{,}000062\\) i grundpotensform.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[0{,}000062=6{,}2\\cdot 10^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot 10^{-5}\\)</p></div>",
-        "ledtrad": "<p>Talet framför tiopotensen ska vara minst 1 och mindre än 10.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 5 steg åt höger: 0,000062 = 6,2 · 0,00001</p><div class=\"facit-matte\">\\[0{,}000062=6{,}2\\cdot 10^{-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}2\\cdot 10^{-5}\\)</p></div>",
+        "ledtrad": "<p>Hur många steg åt höger måste decimaltecknet flyttas för att du ska få 6,2?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Talet framför tiopotensen ska vara minst 1 och mindre än 10.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många nollor har 5000? Vilken tiopotens är tusen?</p><p><strong>b)</strong> Var ska decimaltecknet stå för att talet framför tiopotensen ska bli 3,4?</p><p><strong>c)</strong> 0,007 är sju tusendelar. Vilken tiopotens är en tusendel?</p><p><strong>d)</strong> Hur många steg åt höger måste decimaltecknet flyttas för att du ska få 6,2?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1387",
@@ -189049,7 +189518,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(72\\ 000\\) i grundpotensform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 4 steg så att det står en siffra före det</p><div class=\"facit-matte\">\\[72\\ 000=7{,}2\\cdot 10^{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}2\\cdot 10^{4}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta decimaltecknet 4 steg åt vänster: 72 000 = 7,2 · 10 000</p><div class=\"facit-matte\">\\[72\\ 000=7{,}2\\cdot 10^{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}2\\cdot 10^{4}\\)</p></div>",
     "familj": "Skriva tal i grundpotensform",
     "geogebra": false,
     "miniräknare": false,
@@ -189062,9 +189531,10 @@ window.BANKMA1 = [
     "rättSvar": 72000.0,
     "tolerans": 1e-09,
     "svarFormat": "grundpotensform",
-    "ledtrad": "<p>Talet framför tiopotensen ska vara minst 1 och mindre än 10.</p>",
+    "ledtrad": "<p>72 000 är 72 tusen. Var ska decimaltecknet stå för att talet framför tiopotensen ska bli 7,2?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1623",

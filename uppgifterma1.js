@@ -24905,7 +24905,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>3 kg äpplen kostar 72 kr. Priset är proportionellt mot massan. Vad kostar 1 kg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{72}{3}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela priset med antalet kilogram</p><div class=\"facit-matte\">\\[\\frac{72}{3}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": false,
@@ -24921,7 +24921,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-      "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.771",
@@ -24934,7 +24935,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin fyller 8 flaskor på 2 minuter med konstant takt. Hur många flaskor fyller den på 5 minuter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På en minut fylls \\(8/2=4\\) flaskor.</p></li><li><p>På 5 minuter fylls \\(4\\cdot5=20\\) flaskor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 flaskor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flaskor per minut</p><div class=\"facit-matte\">\\[8\\div2=4\\]</div></li><li><p class=\"facit-rubrik\">Fem minuter</p><div class=\"facit-matte\">\\[5\\cdot4=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 flaskor.</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -24949,7 +24950,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.772",
@@ -24994,7 +24996,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vara kostar 37,50 kr för 1,5 kg. Priset är direkt proportionellt mot massan. Vad kostar 4,2 kg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Priset per kilogram är</p></li><li><p>\\(37{,}50/1{,}5=25\\) kr/kg.</p></li><li><p>För 4,2 kg blir priset \\(25\\cdot4{,}2=105\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för 1 kg</p><div class=\"facit-matte\">\\[\\frac{37{,}50}{1{,}5}=25\\,\\text{kr/kg}\\]</div></li><li><p class=\"facit-rubrik\">Priset för 4,2 kg</p><div class=\"facit-matte\">\\[25\\cdot4{,}2=105\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 kr</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -25013,7 +25015,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Proportionalitetskonstant"
     ],
-      "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.774",
@@ -25027,7 +25030,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Tabellen visar ett samband.</p><table><tr><th>x</th><td>2</td><td>5</td><td>8</td></tr><tr><th>y</th><td>7</td><td>17,5</td><td>28</td></tr></table><p>Kan tabellens värden beskrivas med ett proportionellt samband \\(y=kx\\)? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontrollera kvoten \\(y/x\\):</p><div class=\"facit-matte\">\\[7/2=3{,}5,\\]</div></li><li><p>\\(17{,}5/5=3{,}5\\) och \\(28/8=3{,}5\\).</p></li><li><p>Kvoten är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ja.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna kvoten \\(\\frac yx\\) i varje kolumn</p><div class=\"facit-matte\">\\[\\frac72=3{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{17{,}5}{5}=3{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{28}{8}=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kvoten är densamma, så \\(y=3{,}5x\\)</p><p>Alla tre värdeparen ligger på samma linje genom origo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, kvoten \\(\\frac yx\\) är 3,5 i alla kolumner, så \\(y=3{,}5x\\).</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -25046,7 +25049,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.775",
@@ -25058,8 +25062,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1:25 000. En vandringsled är 7,6 cm på kartan. Hur många kilometer lång är leden i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 cm på kartan motsvarar 25 000 cm i verkligheten.</p></li><li><p>\\(7{,}6\\cdot25\\,000=190\\,000\\) cm.</p></li><li><div class=\"facit-matte\">\\[190\\,000\\text{ cm}=1\\,900\\text{ m}=1{,}9\\text{ km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9 km.</p></div>",
+    "t": "<p>En karta har skalan 1:25 000. En vandringsled är 7,6 cm på kartan. Hur många kilometer lång är leden i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 cm på kartan är 25 000 cm i verkligheten</p><div class=\"facit-matte\">\\[7{,}6\\cdot25\\,000=190\\,000\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet till kilometer</p><div class=\"facit-matte\">\\[190\\,000\\,\\text{cm}=1\\,900\\,\\text{m}=1{,}9\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9 km</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -25075,7 +25079,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-      "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.776",
@@ -25756,7 +25761,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>5 likadana anteckningsböcker kostar 90 kr. Priset är proportionellt mot antalet. Vad kostar en anteckningsbok?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{90}{5}=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela priset lika på fem böcker</p><div class=\"facit-matte\">\\[\\frac{90}{5}=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": false,
@@ -25772,7 +25777,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "svarFormat": "numeriskt",
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.797",
@@ -25814,7 +25820,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>4 m av en kabel väger 1,2 kg. Massan är proportionell mot längden. Hur mycket väger 10 m av samma kabel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Massan per meter är \\(1{,}2/4=0{,}3\\) kg.</p></li><li><p>För 10 m blir massan \\(0{,}3\\cdot10=3{,}0\\) kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan för en meter</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{4}=0{,}3\\,\\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Massan för 10 meter</p><div class=\"facit-matte\">\\[10\\cdot0{,}3=3{,}0\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 kg</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -25830,7 +25836,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 2,
     "svarFormat": "numeriskt",
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.799",
@@ -25843,7 +25850,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sambandet \\(y=kx\\) är proportionellt. När \\(x=7\\) är \\(y=28\\). Bestäm proportionalitetskonstanten \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För ett proportionellt samband gäller</p><div class=\"facit-matte\">\\[k=\\frac{y}{x}.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[k=28/7=4.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I ett proportionellt samband är \\(k=\\frac yx\\)</p><div class=\"facit-matte\">\\[k=\\frac{28}{7}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": false,
@@ -25862,7 +25869,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitetskonstant"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.800",
@@ -25875,7 +25883,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett proportionellt samband går genom punkten \\((5,12{,}5)\\). Vilken formel beskriver sambandet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid proportionalitet gäller</p><div class=\"facit-matte\">\\[y=kx.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[k=12{,}5/5=2{,}5.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Alltså är formeln</p><div class=\"facit-matte\">\\[y=2{,}5x.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2{,}5x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitet: \\(y=kx\\), där \\(k=\\frac yx\\)</p><div class=\"facit-matte\">\\[k=\\frac{12{,}5}{5}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Formeln</p><div class=\"facit-matte\">\\[y=2{,}5x\\]</div><p>Kontroll: \\(2{,}5\\cdot5=12{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2{,}5x\\)</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": false,
@@ -25894,7 +25902,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skriva proportionalitetsuttryck"
     ],
-    "alternativ": [{"txt": "\\(y=12{,}5x\\)", "ratt": false, "kommentar": "Pröva x = 5: 12,5 · 5 = 62,5, inte 12,5."}, {"txt": "\\(y=5x+2{,}5\\)", "ratt": false, "kommentar": "Ett proportionellt samband har inget konstant tillägg. Grafen går genom origo."}, {"txt": "\\(y=2{,}5x\\)", "ratt": true}, {"txt": "\\(y=x+7{,}5\\)", "ratt": false, "kommentar": "Ett proportionellt samband har inget konstant tillägg. Grafen går genom origo."}]
+    "alternativ": [
+      {
+        "txt": "\\(y=12{,}5x\\)",
+        "ratt": false,
+        "kommentar": "Pröva x = 5: 12,5 · 5 = 62,5, inte 12,5."
+      },
+      {
+        "txt": "\\(y=5x+2{,}5\\)",
+        "ratt": false,
+        "kommentar": "Ett proportionellt samband har inget konstant tillägg. Grafen går genom origo."
+      },
+      {
+        "txt": "\\(y=2{,}5x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=x+7{,}5\\)",
+        "ratt": false,
+        "kommentar": "Ett proportionellt samband har inget konstant tillägg. Grafen går genom origo."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.801",
@@ -25907,7 +25936,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken tabell visar ett proportionellt samband?</p><p><strong>A</strong></p><table><tr><th>x</th><td>2</td><td>4</td><td>6</td></tr><tr><th>y</th><td>5</td><td>10</td><td>15</td></tr></table><p><strong>B</strong></p><table><tr><th>x</th><td>2</td><td>4</td><td>6</td></tr><tr><th>y</th><td>7</td><td>13</td><td>19</td></tr></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I tabell A är kvoten \\(y/x\\) hela tiden \\(2{,}5\\): \\(5/2=10/4=15/6\\).</p></li><li><p>I tabell B varierar kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tabell A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabell A: kvoten \\(\\frac yx\\) är alltid 2,5</p><div class=\"facit-matte\">\\[\\frac52=\\frac{10}{4}=\\frac{15}{6}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tabell B: kvoten ändras</p><div class=\"facit-matte\">\\[\\frac72=3{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{13}{4}=3{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tabell A</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -25925,7 +25954,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
     ],
-    "alternativ": [{"txt": "Tabell A", "ratt": true}, {"txt": "Tabell B", "ratt": false, "kommentar": "I tabell B är kvoten y/x inte konstant: 7/2 = 3,5 men 13/4 = 3,25."}]
+    "alternativ": [
+      {
+        "txt": "Tabell A",
+        "ratt": true
+      },
+      {
+        "txt": "Tabell B",
+        "ratt": false,
+        "kommentar": "I tabell B är kvoten y/x inte konstant: 7/2 = 3,5 men 13/4 = 3,25."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.802",
@@ -25938,7 +25978,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett recept för 6 portioner kräver 450 g ris. Mängden ris är proportionell mot antalet portioner. Hur mycket ris behövs till 14 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per portion behövs \\(450/6=75\\) g.</p></li><li><p>Till 14 portioner behövs \\(14\\cdot75=1050\\) g.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1050 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ris per portion</p><div class=\"facit-matte\">\\[450\\div6=75\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Ris till 14 portioner</p><div class=\"facit-matte\">\\[14\\cdot75=1\\,050\\,\\text{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 050 g</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -25957,7 +25997,8 @@ window.BANKMA1 = [
     "svarEnhet": "g",
     "familjTidigare": [
       "Proportionalitet i vardagliga modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.803",
@@ -25970,7 +26011,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen visar ett proportionellt samband. Punkten \\((4,12)\\) ligger på linjen. Bestäm \\(y\\) när \\(x=7\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 285\" width=\"430\" height=\"285\" role=\"img\" aria-label=\"Koordinatsystem med en rät linje genom origo och punkten 4,12\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"283\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g stroke=\"#E5E9EF\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"250\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"250\"/><line x1=\"135\" y1=\"30\" x2=\"135\" y2=\"250\"/><line x1=\"175\" y1=\"30\" x2=\"175\" y2=\"250\"/><line x1=\"215\" y1=\"30\" x2=\"215\" y2=\"250\"/><line x1=\"255\" y1=\"30\" x2=\"255\" y2=\"250\"/><line x1=\"295\" y1=\"30\" x2=\"295\" y2=\"250\"/><line x1=\"335\" y1=\"30\" x2=\"335\" y2=\"250\"/><line x1=\"375\" y1=\"30\" x2=\"375\" y2=\"250\"/><line x1=\"55\" y1=\"250.0\" x2=\"375\" y2=\"250.0\"/><line x1=\"55\" y1=\"213.3\" x2=\"375\" y2=\"213.3\"/><line x1=\"55\" y1=\"176.7\" x2=\"375\" y2=\"176.7\"/><line x1=\"55\" y1=\"140.0\" x2=\"375\" y2=\"140.0\"/><line x1=\"55\" y1=\"103.3\" x2=\"375\" y2=\"103.3\"/><line x1=\"55\" y1=\"66.7\" x2=\"375\" y2=\"66.7\"/><line x1=\"55\" y1=\"30.0\" x2=\"375\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"2\"><line x1=\"55\" y1=\"250\" x2=\"390\" y2=\"250\"/><line x1=\"55\" y1=\"260\" x2=\"55\" y2=\"20\"/></g><polygon points=\"390,250 380,245 380,255\" fill=\"#2B2527\"/><polygon points=\"55,20 50,30 60,30\" fill=\"#2B2527\"/><text x=\"55\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">0</text><text x=\"135\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">2</text><text x=\"215\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">4</text><text x=\"295\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">6</text><text x=\"375\" y=\"270\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">8</text><text x=\"45\" y=\"254.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">0</text><text x=\"45\" y=\"199.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">6</text><text x=\"45\" y=\"144.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">12</text><text x=\"45\" y=\"89.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">18</text><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\">24</text><line x1=\"55\" y1=\"250\" x2=\"375\" y2=\"30\" stroke=\"#315F91\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"140\" r=\"5\" fill=\"#B54B42\"/><text x=\"226\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">(4, 12)</text><text x=\"397\" y=\"254\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">x</text><text x=\"61\" y=\"18\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">y</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Proportionalitetskonstanten är</p><div class=\"facit-matte\">\\[k=12/4=3.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Sambandet är alltså</p><div class=\"facit-matte\">\\[y=3x.\\]</div></div></li><li><p>När \\(x=7\\) blir \\(y=3\\cdot7=21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitetskonstanten ur punkten \\((4,12)\\)</p><div class=\"facit-matte\">\\[k=\\frac{12}{4}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\) i \\(y=3x\\)</p><div class=\"facit-matte\">\\[y=3\\cdot7=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=21\\)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -25989,7 +26030,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet från graf"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.804",
@@ -26002,7 +26044,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Butik A tar 72 kr för 3 kg potatis. Butik B tar 115 kr för 5 kg. I båda butikerna är priset proportionellt mot massan. Vilken butik har lägst pris per kg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Butik A: \\(72/3=24\\) kr/kg.</p></li><li><p>Butik B: \\(115/5=23\\) kr/kg.</p></li><li><p>23 kr/kg är lägre än 24 kr/kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butik B.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilopris i butik A</p><div class=\"facit-matte\">\\[72\\div3=24\\,\\text{kr/kg}\\]</div></li><li><p class=\"facit-rubrik\">Kilopris i butik B</p><div class=\"facit-matte\">\\[115\\div5=23\\,\\text{kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butik B</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -26020,7 +26062,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra proportionalitetskonstanter"
     ],
-    "alternativ": [{"txt": "Butik A", "ratt": false, "kommentar": "A kostar 72/3 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."}, {"txt": "Butik B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Butik A",
+        "ratt": false,
+        "kommentar": "A kostar 72/3 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."
+      },
+      {
+        "txt": "Butik B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.805",
@@ -26033,7 +26086,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett foto är 18 cm brett och 12 cm högt. Det förstoras proportionellt så att bredden blir 31,5 cm. Hur högt blir det förstorade fotot?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjd och bredd har konstant förhållande.</p></li><li><div class=\"facit-berakning\"><p>Skalningsfaktorn är</p><div class=\"facit-matte\">\\[31{,}5/18=1{,}75.\\]</div></div></li><li><p>Höjden blir \\(12\\cdot1{,}75=21\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalfaktorn för bredden</p><div class=\"facit-matte\">\\[\\frac{31{,}5}{18}=1{,}75\\]</div></li><li><p class=\"facit-rubrik\">Samma skalfaktor gäller höjden</p><div class=\"facit-matte\">\\[12\\cdot1{,}75=21\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 cm</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -26049,7 +26102,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 3,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.01",
@@ -143718,7 +143772,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tabellen visar ett proportionellt samband.</p><table style=\"border-collapse:collapse;margin:.7rem 0\"><tr><th style=\"padding:.35rem .7rem;border:1px solid #bbb\">x</th><td style=\"padding:.35rem .7rem;border:1px solid #bbb\">3</td><td style=\"padding:.35rem .7rem;border:1px solid #bbb\">7</td></tr><tr><th style=\"padding:.35rem .7rem;border:1px solid #bbb\">y</th><td style=\"padding:.35rem .7rem;border:1px solid #bbb\">13,5</td><td style=\"padding:.35rem .7rem;border:1px solid #bbb\">?</td></tr></table><p>Bestäm det saknade y-värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Proportionalitetskonstanten är</p><div class=\"facit-matte\">\\[k=13{,}5/3=4{,}5\\].</div></div></li><li><p>När \\(x=7\\) blir \\(y=4{,}5\\cdot7=31{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31,5.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitetskonstanten ur kolumnen \\(x=3\\)</p><div class=\"facit-matte\">\\[k=\\frac{13{,}5}{3}=4{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\) i \\(y=4{,}5x\\)</p><div class=\"facit-matte\">\\[y=4{,}5\\cdot7=31{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31,5</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -143736,7 +143790,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Bestämma saknat värde i proportionell tabell"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.831",
@@ -143749,7 +143804,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken tabell visar ett proportionellt samband?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ”(x,y) = (2,7), (4,14), (7,24,5)” är kvoten \\(y/x=3{,}5\\) för alla tre punkter.</p></li><li><p>I ”(x,y) = (2,7), (4,13), (7,22)” ändras kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (x,y) = (2,7), (4,14), (7,24,5).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första tabellen: kvoten \\(\\frac yx\\) är alltid 3,5</p><div class=\"facit-matte\">\\[\\frac72=\\frac{14}{4}=\\frac{24{,}5}{7}=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Andra tabellen: kvoten ändras</p><div class=\"facit-matte\">\\[\\frac72=3{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{13}{4}=3{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (x,y) = (2,7), (4,14), (7,24,5)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143770,7 +143825,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
     ],
-    "alternativ": [{"txt": "(x,y) = (2,7), (4,14), (7,24,5)", "ratt": true}, {"txt": "(x,y) = (2,7), (4,13), (7,22)", "ratt": false, "kommentar": "Kvoten y/x är inte konstant: 7/2 = 3,5 men 13/4 = 3,25."}]
+    "alternativ": [
+      {
+        "txt": "(x,y) = (2,7), (4,14), (7,24,5)",
+        "ratt": true
+      },
+      {
+        "txt": "(x,y) = (2,7), (4,13), (7,22)",
+        "ratt": false,
+        "kommentar": "Kvoten y/x är inte konstant: 7/2 = 3,5 men 13/4 = 3,25."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.832",
@@ -143782,8 +143848,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1:40 000. En sträcka är 7,5 cm på kartan. Hur många kilometer är sträckan i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7,5 cm på kartan motsvarar \\(7{,}5\\cdot40\\,000=300\\,000\\) cm.</p></li><li><p>\\(300\\,000\\) cm = 3 000 m = 3,0 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 km.</p></div>",
+    "t": "<p>En karta har skalan 1:40 000. En sträcka är 7,5 cm på kartan. Hur många kilometer är sträckan i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 cm på kartan är 40 000 cm i verkligheten</p><div class=\"facit-matte\">\\[7{,}5\\cdot40\\,000=300\\,000\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet till kilometer</p><div class=\"facit-matte\">\\[300\\,000\\,\\text{cm}=3\\,000\\,\\text{m}=3{,}0\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 km</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -143801,7 +143867,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.833",
@@ -143814,7 +143881,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Grafen visar ett proportionellt samband. Punkten \\((5,20)\\) ligger på linjen. Bestäm \\(y\\) när \\(x=8\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 285\" width=\"430\" height=\"285\" role=\"img\" aria-label=\"Koordinatsystem med en rät linje genom origo och punkten 5,20\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"283\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><g stroke=\"#E5E9EF\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"250\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"250\"/><line x1=\"135\" y1=\"30\" x2=\"135\" y2=\"250\"/><line x1=\"175\" y1=\"30\" x2=\"175\" y2=\"250\"/><line x1=\"215\" y1=\"30\" x2=\"215\" y2=\"250\"/><line x1=\"255\" y1=\"30\" x2=\"255\" y2=\"250\"/><line x1=\"295\" y1=\"30\" x2=\"295\" y2=\"250\"/><line x1=\"335\" y1=\"30\" x2=\"335\" y2=\"250\"/><line x1=\"375\" y1=\"30\" x2=\"375\" y2=\"250\"/><line x1=\"55\" y1=\"250\" x2=\"375\" y2=\"250\"/><line x1=\"55\" y1=\"206\" x2=\"375\" y2=\"206\"/><line x1=\"55\" y1=\"162\" x2=\"375\" y2=\"162\"/><line x1=\"55\" y1=\"118\" x2=\"375\" y2=\"118\"/><line x1=\"55\" y1=\"74\" x2=\"375\" y2=\"74\"/><line x1=\"55\" y1=\"30\" x2=\"375\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"2\"><line x1=\"55\" y1=\"250\" x2=\"390\" y2=\"250\"/><line x1=\"55\" y1=\"260\" x2=\"55\" y2=\"20\"/></g><polygon points=\"390,250 380,245 380,255\" fill=\"#2B2527\"/><polygon points=\"55,20 50,30 60,30\" fill=\"#2B2527\"/><g font-family=\"Arial,sans-serif\" font-size=\"14.11\" fill=\"#2B2527\"><text x=\"55\" y=\"270\" text-anchor=\"middle\">0</text><text x=\"135\" y=\"270\" text-anchor=\"middle\">2</text><text x=\"215\" y=\"270\" text-anchor=\"middle\">4</text><text x=\"295\" y=\"270\" text-anchor=\"middle\">6</text><text x=\"375\" y=\"270\" text-anchor=\"middle\">8</text><text x=\"45\" y=\"254\" text-anchor=\"end\">0</text><text x=\"45\" y=\"210\" text-anchor=\"end\">8</text><text x=\"45\" y=\"166\" text-anchor=\"end\">16</text><text x=\"45\" y=\"122\" text-anchor=\"end\">24</text><text x=\"45\" y=\"78\" text-anchor=\"end\">32</text><text x=\"45\" y=\"34\" text-anchor=\"end\">40</text></g><line x1=\"55\" y1=\"250\" x2=\"375\" y2=\"74\" stroke=\"#315F91\" stroke-width=\"3\"/><circle cx=\"255\" cy=\"140\" r=\"5\" fill=\"#B54B42\"/><text x=\"266\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\" stroke=\"#fff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" paint-order=\"stroke\">(5, 20)</text><text x=\"397\" y=\"254\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">x</text><text x=\"61\" y=\"18\" font-family=\"Arial,sans-serif\" font-size=\"15.29\" fill=\"#2B2527\">y</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Punkten ger proportionalitetskonstanten</p><div class=\"facit-matte\">\\[k=20/5=4\\].</div></div></li><li><div class=\"facit-berakning\"><p>Sambandet är alltså</p><div class=\"facit-matte\">\\[y=4x\\].</div></div></li><li><p>När \\(x=8\\) blir \\(y=32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitetskonstanten ur punkten \\((5,20)\\)</p><div class=\"facit-matte\">\\[k=\\frac{20}{5}=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=8\\) i \\(y=4x\\)</p><div class=\"facit-matte\">\\[y=4\\cdot8=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=32\\)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143833,7 +143900,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet från graf"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.834",
@@ -143847,7 +143915,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En taxiresa kostar 35 kr i startavgift och därefter 15 kr per kilometer. Är priset proportionellt mot sträckan? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid direkt proportionalitet ska priset vara 0 när sträckan är 0.</p></li><li><p>Här kostar resan 35 kr redan vid 0 km.</p></li><li><p>Modellen är \\(y=15x+35\\), inte \\(y=kx\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad kostar 0 km?</p><p>Resan kostar 35 kr redan innan bilen har kört. Ett proportionellt samband ger 0 kr vid 0 km.</p></li><li><p class=\"facit-rubrik\">Modellen har ett fast tillägg</p><div class=\"facit-matte\">\\[y=15x+35\\]</div><p>Det är inte av formen \\(y=kx\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Startavgiften gör att resan kostar 35 kr vid 0 km, så grafen går inte genom origo.</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143870,7 +143938,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skilja proportionella från linjära samband"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.835",
@@ -143883,7 +143952,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Butik A tar 84 kr för 3,5 kg potatis. Butik B tar 115 kr för 5 kg. I båda butikerna är priset proportionellt mot massan. Vilken butik har lägst pris per kilogram?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{84}{3{,}5}=24\\ \\text{kr/kg},\\qquad\\text{B: }\\frac{115}{5}=23\\ \\text{kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butik B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilopriset i varje butik</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{84}{3{,}5}=24\\ \\text{kr/kg}\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{115}{5}=23\\ \\text{kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butik B</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -143904,7 +143973,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra proportionalitetskonstanter"
     ],
-    "alternativ": [{"txt": "Butik A", "ratt": false, "kommentar": "A kostar 84/3,5 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."}, {"txt": "Butik B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Butik A",
+        "ratt": false,
+        "kommentar": "A kostar 84/3,5 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."
+      },
+      {
+        "txt": "Butik B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.836",
@@ -143917,7 +143997,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En skrivare skriver ut 18 sidor på 45 sekunder. Hur många sekunder tar det att skriva ut 70 sidor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tid per sida är \\(45/18=2{,}5\\) s.</p></li><li><p>För 70 sidor blir tiden \\(70\\cdot2{,}5=175\\) s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 175 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid per sida</p><div class=\"facit-matte\">\\[45\\div18=2{,}5\\,\\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Tid för 70 sidor</p><div class=\"facit-matte\">\\[70\\cdot2{,}5=175\\,\\text{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 175 s</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -143935,7 +144015,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet med tid och antal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.837",
@@ -143948,7 +144029,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett recept för 8 portioner innehåller 600 g ris. Hur många kilogram ris behövs till 22 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per portion behövs \\(600/8=75\\) g.</p></li><li><p>Till 22 portioner behövs \\(22\\cdot75=1650\\) g = 1,65 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,65 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ris per portion</p><div class=\"facit-matte\">\\[600\\div8=75\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Ris till 22 portioner, i kilogram</p><div class=\"facit-matte\">\\[22\\cdot75=1\\,650\\,\\text{g}=1{,}65\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,65 kg</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -143967,7 +144048,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Proportionalitet och enhetsbyte"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.838",
@@ -144011,7 +144093,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En rektangel på en ritning är 7,2 cm lång och 4,8 cm bred. Skalan är 1:250. Hur stor är rektangelns verkliga area i kvadratmeter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De verkliga längderna är \\(7{,}2\\cdot250=1800\\) cm = 18 m och \\(4{,}8\\cdot250=1200\\) cm = 12 m.</p></li><li><div class=\"facit-berakning\"><p>Arean är</p><div class=\"facit-matte\">\\[18\\cdot12=216\\ \\mathrm{m^2}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 216 m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalan gäller längder: multiplicera varje sida med 250</p><div class=\"facit-matte\">\\[7{,}2\\cdot250=1\\,800\\,\\text{cm}=18\\,\\text{m}\\]</div><div class=\"facit-matte\">\\[4{,}8\\cdot250=1\\,200\\,\\text{cm}=12\\,\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Den verkliga arean</p><div class=\"facit-matte\">\\[18\\cdot12=216\\,\\text{m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 216 m²</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -144030,7 +144112,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Skala och area"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.840",
@@ -144043,7 +144126,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vilken av situationerna beskriver ett direkt proportionellt samband?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>”En parkering kostar 20 kr i startavgift och 8 kr per timme” har en startavgift och går därför inte genom origo.</p></li><li><p>”Temperaturen i Fahrenheit som funktion av temperaturen i Celsius” har sambandet \\(F=1{,}8C+32\\) och går inte heller genom origo.</p></li><li><p>Vid konstant fart gäller däremot \\(s=vt\\), vilket är av formen \\(y=kx\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid konstant fart är färdsträckan proportionell mot tiden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parkeringen har en startavgift</p><p>Den kostar 20 kr vid 0 timmar och går inte genom origo.</p></li><li><p class=\"facit-rubrik\">Fahrenheit: \\(F=1{,}8C+32\\)</p><p>0 °C är 32 °F, så inte heller den grafen går genom origo.</p></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\)</p><p>Sträckan är farten gånger tiden, av formen \\(y=kx\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid konstant fart är färdsträckan proportionell mot tiden.</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -144064,7 +144147,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Identifiera proportionalitet i olika modeller"
     ],
-    "alternativ": [{"txt": "En parkering kostar 20 kr i startavgift och 8 kr per timme.", "ratt": false, "kommentar": "Startavgiften gör att det kostar 20 kr redan vid 0 timmar. Då är det inte proportionellt."}, {"txt": "Vid konstant fart är färdsträckan proportionell mot tiden.", "ratt": true}, {"txt": "Temperaturen i Fahrenheit som funktion av temperaturen i Celsius.", "ratt": false, "kommentar": "0 °C är 32 °F, så sambandet går inte genom origo."}]
+    "alternativ": [
+      {
+        "txt": "En parkering kostar 20 kr i startavgift och 8 kr per timme.",
+        "ratt": false,
+        "kommentar": "Startavgiften gör att det kostar 20 kr redan vid 0 timmar. Då är det inte proportionellt."
+      },
+      {
+        "txt": "Vid konstant fart är färdsträckan proportionell mot tiden.",
+        "ratt": true
+      },
+      {
+        "txt": "Temperaturen i Fahrenheit som funktion av temperaturen i Celsius.",
+        "ratt": false,
+        "kommentar": "0 °C är 32 °F, så sambandet går inte genom origo."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.841",
@@ -144077,7 +144176,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En maskin tillverkar 240 detaljer på 6 minuter. 8 % av detaljerna blir felaktiga och kasseras. Hur många godkända detaljer tillverkar maskinen på 17,5 minuter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Maskinen tillverkar \\(240/6=40\\) detaljer per minut.</p></li><li><p>På 17,5 minuter tillverkas \\(40\\cdot17{,}5=700\\) detaljer.</p></li><li><div class=\"facit-berakning\"><p>92 % blir godkända:</p><div class=\"facit-matte\">\\[0{,}92\\cdot700=644\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 644 godkända detaljer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Detaljer per minut</p><div class=\"facit-matte\">\\[240\\div6=40\\]</div></li><li><p class=\"facit-rubrik\">Detaljer på 17,5 minuter</p><div class=\"facit-matte\">\\[40\\cdot17{,}5=700\\]</div></li><li><p class=\"facit-rubrik\">92 % blir godkända</p><div class=\"facit-matte\">\\[0{,}92\\cdot700=644\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 644 godkända detaljer.</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -144096,7 +144195,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Proportionalitet och andel i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.842",
@@ -148977,7 +149077,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>3 pennor kostar 27 kr. Vad kostar 7 pennor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{27}{3}=9\\ \\text{kr per penna}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[7\\cdot9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för en penna</p><div class=\"facit-matte\">\\[\\frac{27}{3}=9\\ \\text{kr per penna}\\]</div></li><li><p class=\"facit-rubrik\">Sju pennor kostar sju gånger så mycket</p><div class=\"facit-matte\">\\[7\\cdot9=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -148993,7 +149093,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.982",
@@ -149005,8 +149106,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1 : 50 000. Två platser ligger 4 cm från varandra på kartan. Hur många kilometer är det mellan dem i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[4\\cdot50\\,000=200\\,000\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[200\\,000\\ \\mathrm{cm}=2\\,000\\ \\mathrm m=2\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 km</p></div>",
+    "t": "<p>En karta har skalan 1 : 50 000. Två platser ligger 4 cm från varandra på kartan. Hur många kilometer är det mellan dem i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[4\\cdot50\\,000=200\\,000\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">100 cm = 1 m och 1 000 m = 1 km</p><div class=\"facit-matte\">\\[200\\,000\\ \\mathrm{cm}=2\\,000\\ \\mathrm m=2\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 km</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149025,7 +149126,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.983",
@@ -149099,7 +149201,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Under ett åskväder ser Elin blixten och räknar till 7 sekunder innan hon hör åskan. Ljudet färdas 340 m på en sekund. Hur många kilometer bort slog blixten ner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[7\\cdot340=2\\,380\\ \\text{m}\\approx2{,}4\\ \\text{km}\\]</p></li><li><p>Ljuset från blixten når dig nästan direkt, så det är ljudets färd som tar tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,38 km (ungefär 2,4 km)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljudet färdas 340 m varje sekund</p><div class=\"facit-matte\">\\[7\\cdot340=2\\,380\\,\\text{m}\\]</div><p>Ljuset från blixten når Elin nästan direkt, så det är ljudets färd som tar tid.</p></li><li><p class=\"facit-rubrik\">Byt enhet till kilometer</p><div class=\"facit-matte\">\\[2\\,380\\,\\text{m}=2{,}38\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,38 km, ungefär 2,4 km</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -149115,7 +149217,8 @@ window.BANKMA1 = [
     "svarEnhet": "km",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.986",
@@ -149128,7 +149231,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket av sambanden är direkt proportionellt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Priset för bensin är antalet liter gånger literpriset.</p></li><li><p>Noll liter kostar 0 kr, och dubbelt så många liter kostar dubbelt så mycket.</p></li><li><p>Taxiresan har en startavgift, så noll kilometer kostar inte 0 kr.</p></li><li><p>En persons längd ökar inte i takt med åldern.</p></li><li><p>Temperaturen i °F är inte proportionell mot temperaturen i °C, eftersom 0 °C är 32 °F.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset och antalet liter bensin</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bensin: priset är literpriset gånger antalet liter</p><p>Noll liter kostar 0 kr, och dubbelt så många liter kostar dubbelt så mycket.</p></li><li><p class=\"facit-rubrik\">Taxin och temperaturen går inte genom origo</p><p>Taxiresan kostar startavgiften vid 0 km, och 0 °C är 32 °F.</p></li><li><p class=\"facit-rubrik\">Längd och ålder</p><p>Man växer inte lika mycket varje år och slutar till slut att växa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset och antalet liter bensin</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -149146,7 +149249,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
     ],
-    "alternativ": [{"txt": "priset och antalet liter bensin", "ratt": true}, {"txt": "priset och antalet kilometer för en taxiresa med startavgift", "ratt": false, "kommentar": "Startavgiften gör att resan kostar något redan vid 0 km."}, {"txt": "en persons längd och ålder", "ratt": false, "kommentar": "Man växer inte lika mycket varje år, och man slutar växa."}, {"txt": "temperaturen i °F och temperaturen i °C", "ratt": false, "kommentar": "0 °C är 32 °F, så sambandet går inte genom origo."}]
+    "alternativ": [
+      {
+        "txt": "priset och antalet liter bensin",
+        "ratt": true
+      },
+      {
+        "txt": "priset och antalet kilometer för en taxiresa med startavgift",
+        "ratt": false,
+        "kommentar": "Startavgiften gör att resan kostar något redan vid 0 km."
+      },
+      {
+        "txt": "en persons längd och ålder",
+        "ratt": false,
+        "kommentar": "Man växer inte lika mycket varje år, och man slutar växa."
+      },
+      {
+        "txt": "temperaturen i °F och temperaturen i °C",
+        "ratt": false,
+        "kommentar": "0 °C är 32 °F, så sambandet går inte genom origo."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.987",
@@ -149159,7 +149283,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tabellen visar ett proportionellt samband.</p><table class=\"data\"><tr><th>\\(x\\)</th><td>2</td><td>5</td><td>\\(a\\)</td></tr><tr><th>\\(y\\)</th><td>7</td><td>\\(b\\)</td><td>21</td></tr></table><p>Bestäm \\(a+b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Proportionalitetskonstanten är</p><div class=\"facit-matte\">\\[k=\\frac72=3{,}5\\].</div></div></li><li><p>\\[b=3{,}5\\cdot5=17{,}5\\]\\[a=\\frac{21}{3{,}5}=6\\]</p></li><li><p>\\[a+b=6+17{,}5=23{,}5\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,5</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionalitetskonstanten ur första kolumnen</p><div class=\"facit-matte\">\\[k=\\frac72=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(b\\) är y-värdet när \\(x=5\\)</p><div class=\"facit-matte\">\\[b=3{,}5\\cdot5=17{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(a\\) är x-värdet när \\(y=21\\)</p><div class=\"facit-matte\">\\[a=\\frac{21}{3{,}5}=6\\]</div></li><li><p class=\"facit-rubrik\">Summan</p><div class=\"facit-matte\">\\[a+b=6+17{,}5=23{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,5</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -149178,7 +149302,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitetskonstant"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.988",
@@ -149191,7 +149316,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bagare använder 2,5 kg mjöl till 40 bullar. Hur många bullar kan bagaren baka av 6 kg mjöl?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje kilogram mjöl räcker till \\(40\\div2{,}5=16\\) bullar.</p></li><li><p>\\[6\\cdot16=96\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 bullar</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bullar per kilogram mjöl</p><div class=\"facit-matte\">\\[40\\div2{,}5=16\\]</div></li><li><p class=\"facit-rubrik\">Bullar av 6 kg mjöl</p><div class=\"facit-matte\">\\[6\\cdot16=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 bullar.</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -149207,7 +149332,8 @@ window.BANKMA1 = [
     "svarEnhet": "bullar",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.989",
@@ -149220,7 +149346,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett modelltåg är byggt i skala 1 : 87. Det riktiga loket är 26,1 m långt. Hur många centimeter lång är modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{26{,}1}{87}=0{,}3\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[0{,}3\\ \\mathrm m=30\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{26{,}1}{87}=0{,}3\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">1 m = 100 cm</p><div class=\"facit-matte\">\\[0{,}3\\ \\mathrm m=30\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149239,7 +149365,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.990",
@@ -149253,7 +149380,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Priset på skinka är proportionellt mot vikten, och 350 g kostar 42 kr. Hur många gram skinka får man för 100 kr?</p>",
     "kgInstruktion": "Avrunda till hela gram.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Priset per gram är \\(\\frac{42}{350}=0{,}12\\) kr.</p></li><li><p>\\[\\frac{100}{0{,}12}\\approx833\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 833 g</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris per gram</p><div class=\"facit-matte\">\\[\\frac{42}{350}=0{,}12\\,\\text{kr/g}\\]</div></li><li><p class=\"facit-rubrik\">Gram för 100 kr</p><div class=\"facit-matte\">\\[\\frac{100}{0{,}12}\\approx833\\,\\text{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 833 g</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -149269,7 +149396,8 @@ window.BANKMA1 = [
     "svarEnhet": "g",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.991",
@@ -149283,7 +149411,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>Bil A drar 0,55 liter bensin per mil och bil B drar 6,8 liter per 100 km. Hur många liter mindre bensin drar den snålare bilen på en resa som är 250 km?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 mil är 10 km, så bil A drar 0,55 liter per 10 km, alltså 5,5 liter per 100 km.</p></li><li><p>Bil A är snålast.</p></li><li><p>Skillnaden är \\(6{,}8-5{,}5=1{,}3\\) liter per 100 km.</p></li><li><p>\\[2{,}5\\cdot1{,}3=3{,}25\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,25 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 mil = 10 km, så skriv bil A:s förbrukning per 100 km</p><div class=\"facit-matte\">\\[10\\cdot0{,}55=5{,}5\\,\\text{liter per 100 km}\\]</div><p>Bil A är snålast.</p></li><li><p class=\"facit-rubrik\">Skillnaden per 100 km</p><div class=\"facit-matte\">\\[6{,}8-5{,}5=1{,}3\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">250 km är 2,5 gånger 100 km</p><div class=\"facit-matte\">\\[2{,}5\\cdot1{,}3=3{,}25\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,25 liter</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149300,7 +149428,8 @@ window.BANKMA1 = [
     "svarEnhet": "liter",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.992",
@@ -149314,7 +149443,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En tom pool med raka väggar fylls med vatten från en pump. Efter 25 minuter är vattnet 18 cm djupt. Poolen ska fyllas till djupet 1,35 m. Hur många timmar tar det att fylla poolen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2\"><p>Med konstant flöde och lodräta väggar ökar djupet proportionellt mot tiden. Måldjupet är 1,35 m = 135 cm.</p>\\[t=25\\cdot\\frac{135}{18}=187{,}5\\text{ min}.\\]<p>Dela med 60 för att få timmar:</p>\\[t=187{,}5/60=3{,}125\\text{ h}\\approx3{,}1\\text{ h}.\\]<p><strong>Svar: 3,1 timmar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet ökar proportionellt mot tiden</p><p>Flödet är konstant och väggarna lodräta. Måldjupet är 1,35 m = 135 cm.</p></li><li><p class=\"facit-rubrik\">Hur många gånger djupare är 135 cm än 18 cm?</p><div class=\"facit-matte\">\\[\\frac{135}{18}=7{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tiden blir 7,5 gånger så lång</p><div class=\"facit-matte\">\\[7{,}5\\cdot25=187{,}5\\,\\text{min}\\]</div><div class=\"facit-matte\">\\[\\frac{187{,}5}{60}=3{,}125\\,\\text{h}\\approx3{,}1\\,\\text{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,1 timmar.</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149330,7 +149459,8 @@ window.BANKMA1 = [
     "svarEnhet": "h",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.993",
@@ -149343,7 +149473,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>\\(y\\) är proportionell mot \\(x\\). När \\(x\\) ökar med 3 ökar \\(y\\) med 7,5. Vad är \\(y\\) när \\(x=10\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett proportionellt samband \\(y=kx\\) ökar \\(y\\) med \\(k\\) för varje steg i \\(x\\):</p></li><li><p>\\[k=\\frac{7{,}5}{3}=2{,}5\\]</p></li><li><p>\\[y=2{,}5\\cdot10=25\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(y=kx\\) ökar \\(y\\) med \\(k\\) när \\(x\\) ökar med 1</p><div class=\"facit-matte\">\\[k=\\frac{7{,}5}{3}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[y=2{,}5\\cdot10=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -149362,7 +149492,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitetskonstant"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.994",
@@ -149375,7 +149506,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Storheten \\(a\\) är proportionell mot \\(b\\), och \\(a=12\\) när \\(b=8\\). Storheten \\(c\\) är också proportionell mot \\(b\\), och \\(c=5\\) när \\(b=4\\). Bestäm \\(a\\) när \\(c=20\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(c\\) till \\(b\\): \\(c=\\frac54b\\), så \\(c=20\\) ger \\(b=16\\).</p></li><li><p>Från \\(b\\) till \\(a\\): \\(a=\\frac{12}{8}b=1{,}5b\\), så \\(a=1{,}5\\cdot16=24\\).</p></li><li><p>Man kan också se att \\(a\\) är proportionell mot \\(c\\): \\(a=\\frac65c\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(c\\) till \\(b\\): \\(c=\\frac54b\\)</p><div class=\"facit-matte\">\\[20=\\frac54b\\]</div><div class=\"facit-matte\">\\[b=16\\]</div></li><li><p class=\"facit-rubrik\">Från \\(b\\) till \\(a\\): \\(a=\\frac{12}{8}b=1{,}5b\\)</p><div class=\"facit-matte\">\\[a=1{,}5\\cdot16=24\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(a\\) är proportionell mot \\(c\\)</p><div class=\"facit-matte\">\\[a=\\frac65c=\\frac65\\cdot20=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -149391,7 +149522,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.995",
@@ -150892,7 +151024,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett recept för 4 personer innehåller 300 g köttfärs. Hur mycket köttfärs behövs till 10 personer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{300}{4}=75\\ \\mathrm g\\ \\text{per person}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[10\\cdot75=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Köttfärs per person</p><div class=\"facit-matte\">\\[\\frac{300}{4}=75\\ \\mathrm g\\ \\text{per person}\\]</div></li><li><p class=\"facit-rubrik\">Tio personer behöver tio gånger så mycket</p><div class=\"facit-matte\">\\[10\\cdot75=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -150908,7 +151040,8 @@ window.BANKMA1 = [
     "svarEnhet": "g",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1036",
@@ -150921,7 +151054,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken tabell visar ett proportionellt samband mellan \\(x\\) och \\(y\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ”(1, 3), (2, 6), (5, 15)” är \\(\\frac yx=3\\) i alla kolumner, alltså \\(y=3x\\).</p></li><li><p>I ”(1, 4), (2, 7), (3, 10)” är kvoterna 4, 3,5 och 3,33, i ”(2, 5), (4, 9), (6, 13)” 2,5, 2,25 och 2,17, och i ”(1, 2), (3, 9), (4, 16)” 2, 3 och 4.</p></li><li><p>De är inte konstanta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (1, 3), (2, 6), (5, 15)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(\\frac yx\\) för talparen (1, 3), (2, 6), (5, 15)</p><div class=\"facit-matte\">\\[\\frac31=\\frac62=\\frac{15}5=3\\]</div><p>Kvoten är konstant, så \\(y=3x\\).</p></li><li><p class=\"facit-rubrik\">De andra tabellerna har kvoter som ändras</p><p>(1, 4), (2, 7), (3, 10) ger 4, 3,5 och 3,33. (2, 5), (4, 9), (6, 13) ger 2,5, 2,25 och 2,17. (1, 2), (3, 9), (4, 16) ger 2, 3 och 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (1, 3), (2, 6), (5, 15)</p></div>",
     "familj": "Proportionalitetskonstant och samband",
     "geogebra": false,
     "miniräknare": true,
@@ -150939,7 +151072,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Avgöra om ett samband är proportionellt"
     ],
-    "alternativ": [{"txt": "(1, 3), (2, 6), (5, 15)", "ratt": true}, {"txt": "(1, 4), (2, 7), (3, 10)", "ratt": false, "kommentar": "Kvoten y/x är inte konstant: 4/1 = 4 men 7/2 = 3,5."}, {"txt": "(2, 5), (4, 9), (6, 13)", "ratt": false, "kommentar": "Kvoten y/x är inte konstant: 5/2 = 2,5 men 9/4 = 2,25."}, {"txt": "(1, 2), (3, 9), (4, 16)", "ratt": false, "kommentar": "Kvoten y/x är inte konstant: 2/1 = 2 men 9/3 = 3."}]
+    "alternativ": [
+      {
+        "txt": "(1, 3), (2, 6), (5, 15)",
+        "ratt": true
+      },
+      {
+        "txt": "(1, 4), (2, 7), (3, 10)",
+        "ratt": false,
+        "kommentar": "Kvoten y/x är inte konstant: 4/1 = 4 men 7/2 = 3,5."
+      },
+      {
+        "txt": "(2, 5), (4, 9), (6, 13)",
+        "ratt": false,
+        "kommentar": "Kvoten y/x är inte konstant: 5/2 = 2,5 men 9/4 = 2,25."
+      },
+      {
+        "txt": "(1, 2), (3, 9), (4, 16)",
+        "ratt": false,
+        "kommentar": "Kvoten y/x är inte konstant: 2/1 = 2 men 9/3 = 3."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1037",
@@ -150951,8 +151105,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1 : 25 000. Hur många centimeter blir en sträcka på 3,5 km på kartan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[3{,}5\\ \\mathrm{km}=350\\,000\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{350\\,000}{25\\,000}=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
+    "t": "<p>En karta har skalan 1 : 25 000. Hur många centimeter blir en sträcka på 3,5 km på kartan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan i centimeter: 1 km = 100 000 cm</p><div class=\"facit-matte\">\\[3{,}5\\ \\mathrm{km}=350\\,000\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{350\\,000}{25\\,000}=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -150971,7 +151125,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1038",
@@ -150984,7 +151139,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En cyklist håller jämn fart och cyklar 15 km på 40 minuter. Hur många minuter tar det att cykla 42 km i samma fart?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{42}{15}\\cdot40=2{,}8\\cdot40=112\\]</p></li><li><p>Det tar 112 min, alltså 1 h 52 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112 min</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur många gånger längre är 42 km än 15 km?</p><div class=\"facit-matte\">\\[\\frac{42}{15}=2{,}8\\]</div></li><li><p class=\"facit-rubrik\">Tiden blir lika många gånger längre</p><div class=\"facit-matte\">\\[2{,}8\\cdot40=112\\,\\text{min}\\]</div><p>Det är 1 h 52 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112 min</p></div>",
     "familj": "Direkt proportionalitet",
     "geogebra": false,
     "miniräknare": true,
@@ -151000,7 +151155,8 @@ window.BANKMA1 = [
     "svarEnhet": "min",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1039",
@@ -151013,7 +151169,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En elbil förbrukar 18 kWh per 100 km, och elen kostar 2,40 kr per kWh. En bensinbil förbrukar 0,6 liter per mil, och bensinen kostar 18,50 kr per liter. Hur många kronor billigare är det att köra 100 km med elbilen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elbil: \\(18\\cdot2{,}40=43{,}20\\) kr.</p></li><li><p>Bensinbil: 100 km är 10 mil, så den drar \\(10\\cdot0{,}6=6\\) liter, som kostar \\(6\\cdot18{,}50=111\\) kr.</p></li><li><p>\\[111-43{,}20=67{,}80\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,8 kr</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elbilen kör 100 km</p><div class=\"facit-matte\">\\[18\\cdot2{,}40=43{,}20\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Bensinbilen kör 10 mil</p><div class=\"facit-matte\">\\[10\\cdot0{,}6=6\\,\\text{liter}\\]</div><div class=\"facit-matte\">\\[6\\cdot18{,}50=111\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[111-43{,}20=67{,}80\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,80 kr</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -151029,7 +151185,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1040",
@@ -151042,7 +151199,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En bild förstoras proportionellt så att bredden ökar från 12 cm till 18 cm. Bildens area var 96 cm². Vilken area har den förstorade bilden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Längdskalan är</p><div class=\"facit-matte\">\\[\\frac{18}{12}=1{,}5\\].</div></div></li><li><p>Både bredd och höjd blir 1,5 gånger större, så arean blir \\(1{,}5^2=2{,}25\\) gånger större.</p></li><li><p>\\[2{,}25\\cdot96=216\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 216 cm²</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan</p><div class=\"facit-matte\">\\[\\frac{18}{12}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Areaskalan är längdskalan i kvadrat</p><div class=\"facit-matte\">\\[1{,}5^2=2{,}25\\]</div><p>Både bredden och höjden blir 1,5 gånger större.</p></li><li><p class=\"facit-rubrik\">Den nya arean</p><div class=\"facit-matte\">\\[2{,}25\\cdot96=216\\,\\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 216 cm²</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -151062,7 +151219,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Proportionalitet och skala"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1041",
@@ -151076,7 +151234,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En kran läcker en droppe per sekund, och 20 droppar är 1 ml. Hur många liter vatten läcker ut på ett år (365 dygn)?</p>",
     "kgInstruktion": "Avrunda till tiotal liter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sekunder på ett år:</p><div class=\"facit-matte\">\\[365\\cdot24\\cdot3\\,600=31\\,536\\,000\\].</div></div></li><li><p>\\[\\frac{31\\,536\\,000}{20}=1\\,576\\,800\\ \\text{ml}\\approx1\\,577\\ \\text{liter}\\approx1\\,580\\ \\text{liter}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1580 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekunder på ett år</p><div class=\"facit-matte\">\\[365\\cdot24\\cdot3\\,600=31\\,536\\,000\\]</div></li><li><p class=\"facit-rubrik\">20 droppar är 1 ml</p><div class=\"facit-matte\">\\[\\frac{31\\,536\\,000}{20}=1\\,576\\,800\\,\\text{ml}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet till liter och avrunda till tiotal</p><div class=\"facit-matte\">\\[1\\,576\\,800\\,\\text{ml}\\approx1\\,577\\,\\text{liter}\\]</div><div class=\"facit-matte\">\\[1\\,577\\,\\text{liter}\\approx1\\,580\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 580 liter</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -151092,7 +151250,8 @@ window.BANKMA1 = [
     "svarEnhet": "liter",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1042",
@@ -154859,107 +155018,110 @@ window.BANKMA1 = [
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
-    "id": "0.1130",
-    "kap": 0,
-    "omr": "proportionalitet_grunder",
-    "kurs": [
-      "1a",
-      "1b"
-    ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>En löneökning på 1,5 % motsvarar 300 kr. Hur många kronor skulle en ökning på 4 % av samma lön motsvara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut hur många kronor 1 % av lönen motsvarar:</p>\\[300/1{,}5=200\\]<p>Multiplicera sedan med 4:</p>\\[200\\cdot4=800\\]<p class=\"facit-svar\"><strong>Svar:</strong> 800 kr</p></div>",
-    "familj": "Proportionella samband",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 800.0,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många kronor motsvarar 1 % av lönen?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "kallaProv": {
-      "prov": "Matematik 1a – Tal och beräkningar – HT2026",
-      "uppgift": 18,
-      "variant": 0
-    },
-    "svarEnhet": "kr"
+  "id": "0.1130",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "kurs": [
+    "1a",
+    "1b"
+  ],
+  "niva": "E",
+  "poang": "2/0/0",
+  "t": "<p>En löneökning på 1,5 % motsvarar 300 kr. Hur många kronor skulle en ökning på 4 % av samma lön motsvara?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 % av lönen</p><div class=\"facit-matte\">\\[\\frac{300}{1{,}5}=200\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">4 % av lönen</p><div class=\"facit-matte\">\\[4\\cdot200=800\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 kr</p></div>",
+  "familj": "Proportionella samband",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "svarstyp": "numeriskt",
+  "rättSvar": 800.0,
+  "tolerans": 1e-09,
+  "självrättning": true,
+  "svarFormat": "numeriskt",
+  "ledtrad": "<p>Om 1,5 % är 300 kr, hur mycket är då 0,5 %? Och 1 %?</p>",
+  "traningsniva": 2,
+  "arbetsinsats": 2,
+  "spel": true,
+  "kallaProv": {
+    "prov": "Matematik 1a – Tal och beräkningar – HT2026",
+    "uppgift": 18,
+    "variant": 0
   },
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
-    "id": "0.1131",
-    "kap": 0,
-    "omr": "proportionalitet_grunder",
-    "kurs": [
-      "1a",
-      "1b"
-    ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>En löneökning på 2 % motsvarar 500 kr. Hur många kronor skulle en ökning på 5 % av samma lön motsvara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut hur många kronor 1 % av lönen motsvarar:</p>\\[500/2=250\\]<p>Multiplicera sedan med 5:</p>\\[250\\cdot5=1250\\]<p class=\"facit-svar\"><strong>Svar:</strong> 1250 kr</p></div>",
-    "familj": "Proportionella samband",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1250.0,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många kronor motsvarar 1 % av lönen?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "kallaProv": {
-      "prov": "Matematik 1a – Tal och beräkningar – HT2026",
-      "uppgift": 18,
-      "variant": 1
-    },
-    "svarEnhet": "kr"
+  "id": "0.1131",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "kurs": [
+    "1a",
+    "1b"
+  ],
+  "niva": "E",
+  "poang": "2/0/0",
+  "t": "<p>En löneökning på 2 % motsvarar 500 kr. Hur många kronor skulle en ökning på 5 % av samma lön motsvara?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 % av lönen</p><div class=\"facit-matte\">\\[\\frac{500}{2}=250\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">5 % av lönen</p><div class=\"facit-matte\">\\[5\\cdot250=1250\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1250 kr</p></div>",
+  "familj": "Proportionella samband",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "svarstyp": "numeriskt",
+  "rättSvar": 1250.0,
+  "tolerans": 1e-09,
+  "självrättning": true,
+  "svarFormat": "numeriskt",
+  "ledtrad": "<p>Hur många kronor är 1 % av lönen om 2 % är 500 kr?</p>",
+  "traningsniva": 2,
+  "arbetsinsats": 2,
+  "spel": true,
+  "kallaProv": {
+    "prov": "Matematik 1a – Tal och beräkningar – HT2026",
+    "uppgift": 18,
+    "variant": 1
   },
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
-    "id": "0.1132",
-    "kap": 0,
-    "omr": "proportionalitet_grunder",
-    "kurs": [
-      "1a",
-      "1b"
-    ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>En löneökning på 2,5 % motsvarar 450 kr. Hur många kronor skulle en ökning på 6 % av samma lön motsvara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först ut hur många kronor 1 % av lönen motsvarar:</p>\\[450/2{,}5=180\\]<p>Multiplicera sedan med 6:</p>\\[180\\cdot6=1080\\]<p class=\"facit-svar\"><strong>Svar:</strong> 1080 kr</p></div>",
-    "familj": "Proportionella samband",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1080.0,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många kronor motsvarar 1 % av lönen?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "kallaProv": {
-      "prov": "Matematik 1a – Tal och beräkningar – HT2026",
-      "uppgift": 18,
-      "variant": 2
-    },
-    "svarEnhet": "kr"
+  "id": "0.1132",
+  "kap": 0,
+  "omr": "proportionalitet_grunder",
+  "kurs": [
+    "1a",
+    "1b"
+  ],
+  "niva": "E",
+  "poang": "2/0/0",
+  "t": "<p>En löneökning på 2,5 % motsvarar 450 kr. Hur många kronor skulle en ökning på 6 % av samma lön motsvara?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 % av lönen</p><div class=\"facit-matte\">\\[\\frac{450}{2{,}5}=180\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">6 % av lönen</p><div class=\"facit-matte\">\\[6\\cdot180=1080\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1080 kr</p></div>",
+  "familj": "Proportionella samband",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "svarstyp": "numeriskt",
+  "rättSvar": 1080.0,
+  "tolerans": 1e-09,
+  "självrättning": true,
+  "svarFormat": "numeriskt",
+  "ledtrad": "<p>Dela 450 kr med 2,5 för att få 1 % av lönen.</p>",
+  "traningsniva": 2,
+  "arbetsinsats": 2,
+  "spel": true,
+  "kallaProv": {
+    "prov": "Matematik 1a – Tal och beräkningar – HT2026",
+    "uppgift": 18,
+    "variant": 2
   },
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
   "id": "0.1133",
   "kap": 0,
@@ -155199,7 +155361,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>En burk energidryck innehåller 355 ml och kostar 23 kr. Vad är priset per liter?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>355 ml är 0,355 liter. Priset per liter är</p>\\[\\frac{23}{0{,}355}=64{,}7887323944\\text{ kr/l}\\]<p>Avrunda först i slutsvaret.</p><p class=\"facit-svar\"><strong>Svar:</strong> 64,79 kr/l</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen i liter</p><div class=\"facit-matte\">\\[355\\,\\text{ml}=0{,}355\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Literpriset är priset genom volymen</p><div class=\"facit-matte\">\\[\\frac{23}{0{,}355}\\approx64{,}79\\,\\text{kr/l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64,79 kr/l</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "procedur"
@@ -155211,7 +155373,7 @@ window.BANKMA1 = [
   "tolerans": 0.005,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Skriv volymen i liter och dividera priset med volymen.</p>",
+  "ledtrad": "<p>Hur många liter är 355 ml? Dela priset med den volymen.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155220,7 +155382,8 @@ window.BANKMA1 = [
     "uppgift": 21,
     "variant": 0
   },
-  "svarEnhet": "kr/l"
+  "svarEnhet": "kr/l",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1140",
@@ -155233,7 +155396,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>En flaska juice innehåller 500 ml och kostar 18 kr. Vad är literpriset?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>500 ml är 0,5 liter. Priset per liter är</p>\\[\\frac{18}{0{,}5}=36\\text{ kr/l}\\]<p>Avrunda först i slutsvaret.</p><p class=\"facit-svar\"><strong>Svar:</strong> 36 kr/l</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen i liter</p><div class=\"facit-matte\">\\[500\\,\\text{ml}=0{,}5\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Literpriset är priset genom volymen</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\,\\text{kr/l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 kr/l</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "procedur"
@@ -155245,7 +155408,7 @@ window.BANKMA1 = [
   "tolerans": 0.005,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Skriv volymen i liter och dividera priset med volymen.</p>",
+  "ledtrad": "<p>Flaskan är en halv liter. Vad kostar då en hel liter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155254,7 +155417,8 @@ window.BANKMA1 = [
     "uppgift": 21,
     "variant": 1
   },
-  "svarEnhet": "kr/l"
+  "svarEnhet": "kr/l",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1141",
@@ -155267,7 +155431,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>En flaska tvål innehåller 750 ml och kostar 49,50 kr. Vad är priset per liter?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>750 ml är 0,75 liter. Priset per liter är</p>\\[\\frac{49{,}5}{0{,}75}=66\\text{ kr/l}\\]<p>Avrunda först i slutsvaret.</p><p class=\"facit-svar\"><strong>Svar:</strong> 66 kr/l</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen i liter</p><div class=\"facit-matte\">\\[750\\,\\text{ml}=0{,}75\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Literpriset är priset genom volymen</p><div class=\"facit-matte\">\\[\\frac{49{,}50}{0{,}75}=66\\,\\text{kr/l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66 kr/l</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "procedur"
@@ -155279,7 +155443,7 @@ window.BANKMA1 = [
   "tolerans": 0.005,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Skriv volymen i liter och dividera priset med volymen.</p>",
+  "ledtrad": "<p>750 ml är tre fjärdedels liter. Vad kostar en fjärdedels liter, och vad kostar en hel?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -155288,7 +155452,8 @@ window.BANKMA1 = [
     "uppgift": 21,
     "variant": 2
   },
-  "svarEnhet": "kr/l"
+  "svarEnhet": "kr/l",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.547",
@@ -156381,7 +156546,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Två kranar fyller samma tomma behållare. Den ena fyller den ensam på 12 minuter och den andra på 6 minuter. Hur lång tid tar det när båda är öppna samtidigt?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>På en minut fyller kranarna tillsammans denna del av behållaren:</p>\\[\\frac{1}{12}+\\frac{1}{6}=\\frac{1}{4}\\]<p>Hela behållare motsvarar 1. Tiden blir därför</p>\\[1\\div\\frac{1}{4}=4\\text{ min}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 4 min</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del av behållaren per minut</p><div class=\"facit-matte\">\\[\\frac1{12}+\\frac16=\\frac1{12}+\\frac2{12}=\\frac3{12}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Hela behållaren är 1</p><div class=\"facit-matte\">\\[1\\div\\frac14=4\\,\\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 min</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "problemlösning",
@@ -156394,7 +156559,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur stor del gör var och en per minut eller timme? Addera deras takter.</p>",
+  "ledtrad": "<p>Hur stor del av behållaren fyller varje kran på en minut? Lägg ihop delarna.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -156403,7 +156568,8 @@ window.BANKMA1 = [
     "uppgift": 30,
     "variant": 0
   },
-  "svarEnhet": "min"
+  "svarEnhet": "min",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1155",
@@ -156416,7 +156582,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Två personer målar samma staket. Den ena skulle måla hela staketet på 12 timmar och den andra på 8 timmar. Hur lång tid tar det om båda arbetar samtidigt i sina vanliga takter?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>På en timme målar de tillsammans denna del av staketet:</p>\\[\\frac{1}{12}+\\frac{1}{8}=\\frac{5}{24}\\]<p>Hela staket motsvarar 1. Tiden blir därför</p>\\[1\\div\\frac{5}{24}=4{,}8\\text{ h}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 4,8 h</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del av staketet per timme</p><div class=\"facit-matte\">\\[\\frac1{12}+\\frac18=\\frac2{24}+\\frac3{24}=\\frac5{24}\\]</div></li><li><p class=\"facit-rubrik\">Hela staketet är 1</p><div class=\"facit-matte\">\\[1\\div\\frac5{24}=\\frac{24}5=4{,}8\\,\\text{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,8 h</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "problemlösning",
@@ -156429,7 +156595,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur stor del gör var och en per minut eller timme? Addera deras takter.</p>",
+  "ledtrad": "<p>Hur stor del av staketet målar var och en på en timme? Lägg ihop delarna.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -156438,7 +156604,8 @@ window.BANKMA1 = [
     "uppgift": 30,
     "variant": 1
   },
-  "svarEnhet": "h"
+  "svarEnhet": "h",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1156",
@@ -156451,7 +156618,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>En tom tank fylls av två kranar. Den ena fyller den ensam på 10 minuter och den andra på 15 minuter. Ett utlopp tömmer en full tank på 30 minuter. Hur lång tid tar det att fylla tanken när båda kranarna och utloppet är öppna hela tiden?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kranarna tillför och utloppet tar bort dessa delar av tankens volym per minut:</p>\\[\\frac1{10}+\\frac1{15}-\\frac1{30}\\]<p>Skriv bråken med samma nämnare:</p>\\[\\frac3{30}+\\frac2{30}-\\frac1{30}=\\frac4{30}=\\frac2{15}\\]<p>Tiden för att fylla hela tanken blir</p>\\[1\\div\\frac2{15}=\\frac{15}2=7{,}5\\text{ min}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 7,5 min</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del av tanken per minut: kranarna fyller och utloppet tömmer</p><div class=\"facit-matte\">\\[\\frac1{10}+\\frac1{15}-\\frac1{30}\\]</div></li><li><p class=\"facit-rubrik\">Skriv bråken som trettiondelar</p><div class=\"facit-matte\">\\[\\frac3{30}+\\frac2{30}-\\frac1{30}=\\frac4{30}=\\frac2{15}\\]</div></li><li><p class=\"facit-rubrik\">Hela tanken är 1</p><div class=\"facit-matte\">\\[1\\div\\frac2{15}=\\frac{15}2=7{,}5\\,\\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 min</p></div>",
   "familj": "Proportionella samband",
   "formaga": [
     "problemlösning",
@@ -156473,7 +156640,8 @@ window.BANKMA1 = [
     "uppgift": 30,
     "variant": 2
   },
-  "svarEnhet": "min"
+  "svarEnhet": "min",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1136",
@@ -163264,7 +163432,7 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Två vänner delar lika på en avgift och betalar 210 kr var. Hur mycket mindre hade var och en betalat om en vän till hade varit med och de hade delat lika på tre?</p>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Den sammanlagda avgiften är oförändrad.</strong></p><div class=\"facit-matte\">\\[2\\cdot210=420\\]</div><div class=\"facit-matte\">\\[420/3=140\\]</div><div class=\"facit-matte\">\\[210-140=70\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 70 kr mindre.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela avgiften ändras inte</p><div class=\"facit-matte\">\\[2\\cdot210=420\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Tre personer delar lika</p><div class=\"facit-matte\">\\[420\\div3=140\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden per person</p><div class=\"facit-matte\">\\[210-140=70\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 kr mindre.</p></div>",
     "ledtrad": "<p>Bestäm hela avgiften innan du ändrar antalet personer.</p>",
     "rättSvar": 70,
     "svarFormat": "numeriskt",
@@ -163278,7 +163446,8 @@ window.BANKMA1 = [
     },
     "svarEnhet": "kr",
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Algebra och ekvationer"
+    "familjTidigare": "Algebra och ekvationer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.19",
@@ -171589,7 +171758,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen visar priset för lösgodis. Priset är proportionellt mot vikten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Rät linje genom origo och punkten (3, 45).\"><title>Rät linje genom origo och punkten (3, 45).</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"98.7\" y1=\"248.0\" x2=\"98.7\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"98.7\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"145.3\" y1=\"248.0\" x2=\"145.3\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"145.3\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"238.7\" y1=\"248.0\" x2=\"238.7\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"238.7\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"285.3\" y1=\"248.0\" x2=\"285.3\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"285.3\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"213.3\" x2=\"332.0\" y2=\"213.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"217.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">15</text><line x1=\"52.0\" y1=\"178.7\" x2=\"332.0\" y2=\"178.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"182.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">30</text><line x1=\"52.0\" y1=\"144.0\" x2=\"332.0\" y2=\"144.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">45</text><line x1=\"52.0\" y1=\"109.3\" x2=\"332.0\" y2=\"109.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"113.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">60</text><line x1=\"52.0\" y1=\"74.7\" x2=\"332.0\" y2=\"74.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"78.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">75</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">90</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polyline points=\"52.0,248.0 53.4,247.0 54.8,245.9 56.2,244.9 57.6,243.8 59.0,242.8 60.4,241.8 61.8,240.7 63.2,239.7 64.6,238.6 66.0,237.6 67.4,236.6 68.8,235.5 70.2,234.5 71.6,233.4 73.0,232.4 74.4,231.4 75.8,230.3 77.2,229.3 78.6,228.2 80.0,227.2 81.4,226.2 82.8,225.1 84.2,224.1 85.6,223.0 87.0,222.0 88.4,221.0 89.8,219.9 91.2,218.9 92.6,217.8 94.0,216.8 95.4,215.8 96.8,214.7 98.2,213.7 99.6,212.6 101.0,211.6 102.4,210.6 103.8,209.5 105.2,208.5 106.6,207.4 108.0,206.4 109.4,205.4 110.8,204.3 112.2,203.3 113.6,202.2 115.0,201.2 116.4,200.2 117.8,199.1 119.2,198.1 120.6,197.0 122.0,196.0 123.4,195.0 124.8,193.9 126.2,192.9 127.6,191.8 129.0,190.8 130.4,189.8 131.8,188.7 133.2,187.7 134.6,186.6 136.0,185.6 137.4,184.6 138.8,183.5 140.2,182.5 141.6,181.4 143.0,180.4 144.4,179.4 145.8,178.3 147.2,177.3 148.6,176.2 150.0,175.2 151.4,174.2 152.8,173.1 154.2,172.1 155.6,171.0 157.0,170.0 158.4,169.0 159.8,167.9 161.2,166.9 162.6,165.8 164.0,164.8 165.4,163.8 166.8,162.7 168.2,161.7 169.6,160.6 171.0,159.6 172.4,158.6 173.8,157.5 175.2,156.5 176.6,155.4 178.0,154.4 179.4,153.4 180.8,152.3 182.2,151.3 183.6,150.2 185.0,149.2 186.4,148.2 187.8,147.1 189.2,146.1 190.6,145.0 192.0,144.0 193.4,143.0 194.8,141.9 196.2,140.9 197.6,139.8 199.0,138.8 200.4,137.8 201.8,136.7 203.2,135.7 204.6,134.6 206.0,133.6 207.4,132.6 208.8,131.5 210.2,130.5 211.6,129.4 213.0,128.4 214.4,127.4 215.8,126.3 217.2,125.3 218.6,124.2 220.0,123.2 221.4,122.2 222.8,121.1 224.2,120.1 225.6,119.0 227.0,118.0 228.4,117.0 229.8,115.9 231.2,114.9 232.6,113.8 234.0,112.8 235.4,111.8 236.8,110.7 238.2,109.7 239.6,108.6 241.0,107.6 242.4,106.6 243.8,105.5 245.2,104.5 246.6,103.4 248.0,102.4 249.4,101.4 250.8,100.3 252.2,99.3 253.6,98.2 255.0,97.2 256.4,96.2 257.8,95.1 259.2,94.1 260.6,93.0 262.0,92.0 263.4,91.0 264.8,89.9 266.2,88.9 267.6,87.8 269.0,86.8 270.4,85.8 271.8,84.7 273.2,83.7 274.6,82.6 276.0,81.6 277.4,80.6 278.8,79.5 280.2,78.5 281.6,77.4 283.0,76.4 284.4,75.4 285.8,74.3 287.2,73.3 288.6,72.2 290.0,71.2 291.4,70.2 292.8,69.1 294.2,68.1 295.6,67.0 297.0,66.0 298.4,65.0 299.8,63.9 301.2,62.9 302.6,61.8 304.0,60.8 305.4,59.8 306.8,58.7 308.2,57.7 309.6,56.6 311.0,55.6 312.4,54.6 313.8,53.5 315.2,52.5 316.6,51.4 318.0,50.4 319.4,49.4 320.8,48.3 322.2,47.3 323.6,46.2 325.0,45.2 326.4,44.2 327.8,43.1 329.2,42.1 330.6,41.0 332.0,40.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><circle cx=\"192.0\" cy=\"144.0\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"129.6\" y=\"124.0\" width=\"58.4\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"184.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">(3, 45)</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-style=\"italic\">vikt (hg)</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">pris (kr)</text></svg></span><p>Vad kostar 5 hg lösgodis?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><p>Läs av i grafen: 3 hg kostar 45 kr.</p><div class=\"facit-matte\">\\[\\frac{45}{3}=15\\ \\text{kr per hg}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[5\\cdot15=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för 1 hg ur grafen</p><p>Läs av i grafen: 3 hg kostar 45 kr.</p><div class=\"facit-matte\">\\[\\frac{45}{3}=15\\ \\text{kr per hg}\\]</div></li><li><p class=\"facit-rubrik\">Priset för 5 hg</p><div class=\"facit-matte\">\\[5\\cdot15=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "formaga": [
       "procedur"
@@ -171605,7 +171774,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 75,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1232",
@@ -171618,7 +171788,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bilden visar ett erbjudande i en butik.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"110\" viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Prislapp: juice, 3 för 45 kr.\"><title>Prislapp: juice, 3 för 45 kr.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"108\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M40 20 H270 V90 H40 L18 55.0 Z\" fill=\"#fff3c4\" stroke=\"#c99a06\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"55.0\" r=\"5\" fill=\"#fff\" stroke=\"#c99a06\"/><text x=\"160.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">Juice</text><text x=\"160.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">3 för 45 kr</text></svg></span><p>Vad kostar 8 juice, om priset är proportionellt mot antalet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{45}{3}=15\\ \\text{kr per juice}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[8\\cdot15=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Erbjudandet ger priset för en juice</p><div class=\"facit-matte\">\\[\\frac{45}{3}=15\\ \\text{kr per juice}\\]</div></li><li><p class=\"facit-rubrik\">Priset för åtta juice</p><div class=\"facit-matte\">\\[8\\cdot15=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr</p></div>",
     "familj": "Direkt proportionalitet",
     "formaga": [
       "procedur"
@@ -171634,7 +171804,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 120,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1233",
@@ -171748,7 +171919,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Receptkortet visar hur mycket mjöl som går åt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"162\" viewBox=\"0 0 300 162\" role=\"img\" aria-label=\"Receptkort för 12 muffins: 3 dl vetemjöl, 2 ägg och 1,5 dl socker.\"><title>Receptkort för 12 muffins: 3 dl vetemjöl, 2 ägg och 1,5 dl socker.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"160\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"260\" height=\"130\" rx=\"10\" fill=\"#fff7e6\" stroke=\"#d4a017\" stroke-width=\"2\"/><text x=\"150.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Muffins, 12 st</text><line x1=\"36.0\" y1=\"54.0\" x2=\"264.0\" y2=\"54.0\" stroke=\"#d4a017\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">3 dl vetemjöl</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">2 ägg</text><text x=\"40.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">1,5 dl socker</text></svg></span><p>Hur mycket vetemjöl behövs till 20 muffins?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{3}{12}=0{,}25\\ \\mathrm{dl}\\ \\text{per muffin}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[20\\cdot0{,}25=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 dl</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mjöl till en muffin</p><div class=\"facit-matte\">\\[\\frac{3}{12}=0{,}25\\ \\mathrm{dl}\\ \\text{per muffin}\\]</div></li><li><p class=\"facit-rubrik\">Mjöl till 20 muffins</p><div class=\"facit-matte\">\\[20\\cdot0{,}25=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 dl</p></div>",
     "familj": "Direkt proportionalitet",
     "formaga": [
       "procedur"
@@ -171764,7 +171935,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 5,
     "tolerans": 0,
-    "svarEnhet": "dl"
+    "svarEnhet": "dl",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1237",
@@ -171806,7 +171978,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Graferna visar priset för äpplen i två butiker, A och B.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"310\" viewBox=\"0 0 360 310\" role=\"img\" aria-label=\"Två räta linjer genom origo: butik A går genom (5, 170) och butik B genom (5, 130).\"><title>Två räta linjer genom origo: butik A går genom (5, 170) och butik B genom (5, 130).</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"87.0\" y1=\"248.0\" x2=\"87.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"87.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"122.0\" y1=\"248.0\" x2=\"122.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"122.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"157.0\" y1=\"248.0\" x2=\"157.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"157.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"227.0\" y1=\"248.0\" x2=\"227.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"227.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"262.0\" y1=\"248.0\" x2=\"262.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"262.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"297.0\" y1=\"248.0\" x2=\"297.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"297.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"218.3\" x2=\"332.0\" y2=\"218.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"222.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">40</text><line x1=\"52.0\" y1=\"188.6\" x2=\"332.0\" y2=\"188.6\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"192.6\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">80</text><line x1=\"52.0\" y1=\"158.9\" x2=\"332.0\" y2=\"158.9\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"162.9\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">120</text><line x1=\"52.0\" y1=\"129.1\" x2=\"332.0\" y2=\"129.1\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"133.1\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">160</text><line x1=\"52.0\" y1=\"99.4\" x2=\"332.0\" y2=\"99.4\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"103.4\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">200</text><line x1=\"52.0\" y1=\"69.7\" x2=\"332.0\" y2=\"69.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"73.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">240</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">280</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"45.9\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"93.5\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><circle cx=\"227.0\" cy=\"121.7\" r=\"4.5\" fill=\"#2f6fca\"/><circle cx=\"227.0\" cy=\"151.4\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"157.4\" y=\"101.7\" width=\"65.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"219.0\" y=\"112.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">(5, 170)</text><rect x=\"231.0\" y=\"160.4\" width=\"65.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"235.0\" y=\"171.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">(5, 130)</text><rect x=\"315.6\" y=\"22.9\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"328.0\" y=\"35.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><rect x=\"315.6\" y=\"102.5\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"328.0\" y=\"115.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">B</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">vikt (kg)</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">pris (kr)</text></svg></span><p>Hur mycket billigare är 6 kg äpplen i butik B än i butik A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A: \\(\\frac{170}5=34\\) kr/kg. B: \\(\\frac{130}5=26\\) kr/kg.</p></li><li><div class=\"facit-matte\">\\[6\\cdot(34-26)=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilopris ur graferna</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{170}{5}=34\\,\\text{kr/kg}\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{130}{5}=26\\,\\text{kr/kg}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden för 6 kg</p><div class=\"facit-matte\">\\[6\\cdot(34-26)=48\\,\\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kr</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "formaga": [
       "procedur"
@@ -171822,7 +171994,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 48,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1239",
@@ -171878,7 +172051,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Grafen visar hur mycket vatten som finns i ett badkar när det fylls.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Rät linje genom origo och punkten (8, 40).\"><title>Rät linje genom origo och punkten (8, 40).</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"80.0\" y1=\"248.0\" x2=\"80.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"80.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"108.0\" y1=\"248.0\" x2=\"108.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"108.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"136.0\" y1=\"248.0\" x2=\"136.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"136.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"164.0\" y1=\"248.0\" x2=\"164.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"164.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"220.0\" y1=\"248.0\" x2=\"220.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"220.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"248.0\" y1=\"248.0\" x2=\"248.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"248.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"276.0\" y1=\"248.0\" x2=\"276.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"276.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"304.0\" y1=\"248.0\" x2=\"304.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"304.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">9</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"227.2\" x2=\"332.0\" y2=\"227.2\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"231.2\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">5</text><line x1=\"52.0\" y1=\"206.4\" x2=\"332.0\" y2=\"206.4\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"210.4\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">10</text><line x1=\"52.0\" y1=\"185.6\" x2=\"332.0\" y2=\"185.6\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"189.6\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">15</text><line x1=\"52.0\" y1=\"164.8\" x2=\"332.0\" y2=\"164.8\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"168.8\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">20</text><line x1=\"52.0\" y1=\"144.0\" x2=\"332.0\" y2=\"144.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">25</text><line x1=\"52.0\" y1=\"123.2\" x2=\"332.0\" y2=\"123.2\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"127.2\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">30</text><line x1=\"52.0\" y1=\"102.4\" x2=\"332.0\" y2=\"102.4\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"106.4\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">35</text><line x1=\"52.0\" y1=\"81.6\" x2=\"332.0\" y2=\"81.6\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"85.6\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">40</text><line x1=\"52.0\" y1=\"60.8\" x2=\"332.0\" y2=\"60.8\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"64.8\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">45</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">50</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polyline points=\"52.0,248.0 53.4,247.0 54.8,245.9 56.2,244.9 57.6,243.8 59.0,242.8 60.4,241.8 61.8,240.7 63.2,239.7 64.6,238.6 66.0,237.6 67.4,236.6 68.8,235.5 70.2,234.5 71.6,233.4 73.0,232.4 74.4,231.4 75.8,230.3 77.2,229.3 78.6,228.2 80.0,227.2 81.4,226.2 82.8,225.1 84.2,224.1 85.6,223.0 87.0,222.0 88.4,221.0 89.8,219.9 91.2,218.9 92.6,217.8 94.0,216.8 95.4,215.8 96.8,214.7 98.2,213.7 99.6,212.6 101.0,211.6 102.4,210.6 103.8,209.5 105.2,208.5 106.6,207.4 108.0,206.4 109.4,205.4 110.8,204.3 112.2,203.3 113.6,202.2 115.0,201.2 116.4,200.2 117.8,199.1 119.2,198.1 120.6,197.0 122.0,196.0 123.4,195.0 124.8,193.9 126.2,192.9 127.6,191.8 129.0,190.8 130.4,189.8 131.8,188.7 133.2,187.7 134.6,186.6 136.0,185.6 137.4,184.6 138.8,183.5 140.2,182.5 141.6,181.4 143.0,180.4 144.4,179.4 145.8,178.3 147.2,177.3 148.6,176.2 150.0,175.2 151.4,174.2 152.8,173.1 154.2,172.1 155.6,171.0 157.0,170.0 158.4,169.0 159.8,167.9 161.2,166.9 162.6,165.8 164.0,164.8 165.4,163.8 166.8,162.7 168.2,161.7 169.6,160.6 171.0,159.6 172.4,158.6 173.8,157.5 175.2,156.5 176.6,155.4 178.0,154.4 179.4,153.4 180.8,152.3 182.2,151.3 183.6,150.2 185.0,149.2 186.4,148.2 187.8,147.1 189.2,146.1 190.6,145.0 192.0,144.0 193.4,143.0 194.8,141.9 196.2,140.9 197.6,139.8 199.0,138.8 200.4,137.8 201.8,136.7 203.2,135.7 204.6,134.6 206.0,133.6 207.4,132.6 208.8,131.5 210.2,130.5 211.6,129.4 213.0,128.4 214.4,127.4 215.8,126.3 217.2,125.3 218.6,124.2 220.0,123.2 221.4,122.2 222.8,121.1 224.2,120.1 225.6,119.0 227.0,118.0 228.4,117.0 229.8,115.9 231.2,114.9 232.6,113.8 234.0,112.8 235.4,111.8 236.8,110.7 238.2,109.7 239.6,108.6 241.0,107.6 242.4,106.6 243.8,105.5 245.2,104.5 246.6,103.4 248.0,102.4 249.4,101.4 250.8,100.3 252.2,99.3 253.6,98.2 255.0,97.2 256.4,96.2 257.8,95.1 259.2,94.1 260.6,93.0 262.0,92.0 263.4,91.0 264.8,89.9 266.2,88.9 267.6,87.8 269.0,86.8 270.4,85.8 271.8,84.7 273.2,83.7 274.6,82.6 276.0,81.6 277.4,80.6 278.8,79.5 280.2,78.5 281.6,77.4 283.0,76.4 284.4,75.4 285.8,74.3 287.2,73.3 288.6,72.2 290.0,71.2 291.4,70.2 292.8,69.1 294.2,68.1 295.6,67.0 297.0,66.0 298.4,65.0 299.8,63.9 301.2,62.9 302.6,61.8 304.0,60.8 305.4,59.8 306.8,58.7 308.2,57.7 309.6,56.6 311.0,55.6 312.4,54.6 313.8,53.5 315.2,52.5 316.6,51.4 318.0,50.4 319.4,49.4 320.8,48.3 322.2,47.3 323.6,46.2 325.0,45.2 326.4,44.2 327.8,43.1 329.2,42.1 330.6,41.0 332.0,40.0\" fill=\"none\" stroke=\"#2f8fca\" stroke-width=\"2.6\"/><circle cx=\"276.0\" cy=\"81.6\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"213.6\" y=\"61.6\" width=\"58.4\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"268.0\" y=\"72.6\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">(8, 40)</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-style=\"italic\">tid (min)</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">vatten (liter)</text></svg></span><p>Hur många minuter tar det att fylla en pool med 250 liter vatten, om vattnet rinner lika fort?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><p>Läs av i grafen: 40 liter på 8 minuter.</p><div class=\"facit-matte\">\\[\\frac{40}{8}=5\\ \\text{liter per minut}\\]</div></li><li><p class=\"facit-rubrik\">Dela den totala mängden</p><div class=\"facit-matte\">\\[\\frac{250}{5}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 minuter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattenflödet ur grafen</p><p>Läs av i grafen: 40 liter på 8 minuter.</p><div class=\"facit-matte\">\\[\\frac{40}{8}=5\\ \\text{liter per minut}\\]</div></li><li><p class=\"facit-rubrik\">Tid för 250 liter med samma flöde</p><div class=\"facit-matte\">\\[\\frac{250}{5}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 minuter</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "formaga": [
       "procedur"
@@ -171894,7 +172067,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 50,
     "tolerans": 0,
-    "svarEnhet": "minuter"
+    "svarEnhet": "minuter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1241",
@@ -171906,8 +172080,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/1",
-    "t": "<p>En bil drar 0,62 liter bensin per mil. Hur många liter bensin går åt på en resa som är 1 450 km?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l och 1 mil = 10 km</p><div class=\"facit-matte\">\\[1\\,450\\ \\mathrm{km}=145\\ \\text{mil}\\]</div></li><li><p class=\"facit-rubrik\">Förbrukning per mil gånger antal mil</p><div class=\"facit-matte\">\\[145\\cdot0{,}62=89{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,9 liter</p></div>",
+    "t": "<p>En bil drar 0,62 liter bensin per mil. Hur många liter bensin går åt på en resa som är 1 450 km?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckan i mil: 1 mil = 10 km</p><div class=\"facit-matte\">\\[1\\,450\\ \\mathrm{km}=145\\ \\text{mil}\\]</div></li><li><p class=\"facit-rubrik\">Förbrukning per mil gånger antal mil</p><div class=\"facit-matte\">\\[145\\cdot0{,}62=89{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,9 liter</p></div>",
     "familj": "Proportionalitet i problemlösning",
     "formaga": [
       "procedur"
@@ -171923,7 +172097,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 89.9,
     "tolerans": 0.05,
-    "svarEnhet": "liter"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.660",
@@ -176917,13 +177092,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Två pumpar fyller en tom tank samtidigt. Pump A ger 45 liter på 3 minuter och pump B 60 liter på 5 minuter. Hur många minuter tar det att fylla tanken med 300 liter?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 270\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Två pumpar fyller samma tank. Pump A ger 45 liter på 3 minuter och pump B 60 liter på 5 minuter.\"><title>Två pumpar fyller samma tank. Pump A ger 45 liter på 3 minuter och pump B 60 liter på 5 minuter.</title><rect width=\"500\" height=\"270\" fill=\"white\" rx=\"10\"/><path d=\"M175 130V240H325V130\" fill=\"#e8f5fb\" stroke=\"#172e46\" stroke-width=\"3\"/><path d=\"M90 75H220V150 M410 75H280V150\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"5\"/><path d=\"M214 142L220 153L226 142 M274 142L280 153L286 142\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3\"/><text x=\"105\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Pump A</text><text x=\"105\" y=\"60\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">45 L på 3 min</text><text x=\"395\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Pump B</text><text x=\"395\" y=\"60\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172e46\">60 L på 5 min</text><text x=\"250\" y=\"205\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">300 L</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna först om båda flödena till liter per minut.</p><div class=\"facit-matte\">\\[45/3=15\\qquad60/5=12\\]</div></li><li><p>Tillsammans ger pumparna 15+12 = 27 liter per minut.</p><div class=\"facit-matte\">\\[t=300/27\\approx11{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 11,1 min.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda flödena i liter per minut</p><div class=\"facit-matte\">\\[\\text{A: }45\\div3=15\\]</div><div class=\"facit-matte\">\\[\\text{B: }60\\div5=12\\]</div></li><li><p class=\"facit-rubrik\">Tillsammans</p><div class=\"facit-matte\">\\[15+12=27\\,\\text{liter per minut}\\]</div></li><li><p class=\"facit-rubrik\">Tid för 300 liter</p><div class=\"facit-matte\">\\[\\frac{300}{27}\\approx11{,}1\\,\\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,1 min</p></div>",
     "ledtrad": "<p>Lägg ihop flöden som anges i samma enhet.</p>",
     "rättSvar": 11.11111111111111,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 0.05,
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1254",
@@ -176947,13 +177123,14 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Receptet gäller 12 portioner. Du har 2 000 g mjöl och 900 g socker. Övriga ingredienser räcker. Hur många hela portioner kan du som mest göra om proportionerna i receptet ska behållas?</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Ingrediens</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Till 12 portioner</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">Mjöl</td><td style=\"padding:8px;border:1px solid #8796a5\">750 g</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">Socker</td><td style=\"padding:8px;border:1px solid #8796a5\">300 g</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per portion går det åt 750/12 = 62,5 g mjöl och 300/12 = 25 g socker.</p></li><li><p>Mjölet räcker till 2 000/62,5 = 32 portioner. Sockret räcker till 900/25 = 36 portioner. Det är alltså mjölet som begränsar antalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 32 portioner.</strong></p></div>",
+    "t": "<p>Receptet gäller 12 portioner. Du har 2 000 g mjöl och 900 g socker. Övriga ingredienser räcker. Hur många hela portioner kan du som mest göra om proportionerna i receptet ska behållas?</p><table class=\"data\" style=\"width:100%;max-width:440px;border-collapse:collapse;text-align:center\"><thead><tr><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Ingrediens</th><th scope=\"col\" style=\"padding:8px;border:1px solid #8796a5\">Till 12 portioner</th></tr></thead><tbody><tr><td style=\"padding:8px;border:1px solid #8796a5\">Mjöl</td><td style=\"padding:8px;border:1px solid #8796a5\">750 g</td></tr><tr><td style=\"padding:8px;border:1px solid #8796a5\">Socker</td><td style=\"padding:8px;border:1px solid #8796a5\">300 g</td></tr></tbody></table>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Per portion</p><div class=\"facit-matte\">\\[750\\div12=62{,}5\\,\\text{g mjöl}\\]</div><div class=\"facit-matte\">\\[300\\div12=25\\,\\text{g socker}\\]</div></li><li><p class=\"facit-rubrik\">Hur många portioner räcker varje ingrediens till?</p><div class=\"facit-matte\">\\[2\\,000\\div62{,}5=32\\]</div><div class=\"facit-matte\">\\[900\\div25=36\\]</div></li><li><p class=\"facit-rubrik\">Mjölet tar slut först</p><p>Det blir som mest 32 portioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 portioner.</p></div>",
     "ledtrad": "<p>Kontrollera hur många portioner varje ingrediens räcker till.</p>",
     "rättSvar": 32,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "tolerans": 1e-09
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1255",
@@ -176978,13 +177155,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Grafen visar en vandrings första 1,5 timmar, med en paus. Efter pausen fortsätter gruppen i samma fart som före pausen, utan fler stopp. Hur många timmar efter starten har gruppen gått 9 km?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 320\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Gångsträckan ökar från 0 till 3 km under den första timmen och är sedan konstant fram till 1,5 timmar.\"><title>Gångsträckan ökar från 0 till 3 km under den första timmen och är sedan konstant fram till 1,5 timmar.</title><rect width=\"500\" height=\"320\" fill=\"white\" rx=\"10\"/><path d=\"M65.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"65.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M157.5 50V250\" stroke=\"#d6e1ea\"/><text x=\"157.5\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0,5</text><path d=\"M250.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"250.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><path d=\"M342.5 50V250\" stroke=\"#d6e1ea\"/><text x=\"342.5\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1,5</text><path d=\"M435.0 50V250\" stroke=\"#d6e1ea\"/><text x=\"435.0\" y=\"275\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><path d=\"M65 250.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"256.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">0</text><path d=\"M65 200.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"206.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">1</text><path d=\"M65 150.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"156.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2</text><path d=\"M65 100.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"106.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">3</text><path d=\"M65 50.0H435\" stroke=\"#d6e1ea\"/><text x=\"52\" y=\"56.0\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">4</text><path d=\"M65 45V250H445\" fill=\"none\" stroke=\"#344c60\" stroke-width=\"2\"/><text x=\"250\" y=\"302\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Tid från start (h)</text><text x=\"65\" y=\"28\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#172e46\">Gångsträcka (km)</text><polyline points=\"65.000,250.000 250.000,100.000 342.500,100.000\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gruppen går 3 km på 1 timme, alltså 3 km/h. Den vågräta delen visar en paus på 0,5 timmar.</p></li><li><p>Att gå 9 km tar 9/3 = 3 timmar i rörelse. Lägg till pausen.</p><div class=\"facit-matte\">\\[3+0{,}5=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 3,5 h.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten och pausen ur grafen</p><p>Gruppen går 3 km på 1 timme, alltså 3 km/h. Den vågräta delen är en paus på 0,5 h.</p></li><li><p class=\"facit-rubrik\">Tid i rörelse för 9 km</p><div class=\"facit-matte\">\\[9\\div3=3\\,\\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till pausen</p><div class=\"facit-matte\">\\[3+0{,}5=3{,}5\\,\\text{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 h</p></div>",
     "ledtrad": "<p>Skilj mellan tid i rörelse och tid för pausen.</p>",
     "rättSvar": 3.5,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
-    "svarEnhet": "h"
+    "svarEnhet": "h",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1256",
@@ -177009,13 +177187,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>En färgblandning innehåller 2,4 liter vit färg och 0,8 liter blå färg. Nora råkar hälla i ytterligare 0,4 liter blå färg. Hur mycket vit färg måste hon tillsätta för att få samma förhållande mellan färgerna som förut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från början går det 2,4/0,8 = 3 liter vit färg på varje liter blå.</p></li><li><p>Den nya mängden blå färg är 0,8+0,4 = 1,2 liter. Då behövs 3·1,2 = 3,6 liter vit färg totalt.</p></li><li><p>Det finns redan 2,4 liter vit färg.</p><div class=\"facit-matte\">\\[3{,}6-2{,}4=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 1,2 liter.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vit färg per liter blå</p><div class=\"facit-matte\">\\[\\frac{2{,}4}{0{,}8}=3\\]</div></li><li><p class=\"facit-rubrik\">Ny mängd blå färg och vit färg som behövs</p><div class=\"facit-matte\">\\[0{,}8+0{,}4=1{,}2\\,\\text{liter blå}\\]</div><div class=\"facit-matte\">\\[3\\cdot1{,}2=3{,}6\\,\\text{liter vit}\\]</div></li><li><p class=\"facit-rubrik\">Vit färg som ska tillsättas</p><div class=\"facit-matte\">\\[3{,}6-2{,}4=1{,}2\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2 liter</p></div>",
     "ledtrad": "<p>Hur många liter vit färg behövs per liter blå?</p>",
     "rättSvar": 1.2,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
-    "svarEnhet": "L"
+    "svarEnhet": "L",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1257",
@@ -177071,13 +177250,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>En drönare har använt 20 % av ett fulladdat batteri för att flyga 12 km. Nu har den 80 % kvar. Batteriet laddas ur lika mycket för varje kilometer. Hur långt kan drönaren flyga till om minst 25 % av batteriet ska finnas kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Av de 80 procenten som återstår får 80−25 = 55 procentenheter användas.</p></li><li><p>20 procentenheter räcker till 12 km. Den återstående tillåtna sträckan blir</p><div class=\"facit-matte\">\\[12\\cdot\\frac{55}{20}=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 33 km.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Batteri som får användas nu</p><div class=\"facit-matte\">\\[80-25=55\\,\\text{procentenheter}\\]</div></li><li><p class=\"facit-rubrik\">20 procentenheter räcker till 12 km</p><div class=\"facit-matte\">\\[12\\cdot\\frac{55}{20}=33\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 km</p></div>",
     "ledtrad": "<p>Räkna först ut hur stor del av hela batteriet som får användas nu.</p>",
     "rättSvar": 33,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
-    "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1259",
@@ -177102,13 +177282,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Ett liggande foto är 18 cm brett och 12 cm högt. Det ska förstoras, utan att beskäras eller vridas, så att det får plats i en ram vars öppning är 44 cm bred och 31 cm hög. Fotot görs så stort som möjligt. Hur många centimeter blir det tomt ovanför och under fotot tillsammans?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om fotot fyller öppningens bredd blir höjden</p><div class=\"facit-matte\">\\[h=44\\cdot\\frac{12}{18}\\approx29{,}33\\text{ cm}\\]</div></li><li><p>Den höjden ryms inom 31 cm. Bredden begränsar därför hur stor bilden kan bli. Tomrummet ovanför och under blir sammanlagt</p><div class=\"facit-matte\">\\[31-29{,}33\\ldots\\approx1{,}7\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar: 1,7 cm.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om fotot fyller hela bredden 44 cm</p><div class=\"facit-matte\">\\[h=44\\cdot\\frac{12}{18}\\approx29{,}33\\,\\text{cm}\\]</div><p>Höjden ryms inom 31 cm, så det är bredden som begränsar förstoringen.</p></li><li><p class=\"facit-rubrik\">Tomrum ovanför och under tillsammans</p><div class=\"facit-matte\">\\[31-29{,}33\\approx1{,}7\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,7 cm</p></div>",
     "ledtrad": "<p>Kontrollera vilken av öppningens två dimensioner som begränsar förstoringen.</p>",
     "rättSvar": 1.6666666666666679,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 0.05,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1260",
@@ -177133,13 +177314,14 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Lea går en sträcka med farten 4 km/h och kommer fram efter 45 minuter. Sam går samma sträcka med farten 6 km/h, men startar 8 minuter efter Lea. Båda håller konstant fart. Hur många minuter före Lea kommer Sam fram?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leas tid och fart ger sträckan</p><div class=\"facit-matte\">\\[45\\text{ min}=0{,}75\\text{ h},\\qquad 4\\cdot0{,}75=3\\text{ km}\\]</div></li><li><p class=\"facit-rubrik\">Sam går samma 3 km med 6 km/h</p><div class=\"facit-matte\">\\[\\frac{3}{6}=0{,}5\\text{ h}=30\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Sam startar 8 minuter senare</p><p>Räknat från Leas start är Sam framme efter</p><div class=\"facit-matte\">\\[8+30=38\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Leas 45 minuter</p><div class=\"facit-matte\">\\[45-38=7\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam kommer fram 7 minuter före Lea.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leas tid och fart ger sträckan</p><div class=\"facit-matte\">\\[45\\text{ min}=0{,}75\\text{ h}\\]</div><div class=\"facit-matte\">\\[4\\cdot0{,}75=3\\text{ km}\\]</div></li><li><p class=\"facit-rubrik\">Sam går samma 3 km med 6 km/h</p><div class=\"facit-matte\">\\[\\frac{3}{6}=0{,}5\\text{ h}=30\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Sam startar 8 minuter senare</p><p>Räknat från Leas start är Sam framme efter</p><div class=\"facit-matte\">\\[8+30=38\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Leas 45 minuter</p><div class=\"facit-matte\">\\[45-38=7\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam kommer fram 7 minuter före Lea.</p></div>",
     "ledtrad": "<p>Ta reda på sträckan och skilj sedan mellan gångtid och starttid.</p>",
     "rättSvar": 7,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.632",

@@ -24315,7 +24315,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "trappstegsform uppifrån",
   "t": "<p>Lös ekvationssystemet. Börja med den nedersta ekvationen.</p><p>\\[\\begin{cases}x+y+z=9\\\\y+z=5\\\\z=2\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationerna en i taget, börja med den som bara har en obekant</p><div class=\"facit-matte\">\\[z=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den mittersta</p><div class=\"facit-matte\">\\[y+2=5\\quad\\Rightarrow\\quad y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den översta</p><div class=\"facit-matte\">\\[x+3+2=9\\quad\\Rightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4,\\ y=3,\\ z=2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nedersta ekvationen ger \\(z\\) direkt</p><div class=\"facit-matte\">\\[z=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(z=2\\) i \\(y+z=5\\)</p><div class=\"facit-matte\">\\[y+2=5\\]</div><div class=\"facit-matte\">\\[y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\) och \\(z=2\\) i \\(x+y+z=9\\)</p><div class=\"facit-matte\">\\[x+3+2=9\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\), \\(y=3\\) och \\(z=2\\)</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "procedur"
@@ -24330,7 +24330,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>z är känt. Sätt in det i ekvationen ovanför.</p>",
+  "ledtrad": "<p>\\(z\\) är känt. Sätt in det i ekvationen ovanför.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     4,
@@ -24352,7 +24352,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "x",
     "y",
     "z"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.970",
@@ -24365,7 +24366,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "trappstegsform nedifrån",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x=1\\\\x+y=4\\\\x+y+z=10\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationerna en i taget, börja med den som bara har en obekant</p><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den andra</p><div class=\"facit-matte\">\\[1+y=4\\quad\\Rightarrow\\quad y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den tredje</p><div class=\"facit-matte\">\\[1+3+z=10\\quad\\Rightarrow\\quad z=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1,\\ y=3,\\ z=6\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första ekvationen ger \\(x\\) direkt</p><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) i \\(x+y=4\\)</p><div class=\"facit-matte\">\\[1+y=4\\]</div><div class=\"facit-matte\">\\[y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x\\) och \\(y\\) i \\(x+y+z=10\\)</p><div class=\"facit-matte\">\\[1+3+z=10\\]</div><div class=\"facit-matte\">\\[z=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\), \\(y=3\\) och \\(z=6\\)</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "procedur"
@@ -24380,7 +24381,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt in x i nästa ekvation och fortsätt.</p>",
+  "ledtrad": "<p>Sätt in \\(x\\) i nästa ekvation och fortsätt nedåt.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     1,
@@ -24402,7 +24403,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "x",
     "y",
     "z"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.971",
@@ -24415,7 +24417,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "två variabler kända",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x+y+z=10\\\\y=3\\\\z=2\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationerna en i taget, börja med den som bara har en obekant</p><div class=\"facit-matte\">\\[x+3+2=10\\quad\\Rightarrow\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5,\\ y=3,\\ z=2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) och \\(z\\) är givna, så bara \\(x\\) är okänd</p><p>Sätt in \\(y=3\\) och \\(z=2\\) i den första ekvationen.</p><div class=\"facit-matte\">\\[x+3+2=10\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x+y+z=10\\)</p><div class=\"facit-matte\">\\[5+3+2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\), \\(y=3\\) och \\(z=2\\)</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "procedur"
@@ -24430,7 +24432,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt in y och z i den första ekvationen.</p>",
+  "ledtrad": "<p>Sätt in \\(y\\) och \\(z\\) i den första ekvationen.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     5,
@@ -24452,7 +24454,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "x",
     "y",
     "z"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.972",
@@ -24465,7 +24468,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "kontrollera en lösning, ja",
   "t": "<p>Är \\((x,\\ y,\\ z)=(1,\\ 2,\\ 3)\\) en lösning till systemet? Motivera ditt svar.</p><p>\\[\\begin{cases}x+y+z=6\\\\x-y+z=2\\\\2x+y-z=1\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera genom att sätta in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[1+2+3=6,\\quad1-2+3=2,\\quad2+2-3=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, alla tre ekvationerna stämmer.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\), \\(y=2\\) och \\(z=3\\) i den första ekvationen</p><div class=\"facit-matte\">\\[1+2+3=6\\]</div></li><li><p class=\"facit-rubrik\">Den andra ekvationen, \\(x-y+z=2\\)</p><div class=\"facit-matte\">\\[1-2+3=2\\]</div></li><li><p class=\"facit-rubrik\">Den tredje ekvationen, \\(2x+y-z=1\\)</p><div class=\"facit-matte\">\\[2\\cdot1+2-3=1\\]</div><p>Alla tre ekvationerna stämmer, så punkten är en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, alla tre ekvationerna stämmer.</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "begrepp",
@@ -24485,14 +24488,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     {
       "txt": "Ja",
       "ratt": true,
-      "kommentar": "Alla tre ekvationerna stämmer."
+      "kommentar": "Vänsterleden blir 6, 2 och 1, precis som högerleden."
     },
     {
       "txt": "Nej",
       "ratt": false,
-      "kommentar": "Räkna igen: 6, 2 och 1 stämmer alla."
+      "kommentar": "1 + 2 + 3 = 6, 1 − 2 + 3 = 2 och 2 + 2 − 3 = 1, så alla tre ekvationerna stämmer."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.973",
@@ -24505,7 +24509,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "kontrollera en lösning, nej",
   "t": "<p>Är \\((x,\\ y,\\ z)=(2,\\ 1,\\ 1)\\) en lösning till systemet? Motivera ditt svar.</p><p>\\[\\begin{cases}x+y+z=4\\\\x-y=1\\\\y+z=3\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2+1+1=4\\quad\\text{stämmer}\\]</div></li><li><div class=\"facit-matte\">\\[2-1=1\\quad\\text{stämmer}\\]</div></li><li><div class=\"facit-matte\">\\[1+1=2\\neq3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tredje ekvationen stämmer inte.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\), \\(y=1\\) och \\(z=1\\) i den första ekvationen</p><div class=\"facit-matte\">\\[2+1+1=4\\]</div><p>Den stämmer.</p></li><li><p class=\"facit-rubrik\">Den andra ekvationen, \\(x-y=1\\)</p><div class=\"facit-matte\">\\[2-1=1\\]</div><p>Den stämmer också.</p></li><li><p class=\"facit-rubrik\">Den tredje ekvationen, \\(y+z=3\\), stämmer inte</p><div class=\"facit-matte\">\\[1+1=2\\ne3\\]</div><p>En lösning måste uppfylla alla tre ekvationerna, så punkten är ingen lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tredje ekvationen stämmer inte.</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "begrepp",
@@ -24536,7 +24540,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "2 + 1 + 1 = 4 stämmer."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.974",
@@ -24549,7 +24554,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "tre lika stora tal",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x+y+z=12\\\\x=y\\\\y=z\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två sista ekvationerna ger \\(x=y=z\\)</p><div class=\"facit-matte\">\\[x+x+x=12\\quad\\Rightarrow\\quad3x=12\\quad\\Rightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=y=z=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=y\\) och \\(y=z\\) betyder att alla tre talen är lika</p><div class=\"facit-matte\">\\[x=y=z\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(y\\) och \\(z\\) mot \\(x\\) i \\(x+y+z=12\\)</p><div class=\"facit-matte\">\\[x+x+x=12\\]</div><div class=\"facit-matte\">\\[3x=12\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=y=z=4\\)</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "procedur"
@@ -24564,7 +24569,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad betyder x = y och y = z?</p>",
+  "ledtrad": "<p>Vad betyder \\(x=y\\) och \\(y=z\\) tillsammans?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     4,
@@ -24586,7 +24591,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "x",
     "y",
     "z"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.975",
@@ -24599,7 +24605,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "tre frukter, två priser kända",
   "t": "<p>Ett äpple, en banan och ett päron kostar tillsammans 15 kr. Äpplet kostar 4 kr och bananen 5 kr. Vad kostar päronet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[4+5+p=15\\quad\\Rightarrow\\quad p=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kr</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt päronet kosta \\(p\\) kr</p><div class=\"facit-matte\">\\[4+5+p=15\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(p\\)</p><div class=\"facit-matte\">\\[9+p=15\\]</div><div class=\"facit-matte\">\\[p=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kr</p></div>",
   "familj": "Textproblem med tre obekanta",
   "formaga": [
     "procedur"
@@ -24610,12 +24616,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt in de kända priserna.</p>",
+  "ledtrad": "<p>Äpplet och bananen kostar tillsammans 9 kr. Hur mycket är kvar till päronet?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 6,
   "tolerans": 0,
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.976",
@@ -24628,7 +24635,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "bestäm bara z",
   "t": "<p>Bestäm \\(z\\) i lösningen till systemet.</p><p>\\[\\begin{cases}x+y+z=15\\\\x+y=9\\\\x-y=1\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den andra ekvationen säger att \\(x+y=9\\). Sätt in i den första:</p></li><li><div class=\"facit-matte\">\\[9+z=15\\]</div></li><li><div class=\"facit-matte\">\\[z=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=6\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den andra ekvationen säger att \\(x+y=9\\)</p><p>Byt \\(x+y\\) mot 9 i den första ekvationen.</p><div class=\"facit-matte\">\\[9+z=15\\]</div><div class=\"facit-matte\">\\[z=6\\]</div></li><li><p class=\"facit-rubrik\">Den tredje ekvationen behövs inte för \\(z\\)</p><p>Den används bara om man också vill bestämma \\(x\\) och \\(y\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=6\\)</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "procedur"
@@ -24639,11 +24646,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Du behöver inte bestämma x och y för att få z.</p>",
+  "ledtrad": "<p>Du behöver inte bestämma \\(x\\) och \\(y\\) för att få \\(z\\). Jämför de två första ekvationerna.</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 6,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.977",
@@ -24656,7 +24664,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "en variabel i taget",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}2x=6\\\\x+y=5\\\\y+z=7\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationerna en i taget, börja med den som bara har en obekant</p><div class=\"facit-matte\">\\[2x=6\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den andra</p><div class=\"facit-matte\">\\[3+y=5\\quad\\Rightarrow\\quad y=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den tredje</p><div class=\"facit-matte\">\\[2+z=7\\quad\\Rightarrow\\quad z=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=2,\\ z=5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första ekvationen innehåller bara \\(x\\)</p><div class=\"facit-matte\">\\[2x=6\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x+y=5\\)</p><div class=\"facit-matte\">\\[3+y=5\\]</div><div class=\"facit-matte\">\\[y=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\) i \\(y+z=7\\)</p><div class=\"facit-matte\">\\[2+z=7\\]</div><div class=\"facit-matte\">\\[z=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(y=2\\) och \\(z=5\\)</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "procedur"
@@ -24671,7 +24679,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Börja med den ekvation som bara innehåller x.</p>",
+  "ledtrad": "<p>Börja med den ekvation som bara innehåller \\(x\\).</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     3,
@@ -24693,7 +24701,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "x",
     "y",
     "z"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.978",
@@ -24706,7 +24715,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "antal ekvationer som behövs",
   "t": "<p>Hur många ekvationer behövs normalt för att man ska kunna bestämma tre obekanta?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje obekant behöver i regel en egen ekvation</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre ekvationer</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ekvation bestämmer i regel en obekant</p><p>Med tre obekanta behövs därför normalt tre ekvationer.</p></li><li><p class=\"facit-rubrik\">Två ekvationer räcker inte</p><p>Systemet \\(x+y+z=6\\) och \\(x-y=0\\) uppfylls till exempel av både \\((1,1,4)\\) och \\((2,2,2)\\). En av de obekanta kan väljas fritt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre ekvationer</p></div>",
   "familj": "Textproblem med tre obekanta",
   "formaga": [
     "begrepp"
@@ -24741,7 +24750,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Det räcker med lika många ekvationer som obekanta."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.979",
@@ -24754,7 +24764,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "tre tal med känt mittental",
   "t": "<p>Tre tal \\(a\\), \\(b\\) och \\(c\\) har summan 24. Talet \\(b\\) är 8, och \\(c\\) är 4 större än \\(a\\). Bestäm \\(a\\) och \\(c\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><div class=\"facit-matte\">\\[a+8+c=24,\\qquad c=a+4\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen</p><div class=\"facit-matte\">\\[a+8+(a+4)=24\\quad\\Rightarrow\\quad2a=12\\quad\\Rightarrow\\quad a=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[c=6+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6,\\ c=10\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(b=8\\) och \\(c=a+4\\) i summan</p><div class=\"facit-matte\">\\[a+8+(a+4)=24\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[2a+12=24\\]</div><div class=\"facit-matte\">\\[2a=12\\]</div><div class=\"facit-matte\">\\[a=6\\]</div></li><li><p class=\"facit-rubrik\">\\(c\\) är 4 större än \\(a\\)</p><div class=\"facit-matte\">\\[c=6+4=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: summan av \\(a\\), \\(b\\) och \\(c\\)</p><div class=\"facit-matte\">\\[6+8+10=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\) och \\(c=10\\)</p></div>",
   "familj": "Textproblem med tre obekanta",
   "formaga": [
     "procedur"
@@ -24768,7 +24778,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt in b = 8 och c = a + 4 i summan.</p>",
+  "ledtrad": "<p>Sätt in \\(b=8\\) och skriv \\(c\\) med hjälp av \\(a\\).</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     6,
@@ -24786,7 +24796,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "a",
     "c"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.980",
@@ -24799,7 +24810,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "fruktkorg",
   "t": "<p>I en fruktkorg finns 10 frukter: äpplen, päron och bananer. Det finns lika många äpplen som päron och 4 bananer. Hur många äpplen, päron och bananer finns det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x+y+z=10\\]</div></li><li><div class=\"facit-matte\">\\[x=y,\\ z=4\\]</div></li><li><div class=\"facit-matte\">\\[2x+4=10\\Rightarrow x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 äpplen, 3 päron och 4 bananer.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt det finnas \\(x\\) äpplen, \\(y\\) päron och \\(z\\) bananer</p><div class=\"facit-matte\">\\[\\begin{cases}x+y+z=10\\\\x=y\\\\z=4\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Byt \\(y\\) mot \\(x\\) och \\(z\\) mot 4 i den första ekvationen</p><div class=\"facit-matte\">\\[x+x+4=10\\]</div><div class=\"facit-matte\">\\[2x=6\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Lika många päron som äpplen</p><div class=\"facit-matte\">\\[y=3\\]</div><p>Kontroll: \\(3+3+4=10\\) frukter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 äpplen, 3 päron och 4 bananer.</p></div>",
   "familj": "Textproblem med tre obekanta",
   "formaga": [
     "procedur"
@@ -24814,7 +24825,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt in z = 4 och x = y.</p>",
+  "ledtrad": "<p>Det finns 4 bananer. Hur många frukter är då äpplen och päron tillsammans?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     3,
@@ -24836,7 +24847,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "Äpplen",
     "Päron",
     "Bananer"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.981",
@@ -24849,7 +24861,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "skillnad, känt tal och summa",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x-y=1\\\\y=2\\\\z=x+y\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationerna en i taget, börja med den som bara har en obekant</p><div class=\"facit-matte\">\\[y=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den första</p><div class=\"facit-matte\">\\[x-2=1\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den tredje</p><div class=\"facit-matte\">\\[z=3+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=2,\\ z=5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den andra ekvationen ger \\(y\\) direkt</p><div class=\"facit-matte\">\\[y=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\) i \\(x-y=1\\)</p><div class=\"facit-matte\">\\[x-2=1\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">\\(z\\) är summan av \\(x\\) och \\(y\\)</p><div class=\"facit-matte\">\\[z=3+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(y=2\\) och \\(z=5\\)</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "procedur"
@@ -24864,7 +24876,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Börja med y.</p>",
+  "ledtrad": "<p>Börja med \\(y\\).</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     3,
@@ -24886,7 +24898,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "x",
     "y",
     "z"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.982",
@@ -24899,7 +24912,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "summa och två enkla samband",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x+y+z=11\\\\y=2x\\\\z=x+3\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen</p><div class=\"facit-matte\">\\[x+2x+(x+3)=11\\quad\\Rightarrow\\quad4x=8\\quad\\Rightarrow\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[y=2\\cdot2=4,\\qquad z=2+3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2,\\ y=4,\\ z=5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=2x\\) och \\(z=x+3\\) i \\(x+y+z=11\\)</p><div class=\"facit-matte\">\\[x+2x+(x+3)=11\\]</div><div class=\"facit-matte\">\\[4x+3=11\\]</div><div class=\"facit-matte\">\\[4x=8\\]</div><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\) och \\(z\\)</p><div class=\"facit-matte\">\\[y=2\\cdot2=4\\]</div><div class=\"facit-matte\">\\[z=2+3=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x+y+z=11\\)</p><div class=\"facit-matte\">\\[2+4+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\), \\(y=4\\) och \\(z=5\\)</p></div>",
   "familj": "Lösa system med tre obekanta",
   "formaga": [
     "procedur"
@@ -24914,7 +24927,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Uttryck y och z med x och sätt in i den första ekvationen.</p>",
+  "ledtrad": "<p>Uttryck \\(y\\) och \\(z\\) med \\(x\\) och sätt in i den första ekvationen.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     2,
@@ -24936,7 +24949,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "x",
     "y",
     "z"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.983",
@@ -46610,7 +46624,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "steg för steg uppifrån",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x=2\\\\y=x+3\\\\z=x+y\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x är redan given</p><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in x i den andra ekvationen</p><div class=\"facit-matte\">\\[y=2+3=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in x och y i den tredje ekvationen</p><div class=\"facit-matte\">\\[z=2+5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2,\\ y=5,\\ z=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) är redan given</p><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(y=x+3\\)</p><div class=\"facit-matte\">\\[y=2+3=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x\\) och \\(y\\) i \\(z=x+y\\)</p><div class=\"facit-matte\">\\[z=2+5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\), \\(y=5\\) och \\(z=7\\)</p></div>",
     "familj": "Lösa system med tre obekanta",
     "formaga": [
       "procedur"
@@ -46625,7 +46639,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Börja med x och sätt in i nästa ekvation.</p>",
+    "ledtrad": "<p>Börja med \\(x\\) och sätt in i nästa ekvation.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       2,
@@ -46647,7 +46661,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y",
       "z"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1183",
@@ -46660,7 +46675,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "en obekant kvar",
     "t": "<p>I systemet nedan är \\(x\\) och \\(z\\) kända. Bestäm \\(y\\).</p><p>\\[\\begin{cases}x+y+z=12\\\\x=3\\\\z=4\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena</p><div class=\"facit-matte\">\\[3+y+4=12\\]</div></li><li><p class=\"facit-rubrik\">Lös ut y</p><div class=\"facit-matte\">\\[y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och \\(z=4\\) i den första ekvationen</p><div class=\"facit-matte\">\\[3+y+4=12\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(y\\)</p><div class=\"facit-matte\">\\[y+7=12\\]</div><div class=\"facit-matte\">\\[y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\)</p></div>",
     "familj": "Lösa system med tre obekanta",
     "formaga": [
       "procedur"
@@ -46671,11 +46686,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Sätt in x och z i den första ekvationen.</p>",
+    "ledtrad": "<p>Sätt in \\(x\\) och \\(z\\) i den första ekvationen.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 5,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1184",
@@ -46688,7 +46704,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "eliminera genom att addera och subtrahera",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x+y+z=12\\\\x-y+z=2\\\\x+y-z=4\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera den andra ekvationen från den första; x och z försvinner</p><p>Första minus andra:</p><div class=\"facit-matte\">\\[2y=10\\Rightarrow y=5\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den tredje ekvationen från den första; x och y försvinner</p><p>Första minus tredje:</p><div class=\"facit-matte\">\\[2z=8\\Rightarrow z=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in y och z i den första ekvationen</p><div class=\"facit-matte\">\\[x=12-5-4=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=5,\\ z=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första ekvationen minus den andra: \\(x\\) och \\(z\\) försvinner</p><div class=\"facit-matte\">\\[2y=12-2\\]</div><div class=\"facit-matte\">\\[y=5\\]</div></li><li><p class=\"facit-rubrik\">Den första ekvationen minus den tredje: \\(x\\) och \\(y\\) försvinner</p><div class=\"facit-matte\">\\[2z=12-4\\]</div><div class=\"facit-matte\">\\[z=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=5\\) och \\(z=4\\) i \\(x+y+z=12\\)</p><div class=\"facit-matte\">\\[x=12-5-4=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x+y-z=4\\)</p><div class=\"facit-matte\">\\[3+5-4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(y=5\\) och \\(z=4\\)</p></div>",
     "familj": "Lösa system med tre obekanta",
     "formaga": [
       "procedur"
@@ -46703,7 +46719,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Subtrahera ekvationerna parvis. Då försvinner flera variabler på en gång.</p>",
+    "ledtrad": "<p>Subtrahera ekvationerna parvis. Då försvinner två variabler på en gång.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       3,
@@ -46725,7 +46741,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y",
       "z"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1185",
@@ -46738,7 +46755,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tre tal som följer på varandra",
     "t": "<p>Tre jämna tal följer på varandra: \\(a\\), \\(a+2\\) och \\(a+4\\). Summan är 30. Bestäm talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av de tre talen är 30</p><div class=\"facit-matte\">\\[a+(a+2)+(a+4)=30\\]</div></li><li><p class=\"facit-rubrik\">Lös ut a; talen är a, a + 2 och a + 4</p><div class=\"facit-matte\">\\[3a=24\\Rightarrow a=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8, 10 och 12</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av \\(a\\), \\(a+2\\) och \\(a+4\\) är 30</p><div class=\"facit-matte\">\\[a+(a+2)+(a+4)=30\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[3a+6=30\\]</div><div class=\"facit-matte\">\\[3a=24\\]</div><div class=\"facit-matte\">\\[a=8\\]</div></li><li><p class=\"facit-rubrik\">De två andra talen</p><div class=\"facit-matte\">\\[a+2=10\\]</div><div class=\"facit-matte\">\\[a+4=12\\]</div><p>Kontroll: \\(8+10+12=30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8, 10 och 12</p></div>",
     "familj": "Textproblem med tre obekanta",
     "formaga": [
       "procedur"
@@ -46753,7 +46770,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Uttryck alla tal med a.</p>",
+    "ledtrad": "<p>Skriv summan med \\(a\\) och lös ekvationen.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       8,
@@ -46775,7 +46792,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "minsta",
       "mellersta",
       "största"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1186",
@@ -46789,7 +46807,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kaffe, bulle och kaka",
     "t": "<p>Två kaffe och en bulle kostar 50 kr. Ett kaffe och två bullar kostar 46 kr. Ett kaffe, en bulle och en kaka kostar 52 kr. Vad kostar varje sak?</p>",
     "kgInstruktion": "Svara i kr.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kaffe och bulle ger två ekvationer</p><div class=\"facit-matte\">\\[2k+b=50,\\quad k+2b=46\\]</div></li><li><p class=\"facit-rubrik\">Eliminera b: dubbla den första ekvationen och subtrahera den andra</p><p>Multiplicera den första med 2 och subtrahera den andra:</p><div class=\"facit-matte\">\\[3k=54\\Rightarrow k=18,\\quad b=14\\]</div></li><li><p class=\"facit-rubrik\">Använd den tredje uppgiften för att få kakans pris</p><div class=\"facit-matte\">\\[18+14+c=52\\Rightarrow c=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kaffe 18 kr, bulle 14 kr, kaka 20 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt kaffet kosta \\(k\\) kr och bullen \\(b\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}2k+b=50\\\\k+2b=46\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera den första ekvationen med 2, så får \\(b\\) samma koefficient som i den andra</p><div class=\"facit-matte\">\\[4k+2b=100\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(k+2b=46\\), så försvinner \\(b\\)</p><div class=\"facit-matte\">\\[3k=54\\]</div><div class=\"facit-matte\">\\[k=18\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=18\\) i \\(2k+b=50\\)</p><div class=\"facit-matte\">\\[36+b=50\\]</div><div class=\"facit-matte\">\\[b=14\\]</div></li><li><p class=\"facit-rubrik\">Låt kakan kosta \\(c\\) kr och använd det sista köpet</p><div class=\"facit-matte\">\\[18+14+c=52\\]</div><div class=\"facit-matte\">\\[c=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kaffe 18 kr, bulle 14 kr och kaka 20 kr</p></div>",
     "familj": "Textproblem med tre obekanta",
     "formaga": [
       "procedur",
@@ -46805,7 +46823,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös först systemet med kaffe och bulle. Använd sedan den tredje uppgiften.</p>",
+    "ledtrad": "<p>Lös först systemet med kaffe och bulle. Använd sedan det sista köpet.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       18,
@@ -46827,7 +46845,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "kaffe",
       "bulle",
       "kaka"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1187",
@@ -46840,7 +46859,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "parabel genom tre punkter",
     "t": "<p>En andragradsfunktion \\(f(x)=ax^2+bx+c\\) har \\(f(0)=3\\), \\(f(1)=4\\) och \\(f(2)=9\\). Ställ upp ett ekvationssystem och bestäm \\(a\\), \\(b\\) och \\(c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((0,\\ 3)\\) ger c direkt</p><div class=\"facit-matte\">\\[(0,3):\\ c=3\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((1,\\ 4)\\) ger en ekvation i a och b</p><div class=\"facit-matte\">\\[(1,4):\\ a+b+3=4\\Rightarrow a+b=1\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((2,\\ 9)\\) ger en till ekvation</p><div class=\"facit-matte\">\\[(2,9):\\ 4a+2b+3=9\\Rightarrow 2a+b=3\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera ekvationerna: \\((2a+b)-(a+b)=3-1\\)</p><div class=\"facit-matte\">\\[a=2,\\quad b=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2,\\ b=-1,\\ c=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=3\\) ger \\(c\\) direkt</p><div class=\"facit-matte\">\\[a\\cdot0^2+b\\cdot0+c=3\\]</div><p>Det ger \\(c=3\\).</p></li><li><p class=\"facit-rubrik\">\\(f(1)=4\\) ger en ekvation i \\(a\\) och \\(b\\)</p><div class=\"facit-matte\">\\[a+b+3=4\\]</div><div class=\"facit-matte\">\\[a+b=1\\]</div></li><li><p class=\"facit-rubrik\">\\(f(2)=9\\) ger en ekvation till</p><div class=\"facit-matte\">\\[4a+2b+3=9\\]</div><div class=\"facit-matte\">\\[4a+2b=6\\]</div><div class=\"facit-matte\">\\[2a+b=3\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a+b=1\\) från \\(2a+b=3\\), så försvinner \\(b\\)</p><div class=\"facit-matte\">\\[a=2\\]</div><div class=\"facit-matte\">\\[b=1-2=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(f(x)=2x^2-x+3\\)</p><div class=\"facit-matte\">\\[f(2)=8-2+3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\), \\(b=-1\\) och \\(c=3\\)</p></div>",
     "familj": "Lösa system med tre obekanta",
     "formaga": [
       "procedur"
@@ -46855,7 +46874,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Sätt in x = 0, 1 och 2 i \\(f(x)=ax^2+bx+c\\). Det ger tre ekvationer.</p>",
+    "ledtrad": "<p>Sätt in \\(x=0\\), \\(x=1\\) och \\(x=2\\) i \\(f(x)=ax^2+bx+c\\). Det ger tre ekvationer.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       2,
@@ -46877,7 +46896,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "b",
       "c"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1188",
@@ -46890,7 +46910,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "syskonens åldrar",
     "t": "<p>Tre syskon är tillsammans 36 år. Det äldsta är dubbelt så gammalt som det yngsta. Mellanbarnet är 4 år äldre än det yngsta. Hur gamla är syskonen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck alla åldrar med det yngsta barnets ålder</p><p>Kalla det yngsta barnets ålder y.</p><div class=\"facit-matte\">\\[y+2y+(y+4)=36\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen; de andra är \\(2y\\) och \\(y+4\\)</p><div class=\"facit-matte\">\\[4y=32\\Rightarrow y=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16, 12 och 8 år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt det yngsta syskonet vara \\(y\\) år</p><p>Det äldsta är \\(2y\\) år och mellanbarnet \\(y+4\\) år.</p></li><li><p class=\"facit-rubrik\">Summan av åldrarna är 36</p><div class=\"facit-matte\">\\[y+2y+(y+4)=36\\]</div><div class=\"facit-matte\">\\[4y+4=36\\]</div><div class=\"facit-matte\">\\[4y=32\\]</div><div class=\"facit-matte\">\\[y=8\\]</div></li><li><p class=\"facit-rubrik\">De andra åldrarna</p><div class=\"facit-matte\">\\[2y=16\\]</div><div class=\"facit-matte\">\\[y+4=12\\]</div><p>Kontroll: \\(16+12+8=36\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16, 12 och 8 år</p></div>",
     "familj": "Textproblem med tre obekanta",
     "formaga": [
       "procedur",
@@ -46933,7 +46953,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "år",
       "år",
       "år"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1189",
@@ -46946,7 +46967,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "symmetriskt system",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}2x+y+z=7\\\\x+2y+z=8\\\\x+y+2z=9\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systemet är symmetriskt, så börja med att addera alla tre ekvationerna</p><p>Addera alla tre ekvationerna:</p><div class=\"facit-matte\">\\[4x+4y+4z=24\\Rightarrow x+y+z=6\\]</div></li><li><p class=\"facit-rubrik\">Varje ekvation minus \\(x+y+z=6\\) ger en variabel direkt</p><p>Subtrahera \\(x+y+z=6\\) från varje ekvation:</p><div class=\"facit-matte\">\\[x=1,\\quad y=2,\\quad z=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1,\\ y=2,\\ z=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera alla tre ekvationerna: varje variabel förekommer fyra gånger</p><div class=\"facit-matte\">\\[4x+4y+4z=24\\]</div><div class=\"facit-matte\">\\[x+y+z=6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x+y+z=6\\) från varje ekvation</p><p>Från \\(2x+y+z=7\\):</p><div class=\"facit-matte\">\\[x=7-6=1\\]</div><p>Från \\(x+2y+z=8\\):</p><div class=\"facit-matte\">\\[y=8-6=2\\]</div><p>Från \\(x+y+2z=9\\):</p><div class=\"facit-matte\">\\[z=9-6=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(2x+y+z=7\\)</p><div class=\"facit-matte\">\\[2+2+3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\), \\(y=2\\) och \\(z=3\\)</p></div>",
     "familj": "Lösa system med tre obekanta",
     "formaga": [
       "procedur"
@@ -46983,7 +47004,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y",
       "z"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1190",
@@ -46996,7 +47018,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "mynt av tre slag",
     "t": "<p>I en spargris finns 24 mynt: enkronor, femkronor och tiokronor. Det finns lika många femkronor som tiokronor, och mynten är värda 115 kr. Hur många mynt finns det av varje sort?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet mynt: lika många femkronor som tiokronor</p><div class=\"facit-matte\">\\[e+2f=24\\]</div></li><li><p class=\"facit-rubrik\">Värdet av mynten</p><div class=\"facit-matte\">\\[e+5f+10f=115\\Rightarrow e+15f=115\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen från den andra</p><div class=\"facit-matte\">\\[13f=91\\Rightarrow f=7,\\quad e=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 enkronor, 7 femkronor och 7 tiokronor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt det finnas \\(e\\) enkronor och \\(f\\) femkronor</p><p>Då finns det också \\(f\\) tiokronor.</p></li><li><p class=\"facit-rubrik\">Antalet mynt</p><div class=\"facit-matte\">\\[e+f+f=24\\]</div><div class=\"facit-matte\">\\[e+2f=24\\]</div></li><li><p class=\"facit-rubrik\">Myntens värde</p><div class=\"facit-matte\">\\[e+5f+10f=115\\]</div><div class=\"facit-matte\">\\[e+15f=115\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(e+2f=24\\) från \\(e+15f=115\\), så försvinner \\(e\\)</p><div class=\"facit-matte\">\\[13f=91\\]</div><div class=\"facit-matte\">\\[f=7\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(e\\)</p><div class=\"facit-matte\">\\[e=24-2\\cdot7=10\\]</div><p>Kontroll: \\(10+5\\cdot7+10\\cdot7=115\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 enkronor, 7 femkronor och 7 tiokronor</p></div>",
     "familj": "Textproblem med tre obekanta",
     "formaga": [
       "procedur",
@@ -47012,7 +47034,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Kalla antalet femkronor f. Då är antalet tiokronor också f.</p>",
+    "ledtrad": "<p>Kalla antalet femkronor \\(f\\). Då är antalet tiokronor också \\(f\\).</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       10,
@@ -47034,7 +47056,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "enkronor",
       "femkronor",
       "tiokronor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1191",

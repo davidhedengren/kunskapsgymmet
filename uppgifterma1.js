@@ -46508,7 +46508,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Arean av en cirkel kan skrivas \\(A=\\pi r^2\\). Förklara varför detta är en potensfunktion av \\(r\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En potensfunktion kan skrivas \\(y=Cx^a\\), där exponenten \\(a\\) är konstant.</p></li><li><p>Här är \\(C=\\pi\\), variabeln är \\(r\\) och exponenten är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=\\pi r^2\\) är en potensfunktion av \\(r\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En potensfunktion har formen \\(y=C\\cdot x^a\\)</p><p>Variabeln står i basen, och exponenten är ett bestämt tal.</p></li><li><p class=\"facit-rubrik\">Jämför \\(A=\\pi r^2\\) med formen</p><p>Variabeln är \\(r\\), konstanten är \\(C=\\pi\\) och exponenten är 2.</p><p>Exponenten ändras inte när radien ändras, så arean är en potensfunktion av radien.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=\\pi r^2\\) har formen \\(C\\cdot r^a\\) med \\(C=\\pi\\) och \\(a=2\\), så det är en potensfunktion av \\(r\\).</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -46524,7 +46524,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "spel": true,
     "manuellKomplettering": true,
-    "svarFormat": null
+    "svarFormat": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.11",
@@ -48069,7 +48070,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken är en potensfunktion?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I \\(y=4\\cdot2^x\\) står \\(x\\) i exponenten.</p></li><li><p>I \\(y=4x^2\\) står \\(x\\) i basen och exponenten 2 är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x^2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(y=4x^2\\) står \\(x\\) i basen</p><p>Exponenten 2 är ett bestämt tal, så det är en potensfunktion.</p></li><li><p class=\"facit-rubrik\">I \\(y=4\\cdot2^x\\) står \\(x\\) i exponenten</p><p>Det är en exponentialfunktion.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x^2\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -48084,7 +48085,18 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "\\(y=4\\cdot2^x\\)", "ratt": false, "kommentar": "x står i exponenten, så det är en exponentialfunktion."}, {"txt": "\\(y=4x^2\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(y=4\\cdot2^x\\)",
+        "ratt": false,
+        "kommentar": "x står i exponenten, så det är en exponentialfunktion."
+      },
+      {
+        "txt": "\\(y=4x^2\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.41",
@@ -48098,7 +48110,7 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>Arean av en cirkel ges av potensfunktionen \\(A=\\pi r^2\\).</p><p>a) Beräkna arean när \\(r=5\\) cm.<br>b) Bestäm radien när arean är 200 cm².<br>c) Hur många gånger större blir arean om radien fördubblas?</p>",
     "kgInstruktion": "Avrunda arean till en decimal och radien till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=\\pi\\cdot5^2\\approx\\)<strong>78,5 cm²</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\pi r^2=200\\Rightarrow r=\\sqrt{\\frac{200}{\\pi}}\\approx\\)<strong>7,98 cm</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\pi(2r)^2=4\\pi r^2\\), alltså <strong>4 gånger större</strong></p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(r=5\\) i \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot5^2=25\\pi\\]</div><div class=\"facit-matte\">\\[A\\approx78{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 78,5 cm²</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(\\pi r^2=200\\) och dela med \\(\\pi\\)</p><div class=\"facit-matte\">\\[r^2=\\dfrac{200}{\\pi}\\approx63{,}66\\]</div></li><li><p class=\"facit-rubrik\">Radien är positiv</p><div class=\"facit-matte\">\\[r=\\sqrt{63{,}66}\\approx7{,}98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,98 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(r\\) med \\(2r\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot(2r)^2=\\pi\\cdot4r^2=4\\cdot\\pi r^2\\]</div><p>Exponenten 2 gör att faktorn 2 blir \\(2^2=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger större</p></div></div></div></div>",
     "familj": "Skalning med potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -48124,7 +48136,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Arean av en cirkel ges av potensfunktionen \\(A=\\pi r^2\\).</p><div class=\"spel-en-del\">Beräkna arean när \\(r=5\\) cm.</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\pi\\cdot5^2=25\\pi\\approx78{,}5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 78,5 cm².</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(r=5\\) i \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot5^2=25\\pi\\]</div><div class=\"facit-matte\">\\[A\\approx78{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 78,5 cm²</p></div>",
         "ledtrad": "<p>Sätt \\(r=5\\) i \\(A=\\pi r^2\\) och avrunda först i slutet.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -48133,7 +48145,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Arean av en cirkel ges av potensfunktionen \\(A=\\pi r^2\\).</p><div class=\"spel-en-del\">Bestäm radien när arean är 200 cm².</div>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\pi r^2=200\\Rightarrow r^2=200/\\pi\\Rightarrow r=\\sqrt{200/\\pi}\\approx7{,}98\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,98 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(\\pi r^2=200\\) och dela med \\(\\pi\\)</p><div class=\"facit-matte\">\\[r^2=\\dfrac{200}{\\pi}\\approx63{,}66\\]</div></li><li><p class=\"facit-rubrik\">Radien är positiv</p><div class=\"facit-matte\">\\[r=\\sqrt{63{,}66}\\approx7{,}98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,98 cm</p></div>",
         "ledtrad": "<p>Sätt \\(A=200\\) och lös ekvationen \\(\\pi r^2=200\\) för den positiva radien.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -48141,7 +48153,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Arean av en cirkel ges av potensfunktionen \\(A=\\pi r^2\\).</p><div class=\"spel-en-del\">Hur många gånger större blir arean om radien fördubblas?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A(2r)=\\pi(2r)^2=4\\pi r^2\\].</div></li><li><p>Den nya arean är alltså fyra gånger den ursprungliga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(r\\) med \\(2r\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot(2r)^2=\\pi\\cdot4r^2=4\\cdot\\pi r^2\\]</div><p>Exponenten 2 gör att faktorn 2 blir \\(2^2=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger större</p></div>",
         "ledtrad": "<p>Ersätt \\(r\\) med \\(2r\\) i areaformeln och förenkla.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -48155,7 +48167,8 @@ window.BANKMA1 = [
       "numeriskt",
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.42",
@@ -48168,7 +48181,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>En potensfunktion ges av \\(y=2x^3\\).</p><p>a) Beräkna \\(y\\) när \\(x=2\\).<br>b) Beräkna \\(y\\) när \\(x=3\\).<br>c) Bestäm \\(x\\) när \\(y=250\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=2\\cdot2^3=16\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=2\\cdot3^3=54\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2x^3=250\\Rightarrow x^3=125\\Rightarrow x=5\\].</div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[2\\cdot5^3=250\\].</div></div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> a) 16 &nbsp; b) 54 &nbsp; c) \\(x=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=2\\cdot2^3=2\\cdot8=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y=2\\cdot3^3=2\\cdot27=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=54\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(2x^3=250\\) och dela med 2</p><div class=\"facit-matte\">\\[x^3=125\\]</div></li><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 125?</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{125}=5\\]</div><div class=\"facit-matte\">\\[2\\cdot5^3=2\\cdot125=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div></div></div></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -48194,7 +48207,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En potensfunktion ges av \\(y=2x^3\\).</p><div class=\"spel-en-del\">Beräkna \\(y\\) när \\(x=2\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot2^3=2\\cdot8=16\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=2\\cdot2^3=2\\cdot8=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16\\)</p></div>",
         "ledtrad": "<p>Beräkna potensen \\(2^3\\) innan du multiplicerar med 2.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -48202,7 +48215,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En potensfunktion ges av \\(y=2x^3\\).</p><div class=\"spel-en-del\">Beräkna \\(y\\) när \\(x=3\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot3^3=2\\cdot27=54\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y=2\\cdot3^3=2\\cdot27=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=54\\)</p></div>",
         "ledtrad": "<p>Beräkna potensen \\(3^3\\) innan du multiplicerar med 2.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -48210,7 +48223,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>En potensfunktion ges av \\(y=2x^3\\).</p><div class=\"spel-en-del\">Bestäm \\(x\\) när \\(y=250\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2x^3=250\\Rightarrow x^3=125\\Rightarrow x=5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(2x^3=250\\) och dela med 2</p><div class=\"facit-matte\">\\[x^3=125\\]</div></li><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 125?</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{125}=5\\]</div><div class=\"facit-matte\">\\[2\\cdot5^3=2\\cdot125=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
         "ledtrad": "<p>Dividera först \\(2x^3=250\\) med 2. Vilket tal har kuben 125?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -48219,7 +48232,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>I a och b sätter du in x-värdet i \\(2x^3\\). I c sätter du \\(2x^3=250\\) och löser kubikekvationen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.43",
@@ -55250,7 +55264,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Volymen av en kub med kantlängden \\(s\\) ges av \\(V=s^3\\).</p><p>a) Beräkna volymen när \\(s=4\\) cm.<br>b) Bestäm kantlängden när volymen är 343 cm³.<br>c) Hur många gånger större blir volymen om kantlängden fördubblas? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V=4^3=64\\) cm³.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(s^3=343\\Rightarrow s=7\\) cm.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((2s)^3=8s^3\\), så en fördubblad kantlängd ger åtta gånger så stor volym.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> a) 64 cm³ &nbsp; b) 7 cm &nbsp; c) 8 gånger.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(s=4\\) i \\(V=s^3\\)</p><div class=\"facit-matte\">\\[V=4^3=4\\cdot4\\cdot4=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 cm³</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 343?</p><div class=\"facit-matte\">\\[s^3=343\\]</div><div class=\"facit-matte\">\\[s=\\sqrt[3]{343}=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[7\\cdot7\\cdot7=343\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(s\\) med \\(2s\\)</p><div class=\"facit-matte\">\\[(2s)^3=2^3\\cdot s^3=8s^3\\]</div><p>Kubens kant blir dubbelt så lång åt alla tre håll, så volymen blir \\(2\\cdot2\\cdot2=8\\) gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 gånger så stor</p></div></div></div></div>",
     "familj": "Skalning med potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55282,7 +55296,7 @@ window.BANKMA1 = [
       "numeriskt",
       "numeriskt"
     ],
-    "ledtrad": "<p>Använd \\(V=s^3\\). I b söker du den positiva kantlängden vars kub är 343. I c jämför du \\((2s)^3\\) med \\(s^3\\).</p>",
+    "ledtrad": "<p><strong>a)</strong> Räkna ut \\(4^3\\).</p><p><strong>b)</strong> Pröva heltal: vilket tal gånger sig självt tre gånger blir 343?</p><p><strong>c)</strong> Jämför \\((2s)^3\\) med \\(s^3\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -55291,10 +55305,10 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Volymen av en kub med kantlängden \\(s\\) ges av \\(V=s^3\\).</p><p>Beräkna volymen när \\(s=4\\) cm.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V=4^3=64\\) cm³.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(s=4\\) i \\(V=s^3\\)</p><div class=\"facit-matte\">\\[V=4^3=4\\cdot4\\cdot4=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 cm³</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd \\(V=s^3\\). I b söker du den positiva kantlängden vars kub är 343. I c jämför du \\((2s)^3\\) med \\(s^3\\).</p>",
+        "ledtrad": "<p>Räkna ut \\(4^3\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
         "miniräknare": false
@@ -55302,25 +55316,26 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Volymen av en kub med kantlängden \\(s\\) ges av \\(V=s^3\\).</p><p>Bestäm kantlängden när volymen är 343 cm³.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(s^3=343\\Rightarrow s=7\\) cm.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 343?</p><div class=\"facit-matte\">\\[s^3=343\\]</div><div class=\"facit-matte\">\\[s=\\sqrt[3]{343}=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[7\\cdot7\\cdot7=343\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd \\(V=s^3\\). I b söker du den positiva kantlängden vars kub är 343. I c jämför du \\((2s)^3\\) med \\(s^3\\).</p>",
+        "ledtrad": "<p>Pröva heltal: vilket tal gånger sig självt tre gånger blir 343?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Volymen av en kub med kantlängden \\(s\\) ges av \\(V=s^3\\).</p><p>Hur många gånger större blir volymen om kantlängden fördubblas? Motivera.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((2s)^3=8s^3\\), så en fördubblad kantlängd ger åtta gånger så stor volym.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(s\\) med \\(2s\\)</p><div class=\"facit-matte\">\\[(2s)^3=2^3\\cdot s^3=8s^3\\]</div><p>Kubens kant blir dubbelt så lång åt alla tre håll, så volymen blir \\(2\\cdot2\\cdot2=8\\) gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 gånger så stor</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd \\(V=s^3\\). I b söker du den positiva kantlängden vars kub är 343. I c jämför du \\((2s)^3\\) med \\(s^3\\).</p>",
+        "ledtrad": "<p>Jämför \\((2s)^3\\) med \\(s^3\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
         "miniräknare": false
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.195",
@@ -55333,7 +55348,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Ange om funktionen är linjär, exponentiell eller en potensfunktion. Motivera kort.</p><p>a) \\(y=3x^4\\)<br>b) \\(y=3\\cdot4^x\\)<br>c) \\(y=4x+3\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Avgörande är var variabeln \\(x\\) står.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Potensfunktion</strong> – \\(x\\) står i basen med konstant exponent</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Exponentialfunktion</strong> – \\(x\\) står i exponenten</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Linjär funktion</strong> – \\(x\\) förekommer i första graden</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) står i basen och exponenten 4 är ett bestämt tal</p><p>\\(y=3x^4\\) har formen \\(y=C\\cdot x^a\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensfunktion</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) står i exponenten</p><p>\\(y=3\\cdot4^x\\) har formen \\(y=C\\cdot a^x\\) med startvärdet 3 och förändringsfaktorn 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentialfunktion</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) står bara i första graden</p><p>\\(y=4x+3\\) har formen \\(y=kx+m\\) med \\(k=4\\) och \\(m=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär funktion</p></div></div></div></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55365,7 +55380,7 @@ window.BANKMA1 = [
       "b) funktionstyp",
       "c) funktionstyp"
     ],
-    "ledtrad": "<p>Titta på var variabeln \\(x\\) står: i basen med konstant exponent, i exponenten eller bara i första graden.</p>",
+    "ledtrad": "<p><strong>a)</strong> Står \\(x\\) i basen eller i exponenten?</p><p><strong>b)</strong> Var står \\(x\\) i \\(3\\cdot4^x\\)?</p><p><strong>c)</strong> Jämför med \\(y=kx+m\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -55374,34 +55389,35 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ange om funktionen är linjär, exponentiell eller en potensfunktion. Motivera kort.</p><p>\\(y=3x^4\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Potensfunktion</strong> – \\(x\\) står i basen med konstant exponent</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) står i basen och exponenten 4 är ett bestämt tal</p><p>\\(y=3x^4\\) har formen \\(y=C\\cdot x^a\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensfunktion</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Titta på var variabeln \\(x\\) står: i basen med konstant exponent, i exponenten eller bara i första graden.</p>",
+        "ledtrad": "<p>Står \\(x\\) i basen eller i exponenten?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ange om funktionen är linjär, exponentiell eller en potensfunktion. Motivera kort.</p><p>\\(y=3\\cdot4^x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Exponentialfunktion</strong> – \\(x\\) står i exponenten</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) står i exponenten</p><p>\\(y=3\\cdot4^x\\) har formen \\(y=C\\cdot a^x\\) med startvärdet 3 och förändringsfaktorn 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentialfunktion</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Titta på var variabeln \\(x\\) står: i basen med konstant exponent, i exponenten eller bara i första graden.</p>",
+        "ledtrad": "<p>Var står \\(x\\) i \\(3\\cdot4^x\\)?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Ange om funktionen är linjär, exponentiell eller en potensfunktion. Motivera kort.</p><p>\\(y=4x+3\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Linjär funktion</strong> – \\(x\\) förekommer i första graden</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) står bara i första graden</p><p>\\(y=4x+3\\) har formen \\(y=kx+m\\) med \\(k=4\\) och \\(m=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär funktion</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Titta på var variabeln \\(x\\) står: i basen med konstant exponent, i exponenten eller bara i första graden.</p>",
+        "ledtrad": "<p>Jämför med \\(y=kx+m\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.196",
@@ -55414,7 +55430,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En storhet beskrivs av potensfunktionen \\(y=4x^2\\).</p><p>Hur många gånger större blir \\(y\\) om \\(x\\) tredubblas? Motivera utan att välja ett bestämt värde på \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(x\\) tredubblas blir funktionsvärdet \\(4(3x)^2=4\\cdot9x^2=9\\cdot4x^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\) blir 9 gånger så stort.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(3x\\)</p><div class=\"facit-matte\">\\[4\\cdot(3x)^2=4\\cdot9x^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(y=4x^2\\)</p><div class=\"facit-matte\">\\[4\\cdot9x^2=9\\cdot4x^2=9y\\]</div><p>Det gäller för alla \\(x\\), eftersom faktorn 9 kommer från exponenten och inte från något visst värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\) blir 9 gånger så stort.</p></div>",
     "familj": "Skalning med potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55426,12 +55442,13 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför \\(4(3x)^2\\) med det ursprungliga uttrycket \\(4x^2\\). Du behöver inte välja något särskilt x-värde.</p>",
+    "ledtrad": "<p>Jämför \\(4(3x)^2\\) med det ursprungliga uttrycket \\(4x^2\\). Du behöver inte välja något särskilt \\(x\\)-värde.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "manuellKomplettering": true,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.197",
@@ -55444,7 +55461,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken typ av modell är \\(y=2{,}5x^3\\): linjär, exponentiell eller potensmodell?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Jämför med formen för en potensfunktion på formelbladet,</p><div class=\"facit-matte\">\\[y=Cx^a\\].</div></div></li><li><p>Variabeln står i basen och exponenten är ett bestämt tal.</p></li><li><p>Variabeln finns i basen med konstant exponent.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Potensmodell.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med potensfunktionens form \\(y=C\\cdot x^a\\)</p><p>I \\(y=2{,}5x^3\\) står \\(x\\) i basen, och exponenten 3 är ett bestämt tal. Konstanten är \\(C=2{,}5\\).</p></li><li><p class=\"facit-rubrik\">Inte linjär och inte exponentiell</p><p>En linjär modell har \\(x\\) bara i första graden, och en exponentiell modell har \\(x\\) i exponenten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensmodell</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55459,7 +55476,8 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "svarFormat": "kort_text"
+    "svarFormat": "kort_text",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.198",
@@ -55472,7 +55490,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En storhet beskrivs av \\(y=5x^{1{,}5}\\). Hur många gånger större blir \\(y\\) om \\(x\\) fördubblas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5(2x)^{1{,}5}=2^{1{,}5}\\cdot5x^{1{,}5}\\].</div></li><li><div class=\"facit-berakning\"><p>Faktorn är</p><div class=\"facit-matte\">\\[2^{1{,}5}=\\sqrt{8}\\approx2{,}83\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2,83 gånger.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(2x\\)</p><div class=\"facit-matte\">\\[5\\cdot(2x)^{1{,}5}=2^{1{,}5}\\cdot5x^{1{,}5}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn är \\(2^{1{,}5}\\)</p><div class=\"facit-matte\">\\[2^{1{,}5}\\approx2{,}83\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,83 gånger</p></div>",
     "familj": "Skalning med potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55487,7 +55505,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Om \\(x\\) ersätts av \\(2x\\), vilken faktor kan du bryta ut ur \\((2x)^{1{,}5}\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.199",
@@ -55500,7 +55519,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En potensfunktion \\(y=C\\cdot x^n\\) går genom punkterna \\((2,\\ 24)\\) och \\((4,\\ 96)\\).</p><p>Bestäm \\(C\\) och \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Bilda kvoten mellan funktionsvärdena så att \\(C\\) förkortas bort:</p></li><li><p>\\[\\frac{96}{24}=\\frac{C\\cdot4^n}{C\\cdot2^n}=\\left(\\frac42\\right)^n=2^n=4.\\]</p></li><li><div class=\"facit-berakning\"><p>Alltså är</p><div class=\"facit-matte\">\\[n=2\\].</div></div></li><li><p>Insättning i den första punkten ger \\(C\\cdot2^2=24\\), så \\(C=6\\).</p></li></ol><p class=\"facit-svar\"><strong>\\(C=6\\) och \\(n=2\\), alltså \\(y=6x^2\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontroll: \\(6\\cdot2^2=24\\) och \\(6\\cdot4^2=96\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela de två ekvationerna så att \\(C\\) försvinner</p><div class=\"facit-matte\">\\[\\dfrac{C\\cdot4^n}{C\\cdot2^n}=\\dfrac{96}{24}\\]</div><div class=\"facit-matte\">\\[\\left(\\dfrac{4}{2}\\right)^n=4\\]</div><div class=\"facit-matte\">\\[2^n=4\\]</div></li><li><p class=\"facit-rubrik\">Vilken exponent ger 4?</p><div class=\"facit-matte\">\\[n=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(n=2\\) och punkten \\((2,\\ 24)\\)</p><div class=\"facit-matte\">\\[C\\cdot2^2=24\\]</div><div class=\"facit-matte\">\\[C=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\((4,\\ 96)\\)</p><div class=\"facit-matte\">\\[6\\cdot4^2=6\\cdot16=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=6\\) och \\(n=2\\), alltså \\(y=6x^2\\).</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55526,7 +55545,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Dividera ekvationen för punkten \\((4,96)\\) med ekvationen för \\((2,24)\\). Då försvinner \\(C\\) och du kan bestämma exponenten först.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.200",
@@ -62183,7 +62203,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=2x^{2}\\). Beräkna \\(f(3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Sätt in det givna x-värdet i potensfunktionen.</p></li><li><div class=\"facit-matte\">\\[f(3)=2\\cdot 3^{2}=18\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(f(x)=2x^2\\)</p><div class=\"facit-matte\">\\[f(3)=2\\cdot3^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera först, multiplicera sedan</p><div class=\"facit-matte\">\\[2\\cdot9=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(3)=18\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -62195,10 +62215,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in det givna x-värdet i potensfunktionen. En potensmodell har formen \\(y=Cx^a\\).</p>",
+    "ledtrad": "<p>Räkna ut \\(3^2\\) innan du multiplicerar med 2.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.351",
@@ -62211,7 +62232,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=3x^2\\). Hur många gånger större är \\(f(4)\\) än \\(f(2)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in x-värdet i funktionsuttrycket</p><div class=\"facit-matte\">\\[f(4)=3\\cdot16=48,\\qquad f(2)=3\\cdot4=12\\]</div></li><li><p class=\"facit-rubrik\">Dela</p><div class=\"facit-matte\">\\[\\frac{48}{12}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut båda värdena</p><div class=\"facit-matte\">\\[f(4)=3\\cdot4^2=48\\]</div><div class=\"facit-matte\">\\[f(2)=3\\cdot2^2=12\\]</div></li><li><p class=\"facit-rubrik\">”Hur många gånger större” är en kvot</p><div class=\"facit-matte\">\\[\\dfrac{f(4)}{f(2)}=\\dfrac{48}{12}=4\\]</div></li><li><p class=\"facit-rubrik\">Samma sak utan att räkna ut värdena</p><p>\\(x\\) fördubblas från 2 till 4, och då blir \\(x^2\\) \\(2^2=4\\) gånger så stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62226,7 +62247,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Jämför funktionsvärdena genom en kvot. Konstanten 3 kommer att förkortas bort.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.352",
@@ -62239,7 +62261,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=0{,}5x^{2}\\). Beräkna \\(f(6)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Sätt in det givna x-värdet i potensfunktionen.</p></li><li><div class=\"facit-matte\">\\[f(6)=0{,}5\\cdot 6^{2}=18\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\) i \\(f(x)=0{,}5x^2\\)</p><div class=\"facit-matte\">\\[f(6)=0{,}5\\cdot6^2\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}5\\cdot36\\) är hälften av 36</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(6)=18\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -62251,10 +62273,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in det givna x-värdet i potensfunktionen. En potensmodell har formen \\(y=Cx^a\\).</p>",
+    "ledtrad": "<p>Kvadrera 6. Att multiplicera med 0,5 är att ta hälften.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.353",
@@ -62267,7 +62290,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=4x^{0{,}5}\\). Beräkna \\(f(16)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Exponent 0,5 betyder kvadratrot:</p><div class=\"facit-matte\">\\[16^{0{,}5}=\\sqrt{16}=4\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[f(16)=4\\cdot4=16\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten 0,5 betyder kvadratrot</p><div class=\"facit-matte\">\\[16^{0{,}5}=\\sqrt{16}=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4</p><div class=\"facit-matte\">\\[f(16)=4\\cdot4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(16)=16\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -62282,7 +62305,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Hur kan \\(x^{0{,}5}\\) skrivas med ett rottecken?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.354",
@@ -62295,7 +62319,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=2x^{-1}\\). Beräkna \\(f(8)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En exponent \\(-1\\) betyder det omvända talet: \\(8^{-1}=1/8\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[f(8)=2\\cdot\\frac18=\\frac14=0{,}25\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(-1\\) ger det omvända talet</p><div class=\"facit-matte\">\\[8^{-1}=\\dfrac{1}{8}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2</p><div class=\"facit-matte\">\\[f(8)=2\\cdot\\dfrac{1}{8}=\\dfrac{2}{8}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(8)=0{,}25\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62310,7 +62334,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Skriv \\(8^{-1}\\) som ett bråk innan du multiplicerar med 2.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.355",
@@ -62323,7 +62348,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=5x^3\\). Bestäm det positiva \\(x\\)-värde som ger \\(f(x)=40\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt funktionsuttrycket lika med 40</p><div class=\"facit-matte\">\\[5x^3=40\\quad\\Rightarrow\\quad x^3=8\\]</div></li><li><p class=\"facit-rubrik\">Ta tredje roten</p><div class=\"facit-matte\">\\[x=\\sqrt[3]8=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(5x^3=40\\) och dela med 5</p><div class=\"facit-matte\">\\[5x^3=40\\]</div><div class=\"facit-matte\">\\[x^3=8\\]</div></li><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 8?</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{8}=2\\]</div><div class=\"facit-matte\">\\[5\\cdot2^3=5\\cdot8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -62338,7 +62363,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vilken kub får du när du först delar 40 med 5?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.356",
@@ -62351,7 +62377,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Tilde beräknar \\(f(4)\\) för \\(f(x)=1{,}5x^2\\) och skriver \\(1{,}5\\cdot4=6\\).</p><p>Förklara felet och beräkna rätt värde på \\(f(4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eleven har glömt exponenten 2.</p></li><li><div class=\"facit-berakning\"><p>Först ska 4 kvadreras:</p><div class=\"facit-matte\">\\[f(4)=1{,}5\\cdot4^2=1{,}5\\cdot16=24\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(4)=24\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tilde har glömt exponenten 2</p><p>I \\(1{,}5x^2\\) är det bara \\(x\\) som kvadreras. Tilde har räknat \\(1{,}5\\cdot4\\) i stället för \\(1{,}5\\cdot4^2\\).</p></li><li><p class=\"facit-rubrik\">Kvadrera 4 först</p><div class=\"facit-matte\">\\[f(4)=1{,}5\\cdot4^2\\]</div><div class=\"facit-matte\">\\[f(4)=1{,}5\\cdot16=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(4)=24\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -62368,7 +62394,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "manuellKomplettering": true
+    "manuellKomplettering": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.357",
@@ -62381,7 +62408,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=12x^{-1}\\). Bestäm det positiva \\(x\\)-värde som ger \\(f(x)=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om: \\(x^{-1}=\\frac1x\\)</p><div class=\"facit-matte\">\\[\\frac{12}{x}=3\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[12=3x\\quad\\Rightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(x^{-1}\\) som ett bråk</p><div class=\"facit-matte\">\\[\\dfrac{12}{x}=3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(x\\)</p><div class=\"facit-matte\">\\[12=3x\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\dfrac{12}{4}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62396,7 +62423,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Skriv först \\(12x^{-1}\\) som ett bråk.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.358",
@@ -62410,7 +62438,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En potensfunktion har formen \\(f(x)=ax^2\\) och går genom punkten \\((3,40)\\). Bestäm \\(a\\).</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punkten</p><div class=\"facit-matte\">\\[40=a\\cdot3^2=9a\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[a=\\frac{40}{9}\\approx4{,}44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx4{,}44\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((3,\\ 40)\\) ger \\(x=3\\) och \\(f(x)=40\\)</p><div class=\"facit-matte\">\\[a\\cdot3^2=40\\]</div><div class=\"facit-matte\">\\[9a=40\\]</div></li><li><p class=\"facit-rubrik\">Dela med 9</p><div class=\"facit-matte\">\\[a=\\dfrac{40}{9}\\approx4{,}44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx4{,}44\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62422,10 +62450,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in punktens x- och y-värde i \\(f(x)=ax^2\\).</p>",
+    "ledtrad": "<p>Sätt in \\(x=3\\) och \\(f(x)=40\\) i \\(f(x)=ax^2\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.359",
@@ -62438,7 +62467,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En potensfunktion har formen \\(f(x)=ax^{3}\\) och går genom punkten \\((2,36)\\). Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punkten</p><div class=\"facit-matte\">\\[36=a\\cdot2^3=8a\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[a=\\frac{36}{8}=4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((2,\\ 36)\\) ger \\(x=2\\) och \\(f(x)=36\\)</p><div class=\"facit-matte\">\\[a\\cdot2^3=36\\]</div><div class=\"facit-matte\">\\[8a=36\\]</div></li><li><p class=\"facit-rubrik\">Dela med 8</p><div class=\"facit-matte\">\\[a=\\dfrac{36}{8}=4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4{,}5\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -62453,7 +62482,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Sätt in \\(x=2\\) och \\(f(2)=36\\) och lös sedan ekvationen för \\(a\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.360",
@@ -62466,7 +62496,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En potensfunktion har formen \\(f(x)=ax^2\\). Du vet att \\(f(2)=12\\). Bestäm \\(f(6)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(12=a\\cdot2^2\\) fås \\(a=3\\).</p></li><li><div class=\"facit-berakning\"><p>Då är</p><div class=\"facit-matte\">\\[f(6)=3\\cdot6^2=108\\].</div></div></li><li><p>Man kan också se att 6 är tre gånger 2, så funktionsvärdet blir \\(3^2=9\\) gånger så stort: \\(12\\cdot9=108\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(a\\) med \\(f(2)=12\\)</p><div class=\"facit-matte\">\\[a\\cdot2^2=12\\]</div><div class=\"facit-matte\">\\[a=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\)</p><div class=\"facit-matte\">\\[f(6)=3\\cdot6^2=3\\cdot36=108\\]</div></li><li><p class=\"facit-rubrik\">Alternativ: \\(x\\) tredubblas från 2 till 6</p><p>Då blir \\(x^2\\) \\(3^2=9\\) gånger så stort.</p><div class=\"facit-matte\">\\[12\\cdot9=108\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(6)=108\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62478,10 +62508,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Antingen bestämmer du \\(a\\), eller använder att x-värdet tredubblas.</p>",
+    "ledtrad": "<p>Bestäm först \\(a\\), eller tänk på vad som händer med \\(x^2\\) när \\(x\\) tredubblas.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.361",
@@ -62494,7 +62525,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En potensfunktion har formen \\(f(x)=ax^{0{,}5}\\) och går genom punkten \\((4,8)\\). Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punkten</p><div class=\"facit-matte\">\\[8=a\\cdot4^{0{,}5}=2a\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((4,\\ 8)\\) ger \\(x=4\\) och \\(f(x)=8\\)</p><div class=\"facit-matte\">\\[a\\cdot4^{0{,}5}=8\\]</div></li><li><p class=\"facit-rubrik\">\\(4^{0{,}5}=\\sqrt{4}=2\\)</p><div class=\"facit-matte\">\\[2a=8\\]</div><div class=\"facit-matte\">\\[a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
     "familj": "Använda potensfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -62509,7 +62540,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vad är \\(4^{0{,}5}\\)? Sätt sedan in punkten i modellen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.362",
@@ -62521,8 +62553,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En storhet beskrivs av en potensfunktion \\(y=Cx^{2}\\). x-värdet multipliceras med 2. Med vilken faktor multipliceras y-värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(x\\) multipliceras med \\(t\\) multipliceras \\(Cx^a\\) med \\(t^a\\)</p><div class=\"facit-matte\">\\[2^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+    "t": "<p>En storhet beskrivs av en potensfunktion \\(y=Cx^{2}\\). \\(x\\)-värdet multipliceras med 2. Med vilken faktor multipliceras \\(y\\)-värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten 2: \\(y\\) multipliceras med faktorn i kvadrat</p><div class=\"facit-matte\">\\[C\\cdot(2x)^2=2^2\\cdot Cx^2\\]</div><div class=\"facit-matte\">\\[2^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Skalning med potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62535,10 +62567,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I \\(y=Cx^2\\), vad händer med \\(x^2\\) när x ersätts av \\(2x\\)?</p>",
+    "ledtrad": "<p>I \\(y=Cx^2\\), vad händer med \\(x^2\\) när \\(x\\) ersätts av \\(2x\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.363",
@@ -62550,8 +62583,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En storhet beskrivs av en potensfunktion \\(y=Cx^{3}\\). x-värdet multipliceras med 2. Med vilken faktor multipliceras y-värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(x\\) multipliceras med \\(t\\) multipliceras \\(Cx^a\\) med \\(t^a\\)</p><div class=\"facit-matte\">\\[2^3=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+    "t": "<p>En storhet beskrivs av en potensfunktion \\(y=Cx^{3}\\). \\(x\\)-värdet multipliceras med 2. Med vilken faktor multipliceras \\(y\\)-värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten 3: \\(y\\) multipliceras med faktorn upphöjd till 3</p><div class=\"facit-matte\">\\[C\\cdot(2x)^3=2^3\\cdot Cx^3\\]</div><div class=\"facit-matte\">\\[2^3=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
     "familj": "Skalning med potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62564,10 +62597,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ersätt x med \\(2x\\) och jämför med det ursprungliga uttrycket.</p>",
+    "ledtrad": "<p>Ersätt \\(x\\) med \\(2x\\). Vad blir \\((2x)^3\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.364",
@@ -62579,8 +62613,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En storhet beskrivs av en potensfunktion \\(y=Cx^{0{,}5}\\). x-värdet multipliceras med 4. Med vilken faktor multipliceras y-värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(x\\) multipliceras med \\(t\\) multipliceras \\(Cx^a\\) med \\(t^a\\)</p><div class=\"facit-matte\">\\[4^{0{,}5}=\\sqrt4=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "t": "<p>En storhet beskrivs av en potensfunktion \\(y=Cx^{0{,}5}\\). \\(x\\)-värdet multipliceras med 4. Med vilken faktor multipliceras \\(y\\)-värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten 0,5: \\(y\\) multipliceras med kvadratroten ur faktorn</p><div class=\"facit-matte\">\\[C\\cdot(4x)^{0{,}5}=4^{0{,}5}\\cdot Cx^{0{,}5}\\]</div><div class=\"facit-matte\">\\[4^{0{,}5}=\\sqrt{4}=2\\]</div></li><li><p class=\"facit-rubrik\">Rimligt</p><p>\\(y\\) växer långsammare än \\(x\\): \\(x\\) blir 4 gånger så stort, men \\(y\\) bara 2 gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Skalning med potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62593,10 +62627,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För en potensmodell blir förändringsfaktorn \\(k^a\\) när x multipliceras med k.</p>",
+    "ledtrad": "<p>Vad är \\(4^{0{,}5}\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.365",
@@ -62608,8 +62643,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En storhet beskrivs av en potensfunktion \\(y=Cx^{2}\\). x-värdet multipliceras med 1,5. Med vilken faktor multipliceras y-värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(x\\) multipliceras med \\(t\\) multipliceras \\(Cx^a\\) med \\(t^a\\)</p><div class=\"facit-matte\">\\[1{,}5^2=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,25</p></div>",
+    "t": "<p>En storhet beskrivs av en potensfunktion \\(y=Cx^{2}\\). \\(x\\)-värdet multipliceras med 1,5. Med vilken faktor multipliceras \\(y\\)-värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten 2: kvadrera faktorn 1,5</p><div class=\"facit-matte\">\\[C\\cdot(1{,}5x)^2=1{,}5^2\\cdot Cx^2\\]</div><div class=\"facit-matte\">\\[1{,}5^2=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,25</p></div>",
     "familj": "Skalning med potensfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62622,10 +62657,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvadrera den faktor som x multipliceras med.</p>",
+    "ledtrad": "<p>Kvadrera den faktor som \\(x\\) multipliceras med.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.366",

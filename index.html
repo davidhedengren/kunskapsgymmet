@@ -4339,7 +4339,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION = "2026-12-21-ma1-overslag";
+const BANK_VERSION = "2026-12-21-ma1-overslag-ma3-deriverbarhet";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -16862,7 +16862,11 @@ function showSolution(){
         }
       }
       const kom=document.getElementById("altkom-"+i);
-      if(kom && a.kommentar && a.ratt){ kom.hidden=false; kom.innerHTML=a.kommentar; }
+      if(kom && a.kommentar && a.ratt){
+        kom.hidden=false;
+        kom.innerHTML=a.kommentar;
+        renderMath(kom);
+      }
     });
     document.getElementById("altknapp")?.remove();
   }

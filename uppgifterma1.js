@@ -46538,7 +46538,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Två modeller är \\(y=x-18\\) och \\(y=0{,}70x\\). För vilket \\(x\\) ger de samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellerna ger samma värde när deras högerled är lika.</p></li><li><p>Sätt därför</p></li><li><p>\\[x-18=0{,}70x.\\]</p></li><li><p>Flytta \\(0{,}70x\\) till vänster:</p></li><li><p>\\[0{,}30x=18\\Rightarrow x=60.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma värde: sätt uttrycken lika</p><div class=\"facit-matte\">\\[x-18=0{,}70x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\) i vänsterledet</p><div class=\"facit-matte\">\\[x-0{,}70x=18\\]</div><div class=\"facit-matte\">\\[0{,}30x=18\\]</div><div class=\"facit-matte\">\\[x=\\dfrac{18}{0{,}30}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[60-18=42\\]</div><div class=\"facit-matte\">\\[0{,}70\\cdot60=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60\\)</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": false,
@@ -46555,7 +46555,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.12",
@@ -48246,9 +48247,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>a) Ställ upp en matematisk modell för varje företag, där värdet \\(y\\) kr beror av tiden \\(x\\) år.<br>b) Beräkna investeringens värde efter 4 år enligt båda modellerna.<br>c) Vilket företag ger högst värde efter 4 år?</p>",
+    "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>a) Ställ upp en matematisk modell för varje företag, där värdet \\(y\\) kr beror av tiden \\(x\\) år.<br>b) Beräkna investeringens värde efter 4 år enligt båda modellerna.<br>c) Vilket företag ger högst värde efter 4 år?</p>",
     "kgInstruktion": "Avrunda värdena i b) till hela hundratal kronor och svara A eller B i c).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(y_A=100\\,000+11\\,000x\\)</strong> (linjär) och <strong>\\(y_B=100\\,000\\cdot1{,}085^x\\)</strong> (exponentiell)</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y_A(4)=100\\,000+44\\,000=\\)<strong>144 000 kr</strong><br>\\(y_B(4)=100\\,000\\cdot1{,}085^4\\approx\\)<strong>138 600 kr</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Sun-Sational Energy</strong>, eftersom 144 000 kr &gt; 138 600 kr</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ökar med lika många kronor varje år: linjär modell</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000x\\]</div></li><li><p class=\"facit-rubrik\">B ökar med 8,5 % varje år: exponentiell modell</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_A=100\\,000+11\\,000x\\) och \\(y_B=100\\,000\\cdot1{,}085^x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i A</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000\\cdot4\\]</div><div class=\"facit-matte\">\\[y_A=144\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i B</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^4\\]</div><div class=\"facit-matte\">\\[y_B\\approx138\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 144 000 kr, B: cirka 138 600 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför värdena efter 4 år</p><div class=\"facit-matte\">\\[144\\,000\\gt138\\,600\\]</div><p>B:s procentuella ökning har inte hunnit ikapp A:s fasta ökning efter fyra år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sun-Sational Energy (A)</p></div></div></div></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -48294,7 +48295,7 @@ window.BANKMA1 = [
       ],
       "kort_text"
     ],
-    "ledtrad": "<p>En ökning med ett fast antal kronor ger en linjär modell. En ökning med 8,5 % betyder att värdet multipliceras med \\(1{,}085\\) varje år.</p>",
+    "ledtrad": "<p><strong>a)</strong> Ökar värdet med lika många kronor eller med lika många procent varje år?</p><p><strong>b)</strong> Sätt in \\(x=4\\) i båda modellerna. Räkna ut \\(1{,}085^4\\) först.</p><p><strong>c)</strong> Vilket av de två värdena efter 4 år är störst?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -48302,44 +48303,51 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>Ställ upp en matematisk modell för varje företag, där värdet \\(y\\) kr beror av tiden \\(x\\) år.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(y_A=100\\,000+11\\,000x\\)</strong> (linjär) och <strong>\\(y_B=100\\,000\\cdot1{,}085^x\\)</strong> (exponentiell)</p></li></ol></div>",
+        "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>Ställ upp en matematisk modell för varje företag, där värdet \\(y\\) kr beror av tiden \\(x\\) år.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ökar med lika många kronor varje år: linjär modell</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000x\\]</div></li><li><p class=\"facit-rubrik\">B ökar med 8,5 % varje år: exponentiell modell</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_A=100\\,000+11\\,000x\\) och \\(y_B=100\\,000\\cdot1{,}085^x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>En ökning med ett fast antal kronor ger en linjär modell. En ökning med 8,5 % betyder att värdet multipliceras med \\(1{,}085\\) varje år.</p>",
+        "ledtrad": "<p>Ökar värdet med lika många kronor eller med lika många procent varje år?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Företag A", "Företag B"]
+        "svarEtiketter": [
+          "Företag A",
+          "Företag B"
+        ]
       },
       {
         "etikett": "b",
-        "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>Beräkna investeringens värde efter 4 år enligt båda modellerna.</p>",
+        "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>Beräkna investeringens värde efter 4 år enligt båda modellerna.</p>",
         "kgInstruktion": "Avrunda till hela hundratal kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y_A(4)=100\\,000+44\\,000=\\)<strong>144 000 kr</strong><br>\\(y_B(4)=100\\,000\\cdot1{,}085^4\\approx\\)<strong>138 600 kr</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i A</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000\\cdot4\\]</div><div class=\"facit-matte\">\\[y_A=144\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i B</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^4\\]</div><div class=\"facit-matte\">\\[y_B\\approx138\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 144 000 kr, B: cirka 138 600 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>En ökning med ett fast antal kronor ger en linjär modell. En ökning med 8,5 % betyder att värdet multipliceras med \\(1{,}085\\) varje år.</p>",
+        "ledtrad": "<p>Sätt in \\(x=4\\) i båda modellerna. Räkna ut \\(1{,}085^4\\) först.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Företag A", "Företag B"]
+        "svarEtiketter": [
+          "Företag A",
+          "Företag B"
+        ]
       },
       {
         "etikett": "c",
-        "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>Vilket företag ger högst värde efter 4 år?</p>",
+        "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>Vilket företag ger högst värde efter 4 år?</p>",
         "kgInstruktion": "Svara A eller B.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Sun-Sational Energy</strong>, eftersom 144 000 kr &gt; 138 600 kr</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför värdena efter 4 år</p><div class=\"facit-matte\">\\[144\\,000\\gt138\\,600\\]</div><p>B:s procentuella ökning har inte hunnit ikapp A:s fasta ökning efter fyra år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sun-Sational Energy (A)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>En ökning med ett fast antal kronor ger en linjär modell. En ökning med 8,5 % betyder att värdet multipliceras med \\(1{,}085\\) varje år.</p>",
+        "ledtrad": "<p>Vilket av de två värdena efter 4 år är störst?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.44",
@@ -48353,7 +48361,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Klassificera modellerna som linjär, exponentiell eller potensmodell:</p><p>a) bromssträckan är proportionell mot hastigheten i kvadrat.<br>b) mängden ökar 6 % per timme.<br>c) en tank töms med 3 liter per minut.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\"Proportionell mot hastigheten i kvadrat\" betyder \\(s\\propto v^2\\): en <strong>potensmodell</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En ökning med 6 % per timme innebär samma förändringsfaktor \\(1{,}06\\) varje timme: en <strong>exponentiell modell</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En minskning med 3 liter per minut är samma additiva förändring varje minut: en <strong>linjär modell</strong>.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromssträckan är hastigheten i kvadrat gånger en konstant</p><div class=\"facit-matte\">\\[s=k\\cdot v^2\\]</div><p>Variabeln står i basen med exponenten 2, så det är en potensmodell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensmodell</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma procentuella ökning varje timme</p><p>Mängden multipliceras med 1,06 varje timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentiell</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma minskning varje minut</p><p>Tanken töms med 3 liter varje minut, en konstant skillnad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär</p></div></div></div></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -48371,7 +48379,7 @@ window.BANKMA1 = [
       "modellering"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Fråga om förändringen är ett fast antal, en fast procent eller om storheten är proportionell mot en potens av variabeln.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vad betyder ”proportionell mot hastigheten i kvadrat” som formel?</p><p><strong>b)</strong> Är ökningen lika många enheter eller lika många procent varje timme?</p><p><strong>c)</strong> Försvinner lika mycket vatten varje minut?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -48380,37 +48388,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Klassificera modellerna som linjär, exponentiell eller potensmodell:</p><p>bromssträckan är proportionell mot hastigheten i kvadrat.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\"Proportionell mot hastigheten i kvadrat\" betyder \\(s\\propto v^2\\): en <strong>potensmodell</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromssträckan är hastigheten i kvadrat gånger en konstant</p><div class=\"facit-matte\">\\[s=k\\cdot v^2\\]</div><p>Variabeln står i basen med exponenten 2, så det är en potensmodell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensmodell</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Fråga om förändringen är ett fast antal, en fast procent eller om storheten är proportionell mot en potens av variabeln.</p>",
+        "ledtrad": "<p>Vad betyder ”proportionell mot hastigheten i kvadrat” som formel?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Klassificera modellerna som linjär, exponentiell eller potensmodell:</p><p>mängden ökar 6 % per timme.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En ökning med 6 % per timme innebär samma förändringsfaktor \\(1{,}06\\) varje timme: en <strong>exponentiell modell</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma procentuella ökning varje timme</p><p>Mängden multipliceras med 1,06 varje timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentiell</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Fråga om förändringen är ett fast antal, en fast procent eller om storheten är proportionell mot en potens av variabeln.</p>",
+        "ledtrad": "<p>Är ökningen lika många enheter eller lika många procent varje timme?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Klassificera modellerna som linjär, exponentiell eller potensmodell:</p><p>en tank töms med 3 liter per minut.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En minskning med 3 liter per minut är samma additiva förändring varje minut: en <strong>linjär modell</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma minskning varje minut</p><p>Tanken töms med 3 liter varje minut, en konstant skillnad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Fråga om förändringen är ett fast antal, en fast procent eller om storheten är proportionell mot en potens av variabeln.</p>",
+        "ledtrad": "<p>Försvinner lika mycket vatten varje minut?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.45",
@@ -48740,7 +48749,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vattnet i en tank ökar med 8 liter per minut. Antalet bakterier i en odling ökar med 8 % per minut.</p><p>Vilken av ökningarna beskrivs med en linjär modell och vilken med en exponentiell modell?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vattnet ökar med 8 liter varje minut, alltså lika mycket varje minut.</p></li><li><p>Det är en linjär modell.</p></li><li><p>Bakterierna ökar med 8 % varje minut, alltså multipliceras antalet med 1,08 varje minut.</p></li><li><p>Det är en exponentiell modell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet i tanken: linjär. Bakterierna: exponentiell.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet ökar med lika många liter varje minut</p><p>+8 liter varje minut är en konstant skillnad.</p><p>Det ger en linjär modell.</p></li><li><p class=\"facit-rubrik\">Bakterierna ökar med lika många procent varje minut</p><p>+8 % betyder att antalet multipliceras med 1,08 varje minut. Det ger en exponentiell modell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet i tanken: linjär. Bakterierna: exponentiell.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -48758,7 +48767,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.54",
@@ -55558,8 +55568,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Jämför potensmodellen \\(y=x^3\\) med exponentialmodellen \\(y=2^x\\).</p><p>För vilka heltal \\(x\\) mellan 1 och 12 gäller att \\(2^x&gt;x^3\\)? Redovisa hur du undersöker det.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Jämför värdena:</p></li><li><p>\\(x=1\\): \\(2&gt;1\\) ✓    \\(x=2\\): \\(4&lt;8\\)    \\(x=3\\): \\(8&lt;27\\)</p></li><li><p>Potensmodellen är därefter större under en lång sträcka, till exempel \\(x=9\\): \\(512&lt;729\\).</p></li><li><p>\\(x=10\\): \\(1\\,024&gt;1\\,000\\) ✓    \\(x=11\\): \\(2\\,048&gt;1\\,331\\) ✓    \\(x=12\\): \\(4\\,096&gt;1\\,728\\) ✓</p></li></ol><p class=\"facit-svar\"><strong>Olikheten gäller för \\(x=1\\) samt för \\(x=10\\), \\(11\\) och \\(12\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Exponentialmodellen växer till slut snabbare än potensmodellen, och efter \\(x=10\\) går den ifrån mer och mer.</p></li></ol></div></div>",
+    "t": "<p>Jämför potensmodellen \\(y=x^3\\) med exponentialmodellen \\(y=2^x\\).</p><p>För vilka heltal \\(x\\) mellan 1 och 12 gäller att \\(2^x\\gt x^3\\)? Redovisa hur du undersöker det.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut \\(2^x\\) och \\(x^3\\) för varje heltal</p><table class=\"data\"><thead><tr><th>\\(x\\)</th><th>\\(2^x\\)</th><th>\\(x^3\\)</th><th></th></tr></thead><tbody><tr><td>1</td><td>2</td><td>1</td><td>\\(2^x\\gt x^3\\)</td></tr><tr><td>2</td><td>4</td><td>8</td><td></td></tr><tr><td>3</td><td>8</td><td>27</td><td></td></tr><tr><td>4</td><td>16</td><td>64</td><td></td></tr><tr><td>5</td><td>32</td><td>125</td><td></td></tr><tr><td>6</td><td>64</td><td>216</td><td></td></tr><tr><td>7</td><td>128</td><td>343</td><td></td></tr><tr><td>8</td><td>256</td><td>512</td><td></td></tr><tr><td>9</td><td>512</td><td>729</td><td></td></tr><tr><td>10</td><td>1 024</td><td>1 000</td><td>\\(2^x\\gt x^3\\)</td></tr><tr><td>11</td><td>2 048</td><td>1 331</td><td>\\(2^x\\gt x^3\\)</td></tr><tr><td>12</td><td>4 096</td><td>1 728</td><td>\\(2^x\\gt x^3\\)</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Graferna byter ordning två gånger</p><p>\\(2^x\\) är störst vid \\(x=1\\), sedan är \\(x^3\\) störst för \\(x=2\\) till \\(x=9\\). Från \\(x=10\\) är \\(2^x\\) störst igen och drar ifrån, eftersom \\(2^x\\) fördubblas för varje steg.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=2^x\\) och \\(y=x^3\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx1{,}4\\) och \\(x\\approx9{,}9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Olikheten gäller för \\(x=1\\) och för \\(x=10\\), \\(11\\) och \\(12\\).</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": true,
     "miniräknare": true,
@@ -55578,7 +55588,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.201",
@@ -55591,7 +55602,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Avgör om värdetabellen beskriver en linjär eller en exponentiell modell. Motivera.</p><p>a) \\(x\\): 0, 1, 2, 3 och \\(y\\): 5, 15, 25, 35<br>b) \\(x\\): 0, 1, 2, 3 och \\(y\\): 5, 15, 45, 135<br>c) Skriv ett funktionsuttryck för modellen i b).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaderna är \\(+10,+10,+10\\).</p></li><li><p>Konstant differens betyder att modellen är <strong>linjär</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Kvoterna är</p><div class=\"facit-matte\">\\[15/5=45/15=135/45=3\\].</div></div></li><li><p>Konstant kvot betyder att modellen är <strong>exponentiell</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Startvärdet är 5 och förändringsfaktorn 3, alltså <strong>\\(y=5\\cdot3^x\\)</strong>.</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan intilliggande värden är densamma</p><div class=\"facit-matte\">\\[15-5=25-15=35-25=10\\]</div><p>Konstant skillnad ger en linjär modell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaderna växer, men kvoterna är desamma</p><div class=\"facit-matte\">\\[\\dfrac{15}{5}=\\dfrac{45}{15}=\\dfrac{135}{45}=3\\]</div><p>Konstant kvot ger en exponentiell modell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentiell</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 5 multipliceras med 3 för varje steg</p><div class=\"facit-matte\">\\[y=5\\cdot3^x\\]</div><div class=\"facit-matte\">\\[5\\cdot3^3=5\\cdot27=135\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\cdot3^x\\)</p></div></div></div></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -55634,9 +55645,13 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
-  ,
-    "delfacit": ["<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför skillnaderna</strong></p><p>När \\(x\\) ökar med 1 ökar \\(y\\) med 10 varje gång: \\(15-5=25-15=35-25=10\\).</p><p><strong>Svar:</strong> Tabellen beskriver en linjär modell eftersom differensen är konstant.</p></div>", "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför kvoterna</strong></p><p>När \\(x\\) ökar med 1 multipliceras \\(y\\) varje gång med samma faktor: \\(15/5=45/15=135/45=3\\).</p><p><strong>Svar:</strong> Tabellen beskriver en exponentiell modell eftersom förändringsfaktorn är konstant.</p></div>", "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Använd startvärde och förändringsfaktor</strong></p><p>När \\(x=0\\) är \\(y=5\\), och för varje steg i \\(x\\) multipliceras värdet med 3.</p><p><strong>Svar:</strong> \\(y=5\\cdot3^x\\).</p></div>"]
+    ],
+    "delfacit": [
+      "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför skillnaderna</strong></p><p>När \\(x\\) ökar med 1 ökar \\(y\\) med 10 varje gång: \\(15-5=25-15=35-25=10\\).</p><p><strong>Svar:</strong> Tabellen beskriver en linjär modell eftersom differensen är konstant.</p></div>",
+      "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför kvoterna</strong></p><p>När \\(x\\) ökar med 1 multipliceras \\(y\\) varje gång med samma faktor: \\(15/5=45/15=135/45=3\\).</p><p><strong>Svar:</strong> Tabellen beskriver en exponentiell modell eftersom förändringsfaktorn är konstant.</p></div>",
+      "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Använd startvärde och förändringsfaktor</strong></p><p>När \\(x=0\\) är \\(y=5\\), och för varje steg i \\(x\\) multipliceras värdet med 3.</p><p><strong>Svar:</strong> \\(y=5\\cdot3^x\\).</p></div>"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.202",
@@ -55649,8 +55664,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två investeringsmodeller för 100 000 kr är</p><p>\\(y_A=100\\,000+11\\,000x\\)<br>\\(y_B=100\\,000\\cdot1{,}085^x\\)</p><p>där \\(x\\) är antalet år. Efter 4 år ger modell A mest. Undersök vilken modell som ger mest efter 10 år, och förklara varför ordningen kan skifta.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> \\(y_A(10)=100\\,000+110\\,000=210\\,000\\) kr.</p></li><li><p>\\(y_B(10)=100\\,000\\cdot1{,}085^{10}\\approx226\\,100\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Efter 10 år ger modell B mest.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Modell A ökar med lika mycket varje år, 11 000 kr.</p></li><li><p>Modell B ökar med 8,5 % av ett belopp som hela tiden växer, så den årliga ökningen blir större och större.</p></li><li><p>Därför hinner den exponentiella modellen i kapp och går om den linjära, trots att den ligger efter i början.</p></li></ol></div>",
+    "t": "<p>Två investeringsmodeller för 100 000 kr är</p><p>\\(y_A=100\\,000+11\\,000x\\)<br>\\(y_B=100\\,000\\cdot1{,}085^x\\)</p><p>där \\(x\\) är antalet år. Efter 4 år ger modell A mest. Undersök vilken modell som ger mest efter 10 år, och förklara varför ordningen kan skifta.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\) i A</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000\\cdot10\\]</div><div class=\"facit-matte\">\\[y_A=210\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\) i B</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^{10}\\approx226\\,100\\]</div></li><li><p class=\"facit-rubrik\">Varför ordningen skiftar</p><p>A ökar med 11 000 kr varje år. B ökar med 8,5 % av ett belopp som hela tiden växer, så B:s årliga ökning blir större och större. Till slut är den större än 11 000 kr, och då hinner B ikapp och går förbi A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 10 år ger modell B mest, cirka 226 100 kr mot 210 000 kr.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -55669,7 +55684,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.203",
@@ -55683,7 +55699,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Modell A ökar med 120 enheter per år. Modell B ökar med 6 % per år. Förklara kort vilken modell som är linjär och vilken som är exponentiell.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modell A har samma additiva ökning, +120, varje år och är därför <strong>linjär</strong>.</p></li><li><p>Modell B har samma procentuella ökning, 6 %, varje år och är därför <strong>exponentiell</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ökar med lika många enheter varje år</p><p>+120 varje år är en konstant skillnad, så A är linjär.</p></li><li><p class=\"facit-rubrik\">B ökar med lika många procent varje år</p><p>+6 % betyder att värdet multipliceras med 1,06 varje år, så B är exponentiell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är linjär och B är exponentiell.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -55702,7 +55718,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.204",
@@ -55716,7 +55733,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>I diagrammet visas en linjär modell \\(A\\) och en exponentiell modell \\(B\\).</p><p>a) Vilken graf hör till den exponentiella modellen? Motivera.<br>b) Avläs vilket \\(y\\)-värde båda modellerna har vid \\(x=0\\).<br>c) Beskriv vad som händer med modellernas inbördes ordning när \\(x\\) växer.</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En rät linje A och en exponentialkurva B som båda utgår från 10 på y-axeln och korsar varandra strax före x=3\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clipm203\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"240\"/><line x1=\"125.0\" y1=\"30\" x2=\"125.0\" y2=\"240\"/><line x1=\"195.0\" y1=\"30\" x2=\"195.0\" y2=\"240\"/><line x1=\"265.0\" y1=\"30\" x2=\"265.0\" y2=\"240\"/><line x1=\"335.0\" y1=\"30\" x2=\"335.0\" y2=\"240\"/><line x1=\"405.0\" y1=\"30\" x2=\"405.0\" y2=\"240\"/><line x1=\"55\" y1=\"240.0\" x2=\"405\" y2=\"240.0\"/><line x1=\"55\" y1=\"220.9\" x2=\"405\" y2=\"220.9\"/><line x1=\"55\" y1=\"201.8\" x2=\"405\" y2=\"201.8\"/><line x1=\"55\" y1=\"182.7\" x2=\"405\" y2=\"182.7\"/><line x1=\"55\" y1=\"163.6\" x2=\"405\" y2=\"163.6\"/><line x1=\"55\" y1=\"144.5\" x2=\"405\" y2=\"144.5\"/><line x1=\"55\" y1=\"125.5\" x2=\"405\" y2=\"125.5\"/><line x1=\"55\" y1=\"106.4\" x2=\"405\" y2=\"106.4\"/><line x1=\"55\" y1=\"87.3\" x2=\"405\" y2=\"87.3\"/><line x1=\"55\" y1=\"68.2\" x2=\"405\" y2=\"68.2\"/><line x1=\"55\" y1=\"49.1\" x2=\"405\" y2=\"49.1\"/><line x1=\"55\" y1=\"30.0\" x2=\"405\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\"><text x=\"55.0\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"125.0\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"195.0\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"265.0\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"335.0\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"405.0\" y=\"262\" text-anchor=\"middle\">5</text><text x=\"46\" y=\"224.9\" text-anchor=\"end\">10</text><text x=\"46\" y=\"205.8\" text-anchor=\"end\">20</text><text x=\"46\" y=\"186.7\" text-anchor=\"end\">30</text><text x=\"46\" y=\"167.6\" text-anchor=\"end\">40</text><text x=\"46\" y=\"148.5\" text-anchor=\"end\">50</text><text x=\"46\" y=\"129.5\" text-anchor=\"end\">60</text><text x=\"46\" y=\"110.4\" text-anchor=\"end\">70</text><text x=\"46\" y=\"91.3\" text-anchor=\"end\">80</text><text x=\"46\" y=\"72.2\" text-anchor=\"end\">90</text><text x=\"46\" y=\"53.1\" text-anchor=\"end\">100</text><text x=\"46\" y=\"34.0\" text-anchor=\"end\">110</text></g><g clip-path=\"url(#clipm203)\"><polyline points=\"55.0,220.9 56.8,220.4 58.5,220.0 60.2,219.5 62.0,219.0 63.8,218.5 65.5,218.0 67.2,217.6 69.0,217.1 70.8,216.6 72.5,216.1 74.2,215.7 76.0,215.2 77.8,214.7 79.5,214.2 81.2,213.8 83.0,213.3 84.8,212.8 86.5,212.3 88.2,211.8 90.0,211.4 91.8,210.9 93.5,210.4 95.2,209.9 97.0,209.5 98.8,209.0 100.5,208.5 102.2,208.0 104.0,207.5 105.8,207.1 107.5,206.6 109.2,206.1 111.0,205.6 112.8,205.2 114.5,204.7 116.2,204.2 118.0,203.7 119.8,203.2 121.5,202.8 123.2,202.3 125.0,201.8 126.8,201.3 128.5,200.9 130.2,200.4 132.0,199.9 133.8,199.4 135.5,199.0 137.2,198.5 139.0,198.0 140.8,197.5 142.5,197.0 144.2,196.6 146.0,196.1 147.8,195.6 149.5,195.1 151.2,194.7 153.0,194.2 154.8,193.7 156.5,193.2 158.2,192.8 160.0,192.3 161.8,191.8 163.5,191.3 165.2,190.8 167.0,190.4 168.8,189.9 170.5,189.4 172.2,188.9 174.0,188.5 175.8,188.0 177.5,187.5 179.2,187.0 181.0,186.5 182.8,186.1 184.5,185.6 186.2,185.1 188.0,184.6 189.8,184.2 191.5,183.7 193.2,183.2 195.0,182.7 196.8,182.2 198.5,181.8 200.2,181.3 202.0,180.8 203.8,180.3 205.5,179.9 207.2,179.4 209.0,178.9 210.8,178.4 212.5,178.0 214.2,177.5 216.0,177.0 217.8,176.5 219.5,176.0 221.2,175.6 223.0,175.1 224.8,174.6 226.5,174.1 228.2,173.7 230.0,173.2 231.8,172.7 233.5,172.2 235.2,171.8 237.0,171.3 238.8,170.8 240.5,170.3 242.2,169.8 244.0,169.4 245.8,168.9 247.5,168.4 249.2,167.9 251.0,167.5 252.8,167.0 254.5,166.5 256.2,166.0 258.0,165.5 259.8,165.1 261.5,164.6 263.2,164.1 265.0,163.6 266.8,163.2 268.5,162.7 270.2,162.2 272.0,161.7 273.8,161.2 275.5,160.8 277.2,160.3 279.0,159.8 280.8,159.3 282.5,158.9 284.2,158.4 286.0,157.9 287.8,157.4 289.5,157.0 291.2,156.5 293.0,156.0 294.8,155.5 296.5,155.0 298.2,154.6 300.0,154.1 301.8,153.6 303.5,153.1 305.2,152.7 307.0,152.2 308.8,151.7 310.5,151.2 312.2,150.8 314.0,150.3 315.8,149.8 317.5,149.3 319.2,148.8 321.0,148.4 322.8,147.9 324.5,147.4 326.2,146.9 328.0,146.5 329.8,146.0 331.5,145.5 333.2,145.0 335.0,144.5 336.8,144.1 338.5,143.6 340.2,143.1 342.0,142.6 343.8,142.2 345.5,141.7 347.2,141.2 349.0,140.7 350.8,140.2 352.5,139.8 354.2,139.3 356.0,138.8 357.8,138.3 359.5,137.9 361.2,137.4 363.0,136.9 364.8,136.4 366.5,136.0 368.2,135.5 370.0,135.0 371.8,134.5 373.5,134.0 375.2,133.6 377.0,133.1 378.8,132.6 380.5,132.1 382.2,131.7 384.0,131.2 385.8,130.7 387.5,130.2 389.2,129.8 391.0,129.3 392.8,128.8 394.5,128.3 396.2,127.8 398.0,127.4 399.8,126.9 401.5,126.4 403.2,125.9 405.0,125.5\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"126.1\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"17.47\" font-weight=\"600\">A</text><g clip-path=\"url(#clipm203)\"><polyline points=\"55.0,220.9 56.8,220.7 58.5,220.5 60.2,220.2 62.0,220.0 63.8,219.8 65.5,219.5 67.2,219.3 69.0,219.0 70.8,218.8 72.5,218.5 74.2,218.3 76.0,218.0 77.8,217.8 79.5,217.5 81.2,217.2 83.0,217.0 84.8,216.7 86.5,216.4 88.2,216.1 90.0,215.9 91.8,215.6 93.5,215.3 95.2,215.0 97.0,214.7 98.8,214.4 100.5,214.1 102.2,213.8 104.0,213.5 105.8,213.2 107.5,212.8 109.2,212.5 111.0,212.2 112.8,211.9 114.5,211.5 116.2,211.2 118.0,210.9 119.8,210.5 121.5,210.2 123.2,209.8 125.0,209.5 126.8,209.1 128.5,208.7 130.2,208.4 132.0,208.0 133.8,207.6 135.5,207.2 137.2,206.8 139.0,206.4 140.8,206.0 142.5,205.6 144.2,205.2 146.0,204.8 147.8,204.4 149.5,204.0 151.2,203.6 153.0,203.1 154.8,202.7 156.5,202.3 158.2,201.8 160.0,201.4 161.8,200.9 163.5,200.4 165.2,200.0 167.0,199.5 168.8,199.0 170.5,198.5 172.2,198.1 174.0,197.6 175.8,197.1 177.5,196.5 179.2,196.0 181.0,195.5 182.8,195.0 184.5,194.5 186.2,193.9 188.0,193.4 189.8,192.8 191.5,192.3 193.2,191.7 195.0,191.1 196.8,190.5 198.5,190.0 200.2,189.4 202.0,188.8 203.8,188.2 205.5,187.6 207.2,186.9 209.0,186.3 210.8,185.7 212.5,185.0 214.2,184.4 216.0,183.7 217.8,183.1 219.5,182.4 221.2,181.7 223.0,181.0 224.8,180.3 226.5,179.6 228.2,178.9 230.0,178.2 231.8,177.4 233.5,176.7 235.2,176.0 237.0,175.2 238.8,174.4 240.5,173.7 242.2,172.9 244.0,172.1 245.8,171.3 247.5,170.5 249.2,169.7 251.0,168.8 252.8,168.0 254.5,167.1 256.2,166.3 258.0,165.4 259.8,164.5 261.5,163.6 263.2,162.7 265.0,161.8 266.8,160.9 268.5,159.9 270.2,159.0 272.0,158.0 273.8,157.1 275.5,156.1 277.2,155.1 279.0,154.1 280.8,153.1 282.5,152.1 284.2,151.0 286.0,150.0 287.8,148.9 289.5,147.8 291.2,146.7 293.0,145.6 294.8,144.5 296.5,143.4 298.2,142.2 300.0,141.1 301.8,139.9 303.5,138.7 305.2,137.5 307.0,136.3 308.8,135.1 310.5,133.9 312.2,132.6 314.0,131.3 315.8,130.1 317.5,128.8 319.2,127.4 321.0,126.1 322.8,124.8 324.5,123.4 326.2,122.0 328.0,120.6 329.8,119.2 331.5,117.8 333.2,116.3 335.0,114.9 336.8,113.4 338.5,111.9 340.2,110.4 342.0,108.9 343.8,107.3 345.5,105.7 347.2,104.2 349.0,102.6 350.8,100.9 352.5,99.3 354.2,97.6 356.0,95.9 357.8,94.2 359.5,92.5 361.2,90.8 363.0,89.0 364.8,87.2 366.5,85.4 368.2,83.6 370.0,81.7 371.8,79.9 373.5,78.0 375.2,76.1 377.0,74.1 378.8,72.2 380.5,70.2 382.2,68.2 384.0,66.1 385.8,64.1 387.5,62.0 389.2,59.9 391.0,57.8 392.8,55.6 394.5,53.4 396.2,51.2 398.0,49.0 399.8,46.8 401.5,44.5 403.2,42.2 405.0,39.8\" fill=\"none\" stroke=\"#4C8CC5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"64.2\" fill=\"#4C8CC5\" font-family=\"sans-serif\" font-size=\"17.47\" font-weight=\"600\">B</text><text x=\"417\" y=\"233\" font-family=\"sans-serif\" font-size=\"16.13\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"16.13\">y</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Graf B</strong>, eftersom den kröker uppåt och blir brantare och brantare, medan A är en rät linje med konstant lutning</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda graferna skär y-axeln vid <strong>\\(y=10\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A ligger högst till en början, men eftersom B:s ökning hela tiden växer hinner B i kapp och <strong>går om A</strong> (vilket i diagrammet sker strax före \\(x=3\\))</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är böjd, A är rak</p><p>A är en rät linje med samma lutning hela tiden. B blir brantare och brantare, som en exponentiell tillväxt gör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graf B</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda graferna börjar på \\(y\\)-axeln vid 10</p><p>Vid \\(x=0\\) är båda modellernas värde 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ligger högst i början</p><p>Grafen för A ligger över B för små \\(x\\).</p></li><li><p class=\"facit-rubrik\">B:s ökning växer hela tiden</p><p>B hinner ikapp och går förbi A strax före \\(x=3\\). Efter det ligger B högst och drar ifrån.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är störst i början, men B går om A strax före \\(x=3\\) och ligger sedan högst.</p></div></div></div></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -55743,7 +55760,7 @@ window.BANKMA1 = [
       "b) y-värde",
       "c) beskrivning"
     ],
-    "ledtrad": "<p>En exponentiell tillväxtgraf är inte en rät linje: lutningen förändras när \\(x\\) ökar. Börja med att använda den skillnaden.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilken graf är en rät linje?</p><p><strong>b)</strong> Var skär graferna \\(y\\)-axeln?</p><p><strong>c)</strong> Vilken graf ligger högst för små \\(x\\), och vilken för stora \\(x\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -55752,37 +55769,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>I diagrammet visas en linjär modell \\(A\\) och en exponentiell modell \\(B\\).</p><p>Vilken graf hör till den exponentiella modellen? Motivera.</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En rät linje A och en exponentialkurva B som båda utgår från 10 på y-axeln och korsar varandra strax före x=3\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clipm203\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"240\"/><line x1=\"125.0\" y1=\"30\" x2=\"125.0\" y2=\"240\"/><line x1=\"195.0\" y1=\"30\" x2=\"195.0\" y2=\"240\"/><line x1=\"265.0\" y1=\"30\" x2=\"265.0\" y2=\"240\"/><line x1=\"335.0\" y1=\"30\" x2=\"335.0\" y2=\"240\"/><line x1=\"405.0\" y1=\"30\" x2=\"405.0\" y2=\"240\"/><line x1=\"55\" y1=\"240.0\" x2=\"405\" y2=\"240.0\"/><line x1=\"55\" y1=\"220.9\" x2=\"405\" y2=\"220.9\"/><line x1=\"55\" y1=\"201.8\" x2=\"405\" y2=\"201.8\"/><line x1=\"55\" y1=\"182.7\" x2=\"405\" y2=\"182.7\"/><line x1=\"55\" y1=\"163.6\" x2=\"405\" y2=\"163.6\"/><line x1=\"55\" y1=\"144.5\" x2=\"405\" y2=\"144.5\"/><line x1=\"55\" y1=\"125.5\" x2=\"405\" y2=\"125.5\"/><line x1=\"55\" y1=\"106.4\" x2=\"405\" y2=\"106.4\"/><line x1=\"55\" y1=\"87.3\" x2=\"405\" y2=\"87.3\"/><line x1=\"55\" y1=\"68.2\" x2=\"405\" y2=\"68.2\"/><line x1=\"55\" y1=\"49.1\" x2=\"405\" y2=\"49.1\"/><line x1=\"55\" y1=\"30.0\" x2=\"405\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\"><text x=\"55.0\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"125.0\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"195.0\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"265.0\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"335.0\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"405.0\" y=\"262\" text-anchor=\"middle\">5</text><text x=\"46\" y=\"224.9\" text-anchor=\"end\">10</text><text x=\"46\" y=\"205.8\" text-anchor=\"end\">20</text><text x=\"46\" y=\"186.7\" text-anchor=\"end\">30</text><text x=\"46\" y=\"167.6\" text-anchor=\"end\">40</text><text x=\"46\" y=\"148.5\" text-anchor=\"end\">50</text><text x=\"46\" y=\"129.5\" text-anchor=\"end\">60</text><text x=\"46\" y=\"110.4\" text-anchor=\"end\">70</text><text x=\"46\" y=\"91.3\" text-anchor=\"end\">80</text><text x=\"46\" y=\"72.2\" text-anchor=\"end\">90</text><text x=\"46\" y=\"53.1\" text-anchor=\"end\">100</text><text x=\"46\" y=\"34.0\" text-anchor=\"end\">110</text></g><g clip-path=\"url(#clipm203)\"><polyline points=\"55.0,220.9 56.8,220.4 58.5,220.0 60.2,219.5 62.0,219.0 63.8,218.5 65.5,218.0 67.2,217.6 69.0,217.1 70.8,216.6 72.5,216.1 74.2,215.7 76.0,215.2 77.8,214.7 79.5,214.2 81.2,213.8 83.0,213.3 84.8,212.8 86.5,212.3 88.2,211.8 90.0,211.4 91.8,210.9 93.5,210.4 95.2,209.9 97.0,209.5 98.8,209.0 100.5,208.5 102.2,208.0 104.0,207.5 105.8,207.1 107.5,206.6 109.2,206.1 111.0,205.6 112.8,205.2 114.5,204.7 116.2,204.2 118.0,203.7 119.8,203.2 121.5,202.8 123.2,202.3 125.0,201.8 126.8,201.3 128.5,200.9 130.2,200.4 132.0,199.9 133.8,199.4 135.5,199.0 137.2,198.5 139.0,198.0 140.8,197.5 142.5,197.0 144.2,196.6 146.0,196.1 147.8,195.6 149.5,195.1 151.2,194.7 153.0,194.2 154.8,193.7 156.5,193.2 158.2,192.8 160.0,192.3 161.8,191.8 163.5,191.3 165.2,190.8 167.0,190.4 168.8,189.9 170.5,189.4 172.2,188.9 174.0,188.5 175.8,188.0 177.5,187.5 179.2,187.0 181.0,186.5 182.8,186.1 184.5,185.6 186.2,185.1 188.0,184.6 189.8,184.2 191.5,183.7 193.2,183.2 195.0,182.7 196.8,182.2 198.5,181.8 200.2,181.3 202.0,180.8 203.8,180.3 205.5,179.9 207.2,179.4 209.0,178.9 210.8,178.4 212.5,178.0 214.2,177.5 216.0,177.0 217.8,176.5 219.5,176.0 221.2,175.6 223.0,175.1 224.8,174.6 226.5,174.1 228.2,173.7 230.0,173.2 231.8,172.7 233.5,172.2 235.2,171.8 237.0,171.3 238.8,170.8 240.5,170.3 242.2,169.8 244.0,169.4 245.8,168.9 247.5,168.4 249.2,167.9 251.0,167.5 252.8,167.0 254.5,166.5 256.2,166.0 258.0,165.5 259.8,165.1 261.5,164.6 263.2,164.1 265.0,163.6 266.8,163.2 268.5,162.7 270.2,162.2 272.0,161.7 273.8,161.2 275.5,160.8 277.2,160.3 279.0,159.8 280.8,159.3 282.5,158.9 284.2,158.4 286.0,157.9 287.8,157.4 289.5,157.0 291.2,156.5 293.0,156.0 294.8,155.5 296.5,155.0 298.2,154.6 300.0,154.1 301.8,153.6 303.5,153.1 305.2,152.7 307.0,152.2 308.8,151.7 310.5,151.2 312.2,150.8 314.0,150.3 315.8,149.8 317.5,149.3 319.2,148.8 321.0,148.4 322.8,147.9 324.5,147.4 326.2,146.9 328.0,146.5 329.8,146.0 331.5,145.5 333.2,145.0 335.0,144.5 336.8,144.1 338.5,143.6 340.2,143.1 342.0,142.6 343.8,142.2 345.5,141.7 347.2,141.2 349.0,140.7 350.8,140.2 352.5,139.8 354.2,139.3 356.0,138.8 357.8,138.3 359.5,137.9 361.2,137.4 363.0,136.9 364.8,136.4 366.5,136.0 368.2,135.5 370.0,135.0 371.8,134.5 373.5,134.0 375.2,133.6 377.0,133.1 378.8,132.6 380.5,132.1 382.2,131.7 384.0,131.2 385.8,130.7 387.5,130.2 389.2,129.8 391.0,129.3 392.8,128.8 394.5,128.3 396.2,127.8 398.0,127.4 399.8,126.9 401.5,126.4 403.2,125.9 405.0,125.5\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"126.1\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"17.47\" font-weight=\"600\">A</text><g clip-path=\"url(#clipm203)\"><polyline points=\"55.0,220.9 56.8,220.7 58.5,220.5 60.2,220.2 62.0,220.0 63.8,219.8 65.5,219.5 67.2,219.3 69.0,219.0 70.8,218.8 72.5,218.5 74.2,218.3 76.0,218.0 77.8,217.8 79.5,217.5 81.2,217.2 83.0,217.0 84.8,216.7 86.5,216.4 88.2,216.1 90.0,215.9 91.8,215.6 93.5,215.3 95.2,215.0 97.0,214.7 98.8,214.4 100.5,214.1 102.2,213.8 104.0,213.5 105.8,213.2 107.5,212.8 109.2,212.5 111.0,212.2 112.8,211.9 114.5,211.5 116.2,211.2 118.0,210.9 119.8,210.5 121.5,210.2 123.2,209.8 125.0,209.5 126.8,209.1 128.5,208.7 130.2,208.4 132.0,208.0 133.8,207.6 135.5,207.2 137.2,206.8 139.0,206.4 140.8,206.0 142.5,205.6 144.2,205.2 146.0,204.8 147.8,204.4 149.5,204.0 151.2,203.6 153.0,203.1 154.8,202.7 156.5,202.3 158.2,201.8 160.0,201.4 161.8,200.9 163.5,200.4 165.2,200.0 167.0,199.5 168.8,199.0 170.5,198.5 172.2,198.1 174.0,197.6 175.8,197.1 177.5,196.5 179.2,196.0 181.0,195.5 182.8,195.0 184.5,194.5 186.2,193.9 188.0,193.4 189.8,192.8 191.5,192.3 193.2,191.7 195.0,191.1 196.8,190.5 198.5,190.0 200.2,189.4 202.0,188.8 203.8,188.2 205.5,187.6 207.2,186.9 209.0,186.3 210.8,185.7 212.5,185.0 214.2,184.4 216.0,183.7 217.8,183.1 219.5,182.4 221.2,181.7 223.0,181.0 224.8,180.3 226.5,179.6 228.2,178.9 230.0,178.2 231.8,177.4 233.5,176.7 235.2,176.0 237.0,175.2 238.8,174.4 240.5,173.7 242.2,172.9 244.0,172.1 245.8,171.3 247.5,170.5 249.2,169.7 251.0,168.8 252.8,168.0 254.5,167.1 256.2,166.3 258.0,165.4 259.8,164.5 261.5,163.6 263.2,162.7 265.0,161.8 266.8,160.9 268.5,159.9 270.2,159.0 272.0,158.0 273.8,157.1 275.5,156.1 277.2,155.1 279.0,154.1 280.8,153.1 282.5,152.1 284.2,151.0 286.0,150.0 287.8,148.9 289.5,147.8 291.2,146.7 293.0,145.6 294.8,144.5 296.5,143.4 298.2,142.2 300.0,141.1 301.8,139.9 303.5,138.7 305.2,137.5 307.0,136.3 308.8,135.1 310.5,133.9 312.2,132.6 314.0,131.3 315.8,130.1 317.5,128.8 319.2,127.4 321.0,126.1 322.8,124.8 324.5,123.4 326.2,122.0 328.0,120.6 329.8,119.2 331.5,117.8 333.2,116.3 335.0,114.9 336.8,113.4 338.5,111.9 340.2,110.4 342.0,108.9 343.8,107.3 345.5,105.7 347.2,104.2 349.0,102.6 350.8,100.9 352.5,99.3 354.2,97.6 356.0,95.9 357.8,94.2 359.5,92.5 361.2,90.8 363.0,89.0 364.8,87.2 366.5,85.4 368.2,83.6 370.0,81.7 371.8,79.9 373.5,78.0 375.2,76.1 377.0,74.1 378.8,72.2 380.5,70.2 382.2,68.2 384.0,66.1 385.8,64.1 387.5,62.0 389.2,59.9 391.0,57.8 392.8,55.6 394.5,53.4 396.2,51.2 398.0,49.0 399.8,46.8 401.5,44.5 403.2,42.2 405.0,39.8\" fill=\"none\" stroke=\"#4C8CC5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"64.2\" fill=\"#4C8CC5\" font-family=\"sans-serif\" font-size=\"17.47\" font-weight=\"600\">B</text><text x=\"417\" y=\"233\" font-family=\"sans-serif\" font-size=\"16.13\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"16.13\">y</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Graf B</strong>, eftersom den kröker uppåt och blir brantare och brantare, medan A är en rät linje med konstant lutning</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B är böjd, A är rak</p><p>A är en rät linje med samma lutning hela tiden. B blir brantare och brantare, som en exponentiell tillväxt gör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graf B</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>En exponentiell tillväxtgraf är inte en rät linje: lutningen förändras när \\(x\\) ökar. Börja med att använda den skillnaden.</p>",
+        "ledtrad": "<p>Vilken graf är en rät linje?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>I diagrammet visas en linjär modell \\(A\\) och en exponentiell modell \\(B\\).</p><p>Avläs vilket \\(y\\)-värde båda modellerna har vid \\(x=0\\).</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En rät linje A och en exponentialkurva B som båda utgår från 10 på y-axeln och korsar varandra strax före x=3\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clipm203\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"240\"/><line x1=\"125.0\" y1=\"30\" x2=\"125.0\" y2=\"240\"/><line x1=\"195.0\" y1=\"30\" x2=\"195.0\" y2=\"240\"/><line x1=\"265.0\" y1=\"30\" x2=\"265.0\" y2=\"240\"/><line x1=\"335.0\" y1=\"30\" x2=\"335.0\" y2=\"240\"/><line x1=\"405.0\" y1=\"30\" x2=\"405.0\" y2=\"240\"/><line x1=\"55\" y1=\"240.0\" x2=\"405\" y2=\"240.0\"/><line x1=\"55\" y1=\"220.9\" x2=\"405\" y2=\"220.9\"/><line x1=\"55\" y1=\"201.8\" x2=\"405\" y2=\"201.8\"/><line x1=\"55\" y1=\"182.7\" x2=\"405\" y2=\"182.7\"/><line x1=\"55\" y1=\"163.6\" x2=\"405\" y2=\"163.6\"/><line x1=\"55\" y1=\"144.5\" x2=\"405\" y2=\"144.5\"/><line x1=\"55\" y1=\"125.5\" x2=\"405\" y2=\"125.5\"/><line x1=\"55\" y1=\"106.4\" x2=\"405\" y2=\"106.4\"/><line x1=\"55\" y1=\"87.3\" x2=\"405\" y2=\"87.3\"/><line x1=\"55\" y1=\"68.2\" x2=\"405\" y2=\"68.2\"/><line x1=\"55\" y1=\"49.1\" x2=\"405\" y2=\"49.1\"/><line x1=\"55\" y1=\"30.0\" x2=\"405\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\"><text x=\"55.0\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"125.0\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"195.0\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"265.0\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"335.0\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"405.0\" y=\"262\" text-anchor=\"middle\">5</text><text x=\"46\" y=\"224.9\" text-anchor=\"end\">10</text><text x=\"46\" y=\"205.8\" text-anchor=\"end\">20</text><text x=\"46\" y=\"186.7\" text-anchor=\"end\">30</text><text x=\"46\" y=\"167.6\" text-anchor=\"end\">40</text><text x=\"46\" y=\"148.5\" text-anchor=\"end\">50</text><text x=\"46\" y=\"129.5\" text-anchor=\"end\">60</text><text x=\"46\" y=\"110.4\" text-anchor=\"end\">70</text><text x=\"46\" y=\"91.3\" text-anchor=\"end\">80</text><text x=\"46\" y=\"72.2\" text-anchor=\"end\">90</text><text x=\"46\" y=\"53.1\" text-anchor=\"end\">100</text><text x=\"46\" y=\"34.0\" text-anchor=\"end\">110</text></g><g clip-path=\"url(#clipm203)\"><polyline points=\"55.0,220.9 56.8,220.4 58.5,220.0 60.2,219.5 62.0,219.0 63.8,218.5 65.5,218.0 67.2,217.6 69.0,217.1 70.8,216.6 72.5,216.1 74.2,215.7 76.0,215.2 77.8,214.7 79.5,214.2 81.2,213.8 83.0,213.3 84.8,212.8 86.5,212.3 88.2,211.8 90.0,211.4 91.8,210.9 93.5,210.4 95.2,209.9 97.0,209.5 98.8,209.0 100.5,208.5 102.2,208.0 104.0,207.5 105.8,207.1 107.5,206.6 109.2,206.1 111.0,205.6 112.8,205.2 114.5,204.7 116.2,204.2 118.0,203.7 119.8,203.2 121.5,202.8 123.2,202.3 125.0,201.8 126.8,201.3 128.5,200.9 130.2,200.4 132.0,199.9 133.8,199.4 135.5,199.0 137.2,198.5 139.0,198.0 140.8,197.5 142.5,197.0 144.2,196.6 146.0,196.1 147.8,195.6 149.5,195.1 151.2,194.7 153.0,194.2 154.8,193.7 156.5,193.2 158.2,192.8 160.0,192.3 161.8,191.8 163.5,191.3 165.2,190.8 167.0,190.4 168.8,189.9 170.5,189.4 172.2,188.9 174.0,188.5 175.8,188.0 177.5,187.5 179.2,187.0 181.0,186.5 182.8,186.1 184.5,185.6 186.2,185.1 188.0,184.6 189.8,184.2 191.5,183.7 193.2,183.2 195.0,182.7 196.8,182.2 198.5,181.8 200.2,181.3 202.0,180.8 203.8,180.3 205.5,179.9 207.2,179.4 209.0,178.9 210.8,178.4 212.5,178.0 214.2,177.5 216.0,177.0 217.8,176.5 219.5,176.0 221.2,175.6 223.0,175.1 224.8,174.6 226.5,174.1 228.2,173.7 230.0,173.2 231.8,172.7 233.5,172.2 235.2,171.8 237.0,171.3 238.8,170.8 240.5,170.3 242.2,169.8 244.0,169.4 245.8,168.9 247.5,168.4 249.2,167.9 251.0,167.5 252.8,167.0 254.5,166.5 256.2,166.0 258.0,165.5 259.8,165.1 261.5,164.6 263.2,164.1 265.0,163.6 266.8,163.2 268.5,162.7 270.2,162.2 272.0,161.7 273.8,161.2 275.5,160.8 277.2,160.3 279.0,159.8 280.8,159.3 282.5,158.9 284.2,158.4 286.0,157.9 287.8,157.4 289.5,157.0 291.2,156.5 293.0,156.0 294.8,155.5 296.5,155.0 298.2,154.6 300.0,154.1 301.8,153.6 303.5,153.1 305.2,152.7 307.0,152.2 308.8,151.7 310.5,151.2 312.2,150.8 314.0,150.3 315.8,149.8 317.5,149.3 319.2,148.8 321.0,148.4 322.8,147.9 324.5,147.4 326.2,146.9 328.0,146.5 329.8,146.0 331.5,145.5 333.2,145.0 335.0,144.5 336.8,144.1 338.5,143.6 340.2,143.1 342.0,142.6 343.8,142.2 345.5,141.7 347.2,141.2 349.0,140.7 350.8,140.2 352.5,139.8 354.2,139.3 356.0,138.8 357.8,138.3 359.5,137.9 361.2,137.4 363.0,136.9 364.8,136.4 366.5,136.0 368.2,135.5 370.0,135.0 371.8,134.5 373.5,134.0 375.2,133.6 377.0,133.1 378.8,132.6 380.5,132.1 382.2,131.7 384.0,131.2 385.8,130.7 387.5,130.2 389.2,129.8 391.0,129.3 392.8,128.8 394.5,128.3 396.2,127.8 398.0,127.4 399.8,126.9 401.5,126.4 403.2,125.9 405.0,125.5\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"126.1\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"17.47\" font-weight=\"600\">A</text><g clip-path=\"url(#clipm203)\"><polyline points=\"55.0,220.9 56.8,220.7 58.5,220.5 60.2,220.2 62.0,220.0 63.8,219.8 65.5,219.5 67.2,219.3 69.0,219.0 70.8,218.8 72.5,218.5 74.2,218.3 76.0,218.0 77.8,217.8 79.5,217.5 81.2,217.2 83.0,217.0 84.8,216.7 86.5,216.4 88.2,216.1 90.0,215.9 91.8,215.6 93.5,215.3 95.2,215.0 97.0,214.7 98.8,214.4 100.5,214.1 102.2,213.8 104.0,213.5 105.8,213.2 107.5,212.8 109.2,212.5 111.0,212.2 112.8,211.9 114.5,211.5 116.2,211.2 118.0,210.9 119.8,210.5 121.5,210.2 123.2,209.8 125.0,209.5 126.8,209.1 128.5,208.7 130.2,208.4 132.0,208.0 133.8,207.6 135.5,207.2 137.2,206.8 139.0,206.4 140.8,206.0 142.5,205.6 144.2,205.2 146.0,204.8 147.8,204.4 149.5,204.0 151.2,203.6 153.0,203.1 154.8,202.7 156.5,202.3 158.2,201.8 160.0,201.4 161.8,200.9 163.5,200.4 165.2,200.0 167.0,199.5 168.8,199.0 170.5,198.5 172.2,198.1 174.0,197.6 175.8,197.1 177.5,196.5 179.2,196.0 181.0,195.5 182.8,195.0 184.5,194.5 186.2,193.9 188.0,193.4 189.8,192.8 191.5,192.3 193.2,191.7 195.0,191.1 196.8,190.5 198.5,190.0 200.2,189.4 202.0,188.8 203.8,188.2 205.5,187.6 207.2,186.9 209.0,186.3 210.8,185.7 212.5,185.0 214.2,184.4 216.0,183.7 217.8,183.1 219.5,182.4 221.2,181.7 223.0,181.0 224.8,180.3 226.5,179.6 228.2,178.9 230.0,178.2 231.8,177.4 233.5,176.7 235.2,176.0 237.0,175.2 238.8,174.4 240.5,173.7 242.2,172.9 244.0,172.1 245.8,171.3 247.5,170.5 249.2,169.7 251.0,168.8 252.8,168.0 254.5,167.1 256.2,166.3 258.0,165.4 259.8,164.5 261.5,163.6 263.2,162.7 265.0,161.8 266.8,160.9 268.5,159.9 270.2,159.0 272.0,158.0 273.8,157.1 275.5,156.1 277.2,155.1 279.0,154.1 280.8,153.1 282.5,152.1 284.2,151.0 286.0,150.0 287.8,148.9 289.5,147.8 291.2,146.7 293.0,145.6 294.8,144.5 296.5,143.4 298.2,142.2 300.0,141.1 301.8,139.9 303.5,138.7 305.2,137.5 307.0,136.3 308.8,135.1 310.5,133.9 312.2,132.6 314.0,131.3 315.8,130.1 317.5,128.8 319.2,127.4 321.0,126.1 322.8,124.8 324.5,123.4 326.2,122.0 328.0,120.6 329.8,119.2 331.5,117.8 333.2,116.3 335.0,114.9 336.8,113.4 338.5,111.9 340.2,110.4 342.0,108.9 343.8,107.3 345.5,105.7 347.2,104.2 349.0,102.6 350.8,100.9 352.5,99.3 354.2,97.6 356.0,95.9 357.8,94.2 359.5,92.5 361.2,90.8 363.0,89.0 364.8,87.2 366.5,85.4 368.2,83.6 370.0,81.7 371.8,79.9 373.5,78.0 375.2,76.1 377.0,74.1 378.8,72.2 380.5,70.2 382.2,68.2 384.0,66.1 385.8,64.1 387.5,62.0 389.2,59.9 391.0,57.8 392.8,55.6 394.5,53.4 396.2,51.2 398.0,49.0 399.8,46.8 401.5,44.5 403.2,42.2 405.0,39.8\" fill=\"none\" stroke=\"#4C8CC5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"64.2\" fill=\"#4C8CC5\" font-family=\"sans-serif\" font-size=\"17.47\" font-weight=\"600\">B</text><text x=\"417\" y=\"233\" font-family=\"sans-serif\" font-size=\"16.13\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"16.13\">y</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda graferna skär y-axeln vid <strong>\\(y=10\\)</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda graferna börjar på \\(y\\)-axeln vid 10</p><p>Vid \\(x=0\\) är båda modellernas värde 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>En exponentiell tillväxtgraf är inte en rät linje: lutningen förändras när \\(x\\) ökar. Börja med att använda den skillnaden.</p>",
+        "ledtrad": "<p>Var skär graferna \\(y\\)-axeln?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>I diagrammet visas en linjär modell \\(A\\) och en exponentiell modell \\(B\\).</p><p>Beskriv vad som händer med modellernas inbördes ordning när \\(x\\) växer.</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En rät linje A och en exponentialkurva B som båda utgår från 10 på y-axeln och korsar varandra strax före x=3\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clipm203\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"240\"/><line x1=\"125.0\" y1=\"30\" x2=\"125.0\" y2=\"240\"/><line x1=\"195.0\" y1=\"30\" x2=\"195.0\" y2=\"240\"/><line x1=\"265.0\" y1=\"30\" x2=\"265.0\" y2=\"240\"/><line x1=\"335.0\" y1=\"30\" x2=\"335.0\" y2=\"240\"/><line x1=\"405.0\" y1=\"30\" x2=\"405.0\" y2=\"240\"/><line x1=\"55\" y1=\"240.0\" x2=\"405\" y2=\"240.0\"/><line x1=\"55\" y1=\"220.9\" x2=\"405\" y2=\"220.9\"/><line x1=\"55\" y1=\"201.8\" x2=\"405\" y2=\"201.8\"/><line x1=\"55\" y1=\"182.7\" x2=\"405\" y2=\"182.7\"/><line x1=\"55\" y1=\"163.6\" x2=\"405\" y2=\"163.6\"/><line x1=\"55\" y1=\"144.5\" x2=\"405\" y2=\"144.5\"/><line x1=\"55\" y1=\"125.5\" x2=\"405\" y2=\"125.5\"/><line x1=\"55\" y1=\"106.4\" x2=\"405\" y2=\"106.4\"/><line x1=\"55\" y1=\"87.3\" x2=\"405\" y2=\"87.3\"/><line x1=\"55\" y1=\"68.2\" x2=\"405\" y2=\"68.2\"/><line x1=\"55\" y1=\"49.1\" x2=\"405\" y2=\"49.1\"/><line x1=\"55\" y1=\"30.0\" x2=\"405\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\"><text x=\"55.0\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"125.0\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"195.0\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"265.0\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"335.0\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"405.0\" y=\"262\" text-anchor=\"middle\">5</text><text x=\"46\" y=\"224.9\" text-anchor=\"end\">10</text><text x=\"46\" y=\"205.8\" text-anchor=\"end\">20</text><text x=\"46\" y=\"186.7\" text-anchor=\"end\">30</text><text x=\"46\" y=\"167.6\" text-anchor=\"end\">40</text><text x=\"46\" y=\"148.5\" text-anchor=\"end\">50</text><text x=\"46\" y=\"129.5\" text-anchor=\"end\">60</text><text x=\"46\" y=\"110.4\" text-anchor=\"end\">70</text><text x=\"46\" y=\"91.3\" text-anchor=\"end\">80</text><text x=\"46\" y=\"72.2\" text-anchor=\"end\">90</text><text x=\"46\" y=\"53.1\" text-anchor=\"end\">100</text><text x=\"46\" y=\"34.0\" text-anchor=\"end\">110</text></g><g clip-path=\"url(#clipm203)\"><polyline points=\"55.0,220.9 56.8,220.4 58.5,220.0 60.2,219.5 62.0,219.0 63.8,218.5 65.5,218.0 67.2,217.6 69.0,217.1 70.8,216.6 72.5,216.1 74.2,215.7 76.0,215.2 77.8,214.7 79.5,214.2 81.2,213.8 83.0,213.3 84.8,212.8 86.5,212.3 88.2,211.8 90.0,211.4 91.8,210.9 93.5,210.4 95.2,209.9 97.0,209.5 98.8,209.0 100.5,208.5 102.2,208.0 104.0,207.5 105.8,207.1 107.5,206.6 109.2,206.1 111.0,205.6 112.8,205.2 114.5,204.7 116.2,204.2 118.0,203.7 119.8,203.2 121.5,202.8 123.2,202.3 125.0,201.8 126.8,201.3 128.5,200.9 130.2,200.4 132.0,199.9 133.8,199.4 135.5,199.0 137.2,198.5 139.0,198.0 140.8,197.5 142.5,197.0 144.2,196.6 146.0,196.1 147.8,195.6 149.5,195.1 151.2,194.7 153.0,194.2 154.8,193.7 156.5,193.2 158.2,192.8 160.0,192.3 161.8,191.8 163.5,191.3 165.2,190.8 167.0,190.4 168.8,189.9 170.5,189.4 172.2,188.9 174.0,188.5 175.8,188.0 177.5,187.5 179.2,187.0 181.0,186.5 182.8,186.1 184.5,185.6 186.2,185.1 188.0,184.6 189.8,184.2 191.5,183.7 193.2,183.2 195.0,182.7 196.8,182.2 198.5,181.8 200.2,181.3 202.0,180.8 203.8,180.3 205.5,179.9 207.2,179.4 209.0,178.9 210.8,178.4 212.5,178.0 214.2,177.5 216.0,177.0 217.8,176.5 219.5,176.0 221.2,175.6 223.0,175.1 224.8,174.6 226.5,174.1 228.2,173.7 230.0,173.2 231.8,172.7 233.5,172.2 235.2,171.8 237.0,171.3 238.8,170.8 240.5,170.3 242.2,169.8 244.0,169.4 245.8,168.9 247.5,168.4 249.2,167.9 251.0,167.5 252.8,167.0 254.5,166.5 256.2,166.0 258.0,165.5 259.8,165.1 261.5,164.6 263.2,164.1 265.0,163.6 266.8,163.2 268.5,162.7 270.2,162.2 272.0,161.7 273.8,161.2 275.5,160.8 277.2,160.3 279.0,159.8 280.8,159.3 282.5,158.9 284.2,158.4 286.0,157.9 287.8,157.4 289.5,157.0 291.2,156.5 293.0,156.0 294.8,155.5 296.5,155.0 298.2,154.6 300.0,154.1 301.8,153.6 303.5,153.1 305.2,152.7 307.0,152.2 308.8,151.7 310.5,151.2 312.2,150.8 314.0,150.3 315.8,149.8 317.5,149.3 319.2,148.8 321.0,148.4 322.8,147.9 324.5,147.4 326.2,146.9 328.0,146.5 329.8,146.0 331.5,145.5 333.2,145.0 335.0,144.5 336.8,144.1 338.5,143.6 340.2,143.1 342.0,142.6 343.8,142.2 345.5,141.7 347.2,141.2 349.0,140.7 350.8,140.2 352.5,139.8 354.2,139.3 356.0,138.8 357.8,138.3 359.5,137.9 361.2,137.4 363.0,136.9 364.8,136.4 366.5,136.0 368.2,135.5 370.0,135.0 371.8,134.5 373.5,134.0 375.2,133.6 377.0,133.1 378.8,132.6 380.5,132.1 382.2,131.7 384.0,131.2 385.8,130.7 387.5,130.2 389.2,129.8 391.0,129.3 392.8,128.8 394.5,128.3 396.2,127.8 398.0,127.4 399.8,126.9 401.5,126.4 403.2,125.9 405.0,125.5\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"126.1\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"17.47\" font-weight=\"600\">A</text><g clip-path=\"url(#clipm203)\"><polyline points=\"55.0,220.9 56.8,220.7 58.5,220.5 60.2,220.2 62.0,220.0 63.8,219.8 65.5,219.5 67.2,219.3 69.0,219.0 70.8,218.8 72.5,218.5 74.2,218.3 76.0,218.0 77.8,217.8 79.5,217.5 81.2,217.2 83.0,217.0 84.8,216.7 86.5,216.4 88.2,216.1 90.0,215.9 91.8,215.6 93.5,215.3 95.2,215.0 97.0,214.7 98.8,214.4 100.5,214.1 102.2,213.8 104.0,213.5 105.8,213.2 107.5,212.8 109.2,212.5 111.0,212.2 112.8,211.9 114.5,211.5 116.2,211.2 118.0,210.9 119.8,210.5 121.5,210.2 123.2,209.8 125.0,209.5 126.8,209.1 128.5,208.7 130.2,208.4 132.0,208.0 133.8,207.6 135.5,207.2 137.2,206.8 139.0,206.4 140.8,206.0 142.5,205.6 144.2,205.2 146.0,204.8 147.8,204.4 149.5,204.0 151.2,203.6 153.0,203.1 154.8,202.7 156.5,202.3 158.2,201.8 160.0,201.4 161.8,200.9 163.5,200.4 165.2,200.0 167.0,199.5 168.8,199.0 170.5,198.5 172.2,198.1 174.0,197.6 175.8,197.1 177.5,196.5 179.2,196.0 181.0,195.5 182.8,195.0 184.5,194.5 186.2,193.9 188.0,193.4 189.8,192.8 191.5,192.3 193.2,191.7 195.0,191.1 196.8,190.5 198.5,190.0 200.2,189.4 202.0,188.8 203.8,188.2 205.5,187.6 207.2,186.9 209.0,186.3 210.8,185.7 212.5,185.0 214.2,184.4 216.0,183.7 217.8,183.1 219.5,182.4 221.2,181.7 223.0,181.0 224.8,180.3 226.5,179.6 228.2,178.9 230.0,178.2 231.8,177.4 233.5,176.7 235.2,176.0 237.0,175.2 238.8,174.4 240.5,173.7 242.2,172.9 244.0,172.1 245.8,171.3 247.5,170.5 249.2,169.7 251.0,168.8 252.8,168.0 254.5,167.1 256.2,166.3 258.0,165.4 259.8,164.5 261.5,163.6 263.2,162.7 265.0,161.8 266.8,160.9 268.5,159.9 270.2,159.0 272.0,158.0 273.8,157.1 275.5,156.1 277.2,155.1 279.0,154.1 280.8,153.1 282.5,152.1 284.2,151.0 286.0,150.0 287.8,148.9 289.5,147.8 291.2,146.7 293.0,145.6 294.8,144.5 296.5,143.4 298.2,142.2 300.0,141.1 301.8,139.9 303.5,138.7 305.2,137.5 307.0,136.3 308.8,135.1 310.5,133.9 312.2,132.6 314.0,131.3 315.8,130.1 317.5,128.8 319.2,127.4 321.0,126.1 322.8,124.8 324.5,123.4 326.2,122.0 328.0,120.6 329.8,119.2 331.5,117.8 333.2,116.3 335.0,114.9 336.8,113.4 338.5,111.9 340.2,110.4 342.0,108.9 343.8,107.3 345.5,105.7 347.2,104.2 349.0,102.6 350.8,100.9 352.5,99.3 354.2,97.6 356.0,95.9 357.8,94.2 359.5,92.5 361.2,90.8 363.0,89.0 364.8,87.2 366.5,85.4 368.2,83.6 370.0,81.7 371.8,79.9 373.5,78.0 375.2,76.1 377.0,74.1 378.8,72.2 380.5,70.2 382.2,68.2 384.0,66.1 385.8,64.1 387.5,62.0 389.2,59.9 391.0,57.8 392.8,55.6 394.5,53.4 396.2,51.2 398.0,49.0 399.8,46.8 401.5,44.5 403.2,42.2 405.0,39.8\" fill=\"none\" stroke=\"#4C8CC5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"64.2\" fill=\"#4C8CC5\" font-family=\"sans-serif\" font-size=\"17.47\" font-weight=\"600\">B</text><text x=\"417\" y=\"233\" font-family=\"sans-serif\" font-size=\"16.13\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"16.13\">y</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A ligger högst till en början, men eftersom B:s ökning hela tiden växer hinner B i kapp och <strong>går om A</strong> (vilket i diagrammet sker strax före \\(x=3\\))</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ligger högst i början</p><p>Grafen för A ligger över B för små \\(x\\).</p></li><li><p class=\"facit-rubrik\">B:s ökning växer hela tiden</p><p>B hinner ikapp och går förbi A strax före \\(x=3\\). Efter det ligger B högst och drar ifrån.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är störst i början, men B går om A strax före \\(x=3\\) och ligger sedan högst.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>En exponentiell tillväxtgraf är inte en rät linje: lutningen förändras när \\(x\\) ökar. Börja med att använda den skillnaden.</p>",
+        "ledtrad": "<p>Vilken graf ligger högst för små \\(x\\), och vilken för stora \\(x\\)?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.205",
@@ -55795,7 +55813,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Tre modeller är \\(A(x)=50+4x\\), \\(B(x)=50\\cdot1{,}04^x\\) och \\(C(x)=2x^2\\). Ange modelltyp för varje och förklara kort.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjär: x som faktor. Exponentiell: x i exponenten. Potens: x i basen</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A linjär, B exponentiell, C potensmodell.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(A(x)=50+4x\\): \\(x\\) står bara i första graden</p><p>A ökar med 4 för varje steg, så A är linjär.</p></li><li><p class=\"facit-rubrik\">\\(B(x)=50\\cdot1{,}04^x\\): \\(x\\) står i exponenten</p><p>B ökar med 4 % per steg, så B är exponentiell.</p></li><li><p class=\"facit-rubrik\">\\(C(x)=2x^2\\): \\(x\\) står i basen med exponenten 2</p><p>C är en potensmodell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A linjär, B exponentiell, C potensmodell.</p></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -55814,7 +55832,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.206",
@@ -57454,8 +57473,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Två modeller ges av</p><p>\\(A(x)=200+50x\\)<br>\\(B(x)=200\\cdot1{,}2^x\\)</p><p>Bestäm det minsta positiva heltalet \\(x\\) för vilket \\(B(x)&gt;A(x)\\), och motivera varför olikheten sedan gäller för alla större \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Pröva heltalsvärden:</p></li><li><p>\\(x=3\\): \\(A=350\\) och \\(B=200\\cdot1{,}2^3=345{,}6\\), alltså \\(B&lt;A\\).</p></li><li><p>\\(x=4\\): \\(A=400\\) och \\(B=200\\cdot1{,}2^4\\approx414{,}7\\), alltså \\(B&gt;A\\).</p></li></ol><p class=\"facit-svar\"><strong>Det minsta heltalet är \\(x=4\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>För större \\(x\\) fortsätter olikheten att gälla: \\(A\\) ökar med exakt 50 per steg, medan \\(B\\) ökar med 20 % av ett värde som redan är över 400, alltså med mer än 80 per steg.</p></li><li><p>Eftersom \\(B\\) ligger över \\(A\\) vid \\(x=4\\) och dessutom ökar snabbare, kan \\(A\\) aldrig komma i kapp igen.</p></li></ol></div>",
+    "t": "<p>Två modeller ges av</p><p>\\(A(x)=200+50x\\)<br>\\(B(x)=200\\cdot1{,}2^x\\)</p><p>Bestäm det minsta positiva heltalet \\(x\\) för vilket \\(B(x)\\gt A(x)\\), och motivera varför olikheten sedan gäller för alla större \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva heltal där modellerna möts</p><div class=\"facit-matte\">\\[A(3)=350\\]</div><div class=\"facit-matte\">\\[B(3)=200\\cdot1{,}2^3=345{,}6\\]</div><div class=\"facit-matte\">\\[A(4)=400\\]</div><div class=\"facit-matte\">\\[B(4)=200\\cdot1{,}2^4\\approx414{,}7\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=3\\) är \\(B\\lt A\\), vid \\(x=4\\) är \\(B\\gt A\\)</p><p>Det minsta heltalet är \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Varför \\(B\\gt A\\) sedan gäller för alla större \\(x\\)</p><p>A ökar med 50 per steg. B ökar med 20 % av ett värde som redan är över 400, alltså med mer än 80 per steg, och ökningen växer. B ligger över A vid \\(x=4\\) och ökar snabbare, så A kommer aldrig ikapp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta heltalet är \\(x=4\\).</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": true,
     "miniräknare": true,
@@ -57474,7 +57493,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.245",
@@ -58112,7 +58132,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Lampa A kostar 20 kr och använder 9 W. Lampa B kostar 90 kr och använder 4 W. Elpriset är 2 kr/kWh.</p><p>a) Bestäm totalkostnaden för båda lamporna efter 1000 timmars användning.<br>b) Vid hur många timmars användning är de två totalkostnaderna lika stora?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Effekten 9 W är 0,009 kW och 4 W är 0,004 kW.</p></li><li><div class=\"facit-berakning\"><p>A kostar</p><div class=\"facit-matte\">\\[20+0{,}009\\cdot2t=20+0{,}018t\\].</div></div></li><li><div class=\"facit-berakning\"><p>B kostar</p><div class=\"facit-matte\">\\[90+0{,}004\\cdot2t=90+0{,}008t\\].</div></div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid 1000 h blir kostnaderna <strong>38 kr</strong> respektive <strong>98 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt kostnaderna lika:</p><div class=\"facit-matte\">\\[20+0{,}018t=90+0{,}008t\\].</div></div></li><li><p>Då \\(0{,}010t=70\\), alltså <strong>\\(t=7000\\) h</strong>.</p></li><li><p>Efter denna tidpunkt är B billigare.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör om effekten till kilowatt</p><div class=\"facit-matte\">\\[9\\text{ W}=0{,}009\\text{ kW}\\]</div><div class=\"facit-matte\">\\[4\\text{ W}=0{,}004\\text{ kW}\\]</div></li><li><p class=\"facit-rubrik\">Totalkostnad = inköpspris + energi gånger elpris</p><div class=\"facit-matte\">\\[A=20+0{,}009\\cdot1\\,000\\cdot2=38\\]</div><div class=\"facit-matte\">\\[B=90+0{,}004\\cdot1\\,000\\cdot2=98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 38 kr, B: 98 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden efter \\(t\\) timmar</p><div class=\"facit-matte\">\\[A=20+0{,}018t\\]</div><div class=\"facit-matte\">\\[B=90+0{,}008t\\]</div></li><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><div class=\"facit-matte\">\\[20+0{,}018t=90+0{,}008t\\]</div><div class=\"facit-matte\">\\[0{,}010t=70\\]</div><div class=\"facit-matte\">\\[t=7\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 7 000 timmar</p></div></div></div></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -58145,7 +58165,7 @@ window.BANKMA1 = [
       ],
       "b) lika kostnad vid (h)"
     ],
-    "ledtrad": "<p>Gör först om watt till kilowatt. Skriv sedan totalkostnad = inköpspris + effekt i kW · elpris · tid.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många kWh använder varje lampa på 1 000 timmar?</p><p><strong>b)</strong> Skriv kostnaden för varje lampa efter \\(t\\) timmar och sätt uttrycken lika.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -58154,29 +58174,33 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Lampa A kostar 20 kr och använder 9 W. Lampa B kostar 90 kr och använder 4 W. Elpriset är 2 kr/kWh.</p><p>Bestäm totalkostnaden för båda lamporna efter 1000 timmars användning.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid 1000 h blir kostnaderna <strong>38 kr</strong> respektive <strong>98 kr</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör om effekten till kilowatt</p><div class=\"facit-matte\">\\[9\\text{ W}=0{,}009\\text{ kW}\\]</div><div class=\"facit-matte\">\\[4\\text{ W}=0{,}004\\text{ kW}\\]</div></li><li><p class=\"facit-rubrik\">Totalkostnad = inköpspris + energi gånger elpris</p><div class=\"facit-matte\">\\[A=20+0{,}009\\cdot1\\,000\\cdot2=38\\]</div><div class=\"facit-matte\">\\[B=90+0{,}004\\cdot1\\,000\\cdot2=98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 38 kr, B: 98 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Gör först om watt till kilowatt. Skriv sedan totalkostnad = inköpspris + effekt i kW · elpris · tid.</p>",
+        "ledtrad": "<p>Hur många kWh använder varje lampa på 1 000 timmar?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Lampa A", "Lampa B"]
+        "svarEtiketter": [
+          "Lampa A",
+          "Lampa B"
+        ]
       },
       {
         "etikett": "b",
         "t": "<p>Lampa A kostar 20 kr och använder 9 W. Lampa B kostar 90 kr och använder 4 W. Elpriset är 2 kr/kWh.</p><p>Vid hur många timmars användning är de två totalkostnaderna lika stora?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt kostnaderna lika:</p><div class=\"facit-matte\">\\[20+0{,}018t=90+0{,}008t\\].</div></div></li><li><p>Då \\(0{,}010t=70\\), alltså <strong>\\(t=7000\\) h</strong>.</p></li><li><p>Efter denna tidpunkt är B billigare.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden efter \\(t\\) timmar</p><div class=\"facit-matte\">\\[A=20+0{,}018t\\]</div><div class=\"facit-matte\">\\[B=90+0{,}008t\\]</div></li><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><div class=\"facit-matte\">\\[20+0{,}018t=90+0{,}008t\\]</div><div class=\"facit-matte\">\\[0{,}010t=70\\]</div><div class=\"facit-matte\">\\[t=7\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 7 000 timmar</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Gör först om watt till kilowatt. Skriv sedan totalkostnad = inköpspris + effekt i kW · elpris · tid.</p>",
+        "ledtrad": "<p>Skriv kostnaden för varje lampa efter \\(t\\) timmar och sätt uttrycken lika.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.258",
@@ -61870,7 +61894,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två modeller beskriver höjden hos två plantor, i cm, efter \\(x\\) veckor: \\(A(x)=50+8x\\) och \\(B(x)=40\\cdot1{,}15^x\\). Vilken modell ger störst höjd efter 4 veckor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in det angivna värdet på \\(x\\) i båda modellerna.</p></li><li><p>Då får man \\(A=82\\) och \\(B\\approx69{,}96\\).</p></li><li><p>Jämförelsen visar vilken modell som är störst just vid denna tidpunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i båda modellerna</p><div class=\"facit-matte\">\\[A(4)=50+8\\cdot4=82\\]</div><div class=\"facit-matte\">\\[B(4)=40\\cdot1{,}15^4\\approx70{,}0\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>82 cm är mer än 70 cm. B började lägre, och 4 veckor räcker inte för att B ska komma ikapp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell A</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -61889,7 +61913,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Modell A", "ratt": true}, {"txt": "Modell B", "ratt": false, "kommentar": "B(4) = 40 · 1,15⁴ ≈ 70, medan A(4) = 50 + 32 = 82."}]
+    "alternativ": [
+      {
+        "txt": "Modell A",
+        "ratt": true
+      },
+      {
+        "txt": "Modell B",
+        "ratt": false,
+        "kommentar": "B(4) = 40 · 1,15⁴ ≈ 70, medan A(4) = 50 + 32 = 82."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.341",
@@ -61902,9 +61937,9 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Två modeller beskriver mängden verksam substans, i mg, efter \\(x\\) timmar:</p><p>\\(A(x)=120-5x\\) och \\(B(x)=100\\cdot0{,}96^x\\).</p><p>Maja säger: ”Eftersom \\(A(0)&gt;B(0)\\) måste modell A ge störst värde för alla \\(x\\ge0\\).” Vilket påstående om hennes slutsats stämmer bäst?</p>",
+    "t": "<p>Två modeller beskriver mängden verksam substans, i mg, efter \\(x\\) timmar:</p><p>\\(A(x)=120-5x\\) och \\(B(x)=100\\cdot0{,}96^x\\).</p><p>Maja säger: ”Eftersom \\(A(0)\\gt B(0)\\) måste modell A ge störst värde för alla \\(x\\ge0\\).” Vilket påstående om hennes slutsats stämmer bäst?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Startvärdena visar bara ordningen vid</p><div class=\"facit-matte\">\\[x=0\\].</div></div></li><li><p>Modell A minskar med ett fast antal per timme, medan B minskar med en fast procentandel.</p></li><li><p>Pröva exempelvis efter 20 timmar:</p>\\[A(20)=20\\quad\\text{och}\\quad B(20)=100\\cdot0{,}96^{20}\\approx44{,}2.\\]<p>Då är B större än A, trots att A började högre. Startvärdena räcker alltså inte för att bestämma ordningen senare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsatsen följer inte av startvärdena; modellerna förändras olika och ordningen kan ändras.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdena visar bara ordningen vid \\(x=0\\)</p><p>A minskar med 5 mg varje timme, medan B minskar med 4 % av det som finns kvar.</p></li><li><p class=\"facit-rubrik\">Pröva till exempel \\(x=20\\)</p><div class=\"facit-matte\">\\[A(20)=120-5\\cdot20=20\\]</div><div class=\"facit-matte\">\\[B(20)=100\\cdot0{,}96^{20}\\approx44{,}2\\]</div><p>Då är B större än A, trots att A började högre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsatsen följer inte av startvärdena; modellerna förändras olika och ordningen kan ändras.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -61923,7 +61958,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Slutsatsen är säker, eftersom den modell som börjar högst alltid ligger högst.", "ratt": false, "kommentar": "Startvärdet ensamt visar inte hur snabbt modellerna förändras."}, {"txt": "Modellerna går inte att jämföra alls om de har olika startvärden.", "ratt": false, "kommentar": "Båda modellerna kan beräknas och jämföras vid samma tidpunkt."}, {"txt": "Slutsatsen är fel, eftersom en exponentiell modell alltid ligger över en linjär när \\(x&gt;0\\).", "ratt": false, "kommentar": "En exponentialmodell ligger inte alltid över en linjär modell; vid start är B lägre än A."}, {"txt": "Slutsatsen följer inte av startvärdena; modellerna förändras olika och ordningen kan ändras.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Slutsatsen är säker, eftersom den modell som börjar högst alltid ligger högst.",
+        "ratt": false,
+        "kommentar": "Startvärdet ensamt visar inte hur snabbt modellerna förändras."
+      },
+      {
+        "txt": "Modellerna går inte att jämföra alls om de har olika startvärden.",
+        "ratt": false,
+        "kommentar": "Båda modellerna kan beräknas och jämföras vid samma tidpunkt."
+      },
+      {
+        "txt": "Slutsatsen är fel, eftersom en exponentiell modell alltid ligger över en linjär när \\(x\\gt 0\\).",
+        "ratt": false,
+        "kommentar": "En exponentialmodell ligger inte alltid över en linjär modell; vid start är B lägre än A."
+      },
+      {
+        "txt": "Slutsatsen följer inte av startvärdena; modellerna förändras olika och ordningen kan ändras.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.342",
@@ -61937,7 +61993,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två modeller beskriver antalet deltagare, i hundratal, efter \\(x\\) dagar:</p><p>\\(A(x)=20+12x\\) och \\(B(x)=30\\cdot1{,}2^x\\).</p><p>Från och med dag 2 är A till en början större än B. Vilken är den första hela dagen \\(x\\ge2\\) då B åter är större än A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämför modellerna vid heltalsdagar.</p></li><li><p>Vid \\(x=6\\): \\(A(6)=92\\) och \\(B(6)\\approx89{,}58\\), så A är fortfarande störst.</p></li><li><p>Vid \\(x=7\\): \\(A(7)=104\\) och \\(B(7)\\approx107{,}50\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> dag 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela dagar där B börjar komma ikapp</p><div class=\"facit-matte\">\\[A(6)=20+12\\cdot6=92\\]</div><div class=\"facit-matte\">\\[B(6)=30\\cdot1{,}2^6\\approx89{,}6\\]</div><div class=\"facit-matte\">\\[A(7)=20+12\\cdot7=104\\]</div><div class=\"facit-matte\">\\[B(7)=30\\cdot1{,}2^7\\approx107{,}5\\]</div></li><li><p class=\"facit-rubrik\">Dag 6 är A störst, dag 7 är B störst</p><p>Den första hela dagen då B åter är större är dag 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dag 7</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -61955,7 +62011,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.343",
@@ -61969,7 +62026,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två modeller beskriver återstående energi i ett batterisystem, i Wh:</p><p>\\(A(x)=200-15x\\) och \\(B(x)=180\\cdot0{,}9^x\\), där \\(x\\ge0\\) är tiden i timmar.</p><p>Energi kan inte vara negativ. Vilken modell kan, utifrån just detta villkor, användas för alla \\(x\\ge0\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För A blir \\(200-15x&lt;0\\) när \\(x&gt;200/15\\approx13{,}3\\).</p></li><li><p>Modell B är däremot positiv för varje \\(x\\ge0\\), eftersom både 180 och \\(0{,}9^x\\) är positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Endast B, eftersom \\(180\\cdot0{,}9^x\\) förblir positiv medan A till slut blir negativ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A minskar med 15 Wh varje timme</p><div class=\"facit-matte\">\\[200-15x=0\\]</div><div class=\"facit-matte\">\\[x=\\dfrac{200}{15}\\approx13{,}3\\]</div><p>Efter drygt 13 timmar ger A negativ energi.</p></li><li><p class=\"facit-rubrik\">B minskar med 10 % av det som finns kvar</p><p>\\(180\\cdot0{,}9^x\\) är alltid positivt, eftersom både 180 och \\(0{,}9^x\\) är positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Endast B, eftersom \\(180\\cdot0{,}9^x\\) förblir positiv medan A till slut blir negativ.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -61988,7 +62045,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Endast A, eftersom en linjär modell alltid är positiv.", "ratt": false, "kommentar": "A minskar med 15 Wh varje timme och blir negativ efter drygt 13 timmar."}, {"txt": "Endast B, eftersom \\(180\\cdot0{,}9^x\\) förblir positiv medan A till slut blir negativ.", "ratt": true}, {"txt": "Båda, eftersom båda modellerna minskar när tiden ökar.", "ratt": false, "kommentar": "Båda minskar, men A blir negativ efter drygt 13 timmar."}, {"txt": "Ingen, eftersom alla avtagande modeller till slut blir negativa.", "ratt": false, "kommentar": "B minskar med 10 % i taget och blir aldrig noll eller negativ."}]
+    "alternativ": [
+      {
+        "txt": "Endast A, eftersom en linjär modell alltid är positiv.",
+        "ratt": false,
+        "kommentar": "A minskar med 15 Wh varje timme och blir negativ efter drygt 13 timmar."
+      },
+      {
+        "txt": "Endast B, eftersom \\(180\\cdot0{,}9^x\\) förblir positiv medan A till slut blir negativ.",
+        "ratt": true
+      },
+      {
+        "txt": "Båda, eftersom båda modellerna minskar när tiden ökar.",
+        "ratt": false,
+        "kommentar": "Båda minskar, men A blir negativ efter drygt 13 timmar."
+      },
+      {
+        "txt": "Ingen, eftersom alla avtagande modeller till slut blir negativa.",
+        "ratt": false,
+        "kommentar": "B minskar med 10 % i taget och blir aldrig noll eller negativ."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.344",
@@ -62002,7 +62080,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två modeller beskriver antalet bakterier, i tusental, efter \\(x\\) timmar:</p><p>\\(A(x)=10+5x\\) och \\(B(x)=8\\cdot1{,}4^x\\).</p><p>Vilken är den första hela timmen då modell B ger ett större värde än modell A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(x=3\\) är \\(A(3)=25\\) och \\(B(3)=8\\cdot1{,}4^3\\approx21{,}95\\), så A är fortfarande större.</p></li><li><p>Vid \\(x=4\\) är \\(A(4)=30\\) och \\(B(4)\\approx30{,}73\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela timmar</p><div class=\"facit-matte\">\\[A(3)=10+5\\cdot3=25\\]</div><div class=\"facit-matte\">\\[B(3)=8\\cdot1{,}4^3\\approx22{,}0\\]</div><div class=\"facit-matte\">\\[A(4)=10+5\\cdot4=30\\]</div><div class=\"facit-matte\">\\[B(4)=8\\cdot1{,}4^4\\approx30{,}7\\]</div></li><li><p class=\"facit-rubrik\">Timme 3 är A störst, timme 4 är B störst</p><p>B går om A under den fjärde timmen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 timmar</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -62020,7 +62098,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.345",
@@ -62033,8 +62112,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två prognoser ges av \\(A(x)=80+2x\\) och \\(B(x)=60\\cdot1{,}08^x\\), där \\(x\\) är hela år.</p><p>Bestäm det minsta heltalet \\(x\\ge0\\) för vilket \\(B(x)&gt;A(x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(x=5\\): \\(A(5)=90\\) och \\(B(5)\\approx88{,}16\\), så A är fortfarande störst.</p></li><li><p>Vid \\(x=6\\): \\(A(6)=92\\) och \\(B(6)\\approx95{,}21\\), så B har gått om.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minsta heltalet är \\(x=6\\).</p></div>",
+    "t": "<p>Två prognoser ges av \\(A(x)=80+2x\\) och \\(B(x)=60\\cdot1{,}08^x\\), där \\(x\\) är hela år.</p><p>Bestäm det minsta heltalet \\(x\\ge0\\) för vilket \\(B(x)\\gt A(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela år</p><div class=\"facit-matte\">\\[A(5)=80+2\\cdot5=90\\]</div><div class=\"facit-matte\">\\[B(5)=60\\cdot1{,}08^5\\approx88{,}2\\]</div><div class=\"facit-matte\">\\[A(6)=80+2\\cdot6=92\\]</div><div class=\"facit-matte\">\\[B(6)=60\\cdot1{,}08^6\\approx95{,}2\\]</div></li><li><p class=\"facit-rubrik\">År 5 är \\(B\\lt A\\), år 6 är \\(B\\gt A\\)</p><p>A är större vid alla tidigare år, eftersom B startar lägre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -62053,7 +62132,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.346",
@@ -62067,7 +62147,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två sparmodeller ges av \\(A(x)=25+9x\\) och \\(B(x)=20\\cdot1{,}25^x\\), i tusentals kronor.</p><p>Vilken modell ökar mest från år 4 till år 5? Motivera med beräkning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>A ökar alltid med 9, alltså</p><div class=\"facit-matte\">\\[A(5)-A(4)=9\\].</div></div></li><li><div class=\"facit-berakning\"><p>För B är ökningen</p><div class=\"facit-matte\">\\[B(5)-B(4)=20\\cdot1{,}25^4(1{,}25-1)\\approx12{,}21\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> modell B ökar mest mellan år 4 och 5.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ökar alltid med 9</p><div class=\"facit-matte\">\\[A(5)-A(4)=9\\]</div></li><li><p class=\"facit-rubrik\">B ökar med 25 % av värdet år 4</p><div class=\"facit-matte\">\\[B(4)=20\\cdot1{,}25^4\\approx48{,}8\\]</div><div class=\"facit-matte\">\\[B(5)-B(4)=0{,}25\\cdot B(4)\\approx12{,}2\\]</div></li><li><p class=\"facit-rubrik\">Jämför ökningarna</p><div class=\"facit-matte\">\\[12{,}2\\gt9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell B ökar mest mellan år 4 och år 5.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -62088,7 +62168,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.347",
@@ -62102,7 +62183,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två modeller för återstående vatten är \\(A(x)=150-8x\\) och \\(B(x)=140\\cdot0{,}94^x\\), där \\(x\\ge0\\) är tid i minuter.</p><p>Förklara en viktig begränsning hos vardera modellen om de används för att beskriva en behållare som till slut blir helt tom.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modell A når 0 vid \\(x=150/8=18{,}75\\) min, men blir sedan negativ.</p></li><li><p>Därför är den inte rimlig efter tömningstidpunkten.</p></li><li><p>Modell B är positiv för varje ändligt \\(x\\) och närmar sig bara 0.</p></li><li><p>Om den verkliga behållaren blir exakt tom efter ändlig tid kan B därför inte gälla hela vägen utan en praktisk stoppgräns.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A blir tom och sedan negativ</p><div class=\"facit-matte\">\\[150-8x=0\\]</div><div class=\"facit-matte\">\\[x=\\dfrac{150}{8}=18{,}75\\]</div><p>Efter 18,75 minuter ger A negativa värden, så A får inte användas efter tömningen.</p></li><li><p class=\"facit-rubrik\">B blir aldrig exakt noll</p><p>\\(140\\cdot0{,}94^x\\) minskar men är alltid positivt. Om behållaren blir helt tom kan B inte gälla hela vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A får bara användas fram till 18,75 minuter. B når aldrig 0 och kan därför inte beskriva att behållaren blir helt tom.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -62122,7 +62203,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.348",
@@ -62136,7 +62218,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två modeller är \\(A(x)=5+7x\\) och \\(B(x)=6\\cdot1{,}3^x\\), där \\(x\\) är hela dagar från 0 till 10.</p><p>Viktor säger: ”Eftersom B är större dag 0 och dag 10 måste B vara större hela tiden.” Undersök påståendet och ge ett motexempel om det är fel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Påståendet är fel.</p></li><li><p>Till exempel vid dag 1 är \\(A(1)=12\\) medan \\(B(1)=7{,}8\\), så A är större.</p></li><li><p>B är alltså större vid båda ändpunkterna 0 och 10 men inte under hela intervallet.</p></li><li><p>Två modeller kan byta ordning mer än en gång.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel räcker</p><p>Det räcker med en enda dag där A är större för att påståendet ska vara fel.</p></li><li><p class=\"facit-rubrik\">Dag 1</p><div class=\"facit-matte\">\\[A(1)=5+7\\cdot1=12\\]</div><div class=\"facit-matte\">\\[B(1)=6\\cdot1{,}3=7{,}8\\]</div><p>Dag 1 är A större än B.</p></li><li><p class=\"facit-rubrik\">Modellerna byter ordning två gånger</p><p>B är större dag 0, A tar över, och sedan går B förbi igen innan dag 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet är fel. Dag 1 är \\(A(1)=12\\) större än \\(B(1)=7{,}8\\).</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -62156,7 +62238,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.349",
@@ -62170,7 +62253,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två värdeminskningsmodeller är \\(A(x)=300-20x\\) och \\(B(x)=260\\cdot0{,}92^x\\), där \\(x\\ge0\\) är antal år.</p><p>Jämför modellernas långsiktiga rimlighet för ett värde som inte kan vara negativt. När börjar någon av modellerna ge orimliga värden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modell A når 0 när \\(300-20x=0\\), alltså vid \\(x=15\\), och blir negativ för \\(x&gt;15\\).</p></li><li><p>Den är därför orimlig efter 15 år om värdet inte kan vara negativt.</p></li><li><p>Modell B är positiv för alla \\(x\\ge0\\) och närmar sig 0 utan att bli negativ.</p></li><li><p>Det gör den matematiskt rimligare på mycket lång sikt, även om även en sådan modell i verkligheten kan ha begränsad giltighet.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A når 0 efter 15 år</p><div class=\"facit-matte\">\\[300-20x=0\\]</div><div class=\"facit-matte\">\\[x=15\\]</div><p>Efter 15 år ger A negativa värden, vilket är orimligt för ett värde.</p></li><li><p class=\"facit-rubrik\">B blir aldrig negativ</p><p>\\(260\\cdot0{,}92^x\\) minskar med 8 % per år och närmar sig 0 utan att bli negativ.</p></li><li><p class=\"facit-rubrik\">Rimlighet på lång sikt</p><p>B är rimligare på lång sikt. Ingen av modellerna behöver ändå stämma med verkligheten efter många år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ger orimliga, negativa värden efter 15 år. B blir aldrig negativ.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -62190,7 +62273,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.350",

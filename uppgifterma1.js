@@ -7660,7 +7660,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>47,36</strong> till heltal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(47{,}36\\) till heltal.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: tiondelssiffran är 3, som är mindre än 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(47\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heltalet ska stå kvar, så tiondelssiffran i 47,36 avgör</p><p>Tiondelssiffran är 3.</p></li><li><p class=\"facit-rubrik\">3 är mindre än 5, så 47 står kvar</p><div class=\"facit-matte\">\\[47{,}\\underline{3}6\\approx47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7675,7 +7675,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vilka två heltal ligger talet mellan? Vilket ligger närmast?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.177",
@@ -7689,7 +7690,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>82,51</strong> till heltal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(82{,}51\\) till heltal.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: tiondelssiffran är 5, så entalet avrundas upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(83\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiondelssiffran i 82,51 är 5</p><p>82,51 ligger lite över mitten 82,5 och alltså närmare 83 än 82.</p></li><li><p class=\"facit-rubrik\">En femma avrundar uppåt, så 82 blir 83</p><div class=\"facit-matte\">\\[82{,}\\underline{5}1\\approx83\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 83</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7704,7 +7705,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Jämför avståndet till heltalet nedanför med avståndet till heltalet ovanför.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.178",
@@ -7718,7 +7720,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>6,748</strong> till en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(6{,}748\\) till en decimal.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: hundradelssiffran är 4, som är mindre än 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}7\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En decimal ska stå kvar, så hundradelssiffran 4 avgör</p><p>Åttan på tusendelsplatsen påverkar inte avrundningen.</p></li><li><p class=\"facit-rubrik\">4 är mindre än 5, så 6,7 står kvar</p><div class=\"facit-matte\">\\[6{,}7\\underline{4}8\\approx6{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,7</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7733,7 +7735,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vilken siffra avgör avrundningen när du behåller en decimal?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.179",
@@ -7747,7 +7750,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>3,951</strong> till en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(3{,}951\\) till en decimal.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: hundradelssiffran är 5, så tiondelssiffran 9 avrundas upp; det ger en övergång till nästa heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}0\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelssiffran i 3,951 är 5, så tiondelen ska öka med 1</p><div class=\"facit-matte\">\\[3{,}9\\underline{5}1\\]</div></li><li><p class=\"facit-rubrik\">Nio tiondelar plus en tiondel blir en hel</p><div class=\"facit-matte\">\\[3{,}9+0{,}1=4{,}0\\]</div><p>Nollan skrivs ut för att visa att talet är avrundat till en decimal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7762,7 +7765,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vad händer när en nia på tiondelsplatsen ska ökas med ett?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.180",
@@ -7776,7 +7780,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>12,486</strong> till två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(12{,}486\\) till två decimaler.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: tusendelssiffran är 6, så hundradelssiffran 8 avrundas upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12{,}49\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två decimaler ska stå kvar, så tusendelssiffran 6 avgör</p><p>De två decimalerna är 4 och 8.</p></li><li><p class=\"facit-rubrik\">6 avrundar uppåt, så hundradelssiffran 8 blir 9</p><div class=\"facit-matte\">\\[12{,}48\\underline{6}\\approx12{,}49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,49</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7791,7 +7795,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Markera hundradelsplatsen. Vilken siffra kommer direkt efter den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.181",
@@ -7805,7 +7810,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>0,0746</strong> till tre decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(0{,}0746\\) till tre decimaler.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: fjärde decimalen är 6, så tredje decimalen 4 avrundas upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}075\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje decimalen i 0,0746 är 4 och fjärde decimalen är 6</p><p>Räkna från decimaltecknet: 0, 7, 4 och sedan 6.</p></li><li><p class=\"facit-rubrik\">Sexan avrundar uppåt, så 4 blir 5</p><div class=\"facit-matte\">\\[0{,}074\\underline{6}\\approx0{,}075\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,075</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7820,7 +7825,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Räkna decimalplatserna från decimaltecknet. Titta sedan en plats längre åt höger.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.182",
@@ -7833,8 +7839,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Avrunda <strong>3 748</strong> till närmaste hundratal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(3 748\\) till närmaste hundratal.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: tiotalssiffran är 4, som är mindre än 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3 700\\).</p></div></div>",
+    "t": "<p>Avrunda <strong>3 748</strong> till närmaste hundratal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 748 ligger mellan hundratalen 3 700 och 3 800</p><p>Tiotalssiffran 4 avgör vilket som ligger närmast.</p></li><li><p class=\"facit-rubrik\">4 är mindre än 5, så det blir 3 700</p><div class=\"facit-matte\">\\[3\\,7\\underline{4}8\\approx3\\,700\\]</div><p>Avståndet till 3 700 är 48 och till 3 800 är 52.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 700</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7849,7 +7855,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vilka två jämna hundratal ligger på var sin sida om talet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.183",
@@ -7862,8 +7869,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Avrunda <strong>8 651</strong> till närmaste tusental.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(8 651\\) till närmaste tusental.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: hundratalssiffran är 6, så tusentalet avrundas upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9 000\\).</p></div></div>",
+    "t": "<p>Avrunda <strong>8 651</strong> till närmaste tusental.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 651 ligger över mitten 8 500 mellan 8 000 och 9 000</p><div class=\"facit-matte\">\\[8\\,651\\gt8\\,500\\]</div></li><li><p class=\"facit-rubrik\">Hundratalssiffran 6 avrundar uppåt till 9 000</p><div class=\"facit-matte\">\\[8\\,\\underline{6}51\\approx9\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 000</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7878,7 +7885,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Var ligger mittpunkten mellan 8 000 och 9 000?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.184",
@@ -7892,7 +7900,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>149,6</strong> till närmaste tiotal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(149{,}6\\) till närmaste tiotal.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: entalssiffran är 9, så tiotalet avrundas upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(150\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">149,6 ligger mellan tiotalen 140 och 150</p><p>Entalssiffran 9 avgör.</p></li><li><p class=\"facit-rubrik\">9 avrundar uppåt, så det blir 150</p><div class=\"facit-matte\">\\[14\\underline{9}{,}6\\approx150\\]</div><p>Avståndet till 150 är bara 0,4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7907,7 +7915,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Närmaste tiotal är en multipel av tio. Vilka ligger närmast 149,6?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.185",
@@ -7921,7 +7930,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>0,9984</strong> till två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(0{,}9984\\) till två decimaler.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: tusendelssiffran är 8, så hundradelssiffran 9 avrundas upp; övergången ger 1,00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}00\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tusendelssiffran i 0,9984 är 8, så hundradelen ska öka med 1</p><div class=\"facit-matte\">\\[0{,}99\\underline{8}4\\]</div></li><li><p class=\"facit-rubrik\">0,99 plus en hundradel blir 1,00</p><div class=\"facit-matte\">\\[0{,}99+0{,}01=1{,}00\\]</div><p>Nollorna skrivs ut för att visa att talet är avrundat till två decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,00</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7936,7 +7945,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Jämför avstånden till 0,99 och 1,00.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.186",
@@ -7950,7 +7960,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Leo avrundar 15,049 först till två decimaler och sedan till en decimal och får 15,1. Vad gäller vid direkt avrundning till en decimal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: 15,0 är rätt eftersom hundradelssiffran i ursprungstalet är 4.</strong> Direkt avrundning ger 15,0. Mellanavrundningen 15,049 → 15,05 → 15,1 ändrar resultatet. Avrunda därför direkt till den noggrannhet som efterfrågas.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelssiffran 4 avgör avrundningen av 15,049 till en decimal</p><div class=\"facit-matte\">\\[15{,}0\\underline{4}9\\approx15{,}0\\]</div></li><li><p class=\"facit-rubrik\">Leos första avrundning flyttar talet upp till 15,05</p><div class=\"facit-matte\">\\[15{,}049\\approx15{,}05\\]</div><div class=\"facit-matte\">\\[15{,}05\\approx15{,}1\\]</div><p>Mellanavrundningen ändrar resultatet. Avrunda därför direkt till den noggrannhet som efterfrågas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,0 är rätt eftersom hundradelssiffran i ursprungstalet är 4.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7966,7 +7976,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "15,1 är rätt eftersom varje avrundning måste höja talets värde.", "ratt": false, "kommentar": "En avrundning kan också sänka värdet."}, {"txt": "15,1 är rätt eftersom tusendelssiffran i ursprungstalet är 9.", "ratt": false, "kommentar": "Det är bara siffran direkt efter den sista kvarvarande siffran som avgör, alltså hundradelssiffran 4."}, {"txt": "15,0 är rätt eftersom hundradelssiffran i ursprungstalet är 4.", "ratt": true}, {"txt": "15,0 är rätt eftersom man alltid ska ta bort de sista siffrorna.", "ratt": false, "kommentar": "Man tittar på siffran efter, och avrundar uppåt om den är 5 eller mer."}]
+    "alternativ": [
+      {
+        "txt": "15,1 är rätt eftersom varje avrundning måste höja talets värde.",
+        "ratt": false,
+        "kommentar": "En avrundning kan också sänka värdet."
+      },
+      {
+        "txt": "15,1 är rätt eftersom tusendelssiffran i ursprungstalet är 9.",
+        "ratt": false,
+        "kommentar": "Det är bara siffran direkt efter den sista kvarvarande siffran som avgör, alltså hundradelssiffran 4."
+      },
+      {
+        "txt": "15,0 är rätt eftersom hundradelssiffran i ursprungstalet är 4.",
+        "ratt": true
+      },
+      {
+        "txt": "15,0 är rätt eftersom man alltid ska ta bort de sista siffrorna.",
+        "ratt": false,
+        "kommentar": "Man tittar på siffran efter, och avrundar uppåt om den är 5 eller mer."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.187",
@@ -7980,7 +8011,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett positivt tal skrivs med exakt två decimaler och avrundas till 240 när det avrundas till närmaste heltal. Vilket är det minsta möjliga talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gränsen mellan avrundning till 239 och till 240 är 239,50.</p></li><li><p>Den avrundas uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Minsta talet är 239,50.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mitten mellan 239 och 240 är 239,5</p><div class=\"facit-matte\">\\[\\frac{239+240}{2}=239{,}5\\]</div></li><li><p class=\"facit-rubrik\">239,50 avrundas uppåt till 240</p><p>239,49 avrundas i stället till 239.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 239,50</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -7995,7 +8026,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.188",
@@ -8008,8 +8040,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett avstånd anges till 7 400 m efter avrundning till närmaste hundratal meter. Före avrundningen var avståndet ett helt antal meter. Vilket är det största möjliga avståndet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7 449 m avrundas till 7 400 m, men 7 450 m avrundas till 7 500 m.</p></li></ol><p class=\"facit-svar\"><strong>Det största möjliga avståndet är 7 449 m.</strong></p></div>",
+    "t": "<p>Ett avstånd anges till 7 400 m efter avrundning till närmaste hundratal meter. Före avrundningen var avståndet ett helt antal meter. Vilket är det största möjliga avståndet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mitten mellan 7 400 m och 7 500 m är 7 450 m</p><p>Från 7 450 m avrundas avståndet uppåt till 7 500 m.</p></li><li><p class=\"facit-rubrik\">Största hela antalet meter under 7 450 m</p><div class=\"facit-matte\">\\[7\\,450-1=7\\,449\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 449 m</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -8025,7 +8057,8 @@ window.BANKMA1 = [
     "svarEnhet": "m",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.189",
@@ -8039,7 +8072,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda <strong>2,675</strong> till två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi ska avrunda \\(2{,}675\\) till två decimaler.</p></li><li><p>Titta på siffran direkt efter den plats som ska behållas: tusendelssiffran är 5, så hundradelssiffran 7 avrundas upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}68\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tusendelssiffran i 2,675 är 5</p><p>Talet ligger precis mitt mellan 2,67 och 2,68.</p></li><li><p class=\"facit-rubrik\">En femma avrundar uppåt, så 7 blir 8</p><div class=\"facit-matte\">\\[2{,}67\\underline{5}\\approx2{,}68\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,68</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -8054,7 +8087,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Talet ligger mitt emellan två hundradelar. Använd regeln att 5 avrundas uppåt för positiva tal.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.190",
@@ -8067,8 +8101,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilket positivt tal avrundas till 99 000 vid avrundning till närmaste tusental?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: 98 750.</strong> Talen från 98 500 till strax under 99 500 avrundas till 99 000. Därför fungerar 98 750. 98 490 avrundas till 98 000; 99 500 och 99 501 avrundas till 100 000.</p></div>",
+    "t": "<p>Vilket positivt tal avrundas till 99 000 vid avrundning till närmaste tusental?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tal från 98 500 upp till 99 500 avrundas till 99 000</p><div class=\"facit-matte\">\\[98\\,500\\le x\\lt99\\,500\\]</div><p>99 500 ligger mitt mellan 99 000 och 100 000 och avrundas uppåt till 100 000.</p></li><li><p class=\"facit-rubrik\">Bara 98 750 ligger inom gränserna</p><p>98 490 är under 98 500 och avrundas till 98 000. 99 500 och 99 501 avrundas till 100 000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98 750</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -8083,7 +8117,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "98 490", "ratt": false, "kommentar": "98 490 avrundas till 98 000."}, {"txt": "98 750", "ratt": true}, {"txt": "99 501", "ratt": false, "kommentar": "99 501 avrundas till 100 000."}, {"txt": "99 500", "ratt": false, "kommentar": "99 500 avrundas till 100 000."}]
+    "alternativ": [
+      {
+        "txt": "98 490",
+        "ratt": false,
+        "kommentar": "98 490 avrundas till 98 000."
+      },
+      {
+        "txt": "98 750",
+        "ratt": true
+      },
+      {
+        "txt": "99 501",
+        "ratt": false,
+        "kommentar": "99 501 avrundas till 100 000."
+      },
+      {
+        "txt": "99 500",
+        "ratt": false,
+        "kommentar": "99 500 avrundas till 100 000."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.191",
@@ -8097,7 +8152,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En längd är 0,4449 m. Den avrundas till 0,445 m. Hur många meter större är det avrundade värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med samma antal decimaler</p><p>Skriv båda längderna med fyra decimaler och subtrahera:</p><div class=\"facit-matte\">\\[0{,}4450-0{,}4449=0{,}0001\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det avrundade värdet är \\(0{,}0001\\,\\mathrm{m}\\) större.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,445 med fyra decimaler: 0,4450</p><p>Då har båda längderna lika många decimaler.</p></li><li><p class=\"facit-rubrik\">Subtrahera den verkliga längden från den avrundade</p><div class=\"facit-matte\">\\[0{,}4450-0{,}4449=0{,}0001\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0001 m</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -8114,7 +8169,8 @@ window.BANKMA1 = [
     "svarEnhet": "m",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.192",
@@ -8127,8 +8183,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett tal har avrundats till 1 250. Vilken information behövs för att avgöra hur stort avrundningsfelet högst kan vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: Vilken noggrannhet talet avrundades till.</strong> Avrundning till närmaste heltal ger högst 0,5 i fel, medan avrundning till närmaste tiotal ger högst 5. Resultatet 1 250 räcker därför inte för att avgöra felgränsen.</p></div>",
+    "t": "<p>Ett tal har avrundats till 1 250. Vilken information behövs för att avgöra hur stort avrundningsfelet högst kan vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundat till heltal: felet är högst 0,5</p><p>1 250 kan till exempel komma från 1 249,6.</p></li><li><p class=\"facit-rubrik\">Avrundat till tiotal: felet är högst 5</p><p>1 250 kan också komma från 1 245.</p></li><li><p class=\"facit-rubrik\">Samma tal, olika felgränser</p><p>Talet 1 250 visar inte vilken noggrannhet som användes. Det är den informationen som behövs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vilken noggrannhet talet avrundades till.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -8143,7 +8199,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "Hur många nollor det avrundade talet innehåller.", "ratt": false, "kommentar": "Antalet nollor visar inte säkert hur talet avrundades. 1 250 kan vara avrundat till tiotal."}, {"txt": "Vilken siffra det avrundade talet börjar med.", "ratt": false, "kommentar": "Första siffran säger inget om avrundningen."}, {"txt": "Vilken noggrannhet talet avrundades till.", "ratt": true}, {"txt": "Om det avrundade talet är jämnt eller udda.", "ratt": false, "kommentar": "Om talet är jämnt eller udda säger inget om avrundningen."}]
+    "alternativ": [
+      {
+        "txt": "Hur många nollor det avrundade talet innehåller.",
+        "ratt": false,
+        "kommentar": "Antalet nollor visar inte säkert hur talet avrundades. 1 250 kan vara avrundat till tiotal."
+      },
+      {
+        "txt": "Vilken siffra det avrundade talet börjar med.",
+        "ratt": false,
+        "kommentar": "Första siffran säger inget om avrundningen."
+      },
+      {
+        "txt": "Vilken noggrannhet talet avrundades till.",
+        "ratt": true
+      },
+      {
+        "txt": "Om det avrundade talet är jämnt eller udda.",
+        "ratt": false,
+        "kommentar": "Om talet är jämnt eller udda säger inget om avrundningen."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.193",
@@ -8157,7 +8234,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två positiva längder avrundas var för sig till närmaste tiondels meter. Därefter adderas de avrundade värdena. Bestäm hur stort felet i summan högst kan vara och förklara varför. Ge ett exempel där det största felet uppstår.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje avrundning kan ändra längden med högst 0,05 m.</p></li><li><p>Om båda felen har samma riktning kan summans fel därför bli högst 0,05 + 0,05 = <strong>0,10 m</strong>.</p></li><li><p>Om felen har motsatt riktning motverkar de varandra.</p></li><li><p>Exempel: 1,25 m och 2,35 m avrundas till 1,3 m och 2,4 m.</p></li><li><p>Den verkliga summan är 3,60 m och summan av de avrundade värdena är 3,70 m.</p></li><li><p>Felet är 0,10 m, så gränsen kan uppnås.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En avrundning till tiondels meter ändrar längden med högst 0,05 m</p><p>Den verkliga längden ligger högst en halv tiondel från det avrundade värdet.</p></li><li><p class=\"facit-rubrik\">Två fel åt samma håll läggs ihop</p><div class=\"facit-matte\">\\[0{,}05+0{,}05=0{,}10\\ \\text{m}\\]</div><p>Om felen går åt olika håll tar de i stället delvis ut varandra.</p></li><li><p class=\"facit-rubrik\">Exempel: 1,25 m och 2,35 m avrundas båda uppåt</p><div class=\"facit-matte\">\\[1{,}25+2{,}35=3{,}60\\]</div><div class=\"facit-matte\">\\[1{,}3+2{,}4=3{,}70\\]</div><p>Felet är 0,10 m, så gränsen kan nås.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Felet i summan är högst 0,10 m, eftersom varje avrundning ger högst 0,05 m fel och båda felen kan gå åt samma håll. Exempel: 1,25 m och 2,35 m.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -8173,7 +8250,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "spel": false,
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.194",
@@ -17052,7 +17130,7 @@ window.BANKMA1 = [
     "poang": "0/0/4",
     "familj": "Avrundningsgränser och värdesiffror",
     "t": "<p>Ett positivt decimaltal avrundas på två sätt:</p><p>Metod I: direkt till närmaste heltal.<br>Metod II: först till närmaste tiondel, sedan till närmaste heltal.</p><p>Bestäm alla tal \\(x\\) med \\(7\\le x&lt;8\\) som ger olika resultat. Motivera båda gränserna.</p><p>Generalisera till \\(n\\le x&lt;n+1\\), där \\(n\\) är ett icke-negativt heltal och \\(x&gt;0\\). Kan metod II ge ett mindre heltal än metod I? Bevisa ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Metod I ger 7 för \\(x&lt;7{,}5\\) och 8 för \\(x\\ge7{,}5\\).</p></li><li><p>Metod II ger 8 så snart den första avrundningen ger minst 7,5.</p></li><li><p>Det sker redan vid \\(x=7{,}45\\), eftersom halva avståndet avrundas uppåt.</p></li><li><p>Metoderna ger därför olika resultat precis när</p></li><li><p>\\[7{,}45\\le x&lt;7{,}5.\\]</p></li><li><p>Vid 7,45 ger metod I svaret 7 och metod II svaret 8.</p></li><li><p>Vid 7,5 ger båda svaret 8, så den övre gränsen ingår inte.</p></li><li><p>Generellt ger metod I \\(n\\) under \\(n+0{,}5\\) och \\(n+1\\) från denna gräns.</p></li><li><p>Metod II ger \\(n\\) under \\(n+0{,}45\\) och \\(n+1\\) från denna gräns.</p></li><li><p>Skillnad uppstår alltså precis för</p></li><li><p>\\[n+0{,}45\\le x&lt;n+0{,}5.\\]</p></li><li><p>Metod II kan aldrig ge ett mindre heltal: under \\(n+0{,}45\\) är resultaten lika, mellan gränserna ger metod II ett större svar och från \\(n+0{,}5\\) är resultaten åter lika.</p></li><li><p>Detta täcker hela intervallet.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du rätt gränser, motiverat vilka som ingår och visat varför metod II aldrig ger ett mindre svar?</p></li></ol></div><p><strong>Kommunikation (1 A-poäng).</strong> Eleven använder tydliga beteckningar och redovisar hur de avgörande leden leder fram till slutsatsen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Metod I byter från 7 till 8 vid 7,5</p><p>Metod I ger 7 när \\(x\\lt7{,}5\\) och 8 när \\(x\\ge7{,}5\\).</p></li><li><p class=\"facit-rubrik\">Metod II byter redan vid 7,45</p><p>Metod II ger 8 när den första avrundningen blir minst 7,5. 7,45 avrundas till 7,5, men tal under 7,45 ger högst 7,4.</p></li><li><p class=\"facit-rubrik\">Olika resultat när \\(7{,}45\\le x\\lt7{,}5\\)</p><div class=\"facit-matte\">\\[7{,}45\\le x\\lt7{,}5\\]</div><p>Vid 7,45 ger metod I svaret 7 och metod II svaret 8, så den undre gränsen ingår. Vid 7,5 ger båda svaret 8, så den övre gränsen ingår inte.</p></li><li><p class=\"facit-rubrik\">Generellt: \\(n+0{,}45\\le x\\lt n+0{,}5\\)</p><div class=\"facit-matte\">\\[n+0{,}45\\le x\\lt n+0{,}5\\]</div><p>Metod I ger \\(n+1\\) från \\(n+0{,}5\\), metod II redan från \\(n+0{,}45\\). Resonemanget är detsamma för varje heltal \\(n\\).</p></li><li><p class=\"facit-rubrik\">Metod II ger aldrig ett mindre heltal</p><p>Under \\(n+0{,}45\\) ger båda \\(n\\). Mellan gränserna ger metod II \\(n+1\\) och metod I \\(n\\). Från \\(n+0{,}5\\) ger båda \\(n+1\\). Fallen täcker hela intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resultaten skiljer sig precis när \\(7{,}45\\le x\\lt7{,}5\\), generellt när \\(n+0{,}45\\le x\\lt n+0{,}5\\). Metod II kan aldrig ge ett mindre heltal än metod I.</p></div><p><strong>Kontrollera ditt resonemang:</strong> Har du rätt gränser, motiverat vilka som ingår och visat varför metod II aldrig ger ett mindre svar?</p><p><strong>Kommunikation (1 A-poäng).</strong> Lösningen använder tydliga beteckningar och redovisar hur de avgörande leden leder fram till slutsatsen.</p>",
     "ledtrad": "<p>Vilken första avrundning gör att metod II byter heltal? Vid vilket ursprungligt tal kan den avrundningen först uppstå?</p>",
     "geogebra": false,
     "miniräknare": false,
@@ -17071,7 +17149,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "När två avrundningar ger ett annat svar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.593",
@@ -21309,7 +21388,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 3,4567 till två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><p>Tredje decimalen är 6.</p><div class=\"facit-matte\">\\[3{,}45\\underline{6}7\\approx3{,}46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,46</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två decimaler i 3,4567: tredje decimalen 6 avgör</p><p>De två decimalerna som ska stå kvar är 4 och 5.</p></li><li><p class=\"facit-rubrik\">6 avrundar uppåt, så 5 blir 6</p><div class=\"facit-matte\">\\[3{,}45\\underline{6}7\\approx3{,}46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,46</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21321,10 +21400,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Titta på siffran direkt efter den sista siffran du ska behålla.</p>",
+    "ledtrad": "<p>Vilken siffra står på tredje decimalplatsen i 3,4567?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.718",
@@ -21338,7 +21418,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 12,849 till en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><p>Andra decimalen är 4.</p><div class=\"facit-matte\">\\[12{,}8\\underline{4}9\\approx12{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,8</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra decimalen i 12,849 är 4</p><p>Den avgör avrundningen till en decimal. Nian efter den spelar ingen roll.</p></li><li><p class=\"facit-rubrik\">4 är mindre än 5, så 12,8 står kvar</p><div class=\"facit-matte\">\\[12{,}8\\underline{4}9\\approx12{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,8</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21350,10 +21430,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Titta på siffran direkt efter den sista siffran du ska behålla.</p>",
+    "ledtrad": "<p>Bara en siffra avgör. Vilken siffra kommer direkt efter 8 i 12,849?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.719",
@@ -21367,7 +21448,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 7,95 till en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><p>Andra decimalen är 5. Nio tiondelar blir tio tiondelar, alltså en hel.</p><div class=\"facit-matte\">\\[7{,}9\\underline{5}\\approx8{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,0</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra decimalen i 7,95 är 5, så tiondelen ska öka med 1</p><div class=\"facit-matte\">\\[7{,}9\\underline{5}\\]</div></li><li><p class=\"facit-rubrik\">Nio tiondelar plus en tiondel blir en hel</p><div class=\"facit-matte\">\\[7{,}9+0{,}1=8{,}0\\]</div><p>Nollan visar att talet är avrundat till en decimal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,0</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21379,10 +21460,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Titta på siffran direkt efter den sista siffran du ska behålla.</p>",
+    "ledtrad": "<p>Femman avrundar uppåt. Vad blir 7,9 om du lägger till en tiondel?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.720",
@@ -21396,7 +21478,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 0,0649 till tre decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><div class=\"facit-matte\">\\[0{,}064\\underline{9}\\approx0{,}065\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,065</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre decimaler i 0,0649 är 0,064, och fjärde decimalen är 9</p><div class=\"facit-matte\">\\[0{,}064\\underline{9}\\]</div></li><li><p class=\"facit-rubrik\">9 avrundar uppåt, så 0,064 blir 0,065</p><div class=\"facit-matte\">\\[0{,}064\\underline{9}\\approx0{,}065\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,065</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21408,10 +21490,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Titta på siffran direkt efter den sista siffran du ska behålla.</p>",
+    "ledtrad": "<p>Tre decimaler ger 0,064. Vilken siffra kommer efter dem?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.721",
@@ -21425,7 +21508,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 2,998 till två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><p>Hundradelarna blir tio, så talet blir 3,00.</p><div class=\"facit-matte\">\\[2{,}99\\underline{8}\\approx3{,}00\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,00</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje decimalen i 2,998 är 8, så hundradelen ska öka med 1</p><div class=\"facit-matte\">\\[2{,}99\\underline{8}\\]</div></li><li><p class=\"facit-rubrik\">2,99 plus en hundradel blir 3,00</p><div class=\"facit-matte\">\\[2{,}99+0{,}01=3{,}00\\]</div><p>Nollorna visar att talet är avrundat till två decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,00</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21437,10 +21520,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Titta på siffran direkt efter den sista siffran du ska behålla.</p>",
+    "ledtrad": "<p>Vad blir 2,99 om du lägger till en hundradel?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.722",
@@ -21453,8 +21537,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Avrunda 12 849 till närmaste hundratal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta närmaste hundratal</p><p>12 849 ligger mellan 12 800 och 12 900.</p></li><li><p class=\"facit-rubrik\">Jämför avstånden</p><p>Avståndet till 12 800 är 49 och till 12 900 är 51. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 800.</p></div>",
+    "t": "<p>Avrunda 12 849 till närmaste hundratal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 849 ligger mellan 12 800 och 12 900</p><p>12 849 ligger mellan 12 800 och 12 900.</p></li><li><p class=\"facit-rubrik\">49 till 12 800 men 51 till 12 900</p><p>Avståndet till 12 800 är 49 och till 12 900 är 51. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 800.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21469,7 +21553,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vilka två jämna hundratal ligger talet mellan? Vilket av dem ligger närmast?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.723",
@@ -21483,7 +21568,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 4650 till närmaste tusental.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta närmaste tusental</p><p>4650 ligger mellan 4000 och 5000.</p></li><li><p class=\"facit-rubrik\">Jämför avstånden</p><p>Avståndet till 4000 är 650 och till 5000 är 350. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5000.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">4650 ligger mellan 4000 och 5000</p><p>4650 ligger mellan 4000 och 5000.</p></li><li><p class=\"facit-rubrik\">650 till 4000 men 350 till 5000</p><p>Avståndet till 4000 är 650 och till 5000 är 350. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5000.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21495,10 +21580,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka två jämna tusental ligger talet mellan? Vilket av dem ligger närmast?</p>",
+    "ledtrad": "<p>Ligger 4650 över eller under mitten 4500?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.724",
@@ -21511,8 +21597,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Avrunda 38 472 till närmaste tiotal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta närmaste tiotal</p><p>38 472 ligger mellan 38 470 och 38 480.</p></li><li><p class=\"facit-rubrik\">Jämför avstånden</p><p>Avståndet till 38 470 är 2 och till 38 480 är 8. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 470.</p></div>",
+    "t": "<p>Avrunda 38 472 till närmaste tiotal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">38 472 ligger mellan 38 470 och 38 480</p><p>38 472 ligger mellan 38 470 och 38 480.</p></li><li><p class=\"facit-rubrik\">2 till 38 470 men 8 till 38 480</p><p>Avståndet till 38 470 är 2 och till 38 480 är 8. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 470.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21524,10 +21610,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka två jämna tiotal ligger talet mellan? Vilket av dem ligger närmast?</p>",
+    "ledtrad": "<p>Titta på entalssiffran i 38 472. Är den mindre än 5?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.725",
@@ -21541,7 +21628,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 995 till närmaste tiotal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta närmaste tiotal</p><p>995 ligger mellan 990 och 1000.</p></li><li><p class=\"facit-rubrik\">Jämför avstånden</p><p>995 ligger exakt mitt emellan 990 och 1000. Vid ett halvt steg avrundar vi uppåt, alltså till 1000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">995 ligger mellan 990 och 1000</p><p>995 ligger mellan 990 och 1000.</p></li><li><p class=\"facit-rubrik\">995 ligger precis i mitten och avrundas uppåt</p><p>995 ligger exakt mitt emellan 990 och 1000. Vid ett halvt steg avrundar vi uppåt, alltså till 1000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21553,10 +21640,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka två jämna tiotal ligger talet mellan? Vilket av dem ligger närmast?</p>",
+    "ledtrad": "<p>Vilka tiotal ligger på var sin sida om 995? Vad gäller när talet ligger precis mitt emellan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.726",
@@ -21569,8 +21657,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Avrunda 149 999 till närmaste tusental.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta närmaste tusental</p><p>149 999 ligger mellan 149 000 och 150 000.</p></li><li><p class=\"facit-rubrik\">Jämför avstånden</p><p>Avståndet till 149 000 är 999 och till 150 000 är 1. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 000.</p></div>",
+    "t": "<p>Avrunda 149 999 till närmaste tusental.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">149 999 ligger mellan 149 000 och 150 000</p><p>149 999 ligger mellan 149 000 och 150 000.</p></li><li><p class=\"facit-rubrik\">999 till 149 000 men bara 1 till 150 000</p><p>Avståndet till 149 000 är 999 och till 150 000 är 1. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 000.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21582,111 +21670,114 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka två jämna tusental ligger talet mellan? Vilket av dem ligger närmast?</p>",
+    "ledtrad": "<p>Hur långt är det från 149 999 upp till nästa tusental?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "0.727",
-  "kap": 0,
-  "omr": "avrundning",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Vilket tal avrundas <strong>inte</strong> till 3,2 när du avrundar till närmaste tiondel?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda varje alternativ till tiondelar</p><p>Hundradelssiffran avgör om tiondelen behålls eller ökas.</p><div class=\"facit-matte\">\\[\\begin{aligned}3{,}15&\\approx3{,}2\\\\3{,}24&\\approx3{,}2\\\\3{,}2&=3{,}2\\\\3{,}26&\\approx3{,}3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,26.</p></div>",
-  "familj": "Avrunda till angiven noggrannhet",
-  "geogebra": false,
-  "miniräknare": false,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vilket intervall av tal avrundas till just det värdet?</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "alternativ": [
-    {
-      "txt": "3,15",
-      "ratt": false,
-      "kommentar": "3,15 avrundas till 3,2."
-    },
-    {
-      "txt": "3,24",
-      "ratt": false,
-      "kommentar": "3,24 avrundas till 3,2."
-    },
-    {
-      "txt": "3,2",
-      "ratt": false,
-      "kommentar": "3,2 är redan angivet med en decimal."
-    },
-    {
-      "txt": "3,26",
-      "ratt": true
-    }
-  ],
-  "visaAlternativ": true
-},
+    "id": "0.727",
+    "kap": 0,
+    "omr": "avrundning",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal avrundas <strong>inte</strong> till 3,2 när du avrundar till närmaste tiondel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tal från 3,15 upp till 3,25 avrundas till 3,2, men inte 3,26</p><p>Hundradelssiffran avgör om tiondelen behålls eller ökas.</p><div class=\"facit-matte\">\\[\\begin{aligned}3{,}15&\\approx3{,}2\\\\3{,}24&\\approx3{,}2\\\\3{,}2&=3{,}2\\\\3{,}26&\\approx3{,}3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,26.</p></div>",
+    "familj": "Avrunda till angiven noggrannhet",
+    "geogebra": false,
+    "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vilket är det minsta och det största tal som avrundas till 3,2?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "alternativ": [
+      {
+        "txt": "3,15",
+        "ratt": false,
+        "kommentar": "3,15 avrundas till 3,2."
+      },
+      {
+        "txt": "3,24",
+        "ratt": false,
+        "kommentar": "3,24 avrundas till 3,2."
+      },
+      {
+        "txt": "3,2",
+        "ratt": false,
+        "kommentar": "3,2 är redan angivet med en decimal."
+      },
+      {
+        "txt": "3,26",
+        "ratt": true
+      }
+    ],
+    "visaAlternativ": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
-  "id": "0.728",
-  "kap": 0,
-  "omr": "avrundning",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Vilket tal avrundas <strong>inte</strong> till 50 när du avrundar till närmaste tiotal?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda varje alternativ till tiotal</p><p>Jämför avståndet till de närmaste tiotalen. Vid lika avstånd avrundas dessa positiva tal uppåt.</p><div class=\"facit-matte\">\\[\\begin{aligned}45&\\approx50\\\\53&\\approx50\\\\46&\\approx50\\\\44&\\approx40\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44.</p></div>",
-  "familj": "Avrunda till angiven noggrannhet",
-  "geogebra": false,
-  "miniräknare": false,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vilket intervall av tal avrundas till just det värdet?</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "alternativ": [
-    {
-      "txt": "45",
-      "ratt": false,
-      "kommentar": "45 ligger mitt mellan 40 och 50 och avrundas uppåt till 50."
-    },
-    {
-      "txt": "53",
-      "ratt": false,
-      "kommentar": "53 avrundas till 50."
-    },
-    {
-      "txt": "46",
-      "ratt": false,
-      "kommentar": "46 avrundas till 50."
-    },
-    {
-      "txt": "44",
-      "ratt": true
-    }
-  ],
-  "visaAlternativ": true
-},
+    "id": "0.728",
+    "kap": 0,
+    "omr": "avrundning",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket tal avrundas <strong>inte</strong> till 50 när du avrundar till närmaste tiotal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tal från 45 upp till 55 avrundas till 50, men inte 44</p><p>Jämför avståndet till de närmaste tiotalen. Vid lika avstånd avrundas dessa positiva tal uppåt.</p><div class=\"facit-matte\">\\[\\begin{aligned}45&\\approx50\\\\53&\\approx50\\\\46&\\approx50\\\\44&\\approx40\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44.</p></div>",
+    "familj": "Avrunda till angiven noggrannhet",
+    "geogebra": false,
+    "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Pröva alternativen ett i taget. Vilket av dem ligger närmare 40 än 50?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "alternativ": [
+      {
+        "txt": "45",
+        "ratt": false,
+        "kommentar": "45 ligger mitt mellan 40 och 50 och avrundas uppåt till 50."
+      },
+      {
+        "txt": "53",
+        "ratt": false,
+        "kommentar": "53 avrundas till 50."
+      },
+      {
+        "txt": "46",
+        "ratt": false,
+        "kommentar": "46 avrundas till 50."
+      },
+      {
+        "txt": "44",
+        "ratt": true
+      }
+    ],
+    "visaAlternativ": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "0.729",
     "kap": 0,
@@ -21699,7 +21790,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 0,004567 till två värdesiffror.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta de två första värdesiffrorna</p><p>I 0,004567 räknas de inledande nollorna inte. De två första värdesiffrorna är 4 och 5.</p></li><li><p class=\"facit-rubrik\">Använd nästa siffra för avrundningen</p><p>Nästa siffra är 6, så den andra värdesiffran ökas från 5 till 6:</p><div class=\"facit-matte\">\\[0{,}004567\\approx0{,}0046.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0046\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två första värdesiffrorna i 0,004567 är 4 och 5</p><p>I 0,004567 räknas de inledande nollorna inte. De två första värdesiffrorna är 4 och 5.</p></li><li><p class=\"facit-rubrik\">Nästa siffra är 6, så 5 blir 6</p><p>Nästa siffra är 6, så den andra värdesiffran ökas från 5 till 6:</p><div class=\"facit-matte\">\\[0{,}004567\\approx0{,}0046.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0046\\).</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21714,7 +21805,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Nollor före den första siffran som inte är noll räknas inte som värdesiffror.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.730",
@@ -21727,8 +21819,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Avrunda 28 460 till två värdesiffror.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta de två första värdesiffrorna</p><p>I 28 460 är de två första värdesiffrorna 2 och 8.</p></li><li><p class=\"facit-rubrik\">Använd nästa siffra för avrundningen</p><p>Nästa siffra är 4, så 28 behålls. Övriga platser fylls med nollor:</p><div class=\"facit-matte\">\\[28\\,460\\approx28\\,000=2{,}8\\cdot10^4.\\]</div><p>Grundpotensformen visar tydligt de två värdesiffrorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\,000\\).</p></div>",
+    "t": "<p>Avrunda 28 460 till två värdesiffror.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två första värdesiffrorna i 28 460 är 2 och 8</p><p>I 28 460 är de två första värdesiffrorna 2 och 8.</p></li><li><p class=\"facit-rubrik\">Nästa siffra är 4, så 28 står kvar</p><p>Nästa siffra är 4, så 28 behålls. Övriga platser fylls med nollor:</p><div class=\"facit-matte\">\\[28\\,460\\approx28\\,000=2{,}8\\cdot10^4.\\]</div><p>Grundpotensformen visar tydligt de två värdesiffrorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\,000\\).</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21740,10 +21832,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Nollor före den första siffran som inte är noll räknas inte som värdesiffror.</p>",
+    "ledtrad": "<p>Vilken siffra kommer efter 2 och 8? Vad skriver du på de platser som tas bort?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.731",
@@ -21757,7 +21850,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 0,2081 till tre värdesiffror.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta de tre första värdesiffrorna</p><p>I 0,2081 är de tre första värdesiffrorna 2, 0 och 8. Den inledande nollan räknas inte, men nollan mellan 2 och 8 räknas.</p></li><li><p class=\"facit-rubrik\">Använd nästa siffra för avrundningen</p><p>Nästa siffra är 1, så de tre värdesiffrorna behålls:</p><div class=\"facit-matte\">\\[0{,}2081\\approx0{,}208.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}208\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De tre första värdesiffrorna i 0,2081 är 2, 0 och 8</p><p>I 0,2081 är de tre första värdesiffrorna 2, 0 och 8. Den inledande nollan räknas inte, men nollan mellan 2 och 8 räknas.</p></li><li><p class=\"facit-rubrik\">Nästa siffra är 1, så 0,208 står kvar</p><p>Nästa siffra är 1, så de tre värdesiffrorna behålls:</p><div class=\"facit-matte\">\\[0{,}2081\\approx0{,}208.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}208\\).</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -21772,7 +21865,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vilka nollor står före den första värdesiffran, och vilka står mellan värdesiffror?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.732",
@@ -144303,7 +144397,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vara kostar 38,60 kr. Vid kontant betalning avrundas priset till hela kronor. Hur mycket betalar du?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><p>0,60 kr är mer än en halv krona.</p><div class=\"facit-matte\">\\[38{,}\\underline{6}0\\approx39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,60 kr är mer än en halv krona, så det blir 39 kr</p><p>0,60 kr är mer än en halv krona.</p><div class=\"facit-matte\">\\[38{,}\\underline{6}0\\approx39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 kr</p></div>",
     "familj": "Avrundning i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -144319,7 +144413,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.901",
@@ -144332,8 +144427,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Uppsala kommun hade 242 140 invånare ett visst år. Avrunda antalet till tusental.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hundratalssiffran är 1, alltså mindre än 5.</p></li><li><p>Då avrundas nedåt:</p></li><li><p>\\[242\\,140\\approx242\\,000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 242 000</p></div></div>",
+    "t": "<p>Uppsala kommun hade 242 140 invånare ett visst år. Avrunda antalet till tusental.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tusentalssiffran i 242 140 är 2, och hundratalssiffran efter den är 1</p><div class=\"facit-matte\">\\[242\\,\\underline{1}40\\]</div></li><li><p class=\"facit-rubrik\">1 är mindre än 5, så det blir 242 000</p><div class=\"facit-matte\">\\[242\\,140\\approx242\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 242 000 invånare</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -144348,7 +144443,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.902",
@@ -144362,7 +144458,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Talet \\(\\pi\\) börjar 3,14159… Avrunda \\(\\pi\\) till tre decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den fjärde decimalen är 5, så den tredje decimalen avrundas uppåt:</p></li><li><p>\\[3{,}14159\\ldots\\approx3{,}142\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,142</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fjärde decimalen i 3,14159… är 5</p><p>De tre decimalerna som ska stå kvar är 1, 4 och 1.</p></li><li><p class=\"facit-rubrik\">Femman avrundar uppåt, så 3,141 blir 3,142</p><div class=\"facit-matte\">\\[3{,}141\\underline{5}9\\ldots\\approx3{,}142\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,142</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -144377,7 +144473,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.903",
@@ -144391,7 +144488,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(7\\div3\\) och avrunda till två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera</p><div class=\"facit-matte\">\\[7\\div3=2{,}333\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><div class=\"facit-matte\">\\[2{,}33\\underline{3}\\approx2{,}33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,33</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela 7 med 3</p><div class=\"facit-matte\">\\[7\\div3=2{,}333\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Tredje decimalen är 3, så 2,33 står kvar</p><div class=\"facit-matte\">\\[2{,}33\\underline{3}\\approx2{,}33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,33</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": true,
@@ -144406,7 +144503,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.904",
@@ -144420,7 +144518,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många värdesiffror har talet 0,05020?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nollorna före den första siffran som inte är noll räknas inte.</p></li><li><p>Värdesiffrorna är 5, 0, 2 och den sista nollan, som visar att talet är angivet med den noggrannheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollorna före 5 i 0,05020 räknas inte</p><p>De visar bara var decimaltecknet står.</p></li><li><p class=\"facit-rubrik\">Nollan mellan 5 och 2 och nollan i slutet räknas</p><p>Värdesiffrorna är 5, 0, 2 och 0. Den sista nollan visar att talet är angivet med fem decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -144438,7 +144536,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Värdesiffror"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.905",
@@ -144452,7 +144551,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 0,003 81 till två värdesiffror.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den första värdesiffran är 3 och den andra 8.</p></li><li><p>Nästa siffra är 1, så det avrundas nedåt:</p></li><li><p>\\[0{,}00381\\approx0{,}0038\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0038</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två första värdesiffrorna i 0,003 81 är 3 och 8</p><p>Nollorna i början räknas inte.</p></li><li><p class=\"facit-rubrik\">Nästa siffra är 1, så 0,0038 står kvar</p><div class=\"facit-matte\">\\[0{,}0038\\underline{1}\\approx0{,}0038\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0038</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -144470,59 +144569,61 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Värdesiffror"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "0.906",
-  "kap": 0,
-  "omr": "avrundning",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Vilket av talen avrundas till 6,0 när du avrundar till en decimal?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>5,96 ligger närmare 6,0 än 5,9 och avrundas därför till 6,0.</p></li><li><p>5,94 avrundas till 5,9. Både 6,05 och 6,1 avrundas till 6,1.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 5,96.</strong></p></div>",
-  "familj": "Avrunda till angiven noggrannhet",
-  "geogebra": false,
-  "miniräknare": false,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vilka tal ligger så nära 6,0 att de avrundas dit?</p>",
-  "svarFormat": "text",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "alternativ": [
-    {
-      "txt": "5,94",
-      "ratt": false,
-      "kommentar": "5,94 avrundas till 5,9."
-    },
-    {
-      "txt": "5,96",
-      "ratt": true
-    },
-    {
-      "txt": "6,05",
-      "ratt": false,
-      "kommentar": "6,05 avrundas till 6,1."
-    },
-    {
-      "txt": "6,1",
-      "ratt": false,
-      "kommentar": "6,1 har redan en decimal och är inte 6,0."
-    }
-  ]
-},
+    "id": "0.906",
+    "kap": 0,
+    "omr": "avrundning",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av talen avrundas till 6,0 när du avrundar till en decimal?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tal från 5,95 upp till 6,05 avrundas till 6,0</p><div class=\"facit-matte\">\\[5{,}95\\le x\\lt6{,}05\\]</div></li><li><p class=\"facit-rubrik\">Bara 5,96 ligger inom gränserna</p><p>5,94 avrundas till 5,9. Både 6,05 och 6,1 avrundas till 6,1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,96</p></div>",
+    "familj": "Avrunda till angiven noggrannhet",
+    "geogebra": false,
+    "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vilka tal ligger så nära 6,0 att de avrundas dit?</p>",
+    "svarFormat": "text",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "alternativ": [
+      {
+        "txt": "5,94",
+        "ratt": false,
+        "kommentar": "5,94 avrundas till 5,9."
+      },
+      {
+        "txt": "5,96",
+        "ratt": true
+      },
+      {
+        "txt": "6,05",
+        "ratt": false,
+        "kommentar": "6,05 avrundas till 6,1."
+      },
+      {
+        "txt": "6,1",
+        "ratt": false,
+        "kommentar": "6,1 har redan en decimal och är inte 6,0."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "0.907",
     "kap": 0,
@@ -144535,7 +144636,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bräda är 2,4 m lång, avrundat till en decimal. Vilken är den minsta längd brädan kan ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla längder från 2,35 m upp till (men inte med) 2,45 m avrundas till 2,4 m.</p></li><li><p>Den minsta är 2,35 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,35 m</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen mellan 2,3 m och 2,4 m är 2,35 m</p><p>Längder från 2,35 m upp till (men inte med) 2,45 m avrundas till 2,4 m.</p></li><li><p class=\"facit-rubrik\">2,35 m avrundas uppåt till 2,4 m</p><p>En kortare längd, till exempel 2,34 m, avrundas till 2,3 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,35 m</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -144554,7 +144655,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gränser vid avrundning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.908",
@@ -144568,7 +144670,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 19,996 till två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den tredje decimalen är 6, så den andra decimalen ska öka med 1.</p></li><li><p>Då blir 19,99 till 20,00:</p></li><li><p>\\[19{,}996\\approx20{,}00\\]</p></li><li><p>Nollorna ska skrivas ut för att visa att talet är avrundat till två decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20,00</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje decimalen i 19,996 är 6, så hundradelen ska öka med 1</p><div class=\"facit-matte\">\\[19{,}99\\underline{6}\\]</div></li><li><p class=\"facit-rubrik\">19,99 plus en hundradel blir 20,00</p><div class=\"facit-matte\">\\[19{,}99+0{,}01=20{,}00\\]</div><p>Nollorna skrivs ut för att visa att talet är avrundat till två decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20,00</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -144584,7 +144686,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.909",
@@ -144598,7 +144701,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Kim räknar ut \\(12{,}6\\cdot3{,}4\\) genom att först avrunda båda talen till heltal. Hur mycket skiljer Kims svar från det exakta svaret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Kim räknar</p><div class=\"facit-matte\">\\[13\\cdot3=39\\].</div></div></li><li><p>Det exakta värdet är</p></li><li><p>\\[12{,}6\\cdot3{,}4=42{,}84\\]</p></li><li><p>\\[42{,}84-39=3{,}84\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,84</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kim avrundar 12,6 till 13 och 3,4 till 3</p><div class=\"facit-matte\">\\[13\\cdot3=39\\]</div></li><li><p class=\"facit-rubrik\">Exakt: \\(12{,}6\\cdot3{,}4\\)</p><div class=\"facit-matte\">\\[12{,}6\\cdot3{,}4=42{,}84\\]</div></li><li><p class=\"facit-rubrik\">Kims svar är 3,84 för litet</p><div class=\"facit-matte\">\\[42{,}84-39=3{,}84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,84</p></div>",
     "familj": "Avrundning i vardagen",
     "geogebra": false,
     "miniräknare": true,
@@ -144613,7 +144716,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.910",
@@ -144627,7 +144731,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Böcker som är 3,8 cm tjocka, avrundat till millimeter, ska ställas på en hylla som är 80 cm lång. Hur många böcker får säkert plats, även om varje bok är så tjock som avrundningen tillåter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>3,8 cm avrundat till millimeter betyder att tjockleken kan vara nästan 3,85 cm.</p></li><li><p>Räkna med den tjockleken:</p></li><li><p>\\[\\frac{80}{3{,}85}\\approx20{,}8\\]</p></li><li><p>20 böcker får alltså säkert plats.</p></li><li><p>Räknar man med 3,8 cm får man \\(80\\div3{,}8\\approx21{,}05\\), men då är det inte säkert att 21 böcker ryms.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 böcker</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,8 cm avrundat till millimeter: tjockleken är under 3,85 cm</p><p>Allt från 3,75 cm upp till nästan 3,85 cm avrundas till 3,8 cm.</p></li><li><p class=\"facit-rubrik\">Räkna med den största tjockleken, 3,85 cm</p><div class=\"facit-matte\">\\[\\frac{80}{3{,}85}\\approx20{,}8\\]</div><p>Med så tjocka böcker ryms 20 hela böcker.</p></li><li><p class=\"facit-rubrik\">Med 3,8 cm verkar 21 böcker rymmas, men det är inte säkert</p><div class=\"facit-matte\">\\[21\\cdot3{,}85=80{,}85\\]</div><p>21 tjocka böcker kan alltså bli längre än 80 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 böcker</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": true,
@@ -144647,7 +144751,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gränser vid avrundning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.911",
@@ -144661,7 +144766,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett tal avrundas till heltal och blir 15. Samma tal avrundas till tiotal och blir 20. Talet har en decimal. Vilket är det minsta talet som uppfyller båda villkoren?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avrundat till heltal 15: talet ligger från 14,5 upp till 15,5.</p></li><li><p>Avrundat till tiotal 20: talet ligger från 15 upp till 25.</p></li><li><p>Båda villkoren gäller från 15 upp till 15,5.</p></li><li><p>Det minsta talet med en decimal är 15,0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,0</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundat till heltal 15: från 14,5 upp till 15,5</p><div class=\"facit-matte\">\\[14{,}5\\le x\\lt15{,}5\\]</div></li><li><p class=\"facit-rubrik\">Avrundat till tiotal 20: från 15 upp till 25</p><div class=\"facit-matte\">\\[15\\le x\\lt25\\]</div></li><li><p class=\"facit-rubrik\">Båda villkoren gäller från 15 upp till 15,5</p><p>Det minsta talet med en decimal där är 15,0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,0</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -144680,7 +144785,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gränser vid avrundning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.912",
@@ -144695,7 +144801,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En rektangel har måtten 4,6 cm och 2,8 cm, avrundat till närmaste millimeter. Hur stor kan arean som mest vara?</p>",
     "kgInstruktion": "Svara med två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Måtten kan som mest vara nästan 4,65 cm och 2,85 cm.</p></li><li><p>\\[4{,}65\\cdot2{,}85=13{,}2525\\approx13{,}25\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,25 cm²</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största möjliga mått: nästan 4,65 cm och 2,85 cm</p><p>Avrundat till millimeter kan varje mått vara upp till en halv millimeter längre.</p></li><li><p class=\"facit-rubrik\">Arean blir högst \\(4{,}65\\cdot2{,}85\\)</p><div class=\"facit-matte\">\\[4{,}65\\cdot2{,}85=13{,}2525\\approx13{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,25 cm²</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": true,
@@ -144715,7 +144821,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gränser vid avrundning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.913",
@@ -144728,8 +144835,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Fem vänner delar en restaurangnota på 1 243 kr. Var och en betalar sin del avrundad uppåt till hela kronor. Hur många kronor betalar de tillsammans för mycket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{1\\,243}{5}=248{,}60\\]</p></li><li><p>Var och en betalar 249 kr, tillsammans \\(5\\cdot249=1\\,245\\) kr.</p></li><li><p>\\[1\\,245-1\\,243=2\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 kr</p></div></div>",
+    "t": "<p>Fem vänner delar en restaurangnota på 1 243 kr. Var och en betalar sin del avrundad uppåt till hela kronor. Hur många kronor betalar de tillsammans för mycket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje persons del av 1 243 kr</p><div class=\"facit-matte\">\\[\\frac{1\\,243}{5}=248{,}60\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Avrundat uppåt betalar var och en 249 kr</p><div class=\"facit-matte\">\\[5\\cdot249=1\\,245\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med notan</p><div class=\"facit-matte\">\\[1\\,245-1\\,243=2\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 kr</p></div>",
     "familj": "Avrundning i vardagen",
     "geogebra": false,
     "miniräknare": true,
@@ -144745,7 +144852,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.914",
@@ -144759,7 +144867,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Talet \\(x\\) blir 3,7 när det avrundas till en decimal. Sedan beräknas \\(2x\\) och avrundas till en decimal. Hur många olika värden kan det avrundade \\(2x\\) få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x\\) ligger från 3,65 upp till (men inte med) 3,75.</p></li><li><p>Då ligger \\(2x\\) från 7,30 upp till (men inte med) 7,50.</p></li></ol><ul><li>Från 7,30 till 7,35 avrundas \\(2x\\) till 7,3.</li><li>Från 7,35 till 7,45 avrundas \\(2x\\) till 7,4.</li><li>Från 7,45 till 7,50 avrundas \\(2x\\) till 7,5.</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>Det avrundade värdet kan alltså bli 7,3, 7,4 eller 7,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) avrundas till 3,7: \\(3{,}65\\le x\\lt3{,}75\\)</p><div class=\"facit-matte\">\\[3{,}65\\le x\\lt3{,}75\\]</div></li><li><p class=\"facit-rubrik\">Dubbla gränserna för \\(2x\\)</p><div class=\"facit-matte\">\\[7{,}30\\le 2x\\lt7{,}50\\]</div></li><li><p class=\"facit-rubrik\">Tre möjliga avrundningar av \\(2x\\)</p><p>Från 7,30 till 7,35 blir det 7,3, från 7,35 till 7,45 blir det 7,4 och från 7,45 till 7,50 blir det 7,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 (7,3, 7,4 eller 7,5)</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -144778,7 +144886,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gränser vid avrundning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.915",
@@ -147370,7 +147479,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett maratonlopp är 42,195 km långt. Avrunda längden till hela kilometer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><p>Tiondelssiffran är 1.</p><div class=\"facit-matte\">\\[42{,}\\underline{1}95\\approx42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiondelssiffran i 42,195 är 1, så det blir 42 km</p><p>Tiondelssiffran är 1.</p><div class=\"facit-matte\">\\[42{,}\\underline{1}95\\approx42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 km</p></div>",
     "familj": "Avrundning i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -147386,7 +147495,8 @@ window.BANKMA1 = [
     "svarEnhet": "km",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.996",
@@ -147399,8 +147509,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En cykel kostar 1 849 kr. Avrunda priset till hundratal kronor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tiotalssiffran är 4, alltså mindre än 5.</p></li><li><p>Då avrundas nedåt:</p></li><li><p>\\[1\\,849\\approx1\\,800\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1800 kr</p></div></div>",
+    "t": "<p>En cykel kostar 1 849 kr. Avrunda priset till hundratal kronor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 849 kr ligger mellan 1 800 kr och 1 900 kr</p><p>Tiotalssiffran 4 avgör.</p></li><li><p class=\"facit-rubrik\">4 är mindre än 5, så det blir 1 800 kr</p><div class=\"facit-matte\">\\[1\\,8\\underline{4}9\\approx1\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 800 kr</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -147416,7 +147526,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.997",
@@ -147429,24 +147540,25 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Dosen av ett läkemedel är 0,125 mg per kilogram kroppsvikt. Hur många milligram ska en patient som väger 68 kg få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dos per kilogram gånger kroppsvikten</p><div class=\"facit-matte\">\\[0{,}125\\cdot68=8{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,5 mg</p></div>",
+    "t": "<p>Dosen av ett läkemedel är 0,125 mg per kilogram kroppsvikt, och dosen avrundas till tiondels milligram. Hur många milligram ska en patient som väger 67 kg få?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dos per kilogram gånger vikten: \\(0{,}125\\cdot67\\)</p><div class=\"facit-matte\">\\[0{,}125\\cdot67=8{,}375\\ \\text{mg}\\]</div></li><li><p class=\"facit-rubrik\">Hundradelssiffran 7 avrundar uppåt till 8,4 mg</p><div class=\"facit-matte\">\\[8{,}3\\underline{7}5\\approx8{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,4 mg</p></div>",
     "familj": "Avrundning i vardagen",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 8.5,
+    "rättSvar": 8.4,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Multiplicera dosen per kilogram med vikten.</p>",
+    "ledtrad": "<p>Multiplicera dosen per kilogram med vikten. Avrunda sedan till en decimal.</p>",
     "svarFormat": "decimalform",
     "svarEnhet": "mg",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.998",
@@ -147459,8 +147571,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Sveriges area är 528 447 km². Avrunda arean till två värdesiffror.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De två första värdesiffrorna är 5 och 2.</p></li><li><p>Nästa siffra är 8, så det avrundas uppåt:</p></li><li><p>\\[528\\,447\\approx530\\,000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 530 000 km²</p></div></div>",
+    "t": "<p>Sveriges area är 528 447 km². Avrunda arean till två värdesiffror.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två första värdesiffrorna i 528 447 är 5 och 2</p><p>Siffran efter dem är 8.</p></li><li><p class=\"facit-rubrik\">8 avrundar uppåt, så 52 blir 53</p><div class=\"facit-matte\">\\[528\\,447\\approx530\\,000\\]</div><p>Nollorna fyller ut platserna så att talet behåller sin storlek.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 530 000 km²</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -147479,7 +147591,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Värdesiffror"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.999",
@@ -147492,8 +147605,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ljusets hastighet är 299 792 458 m/s. Avrunda till tre värdesiffror.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De tre första siffrorna är 2, 9 och 9.</p></li><li><p>Nästa siffra är 7, så 299 avrundas uppåt till 300:</p></li><li><p>\\[299\\,792\\,458\\approx300\\,000\\,000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 000 000 m/s</p></div></div>",
+    "t": "<p>Ljusets hastighet är 299 792 458 m/s. Avrunda till tre värdesiffror.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De tre första värdesiffrorna i 299 792 458 är 2, 9 och 9</p><p>Siffran efter dem är 7.</p></li><li><p class=\"facit-rubrik\">7 avrundar uppåt, så 299 blir 300</p><div class=\"facit-matte\">\\[299\\,792\\,458\\approx300\\,000\\,000\\]</div><p>I grundpotensform syns de tre värdesiffrorna: \\(3{,}00\\cdot10^8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 000 000 m/s</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -147512,7 +147625,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Värdesiffror"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1000",
@@ -147526,7 +147640,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 4,4449 till en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Titta bara på siffran direkt efter den första decimalen.</p></li><li><p>Den är 4, så det avrundas nedåt:</p></li><li><p>\\[4{,}4449\\approx4{,}4\\]</p></li><li><p>Man får inte avrunda i flera steg (4,4449 → 4,445 → 4,45 → 4,5).</p></li><li><p>Det ger fel svar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,4</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelssiffran i 4,4449 är 4</p><p>Bara siffran direkt efter tiondelen avgör.</p></li><li><p class=\"facit-rubrik\">4 är mindre än 5, så det blir 4,4</p><div class=\"facit-matte\">\\[4{,}4\\underline{4}49\\approx4{,}4\\]</div></li><li><p class=\"facit-rubrik\">Avrunda inte i flera steg</p><p>4,4449 → 4,445 → 4,45 → 4,5 ger fel svar, eftersom varje steg flyttar talet lite uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,4</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -147542,7 +147656,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1001",
@@ -147556,7 +147671,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En sträcka anges till 12,4 km, avrundat till närmaste 100 m. Hur många meter kan den angivna längden som mest skilja sig från den verkliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avrundning till närmaste 100 m betyder att den verkliga längden ligger mellan 12,35 km och 12,45 km.</p></li><li><p>Avvikelsen är högst hälften av 100 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 m</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundat till närmaste 100 m: från 12,35 km upp till 12,45 km</p><p>Den verkliga längden ligger högst en halv hundrameter från 12,4 km.</p></li><li><p class=\"facit-rubrik\">Halva 100 m är 50 m</p><div class=\"facit-matte\">\\[\\frac{100}{2}=50\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 m</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -147575,7 +147690,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gränser vid avrundning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1002",
@@ -147589,7 +147705,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bensinen kostar 19,87 kr per liter. Du tankar 43,56 liter. Vad blir priset avrundat till hela kronor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris per liter gånger antal liter</p><div class=\"facit-matte\">\\[19{,}87\\cdot43{,}56\\approx865{,}54\\]</div></li><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><div class=\"facit-matte\">\\[865{,}\\underline{5}4\\approx866\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 866 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset: \\(19{,}87\\cdot43{,}56\\)</p><div class=\"facit-matte\">\\[19{,}87\\cdot43{,}56\\approx865{,}54\\]</div></li><li><p class=\"facit-rubrik\">Tiondelssiffran 5 avrundar uppåt till 866 kr</p><div class=\"facit-matte\">\\[865{,}\\underline{5}4\\approx866\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 866 kr</p></div>",
     "familj": "Avrundning i vardagen",
     "geogebra": false,
     "miniräknare": true,
@@ -147605,7 +147721,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1003",
@@ -147619,7 +147736,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket är det största talet med två decimaler som blir 7 när det avrundas till heltal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tal från 6,5 upp till (men inte med) 7,5 avrundas till 7.</p></li><li><p>Det största talet med två decimaler under 7,5 är 7,49.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,49</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tal från 6,5 upp till (men inte med) 7,5 avrundas till 7</p><div class=\"facit-matte\">\\[6{,}5\\le x\\lt7{,}5\\]</div></li><li><p class=\"facit-rubrik\">Största talet med två decimaler under 7,5</p><p>7,50 avrundas till 8, så talet är en hundradel mindre.</p><div class=\"facit-matte\">\\[7{,}50-0{,}01=7{,}49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,49</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -147637,7 +147754,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gränser vid avrundning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1004",
@@ -147680,8 +147798,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Ett heltal blir 3 400 när det avrundas till två värdesiffror. Hur många olika heltal kan det vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka heltal avrundas till 3 400 med två värdesiffror?</p><div class=\"facit-matte\">\\[3\\,350\\le n\\le3\\,449\\]</div></li><li><p class=\"facit-rubrik\">Räkna talen</p><div class=\"facit-matte\">\\[3\\,449-3\\,350+1=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
+    "t": "<p>Ett heltal blir 3 400 när det avrundas till två värdesiffror. Hur många olika heltal kan det vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heltalen från 3 350 till 3 449 avrundas till 3 400</p><div class=\"facit-matte\">\\[3\\,350\\le n\\le3\\,449\\]</div></li><li><p class=\"facit-rubrik\">Antalet heltal från 3 350 till 3 449</p><div class=\"facit-matte\">\\[3\\,449-3\\,350+1=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "geogebra": false,
     "miniräknare": false,
@@ -147700,7 +147818,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gränser vid avrundning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1075",
@@ -147715,7 +147834,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Ett rektangulärt golv mäts till 4,3 m gånger 3,7 m. Båda måtten är avrundade till närmaste decimeter.</p><p>Inom vilka gränser ligger golvets verkliga area?</p>",
     "kgInstruktion": "Svara med två decimaler. Skriv den minsta arean först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avrundat till decimeter betyder att det verkliga värdet ligger högst 0,05 m från det angivna.</p></li><li><p>Längden ligger mellan 4,25 m och 4,35 m.</p></li><li><p>Bredden ligger mellan 3,65 m och 3,75 m.</p></li><li><p>Minsta area: \\(4{,}25\\cdot3{,}65\\approx15{,}51\\) m².</p></li><li><p>Största area: \\(4{,}35\\cdot3{,}75\\approx16{,}31\\) m².</p></li><li><p>Den beräknade arean \\(4{,}3\\cdot3{,}7=15{,}91\\) m² kan alltså vara fel med ungefär 0,4 m².</p></li><li><p>Därför ska man inte ange arean med fler värdesiffror än måtten har.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> mellan cirka 15,51 m² och 16,31 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundat till decimeter: varje mått kan vara 0,05 m fel</p><p>Längden ligger mellan 4,25 m och 4,35 m och bredden mellan 3,65 m och 3,75 m.</p></li><li><p class=\"facit-rubrik\">Minsta arean: de minsta måtten</p><div class=\"facit-matte\">\\[4{,}25\\cdot3{,}65=15{,}5125\\approx15{,}51\\]</div></li><li><p class=\"facit-rubrik\">Största arean: de största måtten</p><div class=\"facit-matte\">\\[4{,}35\\cdot3{,}75=16{,}3125\\approx16{,}31\\]</div><p>Den beräknade arean \\(4{,}3\\cdot3{,}7=15{,}91\\) m² kan alltså vara fel med ungefär 0,4 m². Därför ska arean inte anges med fler värdesiffror än måtten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan cirka 15,51 m² och 16,31 m²</p></div>",
     "familj": "Avrundningsgränser och värdesiffror",
     "formaga": [
       "problemlösning",
@@ -147745,7 +147864,8 @@ window.BANKMA1 = [
     "svarEnhet": [
       "m²",
       "m²"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1006",
@@ -150469,7 +150589,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Avrunda 5,7362 till en decimal.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Titta på siffran direkt efter den sista decimal som ska behållas. Är den 5 eller större höjs den sista behållna siffran med 1. Annars behålls den.</p><p>Här blir det 5,7.</p><p class=\"facit-svar\"><strong>Svar:</strong> 5,7</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelssiffran i 5,7362 är 3</p><p>Den står direkt efter tiondelen 7.</p></li><li><p class=\"facit-rubrik\">3 är mindre än 5, så 5,7 står kvar</p><div class=\"facit-matte\">\\[5{,}7\\underline{3}62\\approx5{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,7</p></div>",
   "familj": "Avrunda och tolka avrundning",
   "formaga": [
     "procedur"
@@ -150481,7 +150601,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "decimalform",
-  "ledtrad": "<p>Vilken siffra står direkt efter den sista decimal du ska behålla?</p>",
+  "ledtrad": "<p>Vilken siffra står på hundradelsplatsen i 5,7362?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -150489,7 +150609,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 3,
     "variant": 0
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1086",
@@ -150503,7 +150624,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Avrunda 8,264 till en decimal.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Titta på siffran direkt efter den sista decimal som ska behållas. Är den 5 eller större höjs den sista behållna siffran med 1. Annars behålls den.</p><p>Här blir det 8,3.</p><p class=\"facit-svar\"><strong>Svar:</strong> 8,3</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelssiffran i 8,264 är 6</p><p>Den står direkt efter tiondelen 2.</p></li><li><p class=\"facit-rubrik\">6 avrundar uppåt, så 2 blir 3</p><div class=\"facit-matte\">\\[8{,}2\\underline{6}4\\approx8{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,3</p></div>",
   "familj": "Avrunda och tolka avrundning",
   "formaga": [
     "procedur"
@@ -150515,7 +150636,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "decimalform",
-  "ledtrad": "<p>Vilken siffra står direkt efter den sista decimal du ska behålla?</p>",
+  "ledtrad": "<p>Är hundradelssiffran i 8,264 mindre än 5 eller minst 5?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -150523,7 +150644,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 3,
     "variant": 1
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1087",
@@ -150537,7 +150659,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Avrunda 12,4586 till två decimaler.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Titta på siffran direkt efter den sista decimal som ska behållas. Är den 5 eller större höjs den sista behållna siffran med 1. Annars behålls den.</p><p>Här blir det 12,46.</p><p class=\"facit-svar\"><strong>Svar:</strong> 12,46</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tusendelssiffran i 12,4586 är 8</p><p>Den står direkt efter hundradelen 5.</p></li><li><p class=\"facit-rubrik\">8 avrundar uppåt, så 5 blir 6</p><div class=\"facit-matte\">\\[12{,}45\\underline{8}6\\approx12{,}46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,46</p></div>",
   "familj": "Avrunda och tolka avrundning",
   "formaga": [
     "procedur"
@@ -150549,7 +150671,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "decimalform",
-  "ledtrad": "<p>Vilken siffra står direkt efter den sista decimal du ska behålla?</p>",
+  "ledtrad": "<p>Två decimaler ska stå kvar: 12,45. Vilken siffra kommer efter dem?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -150557,7 +150679,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 3,
     "variant": 2
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1088",
@@ -151828,7 +151951,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Ett tal avrundas till en decimal och blir 6,4. Vilket är det minsta talet det kan ha varit?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Gränsen ligger en halv tiondel under det avrundade talet:</p>\\[6{,}4-0{,}05=6{,}35\\]<p>6,35 avrundas upp till 6,4. Ett mindre tal skulle avrundas till ett lägre värde.</p><p class=\"facit-svar\"><strong>Svar:</strong> 6,35</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen mot 6,3 ligger en halv tiondel under 6,4</p><div class=\"facit-matte\">\\[6{,}4-0{,}05=6{,}35\\]</div></li><li><p class=\"facit-rubrik\">6,35 avrundas uppåt till 6,4</p><p>Allt under 6,35 avrundas i stället till 6,3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,35</p></div>",
   "familj": "Avrunda och tolka avrundning",
   "formaga": [
     "begrepp"
@@ -151840,7 +151963,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur långt under det avrundade talet ligger gränsen för att avrunda upp?</p>",
+  "ledtrad": "<p>Vilket tal ligger mitt emellan 6,3 och 6,4?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151848,7 +151971,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 13,
     "variant": 0
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1116",
@@ -151862,7 +151986,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Ett tal avrundas till en decimal och blir 7,8. Vilket är det minsta talet det kan ha varit?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Gränsen ligger en halv tiondel under det avrundade talet:</p>\\[7{,}8-0{,}05=7{,}75\\]<p>7,75 avrundas upp till 7,8. Ett mindre tal skulle avrundas till ett lägre värde.</p><p class=\"facit-svar\"><strong>Svar:</strong> 7,75</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mitten mellan 7,7 och 7,8 är 7,75</p><div class=\"facit-matte\">\\[7{,}8-0{,}05=7{,}75\\]</div></li><li><p class=\"facit-rubrik\">Från 7,75 avrundas talet uppåt till 7,8</p><p>7,74 avrundas till 7,7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,75</p></div>",
   "familj": "Avrunda och tolka avrundning",
   "formaga": [
     "begrepp"
@@ -151874,7 +151998,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur långt under det avrundade talet ligger gränsen för att avrunda upp?</p>",
+  "ledtrad": "<p>Vilket tal ligger mitt emellan 7,7 och 7,8?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151882,7 +152006,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 13,
     "variant": 1
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1117",
@@ -151896,7 +152021,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Ett tal avrundas till två decimaler och blir 2,76. Vilket är det minsta talet det kan ha varit?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Gränsen ligger en halv hundradel under det avrundade talet:</p>\\[2{,}76-0{,}005=2{,}755\\]<p>2,755 avrundas upp till 2,76. Ett mindre tal skulle avrundas till ett lägre värde.</p><p class=\"facit-svar\"><strong>Svar:</strong> 2,755</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två decimaler: gränsen ligger en halv hundradel under 2,76</p><div class=\"facit-matte\">\\[2{,}76-0{,}005=2{,}755\\]</div></li><li><p class=\"facit-rubrik\">2,755 är det minsta tal som avrundas till 2,76</p><p>2,754 avrundas till 2,75.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,755</p></div>",
   "familj": "Avrunda och tolka avrundning",
   "formaga": [
     "begrepp"
@@ -151908,7 +152033,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur långt under det avrundade talet ligger gränsen för att avrunda upp?</p>",
+  "ledtrad": "<p>Vilket tal ligger mitt emellan 2,75 och 2,76?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151916,7 +152041,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 13,
     "variant": 2
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1118",
@@ -187290,7 +187416,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Avrunda \\(4{,}62\\) till heltal.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Siffran efter entalssiffran är 6. Den är 5 eller större, så avrunda uppåt</p><div class=\"facit-matte\">\\[4{,}62\\approx 5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div>",
-        "ledtrad": "<p>Titta på tiondelssiffran. Är den 5 eller större?</p>",
+        "ledtrad": "<p>Ligger 4,62 närmare 4 eller 5?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -187308,7 +187434,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Avrunda \\(0{,}0657\\) till två decimaler.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Siffran efter hundradelssiffran är 5. Den är 5 eller större, så avrunda uppåt</p><div class=\"facit-matte\">\\[0{,}0657\\approx 0{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}07\\)</p></div>",
-        "ledtrad": "<p>Titta på tusendelssiffran. Är den 5 eller större?</p>",
+        "ledtrad": "<p>Två decimaler i 0,0657 ger 0,06. Vilken siffra kommer efter dem?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -187317,15 +187443,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Avrunda \\(3{,}996\\) till två decimaler.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Siffran efter hundradelssiffran är 6. Den är 5 eller större, så avrunda uppåt</p><div class=\"facit-matte\">\\[3{,}996\\approx 4{,}00\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}00\\)</p></div>",
-        "ledtrad": "<p>Titta på tusendelssiffran. Är den 5 eller större?</p>",
+        "ledtrad": "<p>Vad blir 3,99 om du lägger till en hundradel?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Titta på tiondelssiffran. Är den 5 eller större?</p><p><strong>b)</strong> Titta på hundradelssiffran. Är den 5 eller större?</p><p><strong>c)</strong> Titta på tusendelssiffran. Är den 5 eller större?</p><p><strong>d)</strong> Titta på tusendelssiffran. Är den 5 eller större?</p>",
+    "ledtrad": "<p><strong>a)</strong> Ligger 4,62 närmare 4 eller 5?</p><p><strong>b)</strong> Titta på hundradelssiffran. Är den 5 eller större?</p><p><strong>c)</strong> Två decimaler i 0,0657 ger 0,06. Vilken siffra kommer efter dem?</p><p><strong>d)</strong> Vad blir 3,99 om du lägger till en hundradel?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1378",
@@ -187424,7 +187551,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Avrunda \\(9{,}95\\) till en decimal.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Siffran efter tiondelssiffran är 5. Den är 5 eller större, så avrunda uppåt</p><div class=\"facit-matte\">\\[9{,}95\\approx 10{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10{,}0\\)</p></div>",
-        "ledtrad": "<p>Titta på hundradelssiffran. Är den 5 eller större?</p>",
+        "ledtrad": "<p>Hundradelssiffran är 5. Vad blir 9,9 om du lägger till en tiondel?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -187448,9 +187575,10 @@ window.BANKMA1 = [
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Titta på hundradelssiffran. Är den 5 eller större?</p><p><strong>b)</strong> Titta på entalssiffran. Är den 5 eller större?</p><p><strong>c)</strong> Titta på tiotusendelssiffran. Är den 5 eller större?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hundradelssiffran är 5. Vad blir 9,9 om du lägger till en tiondel?</p><p><strong>b)</strong> Titta på entalssiffran. Är den 5 eller större?</p><p><strong>c)</strong> Titta på tiotusendelssiffran. Är den 5 eller större?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1380",
@@ -187477,9 +187605,10 @@ window.BANKMA1 = [
     "rättSvar": 65,
     "tolerans": 1e-09,
     "svarFormat": "decimalform",
-    "ledtrad": "<p>Titta på tiondelssiffran. Är den 5 eller större?</p>",
+    "ledtrad": "<p>Vilken siffra står direkt efter entalssiffran i 64,55?</p>",
     "traningsniva": 1,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1381",

@@ -8990,7 +8990,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 3,4 m till cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=100\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från m till cm multiplicerar vi talvärdet med 100:</p><div class=\"facit-matte\">\\[3{,}4\\cdot100=340\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(340\\,\\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 100 cm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=100\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Centimeter är mindre, så talet 3,4 blir större</p><p>Från m till cm multiplicerar vi talvärdet med 100:</p><div class=\"facit-matte\">\\[3{,}4\\cdot100=340\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(340\\,\\mathrm{cm}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från m till cm?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9009,7 +9009,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.213",
@@ -9023,7 +9024,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 850 cm till meter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[100\\,\\mathrm{cm}=1\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från cm till m dividerar vi talvärdet med 100:</p><div class=\"facit-matte\">\\[\\frac{850}{100}=8{,}5\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}5\\,\\mathrm{m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">100 cm = 1 m</p><div class=\"facit-matte\">\\[100\\,\\mathrm{cm}=1\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är större, så talet 850 blir mindre</p><p>Från cm till m dividerar vi talvärdet med 100:</p><div class=\"facit-matte\">\\[\\frac{850}{100}=8{,}5\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}5\\,\\mathrm{m}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från cm till m?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9042,7 +9043,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.214",
@@ -9056,7 +9058,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många meter är 2,75 km?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}=1000\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från km till m multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[2{,}75\\cdot1000=2750\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2750\\,\\mathrm{m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}=1000\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är mindre, så talet 2,75 blir större</p><p>Från km till m multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[2{,}75\\cdot1000=2750\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2750\\,\\mathrm{m}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från km till m?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9075,7 +9077,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.215",
@@ -9089,7 +9092,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 6400 m till km.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{m}=1\\,\\mathrm{km}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från m till km dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{6400}{1000}=6{,}4\\,\\mathrm{km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}4\\,\\mathrm{km}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 m = 1 km</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{m}=1\\,\\mathrm{km}.\\]</div></li><li><p class=\"facit-rubrik\">Kilometer är större, så talet 6 400 blir mindre</p><p>Från m till km dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{6400}{1000}=6{,}4\\,\\mathrm{km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}4\\,\\mathrm{km}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från m till km?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9108,7 +9111,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.216",
@@ -9122,7 +9126,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många gram är 4,2 kg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kg}=1000\\,\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från kg till g multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[4{,}2\\cdot1000=4200\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4200\\,\\mathrm{g}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 kg = 1 000 g</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kg}=1000\\,\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Gram är mindre, så talet 4,2 blir större</p><p>Från kg till g multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[4{,}2\\cdot1000=4200\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4200\\,\\mathrm{g}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från kg till g?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9141,7 +9145,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.217",
@@ -9155,7 +9160,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 750 g till kg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{g}=1\\,\\mathrm{kg}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från g till kg dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{750}{1000}=0{,}75\\,\\mathrm{kg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\,\\mathrm{kg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 g = 1 kg</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{g}=1\\,\\mathrm{kg}.\\]</div></li><li><p class=\"facit-rubrik\">Kilogram är större, så talet 750 blir mindre</p><p>Från g till kg dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{750}{1000}=0{,}75\\,\\mathrm{kg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\,\\mathrm{kg}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från g till kg?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9174,7 +9179,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.218",
@@ -9188,7 +9194,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många milliliter är 3,5 l?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{l}=1000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från l till ml multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[3{,}5\\cdot1000=3500\\,\\mathrm{ml}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3500\\,\\mathrm{ml}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 l = 1 000 ml</p><div class=\"facit-matte\">\\[1\\,\\mathrm{l}=1000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Milliliter är mindre, så talet 3,5 blir större</p><p>Från l till ml multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[3{,}5\\cdot1000=3500\\,\\mathrm{ml}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3500\\,\\mathrm{ml}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från l till ml?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9207,7 +9213,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Literenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.219",
@@ -9221,7 +9228,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 1250 ml till liter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{ml}=1\\,\\mathrm{l}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från ml till l dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{1250}{1000}=1{,}25\\,\\mathrm{l}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}25\\,\\mathrm{l}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 ml = 1 l</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{ml}=1\\,\\mathrm{l}.\\]</div></li><li><p class=\"facit-rubrik\">Liter är större, så talet 1 250 blir mindre</p><p>Från ml till l dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{1250}{1000}=1{,}25\\,\\mathrm{l}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}25\\,\\mathrm{l}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från ml till l?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9240,7 +9247,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Literenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.220",
@@ -9254,7 +9262,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Hur många minuter är 2,4 h?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{h}=60\\,\\mathrm{min}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från h till min multiplicerar vi talvärdet med 60:</p><div class=\"facit-matte\">\\[2{,}4\\cdot60=144\\,\\mathrm{min}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(144\\,\\mathrm{min}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 h = 60 min</p><div class=\"facit-matte\">\\[1\\,\\mathrm{h}=60\\,\\mathrm{min}.\\]</div></li><li><p class=\"facit-rubrik\">2,4 timmar är 2,4 gånger 60 minuter</p><p>Från h till min multiplicerar vi talvärdet med 60:</p><div class=\"facit-matte\">\\[2{,}4\\cdot60=144\\,\\mathrm{min}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(144\\,\\mathrm{min}\\).</p></div>",
     "ledtrad": "<p>Hur många minuter går det på en timme?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9273,7 +9281,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.221",
@@ -9287,8 +9296,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 150 min till timmar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[60\\,\\mathrm{min}=1\\,\\mathrm{h}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från min till h dividerar vi talvärdet med 60:</p><div class=\"facit-matte\">\\[\\frac{150}{60}=2{,}5\\,\\mathrm{h}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\,\\mathrm{h}\\).</p></div>",
-    "ledtrad": "<p>Hur många minuter går det på en timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">60 min = 1 h</p><div class=\"facit-matte\">\\[60\\,\\mathrm{min}=1\\,\\mathrm{h}.\\]</div></li><li><p class=\"facit-rubrik\">Varje timme är 60 minuter, så dela 150 med 60</p><p>Från min till h dividerar vi talvärdet med 60:</p><div class=\"facit-matte\">\\[\\frac{150}{60}=2{,}5\\,\\mathrm{h}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\,\\mathrm{h}\\).</p></div>",
+    "ledtrad": "<p>Hur många hela timmar ryms i 150 minuter, och hur mycket blir över?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -9306,7 +9315,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.222",
@@ -9320,7 +9330,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,65 m till mm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=1000\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från m till mm multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[0{,}65\\cdot1000=650\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(650\\,\\mathrm{mm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 1 000 mm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=1000\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Millimeter är mindre, så talet 0,65 blir större</p><p>Från m till mm multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[0{,}65\\cdot1000=650\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(650\\,\\mathrm{mm}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från m till mm?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9339,7 +9349,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.223",
@@ -9353,7 +9364,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många meter är 480 mm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{mm}=1\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från mm till m dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{480}{1000}=0{,}48\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}48\\,\\mathrm{m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 mm = 1 m</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{mm}=1\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är större, så talet 480 blir mindre</p><p>Från mm till m dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{480}{1000}=0{,}48\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}48\\,\\mathrm{m}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från mm till m?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9372,7 +9383,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.224",
@@ -9386,8 +9398,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,032 kg till gram.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kg}=1000\\,\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från kg till g multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[0{,}032\\cdot1000=32\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32\\,\\mathrm{g}\\).</p></div>",
-    "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från kg till g?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 kg = 1 000 g</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kg}=1000\\,\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Gram är mindre, så talet 0,032 blir större</p><p>Från kg till g multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[0{,}032\\cdot1000=32\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32\\,\\mathrm{g}\\).</p></div>",
+    "ledtrad": "<p>Hur många gram är ett kilogram? Blir talet 0,032 större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -9405,7 +9417,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.225",
@@ -9419,7 +9432,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många gram är 5600 mg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{mg}=1\\,\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från mg till g dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{5600}{1000}=5{,}6\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}6\\,\\mathrm{g}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 mg = 1 g</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{mg}=1\\,\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Gram är större, så talet 5 600 blir mindre</p><p>Från mg till g dividerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[\\frac{5600}{1000}=5{,}6\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}6\\,\\mathrm{g}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från mg till g?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9438,7 +9451,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.226",
@@ -9453,7 +9467,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Hur många liter är 1,8 m³?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm omvandlingsfaktorn för volym</p><p>En meter är 10 decimeter, så en kubikmeter innehåller \\(10^3=1000\\) kubikdecimeter. En kubikdecimeter är en liter:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^3=1000\\,\\mathrm{dm}^3=1000\\,\\mathrm{l}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till liter</p><div class=\"facit-matte\">\\[1{,}8\\cdot1000=1800\\,\\mathrm{l}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1800\\,\\mathrm{l}\\).</p></div>",
-    "ledtrad": "<p>Vilken kubikenhet motsvarar en liter respektive en milliliter?</p>",
+    "ledtrad": "<p>Hur många liter ryms i en kubikmeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -9471,7 +9485,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.227",
@@ -9486,7 +9501,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Omvandla 750 l till m³.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan volymenheterna</p><p>En meter är 10 decimeter, så en kubikmeter innehåller \\(10^3=1000\\) kubikdecimeter. En kubikdecimeter är en liter:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^3=1000\\,\\mathrm{dm}^3=1000\\,\\mathrm{l}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till kubikmeter</p><p>Dividera antalet liter med 1000:</p><div class=\"facit-matte\">\\[\\frac{750}{1000}=0{,}75\\,\\mathrm{m}^3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\,\\mathrm{m}^3\\).</p></div>",
-    "ledtrad": "<p>Vilken kubikenhet motsvarar en liter respektive en milliliter?</p>",
+    "ledtrad": "<p>Hur många liter går det på en kubikmeter? Ska talet 750 bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -9504,7 +9519,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.228",
@@ -9551,7 +9567,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Omvandla 36000 cm² till m².</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm omvandlingsfaktorn för area</p><p>En kvadrat med sidan 1 m har sidan 100 cm. Därför gäller</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^2=100\\cdot100\\,\\mathrm{cm}^2=10000\\,\\mathrm{cm}^2.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till kvadratmeter</p><p>Dividera antalet kvadratcentimeter med 10 000:</p><div class=\"facit-matte\">\\[\\frac{36000}{10000}=3{,}6\\,\\mathrm{m}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}6\\,\\mathrm{m}^2\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "ledtrad": "<p>Hur många kvadratcentimeter ryms i en kvadratmeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -9569,7 +9585,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.230",
@@ -9583,7 +9600,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Hur många timmar är 1,25 dygn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\text{dygn}=24\\,\\mathrm{h}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från dygn till h multiplicerar vi talvärdet med 24:</p><div class=\"facit-matte\">\\[1{,}25\\cdot24=30\\,\\mathrm{h}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\mathrm{h}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dygn = 24 h</p><div class=\"facit-matte\">\\[1\\,\\text{dygn}=24\\,\\mathrm{h}.\\]</div></li><li><p class=\"facit-rubrik\">1,25 dygn är 1,25 gånger 24 timmar</p><p>Från dygn till h multiplicerar vi talvärdet med 24:</p><div class=\"facit-matte\">\\[1{,}25\\cdot24=30\\,\\mathrm{h}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\mathrm{h}\\).</p></div>",
     "ledtrad": "<p>Hur många timmar går det på ett dygn?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9602,7 +9619,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.231",
@@ -9616,7 +9634,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 3600 s till minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[60\\,\\mathrm{s}=1\\,\\mathrm{min}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från s till min dividerar vi talvärdet med 60:</p><div class=\"facit-matte\">\\[\\frac{3600}{60}=60\\,\\mathrm{min}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\,\\mathrm{min}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">60 s = 1 min</p><div class=\"facit-matte\">\\[60\\,\\mathrm{s}=1\\,\\mathrm{min}.\\]</div></li><li><p class=\"facit-rubrik\">Varje minut är 60 sekunder, så dela 3 600 med 60</p><p>Från s till min dividerar vi talvärdet med 60:</p><div class=\"facit-matte\">\\[\\frac{3600}{60}=60\\,\\mathrm{min}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\,\\mathrm{min}\\).</p></div>",
     "ledtrad": "<p>Hur många sekunder går det på en minut?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9635,7 +9653,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.232",
@@ -12518,7 +12537,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En kvadrat har sidan 1 m. Vilken beräkning ger antalet rutor med sidan 1 cm som täcker kvadraten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: 100 · 100 = 10 000. Det ryms 100 rutor i varje rad och 100 rader, alltså 10 000 rutor. Därför är 1 m² = 10 000 cm².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ryms 100 rutor i varje rad</p><p>Kvadraten är 100 cm bred.</p></li><li><p class=\"facit-rubrik\">Det finns 100 sådana rader</p><div class=\"facit-matte\">\\[100\\cdot100=10\\,000\\]</div><p>Därför är 1 m² = 10 000 cm².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 · 100 = 10 000</p></div>",
     "ledtrad": "<p>Hur många rutor ryms i en rad, och hur många rader finns?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12536,7 +12555,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Enheternas betydelse"
     ],
-    "alternativ": [{"txt": "100 + 100 = 200", "ratt": false, "kommentar": "Rutorna bildar 100 rader med 100 rutor i varje, så antalen ska multipliceras."}, {"txt": "100 · 100 · 100 = 1 000 000", "ratt": false, "kommentar": "En area har två dimensioner, så det blir 100 · 100, inte 100 · 100 · 100."}, {"txt": "1 · 100 = 100", "ratt": false, "kommentar": "Det är bara en rad med rutor. Det behövs 100 sådana rader."}, {"txt": "100 · 100 = 10 000", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "100 + 100 = 200",
+        "ratt": false,
+        "kommentar": "Rutorna bildar 100 rader med 100 rutor i varje, så antalen ska multipliceras."
+      },
+      {
+        "txt": "100 · 100 · 100 = 1 000 000",
+        "ratt": false,
+        "kommentar": "En area har två dimensioner, så det blir 100 · 100, inte 100 · 100 · 100."
+      },
+      {
+        "txt": "1 · 100 = 100",
+        "ratt": false,
+        "kommentar": "Det är bara en rad med rutor. Det behövs 100 sådana rader."
+      },
+      {
+        "txt": "100 · 100 = 10 000",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.311",
@@ -12584,8 +12624,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många m² är 0,08 km²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera längdfaktorn</p><p>En kilometer är 1000 meter. För area påverkas båda längdriktningarna:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}^2=1000\\cdot1000\\,\\mathrm{m}^2=1000000\\,\\mathrm{m}^2.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla arean</p><div class=\"facit-matte\">\\[0{,}08\\cdot1000000=80000\\,\\mathrm{m}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80000\\,\\mathrm{m}^2\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadratkilometer är \\(1000\\cdot1000\\) kvadratmeter</p><p>En kvadrat med sidan 1 km har sidan 1 000 m åt båda hållen.</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}^2=1000\\cdot1000\\,\\mathrm{m}^2\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{km}^2=1000000\\,\\mathrm{m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadratmeter är mindre, så talet 0,08 blir större</p><div class=\"facit-matte\">\\[0{,}08\\cdot1000000=80000\\,\\mathrm{m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80000\\,\\mathrm{m}^2\\).</p></div>",
+    "ledtrad": "<p>En kvadrat med sidan 1 km har sidan 1 000 m. Hur många m² är den?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -12603,7 +12643,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.313",
@@ -12617,7 +12658,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Vilken tid är lika lång som 2,5 h?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[0{,}5\\ \\mathrm h=0{,}5\\cdot60\\ \\mathrm{min}=30\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 h 30 min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,5 h är en halv timme, alltså 30 min</p><div class=\"facit-matte\">\\[0{,}5\\ \\mathrm h=0{,}5\\cdot60\\ \\mathrm{min}=30\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 h 30 min</p></div>",
     "ledtrad": "<p>Hur stor del av en timme är 0,5?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12635,7 +12676,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Decimal tid och klocktid"
     ],
-    "alternativ": [{"txt": "2 h 5 min", "ratt": false, "kommentar": "0,5 h är en halv timme, alltså 30 min, inte 5 min."}, {"txt": "2 h 50 min", "ratt": false, "kommentar": "0,5 h är en halv timme, alltså 30 min, inte 50 min."}, {"txt": "2 h 25 min", "ratt": false, "kommentar": "0,5 h är en halv timme, alltså 30 min, inte 25 min."}, {"txt": "2 h 30 min", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "2 h 5 min",
+        "ratt": false,
+        "kommentar": "0,5 h är en halv timme, alltså 30 min, inte 5 min."
+      },
+      {
+        "txt": "2 h 50 min",
+        "ratt": false,
+        "kommentar": "0,5 h är en halv timme, alltså 30 min, inte 50 min."
+      },
+      {
+        "txt": "2 h 25 min",
+        "ratt": false,
+        "kommentar": "0,5 h är en halv timme, alltså 30 min, inte 25 min."
+      },
+      {
+        "txt": "2 h 30 min",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.314",
@@ -12649,7 +12711,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En film är 1 h 45 min lång. Hur många minuter är det totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[60+45=105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den hela timmen är 60 min, och 45 min kommer till</p><div class=\"facit-matte\">\\[60+45=105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105 min</p></div>",
     "ledtrad": "<p>Räkna först om den hela timmen till minuter.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12668,7 +12730,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.315",
@@ -13789,8 +13852,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Moa skriver: ”45 000 cm² = 450 m², eftersom 100 cm = 1 m.” Förklara vad som är fel med hjälp av en kvadrat med sidan 1 m. Hur många m² är 45 000 cm²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara areafaktorn</p><p>En kvadrat med sidan 1 m har sidan 100 cm. Den rymmer 100 rutor längs varje sida, så</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^2=100\\cdot100\\,\\mathrm{cm}^2=10000\\,\\mathrm{cm}^2.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla med rätt faktor</p><p>Eleven har dividerat med längdfaktorn 100. För area ska talvärdet i stället divideras med 10 000:</p><div class=\"facit-matte\">\\[\\frac{45000}{10000}=4{,}5\\,\\mathrm{m}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45000\\,\\mathrm{cm}^2=4{,}5\\,\\mathrm{m}^2\\).</p></div>",
+    "t": "<p>Moa skriver: ”45 000 cm² = 450 m², eftersom 100 cm = 1 m.” Förklara vad som är fel med hjälp av en kvadrat med sidan 1 m. Hur många m² är 45 000 cm²?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklara areafaktorn</p><p>En kvadrat med sidan 1 m har sidan 100 cm. Den rymmer 100 rutor längs varje sida, så</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^2=100\\cdot100\\,\\mathrm{cm}^2=10000\\,\\mathrm{cm}^2.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla med rätt faktor</p><p>Moa har dividerat med längdfaktorn 100. För area ska talvärdet i stället divideras med 10 000:</p><div class=\"facit-matte\">\\[\\frac{45000}{10000}=4{,}5\\,\\mathrm{m}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45000\\,\\mathrm{cm}^2=4{,}5\\,\\mathrm{m}^2\\).</p></div>",
     "ledtrad": "<p>Vad händer med båda sidornas talvärden i en kvadrat?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -13809,7 +13872,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Analysera areaomvandling"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.412",
@@ -14201,7 +14265,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilket mått är rimligast för längden på en vanlig penna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: 15 cm motsvarar ungefär en handlängd. 15 mm är bara 1,5 cm, medan 15 m och 15 km är alldeles för långt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En penna är ungefär en handlängd</p><p>En handlängd är ungefär 15–20 cm.</p></li><li><p class=\"facit-rubrik\">De andra måtten har fel storleksordning</p><p>15 mm är bara 1,5 cm, medan 15 m och 15 km är alldeles för långt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
     "ledtrad": "<p>Jämför med något du kan hålla i handen.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14219,7 +14283,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Enheternas betydelse"
     ],
-    "alternativ": [{"txt": "15 mm", "ratt": false, "kommentar": "15 mm = 1,5 cm, ungefär som en nagel."}, {"txt": "15 km", "ratt": false, "kommentar": "15 km är en lång cykeltur."}, {"txt": "15 m", "ratt": false, "kommentar": "15 m är längre än en buss."}, {"txt": "15 cm", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "15 mm",
+        "ratt": false,
+        "kommentar": "15 mm = 1,5 cm, ungefär som en nagel."
+      },
+      {
+        "txt": "15 km",
+        "ratt": false,
+        "kommentar": "15 km är en lång cykeltur."
+      },
+      {
+        "txt": "15 m",
+        "ratt": false,
+        "kommentar": "15 m är längre än en buss."
+      },
+      {
+        "txt": "15 cm",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.501",
@@ -14267,8 +14352,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många millimeter är 0,48 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=1000\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till millimeter</p><div class=\"facit-matte\">\\[0{,}48\\cdot1000=480\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(480\\,\\mathrm{mm}\\).</p></div>",
-    "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från m till mm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 1 000 mm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=1000\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Millimeter är mindre, så talet 0,48 blir större</p><div class=\"facit-matte\">\\[0{,}48\\cdot1000=480\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(480\\,\\mathrm{mm}\\).</p></div>",
+    "ledtrad": "<p>Hur många millimeter är en meter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -14286,7 +14371,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.503",
@@ -14300,8 +14386,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 920 mm till meter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{mm}=1\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till meter</p><div class=\"facit-matte\">\\[\\frac{920}{1000}=0{,}92\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}92\\,\\mathrm{m}\\).</p></div>",
-    "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från mm till m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 mm = 1 m</p><div class=\"facit-matte\">\\[1000\\,\\mathrm{mm}=1\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är större, så talet 920 blir mindre</p><div class=\"facit-matte\">\\[\\frac{920}{1000}=0{,}92\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}92\\,\\mathrm{m}\\).</p></div>",
+    "ledtrad": "<p>Hur många millimeter går det på en meter? Ska talet 920 bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -14319,7 +14405,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.504",
@@ -14333,7 +14420,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Jonas skriver om en längd från kilometer till meter. Vad händer med längden och med talvärdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Längden är oförändrad; talvärdet blir 1 000 gånger större. Enhetsbytet ändrar hur längden skrivs. Eftersom varje kilometer rymmer 1 000 meter blir talvärdet 1 000 gånger större.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är densamma</p><p>Ett enhetsbyte ändrar bara hur längden skrivs.</p></li><li><p class=\"facit-rubrik\">1 km = 1 000 m, så talvärdet blir 1 000 gånger större</p><p>Det behövs 1 000 meter för varje kilometer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden är oförändrad; talvärdet blir 1 000 gånger större.</p></div>",
     "ledtrad": "<p>Ändras själva sträckan när du mäter den med en annan enhet?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14351,7 +14438,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Enheternas betydelse"
     ],
-    "alternativ": [{"txt": "Längden blir 1 000 gånger större; talvärdet är oförändrat.", "ratt": false, "kommentar": "Längden är densamma. Det är bara talet och enheten som ändras."}, {"txt": "Längden är oförändrad; talvärdet blir 1 000 gånger större.", "ratt": true}, {"txt": "Längden är oförändrad; talvärdet blir 1 000 gånger mindre.", "ratt": false, "kommentar": "Meter är en mindre enhet än kilometer, så det behövs fler meter. Talvärdet blir större."}, {"txt": "Längden blir 1 000 gånger mindre; talvärdet är oförändrat.", "ratt": false, "kommentar": "Längden är densamma. Det är bara talet och enheten som ändras."}]
+    "alternativ": [
+      {
+        "txt": "Längden blir 1 000 gånger större; talvärdet är oförändrat.",
+        "ratt": false,
+        "kommentar": "Längden är densamma. Det är bara talet och enheten som ändras."
+      },
+      {
+        "txt": "Längden är oförändrad; talvärdet blir 1 000 gånger större.",
+        "ratt": true
+      },
+      {
+        "txt": "Längden är oförändrad; talvärdet blir 1 000 gånger mindre.",
+        "ratt": false,
+        "kommentar": "Meter är en mindre enhet än kilometer, så det behövs fler meter. Talvärdet blir större."
+      },
+      {
+        "txt": "Längden blir 1 000 gånger mindre; talvärdet är oförändrat.",
+        "ratt": false,
+        "kommentar": "Längden är densamma. Det är bara talet och enheten som ändras."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.505",
@@ -14399,7 +14507,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 38 cm till mm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}=10\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 10:</p><div class=\"facit-matte\">\\[38\\cdot10=380\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(380\\,\\mathrm{mm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 cm = 10 mm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}=10\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Millimeter är mindre, så talet 38 blir större</p><p>Multiplicera med 10:</p><div class=\"facit-matte\">\\[38\\cdot10=380\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(380\\,\\mathrm{mm}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från cm till mm?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14418,7 +14526,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.507",
@@ -14432,7 +14541,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många centimeter är 465 mm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}=10\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 10:</p><div class=\"facit-matte\">\\[\\frac{465}{10}=46{,}5\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(46{,}5\\,\\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 mm = 1 cm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}=10\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Centimeter är större, så talet 465 blir mindre</p><p>Dividera med 10:</p><div class=\"facit-matte\">\\[\\frac{465}{10}=46{,}5\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(46{,}5\\,\\mathrm{cm}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från mm till cm?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14451,7 +14560,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.508",
@@ -14465,7 +14575,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 1,7 dm till cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}=10\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 10:</p><div class=\"facit-matte\">\\[1{,}7\\cdot10=17\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\,\\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dm = 10 cm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}=10\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Centimeter är mindre, så talet 1,7 blir större</p><p>Multiplicera med 10:</p><div class=\"facit-matte\">\\[1{,}7\\cdot10=17\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\,\\mathrm{cm}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från dm till cm?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14484,7 +14594,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.509",
@@ -14498,7 +14609,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många decimeter är 82 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}=10\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 10:</p><div class=\"facit-matte\">\\[\\frac{82}{10}=8{,}2\\,\\mathrm{dm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\,\\mathrm{dm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 cm = 1 dm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}=10\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Decimeter är större, så talet 82 blir mindre</p><p>Dividera med 10:</p><div class=\"facit-matte\">\\[\\frac{82}{10}=8{,}2\\,\\mathrm{dm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\,\\mathrm{dm}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från cm till dm?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14517,7 +14628,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.510",
@@ -14531,8 +14643,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,006 km till meter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}=1000\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 1000:</p><div class=\"facit-matte\">\\[0{,}006\\cdot1000=6\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\,\\mathrm{m}\\).</p></div>",
-    "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från km till m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}=1000\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är mindre, så talet 0,006 blir större</p><p>Multiplicera med 1000:</p><div class=\"facit-matte\">\\[0{,}006\\cdot1000=6\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\,\\mathrm{m}\\).</p></div>",
+    "ledtrad": "<p>0,006 km är en mycket kort sträcka. Hur många meter är en kilometer?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -14550,7 +14662,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.511",
@@ -14564,7 +14677,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En kabel är 2,45 m lång. Den ska klippas i bitar som är 40 cm långa. För varje bit går dessutom 1 cm kabel förlorad när man klipper. Hur många bitar kan man som mest få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kabeln är 245 cm.</p></li><li><p>Varje färdig bit förbrukar 41 cm.</p></li><li><p>Fem bitar kräver 205 cm, men sex kräver 246 cm.</p></li><li><p>Alltså går det att få 5 bitar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kabeln är 245 cm</p><div class=\"facit-matte\">\\[2{,}45\\ \\text{m}=245\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit förbrukar 41 cm</p><div class=\"facit-matte\">\\[40+1=41\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Fem bitar ryms men inte sex</p><div class=\"facit-matte\">\\[5\\cdot41=205\\ \\text{cm}\\]</div><div class=\"facit-matte\">\\[6\\cdot41=246\\ \\text{cm}\\gt245\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 bitar</p></div>",
     "ledtrad": "<p>Hur mycket av kabeln förbrukas för varje färdig bit?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14582,7 +14695,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.512",
@@ -14630,7 +14744,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilken rad är ordnad från minst till störst massa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[0{,}6\\ \\mathrm{kg}=600\\ \\mathrm g:\\qquad55<600<650\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 g; 0,6 kg; 650 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,6 kg är 600 g</p><div class=\"facit-matte\">\\[0{,}6\\ \\text{kg}=600\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Jämför i gram: 55 g, 600 g och 650 g</p><div class=\"facit-matte\">\\[55\\lt600\\lt650\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 g; 0,6 kg; 650 g</p></div>",
     "ledtrad": "<p>Skriv alla tre massorna i samma enhet.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14648,7 +14762,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Enheternas betydelse"
     ],
-    "alternativ": [{"txt": "0,6 kg; 55 g; 650 g", "ratt": false, "kommentar": "0,6 kg = 600 g, som är större än 55 g."}, {"txt": "650 g; 0,6 kg; 55 g", "ratt": false, "kommentar": "650 g är störst, så det kan inte stå först."}, {"txt": "55 g; 650 g; 0,6 kg", "ratt": false, "kommentar": "0,6 kg = 600 g, som är mindre än 650 g."}, {"txt": "55 g; 0,6 kg; 650 g", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "0,6 kg; 55 g; 650 g",
+        "ratt": false,
+        "kommentar": "0,6 kg = 600 g, som är större än 55 g."
+      },
+      {
+        "txt": "650 g; 0,6 kg; 55 g",
+        "ratt": false,
+        "kommentar": "650 g är störst, så det kan inte stå först."
+      },
+      {
+        "txt": "55 g; 650 g; 0,6 kg",
+        "ratt": false,
+        "kommentar": "0,6 kg = 600 g, som är mindre än 650 g."
+      },
+      {
+        "txt": "55 g; 0,6 kg; 650 g",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.514",
@@ -14662,7 +14797,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många milligram är 6,2 g?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 1000:</p><div class=\"facit-matte\">\\[6{,}2\\cdot1000=6200\\,\\mathrm{mg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6200\\,\\mathrm{mg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 g = 1 000 mg</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Milligram är mindre, så talet 6,2 blir större</p><p>Multiplicera med 1000:</p><div class=\"facit-matte\">\\[6{,}2\\cdot1000=6200\\,\\mathrm{mg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6200\\,\\mathrm{mg}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från g till mg?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14681,7 +14816,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.515",
@@ -14695,8 +14831,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 9350 mg till gram.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{9350}{1000}=9{,}35\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}35\\,\\mathrm{g}\\).</p></div>",
-    "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från mg till g?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 mg = 1 g</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Gram är större, så talet 9 350 blir mindre</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{9350}{1000}=9{,}35\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}35\\,\\mathrm{g}\\).</p></div>",
+    "ledtrad": "<p>Hur många milligram går det på ett gram?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -14714,7 +14850,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.516",
@@ -14760,8 +14897,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många kilogram är 125 g?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kg}=1000\\,\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{125}{1000}=0{,}125\\,\\mathrm{kg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}125\\,\\mathrm{kg}\\).</p></div>",
-    "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från g till kg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 g = 1 kg</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kg}=1000\\,\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Kilogram är större, så talet 125 blir mindre</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{125}{1000}=0{,}125\\,\\mathrm{kg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}125\\,\\mathrm{kg}\\).</p></div>",
+    "ledtrad": "<p>Hur många gram går det på ett kilogram?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -14779,7 +14916,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.518",
@@ -14839,7 +14977,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Ahmed skriver att 2 h 30 min är 2,30 h. Hur många minuter för kort blir tiden om han räknar med 2,30 h?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[0{,}30\\ \\mathrm h=0{,}30\\cdot60\\ \\mathrm{min}=18\\ \\mathrm{min}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med 30 min</p><div class=\"facit-matte\">\\[30-18=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,30 h är bara 18 minuter</p><div class=\"facit-matte\">\\[0{,}30\\ \\mathrm h=0{,}30\\cdot60\\ \\mathrm{min}=18\\ \\mathrm{min}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med 30 min</p><div class=\"facit-matte\">\\[30-18=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 min</p></div>",
     "ledtrad": "<p>Hur många minuter motsvarar 0,30 av en timme?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14859,7 +14997,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Analysera decimal tid"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.520",
@@ -14873,8 +15012,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många sekunder är 7 min?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{min}=60\\,\\mathrm{s}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 60:</p><div class=\"facit-matte\">\\[7\\cdot60=420\\,\\mathrm{s}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(420\\,\\mathrm{s}\\).</p></div>",
-    "ledtrad": "<p>Hur många sekunder går det på en minut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 min = 60 s</p><div class=\"facit-matte\">\\[1\\,\\mathrm{min}=60\\,\\mathrm{s}.\\]</div></li><li><p class=\"facit-rubrik\">7 minuter är 7 gånger 60 sekunder</p><p>Multiplicera med 60:</p><div class=\"facit-matte\">\\[7\\cdot60=420\\,\\mathrm{s}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(420\\,\\mathrm{s}\\).</p></div>",
+    "ledtrad": "<p>Varje minut är 60 sekunder. Ska talet bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -14892,7 +15031,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.521",
@@ -14906,8 +15046,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 540 s till minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{min}=60\\,\\mathrm{s}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 60:</p><div class=\"facit-matte\">\\[\\frac{540}{60}=9\\,\\mathrm{min}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9\\,\\mathrm{min}\\).</p></div>",
-    "ledtrad": "<p>Hur många sekunder går det på en minut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">60 s = 1 min</p><div class=\"facit-matte\">\\[1\\,\\mathrm{min}=60\\,\\mathrm{s}.\\]</div></li><li><p class=\"facit-rubrik\">Varje minut är 60 sekunder, så dela 540 med 60</p><p>Dividera med 60:</p><div class=\"facit-matte\">\\[\\frac{540}{60}=9\\,\\mathrm{min}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9\\,\\mathrm{min}\\).</p></div>",
+    "ledtrad": "<p>Hur många gånger ryms 60 i 540?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -14925,7 +15065,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.522",
@@ -14939,7 +15080,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En maskin ska gå totalt 2,5 dygn. Den går 8 timmar varje arbetsdag. Hur många arbetsdagar tar det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2,5 dygn motsvarar 60 timmars körtid.</p></li><li><p>60 ÷ 8 = 7,5 arbetsdagar, alltså sju hela arbetsdagar och fyra timmar under den åttonde.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2,5 dygn är 60 timmar körtid</p><div class=\"facit-matte\">\\[2{,}5\\cdot24=60\\ \\text{h}\\]</div></li><li><p class=\"facit-rubrik\">8 timmar per arbetsdag</p><div class=\"facit-matte\">\\[\\frac{60}{8}=7{,}5\\]</div><p>Det blir sju hela arbetsdagar och fyra timmar under den åttonde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 arbetsdagar</p></div>",
     "ledtrad": "<p>Skilj mellan körtid och hur många arbetsdagar som går åt.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14957,7 +15098,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolkningsfrågor om tid"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.523",
@@ -14971,8 +15113,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Hur många dygn är 84 h?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\text{dygn}=24\\,\\mathrm{h}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 24:</p><div class=\"facit-matte\">\\[\\frac{84}{24}=3{,}5\\,\\text{dygn}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\,\\text{dygn}\\).</p></div>",
-    "ledtrad": "<p>Hur många timmar går det på ett dygn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">24 h = 1 dygn</p><div class=\"facit-matte\">\\[1\\,\\text{dygn}=24\\,\\mathrm{h}.\\]</div></li><li><p class=\"facit-rubrik\">Varje dygn är 24 timmar, så dela 84 med 24</p><p>Dividera med 24:</p><div class=\"facit-matte\">\\[\\frac{84}{24}=3{,}5\\,\\text{dygn}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\,\\text{dygn}\\).</p></div>",
+    "ledtrad": "<p>Hur många hela dygn ryms i 84 timmar, och hur mycket blir över?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Längd, massa och tid",
@@ -14990,7 +15132,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.524",
@@ -15004,7 +15147,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 2,8 l till dl.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{l}=10\\,\\mathrm{dl}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 10:</p><div class=\"facit-matte\">\\[2{,}8\\cdot10=28\\,\\mathrm{dl}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\,\\mathrm{dl}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 l = 10 dl</p><div class=\"facit-matte\">\\[1\\,\\mathrm{l}=10\\,\\mathrm{dl}.\\]</div></li><li><p class=\"facit-rubrik\">Deciliter är mindre, så talet 2,8 blir större</p><p>Multiplicera med 10:</p><div class=\"facit-matte\">\\[2{,}8\\cdot10=28\\,\\mathrm{dl}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\,\\mathrm{dl}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från l till dl?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -15023,7 +15166,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Literenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.525",
@@ -15037,7 +15181,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många liter är 46 dl?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{l}=10\\,\\mathrm{dl}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 10:</p><div class=\"facit-matte\">\\[\\frac{46}{10}=4{,}6\\,\\mathrm{l}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}6\\,\\mathrm{l}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 dl = 1 l</p><div class=\"facit-matte\">\\[1\\,\\mathrm{l}=10\\,\\mathrm{dl}.\\]</div></li><li><p class=\"facit-rubrik\">Liter är större, så talet 46 blir mindre</p><p>Dividera med 10:</p><div class=\"facit-matte\">\\[\\frac{46}{10}=4{,}6\\,\\mathrm{l}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}6\\,\\mathrm{l}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från dl till l?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -15056,7 +15200,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Literenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.526",
@@ -15136,7 +15281,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 3,6 dl till ml.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dl}=100\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 100:</p><div class=\"facit-matte\">\\[3{,}6\\cdot100=360\\,\\mathrm{ml}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(360\\,\\mathrm{ml}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dl = 100 ml</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dl}=100\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Milliliter är mindre, så talet 3,6 blir större</p><p>Multiplicera med 100:</p><div class=\"facit-matte\">\\[3{,}6\\cdot100=360\\,\\mathrm{ml}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(360\\,\\mathrm{ml}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från dl till ml?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -15155,7 +15300,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Literenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.529",
@@ -15169,7 +15315,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många deciliter är 425 ml?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dl}=100\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 100:</p><div class=\"facit-matte\">\\[\\frac{425}{100}=4{,}25\\,\\mathrm{dl}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}25\\,\\mathrm{dl}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">100 ml = 1 dl</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dl}=100\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Deciliter är större, så talet 425 blir mindre</p><p>Dividera med 100:</p><div class=\"facit-matte\">\\[\\frac{425}{100}=4{,}25\\,\\mathrm{dl}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}25\\,\\mathrm{dl}\\).</p></div>",
     "ledtrad": "<p>Samma storhet ska beskrivas. Ska talvärdet öka eller minska när du byter från ml till dl?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -15188,7 +15334,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Literenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.530",
@@ -15202,7 +15349,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett rektangulärt golv är 2,4 m långt och 150 cm brett. En burk färg räcker till 2 m². Golvet ska målas två gånger. Hur många burkar måste köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Bredden är 1,5 m, så golvets area är</p><div class=\"facit-matte\">\\[2{,}4\\cdot 1{,}5=3{,}6\\, \\mathrm{m^2}\\]</div></div></li><li><p>Två strykningar kräver färg för 7,2 m².</p></li><li><p>Tre burkar räcker till 6 m² och fyra till 8 m².</p></li><li><p>Det behövs 4 burkar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden är 1,5 m</p><div class=\"facit-matte\">\\[150\\ \\text{cm}=1{,}5\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Golvets area: \\(2{,}4\\cdot1{,}5\\)</p><div class=\"facit-matte\">\\[2{,}4\\cdot1{,}5=3{,}6\\ \\text{m}^2\\]</div></li><li><p class=\"facit-rubrik\">Två strykningar</p><div class=\"facit-matte\">\\[2\\cdot3{,}6=7{,}2\\ \\text{m}^2\\]</div></li><li><p class=\"facit-rubrik\">Tre burkar räcker till 6 m², fyra till 8 m²</p><p>6 m² räcker inte, så det behövs fyra burkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 burkar</p></div>",
     "ledtrad": "<p>Beräkna först hur stor yta färgen sammanlagt måste täcka.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -15220,7 +15367,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Area och materialåtgång"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.531",
@@ -15267,8 +15415,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,63 dm² till cm².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{2}=100\\,\\mathrm{cm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 100:</p><div class=\"facit-matte\">\\[0{,}63\\cdot100=63\\,\\mathrm{cm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(63\\,\\mathrm{cm}^{2}\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dm = 10 cm, så 1 dm² = 10 · 10 cm²</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{2}=100\\,\\mathrm{cm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratcentimeter är mindre, så talet 0,63 blir större</p><p>Multiplicera med 100:</p><div class=\"facit-matte\">\\[0{,}63\\cdot100=63\\,\\mathrm{cm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(63\\,\\mathrm{cm}^{2}\\).</p></div>",
+    "ledtrad": "<p>En kvadrat med sidan 1 dm har sidan 10 cm. Hur många cm² är den?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15286,7 +15434,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.533",
@@ -15300,8 +15449,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många dm² är 840 cm²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{2}=100\\,\\mathrm{cm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 100:</p><div class=\"facit-matte\">\\[\\frac{840}{100}=8{,}4\\,\\mathrm{dm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}4\\,\\mathrm{dm}^{2}\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">100 cm² ryms i 1 dm²</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{2}=100\\,\\mathrm{cm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratdecimeter är större, så talet 840 blir mindre</p><p>Dividera med 100:</p><div class=\"facit-matte\">\\[\\frac{840}{100}=8{,}4\\,\\mathrm{dm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}4\\,\\mathrm{dm}^{2}\\).</p></div>",
+    "ledtrad": "<p>Hur många cm² ryms i 1 dm²? Ska talet 840 bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15319,7 +15468,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.534",
@@ -15333,8 +15483,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 5,7 m² till dm².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{2}=100\\,\\mathrm{dm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 100:</p><div class=\"facit-matte\">\\[5{,}7\\cdot100=570\\,\\mathrm{dm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(570\\,\\mathrm{dm}^{2}\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 10 dm, så 1 m² = 10 · 10 dm²</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{2}=100\\,\\mathrm{dm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratdecimeter är mindre, så talet 5,7 blir större</p><p>Multiplicera med 100:</p><div class=\"facit-matte\">\\[5{,}7\\cdot100=570\\,\\mathrm{dm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(570\\,\\mathrm{dm}^{2}\\).</p></div>",
+    "ledtrad": "<p>En kvadrat med sidan 1 m har sidan 10 dm. Hur många dm² är den?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15352,7 +15502,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.535",
@@ -15366,8 +15517,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många m² är 925 dm²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{2}=100\\,\\mathrm{dm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 100:</p><div class=\"facit-matte\">\\[\\frac{925}{100}=9{,}25\\,\\mathrm{m}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}25\\,\\mathrm{m}^{2}\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">100 dm² ryms i 1 m²</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{2}=100\\,\\mathrm{dm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratmeter är större, så talet 925 blir mindre</p><p>Dividera med 100:</p><div class=\"facit-matte\">\\[\\frac{925}{100}=9{,}25\\,\\mathrm{m}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}25\\,\\mathrm{m}^{2}\\).</p></div>",
+    "ledtrad": "<p>Hur många dm² ryms i 1 m²?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15385,7 +15536,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.536",
@@ -15432,9 +15584,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Omvandla 1 250 000 m² till km².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 1000. För area påverkas två längdriktningar, så faktorn blir \\(1000\\cdot1000=1000000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}^{2}=1000000\\,\\mathrm{m}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000000:</p><div class=\"facit-matte\">\\[\\frac{1250000}{1000000}=1{,}25\\,\\mathrm{km}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}25\\,\\mathrm{km}^{2}\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "t": "<p>Omvandla 1 250 000 m² till km².</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m, så 1 km² = 1 000 · 1 000 m²</p><p>Längdfaktorn är 1000. För area påverkas två längdriktningar, så faktorn blir \\(1000\\cdot1000=1000000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}^{2}=1000000\\,\\mathrm{m}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkilometer är större, så talet 1 250 000 blir mindre</p><p>Dividera med 1000000:</p><div class=\"facit-matte\">\\[\\frac{1250000}{1000000}=1{,}25\\,\\mathrm{km}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}25\\,\\mathrm{km}^{2}\\).</p></div>",
+    "ledtrad": "<p>Hur många m² ryms i 1 km²? Ska talet bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15452,7 +15604,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.538",
@@ -15466,8 +15619,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många mm² är 18 cm²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^{2}=100\\,\\mathrm{mm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 100:</p><div class=\"facit-matte\">\\[18\\cdot100=1800\\,\\mathrm{mm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1800\\,\\mathrm{mm}^{2}\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 cm = 10 mm, så 1 cm² = 10 · 10 mm²</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^{2}=100\\,\\mathrm{mm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratmillimeter är mindre, så talet 18 blir större</p><p>Multiplicera med 100:</p><div class=\"facit-matte\">\\[18\\cdot100=1800\\,\\mathrm{mm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1800\\,\\mathrm{mm}^{2}\\).</p></div>",
+    "ledtrad": "<p>En kvadrat med sidan 1 cm har sidan 10 mm. Hur många mm² är den?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15485,7 +15638,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.539",
@@ -15499,8 +15653,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 4600 mm² till cm².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^{2}=100\\,\\mathrm{mm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 100:</p><div class=\"facit-matte\">\\[\\frac{4600}{100}=46\\,\\mathrm{cm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(46\\,\\mathrm{cm}^{2}\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">100 mm² ryms i 1 cm²</p><p>Längdfaktorn är 10. För area påverkas två längdriktningar, så faktorn blir \\(10\\cdot10=100\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^{2}=100\\,\\mathrm{mm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratcentimeter är större, så talet 4 600 blir mindre</p><p>Dividera med 100:</p><div class=\"facit-matte\">\\[\\frac{4600}{100}=46\\,\\mathrm{cm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(46\\,\\mathrm{cm}^{2}\\).</p></div>",
+    "ledtrad": "<p>Hur många mm² ryms i 1 cm²?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15518,7 +15672,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.540",
@@ -15533,7 +15688,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Sidan i en kvadrat skrivs om från meter till centimeter, och arean skrivs i kvadratcentimeter i stället för kvadratmeter. Vilket påstående om arean stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Arean är oförändrad och talvärdet ökar 10 000 gånger. Kvadraten ändras inte. En kvadratmeter innehåller 100 · 100 kvadratcentimeter, så areans talvärde blir 10 000 gånger större.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadraten ändras inte</p><p>Själva ytan är densamma, bara enheten byts.</p></li><li><p class=\"facit-rubrik\">1 m² = 100 · 100 cm²</p><div class=\"facit-matte\">\\[1\\ \\text{m}^2=10\\,000\\ \\text{cm}^2\\]</div><p>Areans talvärde blir därför 10 000 gånger större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är oförändrad och talvärdet ökar 10 000 gånger.</p></div>",
     "ledtrad": "<p>Skilj mellan själva ytan och talet som beskriver den.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -15551,7 +15706,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Enheternas betydelse"
     ],
-    "alternativ": [{"txt": "Arean är oförändrad och talvärdet ökar 10 000 gånger.", "ratt": true}, {"txt": "Arean är oförändrad och talvärdet ökar 100 gånger.", "ratt": false, "kommentar": "Varje meter motsvarar 100 cm, så areans talvärde multipliceras med 100·100."}, {"txt": "Arean ökar 100 gånger och talvärdet ökar 100 gånger.", "ratt": false, "kommentar": "Kvadraten ändras inte när enheten byts. Talvärdet för arean ökar 100·100 gånger."}, {"txt": "Arean ökar 10 000 gånger och talvärdet ökar 10 000 gånger.", "ratt": false, "kommentar": "Själva arean är oförändrad; bara enheten och talvärdet ändras."}]
+    "alternativ": [
+      {
+        "txt": "Arean är oförändrad och talvärdet ökar 10 000 gånger.",
+        "ratt": true
+      },
+      {
+        "txt": "Arean är oförändrad och talvärdet ökar 100 gånger.",
+        "ratt": false,
+        "kommentar": "Varje meter motsvarar 100 cm, så areans talvärde multipliceras med 100·100."
+      },
+      {
+        "txt": "Arean ökar 100 gånger och talvärdet ökar 100 gånger.",
+        "ratt": false,
+        "kommentar": "Kvadraten ändras inte när enheten byts. Talvärdet för arean ökar 100·100 gånger."
+      },
+      {
+        "txt": "Arean ökar 10 000 gånger och talvärdet ökar 10 000 gånger.",
+        "ratt": false,
+        "kommentar": "Själva arean är oförändrad; bara enheten och talvärdet ändras."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.541",
@@ -15598,8 +15774,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många mm² är 2,08 dm²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 100. För area påverkas två längdriktningar, så faktorn blir \\(100\\cdot100=10000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{2}=10000\\,\\mathrm{mm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 10000:</p><div class=\"facit-matte\">\\[2{,}08\\cdot10000=20800\\,\\mathrm{mm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20800\\,\\mathrm{mm}^{2}\\).</p></div>",
-    "ledtrad": "<p>Tänk på en kvadrat. Hur många mindre enhetsrutor ryms längs varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dm = 100 mm, så 1 dm² = 100 · 100 mm²</p><p>Längdfaktorn är 100. För area påverkas två längdriktningar, så faktorn blir \\(100\\cdot100=10000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{2}=10000\\,\\mathrm{mm}^{2}.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratmillimeter är mindre, så talet 2,08 blir större</p><p>Multiplicera med 10000:</p><div class=\"facit-matte\">\\[2{,}08\\cdot10000=20800\\,\\mathrm{mm}^{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20800\\,\\mathrm{mm}^{2}\\).</p></div>",
+    "ledtrad": "<p>Hur många millimeter är en decimeter? Tänk sedan på en kvadrat med sidan 1 dm.</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15617,7 +15793,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.543",
@@ -15663,8 +15840,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Elsa och Hugo ska omvandla samma area från m² till cm². Elsa multiplicerar talvärdet med 100 och Hugo med 10 000. För vilka areor får de samma talvärde? Hur förhåller sig deras svar till varandra för alla positiva areor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla areans talvärde i m² för x ≥ 0.</p></li><li><p>Resultaten är 100x och 10 000x.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likhet kräver 9 900x = 0, alltså</p><div class=\"facit-matte\">\\[x=0\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">För x &gt; 0 är kvoten</p><div class=\"facit-matte\">\\[\\frac{10\\,000 x}{100 x}=100\\]</div></div></li><li><p>Den första metoden ger då alltid ett talvärde som är en hundradel av det korrekta.</p></li><li><p>Endast nollarean döljer felet.</p></li></ol></div>",
+    "t": "<p>Elsa och Hugo ska omvandla samma area från m² till cm². Elsa multiplicerar talvärdet med 100 och Hugo med 10 000. För vilka areor får de samma talvärde? Hur förhåller sig deras svar till varandra för alla positiva areor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elsas och Hugos talvärden</p><p>Kalla areans talvärde i m² för \\(x\\). Elsa får \\(100x\\) och Hugo \\(10\\,000x\\).</p></li><li><p class=\"facit-rubrik\">Lika bara när \\(x=0\\)</p><div class=\"facit-matte\">\\[100x=10\\,000x\\]</div><div class=\"facit-matte\">\\[9\\,900x=0\\iff x=0\\]</div></li><li><p class=\"facit-rubrik\">Hugos svar är alltid 100 gånger Elsas</p><div class=\"facit-matte\">\\[\\frac{10\\,000x}{100x}=100\\]</div><p>Hugo har rätt, eftersom 1 m² = 10 000 cm². Elsas talvärde är en hundradel av det rätta. Bara arean 0 döljer felet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De får samma talvärde bara för arean 0. För alla positiva areor är Hugos svar 100 gånger Elsas, och Hugos svar är det rätta.</p></div>",
     "ledtrad": "<p>Skriv båda metoderna med samma variabel och undersök först likhet, sedan kvoten.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -15683,7 +15860,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Generalisera omvandlingsfel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.545",
@@ -15697,8 +15875,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 3,2 dm³ till cm³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{3}=1000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 1000:</p><div class=\"facit-matte\">\\[3{,}2\\cdot1000=3200\\,\\mathrm{cm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3200\\,\\mathrm{cm}^{3}\\).</p></div>",
-    "ledtrad": "<p>Utgå från en kub och jämför enheterna längs de tre kanterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dm = 10 cm, så 1 dm³ = 10 · 10 · 10 cm³</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{3}=1000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikcentimeter är mindre, så talet 3,2 blir större</p><p>Multiplicera med 1000:</p><div class=\"facit-matte\">\\[3{,}2\\cdot1000=3200\\,\\mathrm{cm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3200\\,\\mathrm{cm}^{3}\\).</p></div>",
+    "ledtrad": "<p>En kub med sidan 1 dm har sidan 10 cm. Hur många cm³ rymmer den?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15716,7 +15894,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.546",
@@ -15730,8 +15909,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många dm³ är 8750 cm³?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{3}=1000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{8750}{1000}=8{,}75\\,\\mathrm{dm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}75\\,\\mathrm{dm}^{3}\\).</p></div>",
-    "ledtrad": "<p>Utgå från en kub och jämför enheterna längs de tre kanterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 cm³ ryms i 1 dm³</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{3}=1000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikdecimeter är större, så talet 8 750 blir mindre</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{8750}{1000}=8{,}75\\,\\mathrm{dm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}75\\,\\mathrm{dm}^{3}\\).</p></div>",
+    "ledtrad": "<p>Hur många cm³ ryms i 1 dm³? Ska talet 8 750 bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15749,7 +15928,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.547",
@@ -15763,8 +15943,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,006 m³ till dm³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000\\,\\mathrm{dm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 1000:</p><div class=\"facit-matte\">\\[0{,}006\\cdot1000=6\\,\\mathrm{dm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\,\\mathrm{dm}^{3}\\).</p></div>",
-    "ledtrad": "<p>Utgå från en kub och jämför enheterna längs de tre kanterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 10 dm, så 1 m³ = 10 · 10 · 10 dm³</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000\\,\\mathrm{dm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikdecimeter är mindre, så talet 0,006 blir större</p><p>Multiplicera med 1000:</p><div class=\"facit-matte\">\\[0{,}006\\cdot1000=6\\,\\mathrm{dm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\,\\mathrm{dm}^{3}\\).</p></div>",
+    "ledtrad": "<p>En kub med sidan 1 m har sidan 10 dm. Hur många dm³ rymmer den?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15782,7 +15962,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.548",
@@ -15796,8 +15977,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många m³ är 425 dm³?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000\\,\\mathrm{dm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{425}{1000}=0{,}425\\,\\mathrm{m}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}425\\,\\mathrm{m}^{3}\\).</p></div>",
-    "ledtrad": "<p>Utgå från en kub och jämför enheterna längs de tre kanterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 dm³ ryms i 1 m³</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000\\,\\mathrm{dm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikmeter är större, så talet 425 blir mindre</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{425}{1000}=0{,}425\\,\\mathrm{m}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}425\\,\\mathrm{m}^{3}\\).</p></div>",
+    "ledtrad": "<p>Hur många dm³ ryms i 1 m³?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15815,7 +15996,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.549",
@@ -15829,8 +16011,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,014 m³ till cm³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 100. För volym påverkas tre längdriktningar, så faktorn blir \\(100^3=1000000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 1000000:</p><div class=\"facit-matte\">\\[0{,}014\\cdot1000000=14000\\,\\mathrm{cm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14000\\,\\mathrm{cm}^{3}\\).</p></div>",
-    "ledtrad": "<p>Utgå från en kub och jämför enheterna längs de tre kanterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 100 cm, så 1 m³ = 100 · 100 · 100 cm³</p><p>Längdfaktorn är 100. För volym påverkas tre längdriktningar, så faktorn blir \\(100^3=1000000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikcentimeter är mindre, så talet 0,014 blir större</p><p>Multiplicera med 1000000:</p><div class=\"facit-matte\">\\[0{,}014\\cdot1000000=14000\\,\\mathrm{cm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14000\\,\\mathrm{cm}^{3}\\).</p></div>",
+    "ledtrad": "<p>En kub med sidan 1 m har sidan 100 cm. Hur många cm³ rymmer den?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15848,7 +16030,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.550",
@@ -15861,9 +16044,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Hur många m³ är 235 000 cm³?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 100. För volym påverkas tre längdriktningar, så faktorn blir \\(100^3=1000000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000000:</p><div class=\"facit-matte\">\\[\\frac{235000}{1000000}=0{,}235\\,\\mathrm{m}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}235\\,\\mathrm{m}^{3}\\).</p></div>",
-    "ledtrad": "<p>Utgå från en kub och jämför enheterna längs de tre kanterna.</p>",
+    "t": "<p>Hur många m³ är 235 000 cm³?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 000 cm³ ryms i 1 m³</p><p>Längdfaktorn är 100. För volym påverkas tre längdriktningar, så faktorn blir \\(100^3=1000000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikmeter är större, så talet 235 000 blir mindre</p><p>Dividera med 1000000:</p><div class=\"facit-matte\">\\[\\frac{235000}{1000000}=0{,}235\\,\\mathrm{m}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}235\\,\\mathrm{m}^{3}\\).</p></div>",
+    "ledtrad": "<p>Hur många cm³ ryms i 1 m³? Ska talet bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15881,7 +16064,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.551",
@@ -15895,7 +16079,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett akvarium är 40 cm långt, 25 cm brett och 30 cm högt invändigt. Det fylls med vatten till höjden 20 cm. Hur många liter vatten finns i akvariet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Vattenvolymen är</p><div class=\"facit-matte\">\\[40\\cdot 25\\cdot 20=20\\,000\\, \\mathrm{cm^3}\\]</div></div></li><li><p>Eftersom 1 000 cm³ = 1 l innehåller behållaren 20 l.</p></li><li><p>Behållarens hela höjd används inte.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara vattnets höjd, 20 cm, räknas</p><p>Akvariets hela höjd 30 cm används inte.</p></li><li><p class=\"facit-rubrik\">Vattnets volym</p><div class=\"facit-matte\">\\[40\\cdot25\\cdot20=20\\,000\\ \\text{cm}^3\\]</div></li><li><p class=\"facit-rubrik\">1 000 cm³ = 1 l</p><div class=\"facit-matte\">\\[\\frac{20\\,000}{1\\,000}=20\\ \\text{l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 l</p></div>",
     "ledtrad": "<p>Vilka av måtten bestämmer just vattnets volym?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -15914,7 +16098,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volym och relevanta mått"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.552",
@@ -15928,8 +16113,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 96 cm³ till dm³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{3}=1000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{96}{1000}=0{,}096\\,\\mathrm{dm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}096\\,\\mathrm{dm}^{3}\\).</p></div>",
-    "ledtrad": "<p>Utgå från en kub och jämför enheterna längs de tre kanterna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dm³ = 1 000 cm³</p><p>Längdfaktorn är 10. För volym påverkas tre längdriktningar, så faktorn blir \\(10^3=1000\\).</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^{3}=1000\\,\\mathrm{cm}^{3}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikdecimeter är större, så talet 96 blir mindre</p><p>Dividera med 1000:</p><div class=\"facit-matte\">\\[\\frac{96}{1000}=0{,}096\\,\\mathrm{dm}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}096\\,\\mathrm{dm}^{3}\\).</p></div>",
+    "ledtrad": "<p>Hur många cm³ är 1 dm³? Är 96 cm³ mer eller mindre än 1 dm³?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -15947,7 +16132,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.553",
@@ -15994,7 +16180,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Leo säger: ”1 m³ är 100 l, eftersom 1 m är 100 cm.” Vilken förklaring visar vad som är fel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: En meter är 10 dm, så kuben rymmer 10 · 10 · 10 liter. En liter är en kubikdecimeter. En kub med sidan 1 m har tio literkuber längs varje kant och rymmer 1 000 l.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En liter är en kub med sidan 1 dm</p><p>1 l = 1 dm³.</p></li><li><p class=\"facit-rubrik\">En kub med sidan 1 m har 10 literkuber längs varje kant</p><div class=\"facit-matte\">\\[10\\cdot10\\cdot10=1\\,000\\]</div><p>1 m³ rymmer alltså 1 000 l, inte 100 l.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En meter är 10 dm, så kuben rymmer 10 · 10 · 10 liter.</p></div>",
     "ledtrad": "<p>Vilka kantmått har en kub som rymmer en liter?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -16013,7 +16199,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Förklara volymenheter"
     ],
-    "alternativ": [{"txt": "En meter är 10 dm, så kuben rymmer 10 + 10 + 10 liter.", "ratt": false, "kommentar": "Volymen beräknas med multiplikation, inte addition."}, {"txt": "En meter är 10 dm, så kuben rymmer 10 · 10 · 10 liter.", "ratt": true}, {"txt": "En meter är 100 cm, så kuben rymmer 100 · 100 liter.", "ratt": false, "kommentar": "En kub har tre dimensioner, och 100 · 100 · 100 cm³ är inte liter."}, {"txt": "En meter är 100 cm, så kuben rymmer 100 + 100 liter.", "ratt": false, "kommentar": "Volymen beräknas med multiplikation, inte addition."}]
+    "alternativ": [
+      {
+        "txt": "En meter är 10 dm, så kuben rymmer 10 + 10 + 10 liter.",
+        "ratt": false,
+        "kommentar": "Volymen beräknas med multiplikation, inte addition."
+      },
+      {
+        "txt": "En meter är 10 dm, så kuben rymmer 10 · 10 · 10 liter.",
+        "ratt": true
+      },
+      {
+        "txt": "En meter är 100 cm, så kuben rymmer 100 · 100 liter.",
+        "ratt": false,
+        "kommentar": "En kub har tre dimensioner, och 100 · 100 · 100 cm³ är inte liter."
+      },
+      {
+        "txt": "En meter är 100 cm, så kuben rymmer 100 + 100 liter.",
+        "ratt": false,
+        "kommentar": "Volymen beräknas med multiplikation, inte addition."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.555",
@@ -16061,7 +16268,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En tank innehåller 725 liter vatten. Vattnet ska hällas över i kärl som rymmer 0,08 m³ vart. Hur många kärl kan fyllas helt, och hur många liter blir över?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje kärl rymmer 80 l.</p></li><li><p>Nio kärl rymmer 720 l, så 9 kärl fylls och 5 l blir över.</p></li><li><p>Tio kärl skulle kräva 800 l.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett kärl rymmer 80 l</p><div class=\"facit-matte\">\\[0{,}08\\ \\text{m}^3=80\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Nio kärl ryms, tio gör det inte</p><div class=\"facit-matte\">\\[9\\cdot80=720\\ \\text{l}\\]</div><div class=\"facit-matte\">\\[10\\cdot80=800\\ \\text{l}\\gt725\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Det som blir över</p><div class=\"facit-matte\">\\[725-720=5\\ \\text{l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 kärl fylls och 5 l blir över.</p></div>",
     "ledtrad": "<p>Hur många liter rymmer ett kärl? Kontrollera sedan resten.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -16094,7 +16301,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volym och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.557",
@@ -16141,7 +16349,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En rätblocksformad låda har måtten x, y och z centimeter. Sara påstår att volymen i liter är xyz/100. Visa på två olika sätt vilken formel som är rätt, och förklara hur stort Saras fel blir. En ny längdenhet är k cm, där k &gt; 0. För vilka k ger produkten av lådans tre mått i den nya enheten direkt volymen i liter? Motivera att du har hittat alla möjligheter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första sättet: volymen är xyz cm³ och 1 l = 1 000 cm³, alltså V = xyz/1 000 liter.</p></li><li><p>Andra sättet: kantmåtten i dm är x/10, y/10 och z/10.</p></li><li><p>Produkten blir xyz/1 000 dm³, alltså samma antal liter.</p></li><li><p>Elevens värde xyz/100 är tio gånger det rätta för alla positiva x, y och z.</p></li><li><p>Felet är därmed en överskattning med 900 procent.</p></li><li><p>I den nya längdenheten är talvärdena x/k, y/k och z/k.</p></li><li><p>Produkten xyz/k³ ska vara xyz/1 000.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Eftersom xyz &gt; 0 krävs</p><div class=\"facit-matte\">\\[k^{3}=1\\,000\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">För positiva k blir k³ större när k blir större, så den enda lösningen är</p><div class=\"facit-matte\">\\[k=10\\]</div></div></li><li><p>Enheten är alltså en decimeter.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du två härledningar, rätt procentuellt fel och en förklaring till vilken längdenhet som ger liter direkt?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första sättet: omvandla volymen</p><p>Volymen är \\(xyz\\) cm³ och 1 l = 1 000 cm³.</p><div class=\"facit-matte\">\\[V=\\frac{xyz}{1\\,000}\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Andra sättet: omvandla kantmåtten till dm</p><p>Kantmåtten i dm är \\(x/10\\), \\(y/10\\) och \\(z/10\\), och 1 dm³ = 1 l.</p><div class=\"facit-matte\">\\[V=\\frac{x}{10}\\cdot\\frac{y}{10}\\cdot\\frac{z}{10}\\]</div><div class=\"facit-matte\">\\[=\\frac{xyz}{1\\,000}\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Saras värde är tio gånger för stort</p><div class=\"facit-matte\">\\[\\frac{xyz/100}{xyz/1\\,000}=10\\]</div><p>Det är en överskattning med 900 procent.</p></li><li><p class=\"facit-rubrik\">Ny längdenhet \\(k\\) cm: \\(k^3=1\\,000\\)</p><p>Talvärdena blir \\(x/k\\), \\(y/k\\) och \\(z/k\\). Produkten \\(xyz/k^3\\) ska vara \\(xyz/1\\,000\\), och eftersom \\(xyz\\gt0\\) krävs</p><div class=\"facit-matte\">\\[k^3=1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Den enda lösningen är \\(k=10\\)</p><p>För positiva \\(k\\) växer \\(k^3\\) när \\(k\\) växer, så det finns bara en lösning. Enheten är decimeter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är \\(xyz/1\\,000\\) liter. Saras värde är tio gånger för stort (900 % för stort). Bara \\(k=10\\), alltså decimeter, ger liter direkt.</p></div><p><strong>Kontrollera ditt resonemang:</strong> Har du två härledningar, rätt procentuellt fel och en förklaring till vilken längdenhet som ger liter direkt?</p>",
     "ledtrad": "<p>Du kan antingen omvandla den färdiga volymen eller omvandla alla tre kantmåtten.</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -16160,7 +16368,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Härleda volymformel med enheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.559",
@@ -16174,7 +16383,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En låda är 0,4 m lång, 25 cm bred och 2 dm hög. Omar multiplicerar 0,4 · 25 · 2 och skriver svaret 20 l. Svaret råkar vara rätt. Förklara varför enhetsfelen tar ut varandra. Fungerar metoden alltid när ett mått anges i m, ett i cm och ett i dm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera volymen med mått i decimeter</p><div class=\"facit-matte\">\\[0{,}4\\,\\mathrm{m}=4\\,\\mathrm{dm},\\qquad25\\,\\mathrm{cm}=2{,}5\\,\\mathrm{dm}.\\]</div><div class=\"facit-matte\">\\[V=4\\cdot2{,}5\\cdot2=20\\,\\mathrm{dm}^3=20\\,\\mathrm{l}.\\]</div></li><li><p class=\"facit-rubrik\">Förklara varför talvärdena ger rätt produkt</p><p>Talvärdet 0,4 i meter är en tiondel av talvärdet 4 i decimeter. Talvärdet 25 i centimeter är tio gånger talvärdet 2,5 i decimeter. Faktorerna \\(\\frac1{10}\\) och 10 tar därför ut varandra.</p></li><li><p class=\"facit-rubrik\">Visa att det gäller generellt</p><p>För måtten \\(a\\) m, \\(b\\) cm och \\(c\\) dm blir måtten i decimeter \\(10a\\), \\(b/10\\) och \\(c\\):</p><div class=\"facit-matte\">\\[V=(10a)\\cdot\\frac b{10}\\cdot c=abc\\,\\mathrm{dm}^3=abc\\,\\mathrm{l}.\\]</div><p>Det gäller oavsett måttens talvärden, när exakt ett mått är i meter, ett i centimeter och ett i decimeter. Samma talregel gäller inte för tre godtyckliga enheter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, produkten av talvärdena ger alltid antalet liter med just denna fördelning av enheter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera volymen med mått i decimeter</p><div class=\"facit-matte\">\\[0{,}4\\,\\mathrm{m}=4\\,\\mathrm{dm},\\]</div><div class=\"facit-matte\">\\[25\\,\\mathrm{cm}=2{,}5\\,\\mathrm{dm}.\\]</div><div class=\"facit-matte\">\\[V=4\\cdot2{,}5\\cdot2=20\\,\\mathrm{dm}^3=20\\,\\mathrm{l}.\\]</div></li><li><p class=\"facit-rubrik\">Förklara varför talvärdena ger rätt produkt</p><p>Talvärdet 0,4 i meter är en tiondel av talvärdet 4 i decimeter. Talvärdet 25 i centimeter är tio gånger talvärdet 2,5 i decimeter. Faktorerna \\(\\frac1{10}\\) och 10 tar därför ut varandra.</p></li><li><p class=\"facit-rubrik\">Visa att det gäller generellt</p><p>För måtten \\(a\\) m, \\(b\\) cm och \\(c\\) dm blir måtten i decimeter \\(10a\\), \\(b/10\\) och \\(c\\):</p><div class=\"facit-matte\">\\[V=(10a)\\cdot\\frac b{10}\\cdot c=abc\\,\\mathrm{dm}^3=abc\\,\\mathrm{l}.\\]</div><p>Det gäller oavsett måttens talvärden, när exakt ett mått är i meter, ett i centimeter och ett i decimeter. Samma talregel gäller inte för tre godtyckliga enheter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, produkten av talvärdena ger alltid antalet liter med just denna fördelning av enheter.</p></div>",
     "ledtrad": "<p>Jämför vart och ett av de tre talvärdena med motsvarande talvärde i decimeter.</p>",
     "niva": "A",
     "poang": "0/0/2",
@@ -16193,7 +16402,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Analysera fel som tar ut varandra"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.560",
@@ -16208,8 +16418,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Omvandla 2500 ml till m³.</p>",
     "kgInstruktion": "Skriv svaret som ett decimaltal, utan tiopotens.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>En kubikmeter är 1000 liter och en liter är 1000 milliliter.</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000000:</p><div class=\"facit-matte\">\\[\\frac{2500}{1000000}=0{,}0025\\,\\mathrm{m}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0025\\,\\mathrm{m}^{3}\\).</p></div>",
-    "ledtrad": "<p>Vilken kubikenhet motsvarar en liter respektive en milliliter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m³ = 1 000 l = 1 000 000 ml</p><p>En kubikmeter är 1000 liter och en liter är 1000 milliliter.</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikmeter är större, så talet 2 500 blir mindre</p><p>Dividera med 1000000:</p><div class=\"facit-matte\">\\[\\frac{2500}{1000000}=0{,}0025\\,\\mathrm{m}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0025\\,\\mathrm{m}^{3}\\).</p></div>",
+    "ledtrad": "<p>Gå via liter: hur många milliliter är en liter, och hur många liter är en kubikmeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -16227,7 +16437,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.561",
@@ -16241,8 +16452,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många milliliter är 0,018 m³?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>En kubikmeter är 1000 liter och en liter är 1000 milliliter.</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Multiplicera med 1000000:</p><div class=\"facit-matte\">\\[0{,}018\\cdot1000000=18000\\,\\mathrm{ml}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18000\\,\\mathrm{ml}\\).</p></div>",
-    "ledtrad": "<p>Vilken kubikenhet motsvarar en liter respektive en milliliter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m³ = 1 000 000 ml</p><p>En kubikmeter är 1000 liter och en liter är 1000 milliliter.</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Milliliter är mindre, så talet 0,018 blir större</p><p>Multiplicera med 1000000:</p><div class=\"facit-matte\">\\[0{,}018\\cdot1000000=18000\\,\\mathrm{ml}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18000\\,\\mathrm{ml}\\).</p></div>",
+    "ledtrad": "<p>Skriv först 0,018 m³ i liter och sedan i milliliter.</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -16260,7 +16471,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.562",
@@ -16275,8 +16487,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Omvandla 75 ml till m³.</p>",
     "kgInstruktion": "Skriv svaret som ett decimaltal, utan tiopotens.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><p>En kubikmeter är 1000 liter och en liter är 1000 milliliter.</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Dividera med 1000000:</p><div class=\"facit-matte\">\\[\\frac{75}{1000000}=0{,}000075\\,\\mathrm{m}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}000075\\,\\mathrm{m}^{3}\\).</p></div>",
-    "ledtrad": "<p>Vilken kubikenhet motsvarar en liter respektive en milliliter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 000 ml ryms i 1 m³</p><p>En kubikmeter är 1000 liter och en liter är 1000 milliliter.</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^{3}=1000000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Kubikmeter är större, så talet 75 blir mindre</p><p>Dividera med 1000000:</p><div class=\"facit-matte\">\\[\\frac{75}{1000000}=0{,}000075\\,\\mathrm{m}^{3}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}000075\\,\\mathrm{m}^{3}\\).</p></div>",
+    "ledtrad": "<p>Hur många milliliter ryms i en kubikmeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -16294,7 +16506,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.563",
@@ -16308,7 +16521,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Ett recept kräver 0,0042 m³ vätska. Du har 3 flaskor med 1,5 l i varje. Hur många milliliter återstår efter att receptet är färdigt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[0{,}0042\\ \\mathrm{m^3}=4{,}2\\ \\mathrm l\\]</div></li><li><p class=\"facit-rubrik\">Flaskorna rymmer</p><div class=\"facit-matte\">\\[3\\cdot1{,}5=4{,}5\\ \\mathrm l\\]</div></li><li><p class=\"facit-rubrik\">Det som blir kvar</p><div class=\"facit-matte\">\\[4{,}5-4{,}2=0{,}3\\ \\mathrm l=300\\ \\mathrm{ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 ml</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behovet i liter: 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[0{,}0042\\ \\mathrm{m^3}=4{,}2\\ \\mathrm l\\]</div></li><li><p class=\"facit-rubrik\">Tre flaskor med 1,5 l</p><div class=\"facit-matte\">\\[3\\cdot1{,}5=4{,}5\\ \\mathrm l\\]</div></li><li><p class=\"facit-rubrik\">Kvar: 4,5 l − 4,2 l, skrivet i milliliter</p><div class=\"facit-matte\">\\[4{,}5-4{,}2=0{,}3\\ \\mathrm l=300\\ \\mathrm{ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 ml</p></div>",
     "ledtrad": "<p>Skriv både behovet och tillgången i liter.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -16327,7 +16540,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymbalans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.564",
@@ -16341,7 +16555,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilken volym är exakt lika stor som 1 cm³?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: 1 ml. En liter är 1 dm³ = 1 000 cm³. Därför är en tusendels liter, 1 ml, lika med 1 cm³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 l = 1 dm³ = 1 000 cm³</p><p>En kub med sidan 1 dm rymmer 1 000 kuber med sidan 1 cm.</p></li><li><p class=\"facit-rubrik\">1 cm³ är en tusendels liter</p><div class=\"facit-matte\">\\[\\frac{1}{1\\,000}\\ \\text{l}=1\\ \\text{ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 ml</p></div>",
     "ledtrad": "<p>Jämför en kub med sidan 1 dm och kuber med sidan 1 cm.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -16359,7 +16573,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Enheternas betydelse"
     ],
-    "alternativ": [{"txt": "1 l", "ratt": false, "kommentar": "1 l = 1 000 cm³."}, {"txt": "1 dl", "ratt": false, "kommentar": "1 dl = 100 cm³."}, {"txt": "1 ml", "ratt": true}, {"txt": "1 m³", "ratt": false, "kommentar": "1 m³ = 1 000 000 cm³."}]
+    "alternativ": [
+      {
+        "txt": "1 l",
+        "ratt": false,
+        "kommentar": "1 l = 1 000 cm³."
+      },
+      {
+        "txt": "1 dl",
+        "ratt": false,
+        "kommentar": "1 dl = 100 cm³."
+      },
+      {
+        "txt": "1 ml",
+        "ratt": true
+      },
+      {
+        "txt": "1 m³",
+        "ratt": false,
+        "kommentar": "1 m³ = 1 000 000 cm³."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.565",
@@ -16406,7 +16641,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangulär behållares invändiga bottenmått anges till 20 cm och 30 cm, båda avrundade till närmaste hela centimeter. Höjden är exakt 10 cm. Undersök vilka volymer i liter som är möjliga och om man säkert kan hälla i 6 l utan att det rinner över.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De verkliga bottenmåtten x och y uppfyller 19,5 ≤ x &lt; 20,5 och 29,5 ≤ y &lt; 30,5.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Volymen i liter är</p><div class=\"facit-matte\">\\[\\frac{x y\\cdot 10}{1\\,000}=\\frac{x y}{100}\\]</div></div></li><li><p>Produkten växer med båda positiva måtten.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Minsta volymen är</p><div class=\"facit-matte\">\\[\\frac{19{,}5\\cdot 29{,}5}{100}=5{,}7525\\, \\mathrm{l}\\]</div></div></li><li><p>Den övre gränsen är 20,5 · 30,5/100 = 6,2525 l och ingår inte.</p></li><li><p>Alla mellanliggande värden är möjliga genom kontinuerlig variation av måtten.</p></li><li><p>Alltså 5,7525 ≤ V &lt; 6,2525.</p></li><li><p>Sex liter ryms i vissa möjliga behållare men inte i alla, så uppgifterna garanterar inte att det går.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du rätt volymgränser och tar du hänsyn till vilka gränser som kan uppnås när du bedömer om 6 liter ryms?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Möjliga bottenmått</p><div class=\"facit-matte\">\\[19{,}5\\le x\\lt20{,}5\\]</div><div class=\"facit-matte\">\\[29{,}5\\le y\\lt30{,}5\\]</div></li><li><p class=\"facit-rubrik\">Volymen i liter med höjden 10 cm</p><div class=\"facit-matte\">\\[V=\\frac{xy\\cdot10}{1\\,000}=\\frac{xy}{100}\\]</div></li><li><p class=\"facit-rubrik\">Minsta och största volym</p><div class=\"facit-matte\">\\[\\frac{19{,}5\\cdot29{,}5}{100}=5{,}7525\\]</div><div class=\"facit-matte\">\\[\\frac{20{,}5\\cdot30{,}5}{100}=6{,}2525\\]</div><p>Den övre gränsen ingår inte. Alla värden däremellan är möjliga.</p><div class=\"facit-matte\">\\[5{,}7525\\le V\\lt6{,}2525\\]</div></li><li><p class=\"facit-rubrik\">6 l ryms inte säkert</p><p>Sex liter ryms i vissa möjliga behållare men inte i alla. Uppgifterna garanterar alltså inte att det går.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}7525\\le V\\lt6{,}2525\\) liter. Det är inte säkert att 6 l ryms.</p></div><p><strong>Kontrollera ditt resonemang:</strong> Har du rätt volymgränser och tar du hänsyn till vilka gränser som kan uppnås när du bedömer om 6 liter ryms?</p>",
     "ledtrad": "<p>Vilka verkliga längder kan ligga bakom varje avrundat mått? Hur påverkar de minsta möjliga måtten volymen?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -16425,7 +16660,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Avrundade mått och säkra slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.567",
@@ -16471,8 +16707,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En pump ger p ml/s under t minuter, där p och t är positiva. Ta fram en formel för volymen V i m³. Emil föreslår V = pt/1 000. Kan Emils formel ge rätt svar för några positiva p och t? Hur förhåller sig hans svar till det rätta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden till sekunder</p><p>Tiden är \\(60t\\) sekunder. Pumpen ger \\(p\\) milliliter varje sekund, så volymen är \\(60pt\\) milliliter.</p></li><li><p class=\"facit-rubrik\">Omvandla volymen till kubikmeter</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^3=1\\,000\\,000\\,\\mathrm{ml}.\\]</div><p>Volymens talvärde i kubikmeter blir därför</p><div class=\"facit-matte\">\\[V=\\frac{60pt}{1\\,000\\,000}=0{,}00006pt.\\]</div></li><li><p class=\"facit-rubrik\">Jämför med elevens formel</p><div class=\"facit-matte\">\\[\\frac{pt/1000}{0{,}00006pt}=\\frac{50}{3}.\\]</div><p>Vi får förkorta med \\(pt\\), eftersom både \\(p\\) och \\(t\\) är positiva. Elevens värde är alltid \\(50/3\\) gånger det korrekta, alltså för stort. Likhet skulle kräva \\(pt=0\\), vilket inte är tillåtet här.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V=0{,}00006pt\\). Elevens formel ger aldrig rätt svar för positiva \\(p\\) och \\(t\\).</p></div>",
+    "t": "<p>En pump ger p ml/s under t minuter, där p och t är positiva. Ta fram en formel för volymen V i m³. Emil föreslår V = pt/1 000. Kan Emils formel ge rätt svar för några positiva p och t? Hur förhåller sig Emils svar till det rätta?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden till sekunder</p><p>Tiden är \\(60t\\) sekunder. Pumpen ger \\(p\\) milliliter varje sekund, så volymen är \\(60pt\\) milliliter.</p></li><li><p class=\"facit-rubrik\">Omvandla volymen till kubikmeter</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^3=1\\,000\\,000\\,\\mathrm{ml}.\\]</div><p>Volymens talvärde i kubikmeter blir därför</p><div class=\"facit-matte\">\\[V=\\frac{60pt}{1\\,000\\,000}=0{,}00006pt.\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Emils formel</p><div class=\"facit-matte\">\\[\\frac{pt/1000}{0{,}00006pt}=\\frac{50}{3}.\\]</div><p>Vi får förkorta med \\(pt\\), eftersom både \\(p\\) och \\(t\\) är positiva. Emils värde är alltid \\(50/3\\) gånger det korrekta, alltså för stort. Likhet skulle kräva \\(pt=0\\), vilket inte är tillåtet här.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V=0{,}00006pt\\). Emils formel ger aldrig rätt svar för positiva \\(p\\) och \\(t\\).</p></div>",
     "ledtrad": "<p>Omvandla tid och volym var för sig innan du jämför formlerna.</p>",
     "niva": "A",
     "poang": "0/0/2",
@@ -16491,7 +16727,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Härleda flödesformel och pröva villkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.569",
@@ -16506,7 +16743,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Hur många milliliter är 0,000008 m³?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan volymenheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^3=1000\\,\\mathrm{l}=1\\,000\\,000\\,\\mathrm{ml}.\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med en miljon</p><div class=\"facit-matte\">\\[0{,}000008\\cdot1\\,000\\,000=8\\,\\mathrm{ml}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,\\mathrm{ml}\\).</p></div>",
-    "ledtrad": "<p>Vilken kubikenhet motsvarar en liter respektive en milliliter?</p>",
+    "ledtrad": "<p>En kubikmeter är en miljon milliliter. Ska talet bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Area- och volymenheter",
@@ -16524,7 +16761,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.570",
@@ -16538,7 +16776,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 2,7 g/cm³ till kg/m³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla både täljare och nämnare</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=0{,}001\\,\\mathrm{kg},\\qquad1\\,\\mathrm{cm}^3=0{,}000001\\,\\mathrm{m}^3.\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}=1000\\,\\mathrm{kg/m}^3.\\]</div></li><li><p class=\"facit-rubrik\">Använd omvandlingsfaktorn</p><div class=\"facit-matte\">\\[2{,}7\\,\\mathrm{g/cm}^3=2{,}7\\cdot1000\\,\\mathrm{kg/m}^3=2700\\,\\mathrm{kg/m}^3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2700\\,\\mathrm{kg/m}^3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gram i kilogram och kubikcentimeter i kubikmeter</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=0{,}001\\,\\mathrm{kg},\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^3=0{,}000001\\,\\mathrm{m}^3.\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=1000\\,\\mathrm{kg/m}^3.\\]</div></li><li><p class=\"facit-rubrik\">En g/cm³ är 1 000 kg/m³, så multiplicera 2,7 med 1000</p><div class=\"facit-matte\">\\[2{,}7\\,\\mathrm{g/cm}^3=2{,}7\\cdot1000\\,\\mathrm{kg/m}^3\\]</div><div class=\"facit-matte\">\\[2{,}7\\,\\mathrm{g/cm}^3=2700\\,\\mathrm{kg/m}^3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2700\\,\\mathrm{kg/m}^3\\).</p></div>",
     "ledtrad": "<p>Skriv både massan och volymen i de nya enheterna innan du beräknar kvoten.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -16557,7 +16795,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Densitetsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.571",
@@ -16605,8 +16844,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 7850 kg/m³ till g/cm³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm omvandlingsfaktorn</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}=1000\\,\\mathrm{kg/m}^3.\\]</div></li><li><p class=\"facit-rubrik\">Dividera med 1000</p><div class=\"facit-matte\">\\[7850\\,\\mathrm{kg/m}^3=\\frac{7850}{1000}\\,\\mathrm{g/cm}^3=7{,}85\\,\\mathrm{g/cm}^3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}85\\,\\mathrm{g/cm}^3\\).</p></div>",
-    "ledtrad": "<p>Skriv både massan och volymen i de nya enheterna innan du beräknar kvoten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1 g/cm³ i kg/m³: 1 g = 0,001 kg och 1 cm³ = 0,000001 m³</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=1000\\,\\mathrm{kg/m}^3\\]</div></li><li><p class=\"facit-rubrik\">En g/cm³ är 1 000 gånger större, så dividera 7850 med 1000</p><div class=\"facit-matte\">\\[\\frac{7850}{1000}\\,\\mathrm{g/cm}^3=7{,}85\\,\\mathrm{g/cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}85\\,\\mathrm{g/cm}^3\\).</p></div>",
+    "ledtrad": "<p>Hur många kg/m³ är 1 g/cm³?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Sammansatta enheter",
@@ -16624,7 +16863,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Densitetsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.573",
@@ -16637,8 +16877,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Densiteten är 1 000 kg/m³. Vilken förklaring visar varför den är 1 g/cm³?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Massans talvärde multipliceras med 1 000 och volymens med 1 000 000. 1 000 kg = 1 000 000 g och 1 m³ = 1 000 000 cm³. Kvoten är därför 1 g/cm³. Talvärdet i täljaren och det i nämnaren måste båda omvandlas.</p></div>",
+    "t": "<p>Densiteten är 1 000 kg/m³. Vilken förklaring visar varför den är 1 g/cm³?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 kg = 1 000 000 g</p><p>Massans talvärde multipliceras med 1 000.</p></li><li><p class=\"facit-rubrik\">1 m³ = 1 000 000 cm³</p><p>Volymens talvärde multipliceras med 1 000 000.</p></li><li><p class=\"facit-rubrik\">Kvoten blir 1 g/cm³</p><div class=\"facit-matte\">\\[\\frac{1\\,000\\,000\\ \\text{g}}{1\\,000\\,000\\ \\text{cm}^3}=1\\ \\text{g/cm}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massans talvärde multipliceras med 1 000 och volymens med 1 000 000.</p></div>",
     "ledtrad": "<p>Skriv först massan 1 000 kg i gram och volymen 1 m³ i kubikcentimeter.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -16657,7 +16897,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Förklara sammansatta enheter"
     ],
-    "alternativ": [{"txt": "Massans talvärde delas med 1 000 och volymens med 1 000 000.", "ratt": false, "kommentar": "1 kg = 1 000 g, så massans talvärde ska bli större, inte mindre."}, {"txt": "Massans talvärde multipliceras med 1 000 och volymens med 1 000 000.", "ratt": true}, {"txt": "Massans talvärde multipliceras med 1 000 och volymens med 1 000.", "ratt": false, "kommentar": "1 m³ = 1 000 000 cm³, inte 1 000 cm³."}, {"txt": "Massans talvärde delas med 1 000 och volymens med 1 000.", "ratt": false, "kommentar": "1 kg = 1 000 g och 1 m³ = 1 000 000 cm³, så båda talvärdena ska bli större."}]
+    "alternativ": [
+      {
+        "txt": "Massans talvärde delas med 1 000 och volymens med 1 000 000.",
+        "ratt": false,
+        "kommentar": "1 kg = 1 000 g, så massans talvärde ska bli större, inte mindre."
+      },
+      {
+        "txt": "Massans talvärde multipliceras med 1 000 och volymens med 1 000 000.",
+        "ratt": true
+      },
+      {
+        "txt": "Massans talvärde multipliceras med 1 000 och volymens med 1 000.",
+        "ratt": false,
+        "kommentar": "1 m³ = 1 000 000 cm³, inte 1 000 cm³."
+      },
+      {
+        "txt": "Massans talvärde delas med 1 000 och volymens med 1 000.",
+        "ratt": false,
+        "kommentar": "1 kg = 1 000 g och 1 m³ = 1 000 000 cm³, så båda talvärdena ska bli större."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.574",
@@ -16738,7 +16999,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ida säger: ”Om man byter från g/cm³ till kg/m³ blir talvärdet mindre, eftersom kilogram är en större enhet.” Förklara varför Ida har fel, och visa vilken omvandlingsfaktor som gäller.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla massan och volymen var för sig</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=0{,}001\\,\\mathrm{kg}.\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^3=(0{,}01\\,\\mathrm{m})^3=0{,}000001\\,\\mathrm{m}^3.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den nya kvoten</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}=1000\\,\\mathrm{kg/m}^3.\\]</div></li><li><p class=\"facit-rubrik\">Förklara varför elevens slutsats är fel</p><p>Massans talvärde delas med 1000, men volymens talvärde i nämnaren delas med en miljon. Att dela med det mycket mindre volymtalet gör att densitetens talvärde ökar. Eleven har bara tagit hänsyn till massenheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talvärdet i kg/m³ är \\(1000\\) gånger talvärdet i g/cm³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla massan och volymen var för sig</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=0{,}001\\,\\mathrm{kg}.\\]</div><div class=\"facit-matte\">\\[1\\,\\mathrm{cm}^3=(0{,}01\\,\\mathrm{m})^3=0{,}000001\\,\\mathrm{m}^3.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den nya kvoten</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g/cm}^3=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}000001\\,\\mathrm{m}^3}=1000\\,\\mathrm{kg/m}^3.\\]</div></li><li><p class=\"facit-rubrik\">Varför Idas slutsats är fel</p><p>Massans talvärde delas med 1000, men volymens talvärde i nämnaren delas med en miljon. Att dela med det mycket mindre volymtalet gör att densitetens talvärde ökar. Ida har bara tagit hänsyn till massenheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talvärdet i kg/m³ är \\(1000\\) gånger talvärdet i g/cm³.</p></div>",
     "ledtrad": "<p>Vad händer med volymens talvärde i nämnaren?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -16757,7 +17018,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Analysera densitetsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.577",
@@ -16770,8 +17032,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En tank rymmer högst 0,25 m³ och får belastas med högst 500 kg innehåll. Materialets densitet är 2 400 kg/m³. Hur många hela liter av materialet får tanken som mest innehålla? Bortse från tankens egen massa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymgränsen är 250 l.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Densiteten är 2,4 kg/l, så massgränsen tillåter</p><div class=\"facit-matte\">\\[\\frac{500}{2{,}4}\\approx 208{,}33\\, \\mathrm{l}\\]</div></div></li><li><p>Den strängare gränsen är massan.</p></li><li><p>Högst 208 hela liter tillåts: de väger 499,2 kg, medan 209 l väger 501,6 kg.</p></li></ol></div>",
+    "t": "<p>En tank rymmer högst 0,25 m³ och får belastas med högst 500 kg innehåll. Materialets densitet är 2 400 kg/m³. Hur många hela liter av materialet får tanken som mest innehålla? Bortse från tankens egen massa.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymgränsen: 250 l</p><div class=\"facit-matte\">\\[0{,}25\\ \\text{m}^3=250\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Massgränsen med densiteten 2,4 kg/l</p><div class=\"facit-matte\">\\[2\\,400\\ \\text{kg/m}^3=2{,}4\\ \\text{kg/l}\\]</div><div class=\"facit-matte\">\\[\\frac{500}{2{,}4}\\approx208{,}33\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Massan är den strängare gränsen</p><div class=\"facit-matte\">\\[208\\cdot2{,}4=499{,}2\\ \\text{kg}\\]</div><div class=\"facit-matte\">\\[209\\cdot2{,}4=501{,}6\\ \\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 208 l</p></div>",
     "ledtrad": "<p>Undersök volymgränsen och massgränsen var för sig.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -16791,7 +17053,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Densitet och dubbla begränsningar"
     ],
-      "svarEnhet": "l"
+    "svarEnhet": "l",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.578",
@@ -16838,7 +17101,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett föremål är gjort av ett material med densiteten 8 g/cm³. Föremålets massa är 640 g och dess yttre volym är 100 cm³. Undersök om det kan vara massivt och bestäm hålrummets volym om allt material har denna densitet. Förklara vilket antagande som krävs för att beräkningen ska beskriva föremålet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om föremålet vore massivt skulle massan vara 8 · 100 = 800 g, vilket strider mot 640 g.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Materialets egen volym är</p><div class=\"facit-matte\">\\[\\frac{640}{8}=80\\, \\mathrm{cm^3}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Hålrummets volym blir då</p><div class=\"facit-matte\">\\[100-80=20\\, \\mathrm{cm^3}\\]</div></div></li><li><p>Slutsatsen bygger på att allt fast material har densiteten 8 g/cm³ och att hålrummets innehåll har försumbar massa.</p></li><li><p>Utan detta kan exempelvis ett annat material förklara massan.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett massivt föremål skulle väga 800 g</p><div class=\"facit-matte\">\\[8\\cdot100=800\\ \\text{g}\\]</div><p>Föremålet väger 640 g, så det kan inte vara massivt.</p></li><li><p class=\"facit-rubrik\">Materialets egen volym</p><div class=\"facit-matte\">\\[\\frac{640}{8}=80\\ \\text{cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Hålrummets volym</p><div class=\"facit-matte\">\\[100-80=20\\ \\text{cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Antagandet: allt material har densiteten 8 g/cm³</p><p>Dessutom måste det som finns i hålrummet ha försumbar massa. Annars kan till exempel ett annat material förklara massan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Föremålet kan inte vara massivt. Hålrummet är 20 cm³, om allt material har densiteten 8 g/cm³ och hålrummet inte väger något.</p></div>",
     "ledtrad": "<p>Jämför den angivna massan med massan för ett helt massivt föremål.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -16857,7 +17120,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Densitetsmodellens antaganden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.580",
@@ -16905,7 +17169,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Hur många m/s är 72 km/h?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan hastighetsenheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m/s}=3600\\,\\mathrm{m/h}=3{,}6\\,\\mathrm{km/h}.\\]</div></li><li><p class=\"facit-rubrik\">Dividera talvärdet med 3,6</p><div class=\"facit-matte\">\\[72\\,\\mathrm{km/h}=\\frac{72}{3{,}6}\\,\\mathrm{m/s}=20\\,\\mathrm{m/s}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\,\\mathrm{m/s}\\).</p></div>",
-    "ledtrad": "<p>Hur långt hinner man på en timme vid 1 meter per sekund?</p>",
+    "ledtrad": "<p>Vid 1 m/s hinner man 3,6 km på en timme. Ska talet 72 bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Sammansatta enheter",
@@ -16923,7 +17187,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Hastighetsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.582",
@@ -16936,7 +17201,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En cyklist håller farten 12,5 m/s i 4 minuter. Hur många kilometer cyklar hon?</p>",
+    "t": "<p>En cyklist håller farten 12,5 m/s i 4 minuter. Hur många kilometer hinner cyklisten?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden till sekunder</p><div class=\"facit-matte\">\\[4\\,\\mathrm{min}=4\\cdot60\\,\\mathrm{s}=240\\,\\mathrm{s}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna sträckan och skriv den i kilometer</p><p>Sträckan är hastigheten gånger tiden:</p><div class=\"facit-matte\">\\[s=12{,}5\\cdot240=3000\\,\\mathrm{m}=3\\,\\mathrm{km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\,\\mathrm{km}\\).</p></div>",
     "ledtrad": "<p>Tidsenheten behöver passa hastighetens enhet.</p>",
     "niva": "E",
@@ -16957,7 +17222,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Hastighet och sträcka"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.583",
@@ -17038,8 +17304,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Filip multiplicerar med 3,6 både när han omvandlar från m/s till km/h och när han omvandlar tillbaka. Efter en omvandling åt varje håll får han 129,6 m/s. Vilken hastighet i m/s började han med, och vad är den hastigheten i km/h?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Elevens båda steg ger faktorn</p><div class=\"facit-matte\">\\[3{,}6^{2}=12{,}96\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Startvärdet är</p><div class=\"facit-matte\">\\[\\frac{129{,}6}{12{,}96}=10\\, \\mathrm{m/s}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Den korrekta omvandlingen till km/h ger</p><div class=\"facit-matte\">\\[10\\cdot 3{,}6=36\\, \\mathrm{km/h}\\]</div></div></li><li><p>För att gå tillbaka ska man dividera med 3,6.</p></li></ol></div>",
-    "ledtrad": "<p>Vilken sammanlagd faktor har eleven använt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Filips två steg ger faktorn \\(3{,}6^2\\)</p><div class=\"facit-matte\">\\[3{,}6^2=12{,}96\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet</p><div class=\"facit-matte\">\\[\\frac{129{,}6}{12{,}96}=10\\ \\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rätt omvandling till km/h</p><div class=\"facit-matte\">\\[10\\cdot3{,}6=36\\ \\text{km/h}\\]</div><p>För att gå tillbaka från km/h till m/s ska man dividera med 3,6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 m/s, alltså 36 km/h.</p></div>",
+    "ledtrad": "<p>Vilken sammanlagd faktor har Filip använt?</p>",
     "niva": "C",
     "poang": "0/2/0",
     "familj": "Enheter, rimlighet och felanalys",
@@ -17072,7 +17338,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Analysera en omvandlingskedja"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.586",
@@ -17085,7 +17352,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Nora omvandlar en hastighet från m/s till km/h och sedan tillbaka. I första steget multiplicerar hon talvärdet med a och i andra steget med b, där a, b &gt; 0. Hon får alltid tillbaka det tal hon började med. Bevisar det att båda omvandlingarna är rätt? Ge ett motexempel, ange när hon alltid får tillbaka startvärdet och förklara vilken kontroll som också behövs.</p>",
+    "t": "<p>Nora omvandlar en hastighet från m/s till km/h och sedan tillbaka. Först multipliceras talvärdet med a och sedan med b, där a, b &gt; 0. Resultatet blir alltid det tal Nora började med. Bevisar det att båda omvandlingarna är rätt? Ge ett motexempel, ange när startvärdet alltid kommer tillbaka och förklara vilken kontroll som också behövs.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vad tur-och-retur-testet visar</p><p>Startvärdet \\(v\\gt0\\) blir \\(av\\) efter första steget och \\(abv\\) efter andra:</p><div class=\"facit-matte\">\\[abv=v\\quad\\Longleftrightarrow\\quad ab=1.\\]</div></li><li><p class=\"facit-rubrik\">Ge ett motexempel</p><p>Med \\(a=2\\) och \\(b=0{,}5\\) är produkten 1. Man får alltid tillbaka startvärdet, trots att båda omvandlingsfaktorerna är fel.</p></li><li><p class=\"facit-rubrik\">Gör en oberoende enhetskontroll</p><p>Vid 1 m/s färdas man 3600 m, alltså 3,6 km, på en timme:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m/s}=3600\\,\\mathrm{m/h}=3{,}6\\,\\mathrm{km/h}.\\]</div><p>Det ger \\(a=3{,}6\\). Tillsammans med \\(ab=1\\) följer \\(b=1/3{,}6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Testet visar bara \\(ab=1\\); minst en faktor måste även kontrolleras mot ett känt enhetssamband.</p></div>",
     "ledtrad": "<p>Vilket villkor uppfyller två faktorer som tar ut varandra?</p>",
     "niva": "A",
@@ -17105,7 +17372,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Gränser för rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.587",
@@ -17119,7 +17387,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En sträcka anges till 1,2 km avrundat till närmaste tiondels kilometer. Tiden anges till 4 min avrundat till närmaste hela minut. Undersök vilka medelhastigheter i m/s som är möjliga och om uppgifterna garanterar en hastighet under 6 m/s.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de möjliga sträckorna och tiderna</p><p>Avrundning uppåt vid halva steg ger följande gränser, med \\(s\\) i meter och \\(t\\) i sekunder:</p><div class=\"facit-matte\">\\[1150\\le s\\lt1250,\\qquad210\\le t\\lt270.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hastighetens nedre och övre gräns</p><p>Kvoten \\(s/t\\) blir mindre med kortare sträcka och längre tid, och större med längre sträcka och kortare tid:</p><div class=\"facit-matte\">\\[\\frac{1150}{270}=\\frac{115}{27}\\approx4{,}259,\\qquad\\frac{1250}{210}=\\frac{125}{21}\\approx5{,}952.\\]</div><p>Den nedre gränsen uppnås inte eftersom 270 s inte ingår. Den övre uppnås inte eftersom 1250 m inte ingår. Alla mellanliggande värden är möjliga när sträckan och tiden varierar kontinuerligt inom sina intervall.</p></li><li><p class=\"facit-rubrik\">Jämför med 6 m/s</p><div class=\"facit-matte\">\\[\\frac{115}{27}\\lt v\\lt\\frac{125}{21}\\quad\\text{(talvärden i m/s)}.\\]</div><div class=\"facit-matte\">\\[\\frac{125}{21}\\lt\\frac{126}{21}=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(115/27\\lt v\\lt125/21\\) m/s. Hastigheten är säkert under 6 m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de möjliga sträckorna och tiderna</p><p>Avrundning uppåt vid halva steg ger följande gränser, med \\(s\\) i meter och \\(t\\) i sekunder:</p><div class=\"facit-matte\">\\[1150\\le s\\lt1250,\\]</div><div class=\"facit-matte\">\\[210\\le t\\lt270.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hastighetens nedre och övre gräns</p><p>Kvoten \\(s/t\\) blir mindre med kortare sträcka och längre tid, och större med längre sträcka och kortare tid:</p><div class=\"facit-matte\">\\[\\frac{1150}{270}=\\frac{115}{27}\\approx4{,}259,\\]</div><div class=\"facit-matte\">\\[\\frac{1250}{210}=\\frac{125}{21}\\approx5{,}952.\\]</div><p>Den nedre gränsen uppnås inte eftersom 270 s inte ingår. Den övre uppnås inte eftersom 1250 m inte ingår. Alla mellanliggande värden är möjliga när sträckan och tiden varierar kontinuerligt inom sina intervall.</p></li><li><p class=\"facit-rubrik\">Jämför med 6 m/s</p><div class=\"facit-matte\">\\[\\frac{115}{27}\\lt v\\lt\\frac{125}{21}\\quad\\text{(talvärden i m/s)}.\\]</div><div class=\"facit-matte\">\\[\\frac{125}{21}\\lt\\frac{126}{21}=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(115/27\\lt v\\lt125/21\\) m/s. Hastigheten är säkert under 6 m/s.</p></div>",
     "ledtrad": "<p>Vilka kombinationer av sträcka och tid gör kvoten minst respektive störst?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -17138,7 +17406,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Hastighet och avrundningsgränser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.588",
@@ -17152,7 +17421,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En hastighet v i km/h skrivs om till w i m/s. En modell för sträckan i meter är s = 0,02v². Härled samma modell uttryckt med w. Förklara varför man inte får behålla koefficienten 0,02 när hastighetsenheten byts och kontrollera modellerna för 36 km/h.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Eftersom v = 3,6w blir</p><div class=\"facit-matte\">\\[s=0{,}02 \\left(3{,}6 w\\right)^{2}=0{,}2592 w^{2}\\]</div></div></li><li><p>Koefficienten måste multipliceras med 3,6², eftersom hastighetens talvärde kvadreras.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Vid 36 km/h är</p><div class=\"facit-matte\">\\[w=10\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Den första modellen ger 0,02 · 36² = 25,92 m och den nya ger</p><div class=\"facit-matte\">\\[0{,}2592\\cdot 10^{2}=25{,}92\\, \\mathrm{m}\\]</div></div></li><li><p>Att behålla 0,02 skulle ge 2 m och därmed en annan modell.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Kvadrerar du även omvandlingsfaktorn och kontrollerar du resultatet med samma verkliga hastighet i båda enheterna?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(v=3{,}6w\\)</p><div class=\"facit-matte\">\\[s=0{,}02(3{,}6w)^2=0{,}2592w^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten multipliceras med \\(3{,}6^2\\)</p><p>Hastighetens talvärde kvadreras, så även omvandlingsfaktorn kvadreras. Behåller man 0,02 får man en annan modell.</p></li><li><p class=\"facit-rubrik\">Kontroll vid 36 km/h, alltså 10 m/s</p><div class=\"facit-matte\">\\[0{,}02\\cdot36^2=25{,}92\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[0{,}2592\\cdot10^2=25{,}92\\ \\text{m}\\]</div><p>Med koefficienten 0,02 skulle man få \\(0{,}02\\cdot10^2=2\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s=0{,}2592w^2\\). Båda modellerna ger 25,92 m vid 36 km/h.</p></div><p><strong>Kontrollera ditt resonemang:</strong> Kvadrerar du även omvandlingsfaktorn och kontrollerar du resultatet med samma verkliga hastighet i båda enheterna?</p>",
     "ledtrad": "<p>Sätt in sambandet mellan de två hastighetstalen i hela uttrycket innan du förenklar.</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -17171,7 +17440,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Enhetsval i en kvadratisk modell"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.589",
@@ -22603,13 +22873,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Skriv 3,5 km i m.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[3{,}5\\cdot1\\,000=3\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 500 m</p></div>",
+    "t": "<p>Skriv 2,6 km i m.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m, så talet 2,6 blir större</p><div class=\"facit-matte\">\\[2{,}6\\cdot1\\,000=2\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 m</p></div>",
     "familj": "Längd, massa och tid",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 3500,
+    "rättSvar": 2600,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -22617,13 +22887,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Hur många m motsvarar en enhet av den givna sorten? Blir talet större eller mindre?</p>",
+    "ledtrad": "<p>Hur många meter är en kilometer?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.747",
@@ -22637,7 +22908,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv 840 g i kg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[\\frac{840}{1\\,000}=0{,}84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,84 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 g = 1 kg, så talet 840 blir mindre</p><div class=\"facit-matte\">\\[\\frac{840}{1\\,000}=0{,}84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,84 kg</p></div>",
     "familj": "Längd, massa och tid",
     "geogebra": false,
     "miniräknare": false,
@@ -22650,13 +22921,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>Hur många kg motsvarar en enhet av den givna sorten? Blir talet större eller mindre?</p>",
+    "ledtrad": "<p>Hur många gram är ett kilogram? Ska talet 840 bli större eller mindre?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Längd och massa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.748",
@@ -22669,13 +22941,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Skriv 2,4 h i min.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[2{,}4\\cdot60=144\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 144 min</p></div>",
+    "t": "<p>Skriv 3,2 h i min.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 h = 60 min, så 3,2 timmar är 3,2 gånger 60 minuter</p><div class=\"facit-matte\">\\[3{,}2\\cdot60=192\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 192 min</p></div>",
     "familj": "Längd, massa och tid",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 144,
+    "rättSvar": 192,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -22683,13 +22955,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "min",
-    "ledtrad": "<p>Hur många min motsvarar en enhet av den givna sorten? Blir talet större eller mindre?</p>",
+    "ledtrad": "<p>Räkna 3 h och 0,2 h var för sig, eller multiplicera 3,2 med 60.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tidsenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.749",
@@ -22703,7 +22976,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv 250 cm³ i dm³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm faktorn för volymen</p><p>En decimeter är tio centimeter. En kub har tre längdriktningar:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^3=10^3\\,\\mathrm{cm}^3=1000\\,\\mathrm{cm}^3.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[\\frac{250}{1000}=0{,}25\\,\\mathrm{dm}^3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\,\\mathrm{dm}^3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dm³ = 1 000 cm³, eftersom kuben har tre längdriktningar</p><p>En decimeter är tio centimeter. En kub har tre längdriktningar:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{dm}^3=10^3\\,\\mathrm{cm}^3=1000\\,\\mathrm{cm}^3.\\]</div></li><li><p class=\"facit-rubrik\">Kubikdecimeter är större, så dividera 250 med 1000</p><div class=\"facit-matte\">\\[\\frac{250}{1000}=0{,}25\\,\\mathrm{dm}^3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\,\\mathrm{dm}^3\\).</p></div>",
     "familj": "Area- och volymenheter",
     "geogebra": false,
     "miniräknare": false,
@@ -22716,13 +22989,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "dm³",
-    "ledtrad": "<p>Hur många dm³ motsvarar en enhet av den givna sorten? Blir talet större eller mindre?</p>",
+    "ledtrad": "<p>En kub med sidan 1 dm rymmer 1 000 kuber med sidan 1 cm. Ska talet 250 bli större eller mindre?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Volymenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.750",
@@ -22736,7 +23010,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv 3,2 m² i dm².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm faktorn för area</p><p>En meter är tio decimeter. För area påverkas båda längdriktningarna:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^2=10^2\\,\\mathrm{dm}^2=100\\,\\mathrm{dm}^2.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[3{,}2\\cdot100=320\\,\\mathrm{dm}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\,\\mathrm{dm}^2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m² = 100 dm², eftersom ytan har två längdriktningar</p><p>En meter är tio decimeter. För area påverkas båda längdriktningarna:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^2=10^2\\,\\mathrm{dm}^2=100\\,\\mathrm{dm}^2.\\]</div></li><li><p class=\"facit-rubrik\">Kvadratdecimeter är mindre, så multiplicera 3,2 med 100</p><div class=\"facit-matte\">\\[3{,}2\\cdot100=320\\,\\mathrm{dm}^2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\,\\mathrm{dm}^2\\).</p></div>",
     "familj": "Area- och volymenheter",
     "geogebra": false,
     "miniräknare": false,
@@ -22749,13 +23023,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "dm²",
-    "ledtrad": "<p>Hur många dm² motsvarar en enhet av den givna sorten? Blir talet större eller mindre?</p>",
+    "ledtrad": "<p>Hur många dm² ryms i 1 m²? Ska talet 3,2 bli större eller mindre?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Areaenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.751",
@@ -22782,13 +23057,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "dl",
-    "ledtrad": "<p>Hur många dl motsvarar en enhet av den givna sorten? Blir talet större eller mindre?</p>",
+    "ledtrad": "<p>Hur många centiliter är en deciliter?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Literenheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.752",
@@ -151698,7 +151974,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>a) \\(3{,}5\\,\\text{m}\\) = ______ cm</p><p>b) \\(750\\,\\text{ml}\\) = ______ dl</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a) 1 m = 100 cm, så 3,5 · 100 = 350 cm.</p><p>b) 1 dl = 100 ml, så 750 / 100 = 7,5 dl.</p><p class=\"facit-svar\"><strong>Svar:</strong> 350 cm, 7,5 dl</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 100 cm</p><p>Centimeter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">3,5 gånger 100</p><div class=\"facit-matte\">\\[3{,}5\\cdot100=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dl = 100 ml</p><p>Deciliter är större, så talet blir mindre.</p></li><li><p class=\"facit-rubrik\">750 delat med 100</p><div class=\"facit-matte\">\\[750\\div100=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 dl</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -151716,7 +151992,7 @@ window.BANKMA1 = [
     "omvandling",
     "omvandling"
   ],
-  "ledtrad": "<p>1 m = 100 cm och 1 dl = 100 ml.</p>",
+  "ledtrad": "<p><strong>a)</strong> Hur många centimeter är en meter?</p><p><strong>b)</strong> Hur många milliliter är en deciliter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151735,8 +152011,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Omvandla \\(3{,}5\\,\\text{m}\\) till cm.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>1 m = 100 cm, så 3,5 · 100 = 350 cm.</p><p class=\"facit-svar\"><strong>Svar:</strong> 350 cm</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 100 cm</p><p>Centimeter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">3,5 gånger 100</p><div class=\"facit-matte\">\\[3{,}5\\cdot100=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 cm</p></div>",
+      "ledtrad": "<p>Hur många centimeter är en meter?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -151744,13 +152020,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Omvandla \\(750\\,\\text{ml}\\) till dl.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>1 dl = 100 ml, så 750 / 100 = 7,5 dl.</p><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 dl</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dl = 100 ml</p><p>Deciliter är större, så talet blir mindre.</p></li><li><p class=\"facit-rubrik\">750 delat med 100</p><div class=\"facit-matte\">\\[750\\div100=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 dl</p></div>",
+      "ledtrad": "<p>Hur många milliliter är en deciliter?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1095",
@@ -151764,7 +152041,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>a) \\(2{,}8\\,\\text{m}\\) = ______ cm</p><p>b) \\(650\\,\\text{ml}\\) = ______ dl</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a) 1 m = 100 cm, så 2,8 · 100 = 280 cm.</p><p>b) 1 dl = 100 ml, så 650 / 100 = 6,5 dl.</p><p class=\"facit-svar\"><strong>Svar:</strong> 280 cm, 6,5 dl</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje meter är 100 cm</p><p>Talet 2,8 ska alltså bli större.</p></li><li><p class=\"facit-rubrik\">2,8 gånger 100</p><div class=\"facit-matte\">\\[2{,}8\\cdot100=280\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 280 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje deciliter är 100 ml</p><p>Talet 650 ska alltså bli mindre.</p></li><li><p class=\"facit-rubrik\">650 delat med 100</p><div class=\"facit-matte\">\\[650\\div100=6{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,5 dl</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -151782,7 +152059,7 @@ window.BANKMA1 = [
     "omvandling",
     "omvandling"
   ],
-  "ledtrad": "<p>1 m = 100 cm och 1 dl = 100 ml.</p>",
+  "ledtrad": "<p><strong>a)</strong> Hur många centimeter ryms i en meter?</p><p><strong>b)</strong> Ska talet 650 bli större eller mindre när du byter till deciliter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151801,8 +152078,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Omvandla \\(2{,}8\\,\\text{m}\\) till cm.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>1 m = 100 cm, så 2,8 · 100 = 280 cm.</p><p class=\"facit-svar\"><strong>Svar:</strong> 280 cm</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje meter är 100 cm</p><p>Talet 2,8 ska alltså bli större.</p></li><li><p class=\"facit-rubrik\">2,8 gånger 100</p><div class=\"facit-matte\">\\[2{,}8\\cdot100=280\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 280 cm</p></div>",
+      "ledtrad": "<p>Hur många centimeter ryms i en meter?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -151810,13 +152087,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Omvandla \\(650\\,\\text{ml}\\) till dl.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>1 dl = 100 ml, så 650 / 100 = 6,5 dl.</p><p class=\"facit-svar\"><strong>Svar:</strong> 6,5 dl</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje deciliter är 100 ml</p><p>Talet 650 ska alltså bli mindre.</p></li><li><p class=\"facit-rubrik\">650 delat med 100</p><div class=\"facit-matte\">\\[650\\div100=6{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,5 dl</p></div>",
+      "ledtrad": "<p>Ska talet 650 bli större eller mindre när du byter till deciliter?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1096",
@@ -151830,7 +152108,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>a) \\(0{,}45\\,\\text{km}\\) = ______ m</p><p>b) \\(0{,}75\\,\\text{liter}\\) = ______ ml</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a) 1 km = 1 000 m, så 0,45 · 1 000 = 450 m.</p><p>b) 1 liter = 1 000 ml, så 0,75 · 1 000 = 750 ml.</p><p class=\"facit-svar\"><strong>Svar:</strong> 450 m, 750 ml</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m</p><p>Meter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">0,45 gånger 1 000</p><div class=\"facit-matte\">\\[0{,}45\\cdot1\\,000=450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 liter = 1 000 ml</p><p>Milliliter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">0,75 gånger 1 000</p><div class=\"facit-matte\">\\[0{,}75\\cdot1\\,000=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 ml</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -151848,7 +152126,7 @@ window.BANKMA1 = [
     "omvandling",
     "omvandling"
   ],
-  "ledtrad": "<p>1 km = 1 000 m och 1 liter = 1 000 ml.</p>",
+  "ledtrad": "<p><strong>a)</strong> Meter är mindre än kilometer. Ska talet 0,45 bli större eller mindre?</p><p><strong>b)</strong> Hur många milliliter är en liter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151867,8 +152145,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Omvandla \\(0{,}45\\,\\text{km}\\) till m.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>1 km = 1 000 m, så 0,45 · 1 000 = 450 m.</p><p class=\"facit-svar\"><strong>Svar:</strong> 450 m</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m</p><p>Meter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">0,45 gånger 1 000</p><div class=\"facit-matte\">\\[0{,}45\\cdot1\\,000=450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 m</p></div>",
+      "ledtrad": "<p>Meter är mindre än kilometer. Ska talet 0,45 bli större eller mindre?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -151876,13 +152154,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Omvandla \\(0{,}75\\,\\text{liter}\\) till ml.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>1 liter = 1 000 ml, så 0,75 · 1 000 = 750 ml.</p><p class=\"facit-svar\"><strong>Svar:</strong> 750 ml</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 liter = 1 000 ml</p><p>Milliliter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">0,75 gånger 1 000</p><div class=\"facit-matte\">\\[0{,}75\\cdot1\\,000=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 ml</p></div>",
+      "ledtrad": "<p>Hur många milliliter är en liter?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1097",
@@ -152796,7 +153075,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Jämför längderna \\(0{,}4\\,\\text{m}\\), \\(8\\,\\text{cm}\\), \\(70\\,\\text{mm}\\), \\(1{,}2\\,\\text{dm}\\) och \\(5\\,\\text{dm}\\).</p><p>a) Vilken längd är längst? Skriv den i meter.</p><p>b) Vilken längd är kortast? Skriv den i meter.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv alla längder i meter: 0,4, 0,08, 0,07, 0,12, 0,5.</p><p>Jämför sedan talen.</p><p class=\"facit-svar\"><strong>Svar:</strong> a) 0,5 m; b) 0,07 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara 0,4 m och 5 dm är längre än 2 dm</p><p>8 cm, 70 mm och 1,2 dm är alla kortare än 2 dm.</p></li><li><p class=\"facit-rubrik\">5 dm = 0,5 m är längst</p><div class=\"facit-matte\">\\[0{,}5\\gt0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 8 cm, 70 mm och 1,2 dm i meter</p><p>8 cm = 0,08 m, 70 mm = 0,07 m och 1,2 dm = 0,12 m. 0,4 m och 5 dm är mycket längre.</p></li><li><p class=\"facit-rubrik\">70 mm = 0,07 m är kortast</p><div class=\"facit-matte\">\\[0{,}07\\lt0{,}08\\lt0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,07 m</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -152814,7 +153093,7 @@ window.BANKMA1 = [
     "numeriskt",
     "numeriskt"
   ],
-  "ledtrad": "<p>Skriv längderna i samma enhet.</p>",
+  "ledtrad": "<p><strong>a)</strong> Vilka längder är längre än 2 dm? Jämför dem i meter.</p><p><strong>b)</strong> Skriv 8 cm, 70 mm och 1,2 dm i meter och jämför.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152833,8 +153112,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Jämför längderna \\(0{,}4\\,\\text{m}\\), \\(8\\,\\text{cm}\\), \\(70\\,\\text{mm}\\), \\(1{,}2\\,\\text{dm}\\) och \\(5\\,\\text{dm}\\).</p><p>Vilken längd är längst? Skriv den i meter.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla till samma enhet:</p><p>0,4 m, 0,08 m, 0,07 m, 0,12 m, 0,5 m.</p><p>0,5 m är längst.</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 m</p></div>",
-      "ledtrad": "<p>Skriv först längderna i samma enhet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara 0,4 m och 5 dm är längre än 2 dm</p><p>8 cm, 70 mm och 1,2 dm är alla kortare än 2 dm.</p></li><li><p class=\"facit-rubrik\">5 dm = 0,5 m är längst</p><div class=\"facit-matte\">\\[0{,}5\\gt0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 m</p></div>",
+      "ledtrad": "<p>Vilka längder är längre än 2 dm? Jämför dem i meter.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -152842,13 +153121,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Jämför längderna \\(0{,}4\\,\\text{m}\\), \\(8\\,\\text{cm}\\), \\(70\\,\\text{mm}\\), \\(1{,}2\\,\\text{dm}\\) och \\(5\\,\\text{dm}\\).</p><p>Vilken längd är kortast? Skriv den i meter.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla till samma enhet:</p><p>0,4 m, 0,08 m, 0,07 m, 0,12 m, 0,5 m.</p><p>0,07 m är kortast.</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,07 m</p></div>",
-      "ledtrad": "<p>Skriv först längderna i samma enhet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 8 cm, 70 mm och 1,2 dm i meter</p><p>8 cm = 0,08 m, 70 mm = 0,07 m och 1,2 dm = 0,12 m. 0,4 m och 5 dm är mycket längre.</p></li><li><p class=\"facit-rubrik\">70 mm = 0,07 m är kortast</p><div class=\"facit-matte\">\\[0{,}07\\lt0{,}08\\lt0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,07 m</p></div>",
+      "ledtrad": "<p>Skriv 8 cm, 70 mm och 1,2 dm i meter och jämför.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1119",
@@ -152862,7 +153142,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Jämför längderna \\(0{,}3\\,\\text{m}\\), \\(14\\,\\text{cm}\\), \\(95\\,\\text{mm}\\), \\(1{,}1\\,\\text{dm}\\) och \\(4\\,\\text{dm}\\).</p><p>a) Vilken längd är längst? Skriv den i meter.</p><p>b) Vilken längd är kortast? Skriv den i meter.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv alla längder i meter: 0,3, 0,14, 0,095, 0,11, 0,4.</p><p>Jämför sedan talen.</p><p class=\"facit-svar\"><strong>Svar:</strong> a) 0,4 m; b) 0,095 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara 0,3 m och 4 dm är längre än 2 dm</p><p>14 cm, 95 mm och 1,1 dm är alla kortare än 2 dm.</p></li><li><p class=\"facit-rubrik\">4 dm = 0,4 m är längst</p><div class=\"facit-matte\">\\[0{,}4\\gt0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 14 cm, 95 mm och 1,1 dm i meter</p><p>14 cm = 0,14 m, 95 mm = 0,095 m och 1,1 dm = 0,11 m. 0,3 m och 4 dm är mycket längre.</p></li><li><p class=\"facit-rubrik\">95 mm = 0,095 m är kortast</p><div class=\"facit-matte\">\\[0{,}095\\lt0{,}11\\lt0{,}14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,095 m</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -152880,7 +153160,7 @@ window.BANKMA1 = [
     "numeriskt",
     "numeriskt"
   ],
-  "ledtrad": "<p>Skriv längderna i samma enhet.</p>",
+  "ledtrad": "<p><strong>a)</strong> Jämför 0,3 m och 4 dm. Vilken är längst?</p><p><strong>b)</strong> Skriv 14 cm, 95 mm och 1,1 dm i meter.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152899,8 +153179,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Jämför längderna \\(0{,}3\\,\\text{m}\\), \\(14\\,\\text{cm}\\), \\(95\\,\\text{mm}\\), \\(1{,}1\\,\\text{dm}\\) och \\(4\\,\\text{dm}\\).</p><p>Vilken längd är längst? Skriv den i meter.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla till samma enhet:</p><p>0,3 m, 0,14 m, 0,095 m, 0,11 m, 0,4 m.</p><p>0,4 m är längst.</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 m</p></div>",
-      "ledtrad": "<p>Skriv först längderna i samma enhet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara 0,3 m och 4 dm är längre än 2 dm</p><p>14 cm, 95 mm och 1,1 dm är alla kortare än 2 dm.</p></li><li><p class=\"facit-rubrik\">4 dm = 0,4 m är längst</p><div class=\"facit-matte\">\\[0{,}4\\gt0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 m</p></div>",
+      "ledtrad": "<p>Jämför 0,3 m och 4 dm. Vilken är längst?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -152908,13 +153188,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Jämför längderna \\(0{,}3\\,\\text{m}\\), \\(14\\,\\text{cm}\\), \\(95\\,\\text{mm}\\), \\(1{,}1\\,\\text{dm}\\) och \\(4\\,\\text{dm}\\).</p><p>Vilken längd är kortast? Skriv den i meter.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla till samma enhet:</p><p>0,3 m, 0,14 m, 0,095 m, 0,11 m, 0,4 m.</p><p>0,095 m är kortast.</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,095 m</p></div>",
-      "ledtrad": "<p>Skriv först längderna i samma enhet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 14 cm, 95 mm och 1,1 dm i meter</p><p>14 cm = 0,14 m, 95 mm = 0,095 m och 1,1 dm = 0,11 m. 0,3 m och 4 dm är mycket längre.</p></li><li><p class=\"facit-rubrik\">95 mm = 0,095 m är kortast</p><div class=\"facit-matte\">\\[0{,}095\\lt0{,}11\\lt0{,}14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,095 m</p></div>",
+      "ledtrad": "<p>Skriv 14 cm, 95 mm och 1,1 dm i meter.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1120",
@@ -152928,7 +153209,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Jämför längderna \\(0{,}65\\,\\text{m}\\), \\(42\\,\\text{cm}\\), \\(180\\,\\text{mm}\\), \\(2{,}5\\,\\text{dm}\\) och \\(7\\,\\text{dm}\\).</p><p>a) Vilken längd är längst? Skriv den i meter.</p><p>b) Vilken längd är kortast? Skriv den i meter.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv alla längder i meter: 0,65, 0,42, 0,18, 0,25, 0,7.</p><p>Jämför sedan talen.</p><p class=\"facit-svar\"><strong>Svar:</strong> a) 0,7 m; b) 0,18 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara 0,65 m och 7 dm är längre än en halv meter</p><p>42 cm, 180 mm och 2,5 dm är alla kortare än 5 dm.</p></li><li><p class=\"facit-rubrik\">7 dm = 0,7 m är längst</p><div class=\"facit-matte\">\\[0{,}7\\gt0{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 42 cm, 180 mm och 2,5 dm i meter</p><p>42 cm = 0,42 m, 180 mm = 0,18 m och 2,5 dm = 0,25 m. 0,65 m och 7 dm är längre.</p></li><li><p class=\"facit-rubrik\">180 mm = 0,18 m är kortast</p><div class=\"facit-matte\">\\[0{,}18\\lt0{,}25\\lt0{,}42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -152946,7 +153227,7 @@ window.BANKMA1 = [
     "numeriskt",
     "numeriskt"
   ],
-  "ledtrad": "<p>Skriv längderna i samma enhet.</p>",
+  "ledtrad": "<p><strong>a)</strong> Vilka längder är längre än en halv meter?</p><p><strong>b)</strong> Skriv 42 cm, 180 mm och 2,5 dm i meter.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152965,8 +153246,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Jämför längderna \\(0{,}65\\,\\text{m}\\), \\(42\\,\\text{cm}\\), \\(180\\,\\text{mm}\\), \\(2{,}5\\,\\text{dm}\\) och \\(7\\,\\text{dm}\\).</p><p>Vilken längd är längst? Skriv den i meter.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla till samma enhet:</p><p>0,65 m, 0,42 m, 0,18 m, 0,25 m, 0,7 m.</p><p>0,7 m är längst.</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,7 m</p></div>",
-      "ledtrad": "<p>Skriv först längderna i samma enhet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara 0,65 m och 7 dm är längre än en halv meter</p><p>42 cm, 180 mm och 2,5 dm är alla kortare än 5 dm.</p></li><li><p class=\"facit-rubrik\">7 dm = 0,7 m är längst</p><div class=\"facit-matte\">\\[0{,}7\\gt0{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7 m</p></div>",
+      "ledtrad": "<p>Vilka längder är längre än en halv meter?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -152974,13 +153255,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Jämför längderna \\(0{,}65\\,\\text{m}\\), \\(42\\,\\text{cm}\\), \\(180\\,\\text{mm}\\), \\(2{,}5\\,\\text{dm}\\) och \\(7\\,\\text{dm}\\).</p><p>Vilken längd är kortast? Skriv den i meter.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla till samma enhet:</p><p>0,65 m, 0,42 m, 0,18 m, 0,25 m, 0,7 m.</p><p>0,18 m är kortast.</p><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m</p></div>",
-      "ledtrad": "<p>Skriv först längderna i samma enhet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 42 cm, 180 mm och 2,5 dm i meter</p><p>42 cm = 0,42 m, 180 mm = 0,18 m och 2,5 dm = 0,25 m. 0,65 m och 7 dm är längre.</p></li><li><p class=\"facit-rubrik\">180 mm = 0,18 m är kortast</p><div class=\"facit-matte\">\\[0{,}18\\lt0{,}25\\lt0{,}42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m</p></div>",
+      "ledtrad": "<p>Skriv 42 cm, 180 mm och 2,5 dm i meter.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1121",
@@ -153113,8 +153395,8 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "1/0/0",
-  "t": "<p>En cyklist håller farten 36 km/h i 20 minuter. Hur många kilometer cyklar hon?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv tiden i timmar:</p>\\[\\frac{20}{60}=\\frac{1}{3}\\]<p>Sträckan är hastigheten gånger tiden:</p>\\[36\\cdot\\frac{1}{3}=12\\]<p class=\"facit-svar\"><strong>Svar:</strong> 12 km</p></div>",
+  "t": "<p>En cyklist håller farten 36 km/h i 20 minuter. Hur många kilometer hinner cyklisten?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 minuter är en tredjedels timme</p><div class=\"facit-matte\">\\[\\frac{20}{60}=\\frac{1}{3}\\ \\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan: 36 km/h i en tredjedels timme</p><div class=\"facit-matte\">\\[36\\cdot\\frac{1}{3}=12\\ \\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 km</p></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -153126,7 +153408,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hastigheten är given per timme. Skriv tiden i timmar innan du räknar.</p>",
+  "ledtrad": "<p>Hur stor del av en timme är 20 minuter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -153135,7 +153417,8 @@ window.BANKMA1 = [
     "uppgift": 16,
     "variant": 0
   },
-  "svarEnhet": "km"
+  "svarEnhet": "km",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1125",
@@ -153149,7 +153432,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Pelle cyklar med farten 18 km/h i 40 minuter. Hur många kilometer hinner han?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv tiden i timmar:</p>\\[\\frac{40}{60}=\\frac{2}{3}\\]<p>Sträckan är hastigheten gånger tiden:</p>\\[18\\cdot\\frac{2}{3}=12\\]<p class=\"facit-svar\"><strong>Svar:</strong> 12 km</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">40 minuter är två tredjedels timme</p><div class=\"facit-matte\">\\[\\frac{40}{60}=\\frac{2}{3}\\ \\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Pelles sträcka: 18 km/h i två tredjedels timme</p><div class=\"facit-matte\">\\[18\\cdot\\frac{2}{3}=12\\ \\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 km</p></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -153161,7 +153444,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hastigheten är given per timme. Skriv tiden i timmar innan du räknar.</p>",
+  "ledtrad": "<p>Hur stor del av en timme är 40 minuter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -153170,43 +153453,45 @@ window.BANKMA1 = [
     "uppgift": 16,
     "variant": 1
   },
-  "svarEnhet": "km"
+  "svarEnhet": "km",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
-    "id": "0.1126",
-    "kap": 0,
-    "omr": "enhetsbyten",
-    "kurs": [
-      "1a",
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>En bil kör med farten 72 km/h i 25 minuter. Hur många kilometer kör bilen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv tiden i timmar:</p>\\[\\frac{25}{60}=\\frac{5}{12}\\]<p>Sträckan är hastigheten gånger tiden:</p>\\[72\\cdot\\frac{5}{12}=30\\]<p class=\"facit-svar\"><strong>Svar:</strong> 30 km</p></div>",
-    "familj": "Enhetsbyten i tillämpningar",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 30.0,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hastigheten är given per timme. Skriv tiden i timmar innan du räknar.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "kallaProv": {
-      "prov": "Matematik 1a – Tal och beräkningar – HT2026",
-      "uppgift": 16,
-      "variant": 2
-    },
-    "svarEnhet": "km"
+  "id": "0.1126",
+  "kap": 0,
+  "omr": "enhetsbyten",
+  "kurs": [
+    "1a",
+    "1b",
+    "1c"
+  ],
+  "niva": "E",
+  "poang": "1/0/0",
+  "t": "<p>En bil kör med farten 72 km/h i 25 minuter. Hur många kilometer kör bilen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">25 minuter är fem tolftedels timme</p><div class=\"facit-matte\">\\[\\frac{25}{60}=\\frac{5}{12}\\ \\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Bilens sträcka: 72 km/h i fem tolftedels timme</p><div class=\"facit-matte\">\\[72\\cdot\\frac{5}{12}=30\\ \\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 km</p></div>",
+  "familj": "Enhetsbyten i tillämpningar",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "svarstyp": "numeriskt",
+  "rättSvar": 30.0,
+  "tolerans": 1e-09,
+  "självrättning": true,
+  "svarFormat": "numeriskt",
+  "ledtrad": "<p>Skriv 25 minuter som ett bråk av en timme.</p>",
+  "traningsniva": 2,
+  "arbetsinsats": 2,
+  "spel": true,
+  "kallaProv": {
+    "prov": "Matematik 1a – Tal och beräkningar – HT2026",
+    "uppgift": 16,
+    "variant": 2
   },
+  "svarEnhet": "km",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
   "id": "0.1127",
   "kap": 0,
@@ -153594,7 +153879,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Det finns 3 rör som är 2,4 m långa. Ur dem kapas 5 bitar som är 85 cm långa. Hur många meter rör blir över totalt? Bortse från spill när bitarna kapas.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den totala längden från början är</p>\\[3\\cdot2{,}4=7{,}2\\text{ m}\\]<p>85 cm är 0,85 m. Bitarna som kapas använder</p>\\[5\\cdot0{,}85=4{,}25\\text{ m}\\]<p>Längden som blir över är</p>\\[7{,}2-4{,}25=2{,}95\\text{ m}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 2,95 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörens totala längd</p><div class=\"facit-matte\">\\[3\\cdot2{,}4=7{,}2\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">85 cm = 0,85 m, och fem bitar kapas</p><div class=\"facit-matte\">\\[5\\cdot0{,}85=4{,}25\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Kvar av rören</p><div class=\"facit-matte\">\\[7{,}2-4{,}25=2{,}95\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,95 m</p></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -153606,7 +153891,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Räkna den totala längden och bitarnas sammanlagda längd i samma enhet.</p>",
+  "ledtrad": "<p>Skriv 85 cm i meter innan du räknar.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -153615,7 +153900,8 @@ window.BANKMA1 = [
     "uppgift": 20,
     "variant": 0
   },
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1137",
@@ -153629,7 +153915,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Alva har 4 brädor som är 1,8 m långa. Hon kapar 6 bitar som är 75 cm långa. Hur många meter bräda blir över totalt? Bortse från spill när bitarna kapas.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den totala längden från början är</p>\\[4\\cdot1{,}8=7{,}2\\text{ m}\\]<p>75 cm är 0,75 m. Bitarna som kapas använder</p>\\[6\\cdot0{,}75=4{,}5\\text{ m}\\]<p>Längden som blir över är</p>\\[7{,}2-4{,}5=2{,}7\\text{ m}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 2,7 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brädornas totala längd</p><div class=\"facit-matte\">\\[4\\cdot1{,}8=7{,}2\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">75 cm = 0,75 m, och sex bitar kapas</p><div class=\"facit-matte\">\\[6\\cdot0{,}75=4{,}5\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Kvar av brädorna</p><div class=\"facit-matte\">\\[7{,}2-4{,}5=2{,}7\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,7 m</p></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -153641,7 +153927,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Räkna den totala längden och bitarnas sammanlagda längd i samma enhet.</p>",
+  "ledtrad": "<p>Hur lång är en bit på 75 cm i meter?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -153650,7 +153936,8 @@ window.BANKMA1 = [
     "uppgift": 20,
     "variant": 1
   },
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1138",
@@ -153664,7 +153951,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Det finns 3 kablar som är 2,5 m långa. Ur dem klipps 7 bitar som är 80 cm långa. Hur många meter kabel blir över totalt? Bortse från spill när bitarna klipps.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den totala längden från början är</p>\\[3\\cdot2{,}5=7{,}5\\text{ m}\\]<p>80 cm är 0,8 m. Bitarna som kapas använder</p>\\[7\\cdot0{,}8=5{,}6\\text{ m}\\]<p>Längden som blir över är</p>\\[7{,}5-5{,}6=1{,}9\\text{ m}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 1,9 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kablarnas totala längd</p><div class=\"facit-matte\">\\[3\\cdot2{,}5=7{,}5\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">80 cm = 0,8 m, och sju bitar klipps</p><div class=\"facit-matte\">\\[7\\cdot0{,}8=5{,}6\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Kvar av kablarna</p><div class=\"facit-matte\">\\[7{,}5-5{,}6=1{,}9\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9 m</p></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -153676,7 +153963,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Räkna den totala längden och bitarnas sammanlagda längd i samma enhet.</p>",
+  "ledtrad": "<p>Räkna ut hur mycket kabel de sju bitarna tar, i meter.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -153685,7 +153972,8 @@ window.BANKMA1 = [
     "uppgift": 20,
     "variant": 2
   },
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1139",
@@ -154524,7 +154812,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>En kran droppar en gång varannan sekund. Varje droppe är 0,25 ml. Hur många liter vatten droppar ut på ett år (365 dygn)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna tiden i sekunder:</p>\\[365\\cdot24\\cdot60\\cdot60=31536000\\text{ s}\\]<p>Antalet droppar blir</p>\\[31536000/2=15768000\\]<p>Multiplicera med volymen per droppe och omvandla från ml till liter:</p>\\[\\frac{15768000\\cdot0{,}25}{1000}=3942\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 3942 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett år i sekunder</p><div class=\"facit-matte\">\\[365\\cdot24\\cdot60\\cdot60=31\\,536\\,000\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">En droppe varannan sekund</p><div class=\"facit-matte\">\\[\\frac{31\\,536\\,000}{2}=15\\,768\\,000\\]</div></li><li><p class=\"facit-rubrik\">0,25 ml per droppe, omvandlat till liter</p><div class=\"facit-matte\">\\[15\\,768\\,000\\cdot0{,}25=3\\,942\\,000\\ \\text{ml}\\]</div><div class=\"facit-matte\">\\[3\\,942\\,000\\ \\text{ml}=3\\,942\\ \\text{l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 942 liter</p></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -154536,7 +154824,7 @@ window.BANKMA1 = [
   "tolerans": 0.5,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många sekunder är det under hela perioden? Hur många droppar hinner falla?</p>",
+  "ledtrad": "<p>Hur många sekunder har ett år? Hur många droppar faller då?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -154545,7 +154833,8 @@ window.BANKMA1 = [
     "uppgift": 27,
     "variant": 0
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1146",
@@ -154559,7 +154848,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>En kran läcker en droppe var tredje sekund. Varje droppe är 0,4 ml. Hur många liter vatten läcker ut på 30 dygn?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna tiden i sekunder:</p>\\[30\\cdot24\\cdot60\\cdot60=2592000\\text{ s}\\]<p>Antalet droppar blir</p>\\[2592000/3=864000\\]<p>Multiplicera med volymen per droppe och omvandla från ml till liter:</p>\\[\\frac{864000\\cdot0{,}4}{1000}=345{,}6\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 346 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">30 dygn i sekunder</p><div class=\"facit-matte\">\\[30\\cdot24\\cdot60\\cdot60=2\\,592\\,000\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">En droppe var tredje sekund</p><div class=\"facit-matte\">\\[\\frac{2\\,592\\,000}{3}=864\\,000\\]</div></li><li><p class=\"facit-rubrik\">0,4 ml per droppe, omvandlat till liter</p><div class=\"facit-matte\">\\[864\\,000\\cdot0{,}4=345\\,600\\ \\text{ml}\\]</div><div class=\"facit-matte\">\\[345\\,600\\ \\text{ml}=345{,}6\\ \\text{l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 345,6 liter, alltså ungefär 346 liter</p></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -154571,7 +154860,7 @@ window.BANKMA1 = [
   "tolerans": 0.5,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många sekunder är det under hela perioden? Hur många droppar hinner falla?</p>",
+  "ledtrad": "<p>Hur många sekunder är 30 dygn?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -154580,7 +154869,8 @@ window.BANKMA1 = [
     "uppgift": 27,
     "variant": 1
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1147",
@@ -154594,7 +154884,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>En kran läcker en droppe var femte sekund. Varje droppe är 0,2 ml. Hur många liter vatten läcker ut på en vecka?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna tiden i sekunder:</p>\\[7\\cdot24\\cdot60\\cdot60=604800\\text{ s}\\]<p>Antalet droppar blir</p>\\[604800/5=120960\\]<p>Multiplicera med volymen per droppe och omvandla från ml till liter:</p>\\[\\frac{120960\\cdot0{,}2}{1000}=24{,}192\\text{ liter}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 24 liter</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vecka i sekunder</p><div class=\"facit-matte\">\\[7\\cdot24\\cdot60\\cdot60=604\\,800\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">En droppe var femte sekund</p><div class=\"facit-matte\">\\[\\frac{604\\,800}{5}=120\\,960\\]</div></li><li><p class=\"facit-rubrik\">0,2 ml per droppe, omvandlat till liter</p><div class=\"facit-matte\">\\[120\\,960\\cdot0{,}2=24\\,192\\ \\text{ml}\\]</div><div class=\"facit-matte\">\\[24\\,192\\ \\text{ml}\\approx24\\ \\text{l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 24 liter</p></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
     "procedur"
@@ -154606,7 +154896,7 @@ window.BANKMA1 = [
   "tolerans": 0.5,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur många sekunder är det under hela perioden? Hur många droppar hinner falla?</p>",
+  "ledtrad": "<p>Hur många sekunder är en vecka? Hur många droppar faller då?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -154615,7 +154905,8 @@ window.BANKMA1 = [
     "uppgift": 27,
     "variant": 2
   },
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1148",
@@ -186788,7 +187079,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Skriv \\(1500\\ \\text{g}\\) i kg.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 kg = 1000 g, så dividera med 1000</p><div class=\"facit-matte\">\\[1\\ \\text{kg}=1000\\ \\text{g}\\]</div><div class=\"facit-matte\">\\[1500\\div 1000=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\) kg</p></div>",
-        "ledtrad": "<p>Hur många g går det på 1 kg? Ska talet bli större eller mindre?</p>",
+        "ledtrad": "<p>Hur många gram är ett kilogram? Ska talet 1 500 bli större eller mindre?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -186803,13 +187094,14 @@ window.BANKMA1 = [
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Hur många g går det på 1 kg? Ska talet bli större eller mindre?</p><p><strong>b)</strong> Hur många kg går det på 1 ton? Ska talet bli större eller mindre?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många gram är ett kilogram? Ska talet 1 500 bli större eller mindre?</p><p><strong>b)</strong> Hur många kg går det på 1 ton? Ska talet bli större eller mindre?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEnhet": [
       "kg",
       "kg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1355",
@@ -186851,7 +187143,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Skriv \\(3\\ \\text{h}\\) i min.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 h = 60 min, så multiplicera med 60</p><div class=\"facit-matte\">\\[1\\ \\text{h}=60\\ \\text{min}\\]</div><div class=\"facit-matte\">\\[3\\cdot 60=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(180\\) min</p></div>",
-        "ledtrad": "<p>Hur många min går det på 1 h? Ska talet bli större eller mindre?</p>",
+        "ledtrad": "<p>Hur många minuter är en timme? Hur många är då tre timmar?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -186860,7 +187152,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(150\\ \\text{min}\\) i h.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 h = 60 min, så dividera med 60</p><div class=\"facit-matte\">\\[1\\ \\text{h}=60\\ \\text{min}\\]</div><div class=\"facit-matte\">\\[150\\div 60=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\) h</p></div>",
-        "ledtrad": "<p>Hur många min går det på 1 h? Ska talet bli större eller mindre?</p>",
+        "ledtrad": "<p>Hur många gånger ryms 60 i 150?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -186869,20 +187161,21 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Skriv \\(0{,}75\\ \\text{h}\\) i min.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 h = 60 min, så multiplicera med 60</p><div class=\"facit-matte\">\\[1\\ \\text{h}=60\\ \\text{min}\\]</div><div class=\"facit-matte\">\\[0{,}75\\cdot 60=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\) min</p></div>",
-        "ledtrad": "<p>Hur många min går det på 1 h? Ska talet bli större eller mindre?</p>",
+        "ledtrad": "<p>Hur många minuter är tre fjärdedels timme?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Hur många min går det på 1 h? Ska talet bli större eller mindre?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många minuter är en timme? Hur många är då tre timmar?</p><p><strong>b)</strong> Hur många gånger ryms 60 i 150?</p><p><strong>c)</strong> Hur många minuter är tre fjärdedels timme?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEnhet": [
       "min",
       "h",
       "min"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1356",
@@ -187046,19 +187339,20 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(0{,}04\\ \\text{km}\\) i m.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1000 m, så multiplicera med 1000</p><div class=\"facit-matte\">\\[1\\ \\text{km}=1000\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[0{,}04\\cdot 1000=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40\\) m</p></div>",
-        "ledtrad": "<p>Hur många m går det på 1 km? Ska talet bli större eller mindre?</p>",
+        "ledtrad": "<p>Hur många meter är en kilometer? Hur mycket är då 0,04 km?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Hur många cm går det på 1 dm? Ska talet bli större eller mindre?</p><p><strong>b)</strong> Hur många m går det på 1 km? Ska talet bli större eller mindre?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många cm går det på 1 dm? Ska talet bli större eller mindre?</p><p><strong>b)</strong> Hur många meter är en kilometer? Hur mycket är då 0,04 km?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEnhet": [
       "cm",
       "m"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1359",
@@ -187219,10 +187513,11 @@ window.BANKMA1 = [
     "rättSvar": 2.5,
     "tolerans": 1e-09,
     "svarFormat": "omvandling",
-    "ledtrad": "<p>Hur många cm² går det på 1 m²? Ska talet bli större eller mindre?</p>",
+    "ledtrad": "<p>Hur många cm² ryms i 1 m²? Ska talet 25 000 bli större eller mindre?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1362",
@@ -187275,7 +187570,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(800\\ \\text{cm³}\\) i dm³.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dm = 10 cm, så 1 dm³ = 10 · 10 · 10 cm³</p><div class=\"facit-matte\">\\[1\\ \\text{dm³}=1000\\ \\text{cm³}\\]</div></li><li><p class=\"facit-rubrik\">1 dm³ = 1000 cm³, så dividera med 1000</p><div class=\"facit-matte\">\\[800\\div 1000=0{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}8\\) dm³</p></div>",
-        "ledtrad": "<p>Hur många cm³ går det på 1 dm³? Ska talet bli större eller mindre?</p>",
+        "ledtrad": "<p>Hur många cm³ ryms i 1 dm³? Ska talet 800 bli större eller mindre?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -187299,7 +187594,7 @@ window.BANKMA1 = [
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Hur många cm³ går det på 1 l? Ska talet bli större eller mindre?</p><p><strong>b)</strong> Hur många cm³ går det på 1 dm³? Ska talet bli större eller mindre?</p><p><strong>c)</strong> Hur många dm³ går det på 1 m³? Ska talet bli större eller mindre?</p><p><strong>d)</strong> Hur många m² går det på 1 km²? Ska talet bli större eller mindre?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många cm³ går det på 1 l? Ska talet bli större eller mindre?</p><p><strong>b)</strong> Hur många cm³ ryms i 1 dm³? Ska talet 800 bli större eller mindre?</p><p><strong>c)</strong> Hur många dm³ går det på 1 m³? Ska talet bli större eller mindre?</p><p><strong>d)</strong> Hur många m² går det på 1 km²? Ska talet bli större eller mindre?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarEnhet": [
@@ -187307,7 +187602,8 @@ window.BANKMA1 = [
       "dm³",
       "dm³",
       "m²"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1363",

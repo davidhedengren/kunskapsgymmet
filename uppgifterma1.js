@@ -783,7 +783,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(\\frac12+\\frac13\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac12+\\frac13=\\frac36+\\frac26=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac56\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvor och tredjedelar blir sjättedelar. Addera täljarna</p><div class=\"facit-matte\">\\[\\frac12+\\frac13=\\frac36+\\frac26=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac56\\)</p></div>",
     "ledtrad": "<p>Hur kan båda bråken beskrivas med lika stora delar?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -798,7 +798,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.19",
@@ -915,7 +916,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(\\frac7{12}+\\frac5{18}-\\frac19\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac7{12}+\\frac5{18}-\\frac19=\\frac{21}{36}+\\frac{10}{36}-\\frac{4}{36}=\\frac{27}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac{27}{36}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac34\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">36 är den minsta nämnare som 12, 18 och 9 går upp i</p><div class=\"facit-matte\">\\[\\frac7{12}+\\frac5{18}-\\frac19\\]</div><div class=\"facit-matte\">\\[=\\frac{21}{36}+\\frac{10}{36}-\\frac{4}{36}=\\frac{27}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 9</p><div class=\"facit-matte\">\\[\\frac{27}{36}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac34\\)</p></div>",
     "ledtrad": "<p>Vilket tal är delbart med både 12 och 18?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -930,7 +931,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.22",
@@ -1047,7 +1049,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(\\frac9{14}-\\frac27+\\frac5{21}\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac9{14}-\\frac27+\\frac5{21}=\\frac{27}{42}-\\frac{12}{42}+\\frac{10}{42}=\\frac{25}{42}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{25}{42}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">42 är den minsta nämnare som 14, 7 och 21 går upp i</p><div class=\"facit-matte\">\\[\\frac9{14}-\\frac27+\\frac5{21}\\]</div><div class=\"facit-matte\">\\[=\\frac{27}{42}-\\frac{12}{42}+\\frac{10}{42}=\\frac{25}{42}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{25}{42}\\)</p></div>",
     "ledtrad": "<p>Sök en gemensam nämnare för sjundedelar, fjortondelar och tjugoförstadelar.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -1062,7 +1064,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.25",
@@ -1178,7 +1181,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Vilket heltal ska stå i rutan? \\(\\frac{\\square}{12}+\\frac14=\\frac23\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut det okända bråket</p><div class=\"facit-matte\">\\[\\frac{\\square}{12}=\\frac23-\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac{8}{12}-\\frac{3}{12}=\\frac{5}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut det okända bråket</p><div class=\"facit-matte\">\\[\\frac{\\square}{12}=\\frac23-\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Skriv tredjedelar och fjärdedelar som tolftedelar</p><div class=\"facit-matte\">\\[\\frac{8}{12}-\\frac{3}{12}=\\frac{5}{12}\\]</div><p>Rutan ska innehålla 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "ledtrad": "<p>Hur stor del fattas från en fjärdedel till två tredjedelar?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -1196,7 +1199,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Saknad del i en bråksumma"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.28",
@@ -1602,7 +1606,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Vilket uttryck betyder tre fjärdedelar av två tredjedelar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(\\frac34\\cdot\\frac23\\). Ordet ”av” betyder här att vi tar en andel av en annan andel, vilket beskrivs med multiplikation.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Av” betyder gånger</p><p>Hälften av 10 är \\(\\frac12\\cdot10=5\\). På samma sätt är tre fjärdedelar av något lika med \\(\\frac34\\) gånger det.</p></li><li><p class=\"facit-rubrik\">Det som tas en del av är \\(\\frac23\\)</p><div class=\"facit-matte\">\\[\\frac34\\ \\text{av}\\ \\frac23=\\frac34\\cdot\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac34\\cdot\\frac23\\)</p></div>",
     "ledtrad": "<p>Tänk på vad hälften av hälften betyder innan du väljer.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -1620,7 +1624,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bråk som andel av en andel"
     ],
-    "alternativ": [{"txt": "\\(\\frac34+\\frac23\\)", "ratt": false, "kommentar": "”Av” betyder gånger, inte plus."}, {"txt": "\\(\\frac34\\cdot\\frac23\\)", "ratt": true}, {"txt": "\\(\\frac34\\div\\frac23\\)", "ratt": false, "kommentar": "”Av” betyder gånger, inte delat med."}, {"txt": "\\(\\frac23\\div\\frac34\\)", "ratt": false, "kommentar": "”Av” betyder gånger, inte delat med."}]
+    "alternativ": [
+      {
+        "txt": "\\(\\frac34+\\frac23\\)",
+        "ratt": false,
+        "kommentar": "”Av” betyder gånger, inte plus."
+      },
+      {
+        "txt": "\\(\\frac34\\cdot\\frac23\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\frac34\\div\\frac23\\)",
+        "ratt": false,
+        "kommentar": "”Av” betyder gånger, inte delat med."
+      },
+      {
+        "txt": "\\(\\frac23\\div\\frac34\\)",
+        "ratt": false,
+        "kommentar": "”Av” betyder gånger, inte delat med."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.37",
@@ -1698,7 +1723,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(\\frac34\\cdot\\frac89\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera bråk: \\(\\frac ab\\cdot\\frac cd=\\frac{a\\cdot c}{b\\cdot d}\\)</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac89=\\frac{24}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac{24}{36}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera bråk: \\(\\frac ab\\cdot\\frac cd=\\frac{a\\cdot c}{b\\cdot d}\\)</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac89=\\frac{24}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 12</p><div class=\"facit-matte\">\\[\\frac{24}{36}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
     "ledtrad": "<p>Vilka faktorer kan förkortas innan du multiplicerar?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -1713,7 +1738,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.40",
@@ -1962,7 +1988,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(\\frac7{12}\\cdot\\frac{18}{35}\\cdot\\frac{10}{9}\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Förkorta 7 mot 35 och 18 mot 9 innan du multiplicerar:</p><div class=\"facit-matte\">\\[\\frac7{12}\\cdot\\frac{18}{35}\\cdot\\frac{10}{9}=\\frac1{12}\\cdot\\frac25\\cdot10=\\frac13\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv allt på ett bråkstreck</p><div class=\"facit-matte\">\\[\\frac{7\\cdot18\\cdot10}{12\\cdot35\\cdot9}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta 7 mot 35 och 18 mot 9 innan du multiplicerar</p><p>\\(35=7\\cdot5\\) och \\(18=2\\cdot9\\):</p><div class=\"facit-matte\">\\[\\frac{1\\cdot2\\cdot10}{12\\cdot5\\cdot1}=\\frac{20}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 20</p><div class=\"facit-matte\">\\[\\frac{20}{60}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\)</p></div>",
     "ledtrad": "<p>Leta efter gemensamma faktorer i täljare och nämnare.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -1977,7 +2003,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.46",
@@ -2240,7 +2267,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Vilken av beräkningarna går inte att utföra?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(\\frac35\\div0\\). Kvoten skulle vara ett tal som multiplicerat med 0 ger \\(\\frac35\\). Något sådant tal finns inte. De andra beräkningarna ger 0, 0 respektive \\(\\frac35\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera division med multiplikation</p><p>\\(\\frac35\\div0=k\\) skulle betyda att \\(k\\cdot0=\\frac35\\). Men \\(k\\cdot0=0\\) för alla tal \\(k\\), så något sådant \\(k\\) finns inte.</p></li><li><p class=\"facit-rubrik\">De andra beräkningarna har värden</p><div class=\"facit-matte\">\\[0\\div\\frac35=0\\]</div><div class=\"facit-matte\">\\[\\frac35\\cdot0=0\\]</div><div class=\"facit-matte\">\\[0+\\frac35=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac35\\div0\\) går inte att beräkna.</p></div>",
     "ledtrad": "<p>Hur kan en division kontrolleras med multiplikation?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -2258,7 +2285,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Division och noll"
     ],
-    "alternativ": [{"txt": "\\(0\\div\\frac35\\)", "ratt": false, "kommentar": "Noll dividerat med ett tal skilt från noll är 0."}, {"txt": "\\(\\frac35\\cdot0\\)", "ratt": false, "kommentar": "Produkten av ett tal och 0 är 0."}, {"txt": "\\(\\frac35\\div0\\)", "ratt": true}, {"txt": "\\(0+\\frac35\\)", "ratt": false, "kommentar": "Att addera 0 ändrar inte talet; värdet är 3/5."}]
+    "alternativ": [
+      {
+        "txt": "\\(0\\div\\frac35\\)",
+        "ratt": false,
+        "kommentar": "Noll dividerat med ett tal skilt från noll är 0."
+      },
+      {
+        "txt": "\\(\\frac35\\cdot0\\)",
+        "ratt": false,
+        "kommentar": "Produkten av ett tal och 0 är 0."
+      },
+      {
+        "txt": "\\(\\frac35\\div0\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(0+\\frac35\\)",
+        "ratt": false,
+        "kommentar": "Att addera 0 ändrar inte talet; värdet är 3/5."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.52",
@@ -2532,7 +2580,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(\\frac34-\\frac23\\cdot\\frac38\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Multiplikationen görs först:</p><div class=\"facit-matte\">\\[\\frac23\\cdot\\frac38=\\frac14\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därefter</p><div class=\"facit-matte\">\\[\\frac34-\\frac14=\\frac12\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation före subtraktion</p><div class=\"facit-matte\">\\[\\frac23\\cdot\\frac38=\\frac{6}{24}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera fjärdedelarna</p><div class=\"facit-matte\">\\[\\frac34-\\frac14=\\frac24=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div>",
     "ledtrad": "<p>Vilken operation ska göras före subtraktionen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -2547,7 +2595,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.58",
@@ -2624,7 +2673,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lukas skriver \\(\\frac12+\\frac13=\\frac25\\). Hur ska han göra i stället?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Gör nämnarna lika genom förlängning och addera sedan täljarna. En halv och en tredjedel är olika stora delar. Skriver vi om dem till sjättedelar får vi \\(\\frac36+\\frac26=\\frac56\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvor och tredjedelar är olika stora delar</p><p>Täljarna räknar delar av olika storlek, så de kan inte läggas ihop direkt. Svaret \\(\\frac25\\) är dessutom mindre än \\(\\frac12\\), fast något har lagts till.</p></li><li><p class=\"facit-rubrik\">Skriv båda bråken som sjättedelar</p><div class=\"facit-matte\">\\[\\frac12=\\frac36\\]</div><div class=\"facit-matte\">\\[\\frac13=\\frac26\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 6</p><div class=\"facit-matte\">\\[\\frac36+\\frac26=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gör nämnarna lika genom förlängning och addera sedan täljarna.</p></div>",
     "ledtrad": "<p>Vad räknar täljarna i de två ursprungliga bråken?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -2642,7 +2691,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felanalys vid addition"
     ],
-    "alternativ": [{"txt": "Gör täljarna lika genom förlängning och addera sedan nämnarna.", "ratt": false, "kommentar": "Det är nämnarna som ska göras lika, och nämnaren ska inte adderas."}, {"txt": "Behåll båda täljarna, addera dem och multiplicera sedan nämnarna.", "ratt": false, "kommentar": "Täljarna måste också förlängas innan de adderas."}, {"txt": "Gör nämnarna lika genom förlängning och addera sedan täljarna.", "ratt": true}, {"txt": "Vänd först båda bråken, addera täljarna och addera sedan nämnarna.", "ratt": false, "kommentar": "Bråken ska inte vändas vid addition, och nämnarna ska inte adderas."}]
+    "alternativ": [
+      {
+        "txt": "Gör täljarna lika genom förlängning och addera sedan nämnarna.",
+        "ratt": false,
+        "kommentar": "Det är nämnarna som ska göras lika, och nämnaren ska inte adderas."
+      },
+      {
+        "txt": "Behåll båda täljarna, addera dem och multiplicera sedan nämnarna.",
+        "ratt": false,
+        "kommentar": "Täljarna måste också förlängas innan de adderas."
+      },
+      {
+        "txt": "Gör nämnarna lika genom förlängning och addera sedan täljarna.",
+        "ratt": true
+      },
+      {
+        "txt": "Vänd först båda bråken, addera täljarna och addera sedan nämnarna.",
+        "ratt": false,
+        "kommentar": "Bråken ska inte vändas vid addition, och nämnarna ska inte adderas."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.61",
@@ -2782,7 +2852,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Vilket räknesätt ska stå i rutan? \\(\\frac23\\;\\square\\;\\frac34=\\frac89\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: division. \\(\\frac23\\div\\frac34=\\frac23\\cdot\\frac43=\\frac89\\). Multiplikation skulle ge \\(\\frac12\\), addition \\(\\frac{17}{12}\\) och subtraktion \\(-\\frac1{12}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\frac89\\) är större än båda bråken</p><p>\\(\\frac23\\approx0{,}67\\) och \\(\\frac34=0{,}75\\), men \\(\\frac89\\approx0{,}89\\). Svaret är mindre än 1, så summan \\(\\frac{17}{12}\\) passar inte heller.</p></li><li><p class=\"facit-rubrik\">Pröva division: multiplicera med det inverterade bråket</p><div class=\"facit-matte\">\\[\\frac23\\div\\frac34=\\frac23\\cdot\\frac43=\\frac89\\]</div></li><li><p class=\"facit-rubrik\">De andra räknesätten</p><div class=\"facit-matte\">\\[\\frac23\\cdot\\frac34=\\frac12\\]</div><div class=\"facit-matte\">\\[\\frac23-\\frac34=-\\frac1{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> division</p></div>",
     "ledtrad": "<p>Jämför först svarets storlek med de två givna bråken.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -2800,7 +2870,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja räknesätt"
     ],
-    "alternativ": [{"txt": "division", "ratt": true}, {"txt": "subtraktion", "ratt": false, "kommentar": "2/3 är mindre än 3/4, så skillnaden blir negativ."}, {"txt": "multiplikation", "ratt": false, "kommentar": "2/3 · 3/4 = 6/12 = 1/2, inte 8/9."}, {"txt": "addition", "ratt": false, "kommentar": "Summan blir större än 1, men 8/9 är mindre än 1."}]
+    "alternativ": [
+      {
+        "txt": "division",
+        "ratt": true
+      },
+      {
+        "txt": "subtraktion",
+        "ratt": false,
+        "kommentar": "2/3 är mindre än 3/4, så skillnaden blir negativ."
+      },
+      {
+        "txt": "multiplikation",
+        "ratt": false,
+        "kommentar": "2/3 · 3/4 = 6/12 = 1/2, inte 8/9."
+      },
+      {
+        "txt": "addition",
+        "ratt": false,
+        "kommentar": "Summan blir större än 1, men 8/9 är mindre än 1."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.64",
@@ -2915,7 +3006,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur stora är \\(\\frac34\\cdot\\frac25\\) och \\(\\frac34\\div\\frac25\\) jämfört med \\(\\frac34\\)? Svara utan att räkna ut värdena.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Produkten är mindre; kvoten är större. Multiplikation med ett positivt tal mindre än 1 tar bara en del av ursprungsvärdet. Division med samma tal motsvarar multiplikation med \\(\\frac52\\), som är större än 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med \\(\\frac25\\) är att ta två femtedelar av talet</p><p>\\(\\frac25\\) är mindre än 1, så produkten blir mindre än \\(\\frac34\\).</p></li><li><p class=\"facit-rubrik\">Att dividera med \\(\\frac25\\) är att multiplicera med \\(\\frac52\\)</p><p>\\(\\frac52\\) är större än 1, så kvoten blir större än \\(\\frac34\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten är mindre; kvoten är större.</p></div>",
     "ledtrad": "<p>Vad händer när du tar mindre än en hel av ett positivt tal?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -2933,7 +3024,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bedöma svarets storlek"
     ],
-    "alternativ": [{"txt": "Produkten är mindre; kvoten är mindre.", "ratt": false, "kommentar": "Att dela med ett tal mindre än 1 ger ett större resultat."}, {"txt": "Produkten är mindre; kvoten är större.", "ratt": true}, {"txt": "Produkten är större; kvoten är mindre.", "ratt": false, "kommentar": "Det är omvänt. Att multiplicera med 2/5 ger mindre, och att dela med 2/5 ger mer."}, {"txt": "Produkten är större; kvoten är större.", "ratt": false, "kommentar": "Att multiplicera med ett tal mindre än 1 ger ett mindre resultat."}]
+    "alternativ": [
+      {
+        "txt": "Produkten är mindre; kvoten är mindre.",
+        "ratt": false,
+        "kommentar": "Att dela med ett tal mindre än 1 ger ett större resultat."
+      },
+      {
+        "txt": "Produkten är mindre; kvoten är större.",
+        "ratt": true
+      },
+      {
+        "txt": "Produkten är större; kvoten är mindre.",
+        "ratt": false,
+        "kommentar": "Det är omvänt. Att multiplicera med 2/5 ger mindre, och att dela med 2/5 ger mer."
+      },
+      {
+        "txt": "Produkten är större; kvoten är större.",
+        "ratt": false,
+        "kommentar": "Att multiplicera med ett tal mindre än 1 ger ett mindre resultat."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.67",
@@ -3178,7 +3290,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Du har \\(\\frac56\\) liter färg. Varje skylt kräver \\(\\frac14\\) liter. Hur många hela skyltar kan du måla?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac56\\div\\frac14=\\frac{10}{3}=3\\frac13\\].</div></li><li><p>Det räcker till 3 hela skyltar.</p></li><li><p>Fyra skulle kräva 1 liter, mer än du har.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet skyltar är färgen delat med åtgången per skylt</p><div class=\"facit-matte\">\\[\\frac56\\div\\frac14=\\frac56\\cdot4=\\frac{20}{6}=\\frac{10}3\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{10}3=3\\frac13\\), så bara 3 skyltar blir hela</p><p>Tre skyltar kräver \\(\\frac34\\) liter. Fyra skulle kräva 1 liter, mer än \\(\\frac56\\) liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 hela skyltar.</p></div>",
     "ledtrad": "<p>Jämför färgåtgången för ett helt antal skyltar med den färg du har.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -3196,7 +3308,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Division med heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.73",
@@ -3313,7 +3426,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(2+\\frac34-\\frac56\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[2+\\frac34-\\frac56=\\frac{24}{12}+\\frac{9}{12}-\\frac{10}{12}=\\frac{23}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{23}{12}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 och bråken som tolftedelar</p><div class=\"facit-matte\">\\[2+\\frac34-\\frac56=\\frac{24}{12}+\\frac{9}{12}-\\frac{10}{12}=\\frac{23}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{23}{12}\\)</p></div>",
     "ledtrad": "<p>Hur skriver du också heltalet med den gemensamma nämnaren?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -3328,7 +3441,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.76",
@@ -3428,7 +3542,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(\\frac92-\\frac74-\\frac58\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac92-\\frac74-\\frac58=\\frac{36}{8}-\\frac{14}{8}-\\frac58=\\frac{17}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{17}{8}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv halvor och fjärdedelar som åttondelar</p><div class=\"facit-matte\">\\[\\frac92-\\frac74-\\frac58=\\frac{36}{8}-\\frac{14}{8}-\\frac58=\\frac{17}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{17}{8}\\)</p></div>",
     "ledtrad": "<p>Behåll båda minustecknen när du byter till åttondelar.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -3443,7 +3557,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.79",
@@ -3879,7 +3994,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Två positiva tal x och y är båda mindre än 1. Vilket påstående gäller alltid?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Produkten xy är mindre än både x och y. Eftersom 0 &lt; y &lt; 1 får vi xy &lt; x. Eftersom 0 &lt; x &lt; 1 får vi också xy &lt; y. Båda jämförelserna behövs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför \\(xy\\) med \\(x\\)</p><p>\\(xy\\) är \\(x\\) gånger ett tal mindre än 1, så \\(xy\\lt x\\).</p></li><li><p class=\"facit-rubrik\">Jämför \\(xy\\) med \\(y\\)</p><p>\\(xy\\) är \\(y\\) gånger ett tal mindre än 1, så \\(xy\\lt y\\).</p></li><li><p class=\"facit-rubrik\">Pröva med tal</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac13=\\frac16\\]</div><p>\\(\\frac16\\) är mindre än både \\(\\frac12\\) och \\(\\frac13\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten xy är mindre än både x och y.</p></div>",
     "ledtrad": "<p>Jämför produkten med en faktor i taget. Vad innebär multiplikation med den andra faktorn?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -3898,7 +4013,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Generella samband mellan bråk"
     ],
-    "alternativ": [{"txt": "Produkten xy är mindre än både x och y.", "ratt": true}, {"txt": "Produkten xy är större än både x och y.", "ratt": false, "kommentar": "Multiplikation med ett positivt tal mindre än 1 gör ett positivt tal mindre."}, {"txt": "Produkten xy ligger mellan x och y.", "ratt": false, "kommentar": "Produkten är mindre än båda talen och ligger därför inte mellan dem."}, {"txt": "Produkten xy är lika med det mindre talet.", "ratt": false, "kommentar": "Båda faktorerna är mindre än 1, så produkten är mindre än även det mindre talet."}]
+    "alternativ": [
+      {
+        "txt": "Produkten xy är mindre än både x och y.",
+        "ratt": true
+      },
+      {
+        "txt": "Produkten xy är större än både x och y.",
+        "ratt": false,
+        "kommentar": "Multiplikation med ett positivt tal mindre än 1 gör ett positivt tal mindre."
+      },
+      {
+        "txt": "Produkten xy ligger mellan x och y.",
+        "ratt": false,
+        "kommentar": "Produkten är mindre än båda talen och ligger därför inte mellan dem."
+      },
+      {
+        "txt": "Produkten xy är lika med det mindre talet.",
+        "ratt": false,
+        "kommentar": "Båda faktorerna är mindre än 1, så produkten är mindre än även det mindre talet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.88",
@@ -3997,8 +4133,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(-\\frac34+\\frac56-\\frac18\\)</div><div>b) \\(\\frac7{12}-(-\\frac5{18})-\\frac14\\)</div><div>c) \\(-\\frac23\\cdot\\frac9{10}+\\frac15\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-\\frac34+\\frac56-\\frac18=-\\frac{18}{24}+\\frac{20}{24}-\\frac3{24}=-\\frac1{24}\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac7{12}-(-\\frac5{18})-\\frac14=\\frac{21}{36}+\\frac{10}{36}-\\frac9{36}=\\frac{11}{18}\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-\\frac23\\cdot\\frac9{10}+\\frac15=-\\frac35+\\frac15=-\\frac25\\]</div></li></ol></div></div></div>",
-    "ledtrad": "<p>Vilken nämnare passar 4, 6 och 8? Behåll termernas tecken.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4, 6 och 8 är 24</p><div class=\"facit-matte\">\\[-\\frac34+\\frac56-\\frac18=-\\frac{18}{24}+\\frac{20}{24}-\\frac3{24}\\]</div></li><li><p class=\"facit-rubrik\">Räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac{-18+20-3}{24}=-\\frac1{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac1{24}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att subtrahera ett negativt tal är att addera</p><div class=\"facit-matte\">\\[\\frac7{12}-\\left(-\\frac5{18}\\right)-\\frac14=\\frac7{12}+\\frac5{18}-\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Skriv alla bråken som 36-delar</p><div class=\"facit-matte\">\\[\\frac{21}{36}+\\frac{10}{36}-\\frac9{36}=\\frac{22}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac{22}{36}=\\frac{11}{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{18}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera först: minus gånger plus ger minus</p><div class=\"facit-matte\">\\[-\\frac23\\cdot\\frac9{10}=-\\frac{18}{30}=-\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Addera en femtedel</p><div class=\"facit-matte\">\\[-\\frac35+\\frac15=-\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac25\\)</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Vilken nämnare går både 4, 6 och 8 jämnt upp i? Behåll varje terms tecken.</p><p><strong>b)</strong> Vad händer med tecknet när du subtraherar ett negativt bråk?</p><p><strong>c)</strong> Bestäm produktens tecken innan du adderar.</p>",
     "niva": "E",
     "poang": "3/0/0",
     "familj": "Räkna med bråk",
@@ -4025,8 +4161,8 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna.</p><p>\\(-\\frac34+\\frac56-\\frac18\\)</p>",
         "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-\\frac34+\\frac56-\\frac18=-\\frac{18}{24}+\\frac{20}{24}-\\frac3{24}=-\\frac1{24}\\]</div></li></ol></div>",
-        "ledtrad": "<p>Vilken nämnare passar 4, 6 och 8? Behåll termernas tecken.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4, 6 och 8 är 24</p><div class=\"facit-matte\">\\[-\\frac34+\\frac56-\\frac18=-\\frac{18}{24}+\\frac{20}{24}-\\frac3{24}\\]</div></li><li><p class=\"facit-rubrik\">Räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac{-18+20-3}{24}=-\\frac1{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac1{24}\\)</p></div>",
+        "ledtrad": "<p>Vilken nämnare går både 4, 6 och 8 jämnt upp i? Behåll varje terms tecken.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
@@ -4034,7 +4170,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><p>\\(\\frac7{12}-(-\\frac5{18})-\\frac14\\)</p>",
         "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac7{12}-(-\\frac5{18})-\\frac14=\\frac{21}{36}+\\frac{10}{36}-\\frac9{36}=\\frac{11}{18}\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att subtrahera ett negativt tal är att addera</p><div class=\"facit-matte\">\\[\\frac7{12}-\\left(-\\frac5{18}\\right)-\\frac14=\\frac7{12}+\\frac5{18}-\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Skriv alla bråken som 36-delar</p><div class=\"facit-matte\">\\[\\frac{21}{36}+\\frac{10}{36}-\\frac9{36}=\\frac{22}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac{22}{36}=\\frac{11}{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{18}\\)</p></div>",
         "ledtrad": "<p>Vad händer med tecknet när du subtraherar ett negativt bråk?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4043,7 +4179,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><p>\\(-\\frac23\\cdot\\frac9{10}+\\frac15\\)</p>",
         "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-\\frac23\\cdot\\frac9{10}+\\frac15=-\\frac35+\\frac15=-\\frac25\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera först: minus gånger plus ger minus</p><div class=\"facit-matte\">\\[-\\frac23\\cdot\\frac9{10}=-\\frac{18}{30}=-\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Addera en femtedel</p><div class=\"facit-matte\">\\[-\\frac35+\\frac15=-\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac25\\)</p></div>",
         "ledtrad": "<p>Bestäm produktens tecken innan du adderar.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4054,7 +4190,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Negativa bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.91",
@@ -4329,7 +4466,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Två positiva bråk är båda mindre än 1, och täljare och nämnare är positiva heltal. Nils adderar täljarna för sig och nämnarna för sig. Hur förhåller sig hans resultat till de två bråken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Det ligger mellan båda, eller är lika med båda. Skriv bråken som a/b och c/d med positiva nämnare. Om a/b &lt; c/d så är ad &lt; bc. Då ger korsmultiplikation \\(\\frac ab&lt;\\frac{a+c}{b+d}&lt;\\frac cd\\), eftersom den första jämförelsen förenklas till ad &lt; bc och den andra till samma olikhet. Om ursprungsbråken är lika blir även det nya bråket lika med dem. Elevens regel ger alltså inte deras summa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva med två olika bråk</p><p>\\(\\frac13\\) och \\(\\frac12\\) ger \\(\\frac{1+1}{3+2}=\\frac25\\), och \\(\\frac13\\lt\\frac25\\lt\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Allmänt: om \\(\\frac ab\\lt\\frac cd\\) så är \\(ad\\lt bc\\)</p><p>\\(\\frac ab\\lt\\frac{a+c}{b+d}\\) betyder \\(a(b+d)\\lt b(a+c)\\), alltså \\(ad\\lt bc\\).</p><p>\\(\\frac{a+c}{b+d}\\lt\\frac cd\\) betyder \\((a+c)d\\lt c(b+d)\\), alltså också \\(ad\\lt bc\\).</p></li><li><p class=\"facit-rubrik\">Lika bråk ger samma värde</p><p>\\(\\frac12\\) och \\(\\frac24\\) ger \\(\\frac36=\\frac12\\). Nils regel ger aldrig summan av bråken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ligger mellan båda, eller är lika med båda.</p></div>",
     "ledtrad": "<p>Pröva två olika bråk för att hitta ett mönster. Vad händer om ursprungsbråken har samma värde?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -4348,7 +4485,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera en felaktig räkneregel"
     ],
-    "alternativ": [{"txt": "Det ligger under båda, eller är lika med båda.", "ratt": false, "kommentar": "Pröva 1/2 och 1/3: (1 + 1)/(2 + 3) = 2/5, som ligger mellan dem."}, {"txt": "Det ligger över båda, eller är lika med båda.", "ratt": false, "kommentar": "Pröva 1/2 och 1/3: (1 + 1)/(2 + 3) = 2/5, som ligger mellan dem."}, {"txt": "Det ligger mellan båda, eller är lika med båda.", "ratt": true}, {"txt": "Det är summan av båda, även när de är lika.", "ratt": false, "kommentar": "Pröva 1/2 och 1/2: (1 + 1)/(2 + 2) = 1/2, inte 1."}]
+    "alternativ": [
+      {
+        "txt": "Det ligger under båda, eller är lika med båda.",
+        "ratt": false,
+        "kommentar": "Pröva 1/2 och 1/3: (1 + 1)/(2 + 3) = 2/5, som ligger mellan dem."
+      },
+      {
+        "txt": "Det ligger över båda, eller är lika med båda.",
+        "ratt": false,
+        "kommentar": "Pröva 1/2 och 1/3: (1 + 1)/(2 + 3) = 2/5, som ligger mellan dem."
+      },
+      {
+        "txt": "Det ligger mellan båda, eller är lika med båda.",
+        "ratt": true
+      },
+      {
+        "txt": "Det är summan av båda, även när de är lika.",
+        "ratt": false,
+        "kommentar": "Pröva 1/2 och 1/2: (1 + 1)/(2 + 2) = 1/2, inte 1."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.97",
@@ -4484,8 +4642,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<ol type=\"a\"><li>Beräkna \\(\\frac7{12}\\) av 180.</li><li>Beräkna \\(\\frac{11}{15}\\) av 225.</li><li>Beräkna \\(\\frac9{14}\\) av 196.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac7{12}\\cdot180=7\\cdot15=105\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{11}{15}\\cdot225=11\\cdot15=165\\]</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac9{14}\\cdot196=9\\cdot14=126\\]</div></li></ol></div></div></div>",
-    "ledtrad": "<p>Vad är en tolftedel av 180?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tolftedel av 180</p><div class=\"facit-matte\">\\[180\\div12=15\\]</div></li><li><p class=\"facit-rubrik\">7 sådana delar</p><div class=\"facit-matte\">\\[7\\cdot15=105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En femtondel av 225</p><div class=\"facit-matte\">\\[225\\div15=15\\]</div></li><li><p class=\"facit-rubrik\">11 sådana delar</p><div class=\"facit-matte\">\\[11\\cdot15=165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 165</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En fjortondel av 196</p><div class=\"facit-matte\">\\[196\\div14=14\\]</div></li><li><p class=\"facit-rubrik\">9 sådana delar</p><div class=\"facit-matte\">\\[9\\cdot14=126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Hur mycket är en tolftedel av 180?</p><p><strong>b)</strong> Vad är en femtondel av 225?</p><p><strong>c)</strong> Vad är en fjortondel av 196?</p>",
     "niva": "E",
     "poang": "3/0/0",
     "familj": "Bråk i problemlösning",
@@ -4511,15 +4669,15 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna \\(\\frac7{12}\\) av 180.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac7{12}\\cdot180=7\\cdot15=105\\]</div></li></ol></div>",
-        "ledtrad": "<p>Vad är en tolftedel av 180?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tolftedel av 180</p><div class=\"facit-matte\">\\[180\\div12=15\\]</div></li><li><p class=\"facit-rubrik\">7 sådana delar</p><div class=\"facit-matte\">\\[7\\cdot15=105\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 105</p></div>",
+        "ledtrad": "<p>Hur mycket är en tolftedel av 180?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Beräkna \\(\\frac{11}{15}\\) av 225.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{11}{15}\\cdot225=11\\cdot15=165\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En femtondel av 225</p><div class=\"facit-matte\">\\[225\\div15=15\\]</div></li><li><p class=\"facit-rubrik\">11 sådana delar</p><div class=\"facit-matte\">\\[11\\cdot15=165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 165</p></div>",
         "ledtrad": "<p>Vad är en femtondel av 225?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4527,7 +4685,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna \\(\\frac9{14}\\) av 196.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac9{14}\\cdot196=9\\cdot14=126\\]</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En fjortondel av 196</p><div class=\"facit-matte\">\\[196\\div14=14\\]</div></li><li><p class=\"facit-rubrik\">9 sådana delar</p><div class=\"facit-matte\">\\[9\\cdot14=126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126</p></div>",
         "ledtrad": "<p>Vad är en fjortondel av 196?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4538,7 +4696,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Del, helhet och återstående andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.100",
@@ -4653,8 +4812,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\frac58\\) av ett tal är 45. Bestäm talet.</div><div>b) \\(\\frac7{12}\\) av ett tal är 56. Bestäm talet.</div><div>c) \\(\\frac9{20}\\) av ett tal är 72. Bestäm talet.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fem åttondelar är 45.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En åttondel är 45 ÷ 5 = 9, och hela talet är</p><div class=\"facit-matte\">\\[8\\cdot 9=72\\]</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sju tolftedelar är 56.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En tolftedel är 56 ÷ 7 = 8, och hela talet är</p><div class=\"facit-matte\">\\[12\\cdot 8=96\\]</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nio tjugondelar är 72.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En tjugondel är 72 ÷ 9 = 8, och hela talet är</p><div class=\"facit-matte\">\\[20\\cdot 8=160\\]</div></div></li></ol></div></div></div>",
-    "ledtrad": "<p>Vad motsvarar en åttondel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 åttondelar är 45, så en åttondel är 9</p><div class=\"facit-matte\">\\[45\\div5=9\\]</div></li><li><p class=\"facit-rubrik\">Hela talet är 8 åttondelar</p><div class=\"facit-matte\">\\[8\\cdot9=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 tolftedelar är 56, så en tolftedel är 8</p><div class=\"facit-matte\">\\[56\\div7=8\\]</div></li><li><p class=\"facit-rubrik\">Hela talet är 12 tolftedelar</p><div class=\"facit-matte\">\\[12\\cdot8=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">9 tjugondelar är 72, så en tjugondel är 8</p><div class=\"facit-matte\">\\[72\\div9=8\\]</div></li><li><p class=\"facit-rubrik\">Hela talet är 20 tjugondelar</p><div class=\"facit-matte\">\\[20\\cdot8=160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Hur mycket är en åttondel av talet om fem åttondelar är 45?</p><p><strong>b)</strong> Vad motsvarar en tolftedel?</p><p><strong>c)</strong> Vad motsvarar en tjugondel?</p>",
     "niva": "E",
     "poang": "3/0/0",
     "familj": "Bråk i problemlösning",
@@ -4680,15 +4839,15 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>\\(\\frac58\\) av ett tal är 45. Bestäm talet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fem åttondelar är 45.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En åttondel är 45 ÷ 5 = 9, och hela talet är</p><div class=\"facit-matte\">\\[8\\cdot 9=72\\]</div></div></li></ol></div>",
-        "ledtrad": "<p>Vad motsvarar en åttondel?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 åttondelar är 45, så en åttondel är 9</p><div class=\"facit-matte\">\\[45\\div5=9\\]</div></li><li><p class=\"facit-rubrik\">Hela talet är 8 åttondelar</p><div class=\"facit-matte\">\\[8\\cdot9=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72</p></div>",
+        "ledtrad": "<p>Hur mycket är en åttondel av talet om fem åttondelar är 45?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>\\(\\frac7{12}\\) av ett tal är 56. Bestäm talet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sju tolftedelar är 56.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En tolftedel är 56 ÷ 7 = 8, och hela talet är</p><div class=\"facit-matte\">\\[12\\cdot 8=96\\]</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 tolftedelar är 56, så en tolftedel är 8</p><div class=\"facit-matte\">\\[56\\div7=8\\]</div></li><li><p class=\"facit-rubrik\">Hela talet är 12 tolftedelar</p><div class=\"facit-matte\">\\[12\\cdot8=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96</p></div>",
         "ledtrad": "<p>Vad motsvarar en tolftedel?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4696,7 +4855,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>\\(\\frac9{20}\\) av ett tal är 72. Bestäm talet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nio tjugondelar är 72.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En tjugondel är 72 ÷ 9 = 8, och hela talet är</p><div class=\"facit-matte\">\\[20\\cdot 8=160\\]</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">9 tjugondelar är 72, så en tjugondel är 8</p><div class=\"facit-matte\">\\[72\\div9=8\\]</div></li><li><p class=\"facit-rubrik\">Hela talet är 20 tjugondelar</p><div class=\"facit-matte\">\\[20\\cdot8=160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160</p></div>",
         "ledtrad": "<p>Vad motsvarar en tjugondel?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4707,7 +4866,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Del, helhet och återstående andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.103",
@@ -4843,8 +5003,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) En tank på 84 liter är fylld till \\(\\frac57\\). Hur många liter finns i tanken?</div><div>b) \\(\\frac{11}{16}\\) av en sträcka är 55 km. Hur lång är hela sträckan?</div><div>c) En klass har 30 elever. \\(\\frac7{15}\\) är frånvarande. Hur många är närvarande?</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac57\\cdot84=60\\) liter.</p></li><li><p>Tanken innehåller 60 liter.</p></li></ol></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en sextondel av sträckan</p><p>Elva sextondelar är 55 km. Dela med 11 för att få en sextondel:</p><div class=\"facit-matte\">\\[\\frac{55}{11}=5\\,\\text{km}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hela sträckan</p><p>Hela sträckan består av sexton sådana delar:</p><div class=\"facit-matte\">\\[16\\cdot5=80\\,\\text{km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hela sträckan är \\(80\\,\\text{km}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Frånvarande:</p><div class=\"facit-matte\">\\[\\frac7{15}\\cdot30=14\\].</div></div></li><li><p>Närvarande: 30 − 14 = 16 elever.</p></li></ol></div></div></div></div>",
-    "ledtrad": "<p>Hur många liter motsvarar en sjundedel av tankens volym?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En sjundedel av 84 liter</p><div class=\"facit-matte\">\\[84\\div7=12\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Fem sjundedelar</p><div class=\"facit-matte\">\\[5\\cdot12=60\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 liter</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elva sextondelar är 55 km, så en sextondel är 5 km</p><div class=\"facit-matte\">\\[55\\div11=5\\,\\text{km}\\]</div></li><li><p class=\"facit-rubrik\">Hela sträckan är sexton sextondelar</p><div class=\"facit-matte\">\\[16\\cdot5=80\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 km</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En femtondel av klassen</p><div class=\"facit-matte\">\\[30\\div15=2\\]</div></li><li><p class=\"facit-rubrik\">Sju femtondelar är frånvarande</p><div class=\"facit-matte\">\\[7\\cdot2=14\\]</div></li><li><p class=\"facit-rubrik\">Resten är närvarande</p><div class=\"facit-matte\">\\[30-14=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 elever</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Hur många liter är en sjundedel av tanken?</p><p><strong>b)</strong> Hur lång är en sextondel av sträckan?</p><p><strong>c)</strong> Vilken andel av klassen är närvarande?</p>",
     "niva": "E",
     "poang": "3/0/0",
     "familj": "Bråk i problemlösning",
@@ -4870,15 +5030,15 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En tank på 84 liter är fylld till \\(\\frac57\\). Hur många liter finns i tanken?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac57\\cdot84=60\\) liter.</p></li><li><p>Tanken innehåller 60 liter.</p></li></ol></div>",
-        "ledtrad": "<p>Hur många liter motsvarar en sjundedel av tankens volym?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En sjundedel av 84 liter</p><div class=\"facit-matte\">\\[84\\div7=12\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Fem sjundedelar</p><div class=\"facit-matte\">\\[5\\cdot12=60\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 liter</p></div>",
+        "ledtrad": "<p>Hur många liter är en sjundedel av tanken?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>\\(\\frac{11}{16}\\) av en sträcka är 55 km. Hur lång är hela sträckan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en sextondel av sträckan</p><p>Elva sextondelar är 55 km. Dela med 11 för att få en sextondel:</p><div class=\"facit-matte\">\\[\\frac{55}{11}=5\\,\\text{km}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hela sträckan</p><p>Hela sträckan består av sexton sådana delar:</p><div class=\"facit-matte\">\\[16\\cdot5=80\\,\\text{km}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hela sträckan är \\(80\\,\\text{km}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elva sextondelar är 55 km, så en sextondel är 5 km</p><div class=\"facit-matte\">\\[55\\div11=5\\,\\text{km}\\]</div></li><li><p class=\"facit-rubrik\">Hela sträckan är sexton sextondelar</p><div class=\"facit-matte\">\\[16\\cdot5=80\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 km</p></div>",
         "ledtrad": "<p>Hur lång är en sextondel av sträckan?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4886,7 +5046,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>En klass har 30 elever. \\(\\frac7{15}\\) är frånvarande. Hur många är närvarande?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Frånvarande:</p><div class=\"facit-matte\">\\[\\frac7{15}\\cdot30=14\\].</div></div></li><li><p>Närvarande: 30 − 14 = 16 elever.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En femtondel av klassen</p><div class=\"facit-matte\">\\[30\\div15=2\\]</div></li><li><p class=\"facit-rubrik\">Sju femtondelar är frånvarande</p><div class=\"facit-matte\">\\[7\\cdot2=14\\]</div></li><li><p class=\"facit-rubrik\">Resten är närvarande</p><div class=\"facit-matte\">\\[30-14=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 elever</p></div>",
         "ledtrad": "<p>Vilken andel av klassen är närvarande?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4902,7 +5062,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Del, helhet och återstående andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.106",
@@ -5004,8 +5165,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) En behållare är fylld till \\(\\frac{11}{12}\\). Man tappar ur \\(\\frac14\\) av hela behållarens volym. Hur stor del av behållarens totala volym återstår?</div><div>b) En rulle används först till \\(\\frac25\\) och sedan till \\(\\frac16\\) av hela rullen. Hur stor del återstår?</div><div>c) En elev har gjort \\(\\frac38\\) av en uppgift och gör sedan ytterligare \\(\\frac5{16}\\) av hela uppgiften. Hur stor del återstår?</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{11}{12}-\\frac14=\\frac{11}{12}-\\frac3{12}=\\frac23\\) av behållarens totala volym återstår.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1-\\frac25-\\frac16=\\frac{30}{30}-\\frac{12}{30}-\\frac5{30}=\\frac{13}{30}\\) av hela rullen återstår.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1-\\frac38-\\frac5{16}=\\frac{16}{16}-\\frac6{16}-\\frac5{16}=\\frac5{16}\\) av uppgiften återstår.</p></li></ol></div></div></div>",
-    "ledtrad": "<p>Avser den avtappade fjärdedelen innehållet eller hela behållarens volym?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda andelarna gäller hela behållaren, så de kan subtraheras</p><div class=\"facit-matte\">\\[\\frac{11}{12}-\\frac14=\\frac{11}{12}-\\frac3{12}=\\frac8{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><div class=\"facit-matte\">\\[\\frac8{12}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\) av behållaren</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela rullen är 1. Dra bort de två använda delarna</p><div class=\"facit-matte\">\\[1-\\frac25-\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Skriv allt som trettiondelar</p><div class=\"facit-matte\">\\[\\frac{30}{30}-\\frac{12}{30}-\\frac5{30}=\\frac{13}{30}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{13}{30}\\) av rullen</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gjort sammanlagt</p><div class=\"facit-matte\">\\[\\frac38+\\frac5{16}=\\frac6{16}+\\frac5{16}=\\frac{11}{16}\\]</div></li><li><p class=\"facit-rubrik\">Det som återstår av hela uppgiften</p><div class=\"facit-matte\">\\[1-\\frac{11}{16}=\\frac5{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{16}\\) av uppgiften</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Både \\(\\frac{11}{12}\\) och \\(\\frac14\\) är andelar av hela behållaren. Vilken gemensam nämnare passar?</p><p><strong>b)</strong> Vilken helhet avser båda de använda andelarna?</p><p><strong>c)</strong> Hur stor del har eleven gjort sammanlagt?</p>",
     "niva": "E",
     "poang": "3/0/0",
     "familj": "Bråk i problemlösning",
@@ -5031,15 +5192,15 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En behållare är fylld till \\(\\frac{11}{12}\\). Man tappar ur \\(\\frac14\\) av hela behållarens volym. Hur stor del av behållarens totala volym återstår?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{11}{12}-\\frac14=\\frac{11}{12}-\\frac3{12}=\\frac23\\) av behållarens totala volym återstår.</p></li></ol></div>",
-        "ledtrad": "<p>Avser den avtappade fjärdedelen innehållet eller hela behållarens volym?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda andelarna gäller hela behållaren, så de kan subtraheras</p><div class=\"facit-matte\">\\[\\frac{11}{12}-\\frac14=\\frac{11}{12}-\\frac3{12}=\\frac8{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><div class=\"facit-matte\">\\[\\frac8{12}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\) av behållaren</p></div>",
+        "ledtrad": "<p>Både \\(\\frac{11}{12}\\) och \\(\\frac14\\) är andelar av hela behållaren. Vilken gemensam nämnare passar?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>En rulle används först till \\(\\frac25\\) och sedan till \\(\\frac16\\) av hela rullen. Hur stor del återstår?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1-\\frac25-\\frac16=\\frac{30}{30}-\\frac{12}{30}-\\frac5{30}=\\frac{13}{30}\\) av hela rullen återstår.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela rullen är 1. Dra bort de två använda delarna</p><div class=\"facit-matte\">\\[1-\\frac25-\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Skriv allt som trettiondelar</p><div class=\"facit-matte\">\\[\\frac{30}{30}-\\frac{12}{30}-\\frac5{30}=\\frac{13}{30}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{13}{30}\\) av rullen</p></div>",
         "ledtrad": "<p>Vilken helhet avser båda de använda andelarna?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -5047,7 +5208,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>En elev har gjort \\(\\frac38\\) av en uppgift och gör sedan ytterligare \\(\\frac5{16}\\) av hela uppgiften. Hur stor del återstår?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1-\\frac38-\\frac5{16}=\\frac{16}{16}-\\frac6{16}-\\frac5{16}=\\frac5{16}\\) av uppgiften återstår.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gjort sammanlagt</p><div class=\"facit-matte\">\\[\\frac38+\\frac5{16}=\\frac6{16}+\\frac5{16}=\\frac{11}{16}\\]</div></li><li><p class=\"facit-rubrik\">Det som återstår av hela uppgiften</p><div class=\"facit-matte\">\\[1-\\frac{11}{16}=\\frac5{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{16}\\) av uppgiften</p></div>",
         "ledtrad": "<p>Hur stor del har eleven gjort sammanlagt?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -5058,7 +5219,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Del, helhet och återstående andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.109",
@@ -5186,7 +5348,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En tank är fylld till \\(\\frac34\\). En tredjedel av vattnet tappas ur. Därefter fylls 10 liter på och tanken är då fylld till \\(\\frac23\\). Hur många liter rymmer tanken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter avtappningen återstår \\(\\frac23\\cdot\\frac34=\\frac12\\) av tankens volym.</p></li><li><p>De 10 litrarna motsvarar \\(\\frac23-\\frac12=\\frac16\\) av volymen.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Tanken rymmer därför</p><div class=\"facit-matte\">\\[10\\cdot 6=60\\, \\mathrm{liter}\\]</div></div></li><li><p>Kontroll: 45 − 15 + 10 = 40 liter, som är två tredjedelar av 60.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två tredjedelar av vattnet blir kvar</p><div class=\"facit-matte\">\\[\\frac23\\cdot\\frac34=\\frac12\\]</div><p>Tanken är halvfull före påfyllningen.</p></li><li><p class=\"facit-rubrik\">De 10 litrarna är skillnaden mellan två tredjedelar och en halv</p><div class=\"facit-matte\">\\[\\frac23-\\frac12=\\frac46-\\frac36=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">En sjättedel är 10 liter</p><div class=\"facit-matte\">\\[6\\cdot10=60\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(\\frac34\\) av 60 är 45 liter. Avtappning 15 liter ger 30 liter, och påfyllning ger 40 liter, som är \\(\\frac23\\) av 60.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 liter.</p></div>",
     "ledtrad": "<p>Vilken fyllnadsgrad har tanken precis innan de 10 litrarna fylls på?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -5206,7 +5368,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Förändrad andel och okänd helhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.112",
@@ -5362,7 +5525,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En tredjedel av en klass cyklar till skolan. Av de övriga går hälften och hälften åker buss. Fyra av dem som åker buss börjar i stället cykla. Nu cyklar hälften av klassen. Hur många elever finns i klassen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Andelen cyklister ökar från \\(\\frac13\\) till \\(\\frac12\\).</p></li><li><p>Fyra elever motsvarar alltså \\(\\frac16\\) av klassen, som därför har 24 elever.</p></li><li><p>Från början cyklar, går och åker buss 8 elever vardera.</p></li><li><p>Efter bytet cyklar 12, går 8 och åker buss 4.</p></li><li><p>Alla villkor stämmer.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cyklisterna ökar från en tredjedel till en halv av klassen</p><div class=\"facit-matte\">\\[\\frac12-\\frac13=\\frac36-\\frac26=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">En sjättedel av klassen är 4 elever</p><div class=\"facit-matte\">\\[6\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Från början cyklar 8, och de övriga 16 delas lika: 8 går och 8 åker buss. Efter bytet cyklar 12, som är hälften av 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 elever.</p></div>",
     "ledtrad": "<p>Vilka uppgifter behövs för att bestämma hela klassen, och vilka kan användas som kontroll?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -5381,7 +5544,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Välja relevant information"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.115",
@@ -5498,7 +5662,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Ali använder först \\(\\frac13\\) av sin färg och sedan \\(\\frac14\\) av det som återstår. Bea använder samma andelar i omvänd ordning. De har lika mycket färg från början. Har de lika mycket kvar? Visa varför och undersök om slutsatsen gäller för vilka två andelar som helst mellan 0 och 1.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Ali har kvar</p><div class=\"facit-matte\">\\[(1-\\frac13)(1-\\frac14)=\\frac23\\cdot\\frac34=\\frac12\\].</div></div></li><li><div class=\"facit-berakning\"><p>Bea har kvar</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac23=\\frac12\\].</div></div></li><li><p>De har lika mycket kvar.</p></li><li><p>För ursprungsmängden V och andelarna p och q blir återstoden \\(V(1-p)(1-q)\\) respektive \\(V(1-q)(1-p)\\).</p></li><li><p>Produkterna är lika eftersom faktorernas ordning inte ändrar produkten.</p></li><li><p>Slutsatsen gäller därför för alla 0 &lt; p,q &lt; 1, när båda andelarna tas av den mängd som finns vid respektive tillfälle.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ali har kvar \\(\\frac34\\) av \\(\\frac23\\)</p><div class=\"facit-matte\">\\[\\left(1-\\frac13\\right)\\left(1-\\frac14\\right)=\\frac23\\cdot\\frac34=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Bea har kvar \\(\\frac23\\) av \\(\\frac34\\)</p><div class=\"facit-matte\">\\[\\left(1-\\frac14\\right)\\left(1-\\frac13\\right)=\\frac34\\cdot\\frac23=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Allmänt med andelarna \\(p\\) och \\(q\\) och mängden \\(V\\)</p><div class=\"facit-matte\">\\[\\text{Ali: }V(1-p)(1-q)\\]</div><div class=\"facit-matte\">\\[\\text{Bea: }V(1-q)(1-p)\\]</div><p>Faktorernas ordning ändrar inte en produkt, så de har alltid lika mycket kvar.</p></li><li><p class=\"facit-rubrik\">När gäller slutsatsen?</p><p>För alla andelar \\(0\\lt p,q\\lt1\\), så länge varje andel tas av den mängd som finns kvar just då.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda har kvar hälften. Det gäller för alla andelar p och q, eftersom V(1 − p)(1 − q) = V(1 − q)(1 − p).</p></div>",
     "ledtrad": "<p>Beskriv hur stor andel som blir kvar efter varje steg, först med talen och sedan med bokstäver.</p>",
     "niva": "A",
     "poang": "0/0/2",
@@ -5517,7 +5681,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Generalisera upprepade andelar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.118",
@@ -5599,7 +5764,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna \\(-\\frac34+\\frac56\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[-\\frac34+\\frac56=-\\frac{9}{12}+\\frac{10}{12}=\\frac1{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{12}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken som tolftedelar och behåll minustecknet</p><div class=\"facit-matte\">\\[-\\frac34+\\frac56=-\\frac{9}{12}+\\frac{10}{12}=\\frac1{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{12}\\)</p></div>",
     "ledtrad": "<p>Hur kan du jämföra storleken på den negativa och den positiva termen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -5614,7 +5779,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.121",
@@ -6160,7 +6326,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Låt a, b, c och d vara positiva heltal. Sofia påstår att \\(\\frac{a}{b}+\\frac{c}{d}=\\frac{a+c}{b+d}\\).</p><p>Visa med ett exempel att regeln inte stämmer, och förklara hur man adderar bråk.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett motexempel räcker för att visa att regeln är falsk.</p></li><li><p>Exempel: \\(\\frac12+\\frac13=\\frac56\\), men \\(\\frac{1+1}{2+3}=\\frac25\\).</p></li><li><p>Vid addition måste bråken först skrivas med gemensam nämnare.</p></li><li><p>En gemensam nämnare är bd.</p></li><li><p>Då blir den korrekta summan \\(\\frac{ad+bc}{bd}\\).</p></li><li><p>Nämnaren beskriver delarnas storlek och ad + bc räknar antalet sådana delar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel räcker för att visa att regeln är fel</p><div class=\"facit-matte\">\\[\\frac12+\\frac13=\\frac36+\\frac26=\\frac56\\]</div><p>Sofias regel ger \\(\\frac{1+1}{2+3}=\\frac25\\), som till och med är mindre än \\(\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Gemensam nämnare \\(bd\\)</p><div class=\"facit-matte\">\\[\\frac ab=\\frac{ad}{bd}\\]</div><div class=\"facit-matte\">\\[\\frac cd=\\frac{bc}{bd}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren</p><div class=\"facit-matte\">\\[\\frac ab+\\frac cd=\\frac{ad+bc}{bd}\\]</div><p>Nämnaren säger hur stora delarna är. Täljarna räknar hur många delar det finns, och bara delar av samma storlek kan räknas ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Regeln stämmer inte. Bråken skrivs först med gemensam nämnare: \\(\\frac ab+\\frac cd=\\frac{ad+bc}{bd}\\).</p></div>",
     "ledtrad": "<p>Testa regeln på två enkla bråk. Förklara vad täljare och nämnare betyder vid addition.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -6178,7 +6344,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Motexempel till en bråkregel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.136",
@@ -6245,7 +6412,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Av en behållares innehåll används först \\(\\frac25\\). Därefter används \\(\\frac13\\) av det som <strong>återstår</strong>. Hur stor del av det ursprungliga innehållet finns kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter första steget återstår \\(1-\\frac25=\\frac35\\) av ursprungsmängden.</p></li><li><p>Av detta används \\(\\frac13\\), så \\(\\frac23\\) av det som återstod finns kvar:</p></li><li><p>\\[\\frac23\\cdot\\frac35=\\frac25\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\) av det ursprungliga innehållet finns kvar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första gången</p><div class=\"facit-matte\">\\[1-\\frac25=\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Två tredjedelar av resten blir kvar</p><div class=\"facit-matte\">\\[\\frac23\\cdot\\frac35=\\frac6{15}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\) av innehållet.</p></div>",
     "ledtrad": "<p>Vilken mängd avser en tredjedel i det andra steget?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -6264,7 +6431,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andel av återstoden"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.138",
@@ -6343,7 +6511,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En bok läses på tre dagar. Första dagen läses \\(\\frac38\\) av boken. Andra dagen läses \\(\\frac25\\) av det som återstår. Efter andra dagen återstår 90 sidor. Hur många sidor har boken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Efter dag 1 återstår \\(\\frac58\\).</p></li><li><p>Efter dag 2 återstår \\(\\frac35\\) av detta, alltså \\(\\frac35\\cdot\\frac58=\\frac38\\) av hela boken.</p></li><li><p>\\(\\frac38\\) motsvarar 90 sidor, så hela boken har \\(90\\cdot\\frac83=240\\) sidor.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter dag 1</p><div class=\"facit-matte\">\\[1-\\frac38=\\frac58\\]</div></li><li><p class=\"facit-rubrik\">Tre femtedelar av resten är kvar efter dag 2</p><div class=\"facit-matte\">\\[\\frac35\\cdot\\frac58=\\frac38\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac38\\) av boken är 90 sidor</p><div class=\"facit-matte\">\\[90\\div3=30\\]</div><div class=\"facit-matte\">\\[8\\cdot30=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 sidor.</p></div>",
     "ledtrad": "<p>Hur stor andel av hela boken motsvarar de 90 sidor som återstår?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -6363,7 +6531,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Återstående andel och okänd helhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.140",
@@ -6409,7 +6578,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen</p><p>\\[\\frac{x}{3}-\\frac{x}{8}=\\frac5{12}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Samla först uttrycken med \\(x\\) genom gemensam nämnare.</p></li><li><div class=\"facit-matte\">\\[\\frac{8x-3x}{24}=\\frac5{12}\\Rightarrow\\frac{5x}{24}=\\frac{10}{24}\\Rightarrow x=2\\].</div></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv vänsterledet med nämnaren 24</p><div class=\"facit-matte\">\\[\\frac{8x}{24}-\\frac{3x}{24}=\\frac{5x}{24}\\]</div></li><li><p class=\"facit-rubrik\">Skriv högerledet med samma nämnare</p><div class=\"facit-matte\">\\[\\frac5{12}=\\frac{10}{24}\\]</div></li><li><p class=\"facit-rubrik\">Täljarna måste vara lika</p><div class=\"facit-matte\">\\[5x=10\\]</div><div class=\"facit-matte\">\\[x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "ledtrad": "<p>Vad blir skillnaden mellan en tredjedel och en åttondel av samma tal?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -6427,7 +6596,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Ekvationer med bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.142",
@@ -6752,7 +6922,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna först \\(\\frac34-\\frac25\\). Dividera sedan resultatet med \\(1-\\frac7{10}\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[\\frac34-\\frac25=\\frac{15}{20}-\\frac8{20}=\\frac7{20}\\].</div></div></li><li><div class=\"facit-matte\">\\[1-\\frac7{10}=\\frac3{10}\\].</div></li><li><p>Dividera sedan \\(\\frac7{20}\\) med \\(\\frac3{10}\\).</p></li><li><p>Det är samma sak som att multiplicera med \\(\\frac{10}{3}\\):</p><div class=\"facit-matte\">\\[\\frac7{20}\\cdot\\frac{10}{3}=\\frac76\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(\\frac76\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden med nämnaren 20</p><div class=\"facit-matte\">\\[\\frac34-\\frac25=\\frac{15}{20}-\\frac8{20}=\\frac7{20}\\]</div></li><li><p class=\"facit-rubrik\">Det som divideras med</p><div class=\"facit-matte\">\\[1-\\frac7{10}=\\frac3{10}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(\\frac3{10}\\) genom att multiplicera med \\(\\frac{10}3\\)</p><div class=\"facit-matte\">\\[\\frac7{20}\\cdot\\frac{10}3=\\frac{70}{60}=\\frac76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac76\\)</p></div>",
     "ledtrad": "<p>Vad innebär det att dividera med tre tiondelar?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -6770,7 +6940,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Division av bråkuttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.151",
@@ -6784,7 +6955,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett recept innehåller \\(\\frac34\\) liter mjölk till 6 portioner. Du har \\(\\frac{17}{8}\\) liter mjölk, och det finns tillräckligt av allt annat.</p><p>Hur många <strong>hela</strong> portioner kan du som mest laga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Till en portion går det åt \\(\\frac34\\div6=\\frac18\\) liter.</p></li><li><div class=\"facit-berakning\"><p>Antalet portioner blir</p><div class=\"facit-matte\">\\[\\frac{17}{8}\\div\\frac18=17\\].</div></div></li><li><p>Kontroll: 17 portioner kräver exakt \\(\\frac{17}{8}\\) liter.</p></li></ol><p class=\"facit-svar\">Svar: 17 hela portioner.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mjölk till en portion</p><div class=\"facit-matte\">\\[\\frac34\\div6=\\frac3{24}=\\frac18\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Hur många åttondelar finns i 17 åttondelar?</p><div class=\"facit-matte\">\\[\\frac{17}8\\div\\frac18=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 portioner.</p></div>",
     "ledtrad": "<p>Hur mycket mjölk går åt till en portion?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -6802,7 +6973,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bråk och proportioner"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.152",
@@ -6816,7 +6988,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Erik ska dividera \\(\\frac56\\) med \\(\\frac{10}{9}\\). Han multiplicerar i stället \\(\\frac56\\) med \\(\\frac{10}{9}\\) och får \\(\\frac{25}{27}\\).</p><p>Förklara vad som är fel och beräkna rätt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eleven har räknat ut en produkt i stället för en kvot.</p></li><li><p>Division med \\(\\frac{10}{9}\\) motsvarar multiplikation med \\(\\frac9{10}\\).</p></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[\\frac56\\div\\frac{10}{9}=\\frac56\\cdot\\frac9{10}=\\frac34\\].</div></div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac{10}{9}=\\frac56\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Erik har räknat ut en produkt i stället för en kvot</p><p>Att dela med \\(\\frac{10}9\\) är detsamma som att multiplicera med det inverterade bråket \\(\\frac9{10}\\).</p></li><li><p class=\"facit-rubrik\">Rätt beräkning</p><div class=\"facit-matte\">\\[\\frac56\\cdot\\frac9{10}=\\frac{45}{60}=\\frac34\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med multiplikation</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac{10}9=\\frac{30}{36}=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Erik har multiplicerat med \\(\\frac{10}9\\) i stället för med \\(\\frac9{10}\\). Rätt svar är \\(\\frac34\\).</p></div>",
     "ledtrad": "<p>Vilken multiplikation kan kontrollera ett svar på en division?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -6835,7 +7007,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Felanalys vid division"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.153",
@@ -6850,7 +7023,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Två positiva bråk har summan 1. Det ena är \\(\\frac7{15}\\). Båda bråken ska skrivas med samma nämnare. Nämnaren ska vara ett heltal större än 100, men så liten som möjligt. Vilken blir nämnaren, och vilka blir täljarna?</p>",
     "kgInstruktion": "Skriv nämnaren först, sedan täljaren till 7/15 och sist den andra täljaren.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Det andra bråket är</p><div class=\"facit-matte\">\\[1-\\frac7{15}=\\frac8{15}\\].</div></div></li><li><p>Båda är i enklaste form, så den gemensamma nämnaren måste vara en multipel av 15.</p></li><li><p>Multipeln 90 är för liten och nästa är 105.</p></li><li><p>Förlängning med 7 ger \\(\\frac{49}{105}\\) och \\(\\frac{56}{105}\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det andra bråket</p><div class=\"facit-matte\">\\[1-\\frac7{15}=\\frac8{15}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren måste vara en multipel av 15</p><p>Båda bråken är i enklaste form. Multiplerna av 15 är 15, 30, …, 90, 105, …, och 105 är den minsta över 100.</p></li><li><p class=\"facit-rubrik\">Förläng båda med 7</p><div class=\"facit-matte\">\\[\\frac7{15}=\\frac{49}{105}\\]</div><div class=\"facit-matte\">\\[\\frac8{15}=\\frac{56}{105}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nämnaren 105 och täljarna 49 och 56.</p></div>",
     "ledtrad": "<p>Vilka nämnare kan båda bråken få när de förlängs?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -6883,7 +7056,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Gemensam nämnare med villkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.154",
@@ -6897,7 +7071,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En behållare är \\(\\frac23\\) full. Efter att 12 liter fyllts på är den \\(\\frac56\\) full.</p><p>Hur många liter rymmer behållaren?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyllnadsgraden ökar från \\(\\frac23\\) till \\(\\frac56\\).</p></li><li><p>Skillnaden är</p></li><li><p>\\[\\frac56-\\frac23=\\frac16.\\]</p></li><li><p>De 12 litrarna motsvarar alltså \\(\\frac16\\) av hela behållaren.</p></li><li><p>Volymen är därför \\(12\\cdot6=72\\) liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påfyllningen är skillnaden mellan fyllnadsgraderna</p><div class=\"facit-matte\">\\[\\frac56-\\frac23=\\frac56-\\frac46=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">En sjättedel av behållaren är 12 liter</p><div class=\"facit-matte\">\\[6\\cdot12=72\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 liter.</p></div>",
     "ledtrad": "<p>Vilken andel av tankens totala volym motsvarar påfyllningen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -6917,7 +7091,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Förändrad andel och okänd helhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.155",
@@ -11942,7 +12117,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna.</p><p>\\[\\frac12+\\frac34\\cdot\\frac23\\]</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Multiplikationen först:</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac23=\\frac12\\].</div></div></li><li><div class=\"facit-berakning\"><p><strong>Steg 2:</strong></p><div class=\"facit-matte\">\\[\\frac12+\\frac12=1\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation före addition</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac23=\\frac6{12}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Två halvor blir en hel</p><div class=\"facit-matte\">\\[\\frac12+\\frac12=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div>",
     "ledtrad": "<p>Vilken operation görs före additionen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -11957,7 +12132,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.293",
@@ -11972,7 +12148,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna.</p><p>\\[(\\frac12+\\frac14)\\cdot\\frac23\\]</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Parentesen:</p><div class=\"facit-matte\">\\[\\frac12+\\frac14=\\frac34\\].</div></div></li><li><div class=\"facit-berakning\"><p><strong>Steg 2:</strong></p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac23=\\frac12\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: skriv halvan som fjärdedelar</p><div class=\"facit-matte\">\\[\\frac12+\\frac14=\\frac24+\\frac14=\\frac34\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med två tredjedelar</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac23=\\frac6{12}=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div>",
     "ledtrad": "<p>Vad behöver räknas ut innan multiplikationen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -11987,7 +12163,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.294",
@@ -12032,7 +12209,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna.</p><p>\\[(\\frac56-\\frac13)\\div\\frac12\\]</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Parentesen ger</p><div class=\"facit-matte\">\\[\\frac56-\\frac26=\\frac36=\\frac12\\].</div></div></li><li><div class=\"facit-berakning\"><p>Sedan</p><div class=\"facit-matte\">\\[\\frac12\\div\\frac12=1\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: skriv tredjedelen som sjättedelar</p><div class=\"facit-matte\">\\[\\frac56-\\frac26=\\frac36=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">En halv delat med en halv</p><div class=\"facit-matte\">\\[\\frac12\\div\\frac12=1\\]</div><p>En halv ryms precis en gång i en halv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div>",
     "ledtrad": "<p>Hur många halvor ryms i värdet från parentesen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12047,7 +12224,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.296",
@@ -12062,7 +12240,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna.</p><p>\\[1-\\frac34\\div\\frac32\\]</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Divisionen först:</p><div class=\"facit-matte\">\\[\\frac34\\div\\frac32=\\frac34\\cdot\\frac23=\\frac12\\].</div></div></li><li><div class=\"facit-berakning\"><p><strong>Steg 2:</strong></p><div class=\"facit-matte\">\\[1-\\frac12=\\frac12\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division före subtraktion: multiplicera med \\(\\frac23\\)</p><div class=\"facit-matte\">\\[\\frac34\\div\\frac32=\\frac34\\cdot\\frac23=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera från 1</p><div class=\"facit-matte\">\\[1-\\frac12=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div>",
     "ledtrad": "<p>Vilken operation ska göras först?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12077,7 +12255,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.297",
@@ -12092,7 +12271,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna.</p><p>\\[\\frac23+(\\frac12)^2\\]</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Potensen först:</p><div class=\"facit-matte\">\\[(\\frac12)^2=\\frac14\\].</div></div></li><li><div class=\"facit-berakning\"><p>Med gemensam nämnare 12 blir</p><div class=\"facit-matte\">\\[\\frac23+\\frac14=\\frac8{12}+\\frac3{12}=\\frac{11}{12}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen först: kvadrera täljare och nämnare</p><div class=\"facit-matte\">\\[\\left(\\frac12\\right)^2=\\frac{1^2}{2^2}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Addera med nämnaren 12</p><div class=\"facit-matte\">\\[\\frac23+\\frac14=\\frac8{12}+\\frac3{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\)</p></div>",
     "ledtrad": "<p>Kvadrera hela bråket, både täljaren och nämnaren.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12107,7 +12286,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.298",
@@ -12122,7 +12302,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Beräkna.</p><p>\\[(\\frac34-\\frac14)^2\\cdot4\\]</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Parentesen ger \\(\\frac12\\).</p></li><li><p>Sedan \\((\\frac12)^2=\\frac14\\), och \\(\\frac14\\cdot4=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[\\frac34-\\frac14=\\frac24=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och multiplicera med 4</p><div class=\"facit-matte\">\\[\\left(\\frac12\\right)^2=\\frac14\\]</div><div class=\"facit-matte\">\\[\\frac14\\cdot4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div>",
     "ledtrad": "<p>Räkna parentesen innan du kvadrerar.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12137,7 +12317,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.299",
@@ -12182,7 +12363,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Förkorta \\(\\frac{42}{63}\\) så långt som möjligt.</p>",
     "kgInstruktion": "Skriv täljaren och nämnaren i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Största gemensamma faktorn till 42 och 63 är 21.</p></li><li><div class=\"facit-matte\">\\[\\frac{42}{63}=\\frac{42\\div21}{63\\div21}=\\frac23\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök den största gemensamma faktorn</p><p>\\(42=2\\cdot21\\) och \\(63=3\\cdot21\\), så 21 delar båda.</p></li><li><p class=\"facit-rubrik\">Förkorta med 21</p><div class=\"facit-matte\">\\[\\frac{42}{63}=\\frac{42\\div21}{63\\div21}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
     "ledtrad": "<p>Vilket heltal större än 1 delar både 42 och 63?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12211,7 +12392,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.301",
@@ -12226,7 +12408,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Vilket av bråken är \\(\\frac{56}{98}\\) förkortat så långt som möjligt?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-v2\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>56 och 98 kan båda divideras med 14: \\(56\\div14=4\\) och \\(98\\div14=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac47\\).</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{28}{49}\\) och \\(\\frac{8}{14}\\) har samma värde som \\(\\frac47\\), men är ännu inte i enklaste form.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">56 och 98 har den gemensamma faktorn 14</p><p>\\(56=4\\cdot14\\) och \\(98=7\\cdot14\\).</p><div class=\"facit-matte\">\\[\\frac{56}{98}=\\frac47\\]</div></li><li><p class=\"facit-rubrik\">De andra alternativen kan förkortas mer</p><p>\\(\\frac{28}{49}\\) kan förkortas med 7 och \\(\\frac8{14}\\) med 2. Båda blir \\(\\frac47\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac47\\)</p></div>",
     "ledtrad": "<p>Vilka alternativ går fortfarande att förkorta?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12245,7 +12427,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Grundläggande bråkräkning"
     ],
-    "alternativ": [{"txt": "\\(\\frac47\\)", "ratt": true}, {"txt": "\\(\\frac{28}{49}\\)", "ratt": false, "kommentar": "Bråket har rätt värde, men täljare och nämnare kan båda delas med 7."}, {"txt": "\\(\\frac{8}{14}\\)", "ratt": false, "kommentar": "Bråket har rätt värde, men täljare och nämnare kan båda delas med 2."}]
+    "alternativ": [
+      {
+        "txt": "\\(\\frac47\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\frac{28}{49}\\)",
+        "ratt": false,
+        "kommentar": "Bråket har rätt värde, men täljare och nämnare kan båda delas med 7."
+      },
+      {
+        "txt": "\\(\\frac{8}{14}\\)",
+        "ratt": false,
+        "kommentar": "Bråket har rätt värde, men täljare och nämnare kan båda delas med 2."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.302",
@@ -12259,7 +12457,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Fyll i det saknade talet:</p><p>\\[\\frac{45}{60}=\\frac{\\square}{4}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nämnaren 60 har dividerats med 15 för att bli 4.</p></li><li><div class=\"facit-berakning\"><p>Gör samma sak med täljaren:</p><div class=\"facit-matte\">\\[45\\div15=3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>3</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren 60 har dividerats med 15</p><div class=\"facit-matte\">\\[60\\div15=4\\]</div></li><li><p class=\"facit-rubrik\">Dividera täljaren med samma tal</p><div class=\"facit-matte\">\\[45\\div15=3\\]</div><div class=\"facit-matte\">\\[\\frac{45}{60}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "ledtrad": "<p>Med vilket tal har nämnaren dividerats?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12277,7 +12475,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.303",
@@ -12292,7 +12491,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Förkorta \\(\\frac{54}{90}\\) så långt som möjligt.</p>",
     "kgInstruktion": "Skriv täljaren och nämnaren i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Både 54 och 90 är delbara med 18.</p></li><li><div class=\"facit-matte\">\\[\\frac{54}{90}=\\frac{3\\cdot18}{5\\cdot18}=\\frac35\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac35\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök den största gemensamma faktorn</p><p>\\(54=3\\cdot18\\) och \\(90=5\\cdot18\\), så 18 delar båda.</p></li><li><p class=\"facit-rubrik\">Förkorta med 18</p><div class=\"facit-matte\">\\[\\frac{54}{90}=\\frac{54\\div18}{90\\div18}=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac35\\)</p></div>",
     "ledtrad": "<p>Vilka gemensamma faktorer har 54 och 90?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12321,7 +12520,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.304",
@@ -12336,7 +12536,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Förkorta \\(\\frac{120}{168}\\) så långt som möjligt.</p>",
     "kgInstruktion": "Skriv täljaren och nämnaren i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Största gemensamma faktorn är 24.</p></li><li><p>Då blir \\(120\\div24=5\\) och \\(168\\div24=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac57\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förkorta i flera steg om du inte ser den största faktorn direkt</p><div class=\"facit-matte\">\\[\\frac{120}{168}=\\frac{60}{84}=\\frac{30}{42}=\\frac{15}{21}=\\frac57\\]</div><p>Där har täljare och nämnare delats med 2, 2, 2 och 3, sammanlagt med 24.</p></li><li><p class=\"facit-rubrik\">5 och 7 har ingen gemensam faktor</p><p>\\(\\frac57\\) går inte att förkorta mer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac57\\)</p></div>",
     "ledtrad": "<p>Kan du dela både 120 och 168 med samma tal i flera steg?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12365,7 +12565,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "0.305",
@@ -12479,7 +12680,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Jämför \\(\\frac57\\) och \\(\\frac59\\). Vilket är störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En sjundedel är större än en niondel av samma helhet.</p></li><li><p>Fem sjundedelar är därför större än fem niondelar: \\(\\frac57&gt;\\frac59\\).</p></li></ol><p class=\"facit-svar\">Svar: \\(\\frac57\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma täljare: jämför delarnas storlek</p><p>Om en helhet delas i 7 delar blir delarna större än om den delas i 9 delar.</p></li><li><p class=\"facit-rubrik\">Fem stora delar är mer än fem små</p><div class=\"facit-matte\">\\[\\frac57\\gt\\frac59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac57\\)</p></div>",
     "ledtrad": "<p>Vilken är störst: en sjundedel eller en niondel?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12497,7 +12698,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Grundläggande bråkräkning"
     ],
-    "alternativ": [{"txt": "De är lika stora", "ratt": false, "kommentar": "Täljarna är lika men nämnarna olika, så bråken är olika stora."}, {"txt": "\\(\\frac59\\)", "ratt": false, "kommentar": "Niondelar är mindre bitar än sjundedelar, så 5/9 är mindre."}, {"txt": "\\(\\frac57\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "De är lika stora",
+        "ratt": false,
+        "kommentar": "Täljarna är lika men nämnarna olika, så bråken är olika stora."
+      },
+      {
+        "txt": "\\(\\frac59\\)",
+        "ratt": false,
+        "kommentar": "Niondelar är mindre bitar än sjundedelar, så 5/9 är mindre."
+      },
+      {
+        "txt": "\\(\\frac57\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.308",
@@ -12511,7 +12728,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Skriv bråken \\(\\frac34\\), \\(\\frac5{12}\\) och \\(\\frac23\\) i storleksordning. Börja med det minsta.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv alla med nämnaren 12:</p><div class=\"facit-matte\">\\[\\frac34=\\frac9{12}\\],</div></div></li><li><div class=\"facit-matte\">\\[\\frac5{12}=\\frac5{12}\\],</div></li><li><div class=\"facit-matte\">\\[\\frac23=\\frac8{12}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{12}&lt;\\frac23&lt;\\frac34\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv alla bråken som tolftedelar</p><div class=\"facit-matte\">\\[\\frac34=\\frac9{12}\\]</div><div class=\"facit-matte\">\\[\\frac23=\\frac8{12}\\]</div><p>\\(\\frac5{12}\\) har redan nämnaren 12.</p></li><li><p class=\"facit-rubrik\">Ordna efter täljarna 5, 8 och 9</p><div class=\"facit-matte\">\\[\\frac5{12}\\lt\\frac8{12}\\lt\\frac9{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{12}\\lt\\frac23\\lt\\frac34\\)</p></div>",
     "ledtrad": "<p>Vilken nämnare passar alla tre bråken?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12544,7 +12761,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.309",
@@ -12559,7 +12777,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Vilket påstående stämmer? Svara utan att skriva bråken i decimalform.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv med gemensam nämnare</p><p>En gemensam nämnare är \\(9\\cdot11=99\\):</p><div class=\"facit-matte\">\\[\\frac49=\\frac{44}{99},\\qquad\\frac5{11}=\\frac{45}{99}.\\]</div><p>Med samma nämnare jämför vi täljarna. Eftersom \\(44\\lt45\\) är det första bråket mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac49\\lt\\frac5{11}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken med nämnaren \\(9\\cdot11=99\\)</p><div class=\"facit-matte\">\\[\\frac49=\\frac{44}{99}\\]</div><div class=\"facit-matte\">\\[\\frac5{11}=\\frac{45}{99}\\]</div></li><li><p class=\"facit-rubrik\">Jämför täljarna</p><p>\\(44\\lt45\\), så det första bråket är mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac49\\lt\\frac5{11}\\)</p></div>",
     "ledtrad": "<p>Vilken gemensam nämnare kan användas för niondelar och elftedelar?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -12578,7 +12796,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Grundläggande bråkräkning"
     ],
-    "alternativ": [{"txt": "\\(\\frac49&lt;\\frac5{11}\\)", "ratt": true}, {"txt": "\\(\\frac49\\gt \\frac5{11}\\)", "ratt": false, "kommentar": "Gemensam nämnare ger 4/9 = 44/99 och 5/11 = 45/99, så det första är mindre."}, {"txt": "Bråken är lika stora", "ratt": false, "kommentar": "Gemensam nämnare ger 44/99 och 45/99. De är inte lika stora."}]
+    "alternativ": [
+      {
+        "txt": "\\(\\frac49&lt;\\frac5{11}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\frac49\\gt \\frac5{11}\\)",
+        "ratt": false,
+        "kommentar": "Gemensam nämnare ger 4/9 = 44/99 och 5/11 = 45/99, så det första är mindre."
+      },
+      {
+        "txt": "Bråken är lika stora",
+        "ratt": false,
+        "kommentar": "Gemensam nämnare ger 44/99 och 45/99. De är inte lika stora."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.310",
@@ -22210,7 +22444,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\frac{2}{3}+\\frac{1}{6}\\).</p>",
     "kgInstruktion": "Svara i enklaste form.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förläng \\(\\frac{2}{3}\\) till sjättedelar: \\(\\frac{4}{6}\\).</p></li><li><div class=\"facit-berakning\"><p>Då är summan</p><div class=\"facit-matte\">\\[\\frac{4}{6}+\\frac{1}{6}=\\frac{5}{6}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{5}{6}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng två tredjedelar med 2 till sjättedelar</p><div class=\"facit-matte\">\\[\\frac23=\\frac46\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 6</p><div class=\"facit-matte\">\\[\\frac46+\\frac16=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac56\\)</p></div>",
     "familj": "Räkna med bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -22228,7 +22462,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.706",
@@ -22275,7 +22510,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\frac{5}{6}-\\frac{3}{4}\\).</p>",
     "kgInstruktion": "Svara i enklaste form.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac56-\\frac34=\\frac{10}{12}-\\frac{9}{12}=\\frac1{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{12}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 6 och 4 är 12</p><div class=\"facit-matte\">\\[\\frac56-\\frac34=\\frac{10}{12}-\\frac{9}{12}=\\frac1{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{12}\\)</p></div>",
     "familj": "Räkna med bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -22293,7 +22528,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.708",
@@ -22308,7 +22544,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\frac{2}{5}\\cdot\\frac{15}{4}\\).</p>",
     "kgInstruktion": "Svara i enklaste form.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Multiplicera täljare med täljare och nämnare med nämnare:</p><div class=\"facit-matte\">\\[\\frac{30}{20}=\\frac{3}{2}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{3}{2}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare gånger täljare och nämnare gånger nämnare</p><div class=\"facit-matte\">\\[\\frac{2\\cdot15}{5\\cdot4}=\\frac{30}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 10</p><div class=\"facit-matte\">\\[\\frac{30}{20}=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac32\\)</p></div>",
     "familj": "Räkna med bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -22326,7 +22562,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.709",
@@ -22340,7 +22577,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\frac{3}{4}:\\frac{3}{8}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Division med ett bråk är multiplikation med det inverterade bråket:</p><div class=\"facit-matte\">\\[\\frac{3}{4}\\cdot\\frac{8}{3}=\\frac{24}{12}=2\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(\\frac38\\) genom att multiplicera med \\(\\frac83\\)</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac83=\\frac{24}{12}=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(\\frac34=\\frac68\\), och tre åttondelar ryms två gånger i sex åttondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\)</p></div>",
     "familj": "Räkna med bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -22358,7 +22595,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.710",
@@ -146927,7 +147165,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många minuter är \\(\\frac34\\) timme?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En timme är 60 minuter.</p></li><li><p>En fjärdedel av en timme är \\(60\\div4=15\\) minuter.</p></li><li><p>\\[\\frac34\\cdot60=3\\cdot15=45\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 min</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En fjärdedels timme</p><div class=\"facit-matte\">\\[60\\div4=15\\,\\text{min}\\]</div></li><li><p class=\"facit-rubrik\">Tre fjärdedelar</p><div class=\"facit-matte\">\\[3\\cdot15=45\\,\\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 min</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -146946,7 +147184,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bråk i vardagen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.931",
@@ -147127,7 +147366,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I musik räknas notvärden som bråk av en helnot. En takt i 4/4-takt rymmer notvärden som tillsammans blir en helnot. En takt innehåller en halvnot, en fjärdedelsnot och resten åttondelsnoter. Hur många åttondelsnoter finns i takten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Halvnoten och fjärdedelsnoten fyller</p></li><li><p>\\[\\frac12+\\frac14=\\frac34\\]</p></li><li><p>av takten.</p></li><li><p>Kvar är \\(\\frac14=\\frac28\\), alltså två åttondelsnoter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 st</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvnoten och fjärdedelsnoten fyller tre fjärdedelar av takten</p><div class=\"facit-matte\">\\[\\frac12+\\frac14=\\frac24+\\frac14=\\frac34\\]</div></li><li><p class=\"facit-rubrik\">Resten av takten är en fjärdedel</p><div class=\"facit-matte\">\\[1-\\frac34=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">En fjärdedel är två åttondelar</p><div class=\"facit-matte\">\\[\\frac14=\\frac28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 åttondelsnoter.</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147146,7 +147385,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bråk i vardagen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.937",
@@ -147161,7 +147401,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Ett recept för 4 personer innehåller \\(\\frac34\\) dl grädde. Hur mycket grädde behövs till 6 personer?</p>",
     "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>6 personer är \\(\\frac64=\\frac32\\) gånger så många som 4 personer.</p></li><li><p>\\[\\frac34\\cdot\\frac32=\\frac98\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac98\\) dl, alltså \\(1\\frac18\\) dl</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 personer är \\(\\frac32\\) gånger så många som 4</p><div class=\"facit-matte\">\\[\\frac64=\\frac32\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera grädden med samma tal</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac32=\\frac98\\,\\text{dl}\\]</div><p>\\(\\frac98\\) dl är \\(1\\frac18\\) dl.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac98\\) dl</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147180,7 +147420,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bråk i vardagen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.938",
@@ -147229,7 +147470,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\frac{3}{10}+\\frac25\\).</p>",
     "kgInstruktion": "Svara i enklaste form.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac3{10}+\\frac25=\\frac3{10}+\\frac4{10}=\\frac7{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{10}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng två femtedelar med 2 till tiondelar</p><div class=\"facit-matte\">\\[\\frac3{10}+\\frac25=\\frac3{10}+\\frac4{10}=\\frac7{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{10}\\)</p></div>",
     "familj": "Räkna med bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -147247,7 +147488,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.940",
@@ -147261,7 +147503,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många sextondelar är \\(\\frac34\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac34=\\frac{3\\cdot4}{4\\cdot4}=\\frac{12}{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 4, eftersom 4 · 4 = 16</p><div class=\"facit-matte\">\\[\\frac34=\\frac{3\\cdot4}{4\\cdot4}=\\frac{12}{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Räkna med bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -147279,7 +147521,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "0.941",
@@ -147416,7 +147659,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tank rymmer 60 liter och är fylld till \\(\\frac25\\). Hur många liter måste fyllas på för att tanken ska vara fylld till \\(\\frac34\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tanken innehåller \\(\\frac25\\cdot60=24\\) liter och ska innehålla \\(\\frac34\\cdot60=45\\) liter.</p></li><li><p>\\[45-24=21\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Innehållet nu</p><div class=\"facit-matte\">\\[\\frac25\\cdot60=2\\cdot12=24\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Innehållet när tanken är fylld till tre fjärdedelar</p><div class=\"facit-matte\">\\[\\frac34\\cdot60=3\\cdot15=45\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Påfyllningen är skillnaden</p><div class=\"facit-matte\">\\[45-24=21\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 liter.</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147435,7 +147678,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Del, helhet och återstående andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.945",
@@ -147449,7 +147693,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en klass med 30 elever spelar \\(\\frac25\\) av eleverna fotboll och \\(\\frac13\\) spelar handboll. 4 elever spelar båda sporterna. Hur många elever spelar ingen av sporterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fotboll: \\(\\frac25\\cdot30=12\\) elever.</p></li><li><p>Handboll: \\(\\frac13\\cdot30=10\\) elever.</p></li><li><p>De 4 som spelar båda har räknats två gånger.</p></li><li><p>Minst en sport spelar \\(12+10-4=18\\) elever.</p></li><li><p>\\[30-18=12\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 elever</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elever per sport</p><div class=\"facit-matte\">\\[\\frac25\\cdot30=12\\ \\text{(fotboll)}\\]</div><div class=\"facit-matte\">\\[\\frac13\\cdot30=10\\ \\text{(handboll)}\\]</div></li><li><p class=\"facit-rubrik\">De 4 som spelar båda är räknade två gånger</p><div class=\"facit-matte\">\\[12+10-4=18\\]</div><p>18 elever spelar minst en av sporterna.</p></li><li><p class=\"facit-rubrik\">Resten spelar ingen av dem</p><div class=\"facit-matte\">\\[30-18=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 elever.</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147469,7 +147713,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Del, helhet och återstående andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.946",
@@ -147483,7 +147728,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\left(\\frac12+\\frac13\\right)\\div\\left(\\frac12-\\frac13\\right)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac12+\\frac13=\\frac56,\\qquad\\frac12-\\frac13=\\frac16\\]</p></li><li><p>\\[\\frac56\\div\\frac16=5\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna varje parentes med nämnaren 6</p><div class=\"facit-matte\">\\[\\frac12+\\frac13=\\frac36+\\frac26=\\frac56\\]</div><div class=\"facit-matte\">\\[\\frac12-\\frac13=\\frac36-\\frac26=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Hur många sjättedelar ryms i fem sjättedelar?</p><div class=\"facit-matte\">\\[\\frac56\\div\\frac16=\\frac56\\cdot6=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div>",
     "familj": "Räkna med bråk",
     "geogebra": false,
     "miniräknare": false,
@@ -147501,7 +147746,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande bråkräkning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.947",
@@ -147515,7 +147761,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En löpare har sprungit \\(\\frac38\\) av ett lopp. Efter ytterligare 2,5 km har löparen sprungit \\(\\frac58\\) av loppet. Hur långt är loppet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De 2,5 km motsvarar \\(\\frac58-\\frac38=\\frac28=\\frac14\\) av loppet.</p></li><li><p>\\[4\\cdot2{,}5=10\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 km</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 2,5 km är skillnaden mellan andelarna</p><div class=\"facit-matte\">\\[\\frac58-\\frac38=\\frac28=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">En fjärdedel av loppet är 2,5 km</p><div class=\"facit-matte\">\\[4\\cdot2{,}5=10\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 km.</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147535,7 +147781,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Del, helhet och återstående andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.948",
@@ -147549,7 +147796,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hälften av en tredjedel av ett tal är 7. Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hälften av en tredjedel är en sjättedel:</p></li><li><p>\\[\\frac12\\cdot\\frac13=\\frac16\\]</p></li><li><div class=\"facit-berakning\"><p>En sjättedel av talet är 7, så talet är</p><div class=\"facit-matte\">\\[6\\cdot7=42\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av en tredjedel är en sjättedel</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac13=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">En sjättedel av talet är 7</p><div class=\"facit-matte\">\\[6\\cdot7=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\)</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147567,7 +147814,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Problemlösning med bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.949",
@@ -147582,7 +147830,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Ali tar \\(\\frac13\\) av en kaka. Bea tar \\(\\frac14\\) av det som är kvar. Cem tar hälften av det som då är kvar. Hur stor del av hela kakan får Cem?</p>",
     "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter Ali är \\(\\frac23\\) kvar.</p></li><li><p>Bea tar \\(\\frac14\\cdot\\frac23=\\frac16\\), så kvar är \\(\\frac23-\\frac16=\\frac12\\).</p></li><li><p>\\[\\text{Cem: }\\frac12\\cdot\\frac12=\\frac14\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter Ali</p><div class=\"facit-matte\">\\[1-\\frac13=\\frac23\\]</div></li><li><p class=\"facit-rubrik\">Bea tar en fjärdedel av resten, så tre fjärdedelar blir kvar</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac23=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Cem tar hälften av det</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac12=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\) av kakan.</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147601,7 +147849,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Del, helhet och återstående andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.950",
@@ -147684,7 +147933,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I det gamla Egypten skrev man bråk som summor av olika <em>stambråk</em>, alltså bråk med täljaren 1, till exempel \\(\\frac13\\) eller \\(\\frac17\\). Skriv \\(\\frac34\\) som en summa av två olika stambråk. Vilket är det minsta av de två stambråken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det största stambråket måste vara större än hälften av \\(\\frac34\\), alltså större än \\(\\frac38\\).</p></li><li><p>Det enda stambråk som är större än \\(\\frac38\\) men mindre än \\(\\frac34\\) är \\(\\frac12\\).</p></li><li><p>\\[\\frac34-\\frac12=\\frac14\\]</p></li><li><p>Alltså är \\(\\frac34=\\frac12+\\frac14\\), och det minsta stambråket är \\(\\frac14\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det största stambråket måste vara större än \\(\\frac38\\)</p><p>Två olika stambråk har summan \\(\\frac34\\), så det större måste vara mer än hälften av \\(\\frac34\\). Det ska också vara mindre än \\(\\frac34\\). Bara \\(\\frac12\\) passar.</p></li><li><p class=\"facit-rubrik\">Resten är det andra stambråket</p><div class=\"facit-matte\">\\[\\frac34-\\frac12=\\frac34-\\frac24=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac34=\\frac12+\\frac14\\). Det minsta stambråket är \\(\\frac14\\).</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147703,7 +147952,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Problemlösning med bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.953",
@@ -147717,7 +147967,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Till ett tal \\(x\\) lägger man till en tredjedel av \\(x\\). Sedan drar man bort en fjärdedel av resultatet. Då får man 12. Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter första steget har man \\(\\frac43x\\).</p></li><li><p>En fjärdedel dras bort, så tre fjärdedelar blir kvar:</p></li><li><p>\\[\\frac34\\cdot\\frac43x=x\\]</p></li><li><div class=\"facit-berakning\"><p>Man får alltså tillbaka talet självt, så</p><div class=\"facit-matte\">\\[x=12\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter första steget har man fyra tredjedelar av \\(x\\)</p><div class=\"facit-matte\">\\[x+\\frac13x=\\frac43x\\]</div></li><li><p class=\"facit-rubrik\">Tre fjärdedelar av resultatet blir kvar</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac43x=x\\]</div></li><li><p class=\"facit-rubrik\">Man kommer tillbaka till \\(x\\)</p><div class=\"facit-matte\">\\[x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147736,7 +147986,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Problemlösning med bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.954",
@@ -147749,7 +148000,7 @@ window.BANKMA1 = [
     "poang": "0/0/1",
     "t": "<p>Beräkna summan \\(\\frac{1}{1\\cdot2}+\\frac{1}{2\\cdot3}+\\frac{1}{3\\cdot4}+\\ldots+\\frac{1}{9\\cdot10}\\).</p>",
     "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Varje term kan skrivas som en skillnad, till exempel</p><div class=\"facit-matte\">\\[\\frac1{2\\cdot3}=\\frac12-\\frac13\\].</div></div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[\\frac12-\\frac13=\\frac{3-2}{6}=\\frac16\\].</div></div></li><li><p>\\[\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac19-\\frac1{10}\\right)\\]</p></li><li><p>Nästan alla termer tar ut varandra.</p></li><li><p>Kvar blir</p></li><li><p>\\[1-\\frac1{10}=\\frac9{10}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv varje term som en skillnad: \\(\\frac1{n(n+1)}=\\frac1n-\\frac1{n+1}\\)</p><p>Till exempel:</p><div class=\"facit-matte\">\\[\\frac12-\\frac13=\\frac{3-2}{6}=\\frac1{2\\cdot3}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut summan</p><div class=\"facit-matte\">\\[\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots\\]</div><div class=\"facit-matte\">\\[\\ldots+\\left(\\frac19-\\frac1{10}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Alla termer utom den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[1-\\frac1{10}=\\frac9{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac9{10}\\)</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -147768,7 +148019,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Problemlösning med bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.955",
@@ -150719,7 +150971,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tal ökas med sin fjärdedel och blir då 45. Vilket var talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talet plus en fjärdedel av talet är \\(\\frac54\\) av talet:</p></li><li><p>\\[\\frac54x=45\\quad\\Longrightarrow\\quad x=45\\cdot\\frac45=36\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet plus en fjärdedel är fem fjärdedelar av talet</p><div class=\"facit-matte\">\\[x+\\frac14x=\\frac54x=45\\]</div></li><li><p class=\"facit-rubrik\">En fjärdedel är 45 delat med 5</p><div class=\"facit-matte\">\\[45\\div5=9\\]</div><div class=\"facit-matte\">\\[x=4\\cdot9=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\)</p></div>",
     "familj": "Bråk i problemlösning",
     "geogebra": false,
     "miniräknare": false,
@@ -150737,7 +150989,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Problemlösning med bråk"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1076",
@@ -150750,8 +151003,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Ett arv delas mellan fyra syskon. Anna får \\(\\frac13\\) av arvet. Bo får \\(\\frac14\\) av det som är kvar. Cia får \\(\\frac25\\) av det som då är kvar. David får resten, som är 54 000 kr.</p><p>Hur stort var arvet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följ vad som är kvar, som andel av hela arvet:</p></li></ol><ul><li>Efter Anna: \\(1-\\frac13=\\frac23\\).</li><li>Bo får \\(\\frac14\\cdot\\frac23=\\frac16\\). Kvar: \\(\\frac23-\\frac16=\\frac12\\).</li><li>Cia får \\(\\frac25\\cdot\\frac12=\\frac15\\). Kvar: \\(\\frac12-\\frac15=\\frac3{10}\\).</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>David får \\(\\frac3{10}\\) av arvet, alltså 54 000 kr.</p></li><li><p>Hela arvet är \\(54\\,000\\cdot\\frac{10}{3}=180\\,000\\) kr.</p></li><li><p>Kontroll: Anna 60 000, Bo 30 000, Cia 36 000 och David 54 000.</p></li><li><p>Summan är 180 000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180 000 kr</p></div>",
+    "t": "<p>Ett arv delas mellan fyra syskon. Anna får \\(\\frac13\\) av arvet. Bo får \\(\\frac14\\) av det som är kvar. Cia får \\(\\frac25\\) av det som då är kvar. David får resten, som är 54 000 kr.</p><p>Hur stort var arvet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter Anna</p><div class=\"facit-matte\">\\[1-\\frac13=\\frac23\\]</div></li><li><p class=\"facit-rubrik\">Bo får en fjärdedel av resten</p><div class=\"facit-matte\">\\[\\frac14\\cdot\\frac23=\\frac16\\]</div><div class=\"facit-matte\">\\[\\frac23-\\frac16=\\frac12\\ \\text{kvar}\\]</div></li><li><p class=\"facit-rubrik\">Cia får två femtedelar av resten</p><div class=\"facit-matte\">\\[\\frac25\\cdot\\frac12=\\frac15\\]</div><div class=\"facit-matte\">\\[\\frac12-\\frac15=\\frac3{10}\\ \\text{kvar}\\]</div></li><li><p class=\"facit-rubrik\">David får \\(\\frac3{10}\\) av arvet, alltså 54 000 kr</p><div class=\"facit-matte\">\\[54\\,000\\div3=18\\,000\\]</div><div class=\"facit-matte\">\\[10\\cdot18\\,000=180\\,000\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Anna 60 000 kr, Bo 30 000 kr, Cia 36 000 kr och David 54 000 kr. Summan är 180 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180 000 kr.</p></div>",
     "familj": "Bråk i problemlösning",
     "formaga": [
       "problemlösning",
@@ -150767,7 +151020,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 180000,
     "tolerans": null,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1043",
@@ -153284,7 +153538,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Beräkna och svara i enklaste bråkform.</p><p>a) \\(\\frac{2}{3}+\\frac{1}{6}\\)</p><p>b) \\(\\frac{3}{4}\\cdot\\frac{2}{7}\\)</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a)</p><p>Skriv bråken med den gemensamma nämnaren 6:</p>\\[\\frac{2}{3}+\\frac{1}{6}=\\frac{4+1}{6}=\\frac{5}{6}\\]<p>b)</p><p>Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta sedan:</p>\\[\\frac{3}{4}\\cdot\\frac{2}{7}=\\frac{6}{28}=\\frac{3}{14}\\]<p class=\"facit-svar\"><strong>Svar:</strong> a) \\(\\frac{5}{6}\\); b) \\(\\frac{3}{14}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng två tredjedelar med 2 till sjättedelar</p><div class=\"facit-matte\">\\[\\frac23=\\frac46\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 6</p><div class=\"facit-matte\">\\[\\frac46+\\frac16=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac56\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare gånger täljare och nämnare gånger nämnare</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac27=\\frac6{28}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac6{28}=\\frac3{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{14}\\)</p></div></div></div></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
     "procedur"
@@ -153302,7 +153556,7 @@ window.BANKMA1 = [
     "forkortat_brak",
     "forkortat_brak"
   ],
-  "ledtrad": "<p>Vid addition och subtraktion behövs samma nämnare.</p>",
+  "ledtrad": "<p><strong>a)</strong> Hur många sjättedelar är två tredjedelar?</p><p><strong>b)</strong> Multiplicera rakt över. Går produkten att förkorta?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -153317,8 +153571,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Beräkna och svara med ett förkortat bråk.</p>\\[\\frac{2}{3}+\\frac{1}{6}\\]",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv bråken med den gemensamma nämnaren 6:</p>\\[\\frac{2}{3}+\\frac{1}{6}=\\frac{4+1}{6}=\\frac{5}{6}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\)</p></div>",
-      "ledtrad": "<p>Skriv bråken med samma nämnare.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng två tredjedelar med 2 till sjättedelar</p><div class=\"facit-matte\">\\[\\frac23=\\frac46\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 6</p><div class=\"facit-matte\">\\[\\frac46+\\frac16=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac56\\)</p></div>",
+      "ledtrad": "<p>Hur många sjättedelar är två tredjedelar?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -153326,13 +153580,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Beräkna och svara med ett förkortat bråk.</p>\\[\\frac{3}{4}\\cdot\\frac{2}{7}\\]",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta sedan:</p>\\[\\frac{3}{4}\\cdot\\frac{2}{7}=\\frac{6}{28}=\\frac{3}{14}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{14}\\)</p></div>",
-      "ledtrad": "<p>Multiplicera täljare och nämnare var för sig.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare gånger täljare och nämnare gånger nämnare</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac27=\\frac6{28}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac6{28}=\\frac3{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{14}\\)</p></div>",
+      "ledtrad": "<p>Multiplicera rakt över. Går produkten att förkorta?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1104",
@@ -153346,7 +153601,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Beräkna och svara i enklaste bråkform.</p><p>a) \\(\\frac{1}{4}+\\frac{3}{8}\\)</p><p>b) \\(\\frac{2}{5}\\cdot\\frac{3}{4}\\)</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a)</p><p>Skriv bråken med den gemensamma nämnaren 8:</p>\\[\\frac{1}{4}+\\frac{3}{8}=\\frac{2+3}{8}=\\frac{5}{8}\\]<p>b)</p><p>Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta sedan:</p>\\[\\frac{2}{5}\\cdot\\frac{3}{4}=\\frac{6}{20}=\\frac{3}{10}\\]<p class=\"facit-svar\"><strong>Svar:</strong> a) \\(\\frac{5}{8}\\); b) \\(\\frac{3}{10}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng en fjärdedel med 2 till åttondelar</p><div class=\"facit-matte\">\\[\\frac14=\\frac28\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 8</p><div class=\"facit-matte\">\\[\\frac28+\\frac38=\\frac58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac58\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare gånger täljare och nämnare gånger nämnare</p><div class=\"facit-matte\">\\[\\frac25\\cdot\\frac34=\\frac6{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac6{20}=\\frac3{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{10}\\)</p></div></div></div></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
     "procedur"
@@ -153364,7 +153619,7 @@ window.BANKMA1 = [
     "forkortat_brak",
     "forkortat_brak"
   ],
-  "ledtrad": "<p>Vid addition och subtraktion behövs samma nämnare.</p>",
+  "ledtrad": "<p><strong>a)</strong> Hur många åttondelar är en fjärdedel?</p><p><strong>b)</strong> Ingen gemensam nämnare behövs. Kan 6 och 20 delas med samma tal?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -153379,8 +153634,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Beräkna och svara med ett förkortat bråk.</p>\\[\\frac{1}{4}+\\frac{3}{8}\\]",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv bråken med den gemensamma nämnaren 8:</p>\\[\\frac{1}{4}+\\frac{3}{8}=\\frac{2+3}{8}=\\frac{5}{8}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\)</p></div>",
-      "ledtrad": "<p>Skriv bråken med samma nämnare.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng en fjärdedel med 2 till åttondelar</p><div class=\"facit-matte\">\\[\\frac14=\\frac28\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 8</p><div class=\"facit-matte\">\\[\\frac28+\\frac38=\\frac58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac58\\)</p></div>",
+      "ledtrad": "<p>Hur många åttondelar är en fjärdedel?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -153388,13 +153643,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Beräkna och svara med ett förkortat bråk.</p>\\[\\frac{2}{5}\\cdot\\frac{3}{4}\\]",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta sedan:</p>\\[\\frac{2}{5}\\cdot\\frac{3}{4}=\\frac{6}{20}=\\frac{3}{10}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{10}\\)</p></div>",
-      "ledtrad": "<p>Multiplicera täljare och nämnare var för sig.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare gånger täljare och nämnare gånger nämnare</p><div class=\"facit-matte\">\\[\\frac25\\cdot\\frac34=\\frac6{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac6{20}=\\frac3{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{10}\\)</p></div>",
+      "ledtrad": "<p>Ingen gemensam nämnare behövs. Kan 6 och 20 delas med samma tal?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1105",
@@ -153408,7 +153664,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>Beräkna och svara i enklaste bråkform.</p><p>a) \\(\\frac{5}{6}-\\frac{1}{4}\\)</p><p>b) \\(\\frac{3}{7}\\cdot\\frac{14}{15}\\)</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a)</p><p>Skriv bråken med den gemensamma nämnaren 12:</p>\\[\\frac{5}{6}-\\frac{1}{4}=\\frac{10-3}{12}=\\frac{7}{12}\\]<p>b)</p><p>Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta sedan:</p>\\[\\frac{3}{7}\\cdot\\frac{14}{15}=\\frac{42}{105}=\\frac{2}{5}\\]<p class=\"facit-svar\"><strong>Svar:</strong> a) \\(\\frac{7}{12}\\); b) \\(\\frac{2}{5}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 6 och 4 är 12</p><div class=\"facit-matte\">\\[\\frac56=\\frac{10}{12}\\]</div><div class=\"facit-matte\">\\[\\frac14=\\frac3{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna och behåll nämnaren 12</p><div class=\"facit-matte\">\\[\\frac{10}{12}-\\frac3{12}=\\frac7{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{12}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förkorta 7 mot 14 och 3 mot 15 innan du multiplicerar</p><div class=\"facit-matte\">\\[\\frac37\\cdot\\frac{14}{15}=\\frac{3\\cdot14}{7\\cdot15}=\\frac{1\\cdot2}{1\\cdot5}\\]</div></li><li><p class=\"facit-rubrik\">Resultatet</p><div class=\"facit-matte\">\\[\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\)</p></div></div></div></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
     "procedur"
@@ -153426,7 +153682,7 @@ window.BANKMA1 = [
     "forkortat_brak",
     "forkortat_brak"
   ],
-  "ledtrad": "<p>Vid addition och subtraktion behövs samma nämnare.</p>",
+  "ledtrad": "<p><strong>a)</strong> Skriv båda bråken som tolftedelar. Hur många tolftedelar är en sjättedel?</p><p><strong>b)</strong> Leta efter gemensamma faktorer i täljare och nämnare innan du multiplicerar.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -153441,8 +153697,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Beräkna och svara med ett förkortat bråk.</p>\\[\\frac{5}{6}-\\frac{1}{4}\\]",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv bråken med den gemensamma nämnaren 12:</p>\\[\\frac{5}{6}-\\frac{1}{4}=\\frac{10-3}{12}=\\frac{7}{12}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\)</p></div>",
-      "ledtrad": "<p>Skriv bråken med samma nämnare.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 6 och 4 är 12</p><div class=\"facit-matte\">\\[\\frac56=\\frac{10}{12}\\]</div><div class=\"facit-matte\">\\[\\frac14=\\frac3{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna och behåll nämnaren 12</p><div class=\"facit-matte\">\\[\\frac{10}{12}-\\frac3{12}=\\frac7{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{12}\\)</p></div>",
+      "ledtrad": "<p>Skriv båda bråken som tolftedelar. Hur många tolftedelar är en sjättedel?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -153450,13 +153706,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Beräkna och svara med ett förkortat bråk.</p>\\[\\frac{3}{7}\\cdot\\frac{14}{15}\\]",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Multiplicera täljarna med varandra och nämnarna med varandra. Förkorta sedan:</p>\\[\\frac{3}{7}\\cdot\\frac{14}{15}=\\frac{42}{105}=\\frac{2}{5}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{5}\\)</p></div>",
-      "ledtrad": "<p>Multiplicera täljare och nämnare var för sig.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förkorta 7 mot 14 och 3 mot 15 innan du multiplicerar</p><div class=\"facit-matte\">\\[\\frac37\\cdot\\frac{14}{15}=\\frac{3\\cdot14}{7\\cdot15}=\\frac{1\\cdot2}{1\\cdot5}\\]</div></li><li><p class=\"facit-rubrik\">Resultatet</p><div class=\"facit-matte\">\\[\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\)</p></div>",
+      "ledtrad": "<p>Leta efter gemensamma faktorer i täljare och nämnare innan du multiplicerar.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1106",
@@ -155735,7 +155992,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Första dagen målas \\(\\frac{2}{5}\\) av ett trapphus. Andra dagen målas \\(\\frac{1}{3}\\) av det som då är kvar. Hur stor del av trapphuset är fortfarande omålad? Svara med ett förkortat bråk.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Efter första dagen återstår</p>\\[1-\\frac{2}{5}=\\frac{3}{5}\\]<p>Andra dagen målas denna del av hela trapphuset:</p>\\[\\frac{1}{3}\\cdot\\frac{3}{5}=\\frac{1}{5}\\]<p>Den del som fortfarande är omålad är</p>\\[\\frac{3}{5}-\\frac{1}{5}=\\frac{2}{5}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{5}\\) av trapphuset.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första dagen</p><div class=\"facit-matte\">\\[1-\\frac25=\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Andra dagen målas en del av det som var kvar</p><div class=\"facit-matte\">\\[\\frac13\\cdot\\frac35=\\frac15\\]</div></li><li><p class=\"facit-rubrik\">Det som fortfarande är omålat</p><div class=\"facit-matte\">\\[\\frac35-\\frac15=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\) av trapphuset.</p></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
     "problemlösning",
@@ -155748,7 +156005,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "forkortat_brak",
-  "ledtrad": "<p>Räkna först ut hur mycket som är kvar efter första dagen. Vilken del av detta målas andra dagen?</p>",
+  "ledtrad": "<p>Hur stor del av hela trapphuset är omålad efter första dagen? Vad är en tredjedel av den delen?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -155756,7 +156013,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 28,
     "variant": 0
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1149",
@@ -155770,7 +156028,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Första dagen målas \\(\\frac{1}{4}\\) av ett hus. Andra dagen målas \\(\\frac{2}{3}\\) av det som då är kvar. Hur stor del av huset är fortfarande omålad? Svara med ett förkortat bråk.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Efter första dagen återstår</p>\\[1-\\frac{1}{4}=\\frac{3}{4}\\]<p>Andra dagen målas denna del av hela huset:</p>\\[\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{1}{2}\\]<p>Den del som fortfarande är omålad är</p>\\[\\frac{3}{4}-\\frac{1}{2}=\\frac{1}{4}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{4}\\) av huset.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första dagen</p><div class=\"facit-matte\">\\[1-\\frac14=\\frac34\\]</div></li><li><p class=\"facit-rubrik\">Andra dagen målas en del av det som var kvar</p><div class=\"facit-matte\">\\[\\frac23\\cdot\\frac34=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Det som fortfarande är omålat</p><div class=\"facit-matte\">\\[\\frac34-\\frac12=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\) av huset.</p></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
     "problemlösning",
@@ -155783,7 +156041,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "forkortat_brak",
-  "ledtrad": "<p>Räkna först ut hur mycket som är kvar efter första dagen. Vilken del av detta målas andra dagen?</p>",
+  "ledtrad": "<p>Två tredjedelar av vad målas andra dagen? Räkna ut den delen först.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -155791,7 +156049,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 28,
     "variant": 1
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1150",
@@ -155805,7 +156064,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Första dagen målas \\(\\frac{3}{8}\\) av ett hus. Andra dagen målas \\(\\frac{1}{5}\\) av det som då är kvar. Hur stor del av huset är fortfarande omålad? Svara med ett förkortat bråk.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Efter första dagen återstår</p>\\[1-\\frac{3}{8}=\\frac{5}{8}\\]<p>Andra dagen målas denna del av hela huset:</p>\\[\\frac{1}{5}\\cdot\\frac{5}{8}=\\frac{1}{8}\\]<p>Den del som fortfarande är omålad är</p>\\[\\frac{5}{8}-\\frac{1}{8}=\\frac{1}{2}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\) av huset.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första dagen</p><div class=\"facit-matte\">\\[1-\\frac38=\\frac58\\]</div></li><li><p class=\"facit-rubrik\">Andra dagen målas en del av det som var kvar</p><div class=\"facit-matte\">\\[\\frac15\\cdot\\frac58=\\frac18\\]</div></li><li><p class=\"facit-rubrik\">Det som fortfarande är omålat</p><div class=\"facit-matte\">\\[\\frac58-\\frac18=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\) av huset.</p></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
     "problemlösning",
@@ -155818,7 +156077,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "forkortat_brak",
-  "ledtrad": "<p>Räkna först ut hur mycket som är kvar efter första dagen. Vilken del av detta målas andra dagen?</p>",
+  "ledtrad": "<p>Andra dagens femtedel gäller inte hela huset. Vilken del av huset är kvar efter första dagen?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -155826,7 +156085,8 @@ window.BANKMA1 = [
     "prov": "Matematik 1a – Tal och beräkningar – HT2026",
     "uppgift": 28,
     "variant": 2
-  }
+  },
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1151",
@@ -171870,7 +172130,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Stapeln är delad i 12 lika stora delar. Den blå delen är \\(\\frac13\\) och den orange delen är \\(\\frac14\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"100\" viewBox=\"0 0 360 100\" role=\"img\" aria-label=\"Stapel delad i tolv delar: fyra blå och tre orange.\"><title>Stapel delad i tolv delar: fyra blå och tre orange.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"98\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"55.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"80.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"105.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"130.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"155.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"180.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"205.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><rect x=\"230.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><rect x=\"255.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><rect x=\"280.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><rect x=\"305.0\" y=\"40\" width=\"25.0\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/></svg></span><p>Beräkna \\(\\frac13+\\frac14\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac13+\\frac14=\\frac4{12}+\\frac3{12}=\\frac7{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{12}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stapelns 12 delar: en tredjedel är 4 delar och en fjärdedel 3 delar</p><div class=\"facit-matte\">\\[\\frac13+\\frac14=\\frac4{12}+\\frac3{12}=\\frac7{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{12}\\)</p></div>",
     "familj": "Räkna med bråk",
     "formaga": [
       "begrepp",
@@ -171886,7 +172146,8 @@ window.BANKMA1 = [
     "svarstyp": "bråk",
     "svarFormat": "bråk",
     "rättSvar": "7/12",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1243",
@@ -172021,7 +172282,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Figuren visar \\(\\frac34\\) (blå ram) och \\(\\frac25\\) (orange ram) av samma kvadrat.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"215\" viewBox=\"0 0 320 215\" role=\"img\" aria-label=\"Kvadrat delad i fyra kolumner och fem rader. Tre kolumner är markerade med blått och två rader med orange. Överlappet består av sex rutor av tjugo.\"><title>Kvadrat delad i fyra kolumner och fem rader. Tre kolumner är markerade med blått och två rader med orange. Överlappet består av sex rutor av tjugo.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"30\" width=\"55\" height=\"30\" fill=\"#cdb6e8\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"60\" width=\"55\" height=\"30\" fill=\"#cdb6e8\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"90\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"120\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"150\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"95\" y=\"30\" width=\"55\" height=\"30\" fill=\"#cdb6e8\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"95\" y=\"60\" width=\"55\" height=\"30\" fill=\"#cdb6e8\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"95\" y=\"90\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"95\" y=\"120\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"95\" y=\"150\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"30\" width=\"55\" height=\"30\" fill=\"#cdb6e8\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"60\" width=\"55\" height=\"30\" fill=\"#cdb6e8\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"90\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"120\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"150\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"205\" y=\"30\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"205\" y=\"60\" width=\"55\" height=\"30\" fill=\"#e3e8ee\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"205\" y=\"90\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"205\" y=\"120\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"205\" y=\"150\" width=\"55\" height=\"30\" fill=\"#fff\" stroke=\"#7a8794\" stroke-width=\"1.2\"/><rect x=\"40\" y=\"30\" width=\"165\" height=\"150\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><rect x=\"40\" y=\"30\" width=\"220\" height=\"60\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"3\"/><text x=\"122.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">3/4</text><text x=\"275.0\" y=\"64.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">2/5</text></svg></span><p>Beräkna \\(\\frac34\\cdot\\frac25\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk eller ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera bråk: \\(\\frac ab\\cdot\\frac cd=\\frac{a\\cdot c}{b\\cdot d}\\)</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac25=\\frac{6}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac6{20}=\\frac3{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{10}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera bråk: \\(\\frac ab\\cdot\\frac cd=\\frac{a\\cdot c}{b\\cdot d}\\)</p><div class=\"facit-matte\">\\[\\frac34\\cdot\\frac25=\\frac{6}{20}\\]</div><p>Överlappet i figuren är 6 av 20 rutor.</p></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac6{20}=\\frac3{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac3{10}\\)</p></div>",
     "familj": "Beräkningar med bråk",
     "formaga": [
       "begrepp",
@@ -172037,7 +172298,8 @@ window.BANKMA1 = [
     "svarstyp": "bråk",
     "svarFormat": "bråk",
     "rättSvar": "3/10",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1248",
@@ -172081,7 +172343,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En vattentank är fylld till \\(\\frac38\\). Efter att 15 liter fyllts på är den fylld till \\(\\frac34\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"210\" viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Tank delad i åtta delar. Vattnet når tre åttondelar, och en markering visar nivån tre fjärdedelar.\"><title>Tank delad i åtta delar. Vattnet når tre åttondelar, och en markering visar nivån tre fjärdedelar.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"30\" width=\"110\" height=\"20\" fill=\"#fff\" stroke=\"#5a9bd0\" stroke-width=\"1\"/><rect x=\"70\" y=\"50\" width=\"110\" height=\"20\" fill=\"#fff\" stroke=\"#5a9bd0\" stroke-width=\"1\"/><rect x=\"70\" y=\"70\" width=\"110\" height=\"20\" fill=\"#e8f2fb\" stroke=\"#5a9bd0\" stroke-width=\"1\"/><rect x=\"70\" y=\"90\" width=\"110\" height=\"20\" fill=\"#e8f2fb\" stroke=\"#5a9bd0\" stroke-width=\"1\"/><rect x=\"70\" y=\"110\" width=\"110\" height=\"20\" fill=\"#e8f2fb\" stroke=\"#5a9bd0\" stroke-width=\"1\"/><rect x=\"70\" y=\"130\" width=\"110\" height=\"20\" fill=\"#9ec5e8\" stroke=\"#5a9bd0\" stroke-width=\"1\"/><rect x=\"70\" y=\"150\" width=\"110\" height=\"20\" fill=\"#9ec5e8\" stroke=\"#5a9bd0\" stroke-width=\"1\"/><rect x=\"70\" y=\"170\" width=\"110\" height=\"20\" fill=\"#9ec5e8\" stroke=\"#5a9bd0\" stroke-width=\"1\"/><rect x=\"70\" y=\"30\" width=\"110\" height=\"160\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><line x1=\"190.0\" y1=\"130.0\" x2=\"210.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><rect x=\"211.0\" y=\"122.0\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"215.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">3/8</text><line x1=\"190.0\" y1=\"70.0\" x2=\"210.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><rect x=\"211.0\" y=\"62.0\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"215.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">3/4</text></svg></span><p>Hur många liter rymmer tanken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac34-\\frac38=\\frac38\\]</div></li><li><p>Tre åttondelar är 15 liter, så en åttondel är 5 liter.</p></li><li><div class=\"facit-matte\">\\[8\\cdot5=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påfyllningen är skillnaden mellan fyllnadsgraderna</p><div class=\"facit-matte\">\\[\\frac34-\\frac38=\\frac68-\\frac38=\\frac38\\]</div></li><li><p class=\"facit-rubrik\">Tre åttondelar är 15 liter, så en åttondel är 5 liter</p><div class=\"facit-matte\">\\[15\\div3=5\\]</div><div class=\"facit-matte\">\\[8\\cdot5=40\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter.</p></div>",
     "familj": "Bråk i problemlösning",
     "formaga": [
       "problemlösning"
@@ -172097,7 +172359,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 40,
     "tolerans": 0,
-    "svarEnhet": "liter"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1250",
@@ -172141,7 +172404,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Stängerna är lika långa.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"100\" viewBox=\"0 0 360 100\" role=\"img\" aria-label=\"Stapel delad i åtta delar, varav fem är färgade.\"><title>Stapel delad i åtta delar, varav fem är färgade.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"98\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30.0\" y=\"40\" width=\"37.5\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"67.5\" y=\"40\" width=\"37.5\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"105.0\" y=\"40\" width=\"37.5\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"142.5\" y=\"40\" width=\"37.5\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"180.0\" y=\"40\" width=\"37.5\" height=\"40\" fill=\"#d1dff3\" stroke=\"#2f6fca\" stroke-width=\"1.6\"/><rect x=\"217.5\" y=\"40\" width=\"37.5\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><rect x=\"255.0\" y=\"40\" width=\"37.5\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><rect x=\"292.5\" y=\"40\" width=\"37.5\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><text x=\"30.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\">5/8</text></svg></span><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"100\" viewBox=\"0 0 360 100\" role=\"img\" aria-label=\"Stapel delad i fem delar, varav tre är färgade.\"><title>Stapel delad i fem delar, varav tre är färgade.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"98\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30.0\" y=\"40\" width=\"60.0\" height=\"40\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"90.0\" y=\"40\" width=\"60.0\" height=\"40\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"150.0\" y=\"40\" width=\"60.0\" height=\"40\" fill=\"#f2d5ca\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"210.0\" y=\"40\" width=\"60.0\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><rect x=\"270.0\" y=\"40\" width=\"60.0\" height=\"40\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.6\"/><text x=\"30.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\">3/5</text></svg></span><p>Vilket bråk är störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare och räkna med täljarna</p><div class=\"facit-matte\">\\[\\frac58=\\frac{25}{40},\\qquad\\frac35=\\frac{24}{40}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac58\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda bråken som fyrtiondelar</p><div class=\"facit-matte\">\\[\\frac58=\\frac{25}{40}\\]</div><div class=\"facit-matte\">\\[\\frac35=\\frac{24}{40}\\]</div></li><li><p class=\"facit-rubrik\">Jämför täljarna</p><p>\\(25\\gt24\\), så \\(\\frac58\\) är störst. I figuren är den färgade delen av den första stången något längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac58\\)</p></div>",
     "familj": "Räkna med bråk",
     "formaga": [
       "begrepp"
@@ -172171,7 +172434,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Skillnaden är 1/40."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1252",
@@ -172185,7 +172449,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>I en klass går hälften till skolan och en fjärdedel cyklar. Resten, 7 elever, åker buss. Hur många elever går i klassen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-\\frac12-\\frac14=\\frac14\\]</div></li><li><div class=\"facit-matte\">\\[\\frac14\\ \\text{av klassen är 7 elever}\\]</div></li><li><div class=\"facit-matte\">\\[4\\cdot7=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den del av klassen som åker buss</p><div class=\"facit-matte\">\\[1-\\frac12-\\frac14=\\frac44-\\frac24-\\frac14=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">En fjärdedel av klassen är 7 elever</p><div class=\"facit-matte\">\\[4\\cdot7=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 elever.</p></div>",
     "familj": "Bråk i problemlösning",
     "formaga": [
       "problemlösning"
@@ -172201,7 +172465,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 28,
     "tolerans": 0,
-    "svarEnhet": "elever"
+    "svarEnhet": "elever",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.671",

@@ -215826,10 +215826,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>Vad blir y i \\(y=2x+5\\) när \\(x=3\\)?</p>",
+    "t": "<p>Vad blir \\(y\\) i \\(y=2x+5\\) när \\(x=3\\)?</p>",
     "rättSvar": 11,
-    "ledtrad": "<p>Byt ut x mot 3. Börja med multiplikationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=2x+5\\)</p><div class=\"facit-matte\">\\[y=2\\cdot 3+5\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 5</p><div class=\"facit-matte\">\\[y=6+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=11\\).</p></div>",
+    "ledtrad": "<p>\\(2x\\) betyder \\(2\\cdot x\\). Vad blir \\(2\\cdot3\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(x\\) mot 3 i \\(y=2x+5\\)</p><div class=\"facit-matte\">\\[y=2\\cdot3+5\\]</div></li><li><p class=\"facit-rubrik\">\\(2\\cdot3=6\\), och sedan lägger du till 5</p><div class=\"facit-matte\">\\[y=6+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=11\\)</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -215838,7 +215838,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.860",
@@ -215853,10 +215854,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>Sätt in \\(x=2\\) i \\(y=5x-3\\). Vilket y-värde får du?</p>",
+    "t": "<p>Sätt in \\(x=2\\) i \\(y=5x-3\\). Vilket \\(y\\)-värde får du?</p>",
     "rättSvar": 7,
-    "ledtrad": "<p>Byt ut x mot 2. Börja med multiplikationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(y=5x-3\\)</p><div class=\"facit-matte\">\\[y=5\\cdot 2-3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 3</p><div class=\"facit-matte\">\\[y=10-3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=7\\).</p></div>",
+    "ledtrad": "<p>Räkna \\(5\\cdot2\\) först.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in 2 i stället för \\(x\\)</p><div class=\"facit-matte\">\\[y=5\\cdot2-3\\]</div></li><li><p class=\"facit-rubrik\">\\(5\\cdot2=10\\), och sedan drar du bort 3</p><div class=\"facit-matte\">\\[y=10-3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=7\\)</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -215865,7 +215866,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.861",
@@ -215880,10 +215882,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>Linjen har formeln \\(y=-3x+10\\). Beräkna y för \\(x=4\\).</p>",
+    "t": "<p>Linjen har formeln \\(y=-3x+10\\). Beräkna \\(y\\) för \\(x=4\\).</p>",
     "rättSvar": -2,
-    "ledtrad": "<p>Byt ut x mot 4. Börja med multiplikationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(y=-3x+10\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot 4+10\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 10</p><div class=\"facit-matte\">\\[y=-12+10=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2\\).</p></div>",
+    "ledtrad": "<p>Vad blir \\(-3\\cdot4\\)? Lägg sedan till 10.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(x\\) mot 4 i \\(y=-3x+10\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot4+10\\]</div></li><li><p class=\"facit-rubrik\">\\(-3\\cdot4=-12\\), och 12 är mer än 10</p><div class=\"facit-matte\">\\[y=-12+10=-2\\]</div><p>Därför blir svaret negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2\\)</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -215892,7 +215894,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.862",
@@ -215907,10 +215910,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>När \\(x=-2\\), vad är då y i \\(y=4x+1\\)?</p>",
+    "t": "<p>När \\(x=-2\\), vad är då \\(y\\) i \\(y=4x+1\\)?</p>",
     "rättSvar": -7,
-    "ledtrad": "<p>Byt ut x mot -2. Sätt parentes runt det negativa talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\) i \\(y=4x+1\\)</p><div class=\"facit-matte\">\\[y=4\\cdot (-2)+1\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 1</p><div class=\"facit-matte\">\\[y=-8+1=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-7\\).</p></div>",
+    "ledtrad": "<p>Sätt parentes runt \\(-2\\). Vilket tecken får \\(4\\cdot(-2)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\((-2)\\) med parentes</p><div class=\"facit-matte\">\\[y=4\\cdot(-2)+1\\]</div></li><li><p class=\"facit-rubrik\">Plus gånger minus blir minus: \\(4\\cdot(-2)=-8\\)</p><div class=\"facit-matte\">\\[y=-8+1=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-7\\)</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -215919,7 +215922,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.863",
@@ -215934,10 +215938,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<span class=\"fig\"><svg viewBox=\"-8 -8 336 336\" width=\"300\" role=\"img\" aria-label=\"Rät linje med markerade punkter (0, -1) och (1, 0)\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"-6\" y=\"-6\" width=\"332\" height=\"332\" rx=\"8\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\"><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"305\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"44\" y1=\"15\" x2=\"44\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"276\" x2=\"305\" y2=\"276\" stroke=\"#cad6e1\"/><line x1=\"73\" y1=\"15\" x2=\"73\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"247\" x2=\"305\" y2=\"247\" stroke=\"#cad6e1\"/><line x1=\"102\" y1=\"15\" x2=\"102\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"218\" x2=\"305\" y2=\"218\" stroke=\"#cad6e1\"/><line x1=\"131\" y1=\"15\" x2=\"131\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"189\" x2=\"305\" y2=\"189\" stroke=\"#cad6e1\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"160\" x2=\"305\" y2=\"160\" stroke=\"#cad6e1\"/><line x1=\"189\" y1=\"15\" x2=\"189\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"131\" x2=\"305\" y2=\"131\" stroke=\"#cad6e1\"/><line x1=\"218\" y1=\"15\" x2=\"218\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"102\" x2=\"305\" y2=\"102\" stroke=\"#cad6e1\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"73\" x2=\"305\" y2=\"73\" stroke=\"#cad6e1\"/><line x1=\"276\" y1=\"15\" x2=\"276\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"44\" x2=\"305\" y2=\"44\" stroke=\"#cad6e1\"/><line x1=\"305\" y1=\"15\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"15\" x2=\"305\" y2=\"15\" stroke=\"#cad6e1\"/><g stroke=\"#223950\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M10 160H312M305 156L312 160L305 164\"/><path d=\"M160 310V8M156 15L160 8L164 15\"/></g><line x1=\"44.0000\" y1=\"305.0000\" x2=\"305.0000\" y2=\"44.0000\" stroke=\"#1555b5\" stroke-width=\"2.8\"/><circle cx=\"160\" cy=\"189\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><circle cx=\"189\" cy=\"160\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><text x=\"15\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"44\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"145\" y=\"280\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"73\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"145\" y=\"251\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"175\" y=\"222\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"131\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"138\" y=\"193\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"189\" y=\"183\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"145\" y=\"135\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"218\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"145\" y=\"106\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"145\" y=\"77\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"276\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"145\" y=\"48\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"305\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"145\" y=\"19\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"316\" y=\"149\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"186\" y=\"6\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">y</text></g></svg></span><p>Vilket y-värde har linjen vid \\(x=4\\)?</p>",
+    "t": "<span class=\"fig\"><svg viewBox=\"-8 -8 336 336\" width=\"300\" role=\"img\" aria-label=\"Rät linje med markerade punkter (0, -1) och (1, 0)\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"-6\" y=\"-6\" width=\"332\" height=\"332\" rx=\"8\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\"><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"305\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"44\" y1=\"15\" x2=\"44\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"276\" x2=\"305\" y2=\"276\" stroke=\"#cad6e1\"/><line x1=\"73\" y1=\"15\" x2=\"73\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"247\" x2=\"305\" y2=\"247\" stroke=\"#cad6e1\"/><line x1=\"102\" y1=\"15\" x2=\"102\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"218\" x2=\"305\" y2=\"218\" stroke=\"#cad6e1\"/><line x1=\"131\" y1=\"15\" x2=\"131\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"189\" x2=\"305\" y2=\"189\" stroke=\"#cad6e1\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"160\" x2=\"305\" y2=\"160\" stroke=\"#cad6e1\"/><line x1=\"189\" y1=\"15\" x2=\"189\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"131\" x2=\"305\" y2=\"131\" stroke=\"#cad6e1\"/><line x1=\"218\" y1=\"15\" x2=\"218\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"102\" x2=\"305\" y2=\"102\" stroke=\"#cad6e1\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"73\" x2=\"305\" y2=\"73\" stroke=\"#cad6e1\"/><line x1=\"276\" y1=\"15\" x2=\"276\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"44\" x2=\"305\" y2=\"44\" stroke=\"#cad6e1\"/><line x1=\"305\" y1=\"15\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"15\" x2=\"305\" y2=\"15\" stroke=\"#cad6e1\"/><g stroke=\"#223950\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M10 160H312M305 156L312 160L305 164\"/><path d=\"M160 310V8M156 15L160 8L164 15\"/></g><line x1=\"44.0000\" y1=\"305.0000\" x2=\"305.0000\" y2=\"44.0000\" stroke=\"#1555b5\" stroke-width=\"2.8\"/><circle cx=\"160\" cy=\"189\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><circle cx=\"189\" cy=\"160\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><text x=\"15\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"44\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"145\" y=\"280\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"73\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"145\" y=\"251\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"175\" y=\"222\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"131\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"138\" y=\"193\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"189\" y=\"183\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"145\" y=\"135\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"218\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"145\" y=\"106\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"145\" y=\"77\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"276\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"145\" y=\"48\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"305\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"145\" y=\"19\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"316\" y=\"149\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"186\" y=\"6\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">y</text></g></svg></span><p>Vilket \\(y\\)-värde har linjen vid \\(x=4\\)?</p>",
     "rättSvar": 3,
-    "ledtrad": "<p>Börja på x-axeln. Gå rakt upp eller ner till linjen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av vid \\(x=4\\)</p><p>Gå från punkten \\((4,3)\\) rakt åt sidan till y-axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\).</p></div>",
+    "ledtrad": "<p>Börja vid \\(x=4\\) på \\(x\\)-axeln. Gå uppåt tills du når linjen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå från \\(x=4\\) på \\(x\\)-axeln rakt upp till linjen</p><p>Linjen passerar \\((4,3)\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: linjen går genom \\((0,-1)\\) och \\((1,0)\\)</p><p>\\(y\\) ökar med 1 för varje steg åt höger. Fyra steg från \\((0,-1)\\) ger</p><div class=\"facit-matte\">\\[y=-1+4=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\)</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -215946,7 +215950,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.864",
@@ -215961,10 +215966,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<span class=\"fig\"><svg viewBox=\"-8 -8 336 336\" width=\"300\" role=\"img\" aria-label=\"Rät linje med markerade punkter (0, 1) och (1, -1)\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"-6\" y=\"-6\" width=\"332\" height=\"332\" rx=\"8\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\"><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"305\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"44\" y1=\"15\" x2=\"44\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"276\" x2=\"305\" y2=\"276\" stroke=\"#cad6e1\"/><line x1=\"73\" y1=\"15\" x2=\"73\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"247\" x2=\"305\" y2=\"247\" stroke=\"#cad6e1\"/><line x1=\"102\" y1=\"15\" x2=\"102\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"218\" x2=\"305\" y2=\"218\" stroke=\"#cad6e1\"/><line x1=\"131\" y1=\"15\" x2=\"131\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"189\" x2=\"305\" y2=\"189\" stroke=\"#cad6e1\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"160\" x2=\"305\" y2=\"160\" stroke=\"#cad6e1\"/><line x1=\"189\" y1=\"15\" x2=\"189\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"131\" x2=\"305\" y2=\"131\" stroke=\"#cad6e1\"/><line x1=\"218\" y1=\"15\" x2=\"218\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"102\" x2=\"305\" y2=\"102\" stroke=\"#cad6e1\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"73\" x2=\"305\" y2=\"73\" stroke=\"#cad6e1\"/><line x1=\"276\" y1=\"15\" x2=\"276\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"44\" x2=\"305\" y2=\"44\" stroke=\"#cad6e1\"/><line x1=\"305\" y1=\"15\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"15\" x2=\"305\" y2=\"15\" stroke=\"#cad6e1\"/><g stroke=\"#223950\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M10 160H312M305 156L312 160L305 164\"/><path d=\"M160 310V8M156 15L160 8L164 15\"/></g><line x1=\"102.0000\" y1=\"15.0000\" x2=\"247.0000\" y2=\"305.0000\" stroke=\"#1555b5\" stroke-width=\"2.8\"/><circle cx=\"160\" cy=\"131\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><circle cx=\"189\" cy=\"189\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><text x=\"15\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"44\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"145\" y=\"280\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"73\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"145\" y=\"251\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"145\" y=\"222\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"131\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"145\" y=\"193\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"189\" y=\"146\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"138\" y=\"135\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"218\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"175\" y=\"106\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"175\" y=\"77\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"276\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"145\" y=\"48\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"305\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"145\" y=\"19\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"316\" y=\"149\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"186\" y=\"6\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">y</text></g></svg></span><p>Läs av y i grafen när \\(x=-1\\).</p>",
+    "t": "<span class=\"fig\"><svg viewBox=\"-8 -8 336 336\" width=\"300\" role=\"img\" aria-label=\"Rät linje med markerade punkter (0, 1) och (1, -1)\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"-6\" y=\"-6\" width=\"332\" height=\"332\" rx=\"8\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\"><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"305\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"44\" y1=\"15\" x2=\"44\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"276\" x2=\"305\" y2=\"276\" stroke=\"#cad6e1\"/><line x1=\"73\" y1=\"15\" x2=\"73\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"247\" x2=\"305\" y2=\"247\" stroke=\"#cad6e1\"/><line x1=\"102\" y1=\"15\" x2=\"102\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"218\" x2=\"305\" y2=\"218\" stroke=\"#cad6e1\"/><line x1=\"131\" y1=\"15\" x2=\"131\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"189\" x2=\"305\" y2=\"189\" stroke=\"#cad6e1\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"160\" x2=\"305\" y2=\"160\" stroke=\"#cad6e1\"/><line x1=\"189\" y1=\"15\" x2=\"189\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"131\" x2=\"305\" y2=\"131\" stroke=\"#cad6e1\"/><line x1=\"218\" y1=\"15\" x2=\"218\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"102\" x2=\"305\" y2=\"102\" stroke=\"#cad6e1\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"73\" x2=\"305\" y2=\"73\" stroke=\"#cad6e1\"/><line x1=\"276\" y1=\"15\" x2=\"276\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"44\" x2=\"305\" y2=\"44\" stroke=\"#cad6e1\"/><line x1=\"305\" y1=\"15\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"15\" x2=\"305\" y2=\"15\" stroke=\"#cad6e1\"/><g stroke=\"#223950\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M10 160H312M305 156L312 160L305 164\"/><path d=\"M160 310V8M156 15L160 8L164 15\"/></g><line x1=\"102.0000\" y1=\"15.0000\" x2=\"247.0000\" y2=\"305.0000\" stroke=\"#1555b5\" stroke-width=\"2.8\"/><circle cx=\"160\" cy=\"131\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><circle cx=\"189\" cy=\"189\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><text x=\"15\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"44\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"145\" y=\"280\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"73\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"145\" y=\"251\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"145\" y=\"222\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"131\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"145\" y=\"193\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"189\" y=\"146\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"138\" y=\"135\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"218\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"175\" y=\"106\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"175\" y=\"77\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"276\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"145\" y=\"48\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"305\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"145\" y=\"19\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"316\" y=\"149\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"186\" y=\"6\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">y</text></g></svg></span><p>Läs av \\(y\\) i grafen när \\(x=-1\\).</p>",
     "rättSvar": 3,
-    "ledtrad": "<p>Börja på x-axeln. Gå rakt upp eller ner till linjen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av vid \\(x=-1\\)</p><p>Gå från punkten \\((-1,3)\\) rakt åt sidan till y-axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\).</p></div>",
+    "ledtrad": "<p>Linjen lutar nedåt. Hitta \\(x=-1\\) och gå rakt upp till linjen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå från \\(x=-1\\) på \\(x\\)-axeln rakt upp till linjen</p><p>Linjen passerar \\((-1,3)\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: ett steg åt vänster från \\((0,1)\\)</p><p>Linjen sjunker två rutor för varje steg åt höger, så åt vänster stiger den två rutor.</p><div class=\"facit-matte\">\\[y=1+2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\)</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -215973,7 +215978,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.865",
@@ -215988,10 +215994,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<span class=\"fig\"><svg viewBox=\"-8 -8 336 336\" width=\"300\" role=\"img\" aria-label=\"Rät linje med markerade punkter (0, -2) och (1, 0)\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"-6\" y=\"-6\" width=\"332\" height=\"332\" rx=\"8\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\"><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"305\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"44\" y1=\"15\" x2=\"44\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"276\" x2=\"305\" y2=\"276\" stroke=\"#cad6e1\"/><line x1=\"73\" y1=\"15\" x2=\"73\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"247\" x2=\"305\" y2=\"247\" stroke=\"#cad6e1\"/><line x1=\"102\" y1=\"15\" x2=\"102\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"218\" x2=\"305\" y2=\"218\" stroke=\"#cad6e1\"/><line x1=\"131\" y1=\"15\" x2=\"131\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"189\" x2=\"305\" y2=\"189\" stroke=\"#cad6e1\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"160\" x2=\"305\" y2=\"160\" stroke=\"#cad6e1\"/><line x1=\"189\" y1=\"15\" x2=\"189\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"131\" x2=\"305\" y2=\"131\" stroke=\"#cad6e1\"/><line x1=\"218\" y1=\"15\" x2=\"218\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"102\" x2=\"305\" y2=\"102\" stroke=\"#cad6e1\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"73\" x2=\"305\" y2=\"73\" stroke=\"#cad6e1\"/><line x1=\"276\" y1=\"15\" x2=\"276\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"44\" x2=\"305\" y2=\"44\" stroke=\"#cad6e1\"/><line x1=\"305\" y1=\"15\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"15\" x2=\"305\" y2=\"15\" stroke=\"#cad6e1\"/><g stroke=\"#223950\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M10 160H312M305 156L312 160L305 164\"/><path d=\"M160 310V8M156 15L160 8L164 15\"/></g><line x1=\"116.5000\" y1=\"305.0000\" x2=\"261.5000\" y2=\"15.0000\" stroke=\"#1555b5\" stroke-width=\"2.8\"/><circle cx=\"160\" cy=\"218\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><circle cx=\"189\" cy=\"160\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><text x=\"15\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"44\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"175\" y=\"280\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"73\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"175\" y=\"251\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"138\" y=\"222\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"131\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"145\" y=\"193\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"189\" y=\"183\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"145\" y=\"135\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"218\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"145\" y=\"106\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"145\" y=\"77\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"276\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"145\" y=\"48\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"305\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"145\" y=\"19\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"316\" y=\"149\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"186\" y=\"6\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">y</text></g></svg></span><p>Hur stort är k-värdet för den stigande linjen?</p>",
+    "t": "<span class=\"fig\"><svg viewBox=\"-8 -8 336 336\" width=\"300\" role=\"img\" aria-label=\"Rät linje med markerade punkter (0, -2) och (1, 0)\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"-6\" y=\"-6\" width=\"332\" height=\"332\" rx=\"8\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\"><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"305\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"44\" y1=\"15\" x2=\"44\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"276\" x2=\"305\" y2=\"276\" stroke=\"#cad6e1\"/><line x1=\"73\" y1=\"15\" x2=\"73\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"247\" x2=\"305\" y2=\"247\" stroke=\"#cad6e1\"/><line x1=\"102\" y1=\"15\" x2=\"102\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"218\" x2=\"305\" y2=\"218\" stroke=\"#cad6e1\"/><line x1=\"131\" y1=\"15\" x2=\"131\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"189\" x2=\"305\" y2=\"189\" stroke=\"#cad6e1\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"160\" x2=\"305\" y2=\"160\" stroke=\"#cad6e1\"/><line x1=\"189\" y1=\"15\" x2=\"189\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"131\" x2=\"305\" y2=\"131\" stroke=\"#cad6e1\"/><line x1=\"218\" y1=\"15\" x2=\"218\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"102\" x2=\"305\" y2=\"102\" stroke=\"#cad6e1\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"73\" x2=\"305\" y2=\"73\" stroke=\"#cad6e1\"/><line x1=\"276\" y1=\"15\" x2=\"276\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"44\" x2=\"305\" y2=\"44\" stroke=\"#cad6e1\"/><line x1=\"305\" y1=\"15\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"15\" x2=\"305\" y2=\"15\" stroke=\"#cad6e1\"/><g stroke=\"#223950\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M10 160H312M305 156L312 160L305 164\"/><path d=\"M160 310V8M156 15L160 8L164 15\"/></g><line x1=\"116.5000\" y1=\"305.0000\" x2=\"261.5000\" y2=\"15.0000\" stroke=\"#1555b5\" stroke-width=\"2.8\"/><circle cx=\"160\" cy=\"218\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><circle cx=\"189\" cy=\"160\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><text x=\"15\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"44\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"175\" y=\"280\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"73\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"175\" y=\"251\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"138\" y=\"222\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"131\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"145\" y=\"193\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"189\" y=\"183\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"145\" y=\"135\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"218\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"145\" y=\"106\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"145\" y=\"77\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"276\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"145\" y=\"48\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"305\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"145\" y=\"19\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"316\" y=\"149\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"186\" y=\"6\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">y</text></g></svg></span><p>Hur stort är \\(k\\)-värdet för den stigande linjen?</p>",
     "rättSvar": 2,
-    "ledtrad": "<p>Följ linjen åt höger. Hur mycket ändras y per steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur mycket ändras y per steg åt höger?</p><p>Från \\((0,-2)\\) till \\((1,0)\\) ökar x med ett steg. Då ökar y med 2.</p><div class=\"facit-matte\">\\[k=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\).</p></div>",
+    "ledtrad": "<p>Gå från den nedre markerade punkten till den andra. Hur många rutor uppåt går linjen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\((0,-2)\\) till \\((1,0)\\): ett steg åt höger och två steg uppåt</p><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: ett steg till åt höger</p><p>Linjen passerar \\((2,2)\\), alltså två rutor högre igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -216000,7 +216006,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.866",
@@ -216015,10 +216022,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<span class=\"fig\"><svg viewBox=\"-8 -8 336 336\" width=\"300\" role=\"img\" aria-label=\"Rät linje med markerade punkter (0, 4) och (2, 2)\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"-6\" y=\"-6\" width=\"332\" height=\"332\" rx=\"8\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\"><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"305\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"44\" y1=\"15\" x2=\"44\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"276\" x2=\"305\" y2=\"276\" stroke=\"#cad6e1\"/><line x1=\"73\" y1=\"15\" x2=\"73\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"247\" x2=\"305\" y2=\"247\" stroke=\"#cad6e1\"/><line x1=\"102\" y1=\"15\" x2=\"102\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"218\" x2=\"305\" y2=\"218\" stroke=\"#cad6e1\"/><line x1=\"131\" y1=\"15\" x2=\"131\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"189\" x2=\"305\" y2=\"189\" stroke=\"#cad6e1\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"160\" x2=\"305\" y2=\"160\" stroke=\"#cad6e1\"/><line x1=\"189\" y1=\"15\" x2=\"189\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"131\" x2=\"305\" y2=\"131\" stroke=\"#cad6e1\"/><line x1=\"218\" y1=\"15\" x2=\"218\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"102\" x2=\"305\" y2=\"102\" stroke=\"#cad6e1\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"73\" x2=\"305\" y2=\"73\" stroke=\"#cad6e1\"/><line x1=\"276\" y1=\"15\" x2=\"276\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"44\" x2=\"305\" y2=\"44\" stroke=\"#cad6e1\"/><line x1=\"305\" y1=\"15\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"15\" x2=\"305\" y2=\"15\" stroke=\"#cad6e1\"/><g stroke=\"#223950\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M10 160H312M305 156L312 160L305 164\"/><path d=\"M160 310V8M156 15L160 8L164 15\"/></g><line x1=\"131.0000\" y1=\"15.0000\" x2=\"305.0000\" y2=\"189.0000\" stroke=\"#1555b5\" stroke-width=\"2.8\"/><circle cx=\"160\" cy=\"44\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><circle cx=\"218\" cy=\"102\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><text x=\"15\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"44\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"145\" y=\"280\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"73\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"145\" y=\"251\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"145\" y=\"222\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"131\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"145\" y=\"193\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"189\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"145\" y=\"135\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"218\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"145\" y=\"106\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"145\" y=\"77\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"276\" y=\"183\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"138\" y=\"48\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"305\" y=\"146\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"175\" y=\"19\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"316\" y=\"149\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"186\" y=\"6\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">y</text></g></svg></span><p>Vilket m-värde har linjen i figuren?</p>",
+    "t": "<span class=\"fig\"><svg viewBox=\"-8 -8 336 336\" width=\"300\" role=\"img\" aria-label=\"Rät linje med markerade punkter (0, 4) och (2, 2)\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"-6\" y=\"-6\" width=\"332\" height=\"332\" rx=\"8\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"13\"><line x1=\"15\" y1=\"15\" x2=\"15\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"305\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"44\" y1=\"15\" x2=\"44\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"276\" x2=\"305\" y2=\"276\" stroke=\"#cad6e1\"/><line x1=\"73\" y1=\"15\" x2=\"73\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"247\" x2=\"305\" y2=\"247\" stroke=\"#cad6e1\"/><line x1=\"102\" y1=\"15\" x2=\"102\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"218\" x2=\"305\" y2=\"218\" stroke=\"#cad6e1\"/><line x1=\"131\" y1=\"15\" x2=\"131\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"189\" x2=\"305\" y2=\"189\" stroke=\"#cad6e1\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"160\" x2=\"305\" y2=\"160\" stroke=\"#cad6e1\"/><line x1=\"189\" y1=\"15\" x2=\"189\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"131\" x2=\"305\" y2=\"131\" stroke=\"#cad6e1\"/><line x1=\"218\" y1=\"15\" x2=\"218\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"102\" x2=\"305\" y2=\"102\" stroke=\"#cad6e1\"/><line x1=\"247\" y1=\"15\" x2=\"247\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"73\" x2=\"305\" y2=\"73\" stroke=\"#cad6e1\"/><line x1=\"276\" y1=\"15\" x2=\"276\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"44\" x2=\"305\" y2=\"44\" stroke=\"#cad6e1\"/><line x1=\"305\" y1=\"15\" x2=\"305\" y2=\"305\" stroke=\"#cad6e1\"/><line x1=\"15\" y1=\"15\" x2=\"305\" y2=\"15\" stroke=\"#cad6e1\"/><g stroke=\"#223950\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M10 160H312M305 156L312 160L305 164\"/><path d=\"M160 310V8M156 15L160 8L164 15\"/></g><line x1=\"131.0000\" y1=\"15.0000\" x2=\"305.0000\" y2=\"189.0000\" stroke=\"#1555b5\" stroke-width=\"2.8\"/><circle cx=\"160\" cy=\"44\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><circle cx=\"218\" cy=\"102\" r=\"4.6\" fill=\"#a5300c\" stroke=\"white\" stroke-width=\"1.2\"/><text x=\"15\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"145\" y=\"309\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−5</text><text x=\"44\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"145\" y=\"280\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−4</text><text x=\"73\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"145\" y=\"251\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−3</text><text x=\"102\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"145\" y=\"222\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−2</text><text x=\"131\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"145\" y=\"193\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">−1</text><text x=\"189\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"145\" y=\"135\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">1</text><text x=\"218\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"145\" y=\"106\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">2</text><text x=\"247\" y=\"178\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"145\" y=\"77\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">3</text><text x=\"276\" y=\"183\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"138\" y=\"48\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">4</text><text x=\"305\" y=\"146\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"175\" y=\"19\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">5</text><text x=\"316\" y=\"149\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">x</text><text x=\"186\" y=\"6\" text-anchor=\"middle\" fill=\"#192b3e\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">y</text></g></svg></span><p>Vilket \\(m\\)-värde har linjen i figuren?</p>",
     "rättSvar": 4,
-    "ledtrad": "<p>Hitta y-axeln. Där är x noll.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av där \\(x=0\\)</p><p>Linjen skär y-axeln i \\((0,4)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=4\\).</p></div>",
+    "ledtrad": "<p>Vilken av de två markerade punkterna har \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den övre markerade punkten ligger på \\(y\\)-axeln</p><p>Linjen skär \\(y\\)-axeln i \\((0,4)\\).</p><div class=\"facit-matte\">\\[m=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=4\\)</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -216027,7 +216034,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.867",
@@ -216042,10 +216050,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>En snickare tar 300 kr för att köra ut och 450 kr per timme.</p><p>Skriv en formel för priset y kr för x timmars arbete.</p>",
+    "t": "<p>En snickare tar 300 kr för att köra ut och 450 kr per timme.</p><p>Skriv en formel för priset \\(y\\) kr för \\(x\\) timmars arbete.</p>",
     "rättSvar": "y=450*x+300",
     "ledtrad": "<p>Vad betalar du en gång? Vad betalar du för varje timme?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Framkörningen</p><p>Den fasta avgiften är 300 kr. Den betalas en gång.</p></li><li><p class=\"facit-rubrik\">Arbetet kostar \\(450x\\) kr</p><div class=\"facit-matte\">\\[y=450x+300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=450x+300\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Framkörningen kostar 300 kr, en gång</p><p>Beloppet är detsamma hur länge snickaren arbetar.</p></li><li><p class=\"facit-rubrik\">Arbetet kostar 450 kr för varje timme</p><div class=\"facit-matte\">\\[450\\cdot x=450x\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop arbetet och framkörningen</p><div class=\"facit-matte\">\\[y=450x+300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=450x+300\\)</p></div>",
     "svarFormat": "uttryck",
     "tolerans": null,
     "niva": "E",
@@ -216054,7 +216062,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "uttryck"
+    "svarstyp": "uttryck",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.868",
@@ -216069,10 +216078,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>När du hyr en kajak betalar du 80 kr i timmen och en startavgift på 50 kr.</p><p>Hur kan du räkna ut priset y kr för x timmar? Skriv en formel.</p>",
+    "t": "<p>När du hyr en kajak betalar du 80 kr i timmen och en startavgift på 50 kr.</p><p>Hur kan du räkna ut priset \\(y\\) kr för \\(x\\) timmar? Skriv en formel.</p>",
     "rättSvar": "y=80*x+50",
     "ledtrad": "<p>Vilket av beloppen ska du multiplicera med antalet timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften för kajaken</p><p>Den fasta avgiften är 50 kr. Den betalas en gång.</p></li><li><p class=\"facit-rubrik\">Hyran för x timmar är \\(80x\\) kr före startavgiften</p><div class=\"facit-matte\">\\[y=80x+50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=80x+50\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften på 50 kr betalar du en gång</p></li><li><p class=\"facit-rubrik\">Hyran är 80 kr för varje timme</p><div class=\"facit-matte\">\\[80\\cdot x=80x\\]</div></li><li><p class=\"facit-rubrik\">Priset är hyran plus startavgiften</p><div class=\"facit-matte\">\\[y=80x+50\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: två timmar</p><div class=\"facit-matte\">\\[y=80\\cdot2+50=210\\]</div><p>Två timmar à 80 kr och 50 kr i startavgift är 210 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=80x+50\\)</p></div>",
     "svarFormat": "uttryck",
     "tolerans": null,
     "niva": "E",
@@ -216081,7 +216090,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "uttryck"
+    "svarstyp": "uttryck",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.869",
@@ -216096,10 +216106,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>Ett tryckeri tar 90 kr i startavgift för en beställning och 20 kr för varje tröja som trycks.</p><p>Skriv en formel för priset y kr för tryck på x tröjor.</p>",
+    "t": "<p>Ett tryckeri tar 90 kr i startavgift för en beställning och 20 kr för varje tröja som trycks.</p><p>Skriv en formel för priset \\(y\\) kr för tryck på \\(x\\) tröjor.</p>",
     "rättSvar": "y=20*x+90",
-    "ledtrad": "<p>Räkna först ut vad själva trycket kostar för x tröjor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avgiften för att göra i ordning trycket</p><p>Den fasta avgiften är 90 kr. Den betalas en gång.</p></li><li><p class=\"facit-rubrik\">Tryck på x tröjor kostar \\(20x\\) kr utöver avgiften</p><div class=\"facit-matte\">\\[y=20x+90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=20x+90\\).</p></div>",
+    "ledtrad": "<p>Räkna först ut vad själva trycket kostar för \\(x\\) tröjor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att göra i ordning trycket kostar 90 kr</p><p>Avgiften är densamma hur många tröjor som trycks.</p></li><li><p class=\"facit-rubrik\">Varje tröja kostar 20 kr</p><div class=\"facit-matte\">\\[20\\cdot x=20x\\]</div></li><li><p class=\"facit-rubrik\">Hela beställningen</p><div class=\"facit-matte\">\\[y=20x+90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=20x+90\\)</p></div>",
     "svarFormat": "uttryck",
     "tolerans": null,
     "niva": "E",
@@ -216108,7 +216118,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "uttryck"
+    "svarstyp": "uttryck",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.870",
@@ -216123,10 +216134,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>En taxi tar 40 kr i startavgift. Varje kilometer kostar 12 kr.</p><p>Skriv en formel för resans pris y kr om du åker x kilometer.</p>",
+    "t": "<p>En taxi tar 40 kr i startavgift. Varje kilometer kostar 12 kr.</p><p>Skriv en formel för resans pris \\(y\\) kr om du åker \\(x\\) kilometer.</p>",
     "rättSvar": "y=12*x+40",
-    "ledtrad": "<p>För varje kilometer tillkommer samma belopp. Vad blir det för x kilometer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avgiften när resan börjar</p><p>Den fasta avgiften är 40 kr. Den betalas en gång.</p></li><li><p class=\"facit-rubrik\">Sträckan kostar \\(12x\\) kr</p><div class=\"facit-matte\">\\[y=12x+40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=12x+40\\).</p></div>",
+    "ledtrad": "<p>För varje kilometer tillkommer samma belopp. Vad blir det för \\(x\\) kilometer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften på 40 kr betalas när resan börjar</p></li><li><p class=\"facit-rubrik\">12 kr för varje kilometer</p><div class=\"facit-matte\">\\[12\\cdot x=12x\\]</div></li><li><p class=\"facit-rubrik\">Resans pris</p><div class=\"facit-matte\">\\[y=12x+40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=12x+40\\)</p></div>",
     "svarFormat": "uttryck",
     "tolerans": null,
     "niva": "E",
@@ -216135,7 +216146,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "miniräknare": false,
     "geogebra": false,
-    "svarstyp": "uttryck"
+    "svarstyp": "uttryck",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.871",
@@ -216150,10 +216162,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>En snickare räknar ut priset y kr för x timmar med formeln \\(y=520x+250\\).</p><p>Vad tar snickaren per timme?</p>",
+    "t": "<p>En snickare räknar ut priset \\(y\\) kr för \\(x\\) timmar med formeln \\(y=520x+250\\).</p><p>Vad tar snickaren per timme?</p>",
     "rättSvar": 520,
-    "ledtrad": "<p>Vilket tal multipliceras med x?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per timme</p><p>I \\(520x\\) multipliceras antalet timmar med 520.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 520 kr per timme.</p></div>",
+    "ledtrad": "<p>Vilket av talen 520 och 250 multipliceras med antalet timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">520 multipliceras med antalet timmar \\(x\\)</p><p>Varje timme lägger till 520 kr.</p></li><li><p class=\"facit-rubrik\">250 kr är en fast avgift</p><p>Den betalas en gång och ändras inte med \\(x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 520 kr per timme.</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -216163,7 +216175,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarEnhet": "kr",
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.872",
@@ -216178,10 +216191,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>För att hyra en borrmaskin i x dagar betalar du y kr. Priset är \\(y=150+60x\\).</p><p>Hur stor är den fasta avgiften?</p>",
+    "t": "<p>För att hyra en borrmaskin i \\(x\\) dagar betalar du \\(y\\) kr. Priset är \\(y=150+60x\\).</p><p>Hur stor är den fasta avgiften?</p>",
     "rättSvar": 150,
-    "ledtrad": "<p>Vilket belopp är kvar när x är noll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den fasta delen av priset</p><p>150 kr ingår en gång oavsett antalet dagar.</p><div class=\"facit-matte\">\\[y=60\\cdot 0+150=150\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 kr.</p></div>",
+    "ledtrad": "<p>Vilken del av priset står kvar om du sätter \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\), alltså inga hyrda dagar</p><div class=\"facit-matte\">\\[y=150+60\\cdot0=150\\]</div></li><li><p class=\"facit-rubrik\">60 kr är priset per dag</p><p>Det är den del av priset som växer med antalet dagar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 kr.</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -216191,7 +216204,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarEnhet": "kr",
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.873",
@@ -216206,10 +216220,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>Att hyra en cykel i x timmar kostar y kr enligt \\(y=100+35x\\).</p><p>Vad kostar varje extra timme?</p>",
+    "t": "<p>Att hyra en cykel i \\(x\\) timmar kostar \\(y\\) kr enligt \\(y=100+35x\\).</p><p>Vad kostar varje extra timme?</p>",
     "rättSvar": 35,
-    "ledtrad": "<p>Vilket tal multipliceras med x?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per timme</p><p>I \\(35x\\) multipliceras antalet timmar med 35.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 kr per timme.</p></div>",
+    "ledtrad": "<p>Hur mycket dyrare blir det om du hyr cykeln en timme till?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">35 står framför \\(x\\), antalet timmar</p><p>Varje extra timme kostar 35 kr.</p></li><li><p class=\"facit-rubrik\">Kontroll: jämför 2 och 3 timmar</p><div class=\"facit-matte\">\\[y=100+35\\cdot2=170\\]</div><div class=\"facit-matte\">\\[y=100+35\\cdot3=205\\]</div><p>Skillnaden är \\(205-170=35\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 kr per timme.</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -216219,7 +216233,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarEnhet": "kr",
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.874",
@@ -216234,10 +216249,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>En butik tar betalt för leverans och för varje flyttlåda. Priset y kr för x lådor med leverans ges av \\(y=8x+65\\).</p><p>Hur mycket kostar själva leveransen?</p>",
+    "t": "<p>En butik tar betalt för leverans och för varje flyttlåda. Priset \\(y\\) kr för \\(x\\) lådor med leverans ges av \\(y=8x+65\\).</p><p>Hur mycket kostar själva leveransen?</p>",
     "rättSvar": 65,
-    "ledtrad": "<p>Vilket belopp är kvar när x är noll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den fasta delen av priset</p><p>65 kr ingår en gång oavsett antalet lådor.</p><div class=\"facit-matte\">\\[y=8\\cdot 0+65=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 kr.</p></div>",
+    "ledtrad": "<p>Vilken del av priset ändras inte med antalet lådor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leveransen kostar lika mycket hur många lådor du än köper</p><p>Den delen av priset står utan \\(x\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=8\\cdot0+65=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 kr.</p></div>",
     "svarFormat": "numeriskt",
     "tolerans": 1e-09,
     "niva": "E",
@@ -216247,7 +216262,8 @@ window.BANKMA1 = [
     "miniräknare": false,
     "geogebra": false,
     "svarEnhet": "kr",
-    "svarstyp": "numeriskt"
+    "svarstyp": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.875",
@@ -216262,9 +216278,9 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>En målare tar 200 kr i fast avgift och 400 kr per timme.</p><p>a) Vad kostar en timmes arbete utan den fasta avgiften?</p><p>b) Vad blir hela priset för 3 timmars arbete?</p><p>c) Skriv en formel för hela priset y kr för x timmar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timmes arbete</p><p>Timpriset är 400 kr. Avgiften på 200 kr tillkommer separat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 3 timmar</p><div class=\"facit-matte\">\\[400\\cdot 3=1200\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[1200+200=1400\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 400 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avgiften för besöket</p><p>Den fasta avgiften är 200 kr. Den betalas en gång.</p></li><li><p class=\"facit-rubrik\">Lägg till \\(400x\\) kr för arbetet</p><div class=\"facit-matte\">\\[y=400x+200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=400x+200\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Avgiften för besöket är densamma oavsett hur lång tid arbetet tar.</p>",
+    "t": "<p>En målare tar 200 kr i fast avgift och 400 kr per timme.</p><p>a) Vad kostar en timmes arbete utan den fasta avgiften?</p><p>b) Vad blir hela priset för 3 timmars arbete?</p><p>c) Skriv en formel för hela priset \\(y\\) kr för \\(x\\) timmar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timpriset är 400 kr</p><p>Den fasta avgiften på 200 kr ingår inte i timpriset.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre timmars arbete</p><div class=\"facit-matte\">\\[400\\cdot3=1\\,200\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften läggs till en gång</p><div class=\"facit-matte\">\\[1\\,200+200=1\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 400 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet kostar \\(400x\\) kr för \\(x\\) timmar</p><div class=\"facit-matte\">\\[400\\cdot x=400x\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften kommer till</p><div class=\"facit-matte\">\\[y=400x+200\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=3\\)</p><div class=\"facit-matte\">\\[y=400\\cdot3+200=1\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=400x+200\\)</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Vilket av de två beloppen hör till själva arbetet?</p><p><strong>b)</strong> Räkna ut arbetet för 3 timmar och lägg sedan till 200 kr.</p><p><strong>c)</strong> Vilken del av priset ska du multiplicera med \\(x\\)?</p>",
     "niva": "E",
     "poang": "3/0/0",
     "arbetsinsats": 2,
@@ -216277,8 +216293,8 @@ window.BANKMA1 = [
       {
         "t": "<p>En målare tar 200 kr i fast avgift och 400 kr per timme.</p><p>Vad kostar en timmes arbete utan den fasta avgiften?</p>",
         "rättSvar": 400,
-        "ledtrad": "<p>Leta efter priset per timme.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timmes arbete</p><p>Timpriset är 400 kr. Avgiften på 200 kr tillkommer separat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr.</p></div>",
+        "ledtrad": "<p>Vilket av de två beloppen hör till själva arbetet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timpriset är 400 kr</p><p>Den fasta avgiften på 200 kr ingår inte i timpriset.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216293,8 +216309,8 @@ window.BANKMA1 = [
       {
         "t": "<p>En målare tar 200 kr i fast avgift och 400 kr per timme.</p><p>Vad blir hela priset för 3 timmars arbete?</p>",
         "rättSvar": 1400,
-        "ledtrad": "<p>Ta priset per timme gånger antalet timmar. Lägg till den fasta avgiften en gång.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 3 timmar</p><div class=\"facit-matte\">\\[400\\cdot 3=1200\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[1200+200=1400\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 400 kr.</p></div>",
+        "ledtrad": "<p>Räkna ut arbetet för 3 timmar och lägg sedan till 200 kr.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre timmars arbete</p><div class=\"facit-matte\">\\[400\\cdot3=1\\,200\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften läggs till en gång</p><div class=\"facit-matte\">\\[1\\,200+200=1\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 400 kr.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216307,10 +216323,10 @@ window.BANKMA1 = [
         "etikett": "b"
       },
       {
-        "t": "<p>En målare tar 200 kr i fast avgift och 400 kr per timme.</p><p>Skriv en formel för hela priset y kr för x timmar.</p>",
+        "t": "<p>En målare tar 200 kr i fast avgift och 400 kr per timme.</p><p>Skriv en formel för hela priset \\(y\\) kr för \\(x\\) timmar.</p>",
         "rättSvar": "y=400*x+200",
-        "ledtrad": "<p>Vilken del av priset ska du multiplicera med x?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avgiften för besöket</p><p>Den fasta avgiften är 200 kr. Den betalas en gång.</p></li><li><p class=\"facit-rubrik\">Lägg till \\(400x\\) kr för arbetet</p><div class=\"facit-matte\">\\[y=400x+200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=400x+200\\).</p></div>",
+        "ledtrad": "<p>Vilken del av priset ska du multiplicera med \\(x\\)?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet kostar \\(400x\\) kr för \\(x\\) timmar</p><div class=\"facit-matte\">\\[400\\cdot x=400x\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften kommer till</p><div class=\"facit-matte\">\\[y=400x+200\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=3\\)</p><div class=\"facit-matte\">\\[y=400\\cdot3+200=1\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=400x+200\\)</p></div>",
         "svarFormat": "uttryck",
         "tolerans": null,
         "niva": "E",
@@ -216348,7 +216364,8 @@ window.BANKMA1 = [
       "kr",
       "kr",
       null
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.876",
@@ -216363,23 +216380,23 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>En bilverkstad tar y kr för x timmars arbete. Priset ges av \\(y=350+600x\\).</p><p>a) Vad är den fasta avgiften?</p><p>b) Vad kostar arbetet per timme?</p><p>c) Hur mycket kostar besöket om arbetet tar 2 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den fasta delen av priset</p><p>350 kr ingår en gång oavsett antalet timmar.</p><div class=\"facit-matte\">\\[y=600\\cdot 0+350=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per timme</p><p>I \\(600x\\) multipliceras antalet timmar med 600.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 kr per timme.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 2 timmar</p><div class=\"facit-matte\">\\[600\\cdot 2=1200\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[1200+350=1550\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 550 kr.</p></div></div></div></div>",
-    "ledtrad": "<p>I formeln står den fasta avgiften först.</p>",
+    "t": "<p>En bilverkstad tar \\(y\\) kr för \\(x\\) timmars arbete. Priset ges av \\(y=350+600x\\).</p><p>a) Vad är den fasta avgiften?</p><p>b) Vad kostar arbetet per timme?</p><p>c) Hur mycket kostar besöket om arbetet tar 2 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\): verkstaden har inte arbetat något</p><div class=\"facit-matte\">\\[y=350+600\\cdot0=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">600 står framför \\(x\\), antalet timmar</p><p>Varje arbetstimme kostar 600 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 kr per timme.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=350+600\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">Två timmars arbete kostar 1 200 kr</p><div class=\"facit-matte\">\\[y=350+1\\,200=1\\,550\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 550 kr.</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Vad kostar besöket om arbetet tar 0 timmar?</p><p><strong>b)</strong> Vilket tal i formeln multipliceras med antalet timmar?</p><p><strong>c)</strong> Sätt in 2 i stället för \\(x\\) i formeln.</p>",
     "niva": "E",
     "poang": "3/0/0",
     "arbetsinsats": 2,
     "traningsniva": 2,
     "miniräknare": false,
     "geogebra": false,
-    "spelIntro": "<p>En bilverkstad tar y kr för x timmars arbete. Priset ges av \\(y=350+600x\\).</p>",
+    "spelIntro": "<p>En bilverkstad tar \\(y\\) kr för \\(x\\) timmars arbete. Priset ges av \\(y=350+600x\\).</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "t": "<p>En bilverkstad tar y kr för x timmars arbete. Priset ges av \\(y=350+600x\\).</p><p>Vad är den fasta avgiften?</p>",
+        "t": "<p>En bilverkstad tar \\(y\\) kr för \\(x\\) timmars arbete. Priset ges av \\(y=350+600x\\).</p><p>Vad är den fasta avgiften?</p>",
         "rättSvar": 350,
-        "ledtrad": "<p>Vilket belopp är kvar när x är noll?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den fasta delen av priset</p><p>350 kr ingår en gång oavsett antalet timmar.</p><div class=\"facit-matte\">\\[y=600\\cdot 0+350=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 kr.</p></div>",
+        "ledtrad": "<p>Vad kostar besöket om arbetet tar 0 timmar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\): verkstaden har inte arbetat något</p><div class=\"facit-matte\">\\[y=350+600\\cdot0=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 kr.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216392,10 +216409,10 @@ window.BANKMA1 = [
         "etikett": "a"
       },
       {
-        "t": "<p>En bilverkstad tar y kr för x timmars arbete. Priset ges av \\(y=350+600x\\).</p><p>Vad kostar arbetet per timme?</p>",
+        "t": "<p>En bilverkstad tar \\(y\\) kr för \\(x\\) timmars arbete. Priset ges av \\(y=350+600x\\).</p><p>Vad kostar arbetet per timme?</p>",
         "rättSvar": 600,
-        "ledtrad": "<p>Vilket tal multipliceras med x?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per timme</p><p>I \\(600x\\) multipliceras antalet timmar med 600.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 kr per timme.</p></div>",
+        "ledtrad": "<p>Vilket tal i formeln multipliceras med antalet timmar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">600 står framför \\(x\\), antalet timmar</p><p>Varje arbetstimme kostar 600 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 kr per timme.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216408,10 +216425,10 @@ window.BANKMA1 = [
         "etikett": "b"
       },
       {
-        "t": "<p>En bilverkstad tar y kr för x timmars arbete. Priset ges av \\(y=350+600x\\).</p><p>Hur mycket kostar besöket om arbetet tar 2 timmar?</p>",
+        "t": "<p>En bilverkstad tar \\(y\\) kr för \\(x\\) timmars arbete. Priset ges av \\(y=350+600x\\).</p><p>Hur mycket kostar besöket om arbetet tar 2 timmar?</p>",
         "rättSvar": 1550,
-        "ledtrad": "<p>Ta priset per timme gånger antalet timmar. Lägg till den fasta avgiften en gång.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 2 timmar</p><div class=\"facit-matte\">\\[600\\cdot 2=1200\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[1200+350=1550\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 550 kr.</p></div>",
+        "ledtrad": "<p>Sätt in 2 i stället för \\(x\\) i formeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=350+600\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">Två timmars arbete kostar 1 200 kr</p><div class=\"facit-matte\">\\[y=350+1\\,200=1\\,550\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 550 kr.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216450,7 +216467,8 @@ window.BANKMA1 = [
       "kr",
       "kr",
       "kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.877",
@@ -216465,9 +216483,9 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>Du hyr en släpvagn. Det kostar 75 kr i startavgift och 45 kr per timme.</p><p>a) Vad kostar det totalt att hyra släpvagnen i en timme?</p><p>b) Skriv en formel för kostnaden y kr när du hyr släpvagnen i x timmar.</p><p>c) Hur mycket betalar du för 6 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 1 timmar</p><div class=\"facit-matte\">\\[45\\cdot 1=45\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[45+75=120\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften</p><p>Den fasta avgiften är 75 kr. Den betalas en gång.</p></li><li><p class=\"facit-rubrik\">Hyran blir \\(45x\\) kr plus startavgiften</p><div class=\"facit-matte\">\\[y=45x+75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=45x+75\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 6 timmar</p><div class=\"facit-matte\">\\[45\\cdot 6=270\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[270+75=345\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 345 kr.</p></div></div></div></div>",
-    "ledtrad": "<p>Startavgiften betalar du bara en gång.</p>",
+    "t": "<p>Du hyr en släpvagn. Det kostar 75 kr i startavgift och 45 kr per timme.</p><p>a) Vad kostar det totalt att hyra släpvagnen i en timme?</p><p>b) Skriv en formel för kostnaden \\(y\\) kr när du hyr släpvagnen i \\(x\\) timmar.</p><p>c) Hur mycket betalar du för 6 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timmes hyra</p><div class=\"facit-matte\">\\[45\\cdot1=45\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften läggs till</p><div class=\"facit-matte\">\\[45+75=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) timmar kostar \\(45x\\) kr</p><div class=\"facit-matte\">\\[45\\cdot x=45x\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften kommer till</p><div class=\"facit-matte\">\\[y=45x+75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=45x+75\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sex timmars hyra</p><div class=\"facit-matte\">\\[45\\cdot6=270\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften betalas bara en gång</p><div class=\"facit-matte\">\\[270+75=345\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 345 kr.</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Startavgiften betalar du bara en gång. Lägg den till priset för en timme.</p><p><strong>b)</strong> Vilket belopp ändras med antalet timmar?</p><p><strong>c)</strong> Sex timmar à 45 kr, och startavgiften en gång.</p>",
     "niva": "E",
     "poang": "3/0/0",
     "arbetsinsats": 2,
@@ -216480,8 +216498,8 @@ window.BANKMA1 = [
       {
         "t": "<p>Du hyr en släpvagn. Det kostar 75 kr i startavgift och 45 kr per timme.</p><p>Vad kostar det totalt att hyra släpvagnen i en timme?</p>",
         "rättSvar": 120,
-        "ledtrad": "<p>Ta priset per timme gånger antalet timmar. Lägg till den fasta avgiften en gång.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 1 timmar</p><div class=\"facit-matte\">\\[45\\cdot 1=45\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[45+75=120\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr.</p></div>",
+        "ledtrad": "<p>Startavgiften betalar du bara en gång. Lägg den till priset för en timme.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timmes hyra</p><div class=\"facit-matte\">\\[45\\cdot1=45\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften läggs till</p><div class=\"facit-matte\">\\[45+75=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 kr.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216494,10 +216512,10 @@ window.BANKMA1 = [
         "etikett": "a"
       },
       {
-        "t": "<p>Du hyr en släpvagn. Det kostar 75 kr i startavgift och 45 kr per timme.</p><p>Skriv en formel för kostnaden y kr när du hyr släpvagnen i x timmar.</p>",
+        "t": "<p>Du hyr en släpvagn. Det kostar 75 kr i startavgift och 45 kr per timme.</p><p>Skriv en formel för kostnaden \\(y\\) kr när du hyr släpvagnen i \\(x\\) timmar.</p>",
         "rättSvar": "y=45*x+75",
         "ledtrad": "<p>Vilket belopp ändras med antalet timmar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften</p><p>Den fasta avgiften är 75 kr. Den betalas en gång.</p></li><li><p class=\"facit-rubrik\">Hyran blir \\(45x\\) kr plus startavgiften</p><div class=\"facit-matte\">\\[y=45x+75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=45x+75\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) timmar kostar \\(45x\\) kr</p><div class=\"facit-matte\">\\[45\\cdot x=45x\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften kommer till</p><div class=\"facit-matte\">\\[y=45x+75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=45x+75\\)</p></div>",
         "svarFormat": "uttryck",
         "tolerans": null,
         "niva": "E",
@@ -216511,8 +216529,8 @@ window.BANKMA1 = [
       {
         "t": "<p>Du hyr en släpvagn. Det kostar 75 kr i startavgift och 45 kr per timme.</p><p>Hur mycket betalar du för 6 timmar?</p>",
         "rättSvar": 345,
-        "ledtrad": "<p>Ta priset per timme gånger antalet timmar. Lägg till den fasta avgiften en gång.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 6 timmar</p><div class=\"facit-matte\">\\[45\\cdot 6=270\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[270+75=345\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 345 kr.</p></div>",
+        "ledtrad": "<p>Sex timmar à 45 kr, och startavgiften en gång.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sex timmars hyra</p><div class=\"facit-matte\">\\[45\\cdot6=270\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften betalas bara en gång</p><div class=\"facit-matte\">\\[270+75=345\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 345 kr.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216551,7 +216569,8 @@ window.BANKMA1 = [
       "kr",
       null,
       "kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.878",
@@ -216566,23 +216585,23 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "självrättning": true,
-    "t": "<p>En snickare tar y kr för x timmars arbete enligt \\(y=500x+300\\).</p><p>a) Vad kostar varje arbetstimme?</p><p>b) Hur mycket betalar du för 4 timmars arbete?</p><p>c) Fakturan är på 1 800 kr. Hur många timmar har snickaren arbetat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per timme</p><p>I \\(500x\\) multipliceras antalet timmar med 500.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 kr per timme.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 4 timmar</p><div class=\"facit-matte\">\\[500\\cdot 4=2000\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[2000+300=2300\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 300 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för arbetet</p><div class=\"facit-matte\">\\[1800-300=1500\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Antalet timmar med 500 kr per timme</p><div class=\"facit-matte\">\\[x=1500/500=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 timmar.</p></div></div></div></div>",
-    "ledtrad": "<p>Skilj på den fasta avgiften och priset per arbetstimme.</p>",
+    "t": "<p>En snickare tar \\(y\\) kr för \\(x\\) timmars arbete enligt \\(y=500x+300\\).</p><p>a) Vad kostar varje arbetstimme?</p><p>b) Hur mycket betalar du för 4 timmars arbete?</p><p>c) Fakturan är på 1 800 kr. Hur många timmar har snickaren arbetat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">500 multipliceras med antalet timmar \\(x\\)</p><p>300 kr är den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 kr per timme.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=500\\cdot4+300\\]</div></li><li><p class=\"facit-rubrik\">Fyra timmars arbete kostar 2 000 kr</p><div class=\"facit-matte\">\\[y=2\\,000+300=2\\,300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 300 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort den fasta avgiften från fakturan</p><div class=\"facit-matte\">\\[1\\,800-300=1\\,500\\]</div><p>1 500 kr gäller själva arbetet.</p></li><li><p class=\"facit-rubrik\">Hur många timmar à 500 kr blir 1 500 kr?</p><div class=\"facit-matte\">\\[x=\\dfrac{1\\,500}{500}=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 3 timmar ger fakturan 1 800 kr</p><div class=\"facit-matte\">\\[500\\cdot3+300=1\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 timmar.</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Vilket av talen 500 och 300 hör till varje arbetstimme?</p><p><strong>b)</strong> Byt \\(x\\) mot 4 i formeln.</p><p><strong>c)</strong> Börja med att dra bort den fasta avgiften från fakturan.</p>",
     "niva": "E",
     "poang": "3/0/0",
     "arbetsinsats": 2,
     "traningsniva": 2,
     "miniräknare": false,
     "geogebra": false,
-    "spelIntro": "<p>En snickare tar y kr för x timmars arbete enligt \\(y=500x+300\\).</p>",
+    "spelIntro": "<p>En snickare tar \\(y\\) kr för \\(x\\) timmars arbete enligt \\(y=500x+300\\).</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "t": "<p>En snickare tar y kr för x timmars arbete enligt \\(y=500x+300\\).</p><p>Vad kostar varje arbetstimme?</p>",
+        "t": "<p>En snickare tar \\(y\\) kr för \\(x\\) timmars arbete enligt \\(y=500x+300\\).</p><p>Vad kostar varje arbetstimme?</p>",
         "rättSvar": 500,
-        "ledtrad": "<p>Vilket tal multipliceras med x?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per timme</p><p>I \\(500x\\) multipliceras antalet timmar med 500.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 kr per timme.</p></div>",
+        "ledtrad": "<p>Vilket av talen 500 och 300 hör till varje arbetstimme?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">500 multipliceras med antalet timmar \\(x\\)</p><p>300 kr är den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 kr per timme.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216595,10 +216614,10 @@ window.BANKMA1 = [
         "etikett": "a"
       },
       {
-        "t": "<p>En snickare tar y kr för x timmars arbete enligt \\(y=500x+300\\).</p><p>Hur mycket betalar du för 4 timmars arbete?</p>",
+        "t": "<p>En snickare tar \\(y\\) kr för \\(x\\) timmars arbete enligt \\(y=500x+300\\).</p><p>Hur mycket betalar du för 4 timmars arbete?</p>",
         "rättSvar": 2300,
-        "ledtrad": "<p>Ta priset per timme gånger antalet timmar. Lägg till den fasta avgiften en gång.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för 4 timmar</p><div class=\"facit-matte\">\\[500\\cdot 4=2000\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[2000+300=2300\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 300 kr.</p></div>",
+        "ledtrad": "<p>Byt \\(x\\) mot 4 i formeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=500\\cdot4+300\\]</div></li><li><p class=\"facit-rubrik\">Fyra timmars arbete kostar 2 000 kr</p><div class=\"facit-matte\">\\[y=2\\,000+300=2\\,300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 300 kr.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216611,10 +216630,10 @@ window.BANKMA1 = [
         "etikett": "b"
       },
       {
-        "t": "<p>En snickare tar y kr för x timmars arbete enligt \\(y=500x+300\\).</p><p>Fakturan är på 1 800 kr. Hur många timmar har snickaren arbetat?</p>",
+        "t": "<p>En snickare tar \\(y\\) kr för \\(x\\) timmars arbete enligt \\(y=500x+300\\).</p><p>Fakturan är på 1 800 kr. Hur många timmar har snickaren arbetat?</p>",
         "rättSvar": 3,
         "ledtrad": "<p>Börja med att dra bort den fasta avgiften från fakturan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för arbetet</p><div class=\"facit-matte\">\\[1800-300=1500\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Antalet timmar med 500 kr per timme</p><div class=\"facit-matte\">\\[x=1500/500=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 timmar.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort den fasta avgiften från fakturan</p><div class=\"facit-matte\">\\[1\\,800-300=1\\,500\\]</div><p>1 500 kr gäller själva arbetet.</p></li><li><p class=\"facit-rubrik\">Hur många timmar à 500 kr blir 1 500 kr?</p><div class=\"facit-matte\">\\[x=\\dfrac{1\\,500}{500}=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 3 timmar ger fakturan 1 800 kr</p><div class=\"facit-matte\">\\[500\\cdot3+300=1\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 timmar.</p></div>",
         "svarFormat": "numeriskt",
         "tolerans": 1e-09,
         "niva": "E",
@@ -216653,6 +216672,7 @@ window.BANKMA1 = [
       "kr",
       "kr",
       "h"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   }
 ];

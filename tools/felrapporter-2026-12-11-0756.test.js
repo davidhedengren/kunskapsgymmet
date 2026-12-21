@@ -42,10 +42,10 @@ test('4.205 godtar polär form både med Eulers formel och med cos och sin', () 
 });
 
 test('frågor med 0 ≤ v < 2π kräver argumentet i intervallet', () => {
-  assert.equal(grade(Q('4.87'), '2e^(i7π/6)', 2), true);
-  assert.equal(grade(Q('4.87'), '2(cos(7π/6)+i sin(7π/6))', 2), true);
-  assert.equal(grade(Q('4.87'), '2e^(-i5π/6)', 2), false);
-  assert.equal(grade(Q('4.301'), '3(cos(3π/2)+i sin(3π/2))', 1), true);
+  assert.equal(grade(Q('4.87'), '6e^(i11π/6)', 2), true);
+  assert.equal(grade(Q('4.87'), '6(cos(11π/6)+i sin(11π/6))', 2), true);
+  assert.equal(grade(Q('4.87'), '6e^(-iπ/6)', 2), false);
+  assert.equal(grade(Q('4.301'), '6(cos(π/2)+i sin(π/2))', 1), true);
   assert.equal(grade(Q('4.430'), '6(cos(-π/12)+i sin(-π/12))', 0), true);
 });
 

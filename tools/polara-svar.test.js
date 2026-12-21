@@ -40,7 +40,7 @@ test('Alla 23 polära facit stämmer mot oberoende beräknade real- och imaginä
  const answers={
   '4.09':[[a,b],[0,4],[10,0],[-2,0]],'4.117':[[0,8],[Math.sqrt(3),-1],[-8,0]],
   '4.12':[[2,2],[0,-3],[-1,-Math.sqrt(3)]],'4.24':[[1,1],[-1,1],[0,-2]],
-  '4.48':[[1,1],[-1,1],[-Math.sqrt(3),-1],[0,2]],'4.61':[[8*Math.cos(7*Math.PI/12),8*Math.sin(7*Math.PI/12)],[-2.5,2.5*Math.sqrt(3)],[0,10]],
+  '4.48':[[3,3],[-4,4],[-2*Math.sqrt(3),-2],[0,5]],'4.61':[[8*Math.cos(7*Math.PI/12),8*Math.sin(7*Math.PI/12)],[-2.5,2.5*Math.sqrt(3)],[0,10]],
   '4.64':[[Math.sqrt(3),1],[-1,-1],[0,3]]
  };
  for(const [id,expected] of Object.entries(answers)){
@@ -53,9 +53,9 @@ test('Nygranskade polära facit representerar talen och följer frågornas formk
  vm.runInNewContext(fs.readFileSync(require('node:path').join(__dirname,'../uppgiftermato2.js'),'utf8'),bankContext);
  const bank=Object.values(bankContext.window).find(Array.isArray);
  const expected={
-  '4.197':[[1,1],[-1,1],[-Math.sqrt(3),-1],[Math.sqrt(3),-1]],
+  '4.197':[[4,4],[-5,5],[-Math.sqrt(3),-1],[Math.sqrt(3),-1]],
   '4.198':[[0,2],[-3,0],[0,-4],[5,0]],
-  '4.288':[[1,1],[-Math.sqrt(3),1],[-2,-2],[0,3]]
+  '4.288':[[3,-3],[-4*Math.sqrt(3),4],[-2,-2],[-5,0]]
  };
  for(const [id,values] of Object.entries(expected)){
   const q=bank.find(t=>t.id===id),format=id==='4.288'?'polar_0_2pi':'polar';

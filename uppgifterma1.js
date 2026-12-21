@@ -27816,7 +27816,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(5x=45\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[5x=45\\quad\\Rightarrow\\quad x=\\frac{45}{5}=9\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att sätta in lösningen</p><div class=\"facit-matte\">\\[5\\cdot9=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[5x=45\\]</div><div class=\"facit-matte\">\\[ x=\\frac{45}{5}=9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=9\\)</p><div class=\"facit-matte\">\\[5\\cdot9=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
     "ledtrad": "<p>Vilket tal multipliceras x med?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27834,7 +27834,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.43",
@@ -27881,7 +27882,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vad betyder det att x = 3 är en lösning till en ekvation?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Båda leden får samma värde när x ersätts med 3. En lösning gör likheten sann. Ledens gemensamma värde behöver varken vara 3 eller 0.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likhetstecknet säger att leden är lika</p><p>En ekvation påstår att vänsterledet och högerledet har samma värde.</p></li><li><p class=\"facit-rubrik\">x = 3 är en lösning om påståendet stämmer för x = 3</p><p>Till exempel är \\(x=3\\) en lösning till \\(2x+1=7\\), eftersom båda leden blir 7. Ledens gemensamma värde behöver varken vara 3 eller 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden får samma värde när x ersätts med 3.</p></div>",
     "ledtrad": "<p>Vad påstår likhetstecknet om leden?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27899,7 +27900,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "alternativ": [{"txt": "Vänsterledet får alltid värdet 3 när x ersätts med 3.", "ratt": false, "kommentar": "Det är inte vänsterledet som ska bli 3. Det är x som är 3."}, {"txt": "Båda leden får samma värde när x ersätts med 3.", "ratt": true}, {"txt": "Högerledet får alltid värdet 0 när x ersätts med 3.", "ratt": false, "kommentar": "Högerledet kan ha vilket värde som helst. Båda leden ska bli lika."}, {"txt": "Alla x-termer försvinner när x ersätts med 3.", "ratt": false, "kommentar": "x-termerna försvinner inte. Det är båda ledens värden som ska bli lika."}]
+    "alternativ": [
+      {
+        "txt": "Vänsterledet får alltid värdet 3 när x ersätts med 3.",
+        "ratt": false,
+        "kommentar": "Det är inte vänsterledet som ska bli 3. Det är x som är 3."
+      },
+      {
+        "txt": "Båda leden får samma värde när x ersätts med 3.",
+        "ratt": true
+      },
+      {
+        "txt": "Högerledet får alltid värdet 0 när x ersätts med 3.",
+        "ratt": false,
+        "kommentar": "Högerledet kan ha vilket värde som helst. Båda leden ska bli lika."
+      },
+      {
+        "txt": "Alla x-termer försvinner när x ersätts med 3.",
+        "ratt": false,
+        "kommentar": "x-termerna försvinner inte. Det är båda ledens värden som ska bli lika."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.45",
@@ -27967,7 +27989,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(9-2x=-7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[9-2x=-7\\quad\\Rightarrow\\quad-2x=-16\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med −2</p><div class=\"facit-matte\">\\[x=8\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att sätta in lösningen</p><div class=\"facit-matte\">\\[9-2\\cdot8=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 9 från båda leden</p><div class=\"facit-matte\">\\[9-2x=-7\\]</div><div class=\"facit-matte\">\\[-2x=-16\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med −2</p><div class=\"facit-matte\">\\[x=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=8\\)</p><div class=\"facit-matte\">\\[9-2\\cdot8=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
     "ledtrad": "<p>Vilket tecken får högerledet när du subtraherar 9?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27985,7 +28007,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.47",
@@ -28048,7 +28071,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilken ekvation har lösningen x = 5?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(14-x=9\\). När x = 5 blir 14 − x = 9. De andra ekvationerna har lösningarna 4, 4 respektive 10.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(x=5\\) i varje ekvation</p><p>\\(5+6=11\\), \\(3\\cdot5=15\\), \\(14-5=9\\) och \\(\\frac52=2{,}5\\).</p></li><li><p class=\"facit-rubrik\">Bara \\(14-x=9\\) stämmer</p><p>De andra ekvationerna har lösningarna 4, 4 respektive 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14-x=9\\)</p></div>",
     "ledtrad": "<p>Pröva x = 5 i varje vänsterled.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28067,7 +28090,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "alternativ": [{"txt": "\\(x+6=10\\)", "ratt": false, "kommentar": "x + 6 = 10 ger x = 4."}, {"txt": "\\(3x=12\\)", "ratt": false, "kommentar": "3x = 12 ger x = 4."}, {"txt": "\\(14-x=9\\)", "ratt": true}, {"txt": "\\(x/2=5\\)", "ratt": false, "kommentar": "x/2 = 5 ger x = 10."}]
+    "alternativ": [
+      {
+        "txt": "\\(x+6=10\\)",
+        "ratt": false,
+        "kommentar": "x + 6 = 10 ger x = 4."
+      },
+      {
+        "txt": "\\(3x=12\\)",
+        "ratt": false,
+        "kommentar": "3x = 12 ger x = 4."
+      },
+      {
+        "txt": "\\(14-x=9\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x/2=5\\)",
+        "ratt": false,
+        "kommentar": "x/2 = 5 ger x = 10."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.49",
@@ -30337,8 +30381,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En bowlinghall tar 60 kr i inträde och 45 kr per serie. Samir betalar 330 kr. Vilken ekvation beskriver antalet serier x?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(60+45x=330\\). Inträdet 60 kr betalas en gång och kostnaden för serierna är 45x kr. Ekvationen ger x = 6.</p></div>",
-    "ledtrad": "<p>Vilken del av priset beror på hur många serier han spelar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inträdet betalas en gång</p><p>60 kr ingår en gång, oavsett hur många serier Samir spelar.</p></li><li><p class=\"facit-rubrik\">Serierna kostar 45 kr styck</p><div class=\"facit-matte\">\\[45x\\]</div></li><li><p class=\"facit-rubrik\">Totalt 330 kr</p><div class=\"facit-matte\">\\[60+45x=330\\]</div><p>Ekvationen ger \\(45x=270\\) och \\(x=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60+45x=330\\)</p></div>",
+    "ledtrad": "<p>Vilken del av priset beror på hur många serier Samir spelar?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
@@ -30356,7 +30400,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "alternativ": [{"txt": "\\(60x+45=330\\)", "ratt": false, "kommentar": "Inträdet betalas en gång, och det är serierna som kostar 45 kr styck."}, {"txt": "\\(45(x+60)=330\\)", "ratt": false, "kommentar": "Inträdet ska läggas till en gång, inte multipliceras med 45."}, {"txt": "\\(60+45x=330\\)", "ratt": true}, {"txt": "\\((60+45)x=330\\)", "ratt": false, "kommentar": "Inträdet betalas bara en gång, inte för varje serie."}]
+    "alternativ": [
+      {
+        "txt": "\\(60x+45=330\\)",
+        "ratt": false,
+        "kommentar": "Inträdet betalas en gång, och det är serierna som kostar 45 kr styck."
+      },
+      {
+        "txt": "\\(45(x+60)=330\\)",
+        "ratt": false,
+        "kommentar": "Inträdet ska läggas till en gång, inte multipliceras med 45."
+      },
+      {
+        "txt": "\\(60+45x=330\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\((60+45)x=330\\)",
+        "ratt": false,
+        "kommentar": "Inträdet betalas bara en gång, inte för varje serie."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.108",
@@ -30552,7 +30617,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Klara skriver 4(x − 3) = 20 och sedan 4x − 3 = 20. Vad ska det stå i stället för 4x − 3?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><p>Fyran multiplicerar både x och −3.</p><div class=\"facit-matte\">\\[4(x-3)=4x-4\\cdot3=4x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x-12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyran multipliceras med både \\(x\\) och \\(-3\\)</p><p>Fyran multiplicerar både x och −3.</p><div class=\"facit-matte\">\\[4(x-3)=4x-4\\cdot3=4x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x-12\\)</p></div>",
     "ledtrad": "<p>Vilka två termer finns i parentesen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30571,7 +30636,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "alternativ": [{"txt": "\\(4x+12\\)", "ratt": false, "kommentar": "4 · (−3) = −12, inte +12."}, {"txt": "\\(x-12\\)", "ratt": false, "kommentar": "Även x ska multipliceras med 4."}, {"txt": "\\(x-3\\)", "ratt": false, "kommentar": "Båda termerna ska multipliceras med 4."}, {"txt": "\\(4x-12\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(4x+12\\)",
+        "ratt": false,
+        "kommentar": "4 · (−3) = −12, inte +12."
+      },
+      {
+        "txt": "\\(x-12\\)",
+        "ratt": false,
+        "kommentar": "Även x ska multipliceras med 4."
+      },
+      {
+        "txt": "\\(x-3\\)",
+        "ratt": false,
+        "kommentar": "Båda termerna ska multipliceras med 4."
+      },
+      {
+        "txt": "\\(4x-12\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.114",
@@ -30620,7 +30706,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(5-3x=20\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Subtrahera 5:</p><div class=\"facit-matte\">\\[-3 x=15\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Division med −3 ger</p><div class=\"facit-matte\">\\[x=-5\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[5-3\\cdot \\left(-5\\right)=20\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 5 från båda leden</p><div class=\"facit-matte\">\\[-3x=15\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-3\\)</p><div class=\"facit-matte\">\\[x=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=-5\\)</p><div class=\"facit-matte\">\\[5-3\\cdot(-5)=5+15=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\)</p></div>",
     "ledtrad": "<p>Var noga med tecknet framför 3x.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30638,7 +30724,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "1.116",
@@ -33037,7 +33124,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Tre elever löser ekvationen \\(4(2x-3)=3x+7\\).</p><p>Alva får \\(x=\\frac{19}{5}\\). Ben får \\(x=1\\). Cia får \\(x=\\frac{-19}{5}\\).</p><p>a) Vem har rätt?<br>b) Ge en möjlig förklaring till ett fel som någon av de andra kan ha gjort.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Utveckling ger 8x − 12 = 3x + 7, alltså 5x = 19 och</p><div class=\"facit-matte\">\\[x=\\frac{19}{5}\\]</div></div></li><li><p>Alva har rätt.</p></li><li><p>Ett konkret fel som ger Cias svar är att från 5x = 19 dividera högerledet med −5 men vänsterledet med 5.</p></li><li><p>Då gör man inte samma operation i båda leden.</p></li><li><p>Bens svar x = 1 ger leden −4 och 10 och kan direkt avvisas.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4</p><div class=\"facit-matte\">\\[8x-12=3x+7\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och addera 12</p><div class=\"facit-matte\">\\[5x=19\\]</div><div class=\"facit-matte\">\\[x=\\frac{19}5\\]</div></li><li><p class=\"facit-rubrik\">Bens svar går att avvisa direkt</p><p>Med \\(x=1\\) blir vänsterledet \\(4(2-3)=-4\\) och högerledet \\(3+7=10\\).</p></li><li><p class=\"facit-rubrik\">Ett möjligt fel bakom Cias svar</p><p>Från \\(5x=19\\) kan Cia ha delat vänsterledet med 5 men högerledet med \\(-5\\). Då görs inte samma sak i båda leden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Alva har rätt, \\(x=\\frac{19}5\\). b) Till exempel att Cia delade leden med olika tal, 5 och −5.</p></div>",
     "ledtrad": "<p>Sätt in ett föreslaget svar i ursprungsekvationen. Vilka värden får de två leden?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -33056,7 +33143,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.179",
@@ -33070,7 +33158,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(7x+16=51\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[7x+16=51\\quad\\Rightarrow\\quad7x=35\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 7</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 16 från båda leden</p><div class=\"facit-matte\">\\[7x+16=51\\]</div><div class=\"facit-matte\">\\[7x=35\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 7</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "ledtrad": "<p>Börja med termen som saknar x.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33088,7 +33176,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.180",
@@ -33256,7 +33345,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ekvationen 6x + 8 = 32 ska lösas. Vilket första steg bevarar lösningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><p>Subtrahera 8 i båda leden.</p><div class=\"facit-matte\">\\[6x+8-8=32-8\\quad\\Rightarrow\\quad6x=32-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x=32-8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 8 från båda leden</p><div class=\"facit-matte\">\\[6x+8-8=32-8\\]</div><div class=\"facit-matte\">\\[6x=32-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x=32-8\\)</p></div>",
     "ledtrad": "<p>Samma operation behöver göras i båda leden.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33275,7 +33364,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "alternativ": [{"txt": "\\(6x=32+8\\)", "ratt": false, "kommentar": "+8 ska tas bort, så 8 ska dras från båda leden, inte läggas till."}, {"txt": "\\(6x=32-8\\)", "ratt": true}, {"txt": "\\(6x=32/8\\)", "ratt": false, "kommentar": "8 läggs till 6x, så den ska subtraheras, inte divideras bort."}, {"txt": "\\(x+8=32/6\\)", "ratt": false, "kommentar": "Om man delar med 6 måste alla termer delas, även 8."}]
+    "alternativ": [
+      {
+        "txt": "\\(6x=32+8\\)",
+        "ratt": false,
+        "kommentar": "+8 ska tas bort, så 8 ska dras från båda leden, inte läggas till."
+      },
+      {
+        "txt": "\\(6x=32-8\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(6x=32/8\\)",
+        "ratt": false,
+        "kommentar": "8 läggs till 6x, så den ska subtraheras, inte divideras bort."
+      },
+      {
+        "txt": "\\(x+8=32/6\\)",
+        "ratt": false,
+        "kommentar": "Om man delar med 6 måste alla termer delas, även 8."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.185",
@@ -33872,7 +33982,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Daniel löser 3x + 6 = 18 genom att skriva x + 2 = 6. Vilken förklaring stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Eleven har dividerat alla termer med 3. 3x/3 = x, 6/3 = 2 och 18/3 = 6. Hela båda leden har dividerats med samma tal.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför varje term före och efter</p><p>\\(3x\\) blir \\(x\\), 6 blir 2 och 18 blir 6.</p></li><li><p class=\"facit-rubrik\">Varje term har delats med 3</p><div class=\"facit-matte\">\\[\\frac{3x}3+\\frac63=\\frac{18}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Daniel har dividerat alla termer med 3.</p></div>",
     "ledtrad": "<p>Jämför varje term före och efter omskrivningen.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33891,7 +34001,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "alternativ": [{"txt": "Eleven har subtraherat 3 från alla termer.", "ratt": false, "kommentar": "3x − 3 blir inte x, och 6 − 3 blir inte 2."}, {"txt": "Eleven har dividerat alla termer med 3.", "ratt": true}, {"txt": "Eleven har dividerat bara x-termen med 3.", "ratt": false, "kommentar": "Då hade 6 och 18 stått kvar."}, {"txt": "Eleven har subtraherat 6 från båda leden.", "ratt": false, "kommentar": "Då hade det blivit 3x = 12."}]
+    "alternativ": [
+      {
+        "txt": "Daniel har subtraherat 3 från alla termer.",
+        "ratt": false,
+        "kommentar": "3x − 3 blir inte x, och 6 − 3 blir inte 2."
+      },
+      {
+        "txt": "Daniel har dividerat alla termer med 3.",
+        "ratt": true
+      },
+      {
+        "txt": "Daniel har dividerat bara x-termen med 3.",
+        "ratt": false,
+        "kommentar": "Då hade 6 och 18 stått kvar."
+      },
+      {
+        "txt": "Daniel har subtraherat 6 från båda leden.",
+        "ratt": false,
+        "kommentar": "Då hade det blivit 3x = 12."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.201",
@@ -36364,7 +36495,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(\\frac{x}{4}=7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[\\frac x4=7\\quad\\Rightarrow\\quad x=4\\cdot7=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=28\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 4</p><div class=\"facit-matte\">\\[\\frac x4=7\\]</div><div class=\"facit-matte\">\\[ x=4\\cdot7=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=28\\)</p></div>",
     "ledtrad": "<p>Vilken operation är motsatsen till division med 4?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36382,7 +36513,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.269",
@@ -36566,7 +36698,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Lovisa vill lösa 3x + 5 = 3x + 8. Vilken slutsats stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Ingen lösning, eftersom omskrivningen ger 5 = 8. Subtraktion av 3x ger 5 = 8. Den likheten är falsk oavsett vilket x som väljs.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) från båda leden</p><div class=\"facit-matte\">\\[5=8\\]</div></li><li><p class=\"facit-rubrik\">Likheten 5 = 8 är alltid falsk</p><p>Inget x kan göra den sann, så ekvationen saknar lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen lösning, eftersom omskrivningen ger 5 = 8.</p></div>",
     "ledtrad": "<p>Vad återstår när samma x-term tas bort i båda leden?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -36585,7 +36717,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "alternativ": [{"txt": "Ingen lösning, eftersom omskrivningen ger 5 = 8.", "ratt": true}, {"txt": "x = 3, eftersom konstanterna skiljer sig med 3.", "ratt": false, "kommentar": "x-termerna tar ut varandra, så det finns inget x kvar att lösa ut."}, {"txt": "x = 0, eftersom x-termerna tar ut varandra.", "ratt": false, "kommentar": "Pröva x = 0: 5 = 8 stämmer inte."}, {"txt": "Alla x fungerar, eftersom x-termerna tar ut varandra.", "ratt": false, "kommentar": "Kvar blir 5 = 8, som aldrig stämmer. Då finns ingen lösning."}]
+    "alternativ": [
+      {
+        "txt": "Ingen lösning, eftersom omskrivningen ger 5 = 8.",
+        "ratt": true
+      },
+      {
+        "txt": "x = 3, eftersom konstanterna skiljer sig med 3.",
+        "ratt": false,
+        "kommentar": "x-termerna tar ut varandra, så det finns inget x kvar att lösa ut."
+      },
+      {
+        "txt": "x = 0, eftersom x-termerna tar ut varandra.",
+        "ratt": false,
+        "kommentar": "Pröva x = 0: 5 = 8 stämmer inte."
+      },
+      {
+        "txt": "Alla x fungerar, eftersom x-termerna tar ut varandra.",
+        "ratt": false,
+        "kommentar": "Kvar blir 5 = 8, som aldrig stämmer. Då finns ingen lösning."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.275",
@@ -41015,7 +41168,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(x+7=12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x+7=12\\quad\\Rightarrow\\quad x=12-7=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 7 från båda leden</p><div class=\"facit-matte\">\\[x+7=12\\]</div><div class=\"facit-matte\">\\[ x=12-7=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "ledtrad": "<p>Vilket tal behöver läggas till 7 för att få 12?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -41033,7 +41186,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.941",
@@ -41047,7 +41201,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(x-4=9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x-4=9\\quad\\Rightarrow\\quad x=9+4=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 4 till båda leden</p><div class=\"facit-matte\">\\[x-4=9\\]</div><div class=\"facit-matte\">\\[ x=9+4=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
     "ledtrad": "<p>Vilket tal hade du innan 4 drogs bort?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -41065,7 +41219,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.942",
@@ -41079,7 +41234,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(3x=21\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=21\\quad\\Rightarrow\\quad x=\\frac{21}{3}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[3x=21\\]</div><div class=\"facit-matte\">\\[ x=\\frac{21}{3}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "ledtrad": "<p>Dela 21 i tre lika stora delar.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -41097,7 +41252,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.943",
@@ -41111,7 +41267,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(\\frac{x}{2}=6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[\\frac x2=6\\quad\\Rightarrow\\quad x=2\\cdot6=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[\\frac x2=6\\]</div><div class=\"facit-matte\">\\[ x=2\\cdot6=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div>",
     "ledtrad": "<p>Vad är hela talet om hälften är 6?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -41129,7 +41285,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.944",
@@ -41143,7 +41300,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(2x+1=9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2x+1=9\\quad\\Rightarrow\\quad2x=8\\quad\\Rightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 2</p><div class=\"facit-matte\">\\[2x+1=9\\]</div><div class=\"facit-matte\">\\[2x=8\\]</div><div class=\"facit-matte\">\\[ x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "ledtrad": "<p>Vilken operation gjordes sist på x i vänsterledet?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -41161,7 +41318,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.945",
@@ -41175,7 +41333,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(5x-3=12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[5x-3=12\\quad\\Rightarrow\\quad5x=15\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 3 och dela med 5</p><div class=\"facit-matte\">\\[5x-3=12\\]</div><div class=\"facit-matte\">\\[5x=15\\]</div><div class=\"facit-matte\">\\[ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "ledtrad": "<p>Vilket värde ska 5x ha innan 3 dras bort?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -41193,7 +41351,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.946",
@@ -41207,13 +41366,15 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vilken ekvation beskriver ”ett tal plus 6 är 15” om talet kallas x?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(x+6=15\\). ”Plus 6” betyder addition av 6 till talet, och ”är 15” ger högerledet 15.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt orden ett i taget</p><p>”Ett tal” är x, ”plus 6” är + 6 och ”är 15” är = 15.</p></li><li><p class=\"facit-rubrik\">Sätt ihop</p><div class=\"facit-matte\">\\[x+6=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6=15\\)</p></div>",
     "ledtrad": "<p>Vad i meningen beskriver en räkneoperation?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
     "familj": "Förstå ekvationer och lösningar",
-    "formaga": ["begrepp"],
+    "formaga": [
+      "begrepp"
+    ],
     "svarstyp": "alternativ",
     "rättSvar": null,
     "självrättning": true,
@@ -41223,7 +41384,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "alternativ": [{"txt": "\\(x+6=15\\)", "ratt": true}, {"txt": "\\(x-6=15\\)", "ratt": false, "kommentar": "”Plus 6” betyder + 6, inte − 6."}, {"txt": "\\(x+15=6\\)", "ratt": false, "kommentar": "Det är talet plus 6 som är 15, inte talet plus 15 som är 6."}, {"txt": "\\(6x=15\\)", "ratt": false, "kommentar": "”Plus 6” betyder + 6, inte gånger 6."}]
+    "alternativ": [
+      {
+        "txt": "\\(x+6=15\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x-6=15\\)",
+        "ratt": false,
+        "kommentar": "”Plus 6” betyder + 6, inte − 6."
+      },
+      {
+        "txt": "\\(x+15=6\\)",
+        "ratt": false,
+        "kommentar": "Det är talet plus 6 som är 15, inte talet plus 15 som är 6."
+      },
+      {
+        "txt": "\\(6x=15\\)",
+        "ratt": false,
+        "kommentar": "”Plus 6” betyder + 6, inte gånger 6."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.947",
@@ -45160,7 +45342,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(6x=42\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dividera båda leden med 6.</p></li><li><p>Kontrollera genom att sätta in x = 7 i den ursprungliga ekvationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=7\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x är multiplicerat med 6: dela båda leden med 6</p><div class=\"facit-matte\">\\[x=\\frac{42}6=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=7\\)</p><div class=\"facit-matte\">\\[6\\cdot7=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -45172,13 +45354,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör samma sak i båda leden tills x står ensamt.</p>",
+    "ledtrad": "<p>Vilket tal är x multiplicerat med? Gör det motsatta i båda leden.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1057",
@@ -45192,7 +45375,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(\\frac{x}{4}=6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplicera båda leden med 4.</p></li><li><p>Kontrollera genom att sätta in x = 24 i den ursprungliga ekvationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=24\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x är delat med 4: multiplicera båda leden med 4</p><div class=\"facit-matte\">\\[x=4\\cdot6=24\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=24\\)</p><div class=\"facit-matte\">\\[\\frac{24}4=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=24\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -45204,13 +45387,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör samma sak i båda leden tills x står ensamt.</p>",
+    "ledtrad": "<p>Om en fjärdedel av x är 6, hur stort är då hela x?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1058",
@@ -45224,7 +45408,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(2x-5=11\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Addera 5:</p><div class=\"facit-matte\">\\[2 x=16\\]</div></div></li><li><p>Dividera med 2.</p></li><li><p>Kontrollera genom att sätta in x = 8 i den ursprungliga ekvationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=8\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 5 till båda leden</p><div class=\"facit-matte\">\\[2x=16\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=8\\)</p><div class=\"facit-matte\">\\[2\\cdot8-5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -45236,13 +45420,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör samma sak i båda leden tills x står ensamt.</p>",
+    "ledtrad": "<p>Vilket värde måste 2x ha innan 5 dras bort?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1059",
@@ -45322,7 +45507,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(7-x=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Addera x och subtrahera 3:</p><div class=\"facit-matte\">\\[4=x\\]</div></div></li><li><p>Kontrollera genom att sätta in x = 4 i den ursprungliga ekvationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=4\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(x\\) till båda leden, så blir x-termen positiv</p><div class=\"facit-matte\">\\[7=3+x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3 från båda leden</p><div class=\"facit-matte\">\\[4=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[7-4=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -45334,13 +45519,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör samma sak i båda leden tills x står ensamt.</p>",
+    "ledtrad": "<p>Vilket tal ska dras från 7 för att det ska bli 3?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1062",
@@ -45354,7 +45540,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(0{,}5x+2=9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Subtrahera 2:</p><div class=\"facit-matte\">\\[0{,}5 x=7\\]</div></div></li><li><p>Dividera med 0,5.</p></li><li><p>Kontrollera genom att sätta in x = 14 i den ursprungliga ekvationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=14\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 2 från båda leden</p><div class=\"facit-matte\">\\[0{,}5x=7\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}5x\\) är hälften av x: multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[x=14\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=14\\)</p><div class=\"facit-matte\">\\[0{,}5\\cdot14+2=7+2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=14\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -45366,13 +45552,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör samma sak i båda leden tills x står ensamt.</p>",
+    "ledtrad": "<p>Ta bort 2 först. Om hälften av x är 7, vad är då x?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1117",
@@ -45386,7 +45573,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Bestäm konstanten \\(a\\) så att \\(x=3\\) är en lösning till ekvationen</p><p>\\[ax-7=2x+a.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in \\(x=3\\): \\(3a-7=6+a\\).</p></li><li><p>\\(2a=13\\), alltså \\(a=6{,}5\\).</p></li><li><p>Kontroll: \\(6{,}5\\cdot3-7=12{,}5\\) och \\(2\\cdot3+6{,}5=12{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En lösning gör leden lika: sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[3a-7=6+a\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\) och addera 7</p><div class=\"facit-matte\">\\[2a=13\\]</div><div class=\"facit-matte\">\\[a=6{,}5\\]</div></li><li><p class=\"facit-rubrik\">Båda leden blir 12,5</p><div class=\"facit-matte\">\\[6{,}5\\cdot3-7=12{,}5\\]</div><div class=\"facit-matte\">\\[2\\cdot3+6{,}5=12{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6{,}5\\)</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "procedur",
@@ -45401,7 +45588,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 6.5,
-    "tolerans": 0.001
+    "tolerans": 0.001,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1118",
@@ -45415,7 +45603,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>För vilket värde på konstanten \\(a\\) saknar ekvationen</p><p>\\[ax+3=5x-2\\]</p><p>lösning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Samla \\(x\\)-termerna: \\(ax-5x=-5\\), alltså \\((a-5)x=-5\\).</p></li><li><p>Om \\(a\\ne5\\) är \\(x=\\dfrac{-5}{a-5}\\) en lösning.</p></li><li><p>Om \\(a=5\\) blir vänster led \\(0\\cdot x=0\\) för alla \\(x\\), men höger led är \\(-5\\).</p></li><li><p>Påståendet \\(0=-5\\) är aldrig sant, så ekvationen saknar lösning.</p></li><li><p>Grafiskt: linjerna \\(y=ax+3\\) och \\(y=5x-2\\) är parallella när \\(a=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet och talen i högerledet</p><div class=\"facit-matte\">\\[ax-5x=-2-3\\]</div><div class=\"facit-matte\">\\[(a-5)x=-5\\]</div></li><li><p class=\"facit-rubrik\">Om \\(a\\ne5\\) går det att dela med \\(a-5\\)</p><div class=\"facit-matte\">\\[x=\\frac{-5}{a-5}\\]</div><p>Då finns en lösning.</p></li><li><p class=\"facit-rubrik\">Om \\(a=5\\) blir vänsterledet alltid 0</p><div class=\"facit-matte\">\\[0\\cdot x=-5\\]</div><p>Det betyder \\(0=-5\\), som aldrig stämmer. Ekvationen saknar lösning.</p></li><li><p class=\"facit-rubrik\">Grafiskt: båda linjerna har lutningen 5</p><p>Linjerna \\(y=5x+3\\) och \\(y=5x-2\\) är parallella och skär aldrig varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
@@ -45430,7 +45618,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 5,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1125",
@@ -45444,7 +45633,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Hälften av ett tal plus en tredjedel av talet plus en fjärdedel av talet är 26 mer än talet självt.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac x2+\\frac x3+\\frac x4=x+26.\\]</p></li><li><div class=\"facit-berakning\"><p>Vänster led är</p><div class=\"facit-matte\">\\[\\frac{6x+4x+3x}{12}=\\frac{13x}{12}\\].</div></div></li><li><p>Då är \\(\\frac{13x}{12}-x=\\frac{x}{12}=26\\), alltså \\(x=312\\).</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[156+104+78=338=312+26\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 312</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla talet x och teckna ekvationen</p><div class=\"facit-matte\">\\[\\frac x2+\\frac x3+\\frac x4=x+26\\]</div></li><li><p class=\"facit-rubrik\">Skriv vänsterledet som tolftedelar</p><div class=\"facit-matte\">\\[\\frac{6x+4x+3x}{12}=\\frac{13x}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera x från båda leden</p><div class=\"facit-matte\">\\[\\frac{13x}{12}-\\frac{12x}{12}=26\\]</div><div class=\"facit-matte\">\\[\\frac x{12}=26\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 12</p><div class=\"facit-matte\">\\[x=312\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med 312</p><div class=\"facit-matte\">\\[156+104+78=338\\]</div><div class=\"facit-matte\">\\[312+26=338\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 312</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "problemlösning",
@@ -45459,7 +45648,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 312,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1063",
@@ -171766,7 +171956,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vågen är i jämvikt. Alla paket väger lika mycket, \\(x\\) kg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"220\" viewBox=\"0 0 480 220\" role=\"img\" aria-label=\"Balansvåg: tre paket x och en vikt på 1 kg väger lika mycket som 31 kg.\"><title>Balansvåg: tre paket x och en vikt på 1 kg väger lika mycket som 31 kg.</title><rect x=\"1\" y=\"1\" width=\"478\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"240,150 220,205 260,205\" fill=\"#9aa5b1\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"440.0\" y2=\"70.0\" stroke=\"#6b7280\" stroke-width=\"5\"/><circle cx=\"240\" cy=\"70\" r=\"7\" fill=\"#6b7280\"/><line x1=\"240.0\" y1=\"70.0\" x2=\"240.0\" y2=\"150.0\" stroke=\"#6b7280\" stroke-width=\"5\"/><line x1=\"130.0\" y1=\"70.0\" x2=\"50.0\" y2=\"140.0\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><line x1=\"130.0\" y1=\"70.0\" x2=\"210.0\" y2=\"140.0\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><path d=\"M35 140 H225 L210 152 H50 Z\" fill=\"#cbd2da\" stroke=\"#6b7280\" stroke-width=\"2\"/><rect x=\"61.0\" y=\"108\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"76.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\" font-style=\"italic\">x</text><rect x=\"95.0\" y=\"108\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\" font-style=\"italic\">x</text><rect x=\"129.0\" y=\"108\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#2f6fca\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"144.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\" font-style=\"italic\">x</text><rect x=\"163.0\" y=\"112\" width=\"36\" height=\"26\" rx=\"6\" fill=\"#4b5563\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"181.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">1</text><line x1=\"350.0\" y1=\"70.0\" x2=\"270.0\" y2=\"140.0\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><line x1=\"350.0\" y1=\"70.0\" x2=\"430.0\" y2=\"140.0\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><path d=\"M255 140 H445 L430 152 H270 Z\" fill=\"#cbd2da\" stroke=\"#6b7280\" stroke-width=\"2\"/><rect x=\"332.0\" y=\"112\" width=\"36\" height=\"26\" rx=\"6\" fill=\"#4b5563\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"350.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">31</text></svg></span><p>Hur mycket väger ett paket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågen väger jämnt: vänster sida = höger sida</p><div class=\"facit-matte\">\\[3x+1=31\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=30\\quad\\Rightarrow\\quad x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågen väger jämnt: vänster sida = höger sida</p><div class=\"facit-matte\">\\[3x+1=31\\]</div></li><li><p class=\"facit-rubrik\">Ta bort 1 kg från båda sidor och dela med 3</p><div class=\"facit-matte\">\\[3x=30\\]</div><div class=\"facit-matte\">\\[ x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 kg</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
@@ -171783,7 +171973,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1521",
@@ -171797,7 +171988,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Rektangeln har omkretsen 34 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"170\" viewBox=\"0 0 320 170\" role=\"img\" aria-label=\"Rektangel med sidorna x och 6 cm och omkretsen 34 cm.\"><title>Rektangel med sidorna x och 6 cm och omkretsen 34 cm.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"30\" width=\"200\" height=\"100\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"151.5\" y=\"138.0\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"160.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text><rect x=\"10.4\" y=\"72.0\" width=\"41.6\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"48.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">6 cm</text></svg></span><p>Hur lång är sidan \\(x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[2x+2\\cdot6=34\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2x=22\\quad\\Rightarrow\\quad x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[2x+2\\cdot6=34\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 12 och dela med 2</p><div class=\"facit-matte\">\\[2x=22\\]</div><div class=\"facit-matte\">\\[ x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 cm</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "procedur"
@@ -171813,7 +172004,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 11,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1522",
@@ -171827,7 +172019,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vinklarna i triangeln är \\(x\\), \\(2x\\) och 60°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"200\" viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"Triangel med vinklarna x, 2x och 60 grader.\"><title>Triangel med vinklarna x, 2x och 60 grader.</title><rect x=\"1\" y=\"1\" width=\"338\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,180 300,180 120,40\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"61.5\" y=\"154.0\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"70.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">x</text><rect x=\"242.0\" y=\"154.0\" width=\"26.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"255.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">2x</text><rect x=\"105.4\" y=\"59.0\" width=\"33.2\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"122.0\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">60°</text></svg></span><p>Hur stor är vinkeln \\(x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+2x+60=180\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=120\\quad\\Rightarrow\\quad x=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+2x+60=180\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna, subtrahera 60 och dela med 3</p><div class=\"facit-matte\">\\[3x=120\\]</div><div class=\"facit-matte\">\\[ x=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40^\\circ\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "procedur"
@@ -171843,7 +172035,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 40,
     "tolerans": 0,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1523",
@@ -171857,7 +172050,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Det finns paket på båda sidor av vågen, och den väger jämnt. Varje orange paket väger \\(x\\) kg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"220\" viewBox=\"0 0 480 220\" role=\"img\" aria-label=\"Balansvåg: fyra paket x och 3 kg på ena sidan, ett paket x och 21 kg på andra sidan.\"><title>Balansvåg: fyra paket x och 3 kg på ena sidan, ett paket x och 21 kg på andra sidan.</title><rect x=\"1\" y=\"1\" width=\"478\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"240,150 220,205 260,205\" fill=\"#9aa5b1\"/><line x1=\"40.0\" y1=\"70.0\" x2=\"440.0\" y2=\"70.0\" stroke=\"#6b7280\" stroke-width=\"5\"/><circle cx=\"240\" cy=\"70\" r=\"7\" fill=\"#6b7280\"/><line x1=\"240.0\" y1=\"70.0\" x2=\"240.0\" y2=\"150.0\" stroke=\"#6b7280\" stroke-width=\"5\"/><line x1=\"130.0\" y1=\"70.0\" x2=\"50.0\" y2=\"140.0\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><line x1=\"130.0\" y1=\"70.0\" x2=\"210.0\" y2=\"140.0\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><path d=\"M35 140 H225 L210 152 H50 Z\" fill=\"#cbd2da\" stroke=\"#6b7280\" stroke-width=\"2\"/><rect x=\"44.0\" y=\"108\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#c2410c\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"59.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\" font-style=\"italic\">x</text><rect x=\"78.0\" y=\"108\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#c2410c\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"93.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\" font-style=\"italic\">x</text><rect x=\"112.0\" y=\"108\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#c2410c\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"127.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\" font-style=\"italic\">x</text><rect x=\"146.0\" y=\"108\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#c2410c\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"161.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\" font-style=\"italic\">x</text><rect x=\"180.0\" y=\"112\" width=\"36\" height=\"26\" rx=\"6\" fill=\"#4b5563\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"198.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">3</text><line x1=\"350.0\" y1=\"70.0\" x2=\"270.0\" y2=\"140.0\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><line x1=\"350.0\" y1=\"70.0\" x2=\"430.0\" y2=\"140.0\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><path d=\"M255 140 H445 L430 152 H270 Z\" fill=\"#cbd2da\" stroke=\"#6b7280\" stroke-width=\"2\"/><rect x=\"315.0\" y=\"108\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#c2410c\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"330.0\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\" font-style=\"italic\">x</text><rect x=\"349.0\" y=\"112\" width=\"36\" height=\"26\" rx=\"6\" fill=\"#4b5563\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">21</text></svg></span><p>Hur mycket väger ett paket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågen väger jämnt: vänster sida = höger sida</p><div class=\"facit-matte\">\\[4x+3=x+21\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[3x=18\\quad\\Rightarrow\\quad x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågen väger jämnt: vänster sida = höger sida</p><div class=\"facit-matte\">\\[4x+3=x+21\\]</div></li><li><p class=\"facit-rubrik\">Ta bort ett paket och 3 kg från båda sidor, dela med 3</p><div class=\"facit-matte\">\\[3x=18\\]</div><div class=\"facit-matte\">\\[ x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kg</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
@@ -171874,7 +172067,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 6,
     "tolerans": 0,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1524",
@@ -171887,8 +172081,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lina tänker på ett tal. Hon multiplicerar det med 3 och lägger sedan till 5. Då får hon 50.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"100\" viewBox=\"0 0 380 100\" role=\"img\" aria-label=\"Talkedja: ett okänt tal multipliceras med 3, sedan adderas 5 och resultatet blir 50.\"><title>Talkedja: ett okänt tal multipliceras med 3, sedan adderas 5 och resultatet blir 50.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"98\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"40\" width=\"50\" height=\"40\" rx=\"8\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"45.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">?</text><line x1=\"74.0\" y1=\"60.0\" x2=\"166.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M174 60 l-10 -5 v10 z\" fill=\"#172b3a\"/><rect x=\"105.4\" y=\"37.0\" width=\"33.2\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"122.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">· 3</text><rect x=\"176\" y=\"40\" width=\"14\" height=\"40\" fill=\"none\"/><line x1=\"194.0\" y1=\"60.0\" x2=\"286.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M294 60 l-10 -5 v10 z\" fill=\"#172b3a\"/><rect x=\"225.4\" y=\"37.0\" width=\"33.2\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"242.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">+ 5</text><rect x=\"296\" y=\"40\" width=\"14\" height=\"40\" fill=\"none\"/><rect x=\"310\" y=\"40\" width=\"56\" height=\"40\" rx=\"8\" fill=\"#dff0e3\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"338.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">50</text></svg></span><p>Vilket tal tänkte Lina på?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[3x+5=50\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=45\\quad\\Rightarrow\\quad x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
+    "t": "<p>Lina tänker på ett tal. Lina multiplicerar det med 3 och lägger sedan till 5. Då får Lina 50.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"100\" viewBox=\"0 0 380 100\" role=\"img\" aria-label=\"Talkedja: ett okänt tal multipliceras med 3, sedan adderas 5 och resultatet blir 50.\"><title>Talkedja: ett okänt tal multipliceras med 3, sedan adderas 5 och resultatet blir 50.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"98\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"40\" width=\"50\" height=\"40\" rx=\"8\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"45.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">?</text><line x1=\"74.0\" y1=\"60.0\" x2=\"166.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M174 60 l-10 -5 v10 z\" fill=\"#172b3a\"/><rect x=\"105.4\" y=\"37.0\" width=\"33.2\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"122.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">· 3</text><rect x=\"176\" y=\"40\" width=\"14\" height=\"40\" fill=\"none\"/><line x1=\"194.0\" y1=\"60.0\" x2=\"286.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M294 60 l-10 -5 v10 z\" fill=\"#172b3a\"/><rect x=\"225.4\" y=\"37.0\" width=\"33.2\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"242.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">+ 5</text><rect x=\"296\" y=\"40\" width=\"14\" height=\"40\" fill=\"none\"/><rect x=\"310\" y=\"40\" width=\"56\" height=\"40\" rx=\"8\" fill=\"#dff0e3\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"338.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">50</text></svg></span><p>Vilket tal tänkte Lina på?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla Linas tal x: gånger 3, plus 5 blir 50</p><div class=\"facit-matte\">\\[3x+5=50\\]</div></li><li><p class=\"facit-rubrik\">Gå baklänges: subtrahera 5 och dela med 3</p><div class=\"facit-matte\">\\[3x=45\\]</div><div class=\"facit-matte\">\\[ x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp"
@@ -171903,7 +172097,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 15,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1525",
@@ -171916,8 +172111,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett gym tar 250 kr i startavgift och 99 kr per månad. Emma har betalat 1 834 kr totalt. Hur många månader har hon varit medlem?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[250+99x=1\\,834\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[99x=1\\,584\\quad\\Rightarrow\\quad x=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 månader</p></div>",
+    "t": "<p>Ett gym tar 250 kr i startavgift och 99 kr per månad. Emma har betalat 1 834 kr totalt. Hur många månader har Emma varit medlem?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla antalet månader x: startavgiften plus \\(99x\\)</p><div class=\"facit-matte\">\\[250+99x=1\\,834\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 250 och dela med 99</p><div class=\"facit-matte\">\\[99x=1\\,584\\]</div><div class=\"facit-matte\">\\[ x=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 månader</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "procedur"
@@ -171933,7 +172128,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 16,
     "tolerans": 0,
-    "svarEnhet": "månader"
+    "svarEnhet": "månader",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1526",
@@ -171947,7 +172143,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(2(x+5)=48\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[2x+10=48\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2x=38\\quad\\Rightarrow\\quad x=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=19\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 i \\(x+5\\)</p><div class=\"facit-matte\">\\[2x+10=48\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 10 och dela med 2</p><div class=\"facit-matte\">\\[2x=38\\]</div><div class=\"facit-matte\">\\[ x=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=19\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "procedur"
@@ -171962,7 +172158,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 19,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1527",
@@ -171976,7 +172173,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\(\\frac x3+4=10\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[\\frac x3=6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[\\frac x3=6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 3</p><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "procedur"
@@ -171991,7 +172188,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 18,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1528",
@@ -172004,8 +172202,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Elias löser en ekvation så här:</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"260\" height=\"162\" viewBox=\"0 0 260 162\" role=\"img\" aria-label=\"Elevens lösning: 4x − 7 = 13, sedan 4x = 6 och x = 1,5.\"><title>Elevens lösning: 4x − 7 = 13, sedan 4x = 6 och x = 1,5.</title><rect x=\"1\" y=\"1\" width=\"258\" height=\"160\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"220\" height=\"130\" rx=\"10\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"2\"/><text x=\"130.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Elevens lösning</text><line x1=\"36.0\" y1=\"54.0\" x2=\"224.0\" y2=\"54.0\" stroke=\"#9aa5b1\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">4x − 7 = 13</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">4x = 6</text><text x=\"40.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">x = 1,5</text></svg></span><p>Vilket steg är fel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(4x-7=13\\) ska 7 adderas till båda leden: \\(4x=20\\), alltså \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Steget till \\(4x=6\\).</p></div>",
+    "t": "<p>Elias löser en ekvation så här:</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"260\" height=\"162\" viewBox=\"0 0 260 162\" role=\"img\" aria-label=\"Elias lösning: 4x − 7 = 13, sedan 4x = 6 och x = 1,5.\"><title>Elias lösning: 4x − 7 = 13, sedan 4x = 6 och x = 1,5.</title><rect x=\"1\" y=\"1\" width=\"258\" height=\"160\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"220\" height=\"130\" rx=\"10\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"2\"/><text x=\"130.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Elias lösning</text><line x1=\"36.0\" y1=\"54.0\" x2=\"224.0\" y2=\"54.0\" stroke=\"#9aa5b1\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">4x − 7 = 13</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">4x = 6</text><text x=\"40.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">x = 1,5</text></svg></span><p>Vilket steg är fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 7 till båda leden, inte subtrahera</p><div class=\"facit-matte\">\\[4x-7+7=13+7\\]</div><div class=\"facit-matte\">\\[4x=20\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Steget till \\(4x=6\\): man ska addera 7, inte subtrahera.</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
       "begrepp",
@@ -172037,7 +172235,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Pröva x = 1,5 i ekvationen: 4 · 1,5 − 7 = −1."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1529",
@@ -172051,7 +172250,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Mamma är tre gånger så gammal som Liv. Tillsammans är de 68 år. Hur gammal är Liv?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är Livs ålder.</p><div class=\"facit-matte\">\\[x+3x=68\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[4x=68\\quad\\Rightarrow\\quad x=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla Livs ålder x, så är mamma \\(3x\\) år</p><p>x är Livs ålder.</p><div class=\"facit-matte\">\\[x+3x=68\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna och dela med 4</p><div class=\"facit-matte\">\\[4x=68\\]</div><div class=\"facit-matte\">\\[ x=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 år</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "procedur"
@@ -172067,7 +172266,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 17,
     "tolerans": 0,
-    "svarEnhet": "år"
+    "svarEnhet": "år",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1530",
@@ -172081,7 +172281,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En rektangel är 5 cm längre än den är bred. Omkretsen är 90 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"180\" viewBox=\"0 0 320 180\" role=\"img\" aria-label=\"Rektangel med bredden x och längden x + 5.\"><title>Rektangel med bredden x och längden x + 5.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"30\" width=\"220\" height=\"110\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"143.5\" y=\"148.0\" width=\"53.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"170.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x + 5</text><rect x=\"35.0\" y=\"76.0\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"48.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">x</text></svg></span><p>Hur bred är rektangeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[2x+2(x+5)=90\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[4x+10=90\\quad\\Rightarrow\\quad x=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[2x+2(x+5)=90\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2, subtrahera 10 och dela med 4</p><div class=\"facit-matte\">\\[4x+10=90\\]</div><div class=\"facit-matte\">\\[4x=80\\]</div><div class=\"facit-matte\">\\[x=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "procedur"
@@ -172097,7 +172297,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 20,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1531",
@@ -172111,7 +172312,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Lös ekvationen \\(0{,}4x-1{,}2=2{,}6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[0{,}4x=2{,}6+1{,}2=3{,}8\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,4</p><div class=\"facit-matte\">\\[x=\\frac{3{,}8}{0{,}4}=9{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 1,2 till båda leden</p><div class=\"facit-matte\">\\[0{,}4x=2{,}6+1{,}2=3{,}8\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,4</p><div class=\"facit-matte\">\\[x=\\frac{3{,}8}{0{,}4}=9{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9{,}5\\)</p></div>",
     "familj": "Lösa enkla ekvationer",
     "formaga": [
       "procedur"
@@ -172126,7 +172327,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 9.5,
-    "tolerans": 1e-09
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.620",
@@ -180670,7 +180872,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "typ": "ålder om några år",
-    "t": "<p>En pappa är tre gånger så gammal som sin dotter. Om 21 år är han dubbelt så gammal som hon. Hur gammal är dottern nu?</p>",
+    "t": "<p>En pappa är tre gånger så gammal som sin dotter. Om 21 år är pappan dubbelt så gammal som dottern. Hur gammal är dottern nu?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla dotterns ålder x och teckna båda åldrarna om 21 år</p><p>Dotterns ålder nu: x år. Pappans: 3x år. Om 21 år: x + 21 och 3x + 21.</p><div class=\"facit-matte\">\\[3x+21=2(x+21)\\]</div><div class=\"facit-matte\">\\[3x+21=2x+42\\]</div><div class=\"facit-matte\">\\[x=21\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med åldrarna nu och om 21 år</p><p>Nu 21 och 63 år. Om 21 år: 42 och 84 år, och 84 = 2 · 42.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 år</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "formaga": [
@@ -180687,7 +180889,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 21,
     "tolerans": 0,
-    "svarEnhet": "år"
+    "svarEnhet": "år",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1564",
@@ -192106,7 +192309,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(x+7=12\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 7 från båda leden</p><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=5+7=12\\]</div><div class=\"facit-matte\">\\[\\text{HL}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Vilket tal läggs till x? Ta bort det från båda leden.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -192115,7 +192318,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(4x=28\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera båda leden med 4</p><div class=\"facit-matte\">\\[x=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=7\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=4\\cdot 7=28\\]</div><div class=\"facit-matte\">\\[\\text{HL}=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
-        "ledtrad": "<p>Vilket tal är x multiplicerat med? Gör samma sak i båda leden.</p>",
+        "ledtrad": "<p>Hur många fyror går det på 28? Dela båda leden med samma tal.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -192124,7 +192327,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(3x-5=16\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 5 till båda leden</p><div class=\"facit-matte\">\\[3x=21\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 3</p><div class=\"facit-matte\">\\[x=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=7\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=3\\cdot 7-5=16\\]</div><div class=\"facit-matte\">\\[\\text{HL}=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Vad ska bort först, minus 5 eller gånger 3?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -192133,15 +192336,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(8-2x=20\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 8 från båda leden</p><div class=\"facit-matte\">\\[-2x=12\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med −2</p><div class=\"facit-matte\">\\[x=-6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=-6\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=8-2\\cdot (-6)=20\\]</div><div class=\"facit-matte\">\\[\\text{HL}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Ta bort 8 först. Vilket tecken har talet framför \\(x\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p><p><strong>b)</strong> Vilket tal är x multiplicerat med? Gör samma sak i båda leden.</p><p><strong>c)</strong> Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p><p><strong>d)</strong> Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket tal läggs till x? Ta bort det från båda leden.</p><p><strong>b)</strong> Hur många fyror går det på 28? Dela båda leden med samma tal.</p><p><strong>c)</strong> Vad ska bort först, minus 5 eller gånger 3?</p><p><strong>d)</strong> Ta bort 8 först. Vilket tecken har talet framför \\(x\\)?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1624",
@@ -192181,7 +192385,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(x-9=-4\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 9 till båda leden</p><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=5-9=-4\\]</div><div class=\"facit-matte\">\\[\\text{HL}=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Vilket tal dras från x? Lägg tillbaka det i båda leden.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -192190,15 +192394,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(5x+3=-12\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 3 från båda leden</p><div class=\"facit-matte\">\\[5x=-15\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 5</p><div class=\"facit-matte\">\\[x=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=-3\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=5\\cdot (-3)+3=-12\\]</div><div class=\"facit-matte\">\\[\\text{HL}=-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Ta bort 3 från båda leden. Blir högerledet positivt eller negativt?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket tal dras från x? Lägg tillbaka det i båda leden.</p><p><strong>b)</strong> Ta bort 3 från båda leden. Blir högerledet positivt eller negativt?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1625",
@@ -192225,9 +192430,10 @@ window.BANKMA1 = [
     "rättSvar": 6,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+    "ledtrad": "<p>Vilket värde måste 6x ha innan 7 dras bort?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1626",
@@ -192269,7 +192475,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(\\frac{x}{3}=5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 3</p><div class=\"facit-matte\">\\[x=15\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=15\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=\\frac{15}{3}=5\\]</div><div class=\"facit-matte\">\\[\\text{HL}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=15\\)</p></div>",
-        "ledtrad": "<p>Få x-termen ensam först. Hur blir du sedan av med nämnaren?</p>",
+        "ledtrad": "<p>Om en tredjedel av x är 5, hur stort är då x?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -192278,7 +192484,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(\\frac{x}{4}+3=7\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 3 från båda leden</p><div class=\"facit-matte\">\\[\\frac{x}{4}=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 4</p><div class=\"facit-matte\">\\[x=16\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=16\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=\\frac{16}{4}+3=7\\]</div><div class=\"facit-matte\">\\[\\text{HL}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=16\\)</p></div>",
-        "ledtrad": "<p>Få x-termen ensam först. Hur blir du sedan av med nämnaren?</p>",
+        "ledtrad": "<p>Ta bort 3 från båda leden. Vad är x om en fjärdedel av x är 4?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -192287,15 +192493,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(\\frac{2x}{5}-1=7\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 1 till båda leden</p><div class=\"facit-matte\">\\[\\frac{2x}{5}=8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(\\frac{5}{2}\\)</p><div class=\"facit-matte\">\\[x=20\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=20\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=\\frac{2\\cdot 20}{5}-1=7\\]</div><div class=\"facit-matte\">\\[\\text{HL}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
-        "ledtrad": "<p>Få x-termen ensam först. Hur blir du sedan av med nämnaren?</p>",
+        "ledtrad": "<p>Ta bort \\(-1\\) först. Vad blir \\(2x\\) när nämnaren 5 tas bort?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Få x-termen ensam först. Hur blir du sedan av med nämnaren?</p>",
+    "ledtrad": "<p><strong>a)</strong> Om en tredjedel av x är 5, hur stort är då x?</p><p><strong>b)</strong> Ta bort 3 från båda leden. Vad är x om en fjärdedel av x är 4?</p><p><strong>c)</strong> Ta bort \\(-1\\) först. Vad blir \\(2x\\) när nämnaren 5 tas bort?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1627",
@@ -192337,7 +192544,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(15=3x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera båda leden med 3</p><div class=\"facit-matte\">\\[5=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=15\\]</div><div class=\"facit-matte\">\\[\\text{HL}=3\\cdot 5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
-        "ledtrad": "<p>Vilket tal är x multiplicerat med? Gör samma sak i båda leden.</p>",
+        "ledtrad": "<p>Här står x i högerledet. Vilket tal är x multiplicerat med?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -192346,7 +192553,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(22=4+6x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[18=6x\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 6</p><div class=\"facit-matte\">\\[3=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=3\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=22\\]</div><div class=\"facit-matte\">\\[\\text{HL}=4+6\\cdot 3=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Ta bort 4 från båda leden. Hur många x blir då 18?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -192355,15 +192562,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(-14=10-3x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 10 från båda leden</p><div class=\"facit-matte\">\\[-24=-3x\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med −3</p><div class=\"facit-matte\">\\[8=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=8\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=-14\\]</div><div class=\"facit-matte\">\\[\\text{HL}=10-3\\cdot 8=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Ta bort 10 från båda leden. Vad händer när du delar med \\(-3\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Vilket tal är x multiplicerat med? Gör samma sak i båda leden.</p><p><strong>b)</strong> Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p><p><strong>c)</strong> Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+    "ledtrad": "<p><strong>a)</strong> Här står x i högerledet. Vilket tal är x multiplicerat med?</p><p><strong>b)</strong> Ta bort 4 från båda leden. Hur många x blir då 18?</p><p><strong>c)</strong> Ta bort 10 från båda leden. Vad händer när du delar med \\(-3\\)?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1628",
@@ -192407,7 +192615,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(7x=-35\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera båda leden med 7</p><div class=\"facit-matte\">\\[x=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=-5\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=7\\cdot (-5)=-35\\]</div><div class=\"facit-matte\">\\[\\text{HL}=-35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\)</p></div>",
-        "ledtrad": "<p>Vilket tal är x multiplicerat med? Gör samma sak i båda leden.</p>",
+        "ledtrad": "<p>Dela med 7. Vilket tecken får kvoten när \\(-35\\) delas med 7?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -192416,7 +192624,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(-2x+9=1\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 9 från båda leden</p><div class=\"facit-matte\">\\[-2x=-8\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med −2</p><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=4\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=-2\\cdot 4+9=1\\]</div><div class=\"facit-matte\">\\[\\text{HL}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Ta bort 9 från båda leden. Dela sedan med \\(-2\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -192425,7 +192633,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(\\frac{x}{6}-4=-1\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 4 till båda leden</p><div class=\"facit-matte\">\\[\\frac{x}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 6</p><div class=\"facit-matte\">\\[x=18\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=18\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=\\frac{18}{6}-4=-1\\]</div><div class=\"facit-matte\">\\[\\text{HL}=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
-        "ledtrad": "<p>Få x-termen ensam först. Hur blir du sedan av med nämnaren?</p>",
+        "ledtrad": "<p>Lägg till 4 i båda leden. Om en sjättedel av x är 3, vad är x?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -192434,15 +192642,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(11-\\frac{3x}{4}=2\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 11 från båda leden</p><div class=\"facit-matte\">\\[-\\frac{3x}{4}=-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(-\\frac{4}{3}\\)</p><div class=\"facit-matte\">\\[x=12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=12\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=11-\\frac{3\\cdot 12}{4}=2\\]</div><div class=\"facit-matte\">\\[\\text{HL}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12\\)</p></div>",
-        "ledtrad": "<p>Få x-termen ensam först. Hur blir du sedan av med nämnaren?</p>",
+        "ledtrad": "<p>Ta bort 11 först. Hur blir du sedan av med \\(-\\frac34\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Vilket tal är x multiplicerat med? Gör samma sak i båda leden.</p><p><strong>b)</strong> Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p><p><strong>c)</strong> Få x-termen ensam först. Hur blir du sedan av med nämnaren?</p><p><strong>d)</strong> Få x-termen ensam först. Hur blir du sedan av med nämnaren?</p>",
+    "ledtrad": "<p><strong>a)</strong> Dela med 7. Vilket tecken får kvoten när \\(-35\\) delas med 7?</p><p><strong>b)</strong> Ta bort 9 från båda leden. Dela sedan med \\(-2\\).</p><p><strong>c)</strong> Lägg till 4 i båda leden. Om en sjättedel av x är 3, vad är x?</p><p><strong>d)</strong> Ta bort 11 först. Hur blir du sedan av med \\(-\\frac34\\)?</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1629",
@@ -192469,9 +192678,10 @@ window.BANKMA1 = [
     "rättSvar": -6,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör samma sak i båda leden så att x-termen blir ensam. Vad ska bort först?</p>",
+    "ledtrad": "<p>Ta bort 9 från båda leden. Svaret får gärna vara negativt.</p>",
     "traningsniva": 1,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1630",
@@ -192511,7 +192721,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(2t+13=31\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 13 från båda leden</p><div class=\"facit-matte\">\\[2t=18\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[t=9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(t=9\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=2\\cdot 9+13=31\\]</div><div class=\"facit-matte\">\\[\\text{HL}=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=9\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att t-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Ta bort 13 från båda leden. Hur många t blir då 18?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -192520,15 +192730,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(40-5t=15\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 40 från båda leden</p><div class=\"facit-matte\">\\[-5t=-25\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med −5</p><div class=\"facit-matte\">\\[t=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(t=5\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=40-5\\cdot 5=15\\]</div><div class=\"facit-matte\">\\[\\text{HL}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=5\\)</p></div>",
-        "ledtrad": "<p>Gör samma sak i båda leden så att t-termen blir ensam. Vad ska bort först?</p>",
+        "ledtrad": "<p>Ta bort 40 från båda leden. Dela sedan med talet framför t, \\(-5\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Gör samma sak i båda leden så att t-termen blir ensam. Vad ska bort först?</p>",
+    "ledtrad": "<p><strong>a)</strong> Ta bort 13 från båda leden. Hur många t blir då 18?</p><p><strong>b)</strong> Ta bort 40 från båda leden. Dela sedan med talet framför t, \\(-5\\).</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1631",
@@ -197196,14 +197407,15 @@ window.BANKMA1 = [
     "rättSvar": 3.2,
     "tolerans": 1e-09,
     "spel": true,
-    "ledtrad": "<p>Räkna ihop talen du känner till. Hur mycket fattas sedan upp till högerledet?</p>",
+    "ledtrad": "<p>Hundradelarna 0,12 och 0,38 blir tillsammans 0,50. Hur mycket fattas sedan upp till 11,70?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa ekvationer",
       "uppgift": 5
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1725",
@@ -197260,14 +197472,15 @@ window.BANKMA1 = [
     "rättSvar": 3.39,
     "tolerans": 1e-09,
     "spel": true,
-    "ledtrad": "<p>Räkna ihop talen du känner till. Hur mycket fattas sedan upp till högerledet?</p>",
+    "ledtrad": "<p>Lägg ihop 0,25 och 0,36. Hur mycket fattas upp till 4?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa ekvationer",
       "uppgift": 7
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1727",
@@ -197541,14 +197754,15 @@ window.BANKMA1 = [
     "rättSvar": 3.3,
     "tolerans": 1e-09,
     "spel": true,
-    "ledtrad": "<p>Räkna ihop talen du känner till. Hur mycket fattas sedan upp till högerledet?</p>",
+    "ledtrad": "<p>7,06 och 4,44 blir ett jämnt tal med en decimal. Hur mycket fattas upp till 14,80?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa ekvationer",
       "uppgift": 14
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1734",
@@ -197703,14 +197917,15 @@ window.BANKMA1 = [
     "rättSvar": 3.85,
     "tolerans": 1e-09,
     "spel": true,
-    "ledtrad": "<p>Räkna ihop talen du känner till. Hur mycket fattas sedan upp till högerledet?</p>",
+    "ledtrad": "<p>Räkna 6,40 + 2,75 först. Vilket tal ska läggas till för att det ska bli 13?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa ekvationer",
       "uppgift": 18
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1738",
@@ -203695,7 +203910,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Vilket av talen är en lösning till ekvationen \\(x^2-x-6=0\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(x=3\\) i vänster led</p><div class=\"facit-matte\">\\[3^2-3-6=9-3-6=0\\]</div></li><li><p class=\"facit-rubrik\">Pröva de andra talen</p><div class=\"facit-matte\">\\[x=-3:\\ 6\\qquad x=-1:\\ -4\\]</div><div class=\"facit-matte\">\\[x=0:\\ -6\\qquad x=1:\\ -6\\]</div><p>Bara 3 ger värdet 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(x=3\\) i vänster led</p><div class=\"facit-matte\">\\[3^2-3-6=9-3-6=0\\]</div></li><li><p class=\"facit-rubrik\">Pröva de andra talen</p><div class=\"facit-matte\">\\[x=-3:\\ 6\\]</div><div class=\"facit-matte\">\\[ x=-1:\\ -4\\]</div><div class=\"facit-matte\">\\[x=0:\\ -6\\]</div><div class=\"facit-matte\">\\[ x=1:\\ -6\\]</div><p>Bara 3 ger värdet 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Förstå ekvationer och lösningar",
     "geogebra": false,
     "miniräknare": false,
@@ -203743,7 +203958,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – C–A",
       "blad": "Blad 3 – Ekvationer",
       "uppgift": 9
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1869",

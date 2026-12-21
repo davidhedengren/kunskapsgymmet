@@ -120673,7 +120673,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En figurserie har 5 stickor i figur 1, 8 i figur 2 och 11 i figur 3. Antalet ökar enligt samma mönster. Skriv ett uttryck för antalet stickor i figur \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet ökar med 3 stickor för varje nytt figurnummer.</p></li><li><p>Därför kan följden skrivas</p></li><li><div class=\"facit-matte\">\\[a_n=5+3(n-1)=3n+2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+2\\) stickor. Kontroll: \\(n=1\\) ger 5 och \\(n=3\\) ger 11.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ökar med 3 för varje figur</p><div class=\"facit-matte\">\\[5,\\ 8,\\ 11,\\ \\ldots\\]</div></li><li><p class=\"facit-rubrik\">Figur 1 har 5 stickor, och figur \\(n\\) har \\(n-1\\) ökningar till</p><div class=\"facit-matte\">\\[5+3(n-1)\\]</div><div class=\"facit-matte\">\\[=5+3n-3=3n+2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med figur 1 och figur 3</p><div class=\"facit-matte\">\\[3\\cdot1+2=5\\]</div><div class=\"facit-matte\">\\[3\\cdot3+2=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+2\\) stickor</p></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "geogebra": false,
     "miniräknare": true,
@@ -120692,7 +120692,8 @@ window.BANKMA1 = [
     "omrTidigare": "generella_samband",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.03",
@@ -121273,8 +121274,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Ett mönster byggs av tändstickor. Figur 1 består av en kvadrat och kräver 4 stickor. Varje ny kvadrat läggs till i rad och delar en sida med den föregående, så den kräver 3 nya stickor.</p><p>a) Hur många stickor krävs för figur 1, 2, 3 och 4?<br>b) Skriv ett förenklat uttryck för antalet stickor i figur \\(n\\).<br>c) Du har 3 000 stickor och vill bygga en så stor figur som möjligt enligt mönstret. Hur många stickor blir över?</p><span class=\"fig\"><svg width=\"358\" height=\"104\" viewBox=\"0 0 358 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mönster av tändstickor, figur 1 till 3, där varje ny kvadrat delar sida med den föregående\"><rect x=\"1\" y=\"1\" width=\"356\" height=\"102\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"28\" x2=\"60\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"58\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"28\" x2=\"30\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"45\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 1</text><line x1=\"116\" y1=\"28\" x2=\"146\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"58\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"176\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"58\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"28\" x2=\"116\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"28\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"146\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 2</text><line x1=\"232\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"58\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"292\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"322\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"58\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"28\" x2=\"232\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"322\" y1=\"28\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"277\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 3</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>4, 7, 10, 13</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Figur 1 har 4 stickor och varje ytterligare kvadrat kräver 3 nya: (4+3(n-1)=)<strong>3n+1</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>(3n+1≤3000) ger (n≤999,66…).</p></li><li><p>Största heltalet är 999.</p></li><li><p>Figuren använder 2 998 stickor, så <strong>2 stickor blir över</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>Ett mönster byggs av tändstickor. Figur 1 består av en kvadrat och kräver 4 stickor. Varje ny kvadrat läggs till i rad och delar en sida med den föregående, så den kräver 3 nya stickor.</p><p>a) Hur många stickor krävs för figur 1, 2, 3 och 4?<br>b) Skriv ett förenklat uttryck för antalet stickor i figur \\(n\\).<br>c) Du har 3 000 stickor och vill bygga en så stor figur som möjligt enligt mönstret. Hur många stickor blir över?</p><span class=\"fig\"><svg width=\"358\" height=\"104\" viewBox=\"0 0 358 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mönster av tändstickor, figur 1 till 3, där varje ny kvadrat delar sida med den föregående\"><rect x=\"1\" y=\"1\" width=\"356\" height=\"102\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"28\" x2=\"60\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"58\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"28\" x2=\"30\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"45\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 1</text><line x1=\"116\" y1=\"28\" x2=\"146\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"58\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"176\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"58\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"28\" x2=\"116\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"28\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"146\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 2</text><line x1=\"232\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"58\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"292\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"322\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"58\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"28\" x2=\"232\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"322\" y1=\"28\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"277\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 3</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur 1 har 4 stickor</p><p>Varje ny kvadrat delar en sida med den före och kräver 3 nya stickor.</p></li><li><p class=\"facit-rubrik\">Lägg till 3 stickor för varje ny figur</p><div class=\"facit-matte\">\\[4,\\ 7,\\ 10,\\ 13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4, 7, 10 och 13 stickor.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har en första kvadrat och \\(n-1\\) nya kvadrater</p><div class=\"facit-matte\">\\[4+3(n-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 3 och förenkla</p><div class=\"facit-matte\">\\[4+3n-3=3n+1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(n=4\\)</p><div class=\"facit-matte\">\\[3\\cdot4+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+1\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figuren får kräva högst 3 000 stickor</p><div class=\"facit-matte\">\\[3n+1\\le3\\,000\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 3</p><div class=\"facit-matte\">\\[3n\\le2\\,999\\]</div><div class=\"facit-matte\">\\[n\\le999{,}66\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Den största figuren är figur 999</p><div class=\"facit-matte\">\\[3\\cdot999+1=2\\,998\\]</div></li><li><p class=\"facit-rubrik\">Räkna stickorna som blir över</p><div class=\"facit-matte\">\\[3\\,000-2\\,998=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 stickor blir över.</p></div></div></div></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "geogebra": false,
     "miniräknare": true,
@@ -121316,7 +121317,7 @@ window.BANKMA1 = [
       "uttryck",
       "heltal"
     ],
-    "ledtrad": "<p>Formulera först antalet stickor i figur n. I sista delen söker du största heltalet n som inte kräver fler än 3 000 stickor.</p>",
+    "ledtrad": "<p><strong>a)</strong> Figur 1 har 4 stickor. Hur många nya stickor kräver varje ny kvadrat?</p><p><strong>b)</strong> Figur 1 har 4 stickor. Hur många nya kvadrater har figur \\(n\\) efter den första?</p><p><strong>c)</strong> Vilket är det största heltalet \\(n\\) där \\(3n+1\\) inte är större än 3 000?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
@@ -121325,32 +121326,37 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett mönster byggs av tändstickor. Figur 1 består av en kvadrat och kräver 4 stickor. Varje ny kvadrat läggs till i rad och delar en sida med den föregående, så den kräver 3 nya stickor.</p><p>Hur många stickor krävs för figur 1, 2, 3 och 4?</p><span class=\"fig\"><svg width=\"358\" height=\"104\" viewBox=\"0 0 358 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mönster av tändstickor, figur 1 till 3, där varje ny kvadrat delar sida med den föregående\"><rect x=\"1\" y=\"1\" width=\"356\" height=\"102\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"28\" x2=\"60\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"58\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"28\" x2=\"30\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"45\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 1</text><line x1=\"116\" y1=\"28\" x2=\"146\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"58\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"176\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"58\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"28\" x2=\"116\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"28\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"146\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 2</text><line x1=\"232\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"58\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"292\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"322\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"58\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"28\" x2=\"232\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"322\" y1=\"28\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"277\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 3</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>4, 7, 10, 13</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur 1 har 4 stickor</p><p>Varje ny kvadrat delar en sida med den före och kräver 3 nya stickor.</p></li><li><p class=\"facit-rubrik\">Lägg till 3 stickor för varje ny figur</p><div class=\"facit-matte\">\\[4,\\ 7,\\ 10,\\ 13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4, 7, 10 och 13 stickor.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Formulera först antalet stickor i figur n. I sista delen söker du största heltalet n som inte kräver fler än 3 000 stickor.</p>",
+        "ledtrad": "<p>Figur 1 har 4 stickor. Hur många nya stickor kräver varje ny kvadrat?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Figur 1", "Figur 2", "Figur 3", "Figur 4"]
+        "svarEtiketter": [
+          "Figur 1",
+          "Figur 2",
+          "Figur 3",
+          "Figur 4"
+        ]
       },
       {
         "etikett": "b",
         "t": "<p>Ett mönster byggs av tändstickor. Figur 1 består av en kvadrat och kräver 4 stickor. Varje ny kvadrat läggs till i rad och delar en sida med den föregående, så den kräver 3 nya stickor.</p><p>Skriv ett förenklat uttryck för antalet stickor i figur \\(n\\).</p><span class=\"fig\"><svg width=\"358\" height=\"104\" viewBox=\"0 0 358 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mönster av tändstickor, figur 1 till 3, där varje ny kvadrat delar sida med den föregående\"><rect x=\"1\" y=\"1\" width=\"356\" height=\"102\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"28\" x2=\"60\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"58\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"28\" x2=\"30\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"45\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 1</text><line x1=\"116\" y1=\"28\" x2=\"146\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"58\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"176\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"58\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"28\" x2=\"116\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"28\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"146\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 2</text><line x1=\"232\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"58\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"292\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"322\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"58\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"28\" x2=\"232\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"322\" y1=\"28\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"277\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 3</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Figur 1 har 4 stickor och varje ytterligare kvadrat kräver 3 nya: (4+3(n-1)=)<strong>3n+1</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har en första kvadrat och \\(n-1\\) nya kvadrater</p><div class=\"facit-matte\">\\[4+3(n-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 3 och förenkla</p><div class=\"facit-matte\">\\[4+3n-3=3n+1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(n=4\\)</p><div class=\"facit-matte\">\\[3\\cdot4+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+1\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Formulera först antalet stickor i figur n. I sista delen söker du största heltalet n som inte kräver fler än 3 000 stickor.</p>",
+        "ledtrad": "<p>Figur 1 har 4 stickor. Hur många nya kvadrater har figur \\(n\\) efter den första?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Ett mönster byggs av tändstickor. Figur 1 består av en kvadrat och kräver 4 stickor. Varje ny kvadrat läggs till i rad och delar en sida med den föregående, så den kräver 3 nya stickor.</p><p>Du har 3 000 stickor och vill bygga en så stor figur som möjligt enligt mönstret. Hur många stickor blir över?</p><span class=\"fig\"><svg width=\"358\" height=\"104\" viewBox=\"0 0 358 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mönster av tändstickor, figur 1 till 3, där varje ny kvadrat delar sida med den föregående\"><rect x=\"1\" y=\"1\" width=\"356\" height=\"102\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"28\" x2=\"60\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"58\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"28\" x2=\"30\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"45\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 1</text><line x1=\"116\" y1=\"28\" x2=\"146\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"58\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"176\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"58\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"28\" x2=\"116\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"28\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"146\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 2</text><line x1=\"232\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"58\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"292\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"322\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"58\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"28\" x2=\"232\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"322\" y1=\"28\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"277\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 3</text></svg></span><p><em>Du kan använda uttrycket \\(3n+1\\) för figur \\(n\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>(3n+1≤3000) ger (n≤999,66…).</p></li><li><p>Största heltalet är 999.</p></li><li><p>Figuren använder 2 998 stickor, så <strong>2 stickor blir över</strong>.</p></li></ol></div>",
+        "t": "<p>Ett mönster byggs av tändstickor. Figur 1 består av en kvadrat och kräver 4 stickor. Varje ny kvadrat läggs till i rad och delar en sida med den föregående, så den kräver 3 nya stickor.</p><p>Du har 3 000 stickor och vill bygga en så stor figur som möjligt enligt mönstret. Hur många stickor blir över?</p><span class=\"fig\"><svg width=\"358\" height=\"104\" viewBox=\"0 0 358 104\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mönster av tändstickor, figur 1 till 3, där varje ny kvadrat delar sida med den föregående\"><rect x=\"1\" y=\"1\" width=\"356\" height=\"102\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"28\" x2=\"60\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"58\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"28\" x2=\"30\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"45\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 1</text><line x1=\"116\" y1=\"28\" x2=\"146\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"58\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"176\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"58\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"28\" x2=\"116\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"28\" x2=\"146\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"28\" x2=\"176\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"146\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 2</text><line x1=\"232\" y1=\"28\" x2=\"262\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"58\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"292\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"58\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"322\" y2=\"28\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"58\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"28\" x2=\"232\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"28\" x2=\"262\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"28\" x2=\"292\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"322\" y1=\"28\" x2=\"322\" y2=\"58\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"277\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">figur 3</text></svg></span><p><em>Du kan använda uttrycket \\(3n+1\\) för figur \\(n\\).</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figuren får kräva högst 3 000 stickor</p><div class=\"facit-matte\">\\[3n+1\\le3\\,000\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 3</p><div class=\"facit-matte\">\\[3n\\le2\\,999\\]</div><div class=\"facit-matte\">\\[n\\le999{,}66\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Den största figuren är figur 999</p><div class=\"facit-matte\">\\[3\\cdot999+1=2\\,998\\]</div></li><li><p class=\"facit-rubrik\">Räkna stickorna som blir över</p><div class=\"facit-matte\">\\[3\\,000-2\\,998=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 stickor blir över.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Formulera först antalet stickor i figur n. I sista delen söker du största heltalet n som inte kräver fler än 3 000 stickor.</p>",
+        "ledtrad": "<p>Vilket är det största heltalet \\(n\\) där \\(3n+1\\) inte är större än 3 000?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
@@ -121358,7 +121364,8 @@ window.BANKMA1 = [
     "omrTidigare": "generella_samband",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.16",
@@ -121372,7 +121379,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En figurserie följer regeln \\(a_n=3n+1\\). En figur har 100 stickor. Vilket figurnummer är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt uttrycket lika med 100:</p><div class=\"facit-matte\">\\[3n+1=100\\Rightarrow3n=99\\Rightarrow n=33\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> figur 33. Kontroll: \\(3\\cdot33+1=100\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt uttrycket lika med 100</p><div class=\"facit-matte\">\\[3n+1=100\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 3</p><div class=\"facit-matte\">\\[3n=99\\]</div><div class=\"facit-matte\">\\[n=33\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(n=33\\)</p><div class=\"facit-matte\">\\[3\\cdot33+1=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Figur 33.</p></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "geogebra": false,
     "miniräknare": true,
@@ -121383,14 +121390,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Nu känner du till antalet stickor men inte n. Sätt därför uttrycket (3n+1) lika med 100.</p>",
+    "ledtrad": "<p>Nu vet du antalet stickor men inte \\(n\\). Sätt därför \\(3n+1\\) lika med 100.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "generella_samband",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.17",
@@ -122201,7 +122209,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En serie börjar 2, 6, 12, 20, ... Upptäck ett samband och skriv ett uttryck för term \\(n\\).</p><span class=\"fig\"><svg width=\"448\" height=\"154\" viewBox=\"0 0 448 154\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Prickmönster där figur n bildar en rektangel med n rader och n plus en kolumn\"><rect x=\"1\" y=\"1\" width=\"446\" height=\"152\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><circle cx=\"34\" cy=\"94\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"54\" cy=\"94\" r=\"7\" fill=\"#3F7A55\"/><text x=\"44\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.7\" fill=\"#50494B\">figur 1</text><circle cx=\"114\" cy=\"94\" r=\"7\" fill=\"#315F91\"/><circle cx=\"134\" cy=\"94\" r=\"7\" fill=\"#315F91\"/><circle cx=\"154\" cy=\"94\" r=\"7\" fill=\"#315F91\"/><circle cx=\"114\" cy=\"74\" r=\"7\" fill=\"#315F91\"/><circle cx=\"134\" cy=\"74\" r=\"7\" fill=\"#315F91\"/><circle cx=\"154\" cy=\"74\" r=\"7\" fill=\"#315F91\"/><text x=\"134\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.7\" fill=\"#50494B\">figur 2</text><circle cx=\"214\" cy=\"94\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"234\" cy=\"94\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"254\" cy=\"94\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"274\" cy=\"94\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"214\" cy=\"74\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"234\" cy=\"74\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"254\" cy=\"74\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"274\" cy=\"74\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"214\" cy=\"54\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"234\" cy=\"54\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"254\" cy=\"54\" r=\"7\" fill=\"#3F7A55\"/><circle cx=\"274\" cy=\"54\" r=\"7\" fill=\"#3F7A55\"/><text x=\"244\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.7\" fill=\"#50494B\">figur 3</text><circle cx=\"334\" cy=\"94\" r=\"7\" fill=\"#315F91\"/><circle cx=\"354\" cy=\"94\" r=\"7\" fill=\"#315F91\"/><circle cx=\"374\" cy=\"94\" r=\"7\" fill=\"#315F91\"/><circle cx=\"394\" cy=\"94\" r=\"7\" fill=\"#315F91\"/><circle cx=\"414\" cy=\"94\" r=\"7\" fill=\"#315F91\"/><circle cx=\"334\" cy=\"74\" r=\"7\" fill=\"#315F91\"/><circle cx=\"354\" cy=\"74\" r=\"7\" fill=\"#315F91\"/><circle cx=\"374\" cy=\"74\" r=\"7\" fill=\"#315F91\"/><circle cx=\"394\" cy=\"74\" r=\"7\" fill=\"#315F91\"/><circle cx=\"414\" cy=\"74\" r=\"7\" fill=\"#315F91\"/><circle cx=\"334\" cy=\"54\" r=\"7\" fill=\"#315F91\"/><circle cx=\"354\" cy=\"54\" r=\"7\" fill=\"#315F91\"/><circle cx=\"374\" cy=\"54\" r=\"7\" fill=\"#315F91\"/><circle cx=\"394\" cy=\"54\" r=\"7\" fill=\"#315F91\"/><circle cx=\"414\" cy=\"54\" r=\"7\" fill=\"#315F91\"/><circle cx=\"334\" cy=\"34\" r=\"7\" fill=\"#315F91\"/><circle cx=\"354\" cy=\"34\" r=\"7\" fill=\"#315F91\"/><circle cx=\"374\" cy=\"34\" r=\"7\" fill=\"#315F91\"/><circle cx=\"394\" cy=\"34\" r=\"7\" fill=\"#315F91\"/><circle cx=\"414\" cy=\"34\" r=\"7\" fill=\"#315F91\"/><text x=\"374\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.7\" fill=\"#50494B\">figur 4</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv termerna som produkter: (2=1·2), (6=2·3), (12=3·4), (20=4·5).</p></li><li><p>Mönstret är därför <strong>(\\(a_{\\mathrm{n}}\\)=n(n+1))</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv termerna som produkter</p><div class=\"facit-matte\">\\[2=1\\cdot2,\\ 6=2\\cdot3\\]</div><div class=\"facit-matte\">\\[12=3\\cdot4,\\ 20=4\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">Den första faktorn är termens nummer och den andra är ett mer</p><div class=\"facit-matte\">\\[a_n=n(n+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med term 5</p><div class=\"facit-matte\">\\[5\\cdot6=30\\]</div><p>Skillnaderna mellan termerna är 4, 6, 8 och sedan 10, och 20 + 10 = 30.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n(n+1)\\)</p></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "geogebra": false,
     "miniräknare": true,
@@ -122220,7 +122228,8 @@ window.BANKMA1 = [
     "omrTidigare": "generella_samband",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.37",
@@ -126449,7 +126458,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "3/5/4",
     "t": "<p>Ta ett tvåsiffrigt positivt heltal. Subtrahera talets siffersumma från talet.</p><p>a) Undersök några exempel och formulera en regel för vad resultatet alltid är delbart med.<br>b) Visa att regeln gäller för alla tvåsiffriga positiva heltal.<br>c) Undersök om motsvarande regel gäller för tresiffriga tal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Skriv talet som \\(10a+b\\).</p></li><li><p>Efter subtraktion av siffersumman fås \\(10a+b-a-b=9a\\), alltså alltid delbart med 9.</p></li><li><p>För \\(100a+10b+c\\) fås \\(99a+9b=9(11a+b)\\), alltså också delbart med 9.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva några tal</p><div class=\"facit-matte\">\\[47-(4+7)=36\\]</div><div class=\"facit-matte\">\\[82-(8+2)=72\\]</div><div class=\"facit-matte\">\\[15-(1+5)=9\\]</div></li><li><p class=\"facit-rubrik\">Alla resultat är delbara med 9</p><p>36, 72 och 9 ligger alla i 9:ans tabell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resultatet verkar alltid vara delbart med 9.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tvåsiffrigt tal med siffrorna \\(a\\) och \\(b\\) är \\(10a+b\\)</p><p>Siffersumman är \\(a+b\\).</p></li><li><p class=\"facit-rubrik\">Subtrahera siffersumman</p><div class=\"facit-matte\">\\[10a+b-(a+b)=9a\\]</div></li><li><p class=\"facit-rubrik\">\\(9a\\) är delbart med 9 för varje heltal \\(a\\)</p><p>Därför gäller regeln för alla tvåsiffriga tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Differensen är \\(9a\\), som alltid är delbar med 9.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tresiffrigt tal är \\(100a+10b+c\\)</p><p>Siffersumman är \\(a+b+c\\).</p></li><li><p class=\"facit-rubrik\">Subtrahera siffersumman och bryt ut 9</p><div class=\"facit-matte\">\\[100a+10b+c-(a+b+c)\\]</div><div class=\"facit-matte\">\\[=99a+9b=9(11a+b)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, resultatet är delbart med 9 även för tresiffriga tal.</p></div></div></div></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "geogebra": false,
     "miniräknare": true,
@@ -126461,14 +126470,15 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv ett tvåsiffrigt tal som (10a+b) och dess siffersumma som (a+b). Förenkla differensen utan att välja särskilda siffror.</p>",
+    "ledtrad": "<p>Skriv ett tvåsiffrigt tal som \\(10a+b\\) och dess siffersumma som \\(a+b\\). Förenkla differensen utan att välja särskilda siffror.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
     "omrTidigare": "generella_samband",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.135",
@@ -127663,14 +127673,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Från figur 1 till figur 13 görs 12 ökningar med 3 stickor, eller använd regeln (3n+1).</p>",
+    "ledtrad": "<p>Från figur 1 till figur 13 görs 12 ökningar med 3 stickor. Du kan också använda regeln \\(3n+1\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "generella_samband",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1076",
@@ -128805,7 +128816,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En talföljd börjar 7, 11, 15, 19, … Vilket är nästa tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Varje tal är 4 större än det före.</p><div class=\"facit-matte\">\\[19+4=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje tal är 4 större än det före</p><div class=\"facit-matte\">\\[19+4=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": true,
@@ -128820,7 +128831,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1102",
@@ -128834,7 +128846,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Talföljden 3, 6, 12, 24, … fortsätter enligt samma mönster. Vilket är det sjätte talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Varje tal fördubblas.</p><div class=\"facit-matte\">\\[3,\\ 6,\\ 12,\\ 24,\\ 48,\\ 96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje tal är dubbelt så stort som det före</p><div class=\"facit-matte\">\\[3,\\ 6,\\ 12,\\ 24,\\ 48,\\ 96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": true,
@@ -128849,7 +128861,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1103",
@@ -128863,7 +128876,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vid ett bord får 6 personer plats. Ställs två bord ihop på rad får 10 personer plats, och vid tre bord 14 personer.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"468\" height=\"155\" viewBox=\"0 0 468 155\" role=\"img\" aria-label=\"Ett, två och tre bord i rad med 6, 10 och 14 platser.\"><title>Ett, två och tre bord i rad med 6, 10 och 14 platser.</title><rect x=\"1\" y=\"1\" width=\"466\" height=\"153\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"60\" width=\"48\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"44.4\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"44.4\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"63.6\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"63.6\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"18\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"90\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><text x=\"54.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"15.36\" text-anchor=\"middle\" fill=\"#5b6773\">1 bord</text><rect x=\"128\" y=\"60\" width=\"48\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"176\" y=\"60\" width=\"48\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"142.4\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"142.4\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"161.6\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"161.6\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"190.4\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"190.4\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"209.6\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"209.6\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"116\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"236\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><text x=\"176.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"15.36\" text-anchor=\"middle\" fill=\"#5b6773\">2 bord</text><rect x=\"274\" y=\"60\" width=\"48\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"322\" y=\"60\" width=\"48\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"370\" y=\"60\" width=\"48\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"288.4\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"288.4\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"307.6\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"307.6\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"336.4\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"336.4\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"355.6\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"355.6\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"384.4\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"384.4\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"403.6\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"403.6\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"262\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"430\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><text x=\"346.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"15.36\" text-anchor=\"middle\" fill=\"#5b6773\">3 bord</text></svg></span><p>Hur många får plats vid 8 bord som ställs ihop på samma sätt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Varje nytt bord ger 4 platser till. Från 1 till 8 bord tillkommer 7 bord.</p><div class=\"facit-matte\">\\[6+4\\cdot7=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje nytt bord ger 4 platser till</p><p>Från 1 till 8 bord tillkommer 7 bord.</p><div class=\"facit-matte\">\\[6+4\\cdot7=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": true,
@@ -128879,7 +128892,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1104",
@@ -128893,7 +128907,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken regel ger talföljden 5, 8, 11, 14, … där n är talets nummer i följden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden ökar med 3, så regeln börjar med 3n.</p></li><li><p>För n = 1 ska talet vara 5, alltså 3 · 1 + 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+2\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följden ökar med 3, så regeln börjar med \\(3n\\)</p><p>\\(3n\\) ger 3, 6, 9, …, men talen ska vara 5, 8, 11, …</p></li><li><p class=\"facit-rubrik\">Varje tal är 2 större än \\(3n\\)</p><div class=\"facit-matte\">\\[3\\cdot1+2=5\\]</div><div class=\"facit-matte\">\\[3\\cdot2+2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+2\\)</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": true,
@@ -128908,7 +128922,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "\\(3n+5\\)", "ratt": false, "kommentar": "n = 1 ger 3 + 5 = 8, men första talet är 5."}, {"txt": "\\(5n\\)", "ratt": false, "kommentar": "n = 2 ger 10, men andra talet är 8."}, {"txt": "\\(n+3\\)", "ratt": false, "kommentar": "n = 1 ger 4, men första talet är 5."}, {"txt": "\\(3n+2\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(3n+5\\)",
+        "ratt": false,
+        "kommentar": "n = 1 ger 3 + 5 = 8, men första talet är 5."
+      },
+      {
+        "txt": "\\(5n\\)",
+        "ratt": false,
+        "kommentar": "n = 2 ger 10, men andra talet är 8."
+      },
+      {
+        "txt": "\\(n+3\\)",
+        "ratt": false,
+        "kommentar": "n = 1 ger 4, men första talet är 5."
+      },
+      {
+        "txt": "\\(3n+2\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1105",
@@ -128922,7 +128957,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Talföljden 1, 4, 9, 16, … fortsätter enligt samma mönster. Vilket tal står på plats 10?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Talen är kvadrattal.</p><div class=\"facit-matte\">\\[1^2,\\ 2^2,\\ 3^2,\\ \\ldots\\quad\\Rightarrow\\quad10^2=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen är kvadrattal: tal nummer \\(n\\) är \\(n^2\\)</p><div class=\"facit-matte\">\\[1^2,\\ 2^2,\\ 3^2,\\ \\ldots\\]</div><div class=\"facit-matte\">\\[10^2=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": true,
@@ -128937,7 +128972,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1106",
@@ -128951,7 +128987,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En trappa byggs av klossar. En trappa med 1 steg kräver 1 kloss, med 2 steg 3 klossar och med 3 steg 6 klossar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"289\" height=\"160\" viewBox=\"0 0 289 160\" role=\"img\" aria-label=\"Trappor av klossar med 1, 2 och 3 steg: 1, 3 och 6 klossar.\"><title>Trappor av klossar med 1, 2 och 3 steg: 1, 3 och 6 klossar.</title><rect x=\"1\" y=\"1\" width=\"287\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"25\" y=\"96\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"37.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">1 steg</text><rect x=\"89\" y=\"96\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><rect x=\"89\" y=\"72\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><rect x=\"113\" y=\"96\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"113.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">2 steg</text><rect x=\"177\" y=\"96\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><rect x=\"177\" y=\"72\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><rect x=\"177\" y=\"48\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><rect x=\"201\" y=\"96\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><rect x=\"201\" y=\"72\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"96\" width=\"24\" height=\"24\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><text x=\"213.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">3 steg</text></svg></span><p>Hur många klossar behövs till en trappa med 6 steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Steg nummer n kräver n klossar till.</p><div class=\"facit-matte\">\\[1+2+3+4+5+6=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steg nummer \\(n\\) kräver \\(n\\) nya klossar</p><div class=\"facit-matte\">\\[1+2+3+4+5+6=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": true,
@@ -128967,7 +129003,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1107",
@@ -128981,7 +129018,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Talföljden 50, 46, 42, 38, … minskar enligt samma mönster. Vilket är det första negativa talet i följden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Talen minskar med 4 i varje steg.</p><div class=\"facit-matte\">\\[\\ldots,\\ 6,\\ 2,\\ -2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen minskar med 4 i varje steg</p><div class=\"facit-matte\">\\[\\ldots,\\ 6,\\ 2,\\ -2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": true,
@@ -128997,7 +129034,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1119",
@@ -129011,7 +129049,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Undersök summorna av de första udda talen:</p><p>\\(1=1\\), \\(1+3=4\\), \\(1+3+5=9\\), \\(1+3+5+7=16\\), …</p><p><strong>a)</strong> Beräkna \\(1+3+5+\\dots+99\\).</p><p><strong>b)</strong> Teckna ett uttryck för summan av de \\(n\\) första udda talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Summorna är 1, 4, 9, 16, …, alltså kvadrattal.</p></li><li><p>Summan av de \\(n\\) första udda talen verkar vara \\(n^2\\).</p></li><li><p>Förklaring med figur: lägg ut \\(1\\) prick, sedan \\(3\\) prickar som en vinkel runt den, sedan \\(5\\) … Varje nytt udda tal gör kvadraten en rad och en kolumn större.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det \\(n\\):te udda talet är \\(2n-1\\).</p></li><li><p>\\(2n-1=99\\) ger \\(n=50\\), så summan är \\(50^2=2500\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n^2\\]</div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> a) 2500 &nbsp; b) \\(n^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summorna är kvadrattal</p><p>1, 4, 9 och 16 är \\(1^2\\), \\(2^2\\), \\(3^2\\) och \\(4^2\\).</p></li><li><p class=\"facit-rubrik\">Tal nummer \\(n\\) bland de udda talen är \\(2n-1\\)</p><div class=\"facit-matte\">\\[2n-1=99\\]</div><div class=\"facit-matte\">\\[n=50\\]</div><p>Summan har alltså 50 udda tal.</p></li><li><p class=\"facit-rubrik\">Summan av 50 udda tal är 50 i kvadrat</p><div class=\"facit-matte\">\\[50^2=2\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,500\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med \\(n\\) udda tal blir summan \\(n^2\\)</p><div class=\"facit-matte\">\\[1+3+5+\\dots+(2n-1)=n^2\\]</div></li><li><p class=\"facit-rubrik\">Varför: varje nytt udda tal gör kvadraten större</p><p>Lägg 1 prick, sedan 3 prickar som en vinkel runt den, sedan 5 och så vidare. Varje udda tal gör kvadraten en rad och en kolumn större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2\\)</p></div></div></div></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "formaga": [
       "problemlösning",
@@ -129038,7 +129076,8 @@ window.BANKMA1 = [
     "svarFormat": [
       "numeriskt",
       "uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1126",
@@ -129052,7 +129091,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Talföljden 7, 11, 15, 19, … fortsätter på samma sätt. Vilket är det 50:e talet i följden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talen ökar med 4 varje steg.</p></li><li><p>Från det första till det 50:e talet tar man 49 steg:</p><div class=\"facit-matte\">\\[7+49\\cdot4=203\\].</div></li><li><p>Allmänt är det \\(n\\):te talet \\(7+4(n-1)=4n+3\\).</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[4\\cdot50+3=203\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 203</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen ökar med 4 i varje steg</p><div class=\"facit-matte\">\\[7,\\ 11,\\ 15,\\ 19,\\ \\ldots\\]</div></li><li><p class=\"facit-rubrik\">Från det första till det 50:e talet är det 49 steg</p><div class=\"facit-matte\">\\[7+49\\cdot4=203\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med formeln \\(4n+3\\)</p><p>Tal nummer \\(n\\) är \\(7+4(n-1)=4n+3\\).</p><div class=\"facit-matte\">\\[4\\cdot50+3=203\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 203</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "formaga": [
       "procedur",
@@ -129067,7 +129106,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 203,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.01",
@@ -159862,7 +159902,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "prickmönster, figur 10",
   "t": "<p>Figurerna är byggda av prickar i ett L-format mönster. Mönstret fortsätter på samma sätt. Hur många prickar har figur 10?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 170\" role=\"img\" aria-label=\"Tre L-formade figurer av prickar. Figur 1 har 3 prickar, figur 2 har 5 och figur 3 har 7. Varje figur får en prick till på varje arm.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"39.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"39.0\" cy=\"112.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"57.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"48.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"125.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"125.0\" cy=\"112.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"125.0\" cy=\"94.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"143.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"161.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"143.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"229.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"229.0\" cy=\"112.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"229.0\" cy=\"94.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"229.0\" cy=\"76.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"247.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"265.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"283.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"256.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Varje ny figur får en prick till på båda armarna, alltså 2 prickar fler: 3, 5, 7, … Figur \\(n\\) har \\(2n+1\\) prickar.</p><p>Figur 10 har \\(2\\cdot10+1=21\\) prickar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny figur får en prick till på båda armarna</p><div class=\"facit-matte\">\\[3,\\ 5,\\ 7,\\ \\ldots\\]</div></li><li><p class=\"facit-rubrik\">Figur \\(n\\) har \\(2n+1\\) prickar</p><p>Figur 1 har 3 prickar, och varje figur har 2 fler än den före.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(n=10\\)</p><div class=\"facit-matte\">\\[2\\cdot10+1=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 prickar.</p></div>",
   "familj": "Figurmönster i bilder",
   "formaga": [
     "procedur"
@@ -159877,7 +159917,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 21,
   "tolerans": 0,
-  "svarFormat": "heltal"
+  "svarFormat": "heltal",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1185",
@@ -159892,7 +159933,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "uttryck för stickmönster",
   "t": "<p>Trianglar läggs i en rad av tändstickor. Skriv ett uttryck för antalet stickor i figur \\(n\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Tre figurer av tändstickor. Figur 1 är en triangel av 3 stickor, figur 2 är två trianglar i rad av 5 stickor och figur 3 är tre trianglar i rad av 7 stickor.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"24.0\" y1=\"106.0\" x2=\"64.0\" y2=\"106.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"71.4\" x2=\"64.0\" y2=\"106.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"106.0\" x2=\"44.0\" y2=\"71.4\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><line x1=\"108.0\" y1=\"106.0\" x2=\"148.0\" y2=\"106.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"128.0\" y1=\"71.4\" x2=\"148.0\" y2=\"106.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"106.0\" x2=\"128.0\" y2=\"71.4\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"128.0\" y1=\"71.4\" x2=\"168.0\" y2=\"71.4\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"148.0\" y1=\"106.0\" x2=\"168.0\" y2=\"71.4\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"138.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><line x1=\"212.0\" y1=\"106.0\" x2=\"252.0\" y2=\"106.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"71.4\" x2=\"252.0\" y2=\"106.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"106.0\" x2=\"232.0\" y2=\"71.4\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"71.4\" x2=\"272.0\" y2=\"71.4\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"252.0\" y1=\"106.0\" x2=\"272.0\" y2=\"71.4\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"252.0\" y1=\"106.0\" x2=\"292.0\" y2=\"106.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"272.0\" y1=\"71.4\" x2=\"292.0\" y2=\"106.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Antalet stickor är 3, 5, 7, … Varje ny triangel kräver 2 nya stickor, eftersom den delar en sticka med den förra.</p><p>Figur \\(n\\) har \\(3+2(n-1)=2n+1\\) stickor.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stickorna i figurerna</p><div class=\"facit-matte\">\\[3,\\ 5,\\ 7,\\ \\ldots\\]</div></li><li><p class=\"facit-rubrik\">Varje ny triangel kräver 2 stickor</p><p>Den delar en sticka med triangeln före.</p></li><li><p class=\"facit-rubrik\">Figur 1 har 3 stickor, och figur \\(n\\) har \\(n-1\\) nya trianglar</p><div class=\"facit-matte\">\\[3+2(n-1)=2n+1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(n=3\\)</p><div class=\"facit-matte\">\\[2\\cdot3+1=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2n+1\\)</p></div>",
   "familj": "Figurmönster i bilder",
   "formaga": [
     "begrepp",
@@ -159908,7 +159949,8 @@ window.BANKMA1 = [
   "svarstyp": "uttryck",
   "rättSvar": "2n+1",
   "tolerans": null,
-  "svarFormat": "uttryck"
+  "svarFormat": "uttryck",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1186",
@@ -159923,7 +159965,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "kantplattor runt en kvadrat",
   "t": "<p>Kvadratiska uteplatser läggs med grå plattor längs kanten och vita plattor inuti. I figur 1 är sidan 3 plattor, i figur 2 är den 4 plattor och så vidare. Hur många grå plattor behövs när sidan är 10 plattor?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Tre kvadratiska uteplatser av plattor med en ram av grå plattor runt vita plattor. Figur 1 är 3 gånger 3 med 8 grå plattor, figur 2 är 4 gånger 4 med 12 grå och figur 3 är 5 gånger 5 med 16 grå.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"24.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"24.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"24.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"40.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"40.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"40.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"56.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"56.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"56.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><text x=\"48.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><rect x=\"112.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"112.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"112.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"112.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"128.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"128.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"128.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"128.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"144.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"144.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"144.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"144.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"160.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"160.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"160.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"160.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><text x=\"144.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><rect x=\"216.0\" y=\"50.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"216.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"216.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"216.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"216.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"232.0\" y=\"50.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"232.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"232.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"232.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"232.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"248.0\" y=\"50.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"248.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"248.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"248.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"248.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"264.0\" y=\"50.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"264.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"264.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"264.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#ffffff\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"264.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"280.0\" y=\"50.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"280.0\" y=\"66.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"280.0\" y=\"82.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"280.0\" y=\"98.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><rect x=\"280.0\" y=\"114.0\" width=\"15\" height=\"15\" fill=\"#9aa7b4\" stroke=\"#172b3a\" stroke-width=\"0.8\"/><text x=\"256.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Antalet grå plattor är 8, 12, 16, …: 4 fler för varje gång sidan ökar med 1.</p><p>En sida med \\(s\\) plattor ger \\(4s-4\\) grå plattor (fyra sidor, men hörnen räknas bara en gång). För \\(s=10\\): \\(40-4=36\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de grå plattorna</p><p>Sidan 3, 4 och 5 plattor ger 8, 12 och 16 grå plattor.</p></li><li><p class=\"facit-rubrik\">Fyra sidor, men hörnen räknas bara en gång: \\(4s-4\\)</p><p>Fyra sidor med \\(s\\) plattor ger \\(4s\\), men då räknas de fyra hörnen två gånger.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(s=10\\)</p><div class=\"facit-matte\">\\[4\\cdot10-4=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 grå plattor.</p></div>",
   "familj": "Figurmönster i bilder",
   "formaga": [
     "procedur",
@@ -159939,7 +159981,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 36,
   "tolerans": 0,
-  "svarFormat": "heltal"
+  "svarFormat": "heltal",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1187",
@@ -160007,7 +160050,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "rektangelmönster av prickar",
   "t": "<p>Prickarna bildar rektanglar. Figur 1 har 2 prickar, figur 2 har 6 och figur 3 har 12. Hur många prickar har figur 7?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Tre rektanglar av prickar: figur 1 är 1 rad med 2 prickar, figur 2 är 2 rader med 3 prickar och figur 3 är 3 rader med 4 prickar.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"39.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"57.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"48.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"125.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"125.0\" cy=\"92.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"143.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"143.0\" cy=\"92.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"161.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"161.0\" cy=\"92.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"143.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"229.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"229.0\" cy=\"92.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"229.0\" cy=\"74.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"247.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"247.0\" cy=\"92.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"247.0\" cy=\"74.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"265.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"265.0\" cy=\"92.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"265.0\" cy=\"74.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"283.0\" cy=\"110.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"283.0\" cy=\"92.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"283.0\" cy=\"74.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"256.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Figur \\(n\\) har \\(n\\) rader med \\(n+1\\) prickar, alltså \\(n(n+1)\\) prickar.</p><p>Figur 7: \\(7\\cdot8=56\\) prickar. Ökningen är inte konstant (4, 6, 8, …), så mönstret är inte linjärt.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har \\(n\\) rader med \\(n+1\\) prickar</p><p>Figur 1: \\(1\\cdot2=2\\), figur 2: \\(2\\cdot3=6\\), figur 3: \\(3\\cdot4=12\\).</p></li><li><p class=\"facit-rubrik\">Figur 7 har 7 rader med 8 prickar</p><div class=\"facit-matte\">\\[7\\cdot8=56\\]</div></li><li><p class=\"facit-rubrik\">Mönstret är inte linjärt</p><p>Ökningen är 4, 6, 8, … och alltså inte konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 prickar.</p></div>",
   "familj": "Figurmönster i bilder",
   "formaga": [
     "problemlösning",
@@ -160023,7 +160066,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 56,
   "tolerans": 0,
-  "svarFormat": "heltal"
+  "svarFormat": "heltal",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1189",
@@ -160038,7 +160082,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "figurnummer ur antal",
   "t": "<p>I L-mönstret av prickar har figur 1 3 prickar, figur 2 5 prickar och figur 3 7 prickar. Vilken figur har 61 prickar?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 170\" role=\"img\" aria-label=\"Samma tre L-formade figurer av prickar: 3, 5 och 7 prickar.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"39.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"39.0\" cy=\"112.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"57.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"48.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"125.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"125.0\" cy=\"112.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"125.0\" cy=\"94.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"143.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"161.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"143.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"229.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"229.0\" cy=\"112.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"229.0\" cy=\"94.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"229.0\" cy=\"76.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"247.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"265.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"283.0\" cy=\"130.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"256.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Varje figur har 2 prickar mer än den före.</p><div class=\"facit-matte\">\\[\\text{figur }n:\\ 2n+1\\ \\text{prickar}\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[2n+1=61\\quad\\Rightarrow\\quad n=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Figur 30</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje figur har 2 prickar mer än den före</p><div class=\"facit-matte\">\\[\\text{figur }n:\\ 2n+1\\ \\text{prickar}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(2n+1=61\\), subtrahera 1 och dela med 2</p><div class=\"facit-matte\">\\[2n+1=61\\]</div><div class=\"facit-matte\">\\[2n=60\\]</div><div class=\"facit-matte\">\\[n=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Figur 30</p></div>",
   "familj": "Figurmönster i bilder",
   "formaga": [
     "procedur"
@@ -160053,7 +160097,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 30,
   "tolerans": 0,
-  "svarFormat": "heltal"
+  "svarFormat": "heltal",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1190",
@@ -160068,7 +160113,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "största figur med begränsat antal stickor",
   "t": "<p>Sexhörningar läggs i en rad av tändstickor. Den första kräver 6 stickor, och varje ny sexhörning delar en sticka med den förra. Hur många sexhörningar kan man som mest lägga i rad med 100 stickor?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 140\" role=\"img\" aria-label=\"Tre figurer av tändstickor: en sexhörning av 6 stickor, två sexhörningar i rad av 11 stickor och tre sexhörningar i rad av 16 stickor. Intilliggande sexhörningar delar en sticka.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"138\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"41.3\" y1=\"100.0\" x2=\"58.6\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"90.0\" x2=\"41.3\" y2=\"100.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"70.0\" x2=\"24.0\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"70.0\" x2=\"41.3\" y2=\"60.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41.3\" y1=\"60.0\" x2=\"58.6\" y2=\"70.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"58.6\" y1=\"70.0\" x2=\"58.6\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"41.3\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><line x1=\"116.0\" y1=\"100.0\" x2=\"133.3\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"98.6\" y1=\"90.0\" x2=\"116.0\" y2=\"100.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"98.6\" y1=\"70.0\" x2=\"98.6\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"98.6\" y1=\"70.0\" x2=\"116.0\" y2=\"60.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"60.0\" x2=\"133.3\" y2=\"70.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"133.3\" y1=\"70.0\" x2=\"133.3\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"150.6\" y1=\"100.0\" x2=\"167.9\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"133.3\" y1=\"90.0\" x2=\"150.6\" y2=\"100.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"133.3\" y1=\"70.0\" x2=\"150.6\" y2=\"60.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"150.6\" y1=\"60.0\" x2=\"167.9\" y2=\"70.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"167.9\" y1=\"70.0\" x2=\"167.9\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"133.3\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><line x1=\"225.2\" y1=\"100.0\" x2=\"242.6\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"207.9\" y1=\"90.0\" x2=\"225.2\" y2=\"100.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"207.9\" y1=\"70.0\" x2=\"207.9\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"207.9\" y1=\"70.0\" x2=\"225.2\" y2=\"60.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"225.2\" y1=\"60.0\" x2=\"242.6\" y2=\"70.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"242.6\" y1=\"70.0\" x2=\"242.6\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"259.9\" y1=\"100.0\" x2=\"277.2\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"242.6\" y1=\"90.0\" x2=\"259.9\" y2=\"100.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"242.6\" y1=\"70.0\" x2=\"259.9\" y2=\"60.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"259.9\" y1=\"60.0\" x2=\"277.2\" y2=\"70.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"277.2\" y1=\"70.0\" x2=\"277.2\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"294.5\" y1=\"100.0\" x2=\"311.8\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"277.2\" y1=\"90.0\" x2=\"294.5\" y2=\"100.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"277.2\" y1=\"70.0\" x2=\"294.5\" y2=\"60.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"294.5\" y1=\"60.0\" x2=\"311.8\" y2=\"70.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"311.8\" y1=\"70.0\" x2=\"311.8\" y2=\"90.0\" stroke=\"#d9622b\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"259.9\" y=\"128.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Varje ny sexhörning kräver 5 nya stickor, så \\(n\\) sexhörningar kräver \\(6+5(n-1)=5n+1\\) stickor.</p><p>\\(5n+1\\le100\\) ger \\(n\\le19{,}8\\). Det blir 19 sexhörningar, som kräver 96 stickor.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny sexhörning kräver 5 nya stickor</p><p>Den delar en sticka med sexhörningen före.</p></li><li><p class=\"facit-rubrik\">\\(n\\) sexhörningar kräver \\(5n+1\\) stickor</p><div class=\"facit-matte\">\\[6+5(n-1)=5n+1\\]</div></li><li><p class=\"facit-rubrik\">Det finns högst 100 stickor</p><div class=\"facit-matte\">\\[5n+1\\le100\\]</div><div class=\"facit-matte\">\\[n\\le19{,}8\\]</div></li><li><p class=\"facit-rubrik\">Antalet sexhörningar är ett heltal</p><p>19 sexhörningar kräver \\(5\\cdot19+1=96\\) stickor, och 20 skulle kräva 101.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 sexhörningar.</p></div>",
   "familj": "Figurmönster i bilder",
   "formaga": [
     "problemlösning",
@@ -160084,7 +160129,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 19,
   "tolerans": 0,
-  "svarFormat": "heltal"
+  "svarFormat": "heltal",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1191",
@@ -165332,7 +165378,7 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Ett kvadratiskt mönster består av \\(n\\times n\\) vita plattor. Runt det läggs en ram som är en platta bred, även vid hörnen. Skriv ett förenklat uttryck för antalet plattor i ramen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"En kvadrat med en ram som är en platta bred\" style=\"width:100%;max-width:500px\"><title>En kvadrat med en ram som är en platta bred</title><rect width=\"500\" height=\"300\" rx=\"12\" fill=\"#fff\"/><rect x=\"130\" y=\"25\" width=\"240\" height=\"240\" fill=\"#a7ccdf\" stroke=\"#24435e\" stroke-width=\"2\"/><rect x=\"170\" y=\"65\" width=\"160\" height=\"160\" fill=\"white\" stroke=\"#24435e\" stroke-width=\"2\"/><text x=\"250\" y=\"145\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">n × n</text><text x=\"390\" y=\"150\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172e46\">1 platta</text></svg></span>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Ta bort den vita kvadraten från den större kvadraten.</strong></p><div class=\"facit-matte\">\\[(n+2)^2-n^2\\]</div><div class=\"facit-matte\">\\[=n^2+4n+4-n^2=4n+4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(4n+4\\) plattor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ramen och den vita kvadraten bildar en kvadrat med sidan \\(n+2\\)</p><div class=\"facit-matte\">\\[(n+2)^2\\]</div></li><li><p class=\"facit-rubrik\">Ta bort den vita kvadraten</p><div class=\"facit-matte\">\\[(n+2)^2-n^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[=n^2+4n+4-n^2\\]</div><div class=\"facit-matte\">\\[=4n+4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(n=1\\)</p><p>En vit platta får en ram av 8 plattor, och \\(4\\cdot1+4=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4n+4\\) plattor</p></div>",
     "ledtrad": "<p>Hur lång blir sidan om ramen räknas med på båda sidor?</p>",
     "rättSvar": "4*n+4",
     "svarFormat": "uttryck",
@@ -165345,7 +165391,8 @@ window.BANKMA1 = [
       "underlag": "Ma1a/b/c VT22, delprov B"
     },
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Algebra och ekvationer"
+    "familjTidigare": "Algebra och ekvationer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.700",
@@ -166444,7 +166491,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "kvadratiska prickfigurer",
     "t": "<p>Figurerna är byggda av prickar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"246\" height=\"185\" viewBox=\"0 0 246 185\" role=\"img\" aria-label=\"Tre figurer av prickar som bildar kvadrater: 1, 4 och 9 prickar.\"><title>Tre figurer av prickar som bildar kvadrater: 1, 4 och 9 prickar.</title><rect x=\"1\" y=\"1\" width=\"244\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"38.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"38.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 1</text><circle cx=\"94.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"94.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"110.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"110.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"102.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 2</text><circle cx=\"166.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"166.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"166.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"182.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"182.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"182.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"198.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"198.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"198.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"182.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 3</text></svg></span><p>Hur många prickar har figur 4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Figur n är en kvadrat med n prickar på varje sida.</p><div class=\"facit-matte\">\\[4\\cdot4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 prickar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) är en kvadrat med \\(n\\) prickar på varje sida</p><div class=\"facit-matte\">\\[4\\cdot4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 prickar</p></div>",
     "familj": "Figurmönster i bilder",
     "formaga": [
       "begrepp"
@@ -166459,7 +166506,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 16,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1501",
@@ -166474,7 +166522,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "hus av tändstickor",
     "t": "<p>Husen byggs av tändstickor. Hus som står bredvid varandra delar vägg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"349\" height=\"175\" viewBox=\"0 0 349 175\" role=\"img\" aria-label=\"Tre figurer av tändstickshus i rad med gemensamma väggar: 1, 2 och 3 hus med 5, 9 och 13 stickor.\"><title>Tre figurer av tändstickshus i rad med gemensamma väggar: 1, 2 och 3 hus med 5, 9 och 13 stickor.</title><rect x=\"1\" y=\"1\" width=\"347\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"25.0\" y1=\"130.0\" x2=\"59.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"25.0\" y1=\"96.0\" x2=\"42.0\" y2=\"72.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"42.0\" y1=\"72.0\" x2=\"59.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"25.0\" y1=\"130.0\" x2=\"25.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"59.0\" y1=\"130.0\" x2=\"59.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><text x=\"42.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 1</text><line x1=\"99.0\" y1=\"130.0\" x2=\"133.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"99.0\" y1=\"96.0\" x2=\"116.0\" y2=\"72.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"116.0\" y1=\"72.0\" x2=\"133.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"133.0\" y1=\"130.0\" x2=\"167.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"133.0\" y1=\"96.0\" x2=\"150.0\" y2=\"72.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"150.0\" y1=\"72.0\" x2=\"167.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"99.0\" y1=\"130.0\" x2=\"99.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"133.0\" y1=\"130.0\" x2=\"133.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"167.0\" y1=\"130.0\" x2=\"167.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><text x=\"133.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 2</text><line x1=\"207.0\" y1=\"130.0\" x2=\"241.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"207.0\" y1=\"96.0\" x2=\"224.0\" y2=\"72.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"224.0\" y1=\"72.0\" x2=\"241.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"241.0\" y1=\"130.0\" x2=\"275.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"241.0\" y1=\"96.0\" x2=\"258.0\" y2=\"72.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"258.0\" y1=\"72.0\" x2=\"275.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"275.0\" y1=\"130.0\" x2=\"309.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"275.0\" y1=\"96.0\" x2=\"292.0\" y2=\"72.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"292.0\" y1=\"72.0\" x2=\"309.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"207.0\" y1=\"130.0\" x2=\"207.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"241.0\" y1=\"130.0\" x2=\"241.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"275.0\" y1=\"130.0\" x2=\"275.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"309.0\" y1=\"130.0\" x2=\"309.0\" y2=\"96.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><text x=\"258.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 3</text></svg></span><p>Hur många tändstickor behövs till figur 4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna i figurerna: 5, 9 och 13 stickor. Varje nytt hus kräver 4 stickor, eftersom väggen delas.</p></li><li><div class=\"facit-matte\">\\[13+4=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 stickor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stickorna i figurerna</p><div class=\"facit-matte\">\\[5,\\ 9,\\ 13\\]</div></li><li><p class=\"facit-rubrik\">Varje nytt hus kräver 4 stickor, eftersom väggen delas</p><div class=\"facit-matte\">\\[13+4=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 stickor.</p></div>",
     "familj": "Figurmönster i bilder",
     "formaga": [
       "begrepp"
@@ -166489,7 +166537,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 17,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1502",
@@ -166504,7 +166553,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "mönster i tabell",
     "t": "<p>Tabellen visar ett mönster.</p><table class=\"data\"><tbody><tr><th>Figur</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th>Antal</th><td>2</td><td>7</td><td>12</td><td>17</td></tr></tbody></table><p>Hur många har figur 6?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Antalet ökar med 5 för varje figur.</p><div class=\"facit-matte\">\\[17+5+5=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ökar med 5 för varje figur</p><div class=\"facit-matte\">\\[17+5+5=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "formaga": [
       "procedur"
@@ -166519,7 +166568,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 27,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1503",
@@ -166534,7 +166584,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "välj regel för talföljd",
     "t": "<p>Talföljden 6, 11, 16, 21, … fortsätter på samma sätt. Vilket uttryck ger talet på plats n?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talen ökar med 5, så uttrycket börjar med 5n. För n = 1 ska det bli 6, alltså 5n + 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5n + 1</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen ökar med 5, så uttrycket börjar med \\(5n\\)</p><p>\\(5n\\) ger 5, 10, 15, …, men talen ska vara 6, 11, 16, …</p></li><li><p class=\"facit-rubrik\">Varje tal är 1 större än \\(5n\\)</p><div class=\"facit-matte\">\\[5\\cdot1+1=6\\]</div><div class=\"facit-matte\">\\[5\\cdot2+1=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5n+1\\)</p></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "formaga": [
       "begrepp"
@@ -166569,7 +166619,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "n = 1 ger 11, inte 6."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1504",
@@ -166584,7 +166635,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "tredubblingsföljd",
     "t": "<p>Talföljden 1, 3, 9, 27, … fortsätter på samma sätt. Vilket är nästa tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Varje tal är tre gånger så stort som det före.</p><div class=\"facit-matte\">\\[27\\cdot3=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje tal är tre gånger så stort som det före</p><div class=\"facit-matte\">\\[27\\cdot3=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "formaga": [
       "procedur"
@@ -166599,7 +166650,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 81,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1505",
@@ -166614,7 +166666,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "saknat tal i följd",
     "t": "<p>Vilket tal saknas i talföljden 3, 7, __, 15, 19?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Talen ökar med 4.</p><div class=\"facit-matte\">\\[7+4=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen ökar med 4: \\(3+4=7\\) och \\(15+4=19\\)</p><div class=\"facit-matte\">\\[7+4=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "formaga": [
       "procedur"
@@ -166629,7 +166681,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 11,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1506",
@@ -166644,7 +166697,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "triangeltal av prickar",
     "t": "<p>Prickarna bildar trianglar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"185\" viewBox=\"0 0 350 185\" role=\"img\" aria-label=\"Fyra triangulära figurer av prickar: 1, 3, 6 och 10 prickar.\"><title>Fyra triangulära figurer av prickar: 1, 3, 6 och 10 prickar.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"38.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"38.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 1</text><circle cx=\"102.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"94.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"110.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"102.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 2</text><circle cx=\"182.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"174.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"190.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"166.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"182.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"198.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"182.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 3</text><circle cx=\"278.0\" cy=\"84.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"270.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"286.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"262.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"278.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"294.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"254.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"270.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"286.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"302.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"278.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 4</text></svg></span><p>Hur många prickar har figur 5?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje figur får en ny nedersta rad med en prick mer än förra raden.</p></li><li><div class=\"facit-matte\">\\[10+5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 prickar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje figur får en ny nedersta rad med en prick mer</p><p>Figur 4 har 10 prickar, och den nya raden i figur 5 har 5 prickar.</p></li><li><p class=\"facit-rubrik\">Lägg till den nya raden</p><div class=\"facit-matte\">\\[10+5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 prickar.</p></div>",
     "familj": "Figurmönster i bilder",
     "formaga": [
       "begrepp"
@@ -166659,7 +166712,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 15,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1507",
@@ -166674,7 +166728,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "bord på rad",
     "t": "<p>Kvadratiska bord ställs i en rad. Figuren visar hur många som får plats.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"379\" height=\"155\" viewBox=\"0 0 379 155\" role=\"img\" aria-label=\"Ett, två och tre kvadratiska bord i rad med 4, 6 och 8 stolar.\"><title>Ett, två och tre kvadratiska bord i rad med 4, 6 och 8 stolar.</title><rect x=\"1\" y=\"1\" width=\"377\" height=\"153\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"25\" y=\"60\" width=\"34\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"42.0\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"42.0\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"13\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"71\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><text x=\"42.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">1 bord</text><rect x=\"109\" y=\"60\" width=\"34\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"143\" y=\"60\" width=\"34\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"126.0\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"126.0\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"160.0\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"160.0\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"97\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"189\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><text x=\"143.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">2 bord</text><rect x=\"227\" y=\"60\" width=\"34\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"261\" y=\"60\" width=\"34\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><rect x=\"295\" y=\"60\" width=\"34\" height=\"34\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><circle cx=\"244.0\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"244.0\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"278.0\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"278.0\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"312.0\" cy=\"48\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"312.0\" cy=\"106\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"215\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><circle cx=\"341\" cy=\"77\" r=\"7\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><text x=\"278.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">3 bord</text></svg></span><p>Hur många personer får plats vid 10 bord i rad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje bord har en plats ovanför och en nedanför, och dessutom finns en plats på var kortsida.</p></li><li><div class=\"facit-matte\">\\[2\\cdot10+2=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 personer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Långsidorna: en plats ovanför och en nedanför varje bord</p><div class=\"facit-matte\">\\[2\\cdot10=20\\]</div></li><li><p class=\"facit-rubrik\">Kortsidorna: en plats i var ände</p><div class=\"facit-matte\">\\[20+2=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 personer.</p></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "formaga": [
       "problemlösning",
@@ -166690,7 +166744,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 22,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1508",
@@ -166705,7 +166760,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "vilken figur har 50",
     "t": "<p>En gång läggs med plattor. Figur n har \\(4n+2\\) plattor. Vilket nummer har den figur som har 50 plattor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt uttrycket lika med 50</p><div class=\"facit-matte\">\\[4n+2=50\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[4n=48\\quad\\Rightarrow\\quad n=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Figur 12</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt uttrycket lika med 50</p><div class=\"facit-matte\">\\[4n+2=50\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2 och dela med 4</p><div class=\"facit-matte\">\\[4n=48\\]</div><div class=\"facit-matte\">\\[ n=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Figur 12</p></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "formaga": [
       "procedur"
@@ -166720,7 +166775,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 12,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1509",
@@ -166735,7 +166791,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "triangelrad långt fram",
     "t": "<p>Trianglar läggs i en rad av tändstickor. Trianglar som ligger bredvid varandra delar en sticka.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"298\" height=\"175\" viewBox=\"0 0 298 175\" role=\"img\" aria-label=\"Tre figurer av trianglar i rad: 1, 2 och 3 trianglar med 3, 5 och 7 stickor.\"><title>Tre figurer av trianglar i rad: 1, 2 och 3 trianglar med 3, 5 och 7 stickor.</title><rect x=\"1\" y=\"1\" width=\"296\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"25.0\" y1=\"130.0\" x2=\"59.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"59.0\" y1=\"130.0\" x2=\"42.0\" y2=\"100.4\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"42.0\" y1=\"100.4\" x2=\"25.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><text x=\"42.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 1</text><line x1=\"99.0\" y1=\"130.0\" x2=\"133.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"133.0\" y1=\"130.0\" x2=\"116.0\" y2=\"100.4\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"116.0\" y1=\"100.4\" x2=\"99.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"116.0\" y1=\"100.4\" x2=\"150.0\" y2=\"100.4\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"150.0\" y1=\"100.4\" x2=\"133.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"133.0\" y1=\"130.0\" x2=\"116.0\" y2=\"100.4\" stroke=\"#c2410c\" stroke-width=\"4\"/><text x=\"124.5\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 2</text><line x1=\"190.0\" y1=\"130.0\" x2=\"224.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"224.0\" y1=\"130.0\" x2=\"207.0\" y2=\"100.4\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"207.0\" y1=\"100.4\" x2=\"190.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"207.0\" y1=\"100.4\" x2=\"241.0\" y2=\"100.4\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"241.0\" y1=\"100.4\" x2=\"224.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"224.0\" y1=\"130.0\" x2=\"207.0\" y2=\"100.4\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"224.0\" y1=\"130.0\" x2=\"258.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"258.0\" y1=\"130.0\" x2=\"241.0\" y2=\"100.4\" stroke=\"#c2410c\" stroke-width=\"4\"/><line x1=\"241.0\" y1=\"100.4\" x2=\"224.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"4\"/><text x=\"224.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 3</text></svg></span><p>Figur n har n trianglar. Hur många stickor behövs till figur 25?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Figurerna har 3, 5 och 7 stickor. Den första triangeln kräver 3 stickor och varje ny triangel 2 till.</p></li><li><div class=\"facit-matte\">\\[3+24\\cdot2=51\\]</div></li><li><p>Samma sak med uttrycket \\(2n+1\\): \\(2\\cdot25+1=51\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 51 stickor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stickorna i figurerna</p><div class=\"facit-matte\">\\[3,\\ 5,\\ 7\\]</div></li><li><p class=\"facit-rubrik\">Den första triangeln kräver 3 stickor och varje ny 2 till</p><p>Figur 25 har 24 nya trianglar efter den första.</p><div class=\"facit-matte\">\\[3+24\\cdot2=51\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med uttrycket \\(2n+1\\)</p><div class=\"facit-matte\">\\[2\\cdot25+1=51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 51 stickor.</p></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "formaga": [
       "begrepp",
@@ -166751,7 +166807,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 51,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1510",
@@ -166766,7 +166823,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "staket med stolpar",
     "t": "<p>Ett staket byggs i sektioner. Mellan två stolpar sitter två brädor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"270\" height=\"185\" viewBox=\"0 0 270 185\" role=\"img\" aria-label=\"Staket med 4 sektioner och 5 stolpar.\"><title>Staket med 4 sektioner och 5 stolpar.</title><rect x=\"1\" y=\"1\" width=\"268\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"70\" width=\"50\" height=\"10\" fill=\"#d4e4f6\" stroke=\"#172b3a\"/><rect x=\"30\" y=\"100\" width=\"50\" height=\"10\" fill=\"#d4e4f6\" stroke=\"#172b3a\"/><rect x=\"80\" y=\"70\" width=\"50\" height=\"10\" fill=\"#d4e4f6\" stroke=\"#172b3a\"/><rect x=\"80\" y=\"100\" width=\"50\" height=\"10\" fill=\"#d4e4f6\" stroke=\"#172b3a\"/><rect x=\"130\" y=\"70\" width=\"50\" height=\"10\" fill=\"#d4e4f6\" stroke=\"#172b3a\"/><rect x=\"130\" y=\"100\" width=\"50\" height=\"10\" fill=\"#d4e4f6\" stroke=\"#172b3a\"/><rect x=\"180\" y=\"70\" width=\"50\" height=\"10\" fill=\"#d4e4f6\" stroke=\"#172b3a\"/><rect x=\"180\" y=\"100\" width=\"50\" height=\"10\" fill=\"#d4e4f6\" stroke=\"#172b3a\"/><rect x=\"25\" y=\"50\" width=\"10\" height=\"80\" fill=\"#8a6d3b\" stroke=\"#172b3a\"/><rect x=\"75\" y=\"50\" width=\"10\" height=\"80\" fill=\"#8a6d3b\" stroke=\"#172b3a\"/><rect x=\"125\" y=\"50\" width=\"10\" height=\"80\" fill=\"#8a6d3b\" stroke=\"#172b3a\"/><rect x=\"175\" y=\"50\" width=\"10\" height=\"80\" fill=\"#8a6d3b\" stroke=\"#172b3a\"/><rect x=\"225\" y=\"50\" width=\"10\" height=\"80\" fill=\"#8a6d3b\" stroke=\"#172b3a\"/><line x1=\"30.0\" y1=\"146.0\" x2=\"230.0\" y2=\"146.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"30.0\" y1=\"141.0\" x2=\"30.0\" y2=\"151.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"230.0\" y1=\"141.0\" x2=\"230.0\" y2=\"151.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"81.3\" y=\"152.0\" width=\"97.3\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"130.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4 sektioner</text></svg></span><p>Hur många stolpar behövs för ett staket med 9 sektioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Det behövs en stolpe mer än antalet sektioner.</p><div class=\"facit-matte\">\\[9+1=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 stolpar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det behövs en stolpe mer än antalet sektioner</p><div class=\"facit-matte\">\\[9+1=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 stolpar</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "formaga": [
       "begrepp"
@@ -166781,7 +166838,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 10,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1511",
@@ -166796,7 +166854,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "pärlband med upprepad färg",
     "t": "<p>Ett pärlband följer mönstret röd, blå, blå, röd, blå, blå, …</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"115\" viewBox=\"0 0 370 115\" role=\"img\" aria-label=\"Pärlband med pärlorna röd, blå, blå upprepat tre gånger.\"><title>Pärlband med pärlorna röd, blå, blå upprepat tre gånger.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"113\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"310.0\" y2=\"60.0\" stroke=\"#5b6773\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"60\" r=\"12\" fill=\"#d64545\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><circle cx=\"75\" cy=\"60\" r=\"12\" fill=\"#3b6fd1\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"75.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><circle cx=\"105\" cy=\"60\" r=\"12\" fill=\"#3b6fd1\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"105.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><circle cx=\"135\" cy=\"60\" r=\"12\" fill=\"#d64545\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"135.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><circle cx=\"165\" cy=\"60\" r=\"12\" fill=\"#3b6fd1\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"165.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><circle cx=\"195\" cy=\"60\" r=\"12\" fill=\"#3b6fd1\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"195.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><circle cx=\"225\" cy=\"60\" r=\"12\" fill=\"#d64545\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"225.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><circle cx=\"255\" cy=\"60\" r=\"12\" fill=\"#3b6fd1\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"255.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><circle cx=\"285\" cy=\"60\" r=\"12\" fill=\"#3b6fd1\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"285.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">9</text><text x=\"330.0\" y=\"66.0\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"start\" fill=\"#5b6773\">…</text></svg></span><p>Vilken färg har pärla nummer 50?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mönstret upprepas var tredje pärla. 50 = 3 · 16 + 2, så pärla 50 har samma färg som pärla 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blå.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mönstret upprepas var tredje pärla</p><p>Röd, blå, blå, och sedan börjar det om.</p></li><li><p class=\"facit-rubrik\">Dela 50 med 3</p><div class=\"facit-matte\">\\[50=3\\cdot16+2\\]</div></li><li><p class=\"facit-rubrik\">Pärla 50 har samma färg som pärla 2</p><p>Efter 16 hela varv kommer 2 pärlor till. Pärla 2 är blå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blå.</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "formaga": [
       "problemlösning"
@@ -166811,7 +166869,8 @@ window.BANKMA1 = [
     "svarstyp": "kort_text",
     "svarFormat": "kort_text",
     "rättSvar": "blå",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1512",
@@ -166856,7 +166915,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "veckodag långt fram",
     "t": "<p>I dag är det måndag. Vilken veckodag är det om 100 dagar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Veckodagarna upprepas var 7:e dag. \\(100=7\\cdot14+2\\), så det blir samma dag som om 2 dagar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Onsdag.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var 7:e dag</p><div class=\"facit-matte\">\\[100=7\\cdot14+2\\]</div></li><li><p class=\"facit-rubrik\">Efter 14 hela veckor är det måndag igen</p><p>Sedan återstår 2 dagar: tisdag och onsdag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Onsdag.</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "formaga": [
       "problemlösning"
@@ -166891,7 +166950,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Räkna resten igen: 100 − 98 = 2."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1514",
@@ -166906,7 +166966,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "prickar i rektangel",
     "t": "<p>Prickarna bildar rektanglar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"294\" height=\"185\" viewBox=\"0 0 294 185\" role=\"img\" aria-label=\"Tre rektanglar av prickar: 2, 6 och 12 prickar.\"><title>Tre rektanglar av prickar: 2, 6 och 12 prickar.</title><rect x=\"1\" y=\"1\" width=\"292\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"38.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"54.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"46.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 1</text><circle cx=\"110.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"110.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"126.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"126.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"142.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"142.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"126.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 2</text><circle cx=\"198.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"198.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"198.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"214.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"214.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"214.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"230.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"230.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"230.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"246.0\" cy=\"100.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"246.0\" cy=\"116.0\" r=\"5.5\" fill=\"#2f6fca\"/><circle cx=\"246.0\" cy=\"132.0\" r=\"5.5\" fill=\"#2f6fca\"/><text x=\"222.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\">Figur 3</text></svg></span><p>Vilket uttryck ger antalet prickar i figur n?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur talen ändras från ett steg till nästa</p><p>Figur n har n rader med n + 1 prickar i varje.</p><div class=\"facit-matte\">\\[n\\cdot(n+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n(n+1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har \\(n\\) rader med \\(n+1\\) prickar i varje</p><div class=\"facit-matte\">\\[n\\cdot(n+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n(n+1)\\)</p></div>",
     "familj": "Figurmönster i bilder",
     "formaga": [
       "begrepp"
@@ -166917,7 +166977,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Hur många rader och hur många prickar per rad har figur n?</p>",
+    "ledtrad": "<p>Räkna rader och prickar per rad i figur 1, 2 och 3. Hur hänger de ihop med figurnumret?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -166941,7 +167001,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Figur 3 skulle då ha 10, inte 12."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1515",
@@ -166956,7 +167017,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "ram av prickar",
     "t": "<p>Prickarna i figuren bildar en kvadratisk ram med n prickar längs varje sida.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"170\" height=\"185\" viewBox=\"0 0 170 185\" role=\"img\" aria-label=\"Kvadratisk ram av prickar med 5 prickar per sida, 16 prickar totalt.\"><title>Kvadratisk ram av prickar med 5 prickar per sida, 16 prickar totalt.</title><rect x=\"1\" y=\"1\" width=\"168\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"30\" cy=\"25\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"47\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"69\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"91\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"113\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"52\" cy=\"25\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"52\" cy=\"47\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"52\" cy=\"69\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"52\" cy=\"91\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"52\" cy=\"113\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"25\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"47\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"69\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"91\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"113\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"25\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"47\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"69\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"91\" r=\"6\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"113\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"118\" cy=\"25\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"118\" cy=\"47\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"118\" cy=\"69\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"118\" cy=\"91\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><circle cx=\"118\" cy=\"113\" r=\"6\" fill=\"#2f6fca\" stroke=\"#2f6fca\" stroke-width=\"1.5\"/><line x1=\"30.0\" y1=\"129.0\" x2=\"118.0\" y2=\"129.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"30.0\" y1=\"124.0\" x2=\"30.0\" y2=\"134.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"118.0\" y1=\"124.0\" x2=\"118.0\" y2=\"134.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"33.5\" y=\"135.0\" width=\"81.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"74.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">n prickar</text></svg></span><p>Vilket uttryck ger antalet prickar i ramen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyra sidor med n prickar ger 4n, men hörnprickarna räknas då två gånger. Därför 4n − 4.</p></li><li><div class=\"facit-matte\">\\[n=5:\\ 4\\cdot5-4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4n-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra sidor med \\(n\\) prickar ger \\(4n\\)</p><p>Varje hörnprick ligger på två sidor och räknas då två gånger.</p></li><li><p class=\"facit-rubrik\">Dra bort de fyra hörnen</p><div class=\"facit-matte\">\\[4n-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(n=5\\)</p><div class=\"facit-matte\">\\[4\\cdot5-4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4n-4\\)</p></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "formaga": [
       "begrepp",
@@ -166992,7 +167053,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Det blir för många."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1516",
@@ -202555,7 +202617,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Undersök mönstret och ange det tal som är utelämnat.</p><p>\\(4\\quad 7\\quad 12\\quad 19\\quad \\_\\_\\quad 39\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på skillnaderna mellan talen</p><div class=\"facit-matte\">\\[7-4=3,\\ \\ 12-7=5,\\ \\ 19-12=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaderna ökar med 2 varje gång: nästa är 9 och sedan 11</p><div class=\"facit-matte\">\\[19+9=28\\qquad 28+11=39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på skillnaderna mellan talen</p><div class=\"facit-matte\">\\[7-4=3\\]</div><div class=\"facit-matte\">\\[12-7=5\\]</div><div class=\"facit-matte\">\\[19-12=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaderna ökar med 2 varje gång: nästa är 9 och sedan 11</p><div class=\"facit-matte\">\\[19+9=28\\]</div><div class=\"facit-matte\">\\[28+11=39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\)</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": false,
@@ -202575,7 +202637,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Mönster och talföljder",
       "uppgift": 1
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1835",
@@ -202587,7 +202650,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>I ett rörställ ligger rören i rader. Figurerna visar hur antalet rör ökar. Figur 1 har 1 rad med 4 rör, figur 2 har 2 rader med 5 rör och figur 3 har 3 rader med 6 rör.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 106\" role=\"img\" aria-label=\"Rör i ett rörställ. figur 1 har 1 rader med 4 rör, figur 2 har 2 rader med 5 rör, figur 3 har 3 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"104\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur många rör finns det i figur 5? <em>Endast svar krävs.</em></div><div>b) I figur 12 finns det 180 rör. Hur många rör finns det i figur 13? Motivera ditt svar.</div><div>c) Finns det någon figur i mönstret som består av exakt 300 rör? Motivera ditt svar.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har \\(n\\) rader med \\(n+3\\) rör, alltså \\(n(n+3)\\) rör</p><div class=\"facit-matte\">\\[5\\cdot(5+3)=5\\cdot 8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 rör</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera regeln för figur 12</p><div class=\"facit-matte\">\\[12\\cdot 15=180\\]</div></li><li><p class=\"facit-rubrik\">Figur 13 har 13 rader med 16 rör</p><div class=\"facit-matte\">\\[13\\cdot 16=208\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 208 rör</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva figurerna nära 300</p><div class=\"facit-matte\">\\[15\\cdot 18=270\\qquad 16\\cdot 19=304\\]</div></li><li><p class=\"facit-rubrik\">Antalet ökar för varje figur och hoppar från 270 till 304</p><p>Därför finns ingen figur med exakt 300 rör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Figur 15 har 270 rör och figur 16 har 304 rör.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur \\(n\\) har \\(n\\) rader med \\(n+3\\) rör, alltså \\(n(n+3)\\) rör</p><div class=\"facit-matte\">\\[5\\cdot(5+3)=5\\cdot 8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 rör</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera regeln för figur 12</p><div class=\"facit-matte\">\\[12\\cdot 15=180\\]</div></li><li><p class=\"facit-rubrik\">Figur 13 har 13 rader med 16 rör</p><div class=\"facit-matte\">\\[13\\cdot 16=208\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 208 rör</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva figurerna nära 300</p><div class=\"facit-matte\">\\[15\\cdot 18=270\\]</div><div class=\"facit-matte\">\\[16\\cdot 19=304\\]</div></li><li><p class=\"facit-rubrik\">Antalet ökar för varje figur och hoppar från 270 till 304</p><p>Därför finns ingen figur med exakt 300 rör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Figur 15 har 270 rör och figur 16 har 304 rör.</p></div></div></div></div>",
     "familj": "Figurmönster i bilder",
     "geogebra": false,
     "miniräknare": false,
@@ -202640,7 +202703,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>I ett rörställ ligger rören i rader. Figurerna visar hur antalet rör ökar. Figur 1 har 1 rad med 4 rör, figur 2 har 2 rader med 5 rör och figur 3 har 3 rader med 6 rör.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 106\" role=\"img\" aria-label=\"Rör i ett rörställ. figur 1 har 1 rader med 4 rör, figur 2 har 2 rader med 5 rör, figur 3 har 3 rader med 6 rör.\" style=\"width:100%;max-width:354px\"><rect x=\"1\" y=\"1\" width=\"352\" height=\"104\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"32\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"48\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"64\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"80\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"56.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 1</text><circle cx=\"126\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"126\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"142\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"158\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"174\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"190\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"158.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 2</text><circle cx=\"236\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"62\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"46\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"236\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"252\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"268\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"284\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"300\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><circle cx=\"316\" cy=\"30\" r=\"6.5\" fill=\"#2f6fa8\"/><text x=\"276.0\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">Figur 3</text></svg></span><p>Finns det någon figur i mönstret som består av exakt 300 rör?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva figurerna nära 300</p><div class=\"facit-matte\">\\[15\\cdot 18=270\\qquad 16\\cdot 19=304\\]</div></li><li><p class=\"facit-rubrik\">Antalet ökar för varje figur och hoppar från 270 till 304</p><p>Därför finns ingen figur med exakt 300 rör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Figur 15 har 270 rör och figur 16 har 304 rör.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva figurerna nära 300</p><div class=\"facit-matte\">\\[15\\cdot 18=270\\]</div><div class=\"facit-matte\">\\[16\\cdot 19=304\\]</div></li><li><p class=\"facit-rubrik\">Antalet ökar för varje figur och hoppar från 270 till 304</p><p>Därför finns ingen figur med exakt 300 rör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Figur 15 har 270 rör och figur 16 har 304 rör.</p></div>",
         "ledtrad": "<p>Räkna ut \\(n(n+3)\\) för några \\(n\\) nära 15.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -202679,7 +202742,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Mönster och talföljder",
       "uppgift": 2
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1836",
@@ -202868,7 +202932,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Tal nummer \\(n\\) i en talföljd ges av formeln \\(3n-1\\).</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Bestäm tal nummer 10. <em>Endast svar krävs.</em></div><div>b) Vilket nummer har talet 62?</div><div>c) Är 100 ett tal i talföljden? Motivera ditt svar.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=10\\)</p><div class=\"facit-matte\">\\[3\\cdot 10-1=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=62\\)</p><div class=\"facit-matte\">\\[3n=63\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[n=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nummer 21</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=100\\)</p><div class=\"facit-matte\">\\[3n=101\\ \\Rightarrow\\ n=\\frac{101}{3}\\approx 33{,}7\\]</div></li><li><p class=\"facit-rubrik\">Numret måste vara ett heltal</p><p>Tal nummer 33 är 98 och tal nummer 34 är 101. 100 finns inte i följden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(n=\\frac{101}{3}\\) är inte ett heltal.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=10\\)</p><div class=\"facit-matte\">\\[3\\cdot 10-1=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=62\\)</p><div class=\"facit-matte\">\\[3n=63\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[n=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nummer 21</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=100\\)</p><div class=\"facit-matte\">\\[3n=101\\]</div><div class=\"facit-matte\">\\[n=\\frac{101}{3}\\approx 33{,}7\\]</div></li><li><p class=\"facit-rubrik\">Numret måste vara ett heltal</p><p>Tal nummer 33 är 98 och tal nummer 34 är 101. 100 finns inte i följden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(n=\\frac{101}{3}\\) är inte ett heltal.</p></div></div></div></div>",
     "familj": "Upptäcka och uttrycka generella samband",
     "geogebra": false,
     "miniräknare": false,
@@ -202921,7 +202985,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Tal nummer \\(n\\) i en talföljd ges av formeln \\(3n-1\\).</p><p>Är 100 ett tal i talföljden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=100\\)</p><div class=\"facit-matte\">\\[3n=101\\ \\Rightarrow\\ n=\\frac{101}{3}\\approx 33{,}7\\]</div></li><li><p class=\"facit-rubrik\">Numret måste vara ett heltal</p><p>Tal nummer 33 är 98 och tal nummer 34 är 101. 100 finns inte i följden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(n=\\frac{101}{3}\\) är inte ett heltal.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(3n-1=100\\)</p><div class=\"facit-matte\">\\[3n=101\\]</div><div class=\"facit-matte\">\\[n=\\frac{101}{3}\\approx 33{,}7\\]</div></li><li><p class=\"facit-rubrik\">Numret måste vara ett heltal</p><p>Tal nummer 33 är 98 och tal nummer 34 är 101. 100 finns inte i följden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, \\(n=\\frac{101}{3}\\) är inte ett heltal.</p></div>",
         "ledtrad": "<p>Lös \\(3n-1=100\\). Blir \\(n\\) ett heltal?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -202960,7 +203024,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Mönster och talföljder",
       "uppgift": 5
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1839",
@@ -204235,7 +204300,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Talföljden \\(5,\\ 8,\\ 13,\\ 20,\\ \\_\\_,\\ 40\\) följer ett mönster. Vilket tal är utelämnat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på skillnaderna</p><div class=\"facit-matte\">\\[8-5=3,\\ \\ 13-8=5,\\ \\ 20-13=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaderna ökar med 2: nästa är 9 och sedan 11</p><div class=\"facit-matte\">\\[20+9=29\\qquad 29+11=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på skillnaderna</p><div class=\"facit-matte\">\\[8-5=3\\]</div><div class=\"facit-matte\">\\[13-8=5\\]</div><div class=\"facit-matte\">\\[20-13=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaderna ökar med 2: nästa är 9 och sedan 11</p><div class=\"facit-matte\">\\[20+9=29\\]</div><div class=\"facit-matte\">\\[29+11=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29\\)</p></div>",
     "familj": "Upptäcka och beskriva mönster",
     "geogebra": false,
     "miniräknare": false,
@@ -204255,7 +204320,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – C–A",
       "blad": "Blad 4 – Mönster, formler och problemlösning",
       "uppgift": 2
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1871",

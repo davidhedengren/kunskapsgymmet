@@ -26253,7 +26253,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Omkretsen av en cirkel är \\(C=2\\pi r\\). Hur stor är radien om omkretsen är 25 cm?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Dividera omkretsen med 2π:</p><div class=\"facit-matte\">\\[r=25/(2\\pi)\\approx3{,}9789.\\]</div></div></li><li><p>Radien är 4,0 cm.</p></li><li><p>Kontroll: 2π · 4,0 ≈ 25,1 cm; den lilla skillnaden beror på avrundningen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen: \\(C=2\\pi r\\). Sätt in \\(C=25\\)</p><div class=\"facit-matte\">\\[25=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\pi\\)</p><div class=\"facit-matte\">\\[r=\\frac{25}{2\\pi}\\approx3{,}98\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Avrunda och kontrollera</p><p>Radien är 4,0 cm. \\(2\\pi\\cdot4{,}0\\approx25{,}1\\) cm, och skillnaden mot 25 cm beror på avrundningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 cm</p></div>",
     "ledtrad": "<p>Vilket tal multipliceras radien med i formeln?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -26272,7 +26272,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.05",
@@ -27425,7 +27426,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En trapets har arean \\(A=\\frac{(a+b)h}{2}\\). För en viss trapets gäller dessutom \\(b=a+4\\).</p>\n<p>Arean är 96 cm² och höjden är 8 cm.</p>\n<p>a) Bestäm baserna \\(a\\) och \\(b\\).<br>b) Höjden ökas därefter med 25 % medan baserna är oförändrade. Bestäm den nya arean.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Sätt in b = a + 4:</p><div class=\"facit-matte\">\\[96=\\frac{\\left(2 a+4\\right)\\cdot 8}{2}=8 a+16\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är a = 10 cm och</p><div class=\"facit-matte\">\\[b=14\\, \\mathrm{cm}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Höjden blir 8 · 1,25 = 10 cm och arean</p><div class=\"facit-matte\">\\[\\frac{24\\cdot 10}{2}=120\\, \\mathrm{cm^2}\\]</div></div></li><li><p>Med fasta baser ökar arean lika många procent som höjden.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(b=a+4\\), \\(A=96\\) och \\(h=8\\) i \\(A=\\frac{(a+b)h}{2}\\)</p><div class=\"facit-matte\">\\[96=\\frac{(2a+4)\\cdot8}{2}=8a+16\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\) och räkna ut \\(b\\)</p><div class=\"facit-matte\">\\[8a=80\\ \\Rightarrow\\ a=10\\,\\text{cm}\\]</div><div class=\"facit-matte\">\\[b=10+4=14\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Höjden ökas med 25 %</p><div class=\"facit-matte\">\\[h=1{,}25\\cdot8=10\\,\\text{cm}\\]</div><div class=\"facit-matte\">\\[A=\\frac{(10+14)\\cdot10}{2}=120\\,\\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(a=10\\) cm och \\(b=14\\) cm b) 120 cm²</p></div>",
     "ledtrad": "<p>Hur kan du skriva båda baserna med samma variabel?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -27435,12 +27436,24 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarstyp": "flera_delar",
-    "rättSvar": [10, 14, 120],
+    "rättSvar": [
+      10,
+      14,
+      120
+    ],
     "självrättning": true,
     "tolerans": 1e-10,
-    "svarFormat": ["numeriskt", "numeriskt", "numeriskt"],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
     "svarsstruktur": "ordnad",
-    "svarEtiketter": ["a i cm", "b i cm", "ny area i cm²"],
+    "svarEtiketter": [
+      "a i cm",
+      "b i cm",
+      "ny area i cm²"
+    ],
     "svarEnhet": [
       "cm",
       "cm",
@@ -27450,7 +27463,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.33",
@@ -27464,7 +27478,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Omkretsen av en rektangel är P = 2l + 2b. Vilken formel ger bredden b?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(b=P/2-l\\). Subtrahera 2l och dividera sedan hela återstoden med 2: b = (P − 2l)/2 = P/2 − l.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2l\\) från båda leden</p><div class=\"facit-matte\">\\[P-2l=2b\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[b=\\frac{P-2l}{2}=\\frac P2-l\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=P/2-l\\)</p></div>",
     "ledtrad": "<p>Vilka två steg får b att stå ensamt?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27483,7 +27497,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "alternativ": [{"txt": "\\(b=(P-l)/2\\)", "ratt": false, "kommentar": "Det är 2l som ska dras från P, inte l."}, {"txt": "\\(b=P-2l\\)", "ratt": false, "kommentar": "Efter P − 2l = 2b måste båda leden också delas med 2."}, {"txt": "\\(b=P/2-2l\\)", "ratt": false, "kommentar": "När P − 2l delas med 2 blir det P/2 − l, inte P/2 − 2l."}, {"txt": "\\(b=P/2-l\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(b=(P-l)/2\\)",
+        "ratt": false,
+        "kommentar": "Det är 2l som ska dras från P, inte l."
+      },
+      {
+        "txt": "\\(b=P-2l\\)",
+        "ratt": false,
+        "kommentar": "Efter P − 2l = 2b måste båda leden också delas med 2."
+      },
+      {
+        "txt": "\\(b=P/2-2l\\)",
+        "ratt": false,
+        "kommentar": "När P − 2l delas med 2 blir det P/2 − l, inte P/2 − 2l."
+      },
+      {
+        "txt": "\\(b=P/2-l\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.34",
@@ -27497,7 +27532,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En bil som kör s km och använder F liter bensin har förbrukningen \\(c=100F/s\\) liter per 100 km. Bil A använder 18 liter på 240 km och bil B 14 liter på 200 km. Hur många liter mindre bensin använder bil B än bil A på en resa som är 600 km?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A använder 7,5 liter och B 7 liter per 100 km.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skillnaden på 600 km är</p><div class=\"facit-matte\">\\[\\left(7{,}5-7\\right)\\cdot 6=3\\, \\mathrm{liter}\\]</div></div></li><li><p>Att jämföra enbart 18 och 14 liter skulle bortse från de olika sträckorna.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbrukning per 100 km: \\(c=\\frac{100F}{s}\\)</p><div class=\"facit-matte\">\\[c_A=\\frac{100\\cdot18}{240}=7{,}5\\]</div><div class=\"facit-matte\">\\[c_B=\\frac{100\\cdot14}{200}=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden på 600 km, alltså 6 gånger 100 km</p><div class=\"facit-matte\">\\[(7{,}5-7)\\cdot6=3\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 liter</p></div>",
     "ledtrad": "<p>Jämför först bilarna för samma körsträcka.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -27516,7 +27551,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.35",
@@ -27530,7 +27566,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En triangel har arean 63 cm² och basen 9 cm. Använd \\(A=bh/2\\) för att bestämma höjden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">63 = 9h/2 ger 126 = 9h, alltså</p><div class=\"facit-matte\">\\[h=14\\, \\mathrm{cm}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[\\frac{9\\cdot 14}{2}=63\\, \\mathrm{cm^2}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in i \\(A=\\frac{bh}{2}\\)</p><div class=\"facit-matte\">\\[63=\\frac{9h}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2 och dela med 9</p><div class=\"facit-matte\">\\[126=9h\\]</div><div class=\"facit-matte\">\\[h=14\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{9\\cdot14}{2}=63\\,\\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
     "ledtrad": "<p>Hur får du bort divisionen med 2?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27549,7 +27585,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.36",
@@ -27563,7 +27600,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Formeln \\(K=K_0(1+p)\\) används för prisförändringar.</p>\n<p>Två produkter kostar båda 920 kr efter var sin förändring. Produkt A har ökat med 15 %, medan produkt B har minskat med 8 %.</p>\n<p>Bestäm båda ursprungspriserna och skillnaden mellan dem.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm produkt A:s ursprungspris</p><p>En ökning med 15 % innebär faktorn 1,15. Dividera det nya priset med faktorn:</p><div class=\"facit-matte\">\\[K_{0,A}=\\frac{920}{1{,}15}=800\\,\\mathrm{kr}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm produkt B:s ursprungspris</p><p>En minskning med 8 % innebär faktorn 0,92:</p><div class=\"facit-matte\">\\[K_{0,B}=\\frac{920}{0{,}92}=1000\\,\\mathrm{kr}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna skillnaden</p><div class=\"facit-matte\">\\[1000-800=200\\,\\mathrm{kr}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera förändringarna</p><div class=\"facit-matte\">\\[800\\cdot1{,}15=920,\\qquad1000\\cdot0{,}92=920.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 800 kr. B: 1 000 kr. Skillnaden är 200 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm produkt A:s ursprungspris</p><p>En ökning med 15 % innebär faktorn 1,15. Dividera det nya priset med faktorn:</p><div class=\"facit-matte\">\\[K_{0,A}=\\frac{920}{1{,}15}=800\\,\\mathrm{kr}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm produkt B:s ursprungspris</p><p>En minskning med 8 % innebär faktorn 0,92:</p><div class=\"facit-matte\">\\[K_{0,B}=\\frac{920}{0{,}92}=1000\\,\\mathrm{kr}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna skillnaden</p><div class=\"facit-matte\">\\[1000-800=200\\,\\mathrm{kr}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera förändringarna</p><div class=\"facit-matte\">\\[800\\cdot1{,}15=920\\]</div><div class=\"facit-matte\">\\[1000\\cdot0{,}92=920.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 800 kr. B: 1 000 kr. Skillnaden är 200 kr.</p></div>",
     "ledtrad": "<p>Vilken förändringsfaktor hör till respektive produkt?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -27600,7 +27637,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.37",
@@ -27680,7 +27718,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Temperaturen i en ugn beskrivs av formeln T = 208 − 0,7t, där t är tiden i minuter. Vid ett tillfälle är temperaturen 187 °C. Vilken temperatur ger formeln tio minuter senare?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Tio minuter till sänker temperaturen med</p><div class=\"facit-matte\">\\[0{,}7\\cdot 10=7\\, {}^\\circ\\mathrm{C}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Temperaturen blir</p><div class=\"facit-matte\">\\[187-7=180\\, {}^\\circ\\mathrm{C}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alternativt ger första mätningen t = 30 och nästa</p><div class=\"facit-matte\">\\[t=40\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koefficienten \\(-0{,}7\\): temperaturen sjunker 0,7 °C per minut</p><div class=\"facit-matte\">\\[0{,}7\\cdot10=7\\,{}^\\circ\\text{C}\\]</div></li><li><p class=\"facit-rubrik\">Tio minuter senare</p><div class=\"facit-matte\">\\[187-7=180\\,{}^\\circ\\text{C}\\]</div><p>Man kan också räkna ut \\(t\\): \\(208-0{,}7t=187\\) ger \\(t=30\\), och \\(T(40)=180\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180 °C</p></div>",
     "ledtrad": "<p>Vad säger koefficienten −0,7 om förändringen per minut?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -27699,7 +27737,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.40",
@@ -29806,7 +29845,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>För en viss familj av trianglar gäller både \\(A=\\frac{bh}{2}\\) och \\(b=3h\\).</p>\n<p>a) Härled en formel för \\(h\\) uttryckt endast med \\(A\\).<br>\nb) En triangel i familjen får 44 % större area men behåller sambandet \\(b=3h\\). Hur många procent större blir höjden?<br>\nc) Förklara varför höjden inte ökar med 44 %.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Sätt in b = 3h: A = 3h²/2, så</p><div class=\"facit-matte\">\\[h=\\sqrt{\\frac{2 A}{3}}\\]</div></div></li><li><p>Den positiva roten väljs eftersom h är en längd.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om arean multipliceras med 1,44 måste h multipliceras med</p><div class=\"facit-matte\">\\[\\sqrt{1{,}44}=1{,}20\\]</div></div></li><li><p>Höjden ökar alltså med 20 %.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Både bas och höjd växer med faktorn 1,20, vilket ger areafaktorn</p><div class=\"facit-matte\">\\[1{,}20^{2}=1{,}44\\]</div></div></li><li><p>Därför är höjdökningen inte 44 %.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Tar du hänsyn till att både basen och höjden ändras och till att höjden måste vara positiv?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(b=3h\\) i \\(A=\\frac{bh}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{3h^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\). Höjden är positiv, så den positiva roten väljs</p><div class=\"facit-matte\">\\[h^2=\\frac{2A}{3}\\]</div><div class=\"facit-matte\">\\[h=\\sqrt{\\frac{2A}{3}}\\]</div></li><li><p class=\"facit-rubrik\">Arean multipliceras med 1,44</p><div class=\"facit-matte\">\\[\\sqrt{1{,}44}=1{,}2\\]</div><p>Höjden ökar med 20 %.</p></li><li><p class=\"facit-rubrik\">Varför inte 44 %?</p><p>Basen är \\(3h\\), så den ökar också med 20 %. Arean ändras då med \\(1{,}2\\cdot1{,}2=1{,}44\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(h=\\sqrt{\\frac{2A}{3}}\\) b) 20 % c) Både basen och höjden ökar med 20 %.</p></div>",
     "ledtrad": "<p>Hur påverkas båda faktorerna i arean när höjden ändras?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -29825,7 +29864,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.98",
@@ -29839,7 +29879,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Formeln s = vt beskriver sträckan vid konstant fart. Farten v anges i m/s. Vilken enhet ska t ha för att s ska få enheten meter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: sekunder. (m/s) · s = m. Om tiden anges i minuter måste den först räknas om till sekunder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enheterna i formeln multipliceras</p><div class=\"facit-matte\">\\[\\frac{\\text{m}}{\\text{s}}\\cdot\\text{s}=\\text{m}\\]</div><p>Sekunderna tar ut varandra. Tid i minuter måste först räknas om till sekunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> sekunder</p></div>",
     "ledtrad": "<p>Vilken tidsenhet behöver förkortas bort?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -29857,7 +29897,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "alternativ": [{"txt": "minuter", "ratt": false, "kommentar": "Med v i m/s ska tiden vara i sekunder. Minuter ger fel enhet."}, {"txt": "timmar", "ratt": false, "kommentar": "Med v i m/s ska tiden vara i sekunder. Timmar ger fel enhet."}, {"txt": "meter", "ratt": false, "kommentar": "Meter är en längdenhet, inte en tidsenhet."}, {"txt": "sekunder", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "minuter",
+        "ratt": false,
+        "kommentar": "Med v i m/s ska tiden vara i sekunder. Minuter ger fel enhet."
+      },
+      {
+        "txt": "timmar",
+        "ratt": false,
+        "kommentar": "Med v i m/s ska tiden vara i sekunder. Timmar ger fel enhet."
+      },
+      {
+        "txt": "meter",
+        "ratt": false,
+        "kommentar": "Meter är en längdenhet, inte en tidsenhet."
+      },
+      {
+        "txt": "sekunder",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.99",
@@ -29872,7 +29933,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Två koner har samma volym. Volymen ges av \\(V=\\frac{\\pi r^2h}{3}\\). Den andra konens radie är 20 % större än den förstas.</p><p>Hur många procent mindre måste den andra konens höjd vara?</p>",
     "kgInstruktion": "Svara med en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Samma volym ger</p><div class=\"facit-matte\">\\[r^{2} h_{1}=\\left(1{,}20 r\\right)^{2} h_{2}=1{,}44 r^{2} h_{2}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför är</p><div class=\"facit-matte\">\\[\\frac{h_{2}}{h_{1}}=\\frac{1}{1{,}44}=\\frac{25}{36}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Minskningen är</p><div class=\"facit-matte\">\\[\\left(1-\\frac{25}{36}\\right)\\cdot 100\\approx 30{,}6\\, \\%\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma volym: \\(\\frac{\\pi}{3}\\) förkortas bort</p><div class=\"facit-matte\">\\[r^2h_1=(1{,}2r)^2h_2=1{,}44r^2h_2\\]</div></li><li><p class=\"facit-rubrik\">Förhållandet mellan höjderna</p><div class=\"facit-matte\">\\[\\frac{h_2}{h_1}=\\frac{1}{1{,}44}=\\frac{25}{36}\\approx0{,}694\\]</div></li><li><p class=\"facit-rubrik\">Minskningen i procent</p><div class=\"facit-matte\">\\[\\left(1-\\frac{25}{36}\\right)\\cdot100\\approx30{,}6\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30,6 %</p></div>",
     "ledtrad": "<p>Hur förändras radien i kvadrat?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -29892,7 +29953,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.100",
@@ -29939,7 +30001,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Sambandet mellan temperatur i grader Celsius och grader Fahrenheit är \\(F=1{,}8C+32\\).</p><p>Vid vilken temperatur visar de båda skalorna samma tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Samma tal betyder</p><div class=\"facit-matte\">\\[F=C\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är C = 1,8C + 32, alltså −0,8C = 32 och</p><div class=\"facit-matte\">\\[C=-40\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[1{,}8\\cdot \\left(-40\\right)+32=-40\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tal betyder \\(F=C\\)</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(C\\) i ena ledet</p><div class=\"facit-matte\">\\[-0{,}8C=32\\]</div><div class=\"facit-matte\">\\[C=-40\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(C=-40\\) i \\(F=1{,}8C+32\\)</p><div class=\"facit-matte\">\\[F=1{,}8\\cdot(-40)+32\\]</div><div class=\"facit-matte\">\\[F=-72+32=-40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-40\\) grader</p></div>",
     "ledtrad": "<p>Hur skriver du villkoret att skalorna visar samma tal?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -29958,7 +30020,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.102",
@@ -30006,8 +30069,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En cylinder har volymen \\(V=\\pi r^2h\\). Volymen är 500 cm³ och diametern är 8,0 cm.</p>\n<p>a) Bestäm höjden.<br>b) Radien ökas sedan med 25 % medan höjden är oförändrad. Hur många procent ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna radien från diametern</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut höjden och sätt in värdena</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{500}{\\pi\\cdot4^2}\\,\\mathrm{cm}\\approx9{,}94718\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Avrunda direkt till en decimal</p><p>Nästa siffra efter tiondelen 9 är 4. Avrunda det oavrundade värdet, utan att först avrunda till hundradelar:</p><div class=\"facit-matte\">\\[h\\approx9{,}9\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}9\\,\\mathrm{cm}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radiefaktorn</p><div class=\"facit-matte\">\\[1+\\frac{25}{100}=1{,}25.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna volymfaktorn</p><p>Volymen är proportionell mot radien i kvadrat när höjden är oförändrad:</p><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=\\frac{\\pi(1{,}25r)^2h}{\\pi r^2h}=1{,}25^2=1{,}5625.\\]</div></li><li><p class=\"facit-rubrik\">Skilj ökning från hela den nya volymen</p><div class=\"facit-matte\">\\[(1{,}5625-1)\\cdot100=56{,}25\\,\\%.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(56{,}25\\,\\%\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Skilj på radie och diameter. Vilken potens av radien finns i formeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna radien från diametern</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut höjden och sätt in värdena</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{500}{\\pi\\cdot4^2}\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[h\\approx9{,}94718\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Avrunda direkt till en decimal</p><p>Nästa siffra efter tiondelen 9 är 4. Avrunda det oavrundade värdet, utan att först avrunda till hundradelar:</p><div class=\"facit-matte\">\\[h\\approx9{,}9\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}9\\,\\mathrm{cm}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radiefaktorn</p><div class=\"facit-matte\">\\[1+\\frac{25}{100}=1{,}25.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna volymfaktorn</p><p>Volymen är proportionell mot radien i kvadrat när höjden är oförändrad:</p><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=\\frac{\\pi(1{,}25r)^2h}{\\pi r^2h}\\]</div><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=1{,}25^2=1{,}5625.\\]</div></li><li><p class=\"facit-rubrik\">Skilj ökning från hela den nya volymen</p><div class=\"facit-matte\">\\[(1{,}5625-1)\\cdot100=56{,}25\\,\\%.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(56{,}25\\,\\%\\).</p></div></div></div></div>",
+    "ledtrad": "<p><strong>a)</strong> Skilj på radie och diameter. Vilken potens av radien finns i formeln?</p><p><strong>b)</strong> Höjden är oförändrad. Hur påverkar förändringen av radien uttrycket r²?</p>",
     "niva": "C",
     "poang": "1/1/0",
     "arbetsinsats": 3,
@@ -30046,7 +30109,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>En cylinder har volymen \\(V=\\pi r^2h\\). Volymen är 500 cm³ och diametern är 8,0 cm.</p><p>Bestäm höjden.</p>",
         "kgInstruktion": "Svara med en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna radien från diametern</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut höjden och sätt in värdena</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{500}{\\pi\\cdot4^2}\\,\\mathrm{cm}\\approx9{,}94718\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Avrunda direkt till en decimal</p><p>Nästa siffra efter tiondelen 9 är 4. Avrunda det oavrundade värdet, utan att först avrunda till hundradelar:</p><div class=\"facit-matte\">\\[h\\approx9{,}9\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}9\\,\\mathrm{cm}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna radien från diametern</p><div class=\"facit-matte\">\\[r=\\frac{8{,}0}{2}=4{,}0\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut höjden och sätt in värdena</p><div class=\"facit-matte\">\\[h=\\frac{V}{\\pi r^2}=\\frac{500}{\\pi\\cdot4^2}\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[h\\approx9{,}94718\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Avrunda direkt till en decimal</p><p>Nästa siffra efter tiondelen 9 är 4. Avrunda det oavrundade värdet, utan att först avrunda till hundradelar:</p><div class=\"facit-matte\">\\[h\\approx9{,}9\\,\\mathrm{cm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}9\\,\\mathrm{cm}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Skilj på radie och diameter. Vilken potens av radien finns i formeln?</p>",
@@ -30056,7 +30119,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En cylinder har volymen \\(V=\\pi r^2h\\). Volymen är 500 cm³ och diametern är 8,0 cm.</p><p>Radien ökas sedan med 25 % medan höjden är oförändrad. Hur många procent ökar volymen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radiefaktorn</p><div class=\"facit-matte\">\\[1+\\frac{25}{100}=1{,}25.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna volymfaktorn</p><p>Volymen är proportionell mot radien i kvadrat när höjden är oförändrad:</p><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=\\frac{\\pi(1{,}25r)^2h}{\\pi r^2h}=1{,}25^2=1{,}5625.\\]</div></li><li><p class=\"facit-rubrik\">Skilj ökning från hela den nya volymen</p><div class=\"facit-matte\">\\[(1{,}5625-1)\\cdot100=56{,}25\\,\\%.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(56{,}25\\,\\%\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radiefaktorn</p><div class=\"facit-matte\">\\[1+\\frac{25}{100}=1{,}25.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna volymfaktorn</p><p>Volymen är proportionell mot radien i kvadrat när höjden är oförändrad:</p><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=\\frac{\\pi(1{,}25r)^2h}{\\pi r^2h}\\]</div><div class=\"facit-matte\">\\[\\frac{V_\\mathrm{ny}}{V_\\mathrm{gammal}}=1{,}25^2=1{,}5625.\\]</div></li><li><p class=\"facit-rubrik\">Skilj ökning från hela den nya volymen</p><div class=\"facit-matte\">\\[(1{,}5625-1)\\cdot100=56{,}25\\,\\%.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(56{,}25\\,\\%\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Höjden är oförändrad. Hur påverkar förändringen av radien uttrycket r²?</p>",
@@ -30066,7 +30129,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.104",
@@ -30080,7 +30144,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En rektangel har omkretsen 34 cm och bredden 5 cm. Bestäm längden med formeln P = 2l + 2b.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">34 = 2l + 10 ger 2l = 24, så</p><div class=\"facit-matte\">\\[l=12\\, \\mathrm{cm}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[2\\cdot 12+2\\cdot 5=34\\, \\mathrm{cm}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in i \\(P=2l+2b\\)</p><div class=\"facit-matte\">\\[34=2l+2\\cdot5=2l+10\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 10 och dela med 2</p><div class=\"facit-matte\">\\[2l=24\\]</div><div class=\"facit-matte\">\\[l=12\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2\\cdot12+2\\cdot5=34\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
     "ledtrad": "<p>Hur stor del av omkretsen står de två bredderna för?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30099,7 +30163,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.105",
@@ -30113,7 +30178,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två fordon startar samtidigt och kör samma sträcka på 24 km med konstant fart. Det ena kör dubbelt så fort som det andra och kommer fram 10 minuter tidigare. Bestäm båda farterna i km/h, den lägre först. Du kan använda s = vt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv farterna och restiderna</p><p>Låt den lägre farten vara v km/h. Den högre är då 2v km/h. Sträcka dividerad med fart ger tiderna i timmar:</p><div class=\"facit-matte\">\\[t_\\mathrm{långsam}=\\frac{24}{v},\\qquad t_\\mathrm{snabb}=\\frac{24}{2v}=\\frac{12}{v}.\\]</div></li><li><p class=\"facit-rubrik\">Skriv tidsskillnaden i samma enhet</p><div class=\"facit-matte\">\\[10\\,\\mathrm{min}=\\frac{10}{60}\\,\\mathrm{h}=\\frac16\\,\\mathrm{h}.\\]</div><div class=\"facit-matte\">\\[\\frac{24}{v}-\\frac{12}{v}=\\frac16.\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\frac{12}{v}=\\frac16\\quad\\Rightarrow\\quad72=v.\\]</div><p>Farterna är därför 72 km/h och \\(2\\cdot72=144\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{72}\\,\\mathrm{h}=20\\,\\mathrm{min},\\qquad\\frac{24}{144}\\,\\mathrm{h}=10\\,\\mathrm{min}.\\]</div><p>Skillnaden är 10 minuter, som i frågan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h och 144 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv farterna och restiderna</p><p>Låt den lägre farten vara v km/h. Den högre är då 2v km/h. Sträcka dividerad med fart ger tiderna i timmar:</p><div class=\"facit-matte\">\\[t_\\mathrm{långsam}=\\frac{24}{v}\\]</div><div class=\"facit-matte\">\\[t_\\mathrm{snabb}=\\frac{24}{2v}=\\frac{12}{v}.\\]</div></li><li><p class=\"facit-rubrik\">Skriv tidsskillnaden i samma enhet</p><div class=\"facit-matte\">\\[10\\,\\mathrm{min}=\\frac{10}{60}\\,\\mathrm{h}=\\frac16\\,\\mathrm{h}.\\]</div><div class=\"facit-matte\">\\[\\frac{24}{v}-\\frac{12}{v}=\\frac16.\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\frac{12}{v}=\\frac16\\quad\\Rightarrow\\quad72=v.\\]</div><p>Farterna är därför 72 km/h och \\(2\\cdot72=144\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{72}\\,\\mathrm{h}=20\\,\\mathrm{min}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{144}\\,\\mathrm{h}=10\\,\\mathrm{min}.\\]</div><p>Skillnaden är 10 minuter, som i frågan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h och 144 km/h.</p></div>",
     "ledtrad": "<p>Hur uttrycker du restiden med sträckan och farten?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -30147,7 +30212,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.106",
@@ -32429,7 +32495,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Ohms lag är U = IR, där U är spänningen i volt, I strömmen i ampere och R resistansen i ohm. Bestäm R när U = 12 V och I = 0,5 A.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[R=\\frac{U}{I}=\\frac{12}{0{,}5}=24\\, \\mathrm{\\Omega}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[0{,}5\\cdot 24=12\\, \\mathrm{V}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=IR\\). Dela båda leden med \\(I\\)</p><div class=\"facit-matte\">\\[R=\\frac UI\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[R=\\frac{12}{0{,}5}=24\\,\\Omega\\]</div><p>Kontroll: \\(0{,}5\\cdot24=12\\) V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24\\,\\Omega\\)</p></div>",
     "ledtrad": "<p>Vilken operation får R att stå ensamt?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -32448,7 +32514,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.169",
@@ -32462,7 +32529,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En taxiresa kostar K = 49 + 18x kronor, där x är sträckan i km. Du har 265 kr. Hur långt kan du som mest åka enligt modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>49 + 18x ≤ 265 ger 18x ≤ 216 och x ≤ 12.</p></li><li><p>Du kan åka högst 12 km.</p></li><li><p>Startavgiften betalas även för en kort resa.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset får vara högst 265 kr</p><div class=\"facit-matte\">\\[49+18x\\le265\\]</div></li><li><p class=\"facit-rubrik\">Dra bort startavgiften och dela med 18</p><div class=\"facit-matte\">\\[18x\\le216\\]</div><div class=\"facit-matte\">\\[x\\le12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 km</p></div>",
     "ledtrad": "<p>Hur mycket av pengarna återstår efter startavgiften?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -32481,7 +32548,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.170",
@@ -32495,7 +32563,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangels area är A = lw, med positiva sidlängder. Arean är oförändrad när längden fördubblas. Hur förändras bredden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Den halveras. Produkten lw ska vara oförändrad. När den ena faktorn blir dubbelt så stor måste den andra bli hälften så stor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkten \\(lw\\) ska vara lika stor</p><div class=\"facit-matte\">\\[2l\\cdot w_{\\text{ny}}=l\\cdot w\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(2l\\)</p><div class=\"facit-matte\">\\[w_{\\text{ny}}=\\frac w2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den halveras.</p></div>",
     "ledtrad": "<p>Vad måste hända med den andra faktorn i en oförändrad produkt?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -32513,7 +32581,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "alternativ": [{"txt": "Den halveras.", "ratt": true}, {"txt": "Den fyrdubblas.", "ratt": false, "kommentar": "Då skulle arean bli åtta gånger så stor."}, {"txt": "Den är oförändrad.", "ratt": false, "kommentar": "Då skulle arean fördubblas."}, {"txt": "Den fördubblas.", "ratt": false, "kommentar": "Då skulle arean bli fyra gånger så stor."}]
+    "alternativ": [
+      {
+        "txt": "Den halveras.",
+        "ratt": true
+      },
+      {
+        "txt": "Den fyrdubblas.",
+        "ratt": false,
+        "kommentar": "Då skulle arean bli åtta gånger så stor."
+      },
+      {
+        "txt": "Den är oförändrad.",
+        "ratt": false,
+        "kommentar": "Då skulle arean fördubblas."
+      },
+      {
+        "txt": "Den fördubblas.",
+        "ratt": false,
+        "kommentar": "Då skulle arean bli fyra gånger så stor."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.171",
@@ -32527,7 +32616,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangel har omkretsen P och en sida a &gt; 0. Lös ut den andra sidan b ur P = 2a + 2b. Bestäm också villkoret på P och a för att rektangeln ska ha två positiva sidlängder. Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ur P = 2a + 2b fås</p><div class=\"facit-matte\">\\[b=\\frac{P}{2}-a\\]</div></div></li><li><p>För att bredden ska vara positiv krävs P/2 − a &gt; 0, alltså P &gt; 2a.</p></li><li><p>Tillsammans med a &gt; 0 är detta både nödvändigt och tillräckligt: då är båda sidor positiva och deras omkrets är P.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2a\\) och dela med 2</p><div class=\"facit-matte\">\\[b=\\frac P2-a\\]</div></li><li><p class=\"facit-rubrik\">Villkor: \\(b\\gt0\\)</p><div class=\"facit-matte\">\\[\\frac P2-a\\gt0\\ \\Leftrightarrow\\ P\\gt2a\\]</div><p>Tillsammans med \\(a\\gt0\\) ger det två positiva sidor med omkretsen \\(P\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac P2-a\\), med villkoret \\(P\\gt2a\\).</p></div>",
     "ledtrad": "<p>Vilket villkor måste den framräknade bredden uppfylla?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -32546,7 +32635,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.172",
@@ -32593,7 +32683,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två modeller för en lämplig cykelstorlek är \\(y=x-20\\) och \\(y=0{,}65x\\), där \\(x\\) är innerbenslängd i cm.</p><p>a) Bestäm båda modellernas värden vid \\(x=68\\).<br>b) För vilken \\(x\\) ger modellerna samma värde?<br>c) Vilken modell ger störst värde när \\(x\\) är större än skärningsvärdet? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid x = 68 ger modellerna 48 respektive 44,2 cm.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likhet ger x − 20 = 0,65x, så</p><div class=\"facit-matte\">\\[x=\\frac{400}{7}\\approx 57{,}14\\, \\mathrm{cm}\\]</div></div></li><li><p>Skillnaden mellan modellerna är 0,35x − 20.</p></li><li><p>Den är positiv när x &gt; 400/7.</p></li><li><p>Därför ger x − 20 störst värde efter skärningen.</p></li><li><p>Detta jämför modellerna, inte hur väl de beskriver en viss cyklist.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=68\\)</p><div class=\"facit-matte\">\\[68-20=48\\]</div><div class=\"facit-matte\">\\[0{,}65\\cdot68=44{,}2\\]</div></li><li><p class=\"facit-rubrik\">Samma värde</p><div class=\"facit-matte\">\\[x-20=0{,}65x\\]</div><div class=\"facit-matte\">\\[0{,}35x=20\\ \\Rightarrow\\ x=\\frac{400}{7}\\approx57{,}1\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan modellerna</p><div class=\"facit-matte\">\\[(x-20)-0{,}65x=0{,}35x-20\\]</div><p>Skillnaden är positiv när \\(x\\gt\\frac{400}{7}\\), så \\(y=x-20\\) ger störst värde där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 48 cm och 44,2 cm b) \\(x\\approx57{,}1\\) cm c) \\(y=x-20\\)</p></div>",
     "ledtrad": "<p>Skriv ett uttryck för skillnaden mellan modellernas värden.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -32612,7 +32702,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.174",
@@ -32626,7 +32717,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Formeln \\(A=\\frac{bh}{2}\\) beskriver arean av en triangel.</p><p>a) Lös ut \\(h\\).<br>b) Lös ut \\(b\\).<br>c) Beräkna \\(h\\) när \\(A=30\\) cm² och \\(b=12\\) cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A = bh/2 ger</p><div class=\"facit-matte\">\\[2 A=b h\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Division med b ger</p><div class=\"facit-matte\">\\[h=\\frac{2 A}{b}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Motsvarande division med h ger</p><div class=\"facit-matte\">\\[b=\\frac{2 A}{h}\\]</div></div></li><li><p>Bas och höjd är positiva, så divisionerna är tillåtna.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Med A = 30 och b = 12 blir</p><div class=\"facit-matte\">\\[h=\\frac{60}{12}=5\\, \\mathrm{cm}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[2A=bh\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\) och \\(b\\) genom att dela med den andra</p><div class=\"facit-matte\">\\[h=\\frac{2A}{b}\\]</div><div class=\"facit-matte\">\\[b=\\frac{2A}{h}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(A=30\\) och \\(b=12\\)</p><div class=\"facit-matte\">\\[h=\\frac{2\\cdot30}{12}=5\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(h=\\frac{2A}{b}\\) b) \\(b=\\frac{2A}{h}\\) c) 5 cm</p></div>",
     "ledtrad": "<p>Börja med att ta bort divisionen med 2.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -32636,7 +32727,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarstyp": "flera_delar",
-    "rättSvar": ["2A/b", "2A/h", 5],
+    "rättSvar": [
+      "2A/b",
+      "2A/h",
+      5
+    ],
     "självrättning": true,
     "tolerans": null,
     "spel": true,
@@ -32645,10 +32740,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-      "svarFormat": ["uttryck", "uttryck", "numeriskt"],
-      "svarsstruktur": "ordnad",
-      "svarEtiketter": ["a) formel f\u00f6r h", "b) formel f\u00f6r b", "c) h\u00f6jd i cm"],
-      "svarEnhet": [null, null, "cm"]
+    "svarFormat": [
+      "uttryck",
+      "uttryck",
+      "numeriskt"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a) formel för h",
+      "b) formel för b",
+      "c) höjd i cm"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "cm"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.175",
@@ -32662,7 +32770,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangulär tavla har längd \\(L\\) cm och bredd \\(B\\) cm. Trycket kostar 0,10 kr/cm², ramen 0,55 kr/cm och monteringen 180 kr.</p><p>a) Beräkna kostnaden för \\(L=60\\), \\(B=45\\).<br>b) Låt \\(K\\) vara den totala kostnaden i kronor. Härled en formel för \\(K\\) uttryckt med \\(L\\) och \\(B\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna de tre kostnaderna</p><p>Tryckets pris beror på arean. Ramen går runt hela tavlan och dess pris beror därför på omkretsen.</p><div class=\"facit-matte\">\\[A=60\\cdot45=2700\\,\\mathrm{cm^2},\\qquad O=2(60+45)=210\\,\\mathrm{cm}.\\]</div><div class=\"facit-matte\">\\[K=0{,}10\\cdot2700+0{,}55\\cdot210+180=565{,}50\\,\\mathrm{kr}.\\]</div></li><li><p class=\"facit-rubrik\">Skriv samma samband med längd och bredd</p><p>Arean är LB och omkretsen är 2(L+B). Monteringskostnaden är oförändrad.</p><div class=\"facit-matte\">\\[K=0{,}10LB+0{,}55\\cdot2(L+B)+180.\\]</div><div class=\"facit-matte\">\\[K=0{,}10LB+1{,}10(L+B)+180.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 565,50 kr. b) \\(K=0{,}10LB+1{,}10(L+B)+180\\) kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna de tre kostnaderna</p><p>Tryckets pris beror på arean. Ramen går runt hela tavlan och dess pris beror därför på omkretsen.</p><div class=\"facit-matte\">\\[A=60\\cdot45=2700\\,\\mathrm{cm^2}\\]</div><div class=\"facit-matte\">\\[O=2(60+45)=210\\,\\mathrm{cm}.\\]</div><div class=\"facit-matte\">\\[K=0{,}10\\cdot2700+0{,}55\\cdot210+180=565{,}50\\,\\mathrm{kr}.\\]</div></li><li><p class=\"facit-rubrik\">Skriv samma samband med längd och bredd</p><p>Arean är LB och omkretsen är 2(L+B). Monteringskostnaden är oförändrad.</p><div class=\"facit-matte\">\\[K=0{,}10LB+0{,}55\\cdot2(L+B)+180.\\]</div><div class=\"facit-matte\">\\[K=0{,}10LB+1{,}10(L+B)+180.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 565,50 kr. b) \\(K=0{,}10LB+1{,}10(L+B)+180\\) kr.</p></div>",
     "ledtrad": "<p>Vilka kostnader beror på area, omkrets respektive inget mått alls?</p>",
     "niva": "C",
     "poang": "1/1/0",
@@ -32681,7 +32789,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.176",
@@ -33309,7 +33418,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två formler är \\(Q=mv\\) och \\(E=\\frac12mv^2\\), där \\(m&gt;0\\) och \\(v&gt;0\\).</p><p>Eliminera \\(m\\) och härled en formel för \\(v\\) uttryckt med endast \\(E\\) och \\(Q\\). Härled därefter en formel för \\(m\\) uttryckt med endast \\(E\\) och \\(Q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Från Q = mv fås</p><div class=\"facit-matte\">\\[m=\\frac{Q}{v}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Insättning ger E = (Q/v)v²/2 = Qv/2, alltså</p><div class=\"facit-matte\">\\[v=\\frac{2 E}{Q}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därefter är</p><div class=\"facit-matte\">\\[m=\\frac{Q}{v}=\\frac{Q^{2}}{2 E}\\]</div></div></li><li><p>Eftersom m och v är positiva är också E och Q positiva, så divisionerna är tillåtna.</p></li><li><p>Kontroll: mv = Q och mv²/2 = E efter insättning av de nya uttrycken.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du härlett båda uttrycken och kontrollerat att de ger positiva värden under de givna villkoren?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(m\\) ur \\(Q=mv\\)</p><div class=\"facit-matte\">\\[m=\\frac Qv\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i \\(E=\\frac12mv^2\\)</p><div class=\"facit-matte\">\\[E=\\frac12\\cdot\\frac Qv\\cdot v^2=\\frac{Qv}{2}\\]</div><div class=\"facit-matte\">\\[v=\\frac{2E}{Q}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(v\\) i \\(m=\\frac Qv\\)</p><div class=\"facit-matte\">\\[m=\\frac{Q}{\\frac{2E}{Q}}=\\frac{Q^2}{2E}\\]</div><p>\\(m\\) och \\(v\\) är positiva, så även \\(E\\) och \\(Q\\) är det och divisionerna är tillåtna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=\\frac{2E}{Q}\\) och \\(m=\\frac{Q^2}{2E}\\)</p></div>",
     "ledtrad": "<p>Vilken av formlerna låter dig enkelt skriva m med hjälp av den andra variabeln?</p>",
     "niva": "C",
     "poang": "0/3/0",
@@ -33328,7 +33437,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.194",
@@ -33342,7 +33452,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En maskin matar fram 150 m kabel på 6 minuter med konstant fart. Använd s = vt och bestäm farten i m/min.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[v=\\frac{s}{t}=\\frac{150}{6}=25\\, \\mathrm{m/min}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[25\\cdot 6=150\\, \\mathrm{m}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(s=vt\\): dela sträckan med tiden</p><div class=\"facit-matte\">\\[v=\\frac st=\\frac{150}{6}=25\\,\\text{m/min}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[25\\cdot6=150\\,\\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 m/min</p></div>",
     "ledtrad": "<p>Vilken längd matas fram under en enda minut?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33361,7 +33471,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.195",
@@ -33857,7 +33968,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Energin E i joule ges av E = Pt, där P mäts i watt och t i sekunder. En apparat har effekten 750 W och används i 2 minuter. Bestäm energin i joule.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2 minuter = 120 sekunder.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[E=750\\cdot 120=90\\,000\\, \\mathrm{J}\\]</div></div></li><li><p>Tiden måste anges i sekunder i denna formel.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln kräver tiden i sekunder</p><div class=\"facit-matte\">\\[t=2\\cdot60=120\\,\\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=750\\cdot120=90\\,000\\,\\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 000 J</p></div>",
     "ledtrad": "<p>Vilken tidsenhet kräver formeln?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33876,7 +33987,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.209",
@@ -33890,7 +34002,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangel har arean A = lb. Kalle skriver b = A − l. Hur kan man kontrollera att Kalle har fel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: l = 4 och b = 3 ger A = 12, men 12 − 4 = 8. Arean är 4 · 3 = 12. Elevens formel ger bredden 8 trots att den är 3. Rätt omskrivning är b = A/l.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en rektangel och räkna ut arean</p><div class=\"facit-matte\">\\[l=4,\\ b=3\\ \\Rightarrow\\ A=4\\cdot3=12\\]</div></li><li><p class=\"facit-rubrik\">Pröva Kalles formel</p><div class=\"facit-matte\">\\[b=12-4=8\\]</div><p>Formeln ger 8 men bredden är 3. Rätt omskrivning är \\(b=\\frac Al\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> l = 4 och b = 3 ger A = 12, men 12 − 4 = 8.</p></div>",
     "ledtrad": "<p>Kontrollen måste både använda rätt area och pröva elevens egen formel.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -33909,7 +34021,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "alternativ": [{"txt": "l = 4 och b = 3 ger A = 7, men 7/4 = 1,75.", "ratt": false, "kommentar": "l = 4 och b = 3 ger A = 12, inte 7."}, {"txt": "l = 4 och b = 3 ger A = 7, men 7 − 4 = 3.", "ratt": false, "kommentar": "l = 4 och b = 3 ger A = 12, inte 7."}, {"txt": "l = 4 och b = 3 ger A = 12, men 12/4 = 3.", "ratt": false, "kommentar": "Det visar att b = A/l fungerar, men inte vad Kalles formel ger."}, {"txt": "l = 4 och b = 3 ger A = 12, men 12 − 4 = 8.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "l = 4 och b = 3 ger A = 7, men 7/4 = 1,75.",
+        "ratt": false,
+        "kommentar": "l = 4 och b = 3 ger A = 12, inte 7."
+      },
+      {
+        "txt": "l = 4 och b = 3 ger A = 7, men 7 − 4 = 3.",
+        "ratt": false,
+        "kommentar": "l = 4 och b = 3 ger A = 12, inte 7."
+      },
+      {
+        "txt": "l = 4 och b = 3 ger A = 12, men 12/4 = 3.",
+        "ratt": false,
+        "kommentar": "Det visar att b = A/l fungerar, men inte vad Kalles formel ger."
+      },
+      {
+        "txt": "l = 4 och b = 3 ger A = 12, men 12 − 4 = 8.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.210",
@@ -34103,7 +34236,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En resa består av två lika långa sträckor, vardera s km. På den första är farten v km/h och på den andra 2v km/h, där s och v är positiva. Härled en formel för hela resans medelfart. Förklara varför den inte är medelvärdet av v och 2v.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med första farten v tar resan s/v timmar, med dubbla farten 2v tar den s/(2v).</p></li><li><p>Total tid är 3s/(2v) och total sträcka 2s.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Medelfarten blir</p><div class=\"facit-matte\">\\[\\frac{2 s}{\\frac{3 s}{2 v}}=\\frac{4 v}{3}\\]</div></div></li><li><p>Den är mindre än det aritmetiska medelvärdet 3v/2 eftersom mer tid tillbringas med den lägre farten.</p></li><li><p>Positiva s och v gör alla divisioner tillåtna.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Beräknar du medelhastigheten från total sträcka och total tid och förklarar du varför hastigheternas vanliga medelvärde blir fel?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid för varje del: \\(t=\\frac sv\\)</p><div class=\"facit-matte\">\\[t_1=\\frac sv\\]</div><div class=\"facit-matte\">\\[t_2=\\frac{s}{2v}\\]</div></li><li><p class=\"facit-rubrik\">Total sträcka och total tid</p><div class=\"facit-matte\">\\[2s\\]</div><div class=\"facit-matte\">\\[\\frac sv+\\frac{s}{2v}=\\frac{3s}{2v}\\]</div></li><li><p class=\"facit-rubrik\">Medelfart är total sträcka genom total tid</p><div class=\"facit-matte\">\\[\\frac{2s}{\\frac{3s}{2v}}=\\frac{4v}{3}\\]</div></li><li><p class=\"facit-rubrik\">Varför inte \\(\\frac{3v}{2}\\)?</p><p>Den långsamma delen tar dubbelt så lång tid. Mer av tiden går med den lägre farten, så medelfarten blir lägre än medelvärdet av farterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelfarten är \\(\\frac{4v}{3}\\).</p></div>",
     "ledtrad": "<p>Medelfart bygger på hela sträckan och hela tiden. Hur länge varar varje del?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -34122,7 +34255,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.216",
@@ -34270,7 +34404,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Temperaturen stiger från 10 °C till 25 °C. Sambandet är F = 1,8C + 32. Hur stor är temperaturökningen i Fahrenheitgrader?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ökningen är 1,8 · (25 − 10) = 27 Fahrenheitgrader.</p></li><li><p>Konstanten 32 försvinner när sluttemperatur och starttemperatur subtraheras.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[77-50=27\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen i Celsiusgrader</p><div class=\"facit-matte\">\\[25-10=15\\]</div></li><li><p class=\"facit-rubrik\">Varje Celsiusgrad är 1,8 Fahrenheitgrader i \\(F=1{,}8C+32\\)</p><div class=\"facit-matte\">\\[1{,}8\\cdot15=27\\]</div><p>Konstanten 32 försvinner när två temperaturer subtraheras.</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[F(25)-F(10)=77-50=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 Fahrenheitgrader</p></div>",
     "ledtrad": "<p>Ska du omvandla en temperatur eller en skillnad mellan två temperaturer?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -34290,7 +34424,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.221",
@@ -37598,7 +37733,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En trapets har positiva baslängder a och b. Arean ges av \\(A=(a+b)h/2\\). Lös ut höjden h och visa dina steg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Multiplicera med 2:</p><div class=\"facit-matte\">\\[2 A=\\left(a+b\\right) h\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Dividera med a + b:</p><div class=\"facit-matte\">\\[h=\\frac{2 A}{a+b}\\]</div></div></li><li><p>Eftersom baserna är positiva är a + b &gt; 0.</p></li><li><p>Hela summan måste stå i nämnaren.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[2A=(a+b)h\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med hela summan \\(a+b\\)</p><div class=\"facit-matte\">\\[h=\\frac{2A}{a+b}\\]</div><p>Baserna är positiva, så \\(a+b\\gt0\\) och divisionen är tillåten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=\\frac{2A}{a+b}\\)</p></div>",
     "ledtrad": "<p>Vilken hel faktor multipliceras höjden med?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -37616,7 +37751,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.439",
@@ -37750,7 +37886,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Arean av en parallelltrapets är \\(A=(a+b)h/2\\). Antag att A, b och h är positiva. Lös ut a. När blir även a positiv? Förklara vad gränsfallet betyder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Omskrivning ger</p><div class=\"facit-matte\">\\[a=\\frac{2 A}{h}-b\\]</div></div></li><li><p>Med A, b och h positiva blir a positiv precis när 2A &gt; bh.</p></li><li><p>Om 2A = bh blir a = 0, vilket inte ger en trapets med två positiva baser.</p></li><li><p>Om 2A &lt; bh blir a negativ och geometrin är omöjlig.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med 2 och dela med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{2A}{h}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(b\\)</p><div class=\"facit-matte\">\\[a=\\frac{2A}{h}-b\\]</div></li><li><p class=\"facit-rubrik\">När är \\(a\\gt0\\)?</p><div class=\"facit-matte\">\\[\\frac{2A}{h}\\gt b\\ \\Leftrightarrow\\ 2A\\gt bh\\]</div><p>Om \\(2A=bh\\) blir \\(a=0\\), och figuren är en triangel i stället för en parallelltrapets. Om \\(2A\\lt bh\\) blir \\(a\\) negativ, vilket är omöjligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\frac{2A}{h}-b\\), positiv när \\(2A\\gt bh\\).</p></div>",
     "ledtrad": "<p>Vilka krav ställer geometrin på värdet av den bas du löser ut?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -37769,7 +37905,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.443",
@@ -37817,7 +37954,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En cirkels omkrets är \\(O=2\\pi r\\).</p><p>Beräkna omkretsen av en cirkel med radien 6,5 cm.</p>",
     "kgInstruktion": "Svara med en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[O=2 \\pi\\cdot 6{,}5=13 \\pi\\approx 40{,}8407\\, \\mathrm{cm}\\]</div></div></li><li><p>Avrundat till en decimal är omkretsen 40,8 cm.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkrets: \\(O=2\\pi r\\). Sätt in \\(r=6{,}5\\)</p><div class=\"facit-matte\">\\[O=2\\pi\\cdot6{,}5=13\\pi\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut med π-knappen och avrunda</p><div class=\"facit-matte\">\\[13\\pi\\approx40{,}84\\approx40{,}8\\,\\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40,8 cm</p></div>",
     "ledtrad": "<p>Använd π-knappen och avrunda först slutsvaret.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37836,7 +37973,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.445",
@@ -37882,8 +38020,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En bils bränsleförbrukning i liter per 100 km beräknas med \\(F=\\dfrac{100V}{s}\\), där \\(V\\) är förbrukad volym i liter och \\(s\\) är sträckan i kilometer.</p><p>En bil har förbrukat 4,2 liter på 62 km. Beräkna \\(F\\) med en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[F=\\frac{100\\cdot 4{,}2}{62}=\\frac{420}{62}\\approx 6{,}774\\]</div></div></li><li><p>Avrundat blir det 6,8 liter per 100 km.</p></li></ol></div>",
+    "t": "<p>En bils bränsleförbrukning i liter per 100 km beräknas med \\(F=\\dfrac{100V}{s}\\), där \\(V\\) är förbrukad volym i liter och \\(s\\) är sträckan i kilometer.</p><p>En bil har förbrukat 4,2 liter på 62 km. Beräkna \\(F\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(V=4{,}2\\) och \\(s=62\\) i \\(F=\\dfrac{100V}{s}\\)</p><div class=\"facit-matte\">\\[F=\\frac{100\\cdot4{,}2}{62}=\\frac{420}{62}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut och avrunda</p><div class=\"facit-matte\">\\[\\frac{420}{62}\\approx6{,}77\\approx6{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,8 liter per 100 km</p></div>",
     "ledtrad": "<p>Varför finns faktorn 100 med i formeln?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37902,7 +38040,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "kgInstruktion": "Svara med en decimal.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.447",
@@ -44312,7 +44452,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Arean av en triangel är \\(A=\\frac{b\\cdot h}{2}\\). Beräkna arean då b = 8 cm och h = 5 cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[A=\\frac{8\\cdot5}{2}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{8\\cdot5}{2}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm²</p></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
     "miniräknare": false,
@@ -44324,13 +44464,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut bokstäverna mot de givna värdena. Räkna multiplikation före addition.</p>",
+    "ledtrad": "<p>Multiplicera basen med höjden och dela med 2.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1051",
@@ -44344,7 +44485,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Temperatur i Fahrenheit beräknas med \\(F=1{,}8C+32\\). Beräkna F då C = 25.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[F=1{,}8\\cdot25+32=45+32=77\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 77</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(C=25\\) i \\(F=1{,}8C+32\\)</p><div class=\"facit-matte\">\\[F=1{,}8\\cdot25+32=45+32=77\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 77</p></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
     "miniräknare": true,
@@ -44356,13 +44497,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut bokstäverna mot de givna värdena. Räkna multiplikation före addition.</p>",
+    "ledtrad": "<p>Räkna \\(1{,}8\\cdot25\\) först och lägg sedan till 32.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1052",
@@ -44376,7 +44518,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Omkretsen av en rektangel är \\(O=2l+2b\\). Beräkna omkretsen då l = 7,5 m och b = 4 m.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[O=2\\cdot7{,}5+2\\cdot4=15+8=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[O=2\\cdot7{,}5+2\\cdot4=15+8=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 m</p></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
     "miniräknare": false,
@@ -44388,13 +44530,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut bokstäverna mot de givna värdena. Räkna multiplikation före addition.</p>",
+    "ledtrad": "<p>Rektangeln har två långsidor och två kortsidor.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1053",
@@ -44408,7 +44551,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sträckan ges av \\(s=v\\cdot t\\). En bil kör med farten 80 km/h i 2,5 h. Hur lång sträcka kör bilen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[s=80\\cdot2{,}5=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka är fart gånger tid: \\(s=v\\cdot t\\)</p><div class=\"facit-matte\">\\[s=80\\cdot2{,}5=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 km</p></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
     "miniräknare": false,
@@ -44420,13 +44563,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut bokstäverna mot de givna värdena. Räkna multiplikation före addition.</p>",
+    "ledtrad": "<p>Hur långt kör bilen på en timme? Och på två och en halv?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1054",
@@ -44440,7 +44584,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För sträcka, fart och tid gäller \\(s=v\\cdot t\\). En cyklist cyklar 36 km på 1,5 h. Vilken medelfart har cyklisten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in de kända värdena i formeln och räkna.</p></li><li><div class=\"facit-berakning\"><p>Lös ut v:</p><div class=\"facit-matte\">\\[v=\\frac{s}{t}=\\frac{36}{1{,}5}=24\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>24</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(s=36\\) och \\(t=1{,}5\\) i \\(s=v\\cdot t\\)</p><div class=\"facit-matte\">\\[36=v\\cdot1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 1,5</p><div class=\"facit-matte\">\\[v=\\frac{36}{1{,}5}=24\\,\\text{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 km/h</p></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
     "miniräknare": true,
@@ -44452,13 +44596,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut bokstäverna mot de givna värdena. Räkna multiplikation före addition.</p>",
+    "ledtrad": "<p>Sätt in sträckan och tiden. Vilket tal gånger 1,5 blir 36?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1055",
@@ -44472,7 +44617,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Priset för en taxiresa är \\(K=50+15s\\) kr, där s är antalet kilometer. En resa kostade 230 kr. Hur lång var resan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in de kända värdena i formeln och räkna.</p></li><li><p>\\(50+15s=230\\) ger \\(15s=180\\) och \\(s=12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>12</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(K=230\\)</p><div class=\"facit-matte\">\\[50+15s=230\\]</div></li><li><p class=\"facit-rubrik\">Dra bort startavgiften från båda leden</p><div class=\"facit-matte\">\\[15s=180\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 15</p><div class=\"facit-matte\">\\[s=12\\,\\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 km</p></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
     "miniräknare": false,
@@ -44484,13 +44629,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt ut bokstäverna mot de givna värdena. Räkna multiplikation före addition.</p>",
+    "ledtrad": "<p>Hur mycket av priset är kvar när startavgiften är betald?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Formler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1056",
@@ -193659,7 +193805,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Formeln \\(P=2l+2b\\) är given.</p><p>Beräkna \\(P\\) då \\(l=7\\) och \\(b=4\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(l=7\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[P=2\\cdot 7+2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(2\\cdot 7=14\\)</p><div class=\"facit-matte\">\\[14+2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(2\\cdot 4=8\\)</p><div class=\"facit-matte\">\\[14+8\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(14+8=22\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P=22\\)</p></div>",
-        "ledtrad": "<p>Sätt in värdena i formeln och räkna i rätt ordning.</p>",
+        "ledtrad": "<p>Räkna \\(2\\cdot7\\) och \\(2\\cdot4\\) först och lägg ihop.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -193668,7 +193814,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Formeln \\(P=2l+2b\\) är given.</p><p>Beräkna \\(b\\) då \\(P=30\\) och \\(l=9\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(P=30\\) och \\(l=9\\)</p><div class=\"facit-matte\">\\[30=2\\cdot 9+2b\\]</div><div class=\"facit-matte\">\\[30=18+2b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 18 från båda leden</p><div class=\"facit-matte\">\\[12=2b\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[6=b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=6\\)</p></div>",
-        "ledtrad": "<p>Sätt in de kända värdena. Då får du en ekvation där \\(b\\) är det enda okända.</p>",
+        "ledtrad": "<p>Sätt in \\(P=30\\) och \\(l=9\\). Vad är kvar för \\(2b\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -193683,9 +193829,10 @@ window.BANKMA1 = [
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Sätt in värdena i formeln och räkna i rätt ordning.</p><p><strong>b)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(b\\) är det enda okända.</p><p><strong>c)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(l\\) är det enda okända.</p>",
+    "ledtrad": "<p><strong>a)</strong> Räkna \\(2\\cdot7\\) och \\(2\\cdot4\\) först och lägg ihop.</p><p><strong>b)</strong> Sätt in \\(P=30\\) och \\(l=9\\). Vad är kvar för \\(2b\\)?</p><p><strong>c)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(l\\) är det enda okända.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1669",
@@ -193725,7 +193872,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Formeln \\(A=\\frac{bh}{2}\\) är given.</p><p>Beräkna \\(A\\) då \\(b=8\\) och \\(h=5\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(b=8\\) och \\(h=5\\)</p><div class=\"facit-matte\">\\[A=\\frac{8\\cdot 5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut täljaren: \\(8\\cdot 5=40\\)</p><div class=\"facit-matte\">\\[\\dfrac{40}{2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera: \\(40\\div 2=20\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=20\\)</p></div>",
-        "ledtrad": "<p>Sätt in värdena i formeln och räkna i rätt ordning.</p>",
+        "ledtrad": "<p>Multiplicera 8 med 5 och dela med 2.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -193734,15 +193881,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Formeln \\(A=\\frac{bh}{2}\\) är given.</p><p>Beräkna \\(h\\) då \\(A=36\\) och \\(b=9\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(A=36\\) och \\(b=9\\)</p><div class=\"facit-matte\">\\[36=\\frac{9h}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(\\frac{2}{9}\\)</p><div class=\"facit-matte\">\\[8=h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=8\\)</p></div>",
-        "ledtrad": "<p>Sätt in de kända värdena. Då får du en ekvation där \\(h\\) är det enda okända.</p>",
+        "ledtrad": "<p>Sätt in \\(A=36\\) och \\(b=9\\). Multiplicera sedan båda leden med 2.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Sätt in värdena i formeln och räkna i rätt ordning.</p><p><strong>b)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(h\\) är det enda okända.</p>",
+    "ledtrad": "<p><strong>a)</strong> Multiplicera 8 med 5 och dela med 2.</p><p><strong>b)</strong> Sätt in \\(A=36\\) och \\(b=9\\). Multiplicera sedan båda leden med 2.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1670",
@@ -193784,7 +193932,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Formeln \\(s=vt\\) är given.</p><p>Beräkna \\(s\\) då \\(v=80\\) och \\(t=3\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(v=80\\) och \\(t=3\\)</p><div class=\"facit-matte\">\\[s=80\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(80\\cdot 3=240\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s=240\\)</p></div>",
-        "ledtrad": "<p>Sätt in värdena i formeln och räkna i rätt ordning.</p>",
+        "ledtrad": "<p>Sträckan är fart gånger tid.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -193808,9 +193956,10 @@ window.BANKMA1 = [
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Sätt in värdena i formeln och räkna i rätt ordning.</p><p><strong>b)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(v\\) är det enda okända.</p><p><strong>c)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(t\\) är det enda okända.</p>",
+    "ledtrad": "<p><strong>a)</strong> Sträckan är fart gånger tid.</p><p><strong>b)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(v\\) är det enda okända.</p><p><strong>c)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(t\\) är det enda okända.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1671",
@@ -193850,7 +193999,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Formeln \\(K=45+12n\\) är given.</p><p>Beräkna \\(K\\) då \\(n=6\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=6\\)</p><div class=\"facit-matte\">\\[K=45+12\\cdot 6\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(12\\cdot 6=72\\)</p><div class=\"facit-matte\">\\[45+72\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(45+72=117\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K=117\\)</p></div>",
-        "ledtrad": "<p>Sätt in värdena i formeln och räkna i rätt ordning.</p>",
+        "ledtrad": "<p>Räkna \\(12\\cdot6\\) först och lägg sedan till 45.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -193865,9 +194014,10 @@ window.BANKMA1 = [
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Sätt in värdena i formeln och räkna i rätt ordning.</p><p><strong>b)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(n\\) är det enda okända.</p>",
+    "ledtrad": "<p><strong>a)</strong> Räkna \\(12\\cdot6\\) först och lägg sedan till 45.</p><p><strong>b)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(n\\) är det enda okända.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1672",
@@ -193894,9 +194044,10 @@ window.BANKMA1 = [
     "rättSvar": 77,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in värdena i formeln och räkna i rätt ordning.</p>",
+    "ledtrad": "<p>Multiplicera 25 med 1,8. Lägg sedan till 32.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1673",
@@ -193967,7 +194118,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Formeln \\(V=lbh\\) är given.</p><p>Beräkna \\(V\\) då \\(l=6\\), \\(b=4\\) och \\(h=3\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(l=6\\), \\(b=4\\) och \\(h=3\\)</p><div class=\"facit-matte\">\\[V=6\\cdot 4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(6\\cdot 4=24\\)</p><div class=\"facit-matte\">\\[24\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(24\\cdot 3=72\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V=72\\)</p></div>",
-        "ledtrad": "<p>Sätt in värdena i formeln och räkna i rätt ordning.</p>",
+        "ledtrad": "<p>Volymen är längd gånger bredd gånger höjd.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -193976,7 +194127,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Formeln \\(V=lbh\\) är given.</p><p>Beräkna \\(h\\) då \\(V=120\\), \\(l=5\\) och \\(b=4\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(V=120\\), \\(l=5\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[120=5\\cdot 4\\cdot h\\]</div><div class=\"facit-matte\">\\[120=20h\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 20</p><div class=\"facit-matte\">\\[6=h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=6\\)</p></div>",
-        "ledtrad": "<p>Sätt in de kända värdena. Då får du en ekvation där \\(h\\) är det enda okända.</p>",
+        "ledtrad": "<p>Sätt in \\(V=120\\), \\(l=5\\) och \\(b=4\\). Vad är \\(5\\cdot4\\), och hur många gånger går det i 120?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -193985,15 +194136,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Formeln \\(V=lbh\\) är given.</p><p>Beräkna \\(b\\) då \\(V=90\\), \\(l=6\\) och \\(h=2{,}5\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(V=90\\), \\(l=6\\) och \\(h=2{,}5\\)</p><div class=\"facit-matte\">\\[90=6\\cdot b\\cdot 2{,}5\\]</div><div class=\"facit-matte\">\\[90=15b\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 15</p><div class=\"facit-matte\">\\[6=b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=6\\)</p></div>",
-        "ledtrad": "<p>Sätt in de kända värdena. Då får du en ekvation där \\(b\\) är det enda okända.</p>",
+        "ledtrad": "<p>Sätt in \\(V=90\\), \\(l=6\\) och \\(h=2{,}5\\). Räkna \\(6\\cdot2{,}5\\) först.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Sätt in värdena i formeln och räkna i rätt ordning.</p><p><strong>b)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(h\\) är det enda okända.</p><p><strong>c)</strong> Sätt in de kända värdena. Då får du en ekvation där \\(b\\) är det enda okända.</p>",
+    "ledtrad": "<p><strong>a)</strong> Volymen är längd gånger bredd gånger höjd.</p><p><strong>b)</strong> Sätt in \\(V=120\\), \\(l=5\\) och \\(b=4\\). Vad är \\(5\\cdot4\\), och hur många gånger går det i 120?</p><p><strong>c)</strong> Sätt in \\(V=90\\), \\(l=6\\) och \\(h=2{,}5\\). Räkna \\(6\\cdot2{,}5\\) först.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1675",
@@ -200673,8 +200825,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En servicetekniker kör 24 km till ett jobb med medelfarten 48 km/h och 24 km hem med medelfarten 32 km/h.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur lång tid tar hela resan?</div><div>b) Vilken medelfart har han på hela resan?</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka / fart, för varje del av resan</p><div class=\"facit-matte\">\\[\\text{dit: }\\frac{24}{48}=0{,}5\\text{ h}\\qquad\\text{hem: }\\frac{24}{32}=0{,}75\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tiderna</p><div class=\"facit-matte\">\\[0{,}5+0{,}75=1{,}25\\text{ h}\\]</div><p>1,25 h är 1 h 15 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25 h, alltså 1 h 15 min</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfart = hela sträckan / hela tiden</p><div class=\"facit-matte\">\\[\\frac{48}{1{,}25}=38{,}4\\]</div></li><li><p class=\"facit-rubrik\">Jämför med medelvärdet av farterna</p><p>Det är inte \\(\\frac{48+32}{2}=40\\) km/h, eftersom han kör längre tid med den lägre farten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,4 km/h</p></div></div>",
+    "t": "<p>En servicetekniker kör 24 km till ett jobb med medelfarten 48 km/h och 24 km hem med medelfarten 32 km/h.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Hur lång tid tar hela resan?</div><div>b) Vilken medelfart har teknikern på hela resan?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka / fart, för varje del av resan</p><div class=\"facit-matte\">\\[\\text{dit: }\\frac{24}{48}=0{,}5\\text{ h}\\]</div><div class=\"facit-matte\">\\[\\text{hem: }\\frac{24}{32}=0{,}75\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tiderna</p><div class=\"facit-matte\">\\[0{,}5+0{,}75=1{,}25\\text{ h}\\]</div><p>1,25 h är 1 h 15 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25 h, alltså 1 h 15 min</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfart = hela sträckan / hela tiden</p><div class=\"facit-matte\">\\[\\frac{48}{1{,}25}=38{,}4\\]</div></li><li><p class=\"facit-rubrik\">Jämför med medelvärdet av farterna</p><p>Det är inte \\(\\frac{48+32}{2}=40\\) km/h, eftersom teknikern kör längre tid med den lägre farten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,4 km/h</p></div></div></div></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
     "miniräknare": true,
@@ -200704,7 +200856,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En servicetekniker kör 24 km till ett jobb med medelfarten 48 km/h och 24 km hem med medelfarten 32 km/h.</p><p>Hur lång tid tar hela resan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka / fart, för varje del av resan</p><div class=\"facit-matte\">\\[\\text{dit: }\\frac{24}{48}=0{,}5\\text{ h}\\qquad\\text{hem: }\\frac{24}{32}=0{,}75\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tiderna</p><div class=\"facit-matte\">\\[0{,}5+0{,}75=1{,}25\\text{ h}\\]</div><p>1,25 h är 1 h 15 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25 h, alltså 1 h 15 min</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = sträcka / fart, för varje del av resan</p><div class=\"facit-matte\">\\[\\text{dit: }\\frac{24}{48}=0{,}5\\text{ h}\\]</div><div class=\"facit-matte\">\\[\\text{hem: }\\frac{24}{32}=0{,}75\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tiderna</p><div class=\"facit-matte\">\\[0{,}5+0{,}75=1{,}25\\text{ h}\\]</div><p>1,25 h är 1 h 15 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25 h, alltså 1 h 15 min</p></div>",
         "ledtrad": "<p>Räkna ut tiden dit och tiden hem för sig.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -200713,8 +200865,8 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>En servicetekniker kör 24 km till ett jobb med medelfarten 48 km/h och 24 km hem med medelfarten 32 km/h.</p><p>Vilken medelfart har han på hela resan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfart = hela sträckan / hela tiden</p><div class=\"facit-matte\">\\[\\frac{48}{1{,}25}=38{,}4\\]</div></li><li><p class=\"facit-rubrik\">Jämför med medelvärdet av farterna</p><p>Det är inte \\(\\frac{48+32}{2}=40\\) km/h, eftersom han kör längre tid med den lägre farten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,4 km/h</p></div>",
+        "t": "<p>En servicetekniker kör 24 km till ett jobb med medelfarten 48 km/h och 24 km hem med medelfarten 32 km/h.</p><p>Vilken medelfart har teknikern på hela resan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelfart = hela sträckan / hela tiden</p><div class=\"facit-matte\">\\[\\frac{48}{1{,}25}=38{,}4\\]</div></li><li><p class=\"facit-rubrik\">Jämför med medelvärdet av farterna</p><p>Det är inte \\(\\frac{48+32}{2}=40\\) km/h, eftersom teknikern kör längre tid med den lägre farten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,4 km/h</p></div>",
         "ledtrad": "<p>Hela sträckan är 48 km. Dela med hela tiden från a).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -200730,7 +200882,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Formler",
       "uppgift": 11
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1828",

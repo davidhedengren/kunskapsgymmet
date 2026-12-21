@@ -26805,7 +26805,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "andra kvadreringsregeln, enkel",
     "t": "<p>Utveckla \\((x-3)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x-3)^2=x^2-2\\cdot x\\cdot3+3^2=x^2-6x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-6x+9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[(x-3)^2=x^2-2\\cdot x\\cdot3+3^2\\]</div></li><li><p class=\"facit-rubrik\">Dubbla produkten är \\(2\\cdot x\\cdot3=6x\\)</p><div class=\"facit-matte\">\\[=x^2-6x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-6x+9\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -26816,11 +26816,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\).</p>",
+    "ledtrad": "<p>Andra kvadreringsregeln med \\(a=x\\) och \\(b=3\\). Mittentermen får minustecken.</p>",
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "x^2-6x+9",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1016",
@@ -26835,7 +26836,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "första kvadreringsregeln med y",
     "t": "<p>Utveckla \\((y+8)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(y+8)^2=y^2+2\\cdot y\\cdot8+8^2=y^2+16y+64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y^2+16y+64\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=y\\) och \\(b=8\\)</p><div class=\"facit-matte\">\\[(y+8)^2=y^2+2\\cdot y\\cdot8+8^2\\]</div></li><li><p class=\"facit-rubrik\">Dubbla produkten är \\(16y\\) och \\(8^2=64\\)</p><div class=\"facit-matte\">\\[=y^2+16y+64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y^2+16y+64\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -26846,11 +26847,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\).</p>",
+    "ledtrad": "<p>Första kvadreringsregeln med \\(a=y\\) och \\(b=8\\). Glöm inte dubbla produkten \\(2\\cdot y\\cdot8\\).</p>",
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "y^2+16y+64",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1017",
@@ -26865,7 +26867,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "konjugatregeln, enkel",
     "t": "<p>Utveckla \\((x+7)(x-7)\\) med konjugatregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(x+7)(x-7)=x^2-7^2=x^2-49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-49\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=x\\) och \\(b=7\\)</p><div class=\"facit-matte\">\\[(x+7)(x-7)=x^2-7^2\\]</div></li><li><p class=\"facit-rubrik\">\\(7^2=49\\), och ingen mittenterm blir kvar</p><div class=\"facit-matte\">\\[=x^2-49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-49\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -26876,11 +26878,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\).</p>",
+    "ledtrad": "<p>Parenteserna har samma termer, \\(x\\) och 7, men olika tecken. Kvadrera båda och sätt minus emellan.</p>",
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "x^2-49",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1018",
@@ -26895,7 +26898,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "konjugatregeln med koefficient",
     "t": "<p>Utveckla \\((2x+3)(2x-3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(2x+3)(2x-3)=(2x)^2-3^2=4x^2-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=2x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[(2x+3)(2x-3)=(2x)^2-3^2\\]</div></li><li><p class=\"facit-rubrik\">\\((2x)^2=4x^2\\) och \\(3^2=9\\)</p><div class=\"facit-matte\">\\[=4x^2-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^2-9\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -26910,7 +26913,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "4x^2-9",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1019",
@@ -26925,7 +26929,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "dubbla produkten i en kvadrat",
     "t": "<p>Kvadraten har sidan \\(x+3\\). Den är uppdelad i en kvadrat med arean \\(x^2\\), en kvadrat med arean 9 och två lika rektanglar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" role=\"img\" aria-label=\"En kvadrat med sidan x + 3 uppdelad i fyra delar: x², två rektanglar och 9.\"><title>En kvadrat med sidan x + 3 uppdelad i fyra delar: x², två rektanglar och 9.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"50\" width=\"160\" height=\"160\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">x²</text><text x=\"150.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">x</text><rect x=\"230\" y=\"50\" width=\"70\" height=\"160\" fill=\"#fbe3d6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"265.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">3</text><text x=\"56.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">x</text><rect x=\"70\" y=\"210\" width=\"160\" height=\"70\" fill=\"#fbe3d6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"230\" y=\"210\" width=\"70\" height=\"70\" fill=\"#e3f1e6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"265.0\" y=\"251.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">9</text><text x=\"56.0\" y=\"251.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">3</text></svg></span><p>Vilken area har de två rektanglarna tillsammans?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje rektangel är \\(x\\) lång och 3 bred, så arean är \\(3x\\).</p></li><li><div class=\"facit-matte\">\\[3x+3x=6x\\]</div></li><li><p>Det är därför \\((x+3)^2=x^2+6x+9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje rektangel är \\(x\\) lång och 3 bred</p><div class=\"facit-matte\">\\[x\\cdot3=3x\\]</div></li><li><p class=\"facit-rubrik\">De två rektanglarna tillsammans</p><div class=\"facit-matte\">\\[3x+3x=6x\\]</div></li><li><p class=\"facit-rubrik\">Därför är mittentermen i \\((x+3)^2\\) dubbla produkten \\(6x\\)</p><div class=\"facit-matte\">\\[(x+3)^2=x^2+6x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "begrepp"
@@ -26940,7 +26944,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "6x",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1020",
@@ -26955,7 +26960,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "vanliga fel vid kvadrering",
     "t": "<p>Vilket uttryck är lika med \\((x+4)^2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+4)^2=x^2+2\\cdot x\\cdot4+4^2=x^2+8x+16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+8x+16\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[(x+4)^2=x^2+2\\cdot x\\cdot4+4^2\\]</div></li><li><p class=\"facit-rubrik\">Dubbla produkten är \\(8x\\)</p><div class=\"facit-matte\">\\[=x^2+8x+16\\]</div><p>\\(x^2+16\\) saknar dubbla produkten, och \\(x^2+4x+16\\) har bara den enkla produkten \\(4x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+8x+16\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "begrepp"
@@ -26966,7 +26971,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Glöm inte dubbla produkten.</p>",
+    "ledtrad": "<p>Glöm inte dubbla produkten \\(2\\cdot x\\cdot4\\).</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -26990,7 +26995,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Kvadrera betyder att multiplicera med sig själv, inte med 2."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1021",
@@ -27005,7 +27011,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadrat av ett tal med första regeln",
     "t": "<p>Beräkna \\(31^2\\) utan räknare. Skriv \\(31=30+1\\) och använd första kvadreringsregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[31^2=(30+1)^2=900+60+1=961\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 961</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=30\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[31^2=(30+1)^2\\]</div><div class=\"facit-matte\">\\[=30^2+2\\cdot30\\cdot1+1^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de tre termerna</p><div class=\"facit-matte\">\\[=900+60+1=961\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 961</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur",
@@ -27021,7 +27027,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 961,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1022",
@@ -27036,7 +27043,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "produkt med konjugatregeln",
     "t": "<p>Beräkna \\(49\\cdot51\\) utan räknare med hjälp av konjugatregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[49\\cdot51=(50-1)(50+1)=50^2-1^2=2\\,499\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 499</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">49 och 51 ligger 1 från 50 åt var sitt håll</p><div class=\"facit-matte\">\\[49\\cdot51=(50-1)(50+1)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=50\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[=50^2-1^2\\]</div><div class=\"facit-matte\">\\[=2\\,500-1=2\\,499\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 499</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur",
@@ -27052,7 +27059,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 2499,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1023",
@@ -27067,7 +27075,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadrat av ett tal med andra regeln",
     "t": "<p>Beräkna \\(19^2\\) utan räknare. Skriv \\(19=20-1\\) och använd andra kvadreringsregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[19^2=(20-1)^2=400-40+1=361\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 361</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=20\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[19^2=(20-1)^2\\]</div><div class=\"facit-matte\">\\[=20^2-2\\cdot20\\cdot1+1^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de tre termerna</p><div class=\"facit-matte\">\\[=400-40+1=361\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 361</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur",
@@ -27079,11 +27087,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\).</p>",
+    "ledtrad": "<p>Andra kvadreringsregeln med \\(a=20\\) och \\(b=1\\): \\((a-b)^2=a^2-2ab+b^2\\).</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 361,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1024",
@@ -27098,7 +27107,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "saknad mittterm",
     "t": "<p>Vilken term ska stå i rutan för att likheten ska gälla? \\[x^2+\\square+49=(x+7)^2\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+7)^2=x^2+2\\cdot7x+49=x^2+14x+49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=7\\)</p><div class=\"facit-matte\">\\[(x+7)^2=x^2+2\\cdot x\\cdot7+7^2\\]</div></li><li><p class=\"facit-rubrik\">Rutan är dubbla produkten \\(2\\cdot x\\cdot7\\)</p><div class=\"facit-matte\">\\[2\\cdot x\\cdot7=14x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14x\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "begrepp"
@@ -27113,7 +27122,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "14x",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1025",
@@ -27128,7 +27138,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadrat med bråk",
     "t": "<p>Utveckla \\(\\left(x-\\frac12\\right)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\left(x-\\tfrac12\\right)^2=x^2-2\\cdot x\\cdot\\tfrac12+\\left(\\tfrac12\\right)^2\\]</div></li><li><div class=\"facit-matte\">\\[=x^2-x+\\tfrac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+\\frac14\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=\\frac{1}{2}\\)</p><div class=\"facit-matte\">\\[\\left(x-\\frac{1}{2}\\right)^2\\]</div><div class=\"facit-matte\">\\[=x^2-2\\cdot x\\cdot\\frac{1}{2}+\\left(\\frac{1}{2}\\right)^2\\]</div></li><li><p class=\"facit-rubrik\">\\(2\\cdot\\frac{1}{2}=1\\) och \\(\\left(\\frac{1}{2}\\right)^2=\\frac{1}{4}\\)</p><div class=\"facit-matte\">\\[=x^2-x+\\frac{1}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+\\frac{1}{4}\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -27143,7 +27153,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "x^2-x+1/4",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1026",
@@ -27158,7 +27169,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadrat med två variabler",
     "t": "<p>Utveckla \\((a+2b)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(a+2b)^2=a^2+2\\cdot a\\cdot2b+(2b)^2=a^2+4ab+4b^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^2+4ab+4b^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((A+B)^2=A^2+2AB+B^2\\) med \\(A=a\\) och \\(B=2b\\)</p><div class=\"facit-matte\">\\[(a+2b)^2\\]</div><div class=\"facit-matte\">\\[=a^2+2\\cdot a\\cdot2b+(2b)^2\\]</div></li><li><p class=\"facit-rubrik\">Dubbla produkten är \\(4ab\\) och \\((2b)^2=4b^2\\)</p><div class=\"facit-matte\">\\[=a^2+4ab+4b^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^2+4ab+4b^2\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -27173,7 +27184,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "a^2+4ab+4b^2",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1027",
@@ -27189,7 +27201,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "talet först i parentesen",
     "t": "<p>Utveckla \\((6-x)^2\\). </p>",
     "kgInstruktion": "Skriv svaret med x²-termen först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(6-x)^2=6^2-2\\cdot6\\cdot x+x^2=x^2-12x+36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-12x+36\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=6\\) och \\(b=x\\)</p><div class=\"facit-matte\">\\[(6-x)^2=6^2-2\\cdot6\\cdot x+x^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut termerna och skriv \\(x^2\\)-termen först</p><div class=\"facit-matte\">\\[=36-12x+x^2\\]</div><div class=\"facit-matte\">\\[=x^2-12x+36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-12x+36\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -27200,11 +27212,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\).</p>",
+    "ledtrad": "<p>Andra kvadreringsregeln med \\(a=6\\) och \\(b=x\\). Skriv sedan om svaret med \\(x^2\\)-termen först.</p>",
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "x^2-12x+36",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1028",
@@ -27219,7 +27232,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "skillnad mellan två kvadrater",
     "t": "<p>Förenkla \\((x+2)^2-(x-2)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsreglerna: \\((a+b)^2=a^2+2ab+b^2\\) och \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+2)^2=x^2+4x+4,\\qquad(x-2)^2=x^2-4x+4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera hela den andra parentesen: \\(4x-(-4x)=8x\\) och \\(4-4=0\\)</p><div class=\"facit-matte\">\\[(x^2+4x+4)-(x^2-4x+4)=8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[(x+2)^2=x^2+4x+4\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[(x-2)^2=x^2-4x+4\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på alla termer i den andra kvadraten</p><div class=\"facit-matte\">\\[(x^2+4x+4)-(x^2-4x+4)\\]</div><div class=\"facit-matte\">\\[=x^2+4x+4-x^2+4x-4\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(x\\)-termerna blir kvar</p><div class=\"facit-matte\">\\[4x+4x=8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur"
@@ -27234,7 +27247,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "8x",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1029",
@@ -27249,7 +27263,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "känna igen en jämn kvadrat",
     "t": "<p>Vilket av uttrycken kan skrivas som kvadraten av ett binom, till exempel \\((x+a)^2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x^2+6x+9=(x+3)^2\\]</div></li><li><p>Konstanttermen 9 är \\(3^2\\) och mittentermen är \\(2\\cdot3x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+6x+9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat \\((x+a)^2=x^2+2ax+a^2\\) har en positiv konstantterm \\(a^2\\)</p><p>Mittentermen ska vara \\(2\\cdot a\\cdot x\\).</p></li><li><p class=\"facit-rubrik\">\\(x^2+6x+9\\): \\(9=3^2\\) och \\(6x=2\\cdot3\\cdot x\\)</p><div class=\"facit-matte\">\\[x^2+6x+9=(x+3)^2\\]</div></li><li><p class=\"facit-rubrik\">De andra alternativen passar inte</p><p>6 är inget kvadrattal, \\(x^2+9\\) saknar mittenterm och \\(-9\\) är negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+6x+9\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "begrepp"
@@ -27284,7 +27298,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Konstanttermen i en kvadrat är aldrig negativ."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1030",
@@ -27299,7 +27314,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadrat med kvadratrot",
     "t": "<p>Utveckla och förenkla \\((\\sqrt3+1)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[\\left(\\sqrt3+1\\right)^2=\\left(\\sqrt3\\right)^2+2\\sqrt3+1=4+2\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+2\\sqrt3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=\\sqrt3\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[(\\sqrt3+1)^2\\]</div><div class=\"facit-matte\">\\[=(\\sqrt3)^2+2\\cdot\\sqrt3\\cdot1+1^2\\]</div></li><li><p class=\"facit-rubrik\">\\((\\sqrt3)^2=3\\); slå ihop heltalen</p><div class=\"facit-matte\">\\[=3+2\\sqrt3+1\\]</div><div class=\"facit-matte\">\\[=4+2\\sqrt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+2\\sqrt3\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur"
@@ -27310,11 +27325,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>\\((\\sqrt3)^2=3\\).</p>",
+    "ledtrad": "<p>Första kvadreringsregeln med \\(a=\\sqrt3\\) och \\(b=1\\). Vad blir \\((\\sqrt3)^2\\)?</p>",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "4+2*sqrt(3)",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1031",
@@ -33463,7 +33479,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "summa av två kvadrater",
     "t": "<p>Förenkla \\((x+3)^2+(x-3)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla den första kvadraten</p><div class=\"facit-matte\">\\[(x+3)^2=x^2+6x+9\\]</div></li><li><p class=\"facit-rubrik\">Utveckla den andra kvadraten</p><div class=\"facit-matte\">\\[(x-3)^2=x^2-6x+9\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(6x\\) och \\(-6x\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2+6x+9+x^2-6x+9=2x^2+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[(x+3)^2=x^2+6x+9\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[(x-3)^2=x^2-6x+9\\]</div></li><li><p class=\"facit-rubrik\">Addera; \\(6x\\) och \\(-6x\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2+6x+9+x^2-6x+9\\]</div><div class=\"facit-matte\">\\[=2x^2+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+18\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -33478,7 +33494,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "2x^2+18",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1102",
@@ -33493,7 +33510,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadrat med två variabler och koefficienter",
     "t": "<p>Utveckla \\((3a-2b)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln med termerna \\(3a\\) och \\(2b\\)</p><div class=\"facit-matte\">\\[(3a-2b)^2=(3a)^2-2\\cdot3a\\cdot2b+(2b)^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och multiplicera ut varje term</p><div class=\"facit-matte\">\\[=9a^2-12ab+4b^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9a^2-12ab+4b^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((A-B)^2=A^2-2AB+B^2\\) med \\(A=3a\\) och \\(B=2b\\)</p><div class=\"facit-matte\">\\[(3a-2b)^2\\]</div><div class=\"facit-matte\">\\[=(3a)^2-2\\cdot3a\\cdot2b+(2b)^2\\]</div></li><li><p class=\"facit-rubrik\">\\((3a)^2=9a^2\\), dubbla produkten \\(12ab\\) och \\((2b)^2=4b^2\\)</p><div class=\"facit-matte\">\\[=9a^2-12ab+4b^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9a^2-12ab+4b^2\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -33508,7 +33525,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "9a^2-12ab+4b^2",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1103",
@@ -33523,7 +33541,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "ekvation med två kvadrater",
     "t": "<p>Lös ekvationen \\((x-7)^2=(x+1)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla båda kvadraterna</p><div class=\"facit-matte\">\\[x^2-14x+49=x^2+2x+1\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) tar ut varandra; samla x-termerna på ena sidan</p><div class=\"facit-matte\">\\[48=16x\\]</div></li><li><p class=\"facit-rubrik\">Dela med 16</p><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera i ursprungsekvationen</p><div class=\"facit-matte\">\\[(3-7)^2=16,\\qquad(3+1)^2=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) på vänsterledet</p><div class=\"facit-matte\">\\[(x-7)^2=x^2-14x+49\\]</div></li><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) på högerledet</p><div class=\"facit-matte\">\\[(x+1)^2=x^2+2x+1\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2-14x+49=x^2+2x+1\\]</div><div class=\"facit-matte\">\\[-14x+49=2x+1\\]</div><div class=\"facit-matte\">\\[48=16x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 16</p><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera i ursprungsekvationen</p><div class=\"facit-matte\">\\[(3-7)^2=(-4)^2=16\\]</div><div class=\"facit-matte\">\\[(3+1)^2=4^2=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur"
@@ -33538,7 +33556,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1104",
@@ -33554,7 +33573,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kvadrat med kvadratrot och heltal",
     "t": "<p>Utveckla och förenkla \\((\\sqrt2+3)^2\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln med termerna \\(\\sqrt2\\) och 3</p><div class=\"facit-matte\">\\[(\\sqrt2+3)^2=(\\sqrt2)^2+2\\cdot3\\sqrt2+3^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\((\\sqrt2)^2=2\\) och slå ihop heltalen</p><div class=\"facit-matte\">\\[=2+6\\sqrt2+9=11+6\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+6\\sqrt2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=\\sqrt2\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[(\\sqrt2+3)^2\\]</div><div class=\"facit-matte\">\\[=(\\sqrt2)^2+2\\cdot3\\sqrt2+3^2\\]</div></li><li><p class=\"facit-rubrik\">\\((\\sqrt2)^2=2\\); slå ihop heltalen</p><div class=\"facit-matte\">\\[=2+6\\sqrt2+9\\]</div><div class=\"facit-matte\">\\[=11+6\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+6\\sqrt2\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur"
@@ -33569,7 +33588,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "11+6*sqrt(2)",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1105",
@@ -33584,7 +33604,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadrat med bråkkoefficient",
     "t": "<p>Utveckla \\(\\left(\\dfrac x2+4\\right)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln med termerna \\(\\frac x2\\) och 4</p><div class=\"facit-matte\">\\[\\left(\\frac x2\\right)^2+2\\cdot\\frac x2\\cdot4+4^2\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term; dubbla produkten blir \\(2\\cdot\\frac x2\\cdot4=4x\\)</p><div class=\"facit-matte\">\\[=\\frac{x^2}{4}+4x+16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{x^2}4+4x+16\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=\\frac{x}{2}\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{x}{2}+4\\right)^2\\]</div><div class=\"facit-matte\">\\[=\\left(\\frac{x}{2}\\right)^2+2\\cdot\\frac{x}{2}\\cdot4+4^2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\left(\\frac{x}{2}\\right)^2=\\frac{x^2}{4}\\) och \\(2\\cdot\\frac{x}{2}\\cdot4=4x\\)</p><div class=\"facit-matte\">\\[=\\frac{x^2}{4}+4x+16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{x^2}{4}+4x+16\\)</p></div>",
     "familj": "Utveckla med kvadreringsreglerna",
     "formaga": [
       "procedur"
@@ -33599,7 +33619,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "x^2/4+4x+16",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1106",
@@ -33614,7 +33635,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "stort tal i kvadrat",
     "t": "<p>Beräkna \\(1001^2\\) utan räknare med hjälp av en kvadreringsregel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1001 som en summa där det ena talet är jämnt</p><div class=\"facit-matte\">\\[1001^2=(1000+1)^2\\]</div></li><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\(1000^2+2\\cdot1000\\cdot1+1^2\\)</p><div class=\"facit-matte\">\\[=1\\,000\\,000+2\\,000+1=1\\,002\\,001\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 002 001</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=1000\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[1001^2=(1000+1)^2\\]</div><div class=\"facit-matte\">\\[=1000^2+2\\cdot1000\\cdot1+1^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de tre termerna</p><div class=\"facit-matte\">\\[=1\\,000\\,000+2\\,000+1\\]</div><div class=\"facit-matte\">\\[=1\\,002\\,001\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 002 001</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur",
@@ -33630,7 +33651,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1002001,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1107",
@@ -33645,7 +33667,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "två konstanter i en kvadrat",
     "t": "<p>Bestäm konstanterna \\(c\\) och \\(d\\) så att \\[(2x+c)^2=4x^2-12x+d\\] gäller för alla \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla vänster led med kvadreringsregeln</p><div class=\"facit-matte\">\\[(2x+c)^2=4x^2+4cx+c^2\\]</div></li><li><p class=\"facit-rubrik\">x-termerna i båda leden måste vara lika</p><div class=\"facit-matte\">\\[4c=-12\\Rightarrow c=-3\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermerna måste också vara lika</p><div class=\"facit-matte\">\\[d=c^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=-3,\\ d=9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=2x\\) och \\(b=c\\)</p><div class=\"facit-matte\">\\[(2x+c)^2=4x^2+4cx+c^2\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-termerna ska vara lika: \\(4c=-12\\)</p><div class=\"facit-matte\">\\[4c=-12\\]</div><div class=\"facit-matte\">\\[c=-3\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermerna ska vara lika: \\(d=c^2\\)</p><div class=\"facit-matte\">\\[d=(-3)^2=9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\((2x-3)^2\\)</p><div class=\"facit-matte\">\\[(2x-3)^2=4x^2-12x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=-3\\) och \\(d=9\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur"
@@ -33659,7 +33681,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Utveckla vänster led och jämför x-termerna.</p>",
+    "ledtrad": "<p>Utveckla vänsterledet och jämför \\(x\\)-termerna. Konstanttermen ger sedan \\(d\\).</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -3,
@@ -33677,7 +33699,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "c",
       "d"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1108",
@@ -33692,7 +33715,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "x² + y² ur summa och produkt",
     "t": "<p>För två tal gäller \\(x+y=7\\) och \\(xy=10\\). Beräkna \\(x^2+y^2\\) utan att bestämma \\(x\\) och \\(y\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln kopplar ihop summan, produkten och kvadraterna</p><div class=\"facit-matte\">\\[(x+y)^2=x^2+2xy+y^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^2+y^2\\)</p><div class=\"facit-matte\">\\[x^2+y^2=(x+y)^2-2xy\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x+y=7\\) och \\(xy=10\\)</p><div class=\"facit-matte\">\\[=49-20=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((x+y)^2=x^2+2xy+y^2\\)</p><p>Den innehåller både summan, produkten och kvadraterna.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(x^2+y^2\\)</p><div class=\"facit-matte\">\\[x^2+y^2=(x+y)^2-2xy\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x+y=7\\) och \\(xy=10\\)</p><div class=\"facit-matte\">\\[=7^2-2\\cdot10\\]</div><div class=\"facit-matte\">\\[=49-20=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "problemlösning",
@@ -33708,7 +33731,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 29,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1109",
@@ -33723,7 +33747,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "produkt ur differens och kvadratsumma",
     "t": "<p>För två tal gäller \\(x-y=3\\) och \\(x^2+y^2=29\\). Beräkna \\(xy\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln innehåller både \\(x^2+y^2\\) och \\(xy\\)</p><div class=\"facit-matte\">\\[(x-y)^2=x^2-2xy+y^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x-y=3\\) och \\(x^2+y^2=29\\)</p><div class=\"facit-matte\">\\[9=29-2xy\\]</div></li><li><p class=\"facit-rubrik\">Lös ut xy</p><div class=\"facit-matte\">\\[xy=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((x-y)^2=x^2-2xy+y^2\\)</p><p>Den innehåller både \\(x^2+y^2\\) och \\(xy\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x-y=3\\) och \\(x^2+y^2=29\\)</p><div class=\"facit-matte\">\\[3^2=29-2xy\\]</div><div class=\"facit-matte\">\\[9=29-2xy\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(xy\\)</p><div class=\"facit-matte\">\\[2xy=20\\]</div><div class=\"facit-matte\">\\[xy=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "problemlösning",
@@ -33735,11 +33759,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Kvadrera \\(x-y\\).</p>",
+    "ledtrad": "<p>Kvadrera \\(x-y\\) med andra kvadreringsregeln. Var finns \\(x^2+y^2\\) och \\(xy\\) i resultatet?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 10,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1110",
@@ -33754,7 +33779,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "kvadratens sida ur areaökning",
     "t": "<p>Sidan i en kvadrat är \\(x\\) cm. När sidan ökas med 3 cm ökar arean med 75 cm².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"300\" viewBox=\"0 0 320 300\" role=\"img\" aria-label=\"En kvadrat med sidan x förstoras till sidan x + 3. Den nya delen består av två rektanglar och en liten kvadrat.\"><title>En kvadrat med sidan x förstoras till sidan x + 3. Den nya delen består av två rektanglar och en liten kvadrat.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"50\" width=\"160\" height=\"160\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">x²</text><text x=\"150.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">x</text><rect x=\"230\" y=\"50\" width=\"60\" height=\"160\" fill=\"#fbe3d6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"260.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">3</text><text x=\"56.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">x</text><rect x=\"70\" y=\"210\" width=\"160\" height=\"60\" fill=\"#fbe3d6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><rect x=\"230\" y=\"210\" width=\"60\" height=\"60\" fill=\"#e3f1e6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"56.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">3</text></svg></span><p>Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen är den nya arean minus den gamla</p><div class=\"facit-matte\">\\[(x+3)^2-x^2=75\\]</div></li><li><p class=\"facit-rubrik\">Utveckla kvadraten</p><div class=\"facit-matte\">\\[x^2+6x+9-x^2=75\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) tar ut varandra; lös den linjära ekvationen</p><div class=\"facit-matte\">\\[6x=66\\Rightarrow x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen är den nya arean minus den gamla</p><div class=\"facit-matte\">\\[(x+3)^2-x^2=75\\]</div></li><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[x^2+6x+9-x^2=75\\]</div><div class=\"facit-matte\">\\[6x+9=75\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(6x+9=75\\)</p><div class=\"facit-matte\">\\[6x=66\\]</div><div class=\"facit-matte\">\\[x=11\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sidan 11 cm blir 14 cm</p><div class=\"facit-matte\">\\[14^2-11^2=196-121=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur"
@@ -33769,7 +33794,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 11,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1111",
@@ -33784,7 +33810,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "parameter i skillnad mellan kvadrater",
     "t": "<p>Bestäm \\(a\\) så att \\((x+a)^2-(x-a)^2=24x\\) gäller för alla \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla båda kvadraterna; minustecknet byter tecken på hela den andra</p><div class=\"facit-matte\">\\[\\begin{gathered}(x+a)^2-(x-a)^2\\\\=x^2+2ax+a^2-x^2+2ax-a^2\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) och \\(a^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[=4ax\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(24x\\)</p><div class=\"facit-matte\">\\[4a=24\\Rightarrow a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsreglerna: \\((x+a)^2=x^2+2ax+a^2\\) och \\((x-a)^2=x^2-2ax+a^2\\)</p><div class=\"facit-matte\">\\[(x+a)^2=x^2+2ax+a^2\\]</div><div class=\"facit-matte\">\\[(x-a)^2=x^2-2ax+a^2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(x^2\\) och \\(a^2\\) tar ut varandra, och \\(2ax-(-2ax)=4ax\\)</p><div class=\"facit-matte\">\\[(x+a)^2-(x-a)^2=4ax\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(24x\\)</p><div class=\"facit-matte\">\\[4a=24\\]</div><div class=\"facit-matte\">\\[a=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=1\\)</p><div class=\"facit-matte\">\\[7^2-(-5)^2=49-25=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div>",
     "familj": "Kvadreringsregler med parametrar och rötter",
     "formaga": [
       "procedur"
@@ -33795,11 +33821,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Utveckla och förenkla vänster led.</p>",
+    "ledtrad": "<p>Utveckla båda kvadraterna och förenkla vänsterledet. Vilken koefficient får \\(x\\)?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 6,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1112",

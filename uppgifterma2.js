@@ -27795,7 +27795,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tabell med x från 0",
     "t": "<p>Tabellen visar ett linjärt samband.</p><table class=\"data\"><tbody><tr><th>\\(x\\)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th>\\(y\\)</th><td>5</td><td>8</td><td>11</td><td>14</td></tr></tbody></table><p>Skriv sambandet på formen \\(y=kx+m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När x ökar med 1 ökar y med 3, så \\(k=3\\).</p></li><li><p>När \\(x=0\\) är \\(y=5\\), så \\(m=5\\).</p></li><li><div class=\"facit-matte\">\\[y=3x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(k\\): ökningen i \\(y\\) när \\(x\\) ökar med 1</p><p>\\(y\\) ökar med 3 för varje steg: 5, 8, 11, 14.</p><div class=\"facit-matte\">\\[k=3\\]</div></li><li><p class=\"facit-rubrik\">\\(m\\): \\(y\\)-värdet när \\(x=0\\)</p><p>Tabellen visar \\(y=5\\) när \\(x=0\\).</p><div class=\"facit-matte\">\\[y=3x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+5\\)</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "procedur"
@@ -27806,11 +27806,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hur mycket ökar y för varje steg i x? Vad är y när x = 0?</p>",
+    "ledtrad": "<p>Hur mycket ökar \\(y\\) för varje steg i \\(x\\)? Vad är \\(y\\) när \\(x=0\\)?</p>",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "y=3x+5",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1049",
@@ -27825,7 +27826,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "text till formel, kostnad",
     "t": "<p>Ett klippkort på ett gym kostar 200 kr i startavgift och sedan 50 kr per besök. Skriv kostnaden \\(y\\) kr som en funktion av antalet besök \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kostnaden ökar med 50 kr för varje besök, så \\(k=50\\). Startavgiften är \\(m=200\\).</p></li><li><div class=\"facit-matte\">\\[y=50x+200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=50x+200\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per besök är \\(k\\)</p><p>Kostnaden ökar med 50 kr för varje besök, så \\(k=50\\).</p></li><li><p class=\"facit-rubrik\">Startavgiften är \\(m\\)</p><p>Startavgiften betalas en gång, även när \\(x=0\\), så \\(m=200\\).</p><div class=\"facit-matte\">\\[y=50x+200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=50x+200\\)</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur",
@@ -27841,7 +27842,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "y=50x+200",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1050",
@@ -27856,7 +27858,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "minskning per dag ur graf",
     "t": "<p>Grafen visar snödjupet \\(y\\) cm på en äng \\(x\\) dagar efter att snön började smälta.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"310\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"En rät linje som börjar i 60 cm vid dag 0 och når 0 cm vid dag 12.\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"30\" x2=\"60.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"86.0\" y1=\"30\" x2=\"86.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"112.0\" y1=\"30\" x2=\"112.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.0\" y1=\"30\" x2=\"138.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.0\" y1=\"30\" x2=\"164.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"190.0\" y1=\"30\" x2=\"190.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"216.0\" y1=\"30\" x2=\"216.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"242.0\" y1=\"30\" x2=\"242.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.0\" y1=\"30\" x2=\"268.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"294.0\" y1=\"30\" x2=\"294.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"320.0\" y1=\"30\" x2=\"320.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"346.0\" y1=\"30\" x2=\"346.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"372.0\" y1=\"30\" x2=\"372.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"398.0\" y1=\"30\" x2=\"398.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"424.0\" y1=\"30\" x2=\"424.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"450.0\" y1=\"30\" x2=\"450.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"265.0\" x2=\"450\" y2=\"265.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"225.8\" x2=\"450\" y2=\"225.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"186.7\" x2=\"450\" y2=\"186.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"147.5\" x2=\"450\" y2=\"147.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"108.3\" x2=\"450\" y2=\"108.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"69.2\" x2=\"450\" y2=\"69.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"30.0\" x2=\"450\" y2=\"30.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"265.0\" x2=\"458\" y2=\"265.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60.0\" y1=\"265\" x2=\"60.0\" y2=\"22\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"18.17\" x=\"68.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\">snödjup (cm)</text><line x1=\"86.0\" y1=\"261.0\" x2=\"86.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"112.0\" y1=\"261.0\" x2=\"112.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"138.0\" y1=\"261.0\" x2=\"138.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"138.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><line x1=\"164.0\" y1=\"261.0\" x2=\"164.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"261.0\" x2=\"190.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"216.0\" y1=\"261.0\" x2=\"216.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"216.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">6</text><line x1=\"242.0\" y1=\"261.0\" x2=\"242.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"268.0\" y1=\"261.0\" x2=\"268.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"294.0\" y1=\"261.0\" x2=\"294.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"294.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">9</text><line x1=\"320.0\" y1=\"261.0\" x2=\"320.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"346.0\" y1=\"261.0\" x2=\"346.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"372.0\" y1=\"261.0\" x2=\"372.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"372.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">12</text><line x1=\"398.0\" y1=\"261.0\" x2=\"398.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"424.0\" y1=\"261.0\" x2=\"424.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><line x1=\"450.0\" y1=\"261.0\" x2=\"450.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"450.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">15</text><line x1=\"56.0\" y1=\"225.8\" x2=\"64.0\" y2=\"225.8\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"230.8\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">10</text><line x1=\"56.0\" y1=\"186.7\" x2=\"64.0\" y2=\"186.7\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"191.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">20</text><line x1=\"56.0\" y1=\"147.5\" x2=\"64.0\" y2=\"147.5\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"152.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">30</text><line x1=\"56.0\" y1=\"108.3\" x2=\"64.0\" y2=\"108.3\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"113.3\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">40</text><line x1=\"56.0\" y1=\"69.2\" x2=\"64.0\" y2=\"69.2\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"74.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">50</text><line x1=\"56.0\" y1=\"30.0\" x2=\"64.0\" y2=\"30.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">60</text><polyline points=\"60.0,30.0 61.0,30.7 62.0,31.5 62.9,32.2 63.9,32.9 64.9,33.7 65.8,34.4 66.8,35.1 67.8,35.9 68.8,36.6 69.8,37.3 70.7,38.1 71.7,38.8 72.7,39.5 73.7,40.3 74.6,41.0 75.6,41.8 76.6,42.5 77.5,43.2 78.5,44.0 79.5,44.7 80.5,45.4 81.5,46.2 82.4,46.9 83.4,47.6 84.4,48.4 85.3,49.1 86.3,49.8 87.3,50.6 88.3,51.3 89.2,52.0 90.2,52.8 91.2,53.5 92.2,54.2 93.2,55.0 94.1,55.7 95.1,56.4 96.1,57.2 97.0,57.9 98.0,58.6 99.0,59.4 100.0,60.1 100.9,60.8 101.9,61.6 102.9,62.3 103.9,63.0 104.8,63.8 105.8,64.5 106.8,65.2 107.8,66.0 108.8,66.7 109.7,67.5 110.7,68.2 111.7,68.9 112.6,69.7 113.6,70.4 114.6,71.1 115.6,71.9 116.5,72.6 117.5,73.3 118.5,74.1 119.5,74.8 120.5,75.5 121.4,76.3 122.4,77.0 123.4,77.7 124.4,78.5 125.3,79.2 126.3,79.9 127.3,80.7 128.2,81.4 129.2,82.1 130.2,82.9 131.2,83.6 132.2,84.3 133.1,85.1 134.1,85.8 135.1,86.5 136.1,87.3 137.0,88.0 138.0,88.8 139.0,89.5 139.9,90.2 140.9,91.0 141.9,91.7 142.9,92.4 143.8,93.2 144.8,93.9 145.8,94.6 146.8,95.4 147.8,96.1 148.7,96.8 149.7,97.6 150.7,98.3 151.6,99.0 152.6,99.8 153.6,100.5 154.6,101.2 155.6,102.0 156.5,102.7 157.5,103.4 158.5,104.2 159.4,104.9 160.4,105.6 161.4,106.4 162.4,107.1 163.4,107.8 164.3,108.6 165.3,109.3 166.3,110.0 167.2,110.8 168.2,111.5 169.2,112.2 170.2,113.0 171.2,113.7 172.1,114.5 173.1,115.2 174.1,115.9 175.1,116.7 176.0,117.4 177.0,118.1 178.0,118.9 178.9,119.6 179.9,120.3 180.9,121.1 181.9,121.8 182.8,122.5 183.8,123.3 184.8,124.0 185.8,124.7 186.8,125.5 187.7,126.2 188.7,126.9 189.7,127.7 190.7,128.4 191.6,129.1 192.6,129.9 193.6,130.6 194.5,131.3 195.5,132.1 196.5,132.8 197.5,133.5 198.5,134.3 199.4,135.0 200.4,135.8 201.4,136.5 202.3,137.2 203.3,138.0 204.3,138.7 205.3,139.4 206.2,140.2 207.2,140.9 208.2,141.6 209.2,142.4 210.2,143.1 211.1,143.8 212.1,144.6 213.1,145.3 214.0,146.0 215.0,146.8 216.0,147.5 217.0,148.2 218.0,149.0 218.9,149.7 219.9,150.4 220.9,151.2 221.8,151.9 222.8,152.6 223.8,153.4 224.8,154.1 225.8,154.8 226.7,155.6 227.7,156.3 228.7,157.0 229.7,157.8 230.6,158.5 231.6,159.2 232.6,160.0 233.6,160.7 234.5,161.5 235.5,162.2 236.5,162.9 237.5,163.7 238.4,164.4 239.4,165.1 240.4,165.9 241.3,166.6 242.3,167.3 243.3,168.1 244.3,168.8 245.2,169.5 246.2,170.3 247.2,171.0 248.2,171.7 249.2,172.5 250.1,173.2 251.1,173.9 252.1,174.7 253.1,175.4 254.0,176.1 255.0,176.9 256.0,177.6 256.9,178.3 257.9,179.1 258.9,179.8 259.9,180.5 260.9,181.3 261.8,182.0 262.8,182.8 263.8,183.5 264.8,184.2 265.7,185.0 266.7,185.7 267.7,186.4 268.6,187.2 269.6,187.9 270.6,188.6 271.6,189.4 272.6,190.1 273.5,190.8 274.5,191.6 275.5,192.3 276.4,193.0 277.4,193.8 278.4,194.5 279.4,195.2 280.3,196.0 281.3,196.7 282.3,197.4 283.3,198.2 284.2,198.9 285.2,199.6 286.2,200.4 287.2,201.1 288.2,201.8 289.1,202.6 290.1,203.3 291.1,204.0 292.1,204.8 293.0,205.5 294.0,206.2 295.0,207.0 295.9,207.7 296.9,208.5 297.9,209.2 298.9,209.9 299.9,210.7 300.8,211.4 301.8,212.1 302.8,212.9 303.8,213.6 304.7,214.3 305.7,215.1 306.7,215.8 307.6,216.5 308.6,217.3 309.6,218.0 310.6,218.7 311.6,219.5 312.5,220.2 313.5,220.9 314.5,221.7 315.4,222.4 316.4,223.1 317.4,223.9 318.4,224.6 319.3,225.3 320.3,226.1 321.3,226.8 322.3,227.5 323.2,228.3 324.2,229.0 325.2,229.8 326.2,230.5 327.2,231.2 328.1,232.0 329.1,232.7 330.1,233.4 331.1,234.2 332.0,234.9 333.0,235.6 334.0,236.4 334.9,237.1 335.9,237.8 336.9,238.6 337.9,239.3 338.8,240.0 339.8,240.8 340.8,241.5 341.8,242.2 342.8,243.0 343.7,243.7 344.7,244.4 345.7,245.2 346.6,245.9 347.6,246.6 348.6,247.4 349.6,248.1 350.6,248.8 351.5,249.6 352.5,250.3 353.5,251.0 354.4,251.8 355.4,252.5 356.4,253.2 357.4,254.0 358.4,254.7 359.3,255.5 360.3,256.2 361.3,256.9 362.2,257.7 363.2,258.4 364.2,259.1 365.2,259.9 366.2,260.6 367.1,261.3 368.1,262.1 369.1,262.8 370.1,263.5 371.0,264.3 372.0,265.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><circle cx=\"60.0\" cy=\"30.0\" r=\"5\" fill=\"#c2410c\"/><circle cx=\"164.0\" cy=\"108.3\" r=\"5\" fill=\"#c2410c\"/><text font-size=\"15.48\" x=\"450.0\" y=\"303.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">dagar</text></svg></div><p>Hur många centimeter minskar snödjupet per dag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från dag 0 till dag 4 minskar snödjupet från 60 cm till 40 cm.</p></li><li><div class=\"facit-matte\">\\[\\frac{60-40}{4}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 cm per dag</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på linjen</p><p>Dag 0 är snödjupet 60 cm, och dag 4 är det 40 cm.</p></li><li><p class=\"facit-rubrik\">Minskningen per dag</p><div class=\"facit-matte\">\\[\\dfrac{60-40}{4-0}=\\dfrac{20}{4}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 cm per dag</p></div>",
     "familj": "Räta linjer i grafer",
     "formaga": [
       "procedur",
@@ -27873,7 +27875,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 5,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1051",
@@ -27888,7 +27891,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "startvärde ur graf",
     "t": "<p>Grafen visar hur många liter vatten \\(V\\) det finns i ett badkar \\(t\\) minuter efter att kranen sattes på.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"310\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"En rät linje som börjar i 20 liter vid 0 minuter och når 140 liter vid 10 minuter.\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"30\" x2=\"60.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"99.0\" y1=\"30\" x2=\"99.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.0\" y1=\"30\" x2=\"138.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"177.0\" y1=\"30\" x2=\"177.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"216.0\" y1=\"30\" x2=\"216.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"255.0\" y1=\"30\" x2=\"255.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"294.0\" y1=\"30\" x2=\"294.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"333.0\" y1=\"30\" x2=\"333.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"372.0\" y1=\"30\" x2=\"372.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"411.0\" y1=\"30\" x2=\"411.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"450.0\" y1=\"30\" x2=\"450.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"265.0\" x2=\"450\" y2=\"265.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"231.4\" x2=\"450\" y2=\"231.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"197.9\" x2=\"450\" y2=\"197.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"164.3\" x2=\"450\" y2=\"164.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"130.7\" x2=\"450\" y2=\"130.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"97.1\" x2=\"450\" y2=\"97.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"63.6\" x2=\"450\" y2=\"63.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"30.0\" x2=\"450\" y2=\"30.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"265.0\" x2=\"458\" y2=\"265.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60.0\" y1=\"265\" x2=\"60.0\" y2=\"22\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"18.17\" x=\"68.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\">V (liter)</text><line x1=\"99.0\" y1=\"261.0\" x2=\"99.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"99.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><line x1=\"138.0\" y1=\"261.0\" x2=\"138.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"138.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><line x1=\"177.0\" y1=\"261.0\" x2=\"177.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"177.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><line x1=\"216.0\" y1=\"261.0\" x2=\"216.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"216.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><line x1=\"255.0\" y1=\"261.0\" x2=\"255.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"255.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">5</text><line x1=\"294.0\" y1=\"261.0\" x2=\"294.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"294.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">6</text><line x1=\"333.0\" y1=\"261.0\" x2=\"333.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"333.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">7</text><line x1=\"372.0\" y1=\"261.0\" x2=\"372.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"372.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">8</text><line x1=\"411.0\" y1=\"261.0\" x2=\"411.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"411.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">9</text><line x1=\"450.0\" y1=\"261.0\" x2=\"450.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"450.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><line x1=\"56.0\" y1=\"231.4\" x2=\"64.0\" y2=\"231.4\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"236.4\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">20</text><line x1=\"56.0\" y1=\"197.9\" x2=\"64.0\" y2=\"197.9\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"202.9\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">40</text><line x1=\"56.0\" y1=\"164.3\" x2=\"64.0\" y2=\"164.3\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"169.3\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">60</text><line x1=\"56.0\" y1=\"130.7\" x2=\"64.0\" y2=\"130.7\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"135.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">80</text><line x1=\"56.0\" y1=\"97.1\" x2=\"64.0\" y2=\"97.1\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"102.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">100</text><line x1=\"56.0\" y1=\"63.6\" x2=\"64.0\" y2=\"63.6\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"68.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">120</text><line x1=\"56.0\" y1=\"30.0\" x2=\"64.0\" y2=\"30.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">140</text><polyline points=\"60.0,231.4 61.0,230.9 62.0,230.4 62.9,229.9 63.9,229.4 64.9,228.9 65.8,228.4 66.8,227.9 67.8,227.4 68.8,226.9 69.8,226.4 70.7,225.9 71.7,225.4 72.7,224.9 73.7,224.4 74.6,223.9 75.6,223.4 76.6,222.9 77.5,222.4 78.5,221.9 79.5,221.4 80.5,220.9 81.5,220.3 82.4,219.8 83.4,219.3 84.4,218.8 85.3,218.3 86.3,217.8 87.3,217.3 88.3,216.8 89.2,216.3 90.2,215.8 91.2,215.3 92.2,214.8 93.2,214.3 94.1,213.8 95.1,213.3 96.1,212.8 97.0,212.3 98.0,211.8 99.0,211.3 100.0,210.8 101.0,210.3 101.9,209.8 102.9,209.3 103.9,208.8 104.8,208.3 105.8,207.8 106.8,207.3 107.8,206.8 108.8,206.2 109.7,205.7 110.7,205.2 111.7,204.7 112.7,204.2 113.6,203.7 114.6,203.2 115.6,202.7 116.5,202.2 117.5,201.7 118.5,201.2 119.5,200.7 120.5,200.2 121.4,199.7 122.4,199.2 123.4,198.7 124.3,198.2 125.3,197.7 126.3,197.2 127.3,196.7 128.2,196.2 129.2,195.7 130.2,195.2 131.2,194.7 132.2,194.2 133.1,193.7 134.1,193.2 135.1,192.7 136.1,192.2 137.0,191.6 138.0,191.1 139.0,190.6 139.9,190.1 140.9,189.6 141.9,189.1 142.9,188.6 143.8,188.1 144.8,187.6 145.8,187.1 146.8,186.6 147.8,186.1 148.7,185.6 149.7,185.1 150.7,184.6 151.7,184.1 152.6,183.6 153.6,183.1 154.6,182.6 155.6,182.1 156.5,181.6 157.5,181.1 158.5,180.6 159.4,180.1 160.4,179.6 161.4,179.1 162.4,178.6 163.4,178.1 164.3,177.5 165.3,177.0 166.3,176.5 167.2,176.0 168.2,175.5 169.2,175.0 170.2,174.5 171.2,174.0 172.1,173.5 173.1,173.0 174.1,172.5 175.1,172.0 176.0,171.5 177.0,171.0 178.0,170.5 178.9,170.0 179.9,169.5 180.9,169.0 181.9,168.5 182.8,168.0 183.8,167.5 184.8,167.0 185.8,166.5 186.8,166.0 187.7,165.5 188.7,165.0 189.7,164.5 190.7,163.9 191.6,163.4 192.6,162.9 193.6,162.4 194.6,161.9 195.5,161.4 196.5,160.9 197.5,160.4 198.4,159.9 199.4,159.4 200.4,158.9 201.4,158.4 202.3,157.9 203.3,157.4 204.3,156.9 205.3,156.4 206.2,155.9 207.2,155.4 208.2,154.9 209.2,154.4 210.2,153.9 211.1,153.4 212.1,152.9 213.1,152.4 214.1,151.9 215.0,151.4 216.0,150.9 217.0,150.4 217.9,149.9 218.9,149.3 219.9,148.8 220.9,148.3 221.9,147.8 222.8,147.3 223.8,146.8 224.8,146.3 225.8,145.8 226.7,145.3 227.7,144.8 228.7,144.3 229.6,143.8 230.6,143.3 231.6,142.8 232.6,142.3 233.6,141.8 234.5,141.3 235.5,140.8 236.5,140.3 237.4,139.8 238.4,139.3 239.4,138.8 240.4,138.3 241.4,137.8 242.3,137.3 243.3,136.8 244.3,136.3 245.2,135.8 246.2,135.2 247.2,134.7 248.2,134.2 249.2,133.7 250.1,133.2 251.1,132.7 252.1,132.2 253.1,131.7 254.0,131.2 255.0,130.7 256.0,130.2 256.9,129.7 257.9,129.2 258.9,128.7 259.9,128.2 260.9,127.7 261.8,127.2 262.8,126.7 263.8,126.2 264.8,125.7 265.7,125.2 266.7,124.7 267.7,124.2 268.6,123.7 269.6,123.2 270.6,122.7 271.6,122.2 272.6,121.7 273.5,121.1 274.5,120.6 275.5,120.1 276.4,119.6 277.4,119.1 278.4,118.6 279.4,118.1 280.4,117.6 281.3,117.1 282.3,116.6 283.3,116.1 284.2,115.6 285.2,115.1 286.2,114.6 287.2,114.1 288.1,113.6 289.1,113.1 290.1,112.6 291.1,112.1 292.0,111.6 293.0,111.1 294.0,110.6 295.0,110.1 295.9,109.6 296.9,109.1 297.9,108.6 298.9,108.1 299.9,107.5 300.8,107.0 301.8,106.5 302.8,106.0 303.8,105.5 304.7,105.0 305.7,104.5 306.7,104.0 307.6,103.5 308.6,103.0 309.6,102.5 310.6,102.0 311.6,101.5 312.5,101.0 313.5,100.5 314.5,100.0 315.5,99.5 316.4,99.0 317.4,98.5 318.4,98.0 319.4,97.5 320.3,97.0 321.3,96.5 322.3,96.0 323.2,95.5 324.2,95.0 325.2,94.5 326.2,94.0 327.1,93.5 328.1,92.9 329.1,92.4 330.1,91.9 331.1,91.4 332.0,90.9 333.0,90.4 334.0,89.9 334.9,89.4 335.9,88.9 336.9,88.4 337.9,87.9 338.9,87.4 339.8,86.9 340.8,86.4 341.8,85.9 342.8,85.4 343.7,84.9 344.7,84.4 345.7,83.9 346.6,83.4 347.6,82.9 348.6,82.4 349.6,81.9 350.6,81.4 351.5,80.9 352.5,80.4 353.5,79.9 354.4,79.4 355.4,78.8 356.4,78.3 357.4,77.8 358.4,77.3 359.3,76.8 360.3,76.3 361.3,75.8 362.2,75.3 363.2,74.8 364.2,74.3 365.2,73.8 366.1,73.3 367.1,72.8 368.1,72.3 369.1,71.8 370.1,71.3 371.0,70.8 372.0,70.3 373.0,69.8 374.0,69.3 374.9,68.8 375.9,68.3 376.9,67.8 377.9,67.3 378.8,66.8 379.8,66.3 380.8,65.8 381.8,65.2 382.7,64.7 383.7,64.2 384.7,63.7 385.6,63.2 386.6,62.7 387.6,62.2 388.6,61.7 389.6,61.2 390.5,60.7 391.5,60.2 392.5,59.7 393.5,59.2 394.4,58.7 395.4,58.2 396.4,57.7 397.4,57.2 398.3,56.7 399.3,56.2 400.3,55.7 401.2,55.2 402.2,54.7 403.2,54.2 404.2,53.7 405.1,53.2 406.1,52.7 407.1,52.2 408.1,51.7 409.0,51.2 410.0,50.6 411.0,50.1 412.0,49.6 412.9,49.1 413.9,48.6 414.9,48.1 415.9,47.6 416.9,47.1 417.8,46.6 418.8,46.1 419.8,45.6 420.8,45.1 421.7,44.6 422.7,44.1 423.7,43.6 424.6,43.1 425.6,42.6 426.6,42.1 427.6,41.6 428.5,41.1 429.5,40.6 430.5,40.1 431.5,39.6 432.5,39.1 433.4,38.6 434.4,38.1 435.4,37.6 436.4,37.0 437.3,36.5 438.3,36.0 439.3,35.5 440.2,35.0 441.2,34.5 442.2,34.0 443.2,33.5 444.1,33.0 445.1,32.5 446.1,32.0 447.1,31.5 448.0,31.0 449.0,30.5 450.0,30.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><text font-size=\"15.48\" x=\"450.0\" y=\"303.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">t (min)</text></svg></div><p>Hur många liter vatten fanns det i badkaret när kranen sattes på?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är värdet när \\(t=0\\)</p><p>Linjen skär V-axeln vid 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är värdet när \\(t=0\\)</p><p>Linjen skär \\(V\\)-axeln vid 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 liter</p></div>",
     "familj": "Räta linjer i grafer",
     "formaga": [
       "begrepp"
@@ -27899,12 +27902,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Kranen sattes på vid t = 0.</p>",
+    "ledtrad": "<p>Kranen sattes på vid \\(t=0\\).</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 20,
     "tolerans": 0,
-    "svarEnhet": "liter"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1052",
@@ -27919,7 +27923,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "formel till värdetabell",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=4x-3\\). Bestäm \\(f(-1)\\), \\(f(0)\\) och \\(f(2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f(-1)=4\\cdot(-1)-3=-7\\]</div></li><li><div class=\"facit-matte\">\\[f(0)=4\\cdot0-3=-3\\]</div></li><li><div class=\"facit-matte\">\\[f(2)=4\\cdot2-3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\), \\(-3\\) och \\(5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\)</p><div class=\"facit-matte\">\\[f(-1)=4\\cdot(-1)-3=-7\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=4\\cdot0-3=-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[f(2)=4\\cdot2-3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(-1)=-7\\), \\(f(0)=-3\\) och \\(f(2)=5\\)</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur"
@@ -27934,7 +27938,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Sätt in x-värdet i stället för x.</p>",
+    "ledtrad": "<p>Sätt in \\(x\\)-värdet i stället för \\(x\\) i formeln.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -7,
@@ -27956,7 +27960,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "f(−1)",
       "f(0)",
       "f(2)"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1053",
@@ -27971,7 +27976,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "känna igen en linjär tabell",
     "t": "<p>Vilken av tabellerna visar ett linjärt samband?</p><table class=\"data\"><tbody><tr><th>\\(x\\)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th>A</th><td>1</td><td>2</td><td>4</td><td>8</td></tr><tr><th>B</th><td>2</td><td>5</td><td>8</td><td>11</td></tr><tr><th>C</th><td>0</td><td>1</td><td>4</td><td>9</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I B ökar y med 3 för varje steg: 2, 5, 8, 11. Ökningen är lika stor hela tiden.</p></li><li><p>I A fördubblas y, och i C ökar y med 1, 3, 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tabell B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen i \\(y\\) för varje steg i \\(x\\)</p><p>A: 1, 2 och 4. B: 3, 3 och 3. C: 1, 3 och 5.</p></li><li><p class=\"facit-rubrik\">Bara B ökar lika mycket hela tiden</p><p>I A fördubblas \\(y\\), och i C blir ökningen större för varje steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tabell B</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "begrepp"
@@ -27982,7 +27987,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>I ett linjärt samband ökar y lika mycket för varje steg i x.</p>",
+    "ledtrad": "<p>I ett linjärt samband ökar \\(y\\) lika mycket för varje steg i \\(x\\).</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -28001,7 +28006,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Ökningarna är 1, 3 och 5. De är inte lika."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1054",
@@ -28016,7 +28022,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "välj graf efter beskrivning",
     "t": "<p>Vilken linje beskriver ett samband som börjar på \\(y=6\\) när \\(x=0\\) och minskar med 2 för varje steg åt höger?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"360\" viewBox=\"0 0 420 360\" role=\"img\" aria-label=\"Tre fallande linjer A, B och C. A och B börjar i 6 på y-axeln, C börjar i 4. A och C är lika branta, B är flackare.\"><title>Tre fallande linjer A, B och C. A och B börjar i 6 på y-axeln, C börjar i 4. A och C är lika branta, B är flackare.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"358\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"26\" x2=\"40.0\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"89.4\" y1=\"26\" x2=\"89.4\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.9\" y1=\"26\" x2=\"138.9\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"188.3\" y1=\"26\" x2=\"188.3\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"237.7\" y1=\"26\" x2=\"237.7\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"287.1\" y1=\"26\" x2=\"287.1\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"336.6\" y1=\"26\" x2=\"336.6\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"386.0\" y1=\"26\" x2=\"386.0\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"325.0\" x2=\"386\" y2=\"325.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"295.1\" x2=\"386\" y2=\"295.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"265.2\" x2=\"386\" y2=\"265.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"235.3\" x2=\"386\" y2=\"235.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"205.4\" x2=\"386\" y2=\"205.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"175.5\" x2=\"386\" y2=\"175.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"145.6\" x2=\"386\" y2=\"145.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"115.7\" x2=\"386\" y2=\"115.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"85.8\" x2=\"386\" y2=\"85.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"55.9\" x2=\"386\" y2=\"55.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"26.0\" x2=\"386\" y2=\"26.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"265.2\" x2=\"394\" y2=\"265.2\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"89.4\" y1=\"325\" x2=\"89.4\" y2=\"18\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"26.0\" x2=\"287.1\" y2=\"325.0\" stroke=\"#216d87\" stroke-width=\"2.6\"/><rect x=\"263.5\" y=\"281.1\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"267.5\" y=\"294.1\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#216d87\" font-weight=\"bold\">A</text><line x1=\"40.0\" y1=\"55.9\" x2=\"386.0\" y2=\"265.2\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><rect x=\"324.4\" y=\"248.3\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"336.5\" y=\"261.3\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">B</text><line x1=\"40.0\" y1=\"85.8\" x2=\"237.7\" y2=\"325.0\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><rect x=\"144.9\" y=\"197.4\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"148.9\" y=\"210.4\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#2f7d4a\" font-weight=\"bold\">C</text><rect x=\"31.4\" y=\"271.2\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"40.0\" y=\"281.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">−1</text><rect x=\"133.6\" y=\"271.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"138.9\" y=\"281.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><rect x=\"183.0\" y=\"271.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"188.3\" y=\"281.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><rect x=\"232.4\" y=\"271.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"237.7\" y=\"281.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><rect x=\"281.8\" y=\"271.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"287.1\" y=\"281.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><rect x=\"331.3\" y=\"271.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"336.6\" y=\"281.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><rect x=\"380.7\" y=\"271.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"386.0\" y=\"281.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><rect x=\"68.2\" y=\"319.0\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"329.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">−2</text><rect x=\"68.2\" y=\"289.1\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"299.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">−1</text><rect x=\"74.8\" y=\"229.3\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"239.3\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">1</text><rect x=\"74.8\" y=\"199.4\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"209.4\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">2</text><rect x=\"74.8\" y=\"169.5\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"179.5\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">3</text><rect x=\"74.8\" y=\"139.6\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"149.6\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">4</text><rect x=\"74.8\" y=\"109.7\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"119.7\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">5</text><rect x=\"74.8\" y=\"79.8\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"89.8\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">6</text><rect x=\"74.8\" y=\"49.9\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"59.9\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">7</text><rect x=\"74.8\" y=\"20.0\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"83.4\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">8</text><text x=\"398.0\" y=\"270.2\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">x</text><text x=\"96.4\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">y</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Linjen ska skära y-axeln i 6 och ha \\(k=-2\\), alltså \\(y=-2x+6\\).</p></li><li><p>A går genom \\((0,\\ 6)\\) och \\((3,\\ 0)\\). B minskar bara med 1 per steg, och C börjar i 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linje A</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen ska ha \\(m=6\\) och \\(k=-2\\)</p><p>Den börjar i \\(y=6\\) och går 2 steg nedåt för varje steg åt höger: \\(y=-2x+6\\).</p></li><li><p class=\"facit-rubrik\">Jämför med linjerna</p><p>A går genom \\((0,6)\\) och \\((3,0)\\), alltså 2 steg nedåt per steg. B minskar bara med 1 per steg, och C skär \\(y\\)-axeln i 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linje A</p></div>",
     "familj": "Räta linjer i grafer",
     "formaga": [
       "begrepp"
@@ -28027,7 +28033,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilka linjer skär y-axeln i 6? Vilken av dem går ner 2 rutor för varje ruta åt höger?</p>",
+    "ledtrad": "<p>Vilka linjer skär \\(y\\)-axeln i 6? Vilken av dem går ned 2 rutor för varje ruta åt höger?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -28046,7 +28052,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "C skär y-axeln i 4."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1055",
@@ -28061,7 +28068,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tabell där x ökar med 2",
     "t": "<p>Värdena i tabellen hör till en rät linje.</p><table class=\"data\"><tbody><tr><th>\\(x\\)</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th>\\(y\\)</th><td>1</td><td>7</td><td>13</td><td>19</td></tr></tbody></table><p>Vilken ekvation har linjen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När x ökar med 2 ökar y med 6.</p></li><li><div class=\"facit-matte\">\\[k=\\frac{6}{2}=3\\]</div></li><li><p>När \\(x=0\\) är \\(y=1\\).</p></li><li><div class=\"facit-matte\">\\[y=3x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) ökar med 2 i varje steg</p><p>\\(y\\) ökar med 6 när \\(x\\) ökar med 2.</p><div class=\"facit-matte\">\\[k=\\dfrac{6}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">\\(m\\): \\(y\\)-värdet när \\(x=0\\)</p><p>När \\(x=0\\) är \\(y=1\\).</p><div class=\"facit-matte\">\\[y=3x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+1\\)</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "procedur"
@@ -28076,7 +28083,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "y=3x+1",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1056",
@@ -28091,7 +28099,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tolka k i ett sammanhang",
     "t": "<p>Att hyra en båt i \\(x\\) timmar kostar \\(y=120x+80\\) kronor. Vad betyder talet 120?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>120 är riktningskoefficienten. Kostnaden ökar med 120 kr för varje extra timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset per timme.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">120 är talet framför \\(x\\)</p><p>Det är riktningskoefficienten. Kostnaden ökar med 120 kr för varje extra timme.</p></li><li><p class=\"facit-rubrik\">80 är den fasta delen</p><p>80 kr betalas oavsett hur länge båten hyrs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båten kostar 120 kr per timme.</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "begrepp",
@@ -28127,7 +28135,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Hyran beror på antalet timmar."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1057",
@@ -28142,7 +28151,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "lös en ekvation med graf",
     "t": "<p>Figuren visar linjen \\(y=0{,}5x+1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"360\" viewBox=\"0 0 420 360\" role=\"img\" aria-label=\"Linjen y = 0,5x + 1 som går genom (0, 1), (2, 2) och (4, 3).\"><title>Linjen y = 0,5x + 1 som går genom (0, 1), (2, 2) och (4, 3).</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"358\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"26\" x2=\"40.0\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.2\" y1=\"26\" x2=\"83.2\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"126.5\" y1=\"26\" x2=\"126.5\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"169.8\" y1=\"26\" x2=\"169.8\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"213.0\" y1=\"26\" x2=\"213.0\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.2\" y1=\"26\" x2=\"256.2\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"299.5\" y1=\"26\" x2=\"299.5\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.8\" y1=\"26\" x2=\"342.8\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"386.0\" y1=\"26\" x2=\"386.0\" y2=\"325\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"325.0\" x2=\"386\" y2=\"325.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"275.2\" x2=\"386\" y2=\"275.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"225.3\" x2=\"386\" y2=\"225.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"175.5\" x2=\"386\" y2=\"175.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"125.7\" x2=\"386\" y2=\"125.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"75.8\" x2=\"386\" y2=\"75.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"26.0\" x2=\"386\" y2=\"26.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"275.2\" x2=\"394\" y2=\"275.2\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"126.5\" y1=\"325\" x2=\"126.5\" y2=\"18\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"275.2\" x2=\"386.0\" y2=\"75.8\" stroke=\"#216d87\" stroke-width=\"2.6\"/><rect x=\"145.5\" y=\"127.6\" width=\"104.7\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"246.2\" y=\"140.6\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">y = 0,5x + 1</text><rect x=\"31.4\" y=\"281.2\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"40.0\" y=\"291.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">−2</text><rect x=\"74.7\" y=\"281.2\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"83.2\" y=\"291.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">−1</text><rect x=\"164.4\" y=\"281.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"169.8\" y=\"291.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><rect x=\"207.7\" y=\"281.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"213.0\" y=\"291.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><rect x=\"250.9\" y=\"281.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"256.2\" y=\"291.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><rect x=\"294.2\" y=\"281.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"299.5\" y=\"291.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><rect x=\"337.4\" y=\"281.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"342.8\" y=\"291.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><rect x=\"380.7\" y=\"281.2\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"386.0\" y=\"291.2\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><rect x=\"105.3\" y=\"319.0\" width=\"17.2\" height=\"14\" fill=\"#fff\"/><text x=\"120.5\" y=\"329.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">−1</text><rect x=\"111.9\" y=\"219.3\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"120.5\" y=\"229.3\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">1</text><rect x=\"111.9\" y=\"169.5\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"120.5\" y=\"179.5\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">2</text><rect x=\"111.9\" y=\"119.7\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"120.5\" y=\"129.7\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">3</text><rect x=\"111.9\" y=\"69.8\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"120.5\" y=\"79.8\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">4</text><rect x=\"111.9\" y=\"20.0\" width=\"10.6\" height=\"14\" fill=\"#fff\"/><text x=\"120.5\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">5</text><text x=\"398.0\" y=\"280.2\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">x</text><text x=\"133.5\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">y</text></svg></span><p>Använd grafen. Vilket x-värde ger \\(y=3\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gå från 3 på y-axeln vågrätt till linjen och sedan rakt ner. Där är \\(x=4\\).</p></li><li><div class=\"facit-matte\">\\[0{,}5\\cdot4+1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i grafen där \\(y=3\\)</p><p>Gå från 3 på \\(y\\)-axeln vågrätt till linjen och sedan rakt ned. Där är \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(y=0{,}5x+1\\)</p><div class=\"facit-matte\">\\[0{,}5\\cdot4+1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Räta linjer i grafer",
     "formaga": [
       "begrepp"
@@ -28153,11 +28162,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Leta upp punkten på linjen där y = 3.</p>",
+    "ledtrad": "<p>Leta upp punkten på linjen där \\(y=3\\).</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1058",
@@ -28172,7 +28182,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tabell där x inte börjar på 0",
     "t": "<p>Tabellen visar hur \\(y\\) beror på \\(x\\). Sambandet är linjärt.</p><table class=\"data\"><tbody><tr><th>\\(x\\)</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th>\\(y\\)</th><td>20</td><td>16</td><td>12</td><td>8</td></tr></tbody></table><p>Bestäm en formel för \\(y\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>y minskar med 4 när x ökar med 1, så \\(k=-4\\).</p></li><li><p>Ett steg bakåt från \\(x=1\\) till \\(x=0\\) ger \\(y=20+4=24\\).</p></li><li><div class=\"facit-matte\">\\[y=-4x+24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-4x+24\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(k\\): ändringen i \\(y\\) när \\(x\\) ökar med 1</p><p>\\(y\\) minskar med 4 för varje steg, så \\(k=-4\\).</p></li><li><p class=\"facit-rubrik\">Gå ett steg bakåt till \\(x=0\\)</p><p>Från \\(x=1\\) till \\(x=0\\) ökar \\(y\\) med 4:</p><div class=\"facit-matte\">\\[m=20+4=24\\]</div><div class=\"facit-matte\">\\[y=-4x+24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-4x+24\\)</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "procedur"
@@ -28183,11 +28193,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut vad y är när x = 0 genom att gå ett steg bakåt i tabellen.</p>",
+    "ledtrad": "<p>Räkna ut vad \\(y\\) är när \\(x=0\\) genom att gå ett steg bakåt i tabellen.</p>",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "y=-4x+24",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1059",
@@ -28202,7 +28213,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "text till formel, minskning",
     "t": "<p>En hiss startar 30 m över marken och åker nedåt med 2 m per sekund. Skriv hissens höjd \\(h\\) meter som en funktion av tiden \\(t\\) sekunder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjden minskar med 2 m per sekund, så \\(k=-2\\). Starthöjden är 30 m.</p></li><li><div class=\"facit-matte\">\\[h=-2t+30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=30-2t\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden minskar med 2 m per sekund, så \\(k=-2\\)</p><p>Starthöjden är 30 m, så \\(m=30\\).</p><div class=\"facit-matte\">\\[h=-2t+30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=30-2t\\)</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur",
@@ -28218,7 +28229,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "h=-2t+30",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1060",
@@ -28233,7 +28245,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "ökning och startvärde i ord",
     "t": "<p>I en tabell ökar \\(y\\) med 4 varje gång \\(x\\) ökar med 1. När \\(x=0\\) är \\(y=-3\\). Skriv sambandet på formen \\(y=kx+m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\)</p><p>k är ökningen per steg i x och m är y-värdet när x = 0.</p><div class=\"facit-matte\">\\[k=4,\\ m=-3\\quad\\Rightarrow\\quad y=4x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\)</p><p>\\(k\\) är ökningen per steg i \\(x\\), och \\(m\\) är \\(y\\)-värdet när \\(x=0\\).</p><div class=\"facit-matte\">\\[k=4\\]</div><div class=\"facit-matte\">\\[m=-3\\]</div><div class=\"facit-matte\">\\[y=4x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x-3\\)</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "procedur"
@@ -28244,11 +28256,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Ökningen per steg är k, och värdet vid x = 0 är m.</p>",
+    "ledtrad": "<p>Ökningen per steg är \\(k\\), och värdet när \\(x=0\\) är \\(m\\).</p>",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "y=4x-3",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1061",
@@ -34406,7 +34419,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tabell med ojämna steg",
     "t": "<p>Tabellen visar ett linjärt samband.</p><table class=\"data\"><tbody><tr><th>\\(x\\)</th><td>1</td><td>3</td><td>4</td><td>7</td></tr><tr><th>\\(y\\)</th><td>5</td><td>11</td><td>14</td><td>23</td></tr></tbody></table><p>Bestäm sambandet på formen \\(y=kx+m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten är ändringen i y delad med ändringen i x</p><div class=\"facit-matte\">\\[k=\\frac{11-5}{3-1}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((1,\\ 5)\\) för att få m</p><div class=\"facit-matte\">\\[5=3\\cdot1+m\\Rightarrow m=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med en annan punkt i tabellen</p><p>Kontroll: \\(3\\cdot7+2=23\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(k=3\\) och \\(m=2\\)</p><div class=\"facit-matte\">\\[y=3x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><p>Stegen i \\(x\\) är olika stora. Använd till exempel \\((1,5)\\) och \\((3,11)\\).</p><div class=\"facit-matte\">\\[k=\\dfrac{11-5}{3-1}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((1,5)\\) i \\(y=3x+m\\)</p><div class=\"facit-matte\">\\[5=3\\cdot1+m\\]</div><div class=\"facit-matte\">\\[m=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\((7,23)\\)</p><div class=\"facit-matte\">\\[3\\cdot7+2=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+2\\)</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "procedur"
@@ -34417,11 +34430,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Stegen i x är olika stora. Dela ändringen i y med ändringen i x.</p>",
+    "ledtrad": "<p>Stegen i \\(x\\) är olika stora. Dela ändringen i \\(y\\) med ändringen i \\(x\\).</p>",
     "svarstyp": "uttryck",
     "svarFormat": "uttryck",
     "rättSvar": "y=3x+2",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1133",
@@ -34467,7 +34481,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "lutning ur graf med skala",
     "t": "<p>Grafen visar månadskostnaden \\(y\\) kr för ett mobilabonnemang som funktion av antalet MB \\(x\\) som används utöver det som ingår.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"310\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"En stigande rät linje som börjar i 100 kr vid 0 MB och når 200 kr vid 250 MB.\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"30\" x2=\"60.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.0\" y1=\"30\" x2=\"138.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"216.0\" y1=\"30\" x2=\"216.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"294.0\" y1=\"30\" x2=\"294.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"372.0\" y1=\"30\" x2=\"372.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"450.0\" y1=\"30\" x2=\"450.0\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"265.0\" x2=\"450\" y2=\"265.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"243.6\" x2=\"450\" y2=\"243.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"222.3\" x2=\"450\" y2=\"222.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"200.9\" x2=\"450\" y2=\"200.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"179.5\" x2=\"450\" y2=\"179.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"158.2\" x2=\"450\" y2=\"158.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"136.8\" x2=\"450\" y2=\"136.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"115.5\" x2=\"450\" y2=\"115.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"94.1\" x2=\"450\" y2=\"94.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"72.7\" x2=\"450\" y2=\"72.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"51.4\" x2=\"450\" y2=\"51.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"30.0\" x2=\"450\" y2=\"30.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"265.0\" x2=\"458\" y2=\"265.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60.0\" y1=\"265\" x2=\"60.0\" y2=\"22\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"18.17\" x=\"68.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\">kostnad (kr)</text><line x1=\"138.0\" y1=\"261.0\" x2=\"138.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"138.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">50</text><line x1=\"216.0\" y1=\"261.0\" x2=\"216.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"216.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">100</text><line x1=\"294.0\" y1=\"261.0\" x2=\"294.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"294.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">150</text><line x1=\"372.0\" y1=\"261.0\" x2=\"372.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"372.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">200</text><line x1=\"450.0\" y1=\"261.0\" x2=\"450.0\" y2=\"269.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"450.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">250</text><line x1=\"56.0\" y1=\"243.6\" x2=\"64.0\" y2=\"243.6\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"248.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">20</text><line x1=\"56.0\" y1=\"222.3\" x2=\"64.0\" y2=\"222.3\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"227.3\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">40</text><line x1=\"56.0\" y1=\"200.9\" x2=\"64.0\" y2=\"200.9\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"205.9\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">60</text><line x1=\"56.0\" y1=\"179.5\" x2=\"64.0\" y2=\"179.5\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"184.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">80</text><line x1=\"56.0\" y1=\"158.2\" x2=\"64.0\" y2=\"158.2\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"163.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">100</text><line x1=\"56.0\" y1=\"136.8\" x2=\"64.0\" y2=\"136.8\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"141.8\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">120</text><line x1=\"56.0\" y1=\"115.5\" x2=\"64.0\" y2=\"115.5\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"120.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">140</text><line x1=\"56.0\" y1=\"94.1\" x2=\"64.0\" y2=\"94.1\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"99.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">160</text><line x1=\"56.0\" y1=\"72.7\" x2=\"64.0\" y2=\"72.7\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"77.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">180</text><line x1=\"56.0\" y1=\"51.4\" x2=\"64.0\" y2=\"51.4\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"56.4\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">200</text><line x1=\"56.0\" y1=\"30.0\" x2=\"64.0\" y2=\"30.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">220</text><polyline points=\"60.0,158.2 61.0,157.9 62.0,157.6 62.9,157.4 63.9,157.1 64.9,156.8 65.8,156.6 66.8,156.3 67.8,156.0 68.8,155.8 69.8,155.5 70.7,155.2 71.7,155.0 72.7,154.7 73.7,154.4 74.6,154.2 75.6,153.9 76.6,153.6 77.5,153.4 78.5,153.1 79.5,152.8 80.5,152.6 81.5,152.3 82.4,152.0 83.4,151.8 84.4,151.5 85.3,151.2 86.3,151.0 87.3,150.7 88.3,150.4 89.2,150.2 90.2,149.9 91.2,149.6 92.2,149.4 93.2,149.1 94.1,148.8 95.1,148.6 96.1,148.3 97.0,148.0 98.0,147.8 99.0,147.5 100.0,147.2 100.9,147.0 101.9,146.7 102.9,146.4 103.9,146.2 104.8,145.9 105.8,145.6 106.8,145.4 107.8,145.1 108.8,144.8 109.7,144.6 110.7,144.3 111.7,144.0 112.7,143.8 113.6,143.5 114.6,143.2 115.6,143.0 116.5,142.7 117.5,142.4 118.5,142.2 119.5,141.9 120.5,141.6 121.4,141.4 122.4,141.1 123.4,140.8 124.4,140.6 125.3,140.3 126.3,140.0 127.3,139.8 128.2,139.5 129.2,139.2 130.2,139.0 131.2,138.7 132.2,138.4 133.1,138.2 134.1,137.9 135.1,137.6 136.1,137.4 137.0,137.1 138.0,136.8 139.0,136.6 139.9,136.3 140.9,136.0 141.9,135.8 142.9,135.5 143.8,135.2 144.8,134.9 145.8,134.7 146.8,134.4 147.8,134.1 148.7,133.9 149.7,133.6 150.7,133.3 151.6,133.1 152.6,132.8 153.6,132.5 154.6,132.3 155.6,132.0 156.5,131.7 157.5,131.5 158.5,131.2 159.4,130.9 160.4,130.7 161.4,130.4 162.4,130.1 163.4,129.9 164.3,129.6 165.3,129.3 166.3,129.1 167.2,128.8 168.2,128.5 169.2,128.3 170.2,128.0 171.1,127.7 172.1,127.5 173.1,127.2 174.1,126.9 175.1,126.7 176.0,126.4 177.0,126.1 178.0,125.9 178.9,125.6 179.9,125.3 180.9,125.1 181.9,124.8 182.8,124.5 183.8,124.3 184.8,124.0 185.8,123.7 186.8,123.5 187.7,123.2 188.7,122.9 189.7,122.7 190.7,122.4 191.6,122.1 192.6,121.9 193.6,121.6 194.5,121.3 195.5,121.1 196.5,120.8 197.5,120.5 198.4,120.3 199.4,120.0 200.4,119.7 201.4,119.5 202.3,119.2 203.3,118.9 204.3,118.7 205.3,118.4 206.2,118.1 207.2,117.9 208.2,117.6 209.2,117.3 210.2,117.1 211.1,116.8 212.1,116.5 213.1,116.3 214.1,116.0 215.0,115.7 216.0,115.5 217.0,115.2 218.0,114.9 218.9,114.7 219.9,114.4 220.9,114.1 221.8,113.9 222.8,113.6 223.8,113.3 224.8,113.1 225.8,112.8 226.7,112.5 227.7,112.2 228.7,112.0 229.7,111.7 230.6,111.4 231.6,111.2 232.6,110.9 233.6,110.6 234.5,110.4 235.5,110.1 236.5,109.8 237.5,109.6 238.4,109.3 239.4,109.0 240.4,108.8 241.4,108.5 242.3,108.2 243.3,108.0 244.3,107.7 245.2,107.4 246.2,107.2 247.2,106.9 248.2,106.6 249.2,106.4 250.1,106.1 251.1,105.8 252.1,105.6 253.1,105.3 254.0,105.0 255.0,104.8 256.0,104.5 256.9,104.2 257.9,104.0 258.9,103.7 259.9,103.4 260.9,103.2 261.8,102.9 262.8,102.6 263.8,102.4 264.8,102.1 265.7,101.8 266.7,101.6 267.7,101.3 268.6,101.0 269.6,100.8 270.6,100.5 271.6,100.2 272.6,100.0 273.5,99.7 274.5,99.4 275.5,99.2 276.5,98.9 277.4,98.6 278.4,98.4 279.4,98.1 280.3,97.8 281.3,97.6 282.3,97.3 283.3,97.0 284.2,96.8 285.2,96.5 286.2,96.2 287.2,96.0 288.1,95.7 289.1,95.4 290.1,95.2 291.1,94.9 292.0,94.6 293.0,94.4 294.0,94.1 295.0,93.8 295.9,93.6 296.9,93.3 297.9,93.0 298.9,92.8 299.9,92.5 300.8,92.2 301.8,92.0 302.8,91.7 303.8,91.4 304.7,91.2 305.7,90.9 306.7,90.6 307.6,90.4 308.6,90.1 309.6,89.8 310.6,89.6 311.6,89.3 312.5,89.0 313.5,88.8 314.5,88.5 315.5,88.2 316.4,87.9 317.4,87.7 318.4,87.4 319.4,87.1 320.3,86.9 321.3,86.6 322.3,86.3 323.2,86.1 324.2,85.8 325.2,85.5 326.2,85.3 327.2,85.0 328.1,84.7 329.1,84.5 330.1,84.2 331.0,83.9 332.0,83.7 333.0,83.4 334.0,83.1 334.9,82.9 335.9,82.6 336.9,82.3 337.9,82.1 338.8,81.8 339.8,81.5 340.8,81.3 341.8,81.0 342.8,80.7 343.7,80.5 344.7,80.2 345.7,79.9 346.6,79.7 347.6,79.4 348.6,79.1 349.6,78.9 350.6,78.6 351.5,78.3 352.5,78.1 353.5,77.8 354.4,77.5 355.4,77.3 356.4,77.0 357.4,76.7 358.4,76.5 359.3,76.2 360.3,75.9 361.3,75.7 362.2,75.4 363.2,75.1 364.2,74.9 365.2,74.6 366.2,74.3 367.1,74.1 368.1,73.8 369.1,73.5 370.1,73.3 371.0,73.0 372.0,72.7 373.0,72.5 374.0,72.2 374.9,71.9 375.9,71.7 376.9,71.4 377.8,71.1 378.8,70.9 379.8,70.6 380.8,70.3 381.8,70.1 382.7,69.8 383.7,69.5 384.7,69.3 385.6,69.0 386.6,68.7 387.6,68.5 388.6,68.2 389.6,67.9 390.5,67.7 391.5,67.4 392.5,67.1 393.4,66.9 394.4,66.6 395.4,66.3 396.4,66.1 397.4,65.8 398.3,65.5 399.3,65.2 400.3,65.0 401.2,64.7 402.2,64.4 403.2,64.2 404.2,63.9 405.1,63.6 406.1,63.4 407.1,63.1 408.1,62.8 409.1,62.6 410.0,62.3 411.0,62.0 412.0,61.8 412.9,61.5 413.9,61.2 414.9,61.0 415.9,60.7 416.9,60.4 417.8,60.2 418.8,59.9 419.8,59.6 420.8,59.4 421.7,59.1 422.7,58.8 423.7,58.6 424.7,58.3 425.6,58.0 426.6,57.8 427.6,57.5 428.5,57.2 429.5,57.0 430.5,56.7 431.5,56.4 432.4,56.2 433.4,55.9 434.4,55.6 435.4,55.4 436.3,55.1 437.3,54.8 438.3,54.6 439.3,54.3 440.2,54.0 441.2,53.8 442.2,53.5 443.2,53.2 444.1,53.0 445.1,52.7 446.1,52.4 447.1,52.2 448.1,51.9 449.0,51.6 450.0,51.4\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><text font-size=\"15.48\" x=\"450.0\" y=\"303.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">MB</text></svg></div><p>Hur mycket kostar varje extra MB?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter långt ifrån varandra på grafen</p><p>Från 0 MB till 250 MB ökar kostnaden från 100 kr till 200 kr.</p></li><li><p class=\"facit-rubrik\">Priset per MB är grafens lutning</p><div class=\"facit-matte\">\\[k=\\frac{200-100}{250-0}=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,40 kr per MB</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter långt ifrån varandra</p><p>Från 0 MB till 250 MB ökar kostnaden från 100 kr till 200 kr.</p></li><li><p class=\"facit-rubrik\">Priset per MB är grafens lutning</p><div class=\"facit-matte\">\\[k=\\dfrac{200-100}{250-0}=\\dfrac{100}{250}=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,40 kr per MB</p></div>",
     "familj": "Räta linjer i grafer",
     "formaga": [
       "procedur",
@@ -34484,7 +34498,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 0.4,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1135",
@@ -34499,7 +34514,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "när är funktionen positiv",
     "t": "<p>För vilka \\(x\\) är \\(f(x)=-3x+12\\) positiv?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen är positiv när funktionsvärdet är större än 0</p><div class=\"facit-matte\">\\[-3x+12\\gt 0\\]</div></li><li><p class=\"facit-rubrik\">Flytta över \\(3x\\) så att x-termen blir positiv</p><div class=\"facit-matte\">\\[12\\gt 3x\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x\\lt 4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt 4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen är positiv när \\(f(x)\\gt0\\)</p><div class=\"facit-matte\">\\[-3x+12\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(3x\\) till båda leden</p><div class=\"facit-matte\">\\[12\\gt3x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[4\\gt x\\]</div><p>Linjen lutar nedåt och har nollstället \\(x=4\\), så den ligger ovanför \\(x\\)-axeln till vänster om 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt4\\)</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur",
@@ -34535,7 +34550,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "12 är m-värdet, inte nollstället."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1136",
@@ -34550,7 +34566,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "saknat x-värde i tabell",
     "t": "<p>Tabellen visar ett linjärt samband, men ett x-värde saknas.</p><table class=\"data\"><tbody><tr><th>\\(x\\)</th><td>2</td><td>5</td><td>?</td><td>11</td></tr><tr><th>\\(y\\)</th><td>7</td><td>16</td><td>22</td><td>34</td></tr></tbody></table><p>Vilket x-värde saknas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm formeln ur två kompletta rader i tabellen</p><div class=\"facit-matte\">\\[k=\\frac{16-7}{5-2}=3,\\quad m=7-6=1\\]</div></li><li><p class=\"facit-rubrik\">Det saknade x-värdet ger \\(y=22\\)</p><div class=\"facit-matte\">\\[3x+1=22\\Rightarrow x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><p>Använd de två fullständiga kolumnerna \\((2,7)\\) och \\((5,16)\\).</p><div class=\"facit-matte\">\\[k=\\dfrac{16-7}{5-2}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((2,7)\\) i \\(y=3x+m\\)</p><div class=\"facit-matte\">\\[7=3\\cdot2+m\\]</div><div class=\"facit-matte\">\\[m=1\\]</div></li><li><p class=\"facit-rubrik\">Det saknade \\(x\\)-värdet ger \\(y=22\\)</p><div class=\"facit-matte\">\\[3x+1=22\\]</div><div class=\"facit-matte\">\\[3x=21\\]</div><div class=\"facit-matte\">\\[x=7\\]</div><p>Kontroll med sista kolumnen: \\(3\\cdot11+1=34\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "procedur"
@@ -34565,7 +34581,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 7,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1137",
@@ -34580,7 +34597,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "funktionsvärde ur nollställe och skärning",
     "t": "<p>En linjär funktion har \\(f(0)=-4\\) och nollstället \\(x=2\\). Bestäm \\(f(10)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=-4\\) och nollstället ger två punkter på grafen</p><p>Grafen går genom \\((0,\\ -4)\\) och \\((2,\\ 0)\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten ur de två punkterna</p><div class=\"facit-matte\">\\[k=\\frac{0-(-4)}{2-0}=2\\]</div></li><li><p class=\"facit-rubrik\">m är \\(f(0)=-4\\); sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[f(x)=2x-4\\Rightarrow f(10)=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(10)=16\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två punkter på grafen</p><p>\\(f(0)=-4\\) och nollstället \\(x=2\\) ger punkterna \\((0,-4)\\) och \\((2,0)\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{0-(-4)}{2-0}=2\\]</div></li><li><p class=\"facit-rubrik\">\\(m=f(0)=-4\\). Sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[f(x)=2x-4\\]</div><div class=\"facit-matte\">\\[f(10)=2\\cdot10-4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(10)=16\\)</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur"
@@ -34591,11 +34608,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Ett nollställe är en punkt på x-axeln. Använd de två punkterna.</p>",
+    "ledtrad": "<p>Ett nollställe är en punkt på \\(x\\)-axeln. Använd de två punkterna.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 16,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1138",
@@ -34610,7 +34628,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "hyrcykel och budget",
     "t": "<p>Att hyra en elsparkcykel kostar 10 kr för att låsa upp den och sedan 2,50 kr per minut. Mia har 70 kr. Hur många minuter kan hon åka som mest?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är upplåsningen plus 2,50 kr per minut</p><div class=\"facit-matte\">\\[10+2{,}5x=70\\]</div></li><li><p class=\"facit-rubrik\">Dra bort upplåsningen och dela med priset per minut</p><div class=\"facit-matte\">\\[2{,}5x=60\\Rightarrow x=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 minuter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är upplåsningen plus 2,50 kr per minut</p><div class=\"facit-matte\">\\[10+2{,}5x=70\\]</div></li><li><p class=\"facit-rubrik\">Dra bort upplåsningen och dela med priset per minut</p><div class=\"facit-matte\">\\[2{,}5x=60\\]</div><div class=\"facit-matte\">\\[x=\\dfrac{60}{2{,}5}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 minuter</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur",
@@ -34622,12 +34640,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Teckna kostnaden för x minuter och sätt den lika med 70.</p>",
+    "ledtrad": "<p>Skriv kostnaden för \\(x\\) minuter och sätt den lika med 70.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 24,
     "tolerans": 0,
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1139",
@@ -34642,7 +34661,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "när blir ett abonnemang billigare",
     "t": "<p>Taxi A tar 150 kr i startavgift och 8 kr/km. Taxi B tar 40 kr i startavgift och 12 kr/km. Hur lång måste resan minst vara för att A ska bli billigare?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är billigare när A:s pris är lägre än B:s</p><div class=\"facit-matte\">\\[150+8x\\lt 40+12x\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna på högra sidan</p><div class=\"facit-matte\">\\[110\\lt 4x\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x\\gt 27{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längre än 27,5 km.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A är billigare när A:s pris är lägre än B:s</p><div class=\"facit-matte\">\\[150+8x\\lt40+12x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(8x\\) och 40 från båda leden</p><div class=\"facit-matte\">\\[110\\lt4x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 4</p><div class=\"facit-matte\">\\[27{,}5\\lt x\\]</div><p>Vid 27,5 km kostar båda \\(150+8\\cdot27{,}5=370\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längre än 27,5 km.</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur",
@@ -34659,7 +34678,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 27.5,
     "tolerans": 0,
-    "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1140",
@@ -34674,7 +34694,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "samma tal i Celsius och Fahrenheit",
     "t": "<p>Sambandet mellan temperatur i Fahrenheit och Celsius är \\(F=1{,}8C+32\\). Vid vilken temperatur visar båda skalorna samma tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tal på båda skalorna betyder \\(F=C\\)</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Samla C-termerna</p><div class=\"facit-matte\">\\[-0{,}8C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(-0{,}8\\)</p><div class=\"facit-matte\">\\[C=\\frac{32}{-0{,}8}=-40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-40\\) grader</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tal på båda skalorna betyder \\(F=C\\)</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(1{,}8C\\) från båda leden</p><div class=\"facit-matte\">\\[-0{,}8C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(-0{,}8\\)</p><div class=\"facit-matte\">\\[C=\\frac{32}{-0{,}8}=-40\\]</div><p>Kontroll: \\(1{,}8\\cdot(-40)+32=-40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-40\\) grader</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "procedur"
@@ -34689,7 +34709,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -40,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1141",
@@ -34704,7 +34725,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "k ur ett villkor mellan funktionsvärden",
     "t": "<p>För en linjär funktion \\(f(x)=kx+m\\) gäller \\(f(3)=f(7)+8\\). Bestäm \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och \\(x=7\\) i \\(kx+m\\)</p><div class=\"facit-matte\">\\[3k+m=7k+m+8\\]</div></li><li><p class=\"facit-rubrik\">m finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[-4k=8\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-4\\)</p><div class=\"facit-matte\">\\[k=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och \\(x=7\\) i \\(kx+m\\)</p><div class=\"facit-matte\">\\[3k+m=7k+m+8\\]</div></li><li><p class=\"facit-rubrik\">\\(m\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[3k=7k+8\\]</div><div class=\"facit-matte\">\\[-4k=8\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-4\\)</p><div class=\"facit-matte\">\\[k=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\)</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "procedur",
@@ -34716,11 +34737,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Sätt in \\(x=3\\) och \\(x=7\\) i \\(kx+m\\). Vad händer med m?</p>",
+    "ledtrad": "<p>Sätt in \\(x=3\\) och \\(x=7\\) i \\(kx+m\\). Vad händer med \\(m\\)?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -2,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1142",
@@ -54775,7 +54797,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "nollställe utanför figuren",
     "t": "<p>Linjen i figuren går genom punkterna A och B och fortsätter utanför figuren.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" role=\"img\" aria-label=\"En rät linje som går genom punkterna A (1, 5) och B (4, 3) och lutar nedåt. Linjen når inte x-axeln inom figuren.\"><title>En rät linje som går genom punkterna A (1, 5) och B (4, 3) och lutar nedåt. Linjen når inte x-axeln inom figuren.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"26\" x2=\"48.0\" y2=\"288\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"96.3\" y1=\"26\" x2=\"96.3\" y2=\"288\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.6\" y1=\"26\" x2=\"144.6\" y2=\"288\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"192.9\" y1=\"26\" x2=\"192.9\" y2=\"288\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"241.1\" y1=\"26\" x2=\"241.1\" y2=\"288\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"289.4\" y1=\"26\" x2=\"289.4\" y2=\"288\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"337.7\" y1=\"26\" x2=\"337.7\" y2=\"288\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"386.0\" y1=\"26\" x2=\"386.0\" y2=\"288\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"288.0\" x2=\"386\" y2=\"288.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"250.6\" x2=\"386\" y2=\"250.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"213.1\" x2=\"386\" y2=\"213.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"175.7\" x2=\"386\" y2=\"175.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"138.3\" x2=\"386\" y2=\"138.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"100.9\" x2=\"386\" y2=\"100.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"63.4\" x2=\"386\" y2=\"63.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"26.0\" x2=\"386\" y2=\"26.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"288\" x2=\"394\" y2=\"288\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"48\" y1=\"288\" x2=\"48\" y2=\"18\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"75.9\" x2=\"386.0\" y2=\"250.6\" stroke=\"#216d87\" stroke-width=\"2.6\"/><circle cx=\"96.3\" cy=\"100.9\" r=\"5\" fill=\"#c2410c\"/><text x=\"88.3\" y=\"120.9\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">A</text><circle cx=\"241.1\" cy=\"175.7\" r=\"5\" fill=\"#c2410c\"/><text x=\"233.1\" y=\"195.7\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">B</text><text x=\"96.3\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><text x=\"144.6\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><text x=\"192.9\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><text x=\"241.1\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><text x=\"289.4\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><text x=\"337.7\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><text x=\"386.0\" y=\"305.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><text x=\"41.0\" y=\"254.6\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">1</text><text x=\"41.0\" y=\"217.1\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">2</text><text x=\"41.0\" y=\"179.7\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">3</text><text x=\"41.0\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">4</text><text x=\"41.0\" y=\"104.9\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">5</text><text x=\"41.0\" y=\"67.4\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">6</text><text x=\"41.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">7</text><text x=\"41.0\" y=\"303.0\" font-family=\"Arial,sans-serif\" font-size=\"12.39\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text x=\"398.0\" y=\"293.0\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">x</text><text x=\"55.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"14.64\" text-anchor=\"start\" fill=\"#5b6773\">y</text></svg></span><p>Beräkna var linjen skär x-axeln.</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen bestäms med A och B</p><p>Från A till B ökar x med 3 och y minskar med 2.</p><div class=\"facit-matte\">\\[k=\\frac{3-5}{4-1}=-\\frac23\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten A för att få m</p><div class=\"facit-matte\">\\[5=-\\frac23\\cdot1+m\\quad\\Rightarrow\\quad m=\\frac{17}3\\]</div><p>Linjens ekvation är \\(y=-\\frac23x+\\frac{17}3\\).</p></li><li><p class=\"facit-rubrik\">På x-axeln är y = 0</p><div class=\"facit-matte\">\\[\\begin{gathered}-\\frac23x+\\frac{17}3=0\\quad \\Rightarrow 2x=17\\\\\\Rightarrow x=8{,}5\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjen skär x-axeln där \\(x=8{,}5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><p>\\(A=(1,5)\\) och \\(B=(4,3)\\).</p><div class=\"facit-matte\">\\[k=\\dfrac{3-5}{4-1}=-\\dfrac23\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\(A\\) i \\(y=-\\frac23x+m\\)</p><div class=\"facit-matte\">\\[5=-\\dfrac23\\cdot1+m\\]</div><div class=\"facit-matte\">\\[m=5+\\dfrac23=\\dfrac{17}3\\]</div></li><li><p class=\"facit-rubrik\">På \\(x\\)-axeln är \\(y=0\\)</p><div class=\"facit-matte\">\\[-\\dfrac23x+\\dfrac{17}3=0\\]</div><p>Multiplicera båda leden med 3:</p><div class=\"facit-matte\">\\[-2x+17=0\\]</div><div class=\"facit-matte\">\\[x=8{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjen skär \\(x\\)-axeln där \\(x=8{,}5\\).</p></div>",
     "familj": "Räta linjer i grafer",
     "formaga": [
       "procedur"
@@ -54786,11 +54808,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Bestäm linjens ekvation med hjälp av A och B. Vilket y-värde har en punkt på x-axeln?</p>",
+    "ledtrad": "<p>Bestäm linjens ekvation med hjälp av \\(A\\) och \\(B\\). Vilket \\(y\\)-värde har en punkt på \\(x\\)-axeln?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 8.5,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1236",
@@ -54805,7 +54828,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "avläsa graf och räkna utanför den",
     "t": "<p>En pool fylls med vatten. Grafen visar vattendjupet under de första 12 minuterna, och djupet fortsätter att öka på samma sätt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"320\" viewBox=\"0 0 440 320\" role=\"img\" aria-label=\"Grafen visar vattendjupet i centimeter mot tiden i minuter. Linjen börjar på 20 cm och går genom 30 cm vid 4 minuter och 40 cm vid 8 minuter.\"><title>Grafen visar vattendjupet i centimeter mot tiden i minuter. Linjen börjar på 20 cm och går genom 30 cm vid 4 minuter och 40 cm vid 8 minuter.</title><rect x=\"1\" y=\"1\" width=\"438\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"26\" x2=\"48.0\" y2=\"272\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"107.7\" y1=\"26\" x2=\"107.7\" y2=\"272\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"167.3\" y1=\"26\" x2=\"167.3\" y2=\"272\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"227.0\" y1=\"26\" x2=\"227.0\" y2=\"272\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"286.7\" y1=\"26\" x2=\"286.7\" y2=\"272\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"346.3\" y1=\"26\" x2=\"346.3\" y2=\"272\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"406.0\" y1=\"26\" x2=\"406.0\" y2=\"272\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"272.0\" x2=\"406\" y2=\"272.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"231.0\" x2=\"406\" y2=\"231.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"190.0\" x2=\"406\" y2=\"190.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"149.0\" x2=\"406\" y2=\"149.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"108.0\" x2=\"406\" y2=\"108.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"67.0\" x2=\"406\" y2=\"67.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"26.0\" x2=\"406\" y2=\"26.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"272\" x2=\"414\" y2=\"272\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"48\" y1=\"272\" x2=\"48\" y2=\"18\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"190.0\" x2=\"406.0\" y2=\"67.0\" stroke=\"#216d87\" stroke-width=\"2.6\"/><text x=\"107.7\" y=\"289.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><text x=\"167.3\" y=\"289.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><text x=\"227.0\" y=\"289.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><text x=\"286.7\" y=\"289.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><text x=\"346.3\" y=\"289.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><text x=\"406.0\" y=\"289.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"middle\" fill=\"#5b6773\">12</text><text x=\"41.0\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"end\" fill=\"#5b6773\">10</text><text x=\"41.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"end\" fill=\"#5b6773\">20</text><text x=\"41.0\" y=\"153.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"end\" fill=\"#5b6773\">30</text><text x=\"41.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"end\" fill=\"#5b6773\">40</text><text x=\"41.0\" y=\"71.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"end\" fill=\"#5b6773\">50</text><text x=\"41.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"end\" fill=\"#5b6773\">60</text><text x=\"41.0\" y=\"287.0\" font-family=\"Arial,sans-serif\" font-size=\"14.44\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text x=\"227.0\" y=\"310.0\" font-family=\"Arial,sans-serif\" font-size=\"17.06\" text-anchor=\"middle\" fill=\"#5b6773\">tid (min)</text><text x=\"55.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"17.06\" text-anchor=\"start\" fill=\"#5b6773\">djup (cm)</text></svg></span><p>Efter hur många minuter är vattnet 100 cm djupt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av startdjupet och ökningen per minut</p><p>Vid tiden 0 är djupet 20 cm. På 4 minuter ökar djupet från 20 cm till 30 cm.</p><div class=\"facit-matte\">\\[k=\\frac{30-20}{4}=2{,}5\\ \\text{cm/min}\\]</div></li><li><p class=\"facit-rubrik\">Djupet efter t minuter</p><div class=\"facit-matte\">\\[d=2{,}5t+20\\]</div></li><li><p class=\"facit-rubrik\">Djupet ska vara 100 cm</p><div class=\"facit-matte\">\\[\\begin{gathered}2{,}5t+20=100\\quad \\Rightarrow 2{,}5t=80\\\\\\Rightarrow t=32\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 32 minuter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av startdjupet och ökningen per minut</p><p>Vid tiden 0 är djupet 20 cm. På 4 minuter ökar djupet från 20 cm till 30 cm.</p><div class=\"facit-matte\">\\[k=\\dfrac{30-20}{4}=2{,}5\\ \\text{cm/min}\\]</div></li><li><p class=\"facit-rubrik\">Djupet efter \\(t\\) minuter</p><div class=\"facit-matte\">\\[d=2{,}5t+20\\]</div></li><li><p class=\"facit-rubrik\">Djupet ska vara 100 cm</p><div class=\"facit-matte\">\\[2{,}5t+20=100\\]</div><div class=\"facit-matte\">\\[2{,}5t=80\\]</div><div class=\"facit-matte\">\\[t=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 32 minuter.</p></div>",
     "familj": "Räta linjer i grafer",
     "formaga": [
       "procedur",
@@ -54822,7 +54845,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 32,
     "tolerans": 0,
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1237",
@@ -54836,8 +54860,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "typ": "fast avgift och pris per person ur en tabell",
-    "t": "<p>Ett bussbolag tar en fast avgift för en resa och dessutom lika mycket för varje person. Tabellen visar vad några resor har kostat.</p><table class=\"data\"><tbody><tr><th>antal personer</th><td>12</td><td>20</td><td>35</td></tr><tr><th>kostnad (kr)</th><td>2 040</td><td>3 160</td><td>5 260</td></tr></tbody></table><p>Hur stor är den fasta avgiften, och vad kostar det per person?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per person är ändringen i kostnad delad med ändringen i antal</p><p>Från 12 till 20 personer ökar kostnaden med 1 120 kr.</p><div class=\"facit-matte\">\\[k=\\frac{3\\,160-2\\,040}{20-12}=\\frac{1\\,120}{8}=140\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften är det som blir kvar när personerna är betalda</p><div class=\"facit-matte\">\\[\\begin{gathered}2\\,040-12\\cdot140 =2\\,040-1\\,680\\\\=360\\ \\text{kr}\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med den tredje resan</p><p>\\(360+35\\cdot140=360+4\\,900=5\\,260\\) kr, som i tabellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den fasta avgiften är 360 kr och det kostar 140 kr per person.</p></div>",
+    "t": "<p>Ett bussbolag tar en fast avgift för en resa och dessutom lika mycket för varje person. Tabellen visar vad några resor har kostat.</p><table class=\"data\"><thead><tr><th scope=\"col\">antal personer</th><th scope=\"col\">kostnad (kr)</th></tr></thead><tbody><tr><td>12</td><td>2 040</td></tr><tr><td>20</td><td>3 160</td></tr><tr><td>35</td><td>5 260</td></tr></tbody></table><p>Hur stor är den fasta avgiften, och vad kostar det per person?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset per person: ändringen i kostnad delad med ändringen i antal</p><p>Från 12 till 20 personer ökar kostnaden med 1 120 kr.</p><div class=\"facit-matte\">\\[k=\\dfrac{3\\,160-2\\,040}{20-12}\\]</div><div class=\"facit-matte\">\\[=\\dfrac{1\\,120}{8}=140\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften är det som blir kvar när personerna är betalda</p><div class=\"facit-matte\">\\[2\\,040-12\\cdot140=2\\,040-1\\,680\\]</div><div class=\"facit-matte\">\\[=360\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med den tredje resan</p><div class=\"facit-matte\">\\[360+35\\cdot140=5\\,260\\ \\text{kr}\\]</div><p>som i tabellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den fasta avgiften är 360 kr och det kostar 140 kr per person.</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "modellering",
@@ -54870,7 +54894,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1238",
@@ -54885,7 +54910,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "ljuset brinner ner",
     "t": "<p>Ett stearinljus brinner ner lika mycket varje timme. Efter 2 timmar är det 21 cm långt och efter 5 timmar 12 cm långt. Hur långt var ljuset från början, och hur många timmar brinner det totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljuset blir kortare lika mycket varje timme</p><p>På 3 timmar blir ljuset 9 cm kortare.</p><div class=\"facit-matte\">\\[k=\\frac{12-21}{5-2}=-3\\ \\text{cm/h}\\]</div></li><li><p class=\"facit-rubrik\">Längden från början är m-värdet</p><div class=\"facit-matte\">\\[21=-3\\cdot2+m\\quad\\Rightarrow\\quad m=27\\]</div><p>Längden efter t timmar är \\(L=-3t+27\\).</p></li><li><p class=\"facit-rubrik\">Ljuset har brunnit ut när längden är 0</p><div class=\"facit-matte\">\\[-3t+27=0\\quad\\Rightarrow\\quad t=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset var 27 cm från början och brinner i 9 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljuset blir lika mycket kortare varje timme</p><p>På 3 timmar blir ljuset 9 cm kortare.</p><div class=\"facit-matte\">\\[k=\\dfrac{12-21}{5-2}=-3\\ \\text{cm/h}\\]</div></li><li><p class=\"facit-rubrik\">Längden från början är \\(m\\)</p><div class=\"facit-matte\">\\[21=-3\\cdot2+m\\]</div><div class=\"facit-matte\">\\[m=27\\]</div><p>Längden efter \\(t\\) timmar är \\(L=-3t+27\\).</p></li><li><p class=\"facit-rubrik\">Ljuset har brunnit ut när längden är 0</p><div class=\"facit-matte\">\\[-3t+27=0\\]</div><div class=\"facit-matte\">\\[t=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset var 27 cm från början och brinner i 9 timmar.</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "modellering",
@@ -54918,7 +54943,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1239",
@@ -54934,7 +54960,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "tolka formeln för ett busskort",
     "t": "<p>Sambandet \\(y=450-15x\\) beskriver hur mycket pengar (kr) som finns kvar på ett busskort efter \\(x\\) resor. Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">m-värdet är det som fanns på kortet från början</p><p>När \\(x=0\\) är \\(y=450\\). Kortet laddades alltså med 450 kr.</p></li><li><p class=\"facit-rubrik\">k-värdet är ändringen per resa</p><p>Varje resa minskar beloppet med 15 kr, så en resa kostar 15 kr.</p></li><li><p class=\"facit-rubrik\">Kortet är tomt när y = 0</p><div class=\"facit-matte\">\\[450-15x=0\\quad\\Rightarrow\\quad x=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 30 resor är kortet tomt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(m=450\\) är det som fanns på kortet från början</p><p>När \\(x=0\\) är \\(y=450\\).</p></li><li><p class=\"facit-rubrik\">\\(k=-15\\) är ändringen per resa</p><p>Varje resa kostar 15 kr.</p></li><li><p class=\"facit-rubrik\">Kortet är tomt när \\(y=0\\)</p><div class=\"facit-matte\">\\[450-15x=0\\]</div><div class=\"facit-matte\">\\[15x=450\\]</div><div class=\"facit-matte\">\\[x=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 30 resor är kortet tomt.</p></div>",
     "familj": "Växla mellan text, graf och formel",
     "formaga": [
       "begrepp",
@@ -54946,7 +54972,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Vad betyder talet som står ensamt, och vad betyder talet framför x? När är y lika med 0?</p>",
+    "ledtrad": "<p>Vad betyder talet som står ensamt, och vad betyder talet framför \\(x\\)? När är \\(y=0\\)?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -54970,7 +54996,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Efter 15 resor finns 450 − 15 · 15 = 225 kr kvar."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1240",
@@ -54986,7 +55013,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "när tabellfunktionen och formeln är lika",
     "t": "<p>Tabellen visar några värden för den linjära funktionen \\(f\\).</p><table class=\"data\"><tbody><tr><th>\\(x\\)</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th>\\(f(x)\\)</th><td>10</td><td>7</td><td>4</td><td>1</td></tr></tbody></table><p>Funktionen \\(g\\) ges av \\(g(x)=x+1\\). För vilket \\(x\\) är \\(f(x)=g(x)\\)?</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en formel för f ur tabellen</p><p>När x ökar med 2 minskar f(x) med 3, och \\(f(0)=10\\).</p><div class=\"facit-matte\">\\[f(x)=-1{,}5x+10\\]</div></li><li><p class=\"facit-rubrik\">f(x) och g(x) ska ha samma värde</p><div class=\"facit-matte\">\\[\\begin{gathered}-1{,}5x+10=x+1\\quad \\Rightarrow 9=2{,}5x\\\\\\Rightarrow x=3{,}6\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Båda funktionerna ger 4,6 när x = 3,6</p><p>\\(f(3{,}6)=-5{,}4+10=4{,}6\\) och \\(g(3{,}6)=4{,}6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3{,}6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en formel för \\(f\\) ur tabellen</p><p>När \\(x\\) ökar med 2 minskar \\(f(x)\\) med 3, och \\(f(0)=10\\).</p><div class=\"facit-matte\">\\[k=\\dfrac{-3}{2}=-1{,}5\\]</div><div class=\"facit-matte\">\\[f(x)=-1{,}5x+10\\]</div></li><li><p class=\"facit-rubrik\">\\(f(x)\\) och \\(g(x)\\) ska ha samma värde</p><div class=\"facit-matte\">\\[-1{,}5x+10=x+1\\]</div><div class=\"facit-matte\">\\[9=2{,}5x\\]</div><div class=\"facit-matte\">\\[x=3{,}6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda funktionerna ger 4,6 när \\(x=3{,}6\\)</p><p>\\(f(3{,}6)=-5{,}4+10=4{,}6\\) och \\(g(3{,}6)=4{,}6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3{,}6\\)</p></div>",
     "familj": "Från tabell till formel",
     "formaga": [
       "procedur",
@@ -54998,11 +55025,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Ta fram en formel för f med hjälp av tabellen. Sätt sedan f(x) lika med g(x).</p>",
+    "ledtrad": "<p>Ta fram en formel för \\(f\\) med hjälp av tabellen. Sätt sedan \\(f(x)\\) lika med \\(g(x)\\).</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3.6,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1223",

@@ -14336,8 +14336,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "typ": "balansvågar",
-  "t": "<p>Båda vågarna är i balans. Alla äpplen väger lika mycket. Hur mycket väger ett äpple och hur mycket väger melonen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 200\" role=\"img\" aria-label=\"Två balansvågar i jämvikt. Vänster våg: två äpplen och en melon väger lika mycket som 1 100 g. Höger våg: ett äpple och en melon väger lika mycket som 950 g.\" style=\"width:100%;max-width:470px\"><rect x=\"1\" y=\"1\" width=\"468\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"120,150 106,176 134,176\" fill=\"#9aa7b4\"/><line x1=\"20\" y1=\"150\" x2=\"220\" y2=\"150\" stroke=\"#172b3a\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"136\" r=\"12\" fill=\"#e45a5a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><circle cx=\"68\" cy=\"136\" r=\"12\" fill=\"#e45a5a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><ellipse cx=\"106\" cy=\"130\" rx=\"22\" ry=\"18\" fill=\"#9fd08a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"118\" width=\"62\" height=\"30\" rx=\"4\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"181\" y=\"139\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">1 100 g</text><polygon points=\"355,150 341,176 369,176\" fill=\"#9aa7b4\"/><line x1=\"255\" y1=\"150\" x2=\"455\" y2=\"150\" stroke=\"#172b3a\" stroke-width=\"4\"/><circle cx=\"275\" cy=\"136\" r=\"12\" fill=\"#e45a5a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><ellipse cx=\"313\" cy=\"130\" rx=\"22\" ry=\"18\" fill=\"#9fd08a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"385\" y=\"118\" width=\"62\" height=\"30\" rx=\"4\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"416\" y=\"139\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">950 g</text><text x=\"120\" y=\"40\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">Våg 1</text><text x=\"355\" y=\"40\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">Våg 2</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Med äpplet \\(a\\) g och melonen \\(m\\) g: \\(2a+m=1100\\) och \\(a+m=950\\).</p><p>Subtrahera: \\(a=150\\). Då är \\(m=950-150=800\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Ett äpple väger 150 g och melonen 800 g.</p></div>",
+  "t": "<p>Båda vågarna är i balans. Alla äpplen väger lika mycket. Hur mycket väger ett äpple och hur mycket väger melonen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 200\" role=\"img\" aria-label=\"Två balansvågar i jämvikt. Vänster våg: två äpplen och en melon väger lika mycket som 1 100 g. Höger våg: ett äpple och en melon väger lika mycket som 950 g.\" style=\"width:100%;max-width:470px\"><rect x=\"1\" y=\"1\" width=\"468\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"120,150 106,176 134,176\" fill=\"#9aa7b4\"/><line x1=\"20\" y1=\"150\" x2=\"220\" y2=\"150\" stroke=\"#172b3a\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"136\" r=\"12\" fill=\"#e45a5a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><circle cx=\"68\" cy=\"136\" r=\"12\" fill=\"#e45a5a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><ellipse cx=\"106\" cy=\"130\" rx=\"22\" ry=\"18\" fill=\"#9fd08a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"150\" y=\"118\" width=\"62\" height=\"30\" rx=\"4\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"181\" y=\"139\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">1 100 g</text><polygon points=\"355,150 341,176 369,176\" fill=\"#9aa7b4\"/><line x1=\"255\" y1=\"150\" x2=\"455\" y2=\"150\" stroke=\"#172b3a\" stroke-width=\"4\"/><circle cx=\"275\" cy=\"136\" r=\"12\" fill=\"#e45a5a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><ellipse cx=\"313\" cy=\"130\" rx=\"22\" ry=\"18\" fill=\"#9fd08a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"385\" y=\"118\" width=\"62\" height=\"30\" rx=\"4\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"416\" y=\"139\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">950 g</text><text x=\"120\" y=\"40\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">Våg 1</text><text x=\"355\" y=\"40\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">Våg 2</text></svg></span>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv vågarna som ekvationer</p><p>Låt ett äpple väga \\(a\\) g och melonen \\(m\\) g.</p><div class=\"facit-matte\">\\[\\begin{cases}2a+m=1100\\\\a+m=950\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: subtrahera den högra vågen från den vänstra</p><p>Melonen tar ut sig, och ett äpple blir kvar.</p><div class=\"facit-matte\">\\[(2a+m)-(a+m)=1100-950\\]</div><div class=\"facit-matte\">\\[a=150\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=150\\) i \\(a+m=950\\)</p><div class=\"facit-matte\">\\[150+m=950\\]</div><div class=\"facit-matte\">\\[m=800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett äpple väger 150 g och melonen 800 g.</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "procedur"
@@ -14373,7 +14373,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "g",
     "g"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.697",
@@ -14388,7 +14389,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "rektangel med omkrets och skillnad",
   "t": "<p>En rektangel har omkretsen 30 cm. Längden är 3 cm större än bredden. Bestäm längd och bredd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 175\" role=\"img\" aria-label=\"En rektangel med sidorna längd och bredd markerade.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"80\" y=\"40\" width=\"180\" height=\"110\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><text x=\"170\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">längd</text><text x=\"72\" y=\"100\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"end\">bredd</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Med längden \\(l\\) och bredden \\(b\\): \\(2l+2b=30\\) och \\(l=b+3\\).</p><p>Insättning: \\(2(b+3)+2b=30\\), \\(4b=24\\), \\(b=6\\) och \\(l=9\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Längden är 9 cm och bredden 6 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv omkretsen och skillnaden som ekvationer</p><p>Låt längden vara \\(l\\) cm och bredden \\(b\\) cm.</p><div class=\"facit-matte\">\\[\\begin{cases}2l+2b=30\\\\l=b+3\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(l=b+3\\) i omkretsen</p><div class=\"facit-matte\">\\[2(b+3)+2b=30\\]</div><div class=\"facit-matte\">\\[4b+6=30\\]</div><div class=\"facit-matte\">\\[4b=24\\]</div><div class=\"facit-matte\">\\[b=6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna längden</p><div class=\"facit-matte\">\\[l=6+3=9\\]</div><p>Kontroll: \\(2\\cdot9+2\\cdot6=30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden är 9 cm och bredden 6 cm.</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "procedur"
@@ -14424,7 +14425,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "cm",
     "cm"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.698",
@@ -14438,9 +14440,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "typ": "blanda två lösningar",
-  "t": "<p>En kemist ska blanda 20 liter av en lösning som innehåller 25 % syra. Hon har en lösning med 10 % syra och en med 40 % syra. Hur många liter ska hon ta av varje?</p>",
+  "t": "<p>Lina ska blanda 20 liter av en lösning som innehåller 25 % syra. Till det har Lina en lösning med 10 % syra och en med 40 % syra. Hur många liter behövs av varje?</p>",
   "kgInstruktion": "Ange 10 %-lösningen först.",
-  "s": "<div class=\"facit-v2\"><p>Med \\(x\\) liter av 10 %-lösningen och \\(y\\) liter av 40 %-lösningen:</p><p>\\(x+y=20\\) (total volym) och \\(0{,}10x+0{,}40y=0{,}25\\cdot20=5\\) (mängd syra).</p><p>\\(x=20-y\\) ger \\(2-0{,}1y+0{,}4y=5\\), \\(0{,}3y=3\\), \\(y=10\\) och \\(x=10\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 10 liter av varje lösning.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för volymen och en för mängden syra</p><p>Låt \\(x\\) vara antalet liter med 10 % syra och \\(y\\) antalet liter med 40 % syra.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=20\\\\0{,}10x+0{,}40y=0{,}25\\cdot20=5\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(x=20-y\\) i syraekvationen</p><div class=\"facit-matte\">\\[0{,}10(20-y)+0{,}40y=5\\]</div><div class=\"facit-matte\">\\[2+0{,}30y=5\\]</div><div class=\"facit-matte\">\\[0{,}30y=3\\]</div><div class=\"facit-matte\">\\[y=10\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(x\\) och kontrollera</p><div class=\"facit-matte\">\\[x=20-10=10\\]</div><p>Kontroll: \\(1+4=5\\) liter syra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 liter av varje lösning.</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "modellering",
@@ -14477,7 +14479,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "liter",
     "liter"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.699",
@@ -14492,7 +14495,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "kvitto från kaféet",
   "t": "<p>Två kaffe och tre bullar kostar 105 kr. Ett kaffe och två bullar kostar 60 kr. Vad kostar ett kaffe och vad kostar en bulle?</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(2k+3b=105\\) och \\(k+2b=60\\). Multiplicera den andra med 2: \\(2k+4b=120\\).</p><p>Subtrahera den första: \\(b=15\\). Då är \\(k=60-30=30\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Ett kaffe kostar 30 kr och en bulle 15 kr.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvittona som ekvationer</p><p>Låt ett kaffe kosta \\(k\\) kr och en bulle \\(b\\) kr.</p><div class=\"facit-matte\">\\[\\begin{cases}2k+3b=105\\\\k+2b=60\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: multiplicera den andra ekvationen med 2</p><p>Då innehåller båda ekvationerna två kaffe.</p><div class=\"facit-matte\">\\[2k+4b=120\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen</p><div class=\"facit-matte\">\\[(2k+4b)-(2k+3b)=120-105\\]</div><div class=\"facit-matte\">\\[b=15\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=15\\) i \\(k+2b=60\\)</p><div class=\"facit-matte\">\\[k+30=60\\]</div><div class=\"facit-matte\">\\[k=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett kaffe kostar 30 kr och en bulle 15 kr.</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "modellering",
@@ -14529,7 +14532,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "kr",
     "kr"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.700",
@@ -14544,7 +14548,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "tvåsiffrigt tal",
   "t": "<p>Siffersumman i ett tvåsiffrigt tal är 9. Om siffrorna byter plats blir talet 27 större. Vilket är talet?</p>",
-  "s": "<div class=\"facit-v2\"><p>Med tiotalssiffran \\(a\\) och entalssiffran \\(b\\) är talet \\(10a+b\\). Villkoren ger \\(a+b=9\\) och \\(10b+a=10a+b+27\\), alltså \\(b-a=3\\).</p><p>Addera ekvationerna: \\(2b=12\\), \\(b=6\\) och \\(a=3\\). Talet är 36 (och \\(63-36=27\\)).</p><p class=\"facit-svar\"><strong>Svar:</strong> 36.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tvåsiffrigt tal med siffrorna \\(a\\) och \\(b\\) är \\(10a+b\\)</p><p>Låt \\(a\\) vara tiotalssiffran och \\(b\\) entalssiffran.</p></li><li><p class=\"facit-rubrik\">Skriv villkoren som ekvationer</p><div class=\"facit-matte\">\\[a+b=9\\]</div><div class=\"facit-matte\">\\[10b+a=10a+b+27\\]</div><p>Samla termerna i den andra ekvationen och dela med 9:</p><div class=\"facit-matte\">\\[9b-9a=27\\]</div><div class=\"facit-matte\">\\[b-a=3\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: addera \\(a+b=9\\) och \\(b-a=3\\)</p><div class=\"facit-matte\">\\[2b=12\\]</div><div class=\"facit-matte\">\\[b=6\\]</div><p>Då är \\(a=9-6=3\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: med bytta siffror blir talet 63</p><p>Talet är 36, och \\(63-36=27\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "procedur"
@@ -14555,11 +14559,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Skriv talet som 10a + b.</p>",
+  "ledtrad": "<p>Skriv talet som \\(10a+b\\).</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 36,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.701",
@@ -14574,7 +14579,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "båt med och mot strömmen",
   "t": "<p>En båt kör 24 km med strömmen på 2 timmar och samma sträcka mot strömmen på 3 timmar. Bestäm båtens fart i stilla vatten och strömmens fart.</p>",
-  "s": "<div class=\"facit-v2\"><p>Med båtens fart \\(v\\) och strömmens fart \\(s\\): med strömmen \\(v+s=\\dfrac{24}{2}=12\\), mot strömmen \\(v-s=\\dfrac{24}{3}=8\\).</p><p>Addera: \\(2v=20\\), \\(v=10\\) km/h, och \\(s=2\\) km/h.</p><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart är 10 km/h och strömmens fart 2 km/h.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fart: \\(v=\\dfrac{s}{t}\\)</p><p>Med strömmen: \\(24/2=12\\) km/h. Mot strömmen: \\(24/3=8\\) km/h.</p></li><li><p class=\"facit-rubrik\">Ställ upp systemet</p><p>Låt båtens fart vara \\(v\\) km/h och strömmens fart \\(s\\) km/h.</p><div class=\"facit-matte\">\\[\\begin{cases}v+s=12\\\\v-s=8\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att \\(s\\) försvinner</p><div class=\"facit-matte\">\\[2v=20\\]</div><div class=\"facit-matte\">\\[v=10\\]</div><p>Då är \\(s=12-10=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart är 10 km/h och strömmens fart 2 km/h.</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "modellering",
@@ -14611,7 +14616,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "km/h",
     "km/h"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.702",
@@ -22608,7 +22614,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "kontrollera en lösning, ja",
   "t": "<p>Är \\((x,\\ y)=(2,\\ 1)\\) en lösning till systemet? Motivera ditt svar.</p><p>\\[\\begin{cases}x+y=3\\\\2x-y=3\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera genom att sätta in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[2+1=3\\quad\\text{och}\\quad2\\cdot2-1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda ekvationerna stämmer.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=1\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[2+1=3\\]</div><div class=\"facit-matte\">\\[2\\cdot2-1=3\\]</div><p>Båda ekvationerna stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda ekvationerna stämmer.</p></div>",
   "familj": "Lösa och kontrollera ekvationssystem",
   "formaga": [
     "begrepp",
@@ -22639,7 +22645,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Räkna igen."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.937",
@@ -22654,7 +22661,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "kontrollera en lösning, nej",
   "t": "<p>Är \\((x,\\ y)=(4,\\ 1)\\) en lösning till systemet? Motivera ditt svar.</p><p>\\[\\begin{cases}x+y=5\\\\x-y=2\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera genom att sätta in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[4+1=5\\quad\\text{men}\\quad4-1=3\\ne2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den andra ekvationen stämmer inte.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) och \\(y=1\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[4+1=5\\]</div><div class=\"facit-matte\">\\[4-1=3\\ne2\\]</div><p>Den andra ekvationen stämmer inte, så punkten är ingen lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den andra ekvationen stämmer inte.</p></div>",
   "familj": "Lösa och kontrollera ekvationssystem",
   "formaga": [
     "begrepp",
@@ -22685,7 +22692,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "4 − 1 = 3, inte 2."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.938",
@@ -22700,7 +22708,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "vilken punkt uppfyller båda",
   "t": "<p>Vilken av punkterna är en lösning till systemet?</p><p>\\[\\begin{cases}x+y=6\\\\y=2x\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera genom att sätta in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[2+4=6\\quad\\text{och}\\quad4=2\\cdot2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,4)\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\((2,\\ 4)\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[2+4=6\\]</div><div class=\"facit-matte\">\\[4=2\\cdot2\\]</div><p>Båda stämmer. De andra punkterna klarar inte båda ekvationerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ 4)\\)</p></div>",
   "familj": "Lösa och kontrollera ekvationssystem",
   "formaga": [
     "begrepp"
@@ -22735,7 +22743,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "1 + 2 ≠ 6."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.939",
@@ -22750,7 +22759,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "summa och differens av två tal",
   "t": "<p>Två tal har summan 20 och skillnaden 4. Bestäm talen.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><div class=\"facit-matte\">\\[x+y=20,\\qquad x-y=4\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[2x=24\\quad\\Rightarrow\\quad x=12\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[y=20-12=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 och 8</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan och skillnaden ger två ekvationer</p><p>Låt \\(x\\) vara det större talet och \\(y\\) det mindre.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=20\\\\x-y=4\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att \\(y\\) försvinner</p><div class=\"facit-matte\">\\[2x=24\\]</div><div class=\"facit-matte\">\\[x=12\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=12\\) i \\(x+y=20\\)</p><div class=\"facit-matte\">\\[y=20-12=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 och 8</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "procedur"
@@ -22764,7 +22773,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Kalla det större talet x och det mindre y.</p>",
+  "ledtrad": "<p>Kalla det större talet \\(x\\) och det mindre \\(y\\).</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     12,
@@ -22782,7 +22791,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "Det större talet",
     "Det mindre talet"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.940",
@@ -22797,7 +22807,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "välj system till en text",
   "t": "<p>Två tal har summan 15. Det ena talet är dubbelt så stort som det andra. Låt \\(x\\) vara det större talet och \\(y\\) det mindre. Vilket ekvationssystem beskriver detta?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem med en obekant för varje okänd storhet</p><p>Låt x vara det större talet och y det mindre.</p><div class=\"facit-matte\">\\[x+y=15,\\qquad x=2y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=15\\) och \\(x=2y\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan är 15</p><div class=\"facit-matte\">\\[x+y=15\\]</div></li><li><p class=\"facit-rubrik\">Det större talet \\(x\\) är dubbelt så stort som \\(y\\)</p><div class=\"facit-matte\">\\[x=2y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=15\\) och \\(x=2y\\)</p></div>",
   "familj": "Ekvationssystem i text och med parametrar",
   "formaga": [
     "begrepp",
@@ -22833,7 +22843,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Summan betyder addition."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.941",
@@ -22848,7 +22859,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "lös ett enkelt system",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x+y=9\\\\y=x+1\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen</p><div class=\"facit-matte\">\\[x+(x+1)=9\\quad\\Rightarrow\\quad2x=8\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[y=4+1=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4,\\ y=5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(y=x+1\\) i \\(x+y=9\\)</p><div class=\"facit-matte\">\\[x+(x+1)=9\\]</div><div class=\"facit-matte\">\\[2x+1=9\\]</div><div class=\"facit-matte\">\\[2x=8\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(y=x+1\\)</p><div class=\"facit-matte\">\\[y=4+1=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4,\\ y=5\\)</p></div>",
   "familj": "Lösa och kontrollera ekvationssystem",
   "formaga": [
     "procedur"
@@ -22862,7 +22873,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ersätt y i den första ekvationen.</p>",
+  "ledtrad": "<p>Ersätt \\(y\\) i den första ekvationen.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     4,
@@ -22880,7 +22891,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.942",
@@ -22895,7 +22907,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "parallella linjer saknar lösning",
   "t": "<p>Hur många lösningar har ekvationssystemet?</p><p>\\[\\begin{cases}y=2x+1\\\\y=2x+3\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2x+1=2x+3\\Rightarrow 1=3\\]</div></li><li><p>Det är aldrig sant. Linjerna har samma lutning men olika m-värden och är parallella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen lösning.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda ekvationerna är lösta för \\(y\\), så sätt högerleden lika</p><div class=\"facit-matte\">\\[2x+1=2x+3\\]</div><div class=\"facit-matte\">\\[1=3\\]</div></li><li><p class=\"facit-rubrik\">Påståendet är aldrig sant</p><p>Linjerna har samma lutning men olika \\(m\\)-värden. De är parallella och skär aldrig varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen lösning.</p></div>",
   "familj": "Ekvationssystem i text och med parametrar",
   "formaga": [
     "begrepp"
@@ -22906,7 +22918,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Jämför linjernas lutningar och var de skär y-axeln.</p>",
+  "ledtrad": "<p>Jämför linjernas lutningar och var de skär \\(y\\)-axeln.</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -22925,7 +22937,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Linjerna skär y-axeln på olika ställen, så de sammanfaller inte."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.943",
@@ -22940,7 +22953,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "samma linje ger oändligt många lösningar",
   "t": "<p>Hur många lösningar har ekvationssystemet?</p><p>\\[\\begin{cases}x+y=4\\\\2x+2y=8\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den andra ekvationen är den första multiplicerad med 2. Det är samma linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oändligt många.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela den andra ekvationen med 2</p><div class=\"facit-matte\">\\[x+y=4\\]</div><p>Det är samma ekvation som den första. Båda beskriver samma linje, och varje punkt på linjen är en lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oändligt många.</p></div>",
   "familj": "Ekvationssystem i text och med parametrar",
   "formaga": [
     "begrepp"
@@ -22970,7 +22983,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Varje punkt på linjen är en lösning."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.944",
@@ -22985,7 +22999,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "åldrar",
   "t": "<p>Anna och Ben är tillsammans 30 år. Anna är 4 år äldre än Ben. Hur gamla är de?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a+b=30\\]</div></li><li><div class=\"facit-matte\">\\[a=b+4\\]</div></li><li><div class=\"facit-matte\">\\[2b+4=30\\Rightarrow b=13,\\ a=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anna är 17 år och Ben 13 år.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan och skillnaden i ålder ger två ekvationer</p><p>Låt Anna vara \\(a\\) år och Ben \\(b\\) år.</p><div class=\"facit-matte\">\\[\\begin{cases}a+b=30\\\\a=b+4\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(a=b+4\\) i \\(a+b=30\\)</p><div class=\"facit-matte\">\\[b+4+b=30\\]</div><div class=\"facit-matte\">\\[2b=26\\]</div><div class=\"facit-matte\">\\[b=13\\]</div></li><li><p class=\"facit-rubrik\">Beräkna Annas ålder</p><div class=\"facit-matte\">\\[a=13+4=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anna är 17 år och Ben 13 år.</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "modellering",
@@ -23022,7 +23036,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "år",
     "år"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.945",
@@ -23037,7 +23052,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "rektangel, längden dubbelt så lång",
   "t": "<p>En rektangel har omkretsen 24 cm. Längden är dubbelt så lång som bredden. Bestäm längden och bredden.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2l+2b=24\\]</div></li><li><div class=\"facit-matte\">\\[l=2b\\]</div></li><li><div class=\"facit-matte\">\\[4b+2b=24\\Rightarrow b=4,\\ l=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden 8 cm och bredden 4 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen och sambandet mellan sidorna</p><p>Låt längden vara \\(l\\) cm och bredden \\(b\\) cm.</p><div class=\"facit-matte\">\\[\\begin{cases}2l+2b=24\\\\l=2b\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(l=2b\\) i omkretsen</p><div class=\"facit-matte\">\\[2\\cdot2b+2b=24\\]</div><div class=\"facit-matte\">\\[6b=24\\]</div><div class=\"facit-matte\">\\[b=4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna längden</p><div class=\"facit-matte\">\\[l=2\\cdot4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden 8 cm och bredden 4 cm.</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "procedur"
@@ -23051,7 +23066,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Omkretsen är 2 · längden + 2 · bredden.</p>",
+  "ledtrad": "<p>Omkretsen är \\(2l+2b\\).</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     8,
@@ -23073,7 +23088,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "cm",
     "cm"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.946",
@@ -23088,7 +23104,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "x och y lika stora",
   "t": "<p>Bestäm \\(x\\) och \\(y\\) så att både \\(x-y=0\\) och \\(x+y=10\\) gäller.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första ekvationen ger \\(x=y\\)</p><div class=\"facit-matte\">\\[x+x=10\\quad\\Rightarrow\\quad x=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[y=x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5,\\ y=5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första ekvationen ger \\(x=y\\)</p><p>Sätt in \\(y=x\\) i \\(x+y=10\\):</p><div class=\"facit-matte\">\\[x+x=10\\]</div><div class=\"facit-matte\">\\[2x=10\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">\\(y\\) är lika med \\(x\\)</p><div class=\"facit-matte\">\\[y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5,\\ y=5\\)</p></div>",
   "familj": "Lösa och kontrollera ekvationssystem",
   "formaga": [
     "procedur"
@@ -23102,7 +23118,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Den första ekvationen säger att x = y.</p>",
+  "ledtrad": "<p>Den första ekvationen säger att \\(x=y\\).</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     5,
@@ -23120,7 +23136,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.947",
@@ -23135,7 +23152,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "vilket system har lösningen (3, 2)",
   "t": "<p>Vilket av systemen har lösningen \\(x=3,\\ y=2\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera genom att sätta in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[3+2=5\\quad\\text{och}\\quad3-2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=5\\) och \\(x-y=1\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(x=3\\) och \\(y=2\\) i det första systemet</p><div class=\"facit-matte\">\\[3+2=5\\]</div><div class=\"facit-matte\">\\[3-2=1\\]</div><p>Båda ekvationerna stämmer. I de andra systemen stämmer minst en ekvation inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=5\\) och \\(x-y=1\\)</p></div>",
   "familj": "Ekvationssystem i text och med parametrar",
   "formaga": [
     "begrepp"
@@ -23146,7 +23163,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt in x = 3 och y = 2 i båda ekvationerna i varje alternativ.</p>",
+  "ledtrad": "<p>Sätt in \\(x=3\\) och \\(y=2\\) i båda ekvationerna i varje alternativ.</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -23170,7 +23187,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "2 · 3 + 2 = 8."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.948",
@@ -23185,7 +23203,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "antal lösningar när linjerna skär varandra",
   "t": "<p>Två räta linjer med olika lutning ritas i samma koordinatsystem. Hur många lösningar har ekvationssystemet som linjerna beskriver?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Linjer med olika lutning skär varandra i exakt en punkt, och den punkten är systemets enda lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exakt en.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningen är skärningspunkten mellan linjerna</p><p>Linjer med olika lutning skär varandra i exakt en punkt. Den punkten är systemets enda lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exakt en.</p></div>",
   "familj": "Ekvationssystem i text och med parametrar",
   "formaga": [
     "begrepp"
@@ -23220,7 +23238,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Det gäller bara om linjerna sammanfaller."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.949",
@@ -23235,7 +23254,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "två vikter på vågar",
   "t": "<p>En apelsin och en banan väger tillsammans 300 g. Apelsinen väger 100 g mer än bananen. Hur mycket väger varje frukt?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a+b=300\\]</div></li><li><div class=\"facit-matte\">\\[a=b+100\\]</div></li><li><div class=\"facit-matte\">\\[2b+100=300\\Rightarrow b=100,\\ a=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Apelsinen väger 200 g och bananen 100 g.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan och skillnaden i vikt ger två ekvationer</p><p>Låt apelsinen väga \\(a\\) g och bananen \\(b\\) g.</p><div class=\"facit-matte\">\\[\\begin{cases}a+b=300\\\\a=b+100\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(a=b+100\\) i \\(a+b=300\\)</p><div class=\"facit-matte\">\\[b+100+b=300\\]</div><div class=\"facit-matte\">\\[2b=200\\]</div><div class=\"facit-matte\">\\[b=100\\]</div></li><li><p class=\"facit-rubrik\">Beräkna apelsinens vikt</p><div class=\"facit-matte\">\\[a=100+100=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Apelsinen väger 200 g och bananen 100 g.</p></div>",
   "familj": "Ställa upp ekvationssystem i sammanhang",
   "formaga": [
     "modellering",
@@ -23250,7 +23269,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Kalla apelsinens vikt a och bananens vikt b.</p>",
+  "ledtrad": "<p>Kalla apelsinens vikt \\(a\\) och bananens vikt \\(b\\).</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     200,
@@ -23272,7 +23291,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEnhet": [
     "g",
     "g"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.950",
@@ -23287,7 +23307,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "summa och x = 2y",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x+y=18\\\\x=2y\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in uttrycket för den ena variabeln i den andra ekvationen</p><div class=\"facit-matte\">\\[2y+y=18\\quad\\Rightarrow\\quad y=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[x=2\\cdot6=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12,\\ y=6\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(x=2y\\) i \\(x+y=18\\)</p><div class=\"facit-matte\">\\[2y+y=18\\]</div><div class=\"facit-matte\">\\[3y=18\\]</div><div class=\"facit-matte\">\\[y=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=6\\) i \\(x=2y\\)</p><div class=\"facit-matte\">\\[x=2\\cdot6=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=12,\\ y=6\\)</p></div>",
   "familj": "Lösa och kontrollera ekvationssystem",
   "formaga": [
     "procedur"
@@ -23301,7 +23321,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ersätt x med 2y i den första ekvationen.</p>",
+  "ledtrad": "<p>Ersätt \\(x\\) med \\(2y\\) i den första ekvationen.</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     12,
@@ -23319,7 +23339,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.951",
@@ -46963,7 +46984,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "system med decimalkoefficienter",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}0{,}5x+y=7\\\\x-0{,}5y=1\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut x ur den andra ekvationen</p><div class=\"facit-matte\">\\[x=1+0{,}5y\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den första ekvationen</p><div class=\"facit-matte\">\\[0{,}5(1+0{,}5y)+y=7\\Rightarrow1{,}25y=6{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut y och räkna sedan ut x</p><div class=\"facit-matte\">\\[y=5{,}2,\\quad x=3{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3{,}6,\\ y=5{,}2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: lös ut \\(x\\) ur den andra ekvationen</p><div class=\"facit-matte\">\\[x=1+0{,}5y\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1+0{,}5y\\) i den första ekvationen</p><div class=\"facit-matte\">\\[0{,}5(1+0{,}5y)+y=7\\]</div><div class=\"facit-matte\">\\[0{,}5+0{,}25y+y=7\\]</div><div class=\"facit-matte\">\\[1{,}25y=6{,}5\\]</div><div class=\"facit-matte\">\\[y=\\dfrac{6{,}5}{1{,}25}=5{,}2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=5{,}2\\) i \\(x=1+0{,}5y\\)</p><div class=\"facit-matte\">\\[x=1+0{,}5\\cdot5{,}2=3{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3{,}6,\\ y=5{,}2\\)</p></div>",
     "familj": "Lösa och kontrollera ekvationssystem",
     "formaga": [
       "procedur"
@@ -46977,7 +46998,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös ut x ur den andra ekvationen.</p>",
+    "ledtrad": "<p>Lös ut \\(x\\) ur den andra ekvationen.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       3.6,
@@ -46995,7 +47016,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "x",
       "y"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1192",
@@ -47010,7 +47032,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "system med bråk",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}\\dfrac x2+\\dfrac y3=4\\\\x-y=3\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bli av med nämnarna</p><p>Multiplicera den första ekvationen med 6:</p><div class=\"facit-matte\">\\[3x+2y=24\\]</div></li><li><p class=\"facit-rubrik\">Lös ut x ur den andra ekvationen och sätt in</p><div class=\"facit-matte\">\\[x=y+3\\Rightarrow3y+9+2y=24\\Rightarrow y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\) i \\(x=y+3\\)</p><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6,\\ y=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera den första ekvationen med 6 så att nämnarna försvinner</p><div class=\"facit-matte\">\\[3x+2y=24\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(x=y+3\\) från den andra ekvationen</p><div class=\"facit-matte\">\\[3(y+3)+2y=24\\]</div><div class=\"facit-matte\">\\[5y+9=24\\]</div><div class=\"facit-matte\">\\[5y=15\\]</div><div class=\"facit-matte\">\\[y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\) i \\(x=y+3\\)</p><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6,\\ y=3\\)</p></div>",
     "familj": "Lösa och kontrollera ekvationssystem",
     "formaga": [
       "procedur"
@@ -47042,7 +47064,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "x",
       "y"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1193",
@@ -47056,8 +47079,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "typ": "biljettintäkter",
-    "t": "<p>En teater säljer 50 biljetter. En vuxenbiljett kostar 120 kr och en barnbiljett 70 kr. Intäkten blir 4 600 kr. Hur många av varje sort såldes?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för antalet biljetter och en för intäkten</p><div class=\"facit-matte\">\\[x+y=50,\\quad 120x+70y=4600\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=50-x\\) i intäktsekvationen</p><div class=\"facit-matte\">\\[\\begin{gathered}120x+70(50-x)=4600\\\\\\Rightarrow50x=1100\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut x och räkna ut y</p><div class=\"facit-matte\">\\[x=22,\\quad y=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 vuxenbiljetter och 28 barnbiljetter</p></div>",
+    "t": "<p>En teater säljer 50 biljetter. En vuxenbiljett kostar 120 kr och en barnbiljett 70 kr. Intäkten blir 4 600 kr. Hur många av varje sort såldes?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för antalet biljetter och en för intäkten</p><p>Låt \\(x\\) vara antalet vuxenbiljetter och \\(y\\) antalet barnbiljetter.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=50\\\\120x+70y=4600\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(y=50-x\\) i intäktsekvationen</p><div class=\"facit-matte\">\\[120x+70(50-x)=4600\\]</div><div class=\"facit-matte\">\\[120x+3500-70x=4600\\]</div><div class=\"facit-matte\">\\[50x=1100\\]</div><div class=\"facit-matte\">\\[x=22\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\) och kontrollera</p><div class=\"facit-matte\">\\[y=50-22=28\\]</div><p>Kontroll: \\(120\\cdot22+70\\cdot28=2640+1960=4600\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 vuxenbiljetter och 28 barnbiljetter</p></div>",
     "familj": "Ställa upp ekvationssystem i sammanhang",
     "formaga": [
       "procedur",
@@ -47072,7 +47095,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>En ekvation för antalet och en för pengarna.</p>",
+    "ledtrad": "<p>Skriv en ekvation för antalet biljetter och en för pengarna.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       22,
@@ -47090,7 +47113,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "vuxen",
       "barn"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1194",
@@ -47105,7 +47129,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "addera så att y försvinner",
     "t": "<p>Vilka värden på \\(x\\) och \\(y\\) uppfyller båda ekvationerna?</p><p>\\[\\begin{cases}3x-2y=12\\\\5x+2y=20\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">y-termerna har motsatta tecken, så additionsmetoden passar</p><p>Addera ekvationerna:</p><div class=\"facit-matte\">\\[8x=32\\Rightarrow x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i den första ekvationen</p><div class=\"facit-matte\">\\[12-2y=12\\Rightarrow y=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4,\\ y=0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: \\(y\\)-termerna har motsatta tecken, så addera</p><div class=\"facit-matte\">\\[(3x-2y)+(5x+2y)=12+20\\]</div><div class=\"facit-matte\">\\[8x=32\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i den första ekvationen</p><div class=\"facit-matte\">\\[12-2y=12\\]</div><div class=\"facit-matte\">\\[y=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4,\\ y=0\\)</p></div>",
     "familj": "Lösa och kontrollera ekvationssystem",
     "formaga": [
       "procedur"
@@ -47119,7 +47143,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>y-termerna har motsatta tecken.</p>",
+    "ledtrad": "<p>Titta på \\(y\\)-termerna. Vad händer om du adderar ekvationerna?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       4,
@@ -47137,7 +47161,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "x",
       "y"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1195",
@@ -47152,7 +47177,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "summa och femdubbling",
     "t": "<p>Summan av två tal är 1. Fem gånger det första talet minus det andra talet är 23. Bestäm talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna villkoren som två ekvationer</p><div class=\"facit-matte\">\\[x+y=1,\\quad 5x-y=23\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna så att y försvinner</p><div class=\"facit-matte\">\\[6x=24\\Rightarrow x=4,\\quad y=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 och −3</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv villkoren som ekvationer</p><p>Låt \\(x\\) vara det första talet och \\(y\\) det andra.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=1\\\\5x-y=23\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att \\(y\\) försvinner</p><div class=\"facit-matte\">\\[6x=24\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(x+y=1\\)</p><div class=\"facit-matte\">\\[y=1-4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 och −3</p></div>",
     "familj": "Ställa upp ekvationssystem i sammanhang",
     "formaga": [
       "procedur"
@@ -47184,7 +47209,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "första talet",
       "andra talet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1196",
@@ -47199,7 +47225,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "konstanter ur en känd lösning",
     "t": "<p>Systemet nedan har lösningen \\(x=2,\\ y=1\\). Bestäm \\(a\\) och \\(b\\).</p><p>\\[\\begin{cases}ax+by=7\\\\ax-by=1\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in lösningen \\(x=2,\\ y=1\\); a och b blir de obekanta</p><div class=\"facit-matte\">\\[2a+b=7,\\quad 2a-b=1\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna och lös ut a och b</p><div class=\"facit-matte\">\\[4a=8\\Rightarrow a=2,\\quad b=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2,\\ b=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=1\\): nu är \\(a\\) och \\(b\\) de obekanta</p><div class=\"facit-matte\">\\[\\begin{cases}2a+b=7\\\\2a-b=1\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att \\(b\\) försvinner</p><div class=\"facit-matte\">\\[4a=8\\]</div><div class=\"facit-matte\">\\[a=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=2\\) i \\(2a+b=7\\)</p><div class=\"facit-matte\">\\[4+b=7\\]</div><div class=\"facit-matte\">\\[b=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2,\\ b=3\\)</p></div>",
     "familj": "Ekvationssystem i text och med parametrar",
     "formaga": [
       "procedur"
@@ -47213,7 +47239,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Sätt in x = 2 och y = 1. Då får du ett system i a och b.</p>",
+    "ledtrad": "<p>Sätt in \\(x=2\\) och \\(y=1\\). Då får du ett system med \\(a\\) och \\(b\\).</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       2,
@@ -47231,7 +47257,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "a",
       "b"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1197",
@@ -47246,7 +47273,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "tvåsiffrigt tal",
     "t": "<p>Ett tvåsiffrigt tal har siffersumman 11. Om siffrorna byter plats blir talet 45 större. Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inför en variabel för varje siffra</p><p>Kalla tiotalssiffran a och entalssiffran b.</p></li><li><p class=\"facit-rubrik\">Siffersumman ger den första ekvationen</p><div class=\"facit-matte\">\\[a+b=11\\]</div></li><li><p class=\"facit-rubrik\">Det omvända talet är 45 större</p><div class=\"facit-matte\">\\[(10b+a)-(10a+b)=45\\Rightarrow b-a=5\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(2b=16\\)</p><div class=\"facit-matte\">\\[b=8,\\quad a=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tvåsiffrigt tal med siffrorna \\(a\\) och \\(b\\) är \\(10a+b\\)</p><p>Låt \\(a\\) vara tiotalssiffran och \\(b\\) entalssiffran.</p></li><li><p class=\"facit-rubrik\">Siffersumman och det omvända talet ger två ekvationer</p><div class=\"facit-matte\">\\[a+b=11\\]</div><div class=\"facit-matte\">\\[(10b+a)-(10a+b)=45\\]</div><div class=\"facit-matte\">\\[9b-9a=45\\]</div><div class=\"facit-matte\">\\[b-a=5\\]</div></li><li><p class=\"facit-rubrik\">Additionsmetoden: addera \\(a+b=11\\) och \\(b-a=5\\)</p><div class=\"facit-matte\">\\[2b=16\\]</div><div class=\"facit-matte\">\\[b=8\\]</div><p>Då är \\(a=11-8=3\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: med bytta siffror blir talet 83</p><p>Talet är 38, och \\(83-38=45\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38</p></div>",
     "familj": "Ställa upp ekvationssystem i sammanhang",
     "formaga": [
       "procedur",
@@ -47262,7 +47289,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 38,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1198",
@@ -47277,7 +47305,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "rektangel med oförändrad area",
     "t": "<p>En rektangel har omkretsen 34 cm. Om längden ökas med 3 cm och bredden minskas med 2 cm blir arean oförändrad. Bestäm längd och bredd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva omkretsen är längd plus bredd</p><div class=\"facit-matte\">\\[l+b=17\\]</div></li><li><p class=\"facit-rubrik\">Utveckla areavillkoret; \\(lb\\) tar ut varandra</p><div class=\"facit-matte\">\\[(l+3)(b-2)=lb\\Rightarrow -2l+3b=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(l=17-b\\)</p><div class=\"facit-matte\">\\[-2(17-b)+3b=6\\Rightarrow5b=40\\]</div></li><li><p class=\"facit-rubrik\">Lös ut b och räkna ut l</p><div class=\"facit-matte\">\\[b=8,\\quad l=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längd 9 cm, bredd 8 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva omkretsen är längd plus bredd</p><div class=\"facit-matte\">\\[l+b=17\\]</div></li><li><p class=\"facit-rubrik\">Utveckla areavillkoret; \\(lb\\) finns i båda leden</p><div class=\"facit-matte\">\\[(l+3)(b-2)=lb\\]</div><div class=\"facit-matte\">\\[lb-2l+3b-6=lb\\]</div><div class=\"facit-matte\">\\[-2l+3b=6\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: sätt in \\(l=17-b\\)</p><div class=\"facit-matte\">\\[-2(17-b)+3b=6\\]</div><div class=\"facit-matte\">\\[-34+5b=6\\]</div><div class=\"facit-matte\">\\[5b=40\\]</div><div class=\"facit-matte\">\\[b=8\\]</div></li><li><p class=\"facit-rubrik\">Beräkna längden</p><div class=\"facit-matte\">\\[l=17-8=9\\]</div><p>Kontroll: \\(12\\cdot6=72=9\\cdot8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längd 9 cm, bredd 8 cm</p></div>",
     "familj": "Ställa upp ekvationssystem i sammanhang",
     "formaga": [
       "procedur",
@@ -47314,7 +47342,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "cm",
       "cm"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1199",
@@ -47329,7 +47358,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "parameter för lösning med lika koordinater",
     "t": "<p>Bestäm \\(a\\) så att systemet har en lösning där \\(x=y\\).</p><p>\\[\\begin{cases}2x+ay=14\\\\x+y=4\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret \\(x=y\\) i den andra ekvationen ger lösningen</p><div class=\"facit-matte\">\\[x=y\\Rightarrow 2x=4\\Rightarrow x=y=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=y=2\\) i den första ekvationen</p><div class=\"facit-matte\">\\[2\\cdot2+2a=14\\Rightarrow a=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=x\\) i den andra ekvationen</p><div class=\"facit-matte\">\\[x+x=4\\]</div><div class=\"facit-matte\">\\[x=2\\]</div><p>Då är också \\(y=2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=y=2\\) i den första ekvationen</p><div class=\"facit-matte\">\\[2\\cdot2+2a=14\\]</div><div class=\"facit-matte\">\\[2a=10\\]</div><div class=\"facit-matte\">\\[a=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
     "familj": "Ekvationssystem i text och med parametrar",
     "formaga": [
       "procedur",
@@ -47345,7 +47374,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 5,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1200",

@@ -18,7 +18,13 @@ const special={'mato1:1.929':[['k=-1'],['1']], 'mato1:1.931':[['2'],['1','3']], 
    const ids=await page.evaluate(({track,ids})=>{setTrack(track);const cards=getCards();return [...new Set(availableTasks().filter(q=>ids.includes(q.ursprungsId||q.id)&&cards.some(c=>c.kap===q.kap&&c.omr.includes(q.omr))).map(q=>q.ursprungsId||q.id))].sort();},{track,ids:g.tasks.map(q=>q.id)});
    assert.deepEqual(ids,g.tasks.filter(q=>q.kurs.includes(track)).map(q=>q.id).sort());structure.push({track,ids});
   }
-  await page.evaluate(tasks=>{window.reviewBank=tasks;session=null;syncOwner=null;arLarare=false;finishAttempt=r=>{state.answered=true;window.result=r;};window.prepareReview=id=>{state.currentTask=reviewBank.find(q=>q.id===id);state.answered=false;state.solutionShown=false;state.partIndex=0;state.partResults=[];state.aktivRuta=0;state.altValda=new Set();state.altOrdningId=null;window.result=null;renderTraining();hjalpSynk();};},g.tasks);
+  // Använd samma kort som eleven ser, inklusive kgInstruktion och spårval.
+  await page.evaluate(ids=>{
+    window.reviewBank=availableTasks().filter(t=>ids.includes(t.id));
+    if(reviewBank.length!==ids.length) throw Error('Saknar spelkort i Ma3c');
+    const exakt=reviewBank.find(t=>t.id==='3.1213');
+    if(exakt && !exakt.t.includes('Svara exakt.')) throw Error('3.1213 saknar precisionskravet i spelvyn');
+    session=null;syncOwner=null;arLarare=false;finishAttempt=r=>{state.answered=true;window.result=r;};window.prepareReview=id=>{state.currentTask=reviewBank.find(q=>q.id===id);state.answered=false;state.solutionShown=false;state.partIndex=0;state.partResults=[];state.aktivRuta=0;state.altValda=new Set();state.altOrdningId=null;window.result=null;renderTraining();hjalpSynk();};},g.tasks.map(t=>t.id));
   for(const width of [390,1280]){await page.setViewportSize({width,height:1000});for(const q of g.tasks){const key=g.course+':'+q.id;if(process.env.REVIEW_ONLY&&!new RegExp(process.env.REVIEW_ONLY).test(key))continue;
    if(q.alternativ){
     for(let mask=1;mask<2**q.alternativ.length;mask++){

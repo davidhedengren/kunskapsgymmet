@@ -27849,7 +27849,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(3(2x-5)-4=2(x+7)+5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Utveckla parenteserna:</p><div class=\"facit-matte\">\\[6 x-19=2 x+19\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Subtrahera 2x och addera 19:</p><div class=\"facit-matte\">\\[4 x=38\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är</p><div class=\"facit-matte\">\\[x=9{,}5\\]</div></div></li><li><p>Båda leden blir 38.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och 2</p><div class=\"facit-matte\">\\[6x-15-4=2x+14+5\\]</div><div class=\"facit-matte\">\\[6x-19=2x+19\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och addera 19</p><div class=\"facit-matte\">\\[4x=38\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 4</p><div class=\"facit-matte\">\\[x=9{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=9{,}5\\)</p><div class=\"facit-matte\">\\[\\text{VL}=3(19-5)-4=38\\]</div><div class=\"facit-matte\">\\[\\text{HL}=2\\cdot16{,}5+5=38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9{,}5\\)</p></div>",
     "ledtrad": "<p>Förenkla varje led innan du samlar x-termerna.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27868,7 +27868,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.44",
@@ -30550,7 +30551,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(4(x-3)=28\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Dividera först med 4:</p><div class=\"facit-matte\">\\[x-3=7\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Addera sedan 3:</p><div class=\"facit-matte\">\\[x=10\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[4 \\left(10-3\\right)=28\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">28 är delbart med 4: dela båda leden med 4</p><div class=\"facit-matte\">\\[x-3=7\\]</div></li><li><p class=\"facit-rubrik\">Addera 3 till båda leden</p><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[4(10-3)=4\\cdot7=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
     "ledtrad": "<p>Måste du utveckla parentesen, eller finns ett kortare första steg?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -30569,7 +30570,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.112",
@@ -33091,7 +33093,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(2(3x+1)=20\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Dividera med 2:</p><div class=\"facit-matte\">\\[3 x+1=10\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Subtrahera 1 och dividera med 3:</p><div class=\"facit-matte\">\\[x=3\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[2 \\left(9+1\\right)=20\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[3x+1=10\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 och dela med 3</p><div class=\"facit-matte\">\\[3x=9\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[2(3\\cdot3+1)=2\\cdot10=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "ledtrad": "<p>Vilken operation tar bort tvåan utanför parentesen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33110,7 +33112,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.178",
@@ -33192,7 +33195,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(3(2x-1)=5(4-x)\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Utveckla parenteserna:</p><div class=\"facit-matte\">\\[6 x-3=20-5 x\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är 11x = 23 och</p><div class=\"facit-matte\">\\[x=\\frac{23}{11}\\]</div></div></li><li><p>Båda leden blir 105/11.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och 5 i var sin parentes</p><div class=\"facit-matte\">\\[6x-3=20-5x\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(5x\\) och 3 till båda leden</p><div class=\"facit-matte\">\\[11x=23\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 11</p><div class=\"facit-matte\">\\[x=\\frac{23}{11}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir \\(\\frac{105}{11}\\)</p><div class=\"facit-matte\">\\[3\\left(\\frac{46}{11}-1\\right)=3\\cdot\\frac{35}{11}=\\frac{105}{11}\\]</div><div class=\"facit-matte\">\\[5\\left(4-\\frac{23}{11}\\right)=5\\cdot\\frac{21}{11}=\\frac{105}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{23}{11}\\)</p></div>",
     "ledtrad": "<p>Förenkla båda leden innan du dividerar.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33211,7 +33214,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.181",
@@ -33399,7 +33403,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Lös ekvationen \\(5-2(x+3)=3x-6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Utveckla vänsterledet:</p><div class=\"facit-matte\">\\[5-2 x-6=-2 x-1\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ekvationen blir −2x − 1 = 3x − 6, så 5 = 5x och</p><div class=\"facit-matte\">\\[x=1\\]</div></div></li><li><p>Båda leden blir −3.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\) i parentesen</p><div class=\"facit-matte\">\\[5-2x-6=3x-6\\]</div><div class=\"facit-matte\">\\[-2x-1=3x-6\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(2x\\) och 6 till båda leden</p><div class=\"facit-matte\">\\[5=5x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[\\text{VL}=5-2\\cdot4=-3\\]</div><div class=\"facit-matte\">\\[\\text{HL}=3-6=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
     "ledtrad": "<p>Minustecknet påverkar båda termerna i parentesen.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33418,7 +33422,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.186",
@@ -45474,7 +45479,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(4(x-2)=20\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Multiplicera in: 4x − 8 = 20, alltså</p><div class=\"facit-matte\">\\[4 x=28\\]</div></div></li><li><p>Kontrollera genom att sätta in x = 7 i den ursprungliga ekvationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=7\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4 i parentesen</p><div class=\"facit-matte\">\\[4x-8=20\\]</div></li><li><p class=\"facit-rubrik\">Addera 8 och dela med 4</p><div class=\"facit-matte\">\\[4x=28\\]</div><div class=\"facit-matte\">\\[x=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=7\\)</p><div class=\"facit-matte\">\\[4(7-2)=4\\cdot5=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "familj": "Ekvationer med parenteser",
     "geogebra": false,
     "miniräknare": false,
@@ -45486,14 +45491,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör samma sak i båda leden tills x står ensamt.</p>",
+    "ledtrad": "<p>Multiplicera in fyran. Vilket tal måste 4x då vara lika med?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1061",
@@ -127877,7 +127883,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(5(x-2)=3x+4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[5x-10=3x+4\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[2x=14\\quad\\Rightarrow\\quad x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5: \\(5\\cdot(-2)=-10\\)</p><div class=\"facit-matte\">\\[5x-10=3x+4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\), addera 10 och dela med 2</p><div class=\"facit-matte\">\\[2x=14\\]</div><div class=\"facit-matte\">\\[ x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "familj": "Ekvationer med parenteser",
     "geogebra": false,
     "miniräknare": false,
@@ -127892,7 +127898,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1085",
@@ -127906,7 +127913,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(2(3x+1)=4(x+3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[6x+2=4x+12\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[2x=10\\quad\\Rightarrow\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och 4 i var sin parentes</p><div class=\"facit-matte\">\\[6x+2=4x+12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(4x\\) och 2, dela sedan med 2</p><div class=\"facit-matte\">\\[2x=10\\]</div><div class=\"facit-matte\">\\[ x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Ekvationer med parenteser",
     "geogebra": false,
     "miniräknare": false,
@@ -127921,7 +127928,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1086",
@@ -127935,7 +127943,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangulär rabatt är x m bred och x + 4 m lång. Kanten runt rabatten är 36 m. Lös ekvationen \\(2(2x+4)=36\\) för att bestämma bredden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[4x+8=36\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[4x=28\\quad\\Rightarrow\\quad x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 i parentesen</p><div class=\"facit-matte\">\\[4x+8=36\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 8 och dela med 4</p><div class=\"facit-matte\">\\[4x=28\\]</div><div class=\"facit-matte\">\\[ x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 m</p></div>",
     "familj": "Ekvationer med parenteser",
     "geogebra": false,
     "miniräknare": false,
@@ -127951,7 +127959,8 @@ window.BANKMA1 = [
     "svarEnhet": "m",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1087",
@@ -127965,7 +127974,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(20-(x+6)=9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minustecknet framför parentesen byter tecken på båda termerna.</p></li><li><p>\\[20-x-6=9\\]</p></li><li><p>\\[14-x=9\\]</p></li><li><p>\\[x=5\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet byter tecken på båda termerna: \\(-(x+6)=-x-6\\)</p><div class=\"facit-matte\">\\[20-x-6=9\\]</div></li><li><p class=\"facit-rubrik\">Räkna ihop talen i vänsterledet: \\(20-6=14\\)</p><div class=\"facit-matte\">\\[14-x=9\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(x\\) och subtrahera 9</p><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[20-(5+6)=20-11=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Minustecken framför parentes",
     "geogebra": false,
     "miniräknare": false,
@@ -127980,7 +127989,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1088",
@@ -127994,7 +128004,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(3x-(2x-5)=12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[3x-2x+5=12\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet byter tecken: \\(-(2x-5)=-2x+5\\)</p><div class=\"facit-matte\">\\[3x-2x+5=12\\]</div></li><li><p class=\"facit-rubrik\">\\(3x-2x=x\\), och sedan subtraheras 5</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "familj": "Minustecken framför parentes",
     "geogebra": false,
     "miniräknare": false,
@@ -128009,7 +128019,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1089",
@@ -128023,7 +128034,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(4-2(x-3)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[4-2x+6=0\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[10=2x\\quad\\Rightarrow\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\): \\(-2\\cdot(-3)=+6\\)</p><div class=\"facit-matte\">\\[4-2x+6=0\\]</div></li><li><p class=\"facit-rubrik\">\\(4+6=10\\); addera \\(2x\\) och dela med 2</p><div class=\"facit-matte\">\\[10=2x\\]</div><div class=\"facit-matte\">\\[ x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Minustecken framför parentes",
     "geogebra": false,
     "miniräknare": false,
@@ -128038,7 +128049,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1090",
@@ -128052,7 +128064,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(-3(2-x)=2x+1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-6+3x=2x+1\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\): \\(-3\\cdot(-x)=3x\\)</p><div class=\"facit-matte\">\\[-6+3x=2x+1\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och addera 6</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "familj": "Minustecken framför parentes",
     "geogebra": false,
     "miniräknare": false,
@@ -128067,7 +128079,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1091",
@@ -128081,7 +128094,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ekvationen \\(7-(x-2)=4\\) ska lösas. Hur ser ekvationen ut när parentesen har tagits bort?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Minustecknet framför parentesen byter tecken på både x och −2, så det blir</p><div class=\"facit-matte\">\\[7-x+2=4\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7-x+2=4\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet byter tecken på både \\(x\\) och \\(-2\\)</p><div class=\"facit-matte\">\\[-(x-2)=-x+2\\]</div></li><li><p class=\"facit-rubrik\">Resten av ekvationen står kvar</p><div class=\"facit-matte\">\\[7-x+2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7-x+2=4\\)</p></div>",
     "familj": "Minustecken framför parentes",
     "geogebra": false,
     "miniräknare": true,
@@ -128097,7 +128110,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "\\(7-x+2=4\\)", "ratt": true}, {"txt": "\\(7-x-2=4\\)", "ratt": false, "kommentar": "Minus framför parentesen gör att −2 blir +2."}, {"txt": "\\(7+x-2=4\\)", "ratt": false, "kommentar": "Minus framför parentesen gör att x blir −x."}, {"txt": "\\(5-x=4\\)", "ratt": false, "kommentar": "Parentesen ska tas bort först. 7 − 2 får inte räknas innan dess."}]
+    "alternativ": [
+      {
+        "txt": "\\(7-x+2=4\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(7-x-2=4\\)",
+        "ratt": false,
+        "kommentar": "Minus framför parentesen gör att −2 blir +2."
+      },
+      {
+        "txt": "\\(7+x-2=4\\)",
+        "ratt": false,
+        "kommentar": "Minus framför parentesen gör att x blir −x."
+      },
+      {
+        "txt": "\\(5-x=4\\)",
+        "ratt": false,
+        "kommentar": "Parentesen ska tas bort först. 7 − 2 får inte räknas innan dess."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1114",
@@ -128111,7 +128145,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen</p><p>\\[5-(2x-3)=3(x-4)+1.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta bort parenteserna.</p></li><li><p>Minustecknet framför parentesen byter tecken på båda termerna:</p></li><li><p>\\[5-2x+3=3x-12+1\\;\\Leftrightarrow\\;8-2x=3x-11.\\]</p></li><li><p>\\(19=5x\\), alltså \\(x=3{,}8\\).</p></li><li><p>Kontroll: VL \\(=5-(7{,}6-3)=0{,}4\\), HL \\(=3\\cdot(-0{,}2)+1=0{,}4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3{,}8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet: minustecknet byter tecken, \\(-(2x-3)=-2x+3\\)</p><div class=\"facit-matte\">\\[5-2x+3=8-2x\\]</div></li><li><p class=\"facit-rubrik\">Högerledet: multiplicera in 3</p><div class=\"facit-matte\">\\[3x-12+1=3x-11\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(2x\\) och 11 till båda leden</p><div class=\"facit-matte\">\\[8-2x=3x-11\\]</div><div class=\"facit-matte\">\\[19=5x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x=3{,}8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=3{,}8\\)</p><div class=\"facit-matte\">\\[\\text{VL}=5-(7{,}6-3)=0{,}4\\]</div><div class=\"facit-matte\">\\[\\text{HL}=3\\cdot(-0{,}2)+1=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3{,}8\\)</p></div>",
     "familj": "Minustecken framför parentes",
     "formaga": [
       "procedur"
@@ -128125,7 +128159,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 3.8,
-    "tolerans": 0.001
+    "tolerans": 0.001,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1115",
@@ -128139,7 +128174,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen</p><p>\\[2(3x-1)-4(x+2)=0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[6x-2-4x-8=0\\Leftrightarrow 2x-10=0\\Leftrightarrow x=5\\].</div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[2\\cdot14-4\\cdot7=0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och \\(-4\\)</p><div class=\"facit-matte\">\\[6x-2-4x-8=0\\]</div></li><li><p class=\"facit-rubrik\">\\(6x-4x=2x\\) och \\(-2-8=-10\\)</p><div class=\"facit-matte\">\\[2x-10=0\\]</div></li><li><p class=\"facit-rubrik\">Addera 10 och dela med 2</p><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[2(15-1)-4(5+2)\\]</div><div class=\"facit-matte\">\\[=28-28=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Ekvationer med parenteser",
     "formaga": [
       "procedur"
@@ -128153,7 +128188,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 5,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1116",
@@ -128167,7 +128203,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Lös ekvationen</p><p>\\[(x+3)(x-2)=(x+1)(x-1)+5.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplicera ut båda produkterna:</p></li><li><div class=\"facit-berakning\"><p>VL:</p><div class=\"facit-matte\">\\[x^2-2x+3x-6=x^2+x-6\\].</div></div></li><li><div class=\"facit-berakning\"><p>HL:</p><div class=\"facit-matte\">\\[x^2-1+5=x^2+4\\].</div></div></li><li><p>\\[x^2+x-6=x^2+4\\;\\Leftrightarrow\\;x-6=4\\;\\Leftrightarrow\\;x=10.\\]</p></li><li><p>\\(x^2\\)-termerna tar ut varandra, så ekvationen blir linjär.</p></li><li><p>Kontroll: \\(13\\cdot8=104\\) och \\(11\\cdot9+5=104\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut vänsterledet</p><div class=\"facit-matte\">\\[(x+3)(x-2)\\]</div><div class=\"facit-matte\">\\[=x^2-2x+3x-6\\]</div><div class=\"facit-matte\">\\[=x^2+x-6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut högerledet</p><div class=\"facit-matte\">\\[(x+1)(x-1)+5\\]</div><div class=\"facit-matte\">\\[=x^2-x+x-1+5\\]</div><div class=\"facit-matte\">\\[=x^2+4\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[x^2+x-6=x^2+4\\]</div><div class=\"facit-matte\">\\[x-6=4\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[\\text{VL}=13\\cdot8=104\\]</div><div class=\"facit-matte\">\\[\\text{HL}=11\\cdot9+5=104\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
     "familj": "Ekvationer med parenteser",
     "formaga": [
       "procedur"
@@ -128181,7 +128217,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 10,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1124",
@@ -128195,7 +128232,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>För vilket värde på konstanten \\(a\\) har ekvationen</p><p>\\[3(2x-1)-2(3x-a)=5\\]</p><p>oändligt många lösningar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Förenkla vänster led:</p><div class=\"facit-matte\">\\[6x-3-6x+2a=2a-3\\].</div></div></li><li><p>\\(x\\)-termerna tar ut varandra, så ekvationen blir \\(2a-3=5\\).</p></li><li><p>Den innehåller inget \\(x\\).</p></li></ol><ul><li>Om \\(2a-3=5\\), alltså \\(a=4\\), är ekvationen sann för alla \\(x\\): oändligt många lösningar.</li><li>För alla andra \\(a\\) är den falsk för alla \\(x\\): ingen lösning.</li></ul><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 och \\(-2\\)</p><div class=\"facit-matte\">\\[6x-3-6x+2a=5\\]</div></li><li><p class=\"facit-rubrik\">\\(6x-6x=0\\), så x försvinner</p><div class=\"facit-matte\">\\[2a-3=5\\]</div></li><li><p class=\"facit-rubrik\">Om \\(2a-3=5\\) stämmer likheten för alla x</p><p>Då är \\(2a=8\\) och \\(a=4\\). Ekvationen blir \\(5=5\\), som är sann vilket x som än sätts in.</p></li><li><p class=\"facit-rubrik\">Andra värden på a ger ingen lösning alls</p><p>Med till exempel \\(a=1\\) blir ekvationen \\(-1=5\\), som aldrig stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
     "familj": "Minustecken framför parentes",
     "formaga": [
       "begrepp",
@@ -128210,7 +128247,8 @@ window.BANKMA1 = [
     "arbetsinsats": 3,
     "svarstyp": "numeriskt",
     "rättSvar": 4,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1092",
@@ -159998,7 +160036,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "ekvation ur rektangelns area",
   "t": "<p>Rektangeln har arean 40 cm². Ställ upp en ekvation och bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"En rektangel med höjden 5 cm och bredden x + 3 cm. Inuti står Arean = 40 cm².\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"40\" width=\"200\" height=\"100\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><text x=\"160.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\" text-anchor=\"middle\">x + 3 cm</text><text x=\"52.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\" text-anchor=\"end\">5 cm</text><text x=\"160.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">Arean = 40 cm²</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Arean är bredd gånger höjd: \\(5(x+3)=40\\).</p><p>\\(5x+15=40\\), \\(5x=25\\), \\(x=5\\). (Eller: dela med 5 direkt, \\(x+3=8\\).)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är bredd gånger höjd</p><div class=\"facit-matte\">\\[5(x+3)=40\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x+3=8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3 från båda leden</p><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[5\\cdot(5+3)=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -160013,7 +160051,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 5,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1192",
@@ -160028,7 +160067,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "ekvation ur triangelns omkrets",
   "t": "<p>Triangeln är likbent och har omkretsen 37 cm. Måtten är i cm. Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"En likbent triangel med de två lika långa sidorna x + 4 cm och basen x − 1 cm.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60,160 260,160 160,30\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><text x=\"160.0\" y=\"182.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\" text-anchor=\"middle\">x − 1</text><text x=\"96.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\" text-anchor=\"end\">x + 4</text><text x=\"224.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\" text-anchor=\"start\">x + 4</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Omkretsen: \\(2(x+4)+(x-1)=37\\).</p><p>\\(2x+8+x-1=37\\), \\(3x+7=37\\), \\(3x=30\\), \\(x=10\\).</p><p>Kontroll: sidorna är 14, 14 och 9 cm, och \\(14+14+9=37\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är summan av de tre sidorna</p><p>De två lika långa sidorna är \\(x+4\\) och den tredje sidan är \\(x-1\\).</p><div class=\"facit-matte\">\\[2(x+4)+(x-1)=37\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och räkna ihop</p><div class=\"facit-matte\">\\[2x+8+x-1=37\\]</div><div class=\"facit-matte\">\\[3x+7=37\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 7 och dela med 3</p><div class=\"facit-matte\">\\[3x=30\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sidorna är 14, 14 och 9 cm</p><div class=\"facit-matte\">\\[14+14+9=37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -160043,7 +160082,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 10,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1193",
@@ -160058,7 +160098,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "skillnad mellan två kvadraters areor",
   "t": "<p>En kvadrat med sidan \\(x\\) förstoras så att sidan blir \\(x+3\\). Arean ökar då med 57 (det skuggade området). Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"En liten kvadrat med sidan x i nedre vänstra hörnet av en större kvadrat med sidan x + 3. Det skuggade området mellan dem har arean 57.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"80\" y=\"30\" width=\"160\" height=\"160\" fill=\"#f3c7ae\" stroke=\"#d9622b\" stroke-width=\"2.5\"/><rect x=\"80\" y=\"80\" width=\"110\" height=\"110\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><text x=\"135.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"160.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\" text-anchor=\"middle\">x + 3</text><text x=\"266.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#b4471a\" text-anchor=\"start\">57</text><line x1=\"255\" y1=\"110\" x2=\"228\" y2=\"60\" stroke=\"#b4471a\" stroke-width=\"1.5\"/></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Ökningen är den stora arean minus den lilla: \\((x+3)^2-x^2=57\\).</p><p>\\((x+3)^2=x^2+6x+9\\), så \\(x^2+6x+9-x^2=57\\), \\(6x+9=57\\), \\(6x=48\\), \\(x=8\\).</p><p>Kontroll: \\(11^2-8^2=121-64=57\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen är stora kvadratens area minus lilla kvadratens</p><div class=\"facit-matte\">\\[(x+3)^2-x^2=57\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+3)^2=x^2+6x+9\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\)-termerna tar ut varandra</p><div class=\"facit-matte\">\\[x^2+6x+9-x^2=57\\]</div><div class=\"facit-matte\">\\[6x+9=57\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 9 och dela med 6</p><div class=\"facit-matte\">\\[6x=48\\]</div><div class=\"facit-matte\">\\[x=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=8\\)</p><div class=\"facit-matte\">\\[11^2-8^2=121-64=57\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "problemlösning",
@@ -160074,7 +160114,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 8,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1194",
@@ -160090,7 +160131,7 @@ window.BANKMA1 = [
   "typ": "hitta felet i en lösning",
   "t": "<p>Elin löser ekvationen \\(3(x-2)=12\\) så här:</p><p>Steg 1: \\(3x-2=12\\)<br>Steg 2: \\(3x=14\\)<br>Steg 3: \\(x=\\dfrac{14}{3}\\)</p><p>Vilket steg är fel?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>I steg 1 ska båda termerna i parentesen multipliceras med 3: \\(3(x-2)=3x-6\\).</p><p>Rätt lösning: \\(3x-6=12\\), \\(3x=18\\), \\(x=6\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steg 1 är fel: trean ska multipliceras med båda termerna</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\]</div><p>Elin skrev \\(3x-2\\) och multiplicerade aldrig 2 med 3.</p></li><li><p class=\"facit-rubrik\">Med rätt första steg: addera 6 och dela med 3</p><div class=\"facit-matte\">\\[3x-6=12\\]</div><div class=\"facit-matte\">\\[3x=18\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=6\\)</p><div class=\"facit-matte\">\\[3(6-2)=3\\cdot4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Steg 1. Rätt lösning är \\(x=6\\).</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "begrepp"
@@ -160126,7 +160167,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Kontrollera: x = 14/3 ger 3(14/3 − 2) = 8, inte 12."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1195",
@@ -160141,7 +160183,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "ålderproblem med parenteser",
   "t": "<p>Anna är 3 år äldre än Bo. Om 5 år är summan av deras åldrar 41 år. Hur gammal är Bo nu? Kalla Bos ålder nu för \\(x\\).</p>",
-  "s": "<div class=\"facit-v2\"><p>Om 5 år är Bo \\(x+5\\) år och Anna \\((x+3)+5\\) år. Ekvationen blir \\((x+5)+(x+3+5)=41\\).</p><p>\\(2x+13=41\\), \\(2x=28\\), \\(x=14\\). Bo är 14 år och Anna 17 år.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bo är \\(x\\) år nu och Anna \\(x+3\\) år</p><p>Om 5 år är Bo \\(x+5\\) år och Anna \\(x+3+5=x+8\\) år.</p></li><li><p class=\"facit-rubrik\">Summan av åldrarna om 5 år är 41</p><div class=\"facit-matte\">\\[(x+5)+(x+8)=41\\]</div><div class=\"facit-matte\">\\[2x+13=41\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 13 och dela med 2</p><div class=\"facit-matte\">\\[2x=28\\]</div><div class=\"facit-matte\">\\[x=14\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: om 5 år är Bo 19 år och Anna 22 år</p><div class=\"facit-matte\">\\[19+22=41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bo är 14 år.</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "modellering",
@@ -160157,7 +160199,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 14,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1196",
@@ -160171,8 +160214,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "rabatt per vara",
-  "t": "<p>En klass köper 24 biljetter. Varje biljett får 15 kr rabatt, och totalt betalar klassen 2 520 kr. Vad kostar en biljett utan rabatt?</p>",
-  "s": "<div class=\"facit-v2\"><p>Med priset \\(x\\) kr utan rabatt kostar en biljett \\(x-15\\) kr. Ekvationen blir \\(24(x-15)=2520\\).</p><p>\\(x-15=105\\), så \\(x=120\\) kr.</p></div>",
+  "t": "<p>En klass köper 24 biljetter. Varje biljett får 15 kr rabatt, och totalt betalar klassen 2 520 kr. Vad kostar en biljett utan rabatt?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med priset \\(x\\) kr kostar en biljett med rabatt \\(x-15\\) kr</p><div class=\"facit-matte\">\\[24(x-15)=2\\,520\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 24</p><div class=\"facit-matte\">\\[x-15=105\\]</div></li><li><p class=\"facit-rubrik\">Addera 15 till båda leden</p><div class=\"facit-matte\">\\[x=120\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: en biljett med rabatt kostar 105 kr</p><div class=\"facit-matte\">\\[24\\cdot105=2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En biljett kostar 120 kr utan rabatt.</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "modellering",
@@ -160189,7 +160232,8 @@ window.BANKMA1 = [
   "rättSvar": 120,
   "tolerans": 0,
   "svarFormat": "numeriskt",
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1197",
@@ -160204,7 +160248,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "balansvåg med lådor",
   "t": "<p>Vågen är i balans. Varje låda till vänster väger \\(x+2\\) kg och varje låda till höger väger \\(x+5\\) kg. Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"En balansvåg i jämvikt. På vänster sida ligger tre lådor märkta x + 2 och på höger sida två lådor märkta x + 5.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(0,-80)\"><polygon points=\"160,190 145,215 175,215\" fill=\"#9aa7b4\"/><line x1=\"40\" y1=\"190\" x2=\"280\" y2=\"190\" stroke=\"#172b3a\" stroke-width=\"4\"/><rect x=\"42\" y=\"156\" width=\"46\" height=\"34\" rx=\"4\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"65.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">x + 2</text><rect x=\"90\" y=\"156\" width=\"46\" height=\"34\" rx=\"4\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"113.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">x + 2</text><rect x=\"66\" y=\"122\" width=\"46\" height=\"34\" rx=\"4\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"89.0\" y=\"144.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">x + 2</text><rect x=\"186\" y=\"156\" width=\"46\" height=\"34\" rx=\"4\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"209.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">x + 5</text><rect x=\"234\" y=\"156\" width=\"46\" height=\"34\" rx=\"4\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"257.0\" y=\"178.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">x + 5</text></g></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Vänster sida väger \\(3(x+2)\\) och höger sida \\(2(x+5)\\). Balans ger \\(3(x+2)=2(x+5)\\).</p><p>\\(3x+6=2x+10\\), så \\(x=4\\). Kontroll: \\(3\\cdot6=18\\) och \\(2\\cdot9=18\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre lådor till vänster som väger \\(x+2\\) kg var</p><div class=\"facit-matte\">\\[3(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Två lådor till höger som väger \\(x+5\\) kg var</p><div class=\"facit-matte\">\\[2(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Vågen är i balans, så sidorna väger lika mycket</p><div class=\"facit-matte\">\\[3(x+2)=2(x+5)\\]</div><div class=\"facit-matte\">\\[3x+6=2x+10\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och 6 från båda leden</p><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda sidorna väger 18 kg</p><div class=\"facit-matte\">\\[3\\cdot6=18\\]</div><div class=\"facit-matte\">\\[2\\cdot9=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -160219,7 +160263,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 4,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1198",
@@ -160234,7 +160279,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "tre på varandra följande heltal",
   "t": "<p>Tre heltal följer direkt efter varandra. Deras summa är 6 mindre än fyra gånger det minsta talet. Vilket är det minsta talet?</p>",
-  "s": "<div class=\"facit-v2\"><p>Kalla talen \\(x\\), \\(x+1\\) och \\(x+2\\). Ekvationen blir \\(x+(x+1)+(x+2)=4x-6\\).</p><p>\\(3x+3=4x-6\\), så \\(x=9\\). Talen är 9, 10 och 11 med summan 30, och \\(4\\cdot9-6=30\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det minsta talet \\(x\\)</p><p>De tre talen är \\(x\\), \\(x+1\\) och \\(x+2\\).</p></li><li><p class=\"facit-rubrik\">Summan är 6 mindre än fyra gånger det minsta talet</p><div class=\"facit-matte\">\\[x+(x+1)+(x+2)=4x-6\\]</div><div class=\"facit-matte\">\\[3x+3=4x-6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och addera 6</p><div class=\"facit-matte\">\\[9=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: talen är 9, 10 och 11</p><div class=\"facit-matte\">\\[9+10+11=30\\]</div><div class=\"facit-matte\">\\[4\\cdot9-6=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta talet är 9.</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "problemlösning",
@@ -160250,7 +160295,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 9,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.588",
@@ -161793,7 +161839,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "parentes gånger tal, enkel",
   "t": "<p>Lös ekvationen \\(2(x+3)=14\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med talet framför parentesen</p><div class=\"facit-matte\">\\[x+3=7\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x+3=7\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3 från båda leden</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -161808,7 +161854,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1325",
@@ -161823,7 +161870,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "parentes och x-term i högerledet",
   "t": "<p>Bestäm x så att \\(3(x-1)\\) blir lika mycket som \\(2x+5\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[3x-3=2x+5\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 i parentesen</p><div class=\"facit-matte\">\\[3x-3=2x+5\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och addera 3</p><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -161838,7 +161885,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 8,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1326",
@@ -161853,7 +161901,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "minustecken framför parentes, ensam",
   "t": "<p>Lös ekvationen \\(-(x-4)=1\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[-x+4=1\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[-x=-3\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet byter tecken: \\(-(x-4)=-x+4\\)</p><div class=\"facit-matte\">\\[-x+4=1\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4 och byt tecken i båda leden</p><div class=\"facit-matte\">\\[-x=-3\\]</div><div class=\"facit-matte\">\\[ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur"
@@ -161868,7 +161916,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 3,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1327",
@@ -161883,7 +161932,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "minus parentes med minus inuti",
   "t": "<p>Lös ekvationen \\(12-(x-3)=10\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[12-x+3=10\\quad\\Rightarrow\\quad15-x=10\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet byter tecken: \\(-(x-3)=-x+3\\)</p><div class=\"facit-matte\">\\[12-x+3=10\\]</div><div class=\"facit-matte\">\\[15-x=10\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(x\\) och subtrahera 10</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur"
@@ -161898,7 +161947,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 5,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1328",
@@ -161913,7 +161963,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "ta bort parentes med minustecken",
   "t": "<p>Vilket uttryck är lika med \\(9-(2x-1)\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[9-(2x-1)=9-2x+1=10-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10-2x\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet byter tecken på både \\(2x\\) och \\(-1\\)</p><div class=\"facit-matte\">\\[9-(2x-1)\\]</div><div class=\"facit-matte\">\\[=9-2x+1\\]</div><div class=\"facit-matte\">\\[=10-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10-2x\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "begrepp"
@@ -161948,7 +161998,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Tecknet framför 2x ska bytas till minus."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1329",
@@ -161963,7 +162014,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "hitta felet med minustecken",
   "t": "<p>Elias löser \\(4-(x+3)=2\\) så här:</p><p>Steg 1: \\(4-x+3=2\\)<br>Steg 2: \\(7-x=2\\)<br>Steg 3: \\(x=5\\)</p><p>Vilket steg är fel?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I steg 1 ska båda termerna byta tecken: \\(-(x+3)=-x-3\\).</p></li><li><div class=\"facit-matte\">\\[4-x-3=2\\]</div></li><li><div class=\"facit-matte\">\\[1-x=2\\]</div></li><li><div class=\"facit-matte\">\\[x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Steg 1. Rätt lösning är \\(x=-1\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steg 1 är fel: båda termerna i parentesen ska byta tecken</p><div class=\"facit-matte\">\\[-(x+3)=-x-3\\]</div><p>Elias skrev \\(+3\\) i stället för \\(-3\\).</p></li><li><p class=\"facit-rubrik\">Med rätt tecken blir lösningen \\(x=-1\\)</p><div class=\"facit-matte\">\\[4-x-3=2\\]</div><div class=\"facit-matte\">\\[1-x=2\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Steg 1. Rätt lösning är \\(x=-1\\).</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "begrepp"
@@ -161999,7 +162050,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Kontrollera: 4 − (5 + 3) = −4, inte 2."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1330",
@@ -162014,7 +162066,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "kvadrat och triangel med samma omkrets",
   "t": "<p>Kvadraten har sidan x cm. Den liksidiga triangeln har sidan x + 2 cm. Figurerna har samma omkrets.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"170\" viewBox=\"0 0 420 170\" role=\"img\" aria-label=\"En kvadrat med sidan x och en liksidig triangel med sidan x + 2.\"><title>En kvadrat med sidan x och en liksidig triangel med sidan x + 2.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"35\" width=\"110\" height=\"110\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"95.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text><polygon points=\"230,145 380,145 305,15\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"305.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x + 2</text></svg></span><p>Lös ekvationen \\(4x=3(x+2)\\) och bestäm x.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[4x=3x+6\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\), alltså 6 cm</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 i parentesen</p><div class=\"facit-matte\">\\[4x=3x+6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) från båda leden</p><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\), alltså 6 cm</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162030,7 +162082,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 6,
   "tolerans": 0,
-  "svarEnhet": "cm"
+  "svarEnhet": "cm",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1331",
@@ -162045,7 +162098,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "biobesök med popcorn",
   "t": "<p>Fyra vänner köper varsin biobiljett för x kr och varsin popcorn för 25 kr. Totalt betalar de 380 kr, alltså</p><p>\\(4(x+25)=380\\).</p><p>Vad kostar en biljett?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med talet framför parentesen</p><div class=\"facit-matte\">\\[x+25=95\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 kr</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 4: en person betalar 95 kr</p><div class=\"facit-matte\">\\[x+25=95\\]</div></li><li><p class=\"facit-rubrik\">Popcornen kostar 25 kr: subtrahera 25</p><div class=\"facit-matte\">\\[x=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 kr</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162061,7 +162114,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 70,
   "tolerans": 0,
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1332",
@@ -162076,7 +162130,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "parentes med koefficient inuti",
   "t": "<p>Lös ekvationen \\(3(2x-1)=15\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[6x-3=15\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[6x=18\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 3 i parentesen</p><div class=\"facit-matte\">\\[6x-3=15\\]</div></li><li><p class=\"facit-rubrik\">Addera 3 och dela med 6</p><div class=\"facit-matte\">\\[6x=18\\]</div><div class=\"facit-matte\">\\[ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162091,7 +162145,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 3,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1333",
@@ -162106,7 +162161,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "dela först med talet framför parentesen",
   "t": "<p>Lös ekvationen \\(6(x+4)=42\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med talet framför parentesen</p><div class=\"facit-matte\">\\[x+4=7\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 6</p><div class=\"facit-matte\">\\[x+4=7\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162121,7 +162176,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 3,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1334",
@@ -162136,7 +162192,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "kontrollera lösning med parentes",
   "t": "<p>Är \\(x=2\\) en lösning till \\(3(x+1)=4x+1\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i båda leden</p><div class=\"facit-matte\">\\[\\text{VL}=3(2+1)=9,\\qquad\\text{HL}=4\\cdot2+1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda leden blir 9.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i båda leden</p><div class=\"facit-matte\">\\[\\text{VL}=3(2+1)=9\\]</div><div class=\"facit-matte\">\\[\\text{HL}=4\\cdot2+1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, båda leden blir 9.</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "begrepp"
@@ -162162,7 +162218,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Räkna igen: 3 · 3 = 9 och 4 · 2 + 1 = 9."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1335",
@@ -162177,7 +162234,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "parenteser i båda leden",
   "t": "<p>Lös ekvationen \\(2(x+5)=3(x+2)\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[2x+10=3x+6\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[10-6=3x-2x\\quad\\Rightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och 3 i var sin parentes</p><div class=\"facit-matte\">\\[2x+10=3x+6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 6 och \\(2x\\) från båda leden</p><div class=\"facit-matte\">\\[10-6=3x-2x\\]</div><div class=\"facit-matte\">\\[ x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162192,7 +162249,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1336",
@@ -162207,7 +162265,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "negativt tal framför parentesen",
   "t": "<p>Lös ekvationen \\(-2(x-3)=4\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[-2x+6=4\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[-2x=-2\\quad\\Rightarrow\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\): \\(-2\\cdot(-3)=+6\\)</p><div class=\"facit-matte\">\\[-2x+6=4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 6 och dela med \\(-2\\)</p><div class=\"facit-matte\">\\[-2x=-2\\]</div><div class=\"facit-matte\">\\[ x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur"
@@ -162222,7 +162280,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 1,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1337",
@@ -162237,7 +162296,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "rektangelns area",
   "t": "<p>Rektangeln har arean 32 cm².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"200\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Rektangel med höjden 4 och bredden x + 3.\"><title>Rektangel med höjden 4 och bredden x + 3.</title><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"116.2\" y=\"25\" width=\"227.5\" height=\"130.0\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"230.0\" y=\"181.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x + 3</text><text x=\"106.2\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">4</text><text x=\"230.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">32 cm²</text></svg></span><p>Bestäm x.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[4(x+3)=32\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med talet framför parentesen</p><div class=\"facit-matte\">\\[x+3=8\\quad\\Rightarrow\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[4(x+3)=32\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 4 och subtrahera 3</p><div class=\"facit-matte\">\\[x+3=8\\]</div><div class=\"facit-matte\">\\[ x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162252,7 +162311,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 5,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1338",
@@ -162267,7 +162327,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "multiplicera in i parentesen",
   "t": "<p>Hur ser ekvationen \\(5(x-2)=20\\) ut när parentesen har multiplicerats in?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[5(x-2)=5x-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x-10=20\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Femman multipliceras med både \\(x\\) och \\(-2\\)</p><div class=\"facit-matte\">\\[5(x-2)=5x-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x-10=20\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "begrepp"
@@ -162302,7 +162362,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "x ska också multipliceras med 5."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1339",
@@ -162317,7 +162378,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "påsar med godis och extra bitar",
   "t": "<p>Tre påsar innehåller vardera x godisbitar. Leo lägger 2 extra bitar i varje påse. Totalt finns det då 18 bitar i påsarna:</p><p>\\(3(x+2)=18\\)</p><p>Hur många bitar fanns det i varje påse från början?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med talet framför parentesen</p><div class=\"facit-matte\">\\[x+2=6\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 bitar</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3: varje påse har 6 bitar</p><div class=\"facit-matte\">\\[x+2=6\\]</div></li><li><p class=\"facit-rubrik\">Ta bort de 2 extra bitarna</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 bitar</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162333,7 +162394,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 4,
   "tolerans": 0,
-  "svarEnhet": "bitar"
+  "svarEnhet": "bitar",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1340",
@@ -162348,7 +162410,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "parentes och konstant i samma led",
   "t": "<p>Lös ekvationen \\(4(x-2)+3=11\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[4x-8+3=11\\quad\\Rightarrow\\quad4x-5=11\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[4x=16\\quad\\Rightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 4 och räkna ihop \\(-8+3\\)</p><div class=\"facit-matte\">\\[4x-8+3=11\\]</div><div class=\"facit-matte\">\\[4x-5=11\\]</div></li><li><p class=\"facit-rubrik\">Addera 5 och dela med 4</p><div class=\"facit-matte\">\\[4x=16\\]</div><div class=\"facit-matte\">\\[ x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162363,7 +162425,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1341",
@@ -162378,7 +162441,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "dubbla skillnaden är talet självt",
   "t": "<p>Lös ekvationen \\(2(x-4)=x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[2x-8=x\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 i parentesen</p><div class=\"facit-matte\">\\[2x-8=x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x\\) och addera 8</p><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162393,7 +162456,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 8,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1342",
@@ -162408,7 +162472,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "staket runt en hage",
   "t": "<p>En rektangulär hage är x m bred och 10 m lång. Staketet runt hagen är 32 m långt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"200\" viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Rektangulär hage med längden 10 m och bredden x.\"><title>Rektangulär hage med längden 10 m och bredden x.</title><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"121.7\" y=\"25\" width=\"216.7\" height=\"130.0\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><text x=\"230.0\" y=\"181.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">10 m</text><text x=\"111.7\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">x</text></svg></span><p>Omkretsen ges av \\(2(x+10)=32\\). Hur bred är hagen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med talet framför parentesen</p><div class=\"facit-matte\">\\[x+10=16\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2: bredd plus längd är 16 m</p><div class=\"facit-matte\">\\[x+10=16\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera längden 10 m</p><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 m</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162419,12 +162483,13 @@ window.BANKMA1 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Dela båda leden med 2.</p>",
+  "ledtrad": "<p>Omkretsen är två bredder och två längder. Hur lång är halva omkretsen?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 6,
   "tolerans": 0,
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1343",
@@ -162439,7 +162504,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "minus parentes i högerledet",
   "t": "<p>Lös ekvationen \\(3x=20-(x+4)\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett minustecken framför en parentes byter tecken på alla termer i den</p><div class=\"facit-matte\">\\[3x=20-x-4=16-x\\]</div></li><li><p class=\"facit-rubrik\">Samla variabeltermerna för sig och konstanterna för sig</p><div class=\"facit-matte\">\\[4x=16\\quad\\Rightarrow\\quad x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet byter tecken: \\(-(x+4)=-x-4\\)</p><div class=\"facit-matte\">\\[3x=20-x-4=16-x\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(x\\) till båda leden och dela med 4</p><div class=\"facit-matte\">\\[4x=16\\]</div><div class=\"facit-matte\">\\[ x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur"
@@ -162454,7 +162519,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1344",
@@ -162469,7 +162535,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "decimal i lösningen",
   "t": "<p>Lös ekvationen \\(2(x+1)=7\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med talet framför parentesen</p><div class=\"facit-matte\">\\[x+1=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2{,}5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x+1=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 1 från båda leden</p><div class=\"facit-matte\">\\[x=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2{,}5\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -162480,11 +162546,12 @@ window.BANKMA1 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Dela båda leden med 2.</p>",
+  "ledtrad": "<p>Dela båda leden med 2. Lösningen behöver inte vara ett heltal.</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 2.5,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1345",
@@ -162498,8 +162565,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "välj ekvation för medlemsavgifter",
-  "t": "<p>En förening har x medlemmar. Varje medlem betalar 150 kr i årsavgift och 50 kr för en tröja. Föreningen får in 6 000 kr.</p><p>Vilken ekvation beskriver situationen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje medlem betalar \\(150+50\\) kr, och det finns \\(x\\) medlemmar.</p></li><li><div class=\"facit-matte\">\\[x(150+50)=6000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(150+50)=6000\\)</p></div>",
+  "t": "<p>En förening har x medlemmar. Varje medlem betalar 150 kr i årsavgift och 50 kr för en tröja. Föreningen får in 6 000 kr.</p><p>Vilken ekvation beskriver situationen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En medlem betalar både årsavgift och tröja</p><div class=\"facit-matte\">\\[150+50=200\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Alla \\(x\\) medlemmar betalar lika mycket</p><div class=\"facit-matte\">\\[x(150+50)=6\\,000\\]</div><p>Ekvationen ger 30 medlemmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(150+50)=6\\,000\\)</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "modellering"
@@ -162534,7 +162601,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Avgifterna ska multipliceras med antalet medlemmar."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1346",
@@ -163911,7 +163979,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "tre parenteser och x i båda leden",
   "t": "<p>Lös ekvationen.</p>\\[5(2x-3)-2(3x+4)=3(x-5)+1\\]",
-  "s": "<div class=\"facit-v2\"><p>Multiplicera in i varje parentes. Minustecknet framför den andra parentesen gäller båda termerna.</p><div class=\"facit-matte\">\\[\\begin{gathered}10x-15-6x-8=3x-15+1\\\\4x-23=3x-14\\\\x=9\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet: multiplicera in 5 och \\(-2\\)</p><div class=\"facit-matte\">\\[10x-15-6x-8=4x-23\\]</div></li><li><p class=\"facit-rubrik\">Högerledet: multiplicera in 3</p><div class=\"facit-matte\">\\[3x-15+1=3x-14\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och addera 23</p><div class=\"facit-matte\">\\[4x-23=3x-14\\]</div><div class=\"facit-matte\">\\[x=9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=9\\)</p><div class=\"facit-matte\">\\[\\text{VL}=5\\cdot15-2\\cdot31=13\\]</div><div class=\"facit-matte\">\\[\\text{HL}=3\\cdot4+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -163926,7 +163994,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 9,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1387",
@@ -163941,7 +164010,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "minus framför en parentes som innehåller en parentes",
   "t": "<p>Lös ekvationen.</p>\\[7-3\\bigl(2-(x-4)\\bigr)=2(x+1)\\]",
-  "s": "<div class=\"facit-v2\"><p>Börja inifrån: \\(2-(x-4)=6-x\\). När −3 multipliceras in blir x-termen positiv.</p><div class=\"facit-matte\">\\[\\begin{gathered}7-3(6-x)=2x+2\\\\7-18+3x=2x+2\\\\x=13\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med den inre parentesen</p><div class=\"facit-matte\">\\[2-(x-4)=2-x+4=6-x\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\) och 2</p><div class=\"facit-matte\">\\[7-3(6-x)=2(x+1)\\]</div><div class=\"facit-matte\">\\[7-18+3x=2x+2\\]</div><div class=\"facit-matte\">\\[3x-11=2x+2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och addera 11</p><div class=\"facit-matte\">\\[x=13\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=13\\)</p><div class=\"facit-matte\">\\[\\text{VL}=7-3(2-9)=7+21=28\\]</div><div class=\"facit-matte\">\\[\\text{HL}=2\\cdot14=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur"
@@ -163956,7 +164025,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 13,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1388",
@@ -163971,7 +164041,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "tre olika nämnare med parenteser",
   "t": "<p>Lös ekvationen.</p>\\[\\frac{2x-1}{3}-\\frac{x+4}{2}=\\frac{x-5}{4}\\]",
-  "s": "<div class=\"facit-v2\"><p>Multiplicera hela ekvationen med 12. Då försvinner alla nämnare, men minustecknet gäller fortfarande hela den andra täljaren.</p><div class=\"facit-matte\">\\[\\begin{gathered}4(2x-1)-6(x+4)=3(x-5)\\\\8x-4-6x-24=3x-15\\\\2x-28=3x-15\\\\x=-13\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-13\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term med 12, som är delbart med 3, 2 och 4</p><div class=\"facit-matte\">\\[4(2x-1)-6(x+4)=3(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in; minustecknet gäller hela \\(6(x+4)\\)</p><div class=\"facit-matte\">\\[8x-4-6x-24=3x-15\\]</div><div class=\"facit-matte\">\\[2x-28=3x-15\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och addera 15</p><div class=\"facit-matte\">\\[-13=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir \\(-4{,}5\\)</p><div class=\"facit-matte\">\\[\\frac{-27}3-\\frac{-9}2=-9+4{,}5=-4{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{-18}4=-4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-13\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -163986,7 +164056,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": -13,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1389",
@@ -164001,7 +164072,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "decimala faktorer och tre parenteser",
   "t": "<p>Lös ekvationen.</p>\\[0{,}4(5x-2)-0{,}6(x+1)=0{,}5(2x+3)\\]",
-  "s": "<div class=\"facit-v2\"><p>Utveckla parenteserna och samla termer. Räknaren kan hjälpa med decimaltalen.</p><div class=\"facit-matte\">\\[\\begin{gathered}2x-0{,}8-0{,}6x-0{,}6=x+1{,}5\\\\1{,}4x-1{,}4=x+1{,}5\\\\0{,}4x=2{,}9\\\\x=7{,}25\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7{,}25\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(0{,}4\\), \\(-0{,}6\\) och \\(0{,}5\\)</p><div class=\"facit-matte\">\\[2x-0{,}8-0{,}6x-0{,}6=x+1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Räkna ihop x-termerna och talen i vänsterledet</p><div class=\"facit-matte\">\\[1{,}4x-1{,}4=x+1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x\\) och addera \\(1{,}4\\)</p><div class=\"facit-matte\">\\[0{,}4x=2{,}9\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(0{,}4\\)</p><div class=\"facit-matte\">\\[x=7{,}25\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir \\(8{,}75\\)</p><div class=\"facit-matte\">\\[0{,}4\\cdot34{,}25-0{,}6\\cdot8{,}25=8{,}75\\]</div><div class=\"facit-matte\">\\[0{,}5\\cdot17{,}5=8{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7{,}25\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -164016,7 +164087,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 7.25,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1390",
@@ -164031,7 +164103,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "olika typer av parenteser i båda leden",
   "t": "<p>Lös ekvationen.</p>\\[4(3-x)=2\\bigl(5-(x+1)\\bigr)+3x\\]",
-  "s": "<div class=\"facit-v2\"><p>I högerledet är \\(5-(x+1)=4-x\\). Förenkla sedan båda leden.</p><div class=\"facit-matte\">\\[\\begin{gathered}12-4x=2(4-x)+3x\\\\12-4x=8+x\\\\4=5x\\\\x=0{,}8\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}8\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med den inre parentesen i högerledet</p><div class=\"facit-matte\">\\[5-(x+1)=5-x-1=4-x\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 4 och 2</p><div class=\"facit-matte\">\\[12-4x=2(4-x)+3x\\]</div><div class=\"facit-matte\">\\[12-4x=8-2x+3x\\]</div><div class=\"facit-matte\">\\[12-4x=8+x\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(4x\\) och subtrahera 8</p><div class=\"facit-matte\">\\[4=5x\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=0{,}8\\)</p><div class=\"facit-matte\">\\[\\text{VL}=4\\cdot2{,}2=8{,}8\\]</div><div class=\"facit-matte\">\\[\\text{HL}=2(5-1{,}8)+2{,}4=8{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}8\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur"
@@ -164046,7 +164118,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 0.8,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1391",
@@ -164061,7 +164134,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "bråk med en term utanför parentesen",
   "t": "<p>Lös ekvationen.</p>\\[\\frac{3(x-2)}4=\\frac{5(x+1)}6-2\\]",
-  "s": "<div class=\"facit-v2\"><p>Multiplicera varje term med 12, även talet −2. Därefter kan parenteserna utvecklas.</p><div class=\"facit-matte\">\\[\\begin{gathered}9(x-2)=10(x+1)-24\\\\9x-18=10x+10-24\\\\9x-18=10x-14\\\\x=-4\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje term med 12, även \\(-2\\)</p><div class=\"facit-matte\">\\[9(x-2)=10(x+1)-24\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 9 och 10</p><div class=\"facit-matte\">\\[9x-18=10x+10-24\\]</div><div class=\"facit-matte\">\\[9x-18=10x-14\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(9x\\) och addera 14</p><div class=\"facit-matte\">\\[-4=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir \\(-4{,}5\\)</p><div class=\"facit-matte\">\\[\\frac{3\\cdot(-6)}4=-4{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{5\\cdot(-3)}6-2=-2{,}5-2=-4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -164076,7 +164149,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": -4,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1392",
@@ -164091,7 +164165,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "nästlade parenteser med två negativa faktorer",
   "t": "<p>Lös ekvationen.</p>\\[\\begin{aligned}&2\\bigl(3x-(x-4)\\bigr)\\\\&\\quad-3\\bigl(x-2(x+1)\\bigr)=5(x+2)-6\\end{aligned}\\]",
-  "s": "<div class=\"facit-v2\"><p>Förenkla de två de yttre parenteserna var för sig: \\(3x-(x-4)=2x+4\\) och \\(x-2(x+1)=-x-2\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&2(2x+4)-3(-x-2)\\\\&\\quad=5x+4\\end{aligned}\\]</div><div class=\"facit-matte\">\\[\\begin{gathered}4x+8+3x+6=5x+4\\\\2x=-10\\\\x=-5\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla den första yttre parentesen</p><div class=\"facit-matte\">\\[3x-(x-4)=3x-x+4\\]</div><div class=\"facit-matte\">\\[=2x+4\\]</div></li><li><p class=\"facit-rubrik\">Förenkla den andra yttre parentesen</p><div class=\"facit-matte\">\\[x-2(x+1)=x-2x-2\\]</div><div class=\"facit-matte\">\\[=-x-2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och \\(-3\\); \\(-3\\cdot(-x-2)=3x+6\\)</p><div class=\"facit-matte\">\\[2(2x+4)-3(-x-2)\\]</div><div class=\"facit-matte\">\\[=5x+10-6\\]</div><div class=\"facit-matte\">\\[4x+8+3x+6=5x+4\\]</div><div class=\"facit-matte\">\\[7x+14=5x+4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(5x\\) och 14</p><div class=\"facit-matte\">\\[2x=-10\\]</div><div class=\"facit-matte\">\\[x=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir \\(-21\\)</p><div class=\"facit-matte\">\\[\\text{VL}=2\\cdot(-6)-3\\cdot3=-21\\]</div><div class=\"facit-matte\">\\[\\text{HL}=5\\cdot(-3)-6=-21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur"
@@ -164106,7 +164180,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": -5,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1393",
@@ -164121,7 +164196,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "parentesuttryck i båda täljarna",
   "t": "<p>Lös ekvationen.</p>\\[\\frac{3(2x-1)-2(x+4)}5=\\frac{2(x-3)+1}3\\]",
-  "s": "<div class=\"facit-v2\"><p>Förenkla först täljarna. Multiplicera därefter hela ekvationen med 15.</p><div class=\"facit-matte\">\\[\\begin{gathered}\\frac{4x-11}5=\\frac{2x-5}3\\\\3(4x-11)=5(2x-5)\\\\12x-33=10x-25\\\\2x=8\\\\x=4\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla vänsterledets täljare</p><div class=\"facit-matte\">\\[3(2x-1)-2(x+4)\\]</div><div class=\"facit-matte\">\\[=6x-3-2x-8=4x-11\\]</div></li><li><p class=\"facit-rubrik\">Förenkla högerledets täljare</p><div class=\"facit-matte\">\\[2(x-3)+1\\]</div><div class=\"facit-matte\">\\[=2x-6+1=2x-5\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 15</p><div class=\"facit-matte\">\\[\\frac{4x-11}5=\\frac{2x-5}3\\]</div><div class=\"facit-matte\">\\[3(4x-11)=5(2x-5)\\]</div><div class=\"facit-matte\">\\[12x-33=10x-25\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(10x\\) och addera 33</p><div class=\"facit-matte\">\\[2x=8\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir 1</p><div class=\"facit-matte\">\\[\\frac{16-11}5=1\\]</div><div class=\"facit-matte\">\\[\\frac{8-5}3=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -164136,7 +164211,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1394",
@@ -164151,7 +164227,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "skillnad mellan två parentesprodukter",
   "t": "<p>Lös ekvationen.</p>\\[(x+4)(x-2)-(x+1)(x-3)=17\\]",
-  "s": "<div class=\"facit-v2\"><p>Utveckla produkterna var för sig. Den andra produktens alla termer ska subtraheras.</p><div class=\"facit-matte\">\\[\\begin{gathered}(x^2+2x-8)-(x^2-2x-3)=17\\\\x^2+2x-8-x^2+2x+3=17\\\\4x-5=17\\\\x=5{,}5\\end{gathered}\\]</div><p>Kvadrattermerna tar ut varandra, så den sista ekvationen är linjär.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5{,}5\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut den första produkten</p><div class=\"facit-matte\">\\[(x+4)(x-2)=x^2-2x+4x-8\\]</div><div class=\"facit-matte\">\\[=x^2+2x-8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut den andra produkten</p><div class=\"facit-matte\">\\[(x+1)(x-3)=x^2-3x+x-3\\]</div><div class=\"facit-matte\">\\[=x^2-2x-3\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet gäller hela den andra produkten</p><div class=\"facit-matte\">\\[x^2+2x-8-(x^2-2x-3)=17\\]</div><div class=\"facit-matte\">\\[x^2+2x-8-x^2+2x+3=17\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\)-termerna tar ut varandra</p><div class=\"facit-matte\">\\[4x-5=17\\]</div><div class=\"facit-matte\">\\[4x=22\\]</div><div class=\"facit-matte\">\\[x=5{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5{,}5\\)</p><div class=\"facit-matte\">\\[9{,}5\\cdot3{,}5-6{,}5\\cdot2{,}5\\]</div><div class=\"facit-matte\">\\[=33{,}25-16{,}25=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5{,}5\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -164166,7 +164242,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 5.5,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1395",
@@ -164182,7 +164259,7 @@ window.BANKMA1 = [
   "typ": "nämnare och dubbelt minustecken",
   "t": "<p>Lös ekvationen.</p>\\[\\frac{3(2x-1)}4-\\frac{5-2(x+3)}6=\\frac{x+7}3\\]",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2\"><p>Förenkla den andra täljaren till \\(-2x-1\\). Multiplicera alla termer med 12.</p><div class=\"facit-matte\">\\[\\begin{gathered}9(2x-1)-2(-2x-1)=4(x+7)\\\\18x-9+4x+2=4x+28\\\\18x=35\\\\x=\\frac{35}{18}\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{35}{18}\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla den andra täljaren</p><div class=\"facit-matte\">\\[5-2(x+3)=5-2x-6\\]</div><div class=\"facit-matte\">\\[=-2x-1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med 12</p><div class=\"facit-matte\">\\[\\frac{3(2x-1)}4-\\frac{-2x-1}6=\\frac{x+7}3\\]</div><div class=\"facit-matte\">\\[9(2x-1)-2(-2x-1)\\]</div><div class=\"facit-matte\">\\[=4(x+7)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in; \\(-2\\cdot(-2x-1)=4x+2\\)</p><div class=\"facit-matte\">\\[18x-9+4x+2=4x+28\\]</div><div class=\"facit-matte\">\\[22x-7=4x+28\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(4x\\) och addera 7</p><div class=\"facit-matte\">\\[18x=35\\]</div><div class=\"facit-matte\">\\[x=\\frac{35}{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac{35}{18}\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur"
@@ -164197,7 +164274,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "bråk",
   "rättSvar": "35/18",
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1396",
@@ -164212,7 +164290,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "förlängd rektangel och skillnad mellan areor",
   "t": "<p>En rektangel förlängs åt höger utan att höjden ändras. Den tillagda ytan är 56 cm². Längderna i figuren är i cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 340\" style=\"width:100%;max-width:480px\" role=\"img\" aria-label=\"En rektangel förlängs åt höger. Höjden är x plus 2 cm, den gamla bredden x minus 1 cm och hela bredden x plus 6 cm. Den tillagda remsan är markerad.\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"338\" rx=\"12\" fill=\"#fff\"/><g font-family=\"Arial,sans-serif\" fill=\"#243447\" font-size=\"18\"><rect x=\"110\" y=\"65\" width=\"125\" height=\"200\" fill=\"#edf3f8\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"235\" y=\"65\" width=\"175\" height=\"200\" fill=\"#c5e8df\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M110 52V38H410V52\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><path d=\"M110 280V290H235V280\" fill=\"none\" stroke=\"#243447\" stroke-width=\"1.5\"/><text x=\"260\" y=\"26\" text-anchor=\"middle\">x + 6</text><text x=\"172\" y=\"319\" text-anchor=\"middle\">x − 1</text><text x=\"63\" y=\"171\" text-anchor=\"middle\">x + 2</text><text x=\"322\" y=\"157\" text-anchor=\"middle\">Tillagd yta</text><text x=\"322\" y=\"185\" text-anchor=\"middle\">56 cm²</text><text x=\"172\" y=\"171\" text-anchor=\"middle\">Ursprunglig</text></g></svg></span><p>Bestäm \\(x\\).</p>",
-  "s": "<div class=\"facit-v2\"><p>Den nya arean minus den ursprungliga arean är 56 cm². Båda rektanglarna har samma höjd.</p><div class=\"facit-matte\">\\[\\begin{gathered}(x+6)(x+2)-(x-1)(x+2)=56\\\\(x^2+8x+12)-(x^2+x-2)=56\\\\7x+14=56\\\\x=6\\end{gathered}\\]</div><p>Det går också att se att den tillagda remsans bredd är \\((x+6)-(x-1)=7\\) cm. Då räcker ekvationen \\(7(x+2)=56\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den tillagda ytan är nya arean minus den ursprungliga</p><div class=\"facit-matte\">\\[(x+6)(x+2)-(x-1)(x+2)\\]</div><div class=\"facit-matte\">\\[=56\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut båda produkterna</p><div class=\"facit-matte\">\\[(x+6)(x+2)=x^2+8x+12\\]</div><div class=\"facit-matte\">\\[(x-1)(x+2)=x^2+x-2\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet gäller hela den andra produkten, och \\(x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2+8x+12-x^2-x+2=56\\]</div><div class=\"facit-matte\">\\[7x+14=56\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 14 och dela med 7</p><div class=\"facit-matte\">\\[7x=42\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Snabbare: den tillagda remsan är 7 cm bred</p><p>Remsans bredd är \\((x+6)-(x-1)=7\\) cm och höjden är \\(x+2\\) cm. Då ger \\(7(x+2)=56\\) att \\(x+2=8\\) och \\(x=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div>",
   "familj": "Ställa upp ekvationer med parenteser",
   "formaga": [
     "procedur"
@@ -164228,7 +164306,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 6,
   "tolerans": 0,
-  "svarEnhet": "cm"
+  "svarEnhet": "cm",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1397",
@@ -164243,7 +164322,7 @@ window.BANKMA1 = [
   "poang": "0/2/0",
   "typ": "återskapa korrekt lösning från ett teckenfel",
   "t": "<p>I ekvationen nedan är \\(k\\) ett bestämt tal.</p>\\[2\\bigl(3x-(x+2)\\bigr)=3(x-4)+k\\]<p>Lo gör ett teckenfel och skriver</p>\\[2(2x+2)=3(x-4)+k.\\]<p>Efter detta räknar Lo rätt och får \\(x=2\\). Vad är lösningen till den ursprungliga ekvationen?</p>",
-  "s": "<div class=\"facit-v2\"><p>Lösningen \\(x=2\\) stämmer med Los felaktiga ekvation. Sätt in den där för att hitta k.</p><div class=\"facit-matte\">\\[\\begin{gathered}2(4+2)=3(2-4)+k\\\\12=-6+k\\quad\\Rightarrow\\quad k=18\\\\2(2x-2)=3x-12+18\\\\4x-4=3x+6\\\\x=10\\end{gathered}\\]</div><p>Det felaktiga ledet \\(2x+2\\) ska vara \\(2x-2\\), eftersom \\(-(x+2)=-x-2\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lo har räknat rätt i den felaktiga ekvationen, så \\(x=2\\) stämmer där</p><div class=\"facit-matte\">\\[2(2\\cdot2+2)=3(2-4)+k\\]</div><div class=\"facit-matte\">\\[12=-6+k\\]</div><div class=\"facit-matte\">\\[k=18\\]</div></li><li><p class=\"facit-rubrik\">Rätt förenkling: \\(-(x+2)=-x-2\\)</p><div class=\"facit-matte\">\\[3x-(x+2)=2x-2\\]</div><p>Lo skrev \\(2x+2\\) och bytte inte tecken på 2.</p></li><li><p class=\"facit-rubrik\">Lös den ursprungliga ekvationen med \\(k=18\\)</p><div class=\"facit-matte\">\\[2(2x-2)=3(x-4)+18\\]</div><div class=\"facit-matte\">\\[4x-4=3x+6\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=10\\)</p><div class=\"facit-matte\">\\[\\text{VL}=2(30-12)=36\\]</div><div class=\"facit-matte\">\\[\\text{HL}=3\\cdot6+18=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
   "familj": "Minustecken framför parentes",
   "formaga": [
     "procedur",
@@ -164259,7 +164338,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 10,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1398",
@@ -164274,7 +164354,7 @@ window.BANKMA1 = [
   "poang": "0/0/3",
   "typ": "två konstanter när alla x ska vara lösningar",
   "t": "<p>Talen \\(a\\) och \\(b\\) ska väljas så att ekvationen gäller för alla värden på \\(x\\).</p>\\[\\begin{aligned}&2a(x-3)+4(x+1)\\\\&\\quad=(a+9)(x-2)+b\\end{aligned}\\]<p>Vilket värde måste \\(b\\) ha?</p>",
-  "s": "<div class=\"facit-v2\"><p>Om likheten ska gälla för alla x måste både x-koefficienterna och de konstanta termerna vara lika.</p><div class=\"facit-matte\">\\[\\begin{gathered}\\text{VL}=(2a+4)x-6a+4\\\\\\text{HL}=(a+9)x-2a-18+b\\\\2a+4=a+9\\quad\\Rightarrow\\quad a=5\\\\-6\\cdot5+4=-2\\cdot5-18+b\\\\-26=-28+b\\quad\\Rightarrow\\quad b=2\\end{gathered}\\]</div><p>Med \\(a=5\\) och \\(b=2\\) blir båda leden \\(14x-26\\), oavsett x.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet: multiplicera in och samla x-termerna</p><div class=\"facit-matte\">\\[2a(x-3)+4(x+1)\\]</div><div class=\"facit-matte\">\\[=2ax-6a+4x+4\\]</div><div class=\"facit-matte\">\\[=(2a+4)x-6a+4\\]</div></li><li><p class=\"facit-rubrik\">Högerledet: multiplicera in och samla x-termerna</p><div class=\"facit-matte\">\\[(a+9)(x-2)+b\\]</div><div class=\"facit-matte\">\\[=(a+9)x-2a-18+b\\]</div></li><li><p class=\"facit-rubrik\">Talen framför x måste vara lika</p><div class=\"facit-matte\">\\[2a+4=a+9\\]</div><div class=\"facit-matte\">\\[a=5\\]</div></li><li><p class=\"facit-rubrik\">Termerna utan x måste också vara lika</p><div class=\"facit-matte\">\\[-6\\cdot5+4=-2\\cdot5-18+b\\]</div><div class=\"facit-matte\">\\[-26=-28+b\\]</div><div class=\"facit-matte\">\\[b=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda leden blir \\(14x-26\\)</p><p>Med \\(a=5\\) och \\(b=2\\) är vänsterledet \\(14x-30+4=14x-26\\) och högerledet \\(14x-28+2=14x-26\\), vilket x som än sätts in.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=2\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "procedur",
@@ -164290,7 +164370,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 2,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1399",
@@ -164306,7 +164387,7 @@ window.BANKMA1 = [
   "typ": "två ekvationer måste få samma lösning",
   "t": "<p>Talet \\(a\\) ska väljas så att de två ekvationerna får samma lösning \\(x\\).</p>\\[3(x-2)-2(1-x)=a+4\\]\\[2\\bigl(3-(x-1)\\bigr)=x+2a\\]<p>Bestäm \\(a\\).</p>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2\"><p>Förenkla den första ekvationen och uttryck a med hjälp av x. Sätt in det uttrycket i den andra ekvationen.</p><div class=\"facit-matte\">\\[\\begin{gathered}3x-6-2+2x=a+4\\\\a=5x-12\\\\8-2x=x+2(5x-12)\\\\32=13x\\quad\\Rightarrow\\quad x=\\frac{32}{13}\\\\a=5\\cdot\\frac{32}{13}-12=\\frac4{13}\\end{gathered}\\]</div><p>Med detta a blir den första ekvationen \\(5x=160/13\\) och den andra \\(3x=96/13\\). Båda ger \\(x=32/13\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\frac4{13}\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla den första ekvationen och lös ut \\(a\\)</p><div class=\"facit-matte\">\\[3x-6-2+2x=a+4\\]</div><div class=\"facit-matte\">\\[5x-8=a+4\\]</div><div class=\"facit-matte\">\\[a=5x-12\\]</div></li><li><p class=\"facit-rubrik\">Förenkla den andra ekvationen</p><div class=\"facit-matte\">\\[2(3-x+1)=x+2a\\]</div><div class=\"facit-matte\">\\[8-2x=x+2a\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(a\\) med \\(5x-12\\) i den andra ekvationen</p><div class=\"facit-matte\">\\[8-2x=x+2(5x-12)\\]</div><div class=\"facit-matte\">\\[8-2x=11x-24\\]</div><div class=\"facit-matte\">\\[32=13x\\]</div><div class=\"facit-matte\">\\[x=\\frac{32}{13}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x\\) i uttrycket för \\(a\\)</p><div class=\"facit-matte\">\\[a=5\\cdot\\frac{32}{13}-12\\]</div><div class=\"facit-matte\">\\[=\\frac{160}{13}-\\frac{156}{13}=\\frac4{13}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda ekvationerna ger \\(x=\\frac{32}{13}\\)</p><div class=\"facit-matte\">\\[5x=\\frac4{13}+12=\\frac{160}{13}\\]</div><div class=\"facit-matte\">\\[3x=8-\\frac8{13}=\\frac{96}{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\frac4{13}\\)</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "problemlösning",
@@ -164322,7 +164403,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "bråk",
   "rättSvar": "4/13",
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1400",
@@ -164338,7 +164420,7 @@ window.BANKMA1 = [
   "typ": "ändra en konstant så att lösningen flyttas",
   "t": "<p>Ekvationen är</p>\\[\\begin{aligned}&\\frac23\\left(3x-\\frac{x-2}{4}\\right)\\\\&\\quad-\\frac12\\left(x-\\frac{2x+1}{3}\\right)=\\frac{x+5}{2}.\\end{aligned}\\]<p>Bara talet 5 i högerledet ska bytas ut, så att lösningen x blir precis 1 mindre än förut. Vilket tal ska stå i stället för 5?</p>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2\"><p>Kalla talet som ersätter 5 för k. Förenkla först vänsterledets två delar.</p><div class=\"facit-matte\">\\[\\begin{gathered}\\frac23\\left(3x-\\frac{x-2}4\\right)=\\frac{11x+2}6\\\\\\frac12\\left(x-\\frac{2x+1}3\\right)=\\frac{x-1}6\\\\\\frac{10x+3}6=\\frac{x+k}2\\\\10x+3=3x+3k\\\\7x=3k-3\\\\k=5\\quad\\Rightarrow\\quad x=\\frac{12}7\\\\x_{\\text{ny}}=\\frac{12}7-1=\\frac57\\\\7\\cdot\\frac57=3k-3\\\\k=\\frac83\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Talet \\(\\frac83\\) ska ersätta 5.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla den första delen av vänsterledet</p><div class=\"facit-matte\">\\[3x-\\frac{x-2}4=\\frac{11x+2}4\\]</div><div class=\"facit-matte\">\\[\\frac23\\cdot\\frac{11x+2}4=\\frac{11x+2}6\\]</div></li><li><p class=\"facit-rubrik\">Förenkla den andra delen</p><div class=\"facit-matte\">\\[x-\\frac{2x+1}3=\\frac{x-1}3\\]</div><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac{x-1}3=\\frac{x-1}6\\]</div></li><li><p class=\"facit-rubrik\">Kalla talet i högerledet \\(k\\) och multiplicera med 6</p><div class=\"facit-matte\">\\[\\frac{11x+2}6-\\frac{x-1}6=\\frac{x+k}2\\]</div><div class=\"facit-matte\">\\[\\frac{10x+3}6=\\frac{x+k}2\\]</div><div class=\"facit-matte\">\\[10x+3=3x+3k\\]</div><div class=\"facit-matte\">\\[7x=3k-3\\]</div></li><li><p class=\"facit-rubrik\">Med \\(k=5\\) är lösningen \\(x=\\frac{12}7\\)</p><div class=\"facit-matte\">\\[7x=15-3=12\\]</div></li><li><p class=\"facit-rubrik\">Den nya lösningen ska vara \\(\\frac{12}7-1=\\frac57\\)</p><div class=\"facit-matte\">\\[7\\cdot\\frac57=3k-3\\]</div><div class=\"facit-matte\">\\[5=3k-3\\]</div><div class=\"facit-matte\">\\[k=\\frac83\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet \\(\\frac83\\) ska stå i stället för 5.</p></div>",
   "familj": "Ekvationer med parenteser",
   "formaga": [
     "problemlösning",
@@ -164354,7 +164436,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "bråk",
   "rättSvar": "8/3",
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
   {
     "id": "8.01",
@@ -193159,7 +193242,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(2(x+3)=14\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(2\\) i parentesen: \\(2(x+3)=2x+6\\)</p><div class=\"facit-matte\">\\[2x+6=14\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 6 från båda leden</p><div class=\"facit-matte\">\\[2x=8\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=4\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=2(4+3)=14\\]</div><div class=\"facit-matte\">\\[\\text{HL}=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
-        "ledtrad": "<p>Börja med att multiplicera in \\(2\\) i parentesen.</p>",
+        "ledtrad": "<p>Tvåan ska multipliceras med både x och 3.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -193168,7 +193251,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(3(x-4)=x+2\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(3\\) i parentesen: \\(3(x-4)=3x-12\\)</p><div class=\"facit-matte\">\\[3x-12=x+2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x\\) från båda leden</p><div class=\"facit-matte\">\\[2x-12=2\\]</div></li><li><p class=\"facit-rubrik\">Addera 12 till båda leden</p><div class=\"facit-matte\">\\[2x=14\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=7\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=3(7-4)=9\\]</div><div class=\"facit-matte\">\\[\\text{HL}=7+2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
-        "ledtrad": "<p>Börja med att multiplicera in \\(3\\) i parentesen.</p>",
+        "ledtrad": "<p>Multiplicera in trean. Samla sedan x-termerna i vänsterledet.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -193177,7 +193260,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(5(2x-1)=3(x+3)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort parenteserna: multiplicera in \\(5\\) och multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[5(2x-1)=10x-5\\]</div><div class=\"facit-matte\">\\[3(x+3)=3x+9\\]</div><div class=\"facit-matte\">\\[10x-5=3x+9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) från båda leden</p><div class=\"facit-matte\">\\[7x-5=9\\]</div></li><li><p class=\"facit-rubrik\">Addera 5 till båda leden</p><div class=\"facit-matte\">\\[7x=14\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 7</p><div class=\"facit-matte\">\\[x=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=2\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=5(2\\cdot 2-1)=15\\]</div><div class=\"facit-matte\">\\[\\text{HL}=3(2+3)=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p>",
+        "ledtrad": "<p>Multiplicera in femman och trean i var sin parentes.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -193186,15 +193269,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(4(x+2)-3(x-1)=17\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort parenteserna: multiplicera in \\(4\\) och multiplicera in \\(-3\\)</p><div class=\"facit-matte\">\\[4(x+2)=4x+8\\]</div><div class=\"facit-matte\">\\[-3(x-1)=-3x+3\\]</div><div class=\"facit-matte\">\\[4x+8-3x+3=17\\]</div></li><li><p class=\"facit-rubrik\">Vänster led: samla x-termerna: \\(4x-3x=x\\) och talen: \\(8+3=11\\)</p><div class=\"facit-matte\">\\[x+11=17\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 11 från båda leden</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=6\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=4(6+2)-3(6-1)=17\\]</div><div class=\"facit-matte\">\\[\\text{HL}=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p>",
+        "ledtrad": "<p>Minustecknet hör till trean: \\(-3\\) multipliceras med både x och \\(-1\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Börja med att multiplicera in \\(2\\) i parentesen.</p><p><strong>b)</strong> Börja med att multiplicera in \\(3\\) i parentesen.</p><p><strong>c)</strong> Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p><p><strong>d)</strong> Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p>",
+    "ledtrad": "<p><strong>a)</strong> Tvåan ska multipliceras med både x och 3.</p><p><strong>b)</strong> Multiplicera in trean. Samla sedan x-termerna i vänsterledet.</p><p><strong>c)</strong> Multiplicera in femman och trean i var sin parentes.</p><p><strong>d)</strong> Minustecknet hör till trean: \\(-3\\) multipliceras med både x och \\(-1\\).</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1639",
@@ -193243,15 +193327,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(2(3x+1)=4x+12\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(2\\) i parentesen: \\(2(3x+1)=6x+2\\)</p><div class=\"facit-matte\">\\[6x+2=4x+12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(4x\\) från båda leden</p><div class=\"facit-matte\">\\[2x+2=12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 2 från båda leden</p><div class=\"facit-matte\">\\[2x=10\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=2(3\\cdot 5+1)=32\\]</div><div class=\"facit-matte\">\\[\\text{HL}=4\\cdot 5+12=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
-        "ledtrad": "<p>Börja med att multiplicera in \\(2\\) i parentesen.</p>",
+        "ledtrad": "<p>Multiplicera in tvåan. Hur många x blir kvar när \\(4x\\) dras bort från båda leden?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Börja med att multiplicera in \\(6\\) i parentesen.</p><p><strong>b)</strong> Börja med att multiplicera in \\(2\\) i parentesen.</p>",
+    "ledtrad": "<p><strong>a)</strong> Börja med att multiplicera in \\(6\\) i parentesen.</p><p><strong>b)</strong> Multiplicera in tvåan. Hur många x blir kvar när \\(4x\\) dras bort från båda leden?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1640",
@@ -193278,9 +193363,10 @@ window.BANKMA1 = [
     "rättSvar": 4,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p>",
+    "ledtrad": "<p>Sjuan och femman multipliceras in i var sin parentes. Samla sedan x-termerna i vänsterledet.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1641",
@@ -193322,7 +193408,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(3(2x-5)=x+10\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(3\\) i parentesen: \\(3(2x-5)=6x-15\\)</p><div class=\"facit-matte\">\\[6x-15=x+10\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x\\) från båda leden</p><div class=\"facit-matte\">\\[5x-15=10\\]</div></li><li><p class=\"facit-rubrik\">Addera 15 till båda leden</p><div class=\"facit-matte\">\\[5x=25\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 5</p><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=3(2\\cdot 5-5)=15\\]</div><div class=\"facit-matte\">\\[\\text{HL}=5+10=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
-        "ledtrad": "<p>Börja med att multiplicera in \\(3\\) i parentesen.</p>",
+        "ledtrad": "<p>Trean multipliceras med både \\(2x\\) och \\(-5\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -193331,7 +193417,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(2(x+6)=5(x-3)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort parenteserna: multiplicera in \\(2\\) och multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[2(x+6)=2x+12\\]</div><div class=\"facit-matte\">\\[5(x-3)=5x-15\\]</div><div class=\"facit-matte\">\\[2x+12=5x-15\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) från båda leden</p><div class=\"facit-matte\">\\[12=3x-15\\]</div></li><li><p class=\"facit-rubrik\">Addera 15 till båda leden</p><div class=\"facit-matte\">\\[27=3x\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 3</p><div class=\"facit-matte\">\\[9=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=9\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=2(9+6)=30\\]</div><div class=\"facit-matte\">\\[\\text{HL}=5(9-3)=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p>",
+        "ledtrad": "<p>Multiplicera in 2 och 5. Samla sedan x-termerna i högerledet, där de är flest.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -193340,15 +193426,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(6(x-1)-2(x+4)=10\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort parenteserna: multiplicera in \\(6\\) och multiplicera in \\(-2\\)</p><div class=\"facit-matte\">\\[6(x-1)=6x-6\\]</div><div class=\"facit-matte\">\\[-2(x+4)=-2x-8\\]</div><div class=\"facit-matte\">\\[6x-6-2x-8=10\\]</div></li><li><p class=\"facit-rubrik\">Vänster led: samla x-termerna: \\(6x-2x=4x\\) och talen: \\(-6-8=-14\\)</p><div class=\"facit-matte\">\\[4x-14=10\\]</div></li><li><p class=\"facit-rubrik\">Addera 14 till båda leden</p><div class=\"facit-matte\">\\[4x=24\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 4</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=6\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=6(6-1)-2(6+4)=10\\]</div><div class=\"facit-matte\">\\[\\text{HL}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p>",
+        "ledtrad": "<p>Var noga med \\(-2\\cdot4\\). Räkna sedan ihop x-termerna och talen i vänsterledet.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Börja med att multiplicera in \\(3\\) i parentesen.</p><p><strong>b)</strong> Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p><p><strong>c)</strong> Börja med att ta bort parenteserna. Multiplicera in talet framför varje parentes, en i taget.</p>",
+    "ledtrad": "<p><strong>a)</strong> Trean multipliceras med både \\(2x\\) och \\(-5\\).</p><p><strong>b)</strong> Multiplicera in 2 och 5. Samla sedan x-termerna i högerledet, där de är flest.</p><p><strong>c)</strong> Var noga med \\(-2\\cdot4\\). Räkna sedan ihop x-termerna och talen i vänsterledet.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1642",
@@ -193390,7 +193477,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(20-(x+5)=9\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför parentesen byter tecken på varje term: \\(-(x+5)=-x-5\\)</p><div class=\"facit-matte\">\\[20-x-5=9\\]</div></li><li><p class=\"facit-rubrik\">Vänster led: samla talen: \\(20-5=15\\)</p><div class=\"facit-matte\">\\[-x+15=9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 15 från båda leden</p><div class=\"facit-matte\">\\[-x=-6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med −1 så att tecknet byts</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=6\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=20-(6+5)=9\\]</div><div class=\"facit-matte\">\\[\\text{HL}=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parentesen. Tänk på minustecknet framför den.</p>",
+        "ledtrad": "<p>\\(-(x+5)\\) blir \\(-x-5\\). Vad är \\(20-5\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -193399,7 +193486,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(3x-(x-4)=16\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför parentesen byter tecken på varje term: \\(-(x-4)=-x+4\\)</p><div class=\"facit-matte\">\\[3x-x+4=16\\]</div></li><li><p class=\"facit-rubrik\">Vänster led: samla x-termerna: \\(3x-x=2x\\)</p><div class=\"facit-matte\">\\[2x+4=16\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[2x=12\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=6\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=3\\cdot 6-(6-4)=16\\]</div><div class=\"facit-matte\">\\[\\text{HL}=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parentesen. Tänk på minustecknet framför den.</p>",
+        "ledtrad": "<p>Minus framför parentesen gör \\(-4\\) till \\(+4\\). Hur många x blir kvar av \\(3x-x\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -193408,15 +193495,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(5-(2x-7)=x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför parentesen byter tecken på varje term: \\(-(2x-7)=-2x+7\\)</p><div class=\"facit-matte\">\\[5-2x+7=x\\]</div></li><li><p class=\"facit-rubrik\">Vänster led: samla talen: \\(5+7=12\\)</p><div class=\"facit-matte\">\\[-2x+12=x\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(2x\\) till båda leden</p><div class=\"facit-matte\">\\[12=3x\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 3</p><div class=\"facit-matte\">\\[4=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=4\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=5-(2\\cdot 4-7)=4\\]</div><div class=\"facit-matte\">\\[\\text{HL}=4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parentesen. Tänk på minustecknet framför den.</p>",
+        "ledtrad": "<p>Ta bort parentesen och räkna ihop talen. Samla sedan x-termerna i högerledet.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Börja med att ta bort parentesen. Tänk på minustecknet framför den.</p>",
+    "ledtrad": "<p><strong>a)</strong> \\(-(x+5)\\) blir \\(-x-5\\). Vad är \\(20-5\\)?</p><p><strong>b)</strong> Minus framför parentesen gör \\(-4\\) till \\(+4\\). Hur många x blir kvar av \\(3x-x\\)?</p><p><strong>c)</strong> Ta bort parentesen och räkna ihop talen. Samla sedan x-termerna i högerledet.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1643",
@@ -193443,9 +193531,10 @@ window.BANKMA1 = [
     "rättSvar": 3,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med att ta bort parentesen. Tänk på minustecknet framför den.</p>",
+    "ledtrad": "<p>Minustecknet framför parentesen gäller både \\(3x\\) och 3.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1644",
@@ -193485,7 +193574,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(4x-2(x-5)=20\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\) i parentesen: \\(-2(x-5)=-2x+10\\)</p><div class=\"facit-matte\">\\[4x-2x+10=20\\]</div></li><li><p class=\"facit-rubrik\">Vänster led: samla x-termerna: \\(4x-2x=2x\\)</p><div class=\"facit-matte\">\\[2x+10=20\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 10 från båda leden</p><div class=\"facit-matte\">\\[2x=10\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=5\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=4\\cdot 5-2(5-5)=20\\]</div><div class=\"facit-matte\">\\[\\text{HL}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parentesen. Tänk på minustecknet framför den.</p>",
+        "ledtrad": "<p>\\(-2\\) multipliceras med både x och \\(-5\\). Vad blir \\(-2\\cdot(-5)\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -193494,15 +193583,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(10-3(x+2)=x-8\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(-3\\) i parentesen: \\(-3(x+2)=-3x-6\\)</p><div class=\"facit-matte\">\\[10-3x-6=x-8\\]</div></li><li><p class=\"facit-rubrik\">Vänster led: samla talen: \\(10-6=4\\)</p><div class=\"facit-matte\">\\[-3x+4=x-8\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(3x\\) till båda leden</p><div class=\"facit-matte\">\\[4=4x-8\\]</div></li><li><p class=\"facit-rubrik\">Addera 8 till båda leden</p><div class=\"facit-matte\">\\[12=4x\\]</div></li><li><p class=\"facit-rubrik\">Dividera båda leden med 4</p><div class=\"facit-matte\">\\[3=x\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=3\\) i ekvationen</p><div class=\"facit-matte\">\\[\\text{VL}=10-3(3+2)=-5\\]</div><div class=\"facit-matte\">\\[\\text{HL}=3-8=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
-        "ledtrad": "<p>Börja med att ta bort parentesen. Tänk på minustecknet framför den.</p>",
+        "ledtrad": "<p>\\(-3\\) multipliceras med både x och 2. Samla sedan x-termerna i högerledet.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Börja med att ta bort parentesen. Tänk på minustecknet framför den.</p>",
+    "ledtrad": "<p><strong>a)</strong> \\(-2\\) multipliceras med både x och \\(-5\\). Vad blir \\(-2\\cdot(-5)\\)?</p><p><strong>b)</strong> \\(-3\\) multipliceras med både x och 2. Samla sedan x-termerna i högerledet.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1645",

@@ -27883,7 +27883,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangels längd är 4 cm längre än bredden. Därefter kortas längden med 2 cm och bredden ökas med 3 cm. Den nya rektangelns omkrets är 46 cm.</p>\n<p>Bestäm den ursprungliga bredden och längden. Hur många kvadratcentimeter större är den nya arean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt ursprungliga bredden vara x cm.</p></li><li><p>Längden är x + 4.</p></li><li><p>De nya sidorna är x + 3 och x + 2.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Omkretsen ger 2(x + 3) + 2(x + 2) = 46, så</p><div class=\"facit-matte\">\\[x=9\\]</div></div></li><li><p>Ursprungliga sidor: 9 och 13 cm.</p></li><li><p>Areorna är 117 respektive 132 cm²; den nya arean är 15 cm² större.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck den ursprungliga längden med bredden</p><p>Låt den ursprungliga bredden vara \\(x\\) cm. Längden är 4 cm längre, \\(x+4\\) cm.</p></li><li><p class=\"facit-rubrik\">Längden kortas med 2 cm och bredden ökas med 3 cm</p><div class=\"facit-matte\">\\[\\text{ny längd}=x+4-2=x+2\\]</div><div class=\"facit-matte\">\\[\\text{ny bredd}=x+3\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen \\(O=2l+2b\\) för den nya rektangeln är 46 cm</p><div class=\"facit-matte\">\\[2(x+2)+2(x+3)=46\\]</div><div class=\"facit-matte\">\\[4x+10=46\\]</div><div class=\"facit-matte\">\\[4x=36\\]</div><div class=\"facit-matte\">\\[x=9\\]</div></li><li><p class=\"facit-rubrik\">De ursprungliga sidorna</p><div class=\"facit-matte\">\\[\\text{bredd}=9\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[\\text{längd}=9+4=13\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför areorna med \\(A=l\\cdot b\\)</p><p>Den nya rektangeln har sidorna \\(11\\) cm och \\(12\\) cm.</p><div class=\"facit-matte\">\\[A_{\\text{före}}=13\\cdot9=117\\,\\mathrm{cm^2}\\]</div><div class=\"facit-matte\">\\[A_{\\text{efter}}=11\\cdot12=132\\,\\mathrm{cm^2}\\]</div><div class=\"facit-matte\">\\[132-117=15\\,\\mathrm{cm^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden var 9 cm och längden 13 cm. Den nya arean är 15 cm² större.</p></div>",
     "ledtrad": "<p>Uttryck båda de nya sidlängderna med hjälp av den ursprungliga bredden.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -27922,7 +27922,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.46",
@@ -27968,7 +27969,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangels omkrets är 70 cm och längden är 3 cm större än bredden. Bestäm bredden och längden i denna ordning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med bredden x blir längden x + 3.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ekvationen 2x + 2(x + 3) = 70 ger 4x = 64 och</p><div class=\"facit-matte\">\\[x=16\\]</div></div></li><li><p>Sidorna är 16 och 19 cm.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[2 \\left(16+19\\right)=70\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck längden med bredden</p><p>Låt bredden vara \\(x\\) cm. Då är längden \\(x+3\\) cm.</p></li><li><p class=\"facit-rubrik\">Omkretsen \\(O=2l+2b\\) är 70 cm: varje sida ingår två gånger</p><div class=\"facit-matte\">\\[2x+2(x+3)=70\\]</div><div class=\"facit-matte\">\\[4x+6=70\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 6 och dela med 4</p><div class=\"facit-matte\">\\[4x=64\\]</div><div class=\"facit-matte\">\\[x=16\\]</div></li><li><p class=\"facit-rubrik\">Längden och kontroll av omkretsen</p><div class=\"facit-matte\">\\[16+3=19\\]</div><div class=\"facit-matte\">\\[2\\cdot16+2\\cdot19=32+38=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 16 cm och längden 19 cm.</p></div>",
     "ledtrad": "<p>Hur många gånger ingår varje sida i omkretsen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -28002,7 +28003,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.48",
@@ -28049,7 +28051,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Uttrycket är \\(4(x+3)-(7+x)\\). Vilket x gör uttryckets värde lika med 8?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Uttrycket förenklas till</p><div class=\"facit-matte\">\\[4 x+12-7-x=3 x+5\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Villkoret är 3x + 5 = 8, så</p><div class=\"facit-matte\">\\[x=1\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[4\\cdot 4-8=8\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret skrivs som en ekvation</p><div class=\"facit-matte\">\\[4(x+3)-(7+x)=8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 4 och ta bort minusparentesen</p><p>Minustecknet framför parentesen byter tecken på båda termerna i den.</p><div class=\"facit-matte\">\\[4x+12-7-x=8\\]</div><div class=\"facit-matte\">\\[3x+5=8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 5 och dela med 3</p><div class=\"facit-matte\">\\[3x=3\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x=1\\) i uttrycket</p><div class=\"facit-matte\">\\[4(1+3)-(7+1)=16-8=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
     "ledtrad": "<p>Hur kan villkoret om uttryckets värde skrivas som en ekvation?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -28068,7 +28070,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.50",
@@ -30292,8 +30295,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En förening säljer 14 biljetter. En vuxenbiljett kostar 125 kr och en ungdomsbiljett 85 kr. Intäkten är 1 510 kr. Bestäm antalet vuxenbiljetter och ungdomsbiljetter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x vuxenbiljetter finns 14 − x ungdomsbiljetter.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ekvationen 125x + 85(14 − x) = 1 510 blir 40x = 320, så</p><div class=\"facit-matte\">\\[x=8\\]</div></div></li><li><p>Då är ungdomsbiljetterna 6.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[8\\cdot 125+6\\cdot 85=1\\,510\\]</div></div></li></ol></div>",
+    "t": "<p>En förening säljer 14 biljetter. En vuxenbiljett kostar 125 kr och en ungdomsbiljett 85 kr. Intäkten är 1 510 kr. Bestäm antalet vuxenbiljetter och ungdomsbiljetter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck båda antalen med en variabel</p><p>Låt \\(x\\) vara antalet vuxenbiljetter. Av de 14 biljetterna är då \\(14-x\\) ungdomsbiljetter.</p></li><li><p class=\"facit-rubrik\">Intäkten är antal gånger pris för varje biljettyp</p><div class=\"facit-matte\">\\[125x+85(14-x)=1\\,510\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 85 och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[125x+1\\,190-85x=1\\,510\\]</div><div class=\"facit-matte\">\\[40x=320\\]</div><div class=\"facit-matte\">\\[x=8\\]</div></li><li><p class=\"facit-rubrik\">Antalet ungdomsbiljetter och kontroll av intäkten</p><div class=\"facit-matte\">\\[14-8=6\\]</div><div class=\"facit-matte\">\\[8\\cdot125+6\\cdot85\\]</div><div class=\"facit-matte\">\\[=1\\,000+510=1\\,510\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 vuxenbiljetter och 6 ungdomsbiljetter.</p></div>",
     "ledtrad": "<p>Om du väljer ett antal för den ena biljettypen, hur får du antalet av den andra?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -30324,7 +30327,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.109",
@@ -30371,7 +30375,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>I en klass finns det fyra fler flickor än pojkar. En dag är tre pojkar och fem flickor frånvarande. Då är det dubbelt så många flickor som pojkar på plats.</p><p>Hur många elever finns i klassen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt x vara antalet pojkar i klassen.</p></li><li><p>Flickorna är x + 4.</p></li><li><p>På plats finns x − 3 pojkar och x − 1 flickor.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför är x − 1 = 2(x − 3), vilket ger</p><div class=\"facit-matte\">\\[x=5\\]</div></div></li><li><p>Klassen har 5 + 9 = 14 elever.</p></li><li><p>Kontroll: på plats finns 2 pojkar och 4 flickor.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet i klassen</p><p>Låt \\(x\\) vara antalet pojkar i klassen. Då är flickorna \\(x+4\\).</p></li><li><p class=\"facit-rubrik\">Antalet på plats när tre pojkar och fem flickor är borta</p><div class=\"facit-matte\">\\[\\text{pojkar: }x-3\\]</div><div class=\"facit-matte\">\\[\\text{flickor: }(x+4)-5=x-1\\]</div></li><li><p class=\"facit-rubrik\">Dubbelt så många flickor som pojkar på plats</p><div class=\"facit-matte\">\\[x-1=2(x-3)\\]</div><div class=\"facit-matte\">\\[x-1=2x-6\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Hela klassen räknas, inte bara de som är på plats</p><div class=\"facit-matte\">\\[5+(5+4)=5+9=14\\]</div><p>Kontroll: på plats finns 2 pojkar och 4 flickor, alltså dubbelt så många flickor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 elever.</p></div>",
     "ledtrad": "<p>Skilj mellan antalet i klassen och antalet som är på plats.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -30391,7 +30395,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.111",
@@ -30504,7 +30509,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Två taxibolag har priserna</p><p>Bolag A: \\(79+12x\\) kr<br>Bolag B: \\(39+16x\\) kr</p><p>där \\(x\\) är körsträckan i kilometer. Vid vilken körsträcka kostar resorna lika mycket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Sätt priserna lika:</p><div class=\"facit-matte\">\\[79+12 x=39+16 x\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är 40 = 4x och</p><div class=\"facit-matte\">\\[x=10\\, \\mathrm{km}\\]</div></div></li><li><p>Vid denna sträcka kostar båda resorna 199 kr.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris: sätt uttrycken lika</p><div class=\"facit-matte\">\\[79+12x=39+16x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(12x\\) och 39 från båda leden</p><div class=\"facit-matte\">\\[40=4x\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda priserna vid 10 km</p><div class=\"facit-matte\">\\[79+12\\cdot10=199\\]</div><div class=\"facit-matte\">\\[39+16\\cdot10=199\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 km.</p></div>",
     "ledtrad": "<p>Vilket samband gäller mellan priserna vid den sökta sträckan?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -30524,7 +30529,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.115",
@@ -33036,7 +33042,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Tre syskon delar 780 kr. Det yngsta får x kr, mellanbarnet dubbelt så mycket och det äldsta 60 kr mer än det yngsta. Bestäm beloppen i ordningen yngsta, mellanbarnet, äldsta.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Summan är</p><div class=\"facit-matte\">\\[x+2 x+\\left(x+60\\right)=780\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför är 4x = 720 och</p><div class=\"facit-matte\">\\[x=180\\]</div></div></li><li><p>Beloppen är 180, 360 och 240 kr; summan är 780 kr.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck varje syskons del med \\(x\\)</p><div class=\"facit-matte\">\\[\\text{yngsta: }x\\]</div><div class=\"facit-matte\">\\[\\text{mellanbarnet: }2x\\]</div><div class=\"facit-matte\">\\[\\text{äldsta: }x+60\\]</div></li><li><p class=\"facit-rubrik\">Tillsammans blir delarna 780 kr</p><div class=\"facit-matte\">\\[x+2x+(x+60)=780\\]</div><div class=\"facit-matte\">\\[4x+60=780\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 60 och dela med 4</p><div class=\"facit-matte\">\\[4x=720\\]</div><div class=\"facit-matte\">\\[x=180\\]</div></li><li><p class=\"facit-rubrik\">Beloppen och kontroll av summan</p><div class=\"facit-matte\">\\[2\\cdot180=360\\]</div><div class=\"facit-matte\">\\[180+60=240\\]</div><div class=\"facit-matte\">\\[180+360+240=780\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det yngsta får 180 kr, mellanbarnet 360 kr och det äldsta 240 kr.</p></div>",
     "ledtrad": "<p>Vilka tre uttryck ska tillsammans bli 780 kr?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33074,7 +33080,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.184",
@@ -33553,7 +33560,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två mobilabonnemang kostar</p><p>\\(A(x)=149+0{,}90x\\) och \\(B(x)=239+0{,}30x\\),</p><p>där \\(x\\) är antal extra minuter.</p><p>En kund vill att skillnaden mellan abonnemangen ska vara exakt 30 kr. Bestäm alla möjliga \\(x\\ge0\\) och ange vilket abonnemang som är billigast i varje fall.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden A − B är 0,60x − 90.</p></li><li><p>Den kan vara −30 eller +30.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det ger x = 100 respektive</p><div class=\"facit-matte\">\\[x=200\\]</div></div></li><li><p>Vid 100 minuter är A billigare: 239 mot 269 kr.</p></li><li><p>Vid 200 minuter är B billigare: 299 mot 329 kr.</p></li><li><p>Båda värdena är tillåtna.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan priserna</p><div class=\"facit-matte\">\\[A(x)-B(x)\\]</div><div class=\"facit-matte\">\\[=149+0{,}90x-(239+0{,}30x)\\]</div><div class=\"facit-matte\">\\[=0{,}60x-90\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden 30 kr kan gå åt båda hållen</p><p>Antingen är A 30 kr dyrare än B, eller 30 kr billigare.</p><div class=\"facit-matte\">\\[0{,}60x-90=30\\]</div><p>eller</p><div class=\"facit-matte\">\\[0{,}60x-90=-30\\]</div></li><li><p class=\"facit-rubrik\">Lös båda ekvationerna</p><div class=\"facit-matte\">\\[0{,}60x=120\\ \\Rightarrow\\ x=200\\]</div><div class=\"facit-matte\">\\[0{,}60x=60\\ \\Rightarrow\\ x=100\\]</div></li><li><p class=\"facit-rubrik\">Jämför priserna vid 100 minuter</p><div class=\"facit-matte\">\\[A(100)=149+90=239\\,\\mathrm{kr}\\]</div><div class=\"facit-matte\">\\[B(100)=239+30=269\\,\\mathrm{kr}\\]</div><p>A är billigast.</p></li><li><p class=\"facit-rubrik\">Jämför priserna vid 200 minuter</p><div class=\"facit-matte\">\\[A(200)=149+180=329\\,\\mathrm{kr}\\]</div><div class=\"facit-matte\">\\[B(200)=239+60=299\\,\\mathrm{kr}\\]</div><p>B är billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 100 minuter är A billigast, och vid 200 minuter är B billigast.</p></div>",
     "ledtrad": "<p>Vilket av abonnemangen kan vara det dyrare när skillnaden är 30 kr?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -33596,7 +33603,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.198",
@@ -33766,7 +33774,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangels omkrets är 46 cm. Linn påstår att sidorna kan vara 9 cm och 14 cm. Adam föreslår 8 cm och 15 cm. Hur många av förslagen har rätt omkrets?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Båda paren har summan 23 cm, så båda ger omkretsen</p><div class=\"facit-matte\">\\[2\\cdot 23=46\\, \\mathrm{cm}\\]</div></div></li><li><p>Två förslag har rätt omkrets.</p></li><li><p>En given omkrets bestämmer inte ensam sidlängderna.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen \\(O=2a+2b\\) för Linns förslag</p><div class=\"facit-matte\">\\[2\\cdot9+2\\cdot14=18+28=46\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen för Adams förslag</p><div class=\"facit-matte\">\\[2\\cdot8+2\\cdot15=16+30=46\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Båda förslagen ger 46 cm</p><p>En given omkrets bestämmer alltså inte ensam sidlängderna. Alla sidpar med summan 23 cm ger omkretsen 46 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 förslag.</p></div>",
     "ledtrad": "<p>Beräkna omkretsen för varje förslag.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33785,7 +33793,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.203",
@@ -34539,7 +34548,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två mobilabonnemang har priserna nedan. Vid hur många samtalsminuter kostar de lika mycket?</p><span class=\"fig smal\"><svg width=\"360\" height=\"180\" viewBox=\"0 0 360 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"358\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n\n<rect x=\"45\" y=\"48\" width=\"120\" height=\"90\" rx=\"10\" fill=\"#FBF0EE\" stroke=\"#B43123\"/>\n<rect x=\"195\" y=\"48\" width=\"120\" height=\"90\" rx=\"10\" fill=\"#EAF0F8\" stroke=\"#2A5D9E\"/>\n<text x=\"105\" y=\"75\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14\" font-weight=\"600\" fill=\"#2B2527\">A</text>\n<text x=\"105\" y=\"100\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#2B2527\">99 kr +</text>\n<text x=\"105\" y=\"120\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#2B2527\">1,50 kr/min</text>\n<text x=\"255\" y=\"75\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14\" font-weight=\"600\" fill=\"#2B2527\">B</text>\n<text x=\"255\" y=\"100\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#2B2527\">159 kr +</text>\n<text x=\"255\" y=\"120\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#2B2527\">0,50 kr/min</text>\n\n</svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv båda kostnaderna</p><p>Låt x vara antalet samtalsminuter. A har fast avgift 99 kr och minutpris 1,50 kr. B har fast avgift 159 kr och minutpris 0,50 kr. Lika kostnader ger</p><div class=\"facit-matte\">\\[99+1{,}50x=159+0{,}50x.\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>Subtrahera 0,50x och sedan 99 i båda leden:</p><div class=\"facit-matte\">\\[x=159-99=60.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera båda abonnemangen</p><div class=\"facit-matte\">\\[99+1{,}50\\cdot60=189\\,\\mathrm{kr}.\\]</div><div class=\"facit-matte\">\\[159+0{,}50\\cdot60=189\\,\\mathrm{kr}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 samtalsminuter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är fast avgift plus minutpris gånger antal minuter</p><p>Låt \\(x\\) vara antalet samtalsminuter.</p><div class=\"facit-matte\">\\[A:\\ 99+1{,}50x\\]</div><div class=\"facit-matte\">\\[B:\\ 159+0{,}50x\\]</div></li><li><p class=\"facit-rubrik\">Lika kostnader: sätt uttrycken lika</p><div class=\"facit-matte\">\\[99+1{,}50x=159+0{,}50x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(0{,}50x\\) och 99 från båda leden</p><div class=\"facit-matte\">\\[x+99=159\\]</div><div class=\"facit-matte\">\\[x=60\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera båda abonnemangen</p><div class=\"facit-matte\">\\[99+1{,}50\\cdot60=189\\,\\mathrm{kr}\\]</div><div class=\"facit-matte\">\\[159+0{,}50\\cdot60=189\\,\\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 samtalsminuter.</p></div>",
     "ledtrad": "<p>Läs av startavgift och minutpris för båda alternativen.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -34560,7 +34569,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.225",
@@ -36241,7 +36251,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Tre likadana anteckningsböcker och en penna för 18 kr kostar tillsammans 93 kr. Vad kostar en anteckningsbok?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om boken kostar x kr gäller</p><div class=\"facit-matte\">\\[3 x+18=93\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är 3x = 75 och</p><div class=\"facit-matte\">\\[x=25\\,\\mathrm{kr}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[3\\cdot 25+18=93\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för böckerna plus pennan</p><p>Låt en anteckningsbok kosta \\(x\\) kr.</p><div class=\"facit-matte\">\\[3x+18=93\\]</div></li><li><p class=\"facit-rubrik\">Dra bort pennans pris</p><div class=\"facit-matte\">\\[3x=75\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3, antalet böcker</p><div class=\"facit-matte\">\\[x=25\\]</div><p>Kontroll: \\(3\\cdot25+18=75+18=93\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 kr.</p></div>",
     "ledtrad": "<p>Vilka olika varor ingår i det sammanlagda priset?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36261,7 +36271,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.274",
@@ -36308,7 +36319,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Efter att 15 kr i rabatt dragits av kostar fyra likadana varor tillsammans 145 kr. Vad kostade en vara före rabatten om rabatten gällde hela köpet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt x vara styckpriset före rabatt.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är 4x − 15 = 145, så 4x = 160 och</p><div class=\"facit-matte\">\\[x=40\\,\\mathrm{kr}\\]</div></div></li><li><p>Rabatten gäller hela köpet, inte varje vara.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatten dras av en gång från hela köpet</p><p>Låt en vara kosta \\(x\\) kr. Fyra varor kostar \\(4x\\) kr, och sedan dras 15 kr av.</p><div class=\"facit-matte\">\\[4x-15=145\\]</div></li><li><p class=\"facit-rubrik\">Lägg tillbaka rabatten: priset för fyra varor</p><div class=\"facit-matte\">\\[4x=160\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x=40\\]</div><p>Kontroll: \\(4\\cdot40-15=145\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kr.</p></div>",
     "ledtrad": "<p>Hur mycket kostade hela köpet före rabatten?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36328,7 +36339,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.276",
@@ -36342,7 +36354,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En tank innehåller 120 liter. Den töms med 8 liter per minut. Efter hur många minuter finns 48 liter kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tankens innehåll efter x minuter är 120 − 8x.</p></li><li><p>Villkoret 120 − 8x = 48 ger 8x = 72 och x = 9 minuter.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[120-72=48\\, \\mathrm{liter}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Innehållet efter \\(x\\) minuter</p><p>Varje minut rinner 8 liter ut:</p><div class=\"facit-matte\">\\[120-8x\\]</div></li><li><p class=\"facit-rubrik\">48 liter ska finnas kvar</p><div class=\"facit-matte\">\\[120-8x=48\\]</div></li><li><p class=\"facit-rubrik\">Det ska rinna ut \\(120-48=72\\) liter</p><div class=\"facit-matte\">\\[8x=72\\]</div><div class=\"facit-matte\">\\[x=9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: innehållet efter 9 minuter</p><div class=\"facit-matte\">\\[120-8\\cdot9=120-72=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 minuter.</p></div>",
     "ledtrad": "<p>Hur många liter ska hinna rinna ut?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36362,7 +36374,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.277",
@@ -36376,7 +36389,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två abonnemang kostar A: 79 kr + 2,50 kr per använd enhet och B: 139 kr + 1 kr per enhet. Antalet enheter är ett icke-negativt heltal. Bestäm när alternativen är lika dyra och vilket som är billigast för alla andra tillåtna antal. Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likhet ger 79 + 2,50x = 139 + x, så 1,50x = 60 och</p><div class=\"facit-matte\">\\[x=40\\]</div></div></li><li><p>Skillnaden A − B = 1,50x − 60 är negativ när x &lt; 40 och positiv när x &gt; 40.</p></li><li><p>För tillåtna heltal x ≥ 0 är A billigare för x = 0 till 39, lika vid 40 och B billigare från 41.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priserna för \\(x\\) enheter</p><div class=\"facit-matte\">\\[A=79+2{,}50x\\]</div><div class=\"facit-matte\">\\[B=139+x\\]</div></li><li><p class=\"facit-rubrik\">Lika dyra: sätt priserna lika</p><div class=\"facit-matte\">\\[79+2{,}50x=139+x\\]</div><div class=\"facit-matte\">\\[1{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Undersök tecknet på skillnaden</p><div class=\"facit-matte\">\\[A-B=1{,}50x-60\\]</div><p>Skillnaden är negativ när \\(x\\lt40\\), alltså är A billigast då. Den är positiv när \\(x\\gt40\\), och då är B billigast.</p></li><li><p class=\"facit-rubrik\">Tolka för heltal \\(x\\ge0\\)</p><p>Vid 40 enheter kostar båda \\(139+40=179\\) kr. För 0–39 enheter är A billigast, och från 41 enheter är B billigast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lika dyra vid 40 enheter. A är billigast för 0–39 enheter och B för 41 enheter eller fler.</p></div>",
     "ledtrad": "<p>Undersök tecknet på skillnaden mellan priserna.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -36396,7 +36409,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.278",
@@ -38630,7 +38644,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Multiplicera ett tal med 3 och subtrahera sedan 7. Resultatet är 26. Bestäm talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[3x-7=26\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=33\\quad\\Rightarrow\\quad x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt meningen till en ekvation</p><p>Kalla talet \\(x\\). Först gånger 3, sedan minus 7:</p><div class=\"facit-matte\">\\[3x-7=26\\]</div></li><li><p class=\"facit-rubrik\">Gör den sista operationen baklänges: addera 7</p><div class=\"facit-matte\">\\[3x=33\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x=11\\]</div><p>Kontroll: \\(3\\cdot11-7=33-7=26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "ledtrad": "<p>Vilken operation gjordes sist, och hur gör du den baklänges?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -38649,7 +38663,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.465",
@@ -38663,7 +38678,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Summan av tre på varandra följande heltal är 72.</p><p>Bestäm det minsta av talen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla det minsta talet x.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Summan är x + (x + 1) + (x + 2) = 72, så 3x + 3 = 72 och</p><div class=\"facit-matte\">\\[x=23\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[23+24+25=72\\]</div></div></li><li><p>Ett annat sätt är att se att mittentalet är medelvärdet 24.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre heltal i följd</p><p>Kalla det minsta talet \\(x\\). De två andra är \\(x+1\\) och \\(x+2\\).</p></li><li><p class=\"facit-rubrik\">Summan är 72</p><div class=\"facit-matte\">\\[x+(x+1)+(x+2)=72\\]</div><div class=\"facit-matte\">\\[3x+3=72\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3 och dela med 3</p><div class=\"facit-matte\">\\[3x=69\\]</div><div class=\"facit-matte\">\\[x=23\\]</div></li><li><p class=\"facit-rubrik\">Kontroll och ett snabbare sätt</p><div class=\"facit-matte\">\\[23+24+25=72\\]</div><p>Det mittersta talet är medelvärdet \\(\\frac{72}{3}=24\\), så det minsta är 23.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
     "ledtrad": "<p>Vilken relation har det mittersta talet till summan?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -38682,7 +38697,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.466",
@@ -38696,7 +38712,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En taxi tar 45 kr i startavgift och 12 kr per km. En kund räknar ut sträckan som 165/12 när resan kostade 165 kr. Hur många kilometer för stort blir kundens svar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kundens svar är 13,75 km.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Rätt sträcka är</p><div class=\"facit-matte\">\\[\\frac{\\left(165-45\\right)}{12}=10\\, \\mathrm{km}\\]</div></div></li><li><p>Felet är 3,75 km, vilket motsvarar startavgiften dividerad med kilometerpriset.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kundens beräkning</p><div class=\"facit-matte\">\\[\\frac{165}{12}=13{,}75\\,\\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften ger ingen körsträcka</p><p>Bara \\(165-45=120\\) kr betalas för kilometrarna.</p><div class=\"facit-matte\">\\[\\frac{120}{12}=10\\,\\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan svaren</p><div class=\"facit-matte\">\\[13{,}75-10=3{,}75\\,\\mathrm{km}\\]</div><p>Felet är startavgiften delad med kilometerpriset, \\(\\frac{45}{12}=3{,}75\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 km för stort.</p></div>",
     "ledtrad": "<p>Vilken del av betalningen motsvarar ingen körsträcka?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -38717,7 +38733,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.467",
@@ -38731,7 +38748,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>I en klass går det 28 elever. Det går 4 fler flickor än pojkar.</p><p>Hur många pojkar går i klassen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om pojkarna är x är flickorna x + 4.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är x + x + 4 = 28, så</p><div class=\"facit-matte\">\\[x=12\\]</div></div></li><li><p>Kontroll: 12 pojkar och 16 flickor ger 28 elever och skillnaden 4.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet flickor med antalet pojkar</p><p>Låt antalet pojkar vara \\(x\\). Då är flickorna \\(x+4\\).</p></li><li><p class=\"facit-rubrik\">Alla elever tillsammans är 28</p><div class=\"facit-matte\">\\[x+(x+4)=28\\]</div><div class=\"facit-matte\">\\[2x+4=28\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4 och dela med 2</p><div class=\"facit-matte\">\\[2x=24\\]</div><div class=\"facit-matte\">\\[x=12\\]</div><p>Kontroll: 12 pojkar och 16 flickor är 28 elever, och skillnaden är 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 pojkar.</p></div>",
     "ledtrad": "<p>Skriv antalet flickor med hjälp av antalet pojkar.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -38750,7 +38767,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.468",
@@ -38764,7 +38782,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rektangel har omkretsen P &gt; 0. Skillnaden mellan den längre och den kortare sidan är d ≥ 0. Härled uttryck för båda sidlängderna. Bestäm precis vilket villkor på P och d som krävs för att båda sidorna ska vara positiva. Tolka även fallet d = 0.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv sidlängderna</p><p>Låt b vara den kortare sidan. Den andra sidan är b + d. Omkretsen ger</p><div class=\"facit-matte\">\\[P=2b+2(b+d)=4b+2d.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut båda sidorna</p><div class=\"facit-matte\">\\[b=\\frac{P-2d}{4},\\qquad b+d=\\frac{P+2d}{4}.\\]</div></li><li><p class=\"facit-rubrik\">Undersök när sidorna är positiva</p><p>Eftersom P &gt; 0 och d ≥ 0 är P + 2d positivt. Den längre sidan är därför alltid positiv under de givna villkoren. Den kortare sidan kräver</p><div class=\"facit-matte\">\\[\\frac{P-2d}{4}\\gt0\\quad\\Longleftrightarrow\\quad P\\gt2d.\\]</div><p>Vid P = 2d blir den kortare sidan noll. Vid P &lt; 2d blir den negativ. Kravet P &gt; 2d behövs och räcker alltså för en rektangel med två positiva sidlängder.</p></li><li><p class=\"facit-rubrik\">Tolka lika långa sidor</p><p>Om d = 0 är båda sidorna P/4. Rektangeln är då en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidorna är \\(\\frac{P-2d}{4}\\) och \\(\\frac{P+2d}{4}\\). De är positiva precis när \\(P\\gt2d\\). d = 0 ger en kvadrat.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv sidlängderna</p><p>Låt b vara den kortare sidan. Den andra sidan är b + d. Omkretsen ger</p><div class=\"facit-matte\">\\[P=2b+2(b+d)=4b+2d.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut båda sidorna</p><div class=\"facit-matte\">\\[b=\\frac{P-2d}{4}\\]</div><div class=\"facit-matte\">\\[b+d=\\frac{P+2d}{4}.\\]</div></li><li><p class=\"facit-rubrik\">Undersök när sidorna är positiva</p><p>Eftersom P &gt; 0 och d ≥ 0 är P + 2d positivt. Den längre sidan är därför alltid positiv under de givna villkoren. Den kortare sidan kräver</p><div class=\"facit-matte\">\\[\\frac{P-2d}{4}\\gt0\\quad\\Longleftrightarrow\\quad P\\gt2d.\\]</div><p>Vid P = 2d blir den kortare sidan noll. Vid P &lt; 2d blir den negativ. Kravet P &gt; 2d behövs och räcker alltså för en rektangel med två positiva sidlängder.</p></li><li><p class=\"facit-rubrik\">Tolka lika långa sidor</p><p>Om d = 0 är båda sidorna P/4. Rektangeln är då en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidorna är \\(\\frac{P-2d}{4}\\) och \\(\\frac{P+2d}{4}\\). De är positiva precis när \\(P\\gt2d\\). d = 0 ger en kvadrat.</p></div>",
     "ledtrad": "<p>Uttryck först båda sidorna med samma variabel. Vad kräver en positiv kortsida?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -38784,7 +38802,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.469",
@@ -38799,7 +38818,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Abonnemang A kostar 99 + 0,80x kr och B kostar 179 + 0,30x kr, där x är samtalstiden i minuter. Man betalar också för delar av minuter. Du har 220 kr. Vilket abonnemang ger längst samtalstid, och hur många minuter blir det?</p>",
     "kgInstruktion": "Skriv A eller B i det första fältet och antalet minuter i det andra.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A ger x = (220 − 99)/0,80 = 151,25 minuter.</p></li><li><p>B ger (220 − 179)/0,30 ≈ 136,67 minuter.</p></li><li><p>A ger alltså längst samtalstid: 151,25 minuter.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samtalstiden med A för 220 kr</p><div class=\"facit-matte\">\\[99+0{,}80x=220\\]</div><div class=\"facit-matte\">\\[0{,}80x=121\\]</div><div class=\"facit-matte\">\\[x=\\frac{121}{0{,}80}=151{,}25\\]</div></li><li><p class=\"facit-rubrik\">Samtalstiden med B för 220 kr</p><div class=\"facit-matte\">\\[179+0{,}30x=220\\]</div><div class=\"facit-matte\">\\[0{,}30x=41\\]</div><div class=\"facit-matte\">\\[x=\\frac{41}{0{,}30}\\approx136{,}7\\]</div></li><li><p class=\"facit-rubrik\">Jämför samtalstiderna</p><p>A ger längst samtalstid, eftersom \\(151{,}25\\gt136{,}7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, 151,25 minuter.</p></div>",
     "ledtrad": "<p>Hur lång samtalstid tillåter budgeten för vart och ett av alternativen?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -38834,7 +38853,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.470",
@@ -38848,7 +38868,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Alva är tre gånger så gammal som Bea. Om 6 år kommer Alva att vara dubbelt så gammal som Bea.</p><p>Hur gamla är de i dag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt Bea vara x år.</p></li><li><p>Alva är då 3x.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om 6 år gäller 3x + 6 = 2(x + 6), alltså</p><div class=\"facit-matte\">\\[x=6\\]</div></div></li><li><p>Bea är 6 år och Alva 18 år.</p></li><li><p>Om 6 år är de 12 respektive 24 år.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Åldrarna i dag</p><p>Låt Bea vara \\(x\\) år. Alva är tre gånger så gammal, \\(3x\\) år.</p></li><li><p class=\"facit-rubrik\">Om 6 år har båda blivit 6 år äldre</p><div class=\"facit-matte\">\\[\\text{Bea: }x+6\\]</div><div class=\"facit-matte\">\\[\\text{Alva: }3x+6\\]</div></li><li><p class=\"facit-rubrik\">Alva är då dubbelt så gammal som Bea</p><div class=\"facit-matte\">\\[3x+6=2(x+6)\\]</div><div class=\"facit-matte\">\\[3x+6=2x+12\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Alvas ålder och kontroll</p><div class=\"facit-matte\">\\[3\\cdot6=18\\]</div><p>Om 6 år är Bea 12 år och Alva 24 år, alltså dubbelt så gammal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bea är 6 år och Alva 18 år.</p></div>",
     "ledtrad": "<p>Båda personerna blir sex år äldre.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -38883,7 +38903,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.471",
@@ -38897,7 +38918,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En låda innehåller 26 mynt, enkronor och femkronor. Vilket av beloppen 78 kr, 79 kr, 80 kr och 81 kr kan mynten vara värda tillsammans?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om alla vore enkronor vore värdet 26 kr.</p></li><li><p>Varje femkrona ökar värdet med 4 kr.</p></li><li><p>Av de föreslagna beloppen ger bara 78 − 26 = 52 en multipel av 4.</p></li><li><p>Det motsvarar 13 femkronor och 13 enkronor.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med att alla 26 mynt är enkronor</p><div class=\"facit-matte\">\\[26\\cdot1=26\\,\\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Varje femkrona i stället för en enkrona ger 4 kr mer</p><p>Med \\(f\\) femkronor är värdet \\(26+4f\\) kr. Skillnaden mot 26 kr måste därför vara delbar med 4.</p></li><li><p class=\"facit-rubrik\">Pröva de föreslagna beloppen</p><div class=\"facit-matte\">\\[78-26=52=4\\cdot13\\]</div><p>För 79, 80 och 81 kr blir skillnaden 53, 54 och 55, som inte är delbara med 4.</p></li><li><p class=\"facit-rubrik\">Kontroll: 13 femkronor och 13 enkronor</p><div class=\"facit-matte\">\\[13\\cdot5+13\\cdot1=65+13=78\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 78 kr.</p></div>",
     "ledtrad": "<p>Hur mycket ändras värdet om en enkrona byts mot en femkrona?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -38918,7 +38939,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.472",
@@ -38932,7 +38954,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett belopp ökas först med 25 % och minskas därefter med 30 kr. Resultatet blir 70 kr.</p><p>Bestäm det ursprungliga beloppet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Beloppet x ger efter ändringarna</p><div class=\"facit-matte\">\\[1{,}25 x-30=70\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är 1,25x = 100 och</p><div class=\"facit-matte\">\\[x=80\\,\\mathrm{kr}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[80\\cdot 1{,}25-30=70\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 25 %: förändringsfaktorn 1,25</p><p>Låt beloppet vara \\(x\\) kr. Efter ökningen är det \\(1{,}25x\\) kr, och sedan dras 30 kr bort.</p><div class=\"facit-matte\">\\[1{,}25x-30=70\\]</div></li><li><p class=\"facit-rubrik\">Lägg tillbaka de 30 kronorna</p><div class=\"facit-matte\">\\[1{,}25x=100\\]</div></li><li><p class=\"facit-rubrik\">Dela med förändringsfaktorn</p><div class=\"facit-matte\">\\[x=\\frac{100}{1{,}25}=80\\]</div><p>Kontroll: \\(80\\cdot1{,}25-30=100-30=70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 kr.</p></div>",
     "ledtrad": "<p>Återställ först de 30 kronorna som drogs bort sist.</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -38952,7 +38974,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.473",
@@ -38966,7 +38989,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En vara säljs med 20 % rabatt och kostar då 480 kr.</p><p>Vad var det ordinarie priset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Efter rabatten återstår 80 % av priset x, så</p><div class=\"facit-matte\">\\[0{,}80 x=480\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är</p><div class=\"facit-matte\">\\[x=600\\,\\mathrm{kr}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll: rabatten är 120 kr och</p><div class=\"facit-matte\">\\[600-120=480\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 20 % rabatt betalar kunden 80 % av priset</p><p>Låt det ordinarie priset vara \\(x\\) kr.</p><div class=\"facit-matte\">\\[0{,}80x=480\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,80</p><div class=\"facit-matte\">\\[x=\\frac{480}{0{,}80}=600\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: rabatten är 20 % av 600 kr</p><div class=\"facit-matte\">\\[0{,}20\\cdot600=120\\]</div><div class=\"facit-matte\">\\[600-120=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 kr.</p></div>",
     "ledtrad": "<p>Vilken andel av det ursprungliga priset betalar kunden?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -38986,7 +39009,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.474",
@@ -39001,7 +39025,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Två bilar startar samtidigt från två orter som ligger 300 km från varandra och kör mot varandra. Den ena håller farten 80 km/h och den andra 100 km/h.</p><p>Efter hur många timmar möts de?</p>",
     "kgInstruktion": "Svara med två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter t timmar har bilarna tillsammans kört 80t + 100t km.</p></li><li><p>Mötet ger 180t = 300 och t = 5/3 timmar ≈ 1,67 timmar.</p></li><li><p>Exakt tid är 1 timme 40 minuter.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka = fart gånger tid för båda bilarna</p><p>Efter \\(t\\) timmar har bilarna kört \\(80t\\) km och \\(100t\\) km.</p></li><li><p class=\"facit-rubrik\">De möts när de tillsammans har kört 300 km</p><div class=\"facit-matte\">\\[80t+100t=300\\]</div><div class=\"facit-matte\">\\[180t=300\\]</div></li><li><p class=\"facit-rubrik\">Dela med 180</p><div class=\"facit-matte\">\\[t=\\frac{300}{180}=\\frac53\\approx1{,}67\\]</div><p>\\(\\frac53\\) timme är 1 timme och 40 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter ungefär 1,67 timmar.</p></div>",
     "ledtrad": "<p>Hur stor sammanlagd sträcka kör bilarna på samma tid?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -39022,7 +39046,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.475",
@@ -39104,7 +39129,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett tvåsiffrigt tal har siffersumman 12. När siffrorna byter plats blir skillnaden mellan det större och det mindre talet 18. Bestäm alla möjliga ursprungliga tal och ange dem i stigande ordning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv de två talen med siffror</p><p>Låt a vara tiotalssiffran och b entalssiffran. Ursprungstalet är 10a + b och talet med ombytta siffror är 10b + a.</p><div class=\"facit-matte\">\\[(10a+b)-(10b+a)=9(a-b).\\]</div></li><li><p class=\"facit-rubrik\">Använd båda villkoren</p><p>Siffersumman är 12. Skillnaden mellan det större och det mindre talet är 18:</p><div class=\"facit-matte\">\\[a+b=12,\\qquad 9|a-b|=18.\\]</div><p>De två siffrorna skiljer sig alltså med 2. Låt den mindre siffran vara c:</p><div class=\"facit-matte\">\\[c+(c+2)=12\\quad\\Rightarrow\\quad c=5.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm och kontrollera alla tal</p><p>Siffrorna är därför 5 och 7, som kan stå i båda ordningarna. Det ger 57 och 75.</p><div class=\"facit-matte\">\\[5+7=12,\\qquad 75-57=18.\\]</div><p>Inga andra siffror har både den givna summan och skillnaden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 57 och 75.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv de två talen med siffror</p><p>Låt a vara tiotalssiffran och b entalssiffran. Ursprungstalet är 10a + b och talet med ombytta siffror är 10b + a.</p><div class=\"facit-matte\">\\[(10a+b)-(10b+a)=9(a-b).\\]</div></li><li><p class=\"facit-rubrik\">Använd båda villkoren</p><p>Siffersumman är 12. Skillnaden mellan det större och det mindre talet är 18:</p><div class=\"facit-matte\">\\[a+b=12\\]</div><div class=\"facit-matte\">\\[9|a-b|=18.\\]</div><p>De två siffrorna skiljer sig alltså med 2. Låt den mindre siffran vara c:</p><div class=\"facit-matte\">\\[c+(c+2)=12\\quad\\Rightarrow\\quad c=5.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm och kontrollera alla tal</p><p>Siffrorna är därför 5 och 7, som kan stå i båda ordningarna. Det ger 57 och 75.</p><div class=\"facit-matte\">\\[5+7=12\\]</div><div class=\"facit-matte\">\\[75-57=18.\\]</div><p>Inga andra siffror har både den givna summan och skillnaden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 57 och 75.</p></div>",
     "ledtrad": "<p>Vet du vilken av siffrorna som är störst, eller behöver du undersöka två fall?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -39135,7 +39160,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.478",
@@ -39150,7 +39176,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En båt kör 24 km medströms på 2 timmar och samma sträcka tillbaka, motströms, på 3 timmar.</p><p>Båtens fart i vattnet och strömmens fart är desamma under båda resorna. Hur fort går båten i stilla vatten, och hur fort rör sig strömmen?</p>",
     "kgInstruktion": "Skriv båtens fart först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna farterna relativt land</p><div class=\"facit-matte\">\\[v_{\\text{med}}=\\frac{24}{2}=12\\,\\mathrm{km/h},\\qquad v_{\\text{mot}}=\\frac{24}{3}=8\\,\\mathrm{km/h}.\\]</div></li><li><p class=\"facit-rubrik\">Koppla farterna till båt och ström</p><p>Låt b vara båtens fart i stilla vatten och s strömmens fart, båda i km/h. Medströms ökar strömmen farten, motströms minskar den:</p><div class=\"facit-matte\">\\[b+s=12,\\qquad b-s=8.\\]</div></li><li><p class=\"facit-rubrik\">Addera likheterna</p><p>Strömmens fart tar ut sig vid addition:</p><div class=\"facit-matte\">\\[2b=20\\quad\\Rightarrow\\quad b=10.\\]</div><p>Sätt sedan in b = 10 i den första likheten:</p><div class=\"facit-matte\">\\[10+s=12\\quad\\Rightarrow\\quad s=2.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{10+2}=2\\,\\mathrm{h},\\qquad\\frac{24}{10-2}=3\\,\\mathrm{h}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart i stilla vatten är 10 km/h och strömmens fart är 2 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna farterna relativt land</p><div class=\"facit-matte\">\\[v_{\\text{med}}=\\frac{24}{2}=12\\,\\mathrm{km/h}\\]</div><div class=\"facit-matte\">\\[v_{\\text{mot}}=\\frac{24}{3}=8\\,\\mathrm{km/h}.\\]</div></li><li><p class=\"facit-rubrik\">Koppla farterna till båt och ström</p><p>Låt b vara båtens fart i stilla vatten och s strömmens fart, båda i km/h. Medströms ökar strömmen farten, motströms minskar den:</p><div class=\"facit-matte\">\\[b+s=12\\]</div><div class=\"facit-matte\">\\[b-s=8.\\]</div></li><li><p class=\"facit-rubrik\">Addera likheterna</p><p>Strömmens fart tar ut sig vid addition:</p><div class=\"facit-matte\">\\[2b=20\\quad\\Rightarrow\\quad b=10.\\]</div><p>Sätt sedan in b = 10 i den första likheten:</p><div class=\"facit-matte\">\\[10+s=12\\quad\\Rightarrow\\quad s=2.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{10+2}=2\\,\\mathrm{h}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{10-2}=3\\,\\mathrm{h}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart i stilla vatten är 10 km/h och strömmens fart är 2 km/h.</p></div>",
     "ledtrad": "<p>Hur hänger de två uppmätta farterna ihop med båtens och strömmens fart?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -39185,7 +39211,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.479",
@@ -39198,8 +39225,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En bonuspott på 4 500 kr delas mellan tre medarbetare. Bea får dubbelt så mycket som Ali, och Cem får 300 kr mer än Bea.</p><p>Hur mycket får Ali?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om Ali får x kr får Bea 2x och Cem 2x + 300.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Summan är</p><div class=\"facit-matte\">\\[5 x+300=4\\,500\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då är</p><div class=\"facit-matte\">\\[x=840\\,\\mathrm{kr}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[840+1\\,680+1\\,980=4\\,500\\]</div></div></li></ol></div>",
+    "t": "<p>En bonuspott på 4 500 kr delas mellan tre medarbetare. Bea får dubbelt så mycket som Ali, och Cem får 300 kr mer än Bea.</p><p>Hur mycket får Ali?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck allas belopp med Alis</p><p>Låt Ali få \\(x\\) kr. Bea får dubbelt så mycket, \\(2x\\) kr, och Cem \\(2x+300\\) kr.</p></li><li><p class=\"facit-rubrik\">Tillsammans 4 500 kr</p><div class=\"facit-matte\">\\[x+2x+(2x+300)=4\\,500\\]</div><div class=\"facit-matte\">\\[5x+300=4\\,500\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 300 och dela med 5</p><div class=\"facit-matte\">\\[5x=4\\,200\\]</div><div class=\"facit-matte\">\\[x=840\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: Bea får 1 680 kr och Cem 1 980 kr</p><div class=\"facit-matte\">\\[840+1\\,680+1\\,980=4\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 kr.</p></div>",
     "ledtrad": "<p>Vilken persons belopp beskrivs de andra beloppen utifrån?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -39220,7 +39247,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.900",
@@ -40844,7 +40872,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Tre äpplen med samma styckpris kostar tillsammans 21 kr. Vad kostar ett äpple?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är styckpriset i kronor.</p><div class=\"facit-matte\">\\[3x=21\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=\\frac{21}{3}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Styckpriset gånger antalet äpplen är 21 kr</p><p>Låt ett äpple kosta \\(x\\) kr.</p><div class=\"facit-matte\">\\[3x=21\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 kr.</p></div>",
     "ledtrad": "<p>Dela kostnaden lika mellan de tre äpplena.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40864,7 +40892,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.949",
@@ -40877,8 +40906,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Anna får 20 kr och har därefter 65 kr. Hur mycket hade hon från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Startbeloppet x uppfyller</p><div class=\"facit-matte\">\\[x+20=65\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför är</p><div class=\"facit-matte\">\\[x=45\\,\\mathrm{kr}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[45+20=65\\]</div></div></li></ol></div>",
+    "t": "<p>Anna får 20 kr och har därefter 65 kr. Hur mycket hade Anna från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startbeloppet plus 20 kr blir 65 kr</p><p>Låt Anna ha \\(x\\) kr från början.</p><div class=\"facit-matte\">\\[x+20=65\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 20 från båda leden</p><div class=\"facit-matte\">\\[x=45\\]</div><p>Kontroll: \\(45+20=65\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 kr.</p></div>",
     "ledtrad": "<p>Vilken operation tar dig tillbaka till startbeloppet?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40898,7 +40927,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.950",
@@ -41581,7 +41611,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tal multipliceras med 4 och sedan adderas 9. Resultatet blir 45.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla talet x.</p></li><li><div class=\"facit-berakning\"><p>Ekvationen blir</p><div class=\"facit-matte\">\\[4x+9=45\\].</div></div></li><li><div class=\"facit-berakning\"><p>Subtrahera 9:</p><div class=\"facit-matte\">\\[4x=36\\].</div></div></li><li><div class=\"facit-berakning\"><p>Dividera med 4:</p><div class=\"facit-matte\">\\[x=9\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[4\\cdot 9+9=45\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>9</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv räkneoperationerna i samma ordning som i texten</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[4x+9=45\\]</div></li><li><p class=\"facit-rubrik\">Gör den sista operationen baklänges: subtrahera 9</p><div class=\"facit-matte\">\\[4x=36\\]</div></li><li><p class=\"facit-rubrik\">Gör multiplikationen baklänges: dela med 4</p><div class=\"facit-matte\">\\[x=9\\]</div><p>Kontroll: \\(4\\cdot9+9=36+9=45\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41600,7 +41630,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.971",
@@ -41613,8 +41644,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Maja har en summa pengar. Hon köper tre bullar som kostar 18 kr styck och har sedan 46 kr kvar.</p><p>Hur mycket pengar hade Maja från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla startsumman x kr.</p></li><li><div class=\"facit-berakning\"><p>Bullarna kostar 3 · 18 = 54 kr, så</p><div class=\"facit-matte\">\\[x-54=46\\].</div></div></li><li><div class=\"facit-berakning\"><p>Addera 54:</p><div class=\"facit-matte\">\\[x=100\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>100 kr</strong></p></div></div>",
+    "t": "<p>Maja köper tre bullar som kostar 18 kr styck och har sedan 46 kr kvar.</p><p>Hur mycket pengar hade Maja från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad bullarna kostar tillsammans</p><div class=\"facit-matte\">\\[3\\cdot18=54\\,\\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Startsumman minus bullarna blir 46 kr</p><p>Kalla startsumman \\(x\\) kr.</p><div class=\"facit-matte\">\\[x-54=46\\]</div></li><li><p class=\"facit-rubrik\">Addera 54 till båda leden</p><div class=\"facit-matte\">\\[x=100\\]</div><p>Kontroll: \\(100-54=46\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 kr.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41634,7 +41665,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.972",
@@ -41648,7 +41680,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangel har omkretsen 50 cm. Längden är 15 cm.</p><p>Hur bred är rektangeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla bredden b.</p></li><li><div class=\"facit-berakning\"><p>Omkretsen är två längder och två bredder:</p><div class=\"facit-matte\">\\[2\\cdot15+2b=50\\].</div></div></li><li><p>\\(30+2b=50\\) ger \\(2b=20\\) och \\(b=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10 cm</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är två längder och två bredder</p><p>Kalla bredden \\(b\\) cm.</p><div class=\"facit-matte\">\\[2\\cdot15+2b=50\\]</div></li><li><p class=\"facit-rubrik\">Dra bort de två längderna</p><div class=\"facit-matte\">\\[30+2b=50\\]</div><div class=\"facit-matte\">\\[2b=20\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[b=10\\]</div><p>Kontroll: \\(2\\cdot15+2\\cdot10=30+20=50\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41668,7 +41700,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.973",
@@ -41681,8 +41714,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett gym tar ut en startavgift på 250 kr och sedan 30 kr per besök. Lina har totalt betalat 580 kr.</p><p>Hur många gånger har hon besökt gymmet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x besök är kostnaden \\(250+30x\\).</p></li><li><div class=\"facit-berakning\"><p>Ekvationen blir</p><div class=\"facit-matte\">\\[250+30x=580\\].</div></div></li><li><p>\\(30x=330\\) ger \\(x=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>11 besök</strong></p></div></div>",
+    "t": "<p>Ett gym tar ut en startavgift på 250 kr och sedan 30 kr per besök. Lina har totalt betalat 580 kr.</p><p>Hur många gånger har Lina besökt gymmet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är startavgift plus 30 kr per besök</p><p>Med \\(x\\) besök är kostnaden \\(250+30x\\) kr.</p><div class=\"facit-matte\">\\[250+30x=580\\]</div></li><li><p class=\"facit-rubrik\">Dra bort startavgiften</p><div class=\"facit-matte\">\\[30x=330\\]</div></li><li><p class=\"facit-rubrik\">Dela med priset per besök</p><div class=\"facit-matte\">\\[x=11\\]</div><p>Kontroll: \\(250+30\\cdot11=250+330=580\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 besök.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41701,7 +41734,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.974",
@@ -41715,7 +41749,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En taxiresa kostar 45 kr i grundavgift plus 14 kr per kilometer. En resa kostade 283 kr.</p><p>Hur många kilometer var resan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med x km gäller</p><div class=\"facit-matte\">\\[45+14x=283\\].</div></div></li><li><p>\\(14x=238\\) ger \\(x=17\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[45+14\\cdot 17=45+238=283\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>17 km</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset är grundavgift plus 14 kr per kilometer</p><p>Kalla sträckan \\(x\\) km.</p><div class=\"facit-matte\">\\[45+14x=283\\]</div></li><li><p class=\"facit-rubrik\">Det som beror på sträckan: dra bort grundavgiften</p><div class=\"facit-matte\">\\[14x=238\\]</div></li><li><p class=\"facit-rubrik\">Dela med kilometerpriset</p><div class=\"facit-matte\">\\[x=17\\]</div><p>Kontroll: \\(45+14\\cdot17=45+238=283\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 km.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41735,7 +41769,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.975",
@@ -41749,7 +41784,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Summan av ett tal och dess dubbla är 57.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[x+2x=57\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=57\\quad\\Rightarrow\\quad x=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet och dess dubbla</p><p>Kalla talet \\(x\\). Dess dubbla är \\(2x\\).</p><div class=\"facit-matte\">\\[x+2x=57\\]</div></li><li><p class=\"facit-rubrik\">Ett tal plus dess dubbla är tre gånger talet</p><div class=\"facit-matte\">\\[3x=57\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x=19\\]</div><p>Kontroll: \\(19+38=57\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41768,7 +41803,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.976",
@@ -41782,7 +41818,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Emil är 4 år äldre än Sara. Tillsammans är de 36 år.</p><p>Hur gammal är Sara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla Saras ålder x.</p></li><li><div class=\"facit-berakning\"><p>Då är Emil x + 4 år och</p><div class=\"facit-matte\">\\[x+(x+4)=36\\].</div></div></li><li><p>\\(2x+4=36\\) ger \\(2x=32\\) och \\(x=16\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[16+20=36\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>16 år</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck Emils ålder med Saras</p><p>Kalla Saras ålder \\(x\\) år. Emil är \\(x+4\\) år.</p></li><li><p class=\"facit-rubrik\">Tillsammans är de 36 år</p><div class=\"facit-matte\">\\[x+(x+4)=36\\]</div><div class=\"facit-matte\">\\[2x+4=36\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4 och dela med 2</p><div class=\"facit-matte\">\\[2x=32\\]</div><div class=\"facit-matte\">\\[x=16\\]</div><p>Kontroll: Emil är 20 år, och \\(16+20=36\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 år.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41802,7 +41838,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.977",
@@ -41816,7 +41853,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en likbent triangel är den tredje vinkeln 40°.</p><p>Hur stor är var och en av de två lika stora vinklarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vinkelsumman i en triangel är 180°.</p></li><li><div class=\"facit-berakning\"><p>Med de lika vinklarna x gäller</p><div class=\"facit-matte\">\\[2x+40=180\\].</div></div></li><li><p>\\(2x=140\\) ger \\(x=70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>70°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><p>Kalla var och en av de lika stora vinklarna \\(x\\).</p><div class=\"facit-matte\">\\[x+x+40=180\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den kända vinkeln</p><div class=\"facit-matte\">\\[2x=140\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=70\\]</div><p>Kontroll: 70° + 70° + 40° = 180°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70°</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41835,7 +41872,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.978",
@@ -41848,8 +41886,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En cykeluthyrning tar 60 kr i fast avgift och 25 kr per timme. Omar betalade 185 kr.</p><p>Hur många timmar hyrde han cykeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är antalet timmar.</p><div class=\"facit-matte\">\\[60+25x=185\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[25x=125\\quad\\Rightarrow\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 timmar</p></div>",
+    "t": "<p>En cykeluthyrning tar 60 kr i fast avgift och 25 kr per timme. Omar betalade 185 kr.</p><p>Hur många timmar hyrde Omar cykeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är fast avgift plus 25 kr per timme</p><p>Kalla antalet timmar \\(x\\).</p><div class=\"facit-matte\">\\[60+25x=185\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den fasta avgiften</p><div class=\"facit-matte\">\\[25x=125\\]</div></li><li><p class=\"facit-rubrik\">Dela med timpriset</p><div class=\"facit-matte\">\\[x=5\\]</div><p>Kontroll: \\(60+25\\cdot5=60+125=185\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 timmar.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41868,7 +41906,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.979",
@@ -41882,7 +41921,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tre vänner delar lika på en restaurangnota. Dessutom lägger var och en till 20 kr i dricks. Var och en betalar då 145 kr.</p><p>Hur mycket var notan utan dricks?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla notan x kr.</p></li><li><p>Var och ens andel är \\(\\frac{x}{3}\\), så \\(\\frac{x}{3}+20=145\\).</p></li><li><p>\\(\\frac{x}{3}=125\\) ger \\(x=375\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>375 kr</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Var och en betalar en tredjedel av notan plus dricks</p><p>Kalla notan \\(x\\) kr.</p><div class=\"facit-matte\">\\[\\frac{x}{3}+20=145\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dricksen</p><div class=\"facit-matte\">\\[\\frac{x}{3}=125\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 3 för hela notan</p><div class=\"facit-matte\">\\[x=375\\]</div><p>Kontroll: \\(375/3=125\\) och \\(125+20=145\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375 kr.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41903,7 +41942,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.980",
@@ -41917,7 +41957,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hälften av ett tal minskat med 7 är lika med 11.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla talet x.</p></li><li><div class=\"facit-berakning\"><p>Ekvationen blir</p><div class=\"facit-matte\">\\[\\frac{x}{2}-7=11\\].</div></div></li><li><p>\\(\\frac{x}{2}=18\\) ger \\(x=36\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>36</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av talet, minskat med 7</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[\\frac{x}{2}-7=11\\]</div></li><li><p class=\"facit-rubrik\">Addera 7 till båda leden</p><div class=\"facit-matte\">\\[\\frac{x}{2}=18\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2</p><div class=\"facit-matte\">\\[x=36\\]</div><p>Kontroll: \\(36/2-7=18-7=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41936,7 +41976,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.981",
@@ -41950,7 +41991,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En behållare innehåller 12 liter vatten. Den fylls på med 1,5 liter per minut tills den innehåller 30 liter.</p><p>Hur många minuter tar påfyllningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter t minuter finns \\(12+1{,}5t\\) liter.</p></li><li><div class=\"facit-berakning\"><p>Villkoret är</p><div class=\"facit-matte\">\\[12+1{,}5t=30\\].</div></div></li><li><p>\\(1{,}5t=18\\) ger \\(t=12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>12 minuter</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattenmängden efter \\(t\\) minuter</p><div class=\"facit-matte\">\\[12+1{,}5t\\]</div></li><li><p class=\"facit-rubrik\">Behållaren ska innehålla 30 liter</p><div class=\"facit-matte\">\\[12+1{,}5t=30\\]</div></li><li><p class=\"facit-rubrik\">Det ska tillföras \\(30-12=18\\) liter, 1,5 liter per minut</p><div class=\"facit-matte\">\\[1{,}5t=18\\]</div><div class=\"facit-matte\">\\[t=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 minuter.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -41969,7 +42010,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.982",
@@ -42016,8 +42058,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Anna är tre gånger så gammal som sin son. Om 12 år är hon dubbelt så gammal som han.</p><p>Hur gammal är sonen nu?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla sonens ålder x.</p></li><li><p>Anna är 3x år.</p></li><li><div class=\"facit-berakning\"><p>Om 12 år gäller</p><div class=\"facit-matte\">\\[3x+12=2(x+12)\\].</div></div></li><li><p>\\(3x+12=2x+24\\) ger \\(x=12\\).</p></li><li><p>Kontroll: nu 36 och 12, om 12 år 48 och 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>12 år</strong></p></div></div>",
+    "t": "<p>Anna är tre gånger så gammal som sin son. Om 12 år är Anna dubbelt så gammal som sonen.</p><p>Hur gammal är sonen nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Åldrarna nu</p><p>Kalla sonens ålder \\(x\\) år. Anna är tre gånger så gammal, \\(3x\\) år.</p></li><li><p class=\"facit-rubrik\">Om 12 år har båda blivit 12 år äldre</p><div class=\"facit-matte\">\\[\\text{sonen: }x+12\\]</div><div class=\"facit-matte\">\\[\\text{Anna: }3x+12\\]</div></li><li><p class=\"facit-rubrik\">Anna är då dubbelt så gammal som sonen</p><div class=\"facit-matte\">\\[3x+12=2(x+12)\\]</div><div class=\"facit-matte\">\\[3x+12=2x+24\\]</div><div class=\"facit-matte\">\\[x=12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: åldrarna nu och om 12 år</p><p>Nu är de 12 och 36 år. Om 12 år är de 24 och 48 år, och \\(48=2\\cdot24\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 år.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42038,7 +42080,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.984",
@@ -42052,7 +42095,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En rektangel är 4 cm längre än den är bred. Omkretsen är 64 cm.</p><p>Hur stor är rektangelns area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla bredden b.</p></li><li><div class=\"facit-berakning\"><p>Längden är b + 4 och</p><div class=\"facit-matte\">\\[2b+2(b+4)=64\\].</div></div></li><li><p>\\(4b+8=64\\) ger \\(b=14\\).</p></li><li><p>Längden är 18 cm.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Arean är</p><div class=\"facit-matte\">\\[14\\cdot 18=252\\, \\mathrm{cm^2}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>252 cm²</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck längden med bredden</p><p>Kalla bredden \\(b\\) cm. Längden är \\(b+4\\) cm.</p></li><li><p class=\"facit-rubrik\">Omkretsen \\(O=2l+2b\\) är 64 cm</p><div class=\"facit-matte\">\\[2b+2(b+4)=64\\]</div><div class=\"facit-matte\">\\[4b+8=64\\]</div><div class=\"facit-matte\">\\[b=14\\]</div></li><li><p class=\"facit-rubrik\">Sidorna</p><div class=\"facit-matte\">\\[\\text{bredd}=14\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[\\text{längd}=14+4=18\\,\\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller arean: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[A=18\\cdot14=252\\,\\mathrm{cm^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 252 cm²</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42072,7 +42115,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.985",
@@ -42085,8 +42129,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En vuxenbiljett till bio kostar 140 kr och en barnbiljett 90 kr. En familj köpte 9 biljetter för sammanlagt 1 060 kr.</p><p>Hur många barnbiljetter köpte de?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x barnbiljetter är antalet vuxenbiljetter 9 − x.</p></li><li><p>\\(140(9-x)+90x=1060\\) ger \\(1260-50x=1060\\).</p></li><li><p>\\(50x=200\\) och \\(x=4\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[5\\cdot 140+4\\cdot 90=700+360=1\\,060\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4 barnbiljetter</strong></p></div></div>",
+    "t": "<p>En vuxenbiljett till bio kostar 140 kr och en barnbiljett 90 kr. En familj köpte 9 biljetter för sammanlagt 1 060 kr.</p><p>Hur många barnbiljetter köpte de?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck båda antalen med en variabel</p><p>Kalla antalet barnbiljetter \\(x\\). Av 9 biljetter är då \\(9-x\\) vuxenbiljetter.</p></li><li><p class=\"facit-rubrik\">Antal gånger pris för båda biljettyperna</p><div class=\"facit-matte\">\\[140(9-x)+90x=1\\,060\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 140 och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[1\\,260-50x=1\\,060\\]</div><div class=\"facit-matte\">\\[50x=200\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 5 vuxenbiljetter och 4 barnbiljetter</p><div class=\"facit-matte\">\\[5\\cdot140+4\\cdot90\\]</div><div class=\"facit-matte\">\\[=700+360=1\\,060\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 barnbiljetter.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42106,7 +42150,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.986",
@@ -42120,7 +42165,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en spargris finns bara femkronor och tiokronor, sammanlagt 23 mynt. Värdet är 170 kr.</p><p>Hur många tiokronor finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x tiokronor finns 23 − x femkronor.</p></li><li><p>\\(10x+5(23-x)=170\\) ger \\(5x+115=170\\).</p></li><li><p>\\(5x=55\\) och \\(x=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>11 tiokronor</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet femkronor med antalet tiokronor</p><p>Kalla antalet tiokronor \\(x\\). Av 23 mynt är då \\(23-x\\) femkronor.</p></li><li><p class=\"facit-rubrik\">Myntens sammanlagda värde är 170 kr</p><div class=\"facit-matte\">\\[10x+5(23-x)=170\\]</div><div class=\"facit-matte\">\\[10x+115-5x=170\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[5x=55\\]</div><div class=\"facit-matte\">\\[x=11\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 11 tiokronor och 12 femkronor</p><div class=\"facit-matte\">\\[110+60=170\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 tiokronor.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42140,7 +42185,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.987",
@@ -42154,7 +42200,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Elavtal A kostar 39 kr per månad plus 1,20 kr per kWh. Elavtal B kostar 99 kr per månad plus 0,95 kr per kWh.</p><p>Vid hur många kWh per månad kostar avtalen lika mycket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med x kWh gäller</p><div class=\"facit-matte\">\\[39+1{,}20x=99+0{,}95x\\].</div></div></li><li><p>\\(0{,}25x=60\\) ger \\(x=240\\).</p></li><li><p>Båda avtalen kostar då 327 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>240 kWh</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsavgift plus pris per kWh för båda avtalen</p><p>Kalla förbrukningen \\(x\\) kWh.</p><div class=\"facit-matte\">\\[A:\\ 39+1{,}20x\\]</div><div class=\"facit-matte\">\\[B:\\ 99+0{,}95x\\]</div></li><li><p class=\"facit-rubrik\">Lika mycket: sätt uttrycken lika</p><div class=\"facit-matte\">\\[39+1{,}20x=99+0{,}95x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(0{,}95x\\) och 39 från båda leden</p><div class=\"facit-matte\">\\[0{,}25x=60\\]</div><div class=\"facit-matte\">\\[x=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda avtalen vid 240 kWh</p><div class=\"facit-matte\">\\[39+1{,}20\\cdot240=327\\,\\mathrm{kr}\\]</div><div class=\"facit-matte\">\\[99+0{,}95\\cdot240=327\\,\\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 kWh.</p></div>",
     "familj": "Jämföra kostnader med ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -42175,7 +42221,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.988",
@@ -42189,7 +42236,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett tåg kör 30 km/h fortare än en buss. Tåget behöver 2 timmar och bussen 3 timmar för samma sträcka.</p><p>Hur lång är sträckan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla bussens fart v km/h.</p></li><li><p>Sträckan är både \\(3v\\) och \\(2(v+30)\\).</p></li><li><p>\\(3v=2v+60\\) ger \\(v=60\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Sträckan är</p><div class=\"facit-matte\">\\[3\\cdot 60=180\\, \\mathrm{km}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>180 km</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farterna</p><p>Kalla bussens fart \\(v\\) km/h. Tåget kör \\(v+30\\) km/h.</p></li><li><p class=\"facit-rubrik\">Sträckan \\(s=v\\cdot t\\) skriven på två sätt</p><div class=\"facit-matte\">\\[\\text{bussen: }3v\\]</div><div class=\"facit-matte\">\\[\\text{tåget: }2(v+30)\\]</div><p>Det är samma sträcka, så uttrycken är lika:</p><div class=\"facit-matte\">\\[3v=2(v+30)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och lös ut \\(v\\)</p><div class=\"facit-matte\">\\[3v=2v+60\\]</div><div class=\"facit-matte\">\\[v=60\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller sträckan</p><div class=\"facit-matte\">\\[s=3\\cdot60=180\\,\\mathrm{km}\\]</div><p>Kontroll: tåget kör 90 km/h i 2 timmar, alltså också 180 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180 km.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42210,7 +42257,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.989",
@@ -42223,8 +42271,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ali, Bea och Cem delar på 2 200 kr. Bea får dubbelt så mycket som Ali och Cem får 200 kr mer än Bea.</p><p>Hur mycket får Cem?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla Alis del x.</p></li><li><p>Bea får 2x och Cem 2x + 200.</p></li><li><p>\\(x+2x+2x+200=2200\\) ger \\(5x=2000\\) och \\(x=400\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Cem får</p><div class=\"facit-matte\">\\[2\\cdot 400+200=1\\,000 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>1 000 kr</strong></p></div></div>",
+    "t": "<p>Ali, Bea och Cem delar på 2 200 kr. Bea får dubbelt så mycket som Ali och Cem får 200 kr mer än Bea.</p><p>Hur mycket får Cem?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck allas andelar med Alis</p><p>Kalla Alis del \\(x\\) kr. Bea får \\(2x\\) kr och Cem \\(2x+200\\) kr.</p></li><li><p class=\"facit-rubrik\">Tillsammans 2 200 kr</p><div class=\"facit-matte\">\\[x+2x+(2x+200)=2\\,200\\]</div><div class=\"facit-matte\">\\[5x+200=2\\,200\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 200 och dela med 5</p><div class=\"facit-matte\">\\[5x=2\\,000\\]</div><div class=\"facit-matte\">\\[x=400\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller Cem</p><div class=\"facit-matte\">\\[2\\cdot400+200=1\\,000\\,\\mathrm{kr}\\]</div><p>Kontroll: \\(400+800+1\\,000=2\\,200\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000 kr.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42245,7 +42293,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.990",
@@ -42258,8 +42307,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Leo har fått 14, 17, 12 och 19 poäng på fyra prov.</p><p>Hur många poäng behöver han på det femte provet för att medelvärdet ska bli exakt 16?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fem prov med medelvärdet 16 ger totalt 5 · 16 = 80 poäng.</p></li><li><p>Med x poäng på femte provet: \\(62+x=80\\), så \\(x=18\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>18 poäng</strong></p></div></div>",
+    "t": "<p>Leo har fått 14, 17, 12 och 19 poäng på fyra prov.</p><p>Hur många poäng behöver Leo på det femte provet för att medelvärdet ska bli exakt 16?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärdet 16 på fem prov kräver summan</p><div class=\"facit-matte\">\\[5\\cdot16=80\\]</div></li><li><p class=\"facit-rubrik\">Summan av de fyra första proven</p><div class=\"facit-matte\">\\[14+17+12+19=62\\]</div></li><li><p class=\"facit-rubrik\">Det femte provet ska ge resten</p><p>Kalla poängen på det femte provet \\(x\\).</p><div class=\"facit-matte\">\\[62+x=80\\]</div><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 poäng.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42279,7 +42328,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.991",
@@ -42292,8 +42342,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En pool innehåller 1 200 liter och fylls på med 150 liter per minut. Samtidigt töms en annan pool, som innehåller 3 000 liter, med 75 liter per minut.</p><p>Efter hur många minuter innehåller poolerna lika mycket vatten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter t minuter: \\(1200+150t\\) respektive \\(3000-75t\\) liter.</p></li><li><p>\\(1200+150t=3000-75t\\) ger \\(225t=1800\\) och \\(t=8\\).</p></li><li><p>Båda innehåller då 2 400 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>8 minuter</strong></p></div></div>",
+    "t": "<p>En pool innehåller 1 200 liter och fylls på med 150 liter per minut. Samtidigt töms en annan pool, som innehåller 3 000 liter, med 75 liter per minut.</p><p>Efter hur många minuter innehåller poolerna lika mycket vatten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattenmängden i varje pool efter \\(t\\) minuter</p><div class=\"facit-matte\">\\[\\text{första: }1\\,200+150t\\]</div><div class=\"facit-matte\">\\[\\text{andra: }3\\,000-75t\\]</div></li><li><p class=\"facit-rubrik\">Lika mycket: sätt uttrycken lika</p><div class=\"facit-matte\">\\[1\\,200+150t=3\\,000-75t\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(75t\\) och subtrahera 1 200</p><div class=\"facit-matte\">\\[225t=1\\,800\\]</div><div class=\"facit-matte\">\\[t=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda poolerna efter 8 minuter</p><div class=\"facit-matte\">\\[1\\,200+150\\cdot8=2\\,400\\,\\mathrm{l}\\]</div><div class=\"facit-matte\">\\[3\\,000-75\\cdot8=2\\,400\\,\\mathrm{l}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42313,7 +42363,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.992",
@@ -42327,7 +42378,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en butik blandas 2 kg nötter som kostar 120 kr/kg med russin som kostar 60 kr/kg. Blandningen ska kosta 80 kr/kg.</p><p>Hur många kg russin ska användas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x kg russin kostar blandningen \\(240+60x\\) kr och väger \\(2+x\\) kg.</p></li><li><p>\\(240+60x=80(2+x)\\) ger \\(240+60x=160+80x\\).</p></li><li><p>\\(20x=80\\) och \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4 kg</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Blandningens pris och vikt</p><p>Kalla mängden russin \\(x\\) kg.</p><div class=\"facit-matte\">\\[\\text{pris: }2\\cdot120+60x=240+60x\\]</div><div class=\"facit-matte\">\\[\\text{vikt: }2+x\\]</div></li><li><p class=\"facit-rubrik\">Priset ska vara 80 kr gånger vikten</p><div class=\"facit-matte\">\\[240+60x=80(2+x)\\]</div><div class=\"facit-matte\">\\[240+60x=160+80x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna i högra ledet</p><div class=\"facit-matte\">\\[80=20x\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 6 kg för 480 kr</p><div class=\"facit-matte\">\\[240+60\\cdot4=480\\]</div><div class=\"facit-matte\">\\[\\frac{480}{6}=80\\,\\mathrm{kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 kg.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42348,7 +42399,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.993",
@@ -42361,8 +42413,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En lärare köper pennor för 8 kr styck och suddgummin för 5 kr styck. Hon köper dubbelt så många pennor som suddgummin och betalar 294 kr.</p><p>Hur många pennor köper hon?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x suddgummin köps 2x pennor.</p></li><li><p>\\(8\\cdot2x+5x=294\\) ger \\(21x=294\\) och \\(x=14\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Antalet pennor är</p><div class=\"facit-matte\">\\[2\\cdot 14=28\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>28 pennor</strong></p></div></div>",
+    "t": "<p>En lärare köper pennor för 8 kr styck och suddgummin för 5 kr styck. Läraren köper dubbelt så många pennor som suddgummin och betalar 294 kr.</p><p>Hur många pennor köper läraren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet pennor med antalet suddgummin</p><p>Kalla antalet suddgummin \\(x\\). Pennorna är dubbelt så många, \\(2x\\).</p></li><li><p class=\"facit-rubrik\">Antal gånger pris för båda varorna</p><div class=\"facit-matte\">\\[8\\cdot2x+5x=294\\]</div><div class=\"facit-matte\">\\[21x=294\\]</div><div class=\"facit-matte\">\\[x=14\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller pennorna</p><div class=\"facit-matte\">\\[2\\cdot14=28\\]</div><p>Kontroll: \\(28\\cdot8+14\\cdot5=224+70=294\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 pennor.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42382,7 +42434,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.994",
@@ -42396,7 +42449,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Hälften av ett tal plus en tredjedel av samma tal är 35.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{x}{2}+\\frac{x}{3}=35\\].</div></li><li><div class=\"facit-berakning\"><p>Multiplicera alla termer med 6:</p><div class=\"facit-matte\">\\[3x+2x=210\\].</div></div></li><li><p>\\(5x=210\\) ger \\(x=42\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[21+14=35\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>42</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv texten som en ekvation</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[\\frac{x}{2}+\\frac{x}{3}=35\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera alla termer med 6, så försvinner båda nämnarna</p><div class=\"facit-matte\">\\[3x+2x=210\\]</div></li><li><p class=\"facit-rubrik\">Dela med 5</p><div class=\"facit-matte\">\\[5x=210\\]</div><div class=\"facit-matte\">\\[x=42\\]</div><p>Kontroll: \\(21+14=35\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42416,7 +42469,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.995",
@@ -42430,7 +42484,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett rep som är 12 m långt delas i tre bitar. Den andra biten är 1,5 m längre än den första, och den tredje är dubbelt så lång som den första.</p><p>Hur lång är den längsta biten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla första biten x m.</p></li><li><p>Bitarna är x, x + 1,5 och 2x.</p></li><li><p>\\(x+x+1{,}5+2x=12\\) ger \\(4x=10{,}5\\) och \\(x=2{,}625\\).</p></li><li><p>Bitarna är 2,625 m, 4,125 m och 5,25 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>5,25 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck alla bitar med den första</p><p>Kalla den första biten \\(x\\) m.</p><div class=\"facit-matte\">\\[x,\\quad x+1{,}5,\\quad 2x\\]</div></li><li><p class=\"facit-rubrik\">Tillsammans är bitarna 12 m</p><div class=\"facit-matte\">\\[x+(x+1{,}5)+2x=12\\]</div><div class=\"facit-matte\">\\[4x+1{,}5=12\\]</div><div class=\"facit-matte\">\\[4x=10{,}5\\]</div><div class=\"facit-matte\">\\[x=2{,}625\\]</div></li><li><p class=\"facit-rubrik\">Längderna på alla tre bitarna</p><div class=\"facit-matte\">\\[x+1{,}5=4{,}125\\]</div><div class=\"facit-matte\">\\[2x=5{,}25\\]</div><p>Den tredje biten är längst. Kontroll: \\(2{,}625+4{,}125+5{,}25=12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,25 m.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42451,7 +42505,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.996",
@@ -42530,8 +42585,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett bibliotek köper böcker som kostar 135 kr eller 90 kr styck. De köper 21 böcker och betalar 2 385 kr.</p><p>Hur många böcker för 90 kr köper de?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x böcker för 90 kr köps 21 − x böcker för 135 kr.</p></li><li><p>\\(135(21-x)+90x=2385\\) ger \\(2835-45x=2385\\).</p></li><li><p>\\(45x=450\\) och \\(x=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10 böcker</strong></p></div></div>",
+    "t": "<p>Ett bibliotek köper böcker som kostar 135 kr eller 90 kr styck. De köper 21 böcker och betalar 2 385 kr.</p><p>Hur många böcker för 90 kr köper de?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck båda antalen med en variabel</p><p>Kalla antalet böcker för 90 kr \\(x\\). Av 21 böcker kostar då \\(21-x\\) böcker 135 kr.</p></li><li><p class=\"facit-rubrik\">Antal gånger pris för båda sorterna</p><div class=\"facit-matte\">\\[135(21-x)+90x=2\\,385\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 135 och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[2\\,835-45x=2\\,385\\]</div><div class=\"facit-matte\">\\[45x=450\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 11 böcker för 135 kr och 10 för 90 kr</p><div class=\"facit-matte\">\\[11\\cdot135+10\\cdot90\\]</div><div class=\"facit-matte\">\\[=1\\,485+900=2\\,385\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 böcker.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42551,7 +42606,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.999",
@@ -42565,7 +42621,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Medelåldern för de 11 spelarna i ett fotbollslag är 24 år. När tränaren räknas med blir medelåldern 26 år.</p><p>Hur gammal är tränaren?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Spelarnas sammanlagda ålder är 11 · 24 = 264 år.</p></li><li><p>Med tränarens ålder x gäller \\(\\frac{264+x}{12}=26\\), alltså \\(264+x=312\\).</p></li><li><div class=\"facit-matte\">\\[x=48\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>48 år</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna med summan av åldrarna: summa = medelvärde gånger antal</p><div class=\"facit-matte\">\\[11\\cdot24=264\\,\\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Med tränaren är de 12 personer med medelåldern 26 år</p><div class=\"facit-matte\">\\[12\\cdot26=312\\,\\text{år}\\]</div></li><li><p class=\"facit-rubrik\">Tränarens ålder är skillnaden</p><p>Kalla tränarens ålder \\(x\\).</p><div class=\"facit-matte\">\\[264+x=312\\]</div><div class=\"facit-matte\">\\[x=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 år.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42586,7 +42642,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1000",
@@ -42599,8 +42656,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett företag säljer två produkter. Produkt A ger 40 kr i vinst per styck och produkt B ger 25 kr. De säljer tre gånger så många av B som av A och får sammanlagt 13 800 kr i vinst.</p><p>Hur många av produkt B säljer de?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x sålda av A säljs 3x av B.</p></li><li><p>\\(40x+25\\cdot3x=13800\\) ger \\(115x=13800\\) och \\(x=120\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Antalet B är</p><div class=\"facit-matte\">\\[3\\cdot 120=360\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>360 st</strong></p></div></div>",
+    "t": "<p>Ett företag säljer två produkter. Produkt A ger 40 kr i vinst per styck och produkt B ger 25 kr. De säljer tre gånger så många av B som av A och får sammanlagt 13 800 kr i vinst.</p><p>Hur många av produkt B säljer de?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet B med antalet A</p><p>Kalla antalet sålda av A \\(x\\). Av B säljs \\(3x\\).</p></li><li><p class=\"facit-rubrik\">Vinsten från båda produkterna</p><div class=\"facit-matte\">\\[40x+25\\cdot3x=13\\,800\\]</div><div class=\"facit-matte\">\\[115x=13\\,800\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller produkt B</p><div class=\"facit-matte\">\\[3\\cdot120=360\\]</div><p>Kontroll: \\(40\\cdot120+25\\cdot360=4\\,800+9\\,000=13\\,800\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 st.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42620,7 +42677,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1001",
@@ -42634,7 +42692,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En bil drar 0,6 liter per mil på landsväg och 0,8 liter per mil i stadstrafik. En resa på 45 mil drog 29 liter.</p><p>Hur många mil av resan gick i stadstrafik?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x mil i stad körs 45 − x mil på landsväg.</p></li><li><p>\\(0{,}8x+0{,}6(45-x)=29\\) ger \\(27+0{,}2x=29\\).</p></li><li><p>\\(0{,}2x=2\\) och \\(x=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10 mil</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck båda sträckorna med en variabel</p><p>Kalla sträckan i stadstrafik \\(x\\) mil. På landsväg körs \\(45-x\\) mil.</p></li><li><p class=\"facit-rubrik\">Förbrukningen på båda delarna är 29 liter</p><div class=\"facit-matte\">\\[0{,}8x+0{,}6(45-x)=29\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 0,6 och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[0{,}8x+27-0{,}6x=29\\]</div><div class=\"facit-matte\">\\[0{,}2x=2\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 10 mil i stad och 35 mil på landsväg</p><div class=\"facit-matte\">\\[0{,}8\\cdot10+0{,}6\\cdot35=8+21=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 mil.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42655,7 +42713,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1002",
@@ -42669,7 +42728,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En jacka har rabatterats med 30 %. Om rabatten i stället hade varit 40 % hade jackan kostat 90 kr mindre.</p><p>Vad kostade jackan före rabatten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden mellan rabatterna är 10 procentenheter av ursprungspriset x.</p></li><li><p>\\(0{,}10x=90\\) ger \\(x=900\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[630 k r-540 k r=90 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>900 kr</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan rabatterna är 10 procentenheter av ursprungspriset</p><p>Kalla priset före rabatten \\(x\\) kr. 40 % rabatt ger 10 % av \\(x\\) mer i rabatt än 30 %.</p><div class=\"facit-matte\">\\[0{,}10x=90\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,10</p><div class=\"facit-matte\">\\[x=900\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: priserna efter de två rabatterna</p><div class=\"facit-matte\">\\[0{,}70\\cdot900=630\\,\\mathrm{kr}\\]</div><div class=\"facit-matte\">\\[0{,}60\\cdot900=540\\,\\mathrm{kr}\\]</div><div class=\"facit-matte\">\\[630-540=90\\,\\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 900 kr.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42690,7 +42749,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1003",
@@ -42704,7 +42764,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Kalle har bara tiokronor och tjugokronor, sammanlagt 450 kr. Antalet tiokronor är 5 fler än dubbla antalet tjugokronor.</p><p>Hur många tjugokronor har Kalle?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x tjugokronor har han 2x + 5 tiokronor.</p></li><li><p>\\(20x+10(2x+5)=450\\) ger \\(40x+50=450\\) och \\(x=10\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll: 10 tjugokronor och 25 tiokronor ger</p><div class=\"facit-matte\">\\[200+250=450 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10 tjugokronor</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet tiokronor med antalet tjugokronor</p><p>Kalla antalet tjugokronor \\(x\\). Tiokronorna är 5 fler än dubbla antalet, \\(2x+5\\).</p></li><li><p class=\"facit-rubrik\">Myntens sammanlagda värde är 450 kr</p><div class=\"facit-matte\">\\[20x+10(2x+5)=450\\]</div><div class=\"facit-matte\">\\[40x+50=450\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 50 och dela med 40</p><div class=\"facit-matte\">\\[40x=400\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 10 tjugokronor och 25 tiokronor</p><div class=\"facit-matte\">\\[200+250=450\\,\\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 tjugokronor.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42724,7 +42784,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1004",
@@ -42738,7 +42799,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Efter en prishöjning med 15 % kostar en vara 391 kr.</p><p>Vad kostade varan före höjningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Det nya priset är 115 % av det gamla:</p><div class=\"facit-matte\">\\[1{,}15x=391\\].</div></div></li><li><div class=\"facit-matte\">\\[x=\\frac{391}{1{,}15}=340\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>340 kr</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjning med 15 %: förändringsfaktorn 1,15</p><p>Kalla det gamla priset \\(x\\) kr.</p><div class=\"facit-matte\">\\[1{,}15x=391\\]</div></li><li><p class=\"facit-rubrik\">Dela med förändringsfaktorn</p><div class=\"facit-matte\">\\[x=\\frac{391}{1{,}15}=340\\]</div><p>Kontroll: \\(340\\cdot1{,}15=391\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 340 kr.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42758,7 +42819,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1005",
@@ -42771,8 +42833,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ella har 800 kr och sparar 150 kr varje månad. Noah har 2 000 kr och gör av med 90 kr varje månad.</p><p>Efter hur många hela månader har Ella för första gången <strong>mer</strong> pengar än Noah?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter m månader har Ella \\(800+150m\\) kr och Noah \\(2000-90m\\) kr.</p></li><li><p>Lika mycket: \\(800+150m=2000-90m\\) ger \\(240m=1200\\) och \\(m=5\\).</p></li><li><p>Efter 5 månader har båda 1 550 kr, alltså inte mer.</p></li><li><p>Efter 6 månader har Ella 1 700 kr och Noah 1 460 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>6 månader</strong></p></div></div>",
+    "t": "<p>Ella har 800 kr och sparar 150 kr varje månad. Noah har 2 000 kr och gör av med 90 kr varje månad.</p><p>Efter hur många hela månader har Ella för första gången <strong>mer</strong> pengar än Noah?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pengarna efter \\(m\\) månader</p><div class=\"facit-matte\">\\[\\text{Ella: }800+150m\\]</div><div class=\"facit-matte\">\\[\\text{Noah: }2\\,000-90m\\]</div></li><li><p class=\"facit-rubrik\">När har de lika mycket?</p><div class=\"facit-matte\">\\[800+150m=2\\,000-90m\\]</div><div class=\"facit-matte\">\\[240m=1\\,200\\]</div><div class=\"facit-matte\">\\[m=5\\]</div></li><li><p class=\"facit-rubrik\">Efter 5 månader har de lika mycket, inte mer</p><div class=\"facit-matte\">\\[800+150\\cdot5=1\\,550\\]</div><div class=\"facit-matte\">\\[2\\,000-90\\cdot5=1\\,550\\]</div></li><li><p class=\"facit-rubrik\">Månaden därefter har Ella mer</p><div class=\"facit-matte\">\\[800+150\\cdot6=1\\,700\\]</div><div class=\"facit-matte\">\\[2\\,000-90\\cdot6=1\\,460\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 6 månader.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42792,7 +42854,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1006",
@@ -42806,7 +42869,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I ett tvåsiffrigt tal är tiotalssiffran 3 större än entalssiffran. Talet är 7 gånger så stort som sin siffersumma.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla entalssiffran b.</p></li><li><div class=\"facit-berakning\"><p>Tiotalssiffran är b + 3 och talet är</p><div class=\"facit-matte\">\\[10(b+3)+b=11b+30\\].</div></div></li><li><p>Siffersumman är \\(2b+3\\), så \\(11b+30=7(2b+3)\\).</p></li><li><p>\\(11b+30=14b+21\\) ger \\(b=3\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Talet är 63, och</p><div class=\"facit-matte\">\\[7\\cdot \\left(6+3\\right)=63\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>63</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tvåsiffrigt tal med tiotalssiffran \\(a\\) och entalssiffran \\(b\\) är \\(10a+b\\)</p><p>Kalla entalssiffran \\(b\\). Tiotalssiffran är \\(b+3\\).</p><div class=\"facit-matte\">\\[10(b+3)+b=11b+30\\]</div></li><li><p class=\"facit-rubrik\">Siffersumman</p><div class=\"facit-matte\">\\[(b+3)+b=2b+3\\]</div></li><li><p class=\"facit-rubrik\">Talet är 7 gånger siffersumman</p><div class=\"facit-matte\">\\[11b+30=7(2b+3)\\]</div><div class=\"facit-matte\">\\[11b+30=14b+21\\]</div><div class=\"facit-matte\">\\[b=3\\]</div></li><li><p class=\"facit-rubrik\">Talet och kontroll</p><p>Siffrorna är 6 och 3, så talet är 63.</p><div class=\"facit-matte\">\\[7\\cdot(6+3)=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42826,7 +42889,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1007",
@@ -42840,7 +42904,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Alex börjar springa med farten 9 km/h. Tio minuter senare startar Kim från samma ställe och springer samma väg med farten 12 km/h.</p><p>Hur många minuter efter sin start hinner Kim ikapp Alex?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla Kims tid t timmar.</p></li><li><p>Alex har då sprungit \\(t+\\frac{1}{6}\\) timmar.</p></li><li><p>Samma sträcka: \\(12t=9\\left(t+\\frac{1}{6}\\right)\\) ger \\(3t=1{,}5\\) och \\(t=0{,}5\\).</p></li><li><p>0,5 h = 30 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>30 minuter</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiderna i timmar</p><p>Kalla Kims tid \\(t\\) timmar. Alex har sprungit 10 minuter längre, \\(t+\\frac16\\) timmar.</p></li><li><p class=\"facit-rubrik\">Samma sträcka \\(s=v\\cdot t\\) när Kim hinner ikapp</p><div class=\"facit-matte\">\\[12t=9\\left(t+\\frac16\\right)\\]</div><div class=\"facit-matte\">\\[12t=9t+1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\) och omvandla till minuter</p><div class=\"facit-matte\">\\[3t=1{,}5\\]</div><div class=\"facit-matte\">\\[t=0{,}5\\,\\mathrm{h}=30\\,\\mathrm{min}\\]</div><p>Kontroll: Kim springer \\(12\\cdot0{,}5=6\\) km och Alex \\(9\\cdot\\frac23=6\\) km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 minuter.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42860,7 +42924,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1008",
@@ -42874,7 +42939,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett stearinljus är 30 cm och brinner ned 2 cm per timme. Ett annat ljus är 24 cm och brinner ned 1,25 cm per timme. Båda tänds samtidigt.</p><p>Efter hur många timmar är ljusen lika långa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter t timmar är längderna \\(30-2t\\) och \\(24-1{,}25t\\).</p></li><li><p>\\(30-2t=24-1{,}25t\\) ger \\(6=0{,}75t\\) och \\(t=8\\).</p></li><li><p>Båda är då 14 cm, alltså inte nedbrunna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>8 timmar</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden på varje ljus efter \\(t\\) timmar</p><div class=\"facit-matte\">\\[30-2t\\]</div><div class=\"facit-matte\">\\[24-1{,}25t\\]</div></li><li><p class=\"facit-rubrik\">Lika långa: sätt uttrycken lika</p><div class=\"facit-matte\">\\[30-2t=24-1{,}25t\\]</div><div class=\"facit-matte\">\\[6=0{,}75t\\]</div><div class=\"facit-matte\">\\[t=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: ljusen har inte brunnit ut</p><div class=\"facit-matte\">\\[30-2\\cdot8=14\\,\\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[24-1{,}25\\cdot8=14\\,\\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 timmar.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42894,7 +42959,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1009",
@@ -42908,7 +42974,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>För 7 år sedan var en mamma 5 gånger så gammal som sin dotter. Om 14 år kommer mamman att vara dubbelt så gammal som dottern.</p><p>Hur gammal är mamman nu?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla dotterns ålder d och mammans m.</p></li><li><p>För 7 år sedan: \\(m-7=5(d-7)\\), alltså \\(m=5d-28\\).</p></li><li><p>Om 14 år: \\(m+14=2(d+14)\\), alltså \\(m=2d+14\\).</p></li><li><p>\\(5d-28=2d+14\\) ger \\(d=14\\) och \\(m=42\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>42 år</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">För 7 år sedan var mamman 5 gånger så gammal</p><p>Kalla dotterns ålder \\(d\\) och mammans \\(m\\).</p><div class=\"facit-matte\">\\[m-7=5(d-7)\\]</div><div class=\"facit-matte\">\\[m=5d-28\\]</div></li><li><p class=\"facit-rubrik\">Om 14 år är mamman dubbelt så gammal</p><div class=\"facit-matte\">\\[m+14=2(d+14)\\]</div><div class=\"facit-matte\">\\[m=2d+14\\]</div></li><li><p class=\"facit-rubrik\">Mammans ålder skriven på två sätt: sätt uttrycken lika</p><div class=\"facit-matte\">\\[5d-28=2d+14\\]</div><div class=\"facit-matte\">\\[3d=42\\]</div><div class=\"facit-matte\">\\[d=14\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller mamman</p><div class=\"facit-matte\">\\[m=2\\cdot14+14=42\\]</div><p>Kontroll: för 7 år sedan 35 och 7 år, om 14 år 56 och 28 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 år.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42929,7 +42995,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1010",
@@ -42942,8 +43009,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Till en konsert kostade förköpsbiljetter 180 kr och biljetter i dörren 220 kr. Totalt såldes 400 biljetter för 78 400 kr.</p><p>Hur många biljetter såldes i dörren?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med x biljetter i dörren såldes 400 − x i förköp.</p></li><li><p>\\(220x+180(400-x)=78400\\) ger \\(40x+72000=78400\\).</p></li><li><p>\\(40x=6400\\) och \\(x=160\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>160 biljetter</strong></p></div></div>",
+    "t": "<p>Till en konsert kostade förköpsbiljetter 180 kr och biljetter i dörren 220 kr. Totalt såldes 400 biljetter för 78 400 kr.</p><p>Hur många biljetter såldes i dörren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck båda antalen med en variabel</p><p>Kalla antalet biljetter i dörren \\(x\\). I förköp såldes \\(400-x\\).</p></li><li><p class=\"facit-rubrik\">Intäkten från båda biljettyperna</p><div class=\"facit-matte\">\\[220x+180(400-x)=78\\,400\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 180 och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[40x+72\\,000=78\\,400\\]</div><div class=\"facit-matte\">\\[40x=6\\,400\\]</div><div class=\"facit-matte\">\\[x=160\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 160 i dörren och 240 i förköp</p><div class=\"facit-matte\">\\[160\\cdot220+240\\cdot180\\]</div><div class=\"facit-matte\">\\[=35\\,200+43\\,200=78\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 biljetter.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42963,7 +43030,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1011",
@@ -42977,7 +43045,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En rektangel är 6 cm längre än den är bred. Om längden ökas med 3 cm och bredden minskas med 2 cm blir arean oförändrad.</p><p>Bestäm rektangelns bredd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla bredden b.</p></li><li><p>Längden är b + 6.</p></li><li><div class=\"facit-matte\">\\[(b+9)(b-2)=(b+6)b\\].</div></li><li><div class=\"facit-berakning\"><p>Utveckla:</p><div class=\"facit-matte\">\\[b^2+7b-18=b^2+6b\\].</div></div></li><li><div class=\"facit-berakning\"><p>Kvadrattermerna tar ut varandra och</p><div class=\"facit-matte\">\\[b=18\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll: 18 · 24 = 432 och</p><div class=\"facit-matte\">\\[16\\cdot 27=432\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>18 cm</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna före och efter ändringen</p><p>Kalla bredden \\(b\\) cm. Längden är \\(b+6\\) cm.</p><p>Efter ändringen är längden \\(b+9\\) cm och bredden \\(b-2\\) cm.</p></li><li><p class=\"facit-rubrik\">Arean \\(A=l\\cdot b\\) är oförändrad</p><div class=\"facit-matte\">\\[(b+9)(b-2)=(b+6)b\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut båda leden</p><div class=\"facit-matte\">\\[b^2+7b-18=b^2+6b\\]</div></li><li><p class=\"facit-rubrik\">\\(b^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[7b-18=6b\\]</div><div class=\"facit-matte\">\\[b=18\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda areorna</p><div class=\"facit-matte\">\\[18\\cdot24=432\\,\\mathrm{cm^2}\\]</div><div class=\"facit-matte\">\\[16\\cdot27=432\\,\\mathrm{cm^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 cm.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -42998,7 +43066,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1012",
@@ -43012,7 +43081,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Om sidan i en kvadrat ökas med 3 cm ökar arean med 51 cm².</p><p>Hur lång var sidan från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[(s+3)^2-s^2=51\\].</div></li><li><p>Utveckla: \\(s^2+6s+9-s^2=51\\), alltså \\(6s+9=51\\).</p></li><li><div class=\"facit-matte\">\\[s=7\\].</div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[100-49=51\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>7 cm</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen är ny area minus gammal area</p><p>Kalla den ursprungliga sidan \\(s\\) cm.</p><div class=\"facit-matte\">\\[(s+3)^2-s^2=51\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[s^2+6s+9-s^2=51\\]</div><div class=\"facit-matte\">\\[6s+9=51\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 9 och dela med 6</p><div class=\"facit-matte\">\\[6s=42\\]</div><div class=\"facit-matte\">\\[s=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: kvadraten med sidan 10 cm mot sidan 7 cm</p><div class=\"facit-matte\">\\[10^2-7^2=100-49=51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 cm.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43033,7 +43102,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1013",
@@ -43046,8 +43116,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Jobb A ger 24 000 kr i månadslön. Jobb B ger 18 000 kr i grundlön plus 6 % av det du säljer för under månaden.</p><p>Hur mycket måste du sälja för under en månad för att jobben ska ge lika mycket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med försäljningen x kr ger B \\(18000+0{,}06x\\) kr.</p></li><li><p>\\(18000+0{,}06x=24000\\) ger \\(0{,}06x=6000\\) och \\(x=100\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>100 000 kr</strong></p></div></div>",
+    "t": "<p>Jobb A ger 24 000 kr i månadslön. Jobb B ger 18 000 kr i grundlön plus 6 % av det du säljer för under månaden.</p><p>Hur mycket måste du sälja för under en månad för att jobben ska ge lika mycket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lönen i jobb B: grundlön plus 6 % av försäljningen</p><p>Kalla försäljningen \\(x\\) kr.</p><div class=\"facit-matte\">\\[18\\,000+0{,}06x\\]</div></li><li><p class=\"facit-rubrik\">Lika mycket som i jobb A</p><div class=\"facit-matte\">\\[18\\,000+0{,}06x=24\\,000\\]</div><div class=\"facit-matte\">\\[0{,}06x=6\\,000\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,06</p><div class=\"facit-matte\">\\[x=\\frac{6\\,000}{0{,}06}=100\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 000 kr.</p></div>",
     "familj": "Jämföra kostnader med ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -43068,7 +43138,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1014",
@@ -43082,7 +43153,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En tank rymmer 900 liter. Pump B fyller 20 liter per minut och startar 5 minuter före pump A, som fyller 30 liter per minut.</p><p>Hur många minuter efter att pump A startat är tanken full?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla tiden efter A:s start t minuter.</p></li><li><p>B har då varit igång t + 5 minuter.</p></li><li><p>\\(30t+20(t+5)=900\\) ger \\(50t=800\\) och \\(t=16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>16 minuter</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiderna för pumparna</p><p>Kalla tiden efter A:s start \\(t\\) minuter. Pump B har då varit igång \\(t+5\\) minuter.</p></li><li><p class=\"facit-rubrik\">Tillsammans har pumparna fyllt 900 liter</p><div class=\"facit-matte\">\\[30t+20(t+5)=900\\]</div><div class=\"facit-matte\">\\[50t+100=900\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 100 och dela med 50</p><div class=\"facit-matte\">\\[50t=800\\]</div><div class=\"facit-matte\">\\[t=16\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: A fyller i 16 minuter och B i 21 minuter</p><div class=\"facit-matte\">\\[30\\cdot16+20\\cdot21\\]</div><div class=\"facit-matte\">\\[=480+420=900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 minuter.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43102,7 +43173,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1015",
@@ -43116,7 +43188,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vilket tal ska adderas till både täljaren och nämnaren i bråket \\(\\frac{3}{11}\\) för att det nya bråket ska bli \\(\\frac{3}{5}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{3+x}{11+x}=\\frac{3}{5}\\].</div></li><li><div class=\"facit-berakning\"><p>Multiplicera korsvis:</p><div class=\"facit-matte\">\\[5(3+x)=3(11+x)\\].</div></div></li><li><p>\\(15+5x=33+3x\\) ger \\(x=9\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[\\frac{12}{20}=\\frac{3}{5}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>9</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det nya bråket ska vara \\(\\frac35\\)</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[\\frac{3+x}{11+x}=\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med båda nämnarna</p><div class=\"facit-matte\">\\[5(3+x)=3(11+x)\\]</div><div class=\"facit-matte\">\\[15+5x=33+3x\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[2x=18\\]</div><div class=\"facit-matte\">\\[x=9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: addera 9 i täljare och nämnare</p><div class=\"facit-matte\">\\[\\frac{3+9}{11+9}=\\frac{12}{20}=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43136,7 +43208,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1016",
@@ -43184,7 +43257,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Hur många liter vatten ska tillsättas till 12 liter saltlösning med 40 % salt för att saltlösningen ska få 15 % salt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Saltmängden är 0,40 · 12 = 4,8 liter och ändras inte.</p></li><li><div class=\"facit-berakning\"><p>Med x liter vatten:</p><div class=\"facit-matte\">\\[0{,}15(12+x)=4{,}8\\].</div></div></li><li><p>\\(12+x=32\\) ger \\(x=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>20 liter</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saltmängden ändras inte när vatten tillsätts</p><div class=\"facit-matte\">\\[0{,}40\\cdot12=4{,}8\\,\\text{liter salt}\\]</div></li><li><p class=\"facit-rubrik\">Efter spädningen är 15 % av lösningen salt</p><p>Kalla mängden vatten \\(x\\) liter.</p><div class=\"facit-matte\">\\[0{,}15(12+x)=4{,}8\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,15 och subtrahera 12</p><div class=\"facit-matte\">\\[12+x=32\\]</div><div class=\"facit-matte\">\\[x=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 liter.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43205,7 +43278,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1018",
@@ -43219,7 +43293,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två tåg är 415 km från varandra och kör mot varandra. Det ena kör 110 km/h och startar 30 minuter före det andra, som kör 130 km/h.</p><p>Hur långt från sin startpunkt har det långsammare tåget kört när tågen möts?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla det snabbare tågets körtid t h.</p></li><li><p>Det långsammare har kört t + 0,5 h.</p></li><li><p>\\(110(t+0{,}5)+130t=415\\) ger \\(240t=360\\) och \\(t=1{,}5\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det långsammare tåget har kört</p><div class=\"facit-matte\">\\[110\\cdot 2=220\\, \\mathrm{km}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>220 km</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Körtiderna</p><p>Kalla det snabbare tågets körtid \\(t\\) h. Det långsammare har kört \\(t+0{,}5\\) h.</p></li><li><p class=\"facit-rubrik\">Sträckorna \\(s=v\\cdot t\\) är tillsammans 415 km</p><div class=\"facit-matte\">\\[110(t+0{,}5)+130t=415\\]</div><div class=\"facit-matte\">\\[240t+55=415\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 55 och dela med 240</p><div class=\"facit-matte\">\\[240t=360\\]</div><div class=\"facit-matte\">\\[t=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller det långsammare tåget</p><div class=\"facit-matte\">\\[110\\cdot(1{,}5+0{,}5)=220\\,\\mathrm{km}\\]</div><p>Kontroll: det snabbare tåget har kört \\(130\\cdot1{,}5=195\\) km, och \\(220+195=415\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 220 km.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43240,7 +43314,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1019",
@@ -43254,7 +43329,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Summan av fyra på varandra följande udda tal är 5 mer än tre gånger det största av talen.</p><p>Bestäm det minsta talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla det minsta talet x.</p></li><li><p>Talen är x, x + 2, x + 4 och x + 6.</p></li><li><p>\\(4x+12=3(x+6)+5\\) ger \\(4x+12=3x+23\\) och \\(x=11\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll: 11 + 13 + 15 + 17 = 56 och</p><div class=\"facit-matte\">\\[3\\cdot 17+5=56\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>11</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda tal i följd skiljer sig med 2</p><p>Kalla det minsta talet \\(x\\).</p><div class=\"facit-matte\">\\[x,\\quad x+2,\\quad x+4,\\quad x+6\\]</div></li><li><p class=\"facit-rubrik\">Summan är 5 mer än tre gånger det största</p><div class=\"facit-matte\">\\[4x+12=3(x+6)+5\\]</div><div class=\"facit-matte\">\\[4x+12=3x+23\\]</div><div class=\"facit-matte\">\\[x=11\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: talen 11, 13, 15 och 17</p><div class=\"facit-matte\">\\[11+13+15+17=56\\]</div><div class=\"facit-matte\">\\[3\\cdot17+5=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43274,7 +43349,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1020",
@@ -43288,7 +43364,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Temperatur kan omvandlas med \\(F=1{,}8C+32\\), där C är grader Celsius och F grader Fahrenheit.</p><p>Vid vilken temperatur visar en Celsius- och en Fahrenheittermometer samma tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Samma tal betyder</p><div class=\"facit-matte\">\\[F=C\\].</div></div></li><li><div class=\"facit-berakning\"><p>Sätt in:</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\].</div></div></li><li><p>\\(-0{,}8C=32\\) ger \\(C=-40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>−40 grader</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tal betyder \\(F=C\\): ersätt \\(F\\) med \\(C\\)</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(1{,}8C\\) från båda leden</p><div class=\"facit-matte\">\\[-0{,}8C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-0{,}8\\)</p><div class=\"facit-matte\">\\[C=-40\\]</div><p>Kontroll: \\(1{,}8\\cdot(-40)+32=-72+32=-40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-40\\) grader.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -43308,7 +43384,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1021",
@@ -43322,7 +43399,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett tal ökas med 20 % och sedan subtraheras 30. Resultatet blir detsamma som om talet i stället hade minskat med 10 %.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1{,}2x-30=0{,}9x\\].</div></li><li><p>\\(0{,}3x=30\\) ger \\(x=100\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll: 120 − 30 = 90 och</p><div class=\"facit-matte\">\\[100\\cdot 0{,}9=90\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>100</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda beskrivningarna med förändringsfaktorer</p><p>Kalla talet \\(x\\).</p><p>Ökning med 20 % och sedan minus 30:</p><div class=\"facit-matte\">\\[1{,}2x-30\\]</div><p>Minskning med 10 %:</p><div class=\"facit-matte\">\\[0{,}9x\\]</div></li><li><p class=\"facit-rubrik\">Resultaten är lika</p><div class=\"facit-matte\">\\[1{,}2x-30=0{,}9x\\]</div><div class=\"facit-matte\">\\[0{,}3x=30\\]</div><div class=\"facit-matte\">\\[x=100\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda beskrivningarna ger 90</p><div class=\"facit-matte\">\\[1{,}2\\cdot100-30=90\\]</div><div class=\"facit-matte\">\\[0{,}9\\cdot100=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43342,7 +43419,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1022",
@@ -43356,7 +43434,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Anna och Ben har tillsammans 84 kulor. Om Anna ger Ben 6 kulor har Ben dubbelt så många kulor som Anna.</p><p>Hur många kulor har Anna från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla Annas antal a.</p></li><li><p>Ben har 84 − a.</p></li><li><p>Efter bytet: Anna a − 6 och Ben 90 − a.</p></li><li><div class=\"facit-matte\">\\[90-a=2(a-6)\\].</div></li><li><p>\\(90-a=2a-12\\) ger \\(3a=102\\) och \\(a=34\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>34 kulor</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalen från början</p><p>Kalla Annas antal \\(a\\). Ben har \\(84-a\\).</p></li><li><p class=\"facit-rubrik\">Anna ger Ben 6 kulor</p><div class=\"facit-matte\">\\[\\text{Anna: }a-6\\]</div><div class=\"facit-matte\">\\[\\text{Ben: }84-a+6=90-a\\]</div></li><li><p class=\"facit-rubrik\">Ben har då dubbelt så många som Anna</p><div class=\"facit-matte\">\\[90-a=2(a-6)\\]</div><div class=\"facit-matte\">\\[90-a=2a-12\\]</div><div class=\"facit-matte\">\\[3a=102\\]</div><div class=\"facit-matte\">\\[a=34\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: kulorna efter bytet</p><p>Efter bytet har Anna 28 och Ben 56 kulor, och \\(56=2\\cdot28\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 kulor.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43376,7 +43454,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1023",
@@ -43390,7 +43469,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En lärare delar ut böcker. Om varje elev får 3 böcker blir 8 böcker över. Om varje elev ska få 4 böcker saknas 12 böcker.</p><p>Hur många elever finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet böcker kan skrivas på två sätt med x elever: \\(3x+8\\) och \\(4x-12\\).</p></li><li><p>\\(3x+8=4x-12\\) ger \\(x=20\\).</p></li><li><p>Det finns 68 böcker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>20 elever</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet böcker skrivet på två sätt</p><p>Kalla antalet elever \\(x\\).</p><div class=\"facit-matte\">\\[\\text{3 böcker var, 8 över: }3x+8\\]</div><div class=\"facit-matte\">\\[\\text{4 böcker var, 12 saknas: }4x-12\\]</div></li><li><p class=\"facit-rubrik\">Det är samma antal böcker</p><div class=\"facit-matte\">\\[3x+8=4x-12\\]</div><div class=\"facit-matte\">\\[x=20\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 68 böcker i båda fallen</p><div class=\"facit-matte\">\\[3\\cdot20+8=68\\]</div><div class=\"facit-matte\">\\[4\\cdot20-12=68\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 elever.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43410,7 +43489,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1024",
@@ -43424,7 +43504,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en triangel är den största vinkeln 20° större än summan av de två andra vinklarna.</p><p>Hur stor är den största vinkeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla den största vinkeln v.</p></li><li><p>Summan av de två andra är v − 20.</p></li><li><p>\\(v+(v-20)=180\\) ger \\(2v=200\\) och \\(v=100\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>100°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av de två andra vinklarna</p><p>Kalla den största vinkeln \\(v\\). De två andra är tillsammans \\(v-20\\).</p></li><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[v+(v-20)=180\\]</div><div class=\"facit-matte\">\\[2v=200\\]</div><div class=\"facit-matte\">\\[v=100\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: de två mindre vinklarna</p><p>De två andra vinklarna är tillsammans 80°, och 100° = 80° + 20°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100°</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43444,7 +43524,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1025",
@@ -43459,7 +43540,7 @@ window.BANKMA1 = [
     "poang": "0/0/2",
     "t": "<p>Klockan är exakt 3.00. Minutvisaren står då på 12 och timvisaren på 3.</p><p>Hur många minuter senare täcker minutvisaren timvisaren för första gången?</p>",
     "kgInstruktion": "Svara med en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minutvisaren rör sig 6° per minut och timvisaren 0,5° per minut.</p></li><li><p>Kl.</p></li><li><p>3.00 ligger timvisaren 90° före.</p></li><li><div class=\"facit-berakning\"><p>Efter t minuter:</p><div class=\"facit-matte\">\\[6t=90+0{,}5t\\].</div></div></li><li><p>\\(5{,}5t=90\\) ger \\(t=\\frac{180}{11}\\approx16{,}4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>cirka 16,4 minuter</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visarnas fart i grader per minut</p><div class=\"facit-matte\">\\[\\text{minutvisaren: }\\frac{360^\\circ}{60}=6^\\circ\\]</div><div class=\"facit-matte\">\\[\\text{timvisaren: }\\frac{30^\\circ}{60}=0{,}5^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Klockan 3.00 ligger timvisaren 90° före</p><p>Efter \\(t\\) minuter har minutvisaren vridit \\(6t\\) grader och timvisaren \\(90+0{,}5t\\) grader från 12.</p></li><li><p class=\"facit-rubrik\">Visarna täcker varandra när vinklarna är lika</p><div class=\"facit-matte\">\\[6t=90+0{,}5t\\]</div><div class=\"facit-matte\">\\[5{,}5t=90\\]</div><div class=\"facit-matte\">\\[t=\\frac{90}{5{,}5}=\\frac{180}{11}\\approx16{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 16,4 minuter.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43479,7 +43560,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1026",
@@ -43492,8 +43574,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/0/2",
-    "t": "<p>Sofia cyklar till skolan. Om hon håller 15 km/h kommer hon 10 minuter för sent. Om hon håller 20 km/h kommer hon 5 minuter för tidigt.</p><p>Hur lång är vägen till skolan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla sträckan d km.</p></li><li><p>Den tid hon har på sig kan skrivas på två sätt (i timmar):</p><div class=\"facit-matte\">\\[\\frac{d}{15}-\\frac{1}{6}=\\frac{d}{20}+\\frac{1}{12}\\].</div></li><li><p>Multiplicera med 60: \\(4d-10=3d+5\\), så \\(d=15\\).</p></li><li><p>Kontroll: 60 min − 10 min = 45 min + 5 min = 50 min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>15 km</strong></p></div></div>",
+    "t": "<p>Sofia cyklar till skolan. Med farten 15 km/h kommer Sofia fram 10 minuter för sent, och med farten 20 km/h kommer Sofia fram 5 minuter för tidigt.</p><p>Hur lång är vägen till skolan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cykeltiden \\(t=\\frac{s}{v}\\) i timmar</p><p>Kalla sträckan \\(d\\) km.</p><div class=\"facit-matte\">\\[\\text{med 15 km/h: }\\frac{d}{15}\\]</div><div class=\"facit-matte\">\\[\\text{med 20 km/h: }\\frac{d}{20}\\]</div></li><li><p class=\"facit-rubrik\">Tiden fram till skolstart skriven på två sätt</p><p>10 minuter är \\(\\frac16\\) h och 5 minuter är \\(\\frac1{12}\\) h.</p><div class=\"facit-matte\">\\[\\frac{d}{15}-\\frac16=\\frac{d}{20}+\\frac1{12}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera alla termer med 60</p><div class=\"facit-matte\">\\[4d-10=3d+5\\]</div><div class=\"facit-matte\">\\[d=15\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: tiden fram till skolstart i minuter</p><p>Med 15 km/h tar resan 60 minuter, och 60 − 10 = 50. Med 20 km/h tar den 45 minuter, och 45 + 5 = 50.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 km.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43507,14 +43589,15 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "km",
-    "ledtrad": "<p>Tiden hon har på sig är densamma i båda fallen. Hur förhåller sig den till respektive körtid?</p>",
+    "ledtrad": "<p>Tiden fram till skolstart är densamma i båda fallen. Hur förhåller den sig till cykeltiden med varje fart?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1027",
@@ -43528,7 +43611,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/2",
     "t": "<p>En båt åker 24 km uppströms på 3 timmar. Samma sträcka nedströms tar 2 timmar. Båtens fart i stilla vatten är densamma hela tiden.</p><p>Hur fort rör sig strömmen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Uppströms är farten 24/3 = 8 km/h och nedströms</p><div class=\"facit-matte\">\\[\\frac{24}{2}=12\\, \\mathrm{km/h}\\]</div></div></li><li><p>Kalla strömmens fart s.</p></li><li><p>Båtens fart i stilla vatten är både \\(8+s\\) och \\(12-s\\).</p></li><li><p>\\(8+s=12-s\\) ger \\(s=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2 km/h</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farterna relativt land: \\(v=\\frac{s}{t}\\)</p><div class=\"facit-matte\">\\[\\text{uppströms: }\\frac{24}{3}=8\\,\\mathrm{km/h}\\]</div><div class=\"facit-matte\">\\[\\text{nedströms: }\\frac{24}{2}=12\\,\\mathrm{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Båtens egen fart skriven på två sätt</p><p>Kalla strömmens fart \\(s\\) km/h. Strömmen bromsar uppströms och hjälper till nedströms.</p><div class=\"facit-matte\">\\[8+s=12-s\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(s\\)</p><div class=\"facit-matte\">\\[2s=4\\]</div><div class=\"facit-matte\">\\[s=2\\]</div><p>Kontroll: båtens fart i stilla vatten är \\(8+2=12-2=10\\) km/h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 km/h.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43549,7 +43632,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1028",
@@ -43563,7 +43647,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/3",
     "t": "<p>Ett gym erbjuder två månadskort. Kort A kostar 400 kr per månad och ger fri träning. Kort B kostar 150 kr per månad plus 35 kr per besök.</p><p>Arvid funderar på ett tredje alternativ: att köpa enstaka besök för 70 kr styck.</p><p>Hur många besök per månad måste Arvid minst göra för att kort A ska vara det <strong>billigaste</strong> alternativet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A är billigare än B när \\(150+35x&gt;400\\), alltså \\(x&gt;\\frac{250}{35}\\approx7{,}1\\).</p></li><li><p>A är billigare än enstaka besök när \\(70x&gt;400\\), alltså \\(x&gt;5{,}7\\).</p></li><li><p>Båda villkoren måste gälla.</p></li><li><p>Det minsta heltalet är 8.</p></li><li><p>Kontroll: 8 besök ger B 430 kr och enstaka 560 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>8 besök</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för \\(x\\) besök med varje alternativ</p><div class=\"facit-matte\">\\[A:\\ 400\\]</div><div class=\"facit-matte\">\\[B:\\ 150+35x\\]</div><div class=\"facit-matte\">\\[\\text{enstaka: }70x\\]</div></li><li><p class=\"facit-rubrik\">A är billigare än B</p><div class=\"facit-matte\">\\[150+35x\\gt400\\]</div><div class=\"facit-matte\">\\[x\\gt\\frac{250}{35}\\approx7{,}1\\]</div></li><li><p class=\"facit-rubrik\">A är billigare än enstaka besök</p><div class=\"facit-matte\">\\[70x\\gt400\\]</div><div class=\"facit-matte\">\\[x\\gt\\frac{400}{70}\\approx5{,}7\\]</div></li><li><p class=\"facit-rubrik\">Båda villkoren måste gälla, och antalet besök är ett heltal</p><p>Det strängaste villkoret är \\(x\\gt7{,}1\\), så minst 8 besök.</p><p>Kontroll: vid 8 besök kostar B 430 kr och enstaka besök 560 kr, mot 400 kr för A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 besök.</p></div>",
     "familj": "Jämföra kostnader med ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -43583,7 +43667,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1029",
@@ -43598,7 +43683,7 @@ window.BANKMA1 = [
     "poang": "0/0/2",
     "t": "<p>Klockan är exakt 2.00.</p><p>Hur många minuter senare bildar tim- och minutvisaren för första gången en rät vinkel?</p>",
     "kgInstruktion": "Svara med en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kl.</p></li><li><p>2.00 ligger timvisaren 60° före minutvisaren.</p></li><li><p>Minutvisaren tar in 5,5° per minut.</p></li><li><div class=\"facit-berakning\"><p>Den första räta vinkeln uppstår när minutvisaren ligger 90° <em>före</em> timvisaren:</p><div class=\"facit-matte\">\\[6t-(60+0{,}5t)=90\\].</div></div></li><li><p>\\(5{,}5t=150\\) ger \\(t=\\frac{300}{11}\\approx27{,}3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>cirka 27,3 minuter</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visarnas fart i grader per minut</p><div class=\"facit-matte\">\\[\\text{minutvisaren: }6^\\circ\\]</div><div class=\"facit-matte\">\\[\\text{timvisaren: }0{,}5^\\circ\\]</div><p>Minutvisaren tar alltså in 5,5° per minut.</p></li><li><p class=\"facit-rubrik\">Klockan 2.00 ligger timvisaren 60° före</p><p>För den första räta vinkeln ska minutvisaren först komma ikapp och sedan ligga 90° före.</p></li><li><p class=\"facit-rubrik\">Minutvisaren ligger 90° före timvisaren</p><div class=\"facit-matte\">\\[6t-(60+0{,}5t)=90\\]</div><div class=\"facit-matte\">\\[5{,}5t=150\\]</div><div class=\"facit-matte\">\\[t=\\frac{150}{5{,}5}=\\frac{300}{11}\\approx27{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 27,3 minuter.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43618,7 +43703,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1030",
@@ -43632,7 +43718,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/2",
     "t": "<p>Tre syskon har sammanlagt 63 kr. Om det äldsta syskonet ger en tredjedel av sina pengar till det yngsta, och det mellersta ger 4 kr till det yngsta, har alla tre lika mycket.</p><p>Hur mycket hade det äldsta syskonet från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Efteråt har alla</p><div class=\"facit-matte\">\\[\\frac{63}{3}=21 k r\\]</div></div></li><li><p>Det äldsta har kvar två tredjedelar av sin summa x: \\(\\frac{2x}{3}=21\\), alltså \\(x=31{,}5\\).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det mellersta hade 25 kr och det yngsta</p><div class=\"facit-matte\">\\[63-31{,}5-25=6{,}5 k r\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[6{,}5+10{,}5+4=21\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>31,50 kr</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja från slutet: alla har lika mycket</p><div class=\"facit-matte\">\\[\\frac{63}{3}=21\\,\\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Det äldsta har kvar två tredjedelar</p><p>Kalla det äldstas summa \\(x\\) kr.</p><div class=\"facit-matte\">\\[\\frac{2x}{3}=21\\]</div><div class=\"facit-matte\">\\[x=31{,}5\\]</div></li><li><p class=\"facit-rubrik\">De andra syskonens pengar från början</p><p>Det mellersta hade \\(21+4=25\\) kr. Det yngsta hade \\(63-31{,}5-25=6{,}5\\) kr.</p></li><li><p class=\"facit-rubrik\">Kontroll: det yngsta får en tredjedel av 31,50 kr och 4 kr</p><div class=\"facit-matte\">\\[6{,}5+10{,}5+4=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31,50 kr.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43653,7 +43739,8 @@ window.BANKMA1 = [
     "omrTidigare": "linjara_ekvationer",
     "familjTidigare": [
       "Linjära ekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1031",
@@ -162232,8 +162319,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "tänk på ett tal",
-  "t": "<p>Lisa tänker på ett tal. Hon multiplicerar det med 3 och adderar 5. Då får hon 26.</p><p>Vilket tal tänkte hon på?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[3x+5=26\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=21\\quad\\Rightarrow\\quad x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+  "t": "<p>Lisa tänker på ett tal, multiplicerar det med 3 och adderar 5. Då får Lisa 26.</p><p>Vilket tal tänkte Lisa på?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv Lisas räkning som en ekvation</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[3x+5=26\\]</div></li><li><p class=\"facit-rubrik\">Gör additionen baklänges: subtrahera 5</p><div class=\"facit-matte\">\\[3x=21\\]</div></li><li><p class=\"facit-rubrik\">Gör multiplikationen baklänges: dela med 3</p><div class=\"facit-matte\">\\[x=7\\]</div><p>Kontroll: \\(3\\cdot7+5=21+5=26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -162248,7 +162335,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 7,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1367",
@@ -162263,7 +162351,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "biljetter och avgift",
   "t": "<p>Fyra konsertbiljetter kostar lika mycket var. Dessutom tillkommer en serviceavgift på 30 kr. Totalt kostar det 230 kr.</p><p>Vad kostar en biljett?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är priset för en biljett.</p><div class=\"facit-matte\">\\[4x+30=230\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[4x=200\\quad\\Rightarrow\\quad x=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 kr</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra biljetter plus serviceavgiften</p><p>Kalla priset för en biljett \\(x\\) kr.</p><div class=\"facit-matte\">\\[4x+30=230\\]</div></li><li><p class=\"facit-rubrik\">Dra bort serviceavgiften</p><div class=\"facit-matte\">\\[4x=200\\]</div></li><li><p class=\"facit-rubrik\">Dela med antalet biljetter</p><div class=\"facit-matte\">\\[x=50\\]</div><p>Kontroll: \\(4\\cdot50+30=230\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 kr.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -162280,7 +162368,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 50,
   "tolerans": 0,
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1368",
@@ -162294,8 +162383,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "välj ekvation för gymkort",
-  "t": "<p>Ett gym tar 200 kr i startavgift och 150 kr per månad. Leo har betalat 1 250 kr totalt. Låt x vara antalet månader.</p><p>Vilken ekvation beskriver situationen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>Startavgiften plus 150 kr för varje månad.</p><div class=\"facit-matte\">\\[200+150x=1\\,250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200+150x=1\\,250\\)</p></div>",
+  "t": "<p>Ett gym tar 200 kr i startavgift och 150 kr per månad. Leo har betalat 1 250 kr totalt. Låt x vara antalet månader.</p><p>Vilken ekvation beskriver situationen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften betalas en gång och månadsavgiften \\(x\\) gånger</p><div class=\"facit-matte\">\\[200+150x=1\\,250\\]</div></li><li><p class=\"facit-rubrik\">Varför de andra ekvationerna är fel</p><p>\\(200x+150\\) och \\((200+150)x\\) räknar startavgiften en gång per månad. I \\(150x=1\\,250+200\\) läggs startavgiften till, fast den redan ingår i de 1 250 kronorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(200+150x=1\\,250\\)</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering"
@@ -162330,7 +162419,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Startavgiften ingår i de 1 250 kr."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1369",
@@ -162345,7 +162435,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "taxiresa",
   "t": "<p>En taxiresa kostar 45 kr i startavgift och 12 kr per kilometer. En resa kostade 189 kr.</p><p>Hur lång var resan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är antalet kilometer.</p><div class=\"facit-matte\">\\[45+12x=189\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[12x=144\\quad\\Rightarrow\\quad x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 km</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgift plus 12 kr per kilometer</p><p>Kalla sträckan \\(x\\) km.</p><div class=\"facit-matte\">\\[45+12x=189\\]</div></li><li><p class=\"facit-rubrik\">Dra bort startavgiften</p><div class=\"facit-matte\">\\[12x=144\\]</div></li><li><p class=\"facit-rubrik\">Dela med kilometerpriset</p><div class=\"facit-matte\">\\[x=12\\]</div><p>Kontroll: \\(45+12\\cdot12=45+144=189\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 km.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -162362,7 +162452,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 12,
   "tolerans": 0,
-  "svarEnhet": "km"
+  "svarEnhet": "km",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1370",
@@ -162377,7 +162468,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "ålder: tre gånger så gammal",
   "t": "<p>Mamma är tre gånger så gammal som Leo. Tillsammans är de 48 år.</p><p>Hur gammal är Leo?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är Leos ålder.</p><div class=\"facit-matte\">\\[x+3x=48\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[4x=48\\quad\\Rightarrow\\quad x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 år</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck mammas ålder med Leos</p><p>Kalla Leos ålder \\(x\\) år. Mamma är \\(3x\\) år.</p><div class=\"facit-matte\">\\[x+3x=48\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna och dela med 4</p><div class=\"facit-matte\">\\[4x=48\\]</div><div class=\"facit-matte\">\\[x=12\\]</div><p>Kontroll: mamma är 36 år, och \\(12+36=48\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 år.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -162394,7 +162485,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 12,
   "tolerans": 0,
-  "svarEnhet": "år"
+  "svarEnhet": "år",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1371",
@@ -162409,7 +162501,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "vinklar i en triangel",
   "t": "<p>Vinkelsumman i en triangel är 180°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"230\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Triangel med vinklarna x, 2x och 60 grader.\"><title>Triangel med vinklarna x, 2x och 60 grader.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,200 380,200 150,30\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"76.8\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">x</text><text x=\"319.3\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">60°</text><text x=\"155.4\" y=\"65.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">2x</text></svg></span><p>Bestäm x.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+2x+60=180\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=120\\quad\\Rightarrow\\quad x=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=40^\\circ\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+2x+60=180\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna, subtrahera 60 och dela med 3</p><div class=\"facit-matte\">\\[3x=120\\quad\\Rightarrow\\quad x=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=40^\\circ\\)</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -162425,7 +162517,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 40,
   "tolerans": 0,
-  "svarEnhet": "°"
+  "svarEnhet": "°",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1372",
@@ -162440,7 +162533,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "läsa skärningspunkt mellan två prislinjer",
   "t": "<p>Grafen visar kostnaden för att hyra en släpvagn hos två firmor. Firma A tar 300 kr plus 2 kr per km. Firma B tar 100 kr plus 4 kr per km.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"300\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Två linjer som visar kostnaden mot körsträckan för firma A och firma B. De skär varandra vid 100 km och 500 kr.\"><title>Två linjer som visar kostnaden mot körsträckan för firma A och firma B. De skär varandra vid 100 km och 500 kr.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"55.0\" y1=\"26\" x2=\"55.0\" y2=\"256\" stroke=\"#e6ebf0\"/><line x1=\"97.5\" y1=\"26\" x2=\"97.5\" y2=\"256\" stroke=\"#e6ebf0\"/><text x=\"97.5\" y=\"274.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\">25</text><line x1=\"140.0\" y1=\"26\" x2=\"140.0\" y2=\"256\" stroke=\"#e6ebf0\"/><text x=\"140.0\" y=\"274.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\">50</text><line x1=\"182.5\" y1=\"26\" x2=\"182.5\" y2=\"256\" stroke=\"#e6ebf0\"/><text x=\"182.5\" y=\"274.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\">75</text><line x1=\"225.0\" y1=\"26\" x2=\"225.0\" y2=\"256\" stroke=\"#e6ebf0\"/><text x=\"225.0\" y=\"274.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\">100</text><line x1=\"267.5\" y1=\"26\" x2=\"267.5\" y2=\"256\" stroke=\"#e6ebf0\"/><text x=\"267.5\" y=\"274.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\">125</text><line x1=\"310.0\" y1=\"26\" x2=\"310.0\" y2=\"256\" stroke=\"#e6ebf0\"/><text x=\"310.0\" y=\"274.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\">150</text><line x1=\"352.5\" y1=\"26\" x2=\"352.5\" y2=\"256\" stroke=\"#e6ebf0\"/><text x=\"352.5\" y=\"274.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\">175</text><line x1=\"395.0\" y1=\"26\" x2=\"395.0\" y2=\"256\" stroke=\"#e6ebf0\"/><text x=\"395.0\" y=\"274.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\">200</text><line x1=\"55\" y1=\"256.0\" x2=\"395\" y2=\"256.0\" stroke=\"#e6ebf0\"/><line x1=\"55\" y1=\"230.4\" x2=\"395\" y2=\"230.4\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"234.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"55\" y1=\"204.9\" x2=\"395\" y2=\"204.9\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"208.9\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">200</text><line x1=\"55\" y1=\"179.3\" x2=\"395\" y2=\"179.3\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"183.3\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">300</text><line x1=\"55\" y1=\"153.8\" x2=\"395\" y2=\"153.8\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"157.8\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">400</text><line x1=\"55\" y1=\"128.2\" x2=\"395\" y2=\"128.2\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"132.2\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">500</text><line x1=\"55\" y1=\"102.7\" x2=\"395\" y2=\"102.7\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"106.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">600</text><line x1=\"55\" y1=\"77.1\" x2=\"395\" y2=\"77.1\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"81.1\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">700</text><line x1=\"55\" y1=\"51.6\" x2=\"395\" y2=\"51.6\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"55.6\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">800</text><line x1=\"55\" y1=\"26.0\" x2=\"395\" y2=\"26.0\" stroke=\"#e6ebf0\"/><text x=\"48.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">900</text><line x1=\"55\" y1=\"256\" x2=\"401\" y2=\"256\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"256\" x2=\"55\" y2=\"20\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text x=\"395.0\" y=\"290.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\">km</text><text x=\"61.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\">kr</text><line x1=\"55.0\" y1=\"179.3\" x2=\"395.0\" y2=\"77.1\" stroke=\"#2f6fca\" stroke-width=\"2.8\"/><rect x=\"349.2\" y=\"97.3\" width=\"15.8\" height=\"19\" fill=\"#fff\"/><text x=\"361.0\" y=\"111.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><line x1=\"55.0\" y1=\"230.4\" x2=\"395.0\" y2=\"26.0\" stroke=\"#c2410c\" stroke-width=\"2.8\"/><rect x=\"349.2\" y=\"20.4\" width=\"15.8\" height=\"19\" fill=\"#fff\"/><text x=\"361.0\" y=\"34.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">B</text></svg></span><p>Vid vilken körsträcka kostar firmorna lika mycket?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaderna är lika där linjerna skär varandra</p><div class=\"facit-matte\">\\[300+2x=100+4x\\quad\\Rightarrow\\quad200=2x\\quad\\Rightarrow\\quad x=100\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[300+2\\cdot100=500=100+4\\cdot100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 100 km</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaderna är lika där linjerna skär varandra</p><div class=\"facit-matte\">\\[300+2x=100+4x\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x\\) och 100 från båda leden</p><div class=\"facit-matte\">\\[200=2x\\]</div><div class=\"facit-matte\">\\[x=100\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: båda firmorna kostar 500 kr vid 100 km</p><div class=\"facit-matte\">\\[300+2\\cdot100=500\\]</div><div class=\"facit-matte\">\\[100+4\\cdot100=500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 100 km.</p></div>",
   "familj": "Jämföra kostnader med ekvationer",
   "formaga": [
     "begrepp",
@@ -162457,7 +162550,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 100,
   "tolerans": 0,
-  "svarEnhet": "km"
+  "svarEnhet": "km",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1373",
@@ -162472,7 +162566,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "tre tal i rad",
   "t": "<p>Summan av tre heltal som kommer direkt efter varandra är 48. Kalla det minsta talet x.</p><p>Vilket är det minsta talet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[x+(x+1)+(x+2)=48\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x+3=48\\quad\\Rightarrow\\quad x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre heltal i följd: \\(x\\), \\(x+1\\) och \\(x+2\\)</p><div class=\"facit-matte\">\\[x+(x+1)+(x+2)=48\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna</p><div class=\"facit-matte\">\\[3x+3=48\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 3 och dela med 3</p><div class=\"facit-matte\">\\[3x=45\\]</div><div class=\"facit-matte\">\\[x=15\\]</div><p>Kontroll: \\(15+16+17=48\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -162487,7 +162581,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 15,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1374",
@@ -162501,8 +162596,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "cykla dubbelt så långt",
-  "t": "<p>Ella cyklar x km på måndagen och dubbelt så långt på tisdagen. Totalt cyklar hon 27 km.</p><p>Hur långt cyklar hon på måndagen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[x+2x=27\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=27\\quad\\Rightarrow\\quad x=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 km</p></div>",
+  "t": "<p>Ella cyklar x km på måndagen och dubbelt så långt på tisdagen. Totalt cyklar Ella 27 km.</p><p>Hur långt cyklar Ella på måndagen?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tisdagens sträcka är dubbelt så lång, \\(2x\\) km</p><div class=\"facit-matte\">\\[x+2x=27\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna och dela med 3</p><div class=\"facit-matte\">\\[3x=27\\]</div><div class=\"facit-matte\">\\[x=9\\]</div><p>Kontroll: 9 km och 18 km är tillsammans 27 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 km.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -162514,12 +162609,13 @@ window.BANKMA1 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur långt cyklar hon på tisdagen, uttryckt i x?</p>",
+  "ledtrad": "<p>Hur långt cyklar Ella på tisdagen, uttryckt i \\(x\\)?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 9,
   "tolerans": 0,
-  "svarEnhet": "km"
+  "svarEnhet": "km",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1375",
@@ -162534,7 +162630,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "påsar och lösa bullar",
   "t": "<p>Fem påsar innehåller lika många bullar. Dessutom finns 3 lösa bullar. Totalt finns det 43 bullar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"110\" viewBox=\"0 0 420 110\" role=\"img\" aria-label=\"Fem påsar märkta x och tre lösa bullar.\"><title>Fem påsar märkta x och tre lösa bullar.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"108\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M32 80 Q28 54 40 46 L60 46 Q72 54 68 80 Z\" fill=\"#f3ead8\" stroke=\"#8a6d3b\" stroke-width=\"2\"/><line x1=\"40\" y1=\"46\" x2=\"60\" y2=\"46\" stroke=\"#8a6d3b\" stroke-width=\"3\"/><text x=\"50.0\" y=\"69.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text><path d=\"M84 80 Q80 54 92 46 L112 46 Q124 54 120 80 Z\" fill=\"#f3ead8\" stroke=\"#8a6d3b\" stroke-width=\"2\"/><line x1=\"92\" y1=\"46\" x2=\"112\" y2=\"46\" stroke=\"#8a6d3b\" stroke-width=\"3\"/><text x=\"102.0\" y=\"69.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text><path d=\"M136 80 Q132 54 144 46 L164 46 Q176 54 172 80 Z\" fill=\"#f3ead8\" stroke=\"#8a6d3b\" stroke-width=\"2\"/><line x1=\"144\" y1=\"46\" x2=\"164\" y2=\"46\" stroke=\"#8a6d3b\" stroke-width=\"3\"/><text x=\"154.0\" y=\"69.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text><path d=\"M188 80 Q184 54 196 46 L216 46 Q228 54 224 80 Z\" fill=\"#f3ead8\" stroke=\"#8a6d3b\" stroke-width=\"2\"/><line x1=\"196\" y1=\"46\" x2=\"216\" y2=\"46\" stroke=\"#8a6d3b\" stroke-width=\"3\"/><text x=\"206.0\" y=\"69.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text><path d=\"M240 80 Q236 54 248 46 L268 46 Q280 54 276 80 Z\" fill=\"#f3ead8\" stroke=\"#8a6d3b\" stroke-width=\"2\"/><line x1=\"248\" y1=\"46\" x2=\"268\" y2=\"46\" stroke=\"#8a6d3b\" stroke-width=\"3\"/><text x=\"258.0\" y=\"69.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text><circle cx=\"318\" cy=\"68\" r=\"12\" fill=\"#e7b46a\" stroke=\"#8a6d3b\" stroke-width=\"1.8\"/><circle cx=\"348\" cy=\"68\" r=\"12\" fill=\"#e7b46a\" stroke=\"#8a6d3b\" stroke-width=\"1.8\"/><circle cx=\"378\" cy=\"68\" r=\"12\" fill=\"#e7b46a\" stroke=\"#8a6d3b\" stroke-width=\"1.8\"/></svg></span><p>Hur många bullar finns det i varje påse?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är antalet bullar i en påse.</p><div class=\"facit-matte\">\\[5x+3=43\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[5x=40\\quad\\Rightarrow\\quad x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 bullar</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fem påsar med \\(x\\) bullar plus 3 lösa</p><div class=\"facit-matte\">\\[5x+3=43\\]</div></li><li><p class=\"facit-rubrik\">Dra bort de lösa bullarna</p><div class=\"facit-matte\">\\[5x=40\\]</div></li><li><p class=\"facit-rubrik\">Dela lika på fem påsar</p><div class=\"facit-matte\">\\[x=8\\]</div><p>Kontroll: \\(5\\cdot8+3=43\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 bullar.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -162551,7 +162647,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 8,
   "tolerans": 0,
-  "svarEnhet": "bullar"
+  "svarEnhet": "bullar",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1376",
@@ -162565,8 +162662,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "timlön och bonus",
-  "t": "<p>Amir har 130 kr i timmen och fick dessutom 200 kr i bonus. Totalt tjänade han 2 280 kr.</p><p>Hur många timmar arbetade han?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[130x+200=2\\,280\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[130x=2\\,080\\quad\\Rightarrow\\quad x=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 timmar</p></div>",
+  "t": "<p>Amir har 130 kr i timmen och fick dessutom 200 kr i bonus. Totalt tjänade Amir 2 280 kr.</p><p>Hur många timmar arbetade Amir?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timlön gånger timmar plus bonus</p><p>Kalla antalet timmar \\(x\\).</p><div class=\"facit-matte\">\\[130x+200=2\\,280\\]</div></li><li><p class=\"facit-rubrik\">Dra bort bonusen</p><div class=\"facit-matte\">\\[130x=2\\,080\\]</div></li><li><p class=\"facit-rubrik\">Dela med timlönen</p><div class=\"facit-matte\">\\[x=16\\]</div><p>Kontroll: \\(130\\cdot16+200=2\\,080+200=2\\,280\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 timmar.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -162583,7 +162680,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 16,
   "tolerans": 0,
-  "svarEnhet": "h"
+  "svarEnhet": "h",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1377",
@@ -162598,7 +162696,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "dubblat och minskat",
   "t": "<p>När ett tal dubbleras och sedan minskas med 7 blir resultatet 25.</p><p>Vilket är talet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[2x-7=25\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2x=32\\quad\\Rightarrow\\quad x=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla talet minskat med 7</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[2x-7=25\\]</div></li><li><p class=\"facit-rubrik\">Gör subtraktionen baklänges: addera 7</p><div class=\"facit-matte\">\\[2x=32\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=16\\]</div><p>Kontroll: \\(2\\cdot16-7=25\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -162613,7 +162711,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 16,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1378",
@@ -162628,7 +162727,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "likbent triangel med känd omkrets",
   "t": "<p>Triangeln är likbent och har omkretsen 34 cm. Måtten är i cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"250\" viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"Likbent triangel med basen 10 cm och två lika långa sidor x.\"><title>Likbent triangel med basen 10 cm och två lika långa sidor x.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"80,205 340,205 210,25\" fill=\"#eef4fb\" stroke=\"#2f6fca\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"210.0\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">10</text><text x=\"296.8\" y=\"110.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text><text x=\"123.2\" y=\"110.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">x</text></svg></span><p>Bestäm x.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är summan av sidorna</p><div class=\"facit-matte\">\\[x+x+10=34\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2x=24\\quad\\Rightarrow\\quad x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är summan av sidorna</p><div class=\"facit-matte\">\\[x+x+10=34\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera basen 10 och dela med 2</p><div class=\"facit-matte\">\\[2x=24\\quad\\Rightarrow\\quad x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -162644,7 +162743,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 12,
   "tolerans": 0,
-  "svarEnhet": "cm"
+  "svarEnhet": "cm",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1379",
@@ -162658,8 +162758,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "streamingtjänst",
-  "t": "<p>En streamingtjänst kostar 99 kr i månaden. Hittills har Noor betalat 594 kr.</p><p>Hur många månader har hon haft tjänsten?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[99x=594\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=\\frac{594}{99}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 månader</p></div>",
+  "t": "<p>En streamingtjänst kostar 99 kr i månaden. Hittills har Noor betalat 594 kr.</p><p>Hur många månader har Noor haft tjänsten?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadskostnaden gånger antalet månader</p><p>Kalla antalet månader \\(x\\).</p><div class=\"facit-matte\">\\[99x=594\\]</div></li><li><p class=\"facit-rubrik\">Dela med månadskostnaden</p><div class=\"facit-matte\">\\[x=\\frac{594}{99}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 månader.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -162675,7 +162775,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 6,
   "tolerans": 0,
-  "svarEnhet": "månader"
+  "svarEnhet": "månader",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1380",
@@ -162689,8 +162790,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "ett tal och dess dubbla",
-  "t": "<p>Jonna lägger ihop ett tal med dubbla talet och får 36. Vilket tal började hon med?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[x+2x=36\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3x=36\\quad\\Rightarrow\\quad x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
+  "t": "<p>Jonna lägger ihop ett tal med dubbla talet och får 36. Vilket tal började Jonna med?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet plus dess dubbla</p><p>Kalla talet \\(x\\). Det dubbla är \\(2x\\).</p><div class=\"facit-matte\">\\[x+2x=36\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna och dela med 3</p><div class=\"facit-matte\">\\[3x=36\\]</div><div class=\"facit-matte\">\\[x=12\\]</div><p>Kontroll: \\(12+24=36\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -162713,19 +162814,20 @@ window.BANKMA1 = [
     {
       "txt": "18",
       "ratt": false,
-      "kommentar": "18 + 36 = 54."
+      "kommentar": "Talet 18 ger 18 + 36 = 54, inte 36. Där är 36 det dubbla talet."
     },
     {
       "txt": "9",
       "ratt": false,
-      "kommentar": "9 + 18 = 27."
+      "kommentar": "Talet 9 ger 9 + 18 = 27, inte 36."
     },
     {
       "txt": "24",
       "ratt": false,
-      "kommentar": "24 + 48 = 72."
+      "kommentar": "Talet 24 ger 24 + 48 = 72. Det är dubbla talet som är 24, inte talet."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1381",
@@ -162740,7 +162842,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "penna och sudd",
   "t": "<p>Ett sudd kostar 8 kr mindre än en penna. Tillsammans kostar de 30 kr.</p><p>Vad kostar pennan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är pennans pris.</p><div class=\"facit-matte\">\\[x+(x-8)=30\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2x=38\\quad\\Rightarrow\\quad x=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 kr</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck suddets pris med pennans</p><p>Kalla pennans pris \\(x\\) kr. Suddet kostar \\(x-8\\) kr.</p><div class=\"facit-matte\">\\[x+(x-8)=30\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna och addera 8</p><div class=\"facit-matte\">\\[2x-8=30\\]</div><div class=\"facit-matte\">\\[2x=38\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=19\\]</div><p>Kontroll: suddet kostar 11 kr, och \\(19+11=30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 kr.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -162757,7 +162859,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 19,
   "tolerans": 0,
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1382",
@@ -162772,7 +162875,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "dela ett rep",
   "t": "<p>Ett 20 m långt rep delas i två delar. Den ena delen är 4 m längre än den andra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"100\" viewBox=\"0 0 420 100\" role=\"img\" aria-label=\"Ett rep på 20 m delat i två delar, x och x + 4.\"><title>Ett rep på 20 m delat i två delar, x och x + 4.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"98\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30\" y1=\"45\" x2=\"190\" y2=\"45\" stroke=\"#2f6fca\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"45\" x2=\"390\" y2=\"45\" stroke=\"#c2410c\" stroke-width=\"8\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">x</text><text x=\"293.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">x + 4</text><text x=\"210.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">20 m</text></svg></span><p>Hur lång är den kortare delen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är den kortare delen.</p><div class=\"facit-matte\">\\[x+(x+4)=20\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2x=16\\quad\\Rightarrow\\quad x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den längre delen är \\(x+4\\) m</p><p>Kalla den kortare delen \\(x\\) m.</p><div class=\"facit-matte\">\\[x+(x+4)=20\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna och subtrahera 4</p><div class=\"facit-matte\">\\[2x+4=20\\]</div><div class=\"facit-matte\">\\[2x=16\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=8\\]</div><p>Kontroll: delarna är 8 m och 12 m, tillsammans 20 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -162789,7 +162892,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 8,
   "tolerans": 0,
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1383",
@@ -162804,7 +162908,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "kvadratens sida ur omkretsen",
   "t": "<p>En kvadrat har omkretsen 36 cm.</p><p>Hur lång är en sida?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><p>x är sidan.</p><div class=\"facit-matte\">\\[4x=36\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 cm</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är fyra lika långa sidor</p><p>Kalla sidan \\(x\\) cm.</p><div class=\"facit-matte\">\\[4x=36\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[x=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 cm.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -162820,7 +162924,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 9,
   "tolerans": 0,
-  "svarEnhet": "cm"
+  "svarEnhet": "cm",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1384",
@@ -162834,8 +162939,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "spara till en cykel",
-  "t": "<p>Tyra har 600 kr och sparar 150 kr i månaden. Hon vill köpa en cykel för 2 400 kr.</p><p>Hur många månader måste hon spara?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det okända talet x och ställ upp en ekvation</p><div class=\"facit-matte\">\\[600+150x=2\\,400\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[150x=1\\,800\\quad\\Rightarrow\\quad x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 månader</p></div>",
+  "t": "<p>Tyra har 600 kr och sparar 150 kr i månaden. Tyra vill köpa en cykel för 2 400 kr.</p><p>Hur många månader måste Tyra spara?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det Tyra har plus sparandet ska räcka till cykeln</p><p>Kalla antalet månader \\(x\\).</p><div class=\"facit-matte\">\\[600+150x=2\\,400\\]</div></li><li><p class=\"facit-rubrik\">Det som saknas</p><div class=\"facit-matte\">\\[150x=1\\,800\\]</div></li><li><p class=\"facit-rubrik\">Dela med månadssparandet</p><div class=\"facit-matte\">\\[x=12\\]</div><p>Kontroll: \\(600+150\\cdot12=2\\,400\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 månader.</p></div>",
   "familj": "Problemlösning i flera steg",
   "formaga": [
     "modellering",
@@ -162852,7 +162957,8 @@ window.BANKMA1 = [
   "svarFormat": "numeriskt",
   "rättSvar": 12,
   "tolerans": 0,
-  "svarEnhet": "månader"
+  "svarEnhet": "månader",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1385",
@@ -163478,7 +163584,7 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>En verkstad köper två likadana förvaringslådor. Frakten är 35 kr och hela beställningen kostar 185 kr. Vad kostar en låda?</p>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Ta bort frakten innan kostnaden delas.</strong></p><div class=\"facit-matte\">\\[2x+35=185\\]</div><div class=\"facit-matte\">\\[x=\\frac{185-35}{2}=75\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 75 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två lådor plus frakten</p><p>Kalla priset för en låda \\(x\\) kr.</p><div class=\"facit-matte\">\\[2x+35=185\\]</div></li><li><p class=\"facit-rubrik\">Dra bort frakten innan kostnaden delas</p><div class=\"facit-matte\">\\[2x=150\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[x=75\\]</div><p>Kontroll: \\(2\\cdot75+35=185\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kr.</p></div>",
     "ledtrad": "<p>Vilken del av totalsumman gäller själva lådorna?</p>",
     "rättSvar": 75,
     "svarFormat": "numeriskt",
@@ -163492,7 +163598,8 @@ window.BANKMA1 = [
     },
     "svarEnhet": "kr",
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Algebra och ekvationer"
+    "familjTidigare": "Algebra och ekvationer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.05",
@@ -194426,14 +194533,15 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Nora startar kl. 09.00 och cyklar med farten 15 km/h. Efter 30 minuter stannar hon i 10 minuter och fortsätter sedan i samma fart. Sam startar kl. 09.20 från samma plats och följer samma väg med farten 24 km/h utan paus.</p><p>Hur många minuter efter kl. 09.00 hinner Sam ikapp Nora första gången?</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" role=\"img\" aria-label=\"Tidslinje över två cyklisters starter och den första cyklistens paus\" style=\"display:block;width:100%;max-width:560px;height:auto;margin:16px auto\"><title>Tidslinje över två cyklisters starter och den första cyklistens paus</title><rect x=\"1\" y=\"1\" width=\"478\" height=\"268\" rx=\"16\" fill=\"#ffffff\" stroke=\"#c7d5e3\"/><text x=\"28\" y=\"36\" font-size=\"22\" fill=\"#172b46\" text-anchor=\"start\" font-family=\"Arial, sans-serif\">Nora: 15 km/h</text><text x=\"28\" y=\"112\" font-size=\"22\" fill=\"#172b46\" text-anchor=\"start\" font-family=\"Arial, sans-serif\">Sam: 24 km/h</text><line x1=\"45\" y1=\"68\" x2=\"330\" y2=\"68\" stroke=\"#2868a1\" stroke-width=\"5\"/><line x1=\"330\" y1=\"68\" x2=\"425\" y2=\"68\" stroke=\"#b5620b\" stroke-width=\"5\" stroke-dasharray=\"7 5\"/><line x1=\"235\" y1=\"144\" x2=\"425\" y2=\"144\" stroke=\"#317957\" stroke-width=\"5\"/><line x1=\"45\" y1=\"170\" x2=\"45\" y2=\"182\" stroke=\"#334b64\" stroke-width=\"2\"/><text x=\"45\" y=\"210\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">09.00</text><line x1=\"235\" y1=\"170\" x2=\"235\" y2=\"182\" stroke=\"#334b64\" stroke-width=\"2\"/><text x=\"235\" y=\"210\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">09.20</text><line x1=\"330\" y1=\"170\" x2=\"330\" y2=\"182\" stroke=\"#334b64\" stroke-width=\"2\"/><text x=\"330\" y=\"210\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">09.30</text><line x1=\"425\" y1=\"170\" x2=\"425\" y2=\"182\" stroke=\"#334b64\" stroke-width=\"2\"/><text x=\"425\" y=\"210\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">09.40</text><text x=\"378\" y=\"40\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">Paus</text><text x=\"240\" y=\"246\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">Samma startplats och färdväg</text></svg>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka = fart \\(\\cdot\\) tid: \\(s=vt\\)</p><p>När pausen börjar kl. 09.30 har Nora cyklat i en halvtimme. Sam har då cyklat i tio minuter.</p><div class=\"facit-matte\">\\[\\begin{aligned}s_\\text{Nora}&=15\\cdot\\frac{30}{60}=7{,}5\\ \\mathrm{km}\\\\s_\\text{Sam}&=24\\cdot\\frac{10}{60}=4\\ \\mathrm{km}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sam passerar 7,5 km innan pausen är slut</p><p>Kl. 09.40 har Sam cyklat i 20 minuter och nått 8 km. Därför sker mötet under pausen. Före pausen har han inte hunnit ikapp: avståndet minskar från 5 km vid hans start till 3,5 km kl. 09.30.</p><div class=\"facit-matte\">\\[24\\cdot\\frac{20}{60}=8\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Under pausen är Noras sträcka konstant</p><p>Låt \\(t\\) vara antalet minuter efter kl. 09.00. Sam har cyklat i \\(t-20\\) minuter när han når Noras 7,5 km.</p><div class=\"facit-matte\">\\[24\\cdot\\frac{t-20}{60}=7{,}5\\]</div></li><li><p class=\"facit-rubrik\">Bestäm tiden och kontrollera att den ligger i pausen</p><div class=\"facit-matte\">\\[\\begin{aligned}0{,}4(t-20)&=7{,}5\\\\t-20&=18{,}75\\\\t&=38{,}75\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">38,75 minuter är mellan 30 och 40 minuter</p><p>Mötet sker kl. 09.38.45, alltså innan Nora börjar cykla igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,75 minuter efter kl. 09.00.</p></div>",
+    "t": "<p>Nora startar kl. 09.00 och cyklar med farten 15 km/h. Efter 30 minuter stannar Nora i 10 minuter och fortsätter sedan i samma fart. Sam startar kl. 09.20 från samma plats och följer samma väg med farten 24 km/h utan paus.</p><p>Hur många minuter efter kl. 09.00 hinner Sam ikapp Nora första gången?</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" role=\"img\" aria-label=\"Tidslinje över två cyklisters starter och den första cyklistens paus\" style=\"display:block;width:100%;max-width:560px;height:auto;margin:16px auto\"><title>Tidslinje över två cyklisters starter och den första cyklistens paus</title><rect x=\"1\" y=\"1\" width=\"478\" height=\"268\" rx=\"16\" fill=\"#ffffff\" stroke=\"#c7d5e3\"/><text x=\"28\" y=\"36\" font-size=\"22\" fill=\"#172b46\" text-anchor=\"start\" font-family=\"Arial, sans-serif\">Nora: 15 km/h</text><text x=\"28\" y=\"112\" font-size=\"22\" fill=\"#172b46\" text-anchor=\"start\" font-family=\"Arial, sans-serif\">Sam: 24 km/h</text><line x1=\"45\" y1=\"68\" x2=\"330\" y2=\"68\" stroke=\"#2868a1\" stroke-width=\"5\"/><line x1=\"330\" y1=\"68\" x2=\"425\" y2=\"68\" stroke=\"#b5620b\" stroke-width=\"5\" stroke-dasharray=\"7 5\"/><line x1=\"235\" y1=\"144\" x2=\"425\" y2=\"144\" stroke=\"#317957\" stroke-width=\"5\"/><line x1=\"45\" y1=\"170\" x2=\"45\" y2=\"182\" stroke=\"#334b64\" stroke-width=\"2\"/><text x=\"45\" y=\"210\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">09.00</text><line x1=\"235\" y1=\"170\" x2=\"235\" y2=\"182\" stroke=\"#334b64\" stroke-width=\"2\"/><text x=\"235\" y=\"210\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">09.20</text><line x1=\"330\" y1=\"170\" x2=\"330\" y2=\"182\" stroke=\"#334b64\" stroke-width=\"2\"/><text x=\"330\" y=\"210\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">09.30</text><line x1=\"425\" y1=\"170\" x2=\"425\" y2=\"182\" stroke=\"#334b64\" stroke-width=\"2\"/><text x=\"425\" y=\"210\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">09.40</text><text x=\"378\" y=\"40\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">Paus</text><text x=\"240\" y=\"246\" font-size=\"20\" fill=\"#172b46\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\">Samma startplats och färdväg</text></svg>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträcka = fart \\(\\cdot\\) tid: \\(s=vt\\)</p><p>När pausen börjar kl. 09.30 har Nora cyklat i en halvtimme. Sam har då cyklat i tio minuter.</p><div class=\"facit-matte\">\\[\\begin{aligned}s_\\text{Nora}&=15\\cdot\\frac{30}{60}=7{,}5\\ \\mathrm{km}\\\\s_\\text{Sam}&=24\\cdot\\frac{10}{60}=4\\ \\mathrm{km}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sam passerar 7,5 km innan pausen är slut</p><p>Kl. 09.40 har Sam cyklat i 20 minuter och nått 8 km. Därför sker mötet under pausen. Före pausen har Sam inte hunnit ikapp: avståndet minskar från 5 km vid Sams start till 3,5 km kl. 09.30.</p><div class=\"facit-matte\">\\[24\\cdot\\frac{20}{60}=8\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Under pausen är Noras sträcka konstant</p><p>Låt \\(t\\) vara antalet minuter efter kl. 09.00. Sam har cyklat i \\(t-20\\) minuter när Sam når Noras 7,5 km.</p><div class=\"facit-matte\">\\[24\\cdot\\frac{t-20}{60}=7{,}5\\]</div></li><li><p class=\"facit-rubrik\">Bestäm tiden och kontrollera att den ligger i pausen</p><div class=\"facit-matte\">\\[\\begin{aligned}0{,}4(t-20)&=7{,}5\\\\t-20&=18{,}75\\\\t&=38{,}75\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">38,75 minuter är mellan 30 och 40 minuter</p><p>Mötet sker kl. 09.38.45, alltså innan Nora börjar cykla igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,75 minuter efter kl. 09.00.</p></div>",
     "ledtrad": "<p>Undersök var båda befinner sig när Noras paus börjar och när den slutar. Det avgör vilket rörelseförlopp din ekvation ska beskriva.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 38.75,
     "tolerans": 1e-09,
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1684",
@@ -198154,7 +198262,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett rör på 260 cm sågas i tre bitar. Den andra biten är tre gånger så lång som den första. Den tredje biten är 20 cm kortare än den andra. Hur långa är bitarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt den första biten vara \\(x\\) cm. Då är den andra \\(3x\\) och den tredje \\(3x-20\\)</p><div class=\"facit-matte\">\\[x+3x+(3x-20)=260\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna: \\(x+3x+3x=7x\\)</p><div class=\"facit-matte\">\\[7x-20=260\\]</div></li><li><p class=\"facit-rubrik\">Addera 20 och dela med 7</p><div class=\"facit-matte\">\\[7x=280\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de andra bitarna</p><div class=\"facit-matte\">\\[3\\cdot 40=120\\qquad 120-20=100\\]</div><p>Kontroll: \\(40+120+100=260\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 cm, 120 cm och 100 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt den första biten vara \\(x\\) cm. Då är den andra \\(3x\\) och den tredje \\(3x-20\\)</p><div class=\"facit-matte\">\\[x+3x+(3x-20)=260\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna: \\(x+3x+3x=7x\\)</p><div class=\"facit-matte\">\\[7x-20=260\\]</div></li><li><p class=\"facit-rubrik\">Addera 20 och dela med 7</p><div class=\"facit-matte\">\\[7x=280\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Den andra biten är \\(3x\\) och den tredje 20 cm kortare</p><div class=\"facit-matte\">\\[3\\cdot 40=120\\]</div><div class=\"facit-matte\">\\[120-20=100\\]</div><p>Kontroll: \\(40+120+100=260\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 cm, 120 cm och 100 cm</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -198197,7 +198305,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa problem med ekvationer",
       "uppgift": 1
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1774",
@@ -198209,7 +198318,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ali har arbetat som VVS-montör i några år. Bea har arbetat 4 år längre än Ali och Calle dubbelt så länge som Ali. Lärlingen Dan har 2 års erfarenhet. Tillsammans har de fyra tre gånger så mycket erfarenhet som Bea. Hur många år har var och en arbetat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Ali ha arbetat \\(x\\) år. Då har Bea \\(x+4\\), Calle \\(2x\\) och Dan 2 år</p><div class=\"facit-matte\">\\[x+(x+4)+2x+2=3(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Förenkla båda leden</p><div class=\"facit-matte\">\\[4x+6=3x+12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och 6</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de andras erfarenhet</p><div class=\"facit-matte\">\\[\\text{Bea: }6+4=10\\qquad\\text{Calle: }2\\cdot 6=12\\]</div><p>Kontroll: \\(6+10+12+2=30=3\\cdot 10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ali 6 år, Bea 10 år, Calle 12 år och Dan 2 år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Ali ha arbetat \\(x\\) år. Då har Bea \\(x+4\\), Calle \\(2x\\) och Dan 2 år</p><div class=\"facit-matte\">\\[x+(x+4)+2x+2=3(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna i vänster led och multiplicera in 3 i höger led</p><div class=\"facit-matte\">\\[4x+6=3x+12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och 6</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Bea har \\(x+4\\) år och Calle \\(2x\\) år</p><div class=\"facit-matte\">\\[\\text{Bea: }6+4=10\\]</div><div class=\"facit-matte\">\\[\\text{Calle: }2\\cdot 6=12\\]</div><p>Kontroll: \\(6+10+12+2=30=3\\cdot 10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ali 6 år, Bea 10 år, Calle 12 år och Dan 2 år.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -198257,7 +198366,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa problem med ekvationer",
       "uppgift": 2
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1775",
@@ -198268,7 +198378,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Sara hyrde maskiner 6 gånger en månad, totalt 38 timmar. Hennes räkning var 806 kr. Visa att beloppet är riktigt.</div><div>b) Omar hyrde maskiner 5 gånger och fick en räkning på 641 kr. Hur många timmar hyrde han totalt?</div><div>c) En annan månad hyrde både Sara och Omar maskiner i 30 timmar, men deras räkningar var olika stora. Förklara varför.</div></div>",
+    "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Sara hyrde maskiner 6 gånger en månad, totalt 38 timmar. Saras räkning var 806 kr. Visa att beloppet är riktigt.</div><div>b) Omar hyrde maskiner 5 gånger och fick en räkning på 641 kr. Hur många timmar hyrde Omar totalt?</div><div>c) En annan månad hyrde både Sara och Omar maskiner i 30 timmar, men deras räkningar var olika stora. Förklara varför.</div></div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsavgift + 6 uthyrningsavgifter + 38 timmar</p><div class=\"facit-matte\">\\[80+6\\cdot 45+38\\cdot 12\\]</div></li><li><p class=\"facit-rubrik\">\\(6\\cdot 45=270\\) och \\(38\\cdot 12=456\\)</p><div class=\"facit-matte\">\\[80+270+456=806\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Räkningen blir 806 kr, så beloppet är riktigt.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Omar ha hyrt \\(x\\) timmar</p><div class=\"facit-matte\">\\[80+5\\cdot 45+12x=641\\]</div></li><li><p class=\"facit-rubrik\">\\(80+225=305\\); subtrahera 305</p><div class=\"facit-matte\">\\[12x=336\\]</div></li><li><p class=\"facit-rubrik\">Dela med 12</p><div class=\"facit-matte\">\\[x=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 timmar</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsavgift och timkostnad är lika för båda</p><div class=\"facit-matte\">\\[80+30\\cdot 12=440\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Avgiften 45 kr betalas en gång per uthyrning</p><p>Den som hyrt fler gånger har betalat uthyrningsavgiften fler gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De hyrde olika många gånger.</p></div></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
@@ -198303,7 +198413,7 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><p>Sara hyrde maskiner 6 gånger en månad, totalt 38 timmar. Hur stor blev hennes räkning?</p>",
+        "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><p>Sara hyrde maskiner 6 gånger en månad, totalt 38 timmar. Hur stor blev Saras räkning?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsavgift + 6 uthyrningsavgifter + 38 timmar</p><div class=\"facit-matte\">\\[80+6\\cdot 45+38\\cdot 12\\]</div></li><li><p class=\"facit-rubrik\">\\(6\\cdot 45=270\\) och \\(38\\cdot 12=456\\)</p><div class=\"facit-matte\">\\[80+270+456=806\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Räkningen blir 806 kr, så beloppet är riktigt.</p></div>",
         "ledtrad": "<p>Räkna ut de tre delarna av kostnaden var för sig och lägg ihop dem.</p>",
         "niva": "E",
@@ -198313,7 +198423,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><p>Omar hyrde maskiner 5 gånger och fick en räkning på 641 kr. Hur många timmar hyrde han totalt?</p>",
+        "t": "<p>Verktygshyra AB hyr ut maskiner till hantverkare:</p><p><strong>Verktygshyra AB</strong><br>80 kr i månadsavgift<br>45 kr i avgift per uthyrning<br>12 kr per timme</p><p>Omar hyrde maskiner 5 gånger och fick en räkning på 641 kr. Hur många timmar hyrde Omar totalt?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Omar ha hyrt \\(x\\) timmar</p><div class=\"facit-matte\">\\[80+5\\cdot 45+12x=641\\]</div></li><li><p class=\"facit-rubrik\">\\(80+225=305\\); subtrahera 305</p><div class=\"facit-matte\">\\[12x=336\\]</div></li><li><p class=\"facit-rubrik\">Dela med 12</p><div class=\"facit-matte\">\\[x=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 timmar</p></div>",
         "ledtrad": "<p>Dra först bort de avgifter som inte beror på antalet timmar.</p>",
         "niva": "E",
@@ -198362,7 +198472,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa problem med ekvationer",
       "uppgift": 3
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1776",
@@ -198441,8 +198552,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Anna gör beräkningen \\(55+200\\cdot 1{,}20+150\\cdot 0{,}60=385\\). Beskriv med vardagligt språk vad hon beräknar.</div><div>b) Lös ekvationen \\(55+x\\cdot 1{,}20=295\\).</div><div>c) Vilken fråga vill Anna besvara genom att lösa ekvationen i b)?</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka varje del av beräkningen</p><p>55 kr är den fasta avgiften, \\(200\\cdot 1{,}20\\) är 200 kWh på dagtid och \\(150\\cdot 0{,}60\\) är 150 kWh på natten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon räknar ut vad elen kostar en månad då hon använder 200 kWh på dagtid och 150 kWh på natten. Det blir 385 kr.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera den fasta avgiften 55</p><div class=\"facit-matte\">\\[1{,}20x=240\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,20</p><div class=\"facit-matte\">\\[x=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=200\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka ekvationen</p><p>\\(x\\) är antalet kWh på dagtid, eftersom \\(x\\) multipliceras med dagpriset. 295 kr är hela räkningen med den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur många kWh kan hon använda på dagtid om elräkningen med den fasta avgiften får bli 295 kr?</p></div></div>",
+    "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Anna gör beräkningen \\(55+200\\cdot 1{,}20+150\\cdot 0{,}60=385\\). Beskriv med vardagligt språk vad Anna beräknar.</div><div>b) Lös ekvationen \\(55+x\\cdot 1{,}20=295\\).</div><div>c) Vilken fråga vill Anna besvara genom att lösa ekvationen i b)?</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka varje del av beräkningen</p><p>55 kr är den fasta avgiften, \\(200\\cdot 1{,}20\\) är 200 kWh på dagtid och \\(150\\cdot 0{,}60\\) är 150 kWh på natten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anna räknar ut vad elen kostar en månad då Anna använder 200 kWh på dagtid och 150 kWh på natten. Det blir 385 kr.</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera den fasta avgiften 55</p><div class=\"facit-matte\">\\[1{,}20x=240\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,20</p><div class=\"facit-matte\">\\[x=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=200\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka ekvationen</p><p>\\(x\\) är antalet kWh på dagtid, eftersom \\(x\\) multipliceras med dagpriset. 295 kr är hela räkningen med den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur många kWh kan Anna använda på dagtid om elräkningen med den fasta avgiften får bli 295 kr?</p></div></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -198458,9 +198569,9 @@ window.BANKMA1 = [
     "svarstyp": "flera_delar",
     "svarsstruktur": "ordnad",
     "rättSvar": [
-      "Månadens kostnad när hon använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
+      "Månadens kostnad när Anna använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
       200,
-      "Hur många kWh hon kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr."
+      "Hur många kWh Anna kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr."
     ],
     "tolerans": [
       null,
@@ -198476,17 +198587,17 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><p>Anna gör beräkningen \\(55+200\\cdot 1{,}20+150\\cdot 0{,}60=385\\). Vad beräknar hon?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka varje del av beräkningen</p><p>55 kr är den fasta avgiften, \\(200\\cdot 1{,}20\\) är 200 kWh på dagtid och \\(150\\cdot 0{,}60\\) är 150 kWh på natten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon räknar ut vad elen kostar en månad då hon använder 200 kWh på dagtid och 150 kWh på natten. Det blir 385 kr.</p></div>",
+        "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><p>Anna gör beräkningen \\(55+200\\cdot 1{,}20+150\\cdot 0{,}60=385\\). Vad beräknar Anna?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka varje del av beräkningen</p><p>55 kr är den fasta avgiften, \\(200\\cdot 1{,}20\\) är 200 kWh på dagtid och \\(150\\cdot 0{,}60\\) är 150 kWh på natten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anna räknar ut vad elen kostar en månad då Anna använder 200 kWh på dagtid och 150 kWh på natten. Det blir 385 kr.</p></div>",
         "ledtrad": "<p>Vad betyder talen 55, 1,20 och 0,60 i prislistan?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "svarstyp": "alternativ",
-        "rättSvar": "Månadens kostnad när hon använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
+        "rättSvar": "Månadens kostnad när Anna använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
         "alternativ": [
           {
-            "txt": "Månadens kostnad när hon använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
+            "txt": "Månadens kostnad när Anna använder 200 kWh på dagtid och 150 kWh på natten, med den fasta avgiften.",
             "ratt": true,
             "kommentar": "1,20 kr/kWh är dagpriset och 0,60 kr/kWh nattpriset, och 55 kr är den fasta avgiften."
           },
@@ -198496,7 +198607,7 @@ window.BANKMA1 = [
             "kommentar": "150 kWh multipliceras med nattpriset 0,60 kr."
           },
           {
-            "txt": "Hur många kWh hon använder under en månad.",
+            "txt": "Hur många kWh Anna använder under en månad.",
             "ratt": false,
             "kommentar": "Svaret 385 är i kronor, inte i kWh."
           },
@@ -198518,17 +198629,17 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><p>Anna löser ekvationen \\(55+x\\cdot 1{,}20=295\\). Vilken fråga vill hon besvara?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka ekvationen</p><p>\\(x\\) är antalet kWh på dagtid, eftersom \\(x\\) multipliceras med dagpriset. 295 kr är hela räkningen med den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur många kWh kan hon använda på dagtid om elräkningen med den fasta avgiften får bli 295 kr?</p></div>",
+        "t": "<p>Ett elavtal har följande prislista:</p><p>Fast avgift: 55 kr/månad<br>Dagtid 07.00–19.00: 1,20 kr/kWh<br>Nattetid: 0,60 kr/kWh</p><p>Anna löser ekvationen \\(55+x\\cdot 1{,}20=295\\). Vilken fråga vill Anna besvara?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka ekvationen</p><p>\\(x\\) är antalet kWh på dagtid, eftersom \\(x\\) multipliceras med dagpriset. 295 kr är hela räkningen med den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur många kWh kan Anna använda på dagtid om elräkningen med den fasta avgiften får bli 295 kr?</p></div>",
         "ledtrad": "<p>Vad står \\(x\\) för, när det multipliceras med 1,20?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "svarstyp": "alternativ",
-        "rättSvar": "Hur många kWh hon kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr.",
+        "rättSvar": "Hur många kWh Anna kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr.",
         "alternativ": [
           {
-            "txt": "Hur många kWh hon kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr.",
+            "txt": "Hur många kWh Anna kan använda på dagtid om räkningen med den fasta avgiften får bli 295 kr.",
             "ratt": true,
             "kommentar": "\\(x\\) multipliceras med dagpriset 1,20 kr, och 295 kr är hela räkningen."
           },
@@ -198543,7 +198654,7 @@ window.BANKMA1 = [
             "kommentar": "Priset 1,20 kr/kWh är redan känt."
           },
           {
-            "txt": "Hur många kWh hon använder på natten.",
+            "txt": "Hur många kWh Anna använder på natten.",
             "ratt": false,
             "kommentar": "I ekvationen används dagpriset 1,20 kr/kWh."
           }
@@ -198558,7 +198669,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa problem med ekvationer",
       "uppgift": 5
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1778",
@@ -198636,7 +198748,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Tvärsnittet av en ventilationskanal är rektangulärt med omkretsen 120 cm. Längden är 20 cm mer än bredden. Hur stora är sidorna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Rektangulärt tvärsnitt av en ventilationskanal med bredden x och längden x plus 20.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"100\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"300\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"start\"><tspan font-style=\"italic\">x</tspan></text><text x=\"180\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> + 20</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt bredden vara \\(x\\) cm. Då är längden \\(x+20\\) cm</p><div class=\"facit-matte\">\\[2(x+x+20)=120\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös</p><div class=\"facit-matte\">\\[4x+40=120\\]</div><div class=\"facit-matte\">\\[4x=80\\]</div><div class=\"facit-matte\">\\[x=20\\]</div></li><li><p class=\"facit-rubrik\">Längden</p><div class=\"facit-matte\">\\[20+20=40\\]</div><p>Kontroll: \\(2\\cdot(20+40)=120\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 20 cm och längden 40 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt bredden vara \\(x\\) cm. Då är längden \\(x+20\\) cm</p><div class=\"facit-matte\">\\[2(x+x+20)=120\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2, subtrahera 40 och dela med 4</p><div class=\"facit-matte\">\\[4x+40=120\\]</div><div class=\"facit-matte\">\\[4x=80\\]</div><div class=\"facit-matte\">\\[x=20\\]</div></li><li><p class=\"facit-rubrik\">Längden är 20 cm mer än bredden</p><div class=\"facit-matte\">\\[20+20=40\\]</div><p>Kontroll: \\(2\\cdot(20+40)=120\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 20 cm och längden 40 cm.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -198673,7 +198785,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa problem med ekvationer",
       "uppgift": 8
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1781",
@@ -198751,7 +198864,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En triangulär plåt har tre vinklar: A, B och C. Vinkel B är dubbelt så stor som vinkel A. Vinkel C är 20° större än vinkel A. Hur stora är vinklarna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" role=\"img\" aria-label=\"En triangulär plåt med hörnen A, B och C.\" style=\"width:100%;max-width:260px\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,170 220,170 196.8,38.4\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"28\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">A</text><text x=\"232\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">B</text><text x=\"196.8\" y=\"28.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt vinkel A vara \\(x\\). Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+2x+(x+20)=180\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna och lös</p><div class=\"facit-matte\">\\[4x+20=180\\]</div><div class=\"facit-matte\">\\[4x=160\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut B och C</p><div class=\"facit-matte\">\\[B=2\\cdot 40=80\\qquad C=40+20=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 40°, B = 80° och C = 60°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt vinkel A vara \\(x\\). Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+2x+(x+20)=180\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(x\\)-termerna, subtrahera 20 och dela med 4</p><div class=\"facit-matte\">\\[4x+20=180\\]</div><div class=\"facit-matte\">\\[4x=160\\]</div><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">B är dubbelt så stor som A, och C är 20° större</p><div class=\"facit-matte\">\\[B=2\\cdot 40=80\\]</div><div class=\"facit-matte\">\\[C=40+20=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 40°, B = 80° och C = 60°</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -198793,7 +198906,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Lösa problem med ekvationer",
       "uppgift": 11
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1784",
@@ -203151,8 +203265,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/0/2",
-    "t": "<p>Till en kurs anmälde sig 18 personer. 12 betalade fullt pris, 3 fick 20 % rabatt och 3 betalade halvt pris. Tillsammans betalade de 15 900 kr. Hur mycket betalade var och en av dem som betalade halvt pris?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt fullt pris vara \\(x\\) kr. 20 % rabatt ger \\(0{,}8x\\) och halvt pris \\(0{,}5x\\)</p><div class=\"facit-matte\">\\[12x+3\\cdot 0{,}8x+3\\cdot 0{,}5x=15\\,900\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[12x+2{,}4x+1{,}5x=15{,}9x=15\\,900\\]</div></li><li><p class=\"facit-rubrik\">Dela med 15,9</p><div class=\"facit-matte\">\\[x=1000\\]</div></li><li><p class=\"facit-rubrik\">Halvt pris</p><div class=\"facit-matte\">\\[0{,}5\\cdot 1000=500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 kr</p></div>",
+    "t": "<p>Till en kurs anmälde sig 18 personer. 12 betalade fullt pris, 3 fick 20 % rabatt och 3 betalade halvt pris. Tillsammans betalade de 15 900 kr. Hur mycket betalade var och en av dem som betalade halvt pris?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt fullt pris vara \\(x\\) kr. 20 % rabatt ger \\(0{,}8x\\) och halvt pris \\(0{,}5x\\)</p><div class=\"facit-matte\">\\[12x+3\\cdot 0{,}8x+3\\cdot 0{,}5x=15\\,900\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop \\(x\\)-termerna: \\(12+2{,}4+1{,}5=15{,}9\\)</p><div class=\"facit-matte\">\\[12x+2{,}4x+1{,}5x=15\\,900\\]</div><div class=\"facit-matte\">\\[15{,}9x=15\\,900\\]</div></li><li><p class=\"facit-rubrik\">Dela med 15,9</p><div class=\"facit-matte\">\\[x=1000\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller halvt pris, \\(0{,}5x\\)</p><div class=\"facit-matte\">\\[0{,}5\\cdot 1000=500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 kr</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -203174,7 +203288,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – C–A",
       "blad": "Blad 4 – Mönster, formler och problemlösning",
       "uppgift": 7
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1875",
@@ -203186,7 +203301,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/2",
     "t": "<p>En plåt har formen av en triangel med vinklarna A, B och C. Vinkel B är 40 % mindre än vinkel A och vinkel C är 60 % större än vinkel A. Bestäm vinklarna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" role=\"img\" aria-label=\"En triangulär plåt med hörnen A, B och C.\" style=\"width:100%;max-width:260px\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,170 240,170 101.7,77.6\" fill=\"#e3edf7\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"28\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">A</text><text x=\"252\" y=\"184\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">B</text><text x=\"101.7\" y=\"67.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt vinkel A vara \\(x\\). 40 % mindre ger \\(0{,}6x\\) och 60 % större ger \\(1{,}6x\\)</p><div class=\"facit-matte\">\\[x+0{,}6x+1{,}6x=180\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop och dela med 3,2</p><div class=\"facit-matte\">\\[3{,}2x=180\\]</div><div class=\"facit-matte\">\\[x=56{,}25\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut B och C</p><div class=\"facit-matte\">\\[B=0{,}6\\cdot 56{,}25=33{,}75\\]</div><div class=\"facit-matte\">\\[C=1{,}6\\cdot 56{,}25=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 56,25°, B = 33,75° och C = 90°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt vinkel A vara \\(x\\). 40 % mindre ger \\(0{,}6x\\) och 60 % större ger \\(1{,}6x\\)</p><div class=\"facit-matte\">\\[x+0{,}6x+1{,}6x=180\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop och dela med 3,2</p><div class=\"facit-matte\">\\[3{,}2x=180\\]</div><div class=\"facit-matte\">\\[x=56{,}25\\]</div></li><li><p class=\"facit-rubrik\">B och C med förändringsfaktorerna 0,6 och 1,6</p><div class=\"facit-matte\">\\[B=0{,}6\\cdot 56{,}25=33{,}75\\]</div><div class=\"facit-matte\">\\[C=1{,}6\\cdot 56{,}25=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 56,25°, B = 33,75° och C = 90°</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -203229,7 +203344,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – C–A",
       "blad": "Blad 4 – Mönster, formler och problemlösning",
       "uppgift": 8
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1876",
@@ -203863,8 +203979,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/0/1",
-    "t": "<p>Karin har arbetat 10 år längre i branschen än Omar. För 5 år sedan hade hon arbetat tre gånger så länge som Omar. Hur länge har de arbetat nu?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Omar ha arbetat \\(x\\) år nu. Då har Karin arbetat \\(x+10\\) år</p><p>För 5 år sedan: Omar \\(x-5\\), Karin \\(x+5\\).</p></li><li><p class=\"facit-rubrik\">För 5 år sedan var Karins tid tre gånger Omars</p><div class=\"facit-matte\">\\[x+5=3(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in och lös</p><div class=\"facit-matte\">\\[x+5=3x-15\\]</div><div class=\"facit-matte\">\\[20=2x\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Karin</p><div class=\"facit-matte\">\\[10+10=20\\]</div><p>Kontroll: för 5 år sedan 15 och 5 år, och \\(15=3\\cdot 5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omar har arbetat 10 år och Karin 20 år.</p></div>",
+    "t": "<p>Karin har arbetat 10 år längre i branschen än Omar. För 5 år sedan hade Karin arbetat tre gånger så länge som Omar. Hur länge har de arbetat nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Omar ha arbetat \\(x\\) år nu. Då har Karin arbetat \\(x+10\\) år</p><p>För 5 år sedan: Omar \\(x-5\\), Karin \\(x+5\\).</p></li><li><p class=\"facit-rubrik\">För 5 år sedan var Karins tid tre gånger Omars</p><div class=\"facit-matte\">\\[x+5=3(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 3 och samla \\(x\\) i högra ledet</p><div class=\"facit-matte\">\\[x+5=3x-15\\]</div><div class=\"facit-matte\">\\[20=2x\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Karin har arbetat 10 år längre än Omar</p><div class=\"facit-matte\">\\[10+10=20\\]</div><p>Kontroll: för 5 år sedan 15 och 5 år, och \\(15=3\\cdot 5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omar har arbetat 10 år och Karin 20 år.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -203895,14 +204011,15 @@ window.BANKMA1 = [
       "Karin (år)"
     ],
     "spel": true,
-    "ledtrad": "<p>Låt Omars tid nu vara \\(x\\) år. Hur lång var hans och Karins tid för 5 år sedan?</p>",
+    "ledtrad": "<p>Låt Omars tid nu vara \\(x\\) år. Hur lång var Omars och Karins tid för 5 år sedan?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – C–A",
       "blad": "Uppgifter på C–A-nivå",
       "uppgift": 15
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1892",

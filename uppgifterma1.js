@@ -181381,11 +181381,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{1}{5}+\\frac{2}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{1+2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "ledtrad": "<p>Både \\(\\frac{1}{5}\\) och \\(\\frac{2}{5}\\) räknar femtedelar. Hur många femtedelar blir det tillsammans?</p>",
       "rättSvar": "3/5",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181403,7 +181404,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{3}{7}+\\frac{2}{7}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+2}{7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "ledtrad": "<p>Både \\(\\frac{3}{7}\\) och \\(\\frac{2}{7}\\) räknar sjundedelar. Hur många sjundedelar blir det tillsammans?</p>",
       "rättSvar": "5/7",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181421,7 +181422,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{1}{9}+\\frac{4}{9}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{1+4}{9}=\\frac{5}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{9}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "ledtrad": "<p>Både \\(\\frac{1}{9}\\) och \\(\\frac{4}{9}\\) räknar niondelar. Hur många niondelar blir det tillsammans?</p>",
       "rättSvar": "5/9",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181434,7 +181435,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "3/5",
     "5/7",
@@ -181460,7 +181462,8 @@ window.BANKMA1 = [
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{5}+\\frac{2}{5}\\)</p><p>b) \\(\\frac{3}{7}+\\frac{2}{7}\\)</p><p>c) \\(\\frac{1}{9}+\\frac{4}{9}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{1+2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+2}{7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{1+4}{9}=\\frac{5}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{9}\\).</p></div></div></div>",
-  "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>"
+  "ledtrad": "<p><strong>a)</strong> Både \\(\\frac{1}{5}\\) och \\(\\frac{2}{5}\\) räknar femtedelar. Hur många femtedelar blir det tillsammans?</p><p><strong>b)</strong> Både \\(\\frac{3}{7}\\) och \\(\\frac{2}{7}\\) räknar sjundedelar. Hur många sjundedelar blir det tillsammans?</p><p><strong>c)</strong> Både \\(\\frac{1}{9}\\) och \\(\\frac{4}{9}\\) räknar niondelar. Hur många niondelar blir det tillsammans?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1267",
@@ -181484,11 +181487,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{3}{10}+\\frac{1}{2}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot5}{2\\cdot5}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+5}{10}=\\frac{8}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{8\\div2}{10\\div2}=\\frac{4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{5}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{2}\\) med 5 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot5}{2\\cdot5}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+5}{10}=\\frac{8}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 8 och 10 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{8\\div2}{10\\div2}=\\frac{4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{5}\\).</p></div>",
+      "ledtrad": "<p>Hur många tiondelar är \\(\\frac{1}{2}\\)? Räkna sedan ut \\(\\frac{3}{10}+\\frac{1}{2}\\) med tiondelar.</p>",
       "rättSvar": "4/5",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181505,8 +181509,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{12}+\\frac{1}{12}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+1}{12}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+1}{12}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 12 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Både \\(\\frac{5}{12}\\) och \\(\\frac{1}{12}\\) räknar tolftedelar. Hur många tolftedelar blir det tillsammans?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181524,7 +181528,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{2}{11}+\\frac{7}{11}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{2+7}{11}=\\frac{9}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9}{11}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "ledtrad": "<p>Både \\(\\frac{2}{11}\\) och \\(\\frac{7}{11}\\) räknar elftedelar. Hur många elftedelar blir det tillsammans?</p>",
       "rättSvar": "9/11",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181537,7 +181541,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "4/5",
     "1/2",
@@ -181562,8 +181567,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{3}{10}+\\frac{1}{2}\\)</p><p>b) \\(\\frac{5}{12}+\\frac{1}{12}\\)</p><p>c) \\(\\frac{2}{11}+\\frac{7}{11}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot5}{2\\cdot5}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+5}{10}=\\frac{8}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{8\\div2}{10\\div2}=\\frac{4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+1}{12}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{2+7}{11}=\\frac{9}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9}{11}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{2}\\) med 5 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot5}{2\\cdot5}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+5}{10}=\\frac{8}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 8 och 10 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{8\\div2}{10\\div2}=\\frac{4}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{5}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+1}{12}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 12 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{2+7}{11}=\\frac{9}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9}{11}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många tiondelar är \\(\\frac{1}{2}\\)? Räkna sedan ut \\(\\frac{3}{10}+\\frac{1}{2}\\) med tiondelar.</p><p><strong>b)</strong> Både \\(\\frac{5}{12}\\) och \\(\\frac{1}{12}\\) räknar tolftedelar. Hur många tolftedelar blir det tillsammans?</p><p><strong>c)</strong> Både \\(\\frac{2}{11}\\) och \\(\\frac{7}{11}\\) räknar elftedelar. Hur många elftedelar blir det tillsammans?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1268",
@@ -181587,11 +181593,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{1}{2}+\\frac{1}{8}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot4}{2\\cdot4}=\\frac{4}{8}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+1}{8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{2}\\) med 4 till åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot4}{2\\cdot4}=\\frac{4}{8}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+1}{8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\).</p></div>",
+      "ledtrad": "<p>Hur många åttondelar är \\(\\frac{1}{2}\\)? Räkna sedan ut \\(\\frac{1}{2}+\\frac{1}{8}\\) med åttondelar.</p>",
       "rättSvar": "5/8",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181608,8 +181615,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{2}{3}+\\frac{1}{6}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot2}{3\\cdot2}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+1}{6}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{2}{3}\\) med 2 till sjättedelar</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot2}{3\\cdot2}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+1}{6}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div>",
+      "ledtrad": "<p>Hur många sjättedelar är \\(\\frac{2}{3}\\)? Räkna sedan ut \\(\\frac{2}{3}+\\frac{1}{6}\\) med sjättedelar.</p>",
       "rättSvar": "5/6",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181626,8 +181633,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{3}{5}+\\frac{1}{10}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{5}=\\frac{3\\cdot2}{5\\cdot2}=\\frac{6}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+1}{10}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{3}{5}\\) med 2 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{5}=\\frac{3\\cdot2}{5\\cdot2}=\\frac{6}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+1}{10}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\).</p></div>",
+      "ledtrad": "<p>Hur många tiondelar är \\(\\frac{3}{5}\\)? Räkna sedan ut \\(\\frac{3}{5}+\\frac{1}{10}\\) med tiondelar.</p>",
       "rättSvar": "7/10",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181640,7 +181647,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "5/8",
     "5/6",
@@ -181665,8 +181673,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{2}+\\frac{1}{8}\\)</p><p>b) \\(\\frac{2}{3}+\\frac{1}{6}\\)</p><p>c) \\(\\frac{3}{5}+\\frac{1}{10}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot4}{2\\cdot4}=\\frac{4}{8}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+1}{8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot2}{3\\cdot2}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+1}{6}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{5}=\\frac{3\\cdot2}{5\\cdot2}=\\frac{6}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+1}{10}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{2}\\) med 4 till åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot4}{2\\cdot4}=\\frac{4}{8}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+1}{8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{2}{3}\\) med 2 till sjättedelar</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot2}{3\\cdot2}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+1}{6}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{3}{5}\\) med 2 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{5}=\\frac{3\\cdot2}{5\\cdot2}=\\frac{6}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+1}{10}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många åttondelar är \\(\\frac{1}{2}\\)? Räkna sedan ut \\(\\frac{1}{2}+\\frac{1}{8}\\) med åttondelar.</p><p><strong>b)</strong> Hur många sjättedelar är \\(\\frac{2}{3}\\)? Räkna sedan ut \\(\\frac{2}{3}+\\frac{1}{6}\\) med sjättedelar.</p><p><strong>c)</strong> Hur många tiondelar är \\(\\frac{3}{5}\\)? Räkna sedan ut \\(\\frac{3}{5}+\\frac{1}{10}\\) med tiondelar.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1269",
@@ -181690,11 +181699,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{1}{4}+\\frac{5}{8}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot2}{4\\cdot2}=\\frac{2}{8}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{2+5}{8}=\\frac{7}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{8}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{4}\\) med 2 till åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot2}{4\\cdot2}=\\frac{2}{8}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{2+5}{8}=\\frac{7}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{8}\\).</p></div>",
+      "ledtrad": "<p>Hur många åttondelar är \\(\\frac{1}{4}\\)? Räkna sedan ut \\(\\frac{1}{4}+\\frac{5}{8}\\) med åttondelar.</p>",
       "rättSvar": "7/8",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181711,8 +181721,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{1}{3}+\\frac{4}{9}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som niondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot3}{3\\cdot3}=\\frac{3}{9}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+4}{9}=\\frac{7}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{9}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{3}\\) med 3 till niondelar</p><p>Båda talen kan skrivas som niondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot3}{3\\cdot3}=\\frac{3}{9}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+4}{9}=\\frac{7}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{9}\\).</p></div>",
+      "ledtrad": "<p>Hur många niondelar är \\(\\frac{1}{3}\\)? Räkna sedan ut \\(\\frac{1}{3}+\\frac{4}{9}\\) med niondelar.</p>",
       "rättSvar": "7/9",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181729,8 +181739,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{3}{10}+\\frac{1}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot2}{5\\cdot2}=\\frac{2}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+2}{10}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 5.</p><div class=\"facit-matte\">\\[\\frac{5\\div5}{10\\div5}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{5}\\) med 2 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot2}{5\\cdot2}=\\frac{2}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+2}{10}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 5</p><p>Både 5 och 10 är delbara med 5.</p><div class=\"facit-matte\">\\[\\frac{5\\div5}{10\\div5}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Hur många tiondelar är \\(\\frac{1}{5}\\)? Räkna sedan ut \\(\\frac{3}{10}+\\frac{1}{5}\\) med tiondelar.</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181743,7 +181753,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "7/8",
     "7/9",
@@ -181768,8 +181779,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{4}+\\frac{5}{8}\\)</p><p>b) \\(\\frac{1}{3}+\\frac{4}{9}\\)</p><p>c) \\(\\frac{3}{10}+\\frac{1}{5}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot2}{4\\cdot2}=\\frac{2}{8}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{2+5}{8}=\\frac{7}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{8}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som niondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot3}{3\\cdot3}=\\frac{3}{9}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+4}{9}=\\frac{7}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{9}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot2}{5\\cdot2}=\\frac{2}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+2}{10}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 5.</p><div class=\"facit-matte\">\\[\\frac{5\\div5}{10\\div5}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{4}\\) med 2 till åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot2}{4\\cdot2}=\\frac{2}{8}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{2+5}{8}=\\frac{7}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{8}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{3}\\) med 3 till niondelar</p><p>Båda talen kan skrivas som niondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot3}{3\\cdot3}=\\frac{3}{9}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+4}{9}=\\frac{7}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{9}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{5}\\) med 2 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot2}{5\\cdot2}=\\frac{2}{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+2}{10}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 5</p><p>Både 5 och 10 är delbara med 5.</p><div class=\"facit-matte\">\\[\\frac{5\\div5}{10\\div5}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många åttondelar är \\(\\frac{1}{4}\\)? Räkna sedan ut \\(\\frac{1}{4}+\\frac{5}{8}\\) med åttondelar.</p><p><strong>b)</strong> Hur många niondelar är \\(\\frac{1}{3}\\)? Räkna sedan ut \\(\\frac{1}{3}+\\frac{4}{9}\\) med niondelar.</p><p><strong>c)</strong> Hur många tiondelar är \\(\\frac{1}{5}\\)? Räkna sedan ut \\(\\frac{3}{10}+\\frac{1}{5}\\) med tiondelar.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1270",
@@ -181793,11 +181805,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{1}{3}+\\frac{1}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot4}{3\\cdot4}=\\frac{4}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 3 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot4}{3\\cdot4}=\\frac{4}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div>",
+      "ledtrad": "<p>Vilket är det minsta tal som både 3 och 4 går jämnt upp i? Räkna ut \\(\\frac{1}{3}+\\frac{1}{4}\\) med den nämnaren.</p>",
       "rättSvar": "7/12",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181814,8 +181827,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{2}{5}+\\frac{1}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+5}{15}=\\frac{11}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{15}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 5 och 3 är 15</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+5}{15}=\\frac{11}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{15}\\).</p></div>",
+      "ledtrad": "<p>Vilket är det minsta tal som både 5 och 3 går jämnt upp i? Räkna ut \\(\\frac{2}{5}+\\frac{1}{3}\\) med den nämnaren.</p>",
       "rättSvar": "11/15",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181832,8 +181845,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{3}{4}+\\frac{1}{6}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot3}{4\\cdot3}=\\frac{9}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot2}{6\\cdot2}=\\frac{2}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9+2}{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 6 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot3}{4\\cdot3}=\\frac{9}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot2}{6\\cdot2}=\\frac{2}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9+2}{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\).</p></div>",
+      "ledtrad": "<p>Vilket är det minsta tal som både 4 och 6 går jämnt upp i? Räkna ut \\(\\frac{3}{4}+\\frac{1}{6}\\) med den nämnaren.</p>",
       "rättSvar": "11/12",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181846,7 +181859,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "7/12",
     "11/15",
@@ -181871,8 +181885,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{3}+\\frac{1}{4}\\)</p><p>b) \\(\\frac{2}{5}+\\frac{1}{3}\\)</p><p>c) \\(\\frac{3}{4}+\\frac{1}{6}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot4}{3\\cdot4}=\\frac{4}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+5}{15}=\\frac{11}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{15}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot3}{4\\cdot3}=\\frac{9}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot2}{6\\cdot2}=\\frac{2}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9+2}{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 3 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot4}{3\\cdot4}=\\frac{4}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 5 och 3 är 15</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+5}{15}=\\frac{11}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{15}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 6 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot3}{4\\cdot3}=\\frac{9}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot2}{6\\cdot2}=\\frac{2}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9+2}{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vilket är det minsta tal som både 3 och 4 går jämnt upp i? Räkna ut \\(\\frac{1}{3}+\\frac{1}{4}\\) med den nämnaren.</p><p><strong>b)</strong> Vilket är det minsta tal som både 5 och 3 går jämnt upp i? Räkna ut \\(\\frac{2}{5}+\\frac{1}{3}\\) med den nämnaren.</p><p><strong>c)</strong> Vilket är det minsta tal som både 4 och 6 går jämnt upp i? Räkna ut \\(\\frac{3}{4}+\\frac{1}{6}\\) med den nämnaren.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1271",
@@ -181896,11 +181911,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(2+\\frac{1}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tredjedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot3}{1\\cdot3}=\\frac{6}{3}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+1}{3}=\\frac{7}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{3}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 som tredjedelar</p><p>Båda talen kan skrivas som tredjedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot3}{1\\cdot3}=\\frac{6}{3}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+1}{3}=\\frac{7}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{3}\\).</p></div>",
+      "ledtrad": "<p>Hur många tredjedelar är heltalet 2? Skriv om det och räkna sedan med täljarna.</p>",
       "rättSvar": "7/3",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181917,8 +181933,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{3}{4}+1\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot4}{1\\cdot4}=\\frac{4}{4}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+4}{4}=\\frac{7}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{4}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som fjärdedelar</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot4}{1\\cdot4}=\\frac{4}{4}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+4}{4}=\\frac{7}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{4}\\).</p></div>",
+      "ledtrad": "<p>Hur många fjärdedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
       "rättSvar": "7/4",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181935,8 +181951,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{6}+\\frac{2}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot2}{3\\cdot2}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+4}{6}=\\frac{9}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 3.</p><div class=\"facit-matte\">\\[\\frac{9\\div3}{6\\div3}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{2}{3}\\) med 2 till sjättedelar</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot2}{3\\cdot2}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+4}{6}=\\frac{9}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><p>Både 9 och 6 är delbara med 3.</p><div class=\"facit-matte\">\\[\\frac{9\\div3}{6\\div3}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div>",
+      "ledtrad": "<p>Hur många sjättedelar är \\(\\frac{2}{3}\\)? Räkna sedan ut \\(\\frac{5}{6}+\\frac{2}{3}\\) med sjättedelar.</p>",
       "rättSvar": "3/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -181949,7 +181965,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "7/3",
     "7/4",
@@ -181974,8 +181991,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(2+\\frac{1}{3}\\)</p><p>b) \\(\\frac{3}{4}+1\\)</p><p>c) \\(\\frac{5}{6}+\\frac{2}{3}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tredjedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot3}{1\\cdot3}=\\frac{6}{3}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+1}{3}=\\frac{7}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot4}{1\\cdot4}=\\frac{4}{4}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+4}{4}=\\frac{7}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{4}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot2}{3\\cdot2}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+4}{6}=\\frac{9}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 3.</p><div class=\"facit-matte\">\\[\\frac{9\\div3}{6\\div3}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 som tredjedelar</p><p>Båda talen kan skrivas som tredjedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot3}{1\\cdot3}=\\frac{6}{3}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+1}{3}=\\frac{7}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{3}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som fjärdedelar</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot4}{1\\cdot4}=\\frac{4}{4}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{3+4}{4}=\\frac{7}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{4}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{2}{3}\\) med 2 till sjättedelar</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot2}{3\\cdot2}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+4}{6}=\\frac{9}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><p>Både 9 och 6 är delbara med 3.</p><div class=\"facit-matte\">\\[\\frac{9\\div3}{6\\div3}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många tredjedelar är heltalet 2? Skriv om det och räkna sedan med täljarna.</p><p><strong>b)</strong> Hur många fjärdedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p><p><strong>c)</strong> Hur många sjättedelar är \\(\\frac{2}{3}\\)? Räkna sedan ut \\(\\frac{5}{6}+\\frac{2}{3}\\) med sjättedelar.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1272",
@@ -181999,11 +182017,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{4}{5}-\\frac{1}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4-1}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "ledtrad": "<p>Både \\(\\frac{4}{5}\\) och \\(\\frac{1}{5}\\) räknar femtedelar. Hur många femtedelar blir det kvar när du tar bort 1?</p>",
       "rättSvar": "3/5",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182021,7 +182040,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{6}{7}-\\frac{2}{7}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6-2}{7}=\\frac{4}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{7}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "ledtrad": "<p>Både \\(\\frac{6}{7}\\) och \\(\\frac{2}{7}\\) räknar sjundedelar. Hur många sjundedelar blir det kvar när du tar bort 2?</p>",
       "rättSvar": "4/7",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182039,7 +182058,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{7}{9}-\\frac{2}{9}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{9}=\\frac{5}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{9}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "ledtrad": "<p>Både \\(\\frac{7}{9}\\) och \\(\\frac{2}{9}\\) räknar niondelar. Hur många niondelar blir det kvar när du tar bort 2?</p>",
       "rättSvar": "5/9",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182052,7 +182071,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "3/5",
     "4/7",
@@ -182078,7 +182098,8 @@ window.BANKMA1 = [
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{4}{5}-\\frac{1}{5}\\)</p><p>b) \\(\\frac{6}{7}-\\frac{2}{7}\\)</p><p>c) \\(\\frac{7}{9}-\\frac{2}{9}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4-1}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6-2}{7}=\\frac{4}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{4}{7}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{9}=\\frac{5}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{9}\\).</p></div></div></div>",
-  "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>"
+  "ledtrad": "<p><strong>a)</strong> Både \\(\\frac{4}{5}\\) och \\(\\frac{1}{5}\\) räknar femtedelar. Hur många femtedelar blir det kvar när du tar bort 1?</p><p><strong>b)</strong> Både \\(\\frac{6}{7}\\) och \\(\\frac{2}{7}\\) räknar sjundedelar. Hur många sjundedelar blir det kvar när du tar bort 2?</p><p><strong>c)</strong> Både \\(\\frac{7}{9}\\) och \\(\\frac{2}{9}\\) räknar niondelar. Hur många niondelar blir det kvar när du tar bort 2?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1273",
@@ -182102,11 +182123,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{9}{10}-\\frac{3}{10}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9-3}{10}=\\frac{6}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{10\\div2}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9-3}{10}=\\frac{6}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 6 och 10 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{10\\div2}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
+      "ledtrad": "<p>Både \\(\\frac{9}{10}\\) och \\(\\frac{3}{10}\\) räknar tiondelar. Hur många tiondelar blir det kvar när du tar bort 3?</p>",
       "rättSvar": "3/5",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182123,8 +182145,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{11}{12}-\\frac{5}{12}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{11-5}{12}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{11-5}{12}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 12 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Både \\(\\frac{11}{12}\\) och \\(\\frac{5}{12}\\) räknar tolftedelar. Hur många tolftedelar blir det kvar när du tar bort 5?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182142,7 +182164,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{8}{11}-\\frac{3}{11}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{11}=\\frac{5}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{11}\\).</p></div>",
-      "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>",
+      "ledtrad": "<p>Både \\(\\frac{8}{11}\\) och \\(\\frac{3}{11}\\) räknar elftedelar. Hur många elftedelar blir det kvar när du tar bort 3?</p>",
       "rättSvar": "5/11",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182155,7 +182177,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "3/5",
     "1/2",
@@ -182180,8 +182203,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{9}{10}-\\frac{3}{10}\\)</p><p>b) \\(\\frac{11}{12}-\\frac{5}{12}\\)</p><p>c) \\(\\frac{8}{11}-\\frac{3}{11}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9-3}{10}=\\frac{6}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{10\\div2}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{11-5}{12}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{11}=\\frac{5}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{11}\\).</p></div></div></div>",
-  "ledtrad": "<p>Bråken har redan samma nämnare. Räkna med täljarna och behåll nämnaren.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9-3}{10}=\\frac{6}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 6 och 10 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{10\\div2}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{11-5}{12}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 12 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{11}=\\frac{5}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{11}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Både \\(\\frac{9}{10}\\) och \\(\\frac{3}{10}\\) räknar tiondelar. Hur många tiondelar blir det kvar när du tar bort 3?</p><p><strong>b)</strong> Både \\(\\frac{11}{12}\\) och \\(\\frac{5}{12}\\) räknar tolftedelar. Hur många tolftedelar blir det kvar när du tar bort 5?</p><p><strong>c)</strong> Både \\(\\frac{8}{11}\\) och \\(\\frac{3}{11}\\) räknar elftedelar. Hur många elftedelar blir det kvar när du tar bort 3?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1274",
@@ -182205,11 +182229,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{3}{4}-\\frac{1}{8}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot2}{4\\cdot2}=\\frac{6}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6-1}{8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{3}{4}\\) med 2 till åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot2}{4\\cdot2}=\\frac{6}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6-1}{8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\).</p></div>",
+      "ledtrad": "<p>Hur många åttondelar är \\(\\frac{3}{4}\\)? Räkna sedan ut \\(\\frac{3}{4}-\\frac{1}{8}\\) med åttondelar.</p>",
       "rättSvar": "5/8",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182226,8 +182251,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{6}-\\frac{1}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot2}{3\\cdot2}=\\frac{2}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{6}=\\frac{3}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 3.</p><div class=\"facit-matte\">\\[\\frac{3\\div3}{6\\div3}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{3}\\) med 2 till sjättedelar</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot2}{3\\cdot2}=\\frac{2}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{6}=\\frac{3}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><p>Både 3 och 6 är delbara med 3.</p><div class=\"facit-matte\">\\[\\frac{3\\div3}{6\\div3}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Hur många sjättedelar är \\(\\frac{1}{3}\\)? Räkna sedan ut \\(\\frac{5}{6}-\\frac{1}{3}\\) med sjättedelar.</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182244,8 +182269,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{7}{10}-\\frac{1}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot2}{5\\cdot2}=\\frac{2}{10}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{10}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 5.</p><div class=\"facit-matte\">\\[\\frac{5\\div5}{10\\div5}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{5}\\) med 2 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot2}{5\\cdot2}=\\frac{2}{10}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{10}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 5</p><p>Både 5 och 10 är delbara med 5.</p><div class=\"facit-matte\">\\[\\frac{5\\div5}{10\\div5}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Hur många tiondelar är \\(\\frac{1}{5}\\)? Räkna sedan ut \\(\\frac{7}{10}-\\frac{1}{5}\\) med tiondelar.</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182258,7 +182283,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "5/8",
     "1/2",
@@ -182283,8 +182309,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{3}{4}-\\frac{1}{8}\\)</p><p>b) \\(\\frac{5}{6}-\\frac{1}{3}\\)</p><p>c) \\(\\frac{7}{10}-\\frac{1}{5}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot2}{4\\cdot2}=\\frac{6}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6-1}{8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot2}{3\\cdot2}=\\frac{2}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{6}=\\frac{3}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 3.</p><div class=\"facit-matte\">\\[\\frac{3\\div3}{6\\div3}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot2}{5\\cdot2}=\\frac{2}{10}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{10}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 5.</p><div class=\"facit-matte\">\\[\\frac{5\\div5}{10\\div5}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{3}{4}\\) med 2 till åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot2}{4\\cdot2}=\\frac{6}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6-1}{8}=\\frac{5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{8}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{3}\\) med 2 till sjättedelar</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot2}{3\\cdot2}=\\frac{2}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{6}=\\frac{3}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><p>Både 3 och 6 är delbara med 3.</p><div class=\"facit-matte\">\\[\\frac{3\\div3}{6\\div3}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{5}\\) med 2 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot2}{5\\cdot2}=\\frac{2}{10}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{10}=\\frac{5}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 5</p><p>Både 5 och 10 är delbara med 5.</p><div class=\"facit-matte\">\\[\\frac{5\\div5}{10\\div5}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många åttondelar är \\(\\frac{3}{4}\\)? Räkna sedan ut \\(\\frac{3}{4}-\\frac{1}{8}\\) med åttondelar.</p><p><strong>b)</strong> Hur många sjättedelar är \\(\\frac{1}{3}\\)? Räkna sedan ut \\(\\frac{5}{6}-\\frac{1}{3}\\) med sjättedelar.</p><p><strong>c)</strong> Hur många tiondelar är \\(\\frac{1}{5}\\)? Räkna sedan ut \\(\\frac{7}{10}-\\frac{1}{5}\\) med tiondelar.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1275",
@@ -182308,11 +182335,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(1-\\frac{2}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som femtedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot5}{1\\cdot5}=\\frac{5}{5}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som femtedelar</p><p>Båda talen kan skrivas som femtedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot5}{1\\cdot5}=\\frac{5}{5}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
+      "ledtrad": "<p>Hur många femtedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
       "rättSvar": "3/5",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182329,8 +182357,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(2-\\frac{3}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot4}{1\\cdot4}=\\frac{8}{4}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{4}=\\frac{5}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{4}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 som fjärdedelar</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot4}{1\\cdot4}=\\frac{8}{4}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{4}=\\frac{5}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{4}\\).</p></div>",
+      "ledtrad": "<p>Hur många fjärdedelar är heltalet 2? Skriv om det och räkna sedan med täljarna.</p>",
       "rättSvar": "5/4",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182347,8 +182375,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(1-\\frac{5}{8}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot8}{1\\cdot8}=\\frac{8}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-5}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot8}{1\\cdot8}=\\frac{8}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-5}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div>",
+      "ledtrad": "<p>Hur många åttondelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
       "rättSvar": "3/8",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182361,7 +182389,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "3/5",
     "5/4",
@@ -182386,8 +182415,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(1-\\frac{2}{5}\\)</p><p>b) \\(2-\\frac{3}{4}\\)</p><p>c) \\(1-\\frac{5}{8}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som femtedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot5}{1\\cdot5}=\\frac{5}{5}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot4}{1\\cdot4}=\\frac{8}{4}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{4}=\\frac{5}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{4}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot8}{1\\cdot8}=\\frac{8}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-5}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som femtedelar</p><p>Båda talen kan skrivas som femtedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot5}{1\\cdot5}=\\frac{5}{5}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 som fjärdedelar</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot4}{1\\cdot4}=\\frac{8}{4}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{4}=\\frac{5}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{4}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot8}{1\\cdot8}=\\frac{8}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-5}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många femtedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p><p><strong>b)</strong> Hur många fjärdedelar är heltalet 2? Skriv om det och räkna sedan med täljarna.</p><p><strong>c)</strong> Hur många åttondelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1276",
@@ -182411,11 +182441,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{2}{3}-\\frac{1}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot4}{3\\cdot4}=\\frac{8}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{12}=\\frac{5}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 3 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot4}{3\\cdot4}=\\frac{8}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{12}=\\frac{5}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\).</p></div>",
+      "ledtrad": "<p>Vilket är det minsta tal som både 3 och 4 går jämnt upp i? Räkna ut \\(\\frac{2}{3}-\\frac{1}{4}\\) med den nämnaren.</p>",
       "rättSvar": "5/12",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182432,8 +182463,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{4}{5}-\\frac{1}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{4}{5}=\\frac{4\\cdot3}{5\\cdot3}=\\frac{12}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{12-5}{15}=\\frac{7}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{15}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 5 och 3 är 15</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{4}{5}=\\frac{4\\cdot3}{5\\cdot3}=\\frac{12}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{12-5}{15}=\\frac{7}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{15}\\).</p></div>",
+      "ledtrad": "<p>Vilket är det minsta tal som både 5 och 3 går jämnt upp i? Räkna ut \\(\\frac{4}{5}-\\frac{1}{3}\\) med den nämnaren.</p>",
       "rättSvar": "7/15",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182450,8 +182481,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{6}-\\frac{1}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{5}{6}=\\frac{5\\cdot2}{6\\cdot2}=\\frac{10}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{10-3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 6 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{5}{6}=\\frac{5\\cdot2}{6\\cdot2}=\\frac{10}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{10-3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div>",
+      "ledtrad": "<p>Vilket är det minsta tal som både 6 och 4 går jämnt upp i? Räkna ut \\(\\frac{5}{6}-\\frac{1}{4}\\) med den nämnaren.</p>",
       "rättSvar": "7/12",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182464,7 +182495,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "5/12",
     "7/15",
@@ -182489,8 +182521,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{2}{3}-\\frac{1}{4}\\)</p><p>b) \\(\\frac{4}{5}-\\frac{1}{3}\\)</p><p>c) \\(\\frac{5}{6}-\\frac{1}{4}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot4}{3\\cdot4}=\\frac{8}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{12}=\\frac{5}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{4}{5}=\\frac{4\\cdot3}{5\\cdot3}=\\frac{12}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{12-5}{15}=\\frac{7}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{15}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{5}{6}=\\frac{5\\cdot2}{6\\cdot2}=\\frac{10}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{10-3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 3 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot4}{3\\cdot4}=\\frac{8}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{12}=\\frac{5}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 5 och 3 är 15</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{4}{5}=\\frac{4\\cdot3}{5\\cdot3}=\\frac{12}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{12-5}{15}=\\frac{7}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{15}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 6 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{5}{6}=\\frac{5\\cdot2}{6\\cdot2}=\\frac{10}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{10-3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vilket är det minsta tal som både 3 och 4 går jämnt upp i? Räkna ut \\(\\frac{2}{3}-\\frac{1}{4}\\) med den nämnaren.</p><p><strong>b)</strong> Vilket är det minsta tal som både 5 och 3 går jämnt upp i? Räkna ut \\(\\frac{4}{5}-\\frac{1}{3}\\) med den nämnaren.</p><p><strong>c)</strong> Vilket är det minsta tal som både 6 och 4 går jämnt upp i? Räkna ut \\(\\frac{5}{6}-\\frac{1}{4}\\) med den nämnaren.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1277",
@@ -182514,11 +182547,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{7}{6}-\\frac{1}{2}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot3}{2\\cdot3}=\\frac{3}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-3}{6}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{4\\div2}{6\\div2}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{2}\\) med 3 till sjättedelar</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot3}{2\\cdot3}=\\frac{3}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-3}{6}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 4 och 6 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{4\\div2}{6\\div2}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\).</p></div>",
+      "ledtrad": "<p>Hur många sjättedelar är \\(\\frac{1}{2}\\)? Räkna sedan ut \\(\\frac{7}{6}-\\frac{1}{2}\\) med sjättedelar.</p>",
       "rättSvar": "2/3",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182535,8 +182569,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{9}{8}-\\frac{3}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot2}{4\\cdot2}=\\frac{6}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9-6}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{3}{4}\\) med 2 till åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot2}{4\\cdot2}=\\frac{6}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9-6}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div>",
+      "ledtrad": "<p>Hur många åttondelar är \\(\\frac{3}{4}\\)? Räkna sedan ut \\(\\frac{9}{8}-\\frac{3}{4}\\) med åttondelar.</p>",
       "rättSvar": "3/8",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182553,8 +182587,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{11}{10}-\\frac{2}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot2}{5\\cdot2}=\\frac{4}{10}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{11-4}{10}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\).</p></div>",
-      "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{2}{5}\\) med 2 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot2}{5\\cdot2}=\\frac{4}{10}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{11-4}{10}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\).</p></div>",
+      "ledtrad": "<p>Hur många tiondelar är \\(\\frac{2}{5}\\)? Räkna sedan ut \\(\\frac{11}{10}-\\frac{2}{5}\\) med tiondelar.</p>",
       "rättSvar": "7/10",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182567,7 +182601,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "2/3",
     "3/8",
@@ -182592,8 +182627,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{7}{6}-\\frac{1}{2}\\)</p><p>b) \\(\\frac{9}{8}-\\frac{3}{4}\\)</p><p>c) \\(\\frac{11}{10}-\\frac{2}{5}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot3}{2\\cdot3}=\\frac{3}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-3}{6}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{4\\div2}{6\\div2}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot2}{4\\cdot2}=\\frac{6}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9-6}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med gemensam nämnare</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot2}{5\\cdot2}=\\frac{4}{10}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{11-4}{10}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv båda talen med samma nämnare innan du räknar med täljarna.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{1}{2}\\) med 3 till sjättedelar</p><p>Båda talen kan skrivas som sjättedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{2}=\\frac{1\\cdot3}{2\\cdot3}=\\frac{3}{6}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-3}{6}=\\frac{4}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 4 och 6 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{4\\div2}{6\\div2}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{3}{4}\\) med 2 till åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot2}{4\\cdot2}=\\frac{6}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9-6}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng \\(\\frac{2}{5}\\) med 2 till tiondelar</p><p>Båda talen kan skrivas som tiondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot2}{5\\cdot2}=\\frac{4}{10}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{11-4}{10}=\\frac{7}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{10}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många sjättedelar är \\(\\frac{1}{2}\\)? Räkna sedan ut \\(\\frac{7}{6}-\\frac{1}{2}\\) med sjättedelar.</p><p><strong>b)</strong> Hur många åttondelar är \\(\\frac{3}{4}\\)? Räkna sedan ut \\(\\frac{9}{8}-\\frac{3}{4}\\) med åttondelar.</p><p><strong>c)</strong> Hur många tiondelar är \\(\\frac{2}{5}\\)? Räkna sedan ut \\(\\frac{11}{10}-\\frac{2}{5}\\) med tiondelar.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1278",
@@ -182617,11 +182653,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{1}{2}\\cdot\\frac{1}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot1}{2\\cdot3}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "ledtrad": "<p>Multiplicera täljarna 1 och 1 och nämnarna 2 och 3. Går svaret att förkorta?</p>",
       "rättSvar": "1/6",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182639,7 +182676,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{1}{4}\\cdot\\frac{1}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot1}{4\\cdot5}=\\frac{1}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{20}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "ledtrad": "<p>Multiplicera täljarna 1 och 1 och nämnarna 4 och 5. Går svaret att förkorta?</p>",
       "rättSvar": "1/20",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182657,7 +182694,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{2}{3}\\cdot\\frac{1}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot1}{3\\cdot5}=\\frac{2}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{15}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "ledtrad": "<p>Multiplicera täljarna 2 och 1 och nämnarna 3 och 5. Går svaret att förkorta?</p>",
       "rättSvar": "2/15",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182670,7 +182707,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "1/6",
     "1/20",
@@ -182696,7 +182734,8 @@ window.BANKMA1 = [
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{2}\\cdot\\frac{1}{3}\\)</p><p>b) \\(\\frac{1}{4}\\cdot\\frac{1}{5}\\)</p><p>c) \\(\\frac{2}{3}\\cdot\\frac{1}{5}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot1}{2\\cdot3}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot1}{4\\cdot5}=\\frac{1}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{20}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot1}{3\\cdot5}=\\frac{2}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{15}\\).</p></div></div></div>",
-  "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>"
+  "ledtrad": "<p><strong>a)</strong> Multiplicera täljarna 1 och 1 och nämnarna 2 och 3. Går svaret att förkorta?</p><p><strong>b)</strong> Multiplicera täljarna 1 och 1 och nämnarna 4 och 5. Går svaret att förkorta?</p><p><strong>c)</strong> Multiplicera täljarna 2 och 1 och nämnarna 3 och 5. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1279",
@@ -182720,11 +182759,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{3}{5}\\cdot\\frac{2}{7}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{5\\cdot7}=\\frac{6}{35}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{6}{35}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "ledtrad": "<p>Multiplicera täljarna 3 och 2 och nämnarna 5 och 7. Går svaret att förkorta?</p>",
       "rättSvar": "6/35",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182741,8 +182781,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{2}{9}\\cdot\\frac{3}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot3}{9\\cdot4}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{36\\div6}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot3}{9\\cdot4}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 36 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{36\\div6}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 2 och 3 och nämnarna 9 och 4. Går svaret att förkorta?</p>",
       "rättSvar": "1/6",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182759,8 +182799,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{3}{8}\\cdot\\frac{2}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{8\\cdot5}=\\frac{6}{40}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{40\\div2}=\\frac{3}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{20}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{8\\cdot5}=\\frac{6}{40}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 6 och 40 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{40\\div2}=\\frac{3}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{20}\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 3 och 2 och nämnarna 8 och 5. Går svaret att förkorta?</p>",
       "rättSvar": "3/20",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182773,7 +182813,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "6/35",
     "1/6",
@@ -182798,8 +182839,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{3}{5}\\cdot\\frac{2}{7}\\)</p><p>b) \\(\\frac{2}{9}\\cdot\\frac{3}{4}\\)</p><p>c) \\(\\frac{3}{8}\\cdot\\frac{2}{5}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{5\\cdot7}=\\frac{6}{35}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{6}{35}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot3}{9\\cdot4}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{36\\div6}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{8\\cdot5}=\\frac{6}{40}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{40\\div2}=\\frac{3}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{20}\\).</p></div></div></div>",
-  "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{5\\cdot7}=\\frac{6}{35}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{6}{35}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot3}{9\\cdot4}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 36 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{36\\div6}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{8\\cdot5}=\\frac{6}{40}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 6 och 40 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{40\\div2}=\\frac{3}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{20}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Multiplicera täljarna 3 och 2 och nämnarna 5 och 7. Går svaret att förkorta?</p><p><strong>b)</strong> Multiplicera täljarna 2 och 3 och nämnarna 9 och 4. Går svaret att förkorta?</p><p><strong>c)</strong> Multiplicera täljarna 3 och 2 och nämnarna 8 och 5. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1280",
@@ -182823,11 +182865,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{2}{3}\\cdot\\frac{3}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot3}{3\\cdot4}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot3}{3\\cdot4}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 12 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 2 och 3 och nämnarna 3 och 4. Går svaret att förkorta?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182844,8 +182887,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{3}{5}\\cdot\\frac{5}{6}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{5\\cdot6}=\\frac{15}{30}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 15.</p><div class=\"facit-matte\">\\[\\frac{15\\div15}{30\\div15}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{5\\cdot6}=\\frac{15}{30}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 15</p><p>Både 15 och 30 är delbara med 15.</p><div class=\"facit-matte\">\\[\\frac{15\\div15}{30\\div15}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 3 och 5 och nämnarna 5 och 6. Går svaret att förkorta?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182862,8 +182905,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{4}{7}\\cdot\\frac{7}{8}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot7}{7\\cdot8}=\\frac{28}{56}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 28.</p><div class=\"facit-matte\">\\[\\frac{28\\div28}{56\\div28}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot7}{7\\cdot8}=\\frac{28}{56}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 28</p><p>Både 28 och 56 är delbara med 28.</p><div class=\"facit-matte\">\\[\\frac{28\\div28}{56\\div28}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 4 och 7 och nämnarna 7 och 8. Går svaret att förkorta?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182876,7 +182919,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "1/2",
     "1/2",
@@ -182901,8 +182945,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{2}{3}\\cdot\\frac{3}{4}\\)</p><p>b) \\(\\frac{3}{5}\\cdot\\frac{5}{6}\\)</p><p>c) \\(\\frac{4}{7}\\cdot\\frac{7}{8}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot3}{3\\cdot4}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{5\\cdot6}=\\frac{15}{30}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 15.</p><div class=\"facit-matte\">\\[\\frac{15\\div15}{30\\div15}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot7}{7\\cdot8}=\\frac{28}{56}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 28.</p><div class=\"facit-matte\">\\[\\frac{28\\div28}{56\\div28}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div>",
-  "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot3}{3\\cdot4}=\\frac{6}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 12 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{12\\div6}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{5\\cdot6}=\\frac{15}{30}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 15</p><p>Både 15 och 30 är delbara med 15.</p><div class=\"facit-matte\">\\[\\frac{15\\div15}{30\\div15}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot7}{7\\cdot8}=\\frac{28}{56}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 28</p><p>Både 28 och 56 är delbara med 28.</p><div class=\"facit-matte\">\\[\\frac{28\\div28}{56\\div28}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Multiplicera täljarna 2 och 3 och nämnarna 3 och 4. Går svaret att förkorta?</p><p><strong>b)</strong> Multiplicera täljarna 3 och 5 och nämnarna 5 och 6. Går svaret att förkorta?</p><p><strong>c)</strong> Multiplicera täljarna 4 och 7 och nämnarna 7 och 8. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1281",
@@ -182926,11 +182971,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{3}{4}\\cdot\\frac{2}{9}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{4\\cdot9}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{36\\div6}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{4\\cdot9}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 36 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{36\\div6}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 3 och 2 och nämnarna 4 och 9. Går svaret att förkorta?</p>",
       "rättSvar": "1/6",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182947,8 +182993,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{6}\\cdot\\frac{3}{10}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot3}{6\\cdot10}=\\frac{15}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 15.</p><div class=\"facit-matte\">\\[\\frac{15\\div15}{60\\div15}=\\frac{1}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{4}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot3}{6\\cdot10}=\\frac{15}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 15</p><p>Både 15 och 60 är delbara med 15.</p><div class=\"facit-matte\">\\[\\frac{15\\div15}{60\\div15}=\\frac{1}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{4}\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 5 och 3 och nämnarna 6 och 10. Går svaret att förkorta?</p>",
       "rättSvar": "1/4",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182965,8 +183011,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{7}{12}\\cdot\\frac{6}{7}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot6}{12\\cdot7}=\\frac{42}{84}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 42.</p><div class=\"facit-matte\">\\[\\frac{42\\div42}{84\\div42}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot6}{12\\cdot7}=\\frac{42}{84}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 42</p><p>Både 42 och 84 är delbara med 42.</p><div class=\"facit-matte\">\\[\\frac{42\\div42}{84\\div42}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 7 och 6 och nämnarna 12 och 7. Går svaret att förkorta?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -182979,7 +183025,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "1/6",
     "1/4",
@@ -183004,8 +183051,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{3}{4}\\cdot\\frac{2}{9}\\)</p><p>b) \\(\\frac{5}{6}\\cdot\\frac{3}{10}\\)</p><p>c) \\(\\frac{7}{12}\\cdot\\frac{6}{7}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{4\\cdot9}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{36\\div6}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot3}{6\\cdot10}=\\frac{15}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 15.</p><div class=\"facit-matte\">\\[\\frac{15\\div15}{60\\div15}=\\frac{1}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{4}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot6}{12\\cdot7}=\\frac{42}{84}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 42.</p><div class=\"facit-matte\">\\[\\frac{42\\div42}{84\\div42}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div>",
-  "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2}{4\\cdot9}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 6 och 36 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{6\\div6}{36\\div6}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot3}{6\\cdot10}=\\frac{15}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 15</p><p>Både 15 och 60 är delbara med 15.</p><div class=\"facit-matte\">\\[\\frac{15\\div15}{60\\div15}=\\frac{1}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{4}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot6}{12\\cdot7}=\\frac{42}{84}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 42</p><p>Både 42 och 84 är delbara med 42.</p><div class=\"facit-matte\">\\[\\frac{42\\div42}{84\\div42}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Multiplicera täljarna 3 och 2 och nämnarna 4 och 9. Går svaret att förkorta?</p><p><strong>b)</strong> Multiplicera täljarna 5 och 3 och nämnarna 6 och 10. Går svaret att förkorta?</p><p><strong>c)</strong> Multiplicera täljarna 7 och 6 och nämnarna 12 och 7. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1282",
@@ -183029,11 +183077,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(3\\cdot\\frac{1}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot1}{1\\cdot5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 3 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot1}{1\\cdot5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
+      "ledtrad": "<p>Skriv 3 som \\(\\frac{3}{1}\\). Bara täljaren 1 multipliceras med 3. Går svaret att förkorta?</p>",
       "rättSvar": "3/5",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183050,8 +183099,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{1}{4}\\cdot6\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[6=\\frac{6}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot6}{4\\cdot1}=\\frac{6}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{4\\div2}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 6 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[6=\\frac{6}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot6}{4\\cdot1}=\\frac{6}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 6 och 4 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{4\\div2}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div>",
+      "ledtrad": "<p>Skriv 6 som \\(\\frac{6}{1}\\). Bara täljaren 1 multipliceras med 6. Går svaret att förkorta?</p>",
       "rättSvar": "3/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183068,8 +183117,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(4\\cdot\\frac{2}{7}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot2}{1\\cdot7}=\\frac{8}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{7}\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 4 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot2}{1\\cdot7}=\\frac{8}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{7}\\).</p></div>",
+      "ledtrad": "<p>Skriv 4 som \\(\\frac{4}{1}\\). Bara täljaren 2 multipliceras med 4. Går svaret att förkorta?</p>",
       "rättSvar": "8/7",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183082,7 +183131,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "3/5",
     "3/2",
@@ -183107,8 +183157,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(3\\cdot\\frac{1}{5}\\)</p><p>b) \\(\\frac{1}{4}\\cdot6\\)</p><p>c) \\(4\\cdot\\frac{2}{7}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot1}{1\\cdot5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[6=\\frac{6}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot6}{4\\cdot1}=\\frac{6}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{4\\div2}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot2}{1\\cdot7}=\\frac{8}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{7}\\).</p></div></div></div>",
-  "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 3 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot1}{1\\cdot5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 6 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[6=\\frac{6}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot6}{4\\cdot1}=\\frac{6}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 6 och 4 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{6\\div2}{4\\div2}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 4 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot2}{1\\cdot7}=\\frac{8}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{7}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Skriv 3 som \\(\\frac{3}{1}\\). Bara täljaren 1 multipliceras med 3. Går svaret att förkorta?</p><p><strong>b)</strong> Skriv 6 som \\(\\frac{6}{1}\\). Bara täljaren 1 multipliceras med 6. Går svaret att förkorta?</p><p><strong>c)</strong> Skriv 4 som \\(\\frac{4}{1}\\). Bara täljaren 2 multipliceras med 4. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1283",
@@ -183132,11 +183183,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(8\\cdot\\frac{3}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[8=\\frac{8}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{8\\cdot3}{1\\cdot4}=\\frac{24}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 4.</p><div class=\"facit-matte\">\\[\\frac{24\\div4}{4\\div4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 8 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[8=\\frac{8}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{8\\cdot3}{1\\cdot4}=\\frac{24}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><p>Både 24 och 4 är delbara med 4.</p><div class=\"facit-matte\">\\[\\frac{24\\div4}{4\\div4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div>",
+      "ledtrad": "<p>Skriv 8 som \\(\\frac{8}{1}\\). Bara täljaren 3 multipliceras med 8. Går svaret att förkorta?</p>",
       "rättSvar": "6",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183153,8 +183205,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{6}\\cdot12\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[12=\\frac{12}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot12}{6\\cdot1}=\\frac{60}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{60\\div6}{6\\div6}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 12 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[12=\\frac{12}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot12}{6\\cdot1}=\\frac{60}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 60 och 6 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{60\\div6}{6\\div6}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div>",
+      "ledtrad": "<p>Skriv 12 som \\(\\frac{12}{1}\\). Bara täljaren 5 multipliceras med 12. Går svaret att förkorta?</p>",
       "rättSvar": "10",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183171,8 +183223,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{9}{5}\\cdot\\frac{5}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{9\\cdot5}{5\\cdot3}=\\frac{45}{15}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 15.</p><div class=\"facit-matte\">\\[\\frac{45\\div15}{15\\div15}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\).</p></div>",
-      "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{9\\cdot5}{5\\cdot3}=\\frac{45}{15}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 15</p><p>Både 45 och 15 är delbara med 15.</p><div class=\"facit-matte\">\\[\\frac{45\\div15}{15\\div15}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\).</p></div>",
+      "ledtrad": "<p>Multiplicera täljarna 9 och 5 och nämnarna 5 och 3. Går svaret att förkorta?</p>",
       "rättSvar": "3",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183185,7 +183237,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "6",
     "10",
@@ -183210,8 +183263,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(8\\cdot\\frac{3}{4}\\)</p><p>b) \\(\\frac{5}{6}\\cdot12\\)</p><p>c) \\(\\frac{9}{5}\\cdot\\frac{5}{3}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[8=\\frac{8}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{8\\cdot3}{1\\cdot4}=\\frac{24}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 4.</p><div class=\"facit-matte\">\\[\\frac{24\\div4}{4\\div4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[12=\\frac{12}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot12}{6\\cdot1}=\\frac{60}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{60\\div6}{6\\div6}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{9\\cdot5}{5\\cdot3}=\\frac{45}{15}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 15.</p><div class=\"facit-matte\">\\[\\frac{45\\div15}{15\\div15}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\).</p></div></div></div>",
-  "ledtrad": "<p>Multiplicera täljarna med varandra och nämnarna med varandra. Ett heltal kan skrivas med nämnaren 1.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 8 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[8=\\frac{8}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{8\\cdot3}{1\\cdot4}=\\frac{24}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><p>Både 24 och 4 är delbara med 4.</p><div class=\"facit-matte\">\\[\\frac{24\\div4}{4\\div4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 12 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[12=\\frac{12}{1}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot12}{6\\cdot1}=\\frac{60}{6}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 60 och 6 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{60\\div6}{6\\div6}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{9\\cdot5}{5\\cdot3}=\\frac{45}{15}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 15</p><p>Både 45 och 15 är delbara med 15.</p><div class=\"facit-matte\">\\[\\frac{45\\div15}{15\\div15}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Skriv 8 som \\(\\frac{8}{1}\\). Bara täljaren 3 multipliceras med 8. Går svaret att förkorta?</p><p><strong>b)</strong> Skriv 12 som \\(\\frac{12}{1}\\). Bara täljaren 5 multipliceras med 12. Går svaret att förkorta?</p><p><strong>c)</strong> Multiplicera täljarna 9 och 5 och nämnarna 5 och 3. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1284",
@@ -183235,11 +183289,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{1}{2}\\div\\frac{1}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{1}{2}\\div\\frac{1}{4}=\\frac{1}{2}\\cdot4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot4}{2\\cdot1}=\\frac{4}{2}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{4\\div2}{2\\div2}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{1}{2}\\div\\frac{1}{4}=\\frac{1}{2}\\cdot4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot4}{2\\cdot1}=\\frac{4}{2}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 4 och 2 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{4\\div2}{2\\div2}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{1}{4}\\) och multiplicera \\(\\frac{1}{2}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183256,8 +183311,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{1}{3}\\div\\frac{1}{6}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{1}{3}\\div\\frac{1}{6}=\\frac{1}{3}\\cdot6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot6}{3\\cdot1}=\\frac{6}{3}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 3.</p><div class=\"facit-matte\">\\[\\frac{6\\div3}{3\\div3}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{1}{3}\\div\\frac{1}{6}=\\frac{1}{3}\\cdot6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot6}{3\\cdot1}=\\frac{6}{3}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><p>Både 6 och 3 är delbara med 3.</p><div class=\"facit-matte\">\\[\\frac{6\\div3}{3\\div3}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{1}{6}\\) och multiplicera \\(\\frac{1}{3}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183274,8 +183329,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{3}{4}\\div\\frac{1}{8}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{4}\\div\\frac{1}{8}=\\frac{3}{4}\\cdot8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot8}{4\\cdot1}=\\frac{24}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 4.</p><div class=\"facit-matte\">\\[\\frac{24\\div4}{4\\div4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{4}\\div\\frac{1}{8}=\\frac{3}{4}\\cdot8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot8}{4\\cdot1}=\\frac{24}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><p>Både 24 och 4 är delbara med 4.</p><div class=\"facit-matte\">\\[\\frac{24\\div4}{4\\div4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{1}{8}\\) och multiplicera \\(\\frac{3}{4}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "6",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183288,7 +183343,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "2",
     "2",
@@ -183313,8 +183369,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{2}\\div\\frac{1}{4}\\)</p><p>b) \\(\\frac{1}{3}\\div\\frac{1}{6}\\)</p><p>c) \\(\\frac{3}{4}\\div\\frac{1}{8}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{1}{2}\\div\\frac{1}{4}=\\frac{1}{2}\\cdot4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot4}{2\\cdot1}=\\frac{4}{2}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{4\\div2}{2\\div2}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{1}{3}\\div\\frac{1}{6}=\\frac{1}{3}\\cdot6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot6}{3\\cdot1}=\\frac{6}{3}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 3.</p><div class=\"facit-matte\">\\[\\frac{6\\div3}{3\\div3}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{4}\\div\\frac{1}{8}=\\frac{3}{4}\\cdot8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot8}{4\\cdot1}=\\frac{24}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 4.</p><div class=\"facit-matte\">\\[\\frac{24\\div4}{4\\div4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div></div></div>",
-  "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{1}{2}\\div\\frac{1}{4}=\\frac{1}{2}\\cdot4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot4}{2\\cdot1}=\\frac{4}{2}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 4 och 2 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{4\\div2}{2\\div2}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{1}{3}\\div\\frac{1}{6}=\\frac{1}{3}\\cdot6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{1\\cdot6}{3\\cdot1}=\\frac{6}{3}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><p>Både 6 och 3 är delbara med 3.</p><div class=\"facit-matte\">\\[\\frac{6\\div3}{3\\div3}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{4}\\div\\frac{1}{8}=\\frac{3}{4}\\cdot8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot8}{4\\cdot1}=\\frac{24}{4}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><p>Både 24 och 4 är delbara med 4.</p><div class=\"facit-matte\">\\[\\frac{24\\div4}{4\\div4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vänd på \\(\\frac{1}{4}\\) och multiplicera \\(\\frac{1}{2}\\) med det inverterade bråket. Går svaret att förkorta?</p><p><strong>b)</strong> Vänd på \\(\\frac{1}{6}\\) och multiplicera \\(\\frac{1}{3}\\) med det inverterade bråket. Går svaret att förkorta?</p><p><strong>c)</strong> Vänd på \\(\\frac{1}{8}\\) och multiplicera \\(\\frac{3}{4}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1285",
@@ -183338,11 +183395,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{2}{3}\\div\\frac{4}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{2}{3}\\div\\frac{4}{5}=\\frac{2}{3}\\cdot\\frac{5}{4}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot5}{3\\cdot4}=\\frac{10}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{10\\div2}{12\\div2}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{2}{3}\\div\\frac{4}{5}=\\frac{2}{3}\\cdot\\frac{5}{4}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot5}{3\\cdot4}=\\frac{10}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 10 och 12 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{10\\div2}{12\\div2}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{4}{5}\\) och multiplicera \\(\\frac{2}{3}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "5/6",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183360,7 +183418,7 @@ window.BANKMA1 = [
       "t": "<p>Beräkna \\(\\frac{3}{7}\\div\\frac{2}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{7}\\div\\frac{2}{5}=\\frac{3}{7}\\cdot\\frac{5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{7\\cdot2}=\\frac{15}{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{14}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "ledtrad": "<p>Vänd på \\(\\frac{2}{5}\\) och multiplicera \\(\\frac{3}{7}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "15/14",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183377,8 +183435,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{8}\\div\\frac{3}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{8}\\div\\frac{3}{4}=\\frac{5}{8}\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot4}{8\\cdot3}=\\frac{20}{24}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 4.</p><div class=\"facit-matte\">\\[\\frac{20\\div4}{24\\div4}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{8}\\div\\frac{3}{4}=\\frac{5}{8}\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot4}{8\\cdot3}=\\frac{20}{24}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><p>Både 20 och 24 är delbara med 4.</p><div class=\"facit-matte\">\\[\\frac{20\\div4}{24\\div4}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{3}{4}\\) och multiplicera \\(\\frac{5}{8}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "5/6",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183391,7 +183449,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "5/6",
     "15/14",
@@ -183416,8 +183475,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{2}{3}\\div\\frac{4}{5}\\)</p><p>b) \\(\\frac{3}{7}\\div\\frac{2}{5}\\)</p><p>c) \\(\\frac{5}{8}\\div\\frac{3}{4}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{2}{3}\\div\\frac{4}{5}=\\frac{2}{3}\\cdot\\frac{5}{4}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot5}{3\\cdot4}=\\frac{10}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 2.</p><div class=\"facit-matte\">\\[\\frac{10\\div2}{12\\div2}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{7}\\div\\frac{2}{5}=\\frac{3}{7}\\cdot\\frac{5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{7\\cdot2}=\\frac{15}{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{14}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{8}\\div\\frac{3}{4}=\\frac{5}{8}\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot4}{8\\cdot3}=\\frac{20}{24}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 4.</p><div class=\"facit-matte\">\\[\\frac{20\\div4}{24\\div4}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div></div></div>",
-  "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{2}{3}\\div\\frac{4}{5}=\\frac{2}{3}\\cdot\\frac{5}{4}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot5}{3\\cdot4}=\\frac{10}{12}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><p>Både 10 och 12 är delbara med 2.</p><div class=\"facit-matte\">\\[\\frac{10\\div2}{12\\div2}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{7}\\div\\frac{2}{5}=\\frac{3}{7}\\cdot\\frac{5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{7\\cdot2}=\\frac{15}{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{14}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{8}\\div\\frac{3}{4}=\\frac{5}{8}\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot4}{8\\cdot3}=\\frac{20}{24}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><p>Både 20 och 24 är delbara med 4.</p><div class=\"facit-matte\">\\[\\frac{20\\div4}{24\\div4}=\\frac{5}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{6}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vänd på \\(\\frac{4}{5}\\) och multiplicera \\(\\frac{2}{3}\\) med det inverterade bråket. Går svaret att förkorta?</p><p><strong>b)</strong> Vänd på \\(\\frac{2}{5}\\) och multiplicera \\(\\frac{3}{7}\\) med det inverterade bråket. Går svaret att förkorta?</p><p><strong>c)</strong> Vänd på \\(\\frac{3}{4}\\) och multiplicera \\(\\frac{5}{8}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1286",
@@ -183441,11 +183501,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{3}{5}\\div2\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[2=\\frac{2}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{5}\\div2=\\frac{3}{5}\\cdot\\frac{1}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot1}{5\\cdot2}=\\frac{3}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{10}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[2=\\frac{2}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{5}\\div2=\\frac{3}{5}\\cdot\\frac{1}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot1}{5\\cdot2}=\\frac{3}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{10}\\).</p></div>",
+      "ledtrad": "<p>Att dela \\(\\frac{3}{5}\\) med 2 är detsamma som att multiplicera med \\(\\frac1{2}\\). Vad blir nämnaren då?</p>",
       "rättSvar": "3/10",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183462,8 +183523,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{7}{8}\\div3\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{8}\\div3=\\frac{7}{8}\\cdot\\frac{1}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot1}{8\\cdot3}=\\frac{7}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{24}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 3 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{8}\\div3=\\frac{7}{8}\\cdot\\frac{1}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot1}{8\\cdot3}=\\frac{7}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{24}\\).</p></div>",
+      "ledtrad": "<p>Att dela \\(\\frac{7}{8}\\) med 3 är detsamma som att multiplicera med \\(\\frac1{3}\\). Vad blir nämnaren då?</p>",
       "rättSvar": "7/24",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183480,8 +183541,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{6}\\div4\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{6}\\div4=\\frac{5}{6}\\cdot\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot1}{6\\cdot4}=\\frac{5}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{24}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 4 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{6}\\div4=\\frac{5}{6}\\cdot\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot1}{6\\cdot4}=\\frac{5}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{24}\\).</p></div>",
+      "ledtrad": "<p>Att dela \\(\\frac{5}{6}\\) med 4 är detsamma som att multiplicera med \\(\\frac1{4}\\). Vad blir nämnaren då?</p>",
       "rättSvar": "5/24",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183494,7 +183555,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "3/10",
     "7/24",
@@ -183519,8 +183581,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{3}{5}\\div2\\)</p><p>b) \\(\\frac{7}{8}\\div3\\)</p><p>c) \\(\\frac{5}{6}\\div4\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[2=\\frac{2}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{5}\\div2=\\frac{3}{5}\\cdot\\frac{1}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot1}{5\\cdot2}=\\frac{3}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{10}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{8}\\div3=\\frac{7}{8}\\cdot\\frac{1}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot1}{8\\cdot3}=\\frac{7}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{24}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{6}\\div4=\\frac{5}{6}\\cdot\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot1}{6\\cdot4}=\\frac{5}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{24}\\).</p></div></div></div>",
-  "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[2=\\frac{2}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{3}{5}\\div2=\\frac{3}{5}\\cdot\\frac{1}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot1}{5\\cdot2}=\\frac{3}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{10}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 3 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{8}\\div3=\\frac{7}{8}\\cdot\\frac{1}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot1}{8\\cdot3}=\\frac{7}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{24}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 4 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{6}\\div4=\\frac{5}{6}\\cdot\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot1}{6\\cdot4}=\\frac{5}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{24}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Att dela \\(\\frac{3}{5}\\) med 2 är detsamma som att multiplicera med \\(\\frac1{2}\\). Vad blir nämnaren då?</p><p><strong>b)</strong> Att dela \\(\\frac{7}{8}\\) med 3 är detsamma som att multiplicera med \\(\\frac1{3}\\). Vad blir nämnaren då?</p><p><strong>c)</strong> Att dela \\(\\frac{5}{6}\\) med 4 är detsamma som att multiplicera med \\(\\frac1{4}\\). Vad blir nämnaren då?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1287",
@@ -183544,11 +183607,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(2\\div\\frac{3}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[2=\\frac{2}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[2\\div\\frac{3}{4}=2\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot4}{1\\cdot3}=\\frac{8}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{3}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[2=\\frac{2}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[2\\div\\frac{3}{4}=2\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot4}{1\\cdot3}=\\frac{8}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{3}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{3}{4}\\) och multiplicera 2 med det bråket i stället.</p>",
       "rättSvar": "8/3",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183565,8 +183629,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(3\\div\\frac{2}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[3\\div\\frac{2}{5}=3\\cdot\\frac{5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{1\\cdot2}=\\frac{15}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{2}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 3 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[3\\div\\frac{2}{5}=3\\cdot\\frac{5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{1\\cdot2}=\\frac{15}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{2}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{2}{5}\\) och multiplicera 3 med det bråket i stället.</p>",
       "rättSvar": "15/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183583,8 +183647,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(4\\div\\frac{5}{6}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[4\\div\\frac{5}{6}=4\\cdot\\frac{6}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot6}{1\\cdot5}=\\frac{24}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{24}{5}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 4 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[4\\div\\frac{5}{6}=4\\cdot\\frac{6}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot6}{1\\cdot5}=\\frac{24}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{24}{5}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{5}{6}\\) och multiplicera 4 med det bråket i stället.</p>",
       "rättSvar": "24/5",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183597,7 +183661,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "8/3",
     "15/2",
@@ -183622,8 +183687,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(2\\div\\frac{3}{4}\\)</p><p>b) \\(3\\div\\frac{2}{5}\\)</p><p>c) \\(4\\div\\frac{5}{6}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[2=\\frac{2}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[2\\div\\frac{3}{4}=2\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot4}{1\\cdot3}=\\frac{8}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[3\\div\\frac{2}{5}=3\\cdot\\frac{5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{1\\cdot2}=\\frac{15}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet som ett bråk</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[4\\div\\frac{5}{6}=4\\cdot\\frac{6}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot6}{1\\cdot5}=\\frac{24}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{24}{5}\\).</p></div></div></div>",
-  "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[2=\\frac{2}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[2\\div\\frac{3}{4}=2\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{2\\cdot4}{1\\cdot3}=\\frac{8}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{3}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 3 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[3=\\frac{3}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[3\\div\\frac{2}{5}=3\\cdot\\frac{5}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{3\\cdot5}{1\\cdot2}=\\frac{15}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 4 med nämnaren 1</p><p>Ett heltal kan skrivas med nämnaren 1.</p><div class=\"facit-matte\">\\[4=\\frac{4}{1}\\]</div></li><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[4\\div\\frac{5}{6}=4\\cdot\\frac{6}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot6}{1\\cdot5}=\\frac{24}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{24}{5}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vänd på \\(\\frac{3}{4}\\) och multiplicera 2 med det bråket i stället.</p><p><strong>b)</strong> Vänd på \\(\\frac{2}{5}\\) och multiplicera 3 med det bråket i stället.</p><p><strong>c)</strong> Vänd på \\(\\frac{5}{6}\\) och multiplicera 4 med det bråket i stället.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1288",
@@ -183647,11 +183713,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{4}{9}\\div\\frac{2}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{4}{9}\\div\\frac{2}{3}=\\frac{4}{9}\\cdot\\frac{3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot3}{9\\cdot2}=\\frac{12}{18}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{12\\div6}{18\\div6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{4}{9}\\div\\frac{2}{3}=\\frac{4}{9}\\cdot\\frac{3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot3}{9\\cdot2}=\\frac{12}{18}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 12 och 18 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{12\\div6}{18\\div6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{2}{3}\\) och multiplicera \\(\\frac{4}{9}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "2/3",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183668,8 +183735,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{12}\\div\\frac{5}{6}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{12}\\div\\frac{5}{6}=\\frac{5}{12}\\cdot\\frac{6}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot6}{12\\cdot5}=\\frac{30}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 30.</p><div class=\"facit-matte\">\\[\\frac{30\\div30}{60\\div30}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{12}\\div\\frac{5}{6}=\\frac{5}{12}\\cdot\\frac{6}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot6}{12\\cdot5}=\\frac{30}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 30</p><p>Både 30 och 60 är delbara med 30.</p><div class=\"facit-matte\">\\[\\frac{30\\div30}{60\\div30}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{5}{6}\\) och multiplicera \\(\\frac{5}{12}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183686,8 +183753,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{7}{10}\\div\\frac{7}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{10}\\div\\frac{7}{5}=\\frac{7}{10}\\cdot\\frac{5}{7}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot5}{10\\cdot7}=\\frac{35}{70}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 35.</p><div class=\"facit-matte\">\\[\\frac{35\\div35}{70\\div35}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{10}\\div\\frac{7}{5}=\\frac{7}{10}\\cdot\\frac{5}{7}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot5}{10\\cdot7}=\\frac{35}{70}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 35</p><p>Både 35 och 70 är delbara med 35.</p><div class=\"facit-matte\">\\[\\frac{35\\div35}{70\\div35}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{7}{5}\\) och multiplicera \\(\\frac{7}{10}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183700,7 +183767,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "2/3",
     "1/2",
@@ -183725,8 +183793,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{4}{9}\\div\\frac{2}{3}\\)</p><p>b) \\(\\frac{5}{12}\\div\\frac{5}{6}\\)</p><p>c) \\(\\frac{7}{10}\\div\\frac{7}{5}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{4}{9}\\div\\frac{2}{3}=\\frac{4}{9}\\cdot\\frac{3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot3}{9\\cdot2}=\\frac{12}{18}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 6.</p><div class=\"facit-matte\">\\[\\frac{12\\div6}{18\\div6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{12}\\div\\frac{5}{6}=\\frac{5}{12}\\cdot\\frac{6}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot6}{12\\cdot5}=\\frac{30}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 30.</p><div class=\"facit-matte\">\\[\\frac{30\\div30}{60\\div30}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{10}\\div\\frac{7}{5}=\\frac{7}{10}\\cdot\\frac{5}{7}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot5}{10\\cdot7}=\\frac{35}{70}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 35.</p><div class=\"facit-matte\">\\[\\frac{35\\div35}{70\\div35}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div>",
-  "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{4}{9}\\div\\frac{2}{3}=\\frac{4}{9}\\cdot\\frac{3}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot3}{9\\cdot2}=\\frac{12}{18}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><p>Både 12 och 18 är delbara med 6.</p><div class=\"facit-matte\">\\[\\frac{12\\div6}{18\\div6}=\\frac{2}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{3}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{12}\\div\\frac{5}{6}=\\frac{5}{12}\\cdot\\frac{6}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot6}{12\\cdot5}=\\frac{30}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 30</p><p>Både 30 och 60 är delbara med 30.</p><div class=\"facit-matte\">\\[\\frac{30\\div30}{60\\div30}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{10}\\div\\frac{7}{5}=\\frac{7}{10}\\cdot\\frac{5}{7}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot5}{10\\cdot7}=\\frac{35}{70}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 35</p><p>Både 35 och 70 är delbara med 35.</p><div class=\"facit-matte\">\\[\\frac{35\\div35}{70\\div35}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vänd på \\(\\frac{2}{3}\\) och multiplicera \\(\\frac{4}{9}\\) med det inverterade bråket. Går svaret att förkorta?</p><p><strong>b)</strong> Vänd på \\(\\frac{5}{6}\\) och multiplicera \\(\\frac{5}{12}\\) med det inverterade bråket. Går svaret att förkorta?</p><p><strong>c)</strong> Vänd på \\(\\frac{7}{5}\\) och multiplicera \\(\\frac{7}{10}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1289",
@@ -183750,11 +183819,12 @@ window.BANKMA1 = [
   "svarstyp": "flera_delar",
   "svarsstruktur": "ordnad",
   "spelDelning": "deluppgifter",
-  "spelDelar": [{
+  "spelDelar": [
+    {
       "t": "<p>Beräkna \\(\\frac{9}{8}\\div\\frac{3}{4}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{9}{8}\\div\\frac{3}{4}=\\frac{9}{8}\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{9\\cdot4}{8\\cdot3}=\\frac{36}{24}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 12.</p><div class=\"facit-matte\">\\[\\frac{36\\div12}{24\\div12}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{9}{8}\\div\\frac{3}{4}=\\frac{9}{8}\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{9\\cdot4}{8\\cdot3}=\\frac{36}{24}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 12</p><p>Både 36 och 24 är delbara med 12.</p><div class=\"facit-matte\">\\[\\frac{36\\div12}{24\\div12}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{3}{4}\\) och multiplicera \\(\\frac{9}{8}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "3/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183771,8 +183841,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{7}{6}\\div\\frac{7}{3}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{6}\\div\\frac{7}{3}=\\frac{7}{6}\\cdot\\frac{3}{7}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot3}{6\\cdot7}=\\frac{21}{42}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 21.</p><div class=\"facit-matte\">\\[\\frac{21\\div21}{42\\div21}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{6}\\div\\frac{7}{3}=\\frac{7}{6}\\cdot\\frac{3}{7}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot3}{6\\cdot7}=\\frac{21}{42}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 21</p><p>Både 21 och 42 är delbara med 21.</p><div class=\"facit-matte\">\\[\\frac{21\\div21}{42\\div21}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{7}{3}\\) och multiplicera \\(\\frac{7}{6}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "1/2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183789,8 +183859,8 @@ window.BANKMA1 = [
     {
       "t": "<p>Beräkna \\(\\frac{5}{4}\\div\\frac{5}{8}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{4}\\div\\frac{5}{8}=\\frac{5}{4}\\cdot\\frac{8}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot8}{4\\cdot5}=\\frac{40}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 20.</p><div class=\"facit-matte\">\\[\\frac{40\\div20}{20\\div20}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div>",
-      "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{4}\\div\\frac{5}{8}=\\frac{5}{4}\\cdot\\frac{8}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot8}{4\\cdot5}=\\frac{40}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 20</p><p>Både 40 och 20 är delbara med 20.</p><div class=\"facit-matte\">\\[\\frac{40\\div20}{20\\div20}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div>",
+      "ledtrad": "<p>Vänd på \\(\\frac{5}{8}\\) och multiplicera \\(\\frac{5}{4}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
       "rättSvar": "2",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
@@ -183803,7 +183873,8 @@ window.BANKMA1 = [
       "poang": "1/0/0",
       "tolerans": 0,
       "självrättning": true
-    }],
+    }
+  ],
   "rättSvar": [
     "3/2",
     "1/2",
@@ -183828,8 +183899,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{9}{8}\\div\\frac{3}{4}\\)</p><p>b) \\(\\frac{7}{6}\\div\\frac{7}{3}\\)</p><p>c) \\(\\frac{5}{4}\\div\\frac{5}{8}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{9}{8}\\div\\frac{3}{4}=\\frac{9}{8}\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{9\\cdot4}{8\\cdot3}=\\frac{36}{24}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 12.</p><div class=\"facit-matte\">\\[\\frac{36\\div12}{24\\div12}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{6}\\div\\frac{7}{3}=\\frac{7}{6}\\cdot\\frac{3}{7}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot3}{6\\cdot7}=\\frac{21}{42}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 21.</p><div class=\"facit-matte\">\\[\\frac{21\\div21}{42\\div21}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{4}\\div\\frac{5}{8}=\\frac{5}{4}\\cdot\\frac{8}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot8}{4\\cdot5}=\\frac{40}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta täljare och nämnare</p><p>Dividera både täljaren och nämnaren med 20.</p><div class=\"facit-matte\">\\[\\frac{40\\div20}{20\\div20}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div></div></div>",
-  "ledtrad": "<p>Behåll det första talet. Byt division mot multiplikation med det andra talets omvända bråk.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{9}{8}\\div\\frac{3}{4}=\\frac{9}{8}\\cdot\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{9\\cdot4}{8\\cdot3}=\\frac{36}{24}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 12</p><p>Både 36 och 24 är delbara med 12.</p><div class=\"facit-matte\">\\[\\frac{36\\div12}{24\\div12}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{7}{6}\\div\\frac{7}{3}=\\frac{7}{6}\\cdot\\frac{3}{7}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{7\\cdot3}{6\\cdot7}=\\frac{21}{42}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 21</p><p>Både 21 och 42 är delbara med 21.</p><div class=\"facit-matte\">\\[\\frac{21\\div21}{42\\div21}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division: \\(\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}\\)</p><p>Behåll det första talet och vänd på det andra bråket.</p><div class=\"facit-matte\">\\[\\frac{5}{4}\\div\\frac{5}{8}=\\frac{5}{4}\\cdot\\frac{8}{5}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}\\)</p><p>Täljarna ger den nya täljaren och nämnarna den nya nämnaren.</p><div class=\"facit-matte\">\\[\\frac{5\\cdot8}{4\\cdot5}=\\frac{40}{20}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 20</p><p>Både 40 och 20 är delbara med 20.</p><div class=\"facit-matte\">\\[\\frac{40\\div20}{20\\div20}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vänd på \\(\\frac{3}{4}\\) och multiplicera \\(\\frac{9}{8}\\) med det inverterade bråket. Går svaret att förkorta?</p><p><strong>b)</strong> Vänd på \\(\\frac{7}{3}\\) och multiplicera \\(\\frac{7}{6}\\) med det inverterade bråket. Går svaret att förkorta?</p><p><strong>c)</strong> Vänd på \\(\\frac{5}{8}\\) och multiplicera \\(\\frac{5}{4}\\) med det inverterade bråket. Går svaret att förkorta?</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1290",
@@ -186776,12 +186848,13 @@ window.BANKMA1 = [
       "bråk"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{1}{5}+\\frac{2}{5}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 5</p><div class=\"facit-matte\">\\[\\frac{1+2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\)</p></div>",
-        "ledtrad": "<p>Nämnarna är redan lika. Vad händer med täljarna?</p>",
+        "ledtrad": "<p>Femtedelarna är lika stora. Hur många femtedelar blir en och två femtedelar?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -186801,7 +186874,7 @@ window.BANKMA1 = [
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{2}{3}+\\frac{3}{4}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng till den gemensamma nämnaren 12</p><div class=\"facit-matte\">\\[\\frac{2}{3}=\\frac{2\\cdot 4}{3\\cdot 4}=\\frac{8}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot 3}{4\\cdot 3}=\\frac{9}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 12</p><div class=\"facit-matte\">\\[\\frac{8+9}{12}=\\frac{17}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{17}{12}\\)</p></div>",
-        "ledtrad": "<p>Vilken är den minsta nämnare som både 3 och 4 går jämnt upp i?</p>",
+        "ledtrad": "<p>Skriv både \\(\\frac23\\) och \\(\\frac34\\) som tolftedelar innan du adderar.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -186815,10 +186888,12 @@ window.BANKMA1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
-      }],
-    "ledtrad": "<p><strong>a)</strong> Nämnarna är redan lika. Vad händer med täljarna?</p><p><strong>b)</strong> Vilken är den minsta nämnare som både 2 och 4 går jämnt upp i?</p><p><strong>c)</strong> Vilken är den minsta nämnare som både 3 och 4 går jämnt upp i?</p><p><strong>d)</strong> Vilken är den minsta nämnare som både 6 och 8 går jämnt upp i?</p>",
+      }
+    ],
+    "ledtrad": "<p><strong>a)</strong> Femtedelarna är lika stora. Hur många femtedelar blir en och två femtedelar?</p><p><strong>b)</strong> Vilken är den minsta nämnare som både 2 och 4 går jämnt upp i?</p><p><strong>c)</strong> Skriv både \\(\\frac23\\) och \\(\\frac34\\) som tolftedelar innan du adderar.</p><p><strong>d)</strong> Vilken är den minsta nämnare som både 6 och 8 går jämnt upp i?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1331",
@@ -186854,12 +186929,13 @@ window.BANKMA1 = [
       "bråk"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{7}{9}-\\frac{4}{9}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera täljarna och behåll nämnaren 9</p><div class=\"facit-matte\">\\[\\frac{7-4}{9}=\\frac{3}{9}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 3</p><div class=\"facit-matte\">\\[\\frac{3}{9}=\\frac{1}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{3}\\)</p></div>",
-        "ledtrad": "<p>Nämnarna är redan lika. Vad händer med täljarna?</p>",
+        "ledtrad": "<p>Hur många niondelar är kvar när fyra niondelar tas bort från sju? Går svaret att förkorta?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -186873,10 +186949,12 @@ window.BANKMA1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
-      }],
-    "ledtrad": "<p><strong>a)</strong> Nämnarna är redan lika. Vad händer med täljarna?</p><p><strong>b)</strong> Vilken är den minsta nämnare som både 4 och 6 går jämnt upp i?</p>",
+      }
+    ],
+    "ledtrad": "<p><strong>a)</strong> Hur många niondelar är kvar när fyra niondelar tas bort från sju? Går svaret att förkorta?</p><p><strong>b)</strong> Vilken är den minsta nämnare som både 4 och 6 går jämnt upp i?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1332",
@@ -186944,12 +187022,13 @@ window.BANKMA1 = [
       "bråk"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{3}{10}+\\frac{1}{10}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 10</p><div class=\"facit-matte\">\\[\\frac{3+1}{10}=\\frac{4}{10}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac{4}{10}=\\frac{2}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{2}{5}\\)</p></div>",
-        "ledtrad": "<p>Nämnarna är redan lika. Vad händer med täljarna?</p>",
+        "ledtrad": "<p>Tre tiondelar och en tiondel: hur många tiondelar blir det? Förkorta sedan.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -186969,14 +187048,16 @@ window.BANKMA1 = [
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{1}{6}-\\frac{3}{4}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng till den gemensamma nämnaren 12</p><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot 2}{6\\cdot 2}=\\frac{2}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot 3}{4\\cdot 3}=\\frac{9}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna och behåll nämnaren 12</p><div class=\"facit-matte\">\\[\\frac{2-9}{12}=-\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{7}{12}\\)</p></div>",
-        "ledtrad": "<p>Vilken är den minsta nämnare som både 6 och 4 går jämnt upp i?</p>",
+        "ledtrad": "<p>Skriv \\(\\frac16\\) och \\(\\frac34\\) som tolftedelar. Blir skillnaden positiv eller negativ?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
-      }],
-    "ledtrad": "<p><strong>a)</strong> Nämnarna är redan lika. Vad händer med täljarna?</p><p><strong>b)</strong> Vilken är den minsta nämnare som både 12 och 4 går jämnt upp i?</p><p><strong>c)</strong> Vilken är den minsta nämnare som både 6 och 4 går jämnt upp i?</p>",
+      }
+    ],
+    "ledtrad": "<p><strong>a)</strong> Tre tiondelar och en tiondel: hur många tiondelar blir det? Förkorta sedan.</p><p><strong>b)</strong> Vilken är den minsta nämnare som både 12 och 4 går jämnt upp i?</p><p><strong>c)</strong> Skriv \\(\\frac16\\) och \\(\\frac34\\) som tolftedelar. Blir skillnaden positiv eller negativ?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1334",
@@ -187046,7 +187127,8 @@ window.BANKMA1 = [
       "bråk"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{1}{3}+\\frac{1}{6}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
@@ -187071,7 +187153,7 @@ window.BANKMA1 = [
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-\\frac{2}{3}+\\frac{1}{4}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng till den gemensamma nämnaren 12</p><div class=\"facit-matte\">\\[-\\frac{2}{3}=-\\frac{2\\cdot 4}{3\\cdot 4}=-\\frac{8}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot 3}{4\\cdot 3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och behåll nämnaren 12</p><div class=\"facit-matte\">\\[\\frac{-8+3}{12}=-\\frac{5}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{5}{12}\\)</p></div>",
-        "ledtrad": "<p>Vilken är den minsta nämnare som både 3 och 4 går jämnt upp i?</p>",
+        "ledtrad": "<p>Börja på \\(-\\frac23\\) och lägg till \\(\\frac14\\). Skriv båda som tolftedelar.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -187081,14 +187163,16 @@ window.BANKMA1 = [
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-\\frac{5}{6}-\\frac{1}{4}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng till den gemensamma nämnaren 12</p><div class=\"facit-matte\">\\[-\\frac{5}{6}=-\\frac{5\\cdot 2}{6\\cdot 2}=-\\frac{10}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot 3}{4\\cdot 3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna och behåll nämnaren 12</p><div class=\"facit-matte\">\\[\\frac{-10-3}{12}=-\\frac{13}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{13}{12}\\)</p></div>",
-        "ledtrad": "<p>Vilken är den minsta nämnare som både 6 och 4 går jämnt upp i?</p>",
+        "ledtrad": "<p>Båda termerna drar nedåt. Skriv \\(\\frac56\\) och \\(\\frac14\\) som tolftedelar och lägg ihop.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
-      }],
-    "ledtrad": "<p><strong>a)</strong> Vilken är den minsta nämnare som både 3 och 6 går jämnt upp i?</p><p><strong>b)</strong> Vilken är den minsta nämnare som både 5 och 10 går jämnt upp i?</p><p><strong>c)</strong> Vilken är den minsta nämnare som både 3 och 4 går jämnt upp i?</p><p><strong>d)</strong> Vilken är den minsta nämnare som både 6 och 4 går jämnt upp i?</p>",
+      }
+    ],
+    "ledtrad": "<p><strong>a)</strong> Vilken är den minsta nämnare som både 3 och 6 går jämnt upp i?</p><p><strong>b)</strong> Vilken är den minsta nämnare som både 5 och 10 går jämnt upp i?</p><p><strong>c)</strong> Börja på \\(-\\frac23\\) och lägg till \\(\\frac14\\). Skriv båda som tolftedelar.</p><p><strong>d)</strong> Båda termerna drar nedåt. Skriv \\(\\frac56\\) och \\(\\frac14\\) som tolftedelar och lägg ihop.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1336",
@@ -187186,12 +187270,13 @@ window.BANKMA1 = [
       "bråk"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{2}{3}\\cdot \\frac{4}{5}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljarna (2 och 4) och nämnarna (3 och 5)</p><div class=\"facit-matte\">\\[\\frac{2\\cdot 4}{3\\cdot 5}=\\frac{8}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{15}\\)</p></div>",
-        "ledtrad": "<p>Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p>",
+        "ledtrad": "<p>Multiplicera 2 med 4 och 3 med 5. Går \\(\\frac{8}{15}\\) att förkorta?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -187201,7 +187286,7 @@ window.BANKMA1 = [
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{3}{4}\\cdot \\frac{2}{9}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljarna (3 och 2) och nämnarna (4 och 9)</p><div class=\"facit-matte\">\\[\\frac{3\\cdot 2}{4\\cdot 9}=\\frac{6}{36}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 6</p><div class=\"facit-matte\">\\[\\frac{6}{36}=\\frac{1}{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{6}\\)</p></div>",
-        "ledtrad": "<p>Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p>",
+        "ledtrad": "<p>Täljarna blir 3 · 2 och nämnarna 4 · 9. Vilket tal delar både 6 och 36?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -187211,7 +187296,7 @@ window.BANKMA1 = [
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(6\\cdot \\frac{5}{8}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heltalet 6 multipliceras bara med täljaren</p><div class=\"facit-matte\">\\[\\frac{6\\cdot 5}{8}=\\frac{30}{8}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 2</p><div class=\"facit-matte\">\\[\\frac{30}{8}=\\frac{15}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{4}\\)</p></div>",
-        "ledtrad": "<p>Multiplicera bara täljaren med heltalet. Förkorta sedan om det går.</p>",
+        "ledtrad": "<p>Skriv 6 som \\(\\frac61\\). Bara täljaren 5 multipliceras med 6. Förkorta sedan.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -187221,14 +187306,16 @@ window.BANKMA1 = [
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-\\frac{5}{6}\\cdot \\frac{9}{10}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljarna (−5 och 9) och nämnarna (6 och 10)</p><div class=\"facit-matte\">\\[\\frac{-5\\cdot 9}{6\\cdot 10}=-\\frac{45}{60}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 15</p><div class=\"facit-matte\">\\[-\\frac{45}{60}=-\\frac{3}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{3}{4}\\)</p></div>",
-        "ledtrad": "<p>Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p>",
+        "ledtrad": "<p>Bestäm tecknet först. Förkorta 5 mot 10 och 9 mot 6 innan du multiplicerar.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
-      }],
-    "ledtrad": "<p><strong>a)</strong> Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p><p><strong>b)</strong> Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p><p><strong>c)</strong> Multiplicera bara täljaren med heltalet. Förkorta sedan om det går.</p><p><strong>d)</strong> Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p>",
+      }
+    ],
+    "ledtrad": "<p><strong>a)</strong> Multiplicera 2 med 4 och 3 med 5. Går \\(\\frac{8}{15}\\) att förkorta?</p><p><strong>b)</strong> Täljarna blir 3 · 2 och nämnarna 4 · 9. Vilket tal delar både 6 och 36?</p><p><strong>c)</strong> Skriv 6 som \\(\\frac61\\). Bara täljaren 5 multipliceras med 6. Förkorta sedan.</p><p><strong>d)</strong> Bestäm tecknet först. Förkorta 5 mot 10 och 9 mot 6 innan du multiplicerar.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1338",
@@ -187354,12 +187441,13 @@ window.BANKMA1 = [
       "bråk"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{4}{7}\\cdot \\frac{7}{8}\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljarna (4 och 7) och nämnarna (7 och 8)</p><div class=\"facit-matte\">\\[\\frac{4\\cdot 7}{7\\cdot 8}=\\frac{28}{56}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 28</p><div class=\"facit-matte\">\\[\\frac{28}{56}=\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{2}\\)</p></div>",
-        "ledtrad": "<p>Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p>",
+        "ledtrad": "<p>Sjuan i täljaren och sjuan i nämnaren tar ut varandra. Vad blir kvar av 4 och 8?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -187383,10 +187471,12 @@ window.BANKMA1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 4
-      }],
-    "ledtrad": "<p><strong>a)</strong> Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p><p><strong>b)</strong> Byt division med \\(\\frac{10}{9}\\) mot multiplikation med det inverterade talet. Vad blir det inverterade talet?</p><p><strong>c)</strong> Byt division med \\(\\frac{9}{16}\\) mot multiplikation med det inverterade talet. Vad blir det inverterade talet?</p>",
+      }
+    ],
+    "ledtrad": "<p><strong>a)</strong> Sjuan i täljaren och sjuan i nämnaren tar ut varandra. Vad blir kvar av 4 och 8?</p><p><strong>b)</strong> Byt division med \\(\\frac{10}{9}\\) mot multiplikation med det inverterade talet. Vad blir det inverterade talet?</p><p><strong>c)</strong> Byt division med \\(\\frac{9}{16}\\) mot multiplikation med det inverterade talet. Vad blir det inverterade talet?</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1341",
@@ -187422,12 +187512,13 @@ window.BANKMA1 = [
       "numeriskt"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{3}{8}\\cdot 4\\)</div>",
         "kgInstruktion": "Ange svaret i enklaste form.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heltalet 4 multipliceras bara med täljaren</p><div class=\"facit-matte\">\\[\\frac{3\\cdot 4}{8}=\\frac{12}{8}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 4</p><div class=\"facit-matte\">\\[\\frac{12}{8}=\\frac{3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{2}\\)</p></div>",
-        "ledtrad": "<p>Multiplicera bara täljaren med heltalet. Förkorta sedan om det går.</p>",
+        "ledtrad": "<p>Skriv 4 som \\(\\frac41\\). Bara täljaren 3 multipliceras med 4. Förkorta sedan.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -187441,10 +187532,12 @@ window.BANKMA1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
-      }],
-    "ledtrad": "<p><strong>a)</strong> Multiplicera bara täljaren med heltalet. Förkorta sedan om det går.</p><p><strong>b)</strong> Byt division med \\(\\frac{1}{3}\\) mot multiplikation med det inverterade talet. Vad blir det inverterade talet?</p>",
+      }
+    ],
+    "ledtrad": "<p><strong>a)</strong> Skriv 4 som \\(\\frac41\\). Bara täljaren 3 multipliceras med 4. Förkorta sedan.</p><p><strong>b)</strong> Byt division med \\(\\frac{1}{3}\\) mot multiplikation med det inverterade talet. Vad blir det inverterade talet?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1342",
@@ -187472,9 +187565,10 @@ window.BANKMA1 = [
     "rättSvar": "3/4",
     "tolerans": 1e-09,
     "svarFormat": "bråk",
-    "ledtrad": "<p>Multiplicera täljarna för sig och nämnarna för sig. Förkorta sedan om det går.</p>",
+    "ledtrad": "<p>Förkorta 9 mot 6 och 5 mot 10 innan du multiplicerar. Vad blir kvar?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1343",

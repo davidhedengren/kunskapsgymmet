@@ -59,7 +59,8 @@ test('Fy1 värme: ingen ”Beräkna följande” eller ”Bestäm … i varje f�
   // Förbehållet om värmeförluster står kvar, och alla delkort har samma inledning.
   for (const id of ['7.166', '7.167', '7.176', '7.177']) {
     const q = Q(id);
-    assert.match(text(q.t), /^Bortse från eventuella värmeförluster till omgivningen\. a\)/, id);
+    assert.match(text(q.t), /^Bortse från eventuella värmeförluster till omgivningen\. /, id);
+    assert.match(q.t, /<ol type="a"><li>/, id);
     for (const d of q.spelDelar) assert.ok(d.t.startsWith(q.spelIntro), id);
   }
 });

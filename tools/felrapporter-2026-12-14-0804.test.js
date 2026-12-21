@@ -21,7 +21,7 @@ test('8.133: delkort a säger att det gäller R₂ och R₃, facit oförändrat'
   assert.equal(JSON.stringify(q.rättSvar), '[50,100,6]');
   assert.match(text(q.spelDelar[0].fraga), /^Bestäm ersättningsresistansen för de parallellkopplade resistorerna R₂ och R₃\.$/);
   assert.match(text(q.spelDelar[0].t), /R₂ och R₃\.$/);
-  assert.match(text(q.t), /a\) Bestäm ersättningsresistansen för de parallellkopplade resistorerna R₂ och R₃\./);
+  assert.match(text(q.t), /Bestäm ersättningsresistansen för de parallellkopplade resistorerna R₂ och R₃\./);
   assert.match(text(q.spelDelar[2].fraga), /Strömmen genom R₁ är 0,12 A\. Bestäm spänningen över R₁\./);
   for (const d of q.spelDelar) assert.ok(d.t.startsWith(q.spelIntro));
 });

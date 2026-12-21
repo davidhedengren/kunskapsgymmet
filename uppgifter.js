@@ -103969,7 +103969,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><ol type=\"a\"><li>Hur många procent passerar 3,6 cm bly?</li><li>Hur många procent passerar 6,0 cm bly?</li><li>Blir den passerande andelen någonsin exakt noll i modellen? Förklara.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=3{,}6/1{,}2=3\\]</p><p>\\[p=100\\cdot2^{-3}=12{,}5\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=6/1{,}2=5\\]</p><p>\\[p=100\\cdot2^{-5}=3{,}125\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I modellen återstår hälften efter varje nytt skikt. Andelen blir därför mindre och mindre, men aldrig exakt noll för en ändlig tjocklek.</p></li><li><p>Det är en matematisk beskrivning av den genomsnittliga strålningen. En verklig detektor kan registrera noll fotoner under en kort mätning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Andelen halveras för varje nytt skikt men blir aldrig exakt noll i modellen.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}6}{1{,}2}=3\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^3=0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{6{,}0}{1{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av något är aldrig noll</p><p>Varje nytt skikt släpper igenom hälften av det som kommer in. Andelen blir därför mindre och mindre, men aldrig exakt noll.</p></li><li><p class=\"facit-rubrik\">Modell och verklighet</p><p>Modellen beskriver ett genomsnitt för väldigt många fotoner. I verkligheten kan en svag strålning stoppas helt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Andelen halveras för varje nytt skikt men blir aldrig exakt noll i modellen.</p></div></div></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur"
@@ -104007,14 +104007,14 @@ window.BANK = [
       "b",
       "c"
     ],
-    "ledtrad": "<p>Varje halveringstjocklek halverar strålningen. Dela skärmens tjocklek med halveringstjockleken.</p>",
+    "ledtrad": "<p>Hur många halveringstjocklekar är blyet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur många procent passerar ett 3,6 cm tjockt blyskikt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=3{,}6/1{,}2=3\\]</p><p>\\[p=100\\cdot2^{-3}=12{,}5\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}6}{1{,}2}=3\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^3=0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 12.5,
         "självrättning": true,
@@ -104025,7 +104025,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Varje halveringstjocklek halverar strålningen. Dela skärmens tjocklek med halveringstjockleken.</p>",
+        "ledtrad": "<p>Hur många gånger ryms 1,2 cm i 3,6 cm?</p>",
         "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur många procent passerar ett 3,6 cm tjockt blyskikt?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -104033,7 +104033,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur många procent passerar ett 6 cm tjockt blyskikt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=6/1{,}2=5\\]</p><p>\\[p=100\\cdot2^{-5}=3{,}125\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{6{,}0}{1{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3.125,
         "självrättning": true,
@@ -104044,7 +104044,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Varje halveringstjocklek halverar strålningen. Dela skärmens tjocklek med halveringstjockleken.</p>",
+        "ledtrad": "<p>Hur många gånger ryms 1,2 cm i 6,0 cm?</p>",
         "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur många procent passerar ett 6 cm tjockt blyskikt?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -104052,7 +104052,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "I modellen halveras strålningen efter varje skikt. Vad händer när fler skikt läggs till?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I modellen återstår hälften efter varje nytt skikt. Andelen blir därför mindre och mindre, men aldrig exakt noll för en ändlig tjocklek.</p></li><li><p>Det är en matematisk beskrivning av den genomsnittliga strålningen. En verklig detektor kan registrera noll fotoner under en kort mätning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen blir mindre men inte exakt noll.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av något är aldrig noll</p><p>Varje nytt skikt släpper igenom hälften av det som kommer in. Andelen blir därför mindre och mindre, men aldrig exakt noll.</p></li><li><p class=\"facit-rubrik\">Modell och verklighet</p><p>Modellen beskriver ett genomsnitt för väldigt många fotoner. I verkligheten kan en svag strålning stoppas helt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen blir mindre men inte exakt noll.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Andelen blir mindre men inte exakt noll.",
         "självrättning": true,
@@ -104080,7 +104080,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Varje nytt skikt multiplicerar en positiv andel med en halv.</p>",
+        "ledtrad": "<p>Vad blir hälften av ett positivt tal?</p>",
         "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>I modellen halveras strålningen efter varje skikt. Vad händer när fler skikt läggs till?</p>",
         "miniräknare": true
       }
@@ -104196,7 +104196,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Ett jod-131-preparat har startaktiviteten 400 MBq och halveringstiden 8,0 dygn. Bortse från att kroppen gör sig av med jod på andra sätt.</p><ol type=\"a\"><li>Bestäm aktiviteten efter 24 dygn i MBq.</li><li>Hur många halveringstider är 24 dygn?</li><li>Varför kan en halveringstid på några dygn vara användbar vid behandling?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=24/8{,}0=3\\]</p><p>\\[A=400\\cdot2^{-3}=50\\ \\mathrm{MBq}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 MBq.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=24/8{,}0=3\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 halveringstider.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Halveringstiden behöver vara lång nog för att ämnet ska hinna ge behandlingseffekt, men inte så lång att det bestrålar patienten onödigt länge efteråt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ämnet hinner ge effekt, men patienten bestrålas inte onödigt länge efter behandlingen.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{24}{8{,}0}=3\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=400\\cdot\\left(\\frac{1}{2}\\right)^3=50\\ \\mathrm{MBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 MBq.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{24}{8{,}0}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 halveringstider.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärnorna sönderfaller och blir färre</p><p>Inget nytt jod tillförs. När det finns färre radioaktiva kärnor kvar minskar aktiviteten.</p></li><li><p class=\"facit-rubrik\">Halveringstiden avgör hur snabbt det går</p><p>Med några dygns halveringstid hinner ämnet samlas i organet och ge effekt där. Efter några veckor är aktiviteten låg, så patienten bestrålas inte i onödan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ämnet hinner ge effekt, men patienten bestrålas inte onödigt länge efter behandlingen.</p></div></div></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -104242,7 +104242,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Bestäm aktiviteten efter 24 dygn i MBq.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=24/8{,}0=3\\]</p><p>\\[A=400\\cdot2^{-3}=50\\ \\mathrm{MBq}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 MBq.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{24}{8{,}0}=3\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=400\\cdot\\left(\\frac{1}{2}\\right)^3=50\\ \\mathrm{MBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 MBq.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 50,
         "självrättning": true,
@@ -104253,7 +104253,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Hur många halveringstider ryms i 24 dygn?</p>",
+        "ledtrad": "<p>Hur många gånger halveras aktiviteten på 24 dygn?</p>",
         "t": "<p>Ett jod-131-preparat har startaktiviteten 400 MBq och halveringstiden 8,0 dygn. Bortse från att kroppen gör sig av med jod på andra sätt.</p><p>Bestäm aktiviteten efter 24 dygn i MBq.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -104261,7 +104261,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur många halveringstider ryms i 24 dygn?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=24/8{,}0=3\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 halveringstider.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{24}{8{,}0}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 halveringstider.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3,
         "självrättning": true,
@@ -104272,7 +104272,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela tiden med halveringstiden.</p>",
+        "ledtrad": "<p>Hur många gånger ryms halveringstiden i 24 dygn?</p>",
         "t": "<p>Ett jod-131-preparat har startaktiviteten 400 MBq och halveringstiden 8,0 dygn. Bortse från att kroppen gör sig av med jod på andra sätt.</p><p>Hur många halveringstider ryms i 24 dygn?</p>",
         "arbetsinsats": 1,
         "miniräknare": true,
@@ -104281,7 +104281,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Ett preparat med jod-131 får inget mer jod. Varför fortsätter aktiviteten att minska?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De radioaktiva kärnorna fortsätter att sönderfalla. När de blir färre minskar aktiviteten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De radioaktiva kärnorna fortsätter att sönderfalla.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärnorna sönderfaller och blir färre</p><p>Inget nytt jod tillförs. När det finns färre radioaktiva kärnor kvar minskar aktiviteten.</p></li><li><p class=\"facit-rubrik\">Halveringstiden avgör hur snabbt det går</p><p>Med några dygns halveringstid hinner ämnet samlas i organet och ge effekt där. Efter några veckor är aktiviteten låg, så patienten bestrålas inte i onödan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De radioaktiva kärnorna fortsätter att sönderfalla.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "De radioaktiva kärnorna fortsätter att sönderfalla.",
         "självrättning": true,
@@ -104309,7 +104309,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad händer med kärnorna som redan finns i preparatet?</p>",
+        "ledtrad": "<p>Vad händer om ämnet sönderfaller mycket snabbt? Vad händer om det sönderfaller mycket långsamt?</p>",
         "t": "<p>Ett jod-131-preparat har startaktiviteten 400 MBq och halveringstiden 8,0 dygn. Bortse från att kroppen gör sig av med jod på andra sätt.</p><p>Ett preparat med jod-131 får inget mer jod. Varför fortsätter aktiviteten att minska?</p>",
         "miniräknare": true
       }
@@ -104691,7 +104691,7 @@ window.BANK = [
     "typ": "skriva reaktionsformler för alfa beta-minus beta-plus och elektroninfångning, ur text, sökt reaktionsformel",
     "poang": "(1/0/0)",
     "t": "<p>Skriv fullständiga reaktionsformler för följande sönderfall. Ange både masstal och atomnummer för dotterkärnan, och glöm inte neutrinon eller antineutrinon.</p>\n<ol type=\"a\"><li>²³⁸₉₂U sönderfaller med alfasönderfall.</li>\n<li>¹⁴₆C sönderfaller med β⁻-sönderfall.</li>\n<li>²²₁₁Na sönderfaller med β⁺-sönderfall.</li>\n<li>⁷₄Be genomgår elektroninfångning.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfa minskar masstalet med 4 och atomnumret med 2.</p><p>\\[{}^{238}_{92}\\mathrm U\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{92}\\mathrm{U}\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-minus omvandlar en neutron till en proton.</p><p>\\[{}^{14}_{6}\\mathrm C\\rightarrow{}^{14}_{7}\\mathrm N+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+e^-+\\bar\\nu_e\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-plus omvandlar en proton till en neutron.</p><p>\\[{}^{22}_{11}\\mathrm{Na}\\rightarrow{}^{22}_{10}\\mathrm{Ne}+e^++\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{22}_{11}\\mathrm{Na}\\rightarrow{}^{22}_{10}\\mathrm{Ne}+e^++\\nu_e\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid elektroninfångning tas en elektron upp av kärnan.</p><p>\\[{}^{7}_{4}\\mathrm{Be}+e^-\\rightarrow{}^{7}_{3}\\mathrm{Li}+\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{7}_{4}\\mathrm{Be}+e^-\\rightarrow{}^{7}_{3}\\mathrm{Li}+\\nu_e\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=238-4=234\\]</div><div class=\"facit-matte\">\\[Z=92-2=90\\]</div><p>Atomnumret 90 är torium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{92}\\mathrm{U}\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus: en neutron blir en proton, så \\(Z\\) ökar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=6+1=7\\]</div><p>Atomnumret 7 är kväve. En elektron och en antineutrino sänds ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+e^-+\\bar\\nu_e\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-plus: en proton blir en neutron, så \\(Z\\) minskar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=11-1=10\\]</div><p>Atomnumret 10 är neon. En positron och en neutrino sänds ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{22}_{11}\\mathrm{Na}\\rightarrow{}^{22}_{10}\\mathrm{Ne}+e^++\\nu_e\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektroninfångning: en proton blir en neutron, så \\(Z\\) minskar med 1 och \\(A\\) är oförändrat</p><p>Kärnan fångar in en elektron från atomens innersta skal. Elektronen står därför till vänster om pilen.</p><div class=\"facit-matte\">\\[Z=4-1=3\\]</div><p>Atomnumret 3 är litium. En neutrino sänds ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{7}_{4}\\mathrm{Be}+e^-\\rightarrow{}^{7}_{3}\\mathrm{Li}+\\nu_e\\).</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -104702,15 +104702,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur ändras masstalet och atomnumret vid varje sorts sönderfall?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv fullständiga reaktionsformler för följande sönderfall. Ange både masstal och atomnummer för dotterkärnan, och glöm inte neutrinon eller antineutrinon.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "²³⁸₉₂U sönderfaller med alfasönderfall.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfa minskar masstalet med 4 och atomnumret med 2.</p><p>\\[{}^{238}_{92}\\mathrm U\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{92}\\mathrm{U}\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=238-4=234\\]</div><div class=\"facit-matte\">\\[Z=92-2=90\\]</div><p>Atomnumret 90 är torium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{92}\\mathrm{U}\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Vad består en alfapartikel av? Hur många protoner och neutroner förlorar kärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -104720,8 +104720,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "¹⁴₆C sönderfaller med β⁻-sönderfall.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-minus omvandlar en neutron till en proton.</p><p>\\[{}^{14}_{6}\\mathrm C\\rightarrow{}^{14}_{7}\\mathrm N+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+e^-+\\bar\\nu_e\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus: en neutron blir en proton, så \\(Z\\) ökar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=6+1=7\\]</div><p>Atomnumret 7 är kväve. En elektron och en antineutrino sänds ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+e^-+\\bar\\nu_e\\).</p></div>",
+        "ledtrad": "<p>Vad händer med en neutron vid beta-minus-sönderfall?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -104731,8 +104731,8 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "²²₁₁Na sönderfaller med β⁺-sönderfall.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-plus omvandlar en proton till en neutron.</p><p>\\[{}^{22}_{11}\\mathrm{Na}\\rightarrow{}^{22}_{10}\\mathrm{Ne}+e^++\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{22}_{11}\\mathrm{Na}\\rightarrow{}^{22}_{10}\\mathrm{Ne}+e^++\\nu_e\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-plus: en proton blir en neutron, så \\(Z\\) minskar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=11-1=10\\]</div><p>Atomnumret 10 är neon. En positron och en neutrino sänds ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{22}_{11}\\mathrm{Na}\\rightarrow{}^{22}_{10}\\mathrm{Ne}+e^++\\nu_e\\).</p></div>",
+        "ledtrad": "<p>Vad händer med en proton vid beta-plus-sönderfall?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -104742,8 +104742,8 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "⁷₄Be genomgår elektroninfångning.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid elektroninfångning tas en elektron upp av kärnan.</p><p>\\[{}^{7}_{4}\\mathrm{Be}+e^-\\rightarrow{}^{7}_{3}\\mathrm{Li}+\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{7}_{4}\\mathrm{Be}+e^-\\rightarrow{}^{7}_{3}\\mathrm{Li}+\\nu_e\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektroninfångning: en proton blir en neutron, så \\(Z\\) minskar med 1 och \\(A\\) är oförändrat</p><p>Kärnan fångar in en elektron från atomens innersta skal. Elektronen står därför till vänster om pilen.</p><div class=\"facit-matte\">\\[Z=4-1=3\\]</div><p>Atomnumret 3 är litium. En neutrino sänds ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{7}_{4}\\mathrm{Be}+e^-\\rightarrow{}^{7}_{3}\\mathrm{Li}+\\nu_e\\).</p></div>",
+        "ledtrad": "<p>Vad blir en proton när den fångar in en elektron?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -104770,7 +104770,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Jämför alfa-, beta- och gammastrålning.</p><span class=\"fig bred\"><svg style=\"width:100%;max-width:560px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 285\" role=\"img\" aria-label=\"Papper stoppar alfa, aluminium stoppar beta och bly dämpar gamma\"><title>Förenklad jämförelse av strålskydd</title><rect x=\"205\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#f0e3cc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"219\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">papper</text><rect x=\"305\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#dce6f0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"319\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">aluminium</text><rect x=\"415\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#b8c3cf\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"429\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">bly</text><text x=\"18\" y=\"86\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#c0392b\">alfa</text><line x1=\"100\" y1=\"80\" x2=\"192\" y2=\"80\" stroke=\"#c0392b\" stroke-width=\"3\"/><polygon points=\"202,80 192,75 192,85\" fill=\"#c0392b\"/><text x=\"18\" y=\"143\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#245c9c\">beta</text><line x1=\"100\" y1=\"137\" x2=\"292\" y2=\"137\" stroke=\"#245c9c\" stroke-width=\"3\"/><polygon points=\"302,137 292,132 292,142\" fill=\"#245c9c\"/><text x=\"18\" y=\"200\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#526071\">gamma</text><line x1=\"100\" y1=\"194\" x2=\"435\" y2=\"194\" stroke=\"#526071\" stroke-width=\"3\"/><polygon points=\"445,194 435,189 435,199\" fill=\"#526071\"/><line x1=\"460\" y1=\"194\" x2=\"520\" y2=\"194\" stroke=\"#526071\" stroke-width=\"2\" stroke-dasharray=\"4 5\"/><text x=\"490\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17.23\" fill=\"#334155\">en del kvar</text><text x=\"280\" y=\"25\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">Förenklad jämförelse av strålskydd</text></svg></span><ol type=\"a\"><li>Vilket av alfa, beta och gamma stoppas av ett tunt papper?</li><li>Vilket av alfa, beta och gamma kräver normalt tjocka blyskikt för kraftig dämpning?</li><li>Förklara varför alfa har kort räckvidd men kan skada vävnad nära en källa inne i kroppen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfastrålning stoppas normalt av ett tunt papper.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfastrålning.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gammastrålning dämpas av tjocka skikt av exempelvis bly eller betong. Ett skikt tar bort en andel av strålningen, inte allt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gammastrålning.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfapartiklar är laddade och avger energi tätt längs en kort sträcka. Utanför kroppen stoppas de normalt av hudens yttersta lager. Inne i kroppen kan energin avges direkt i levande vävnad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartiklar stoppas av huden. Inne i kroppen avger de all sin energi på en kort sträcka i levande vävnad.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfastrålning har kortast räckvidd</p><p>Alfapartiklarna är stora och har laddningen \\(+2e\\). De krockar med många atomer och stoppas redan av ett papper.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfastrålning.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammastrålning är svårast att stoppa</p><p>Gammafotonerna är oladdade och växelverkar sällan med materia. Tjockt bly dämpar strålningen kraftigt, men en del kan ändå passera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gammastrålning.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utanför kroppen: huden skyddar</p><p>Alfapartiklarna stoppas av hudens yttersta, döda lager.</p></li><li><p class=\"facit-rubrik\">Inne i kroppen: all energi på en kort sträcka</p><p>Där finns inget skydd. Alfapartiklarna avger all sin energi i de levande cellerna närmast källan, och skadan blir stor där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartiklar stoppas av huden. Inne i kroppen avger de all sin energi på en kort sträcka i levande vävnad.</p></div></div></div>",
     "familj": "Joniserande strålning och genomträngning",
     "formaga": [
       "procedur"
@@ -104792,14 +104792,14 @@ window.BANK = [
       false,
       false
     ],
-    "ledtrad": "<p>Jämför strålslagens räckvidd.</p>",
+    "ledtrad": "<p>Vilket strålslag har kortast räckvidd, och vilket har längst?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Jämför alfa-, beta- och gammastrålning.</p><span class=\"fig bred\"><svg style=\"width:100%;max-width:560px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 285\" role=\"img\" aria-label=\"Papper stoppar alfa, aluminium stoppar beta och bly dämpar gamma\"><title>Förenklad jämförelse av strålskydd</title><rect x=\"205\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#f0e3cc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"219\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">papper</text><rect x=\"305\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#dce6f0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"319\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">aluminium</text><rect x=\"415\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#b8c3cf\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"429\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">bly</text><text x=\"18\" y=\"86\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#c0392b\">alfa</text><line x1=\"100\" y1=\"80\" x2=\"192\" y2=\"80\" stroke=\"#c0392b\" stroke-width=\"3\"/><polygon points=\"202,80 192,75 192,85\" fill=\"#c0392b\"/><text x=\"18\" y=\"143\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#245c9c\">beta</text><line x1=\"100\" y1=\"137\" x2=\"292\" y2=\"137\" stroke=\"#245c9c\" stroke-width=\"3\"/><polygon points=\"302,137 292,132 292,142\" fill=\"#245c9c\"/><text x=\"18\" y=\"200\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#526071\">gamma</text><line x1=\"100\" y1=\"194\" x2=\"435\" y2=\"194\" stroke=\"#526071\" stroke-width=\"3\"/><polygon points=\"445,194 435,189 435,199\" fill=\"#526071\"/><line x1=\"460\" y1=\"194\" x2=\"520\" y2=\"194\" stroke=\"#526071\" stroke-width=\"2\" stroke-dasharray=\"4 5\"/><text x=\"490\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17.23\" fill=\"#334155\">en del kvar</text><text x=\"280\" y=\"25\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">Förenklad jämförelse av strålskydd</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Vilket av alfa, beta och gamma stoppas normalt av ett tunt papper?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfastrålning stoppas normalt av ett tunt papper.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfa.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfastrålning har kortast räckvidd</p><p>Alfapartiklarna är stora och har laddningen \\(+2e\\). De krockar med många atomer och stoppas redan av ett papper.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfa.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Alfa.",
         "självrättning": true,
@@ -104827,14 +104827,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför strålslagens räckvidd.</p>",
+        "ledtrad": "<p>Vilket strålslag har kortast räckvidd?</p>",
         "t": "<p>Jämför alfa-, beta- och gammastrålning.</p><span class=\"fig bred\"><svg style=\"width:100%;max-width:560px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 285\" role=\"img\" aria-label=\"Papper stoppar alfa, aluminium stoppar beta och bly dämpar gamma\"><title>Förenklad jämförelse av strålskydd</title><rect x=\"205\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#f0e3cc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"219\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">papper</text><rect x=\"305\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#dce6f0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"319\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">aluminium</text><rect x=\"415\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#b8c3cf\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"429\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">bly</text><text x=\"18\" y=\"86\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#c0392b\">alfa</text><line x1=\"100\" y1=\"80\" x2=\"192\" y2=\"80\" stroke=\"#c0392b\" stroke-width=\"3\"/><polygon points=\"202,80 192,75 192,85\" fill=\"#c0392b\"/><text x=\"18\" y=\"143\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#245c9c\">beta</text><line x1=\"100\" y1=\"137\" x2=\"292\" y2=\"137\" stroke=\"#245c9c\" stroke-width=\"3\"/><polygon points=\"302,137 292,132 292,142\" fill=\"#245c9c\"/><text x=\"18\" y=\"200\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#526071\">gamma</text><line x1=\"100\" y1=\"194\" x2=\"435\" y2=\"194\" stroke=\"#526071\" stroke-width=\"3\"/><polygon points=\"445,194 435,189 435,199\" fill=\"#526071\"/><line x1=\"460\" y1=\"194\" x2=\"520\" y2=\"194\" stroke=\"#526071\" stroke-width=\"2\" stroke-dasharray=\"4 5\"/><text x=\"490\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17.23\" fill=\"#334155\">en del kvar</text><text x=\"280\" y=\"25\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">Förenklad jämförelse av strålskydd</text></svg></span><p>Vilket av alfa, beta och gamma stoppas normalt av ett tunt papper?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
         "fraga": "Vilket av alfa, beta och gamma behöver normalt tjocka blyskikt för kraftig dämpning?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gammastrålning dämpas av tjocka skikt av exempelvis bly eller betong. Ett skikt tar bort en andel av strålningen, inte allt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gamma.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammastrålning är svårast att stoppa</p><p>Gammafotonerna är oladdade och växelverkar sällan med materia. Tjockt bly dämpar strålningen kraftigt, men en del kan ändå passera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gamma.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Gamma.",
         "självrättning": true,
@@ -104862,14 +104862,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilket strålslag är mest genomträngande?</p>",
+        "ledtrad": "<p>Vilket strålslag är svårast att stoppa?</p>",
         "t": "<p>Jämför alfa-, beta- och gammastrålning.</p><span class=\"fig bred\"><svg style=\"width:100%;max-width:560px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 285\" role=\"img\" aria-label=\"Papper stoppar alfa, aluminium stoppar beta och bly dämpar gamma\"><title>Förenklad jämförelse av strålskydd</title><rect x=\"205\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#f0e3cc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"219\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">papper</text><rect x=\"305\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#dce6f0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"319\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">aluminium</text><rect x=\"415\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#b8c3cf\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"429\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">bly</text><text x=\"18\" y=\"86\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#c0392b\">alfa</text><line x1=\"100\" y1=\"80\" x2=\"192\" y2=\"80\" stroke=\"#c0392b\" stroke-width=\"3\"/><polygon points=\"202,80 192,75 192,85\" fill=\"#c0392b\"/><text x=\"18\" y=\"143\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#245c9c\">beta</text><line x1=\"100\" y1=\"137\" x2=\"292\" y2=\"137\" stroke=\"#245c9c\" stroke-width=\"3\"/><polygon points=\"302,137 292,132 292,142\" fill=\"#245c9c\"/><text x=\"18\" y=\"200\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#526071\">gamma</text><line x1=\"100\" y1=\"194\" x2=\"435\" y2=\"194\" stroke=\"#526071\" stroke-width=\"3\"/><polygon points=\"445,194 435,189 435,199\" fill=\"#526071\"/><line x1=\"460\" y1=\"194\" x2=\"520\" y2=\"194\" stroke=\"#526071\" stroke-width=\"2\" stroke-dasharray=\"4 5\"/><text x=\"490\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17.23\" fill=\"#334155\">en del kvar</text><text x=\"280\" y=\"25\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">Förenklad jämförelse av strålskydd</text></svg></span><p>Vilket av alfa, beta och gamma behöver normalt tjocka blyskikt för kraftig dämpning?</p>",
         "miniräknare": true
       },
       {
         "etikett": "c",
         "fraga": "Varför kan alfastrålning skada levande vävnad nära en källa inne i kroppen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfapartiklar är laddade och avger energi tätt längs en kort sträcka. Utanför kroppen stoppas de normalt av hudens yttersta lager. Inne i kroppen kan energin avges direkt i levande vävnad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den avger mycket energi på en kort sträcka.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utanför kroppen: huden skyddar</p><p>Alfapartiklarna stoppas av hudens yttersta, döda lager.</p></li><li><p class=\"facit-rubrik\">Inne i kroppen: all energi på en kort sträcka</p><p>Där finns inget skydd. Alfapartiklarna avger all sin energi i de levande cellerna närmast källan, och skadan blir stor där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den avger mycket energi på en kort sträcka.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Den avger mycket energi på en kort sträcka.",
         "självrättning": true,
@@ -104897,7 +104897,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Tänk på hur tätt energin avges.</p>",
+        "ledtrad": "<p>Var avges alfapartikelns energi när källan finns inne i kroppen?</p>",
         "t": "<p>Jämför alfa-, beta- och gammastrålning.</p><span class=\"fig bred\"><svg style=\"width:100%;max-width:560px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 285\" role=\"img\" aria-label=\"Papper stoppar alfa, aluminium stoppar beta och bly dämpar gamma\"><title>Förenklad jämförelse av strålskydd</title><rect x=\"205\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#f0e3cc\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"219\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">papper</text><rect x=\"305\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#dce6f0\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"319\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">aluminium</text><rect x=\"415\" y=\"50\" width=\"28\" height=\"174\" rx=\"3\" fill=\"#b8c3cf\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"429\" y=\"250\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">bly</text><text x=\"18\" y=\"86\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#c0392b\">alfa</text><line x1=\"100\" y1=\"80\" x2=\"192\" y2=\"80\" stroke=\"#c0392b\" stroke-width=\"3\"/><polygon points=\"202,80 192,75 192,85\" fill=\"#c0392b\"/><text x=\"18\" y=\"143\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#245c9c\">beta</text><line x1=\"100\" y1=\"137\" x2=\"292\" y2=\"137\" stroke=\"#245c9c\" stroke-width=\"3\"/><polygon points=\"302,137 292,132 292,142\" fill=\"#245c9c\"/><text x=\"18\" y=\"200\" font-family=\"Arial\" font-size=\"20.67\" fill=\"#526071\">gamma</text><line x1=\"100\" y1=\"194\" x2=\"435\" y2=\"194\" stroke=\"#526071\" stroke-width=\"3\"/><polygon points=\"445,194 435,189 435,199\" fill=\"#526071\"/><line x1=\"460\" y1=\"194\" x2=\"520\" y2=\"194\" stroke=\"#526071\" stroke-width=\"2\" stroke-dasharray=\"4 5\"/><text x=\"490\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17.23\" fill=\"#334155\">en del kvar</text><text x=\"280\" y=\"25\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18.38\" fill=\"#334155\">Förenklad jämförelse av strålskydd</text></svg></span><p>Varför kan alfastrålning skada levande vävnad nära en källa inne i kroppen?</p>",
         "miniräknare": true
       }
@@ -105175,7 +105175,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Varje klyvning av uran-235 ger 200 MeV. Ett gram innehåller 2,56·10²¹ kärnor.</p><ol type=\"a\"><li>Omvandla energin per klyvning till J.</li><li>Hur många klyvningar ger 1,0 J?</li><li>Hur mycket energi frigörs om alla kärnor i ett gram klyvs?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}2\\cdot10^{-11}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[N=1/E_f\\]</p><p>\\[N\\approx3{,}12\\cdot10^{10}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}12\\cdot10^{10}\\) klyvningar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=2{,}56\\cdot10^{21}E_f\\]</p><p>\\[E\\approx8{,}2\\cdot10^{10}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\cdot10^{10}\\) J.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}2\\cdot10^{-11}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0}{3{,}204\\cdot10^{-11}}\\approx3{,}12\\cdot10^{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}12\\cdot10^{10}\\) klyvningar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=2{,}56\\cdot10^{21}\\cdot3{,}204\\cdot10^{-11}\\approx8{,}2\\cdot10^{10}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\cdot10^{10}\\) J.</p></div></div></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "procedur"
@@ -105218,7 +105218,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Omvandla energin per klyvning till J.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}2\\cdot10^{-11}\\) J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}2\\cdot10^{-11}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3.204e-11,
         "självrättning": true,
@@ -105229,15 +105229,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Omvandla MeV till eV och sedan J.</p>",
+        "ledtrad": "<p>Hur många joule är 1 eV? Hur många elektronvolt är 200 MeV?</p>",
         "t": "<p>Varje klyvning av uran-235 ger 200 MeV. Ett gram innehåller 2,56·10²¹ kärnor.</p><p>Omvandla energin per klyvning till J.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "Varje klyvning ger 3,20·10⁻¹¹ J. Hur många klyvningar ger tillsammans 1,0 J?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[N=1{,}0/(3{,}20\\cdot10^{-11})\\]</p><p>\\[N\\approx3{,}12\\cdot10^{10}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}12\\cdot10^{10}\\) klyvningar.</p></div>",
+        "fraga": "Varje klyvning ger 3,204·10⁻¹¹ J. Hur många klyvningar ger tillsammans 1,0 J?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0}{3{,}204\\cdot10^{-11}}\\approx3{,}12\\cdot10^{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}12\\cdot10^{10}\\) klyvningar.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 31250000000,
         "självrättning": true,
@@ -105248,15 +105248,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela den sammanlagda energin med energin per klyvning.</p>",
-        "t": "<p>Varje klyvning av uran-235 ger 200 MeV. Ett gram innehåller 2,56·10²¹ kärnor.</p><p>Varje klyvning ger 3,20·10⁻¹¹ J. Hur många klyvningar ger tillsammans 1,0 J?</p>",
+        "ledtrad": "<p>Hur mycket energi ger en klyvning? Hur många behövs för 1,0 J?</p>",
+        "t": "<p>Varje klyvning av uran-235 ger 200 MeV. Ett gram innehåller 2,56·10²¹ kärnor.</p><p>Varje klyvning ger 3,204·10⁻¹¹ J. Hur många klyvningar ger tillsammans 1,0 J?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "Ett gram uran-235 innehåller 2,56·10²¹ kärnor. Varje klyvning ger 3,20·10⁻¹¹ J. Hur mycket energi frigörs om alla kärnor klyvs?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=2{,}56\\cdot10^{21}\\cdot3{,}20\\cdot10^{-11}\\]</p><p>\\[E\\approx8{,}19\\cdot10^{10}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}19\\cdot10^{10}\\) J.</p></div>",
+        "fraga": "Ett gram uran-235 innehåller 2,56·10²¹ kärnor. Varje klyvning ger 3,204·10⁻¹¹ J. Hur mycket energi frigörs om alla kärnor klyvs?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=2{,}56\\cdot10^{21}\\cdot3{,}204\\cdot10^{-11}\\approx8{,}2\\cdot10^{10}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\cdot10^{10}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 81920000000,
         "självrättning": true,
@@ -105267,13 +105267,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera antalet kärnor med energin per klyvning.</p>",
-        "t": "<p>Varje klyvning av uran-235 ger 200 MeV. Ett gram innehåller 2,56·10²¹ kärnor.</p><p>Ett gram uran-235 innehåller 2,56·10²¹ kärnor. Varje klyvning ger 3,20·10⁻¹¹ J. Hur mycket energi frigörs om alla kärnor klyvs?</p>",
+        "ledtrad": "<p>Hur mycket energi ger en klyvning? Hur många kärnor klyvs?</p>",
+        "t": "<p>Varje klyvning av uran-235 ger 200 MeV. Ett gram innehåller 2,56·10²¹ kärnor.</p><p>Ett gram uran-235 innehåller 2,56·10²¹ kärnor. Varje klyvning ger 3,204·10⁻¹¹ J. Hur mycket energi frigörs om alla kärnor klyvs?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Omvandla MeV till eV och sedan J.</p>",
+    "ledtrad": "<p>Hur många joule är 1 eV? Hur mycket energi ger en klyvning?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 2,
@@ -105290,7 +105290,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(4/0/0)",
     "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Hur stor är produkternas totala massa?</li><li>Bestäm massminskningen i u.</li><li>Bestäm frigjord energi i MeV.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{efter}=222{,}017578+4{,}002602\\]</p><p>\\[m_{efter}=226{,}020180\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 226,020180 u.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}005230\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005230 u.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[Q=0{,}005230\\cdot931{,}5\\]</p><p>\\[Q\\approx4{,}87\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkternas massa: \\(m_{\\text{efter}}=m_{\\mathrm{Rn}}+m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=222{,}017578+4{,}002602=226{,}020180\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 226,020180 u.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=226{,}025410-226{,}020180=0{,}005230\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005230 u.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005230\\cdot931{,}5\\approx4{,}87\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -105335,14 +105335,14 @@ window.BANK = [
       "d"
     ],
     "familjNyckelTidigare": "karnreaktioner__mass_energi_ekvivalens",
-    "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+    "ledtrad": "<p>Vilken partikel sänds ut vid alfasönderfall, och vad händer med massan?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Skriv reaktionsformeln.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radon-222, atomnummer 86.</p></div>",
+        "fraga": "Radium-226 har atomnummer 88. Vilken kärna bildas vid alfasönderfallet?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radon-222, atomnummer 86.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Radon-222, atomnummer 86.",
         "självrättning": true,
@@ -105370,14 +105370,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
-        "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Skriv reaktionsformeln.</p>",
+        "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
+        "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Radium-226 har atomnummer 88. Vilken kärna bildas vid alfasönderfallet?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
         "fraga": "Radium-226 alfasönderfaller till radon-222 och helium-4. Atommassorna är 222,017578 u och 4,002602 u. Hur stor är produkternas totala massa?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{efter}=222{,}017578+4{,}002602\\]</p><p>\\[m_{efter}=226{,}020180\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 226,020180 u.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkternas massa: \\(m_{\\text{efter}}=m_{\\mathrm{Rn}}+m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=222{,}017578+4{,}002602=226{,}020180\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 226,020180 u.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 226.02017999999998,
         "självrättning": true,
@@ -105388,7 +105388,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Addera de två produktmassorna.</p>",
+        "ledtrad": "<p>Vilka atomer finns efter sönderfallet?</p>",
         "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Radium-226 alfasönderfaller till radon-222 och helium-4. Atommassorna är 222,017578 u och 4,002602 u. Hur stor är produkternas totala massa?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -105396,7 +105396,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Vid ett radiumsönderfall är atommassan före 226,025410 u och den totala massan efter 226,020180 u. Bestäm massminskningen i u.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}005230\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005230 u.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=226{,}025410-226{,}020180=0{,}005230\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005230 u.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.005230000000011614,
         "självrättning": true,
@@ -105407,7 +105407,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dra massan efter från massan före.</p>",
+        "ledtrad": "<p>Jämför massan före med massan efter.</p>",
         "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Vid ett radiumsönderfall är atommassan före 226,025410 u och den totala massan efter 226,020180 u. Bestäm massminskningen i u.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -105415,7 +105415,7 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "Vid ett radiumsönderfall minskar massan med 0,005230 u. Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[Q=0{,}005230\\cdot931{,}5\\]</p><p>\\[Q\\approx4{,}87\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005230\\cdot931{,}5\\approx4{,}87\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.871745000010819,
         "självrättning": true,
@@ -105426,7 +105426,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera massminskningen med 931,5 MeV/u.</p>",
+        "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Radium-226, atomnummer 88, alfasönderfaller till radon-222, atomnummer 86. Atommassorna är 226,025410 u, 222,017578 u och 4,002602 u för radium, radon och helium.</p><p>Vid ett radiumsönderfall minskar massan med 0,005230 u. Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -105640,7 +105640,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Ett röntgenrör accelererar elektroner genom 60 kV.</p><ol type=\"a\"><li>Bestäm maximal fotonenergi i keV.</li><li>Bestäm den kortaste våglängden.</li><li>Förklara varför ingen foton kan få mer energi än så.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En elektron som accelereras genom 1 V får energin 1 eV. Vid 60 kV får den 60 keV. En foton kan som mest få hela denna energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 keV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=60\\cdot10^3\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E\\approx9{,}61\\cdot10^{-15}\\ \\mathrm{J}\\]</p></li><li><p>\\[\\lambda=hc/E\\]</p><p>\\[\\lambda\\approx2{,}07\\cdot10^{-11}\\ \\mathrm{m}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}07\\cdot10^{-11}\\) m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elektronen kan högst avge hela sin rörelseenergi. En foton kan därför inte få mer energi än så.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron kan inte avge mer energi än sin rörelseenergi.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronens rörelseenergi: \\(E_k=eU\\)</p><p>En elektron som accelereras genom 1 V får energin 1 eV. Genom 60 kV får den 60 keV. En foton kan som mest få hela den energin.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 keV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=60\\cdot10^3\\cdot1{,}602\\cdot10^{-19}\\approx9{,}612\\cdot10^{-15}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><p>Den största energin ger den kortaste våglängden.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{9{,}612\\cdot10^{-15}}\\approx2{,}07\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}07\\cdot10^{-11}\\) m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras</p><p>När elektronen bromsas in kan den högst avge all sin rörelseenergi. En foton kan därför aldrig få mer energi än elektronen hade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron kan inte avge mer energi än sin rörelseenergi.</p></div></div></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -105662,14 +105662,14 @@ window.BANK = [
       true,
       false
     ],
-    "ledtrad": "<p>Vad betyder en elektronvolt?</p>",
+    "ledtrad": "<p>Hur stor rörelseenergi får en elektron som accelereras genom 60 kV?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett röntgenrör accelererar elektroner genom 60 kV.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm maximal fotonenergi i keV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En elektron som accelereras genom 1 V får energin 1 eV. Vid 60 kV får den 60 keV. En foton kan som mest få hela denna energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 keV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronens rörelseenergi: \\(E_k=eU\\)</p><p>En elektron som accelereras genom 1 V får energin 1 eV. Genom 60 kV får den 60 keV. En foton kan som mest få hela den energin.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 keV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 60,
         "självrättning": true,
@@ -105688,7 +105688,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En röntgenfoton har energin 60 keV. Bestäm våglängden.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=60\\cdot10^3\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E\\approx9{,}61\\cdot10^{-15}\\ \\mathrm{J}\\]</p></li><li><p>\\[\\lambda=hc/E\\]</p><p>\\[\\lambda\\approx2{,}07\\cdot10^{-11}\\ \\mathrm{m}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}07\\cdot10^{-11}\\) m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=60\\cdot10^3\\cdot1{,}602\\cdot10^{-19}\\approx9{,}612\\cdot10^{-15}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><p>Den största energin ger den kortaste våglängden.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{9{,}612\\cdot10^{-15}}\\approx2{,}07\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}07\\cdot10^{-11}\\) m.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.0666612567623803e-11,
         "självrättning": true,
@@ -105699,7 +105699,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd E = hc/λ och omvandla keV till J.</p>",
+        "ledtrad": "<p>Hur beror våglängden på fotonens energi? Skriv energin i joule.</p>",
         "t": "<p>Ett röntgenrör accelererar elektroner genom 60 kV.</p><p>En röntgenfoton har energin 60 keV. Bestäm våglängden.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -105707,7 +105707,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Varför kan en röntgenfoton inte få mer energi än den infallande elektronens rörelseenergi?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elektronen kan högst avge hela sin rörelseenergi. En foton kan därför inte få mer energi än så.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin bevaras.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras</p><p>När elektronen bromsas in kan den högst avge all sin rörelseenergi. En foton kan därför aldrig få mer energi än elektronen hade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin bevaras.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Energin bevaras.",
         "självrättning": true,
@@ -105735,7 +105735,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken bevarandelag gäller?</p>",
+        "ledtrad": "<p>Vart tar elektronens rörelseenergi vägen när den bromsas in?</p>",
         "t": "<p>Ett röntgenrör accelererar elektroner genom 60 kV.</p><p>Varför kan en röntgenfoton inte få mer energi än den infallande elektronens rörelseenergi?</p>",
         "miniräknare": true
       }
@@ -105868,7 +105868,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(2/1/0)",
     "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><ol type=\"a\"><li>Hur många procent passerar ett 2,4 cm tjockt blyskikt?</li><li>Hur många procent passerar ett 6 cm tjockt blyskikt?</li><li>Hur tjockt blyskikt behövs för att bara 1,0 % ska passera?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=2{,}4/1{,}2=2\\]</p><p>\\[p=100\\cdot2^{-2}=25\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=6/1{,}2=5\\]</p><p>\\[p=100\\cdot2^{-5}=3{,}125\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[0{,}010=2^{-x/1{,}2}\\]</p><p>\\[\\ln(0{,}010)=-(x/1{,}2)\\ln2\\]</p></li><li><p>\\[x=-1{,}2\\ln(0{,}010)/\\ln2\\]</p><p>\\[x\\approx7{,}97\\ \\mathrm{cm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 8,0 cm.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}4}{1{,}2}=2\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{6}{1{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(0{,}010=\\left(\\frac{1}{2}\\right)^n\\)</p><p>Logaritmera båda leden för att lösa ut n.</p><div class=\"facit-matte\">\\[n=\\frac{\\ln0{,}010}{\\ln0{,}5}\\approx6{,}64\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=6{,}64\\cdot1{,}2\\approx8{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,0 cm.</p></div></div></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur",
@@ -105907,14 +105907,14 @@ window.BANK = [
       "b",
       "c"
     ],
-    "ledtrad": "<p>Varje halveringstjocklek halverar strålningen. Dela skärmens tjocklek med halveringstjockleken.</p>",
+    "ledtrad": "<p>Hur många halveringstjocklekar är blyet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur många procent passerar ett 2,4 cm tjockt blyskikt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=2{,}4/1{,}2=2\\]</p><p>\\[p=100\\cdot2^{-2}=25\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}4}{1{,}2}=2\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 25.0,
         "självrättning": true,
@@ -105925,7 +105925,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Varje halveringstjocklek halverar strålningen. Dela skärmens tjocklek med halveringstjockleken.</p>",
+        "ledtrad": "<p>Hur många gånger ryms 1,2 cm i 2,4 cm?</p>",
         "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur många procent passerar ett 2,4 cm tjockt blyskikt?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -105933,7 +105933,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur många procent passerar ett 6 cm tjockt blyskikt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=6/1{,}2=5\\]</p><p>\\[p=100\\cdot2^{-5}=3{,}125\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{6}{1{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3.125,
         "självrättning": true,
@@ -105944,7 +105944,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Varje halveringstjocklek halverar strålningen. Dela skärmens tjocklek med halveringstjockleken.</p>",
+        "ledtrad": "<p>Hur många gånger ryms 1,2 cm i 6 cm?</p>",
         "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur många procent passerar ett 6 cm tjockt blyskikt?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -105952,7 +105952,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Hur tjockt blyskikt behövs för att bara 1,0 % ska passera?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[0{,}010=2^{-x/1{,}2}\\]</p><p>\\[\\ln(0{,}010)=-(x/1{,}2)\\ln2\\]</p></li><li><p>\\[x=-1{,}2\\ln(0{,}010)/\\ln2\\]</p><p>\\[x\\approx7{,}97\\ \\mathrm{cm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 8,0 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(0{,}010=\\left(\\frac{1}{2}\\right)^n\\)</p><p>Logaritmera båda leden för att lösa ut n.</p><div class=\"facit-matte\">\\[n=\\frac{\\ln0{,}010}{\\ln0{,}5}\\approx6{,}64\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=6{,}64\\cdot1{,}2\\approx8{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,0 cm.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7.972627427729669,
         "självrättning": true,
@@ -105963,7 +105963,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Skriv kvarvarande andel som 2 upphöjt till −x/1,2 och ta logaritmen.</p>",
+        "ledtrad": "<p>Skriv andelen som en potens av en halv. Hur löser du ut exponenten?</p>",
         "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur tjockt blyskikt behövs för att bara 1,0 % ska passera?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -106441,7 +106441,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Ett gram uran-235 ger 8,20·10¹⁰ J vid klyvning. En liter bensin ger 32 MJ. En bil drar 0,60 liter bensin per mil.</p><ol type=\"a\"><li>Hur många liter bensin motsvarar samma energi?</li><li>Hur långt räcker den bensinmängden?</li><li>Vad säger jämförelsen om mängden bränsle som behövs? Förklara.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[32\\ \\mathrm{MJ}=32\\cdot10^6\\ \\mathrm J\\]</p></li><li><p>\\[V=8{,}20\\cdot10^{10}/(32\\cdot10^6)\\]</p><p>\\[V\\approx2560\\ \\mathrm{L}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2 560 liter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[s=V/0{,}60\\]</p><p>\\[s\\approx4270\\ \\mathrm{mil}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4 270 mil.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uran-235 ger mycket energi per gram. Därför kan en liten mängd bränsle ge mycket energi. Den verkliga bränsleförbrukningen beror också på verkningsgrad och hur stor andel av bränslet som klyvs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En mycket liten mängd uran kan ge lika mycket energi som en stor mängd bensin.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen bensin: \\(V=\\frac{E}{\\text{energi per liter}}\\)</p><p>En liter bensin ger 32 MJ, alltså \\(32\\cdot10^6\\) J.</p><div class=\"facit-matte\">\\[V=\\frac{8{,}20\\cdot10^{10}}{32\\cdot10^6}\\approx2\\,560\\ \\mathrm{L}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 560 liter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan: \\(s=\\frac{V}{\\text{liter per mil}}\\)</p><div class=\"facit-matte\">\\[s=\\frac{2\\,560}{0{,}60}\\approx4\\,270\\ \\mathrm{mil}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4 270 mil.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi per massa</p><p>Ett enda gram uran-235 ger lika mycket energi som nästan två ton bensin. Därför behövs mycket lite bränsle. I en verklig reaktor går det åt mer uran, eftersom bara en del av bränslet klyvs och en del av energin blir spillvärme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En mycket liten mängd uran kan ge lika mycket energi som en stor mängd bensin.</p></div></div></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "procedur"
@@ -106479,14 +106479,14 @@ window.BANK = [
       "b",
       "c"
     ],
-    "ledtrad": "<p>Dela energin med energi per liter.</p>",
+    "ledtrad": "<p>Hur mycket energi ger en liter bensin i joule?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett gram uran-235 ger 8,20·10¹⁰ J vid klyvning. En liter bensin ger 32 MJ. En bil drar 0,60 liter bensin per mil.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur många liter bensin motsvarar samma energi?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[32\\ \\mathrm{MJ}=32\\cdot10^6\\ \\mathrm J\\]</p></li><li><p>\\[V=8{,}20\\cdot10^{10}/(32\\cdot10^6)\\]</p><p>\\[V\\approx2560\\ \\mathrm{L}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2 560 liter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen bensin: \\(V=\\frac{E}{\\text{energi per liter}}\\)</p><p>En liter bensin ger 32 MJ, alltså \\(32\\cdot10^6\\) J.</p><div class=\"facit-matte\">\\[V=\\frac{8{,}20\\cdot10^{10}}{32\\cdot10^6}\\approx2\\,560\\ \\mathrm{L}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 560 liter.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2562.5,
         "självrättning": true,
@@ -106497,7 +106497,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela energin med energi per liter.</p>",
+        "ledtrad": "<p>Hur mycket energi ger en liter bensin i joule?</p>",
         "t": "<p>Ett gram uran-235 ger 8,20·10¹⁰ J vid klyvning. En liter bensin ger 32 MJ. En bil drar 0,60 liter bensin per mil.</p><p>Hur många liter bensin motsvarar samma energi?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -106505,7 +106505,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En energimängd motsvarar 2 560 liter bensin. Hur långt räcker bensinen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[s=2560/0{,}60\\]</p><p>\\[s\\approx4270\\ \\mathrm{mil}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4 270 mil.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan: \\(s=\\frac{V}{\\text{liter per mil}}\\)</p><div class=\"facit-matte\">\\[s=\\frac{2\\,560}{0{,}60}\\approx4\\,270\\ \\mathrm{mil}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4 270 mil.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4266.666666666667,
         "självrättning": true,
@@ -106516,7 +106516,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela antalet liter med liter per mil.</p>",
+        "ledtrad": "<p>Hur många liter drar bilen på en mil?</p>",
         "t": "<p>Ett gram uran-235 ger 8,20·10¹⁰ J vid klyvning. En liter bensin ger 32 MJ. En bil drar 0,60 liter bensin per mil.</p><p>En energimängd motsvarar 2 560 liter bensin. Hur långt räcker bensinen?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -106524,7 +106524,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Uran-235 ger mycket mer energi per gram än bensin. Vad innebär det för mängden bränsle som behövs för samma frigjorda energi?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uran-235 ger mycket energi per gram. Därför kan en liten mängd bränsle ge mycket energi. Den verkliga bränsleförbrukningen beror också på verkningsgrad och hur stor andel av bränslet som klyvs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En mindre massa uran-235 behövs.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi per massa</p><p>Ett enda gram uran-235 ger lika mycket energi som nästan två ton bensin. Därför behövs mycket lite bränsle. I en verklig reaktor går det åt mer uran, eftersom bara en del av bränslet klyvs och en del av energin blir spillvärme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En mindre massa uran-235 behövs.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "En mindre massa uran-235 behövs.",
         "självrättning": true,
@@ -106552,7 +106552,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför energi per gram.</p>",
+        "ledtrad": "<p>Jämför massan uran med mängden bensin i de tidigare uppgifterna.</p>",
         "t": "<p>Ett gram uran-235 ger 8,20·10¹⁰ J vid klyvning. En liter bensin ger 32 MJ. En bil drar 0,60 liter bensin per mil.</p><p>Uran-235 ger mycket mer energi per gram än bensin. Vad innebär det för mängden bränsle som behövs för samma frigjorda energi?</p>",
         "miniräknare": true
       }
@@ -106572,7 +106572,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Skriv färdigt följande reaktionsformler.</p>\n<ol type=\"a\"><li>²³⁹₉₄Pu → ____ + ⁴₂He</li>\n<li>²²₁₁Na → ____ + e⁺ + ν</li>\n<li>____ → ¹⁴₇N + e⁻ + ν̄</li>\n<li>⁶⁰₂₇Co → ⁶⁰₂₈Ni + ____ + ν̄</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Plutonium-239 genomgår alfa-sönderfall.</p><p>\\[{}^{239}_{94}\\mathrm{Pu}\\rightarrow{}^{235}_{92}\\mathrm U+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{235}_{92}\\mathrm{U}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-plus sänker atomnumret med 1.</p><p>\\[{}^{22}_{11}\\mathrm{Na}\\rightarrow{}^{22}_{10}\\mathrm{Ne}+e^++\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{22}_{10}\\mathrm{Ne}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Baklänges från kväve-14 vid beta-minus fås kol-14.</p><p>\\[{}^{14}_{6}\\mathrm C\\rightarrow{}^{14}_{7}\\mathrm N+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{14}_{6}\\mathrm{C}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den saknade partikeln är en elektron.</p><p>\\[{}^{60}_{27}\\mathrm{Co}\\rightarrow{}^{60}_{28}\\mathrm{Ni}+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=239-4=235\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{235}_{92}\\mathrm{U}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-plus: en proton blir en neutron, så \\(Z\\) minskar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=11-1=10\\]</div><p>Atomnumret 10 är neon, och masstalet är fortfarande 22.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{22}_{10}\\mathrm{Ne}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna baklänges från beta-minus: \\(Z\\) ökade med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=7-1=6\\]</div><p>Atomnumret 6 är kol, och masstalet är fortfarande 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{14}_{6}\\mathrm{C}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den utsända partikeln har laddningstalet x.</p><div class=\"facit-matte\">\\[27=28+x\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div><p>Partikeln har laddningen \\(-e\\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -106583,15 +106583,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Räkna ut vilket masstal och atomnummer som saknas i varje reaktion.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv färdigt följande reaktionsformler.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "²³⁹₉₄Pu → ____ + ⁴₂He",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Plutonium-239 genomgår alfa-sönderfall.</p><p>\\[{}^{239}_{94}\\mathrm{Pu}\\rightarrow{}^{235}_{92}\\mathrm U+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{235}_{92}\\mathrm{U}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=239-4=235\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{235}_{92}\\mathrm{U}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -106601,8 +106601,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "²²₁₁Na → ____ + e⁺ + ν",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-plus sänker atomnumret med 1.</p><p>\\[{}^{22}_{11}\\mathrm{Na}\\rightarrow{}^{22}_{10}\\mathrm{Ne}+e^++\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{22}_{10}\\mathrm{Ne}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-plus: en proton blir en neutron, så \\(Z\\) minskar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=11-1=10\\]</div><p>Atomnumret 10 är neon, och masstalet är fortfarande 22.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{22}_{10}\\mathrm{Ne}\\).</p></div>",
+        "ledtrad": "<p>En proton har blivit en neutron. Vilket atomnummer har den nya kärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -106612,8 +106612,8 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "____ → ¹⁴₇N + e⁻ + ν̄",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Baklänges från kväve-14 vid beta-minus fås kol-14.</p><p>\\[{}^{14}_{6}\\mathrm C\\rightarrow{}^{14}_{7}\\mathrm N+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{14}_{6}\\mathrm{C}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna baklänges från beta-minus: \\(Z\\) ökade med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=7-1=6\\]</div><p>Atomnumret 6 är kol, och masstalet är fortfarande 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{14}_{6}\\mathrm{C}\\).</p></div>",
+        "ledtrad": "<p>En neutron har blivit en proton. Vilket atomnummer hade kärnan innan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -106623,8 +106623,8 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "⁶⁰₂₇Co → ⁶⁰₂₈Ni + ____ + ν̄",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den saknade partikeln är en elektron.</p><p>\\[{}^{60}_{27}\\mathrm{Co}\\rightarrow{}^{60}_{28}\\mathrm{Ni}+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den utsända partikeln har laddningstalet x.</p><div class=\"facit-matte\">\\[27=28+x\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div><p>Partikeln har laddningen \\(-e\\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div>",
+        "ledtrad": "<p>Atomnumret ökar från 27 till 28. Vilken laddning måste den utsända partikeln ha?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -107559,7 +107559,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Vilka partiklar skickas ut vid följande typer av radioaktivt sönderfall?</p>\n<ol type=\"a\"><li>β⁺-sönderfall</li><li>α-sönderfall</li><li>β⁻-sönderfall</li><li>γ-sönderfall</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-plus avger en positron och en neutrino.</p><p>\\[p\\rightarrow n+e^++\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron och en neutrino.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfa avger en heliumkärna: två protoner och två neutroner.</p><p>\\[{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En heliumkärna.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-minus avger en elektron och en antineutrino.</p><p>\\[n\\rightarrow p+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron och en antineutrino.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gamma är en foton. Kärnan går till en lägre energinivå, medan A och Z är oförändrade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-plus-sönderfall: \\(\\mathrm p\\to\\mathrm n+\\mathrm e^++\\nu_{\\mathrm e}\\)</p><p>En proton i kärnan blir en neutron. Då bildas en positron och en neutrino, som lämnar kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron och en neutrino.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: en \\({}^{4}_{2}\\mathrm{He}\\)-kärna lämnar kärnan</p><p>Alfapartikeln består av två protoner och två neutroner. Den är alltså en heliumkärna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En heliumkärna.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: \\(\\mathrm n\\to\\mathrm p+\\mathrm e^-+\\bar\\nu_{\\mathrm e}\\)</p><p>En neutron i kärnan blir en proton. Då bildas en elektron och en antineutrino, som lämnar kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron och en antineutrino.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammasönderfall: kärnan går till en lägre energinivå</p><p>Energin sänds ut som en foton. Antalet protoner och neutroner är oförändrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton.</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -107577,8 +107577,8 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "β⁺-sönderfall",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-plus avger en positron och en neutrino.</p><p>\\[p\\rightarrow n+e^++\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron och en neutrino.</p></div>",
-        "ledtrad": "<p>Vilken partikel hör till den här sönderfallstypen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-plus-sönderfall: \\(\\mathrm p\\to\\mathrm n+\\mathrm e^++\\nu_{\\mathrm e}\\)</p><p>En proton i kärnan blir en neutron. Då bildas en positron och en neutrino, som lämnar kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron och en neutrino.</p></div>",
+        "ledtrad": "<p>En proton blir en neutron. Vilken positiv partikel sänds ut, och vad mer?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -107588,8 +107588,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "α-sönderfall",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfa avger en heliumkärna: två protoner och två neutroner.</p><p>\\[{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En heliumkärna.</p></div>",
-        "ledtrad": "<p>Vilken partikel hör till den här sönderfallstypen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: en \\({}^{4}_{2}\\mathrm{He}\\)-kärna lämnar kärnan</p><p>Alfapartikeln består av två protoner och två neutroner. Den är alltså en heliumkärna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En heliumkärna.</p></div>",
+        "ledtrad": "<p>Vilken partikel består av två protoner och två neutroner?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -107599,8 +107599,8 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "β⁻-sönderfall",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-minus avger en elektron och en antineutrino.</p><p>\\[n\\rightarrow p+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron och en antineutrino.</p></div>",
-        "ledtrad": "<p>Vilken partikel hör till den här sönderfallstypen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: \\(\\mathrm n\\to\\mathrm p+\\mathrm e^-+\\bar\\nu_{\\mathrm e}\\)</p><p>En neutron i kärnan blir en proton. Då bildas en elektron och en antineutrino, som lämnar kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron och en antineutrino.</p></div>",
+        "ledtrad": "<p>En neutron blir en proton. Vilken negativ partikel sänds ut, och vad mer?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -107610,8 +107610,8 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "γ-sönderfall",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gamma är en foton. Kärnan går till en lägre energinivå, medan A och Z är oförändrade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton.</p></div>",
-        "ledtrad": "<p>Vilken partikel hör till den här sönderfallstypen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammasönderfall: kärnan går till en lägre energinivå</p><p>Energin sänds ut som en foton. Antalet protoner och neutroner är oförändrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton.</p></div>",
+        "ledtrad": "<p>Kärnan gör sig bara av med energi. Hur lämnar energin kärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -107638,7 +107638,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>En möjlig klyvningsreaktion är ²³⁵₉₂U + n → ¹⁴⁰₅₄Xe + X + 2n.</p><ol type=\"a\"><li>Bestäm X:s masstal.</li><li>Bestäm X:s atomnummer.</li><li>Förklara neutronernas roll i en kedjereaktion.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[235+1=140+A+2\\]</p><p>\\[A=236-140-2=94\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Masstalet är 94.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[92=54+Z\\]</p><p>\\[Z=92-54=38\\]</p></li><li><p>Atomnummer 38 är strontium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomnumret är 38.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Neutronerna kan träffa andra urankärnor och orsaka fler klyvningar. Det gör en kedjereaktion möjlig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronerna kan klyva nya urankärnor, som i sin tur skickar ut nya neutroner.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[235+1=140+A+2\\cdot1\\]</div><div class=\"facit-matte\">\\[A=236-140-2=94\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Masstalet är 94.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><p>Neutronerna saknar laddning.</p><div class=\"facit-matte\">\\[92=54+Z\\]</div><div class=\"facit-matte\">\\[Z=92-54=38\\]</div><p>Atomnumret 38 är strontium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomnumret är 38.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En klyvning kan starta nästa</p><p>Neutronerna som frigörs kan träffa andra urankärnor och klyva dem. Då frigörs nya neutroner, och på så sätt kan klyvningarna fortsätta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronerna kan klyva nya urankärnor, som i sin tur skickar ut nya neutroner.</p></div></div></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "procedur"
@@ -107660,14 +107660,14 @@ window.BANK = [
       true,
       false
     ],
-    "ledtrad": "<p>Det sammanlagda masstalet bevaras.</p>",
+    "ledtrad": "<p>Vad bevaras vid en kärnreaktion?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En möjlig klyvningsreaktion är ²³⁵₉₂U + n → ¹⁴⁰₅₄Xe + X + 2n.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm X:s masstal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[235+1=140+A+2\\]</p><p>\\[A=236-140-2=94\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Masstalet är 94.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[235+1=140+A+2\\cdot1\\]</div><div class=\"facit-matte\">\\[A=236-140-2=94\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Masstalet är 94.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 94,
         "självrättning": true,
@@ -107678,7 +107678,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Det sammanlagda masstalet bevaras.</p>",
+        "ledtrad": "<p>Summan av masstalen är lika före och efter. Glöm inte neutronerna.</p>",
         "t": "<p>En möjlig klyvningsreaktion är ²³⁵₉₂U + n → ¹⁴⁰₅₄Xe + X + 2n.</p><p>Bestäm X:s masstal.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -107686,7 +107686,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Bestäm X:s atomnummer.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[92=54+Z\\]</p><p>\\[Z=92-54=38\\]</p></li><li><p>Atomnummer 38 är strontium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomnumret är 38.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><p>Neutronerna saknar laddning.</p><div class=\"facit-matte\">\\[92=54+Z\\]</div><div class=\"facit-matte\">\\[Z=92-54=38\\]</div><p>Atomnumret 38 är strontium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomnumret är 38.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 38,
         "självrättning": true,
@@ -107697,7 +107697,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Det sammanlagda atomnumret bevaras.</p>",
+        "ledtrad": "<p>Summan av atomnumren är lika före och efter. Vilket atomnummer har en neutron?</p>",
         "t": "<p>En möjlig klyvningsreaktion är ²³⁵₉₂U + n → ¹⁴⁰₅₄Xe + X + 2n.</p><p>Bestäm X:s atomnummer.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -107705,7 +107705,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Varför kan neutroner som frigörs vid uranklyvning starta en kedjereaktion?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Neutronerna kan träffa andra urankärnor och orsaka fler klyvningar. Det gör en kedjereaktion möjlig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De kan orsaka nya klyvningar av andra urankärnor.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En klyvning kan starta nästa</p><p>Neutronerna som frigörs kan träffa andra urankärnor och klyva dem. Då frigörs nya neutroner, och på så sätt kan klyvningarna fortsätta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De kan orsaka nya klyvningar av andra urankärnor.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "De kan orsaka nya klyvningar av andra urankärnor.",
         "självrättning": true,
@@ -107769,7 +107769,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Vid vissa typer av sönderfall frigörs energi.</p>\n<ol type=\"a\"><li>Varför kan det frigöras energi vid sönderfall?</li>\n<li>Vad menas med begreppet massdefekt?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Energi kan frigöras när produkternas sammanlagda massa är mindre än massan före sönderfallet. Massminskningen motsvarar rörelseenergi hos produkterna och ibland foton- eller neutrinoenergi.</p><p>\\[Q=(m_{före}-m_{efter})c^2\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkternas sammanlagda massa är mindre än massan före sönderfallet. Skillnaden blir energi.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En kärna har mindre massa än dess protoner och neutroner har tillsammans när de är fria. Den masskillnaden kallas massdefekt och motsvarar kärnans bindningsenergi.</p><p>\\[E=\\Delta mc^2\\]</p></li><li><p>Vid en kärnreaktion används samma energisamband för skillnaden mellan massan före och efter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden mellan massan hos de fria protonerna och neutronerna och massan hos kärnan.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\,c^2\\)</p><p>Vid sönderfallet minskar den totala massan. Massminskningen motsvarar den energi som frigörs. Energin blir rörelseenergi hos produkterna och ibland även strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkternas sammanlagda massa är mindre än massan före sönderfallet. Skillnaden blir energi.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massdefekt: \\(\\Delta m=m_{\\text{fria nukleoner}}-m_{\\text{kärna}}\\)</p><p>En kärna har mindre massa än vad dess protoner och neutroner har tillsammans när de är fria. Massdefekten motsvarar kärnans bindningsenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden mellan massan hos de fria protonerna och neutronerna och massan hos kärnan.</p></div></div></div>",
     "familj": "Energi i kärnreaktioner",
     "formaga": [
       "begrepp",
@@ -107781,15 +107781,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__mass_energi_ekvivalens",
-    "ledtrad": "<p>Masskillnaden motsvarar energi genom E = Δmc².</p>",
+    "ledtrad": "<p>Jämför massan före sönderfallet med massan efter.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Vid vissa typer av sönderfall frigörs energi.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Varför kan det frigöras energi vid sönderfall?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Energi kan frigöras när produkternas sammanlagda massa är mindre än massan före sönderfallet. Massminskningen motsvarar rörelseenergi hos produkterna och ibland foton- eller neutrinoenergi.</p><p>\\[Q=(m_{före}-m_{efter})c^2\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkternas sammanlagda massa är mindre än massan före sönderfallet. Skillnaden blir energi.</p></div>",
-        "ledtrad": "<p>Massminskningen motsvarar den frigjorda energin.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\,c^2\\)</p><p>Vid sönderfallet minskar den totala massan. Massminskningen motsvarar den energi som frigörs. Energin blir rörelseenergi hos produkterna och ibland även strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkternas sammanlagda massa är mindre än massan före sönderfallet. Skillnaden blir energi.</p></div>",
+        "ledtrad": "<p>Jämför massan före sönderfallet med massan efter.</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -107799,8 +107799,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Vad menas med begreppet massdefekt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En kärna har mindre massa än dess protoner och neutroner har tillsammans när de är fria. Den masskillnaden kallas massdefekt och motsvarar kärnans bindningsenergi.</p><p>\\[E=\\Delta mc^2\\]</p></li><li><p>Vid en kärnreaktion används samma energisamband för skillnaden mellan massan före och efter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden mellan massan hos de fria protonerna och neutronerna och massan hos kärnan.</p></div>",
-        "ledtrad": "<p>Massminskningen motsvarar den frigjorda energin.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massdefekt: \\(\\Delta m=m_{\\text{fria nukleoner}}-m_{\\text{kärna}}\\)</p><p>En kärna har mindre massa än vad dess protoner och neutroner har tillsammans när de är fria. Massdefekten motsvarar kärnans bindningsenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden mellan massan hos de fria protonerna och neutronerna och massan hos kärnan.</p></div>",
+        "ledtrad": "<p>Jämför kärnans massa med massan hos dess protoner och neutroner när de är fria.</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -108060,7 +108060,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(3/0/0)",
     "t": "<p>Jod-131 försvinner genom radioaktivt sönderfall (halveringstid 8,0 dygn) och genom att kroppen utsöndrar ämnet (halveringstid 80 dygn). Båda processerna pågår samtidigt.</p><ol type=\"a\"><li>Visa sambandet 1/Teff = 1/Tfys + 1/Tbio och beräkna Teff i dygn.</li><li>Hur många procent finns kvar efter 30 dygn?</li><li>Förklara varför Teff är kortare än båda de andra halveringstiderna.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Både sönderfall och utsöndring minskar mängden. De två bortförselkonstanterna adderas.</p><p>\\[\\lambda_{eff}=\\lambda_{fys}+\\lambda_{bio}\\]</p><p>\\[\\lambda=\\ln2/T\\]</p></li><li><p>Dividera båda sidor med ln 2.</p><p>\\[1/T_{eff}=1/T_{fys}+1/T_{bio}\\]</p></li><li><p>\\[T_{eff}=1/(1/8+1/80)\\]</p><p>\\[T_{eff}\\approx7{,}27\\ \\mathrm{dygn}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T_{\\mathrm{eff}}\\approx7{,}27\\) dygn.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[p=100\\cdot2^{-30/T_{eff}}\\]</p><p>\\[p\\approx5{,}73\\ \\mathrm{\\%}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,73 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När två processer minskar mängden samtidigt går den totala minskningen snabbare. Därför halveras mängden snabbare än med någon av processerna ensam.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två processer minskar mängden samtidigt, så den halveras snabbare än med bara en av dem.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sönderfallskonstanterna läggs ihop: \\(\\lambda_{\\text{eff}}=\\lambda_{\\text{fys}}+\\lambda_{\\text{bio}}\\)</p><p>Båda processerna minskar mängden, och de påverkar inte varandra. För varje process gäller \\(\\lambda=\\frac{\\ln2}{T}\\).</p><div class=\"facit-matte\">\\[\\frac{\\ln2}{T_{\\text{eff}}}=\\frac{\\ln2}{T_{\\text{fys}}}+\\frac{\\ln2}{T_{\\text{bio}}}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(\\ln2\\): \\(\\frac{1}{T_{\\text{eff}}}=\\frac{1}{T_{\\text{fys}}}+\\frac{1}{T_{\\text{bio}}}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{T_{\\text{eff}}}=\\frac{1}{8{,}0}+\\frac{1}{80}=\\frac{11}{80}\\]</div><div class=\"facit-matte\">\\[T_{\\text{eff}}=\\frac{80}{11}\\approx7{,}27\\ \\mathrm{dygn}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T_{\\mathrm{eff}}\\approx7{,}27\\) dygn.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som är kvar: \\(\\left(\\frac{1}{2}\\right)^n\\), där \\(n=\\frac{t}{T_{\\text{eff}}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{30}{7{,}27}\\approx4{,}126\\]</div><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^{4{,}126}\\approx0{,}0573\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,73 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två processer går snabbare än en</p><p>Både sönderfallet och utsöndringen tar bort jod. Mängden minskar därför snabbare än den skulle göra med bara en av processerna, och halveringstiden blir kortare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två processer minskar mängden samtidigt, så den halveras snabbare än med bara en av dem.</p></div></div></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur",
@@ -108101,14 +108101,14 @@ window.BANK = [
     ],
     "manuellKomplettering": true,
     "familjNyckelTidigare": "aktivitet__radioaktivt_sonderfall_och_halveringstid",
-    "ledtrad": "<p>Beräkna summan och ta sedan dess invers.</p>",
+    "ledtrad": "<p>Två processer minskar mängden samtidigt. Vad händer med halveringstiden?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Jod-131 försvinner genom radioaktivt sönderfall (halveringstid 8,0 dygn) och genom att kroppen utsöndrar ämnet (halveringstid 80 dygn). Båda processerna pågår samtidigt.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Jod-131 försvinner genom sönderfall med halveringstiden 8,0 dygn och genom utsöndring med halveringstiden 80 dygn. Beräkna den effektiva halveringstiden i dygn med sambandet 1/T = 1/8,0 + 1/80.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[T=1/(1/8+1/80)\\]</p><p>\\[T\\approx7{,}27\\ \\mathrm{dygn}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,27 dygn.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sönderfallskonstanterna läggs ihop: \\(\\lambda_{\\text{eff}}=\\lambda_{\\text{fys}}+\\lambda_{\\text{bio}}\\)</p><p>Båda processerna minskar mängden, och de påverkar inte varandra. För varje process gäller \\(\\lambda=\\frac{\\ln2}{T}\\).</p><div class=\"facit-matte\">\\[\\frac{\\ln2}{T_{\\text{eff}}}=\\frac{\\ln2}{T_{\\text{fys}}}+\\frac{\\ln2}{T_{\\text{bio}}}\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(\\ln2\\): \\(\\frac{1}{T_{\\text{eff}}}=\\frac{1}{T_{\\text{fys}}}+\\frac{1}{T_{\\text{bio}}}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{T_{\\text{eff}}}=\\frac{1}{8{,}0}+\\frac{1}{80}=\\frac{11}{80}\\]</div><div class=\"facit-matte\">\\[T_{\\text{eff}}=\\frac{80}{11}\\approx7{,}27\\ \\mathrm{dygn}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T_{\\mathrm{eff}}\\approx7{,}27\\) dygn.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7.2727272727272725,
         "självrättning": true,
@@ -108119,7 +108119,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna summan och ta sedan dess invers.</p>",
+        "ledtrad": "<p>Lägg ihop de två inverterade halveringstiderna och invertera sedan summan.</p>",
         "t": "<p>Jod-131 försvinner genom sönderfall med halveringstiden 8,0 dygn och genom utsöndring med halveringstiden 80 dygn. Beräkna den effektiva halveringstiden i dygn med sambandet 1/T = 1/8,0 + 1/80.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -108127,7 +108127,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Jod-131 i kroppen har den effektiva halveringstiden 7,27 dygn. Hur många procent av startmängden finns kvar efter 30 dygn?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[p=100\\cdot2^{-30/7{,}27}\\]</p></li><li><p>\\[p=100\\cdot2^{-30/7{,}27}\\]</p><p>\\[p\\approx5{,}73\\ \\mathrm{\\%}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,73 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som är kvar: \\(\\left(\\frac{1}{2}\\right)^n\\), där \\(n=\\frac{t}{T_{\\text{eff}}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{30}{7{,}27}\\approx4{,}126\\]</div><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^{4{,}126}\\approx0{,}0573\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,73 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.725131118100598,
         "självrättning": true,
@@ -108138,7 +108138,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd den effektiva halveringstiden för kvarvarande andel.</p>",
+        "ledtrad": "<p>Hur många effektiva halveringstider är 30 dygn?</p>",
         "t": "<p>Jod-131 försvinner genom radioaktivt sönderfall (halveringstid 8,0 dygn) och genom att kroppen utsöndrar ämnet (halveringstid 80 dygn). Båda processerna pågår samtidigt.</p><p>Jod-131 i kroppen har den effektiva halveringstiden 7,27 dygn. Hur många procent av startmängden finns kvar efter 30 dygn?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -108146,7 +108146,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Varför är den effektiva halveringstiden kortare när både radioaktivt sönderfall och utsöndring minskar mängden?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När två processer minskar mängden samtidigt går den totala minskningen snabbare. Därför halveras mängden snabbare än med någon av processerna ensam.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två processer minskar mängden samtidigt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två processer går snabbare än en</p><p>Både sönderfallet och utsöndringen tar bort jod. Mängden minskar därför snabbare än den skulle göra med bara en av processerna, och halveringstiden blir kortare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två processer minskar mängden samtidigt.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Två processer minskar mängden samtidigt.",
         "självrättning": true,
@@ -108174,7 +108174,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför två samtidiga bortförselprocesser med bara en.</p>",
+        "ledtrad": "<p>Jämför två processer som pågår samtidigt med bara en av dem.</p>",
         "t": "<p>Jod-131 försvinner genom radioaktivt sönderfall (halveringstid 8,0 dygn) och genom att kroppen utsöndrar ämnet (halveringstid 80 dygn). Båda processerna pågår samtidigt.</p><p>Varför är den effektiva halveringstiden kortare när både radioaktivt sönderfall och utsöndring minskar mängden?</p>",
         "miniräknare": true
       }
@@ -110346,7 +110346,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Skriv reaktionsformler för följande sönderfall.</p>\n<ol type=\"a\"><li>²²⁶₈₈Ra sönderfaller med alfasönderfall.</li>\n<li>³²₁₅P sönderfaller med β⁻-sönderfall.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Radium-226 avger en alfapartikel.</p><p>\\[{}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fosfor-32 genomgår beta-minus-sönderfall.</p><p>\\[{}^{32}_{15}\\mathrm P\\rightarrow{}^{32}_{16}\\mathrm S+{}^0_{-1}e+\\bar\\nu_e\\]</p></li><li><p>Kontroll: både masstal och elektrisk laddning är bevarade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{32}_{15}\\mathrm{P}\\rightarrow{}^{32}_{16}\\mathrm{S}+e^-+\\bar\\nu_e\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus: en neutron blir en proton, så \\(Z\\) ökar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=15+1=16\\]</div><p>Atomnumret 16 är svavel. En elektron och en antineutrino sänds ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{32}_{15}\\mathrm{P}\\rightarrow{}^{32}_{16}\\mathrm{S}+e^-+\\bar\\nu_e\\).</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -110357,15 +110357,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur ändras masstalet och atomnumret vid varje sorts sönderfall?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv reaktionsformler för följande sönderfall.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "²²⁶₈₈Ra sönderfaller med alfasönderfall.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Radium-226 avger en alfapartikel.</p><p>\\[{}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -110375,8 +110375,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "³²₁₅P sönderfaller med β⁻-sönderfall.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fosfor-32 genomgår beta-minus-sönderfall.</p><p>\\[{}^{32}_{15}\\mathrm P\\rightarrow{}^{32}_{16}\\mathrm S+{}^0_{-1}e+\\bar\\nu_e\\]</p></li><li><p>Kontroll: både masstal och elektrisk laddning är bevarade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{32}_{15}\\mathrm{P}\\rightarrow{}^{32}_{16}\\mathrm{S}+e^-+\\bar\\nu_e\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus: en neutron blir en proton, så \\(Z\\) ökar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=15+1=16\\]</div><p>Atomnumret 16 är svavel. En elektron och en antineutrino sänds ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{32}_{15}\\mathrm{P}\\rightarrow{}^{32}_{16}\\mathrm{S}+e^-+\\bar\\nu_e\\).</p></div>",
+        "ledtrad": "<p>Vad händer med en neutron vid beta-minus-sönderfall?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -110762,7 +110762,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(3/0/0)",
     "t": "<p>Ett kärnkraftverk ger 1 000 MW el under ett helt år med verkningsgraden 33 %. Ett gram uran-235 ger 8,2·10¹⁰ J vid fullständig klyvning. Ett år är 3,156·10⁷ s.</p><ol type=\"a\"><li>Bestäm värmeeffekten i reaktorn i MW.</li><li>Bestäm energin som frigörs under året.</li><li>Hur många ton uran-235 klyvs?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P_{värme}=1000/0{,}33\\]</p><p>\\[P_{värme}\\approx3030\\ \\mathrm{MW}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 3 030 MW.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=P_{värme}\\cdot10^6\\cdot3{,}156\\cdot10^7\\]</p><p>\\[E\\approx9{,}56\\cdot10^{16}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}56\\cdot10^{16}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=E/(8{,}2\\cdot10^{10})\\]</p><p>\\[m\\approx1170000\\ \\mathrm{g}\\]</p></li><li><p>\\[m=m_{\\mathrm g}/10^6\\]</p><p>\\[m\\approx1{,}17\\ \\mathrm{t}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1,17 ton.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\frac{P_{\\text{nyttig}}}{P_{\\text{tillförd}}}\\), lös ut \\(P_{\\text{tillförd}}\\)</p><div class=\"facit-matte\">\\[P=\\frac{1\\,000}{0{,}33}\\approx3\\,030\\ \\mathrm{MW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 030 MW.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=3\\,030\\cdot10^6\\cdot3{,}156\\cdot10^7\\approx9{,}56\\cdot10^{16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}56\\cdot10^{16}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan: \\(m=\\frac{E}{\\text{energi per gram}}\\)</p><div class=\"facit-matte\">\\[m=\\frac{9{,}56\\cdot10^{16}}{8{,}2\\cdot10^{10}}\\approx1{,}17\\cdot10^6\\ \\mathrm{g}\\]</div><p>Ett ton är \\(10^6\\) g, så det är 1,17 ton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,17 ton.</p></div></div></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "procedur",
@@ -110806,7 +110806,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Vilken värmeeffekt utvecklas i reaktorn?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P_{värme}=1000/0{,}33\\]</p><p>\\[P_{värme}\\approx3030\\ \\mathrm{MW}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 3 030 MW.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\frac{P_{\\text{nyttig}}}{P_{\\text{tillförd}}}\\), lös ut \\(P_{\\text{tillförd}}\\)</p><div class=\"facit-matte\">\\[P=\\frac{1\\,000}{0{,}33}\\approx3\\,030\\ \\mathrm{MW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 030 MW.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3030.30303030303,
         "självrättning": true,
@@ -110817,7 +110817,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>El är 33 % av reaktorns värmeeffekt.</p>",
+        "ledtrad": "<p>Hur stor del av reaktorns värmeeffekt blir el?</p>",
         "t": "<p>Ett kärnkraftverk ger 1 000 MW el under ett helt år med verkningsgraden 33 %. Ett gram uran-235 ger 8,2·10¹⁰ J vid fullständig klyvning. Ett år är 3,156·10⁷ s.</p><p>Vilken värmeeffekt utvecklas i reaktorn?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -110825,7 +110825,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Reaktorns värmeeffekt är 3 030 MW. Bestäm energin som frigörs under året.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P=3030\\cdot10^6\\ \\mathrm W\\]</p></li><li><p>\\[E=3030\\cdot10^6\\cdot3{,}156\\cdot10^7\\]</p><p>\\[E\\approx9{,}56\\cdot10^{16}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}56\\cdot10^{16}\\) J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=3\\,030\\cdot10^6\\cdot3{,}156\\cdot10^7\\approx9{,}56\\cdot10^{16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}56\\cdot10^{16}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 95626800000000000,
         "självrättning": true,
@@ -110836,7 +110836,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Effekt är energi per sekund. Använd E = Pt.</p>",
+        "ledtrad": "<p>Hur hänger energi, effekt och tid ihop?</p>",
         "t": "<p>Ett kärnkraftverk ger 1 000 MW el under ett helt år med verkningsgraden 33 %. Ett gram uran-235 ger 8,2·10¹⁰ J vid fullständig klyvning. Ett år är 3,156·10⁷ s.</p><p>Reaktorns värmeeffekt är 3 030 MW. Bestäm energin som frigörs under året.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -110844,7 +110844,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Under året frigörs 9,56·10¹⁶ J. Hur många ton uran-235 klyvs?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=9{,}56\\cdot10^{16}/(8{,}2\\cdot10^{10})\\]</p><p>\\[m\\approx1170000\\ \\mathrm{g}\\]</p></li><li><p>\\[m=m_{\\mathrm g}/10^6\\]</p><p>\\[m\\approx1{,}17\\ \\mathrm{t}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,17 ton.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan: \\(m=\\frac{E}{\\text{energi per gram}}\\)</p><div class=\"facit-matte\">\\[m=\\frac{9{,}56\\cdot10^{16}}{8{,}2\\cdot10^{10}}\\approx1{,}17\\cdot10^6\\ \\mathrm{g}\\]</div><p>Ett ton är \\(10^6\\) g, så det är 1,17 ton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,17 ton.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.1658536585365853,
         "självrättning": true,
@@ -110855,13 +110855,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela energin med energi per gram och omvandla g till ton.</p>",
+        "ledtrad": "<p>Hur mycket energi ger ett gram uran-235?</p>",
         "t": "<p>Ett kärnkraftverk ger 1 000 MW el under ett helt år med verkningsgraden 33 %. Ett gram uran-235 ger 8,2·10¹⁰ J vid fullständig klyvning. Ett år är 3,156·10⁷ s.</p><p>Under året frigörs 9,56·10¹⁶ J. Hur många ton uran-235 klyvs?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>El är 33 % av reaktorns värmeeffekt.</p>",
+    "ledtrad": "<p>Hur stor del av reaktorns värme blir el?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 3,
@@ -111289,7 +111289,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Solen strålar ut 3,85·10²⁶ W och har massan 1,989·10³⁰ kg. Ett år är 3,156·10⁷ s. Antag att solen har strålat med samma effekt i 4,6 miljarder år.</p><ol type=\"a\"><li>Hur mycket massa omvandlas till energi per sekund?</li><li>Hur mycket blir det på ett år?</li><li>Hur många procent av solens massa omvandlas under 4,6 miljarder år?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Effekt är energi per sekund. Därför ger E = mc² massan per sekund.</p><p>\\[\\dot m=P/c^2\\]</p><p>\\[\\dot m\\approx4{,}28\\cdot10^{9}\\ \\mathrm{kg/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}28\\cdot10^{9}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=\\dot m\\cdot3{,}156\\cdot10^7\\]</p><p>\\[m\\approx1{,}35\\cdot10^{17}\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}35\\cdot10^{17}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=m_{år}\\cdot4{,}6\\cdot10^9\\]</p><p>\\[m\\approx6{,}22\\cdot10^{26}\\ \\mathrm{kg}\\]</p></li><li><p>\\[andel=m/M\\cdot100\\]</p><p>\\[andel\\approx0{,}0313\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0313 %.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><p>Effekten \\(3{,}85\\cdot10^{26}\\) W betyder att solen strålar ut \\(3{,}85\\cdot10^{26}\\) J varje sekund.</p><div class=\"facit-matte\">\\[m=\\frac{3{,}85\\cdot10^{26}}{(3{,}00\\cdot10^8)^2}\\approx4{,}28\\cdot10^9\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}28\\cdot10^{9}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan på ett år</p><div class=\"facit-matte\">\\[m=4{,}28\\cdot10^9\\cdot3{,}156\\cdot10^7\\approx1{,}35\\cdot10^{17}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}35\\cdot10^{17}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan under 4,6 miljarder år</p><div class=\"facit-matte\">\\[m=1{,}35\\cdot10^{17}\\cdot4{,}6\\cdot10^9\\approx6{,}22\\cdot10^{26}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{6{,}22\\cdot10^{26}}{1{,}989\\cdot10^{30}}\\approx3{,}13\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0313 %.</p></div></div></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "procedur"
@@ -111328,14 +111328,14 @@ window.BANK = [
       "c"
     ],
     "familjNyckelTidigare": "karnreaktioner__fusion_och_massenergi",
-    "ledtrad": "<p>Effekt är energi per sekund. Dela effekten med c².</p>",
+    "ledtrad": "<p>Hur mycket energi strålar solen ut på en sekund?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Solen strålar ut 3,85·10²⁶ W och har massan 1,989·10³⁰ kg. Ett år är 3,156·10⁷ s. Antag att solen har strålat med samma effekt i 4,6 miljarder år.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur mycket massa omvandlas till energi per sekund?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Effekt är energi per sekund. Därför ger E = mc² massan per sekund.</p><p>\\[\\dot m=P/c^2\\]</p><p>\\[\\dot m\\approx4{,}28\\cdot10^{9}\\ \\mathrm{kg/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}28\\cdot10^{9}\\) kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><p>Effekten \\(3{,}85\\cdot10^{26}\\) W betyder att solen strålar ut \\(3{,}85\\cdot10^{26}\\) J varje sekund.</p><div class=\"facit-matte\">\\[m=\\frac{3{,}85\\cdot10^{26}}{(3{,}00\\cdot10^8)^2}\\approx4{,}28\\cdot10^9\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}28\\cdot10^{9}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4283487190.259372,
         "självrättning": true,
@@ -111346,7 +111346,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Effekt är energi per sekund. Dela effekten med c².</p>",
+        "ledtrad": "<p>Hur mycket energi strålar solen ut på en sekund?</p>",
         "t": "<p>Solen strålar ut 3,85·10²⁶ W och har massan 1,989·10³⁰ kg. Ett år är 3,156·10⁷ s. Antag att solen har strålat med samma effekt i 4,6 miljarder år.</p><p>Hur mycket massa omvandlas till energi per sekund?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -111354,7 +111354,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Solen omvandlar 4,28·10⁹ kg till energi per sekund. Hur mycket blir det på ett år?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=4{,}28\\cdot10^9\\cdot3{,}156\\cdot10^7\\]</p><p>\\[m\\approx1{,}35\\cdot10^{17}\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}35\\cdot10^{17}\\) kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan på ett år</p><div class=\"facit-matte\">\\[m=4{,}28\\cdot10^9\\cdot3{,}156\\cdot10^7\\approx1{,}35\\cdot10^{17}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}35\\cdot10^{17}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 135076800000000000,
         "självrättning": true,
@@ -111365,15 +111365,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera massan per sekund med antalet sekunder.</p>",
+        "ledtrad": "<p>Hur många sekunder är ett år?</p>",
         "t": "<p>Solen strålar ut 3,85·10²⁶ W och har massan 1,989·10³⁰ kg. Ett år är 3,156·10⁷ s. Antag att solen har strålat med samma effekt i 4,6 miljarder år.</p><p>Solen omvandlar 4,28·10⁹ kg till energi per sekund. Hur mycket blir det på ett år?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "Solen omvandlar 1,35·10¹⁷ kg till energi varje år under 4,6 miljarder år. Solens massa är 1,989·10³⁰ kg. Hur många procent av massan omvandlas?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=1{,}35\\cdot10^{17}\\cdot4{,}6\\cdot10^9\\]</p><p>\\[m\\approx6{,}21\\cdot10^{26}\\ \\mathrm{kg}\\]</p></li><li><p>\\[andel=m/M\\cdot100\\]</p><p>\\[andel\\approx0{,}0312\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0312 %.</p></div>",
+        "fraga": "Solen omvandlar 1,352·10¹⁷ kg till energi varje år under 4,6 miljarder år. Solens massa är 1,989·10³⁰ kg. Hur många procent av massan omvandlas?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan under 4,6 miljarder år</p><div class=\"facit-matte\">\\[m=1{,}35\\cdot10^{17}\\cdot4{,}6\\cdot10^9\\approx6{,}22\\cdot10^{26}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{6{,}22\\cdot10^{26}}{1{,}989\\cdot10^{30}}\\approx3{,}13\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0313 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.03122171945701357,
         "självrättning": true,
@@ -111384,8 +111384,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna massan under hela tiden och dela med solens massa.</p>",
-        "t": "<p>Solen strålar ut 3,85·10²⁶ W och har massan 1,989·10³⁰ kg. Ett år är 3,156·10⁷ s. Antag att solen har strålat med samma effekt i 4,6 miljarder år.</p><p>Solen omvandlar 1,35·10¹⁷ kg till energi varje år under 4,6 miljarder år. Solens massa är 1,989·10³⁰ kg. Hur många procent av massan omvandlas?</p>",
+        "ledtrad": "<p>Hur mycket massa omvandlas under hela tiden?</p>",
+        "t": "<p>Solen strålar ut 3,85·10²⁶ W och har massan 1,989·10³⁰ kg. Ett år är 3,156·10⁷ s. Antag att solen har strålat med samma effekt i 4,6 miljarder år.</p><p>Solen omvandlar 1,352·10¹⁷ kg till energi varje år under 4,6 miljarder år. Solens massa är 1,989·10³⁰ kg. Hur många procent av massan omvandlas?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -111617,7 +111617,7 @@ window.BANK = [
     "typ": "komplettera ofullständiga reaktionsformler för fyra sönderfallstyper, ur text, sökt nuklid och partikel",
     "poang": "(1/0/0)",
     "t": "<p>Komplettera reaktionsformlerna. Både masstal och laddning bevaras i reaktionerna.</p>\n<ol type=\"a\"><li>²¹⁰₈₃Bi → ²⁰⁶₈₁Tl + ____</li>\n<li>⁹⁰₃₈Sr → ____ + e⁻ + ν̄</li>\n<li>¹⁸₉F → ¹⁸₈O + ____ + ν</li>\n<li>____ + e⁻ → ¹²⁵₅₂Te + ν</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden i masstal och atomnummer är 4 respektive 2.</p><p>\\[{}^{210}_{83}\\mathrm{Bi}\\rightarrow{}^{206}_{81}\\mathrm{Tl}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-minus höjer atomnumret från 38 till 39.</p><p>\\[{}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm Y+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{90}_{39}\\mathrm{Y}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den utsända positiva beta-partikeln är en positron.</p><p>\\[{}^{18}_{9}\\mathrm F\\rightarrow{}^{18}_{8}\\mathrm O+e^++\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron, \\(e^+\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid elektroninfångning är moderkärnans atomnummer ett större än dotterkärnans.</p><p>\\[{}^{125}_{53}\\mathrm I+e^-\\rightarrow{}^{125}_{52}\\mathrm{Te}+\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{125}_{53}\\mathrm{I}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet och atomnumret bevaras</p><div class=\"facit-matte\">\\[A=210-206=4\\]</div><div class=\"facit-matte\">\\[Z=83-81=2\\]</div><p>Masstal 4 och atomnummer 2 är en heliumkärna, alltså en alfapartikel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus: en neutron blir en proton, så \\(Z\\) ökar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=38+1=39\\]</div><p>Atomnumret 39 är yttrium, och masstalet är fortfarande 90.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{90}_{39}\\mathrm{Y}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den utsända partikeln har laddningstalet x.</p><div class=\"facit-matte\">\\[9=8+x\\]</div><div class=\"facit-matte\">\\[x=1\\]</div><p>Partikeln har laddningen \\(+e\\) och masstalet 0. Det är en positron, som vid beta-plus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron, \\(e^+\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna baklänges från elektroninfångning: \\(Z\\) minskade med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=52+1=53\\]</div><p>Atomnumret 53 är jod, och masstalet är 125.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{125}_{53}\\mathrm{I}\\).</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -111628,15 +111628,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Räkna ut vilket masstal och atomnummer som saknas i varje reaktion.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Komplettera reaktionsformlerna.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "²¹⁰₈₃Bi → ²⁰⁶₈₁Tl + ____",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden i masstal och atomnummer är 4 respektive 2.</p><p>\\[{}^{210}_{83}\\mathrm{Bi}\\rightarrow{}^{206}_{81}\\mathrm{Tl}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet och atomnumret bevaras</p><div class=\"facit-matte\">\\[A=210-206=4\\]</div><div class=\"facit-matte\">\\[Z=83-81=2\\]</div><p>Masstal 4 och atomnummer 2 är en heliumkärna, alltså en alfapartikel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Hur mycket minskar masstalet och atomnumret?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -111646,8 +111646,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "⁹⁰₃₈Sr → ____ + e⁻ + ν̄",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beta-minus höjer atomnumret från 38 till 39.</p><p>\\[{}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm Y+e^-+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{90}_{39}\\mathrm{Y}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus: en neutron blir en proton, så \\(Z\\) ökar med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=38+1=39\\]</div><p>Atomnumret 39 är yttrium, och masstalet är fortfarande 90.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{90}_{39}\\mathrm{Y}\\).</p></div>",
+        "ledtrad": "<p>Vad händer med atomnumret när en elektron sänds ut?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -111657,8 +111657,8 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "¹⁸₉F → ¹⁸₈O + ____ + ν",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den utsända positiva beta-partikeln är en positron.</p><p>\\[{}^{18}_{9}\\mathrm F\\rightarrow{}^{18}_{8}\\mathrm O+e^++\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron, \\(e^+\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den utsända partikeln har laddningstalet x.</p><div class=\"facit-matte\">\\[9=8+x\\]</div><div class=\"facit-matte\">\\[x=1\\]</div><p>Partikeln har laddningen \\(+e\\) och masstalet 0. Det är en positron, som vid beta-plus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron, \\(e^+\\).</p></div>",
+        "ledtrad": "<p>Atomnumret minskar från 9 till 8. Vilken laddning har den utsända partikeln?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -111668,8 +111668,8 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "____ + e⁻ → ¹²⁵₅₂Te + ν",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid elektroninfångning är moderkärnans atomnummer ett större än dotterkärnans.</p><p>\\[{}^{125}_{53}\\mathrm I+e^-\\rightarrow{}^{125}_{52}\\mathrm{Te}+\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{125}_{53}\\mathrm{I}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna baklänges från elektroninfångning: \\(Z\\) minskade med 1 och \\(A\\) är oförändrat</p><div class=\"facit-matte\">\\[Z=52+1=53\\]</div><p>Atomnumret 53 är jod, och masstalet är 125.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{125}_{53}\\mathrm{I}\\).</p></div>",
+        "ledtrad": "<p>En proton har blivit en neutron. Vilket atomnummer hade kärnan innan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -111697,7 +111697,7 @@ window.BANK = [
     "poang": "(2/1/0)",
     "t": "<p>Polonium-210 alfasönderfaller till bly-206. Atommassorna är 209,982874 u, 205,974465 u och 4,002602 u för polonium, bly och helium. Kärnan är från början i vila.</p><span class=\"fig bred\"><svg height=\"207.83\" width=\"637.802\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"72.392 21.161 473.208 154.039\"><text x=\"150\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">före sönderfallet</text><line x1=\"205\" y1=\"52\" x2=\"205\" y2=\"168\" stroke=\"#C9C8CC\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><circle cx=\"150\" cy=\"110\" r=\"40\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"150\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">²¹⁰Po</text><text x=\"370\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">efter sönderfallet</text><circle cx=\"300\" cy=\"130\" r=\"34\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"300\" y=\"136\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"600\" fill=\"#2B2527\">²⁰⁶Pb</text><circle cx=\"430\" cy=\"130\" r=\"16\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"430\" y=\"135\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">α</text><line x1=\"266\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"216.00,130.00 226.00,125.40 226.00,134.60\" fill=\"#2A5D9E\"/><text x=\"240\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">rekyl</text><line x1=\"452\" y1=\"130\" x2=\"502\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"512.00,130.00 502.00,134.60 502.00,125.40\" fill=\"#2A5D9E\"/><text x=\"520\" y=\"126\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">v</text></svg></span><ol type=\"a\"><li>Bestäm totalt frigjord energi i MeV.</li><li>Visa att produkternas rörelseenergier är omvänt proportionella mot massorna.</li><li>Hur många procent av den totala rörelseenergin får alfapartikeln respektive blykärnan? Använd atommassorna som ungefärliga kärnmassor.</li></ol>",
     "kgInstruktion": "Svara i den ordningen.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=209{,}982874\\ \\mathrm u\\]</p><p>\\[m_{efter}=209{,}977067\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}005807\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}41\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kärnan är från början i vila, så den sammanlagda rörelsemängden är noll. Produkterna måste få lika stora rörelsemängder åt motsatta håll.</p><p>\\[p_\\alpha+p_{Pb}=0\\]</p><p>\\[|p_\\alpha|=|p_{Pb}|\\]</p></li><li><p>Med Eₖ = p²/(2m) får den lättare partikeln större rörelseenergi.</p><p>\\[\\frac{E_\\alpha}{E_{Pb}}=\\frac{m_{Pb}}{m_\\alpha}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelsemängderna är lika stora, så \\(\\frac{E_\\alpha}{E_{\\mathrm{Pb}}}=\\frac{m_{\\mathrm{Pb}}}{m_\\alpha}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Energiandelarna blir massan av den andra produkten delad med massornas summa. Använd de givna atommassorna som ungefärliga kärnmassor.</p><p>\\[f_\\alpha=m_{Pb}/(m_{Pb}+m_\\alpha)\\cdot100\\]</p><p>\\[f_\\alpha\\approx98{,}1\\ \\mathrm{\\%}\\]</p></li><li><p>\\[f_{Pb}=100-f_\\alpha\\]</p><p>\\[f_{Pb}\\approx1{,}91\\ \\mathrm{\\%}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får 98,1 % och blykärnan 1,9 %.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=205{,}974465+4{,}002602=209{,}977067\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=209{,}982874-209{,}977067=0{,}005807\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005807\\cdot931{,}5\\approx5{,}41\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Produkterna får därför lika stora rörelsemängder åt motsatta håll.</p><div class=\"facit-matte\">\\[p_\\alpha=p_{\\mathrm{Pb}}=p\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><div class=\"facit-matte\">\\[\\frac{E_\\alpha}{E_{\\mathrm{Pb}}}=\\frac{p^2/(2m_\\alpha)}{p^2/(2m_{\\mathrm{Pb}})}=\\frac{m_{\\mathrm{Pb}}}{m_\\alpha}\\]</div><p>Den lättare partikeln får alltså större rörelseenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rörelsemängderna är lika stora, så \\(\\frac{E_\\alpha}{E_{\\mathrm{Pb}}}=\\frac{m_{\\mathrm{Pb}}}{m_\\alpha}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfapartikelns andel: \\(\\frac{m_{\\mathrm{Pb}}}{m_{\\mathrm{Pb}}+m_\\alpha}\\)</p><p>Massorna är cirka 206 u för blykärnan och 4 u för alfapartikeln.</p><div class=\"facit-matte\">\\[\\frac{206}{206+4}\\approx0{,}981\\]</div></li><li><p class=\"facit-rubrik\">Blykärnans andel: \\(\\frac{m_\\alpha}{m_{\\mathrm{Pb}}+m_\\alpha}\\)</p><div class=\"facit-matte\">\\[\\frac{4}{206+4}\\approx0{,}019\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får 98,1 % och blykärnan 1,9 %.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur",
@@ -111727,14 +111727,14 @@ window.BANK = [
       true
     ],
     "familjNyckelTidigare": "karnreaktioner__mass_energi_ekvivalens",
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan? Vad gäller för rörelsemängden när kärnan är i vila från början?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Polonium-210 alfasönderfaller till bly-206. Atommassorna är 209,982874 u, 205,974465 u och 4,002602 u för polonium, bly och helium. Kärnan är från början i vila.</p><span class=\"fig bred\"><svg height=\"207.83\" width=\"637.802\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"72.392 21.161 473.208 154.039\"><text x=\"150\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">före sönderfallet</text><line x1=\"205\" y1=\"52\" x2=\"205\" y2=\"168\" stroke=\"#C9C8CC\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><circle cx=\"150\" cy=\"110\" r=\"40\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"150\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">²¹⁰Po</text><text x=\"370\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">efter sönderfallet</text><circle cx=\"300\" cy=\"130\" r=\"34\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"300\" y=\"136\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"600\" fill=\"#2B2527\">²⁰⁶Pb</text><circle cx=\"430\" cy=\"130\" r=\"16\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"430\" y=\"135\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">α</text><line x1=\"266\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"216.00,130.00 226.00,125.40 226.00,134.60\" fill=\"#2A5D9E\"/><text x=\"240\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">rekyl</text><line x1=\"452\" y1=\"130\" x2=\"502\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"512.00,130.00 502.00,134.60 502.00,125.40\" fill=\"#2A5D9E\"/><text x=\"520\" y=\"126\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">v</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm totalt frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=209{,}982874\\ \\mathrm u\\]</p><p>\\[m_{efter}=209{,}977067\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}005807\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}41\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=205{,}974465+4{,}002602=209{,}977067\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=209{,}982874-209{,}977067=0{,}005807\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005807\\cdot931{,}5\\approx5{,}41\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.409220500004039,
         "självrättning": true,
@@ -111745,7 +111745,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Polonium-210 alfasönderfaller till bly-206. Atommassorna är 209,982874 u, 205,974465 u och 4,002602 u för polonium, bly och helium. Kärnan är från början i vila.</p><span class=\"fig bred\"><svg height=\"207.83\" width=\"637.802\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"72.392 21.161 473.208 154.039\"><text x=\"150\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">före sönderfallet</text><line x1=\"205\" y1=\"52\" x2=\"205\" y2=\"168\" stroke=\"#C9C8CC\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><circle cx=\"150\" cy=\"110\" r=\"40\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"150\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">²¹⁰Po</text><text x=\"370\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">efter sönderfallet</text><circle cx=\"300\" cy=\"130\" r=\"34\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"300\" y=\"136\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"600\" fill=\"#2B2527\">²⁰⁶Pb</text><circle cx=\"430\" cy=\"130\" r=\"16\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"430\" y=\"135\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">α</text><line x1=\"266\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"216.00,130.00 226.00,125.40 226.00,134.60\" fill=\"#2A5D9E\"/><text x=\"240\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">rekyl</text><line x1=\"452\" y1=\"130\" x2=\"502\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"512.00,130.00 502.00,134.60 502.00,125.40\" fill=\"#2A5D9E\"/><text x=\"520\" y=\"126\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">v</text></svg></span><p>Bestäm totalt frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -111753,7 +111753,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En kärna är i vila innan den sönderfaller i två partiklar. Varför får den lättare partikeln större rörelseenergi?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kärnan är från början i vila, så den sammanlagda rörelsemängden är noll. Produkterna måste få lika stora rörelsemängder åt motsatta håll.</p><p>\\[p_\\alpha+p_{Pb}=0\\]</p><p>\\[|p_\\alpha|=|p_{Pb}|\\]</p></li><li><p>Med Eₖ = p²/(2m) får den lättare partikeln större rörelseenergi.</p><p>\\[\\frac{E_\\alpha}{E_{Pb}}=\\frac{m_{Pb}}{m_\\alpha}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Produkterna får därför lika stora rörelsemängder åt motsatta håll.</p><div class=\"facit-matte\">\\[p_\\alpha=p_{\\mathrm{Pb}}=p\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><div class=\"facit-matte\">\\[\\frac{E_\\alpha}{E_{\\mathrm{Pb}}}=\\frac{p^2/(2m_\\alpha)}{p^2/(2m_{\\mathrm{Pb}})}=\\frac{m_{\\mathrm{Pb}}}{m_\\alpha}\\]</div><p>Den lättare partikeln får alltså större rörelseenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m).</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m).",
         "självrättning": true,
@@ -111781,7 +111781,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 3,
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd rörelsemängdens bevarande och Eₖ = p²/(2m).</p>",
+        "ledtrad": "<p>Hur stor är den totala rörelsemängden före sönderfallet? Skriv rörelseenergin med hjälp av \\(p\\) och \\(m\\).</p>",
         "t": "<p>En kärna är i vila innan den sönderfaller i två partiklar. Varför får den lättare partikeln större rörelseenergi?</p>",
         "kgFristaende": true,
         "miniräknare": true
@@ -111789,7 +111789,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "En alfapartikel har massan 4 u och en blykärna 206 u. De får lika stora rörelsemängder åt motsatta håll. Hur många procent av den totala rörelseenergin får alfapartikeln respektive blykärnan?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eₖ = p²/(2m). Vid lika stora rörelsemängder är energin omvänt proportionell mot massan.</p><p>\\[f_\\alpha=206/(206+4)\\cdot100\\]</p><p>\\[f_\\alpha\\approx98{,}1\\ \\mathrm{\\%}\\]</p></li><li><p>\\[f_{Pb}=4/(206+4)\\cdot100\\]</p><p>\\[f_{Pb}\\approx1{,}9\\ \\mathrm{\\%}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får 98,1 % och blykärnan 1,9 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfapartikelns andel: \\(\\frac{m_{\\mathrm{Pb}}}{m_{\\mathrm{Pb}}+m_\\alpha}\\)</p><p>Massorna är cirka 206 u för blykärnan och 4 u för alfapartikeln.</p><div class=\"facit-matte\">\\[\\frac{206}{206+4}\\approx0{,}981\\]</div></li><li><p class=\"facit-rubrik\">Blykärnans andel: \\(\\frac{m_\\alpha}{m_{\\mathrm{Pb}}+m_\\alpha}\\)</p><div class=\"facit-matte\">\\[\\frac{4}{206+4}\\approx0{,}019\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får 98,1 % och blykärnan 1,9 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
           98.09523809523809,
@@ -111809,7 +111809,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Använd Eₖ = p²/(2m) och energins bevarande.</p>",
+        "ledtrad": "<p>Rörelseenergin är omvänt proportionell mot massan. Hur stor del får den lätta partikeln?</p>",
         "t": "<p>Polonium-210 alfasönderfaller till bly-206. Atommassorna är 209,982874 u, 205,974465 u och 4,002602 u för polonium, bly och helium. Kärnan är från början i vila.</p><span class=\"fig bred\"><svg height=\"207.83\" width=\"637.802\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"72.392 21.161 473.208 154.039\"><text x=\"150\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">före sönderfallet</text><line x1=\"205\" y1=\"52\" x2=\"205\" y2=\"168\" stroke=\"#C9C8CC\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><circle cx=\"150\" cy=\"110\" r=\"40\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"150\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">²¹⁰Po</text><text x=\"370\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">efter sönderfallet</text><circle cx=\"300\" cy=\"130\" r=\"34\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"300\" y=\"136\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"600\" fill=\"#2B2527\">²⁰⁶Pb</text><circle cx=\"430\" cy=\"130\" r=\"16\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"430\" y=\"135\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">α</text><line x1=\"266\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"216.00,130.00 226.00,125.40 226.00,134.60\" fill=\"#2A5D9E\"/><text x=\"240\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">rekyl</text><line x1=\"452\" y1=\"130\" x2=\"502\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"512.00,130.00 502.00,134.60 502.00,125.40\" fill=\"#2A5D9E\"/><text x=\"520\" y=\"126\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">v</text></svg></span><p>En alfapartikel har massan 4 u och en blykärna 206 u. De får lika stora rörelsemängder åt motsatta håll. Hur många procent av den totala rörelseenergin får alfapartikeln respektive blykärnan?</p>",
         "kgInstruktion": "Svara i den ordningen.",
         "arbetsinsats": 2,
@@ -111854,7 +111854,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Skriv färdigt reaktionsformlerna.</p>\n<ol type=\"a\"><li>²²⁶₈₈Ra → ____ + ⁴₂He</li><li>³²₁₅P → ³²₁₆S + ____ + ν̄</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid alfasönderfall minskar masstalet med 4 och atomnumret med 2.</p><p>\\[{}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{222}_{86}\\mathrm{Rn}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid beta-minus ökar atomnumret med 1 medan masstalet är oförändrat.</p><p>\\[{}^{32}_{15}\\mathrm P\\rightarrow{}^{32}_{16}\\mathrm S+{}^{0}_{-1}e+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{222}_{86}\\mathrm{Rn}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den utsända partikeln har laddningstalet x.</p><div class=\"facit-matte\">\\[15=16+x\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div><p>Partikeln har laddningen \\(-e\\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -111865,15 +111865,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur ändras masstalet och atomnumret vid sönderfallen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv färdigt reaktionsformlerna.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "²²⁶₈₈Ra → ____ + ⁴₂He",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid alfasönderfall minskar masstalet med 4 och atomnumret med 2.</p><p>\\[{}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{222}_{86}\\mathrm{Rn}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{222}_{86}\\mathrm{Rn}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -111883,8 +111883,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "³²₁₅P → ³²₁₆S + ____ + ν̄",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid beta-minus ökar atomnumret med 1 medan masstalet är oförändrat.</p><p>\\[{}^{32}_{15}\\mathrm P\\rightarrow{}^{32}_{16}\\mathrm S+{}^{0}_{-1}e+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den utsända partikeln har laddningstalet x.</p><div class=\"facit-matte\">\\[15=16+x\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div><p>Partikeln har laddningen \\(-e\\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div>",
+        "ledtrad": "<p>Atomnumret ökar från 15 till 16. Vilken laddning måste den utsända partikeln ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -111911,7 +111911,7 @@ window.BANK = [
     "typ": "beskriva hur masstal och atomnummer ändras vid fyra sönderfallstyper, ur diagram, sökt förändring",
     "poang": "(1/0/0)",
     "t": "<p>Figuren visar hur en kärna flyttar sig i ett diagram över antalet protoner och neutroner vid olika sorters sönderfall.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 325\" width=\"600\" height=\"325\" role=\"img\" aria-label=\"Alfa ger N minus 2 och Z minus 2, beta-minus N minus 1 och Z plus 1, beta-plus och elektroninfångning N plus 1 och Z minus 1\"><rect width=\"600\" height=\"325\" fill=\"#fff\"/><defs><marker id=\"nzarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><line x1=\"220\" y1=\"65\" x2=\"220\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"220\" y=\"284\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">N − 2</text><line x1=\"260\" y1=\"65\" x2=\"260\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"260\" y=\"284\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">N − 1</text><line x1=\"300\" y1=\"65\" x2=\"300\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"300\" y=\"284\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">N</text><line x1=\"340\" y1=\"65\" x2=\"340\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"340\" y=\"284\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">N + 1</text><line x1=\"80\" y1=\"100\" x2=\"550\" y2=\"100\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"105\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">Z + 1</text><line x1=\"80\" y1=\"140\" x2=\"550\" y2=\"140\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"145\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">Z</text><line x1=\"80\" y1=\"180\" x2=\"550\" y2=\"180\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"185\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">Z − 1</text><line x1=\"80\" y1=\"220\" x2=\"550\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"225\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">Z − 2</text><path d=\"M80 40V265H555\" stroke=\"#243747\" stroke-width=\"2\" fill=\"none\"/><text x=\"15\" y=\"24\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#172a3a\">Protoner</text><text x=\"550\" y=\"316\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#172a3a\">Neutroner</text><circle cx=\"300\" cy=\"140\" r=\"7\" fill=\"#172a3a\"/><text x=\"350\" y=\"136\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Ursprunglig kärna</text><line x1=\"300\" y1=\"140\" x2=\"220\" y2=\"220\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#nzarr)\"/><text x=\"192\" y=\"236\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#a72e36\">α</text><line x1=\"300\" y1=\"140\" x2=\"260\" y2=\"100\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#nzarr)\"/><text x=\"232\" y=\"87\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#28618a\">β⁻</text><line x1=\"300\" y1=\"140\" x2=\"340\" y2=\"180\" stroke=\"#6e4e91\" stroke-width=\"3\" marker-end=\"url(#nzarr)\"/><text x=\"456\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#6e4e91\">β⁺ / elektroninfångning</text></svg></span>\n<ol type=\"a\"><li>Fyll i tabellen med hur masstalet A och atomnumret Z ändras.</li><table class=\"data\"><tr><th>Sönderfall</th><th>Ändring av A</th><th>Ändring av Z</th></tr><tr><td>α</td><td>?</td><td>?</td></tr><tr><td>β⁻</td><td>?</td><td>?</td></tr><tr><td>β⁺</td><td>?</td><td>?</td></tr><tr><td>elektroninfångning</td><td>?</td><td>?</td></tr></table>\n<li>Varför hamnar β⁺-sönderfall och elektroninfångning på samma plats i figuren?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfa tar bort två protoner och två neutroner. Beta och elektroninfångning omvandlar en proton eller neutron, så antalet nukleoner är oförändrat.</p></li></ol><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th>Sönderfall</th><th>ΔA</th><th>ΔZ</th></tr></thead><tbody><tr><td>α</td><td>−4</td><td>−2</td></tr><tr><td>β⁻</td><td>0</td><td>+1</td></tr><tr><td>β⁺</td><td>0</td><td>−1</td></tr><tr><td>Elektroninfångning</td><td>0</td><td>−1</td></tr></tbody></table><p class=\"facit-svar\"><strong>Svar:</strong> Alfa ändrar A med −4 och Z med −2. Beta-minus ändrar Z med +1. Beta-plus och elektroninfångning ändrar Z med −1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Både beta-plus och elektroninfångning omvandlar en proton till en neutron. Därför får dotterkärnan samma A och Z. Vid beta-plus avges en positron, vid elektroninfångning tas en elektron upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda omvandlar en proton till en neutron, så dotterkärnan får samma A och Z.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: två protoner och två neutroner lämnar kärnan</p><p>Masstalet \\(A\\) minskar med 4 och atomnumret \\(Z\\) med 2.</p></li><li><p class=\"facit-rubrik\">Beta-minus: en neutron blir en proton</p><p>\\(A\\) är oförändrat och \\(Z\\) ökar med 1.</p></li><li><p class=\"facit-rubrik\">Beta-plus och elektroninfångning: en proton blir en neutron</p><p>\\(A\\) är oförändrat och \\(Z\\) minskar med 1.</p><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th>Sönderfall</th><th>Ändring av A</th><th>Ändring av Z</th></tr></thead><tbody><tr><td>α</td><td>−4</td><td>−2</td></tr><tr><td>β⁻</td><td>0</td><td>+1</td></tr><tr><td>β⁺</td><td>0</td><td>−1</td></tr><tr><td>elektroninfångning</td><td>0</td><td>−1</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfa ändrar A med −4 och Z med −2. Beta-minus ändrar Z med +1. Beta-plus och elektroninfångning ändrar Z med −1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma omvandling: en proton blir en neutron</p><p>Kärnan får en proton mindre och en neutron mer i båda fallen. Därför hamnar dotterkärnan på samma plats. Det som skiljer är att en positron sänds ut vid beta-plus, medan en elektron fångas in vid elektroninfångning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda omvandlar en proton till en neutron, så dotterkärnan får samma A och Z.</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "begrepp",
@@ -111923,15 +111923,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur många protoner och neutroner förlorar eller får kärnan vid varje sönderfall?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Figuren visar hur en kärna flyttar sig i ett diagram över antalet protoner och neutroner vid olika sorters sönderfall.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 325\" width=\"600\" height=\"325\" role=\"img\" aria-label=\"Alfa ger N minus 2 och Z minus 2, beta-minus N minus 1 och Z plus 1, beta-plus och elektroninfångning N plus 1 och Z minus 1\"><rect width=\"600\" height=\"325\" fill=\"#fff\"/><defs><marker id=\"nzarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><line x1=\"220\" y1=\"65\" x2=\"220\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"220\" y=\"284\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">N − 2</text><line x1=\"260\" y1=\"65\" x2=\"260\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"260\" y=\"284\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">N − 1</text><line x1=\"300\" y1=\"65\" x2=\"300\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"300\" y=\"284\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">N</text><line x1=\"340\" y1=\"65\" x2=\"340\" y2=\"265\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"340\" y=\"284\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">N + 1</text><line x1=\"80\" y1=\"100\" x2=\"550\" y2=\"100\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"105\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">Z + 1</text><line x1=\"80\" y1=\"140\" x2=\"550\" y2=\"140\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"145\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">Z</text><line x1=\"80\" y1=\"180\" x2=\"550\" y2=\"180\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"185\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">Z − 1</text><line x1=\"80\" y1=\"220\" x2=\"550\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"225\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#172a3a\">Z − 2</text><path d=\"M80 40V265H555\" stroke=\"#243747\" stroke-width=\"2\" fill=\"none\"/><text x=\"15\" y=\"24\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#172a3a\">Protoner</text><text x=\"550\" y=\"316\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#172a3a\">Neutroner</text><circle cx=\"300\" cy=\"140\" r=\"7\" fill=\"#172a3a\"/><text x=\"350\" y=\"136\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Ursprunglig kärna</text><line x1=\"300\" y1=\"140\" x2=\"220\" y2=\"220\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#nzarr)\"/><text x=\"192\" y=\"236\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#a72e36\">α</text><line x1=\"300\" y1=\"140\" x2=\"260\" y2=\"100\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#nzarr)\"/><text x=\"232\" y=\"87\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#28618a\">β⁻</text><line x1=\"300\" y1=\"140\" x2=\"340\" y2=\"180\" stroke=\"#6e4e91\" stroke-width=\"3\" marker-end=\"url(#nzarr)\"/><text x=\"456\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"17\" fill=\"#6e4e91\">β⁺ / elektroninfångning</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Fyll i tabellen med hur masstalet A och atomnumret Z ändras.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfa tar bort två protoner och två neutroner. Beta och elektroninfångning omvandlar en proton eller neutron, så antalet nukleoner är oförändrat.</p></li></ol><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th>Sönderfall</th><th>ΔA</th><th>ΔZ</th></tr></thead><tbody><tr><td>α</td><td>−4</td><td>−2</td></tr><tr><td>β⁻</td><td>0</td><td>+1</td></tr><tr><td>β⁺</td><td>0</td><td>−1</td></tr><tr><td>Elektroninfångning</td><td>0</td><td>−1</td></tr></tbody></table><p class=\"facit-svar\"><strong>Svar:</strong> Alfa ändrar A med −4 och Z med −2. Beta-minus ändrar Z med +1. Beta-plus och elektroninfångning ändrar Z med −1.</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: två protoner och två neutroner lämnar kärnan</p><p>Masstalet \\(A\\) minskar med 4 och atomnumret \\(Z\\) med 2.</p></li><li><p class=\"facit-rubrik\">Beta-minus: en neutron blir en proton</p><p>\\(A\\) är oförändrat och \\(Z\\) ökar med 1.</p></li><li><p class=\"facit-rubrik\">Beta-plus och elektroninfångning: en proton blir en neutron</p><p>\\(A\\) är oförändrat och \\(Z\\) minskar med 1.</p><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th>Sönderfall</th><th>Ändring av A</th><th>Ändring av Z</th></tr></thead><tbody><tr><td>α</td><td>−4</td><td>−2</td></tr><tr><td>β⁻</td><td>0</td><td>+1</td></tr><tr><td>β⁺</td><td>0</td><td>−1</td></tr><tr><td>elektroninfångning</td><td>0</td><td>−1</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfa ändrar A med −4 och Z med −2. Beta-minus ändrar Z med +1. Beta-plus och elektroninfångning ändrar Z med −1.</p></div>",
+        "ledtrad": "<p>Hur många protoner och neutroner förlorar eller får kärnan vid varje sönderfall?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -111941,8 +111941,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Varför hamnar β⁺-sönderfall och elektroninfångning på samma plats i figuren?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Både beta-plus och elektroninfångning omvandlar en proton till en neutron. Därför får dotterkärnan samma A och Z. Vid beta-plus avges en positron, vid elektroninfångning tas en elektron upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda omvandlar en proton till en neutron, så dotterkärnan får samma A och Z.</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma omvandling: en proton blir en neutron</p><p>Kärnan får en proton mindre och en neutron mer i båda fallen. Därför hamnar dotterkärnan på samma plats. Det som skiljer är att en positron sänds ut vid beta-plus, medan en elektron fångas in vid elektroninfångning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda omvandlar en proton till en neutron, så dotterkärnan får samma A och Z.</p></div>",
+        "ledtrad": "<p>Vad händer med en proton vid beta-plus? Vad händer med en proton vid elektroninfångning?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -111971,7 +111971,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>I reaktionen \\({}^{27}_{13}\\mathrm{Al}+{}^4_2\\mathrm{He}\\rightarrow{}^{30}_{15}\\mathrm P+X\\) ska X bestämmas. Vilken partikel är X?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[27+4=30+A\\]</p><p>\\[A=1\\]</p><p>\\[13+2=15+Z\\]</p><p>\\[Z=0\\]</p></li><li><p>Masstal 1 och atomnummer 0 innebär en neutron.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En neutron.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[27+4=30+A\\]</div><div class=\"facit-matte\">\\[A=1\\]</div></li><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><div class=\"facit-matte\">\\[13+2=15+Z\\]</div><div class=\"facit-matte\">\\[Z=0\\]</div></li><li><p class=\"facit-rubrik\">Vilken partikel är det?</p><p>Masstal 1 och atomnummer 0 betyder en neutron.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En neutron.</p></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur",
@@ -111984,7 +111984,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur stort är det totala masstalet före reaktionen? Hur stort är det totala atomnumret?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -112019,7 +112019,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En atomkärna genomgår en serie av α- och β⁻-sönderfall. Från början har kärnan masstalet A och atomnumret Z. Kärnan genomgår totalt 4n sönderfall, där n är ett heltal, och antalet α-sönderfall är tre gånger så många som antalet β⁻-sönderfall.</p>\n<p>Ange kärnans masstal och antal protoner efter sönderfallen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Av totalt 4n sönderfall är förhållandet alfa till beta-minus 3:1.</p></li><li><p>Därför sker 3n alfa- och n beta-minus-sönderfall.</p><p>\\[N_\\alpha=3n,\\qquad N_{\\beta^-}=n\\]</p></li><li><p>Endast alfa ändrar masstalet, med −4 per sönderfall.</p><p>\\[A_f=A-4(3n)=A-12n\\]</p></li><li><p>Atomnumret minskar med 2 per alfa och ökar med 1 per beta-minus.</p><p>\\[Z_f=Z-2(3n)+n=Z-5n\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter sönderfallen är masstalet \\(A-12n\\) och antalet protoner \\(Z-5n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal av varje sort</p><p>Förhållandet är 3:1, så tre fjärdedelar av sönderfallen är alfasönderfall och en fjärdedel beta-minus.</p><div class=\"facit-matte\">\\[N_\\alpha=3n\\]</div><div class=\"facit-matte\">\\[N_\\beta=n\\]</div></li><li><p class=\"facit-rubrik\">Masstalet ändras bara vid alfasönderfall: \\(A\\) minskar med 4 varje gång</p><div class=\"facit-matte\">\\[A-4\\cdot3n=A-12n\\]</div></li><li><p class=\"facit-rubrik\">Atomnumret: alfa minskar \\(Z\\) med 2 och beta-minus ökar \\(Z\\) med 1</p><div class=\"facit-matte\">\\[Z-2\\cdot3n+n=Z-5n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter sönderfallen är masstalet \\(A-12n\\) och antalet protoner \\(Z-5n\\).</p></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -112030,7 +112030,7 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Räkna först antalet alfa- och beta-minus-sönderfall.</p>",
+    "ledtrad": "<p>Hur många av sönderfallen är alfasönderfall och hur många är beta-minus?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 3,
@@ -112049,7 +112049,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Fyra väteatomer omvandlas till en heliumatom i solens fusionskedja. Heliumatomens massa är 4,002603 u.</p><ol type=\"a\"><li>Bestäm massminskningen i u.</li><li>Bestäm frigjord energi i MeV.</li><li>Hur många procent av väteatomernas massa omvandlas till energi?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=4\\cdot1{,}007825=4{,}031300\\ \\mathrm u\\]</p><p>\\[\\Delta m=4{,}031300-4{,}002603\\]</p><p>\\[\\Delta m=0{,}028697\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,028697 u.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[Q=0{,}028697\\cdot931{,}5\\]</p><p>\\[Q\\approx26{,}7\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26,7 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[andel=(0{,}028697/4{,}031300)\\cdot100\\]</p><p>\\[andel\\approx0{,}712\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,712 %.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=4m_{\\mathrm H}-m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[4\\cdot1{,}007825=4{,}031300\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=4{,}031300-4{,}002603=0{,}028697\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,028697 u.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}028697\\cdot931{,}5\\approx26{,}7\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26,7 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\Delta m}{4m_{\\mathrm H}}\\)</p><div class=\"facit-matte\">\\[\\frac{0{,}028697}{4{,}031300}\\approx0{,}00712\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,712 %.</p></div></div></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "procedur"
@@ -112092,7 +112092,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Väteatomens massa är 1,007825 u och heliumatomens 4,002603 u. Bestäm massminskningen i u.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=4\\cdot1{,}007825=4{,}031300\\ \\mathrm u\\]</p><p>\\[\\Delta m=4{,}031300-4{,}002603\\]</p><p>\\[\\Delta m=0{,}028697\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,028697 u.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=4m_{\\mathrm H}-m_{\\mathrm{He}}\\)</p><div class=\"facit-matte\">\\[4\\cdot1{,}007825=4{,}031300\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=4{,}031300-4{,}002603=0{,}028697\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,028697 u.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.028697000000000195,
         "självrättning": true,
@@ -112103,7 +112103,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Vilken massa har fyra väteatomer tillsammans?</p>",
         "t": "<p>Fyra väteatomer omvandlas till en heliumatom i solens fusionskedja. Heliumatomens massa är 4,002603 u.</p><p>Väteatomens massa är 1,007825 u och heliumatomens 4,002603 u. Bestäm massminskningen i u.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -112111,7 +112111,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "När fyra väteatomer bildar helium minskar massan med 0,028697 u. Hur mycket energi frigörs i MeV?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[Q=0{,}028697\\cdot931{,}5\\]</p><p>\\[Q\\approx26{,}7\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26,7 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}028697\\cdot931{,}5\\approx26{,}7\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26,7 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 26.73125550000018,
         "självrättning": true,
@@ -112122,7 +112122,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera massminskningen med energi per u.</p>",
+        "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Fyra väteatomer omvandlas till en heliumatom i solens fusionskedja. Heliumatomens massa är 4,002603 u.</p><p>När fyra väteatomer bildar helium minskar massan med 0,028697 u. Hur mycket energi frigörs i MeV?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -112130,7 +112130,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Fyra väteatomer har tillsammans massan 4,031300 u. Vid fusion till helium minskar massan med 0,028697 u. Hur många procent av den ursprungliga massan omvandlas till energi?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[andel=(0{,}028697/4{,}031300)\\cdot100\\]</p><p>\\[andel\\approx0{,}712\\ \\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,712 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\Delta m}{4m_{\\mathrm H}}\\)</p><div class=\"facit-matte\">\\[\\frac{0{,}028697}{4{,}031300}\\approx0{,}00712\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,712 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.7118547366854413,
         "självrättning": true,
@@ -112141,14 +112141,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela minskningen med massan före reaktionen.</p>",
+        "ledtrad": "<p>Vad ska massminskningen jämföras med?</p>",
         "t": "<p>Fyra väteatomer omvandlas till en heliumatom i solens fusionskedja. Heliumatomens massa är 4,002603 u.</p><p>Fyra väteatomer har tillsammans massan 4,031300 u. Vid fusion till helium minskar massan med 0,028697 u. Hur många procent av den ursprungliga massan omvandlas till energi?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
     "familjNyckelTidigare": "karnreaktioner__fusion_och_massenergi",
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Vilken massa har fyra väteatomer tillsammans?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 2,
@@ -112168,7 +112168,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En kärna med masstalet A och atomnumret Z genomgår 3 α-sönderfall och 2 β⁻-sönderfall.</p>\n<ol type=\"a\"><li>Vilket masstal har slutprodukten?</li><li>Vilket atomnummer?</li>\n<li>Varför ändrar β⁻-sönderfall inte masstalet?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre alfasönderfall tar bort totalt 12 nukleoner.</p><p>\\[A_f=A-3\\cdot4=A-12\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A-12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre alfa sänker atomnumret med 6 och två beta-minus höjer det med 2.</p><p>\\[Z_f=Z-3\\cdot2+2\\cdot1=Z-4\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Z-4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid beta-minus omvandlas en neutron till en proton, en elektron och en antineutrino.</p><p>\\[n\\rightarrow p+e^-+\\bar\\nu_e\\]</p></li><li><p>Antalet nukleoner är oförändrat, så masstalet ändras inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En neutron blir en proton, så antalet nukleoner är oförändrat.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara alfasönderfallen ändrar masstalet: \\(A\\) minskar med 4 varje gång</p><div class=\"facit-matte\">\\[A-3\\cdot4=A-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A-12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomnumret: alfa minskar \\(Z\\) med 2 och beta-minus ökar \\(Z\\) med 1</p><div class=\"facit-matte\">\\[Z-3\\cdot2+2\\cdot1=Z-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Z-4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: \\(\\mathrm n\\to\\mathrm p+\\mathrm e^-+\\bar\\nu_{\\mathrm e}\\)</p><p>En neutron blir en proton, och båda är nukleoner. Masstalet räknar protoner och neutroner tillsammans och ändras därför inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En neutron blir en proton, så antalet nukleoner är oförändrat.</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur",
@@ -112180,15 +112180,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur ändrar varje sorts sönderfall masstalet och atomnumret?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En kärna med masstalet A och atomnumret Z genomgår 3 α-sönderfall och 2 β⁻-sönderfall.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Vilket masstal har slutprodukten?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre alfasönderfall tar bort totalt 12 nukleoner.</p><p>\\[A_f=A-3\\cdot4=A-12\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A-12\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara alfasönderfallen ändrar masstalet: \\(A\\) minskar med 4 varje gång</p><div class=\"facit-matte\">\\[A-3\\cdot4=A-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A-12\\).</p></div>",
+        "ledtrad": "<p>Vilken sorts sönderfall ändrar masstalet, och med hur mycket?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -112198,8 +112198,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Vilket atomnummer?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre alfa sänker atomnumret med 6 och två beta-minus höjer det med 2.</p><p>\\[Z_f=Z-3\\cdot2+2\\cdot1=Z-4\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Z-4\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomnumret: alfa minskar \\(Z\\) med 2 och beta-minus ökar \\(Z\\) med 1</p><div class=\"facit-matte\">\\[Z-3\\cdot2+2\\cdot1=Z-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Z-4\\).</p></div>",
+        "ledtrad": "<p>Hur ändras atomnumret vid ett alfasönderfall? Hur ändras det vid ett beta-minus-sönderfall?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -112209,8 +112209,8 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Varför ändrar β⁻-sönderfall inte masstalet?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid beta-minus omvandlas en neutron till en proton, en elektron och en antineutrino.</p><p>\\[n\\rightarrow p+e^-+\\bar\\nu_e\\]</p></li><li><p>Antalet nukleoner är oförändrat, så masstalet ändras inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En neutron blir en proton, så antalet nukleoner är oförändrat.</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beta-minus-sönderfall: \\(\\mathrm n\\to\\mathrm p+\\mathrm e^-+\\bar\\nu_{\\mathrm e}\\)</p><p>En neutron blir en proton, och båda är nukleoner. Masstalet räknar protoner och neutroner tillsammans och ändras därför inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En neutron blir en proton, så antalet nukleoner är oförändrat.</p></div>",
+        "ledtrad": "<p>Vad blir neutronen vid beta-minus-sönderfall?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -112355,7 +112355,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Ett parti med aktiviteten 20 GBq framställs klockan 09:00.</p><ol type=\"a\"><li>Bestäm aktiviteten klockan 12:30 i GBq.</li><li>Förklara varför långa transporter kan vara ett problem.</li><li>Vilka för- och nackdelar kan en halveringstid på 10 dygn ge? Utgå från samma startaktivitet och i övrigt samma förhållanden.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från 09:00 till 12:30 går 210 minuter.</p><p>\\[A=20\\cdot2^{-210/110}\\]</p><p>\\[A\\approx5{,}33\\ \\mathrm{GBq}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,33 GBq.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Aktiviteten minskar under transporten. Efter lång tid återstår mindre aktivitet för undersökningarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktiviteten minskar under transporten, så mindre återstår till undersökningen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Aktiviteten minskar långsammare, vilket underlättar transporten. Med samma startaktivitet och i övrigt samma förhållanden innebär det också mer långvarig bestrålning efter undersökningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Transporten blir lättare, men patienten bestrålas under längre tid.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><p>Från 09:00 till 12:30 går 210 minuter.</p><div class=\"facit-matte\">\\[n=\\frac{210}{110}\\approx1{,}909\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=20\\cdot\\left(\\frac{1}{2}\\right)^{1{,}909}\\approx5{,}33\\ \\mathrm{GBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,33 GBq.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktiviteten minskar under transporten</p><p>Efter 110 minuter är bara hälften kvar, och efter 220 minuter bara en fjärdedel. Efter en lång resa finns det kanske inte nog kvar för undersökningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktiviteten minskar under transporten, så mindre återstår till undersökningen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördel: aktiviteten räcker längre</p><p>Med tio dygns halveringstid minskar aktiviteten nästan inte alls under transporten.</p></li><li><p class=\"facit-rubrik\">Nackdel: patienten bestrålas längre</p><p>Ämnet fortsätter att sönderfalla i kroppen långt efter att undersökningen är klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Transporten blir lättare, men patienten bestrålas under längre tid.</p></div></div></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -112378,14 +112378,14 @@ window.BANK = [
       false
     ],
     "familjNyckelTidigare": "aktivitet__radioaktivt_sonderfall_och_halveringstid",
-    "ledtrad": "<p>Räkna tiden i minuter och använd halveringsformeln.</p>",
+    "ledtrad": "<p>Hur många minuter går från 09:00 till 12:30?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Ett parti med aktiviteten 20 GBq framställs klockan 09:00.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Ett fluor-18-parti har aktiviteten 20 GBq klockan 09:00 och halveringstiden 110 minuter. Vilken aktivitet återstår klockan 12:30?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från 09:00 till 12:30 går 210 minuter.</p><p>\\[A=20\\cdot2^{-210/110}\\]</p><p>\\[A\\approx5{,}33\\ \\mathrm{GBq}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,33 GBq.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><p>Från 09:00 till 12:30 går 210 minuter.</p><div class=\"facit-matte\">\\[n=\\frac{210}{110}\\approx1{,}909\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=20\\cdot\\left(\\frac{1}{2}\\right)^{1{,}909}\\approx5{,}33\\ \\mathrm{GBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,33 GBq.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.325205447199814,
         "självrättning": true,
@@ -112396,7 +112396,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna tiden i minuter och använd halveringsformeln.</p>",
+        "ledtrad": "<p>Hur många minuter går från 09:00 till 12:30? Hur många halveringstider är det?</p>",
         "t": "<p>Ett fluor-18-parti har aktiviteten 20 GBq klockan 09:00 och halveringstiden 110 minuter. Vilken aktivitet återstår klockan 12:30?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -112404,7 +112404,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Varför kan långa transporter av fluor-18 vara ett problem?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Aktiviteten minskar under transporten. Efter lång tid återstår mindre aktivitet för undersökningarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktiviteten hinner minska mycket.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktiviteten minskar under transporten</p><p>Efter 110 minuter är bara hälften kvar, och efter 220 minuter bara en fjärdedel. Efter en lång resa finns det kanske inte nog kvar för undersökningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktiviteten hinner minska mycket.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Aktiviteten hinner minska mycket.",
         "självrättning": true,
@@ -112432,14 +112432,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad händer efter flera halveringstider?</p>",
+        "ledtrad": "<p>Vad händer med aktiviteten under resan?</p>",
         "t": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Ett parti med aktiviteten 20 GBq framställs klockan 09:00.</p><p>Varför kan långa transporter av fluor-18 vara ett problem?</p>",
         "miniräknare": true
       },
       {
         "etikett": "c",
         "fraga": "Anta att ett liknande PET-ämne i stället har halveringstiden 10 dygn. Vad blir skillnaden om samma startaktivitet ges och allt annat är lika?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Aktiviteten minskar långsammare, vilket underlättar transporten. Med samma startaktivitet och i övrigt samma förhållanden innebär det också mer långvarig bestrålning efter undersökningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Transporten blir enklare, men aktiviteten finns kvar längre i patienten.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördel: aktiviteten räcker längre</p><p>Med tio dygns halveringstid minskar aktiviteten nästan inte alls under transporten.</p></li><li><p class=\"facit-rubrik\">Nackdel: patienten bestrålas längre</p><p>Ämnet fortsätter att sönderfalla i kroppen långt efter att undersökningen är klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Transporten blir enklare, men aktiviteten finns kvar längre i patienten.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Transporten blir enklare, men aktiviteten finns kvar längre i patienten.",
         "självrättning": true,
@@ -112467,7 +112467,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Tänk både på transporten och tiden efter undersökningen.</p>",
+        "ledtrad": "<p>Tänk både på transporten och på tiden efter undersökningen.</p>",
         "t": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Det framställs i en anläggning och transporteras sedan till sjukhuset.</p><p>Anta att ett liknande PET-ämne i stället har halveringstiden 10 dygn. Vad blir skillnaden om samma startaktivitet ges och allt annat är lika?</p>",
         "kgFristaende": true,
         "miniräknare": true
@@ -114562,7 +114562,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Vid ett sönderfall minskar massan med 0,0056 u.</p><ol type=\"a\"><li>Bestäm frigjord energi i MeV.</li><li>Omvandla energin till J.</li><li>Vart tar den frigjorda energin vägen? Förklara.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[Q=0{,}0056\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}22\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,2 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=5{,}2164\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx8{,}36\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}4\\cdot10^{-13}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Massminskningen motsvarar energi hos de bildade partiklarna. Fördelningen beror på sönderfallstypen. Energin bevaras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den blir rörelseenergi hos produkterna och ibland strålning.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0056\\cdot931{,}5\\approx5{,}22\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,2 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från MeV till joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=5{,}22\\cdot1{,}602\\cdot10^{-13}\\approx8{,}36\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}4\\cdot10^{-13}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras</p><p>Massminskningen motsvarar energi som produkterna får. Det mesta blir rörelseenergi. En del kan sändas ut som gammafotoner eller följa med en neutrino.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den blir rörelseenergi hos produkterna och ibland strålning.</p></div></div></div>",
     "familj": "Energi i kärnreaktioner",
     "formaga": [
       "procedur"
@@ -114601,14 +114601,14 @@ window.BANK = [
       "c"
     ],
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Multiplicera massminskningen med 931,5.</p>",
+    "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Vid ett sönderfall minskar massan med 0,0056 u.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[Q=0{,}0056\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}22\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,2 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0056\\cdot931{,}5\\approx5{,}22\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,2 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.2164,
         "självrättning": true,
@@ -114619,15 +114619,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera massminskningen med 931,5.</p>",
+        "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Vid ett sönderfall minskar massan med 0,0056 u.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "Ett sönderfall frigör 5,2 MeV. Hur många J är det?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=5{,}2\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx8{,}33\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}33\\cdot10^{-13}\\) J.</p></div>",
+        "fraga": "Ett sönderfall frigör 5,22 MeV. Hur många J är det?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från MeV till joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=5{,}22\\cdot1{,}602\\cdot10^{-13}\\approx8{,}36\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}4\\cdot10^{-13}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 8.3304e-13,
         "självrättning": true,
@@ -114638,15 +114638,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera MeV med den givna faktorn.</p>",
-        "t": "<p>Vid ett sönderfall minskar massan med 0,0056 u.</p><p>Ett sönderfall frigör 5,2 MeV. Hur många J är det?</p>",
+        "ledtrad": "<p>Hur många joule är 1 MeV?</p>",
+        "t": "<p>Vid ett sönderfall minskar massan med 0,0056 u.</p><p>Ett sönderfall frigör 5,22 MeV. Hur många J är det?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
         "fraga": "Vid ett radioaktivt sönderfall frigörs energi. Vart tar energin vägen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Massminskningen motsvarar energi hos de bildade partiklarna. Fördelningen beror på sönderfallstypen. Energin bevaras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras</p><p>Massminskningen motsvarar energi som produkterna får. Det mesta blir rörelseenergi. En del kan sändas ut som gammafotoner eller följa med en neutrino.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.",
         "självrättning": true,
@@ -114674,7 +114674,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Energi bevaras även när en kärna sönderfaller.</p>",
+        "ledtrad": "<p>Vilka partiklar finns efter sönderfallet, och hur rör de sig?</p>",
         "t": "<p>Vid ett sönderfall minskar massan med 0,0056 u.</p><p>Vid ett radioaktivt sönderfall frigörs energi. Vart tar energin vägen?</p>",
         "miniräknare": true
       }
@@ -114696,7 +114696,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Diagrammet visar bindningsenergin per nukleon för olika masstal.</p><span class=\"fig bred\"><svg role=\"img\" aria-label=\"Bindningsenergi per nukleon har sitt maximum nära masstal 56\" height=\"400.71\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 -20 504.4 326\"><rect x=\"54\" y=\"26\" width=\"432\" height=\"220\" fill=\"#fff\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"251.6\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"54\" y1=\"202\" x2=\"486\" y2=\"202\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"207.6\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"54\" y1=\"158\" x2=\"486\" y2=\"158\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"163.6\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"54\" y1=\"114\" x2=\"486\" y2=\"114\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"119.6\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">6</text><line x1=\"54\" y1=\"70\" x2=\"486\" y2=\"70\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"75.6\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">8</text><line x1=\"54\" y1=\"26\" x2=\"486\" y2=\"26\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"31.6\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"54\" y=\"267\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"126\" y1=\"26\" x2=\"126\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"126\" y=\"267\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">40</text><line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"198\" y=\"267\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">80</text><line x1=\"270\" y1=\"26\" x2=\"270\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"270\" y=\"267\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">120</text><line x1=\"342\" y1=\"26\" x2=\"342\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"342\" y=\"267\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">160</text><line x1=\"414\" y1=\"26\" x2=\"414\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"414\" y=\"267\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">200</text><line x1=\"486\" y1=\"26\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"486\" y=\"267\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-weight=\"400\" fill=\"#5C575E\">240</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"16\" y=\"12\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-weight=\"600\" fill=\"#2B2527\">Bindningsenergi per nukleon (MeV)</text><text font-size=\"16\" x=\"486\" y=\"291\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-weight=\"600\" fill=\"#2B2527\">masstal A</text><polyline points=\"57.6,221.8 61.2,89.80000000000001 75.6,76.6 100.80000000000001,59 154.8,52.39999999999998 234,59 324,65.60000000000002 482.40000000000003,78.80000000000001\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"57.6\" cy=\"221.8\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"61.2\" cy=\"89.80000000000001\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"75.6\" cy=\"76.6\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"100.80000000000001\" cy=\"59\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"154.8\" cy=\"52.39999999999998\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"234\" cy=\"59\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"324\" cy=\"65.60000000000002\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"482.40000000000003\" cy=\"78.80000000000001\" r=\"3.3\" fill=\"#B43123\"/></svg></span>\n<ol type=\"a\"><li>Vid vilket masstal är kurvan högst?</li><li>Vad betyder ett högt värde?</li>\n<li>Förklara med kurvan varför både fusion och fission frigör energi.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kurvan har sitt maximum nära masstalet 56, i området kring järn och nickel.</p><p>\\[A\\approx56\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nära masstalet 56.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hög bindningsenergi per nukleon betyder att mycket energi krävs för att skilja kärnans nukleoner åt.</p></li><li><p>Kärnan är därför starkt bunden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att kärnan är starkt bunden. Det krävs mycket energi för att skilja partiklarna i den åt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fusion av lätta kärnor och fission av mycket tunga kärnor flyttar produkterna uppåt på kurvan, mot högre bindningsenergi per nukleon.</p></li><li><p>Ökningen i total bindningsenergi frigörs som bland annat rörelseenergi och strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkterna hamnar högre upp på kurvan och är hårdare bundna. Ökningen i bindningsenergi frigörs.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av kurvans maximum</p><p>Kurvan är högst för järn och nickel, där \\(A\\approx56\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nära masstalet 56.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi per nukleon: \\(\\frac{E_b}{A}\\)</p><p>Värdet är den energi som i genomsnitt krävs för varje nukleon när kärnan delas upp i fria protoner och neutroner. Ett högt värde betyder att nukleonerna är hårt bundna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att kärnan är starkt bunden. Det krävs mycket energi för att skilja partiklarna i den åt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fusion: från vänster mot toppen</p><p>Lätta kärnor slås ihop till en tyngre kärna, som ligger högre upp på kurvan.</p></li><li><p class=\"facit-rubrik\">Fission: från höger mot toppen</p><p>En mycket tung kärna delas i två medelstora, som också ligger högre upp på kurvan.</p></li><li><p class=\"facit-rubrik\">Ökningen i bindningsenergi frigörs</p><p>I båda fallen är nukleonerna hårdare bundna efteråt. Skillnaden i bindningsenergi blir rörelseenergi och strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkterna hamnar högre upp på kurvan och är hårdare bundna. Ökningen i bindningsenergi frigörs.</p></div></div></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "begrepp",
@@ -114707,29 +114707,29 @@ window.BANK = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Jämför bindningsenergi per nukleon före och efter reaktionen.</p>",
+    "ledtrad": "<p>Var är kurvan högst, och vad visar höjden?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Diagrammet visar bindningsenergin per nukleon för olika masstal.</p><span class=\"fig bred\"><svg height=\"377.36\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 -8 504.4 307\"><rect x=\"54\" y=\"26\" width=\"432\" height=\"220\" fill=\"#fff\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"251.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"54\" y1=\"202\" x2=\"486\" y2=\"202\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"207.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"54\" y1=\"158\" x2=\"486\" y2=\"158\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"163.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"54\" y1=\"114\" x2=\"486\" y2=\"114\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"119.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">6</text><line x1=\"54\" y1=\"70\" x2=\"486\" y2=\"70\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"75.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">8</text><line x1=\"54\" y1=\"26\" x2=\"486\" y2=\"26\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"31.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"54\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"126\" y1=\"26\" x2=\"126\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"126\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">40</text><line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"198\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">80</text><line x1=\"270\" y1=\"26\" x2=\"270\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"270\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">120</text><line x1=\"342\" y1=\"26\" x2=\"342\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"342\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">160</text><line x1=\"414\" y1=\"26\" x2=\"414\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"414\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">200</text><line x1=\"486\" y1=\"26\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"486\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">240</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><text x=\"16\" y=\"12\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">E (MeV)</text><text x=\"486\" y=\"291\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">masstal A</text><polyline points=\"57.6,221.8 61.2,89.80000000000001 75.6,76.6 100.80000000000001,59 154.8,52.39999999999998 234,59 324,65.60000000000002 482.40000000000003,78.80000000000001\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"57.6\" cy=\"221.8\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"61.2\" cy=\"89.80000000000001\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"75.6\" cy=\"76.6\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"100.80000000000001\" cy=\"59\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"154.8\" cy=\"52.39999999999998\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"234\" cy=\"59\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"324\" cy=\"65.60000000000002\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"482.40000000000003\" cy=\"78.80000000000001\" r=\"3.3\" fill=\"#B43123\"/></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Vid vilket masstal är kurvan högst?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kurvan har sitt maximum nära masstalet 56, i området kring järn och nickel.</p><p>\\[A\\approx56\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nära masstalet 56.</p></div>",
-        "ledtrad": "<p>Kurvan har sitt maximum nära masstalet 56, i området kring järn och nickel.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av kurvans maximum</p><p>Kurvan är högst för järn och nickel, där \\(A\\approx56\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nära masstalet 56.</p></div>",
+        "ledtrad": "<p>Läs av vid kurvans högsta punkt.</p>",
         "niva": "C"
       },
       {
         "etikett": "b",
         "fraga": "Vad betyder ett högt värde?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hög bindningsenergi per nukleon betyder att mycket energi krävs för att skilja kärnans nukleoner åt.</p></li><li><p>Kärnan är därför starkt bunden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att kärnan är starkt bunden. Det krävs mycket energi för att skilja partiklarna i den åt.</p></div>",
-        "ledtrad": "<p>Kurvan har sitt maximum nära masstalet 56, i området kring järn och nickel.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi per nukleon: \\(\\frac{E_b}{A}\\)</p><p>Värdet är den energi som i genomsnitt krävs för varje nukleon när kärnan delas upp i fria protoner och neutroner. Ett högt värde betyder att nukleonerna är hårt bundna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att kärnan är starkt bunden. Det krävs mycket energi för att skilja partiklarna i den åt.</p></div>",
+        "ledtrad": "<p>Hur mycket energi krävs för att ta loss en nukleon ur kärnan?</p>",
         "niva": "C"
       },
       {
         "etikett": "c",
         "fraga": "Förklara med kurvan varför både fusion och fission frigör energi.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fusion av lätta kärnor och fission av mycket tunga kärnor flyttar produkterna uppåt på kurvan, mot högre bindningsenergi per nukleon.</p></li><li><p>Ökningen i total bindningsenergi frigörs som bland annat rörelseenergi och strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkterna hamnar högre upp på kurvan och är hårdare bundna. Ökningen i bindningsenergi frigörs.</p></div>",
-        "ledtrad": "<p>Kurvan har sitt maximum nära masstalet 56, i området kring järn och nickel.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fusion: från vänster mot toppen</p><p>Lätta kärnor slås ihop till en tyngre kärna, som ligger högre upp på kurvan.</p></li><li><p class=\"facit-rubrik\">Fission: från höger mot toppen</p><p>En mycket tung kärna delas i två medelstora, som också ligger högre upp på kurvan.</p></li><li><p class=\"facit-rubrik\">Ökningen i bindningsenergi frigörs</p><p>I båda fallen är nukleonerna hårdare bundna efteråt. Skillnaden i bindningsenergi blir rörelseenergi och strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkterna hamnar högre upp på kurvan och är hårdare bundna. Ökningen i bindningsenergi frigörs.</p></div>",
+        "ledtrad": "<p>Åt vilket håll på kurvan flyttas kärnorna vid fusion och vid fission?</p>",
         "niva": "C"
       }
     ],
@@ -114748,7 +114748,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(2/1/0)",
     "t": "<p>D–T-fusion: ²H + ³H → ⁴He + n. Atommassorna är 2,014102 u, 3,016049 u, 4,002603 u och 1,008665 u i samma ordning. Bränslet innehåller lika många deuterium- och tritiumatomer. Allt bränsle reagerar.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"D–T-fusion: två protoner och tre neutroner före och efter reaktionen\" viewBox=\"0 0 600 250\" width=\"600\" height=\"250\"><rect width=\"600\" height=\"250\" rx=\"16\" fill=\"#f5f8fb\"/><defs><marker id=\"dtarrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#334155\"/></marker></defs><text x=\"55\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Deuterium</text><circle cx=\"55\" cy=\"93\" r=\"17\" fill=\"#a72e36\"/><text x=\"55\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><circle cx=\"55\" cy=\"127\" r=\"17\" fill=\"#28618a\"/><text x=\"55\" y=\"133\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"205\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Tritium</text><circle cx=\"188\" cy=\"93\" r=\"17\" fill=\"#a72e36\"/><text x=\"188\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><circle cx=\"222\" cy=\"93\" r=\"17\" fill=\"#28618a\"/><text x=\"222\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><circle cx=\"205\" cy=\"125\" r=\"17\" fill=\"#28618a\"/><text x=\"205\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"420\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Helium</text><circle cx=\"403\" cy=\"93\" r=\"17\" fill=\"#a72e36\"/><text x=\"403\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><circle cx=\"437\" cy=\"93\" r=\"17\" fill=\"#a72e36\"/><text x=\"437\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><circle cx=\"403\" cy=\"127\" r=\"17\" fill=\"#28618a\"/><text x=\"403\" y=\"133\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><circle cx=\"437\" cy=\"127\" r=\"17\" fill=\"#28618a\"/><text x=\"437\" y=\"133\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"550\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Neutron</text><circle cx=\"550\" cy=\"110\" r=\"17\" fill=\"#28618a\"/><text x=\"550\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"126\" y=\"113\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">+</text><text x=\"491\" y=\"113\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">+</text><line x1=\"267\" y1=\"110\" x2=\"354\" y2=\"110\" stroke=\"#334155\" stroke-width=\"3\" marker-end=\"url(#dtarrow)\"/><text x=\"311\" y=\"165\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Energi frigörs</text><circle cx=\"157\" cy=\"219\" r=\"17\" fill=\"#a72e36\"/><text x=\"157\" y=\"225\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><text x=\"213\" y=\"225\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">proton</text><circle cx=\"342\" cy=\"219\" r=\"17\" fill=\"#28618a\"/><text x=\"342\" y=\"225\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"407\" y=\"225\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">neutron</text></svg></span><ol type=\"a\"><li>Bestäm massminskningen i u och frigjord energi i MeV.</li><li>Hur mycket energi ger 1,0 kg bränsle?</li><li>Ett gram uran-235 ger 8,2·10¹⁰ J. Hur många gånger större är energin per kg för D–T-bränslet?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=5{,}030151\\ \\mathrm u\\]</p><p>\\[m_{efter}=5{,}011268\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}018883\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx17{,}6\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,018883 u och 17,6 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_r=5{,}030151\\cdot1{,}66054\\cdot10^{-27}\\]</p><p>\\[m_r\\approx8{,}35\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[N=1/m_r\\]</p><p>\\[N\\approx1{,}2\\cdot10^{26}\\]</p></li><li><p>\\[E_r=17{,}5895145\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx2{,}82\\cdot10^{-12}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=N E_r\\]</p><p>\\[E\\approx3{,}37\\cdot10^{14}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}37\\cdot10^{14}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_{fission}=1000\\cdot8{,}2\\cdot10^{10}\\ \\mathrm J\\]</p></li><li><p>\\[kvot=E_{fusion}/E_{fission}\\]</p><p>\\[kvot\\approx4{,}11\\]</p></li><li><p>D–T-modellen ger ungefär fyra gånger så mycket energi per kg förbrukat bränsle.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4,1 gånger.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2{,}014102+3{,}016049=5{,}030151\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=4{,}002603+1{,}008665=5{,}011268\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=5{,}030151-5{,}011268=0{,}018883\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}018883\\cdot931{,}5\\approx17{,}6\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,018883 u och 17,6 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\frac{m}{m_{\\text{par}}}\\)</p><p>Ett atompar har massan 5,030151 u, och 1 u är \\(1{,}66054\\cdot10^{-27}\\) kg.</p><div class=\"facit-matte\">\\[m_{\\text{par}}=5{,}030151\\cdot1{,}66054\\cdot10^{-27}\\approx8{,}353\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[N=\\frac{1{,}0}{8{,}353\\cdot10^{-27}}\\approx1{,}197\\cdot10^{26}\\]</div></li><li><p class=\"facit-rubrik\">Energin per reaktion: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=17{,}59\\cdot1{,}602\\cdot10^{-13}\\approx2{,}818\\cdot10^{-12}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=1{,}197\\cdot10^{26}\\cdot2{,}818\\cdot10^{-12}\\approx3{,}37\\cdot10^{14}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}37\\cdot10^{14}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från 1,0 kg uran-235</p><div class=\"facit-matte\">\\[1\\,000\\cdot8{,}2\\cdot10^{10}=8{,}2\\cdot10^{13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten: \\(\\frac{E_{\\text{fusion}}}{E_{\\text{fission}}}\\)</p><div class=\"facit-matte\">\\[\\frac{3{,}37\\cdot10^{14}}{8{,}2\\cdot10^{13}}\\approx4{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,1 gånger.</p></div></div></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "procedur",
@@ -114777,14 +114777,14 @@ window.BANK = [
       true,
       true
     ],
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan? Hur många atompar finns i 1,0 kg bränsle?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>D–T-fusion: ²H + ³H → ⁴He + n. Atommassorna är 2,014102 u, 3,016049 u, 4,002603 u och 1,008665 u i samma ordning. Bränslet innehåller lika många deuterium- och tritiumatomer. Allt bränsle reagerar.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm massminskningen i u och energin i MeV. <span class=\"fig bred\"></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=5{,}030151\\ \\mathrm u\\]</p><p>\\[m_{efter}=5{,}011268\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}018883\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx17{,}6\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,018883 u och 17,6 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2{,}014102+3{,}016049=5{,}030151\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=4{,}002603+1{,}008665=5{,}011268\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=5{,}030151-5{,}011268=0{,}018883\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}018883\\cdot931{,}5\\approx17{,}6\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,018883 u och 17,6 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
           0.01888300000000065,
@@ -114804,7 +114804,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>D–T-fusion: ²H + ³H → ⁴He + n. Atommassorna är 2,014102 u, 3,016049 u, 4,002603 u och 1,008665 u i samma ordning. Bränslet innehåller lika många deuterium- och tritiumatomer. Allt bränsle reagerar.</p><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"D–T-fusion: två protoner och tre neutroner före och efter reaktionen\" viewBox=\"0 0 600 250\" width=\"600\" height=\"250\"><rect width=\"600\" height=\"250\" rx=\"16\" fill=\"#f5f8fb\"/><defs><marker id=\"dtarrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#334155\"/></marker></defs><text x=\"55\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Deuterium</text><circle cx=\"55\" cy=\"93\" r=\"17\" fill=\"#a72e36\"/><text x=\"55\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><circle cx=\"55\" cy=\"127\" r=\"17\" fill=\"#28618a\"/><text x=\"55\" y=\"133\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"205\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Tritium</text><circle cx=\"188\" cy=\"93\" r=\"17\" fill=\"#a72e36\"/><text x=\"188\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><circle cx=\"222\" cy=\"93\" r=\"17\" fill=\"#28618a\"/><text x=\"222\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><circle cx=\"205\" cy=\"125\" r=\"17\" fill=\"#28618a\"/><text x=\"205\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"420\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Helium</text><circle cx=\"403\" cy=\"93\" r=\"17\" fill=\"#a72e36\"/><text x=\"403\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><circle cx=\"437\" cy=\"93\" r=\"17\" fill=\"#a72e36\"/><text x=\"437\" y=\"99\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><circle cx=\"403\" cy=\"127\" r=\"17\" fill=\"#28618a\"/><text x=\"403\" y=\"133\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><circle cx=\"437\" cy=\"127\" r=\"17\" fill=\"#28618a\"/><text x=\"437\" y=\"133\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"550\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">Neutron</text><circle cx=\"550\" cy=\"110\" r=\"17\" fill=\"#28618a\"/><text x=\"550\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"126\" y=\"113\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">+</text><text x=\"491\" y=\"113\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">+</text><line x1=\"267\" y1=\"110\" x2=\"354\" y2=\"110\" stroke=\"#334155\" stroke-width=\"3\" marker-end=\"url(#dtarrow)\"/><text x=\"311\" y=\"165\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Energi frigörs</text><circle cx=\"157\" cy=\"219\" r=\"17\" fill=\"#a72e36\"/><text x=\"157\" y=\"225\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">+</text><text x=\"213\" y=\"225\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">proton</text><circle cx=\"342\" cy=\"219\" r=\"17\" fill=\"#28618a\"/><text x=\"342\" y=\"225\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"white\">n</text><text x=\"407\" y=\"225\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">neutron</text></svg><p>Bestäm massminskningen i u och energin i MeV. <span class=\"fig bred\"></span></p>",
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
@@ -114817,7 +114817,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Ett atompar har massan 5,030151 u och frigör 17,59 MeV. Hur mycket energi frigörs i joule när 1,0 kg bränsle reagerar?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_r=5{,}030151\\cdot1{,}66054\\cdot10^{-27}\\]</p><p>\\[m_r\\approx8{,}35\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[N=1/m_r\\]</p><p>\\[N\\approx1{,}2\\cdot10^{26}\\]</p></li><li><p>\\[E_r=17{,}59\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx2{,}82\\cdot10^{-12}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=N E_r\\]</p><p>\\[E\\approx3{,}37\\cdot10^{14}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}37\\cdot10^{14}\\) J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\frac{m}{m_{\\text{par}}}\\)</p><p>Ett atompar har massan 5,030151 u, och 1 u är \\(1{,}66054\\cdot10^{-27}\\) kg.</p><div class=\"facit-matte\">\\[m_{\\text{par}}=5{,}030151\\cdot1{,}66054\\cdot10^{-27}\\approx8{,}353\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[N=\\frac{1{,}0}{8{,}353\\cdot10^{-27}}\\approx1{,}197\\cdot10^{26}\\]</div></li><li><p class=\"facit-rubrik\">Energin per reaktion: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=17{,}59\\cdot1{,}602\\cdot10^{-13}\\approx2{,}818\\cdot10^{-12}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=1{,}197\\cdot10^{26}\\cdot2{,}818\\cdot10^{-12}\\approx3{,}37\\cdot10^{14}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}37\\cdot10^{14}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 337363417382798.44,
         "självrättning": true,
@@ -114828,7 +114828,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Räkna antalet atompar i ett kg och multiplicera med energin per par.</p>",
+        "ledtrad": "<p>Hur många atompar finns i 1,0 kg bränsle? Hur mycket energi ger varje par?</p>",
         "t": "<p>D–T-fusion: ²H + ³H → ⁴He + n. Atommassorna är 2,014102 u, 3,016049 u, 4,002603 u och 1,008665 u i samma ordning. Bränslet innehåller lika många deuterium- och tritiumatomer. Allt bränsle reagerar.</p><p>Ett atompar har massan 5,030151 u och frigör 17,59 MeV. Hur mycket energi frigörs i joule när 1,0 kg bränsle reagerar?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -114836,7 +114836,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Ett kg D–T-bränsle ger 3,37·10¹⁴ J. Ett gram uran-235 ger 8,2·10¹⁰ J. Hur många gånger större är energin per kg för D–T-bränslet?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_{U}=1000\\cdot8{,}2\\cdot10^{10}=8{,}2\\cdot10^{13}\\ \\mathrm J\\]</p></li><li><p>\\[kvot=3{,}37\\cdot10^{14}/(8{,}2\\cdot10^{13})\\]</p><p>\\[kvot\\approx4{,}11\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4,1 gånger.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från 1,0 kg uran-235</p><div class=\"facit-matte\">\\[1\\,000\\cdot8{,}2\\cdot10^{10}=8{,}2\\cdot10^{13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten: \\(\\frac{E_{\\text{fusion}}}{E_{\\text{fission}}}\\)</p><div class=\"facit-matte\">\\[\\frac{3{,}37\\cdot10^{14}}{8{,}2\\cdot10^{13}}\\approx4{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,1 gånger.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.109756097560975,
         "självrättning": true,
@@ -114847,7 +114847,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Omvandla uranets energi till energi per kg före jämförelsen.</p>",
+        "ledtrad": "<p>Hur mycket energi ger ett kilogram uran-235?</p>",
         "t": "<p>D–T-fusion: ²H + ³H → ⁴He + n. Atommassorna är 2,014102 u, 3,016049 u, 4,002603 u och 1,008665 u i samma ordning. Bränslet innehåller lika många deuterium- och tritiumatomer. Allt bränsle reagerar.</p><p>Ett kg D–T-bränsle ger 3,37·10¹⁴ J. Ett gram uran-235 ger 8,2·10¹⁰ J. Hur många gånger större är energin per kg för D–T-bränslet?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -115050,7 +115050,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(3/0/0)",
     "t": "<p>Torium-232 har atomnummer 90 och blir bly-208 med atomnummer 82 genom alfa- och beta-minus-sönderfall.</p><ol type=\"a\"><li>Hur många alfasönderfall sker?</li><li>Hur många beta-minus-sönderfall sker?</li><li>Kan ordningen bestämmas enbart från start och slut? Förklara.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[232-4n=208\\]</p><p>\\[n=(232-208)/4=6\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 alfasönderfall.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[Z_{efter\\ alfa}=90-2\\cdot6=78\\]</p><p>\\[n_{\\beta^-}=82-78=4\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 beta-minus-sönderfall.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Start och slut bestämmer total ändring av A och Z. För ordningen behövs information om de mellanliggande kärnornas sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Start och slut visar bara hur masstalet och atomnumret har ändrats totalt.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara alfasönderfallen ändrar masstalet</p><p>Masstalet minskar från 232 till 208, med 4 vid varje alfasönderfall.</p><div class=\"facit-matte\">\\[n_\\alpha=\\frac{232-208}{4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 alfasönderfall.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomnumret: alfa minskar \\(Z\\) med 2 och beta-minus ökar \\(Z\\) med 1</p><p>Efter sex alfasönderfall skulle atomnumret vara:</p><div class=\"facit-matte\">\\[90-6\\cdot2=78\\]</div><p>Bly har atomnumret 82. Skillnaden kommer från beta-minus-sönderfallen.</p><div class=\"facit-matte\">\\[n_\\beta=82-78=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 beta-minus-sönderfall.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen påverkar inte den totala ändringen</p><p>Start- och slutkärnan visar bara hur mycket masstalet och atomnumret har ändrats totalt. För att veta ordningen behöver man känna till kärnorna däremellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Start och slut visar bara hur masstalet och atomnumret har ändrats totalt.</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur",
@@ -115074,14 +115074,14 @@ window.BANK = [
       false
     ],
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Endast alfa ändrar masstalet.</p>",
+    "ledtrad": "<p>Vilket av sönderfallen ändrar masstalet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Torium-232 har atomnummer 90 och blir bly-208 med atomnummer 82 genom alfa- och beta-minus-sönderfall.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur många alfasönderfall sker?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[232-4n=208\\]</p><p>\\[n=(232-208)/4=6\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 alfasönderfall.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara alfasönderfallen ändrar masstalet</p><p>Masstalet minskar från 232 till 208, med 4 vid varje alfasönderfall.</p><div class=\"facit-matte\">\\[n_\\alpha=\\frac{232-208}{4}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 alfasönderfall.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 6,
         "självrättning": true,
@@ -115092,7 +115092,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Endast alfa ändrar masstalet.</p>",
+        "ledtrad": "<p>Hur mycket minskar masstalet vid ett alfasönderfall?</p>",
         "t": "<p>Torium-232 har atomnummer 90 och blir bly-208 med atomnummer 82 genom alfa- och beta-minus-sönderfall.</p><p>Hur många alfasönderfall sker?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -115100,7 +115100,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Det sker sex alfasönderfall. Hur många beta-minus-sönderfall sker?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[Z_{efter\\ alfa}=90-2\\cdot6=78\\]</p><p>\\[n_{\\beta^-}=82-78=4\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 beta-minus-sönderfall.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomnumret: alfa minskar \\(Z\\) med 2 och beta-minus ökar \\(Z\\) med 1</p><p>Efter sex alfasönderfall skulle atomnumret vara:</p><div class=\"facit-matte\">\\[90-6\\cdot2=78\\]</div><p>Bly har atomnumret 82. Skillnaden kommer från beta-minus-sönderfallen.</p><div class=\"facit-matte\">\\[n_\\beta=82-78=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 beta-minus-sönderfall.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4,
         "självrättning": true,
@@ -115111,7 +115111,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Varje beta-minus höjer atomnumret med 1.</p>",
+        "ledtrad": "<p>Vilket atomnummer skulle kärnan ha efter bara alfasönderfallen?</p>",
         "t": "<p>Torium-232 har atomnummer 90 och blir bly-208 med atomnummer 82 genom alfa- och beta-minus-sönderfall.</p><p>Det sker sex alfasönderfall. Hur många beta-minus-sönderfall sker?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -115119,7 +115119,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Kan start- och slutkärnan ensamma avgöra ordningen på alfa- och beta-minus-sönderfallen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Start och slut bestämmer total ändring av A och Z. För ordningen behövs information om de mellanliggande kärnornas sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, de bestämmer bara den sammanlagda ändringen.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen påverkar inte den totala ändringen</p><p>Start- och slutkärnan visar bara hur mycket masstalet och atomnumret har ändrats totalt. För att veta ordningen behöver man känna till kärnorna däremellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, de bestämmer bara den sammanlagda ändringen.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Nej, de bestämmer bara den sammanlagda ändringen.",
         "självrättning": true,
@@ -115147,7 +115147,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Skilj antal från ordning.</p>",
+        "ledtrad": "<p>Vad visar start- och slutkärnan, och vad visar de inte?</p>",
         "t": "<p>Torium-232 har atomnummer 90 och blir bly-208 med atomnummer 82 genom alfa- och beta-minus-sönderfall.</p><p>Kan start- och slutkärnan ensamma avgöra ordningen på alfa- och beta-minus-sönderfallen?</p>",
         "miniräknare": true
       }
@@ -115270,7 +115270,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Komplettera reaktionsformlerna.</p>\n<ol type=\"a\"><li>²¹⁰₈₄Po → ____ + ⁴₂He</li><li>⁶⁰₂₇Co → ⁶⁰₂₈Ni + ____ + ν̄</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bevara masstal och atomnummer vid alfasönderfallet.</p><p>\\[{}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{206}_{82}\\mathrm{Pb}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kobolt-60 genomgår beta-minus-sönderfall.</p><p>\\[{}^{60}_{27}\\mathrm{Co}\\rightarrow{}^{60}_{28}\\mathrm{Ni}+{}^{0}_{-1}e+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=210-4=206\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{206}_{82}\\mathrm{Pb}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den utsända partikeln har laddningstalet x.</p><div class=\"facit-matte\">\\[27=28+x\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div><p>Partikeln har laddningen \\(-e\\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div></div></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -115281,15 +115281,15 @@ window.BANK = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "karnreaktioner__karnreaktioner_och_energi",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur ändras masstalet och atomnumret vid sönderfallen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Komplettera reaktionsformlerna.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "²¹⁰₈₄Po → ____ + ⁴₂He",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bevara masstal och atomnummer vid alfasönderfallet.</p><p>\\[{}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{206}_{82}\\mathrm{Pb}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=210-4=206\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{206}_{82}\\mathrm{Pb}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -115299,8 +115299,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "⁶⁰₂₇Co → ⁶⁰₂₈Ni + ____ + ν̄",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kobolt-60 genomgår beta-minus-sönderfall.</p><p>\\[{}^{60}_{27}\\mathrm{Co}\\rightarrow{}^{60}_{28}\\mathrm{Ni}+{}^{0}_{-1}e+\\bar\\nu_e\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Den utsända partikeln har laddningstalet x.</p><div class=\"facit-matte\">\\[27=28+x\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div><p>Partikeln har laddningen \\(-e\\) och masstalet 0. Det är en elektron, som vid beta-minus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En elektron, \\(e^-\\).</p></div>",
+        "ledtrad": "<p>Atomnumret ökar från 27 till 28. Vilken laddning måste den utsända partikeln ha?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -115326,7 +115326,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Polonium-210 alfasönderfaller. Atommassorna är 209,982874 u för polonium-210, 205,974465 u för bly-206 och 4,002603 u för helium-4.</p><ol type=\"a\"><li>Bestäm frigjord energi i MeV.</li><li>Skriv reaktionsformeln.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=209{,}982874\\ \\mathrm u\\]</p><p>\\[m_{efter}=209{,}977068\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}005806\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}41\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=205{,}974465+4{,}002603=209{,}977068\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=209{,}982874-209{,}977068=0{,}005806\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005806\\cdot931{,}5\\approx5{,}41\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=210-4=206\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -115354,7 +115354,7 @@ window.BANK = [
       null
     ],
     "familjNyckelTidigare": "karnreaktioner__mass_energi_ekvivalens",
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 2,
@@ -115366,7 +115366,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=209{,}982874\\ \\mathrm u\\]</p><p>\\[m_{efter}=209{,}977068\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}005806\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}41\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=205{,}974465+4{,}002603=209{,}977068\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=209{,}982874-209{,}977068=0{,}005806\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005806\\cdot931{,}5\\approx5{,}41\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,41 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.408289000006391,
         "självrättning": true,
@@ -115377,7 +115377,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Polonium-210 alfasönderfaller. Atommassorna är 209,982874 u för polonium-210, 205,974465 u för bly-206 och 4,002603 u för helium-4.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -115385,7 +115385,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Polonium-210 har atomnummer 84 och alfasönderfaller. Vilken kärna bildas?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly-206.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=210-4=206\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly-206.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Bly-206.",
         "självrättning": true,
@@ -115413,7 +115413,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+        "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
         "t": "<p>Polonium-210 alfasönderfaller. Atommassorna är 209,982874 u för polonium-210, 205,974465 u för bly-206 och 4,002603 u för helium-4.</p><p>Polonium-210 har atomnummer 84 och alfasönderfaller. Vilken kärna bildas?</p>",
         "miniräknare": true
       }
@@ -115508,7 +115508,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Uran-238 har atomnummer 92. Det genomgår ett alfasönderfall och därefter två beta-minus-sönderfall. Skriv reaktionsformlerna fram till uran-234. Atomnummer 90 är torium (Th) och 91 är protaktinium (Pa).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uran-238 avger först en alfapartikel.</p><p>\\[{}^{238}_{92}\\mathrm U\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^4_2\\mathrm{He}\\]</p></li><li><p>Torium-234 genomgår beta-minus-sönderfall.</p><p>\\[{}^{234}_{90}\\mathrm{Th}\\rightarrow{}^{234}_{91}\\mathrm{Pa}+e^-+\\bar\\nu_e\\]</p></li><li><p>Protaktinium-234 genomgår ännu ett beta-minus-sönderfall.</p><p>\\[{}^{234}_{91}\\mathrm{Pa}\\rightarrow{}^{234}_{92}\\mathrm U+e^-+\\bar\\nu_e\\]</p></li><li><p>Kedjan har då nått uran-234, som frågan efterfrågar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kedjan är \\({}^{238}\\mathrm U\\xrightarrow{\\alpha}{}^{234}\\mathrm{Th}\\xrightarrow{\\beta^-}{}^{234}\\mathrm{Pa}\\xrightarrow{\\beta^-}{}^{234}\\mathrm U\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[{}^{238}_{92}\\mathrm U\\to{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\]</div></li><li><p class=\"facit-rubrik\">Beta-minus: \\(Z\\) ökar med 1 och \\(A\\) är oförändrat</p><p>Torium blir protaktinium.</p><div class=\"facit-matte\">\\[{}^{234}_{90}\\mathrm{Th}\\to{}^{234}_{91}\\mathrm{Pa}+\\mathrm e^-+\\bar\\nu_{\\mathrm e}\\]</div></li><li><p class=\"facit-rubrik\">Ännu ett beta-minus-sönderfall</p><p>Protaktinium blir uran.</p><div class=\"facit-matte\">\\[{}^{234}_{91}\\mathrm{Pa}\\to{}^{234}_{92}\\mathrm U+\\mathrm e^-+\\bar\\nu_{\\mathrm e}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kedjan är \\({}^{238}\\mathrm U\\xrightarrow{\\alpha}{}^{234}\\mathrm{Th}\\xrightarrow{\\beta^-}{}^{234}\\mathrm{Pa}\\xrightarrow{\\beta^-}{}^{234}\\mathrm U\\).</p></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "modellering",
@@ -115519,7 +115519,7 @@ window.BANK = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Ta ett sönderfall i taget. Hur ändras masstalet och atomnumret?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 3,
@@ -117588,7 +117588,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>En tumör med massan 0,15 kg får dosen 2,0 Gy per behandling vid 30 behandlingar. Vävnadens specifika värmekapacitet är 4 180 J/(kg·K). Räkna med att absorberad energi blir värme.</p><ol type=\"a\"><li>Bestäm absorberad energi vid ett tillfälle.</li><li>Bestäm temperaturökningen vid ett tillfälle.</li><li>Varför innebär behandling av en tumör inte samma skada som om hela kroppen fick samma dos?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=Dm=2{,}0\\cdot0{,}15=0{,}30\\ \\mathrm J\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dosen ger energi per kilogram. Temperaturökningen blir dosen delad med värmekapaciteten.</p><p>\\[\\Delta T=2{,}0/4180\\]</p><p>\\[\\Delta T\\approx0{,}000478\\ \\mathrm{K}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\cdot10^{-4}\\) K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Strålningen riktas mot tumören för att skada tumörcellerna. Den friska vävnaden får lägre dos och kan hinna reparera en del skador mellan behandlingarna. Effekten kommer främst från jonisation och DNA-skador, inte uppvärmning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen riktas mot tumören, så den friska vävnaden får en lägre dos och kan reparera en del av skadorna.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\frac{E}{m}\\), lös ut \\(E\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot0{,}15=0{,}30\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(\\Delta T\\)</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{0{,}30}{4\\,180\\cdot0{,}15}\\approx4{,}8\\cdot10^{-4}\\ \\mathrm{K}\\]</div><p>Ökningen är alldeles för liten för att märkas. Strålningen verkar genom att skada cellernas DNA, inte genom att värma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\cdot10^{-4}\\) K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen riktas mot tumören</p><p>Tumören får hög dos, medan resten av kroppen får låg dos eller ingen alls.</p></li><li><p class=\"facit-rubrik\">Pauser mellan behandlingarna</p><p>Friska celler hinner reparera en del av skadorna innan nästa behandling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen riktas mot tumören, så den friska vävnaden får en lägre dos och kan reparera en del av skadorna.</p></div></div></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -117626,14 +117626,14 @@ window.BANK = [
       "b",
       "c"
     ],
-    "ledtrad": "<p>En Gy är en J/kg.</p>",
+    "ledtrad": "<p>Vad betyder enheten gray?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En tumör med massan 0,15 kg får dosen 2,0 Gy per behandling vid 30 behandlingar. Vävnadens specifika värmekapacitet är 4 180 J/(kg·K). Räkna med att absorberad energi blir värme.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Bestäm absorberad energi vid ett tillfälle.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=Dm=2{,}0\\cdot0{,}15=0{,}30\\ \\mathrm J\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\frac{E}{m}\\), lös ut \\(E\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot0{,}15=0{,}30\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,30 J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.3,
         "självrättning": true,
@@ -117644,7 +117644,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>En Gy är en J/kg.</p>",
+        "ledtrad": "<p>Hur mycket energi tar varje kilogram upp när dosen är 2,0 Gy?</p>",
         "t": "<p>En tumör med massan 0,15 kg får dosen 2,0 Gy per behandling vid 30 behandlingar. Vävnadens specifika värmekapacitet är 4 180 J/(kg·K). Räkna med att absorberad energi blir värme.</p><p>Bestäm absorberad energi vid ett tillfälle.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -117652,7 +117652,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "All absorberad energi blir värme. Hur mycket stiger temperaturen?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dosen ger energi per kilogram. Temperaturökningen blir dosen delad med värmekapaciteten.</p><p>\\[\\Delta T=2{,}0/4180\\]</p><p>\\[\\Delta T\\approx0{,}000478\\ \\mathrm{K}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\cdot10^{-4}\\) K.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\), lös ut \\(\\Delta T\\)</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{0{,}30}{4\\,180\\cdot0{,}15}\\approx4{,}8\\cdot10^{-4}\\ \\mathrm{K}\\]</div><p>Ökningen är alldeles för liten för att märkas. Strålningen verkar genom att skada cellernas DNA, inte genom att värma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\cdot10^{-4}\\) K.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.0004784688995215311,
         "självrättning": true,
@@ -117663,7 +117663,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela energin per kg med värmekapaciteten per kg.</p>",
+        "ledtrad": "<p>Hur mycket energi krävs för att värma ett kilogram vävnad 1 K?</p>",
         "t": "<p>En tumör med massan 0,15 kg får dosen 2,0 Gy per behandling vid 30 behandlingar. Vävnadens specifika värmekapacitet är 4 180 J/(kg·K). Räkna med att absorberad energi blir värme.</p><p>All absorberad energi blir värme. Hur mycket stiger temperaturen?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -117671,7 +117671,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "En tumör bestrålas från olika håll under flera behandlingar. Varför kan frisk vävnad få mindre skada än tumören?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Strålningen riktas mot tumören för att skada tumörcellerna. Den friska vävnaden får lägre dos och kan hinna reparera en del skador mellan behandlingarna. Effekten kommer främst från jonisation och DNA-skador, inte uppvärmning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen riktas mot tumören</p><p>Tumören får hög dos, medan resten av kroppen får låg dos eller ingen alls.</p></li><li><p class=\"facit-rubrik\">Pauser mellan behandlingarna</p><p>Friska celler hinner reparera en del av skadorna innan nästa behandling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.",
         "självrättning": true,
@@ -117699,7 +117699,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför var dosen koncentreras och vad pauserna möjliggör.</p>",
+        "ledtrad": "<p>Jämför var dosen koncentreras och vad pauserna gör möjligt.</p>",
         "t": "<p>En tumör bestrålas från olika håll under flera behandlingar. Varför kan frisk vävnad få mindre skada än tumören?</p>",
         "kgFristaende": true,
         "miniräknare": true
@@ -117818,7 +117818,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Strålningen ger 640 µSv per timme utan blyskärm. Varje 1,2 cm bly halverar strålningen. Hur tjockt blyskikt behövs för att sänka dosen per timme till 20 µSv?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[640\\to320\\to160\\to80\\to40\\to20\\]</p></li><li><p>Det behövs fem halveringar.</p><p>\\[x=5\\cdot1{,}2=6{,}0\\ \\mathrm{cm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\frac{1}{2}\\right)^n=\\frac{20}{640}\\)</p><p>Dosen per timme ska minska till en trettioandradel.</p><div class=\"facit-matte\">\\[\\frac{20}{640}=\\left(\\frac{1}{2}\\right)^5\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=5\\cdot1{,}2=6{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm.</p></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur"
@@ -117828,7 +117828,7 @@ window.BANK = [
     "rättSvar": 6,
     "tolerans": 0.15000000000000002,
     "självrättning": true,
-    "ledtrad": "<p>Varje halveringstjocklek halverar strålningen. Dela skärmens tjocklek med halveringstjockleken.</p>",
+    "ledtrad": "<p>Hur många gånger ska dosen halveras?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 2,
@@ -118093,7 +118093,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>För en viss gammastrålning halveras intensiteten för varje 0,60 cm skärmmaterial. Hur tjock skärm behövs för att 3,125 % ska passera?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[100\\to50\\to25\\to12{,}5\\ \\%\\]</p><p>\\[12{,}5\\to6{,}25\\to3{,}125\\ \\%\\]</p></li><li><p>Fem halveringar behövs.</p><p>\\[x=5\\cdot0{,}60=3{,}0\\ \\mathrm{cm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\frac{1}{2}\\right)^n=0{,}03125\\)</p><p>Halvera steg för steg: 100 %, 50 %, 25 %, 12,5 %, 6,25 %, 3,125 %. Det är fem halveringar.</p></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=5\\cdot0{,}60=3{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 cm.</p></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur"
@@ -118105,7 +118105,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Varje halveringstjocklek halverar strålningen. Dela skärmens tjocklek med halveringstjockleken.</p>",
+    "ledtrad": "<p>Hur många halveringar ger 3,125 %?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
     "traningsniva": 2,
@@ -118631,7 +118631,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Gammastrålningen halveras för varje 0,80 cm bly. En skärm består av 0,80 cm tjocka blyplattor. Hur många plattor behövs för att högst 3,125 % ska passera?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[100\\to50\\to25\\to12{,}5\\ \\%\\]</p><p>\\[12{,}5\\to6{,}25\\to3{,}125\\ \\%\\]</p></li><li><p>Det krävs fem halveringar, alltså fem plattor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 plattor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\frac{1}{2}\\right)^n=0{,}03125\\)</p><p>Halvera steg för steg: 100 %, 50 %, 25 %, 12,5 %, 6,25 %, 3,125 %. Det är fem halveringar.</p></li><li><p class=\"facit-rubrik\">Varje platta är en halveringstjocklek</p><p>Plattorna är 0,80 cm tjocka, precis som halveringstjockleken. Det behövs alltså en platta för varje halvering.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 plattor.</p></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur"
@@ -118643,7 +118643,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Räkna hur många halveringar som behövs.</p>",
+    "ledtrad": "<p>Hur många halveringar ger 3,125 %?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": null,
     "traningsniva": 2,
@@ -118843,7 +118843,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Ett 3,5 cm tjockt volframskikt släpper igenom 3,125 % av en viss gammastrålning. Bestäm halveringstjockleken i cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>3,125 % är en trettioandra del, alltså fem halveringar.</p><p>\\[2^{-5}=1/32=0{,}03125\\]</p><p>\\[d=3{,}5/5=0{,}70\\ \\mathrm{cm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,70 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\frac{1}{2}\\right)^n=0{,}03125\\)</p><p>Halvera steg för steg: 100 %, 50 %, 25 %, 12,5 %, 6,25 %, 3,125 %. Det är fem halveringar.</p></li><li><p class=\"facit-rubrik\">Halveringstjockleken: \\(d_{1/2}=\\frac{d}{n}\\)</p><div class=\"facit-matte\">\\[d_{1/2}=\\frac{3{,}5}{5}=0{,}70\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,70 cm.</p></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur"
@@ -118855,7 +118855,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Bestäm antalet halveringar och dela hela tjockleken med antalet.</p>",
+    "ledtrad": "<p>Hur många halveringar ger 3,125 %?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
     "traningsniva": 2,
@@ -120907,7 +120907,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Hur många klyvningar av uran-235 ger 1,0 kWh energi? Varje klyvning ger 200 MeV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=1{,}0\\cdot3{,}6\\cdot10^6\\]</p><p>\\[E\\approx3600000\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_f\\]</p><p>\\[N\\approx1{,}12\\cdot10^{17}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}12\\cdot10^{17}\\) klyvningar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><p>En kilowattimme är \\(3{,}6\\cdot10^6\\) J.</p><div class=\"facit-matte\">\\[N=\\frac{3{,}6\\cdot10^6}{3{,}204\\cdot10^{-11}}\\approx1{,}12\\cdot10^{17}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}12\\cdot10^{17}\\) klyvningar.</p></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "procedur"
@@ -120921,7 +120921,7 @@ window.BANK = [
     "geogebra": false,
     "svarFormat": "numeriskt",
     "svarEnhet": null,
-    "ledtrad": "<p>Dela den sammanlagda energin med energin per klyvning.</p>",
+    "ledtrad": "<p>Skriv båda energierna i joule.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -122710,7 +122710,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Vid en kärnreaktion omvandlas 0,8 mg massa till energi. Bestäm energin i TJ.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=8\\cdot10^{-7}\\ \\mathrm{kg}\\]</p></li><li><p>\\[E=m c^2\\]</p><p>\\[E\\approx7{,}2\\cdot10^{10}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_J/10^{12}\\]</p><p>\\[E\\approx0{,}072\\ \\mathrm{TJ}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,072 TJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><p>Massan är 0,8 mg, alltså \\(8\\cdot10^{-7}\\) kg.</p><div class=\"facit-matte\">\\[E=8\\cdot10^{-7}\\cdot(3{,}00\\cdot10^8)^2=7{,}2\\cdot10^{10}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Från joule till terajoule: \\(1\\ \\mathrm{TJ}=10^{12}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[\\frac{7{,}2\\cdot10^{10}}{10^{12}}=0{,}072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,072 TJ.</p></div>",
     "familj": "Energi i kärnreaktioner",
     "formaga": [
       "procedur"
@@ -122722,7 +122722,7 @@ window.BANK = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "TJ",
-    "ledtrad": "<p>Omvandla mg till kg, räkna E = mc², sedan TJ.</p>",
+    "ledtrad": "<p>Vilken enhet måste massan ha i \\(E=mc^2\\)?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 2,
@@ -122740,7 +122740,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Vid en kärnreaktion omvandlas 1,15 mg massa till energi. Bestäm energin i TJ.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=1{,}15\\cdot10^{-6}\\ \\mathrm{kg}\\]</p></li><li><p>\\[E=m c^2\\]</p><p>\\[E\\approx1{,}03\\cdot10^{11}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_J/10^{12}\\]</p><p>\\[E\\approx0{,}103\\ \\mathrm{TJ}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,103 TJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><p>Massan är 1,15 mg, alltså \\(1{,}15\\cdot10^{-6}\\) kg.</p><div class=\"facit-matte\">\\[E=1{,}15\\cdot10^{-6}\\cdot(3{,}00\\cdot10^8)^2=1{,}035\\cdot10^{11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Från joule till terajoule: \\(1\\ \\mathrm{TJ}=10^{12}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}035\\cdot10^{11}}{10^{12}}=0{,}1035\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1035 TJ.</p></div>",
     "familj": "Energi i kärnreaktioner",
     "formaga": [
       "procedur"
@@ -122752,7 +122752,7 @@ window.BANK = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "TJ",
-    "ledtrad": "<p>Omvandla mg till kg, räkna E = mc², sedan TJ.</p>",
+    "ledtrad": "<p>Vilken enhet måste massan ha i \\(E=mc^2\\)?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 2,
@@ -122770,7 +122770,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Anta att 0,50 kg rent uran-235 klyvs fullständigt. Varje klyvning ger 190 MeV. Hur mycket energi frigörs i J? Uran-235:s molmassa är 235 g/mol.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=500\\ \\mathrm g\\]</p></li><li><p>\\[N=(500/235)\\cdot6{,}022\\cdot10^{23}\\]</p><p>\\[N\\approx1{,}28\\cdot10^{24}\\]</p></li><li><p>\\[E_f=190\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}04\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=N E_f\\]</p><p>\\[E\\approx3{,}9\\cdot10^{13}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}9\\cdot10^{13}\\) J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal atomer: \\(N=\\frac{m}{M}\\cdot N_A\\)</p><div class=\"facit-matte\">\\[N=\\frac{500}{235}\\cdot6{,}022\\cdot10^{23}\\approx1{,}281\\cdot10^{24}\\]</div></li><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=190\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\approx3{,}044\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=1{,}281\\cdot10^{24}\\cdot3{,}044\\cdot10^{-11}\\approx3{,}9\\cdot10^{13}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}9\\cdot10^{13}\\) J.</p></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "problemlösning",
@@ -122783,7 +122783,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Antalet atomer är provets massa delad med en atoms massa.</p>",
+    "ledtrad": "<p>Hur många atomer finns i 0,50 kg uran-235?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "J",
     "traningsniva": 3,
@@ -122799,7 +122799,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Hur många klyvningar av uran-235 ger 1,0 GJ energi? Varje klyvning ger 200 MeV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=1{,}0\\cdot10^9\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_f\\]</p><p>\\[N\\approx3{,}12\\cdot10^{19}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}12\\cdot10^{19}\\) klyvningar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><p>Energin 1,0 GJ är \\(1{,}0\\cdot10^9\\) J.</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0\\cdot10^9}{3{,}204\\cdot10^{-11}}\\approx3{,}12\\cdot10^{19}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}12\\cdot10^{19}\\) klyvningar.</p></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "procedur"
@@ -122810,7 +122810,7 @@ window.BANK = [
     "tolerans": 7.802746566791511e+17,
     "självrättning": true,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela den sammanlagda energin med energin per klyvning.</p>",
+    "ledtrad": "<p>Skriv båda energierna i joule.</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 2,
@@ -122827,7 +122827,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En reaktor utvecklar värmeeffekten 3 000 MW. Verkningsgraden till el är 34 %. Hur mycket elektrisk energi levereras under 18 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P_{el}=0{,}34\\cdot3000=1020\\ \\mathrm{MW}\\]</p><p>\\[E=P_{el}t=1020\\cdot18=18360\\ \\mathrm{MWh}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 360 MWh.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\frac{P_{\\text{nyttig}}}{P_{\\text{tillförd}}}\\), lös ut \\(P_{\\text{nyttig}}\\)</p><div class=\"facit-matte\">\\[P=0{,}34\\cdot3\\,000=1\\,020\\ \\mathrm{MW}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>Med effekten i megawatt och tiden i timmar får energin enheten megawattimmar.</p><div class=\"facit-matte\">\\[E=1\\,020\\cdot18=18\\,360\\ \\mathrm{MWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 360 MWh.</p></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "procedur"
@@ -122839,7 +122839,7 @@ window.BANK = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "MWh",
-    "ledtrad": "<p>Räkna först eleffekten och multiplicera sedan med tiden.</p>",
+    "ledtrad": "<p>Hur stor del av värmeeffekten blir el?</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 2,
@@ -122855,7 +122855,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Ett kärnkraftverk levererar 900 MWh el med verkningsgraden 30 %. Hur stor massa har omvandlats till energi?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_{el}=900\\cdot3{,}6\\cdot10^9\\ \\mathrm J\\]</p></li><li><p>\\[E=E_{el}/0{,}30\\]</p><p>\\[E\\approx1{,}08\\cdot10^{13}\\ \\mathrm{J}\\]</p></li><li><p>\\[m=E/(3{,}00\\cdot10^8)^2\\]</p><p>\\[m\\approx0{,}00012\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=m_{\\mathrm{kg}}\\cdot10^6\\]</p><p>\\[m\\approx120\\ \\mathrm{mg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 mg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elenergin i joule: \\(1\\ \\mathrm{MWh}=3{,}6\\cdot10^9\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{el}}=900\\cdot3{,}6\\cdot10^9=3{,}24\\cdot10^{12}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\frac{E_{\\text{nyttig}}}{E_{\\text{tillförd}}}\\), lös ut \\(E_{\\text{tillförd}}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}24\\cdot10^{12}}{0{,}30}=1{,}08\\cdot10^{13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{1{,}08\\cdot10^{13}}{(3{,}00\\cdot10^8)^2}=1{,}2\\cdot10^{-4}\\ \\mathrm{kg}\\]</div><p>Det är 0,12 g, alltså 120 mg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 mg.</p></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "problemlösning",
@@ -122868,7 +122868,7 @@ window.BANK = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "mg",
-    "ledtrad": "<p>Räkna all frigjord energi, inte bara elenergin, innan du använder E = mc².</p>",
+    "ledtrad": "<p>All energi som frigörs i reaktorn kommer från massan, även den som blir spillvärme.</p>",
     "geogebra": false,
     "miniräknare": true,
     "traningsniva": 3,
@@ -140033,7 +140033,7 @@ window.BANK = [
     "typ": "analysera alfasönderfall reaktionsformler och frigjord energi",
     "poang": "(1/0/0)",
     "t": "<p>Skriv reaktionsformeln när följande nuklider sönderfaller med alfasönderfall.</p><ol type=\"a\"><li>\\(^{205}_{85}\\mathrm{At}\\)</li><li>\\(^{216}_{86}\\mathrm{Rn}\\)</li><li>\\(^{211}_{89}\\mathrm{Ac}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid alfasönderfall avges en alfapartikel \\(^{4}_{2}\\mathrm{He}\\).</p></li><li><p>Masstalet minskar därför med 4 och atomnumret med 2.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{205}_{85}\\mathrm{At}\\rightarrow{}^{201}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{205}_{85}\\mathrm{At}\\rightarrow{}^{201}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{216}_{86}\\mathrm{Rn}\\rightarrow{}^{212}_{84}\\mathrm{Po}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{216}_{86}\\mathrm{Rn}\\rightarrow{}^{212}_{84}\\mathrm{Po}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{211}_{89}\\mathrm{Ac}\\rightarrow{}^{207}_{87}\\mathrm{Fr}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{211}_{89}\\mathrm{Ac}\\rightarrow{}^{207}_{87}\\mathrm{Fr}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=205-4=201\\]</div><div class=\"facit-matte\">\\[Z=85-2=83\\]</div><p>Atomnumret 83 är vismut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{205}_{85}\\mathrm{At}\\rightarrow{}^{201}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=216-4=212\\]</div><div class=\"facit-matte\">\\[Z=86-2=84\\]</div><p>Atomnumret 84 är polonium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{216}_{86}\\mathrm{Rn}\\rightarrow{}^{212}_{84}\\mathrm{Po}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=211-4=207\\]</div><div class=\"facit-matte\">\\[Z=89-2=87\\]</div><p>Atomnumret 87 är francium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{211}_{89}\\mathrm{Ac}\\rightarrow{}^{207}_{87}\\mathrm{Fr}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140045,15 +140045,15 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv reaktionsformeln när följande nuklider sönderfaller med alfasönderfall.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "\\(^{205}_{85}\\mathrm{At}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{205}_{85}\\mathrm{At}\\rightarrow{}^{201}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{205}_{85}\\mathrm{At}\\rightarrow{}^{201}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=205-4=201\\]</div><div class=\"facit-matte\">\\[Z=85-2=83\\]</div><p>Atomnumret 83 är vismut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{205}_{85}\\mathrm{At}\\rightarrow{}^{201}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -140063,8 +140063,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "\\(^{216}_{86}\\mathrm{Rn}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{216}_{86}\\mathrm{Rn}\\rightarrow{}^{212}_{84}\\mathrm{Po}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{216}_{86}\\mathrm{Rn}\\rightarrow{}^{212}_{84}\\mathrm{Po}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=216-4=212\\]</div><div class=\"facit-matte\">\\[Z=86-2=84\\]</div><p>Atomnumret 84 är polonium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{216}_{86}\\mathrm{Rn}\\rightarrow{}^{212}_{84}\\mathrm{Po}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer får dotterkärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -140074,8 +140074,8 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "\\(^{211}_{89}\\mathrm{Ac}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{211}_{89}\\mathrm{Ac}\\rightarrow{}^{207}_{87}\\mathrm{Fr}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{211}_{89}\\mathrm{Ac}\\rightarrow{}^{207}_{87}\\mathrm{Fr}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=211-4=207\\]</div><div class=\"facit-matte\">\\[Z=89-2=87\\]</div><p>Atomnumret 87 är francium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{211}_{89}\\mathrm{Ac}\\rightarrow{}^{207}_{87}\\mathrm{Fr}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer får dotterkärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -140096,7 +140096,7 @@ window.BANK = [
     "typ": "analysera alfasönderfall reaktionsformler och frigjord energi",
     "poang": "(1/0/0)",
     "t": "<p>Polonium-210 sönderfaller med alfasönderfall. Skriv reaktionsformeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid alfasönderfall avges en alfapartikel \\(^{4}_{2}\\mathrm{He}\\).</p></li><li><p>Masstalet minskar därför med 4 och atomnumret med 2.</p><p>\\[^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=210-4=206\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{210}_{84}\\mathrm{Po}\\rightarrow{}^{206}_{82}\\mathrm{Pb}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140108,7 +140108,7 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
@@ -140122,7 +140122,7 @@ window.BANK = [
     "typ": "analysera alfasönderfall reaktionsformler och frigjord energi",
     "poang": "(1/0/0)",
     "t": "<p>Uran-238 sönderfaller med alfasönderfall. Skriv reaktionsformeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid alfasönderfall avges en alfapartikel \\(^{4}_{2}\\mathrm{He}\\).</p></li><li><p>Masstalet minskar därför med 4 och atomnumret med 2.</p><p>\\[^{238}_{92}\\mathrm{U}\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{92}\\mathrm{U}\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=238-4=234\\]</div><div class=\"facit-matte\">\\[Z=92-2=90\\]</div><p>Atomnumret 90 är torium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{92}\\mathrm{U}\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140134,7 +140134,7 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
@@ -140148,7 +140148,7 @@ window.BANK = [
     "typ": "analysera alfasönderfall reaktionsformler och frigjord energi",
     "poang": "(1/0/0)",
     "t": "<p>Komplettera reaktionsformlerna.</p><ol type=\"a\"><li>\\(\\square\\rightarrow{}^{224}_{88}\\mathrm{Ra}+{}^{4}_{2}\\mathrm{He}\\)</li><li>\\(^{263}_{106}\\mathrm{Sg}\\rightarrow\\square+{}^{4}_{2}\\mathrm{He}\\)</li><li>\\(^{213}_{89}\\mathrm{Ac}\\rightarrow\\square+{}^{4}_{2}\\mathrm{He}\\)</li><li>\\(^{216}_{87}\\mathrm{Fr}\\rightarrow{}^{212}_{85}\\mathrm{At}+\\square\\)</li><li>\\(^{216}_{84}\\mathrm{Po}\\rightarrow\\square+{}^{4}_{2}\\mathrm{He}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid alfasönderfall avges en alfapartikel \\(^{4}_{2}\\mathrm{He}\\).</p></li><li><p>Masstalet minskar därför med 4 och atomnumret med 2.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{228}_{90}\\mathrm{Th}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{228}_{90}\\mathrm{Th}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{259}_{104}\\mathrm{Rf}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{259}_{104}\\mathrm{Rf}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{209}_{87}\\mathrm{Fr}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{209}_{87}\\mathrm{Fr}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{212}_{82}\\mathrm{Pb}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{212}_{82}\\mathrm{Pb}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop talen till höger: \\(A\\) och \\(Z\\) bevaras</p><div class=\"facit-matte\">\\[A=224+4=228\\]</div><div class=\"facit-matte\">\\[Z=88+2=90\\]</div><p>Atomnumret 90 är torium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{228}_{90}\\mathrm{Th}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=263-4=259\\]</div><div class=\"facit-matte\">\\[Z=106-2=104\\]</div><p>Atomnumret 104 är rutherfordium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{259}_{104}\\mathrm{Rf}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=213-4=209\\]</div><div class=\"facit-matte\">\\[Z=89-2=87\\]</div><p>Atomnumret 87 är francium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{209}_{87}\\mathrm{Fr}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan kärnorna: \\(A\\) och \\(Z\\) bevaras</p><div class=\"facit-matte\">\\[A=216-212=4\\]</div><div class=\"facit-matte\">\\[Z=87-85=2\\]</div><p>Det är en heliumkärna, alltså en alfapartikel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=216-4=212\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{212}_{82}\\mathrm{Pb}\\).</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140160,15 +140160,15 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Summan av masstalen är lika på båda sidor om pilen. Detsamma gäller atomnumren.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Komplettera reaktionsformlerna.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "\\(\\square\\rightarrow{}^{224}_{88}\\mathrm{Ra}+{}^{4}_{2}\\mathrm{He}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{228}_{90}\\mathrm{Th}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{228}_{90}\\mathrm{Th}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop talen till höger: \\(A\\) och \\(Z\\) bevaras</p><div class=\"facit-matte\">\\[A=224+4=228\\]</div><div class=\"facit-matte\">\\[Z=88+2=90\\]</div><p>Atomnumret 90 är torium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{228}_{90}\\mathrm{Th}\\).</p></div>",
+        "ledtrad": "<p>Räkna baklänges. Vilket masstal och atomnummer hade kärnan före sönderfallet?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -140178,8 +140178,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "\\(^{263}_{106}\\mathrm{Sg}\\rightarrow\\square+{}^{4}_{2}\\mathrm{He}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{259}_{104}\\mathrm{Rf}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{259}_{104}\\mathrm{Rf}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=263-4=259\\]</div><div class=\"facit-matte\">\\[Z=106-2=104\\]</div><p>Atomnumret 104 är rutherfordium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{259}_{104}\\mathrm{Rf}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -140189,8 +140189,8 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "\\(^{213}_{89}\\mathrm{Ac}\\rightarrow\\square+{}^{4}_{2}\\mathrm{He}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{209}_{87}\\mathrm{Fr}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{209}_{87}\\mathrm{Fr}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=213-4=209\\]</div><div class=\"facit-matte\">\\[Z=89-2=87\\]</div><p>Atomnumret 87 är francium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{209}_{87}\\mathrm{Fr}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -140200,8 +140200,8 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "\\(^{216}_{87}\\mathrm{Fr}\\rightarrow{}^{212}_{85}\\mathrm{At}+\\square\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan kärnorna: \\(A\\) och \\(Z\\) bevaras</p><div class=\"facit-matte\">\\[A=216-212=4\\]</div><div class=\"facit-matte\">\\[Z=87-85=2\\]</div><p>Det är en heliumkärna, alltså en alfapartikel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Hur mycket minskar masstalet och atomnumret?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -140211,8 +140211,8 @@ window.BANK = [
       {
         "etikett": "e",
         "fraga": "\\(^{216}_{84}\\mathrm{Po}\\rightarrow\\square+{}^{4}_{2}\\mathrm{He}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{212}_{82}\\mathrm{Pb}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{212}_{82}\\mathrm{Pb}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=216-4=212\\]</div><div class=\"facit-matte\">\\[Z=84-2=82\\]</div><p>Atomnumret 82 är bly.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{212}_{82}\\mathrm{Pb}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
@@ -140232,7 +140232,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Uran-235 klyvs fullständigt och frigör 4,80·10¹³ J. Varje klyvning ger 195 MeV. Hur stor massa uran-235 klyvs? Molmassan är 235 g/mol.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=195\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}12\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=4{,}80\\cdot10^{13}/E_f\\]</p><p>\\[N\\approx1{,}54\\cdot10^{24}\\]</p></li><li><p>\\[m=(N/N_A)\\cdot235\\]</p><p>\\[m\\approx600\\ \\mathrm{g}\\]</p></li><li><p>\\[m=m_{g}/1000\\]</p><p>\\[m\\approx0{,}6\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,600 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=195\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\approx3{,}124\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{4{,}80\\cdot10^{13}}{3{,}124\\cdot10^{-11}}\\approx1{,}536\\cdot10^{24}\\]</div></li><li><p class=\"facit-rubrik\">Massan: \\(m=\\frac{N}{N_A}\\cdot M\\)</p><div class=\"facit-matte\">\\[m=\\frac{1{,}536\\cdot10^{24}}{6{,}022\\cdot10^{23}}\\cdot235\\approx600\\ \\mathrm{g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,600 kg.</p></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "problemlösning",
@@ -140245,7 +140245,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Räkna antal klyvningar och omvandla sedan antal atomer till massa.</p>",
+    "ledtrad": "<p>Hur många klyvningar behövs? Hur stor massa har så många atomer?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
     "traningsniva": 3,
@@ -140261,7 +140261,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Torium-232 alfasönderfaller till radium-228. Atommassorna är 232,038056 u för torium-232, 228,031071 u för radium-228 och 4,002603 u för helium-4. Hur mycket energi frigörs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=232{,}038056\\ \\mathrm u\\]</p><p>\\[m_{efter}=232{,}033674\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}004382\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx4{,}08\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,08 MeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=228{,}031071+4{,}002603=232{,}033674\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=232{,}038056-232{,}033674=0{,}004382\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}004382\\cdot931{,}5\\approx4{,}08\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,08 MeV.</p></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140273,7 +140273,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "MeV",
     "traningsniva": 2,
@@ -140288,7 +140288,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(3/0/0)",
     "t": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Bestäm frigjord energi i MeV.</li><li>Hur många sönderfall ger samma energi som 9,0 kWh?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{238}_{94}\\mathrm{Pu}\\rightarrow{}^{234}_{92}\\mathrm U+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{94}\\mathrm{Pu}\\rightarrow{}^{234}_{92}\\mathrm{U}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=238{,}04956\\ \\mathrm u\\]</p><p>\\[m_{efter}=238{,}043555\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}006005\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}59\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,59 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=9{,}0\\cdot3{,}6\\cdot10^6\\]</p><p>\\[E\\approx3{,}24\\cdot10^{7}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_r=5{,}5936575\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx8{,}96\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_r\\]</p><p>\\[N\\approx3{,}62\\cdot10^{19}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}62\\cdot10^{19}\\) sönderfall.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=238-4=234\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{94}\\mathrm{Pu}\\rightarrow{}^{234}_{92}\\mathrm{U}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=234{,}040952+4{,}002603=238{,}043555\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=238{,}049560-238{,}043555=0{,}006005\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}006005\\cdot931{,}5\\approx5{,}59\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,59 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda energierna i joule</p><p>En kilowattimme är \\(3{,}6\\cdot10^6\\) J och 1 MeV är \\(1{,}602\\cdot10^{-13}\\) J.</p><div class=\"facit-matte\">\\[E=9{,}0\\cdot3{,}6\\cdot10^6=3{,}24\\cdot10^7\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_1=5{,}59\\cdot1{,}602\\cdot10^{-13}\\approx8{,}96\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal sönderfall: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{3{,}24\\cdot10^7}{8{,}96\\cdot10^{-13}}\\approx3{,}62\\cdot10^{19}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}62\\cdot10^{19}\\) sönderfall.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur",
@@ -140313,14 +140313,14 @@ window.BANK = [
     ],
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan vid ett sönderfall? Hur mycket energi blir det?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Vilken kärna bildas?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{238}_{94}\\mathrm{Pu}\\rightarrow{}^{234}_{92}\\mathrm U+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uran-234, atomnummer 92.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=238-4=234\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uran-234, atomnummer 92.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Uran-234, atomnummer 92.",
         "självrättning": true,
@@ -140348,14 +140348,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+        "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
         "t": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p><p>Vilken kärna bildas?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
         "fraga": "Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=238{,}04956\\ \\mathrm u\\]</p><p>\\[m_{efter}=238{,}043555\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}006005\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}59\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,59 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=234{,}040952+4{,}002603=238{,}043555\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=238{,}049560-238{,}043555=0{,}006005\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}006005\\cdot931{,}5\\approx5{,}59\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,59 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.593657500014928,
         "självrättning": true,
@@ -140366,7 +140366,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -140374,7 +140374,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Ett plutoniumsönderfall frigör 5,59 MeV. Hur många sönderfall ger samma energi som 9,0 kWh?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=9{,}0\\cdot3{,}6\\cdot10^6\\]</p><p>\\[E\\approx3{,}24\\cdot10^{7}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_r=5{,}59\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx8{,}96\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_r\\]</p><p>\\[N\\approx3{,}62\\cdot10^{19}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}62\\cdot10^{19}\\) sönderfall.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda energierna i joule</p><p>En kilowattimme är \\(3{,}6\\cdot10^6\\) J och 1 MeV är \\(1{,}602\\cdot10^{-13}\\) J.</p><div class=\"facit-matte\">\\[E=9{,}0\\cdot3{,}6\\cdot10^6=3{,}24\\cdot10^7\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_1=5{,}59\\cdot1{,}602\\cdot10^{-13}\\approx8{,}96\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal sönderfall: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{3{,}24\\cdot10^7}{8{,}96\\cdot10^{-13}}\\approx3{,}62\\cdot10^{19}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}62\\cdot10^{19}\\) sönderfall.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 36180177282868687000,
         "självrättning": true,
@@ -140385,7 +140385,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Omvandla båda energierna till J och dividera.</p>",
+        "ledtrad": "<p>Skriv båda energierna i joule innan du delar.</p>",
         "t": "<p>Plutonium-238, atomnummer 94, alfasönderfaller till uran-234 och helium-4. Atommassorna är 238,049560 u, 234,040952 u och 4,002603 u i samma ordning.</p><p>Ett plutoniumsönderfall frigör 5,59 MeV. Hur många sönderfall ger samma energi som 9,0 kWh?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -140419,7 +140419,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(3/2/0)",
     "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Bestäm frigjord energi i MeV.</li><li>Förklara varför produkterna rör sig åt motsatta håll.</li><li>Hur många procent av energin får alfapartikeln? Fragmentens massor är 4 u och 235 u.</li><li>Vilka farter får alfapartikeln och urankärnan? Fragmentens massor är 4 u och 235 u.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{239}_{94}\\mathrm{Pu}\\rightarrow{}^{235}_{92}\\mathrm U+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{239}_{94}\\mathrm{Pu}\\rightarrow{}^{235}_{92}\\mathrm{U}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=239{,}052163\\ \\mathrm u\\]</p><p>\\[m_{efter}=239{,}046533\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}005630\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}24\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,24 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kärnan är från början i vila, så den sammanlagda rörelsemängden är noll. Produkterna måste få lika stora rörelsemängder åt motsatta håll.</p><p>\\[p_\\alpha+p_{\\mathrm U}=0\\]</p><p>\\[|p_\\alpha|=|p_{\\mathrm U}|\\]</p></li><li><p>Med Eₖ = p²/(2m) får den lättare partikeln större rörelseenergi.</p><p>\\[\\frac{E_\\alpha}{E_{\\mathrm U}}=\\frac{m_{\\mathrm U}}{m_\\alpha}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sammanlagda rörelsemängden är noll både före och efter sönderfallet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid lika stora rörelsemängder gäller Eₖ = p²/(2m).</p><p>\\[andel=235/(235+4)\\cdot100\\]</p><p>\\[andel\\approx98{,}3\\ \\mathrm{\\%}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98,3 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=5{,}244345\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx8{,}4\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_\\alpha=E_r\\cdot235/239\\]</p><p>\\[E_\\alpha\\approx8{,}26\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_U=E_r\\cdot4/239\\]</p><p>\\[E_U\\approx1{,}41\\cdot10^{-14}\\ \\mathrm{J}\\]</p></li><li><p>\\[m_\\alpha=4\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\]</p><p>\\[m_U=235\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[v_\\alpha=\\sqrt{2E_\\alpha/m_\\alpha}\\]</p><p>\\[v_\\alpha\\approx1{,}58\\cdot10^{7}\\ \\mathrm{m/s}\\]</p></li><li><p>\\[v_U=\\sqrt{2E_U/m_U}\\]</p><p>\\[v_U\\approx268000\\ \\mathrm{m/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får farten \\(1{,}58\\cdot10^{7}\\) m/s och urankärnan \\(2{,}68\\cdot10^{5}\\) m/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=239-4=235\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{239}_{94}\\mathrm{Pu}\\rightarrow{}^{235}_{92}\\mathrm{U}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=235{,}043930+4{,}002603=239{,}046533\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=239{,}052163-239{,}046533=0{,}005630\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005630\\cdot931{,}5\\approx5{,}24\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,24 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(0=m_1v_1+m_2v_2\\)</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Den måste vara noll också efter sönderfallet. Produkterna får därför lika stora rörelsemängder åt motsatta håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sammanlagda rörelsemängden är noll både före och efter sönderfallet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><p>Rörelsemängderna är lika stora, så energin är omvänt proportionell mot massan. Alfapartikeln får därför den andel som svarar mot urankärnans massa.</p><div class=\"facit-matte\">\\[\\frac{235}{235+4}\\approx0{,}983\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98,3 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=5{,}24\\cdot1{,}602\\cdot10^{-13}\\approx8{,}39\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fördela energin</p><p>Energin är omvänt proportionell mot massan.</p><div class=\"facit-matte\">\\[E_\\alpha=8{,}39\\cdot10^{-13}\\cdot\\frac{235}{239}\\approx8{,}25\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_{\\mathrm U}=8{,}39\\cdot10^{-13}\\cdot\\frac{4}{239}\\approx1{,}404\\cdot10^{-14}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massorna i kilogram: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_\\alpha=4\\cdot1{,}6605\\cdot10^{-27}=6{,}642\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m_{\\mathrm U}=235\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}902\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v_\\alpha=\\sqrt{\\frac{2\\cdot8{,}25\\cdot10^{-13}}{6{,}642\\cdot10^{-27}}}\\approx1{,}58\\cdot10^7\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v_{\\mathrm U}=\\sqrt{\\frac{2\\cdot1{,}404\\cdot10^{-14}}{3{,}902\\cdot10^{-25}}}\\approx2{,}68\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får farten \\(1{,}58\\cdot10^{7}\\) m/s och urankärnan \\(2{,}68\\cdot10^{5}\\) m/s.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur",
@@ -140456,14 +140456,14 @@ window.BANK = [
     ],
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan? Hur stor är rörelsemängden före sönderfallet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Plutonium-239, atomnummer 94, alfasönderfaller. Vilken kärna bildas?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{239}_{94}\\mathrm{Pu}\\rightarrow{}^{235}_{92}\\mathrm U+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uran-235, atomnummer 92.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=239-4=235\\]</div><div class=\"facit-matte\">\\[Z=94-2=92\\]</div><p>Atomnumret 92 är uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uran-235, atomnummer 92.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Uran-235, atomnummer 92.",
         "självrättning": true,
@@ -140491,14 +140491,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+        "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
         "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>Plutonium-239, atomnummer 94, alfasönderfaller. Vilken kärna bildas?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
         "fraga": "Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=239{,}052163\\ \\mathrm u\\]</p><p>\\[m_{efter}=239{,}046533\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}005630\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}24\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,24 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=235{,}043930+4{,}002603=239{,}046533\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=239{,}052163-239{,}046533=0{,}005630\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}005630\\cdot931{,}5\\approx5{,}24\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,24 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.244345000023188,
         "självrättning": true,
@@ -140509,7 +140509,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -140517,7 +140517,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "En stillastående kärna sönderfaller i två partiklar. Varför rör de sig åt motsatta håll?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kärnan är från början i vila, så den sammanlagda rörelsemängden är noll. Produkterna måste få lika stora rörelsemängder åt motsatta håll.</p><p>\\[p_\\alpha+p_{Pb}=0\\]</p><p>\\[|p_\\alpha|=|p_{Pb}|\\]</p></li><li><p>Med Eₖ = p²/(2m) får den lättare partikeln större rörelseenergi.</p><p>\\[\\frac{E_\\alpha}{E_{Pb}}=\\frac{m_{Pb}}{m_\\alpha}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deras sammanlagda rörelsemängd måste vara noll.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(0=m_1v_1+m_2v_2\\)</p><p>Kärnan är i vila från början, så den totala rörelsemängden är noll. Den måste vara noll också efter sönderfallet. Produkterna får därför lika stora rörelsemängder åt motsatta håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deras sammanlagda rörelsemängd måste vara noll.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Deras sammanlagda rörelsemängd måste vara noll.",
         "självrättning": true,
@@ -140545,7 +140545,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Rörelsemängden är noll från början och bevaras.</p>",
+        "ledtrad": "<p>Hur stor är den totala rörelsemängden före sönderfallet?</p>",
         "t": "<p>En stillastående kärna sönderfaller i två partiklar. Varför rör de sig åt motsatta håll?</p>",
         "kgFristaende": true,
         "miniräknare": true
@@ -140553,7 +140553,7 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "En alfapartikel med massan 4 u och en urankärna med massan 235 u får lika stora rörelsemängder. Hur många procent av deras totala rörelseenergi får alfapartikeln?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid lika stora rörelsemängder gäller Eₖ = p²/(2m).</p><p>\\[andel=235/(235+4)\\cdot100\\]</p><p>\\[andel\\approx98{,}3\\ \\mathrm{\\%}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98,3 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi uttryckt i rörelsemängd: \\(E_k=\\frac{p^2}{2m}\\)</p><p>Rörelsemängderna är lika stora, så energin är omvänt proportionell mot massan. Alfapartikeln får därför den andel som svarar mot urankärnans massa.</p><div class=\"facit-matte\">\\[\\frac{235}{235+4}\\approx0{,}983\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98,3 %.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 98.32635983263597,
         "självrättning": true,
@@ -140564,7 +140564,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Energierna är omvänt proportionella mot massorna.</p>",
+        "ledtrad": "<p>Rörelsemängderna är lika stora. Hur beror rörelseenergin då på massan?</p>",
         "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>En alfapartikel med massan 4 u och en urankärna med massan 235 u får lika stora rörelsemängder. Hur många procent av deras totala rörelseenergi får alfapartikeln?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -140572,7 +140572,7 @@ window.BANK = [
       {
         "etikett": "e",
         "fraga": "Totalt frigörs 5,24 MeV som rörelseenergi. Alfapartikeln och urankärnan har massorna 4 u och 235 u. Vilka farter får de?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=5{,}24\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx8{,}39\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_\\alpha=E_r\\cdot235/239\\]</p><p>\\[E_\\alpha\\approx8{,}25\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_U=E_r\\cdot4/239\\]</p><p>\\[E_U\\approx1{,}4\\cdot10^{-14}\\ \\mathrm{J}\\]</p></li><li><p>\\[m_\\alpha=4\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\]</p><p>\\[m_U=235\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[v_\\alpha=\\sqrt{2E_\\alpha/m_\\alpha}\\]</p><p>\\[v_\\alpha\\approx1{,}58\\cdot10^{7}\\ \\mathrm{m/s}\\]</p></li><li><p>\\[v_U=\\sqrt{2E_U/m_U}\\]</p><p>\\[v_U\\approx268000\\ \\mathrm{m/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får farten \\(1{,}58\\cdot10^{7}\\) m/s och urankärnan \\(2{,}68\\cdot10^{5}\\) m/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=5{,}24\\cdot1{,}602\\cdot10^{-13}\\approx8{,}39\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fördela energin</p><p>Energin är omvänt proportionell mot massan.</p><div class=\"facit-matte\">\\[E_\\alpha=8{,}39\\cdot10^{-13}\\cdot\\frac{235}{239}\\approx8{,}25\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_{\\mathrm U}=8{,}39\\cdot10^{-13}\\cdot\\frac{4}{239}\\approx1{,}404\\cdot10^{-14}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massorna i kilogram: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_\\alpha=4\\cdot1{,}6605\\cdot10^{-27}=6{,}642\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m_{\\mathrm U}=235\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}902\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v_\\alpha=\\sqrt{\\frac{2\\cdot8{,}25\\cdot10^{-13}}{6{,}642\\cdot10^{-27}}}\\approx1{,}58\\cdot10^7\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v_{\\mathrm U}=\\sqrt{\\frac{2\\cdot1{,}404\\cdot10^{-14}}{3{,}902\\cdot10^{-25}}}\\approx2{,}68\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartikeln får farten \\(1{,}58\\cdot10^{7}\\) m/s och urankärnan \\(2{,}68\\cdot10^{5}\\) m/s.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
           15765125.858734025,
@@ -140592,7 +140592,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 4,
         "poang": "0/1/0",
-        "ledtrad": "<p>Dela energin med hjälp av lika stora rörelsemängder. Använd sedan Eₖ = mv²/2.</p>",
+        "ledtrad": "<p>Hur mycket energi får varje fragment? Massorna måste vara i kilogram.</p>",
         "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>Totalt frigörs 5,24 MeV som rörelseenergi. Alfapartikeln och urankärnan har massorna 4 u och 235 u. Vilka farter får de?</p>",
         "kgInstruktion": "Svara först med alfapartikelns fart och sedan med urankärnans.",
         "arbetsinsats": 2,
@@ -140642,7 +140642,7 @@ window.BANK = [
     "typ": "analysera alfasönderfall reaktionsformler och frigjord energi",
     "poang": "(1/0/0)",
     "t": "<p>Bestäm den okända nukliden.</p><ol type=\"a\"><li>\\(^{234}_{92}\\mathrm U\\rightarrow X+\\alpha\\)</li><li>\\(X\\rightarrow{}^{224}_{86}\\mathrm{Rn}+\\alpha\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid alfasönderfall avges en alfapartikel \\(^{4}_{2}\\mathrm{He}\\).</p></li><li><p>Masstalet minskar därför med 4 och atomnumret med 2.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{230}_{90}\\mathrm{Th}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{230}_{90}\\mathrm{Th}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{228}_{88}\\mathrm{Ra}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{228}_{88}\\mathrm{Ra}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=234-4=230\\]</div><div class=\"facit-matte\">\\[Z=92-2=90\\]</div><p>Atomnumret 90 är torium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{230}_{90}\\mathrm{Th}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop talen till höger: \\(A\\) och \\(Z\\) bevaras</p><div class=\"facit-matte\">\\[A=224+4=228\\]</div><div class=\"facit-matte\">\\[Z=86+2=88\\]</div><p>Atomnumret 88 är radium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{228}_{88}\\mathrm{Ra}\\).</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140654,15 +140654,15 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Summan av masstalen är lika på båda sidor om pilen. Detsamma gäller atomnumren.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm den okända nukliden.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "\\(^{234}_{92}\\mathrm U\\rightarrow X+\\alpha\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{230}_{90}\\mathrm{Th}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{230}_{90}\\mathrm{Th}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=234-4=230\\]</div><div class=\"facit-matte\">\\[Z=92-2=90\\]</div><p>Atomnumret 90 är torium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{230}_{90}\\mathrm{Th}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer återstår när alfapartikeln har lämnat kärnan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -140672,8 +140672,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "\\(X\\rightarrow{}^{224}_{86}\\mathrm{Rn}+\\alpha\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{228}_{88}\\mathrm{Ra}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{228}_{88}\\mathrm{Ra}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop talen till höger: \\(A\\) och \\(Z\\) bevaras</p><div class=\"facit-matte\">\\[A=224+4=228\\]</div><div class=\"facit-matte\">\\[Z=86+2=88\\]</div><p>Atomnumret 88 är radium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{228}_{88}\\mathrm{Ra}\\).</p></div>",
+        "ledtrad": "<p>Räkna baklänges. Vilket masstal och atomnummer hade kärnan före sönderfallet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -140694,7 +140694,7 @@ window.BANK = [
     "typ": "analysera alfasönderfall reaktionsformler och frigjord energi",
     "poang": "(1/0/0)",
     "t": "<p>Skriv reaktionsformeln för ett alfasönderfall om</p><ol type=\"a\"><li>\\(^{211}_{85}\\mathrm{At}\\) är moderkärnan.</li><li>\\(^{211}_{85}\\mathrm{At}\\) är dotterkärnan.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid alfasönderfall avges en alfapartikel \\(^{4}_{2}\\mathrm{He}\\).</p></li><li><p>Masstalet minskar därför med 4 och atomnumret med 2.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{211}_{85}\\mathrm{At}\\rightarrow{}^{207}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{211}_{85}\\mathrm{At}\\rightarrow{}^{207}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{215}_{87}\\mathrm{Fr}\\rightarrow{}^{211}_{85}\\mathrm{At}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{215}_{87}\\mathrm{Fr}\\rightarrow{}^{211}_{85}\\mathrm{At}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=211-4=207\\]</div><div class=\"facit-matte\">\\[Z=85-2=83\\]</div><p>Atomnumret 83 är vismut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{211}_{85}\\mathrm{At}\\rightarrow{}^{207}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna baklänges: moderkärnans \\(A\\) är 4 större och \\(Z\\) är 2 större</p><div class=\"facit-matte\">\\[A=211+4=215\\]</div><div class=\"facit-matte\">\\[Z=85+2=87\\]</div><p>Atomnumret 87 är francium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{215}_{87}\\mathrm{Fr}\\rightarrow{}^{211}_{85}\\mathrm{At}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140706,15 +140706,15 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Moderkärnan finns före sönderfallet och dotterkärnan efter.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv reaktionsformeln för ett alfasönderfall om</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "\\(^{211}_{85}\\mathrm{At}\\) är moderkärnan.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{211}_{85}\\mathrm{At}\\rightarrow{}^{207}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{211}_{85}\\mathrm{At}\\rightarrow{}^{207}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=211-4=207\\]</div><div class=\"facit-matte\">\\[Z=85-2=83\\]</div><p>Atomnumret 83 är vismut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{211}_{85}\\mathrm{At}\\rightarrow{}^{207}_{83}\\mathrm{Bi}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Vilket masstal och atomnummer får dotterkärnan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -140724,8 +140724,8 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "\\(^{211}_{85}\\mathrm{At}\\) är dotterkärnan.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[^{215}_{87}\\mathrm{Fr}\\rightarrow{}^{211}_{85}\\mathrm{At}+{}^{4}_{2}\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{215}_{87}\\mathrm{Fr}\\rightarrow{}^{211}_{85}\\mathrm{At}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
-        "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna baklänges: moderkärnans \\(A\\) är 4 större och \\(Z\\) är 2 större</p><div class=\"facit-matte\">\\[A=211+4=215\\]</div><div class=\"facit-matte\">\\[Z=85+2=87\\]</div><p>Atomnumret 87 är francium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{215}_{87}\\mathrm{Fr}\\rightarrow{}^{211}_{85}\\mathrm{At}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+        "ledtrad": "<p>Räkna baklänges. Vilket masstal och atomnummer hade moderkärnan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
@@ -140746,7 +140746,7 @@ window.BANK = [
     "typ": "analysera alfasönderfall reaktionsformler och frigjord energi",
     "poang": "(2/0/0)",
     "t": "<p>En kärnas masstal minskar från 244 till 212 genom alfasönderfall. Hur många alfasönderfall sker?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Varje alfasönderfall minskar masstalet med 4.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[244-4n=212\\Rightarrow4n=32\\Rightarrow n=8\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 8 alfasönderfall.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje alfasönderfall minskar \\(A\\) med 4</p><div class=\"facit-matte\">\\[\\frac{244-212}{4}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 alfasönderfall.</p></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140758,7 +140758,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+    "ledtrad": "<p>Hur mycket minskar masstalet vid ett alfasönderfall?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": null,
     "traningsniva": 1,
@@ -140772,7 +140772,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Americium-241 alfasönderfaller till neptunium-237. Atommassorna är 241,056829 u för americium-241, 237,048173 u för neptunium-237 och 4,002603 u för helium-4. Hur mycket energi frigörs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=241{,}056829\\ \\mathrm u\\]</p><p>\\[m_{efter}=241{,}050776\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}006053\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx5{,}64\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,64 MeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=237{,}048173+4{,}002603=241{,}050776\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=241{,}056829-241{,}050776=0{,}006053\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}006053\\cdot931{,}5\\approx5{,}64\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,64 MeV.</p></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -140784,7 +140784,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "MeV",
     "traningsniva": 2,
@@ -140799,7 +140799,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Polonium-211 sönderfaller till bly-207 och helium-4. Atommassorna är 206,975897 u och 4,002603 u. Energin som frigörs är 7,585 MeV. Hur stor massa har poloniumatomen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\Delta m=7{,}585/931{,}5\\]</p><p>\\[\\Delta m\\approx0{,}00814\\ \\mathrm{u}\\]</p></li><li><p>\\[m_{sökt}=m_{Pb}+m_{He}+\\Delta m\\]</p><p>\\[m_{sökt}\\approx210{,}98664\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210,98664 u.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskningen ur energin: \\(\\Delta m=\\frac{E}{931{,}5\\ \\mathrm{MeV/u}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=\\frac{7{,}585}{931{,}5}\\approx0{,}008143\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massan före: \\(m_{\\text{före}}=m_{\\text{efter}}+\\Delta m\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=206{,}975897+4{,}002603=210{,}978500\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{före}}=210{,}978500+0{,}008143=210{,}986643\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210,98664 u.</p></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "problemlösning",
@@ -140812,7 +140812,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Frigjord energi betyder att massan minskar. Bestäm masskillnaden innan den sökta atommassan.</p>",
+    "ledtrad": "<p>Hur stor massa motsvarar energin som frigörs? Är massan större före eller efter sönderfallet?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "u",
     "traningsniva": 3,
@@ -140827,7 +140827,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Uran-235 frigör 5,75·10¹³ J på ett dygn genom fullständig klyvning. Hur stor är den genomsnittliga effekten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[t=24\\cdot3600=86400\\ \\mathrm s\\]</p></li><li><p>\\[P=5{,}75\\cdot10^{13}/86400\\]</p><p>\\[P\\approx6{,}66\\cdot10^{8}\\ \\mathrm{W}\\]</p></li><li><p>\\[P=P_{\\mathrm W}/10^6\\]</p><p>\\[P\\approx666\\ \\mathrm{MW}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 666 MW.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\frac{E}{t}\\)</p><p>Ett dygn är \\(24\\cdot3600=86\\,400\\) s.</p><div class=\"facit-matte\">\\[P=\\frac{5{,}75\\cdot10^{13}}{86\\,400}\\approx6{,}66\\cdot10^8\\ \\mathrm{W}\\]</div><p>Det är 666 MW.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 666 MW.</p></div>",
     "familj": "Fission och energiutvinning",
     "formaga": [
       "procedur"
@@ -140839,7 +140839,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Effekt är energi per sekund. Använd E = Pt.</p>",
+    "ledtrad": "<p>Hur många sekunder är ett dygn?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "MW",
     "traningsniva": 2,
@@ -141467,7 +141467,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Neptunium-237 sönderfaller till protaktinium-233 och helium-4. Atommassorna är m(Np) = 237,048174 u och m(He) = 4,002603 u. Energin som frigörs är 4,957 MeV. Hur stor massa har protaktiniumatomen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\Delta m=4{,}957/931{,}5\\]</p><p>\\[\\Delta m\\approx0{,}00532\\ \\mathrm{u}\\]</p></li><li><p>\\[m_{sökt}=m_{Np}-m_{He}-\\Delta m\\]</p><p>\\[m_{sökt}\\approx233{,}04025\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 233,04025 u.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskningen ur energin: \\(\\Delta m=\\frac{E}{931{,}5\\ \\mathrm{MeV/u}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=\\frac{4{,}957}{931{,}5}\\approx0{,}005322\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massan bevaras inte: \\(m_{\\mathrm{Np}}=m_{\\mathrm{Pa}}+m_{\\mathrm{He}}+\\Delta m\\)</p><p>Lös ut protaktiniumatomens massa.</p><div class=\"facit-matte\">\\[m_{\\mathrm{Pa}}=237{,}048174-4{,}002603-0{,}005322=233{,}040249\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 233,04025 u.</p></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "problemlösning",
@@ -141480,7 +141480,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Frigjord energi betyder att massan minskar. Bestäm masskillnaden innan den sökta atommassan.</p>",
+    "ledtrad": "<p>Hur stor massa motsvarar energin som frigörs? Vilka atomer finns efter sönderfallet?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "u",
     "traningsniva": 3,
@@ -141661,7 +141661,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Torium-228 genomgår fyra alfasönderfall och blir bly-212. Atommassorna är m(Th) = 228,028741 u, m(Pb) = 211,991898 u och m(He) = 4,002603 u. Bestäm totalt frigjord energi i MeV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter kedjan finns en blyatom och fyra heliumatomer. Summera hela slutmassan.</p><p>\\[m_{före}=228{,}028741\\ \\mathrm u\\]</p><p>\\[m_{efter}=228{,}00231\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}026431\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx24{,}6\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,6 MeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan efter kedjan</p><p>Då finns en blyatom och fyra heliumatomer.</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=211{,}991898+4\\cdot4{,}002603=228{,}002310\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=228{,}028741-228{,}002310=0{,}026431\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}026431\\cdot931{,}5\\approx24{,}6\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,6 MeV.</p></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur"
@@ -141673,7 +141673,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Jämför startmassan med blyatomens massa plus fyra heliumatomer.</p>",
+    "ledtrad": "<p>Vilka atomer finns när alla fyra sönderfallen är klara?</p>",
     "svarFormat": "numeriskt",
     "svarEnhet": "MeV",
     "traningsniva": 2,
@@ -141688,7 +141688,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(3/1/0)",
     "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><ol type=\"a\"><li>Skriv reaktionsformeln.</li><li>Bestäm den totala rörelseenergin i direktgrenen.</li><li>Bestäm gammaenergin.</li><li>På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Även radonkärnan får rörelseenergi. Produkterna har lika stora rörelsemängder, så E_Rn/E_α = m_α/m_Rn.</p><p>\\[E_{Rn}=E_\\alpha\\cdot4/222\\]</p></li><li><p>\\[Q=4{,}785(1+4/222)\\]</p><p>\\[Q\\approx4{,}87\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden mellan alfaenergierna behöver också korrigeras för radonkärnans rörelseenergi.</p><p>\\[\\Delta E_\\alpha=4{,}785-4{,}602=0{,}183\\ \\mathrm{MeV}\\]</p></li><li><p>\\[E_\\gamma=0{,}183(1+4/222)\\]</p><p>\\[E_\\gamma\\approx0{,}186\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,186 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[N_\\gamma=0{,}055\\cdot5300=291{,}5\\]</p></li><li><p>Det förväntade antalet är ungefär 292 gammafotoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 292 gammafotoner.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^{4}_{2}\\mathrm{He}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängderna är lika stora, så \\(\\frac{E_{\\mathrm{Rn}}}{E_\\alpha}=\\frac{m_\\alpha}{m_{\\mathrm{Rn}}}\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm{Rn}}=4{,}785\\cdot\\frac{4}{222}\\approx0{,}086\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Den totala rörelseenergin</p><div class=\"facit-matte\">\\[E=4{,}785+0{,}086=4{,}871\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan alfapartiklarnas energier</p><div class=\"facit-matte\">\\[4{,}785-4{,}602=0{,}183\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Ta med radonkärnans rörelseenergi: \\(E_\\gamma=\\Delta E_\\alpha\\left(1+\\frac{m_\\alpha}{m_{\\mathrm{Rn}}}\\right)\\)</p><div class=\"facit-matte\">\\[E_\\gamma=0{,}183\\cdot\\left(1+\\frac{4}{222}\\right)\\approx0{,}186\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,186 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet är andelen gånger alla sönderfall</p><p>Andelen är 5,5 % enligt schemat.</p><div class=\"facit-matte\">\\[0{,}055\\cdot5\\,300\\approx292\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 292 gammafotoner.</p></div></div></div>",
     "familj": "Alfasönderfall",
     "formaga": [
       "procedur",
@@ -141716,14 +141716,14 @@ window.BANK = [
     ],
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+    "ledtrad": "<p>Kärnan är i vila från början. Vad gäller då för rörelsemängderna efter sönderfallet?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Radium-226, atomnummer 88, alfasönderfaller. Vilken kärna bildas?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[{}^{226}_{88}\\mathrm{Ra}\\rightarrow{}^{222}_{86}\\mathrm{Rn}+{}^4_2\\mathrm{He}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radon-222, atomnummer 86.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=226-4=222\\]</div><div class=\"facit-matte\">\\[Z=88-2=86\\]</div><p>Atomnumret 86 är radon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radon-222, atomnummer 86.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Radon-222, atomnummer 86.",
         "självrättning": true,
@@ -141751,14 +141751,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Alfa tar bort två protoner och två neutroner: A minskar med 4 och Z med 2.</p>",
+        "ledtrad": "<p>Hur många protoner och neutroner har en alfapartikel?</p>",
         "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Radium-226, atomnummer 88, alfasönderfaller. Vilken kärna bildas?</p>",
         "miniräknare": true
       },
       {
         "etikett": "b",
         "fraga": "En stillastående radium-226-kärna alfasönderfaller. Alfapartikeln får rörelseenergin 4,785 MeV. Radonkärnan och alfapartikeln har massorna 222 u och 4 u. Bestäm deras totala rörelseenergi.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Även radonkärnan får rörelseenergi. Produkterna har lika stora rörelsemängder, så E_Rn/E_α = m_α/m_Rn.</p><p>\\[E_{Rn}=E_\\alpha\\cdot4/222\\]</p></li><li><p>\\[Q=4{,}785(1+4/222)\\]</p><p>\\[Q\\approx4{,}87\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängderna är lika stora, så \\(\\frac{E_{\\mathrm{Rn}}}{E_\\alpha}=\\frac{m_\\alpha}{m_{\\mathrm{Rn}}}\\)</p><div class=\"facit-matte\">\\[E_{\\mathrm{Rn}}=4{,}785\\cdot\\frac{4}{222}\\approx0{,}086\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Den totala rörelseenergin</p><div class=\"facit-matte\">\\[E=4{,}785+0{,}086=4{,}871\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,87 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.871216216216217,
         "självrättning": true,
@@ -141769,7 +141769,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Lika stora rörelsemängder ger E_Rn/E_α = m_α/m_Rn.</p>",
+        "ledtrad": "<p>Radonkärnan får också rörelseenergi. Hur stor är den jämfört med alfapartikelns?</p>",
         "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>En stillastående radium-226-kärna alfasönderfaller. Alfapartikeln får rörelseenergin 4,785 MeV. Radonkärnan och alfapartikeln har massorna 222 u och 4 u. Bestäm deras totala rörelseenergi.</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -141777,7 +141777,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Två alfagrenar i radium-226 har alfaenergierna 4,785 MeV och 4,602 MeV. Den andra följs av gamma. Massorna är 222 u för radon och 4 u för alfa. Bestäm gammaenergin i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden mellan alfaenergierna behöver också korrigeras för radonkärnans rörelseenergi.</p><p>\\[\\Delta E_\\alpha=4{,}785-4{,}602=0{,}183\\ \\mathrm{MeV}\\]</p></li><li><p>\\[E_\\gamma=0{,}183(1+4/222)\\]</p><p>\\[E_\\gamma\\approx0{,}186\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,186 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan alfapartiklarnas energier</p><div class=\"facit-matte\">\\[4{,}785-4{,}602=0{,}183\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Ta med radonkärnans rörelseenergi: \\(E_\\gamma=\\Delta E_\\alpha\\left(1+\\frac{m_\\alpha}{m_{\\mathrm{Rn}}}\\right)\\)</p><div class=\"facit-matte\">\\[E_\\gamma=0{,}183\\cdot\\left(1+\\frac{4}{222}\\right)\\approx0{,}186\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,186 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.18629729729729713,
         "självrättning": true,
@@ -141788,7 +141788,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Korrigera skillnaden mellan alfaenergierna för radonkärnans rörelseenergi.</p>",
+        "ledtrad": "<p>Hur mycket mindre är den totala rörelseenergin i den andra grenen?</p>",
         "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Två alfagrenar i radium-226 har alfaenergierna 4,785 MeV och 4,602 MeV. Den andra följs av gamma. Massorna är 222 u för radon och 4 u för alfa. Bestäm gammaenergin i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -141796,7 +141796,7 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "Av radium-226-sönderfallen ger 5,5 % en gammafoton. På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[N_\\gamma=0{,}055\\cdot5300=291{,}5\\]</p></li><li><p>Det förväntade antalet är ungefär 292 gammafotoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 292 gammafotoner.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet är andelen gånger alla sönderfall</p><p>Andelen är 5,5 % enligt schemat.</p><div class=\"facit-matte\">\\[0{,}055\\cdot5\\,300\\approx292\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 292 gammafotoner.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 291.5,
         "självrättning": true,
@@ -141807,7 +141807,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera antalet sönderfall med andelen 0,055.</p>",
+        "ledtrad": "<p>Hur stor andel av sönderfallen går genom grenen med gammastrålning?</p>",
         "t": "<p>Schemat visar två alfagrenar i radium-226. Siffrorna vid pilarna är alfapartiklarnas rörelseenergier. Kärnan är från början i vila. Massorna är 4 u för alfa och 222 u för radon.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 330\" width=\"600\" height=\"330\" role=\"img\" aria-label=\"Radium-226: två alfagrenar med alfaenergierna 4,785 och 4,602 MeV, den senare följs av gamma\"><rect width=\"600\" height=\"330\" fill=\"#fff\"/><defs><marker id=\"raarr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"context-stroke\"/></marker></defs><path d=\"M90 55H450 M90 260H450 M250 225H450\" fill=\"none\" stroke=\"#243747\" stroke-width=\"3\"/><text x=\"90\" y=\"35\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#172a3a\">²²⁶Ra</text><text x=\"90\" y=\"287\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#172a3a\">²²²Rn, grundtillstånd</text><text x=\"460\" y=\"225\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Exciterat</text><text x=\"460\" y=\"245\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">tillstånd</text><line x1=\"130\" y1=\"64\" x2=\"130\" y2=\"252\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"145\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,785 MeV</text><text x=\"145\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">94,4 %</text><line x1=\"345\" y1=\"64\" x2=\"345\" y2=\"217\" stroke=\"#28618a\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"360\" y=\"130\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">Alfa: 4,602 MeV</text><text x=\"360\" y=\"154\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#172a3a\">5,5 %</text><line x1=\"425\" y1=\"225\" x2=\"425\" y2=\"252\" stroke=\"#a72e36\" stroke-width=\"3\" marker-end=\"url(#raarr)\"/><text x=\"439\" y=\"253\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#a72e36\">γ</text><text x=\"300\" y=\"318\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#172a3a\">Schemat är inte skalenligt.</text></svg></span><p>Av radium-226-sönderfallen ger 5,5 % en gammafoton. På en minut sker 5 300 sönderfall. Ungefär hur många gammafotoner avges?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -151595,7 +151595,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Vilka av partiklarna protonen, elektronen och kvarken räknas som elementarpartiklar i standardmodellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En elementarpartikel har ingen känd inre uppbyggnad. Elektronen och kvarken räknas som elementarpartiklar. Protonen består av kvarkar och är därför sammansatt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen och kvarken.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En elementarpartikel består inte av mindre delar</p><p>Elektronen och kvarken har ingen känd inre uppbyggnad. Protonen består av tre kvarkar och är därför sammansatt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen och kvarken.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [
       "begrepp",
@@ -151607,7 +151607,7 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Fråga om partikeln består av mindre beståndsdelar enligt standardmodellen.</p>",
+    "ledtrad": "<p>Vilka av partiklarna består av mindre delar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
     "spel": false,
@@ -151653,7 +151653,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En neutron består av kvarkarna udd. Förklara varför neutronens laddning är noll och varför neutronen ändå inte är en elementarpartikel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Laddningen:</strong> En uppkvark har \\(+\\frac23e\\) och varje nedkvark \\(-\\frac13e\\).</p></li><li><p>Därför blir</p><p>\\[\\frac23e-\\frac13e-\\frac13e=0.\\]</p></li><li><p><strong>Partikeltypen:</strong> Neutronen har inre struktur eftersom den består av tre kvarkar.</p></li><li><p>Den är därför en sammansatt partikel, även om nettoladdningen är noll.</p></li><li><p><strong>Slutsats:</strong> Oladdad betyder inte samma sak som elementär.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen är \\(\\frac23e-\\frac13e-\\frac13e=0\\). Neutronen består av tre kvarkar och är därför inte en elementarpartikel.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop kvarkarnas laddningar: \\(u=+\\frac{2}{3}e\\) och \\(d=-\\frac{1}{3}e\\)</p><div class=\"facit-matte\">\\[\\frac{2}{3}-\\frac{1}{3}-\\frac{1}{3}=0\\]</div></li><li><p class=\"facit-rubrik\">En elementarpartikel består inte av mindre delar</p><p>Neutronen består av tre kvarkar. Den är därför sammansatt, även om den är oladdad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen är \\(\\frac23e-\\frac13e-\\frac13e=0\\). Neutronen består av tre kvarkar och är därför inte en elementarpartikel.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [
       "begrepp",
@@ -151665,7 +151665,7 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Beräkna först nettoladdningen. Resonera sedan om neutronen har inre beståndsdelar.</p>",
+    "ledtrad": "<p>Vilka laddningar har de tre kvarkarna? Består neutronen av mindre delar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": false,
@@ -151682,7 +151682,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Sortera partiklarna elektron, elektronneutrino, uppkvark och proton i grupperna <em>lepton</em>, <em>kvark</em> och <em>sammansatt partikel</em>. Motivera kort.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elektronen och elektronneutrinon är leptoner.</p></li><li><p>Uppkvarken är en kvark.</p></li><li><p>Protonen består av kvarkar och är därför en sammansatt partikel, närmare bestämt en baryon.</p></li><li><p><strong>Kontroll:</strong> Leptoner och kvarkar är standardmodellens materiepartiklar.</p></li><li><p>Protoner och neutroner byggs av kvarkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen och elektronneutrinon är leptoner, uppkvarken är en kvark och protonen är en sammansatt partikel.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leptoner</p><p>Elektronen och elektronneutrinon är leptoner. De är elementarpartiklar.</p></li><li><p class=\"facit-rubrik\">Kvarkar</p><p>Uppkvarken är en kvark och också en elementarpartikel.</p></li><li><p class=\"facit-rubrik\">Sammansatta partiklar</p><p>Protonen består av tre kvarkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen och elektronneutrinon är leptoner, uppkvarken är en kvark och protonen är en sammansatt partikel.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [
       "begrepp",
@@ -151694,7 +151694,7 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Börja med att skilja elementarpartiklar från partiklar som består av kvarkar.</p>",
+    "ledtrad": "<p>Vilken av partiklarna består av kvarkar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
     "spel": false,
@@ -151711,7 +151711,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Vid beta-minus-sönderfall omvandlas en neutron till en proton samtidigt som en elektron och en antineutrino bildas. Kontrollera att elektrisk laddning bevaras.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Före:</strong> Neutronens laddning är \\(0\\).</p></li><li><p><strong>Efter:</strong> Protonen har \\(+e\\), elektronen \\(-e\\) och antineutrinon \\(0\\).</p></li><li><p>Summan blir</p><p>\\[+e-e+0=0.\\]</p></li><li><p>Laddningen är alltså noll både före och efter sönderfallet.</p></li><li><p>Elektronen kommer inte från atomens elektronskal utan bildas i själva sönderfallet.</p></li><li><p><strong>Slutsats:</strong> Reaktionen är förenlig med laddningens bevarande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen är 0 före sönderfallet och \\(+e-e+0=0\\) efter, så den bevaras.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen före</p><p>Neutronen är oladdad, så laddningen är 0.</p></li><li><p class=\"facit-rubrik\">Laddningen efter: \\(+e-e+0\\)</p><p>Protonen har laddningen \\(+e\\), elektronen \\(-e\\) och antineutrinon 0. Summan är 0, precis som före sönderfallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laddningen är 0 före sönderfallet och \\(+e-e+0=0\\) efter, så den bevaras.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [
       "begrepp",
@@ -151723,7 +151723,7 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Skriv laddningen för varje partikel på varsin sida av reaktionen och jämför summorna.</p>",
+    "ledtrad": "<p>Vilken laddning har varje partikel före och efter?</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": false,
@@ -151740,7 +151740,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Ordna radiovågor, synligt ljus, ultraviolett strålning och gammastrålning från lägst till högst frekvens.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I elektromagnetiska spektrumet ökar frekvensen när våglängden minskar.</p></li><li><p>Ordningen blir radiovågor → synligt ljus → ultraviolett strålning → gammastrålning.</p></li><li><p>Gammastrålning har alltså högst frekvens och störst fotonenergi av alternativen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radiovågor, synligt ljus, ultraviolett strålning, gammastrålning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), så kort våglängd ger hög frekvens</p><p>Radiovågor har längst våglängd av de fyra. Sedan kommer synligt ljus, ultraviolett strålning och sist gammastrålning med kortast våglängd. Radiovågor har alltså lägst frekvens och gammastrålning högst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radiovågor, synligt ljus, ultraviolett strålning, gammastrålning.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "begrepp",
@@ -151769,7 +151769,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En radiovåg har frekvensen 100 MHz. Bestäm våglängden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f=100\\ \\mathrm{MHz}=1{,}00\\cdot10^8\\ \\mathrm{Hz}\\]</p><p>\\[\\lambda=c/f=3{,}00\\cdot10^8/10^8=3{,}0\\ \\mathrm m\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><p>Frekvensen är 100 MHz, alltså \\(1{,}00\\cdot10^8\\) Hz.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{c}{f}=\\frac{3{,}00\\cdot10^8}{1{,}00\\cdot10^8}=3{,}0\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 m.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "procedur"
@@ -151780,7 +151780,7 @@ window.BANK = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Använd c = fλ. Högre frekvens betyder kortare våglängd.</p>",
+    "ledtrad": "<p>Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -151799,7 +151799,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Ultraviolett strålning kan orsaka kemiska förändringar som radiovågor normalt inte kan. Förklara detta med fotonenergin \\(E=hf\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En fotons energi är proportionell mot frekvensen: \\(E=hf\\).</p></li><li><p>Ultraviolett strålning har mycket högre frekvens än radiovågor och varje UV-foton bär därför betydligt mer energi.</p></li><li><p>Det är energin per foton som avgör om en enskild foton kan starta vissa kemiska processer.</p></li><li><p>Hög total effekt hos radiovågor betyder alltså inte automatiskt att varje foton får UV-fotonens verkan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> UV-strålning har mycket högre frekvens, så varje UV-foton har mycket större energi än en radiofoton.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><p>Ultraviolett strålning har mycket högre frekvens än radiovågor. Varje UV-foton har därför mycket större energi.</p></li><li><p class=\"facit-rubrik\">En foton i taget</p><p>En kemisk förändring startar när en enda foton har tillräckligt stor energi. Många radiofotoner ger stor sammanlagd energi, men var och en har för liten energi för att starta förändringen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> UV-strålning har mycket högre frekvens, så varje UV-foton har mycket större energi än en radiofoton.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "begrepp",
@@ -151828,7 +151828,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En annons påstår: ”Vår router sänder starkare strålning än solen eftersom signalstyrkan är hög nära routern.” Granska påståendet naturvetenskapligt. Vilka storheter och jämförelser saknas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Först måste ordet starkare preciseras.</strong> Det kan avse effekt, intensitet, elektrisk fältstyrka eller energi per foton.</p></li><li><p>Dessa är inte samma sak.</p></li><li><p>Routern och solen sänder dessutom olika spektrum.</p></li><li><p>Fotonenergin bestäms av frekvensen, medan intensiteten beskriver energi per area och tid.</p></li><li><p>Avstånd, exponeringstid och vilken biologisk effekt man frågar efter måste också anges.</p></li><li><p><strong>Slutsats:</strong> Signalstyrka nära en router räcker inte för jämförelsen.</p></li><li><p>Påståendet saknar definierad storhet, mätdata, spektrum och relevant riskmått.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet går inte att bedöma. Det saknas uppgift om vilken storhet som menas, om mätvärden och om avstånd och frekvens.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad betyder ”starkare”?</p><p>Ordet kan syfta på effekt, intensitet eller energi per foton. Det är olika storheter. Fotonenergin bestäms av frekvensen, medan intensiteten är energi per area och tid.</p></li><li><p class=\"facit-rubrik\">Vad måste man veta för att jämföra?</p><p>Routern och solen sänder ut strålning med olika frekvenser. Man behöver mätvärden av samma storhet, avståndet till källan och hur länge man utsätts för strålningen. Hög signalstyrka nära en router räcker inte för att jämföra med solen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet går inte att bedöma. Det saknas uppgift om vilken storhet som menas, om mätvärden och om avstånd och frekvens.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "begrepp",
@@ -160126,7 +160126,7 @@ window.BANK = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En artikel skriver: ”Antalet cancerfall ökade samtidigt som användningen av trådlösa nätverk ökade. Därför orsakar trådlösa nätverk cancer.” Förklara varför slutsatsen inte följer av uppgifterna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att två saker ökar samtidigt visar inte att den ena orsakar den andra. Till exempel kan ändrad åldersfördelning eller bättre diagnostik påverka antalet upptäckta cancerfall.</p></li><li><p>För att undersöka orsaken behövs jämförelser där andra möjliga förklaringar prövas. De uppgifter som artikeln ger räcker därför inte för slutsatsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att två saker ökar samtidigt visar inte att den ena orsakar den andra.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett samband visar inte vad som är orsaken</p><p>Två saker kan öka samtidigt utan att den ena orsakar den andra. Antalet upptäckta cancerfall kan öka för att befolkningen blir äldre eller för att sjukvården hittar fler fall.</p></li><li><p class=\"facit-rubrik\">Vad som krävs</p><p>För att visa en orsak måste man jämföra grupper och pröva andra förklaringar. Det gör inte artikeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att två saker ökar samtidigt visar inte att den ena orsakar den andra.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "begrepp",
@@ -160155,7 +160155,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Två grupper mäter bakgrundsstrålning. Grupp A mäter under 10 sekunder och får 3 pulser. Grupp B mäter under 10 minuter och får 180 pulser. Ali säger att B:s plats är 60 gånger farligare. Granska resonemanget.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämför pulser per sekund, eftersom mättiderna skiljer sig.</p><p>\\[A:3/10=0{,}30\\ \\mathrm{s^{-1}}\\]</p><p>\\[B:180/600=0{,}30\\ \\mathrm{s^{-1}}\\]</p></li><li><p>Mätningarna ger samma medelantal pulser per sekund. Den korta mätningen har större slumpvariation. Antalet pulser räcker inte för att jämföra risk: även strålslag, energi, dos och tid spelar roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda grupperna mäter 0,30 pulser per sekund, så mätningarna visar ingen skillnad mellan platserna.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pulser per sekund: \\(\\frac{\\text{antal pulser}}{\\text{tid}}\\)</p><p>Grupperna mätte olika länge. Tio minuter är 600 sekunder.</p><div class=\"facit-matte\">\\[\\frac{3}{10}=0{,}30\\]</div><div class=\"facit-matte\">\\[\\frac{180}{600}=0{,}30\\]</div></li><li><p class=\"facit-rubrik\">Vad mätningen säger</p><p>Strålningen är lika stark på båda platserna. Grupp A:s mätning är osäkrare, eftersom den var kort och gav få pulser. För att bedöma hur farlig strålningen är måste man också veta strålslaget, energin och dosen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda grupperna mäter 0,30 pulser per sekund, så mätningarna visar ingen skillnad mellan platserna.</p></div>",
     "familj": "Joniserande strålning och genomträngning",
     "formaga": [
       "begrepp",
@@ -160167,7 +160167,7 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Räkna först om båda mätningarna till pulser per sekund. Bedöm sedan vad mätningen faktiskt säger om dos.</p>",
+    "ledtrad": "<p>Hur många pulser per sekund mätte varje grupp?</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": false,
@@ -160209,8 +160209,8 @@ window.BANK = [
     "poang": "(1/0/0)",
     "typ": "fullständig reaktionsformel för alfasönderfall",
     "t": "<p>Uran-238 har atomnumret 92 och sönderfaller med alfasönderfall. Skriv reaktionsformeln. Dotterkärnan med atomnummer 90 är torium, Th.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[{}^{238}_{92}\\mathrm U\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{92}\\mathrm U\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(A\\) minskar med 4 och \\(Z\\) med 2</p><div class=\"facit-matte\">\\[A=238-4=234\\]</div><div class=\"facit-matte\">\\[Z=92-2=90\\]</div><p>Atomnumret 90 är torium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\({}^{238}_{92}\\mathrm U\\rightarrow{}^{234}_{90}\\mathrm{Th}+{}^{4}_{2}\\mathrm{He}\\).</p></div>",
+    "ledtrad": "<p>Hur många protoner och neutroner förlorar kärnan vid alfasönderfall?</p>",
     "kap": 9,
     "omr": "karnreaktioner",
     "formaga": [
@@ -160234,8 +160234,8 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En kärna alfasönderfaller. Moderatomen har massan 238,050788 u. Dotteratomen och heliumatomen har massorna 234,043601 u och 4,002602 u. Hur mycket energi frigörs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=238{,}050788\\ \\mathrm u\\]</p><p>\\[m_{efter}=238{,}046203\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}004585\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx4{,}27\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,27 MeV.</p></div>",
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=234{,}043601+4{,}002602=238{,}046203\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=238{,}050788-238{,}046203=0{,}004585\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}004585\\cdot931{,}5\\approx4{,}27\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,27 MeV.</p></div>",
+    "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 4.270927500018672,
     "tolerans": 0.10677318750046681,
@@ -161738,7 +161738,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En kärna med atomnummer 84 alfasönderfaller. Vilket atomnummer får dotterkärnan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">En alfapartikel innehåller två protoner, så atomnumret minskar med 2.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[Z_{dotter}=84-2=82\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 82.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfasönderfall: \\(Z\\) minskar med 2</p><p>En alfapartikel innehåller två protoner.</p><div class=\"facit-matte\">\\[Z=84-2=82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 82.</p></div>",
     "familj": "Alfasönderfall",
     "familjNyckel": "karnreaktioner__radioaktiva_sonderfall_och_karnreaktioner",
     "formaga": [
@@ -161751,7 +161751,7 @@ window.BANK = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": null,
-    "ledtrad": "<p>Plocka ut de givna storheterna och ta ett steg i taget.</p>",
+    "ledtrad": "<p>Hur många protoner har en alfapartikel?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -161932,7 +161932,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En neutron klyver uran-235 till Ba-141 och Kr-92 samt 3 neutroner. Uranatomens massa är 235,0439231 u. Fragmentens atommassor är 140,914411 u och 91,926156 u. Bestäm frigjord energi i MeV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=235{,}0439231+1{,}008665\\]</p><p>\\[m_{före}=236{,}0525881\\ \\mathrm u\\]</p><p>\\[m_{fragment}=140{,}914411+91{,}926156\\]</p><p>\\[m_{fragment}=232{,}840567\\ \\mathrm u\\]</p><p>\\[m_{neutroner}=3\\cdot1{,}008665\\]</p><p>\\[m_{neutroner}=3{,}025995\\ \\mathrm u\\]</p><p>\\[m_{efter}=m_{fragment}+m_{neutroner}\\]</p><p>\\[m_{efter}=235{,}866562\\ \\mathrm u\\]</p></li><li><p>Behåll decimalerna tills masskillnaden har räknats.</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}1860261\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx173\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 173 MeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före</p><p>Uranatomen fångar in en neutron.</p><div class=\"facit-matte\">\\[m_{\\text{före}}=235{,}0439231+1{,}008665=236{,}0525881\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massan efter</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=140{,}914411+91{,}926156+3\\cdot1{,}008665=235{,}866562\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=236{,}0525881-235{,}866562=0{,}1860261\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}1860261\\cdot931{,}5\\approx173\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 173 MeV.</p></div>",
     "id": "9.401",
     "miniräknare": true,
     "geogebra": false,
@@ -161945,7 +161945,7 @@ window.BANK = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Massan före minus massan efter ger massdefekten. Omvandla den till energi med den givna faktorn.</p>",
+    "ledtrad": "<p>Vilka partiklar finns före klyvningen, och vilka finns efter?</p>",
     "traningsniva": 2,
     "svarEnhet": "MeV",
     "familjNyckel": "fission__fission_och_energiutvinning",
@@ -161959,7 +161959,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En neutron klyver uran-235 till Sb-133 och Nb-98 samt x neutroner. Uranatomens massa är 235,0439231 u. Fragmentens atommassor är 132,91525 u och 97,910328 u. Bestäm x och sedan frigjord energi i MeV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[236=133+98+x\\quad\\Rightarrow\\quad x=5\\]</p></li><li><p>\\[m_{före}=235{,}0439231+1{,}008665\\]</p><p>\\[m_{före}=236{,}0525881\\ \\mathrm u\\]</p><p>\\[m_{fragment}=132{,}91525+97{,}910328\\]</p><p>\\[m_{fragment}=230{,}825578\\ \\mathrm u\\]</p><p>\\[m_{neutroner}=5\\cdot1{,}008665\\]</p><p>\\[m_{neutroner}=5{,}043325\\ \\mathrm u\\]</p><p>\\[m_{efter}=m_{fragment}+m_{neutroner}\\]</p><p>\\[m_{efter}=235{,}868903\\ \\mathrm u\\]</p></li><li><p>Behåll decimalerna tills masskillnaden har räknats.</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}1836851\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx171\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och den frigjorda energin är 171 MeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[235+1=133+98+x\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Massan före</p><div class=\"facit-matte\">\\[m_{\\text{före}}=235{,}0439231+1{,}008665=236{,}0525881\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massan efter</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=132{,}91525+97{,}910328+5\\cdot1{,}008665=235{,}868903\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=236{,}0525881-235{,}868903=0{,}1836851\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}1836851\\cdot931{,}5\\approx171\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och den frigjorda energin är 171 MeV.</p></div>",
     "id": "9.402",
     "miniräknare": true,
     "geogebra": false,
@@ -161987,7 +161987,7 @@ window.BANK = [
     "svarFormat": [
       "numeriskt"
     ],
-    "ledtrad": "<p>Bestäm neutronantalet med masstalen innan du räknar produktmassan.</p>",
+    "ledtrad": "<p>Summan av masstalen är lika före och efter. Hur många neutroner blir det?</p>",
     "traningsniva": 3,
     "svarEnhet": [
       [
@@ -162004,7 +162004,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "En neutron klyver uran-235 till Sb-133 och Nb-98 samt x neutroner. Uranatomens massa är 235,0439231 u. Fragmentens atommassor är 132,91525 u och 97,910328 u. Bestäm x och sedan frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[236=133+98+x\\quad\\Rightarrow\\quad x=5\\]</p></li><li><p>\\[m_{före}=235{,}0439231+1{,}008665\\]</p><p>\\[m_{före}=236{,}0525881\\ \\mathrm u\\]</p><p>\\[m_{fragment}=132{,}91525+97{,}910328\\]</p><p>\\[m_{fragment}=230{,}825578\\ \\mathrm u\\]</p><p>\\[m_{neutroner}=5\\cdot1{,}008665\\]</p><p>\\[m_{neutroner}=5{,}043325\\ \\mathrm u\\]</p><p>\\[m_{efter}=m_{fragment}+m_{neutroner}\\]</p><p>\\[m_{efter}=235{,}868903\\ \\mathrm u\\]</p></li><li><p>Behåll decimalerna tills masskillnaden har räknats.</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}1836851\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx171\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och den frigjorda energin är 171 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[235+1=133+98+x\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Massan före</p><div class=\"facit-matte\">\\[m_{\\text{före}}=235{,}0439231+1{,}008665=236{,}0525881\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massan efter</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=132{,}91525+97{,}910328+5\\cdot1{,}008665=235{,}868903\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=236{,}0525881-235{,}868903=0{,}1836851\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}1836851\\cdot931{,}5\\approx171\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och den frigjorda energin är 171 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
           5,
@@ -162047,7 +162047,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En neutron klyver en uran-235-atom till två fragment och tre neutroner. Energin som frigörs är 225,0 MeV. Uranatomens massa är 235,0439231 u och neutronens 1,008665 u. Hur stor är fragmentens totala atommassa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=235{,}0439231+1{,}008665\\]</p><p>\\[m_{före}\\approx236\\ \\mathrm{u}\\]</p></li><li><p>\\[\\Delta m=225{,}0/931{,}49\\]</p><p>\\[\\Delta m\\approx0{,}242\\ \\mathrm{u}\\]</p></li><li><p>\\[m_{fragment}=m_{före}-3m_n-\\Delta m\\]</p><p>\\[m_{fragment}\\approx232{,}79\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 232,79 u.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskningen ur energin: \\(\\Delta m=\\frac{E}{931{,}5\\ \\mathrm{MeV/u}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=\\frac{225{,}0}{931{,}5}\\approx0{,}2415\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massan före</p><div class=\"facit-matte\">\\[m_{\\text{före}}=235{,}0439231+1{,}008665\\approx236{,}0526\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massan efter: \\(m_{\\text{efter}}=m_{\\text{före}}-\\Delta m\\)</p><div class=\"facit-matte\">\\[m_{\\text{efter}}=236{,}0526-0{,}2415=235{,}8111\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort de tre neutronerna</p><div class=\"facit-matte\">\\[235{,}8111-3\\cdot1{,}008665\\approx232{,}79\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 232,79 u.</p></div>",
     "id": "9.403",
     "miniräknare": true,
     "geogebra": false,
@@ -162061,7 +162061,7 @@ window.BANK = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Frigjord energi motsvarar en massminskning. Dra också bort de tre fria neutronerna.</p>",
+    "ledtrad": "<p>Hur stor massa motsvarar energin som frigörs? Vilka partiklar finns efter klyvningen?</p>",
     "traningsniva": 3,
     "svarEnhet": "u",
     "familjNyckel": "fission__fission_och_energiutvinning",
@@ -162076,7 +162076,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En neutron har rörelseenergin 1,5 MeV. Vid varje kollision förlorar den 35 % av sin energi. Hur många kollisioner behövs för att energin ska bli högst 0,040 eV?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter varje kollision återstår 65 %, alltså faktorn 0,65.</p><p>\\[1{,}5\\cdot10^6\\cdot0{,}65^k\\le0{,}040\\]</p><p>\\[k\\ln(0{,}65)\\le\\ln(0{,}040/(1{,}5\\cdot10^6))\\]</p></li><li><p>Logaritmen av 0,65 är negativ, så olikhetstecknet vänds när vi dividerar.</p><p>\\[k_{min}=\\ln(0{,}040/(1{,}5\\cdot10^6))/\\ln(0{,}65)\\]</p><p>\\[k_{min}\\approx40{,}5\\]</p></li><li><p>Antalet måste vara heltal. Avrunda uppåt: 41 kollisioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 kollisioner.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentiell minskning: \\(E=E_0\\cdot0{,}65^n\\)</p><p>Neutronen förlorar 35 % av energin vid varje kollision. Då är 65 % kvar.</p><div class=\"facit-matte\">\\[0{,}040=1{,}5\\cdot10^6\\cdot0{,}65^n\\]</div><div class=\"facit-matte\">\\[0{,}65^n=\\frac{0{,}040}{1{,}5\\cdot10^6}\\approx2{,}667\\cdot10^{-8}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(n\\ln0{,}65=\\ln\\left(2{,}667\\cdot10^{-8}\\right)\\)</p><div class=\"facit-matte\">\\[n=\\frac{\\ln(2{,}667\\cdot10^{-8})}{\\ln0{,}65}\\approx40{,}5\\]</div></li><li><p class=\"facit-rubrik\">Antalet kollisioner är ett heltal</p><p>Efter 40 kollisioner är energin fortfarande större än 0,040 eV. Det behövs alltså 41.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 kollisioner.</p></div>",
     "id": "9.404",
     "miniräknare": true,
     "geogebra": false,
@@ -162090,7 +162090,7 @@ window.BANK = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Energin multipliceras med 0,65 vid varje kollision. Lös exponentialolikheten och avrunda uppåt.</p>",
+    "ledtrad": "<p>Hur stor del av energin har neutronen kvar efter en kollision?</p>",
     "traningsniva": 3,
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 2,
@@ -162104,7 +162104,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>I en reaktormodell ökar antalet klyvningar per sekund med faktorn 1,0004 per generation. En generation tar 1,0 ms. Med vilken faktor har antalet ökat efter 1,0 s?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[n=1{,}0/0{,}0010=1000\\]</p></li><li><p>\\[f=1{,}0004^{1000}\\]</p><p>\\[f\\approx1{,}49\\]</p></li><li><p>Ökningen är cirka 49 %, alltså en faktor omkring 1,49.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med faktorn 1,49.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal generationer</p><p>En generation tar 1,0 ms, alltså 0,0010 s.</p><div class=\"facit-matte\">\\[n=\\frac{1{,}0}{0{,}0010}=1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Exponentiell ökning: \\(1{,}0004^n\\)</p><p>Antalet klyvningar per sekund multipliceras med 1,0004 för varje generation.</p><div class=\"facit-matte\">\\[1{,}0004^{1000}\\approx1{,}49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med faktorn 1,49.</p></div>",
     "id": "9.405",
     "miniräknare": true,
     "geogebra": false,
@@ -162118,7 +162118,7 @@ window.BANK = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna generationerna och multiplicera med samma faktor för varje generation.</p>",
+    "ledtrad": "<p>Hur många generationer hinner det bli på 1,0 s?</p>",
     "traningsniva": 3,
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 2,
@@ -162132,7 +162132,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<ol type=\"a\"><li>En markyta är 100 m × 100 m och undersöks ner till 1,0 m djup. Markens densitet är 4,00 g/cm³. Uran är 1,0 miljondel av markens massa. Hur många kg uran finns där?</li><li>Under varje undersökt markyta finns 40 kg naturligt uran. Av massan är 0,70 % uran-235. Hur många hela sådana markytor behövs för minst 1,0 kg uran-235?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[V=100\\cdot100\\cdot1=10000\\ \\mathrm{m^3}\\]</p><p>\\[\\rho=4000\\ \\mathrm{kg/m^3}\\]</p><p>\\[m_{mark}=4000\\cdot10000=4\\cdot10^7\\ \\mathrm{kg}\\]</p><p>\\[m_U=4\\cdot10^7\\cdot10^{-6}=40\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{235}=40\\cdot0{,}0070=0{,}28\\ \\mathrm{kg}\\]</p><p>\\[n=1{,}0/0{,}28\\approx3{,}57\\]</p></li><li><p>Tre hela ytor ger för lite. Fyra hela ytor behövs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 markytor.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av marken: \\(m=\\rho V\\)</p><p>Densiteten 4,00 g/cm³ är 4 000 kg/m³.</p><div class=\"facit-matte\">\\[V=100\\cdot100\\cdot1{,}0=10\\,000\\ \\mathrm{m^3}\\]</div><div class=\"facit-matte\">\\[m=4\\,000\\cdot10\\,000=4{,}0\\cdot10^7\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">En miljondel är uran: \\(\\frac{m}{10^6}\\)</p><div class=\"facit-matte\">\\[\\frac{4{,}0\\cdot10^7}{10^6}=40\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uran-235 under varje yta: delen = andelen · det hela</p><div class=\"facit-matte\">\\[0{,}0070\\cdot40=0{,}28\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal ytor</p><div class=\"facit-matte\">\\[\\frac{1{,}0}{0{,}28}\\approx3{,}6\\]</div><p>Tre ytor räcker inte. Det behövs fyra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 markytor.</p></div></div></div>",
     "id": "9.406",
     "miniräknare": true,
     "geogebra": false,
@@ -162172,7 +162172,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "En markyta är 100 m × 100 m och undersöks ner till 1,0 m djup. Markens densitet är 4,00 g/cm³. Uran är 1,0 miljondel av markens massa. Hur många kg uran finns där?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[V=100\\cdot100\\cdot1=10000\\ \\mathrm{m^3}\\]</p><p>\\[\\rho=4000\\ \\mathrm{kg/m^3}\\]</p><p>\\[m_{mark}=4000\\cdot10000=4\\cdot10^7\\ \\mathrm{kg}\\]</p><p>\\[m_U=4\\cdot10^7\\cdot10^{-6}=40\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av marken: \\(m=\\rho V\\)</p><p>Densiteten 4,00 g/cm³ är 4 000 kg/m³.</p><div class=\"facit-matte\">\\[V=100\\cdot100\\cdot1{,}0=10\\,000\\ \\mathrm{m^3}\\]</div><div class=\"facit-matte\">\\[m=4\\,000\\cdot10\\,000=4{,}0\\cdot10^7\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">En miljondel är uran: \\(\\frac{m}{10^6}\\)</p><div class=\"facit-matte\">\\[\\frac{4{,}0\\cdot10^7}{10^6}=40\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 40,
         "självrättning": true,
@@ -162183,7 +162183,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna volym och markmassa. En miljondel är 10⁻⁶.</p>",
+        "ledtrad": "<p>Hur stor volym undersöks? Hur stor massa har en kubikmeter mark?</p>",
         "t": "<p>En markyta är 100 m × 100 m och undersöks ner till 1,0 m djup. Markens densitet är 4,00 g/cm³. Uran är 1,0 miljondel av markens massa. Hur många kg uran finns där?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -162191,7 +162191,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Under varje undersökt markyta finns 40 kg naturligt uran. Av massan är 0,70 % uran-235. Hur många hela sådana markytor behövs för minst 1,0 kg uran-235?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{235}=40\\cdot0{,}0070=0{,}28\\ \\mathrm{kg}\\]</p><p>\\[n=1{,}0/0{,}28\\approx3{,}57\\]</p></li><li><p>Tre hela ytor ger för lite. Fyra hela ytor behövs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 markytor.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uran-235 under varje yta: delen = andelen · det hela</p><div class=\"facit-matte\">\\[0{,}0070\\cdot40=0{,}28\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal ytor</p><div class=\"facit-matte\">\\[\\frac{1{,}0}{0{,}28}\\approx3{,}6\\]</div><p>Tre ytor räcker inte. Det behövs fyra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 markytor.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4,
         "självrättning": true,
@@ -162202,13 +162202,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna uran-235 per yta och avrunda antalet ytor uppåt.</p>",
+        "ledtrad": "<p>Hur mycket uran-235 finns under en markyta?</p>",
         "t": "<p>Under varje undersökt markyta finns 40 kg naturligt uran. Av massan är 0,70 % uran-235. Hur många hela sådana markytor behövs för minst 1,0 kg uran-235?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Räkna volym och markmassa. En miljondel är 10⁻⁶.</p>",
+    "ledtrad": "<p>Hur stor massa har marken? Hur stor del av den är uran?</p>",
     "traningsniva": 2,
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 2,
@@ -162221,7 +162221,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>En uran-235-atom har massan 235,0439231 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235.</p><ol type=\"a\"><li>Hur många atomer finns i 1,0 g uran-235?</li><li>Hur mycket energi frigörs om alla dessa kärnor klyvs?</li><li>Hur många kg naturligt uran innehåller 1,0 g uran-235?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=1{,}0\\cdot10^{-3}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m_{atom}=235{,}0439231\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[N=m/m_{atom}\\]</p><p>\\[N\\approx2{,}56\\cdot10^{21}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}56\\cdot10^{21}\\) atomer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=N E_f\\]</p><p>\\[E\\approx8{,}21\\cdot10^{10}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}21\\cdot10^{10}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{235}=0{,}0010\\ \\mathrm{kg}\\]</p></li><li><p>\\[m_U=0{,}0010/0{,}0070\\]</p><p>\\[m_U\\approx0{,}143\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,143 kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}0439231\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal atomer: \\(N=\\frac{m}{m_{\\text{atom}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0\\cdot10^{-3}}{3{,}903\\cdot10^{-25}}\\approx2{,}56\\cdot10^{21}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}56\\cdot10^{21}\\) atomer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=2{,}562\\cdot10^{21}\\cdot3{,}204\\cdot10^{-11}\\approx8{,}21\\cdot10^{10}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}21\\cdot10^{10}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är delen delat med andelen</p><p>Av naturligt uran är 0,70 % uran-235.</p><div class=\"facit-matte\">\\[m=\\frac{1{,}0\\cdot10^{-3}}{0{,}0070}\\approx0{,}143\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,143 kg.</p></div></div></div>",
     "id": "9.407",
     "miniräknare": true,
     "geogebra": false,
@@ -162267,7 +162267,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Hur många atomer finns i 1,0 g uran-235?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=1{,}0\\cdot10^{-3}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m_{atom}=235{,}0439231\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[N=m/m_{atom}\\]</p><p>\\[N\\approx2{,}56\\cdot10^{21}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}56\\cdot10^{21}\\) atomer.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}0439231\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal atomer: \\(N=\\frac{m}{m_{\\text{atom}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0\\cdot10^{-3}}{3{,}903\\cdot10^{-25}}\\approx2{,}56\\cdot10^{21}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}56\\cdot10^{21}\\) atomer.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.562194489276151e+21,
         "självrättning": true,
@@ -162278,15 +162278,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Antalet atomer är provets massa delad med en atoms massa.</p>",
+        "ledtrad": "<p>Hur stor massa har en uranatom i kilogram?</p>",
         "t": "<p>En uran-235-atom har massan 235,0439231 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235.</p><p>Hur många atomer finns i 1,0 g uran-235?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "Alla 2,56·10²¹ kärnor i 1,0 g uran-235 klyvs. Hur mycket energi frigörs i J?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=2{,}56\\cdot10^{21}E_f\\]</p><p>\\[E\\approx8{,}2\\cdot10^{10}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\cdot10^{10}\\) J.</p></div>",
+        "fraga": "Alla 2,562·10²¹ kärnor i 1,0 g uran-235 klyvs. Hur mycket energi frigörs i J?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=2{,}562\\cdot10^{21}\\cdot3{,}204\\cdot10^{-11}\\approx8{,}21\\cdot10^{10}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}21\\cdot10^{10}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 82022400000.0,
         "självrättning": true,
@@ -162297,15 +162297,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna energi per klyvning och multiplicera med antalet.</p>",
-        "t": "<p>En uran-235-atom har massan 235,0439231 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235.</p><p>Alla 2,56·10²¹ kärnor i 1,0 g uran-235 klyvs. Hur mycket energi frigörs i J?</p>",
+        "ledtrad": "<p>Hur många joule ger en klyvning?</p>",
+        "t": "<p>En uran-235-atom har massan 235,0439231 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235.</p><p>Alla 2,562·10²¹ kärnor i 1,0 g uran-235 klyvs. Hur mycket energi frigörs i J?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
         "fraga": "Hur många kg naturligt uran innehåller 1,0 g uran-235?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{235}=0{,}0010\\ \\mathrm{kg}\\]</p></li><li><p>\\[m_U=0{,}0010/0{,}0070\\]</p><p>\\[m_U\\approx0{,}143\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,143 kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är delen delat med andelen</p><p>Av naturligt uran är 0,70 % uran-235.</p><div class=\"facit-matte\">\\[m=\\frac{1{,}0\\cdot10^{-3}}{0{,}0070}\\approx0{,}143\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,143 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.14285714285714285,
         "självrättning": true,
@@ -162316,13 +162316,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>1 g ska vara 0,70 % av hela uranmassan.</p>",
+        "ledtrad": "<p>Hur stor andel av det naturliga uranet är uran-235?</p>",
         "t": "<p>En uran-235-atom har massan 235,0439231 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235.</p><p>Hur många kg naturligt uran innehåller 1,0 g uran-235?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Antalet atomer är provets massa delad med en atoms massa.</p>",
+    "ledtrad": "<p>Hur stor massa har en uranatom i kilogram?</p>",
     "traningsniva": 2,
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 3,
@@ -162335,7 +162335,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(4/0/0)",
     "t": "<p>En reaktor utvecklar värmeeffekten 240 MW genom klyvning av uran-235. En atom har massan 235,04 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235. Ett år är 3,156·10⁷ s.</p><ol type=\"a\"><li>Hur många klyvningar sker per sekund?</li><li>Hur många kg uran-235 klyvs per sekund?</li><li>Hur många kg uran-235 klyvs under ett år med konstant effekt?</li><li>Hur mycket naturligt uran innehåller denna mängd uran-235?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[n=240\\cdot10^6/E_f\\]</p><p>\\[n\\approx7{,}49\\cdot10^{18}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}49\\cdot10^{18}\\) klyvningar per sekund.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_{atom}\\]</p><p>\\[m\\approx2{,}92\\cdot10^{-6}\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}92\\cdot10^{-6}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=m_{sekund}\\cdot3{,}156\\cdot10^7\\]</p><p>\\[m\\approx92{,}3\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 92,3 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_U=m_{år}/0{,}0070\\]</p><p>\\[m_U\\approx13200\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 200 kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar per sekund: \\(N=\\frac{P}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{240\\cdot10^6}{3{,}204\\cdot10^{-11}}\\approx7{,}49\\cdot10^{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}49\\cdot10^{18}\\) klyvningar per sekund.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Massan per sekund: \\(m=N\\cdot m_{\\text{atom}}\\)</p><div class=\"facit-matte\">\\[m=7{,}49\\cdot10^{18}\\cdot3{,}903\\cdot10^{-25}\\approx2{,}92\\cdot10^{-6}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}92\\cdot10^{-6}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan på ett år</p><p>Varje sekund klyvs 2,924 mg, alltså \\(2{,}924\\cdot10^{-6}\\) kg.</p><div class=\"facit-matte\">\\[m=2{,}924\\cdot10^{-6}\\cdot3{,}156\\cdot10^7\\approx92{,}3\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 92,3 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är delen delat med andelen</p><div class=\"facit-matte\">\\[m=\\frac{92{,}3}{0{,}0070}\\approx13\\,200\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 200 kg.</p></div></div></div>",
     "id": "9.408",
     "miniräknare": true,
     "geogebra": false,
@@ -162388,7 +162388,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Hur många klyvningar sker per sekund?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[n=240\\cdot10^6/E_f\\]</p><p>\\[n\\approx7{,}49\\cdot10^{18}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}49\\cdot10^{18}\\) klyvningar per sekund.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar per sekund: \\(N=\\frac{P}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{240\\cdot10^6}{3{,}204\\cdot10^{-11}}\\approx7{,}49\\cdot10^{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}49\\cdot10^{18}\\) klyvningar per sekund.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7490636704119850000,
         "självrättning": true,
@@ -162399,15 +162399,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela effekt med energi per klyvning.</p>",
+        "ledtrad": "<p>Effekten är energin som frigörs varje sekund. Hur mycket ger en klyvning?</p>",
         "t": "<p>En reaktor utvecklar värmeeffekten 240 MW genom klyvning av uran-235. En atom har massan 235,04 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235. Ett år är 3,156·10⁷ s.</p><p>Hur många klyvningar sker per sekund?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "I reaktorn klyvs 7,50·10¹⁸ uran-235-atomer varje sekund. Hur stor massa klyvs på den sekunden i kg?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_{atom}\\]</p><p>\\[m\\approx2{,}93\\cdot10^{-6}\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}93\\cdot10^{-6}\\) kg.</p></div>",
+        "fraga": "I reaktorn klyvs 7,49·10¹⁸ uran-235-atomer varje sekund. Hur stor massa klyvs på den sekunden i kg?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Massan per sekund: \\(m=N\\cdot m_{\\text{atom}}\\)</p><div class=\"facit-matte\">\\[m=7{,}49\\cdot10^{18}\\cdot3{,}903\\cdot10^{-25}\\approx2{,}92\\cdot10^{-6}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}92\\cdot10^{-6}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.9271293999999994e-06,
         "självrättning": true,
@@ -162418,15 +162418,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Antalet atomer är provets massa delad med en atoms massa.</p>",
-        "t": "<p>En reaktor utvecklar värmeeffekten 240 MW genom klyvning av uran-235. En atom har massan 235,04 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235. Ett år är 3,156·10⁷ s.</p><p>I reaktorn klyvs 7,50·10¹⁸ uran-235-atomer varje sekund. Hur stor massa klyvs på den sekunden i kg?</p>",
+        "ledtrad": "<p>Hur stor massa har en uranatom i kilogram?</p>",
+        "t": "<p>En reaktor utvecklar värmeeffekten 240 MW genom klyvning av uran-235. En atom har massan 235,04 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235. Ett år är 3,156·10⁷ s.</p><p>I reaktorn klyvs 7,49·10¹⁸ uran-235-atomer varje sekund. Hur stor massa klyvs på den sekunden i kg?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "I reaktorn klyvs 2,92 mg uran-235 per sekund. Hur många kg uran-235 klyvs under ett år med konstant effekt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[2{,}92\\ \\mathrm{mg}=2{,}92\\cdot10^{-6}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=2{,}92\\cdot10^{-6}\\cdot3{,}156\\cdot10^7\\]</p><p>\\[m\\approx92{,}2\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 92,2 kg.</p></div>",
+        "fraga": "I reaktorn klyvs 2,924 mg uran-235 per sekund. Hur många kg uran-235 klyvs under ett år med konstant effekt?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan på ett år</p><p>Varje sekund klyvs 2,924 mg, alltså \\(2{,}924\\cdot10^{-6}\\) kg.</p><div class=\"facit-matte\">\\[m=2{,}924\\cdot10^{-6}\\cdot3{,}156\\cdot10^7\\approx92{,}3\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 92,3 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 92.1552,
         "självrättning": true,
@@ -162437,15 +162437,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Effekt är energi per sekund. Använd E = Pt.</p>",
-        "t": "<p>En reaktor utvecklar värmeeffekten 240 MW genom klyvning av uran-235. En atom har massan 235,04 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235. Ett år är 3,156·10⁷ s.</p><p>I reaktorn klyvs 2,92 mg uran-235 per sekund. Hur många kg uran-235 klyvs under ett år med konstant effekt?</p>",
+        "ledtrad": "<p>Hur många sekunder är ett år?</p>",
+        "t": "<p>En reaktor utvecklar värmeeffekten 240 MW genom klyvning av uran-235. En atom har massan 235,04 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235. Ett år är 3,156·10⁷ s.</p><p>I reaktorn klyvs 2,924 mg uran-235 per sekund. Hur många kg uran-235 klyvs under ett år med konstant effekt?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "d",
-        "fraga": "Det behövs 92,2 kg uran-235. Hur många kg naturligt uran innehåller den mängden?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_U=92{,}2/0{,}0070\\]</p><p>\\[m_U\\approx13200\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 200 kg.</p></div>",
+        "fraga": "Det behövs 92,3 kg uran-235. Hur många kg naturligt uran innehåller den mängden?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är delen delat med andelen</p><div class=\"facit-matte\">\\[m=\\frac{92{,}3}{0{,}0070}\\approx13\\,200\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 200 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 13171.428571428572,
         "självrättning": true,
@@ -162456,13 +162456,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela uran-235-massan med dess andel.</p>",
-        "t": "<p>En reaktor utvecklar värmeeffekten 240 MW genom klyvning av uran-235. En atom har massan 235,04 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235. Ett år är 3,156·10⁷ s.</p><p>Det behövs 92,2 kg uran-235. Hur många kg naturligt uran innehåller den mängden?</p>",
+        "ledtrad": "<p>Hur stor andel av det naturliga uranet är uran-235?</p>",
+        "t": "<p>En reaktor utvecklar värmeeffekten 240 MW genom klyvning av uran-235. En atom har massan 235,04 u och varje klyvning ger 200 MeV. Naturligt uran innehåller 0,70 % uran-235. Ett år är 3,156·10⁷ s.</p><p>Det behövs 92,3 kg uran-235. Hur många kg naturligt uran innehåller den mängden?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Dela effekt med energi per klyvning.</p>",
+    "ledtrad": "<p>Effekten är energin som frigörs varje sekund. Hur mycket ger en klyvning?</p>",
     "traningsniva": 3,
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 4,
@@ -162475,7 +162475,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/1/0)",
     "t": "<p>När uran-235 klyvs helt frigörs energin 1,0·10¹⁴ J. Varje klyvning ger 200 MeV och en uranatom har massan 235,04 u.</p><ol type=\"a\"><li>Hur många kg uran klyvs?</li><li>Hur stor massa omvandlas till energi?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=1{,}0\\cdot10^{14}/E_f\\]</p><p>\\[N\\approx3{,}12\\cdot10^{24}\\]</p></li><li><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_{atom}\\]</p><p>\\[m\\approx1{,}22\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,22 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\Delta m=1{,}0\\cdot10^{14}/(3{,}00\\cdot10^8)^2\\]</p><p>\\[\\Delta m\\approx0{,}00111\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}11\\cdot10^{-3}\\) kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0\\cdot10^{14}}{3{,}204\\cdot10^{-11}}\\approx3{,}121\\cdot10^{24}\\]</div></li><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{atom}}\\)</p><div class=\"facit-matte\">\\[m=3{,}121\\cdot10^{24}\\cdot3{,}903\\cdot10^{-25}\\approx1{,}22\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,22 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\,c^2\\), lös ut \\(\\Delta m\\)</p><div class=\"facit-matte\">\\[\\Delta m=\\frac{1{,}0\\cdot10^{14}}{(3{,}00\\cdot10^8)^2}\\approx1{,}11\\cdot10^{-3}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}11\\cdot10^{-3}\\) kg.</p></div></div></div>",
     "id": "9.409",
     "miniräknare": true,
     "geogebra": false,
@@ -162516,7 +162516,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Hur många kg uran klyvs?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=1{,}0\\cdot10^{14}/E_f\\]</p><p>\\[N\\approx3{,}12\\cdot10^{24}\\]</p></li><li><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_{atom}\\]</p><p>\\[m\\approx1{,}22\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,22 kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}0\\cdot10^{14}}{3{,}204\\cdot10^{-11}}\\approx3{,}121\\cdot10^{24}\\]</div></li><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{atom}}\\)</p><div class=\"facit-matte\">\\[m=3{,}121\\cdot10^{24}\\cdot3{,}903\\cdot10^{-25}\\approx1{,}22\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,22 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.2181146067415727,
         "självrättning": true,
@@ -162527,7 +162527,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Dela den sammanlagda energin med energin per klyvning.</p>",
+        "ledtrad": "<p>Hur många klyvningar behövs? Hur stor massa har en uranatom?</p>",
         "t": "<p>När uran-235 klyvs helt frigörs energin 1,0·10¹⁴ J. Varje klyvning ger 200 MeV och en uranatom har massan 235,04 u.</p><p>Hur många kg uran klyvs?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -162535,7 +162535,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Hur stor massa motsvarar energin enligt E = mc²?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\Delta m=1{,}0\\cdot10^{14}/(3{,}00\\cdot10^8)^2\\]</p><p>\\[\\Delta m\\approx0{,}00111\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}11\\cdot10^{-3}\\) kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\,c^2\\), lös ut \\(\\Delta m\\)</p><div class=\"facit-matte\">\\[\\Delta m=\\frac{1{,}0\\cdot10^{14}}{(3{,}00\\cdot10^8)^2}\\approx1{,}11\\cdot10^{-3}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}11\\cdot10^{-3}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.0011111111111111111,
         "självrättning": true,
@@ -162546,13 +162546,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd Δm = E/c².</p>",
+        "ledtrad": "<p>Vilket samband gäller mellan massa och energi?</p>",
         "t": "<p>När uran-235 klyvs helt frigörs energin 1,0·10¹⁴ J. Varje klyvning ger 200 MeV och en uranatom har massan 235,04 u.</p><p>Hur stor massa motsvarar energin enligt E = mc²?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Dela den sammanlagda energin med energin per klyvning.</p>",
+    "ledtrad": "<p>Hur många klyvningar behövs för energin?</p>",
     "traningsniva": 3,
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 2,
@@ -162565,7 +162565,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(3/1/0)",
     "t": "<p>En reaktor ger 1 400 MW el och dubbelt så stor effekt i värme till omgivningen under ett helt år. En villa använder 5 000 kWh per år. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Bränslet innehåller 3,0 % uran-235. Ett år är 3,156·10⁷ s.</p><ol type=\"a\"><li>Ungefär hur många villors årsbehov motsvarar elenergin?</li><li>Hur mycket energi frigörs totalt i reaktorn under ett år?</li><li>Hur många kg uran-235 klyvs under ett år?</li><li>Hur många kg bränsle går åt under ett år?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_{el}=1400\\cdot10^6\\cdot3{,}156\\cdot10^7\\]</p><p>\\[E_{el}\\approx4{,}42\\cdot10^{16}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_{villa}=5000\\cdot3{,}6\\cdot10^6\\ \\mathrm J\\]</p></li><li><p>\\[n=E_{el}/E_{villa}\\]</p><p>\\[n\\approx2450000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2,45 miljoner villor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P=1400+2800=4200\\ \\mathrm{MW}\\]</p></li><li><p>\\[E=4200\\cdot10^6\\cdot3{,}156\\cdot10^7\\]</p><p>\\[E\\approx1{,}33\\cdot10^{17}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}33\\cdot10^{17}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[N=E/E_f\\]</p><p>\\[N\\approx4{,}14\\cdot10^{27}\\]</p></li><li><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_{atom}\\]</p><p>\\[m\\approx1610\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 610 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=m_{235}/0{,}030\\]</p><p>\\[m\\approx53800\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 53 800 kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elenergin på ett år: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E_{\\text{el}}=1\\,400\\cdot10^6\\cdot3{,}156\\cdot10^7\\approx4{,}418\\cdot10^{16}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">En villas årsbehov: \\(1\\ \\mathrm{kWh}=3{,}6\\cdot10^6\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{villa}}=5\\,000\\cdot3{,}6\\cdot10^6=1{,}8\\cdot10^{10}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal villor</p><div class=\"facit-matte\">\\[\\frac{4{,}418\\cdot10^{16}}{1{,}8\\cdot10^{10}}\\approx2{,}45\\cdot10^6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,45 miljoner villor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktorns hela effekt</p><p>Effekten till omgivningen är dubbelt så stor som eleffekten.</p><div class=\"facit-matte\">\\[P=1\\,400+2\\cdot1\\,400=4\\,200\\ \\mathrm{MW}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=4\\,200\\cdot10^6\\cdot3{,}156\\cdot10^7\\approx1{,}33\\cdot10^{17}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}33\\cdot10^{17}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}3255\\cdot10^{17}}{3{,}204\\cdot10^{-11}}\\approx4{,}137\\cdot10^{27}\\]</div></li><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{atom}}\\)</p><div class=\"facit-matte\">\\[m=4{,}137\\cdot10^{27}\\cdot3{,}903\\cdot10^{-25}\\approx1\\,610\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 610 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är delen delat med andelen</p><p>Av bränslet är 3,0 % uran-235. Räkna med det mer exakta värdet 1 615 kg.</p><div class=\"facit-matte\">\\[m=\\frac{1\\,615}{0{,}030}\\approx53\\,800\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 53 800 kg.</p></div></div></div>",
     "id": "9.410",
     "miniräknare": true,
     "geogebra": false,
@@ -162618,7 +162618,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Ungefär hur många villors årsbehov motsvarar elenergin?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_{el}=1400\\cdot10^6\\cdot3{,}156\\cdot10^7\\]</p><p>\\[E_{el}\\approx4{,}42\\cdot10^{16}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_{villa}=5000\\cdot3{,}6\\cdot10^6\\ \\mathrm J\\]</p></li><li><p>\\[n=E_{el}/E_{villa}\\]</p><p>\\[n\\approx2450000\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2,45 miljoner villor.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elenergin på ett år: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E_{\\text{el}}=1\\,400\\cdot10^6\\cdot3{,}156\\cdot10^7\\approx4{,}418\\cdot10^{16}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">En villas årsbehov: \\(1\\ \\mathrm{kWh}=3{,}6\\cdot10^6\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{villa}}=5\\,000\\cdot3{,}6\\cdot10^6=1{,}8\\cdot10^{10}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal villor</p><div class=\"facit-matte\">\\[\\frac{4{,}418\\cdot10^{16}}{1{,}8\\cdot10^{10}}\\approx2{,}45\\cdot10^6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,45 miljoner villor.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2454666.6666666665,
         "självrättning": true,
@@ -162629,7 +162629,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna årsenergin och dela med en villas årsbehov.</p>",
+        "ledtrad": "<p>Hur mycket elenergi blir det på ett år? Skriv båda energierna i samma enhet.</p>",
         "t": "<p>En reaktor ger 1 400 MW el och dubbelt så stor effekt i värme till omgivningen under ett år. En villa använder 5 000 kWh per år. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Bränslet innehåller 3,0 % uran-235. Ett år är 3,156·10⁷ s.</p><p>Ungefär hur många villors årsbehov motsvarar elenergin?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -162637,7 +162637,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Värmeeffekten till omgivningen är 2 800 MW. Hur mycket energi frigörs totalt i reaktorn under ett år? Svara i joule.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P=1400+2800=4200\\ \\mathrm{MW}\\]</p></li><li><p>\\[E=4200\\cdot10^6\\cdot3{,}156\\cdot10^7\\]</p><p>\\[E\\approx1{,}33\\cdot10^{17}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}33\\cdot10^{17}\\) J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reaktorns hela effekt</p><p>Effekten till omgivningen är dubbelt så stor som eleffekten.</p><div class=\"facit-matte\">\\[P=1\\,400+2\\cdot1\\,400=4\\,200\\ \\mathrm{MW}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=4\\,200\\cdot10^6\\cdot3{,}156\\cdot10^7\\approx1{,}33\\cdot10^{17}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}33\\cdot10^{17}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 132552000000000000,
         "självrättning": true,
@@ -162648,15 +162648,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera effekterna och multiplicera med tiden.</p>",
+        "ledtrad": "<p>Hur stor är reaktorns hela effekt?</p>",
         "t": "<p>En reaktor ger 1 400 MW el och dubbelt så stor effekt i värme till omgivningen under ett år. En villa använder 5 000 kWh per år. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Bränslet innehåller 3,0 % uran-235. Ett år är 3,156·10⁷ s.</p><p>Värmeeffekten till omgivningen är 2 800 MW. Hur mycket energi frigörs totalt i reaktorn under ett år? Svara i joule.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "Uranklyvning frigör 1,33·10¹⁷ J. Hur många kg uran-235 klyvs?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_f\\]</p><p>\\[N\\approx4{,}15\\cdot10^{27}\\]</p></li><li><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_{atom}\\]</p><p>\\[m\\approx1620\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 620 kg.</p></div>",
+        "fraga": "Uranklyvning frigör 1,3255·10¹⁷ J. Hur många kg uran-235 klyvs?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{1{,}3255\\cdot10^{17}}{3{,}204\\cdot10^{-11}}\\approx4{,}137\\cdot10^{27}\\]</div></li><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{atom}}\\)</p><div class=\"facit-matte\">\\[m=4{,}137\\cdot10^{27}\\cdot3{,}903\\cdot10^{-25}\\approx1\\,610\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 610 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1620.092426966292,
         "självrättning": true,
@@ -162667,15 +162667,15 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Dela den sammanlagda energin med energin per klyvning.</p>",
-        "t": "<p>En reaktor ger 1 400 MW el och dubbelt så stor effekt i värme till omgivningen under ett år. En villa använder 5 000 kWh per år. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Bränslet innehåller 3,0 % uran-235. Ett år är 3,156·10⁷ s.</p><p>Uranklyvning frigör 1,33·10¹⁷ J. Hur många kg uran-235 klyvs?</p>",
+        "ledtrad": "<p>Hur många klyvningar behövs? Hur stor massa har en uranatom?</p>",
+        "t": "<p>En reaktor ger 1 400 MW el och dubbelt så stor effekt i värme till omgivningen under ett år. En villa använder 5 000 kWh per år. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Bränslet innehåller 3,0 % uran-235. Ett år är 3,156·10⁷ s.</p><p>Uranklyvning frigör 1,3255·10¹⁷ J. Hur många kg uran-235 klyvs?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       },
       {
         "etikett": "d",
         "fraga": "Det behövs 1 615 kg uran-235. Hur många kg bränsle innehåller denna mängd?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=1615/0{,}030\\]</p><p>\\[m\\approx53800\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 53 800 kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är delen delat med andelen</p><p>Av bränslet är 3,0 % uran-235. Räkna med det mer exakta värdet 1 615 kg.</p><div class=\"facit-matte\">\\[m=\\frac{1\\,615}{0{,}030}\\approx53\\,800\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 53 800 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 53833.333333333336,
         "självrättning": true,
@@ -162686,13 +162686,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela uran-235-massan med dess andel.</p>",
+        "ledtrad": "<p>Hur stor andel av bränslet är uran-235?</p>",
         "t": "<p>En reaktor ger 1 400 MW el och dubbelt så stor effekt i värme till omgivningen under ett år. En villa använder 5 000 kWh per år. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Bränslet innehåller 3,0 % uran-235. Ett år är 3,156·10⁷ s.</p><p>Det behövs 1 615 kg uran-235. Hur många kg bränsle innehåller denna mängd?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Räkna årsenergin och dela med en villas årsbehov.</p>",
+    "ledtrad": "<p>Skilj mellan elenergin och all energi som frigörs i reaktorn.</p>",
     "traningsniva": 3,
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 4,
@@ -162705,7 +162705,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(2/1/0)",
     "t": "<p>En uranreserv innehåller 4,4·10⁶ ton naturligt uran, varav 0,700 % är uran-235. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Ett år är 3,156·10⁷ s.</p><ol type=\"a\"><li>Hur många kg uran-235 finns i reserven?</li><li>Hur mycket energi frigörs om allt uran-235 klyvs?</li><li>Hela världens energianvändning motsvarar ungefär den konstanta effekten 1,5·10¹³ W. Hur många år skulle energin räcka?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_U=4{,}4\\cdot10^9\\ \\mathrm{kg}\\]</p></li><li><p>\\[m_{235}=4{,}4\\cdot10^9\\cdot0{,}00700\\]</p><p>\\[m_{235}\\approx3{,}08\\cdot10^{7}\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}08\\cdot10^{7}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[N=3{,}08\\cdot10^7/m_{atom}\\]</p><p>\\[N\\approx7{,}89\\cdot10^{31}\\]</p></li><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=N E_f\\]</p><p>\\[E\\approx2{,}53\\cdot10^{21}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}53\\cdot10^{21}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[t=E/P\\]</p><p>\\[t\\approx1{,}69\\cdot10^{8}\\ \\mathrm{s}\\]</p></li><li><p>\\[t=t_{\\mathrm s}/(3{,}156\\cdot10^7)\\]</p><p>\\[t\\approx5{,}34\\ \\mathrm{år}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,34 år.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delen är andelen gånger det hela</p><p>Reserven är \\(4{,}4\\cdot10^6\\) ton, alltså \\(4{,}4\\cdot10^9\\) kg.</p><div class=\"facit-matte\">\\[m=0{,}00700\\cdot4{,}4\\cdot10^9=3{,}08\\cdot10^7\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}08\\cdot10^{7}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal atomer: \\(N=\\frac{m}{m_{\\text{atom}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{3{,}08\\cdot10^7}{3{,}903\\cdot10^{-25}}\\approx7{,}891\\cdot10^{31}\\]</div></li><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=7{,}891\\cdot10^{31}\\cdot3{,}204\\cdot10^{-11}\\approx2{,}53\\cdot10^{21}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}53\\cdot10^{21}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\frac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{2{,}53\\cdot10^{21}}{1{,}5\\cdot10^{13}}\\approx1{,}687\\cdot10^8\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Från sekunder till år</p><div class=\"facit-matte\">\\[t=\\frac{1{,}687\\cdot10^8}{3{,}156\\cdot10^7}\\approx5{,}34\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,34 år.</p></div></div></div>",
     "id": "9.411",
     "miniräknare": true,
     "geogebra": false,
@@ -162752,7 +162752,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Hur många kg uran-235 finns i reserven?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_U=4{,}4\\cdot10^9\\ \\mathrm{kg}\\]</p></li><li><p>\\[m_{235}=4{,}4\\cdot10^9\\cdot0{,}00700\\]</p><p>\\[m_{235}\\approx3{,}08\\cdot10^{7}\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}08\\cdot10^{7}\\) kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delen är andelen gånger det hela</p><p>Reserven är \\(4{,}4\\cdot10^6\\) ton, alltså \\(4{,}4\\cdot10^9\\) kg.</p><div class=\"facit-matte\">\\[m=0{,}00700\\cdot4{,}4\\cdot10^9=3{,}08\\cdot10^7\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}08\\cdot10^{7}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 30800000,
         "självrättning": true,
@@ -162763,7 +162763,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Omvandla ton till kg och multiplicera med andelen.</p>",
+        "ledtrad": "<p>Hur många kilogram är ett ton? Hur stor andel är uran-235?</p>",
         "t": "<p>En uranreserv innehåller 4,4·10⁶ ton naturligt uran, varav 0,700 % är uran-235. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Ett år är 3,156·10⁷ s.</p><p>Hur många kg uran-235 finns i reserven?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -162771,7 +162771,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En reserv innehåller 3,08·10⁷ kg uran-235. Hur mycket energi frigörs om allt klyvs?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{atom}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_{atom}\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[N=3{,}08\\cdot10^7/m_{atom}\\]</p><p>\\[N\\approx7{,}89\\cdot10^{31}\\]</p></li><li><p>\\[E_f=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E_f\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=N E_f\\]</p><p>\\[E\\approx2{,}53\\cdot10^{21}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}53\\cdot10^{21}\\) J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal atomer: \\(N=\\frac{m}{m_{\\text{atom}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{3{,}08\\cdot10^7}{3{,}903\\cdot10^{-25}}\\approx7{,}891\\cdot10^{31}\\]</div></li><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=7{,}891\\cdot10^{31}\\cdot3{,}204\\cdot10^{-11}\\approx2{,}53\\cdot10^{21}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}53\\cdot10^{21}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.528497715201795e+21,
         "självrättning": true,
@@ -162782,15 +162782,15 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Antalet atomer är provets massa delad med en atoms massa.</p>",
+        "ledtrad": "<p>Hur många atomer finns i reserven? Hur mycket energi ger en klyvning?</p>",
         "t": "<p>En uranreserv innehåller 4,4·10⁶ ton naturligt uran, varav 0,700 % är uran-235. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Ett år är 3,156·10⁷ s.</p><p>En reserv innehåller 3,08·10⁷ kg uran-235. Hur mycket energi frigörs om allt klyvs?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       },
       {
         "etikett": "c",
-        "fraga": "Reserven motsvarar 2,5·10²¹ J. Hur många år räcker den vid en konstant effekt på 1,5·10¹³ W?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[t=2{,}5\\cdot10^{21}/(1{,}5\\cdot10^{13})\\]</p><p>\\[t\\approx1{,}67\\cdot10^{8}\\ \\mathrm{s}\\]</p></li><li><p>\\[t=t_{\\mathrm s}/(3{,}156\\cdot10^7)\\]</p><p>\\[t\\approx5{,}28\\ \\mathrm{år}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,28 år.</p></div>",
+        "fraga": "Reserven motsvarar 2,53·10²¹ J. Hur många år räcker den vid en konstant effekt på 1,5·10¹³ W?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\frac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{2{,}53\\cdot10^{21}}{1{,}5\\cdot10^{13}}\\approx1{,}687\\cdot10^8\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Från sekunder till år</p><div class=\"facit-matte\">\\[t=\\frac{1{,}687\\cdot10^8}{3{,}156\\cdot10^7}\\approx5{,}34\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,34 år.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.280946345585129,
         "självrättning": true,
@@ -162801,13 +162801,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Tid är energi delad med effekt. Omvandla sedan sekunder till år.</p>",
-        "t": "<p>En uranreserv innehåller 4,4·10⁶ ton naturligt uran, varav 0,700 % är uran-235. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Ett år är 3,156·10⁷ s.</p><p>Reserven motsvarar 2,5·10²¹ J. Hur många år räcker den vid en konstant effekt på 1,5·10¹³ W?</p>",
+        "ledtrad": "<p>Effekten är energi per sekund. Hur många sekunder räcker energin?</p>",
+        "t": "<p>En uranreserv innehåller 4,4·10⁶ ton naturligt uran, varav 0,700 % är uran-235. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Ett år är 3,156·10⁷ s.</p><p>Reserven motsvarar 2,53·10²¹ J. Hur många år räcker den vid en konstant effekt på 1,5·10¹³ W?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Omvandla ton till kg och multiplicera med andelen.</p>",
+    "ledtrad": "<p>Hur stor andel av uranet är uran-235? Hur många atomer blir det?</p>",
     "traningsniva": 3,
     "familjNyckel": "fission__fission_och_energiutvinning",
     "arbetsinsats": 3,
@@ -162820,7 +162820,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Flytande kylvatten värms från 216 °C till 287 °C i en reaktor. Vattnet tar upp effekten 5 600 MW och har värmekapaciteten 4,19 kJ/(kg·K). Hur många kg vatten måste passera per sekund?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\Delta T=287-216=71\\ \\mathrm K\\]</p><p>\\[c=4190\\ \\mathrm{J/(kg\\cdot K)}\\]</p><p>\\[P=\\dot m c\\Delta T\\]</p></li><li><p>\\[\\dot m=5600\\cdot10^6/(4190\\cdot71)\\]</p><p>\\[\\dot m\\approx18800\\ \\mathrm{kg/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 800 kg/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[\\Delta T=287-216=71\\ ^\\circ\\mathrm C\\]</div><p>Ett kilogram vatten tar upp:</p><div class=\"facit-matte\">\\[E_1=4\\,190\\cdot71=297\\,490\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massan per sekund: \\(\\frac{P}{E_1}\\)</p><p>Vattnet ska ta upp 5 600 MJ varje sekund.</p><div class=\"facit-matte\">\\[\\frac{5\\,600\\cdot10^6}{297\\,490}\\approx18\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 800 kg/s.</p></div>",
     "id": "9.412",
     "miniräknare": true,
     "geogebra": false,
@@ -162833,7 +162833,7 @@ window.BANK = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna hur mycket energi varje kg vatten tar upp. Dela effekten med det.</p>",
+    "ledtrad": "<p>Hur mycket energi tar varje kilogram vatten upp?</p>",
     "traningsniva": 2,
     "svarEnhet": "kg/s",
     "familjNyckel": "fission__fission_och_energiutvinning",
@@ -162847,7 +162847,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>I en reaktormodell börjar effekten på 25 kW och ökar med faktorn 1,01 per generation. En generation tar 12 ns. Hur lång tid tar det att nå effekten 3 300 MW?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[1{,}01^n=3300\\cdot10^6/(25\\cdot10^3)\\]</p><p>\\[1{,}01^n=132000\\]</p></li><li><p>\\[n=\\ln132000/\\ln1{,}01\\]</p><p>\\[n\\approx1180\\]</p></li><li><p>\\[t=n\\cdot12\\cdot10^{-9}\\]</p><p>\\[t\\approx1{,}42\\cdot10^{-5}\\ \\mathrm{s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}42\\cdot10^{-5}\\) s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentiell ökning: \\(P=P_0\\cdot1{,}01^n\\)</p><div class=\"facit-matte\">\\[1{,}01^n=\\frac{3\\,300\\cdot10^6}{25\\cdot10^3}=132\\,000\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden: \\(n\\ln1{,}01=\\ln132\\,000\\)</p><div class=\"facit-matte\">\\[n=\\frac{\\ln132000}{\\ln1{,}01}\\approx1\\,185\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(t=n\\cdot12\\ \\mathrm{ns}\\)</p><div class=\"facit-matte\">\\[t=1\\,185\\cdot12\\cdot10^{-9}\\approx1{,}42\\cdot10^{-5}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}42\\cdot10^{-5}\\) s.</p></div>",
     "id": "9.413",
     "miniräknare": true,
     "geogebra": false,
@@ -162861,7 +162861,7 @@ window.BANK = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lös exponentialekvationen för antalet generationer och multiplicera med tiden.</p>",
+    "ledtrad": "<p>Hur många gånger större ska effekten bli? Hur många generationer krävs?</p>",
     "traningsniva": 3,
     "svarEnhet": "s",
     "familjNyckel": "fission__fission_och_energiutvinning",
@@ -166519,7 +166519,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilket påstående om joniserande strålning är korrekt?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Joniserande strålning har tillräckligt hög energi för att slå loss elektroner från atomer eller molekyler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kan slå loss elektroner från atomer eller molekyler.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Joniserande strålning kan göra atomer till joner</p><p>Strålningen har så hög energi att den kan slå loss elektroner från atomer eller molekyler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kan slå loss elektroner från atomer eller molekyler.</p></div>",
     "familj": "Joniserande strålning och genomträngning",
     "familjNyckel": "stralning__joniserande_stralning_och_stralskydd",
     "formaga": [
@@ -186715,7 +186715,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken av partiklarna är en lepton?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Standardmodellens materiepartiklar delas in i kvarkar och leptoner.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Elektronen och neutrinerna är leptoner.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Materiepartiklarna är kvarkar och leptoner</p><p>Elektronen och neutrinerna är leptoner. Protoner och neutroner består av kvarkar och är därför inga leptoner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [
       "begrepp"
@@ -186762,7 +186762,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken av partiklarna är <em>inte</em> en elementarpartikel?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">En elementarpartikel består inte av mindre delar.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Protonen består av två uppkvarkar och en nedkvark.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Protonen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En elementarpartikel består inte av mindre delar</p><p>Protonen består av två uppkvarkar och en nedkvark. Den är alltså sammansatt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonen.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [
       "begrepp"
@@ -186809,7 +186809,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Positronen är elektronens antipartikel.</p><p>Vad har positronen och elektronen gemensamt?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">En antipartikel har samma massa som partikeln men motsatt laddning.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Elektronen har laddningen −e och positronen +e.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Samma massa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En antipartikel har samma massa men motsatt laddning</p><p>Elektronen har laddningen −e och positronen +e.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Samma massa.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [
       "begrepp"
@@ -186856,7 +186856,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilka partiklar bygger upp protoner och neutroner?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Både protonen och neutronen består av tre kvarkar: protonen av två upp och en ned, neutronen av en upp och två ned.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Upp- och nedkvarkar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nukleoner består av tre kvarkar</p><p>Protonen består av två uppkvarkar och en nedkvark. Neutronen består av en uppkvark och två nedkvarkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Upp- och nedkvarkar.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [
       "begrepp"
@@ -186926,7 +186926,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/2/0)",
     "t": "<p>En viss baryon består av tre kvarkar av typerna u och d.</p><ol type=\"a\"><li>En baryon består av tre kvarkar av typerna u och d och har laddningen +2 e. Hur många u-kvarkar har den?</li><li>En baryon består av tre kvarkar av typerna u och d och har laddningen −1 e. Hur många u-kvarkar har den?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En u-kvark har laddningen +2/3 e och en d-kvark −1/3 e.</p></li><li><p>Med n uppkvarkar finns 3 − n nedkvarkar.</p><p>\\[Q/e=2n/3-(3-n)/3=n-1\\]</p><p>\\[n-1=2\\quad\\Rightarrow\\quad n=3\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre u-kvarkar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En u-kvark har laddningen +2/3 e och en d-kvark −1/3 e.</p></li><li><p>Med n uppkvarkar finns 3 − n nedkvarkar.</p><p>\\[Q/e=2n/3-(3-n)/3=n-1\\]</p><p>\\[n-1=-1\\quad\\Rightarrow\\quad n=0\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen u-kvark.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Baryonens laddning: \\(n\\cdot\\frac{2}{3}-(3-n)\\cdot\\frac{1}{3}=n-1\\)</p><p>Med n stycken u-kvarkar finns 3 − n d-kvarkar.</p><div class=\"facit-matte\">\\[n-1=2\\]</div><div class=\"facit-matte\">\\[n=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre u-kvarkar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Baryonens laddning: \\(n\\cdot\\frac{2}{3}-(3-n)\\cdot\\frac{1}{3}=n-1\\)</p><p>Med n stycken u-kvarkar finns 3 − n d-kvarkar.</p><div class=\"facit-matte\">\\[n-1=-1\\]</div><div class=\"facit-matte\">\\[n=0\\]</div><p>Alla tre kvarkarna är alltså d-kvarkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen u-kvark.</p></div></div></div>",
     "familj": "Kvarkarnas laddning",
     "formaga": [
       "procedur",
@@ -186938,7 +186938,7 @@ window.BANK = [
       true,
       true
     ],
-    "ledtrad": "<p>Låt n vara antalet u-kvarkar. Då finns 3 − n d-kvarkar.</p>",
+    "ledtrad": "<p>Låt n vara antalet u-kvarkar. Hur många d-kvarkar finns då?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -186962,7 +186962,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Baryonen har laddningen +2 e. Hur många u-kvarkar har den?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En u-kvark har laddningen +2/3 e och en d-kvark −1/3 e.</p></li><li><p>Med n uppkvarkar finns 3 − n nedkvarkar.</p><p>\\[Q/e=2n/3-(3-n)/3=n-1\\]</p><p>\\[n-1=2\\quad\\Rightarrow\\quad n=3\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre u-kvarkar.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Baryonens laddning: \\(n\\cdot\\frac{2}{3}-(3-n)\\cdot\\frac{1}{3}=n-1\\)</p><p>Med n stycken u-kvarkar finns 3 − n d-kvarkar.</p><div class=\"facit-matte\">\\[n-1=2\\]</div><div class=\"facit-matte\">\\[n=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre u-kvarkar.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3,
         "självrättning": true,
@@ -186973,7 +186973,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Låt n vara antalet u-kvarkar. Då finns 3 − n d-kvarkar.</p>",
+        "ledtrad": "<p>Låt n vara antalet u-kvarkar. Hur många d-kvarkar finns då?</p>",
         "t": "<p>En viss baryon består av tre kvarkar av typerna u och d.</p><p>Baryonen har laddningen +2 e. Hur många u-kvarkar har den?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -186981,7 +186981,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Baryonen har laddningen −1 e. Hur många u-kvarkar har den?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En u-kvark har laddningen +2/3 e och en d-kvark −1/3 e.</p></li><li><p>Med n uppkvarkar finns 3 − n nedkvarkar.</p><p>\\[Q/e=2n/3-(3-n)/3=n-1\\]</p><p>\\[n-1=-1\\quad\\Rightarrow\\quad n=0\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen u-kvark.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Baryonens laddning: \\(n\\cdot\\frac{2}{3}-(3-n)\\cdot\\frac{1}{3}=n-1\\)</p><p>Med n stycken u-kvarkar finns 3 − n d-kvarkar.</p><div class=\"facit-matte\">\\[n-1=-1\\]</div><div class=\"facit-matte\">\\[n=0\\]</div><p>Alla tre kvarkarna är alltså d-kvarkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen u-kvark.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0,
         "självrättning": true,
@@ -186992,7 +186992,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Låt n vara antalet u-kvarkar. Då finns 3 − n d-kvarkar.</p>",
+        "ledtrad": "<p>Låt n vara antalet u-kvarkar. Hur många d-kvarkar finns då?</p>",
         "t": "<p>En viss baryon består av tre kvarkar av typerna u och d.</p><p>Baryonen har laddningen −1 e. Hur många u-kvarkar har den?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -187017,7 +187017,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Protonerna i en atomkärna stöter bort varandra elektriskt.</p><p>Vilken kraft håller ändå ihop kärnan?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den starka kraften attraherar nukleoner på avstånd som motsvarar kärnans storlek.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Där är den starkare än den elektriska repulsionen.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den starka kraften.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den starka kraften håller ihop kärnan</p><p>Den starka kraften attraherar nukleoner som ligger nära varandra. På så korta avstånd är den starkare än den elektriska repulsionen mellan protonerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den starka kraften.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp"
@@ -187064,7 +187064,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken kraft håller elektronerna kvar i atomen?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Elektronerna är negativa och kärnan positiv.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Den elektriska attraktionen håller kvar elektronerna.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika laddningar attraherar varandra</p><p>Elektronerna är negativa och kärnan är positiv. Den elektriska attraktionen håller kvar elektronerna i atomen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp"
@@ -187095,7 +187095,7 @@ window.BANK = [
         "kommentar": "Den håller inte ihop atomen."
       }
     ],
-    "ledtrad": "<p>Elektronen och kärnan har laddningar av olika tecken.</p>",
+    "ledtrad": "<p>Vilken laddning har elektronen? Vilken laddning har kärnan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -187111,7 +187111,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vid beta-minus-sönderfall omvandlas en neutron till en proton.</p><p>Vilken kraft är ansvarig för omvandlingen?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den svaga kraften kan omvandla en neutron till en proton vid beta-minus-sönderfall. I kvarkmodellen blir en nedkvark då en uppkvark.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den svaga kraften.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den svaga kraften kan omvandla kvarkar</p><p>Vid beta-minus-sönderfall blir en nedkvark i neutronen en uppkvark. Då har neutronen blivit en proton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den svaga kraften.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp"
@@ -187158,7 +187158,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken av de fyra fundamentala krafterna är svagast?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Mellan två protoner är den elektriska kraften ungefär 10³⁶ gånger starkare än gravitationen.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Gravitationen är den svagaste kraften.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför krafterna mellan två protoner</p><p>Den elektriska kraften mellan två protoner är cirka 10³⁶ gånger större än gravitationskraften. De två kärnkrafterna är också mycket starkare än gravitationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp"
@@ -187252,7 +187252,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken partikel förmedlar den starka kraften mellan kvarkar?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den starka kraften mellan kvarkar förmedlas av gluoner, som limmar ihop kvarkarna i protoner och neutroner.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Gluonen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje kraft har en förmedlande partikel</p><p>Den starka kraften mellan kvarkar förmedlas av gluoner. De håller ihop kvarkarna i protoner och neutroner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gluonen.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp"
@@ -187299,7 +187299,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilka av de fyra krafterna har obegränsad räckvidd?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gravitationen och den elektromagnetiska kraften kan verka på mycket stora avstånd. De blir svagare med avståndet, men har ingen bestämd gräns där de slutar verka. Kärnkrafterna har däremot mycket kort räckvidd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen och den elektromagnetiska kraften.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räckvidden skiljer krafterna åt</p><p>Gravitationen och den elektromagnetiska kraften blir svagare med avståndet men upphör aldrig helt. Den starka och den svaga kraften verkar bara på avstånd som är mindre än en atomkärna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen och den elektromagnetiska kraften.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp"
@@ -187346,7 +187346,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Gravitationen är den svagaste av de fyra krafterna. Ändå är det gravitationen som styr planeternas banor.</p><p>Vad är den viktigaste förklaringen?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Alla massor attraherar varandra, så gravitationen från enorma mängder materia adderas.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Planeter innehåller lika mycket positiv som negativ laddning, så de elektriska krafterna tar i stort sett ut varandra.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen är alltid attraktiv och stora kroppar är nästan neutrala.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationen är alltid attraktiv</p><p>Alla massor attraherar varandra. Krafterna från all materia i en stjärna eller en planet läggs därför ihop.</p></li><li><p class=\"facit-rubrik\">De elektriska krafterna tar ut varandra</p><p>Stora kroppar har nästan lika mycket positiv som negativ laddning. Därför blir den elektriska kraften mellan dem mycket liten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen är alltid attraktiv och stora kroppar är nästan neutrala.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp",
@@ -187441,7 +187441,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En heliumkärna har två protoner och två neutroner. Neutronerna har ingen laddning.</p><p>Varför bidrar neutronerna ändå till att hålla ihop kärnan?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den starka kraften verkar mellan alla nukleoner oavsett laddning.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Neutronerna ger alltså extra attraktion utan att öka den elektriska repulsionen.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> De påverkas av den starka kraften och attraherar övriga nukleoner.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den starka kraften verkar mellan alla nukleoner</p><p>Neutronerna saknar laddning, men den starka kraften verkar på dem också. De ger alltså mer attraktion utan att öka den elektriska repulsionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De påverkas av den starka kraften och attraherar övriga nukleoner.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp",
@@ -187487,7 +187487,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Två protoner påverkar varandra både med en elektrisk kraft och med gravitationskraft. Hur många gånger större är den elektriska kraften än gravitationskraften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Faktorn 1/r² förkortas bort i kvoten.</p><p>\\[F_e/F_g=ke^2/(Gm_p^2)\\]</p></li><li><p>\\[ke^2=8{,}99\\cdot10^9(1{,}602\\cdot10^{-19})^2\\]</p><p>\\[ke^2\\approx2{,}31\\cdot10^{-28}\\]</p></li><li><p>\\[Gm_p^2=6{,}67\\cdot10^{-11}(1{,}673\\cdot10^{-27})^2\\]</p><p>\\[Gm_p^2\\approx1{,}87\\cdot10^{-64}\\]</p></li><li><p>\\[F_e/F_g=ke^2/(Gm_p^2)\\]</p><p>\\[F_e/F_g\\approx1{,}24\\cdot10^{36}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}24\\cdot10^{36}\\) gånger större.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan krafterna: \\(\\frac{F_e}{F_g}=\\frac{ke^2/r^2}{Gm_p^2/r^2}=\\frac{ke^2}{Gm_p^2}\\)</p><p>Avståndet finns i båda formlerna och förkortas bort.</p></li><li><p class=\"facit-rubrik\">Täljaren</p><div class=\"facit-matte\">\\[ke^2=8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2\\approx2{,}307\\cdot10^{-28}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren</p><div class=\"facit-matte\">\\[Gm_p^2=6{,}67\\cdot10^{-11}\\cdot(1{,}673\\cdot10^{-27})^2\\approx1{,}867\\cdot10^{-64}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{2{,}307\\cdot10^{-28}}{1{,}867\\cdot10^{-64}}\\approx1{,}24\\cdot10^{36}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}24\\cdot10^{36}\\) gånger större.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "problemlösning",
@@ -187514,7 +187514,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Antag att jorden och månen hade lika stora laddningar av samma slag. Hur stor laddning skulle de behöva ha för att den elektriska kraften mellan dem skulle bli lika stor som gravitationskraften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elektrisk bortstötning ska vara lika stor som gravitationens attraktion.</p><p>\\[kQ^2/r^2=GM_JM_M/r^2\\]</p></li><li><p>Faktorn 1/r² förkortas bort.</p><p>\\[Q^2=GM_JM_M/k\\]</p></li><li><p><p>Multiplicera G med de båda massorna.</p></p><p>\\[GM_JM_M\\approx2{,}93\\cdot10^{37}\\]</p></li><li><p>\\[Q^2=2{,}92676265\\cdot10^{37}/(8{,}99\\cdot10^9)\\]</p><p>\\[Q^2\\approx3{,}26\\cdot10^{27}\\]</p></li><li><p>\\[Q=\\sqrt{3{,}256\\cdot10^{27}}\\]</p><p>\\[Q\\approx5{,}71\\cdot10^{13}\\ \\mathrm{C}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}71\\cdot10^{13}\\) C.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krafterna är lika stora: \\(\\frac{kQ^2}{r^2}=\\frac{GM_JM_M}{r^2}\\)</p><p>Avståndet förkortas bort. Det behöver man alltså inte veta.</p></li><li><p class=\"facit-rubrik\">Lös ut laddningen: \\(Q=\\sqrt{\\frac{GM_JM_M}{k}}\\)</p><p>Gravitationskonstanten gånger de två massorna är cirka \\(2{,}93\\cdot10^{37}\\).</p><div class=\"facit-matte\">\\[Q=\\sqrt{\\frac{2{,}93\\cdot10^{37}}{8{,}99\\cdot10^9}}\\approx5{,}71\\cdot10^{13}\\ \\mathrm{C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}71\\cdot10^{13}\\) C.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "problemlösning",
@@ -187523,7 +187523,7 @@ window.BANK = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Sätt kraftformlerna lika och förkorta bort r².</p>",
+    "ledtrad": "<p>Sätt kraftformlerna lika och förkorta bort \\(r^2\\).</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 3,
@@ -187543,7 +187543,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vad menas med att strålning är joniserande?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Joniserande strålning har så hög energi att den kan slå loss elektroner.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Atomerna blir då joner och kemiska bindningar kan brytas.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den kan slå loss elektroner från atomer och molekyler.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Joniserande strålning kan göra atomer till joner</p><p>Strålningen har så hög energi att den slår loss elektroner. Då kan kemiska bindningar brytas, till exempel i cellernas DNA.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kan slå loss elektroner från atomer och molekyler.</p></div>",
     "familj": "Joniserande strålning och genomträngning",
     "formaga": [
       "begrepp"
@@ -187590,7 +187590,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Ett laboratorium ska förvara en stark gammastrålande källa.</p><p>Vilket skärmningsmaterial är mest effektivt per centimeter?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Av materialen i alternativen dämpar bly gammastrålningen mest för samma tjocklek. Bly har hög densitet och är därför ett vanligt strålskydd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täta material med tunga atomer stoppar mest</p><p>Bly har hög densitet, och atomerna har många elektroner som gammafotonerna kan växelverka med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly.</p></div>",
     "familj": "Joniserande strålning och genomträngning",
     "formaga": [
       "begrepp"
@@ -187635,7 +187635,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Varför kan alfastrålning göra större skada när källan finns inne i kroppen än när den finns utanför?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alfapartiklar har kort räckvidd och stoppas normalt av hudens yttersta lager. Inne i kroppen kan de nå levande celler och avge mycket energi på en kort sträcka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inne i kroppen når alfapartiklarna levande celler och avger mycket energi på en kort sträcka. Utifrån stoppas de av huden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utanför kroppen: huden skyddar</p><p>Alfapartiklarna stoppas av hudens yttersta, döda lager.</p></li><li><p class=\"facit-rubrik\">Inne i kroppen: all energi på en kort sträcka</p><p>Där når alfapartiklarna levande celler direkt. All energi avges i ett litet område, och skadan blir stor där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inne i kroppen når alfapartiklarna levande celler och avger mycket energi på en kort sträcka. Utifrån stoppas de av huden.</p></div>",
     "familj": "Joniserande strålning och genomträngning",
     "formaga": [
       "begrepp"
@@ -187710,7 +187710,7 @@ window.BANK = [
     "typ": "tjocklek ur dämpning",
     "poang": "(1/0/0)",
     "t": "<p>En detektor bakom en betongvägg registrerar 100 pulser per minut. Utan väggen registreras 800 pulser per minut. Betongens halveringstjocklek för strålningen är 2,0 cm.</p><p>Hur tjock är väggen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Bestäm först hur många halveringar som skett.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[800\\to400\\to200\\to100\\]<p>Det är tre halveringar.</p></div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[d=3\\cdot2{,}0=6{,}0\\ \\mathrm{cm}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}0\\ \\mathrm{cm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\frac{1}{2}\\right)^n=\\frac{100}{800}\\)</p><p>Halvera steg för steg: 800, 400, 200, 100. Det är tre halveringar.</p></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=3\\cdot2{,}0=6{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm.</p></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur"
@@ -187719,7 +187719,7 @@ window.BANK = [
     "rättSvar": 6,
     "tolerans": 0.15,
     "självrättning": true,
-    "ledtrad": "<p>Hur många gånger har intensiteten halverats?</p>",
+    "ledtrad": "<p>Hur många gånger har antalet pulser halverats?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -187763,7 +187763,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vad menas med fusion?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Vid fusion förenas lätta kärnor, till exempel väteisotoper, till en tyngre kärna som helium.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Lätta kärnor slås samman.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fusion: lätta kärnor slås ihop</p><p>Till exempel kan väteisotoper slås ihop till helium. Vid fission delas i stället en tung kärna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lätta kärnor slås samman.</p></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "begrepp"
@@ -187810,7 +187810,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Bränslet i en D–T-fusionsreaktor behöver vara mycket varmt. Varför hjälper hög temperatur kärnorna att reagera?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kärnorna är positivt laddade och stöter bort varandra. Vid hög temperatur rör de sig snabbare. Då ökar chansen att de kommer tillräckligt nära för att fusion ska ske.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid hög temperatur rör sig kärnorna snabbt. Då kan de komma nära varandra trots att de stöter bort varandra.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärnorna stöter bort varandra</p><p>Båda är positivt laddade. De måste ha stor fart för att komma tillräckligt nära varandra.</p></li><li><p class=\"facit-rubrik\">Hög temperatur betyder stor rörelseenergi</p><p>Ju varmare bränslet är, desto fler kärnor har så stor fart att den starka kraften kan ta över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid hög temperatur rör sig kärnorna snabbt. Då kan de komma nära varandra trots att de stöter bort varandra.</p></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "begrepp",
@@ -187882,7 +187882,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>D–T-fusion: ²H + ³H → ⁴He + n. Atommassorna är 2,014102 u, 3,016049 u, 4,002603 u och 1,008665 u i samma ordning. Hur mycket minskar massan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=2{,}014102+3{,}016049\\]</p><p>\\[m_{före}=5{,}030151\\ \\mathrm u\\]</p><p>\\[m_{efter}=4{,}002603+1{,}008665\\]</p><p>\\[m_{efter}=5{,}011268\\ \\mathrm u\\]</p><p>\\[\\Delta m=5{,}030151-5{,}011268\\]</p><p>\\[\\Delta m=0{,}018883\\ \\mathrm u\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,018883 u.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2{,}014102+3{,}016049=5{,}030151\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=4{,}002603+1{,}008665=5{,}011268\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=5{,}030151-5{,}011268=0{,}018883\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,018883 u.</p></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "procedur"
@@ -187891,7 +187891,7 @@ window.BANK = [
     "rättSvar": 0.01888300000000065,
     "tolerans": 5e-07,
     "självrättning": true,
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Vilka partiklar finns före reaktionen, och vilka finns efter?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -187908,7 +187908,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Två deuteriumkärnor reagerar: ²H + ²H → ³He + n. Atommassorna är m(²H) = 2,014102 u, m(³He) = 3,016029 u och m(n) = 1,008665 u. Bestäm frigjord energi i MeV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=4{,}028204\\ \\mathrm u\\]</p><p>\\[m_{efter}=4{,}024694\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}00351\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}5\\]</p><p>\\[Q\\approx3{,}27\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,27 MeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2\\cdot2{,}014102=4{,}028204\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=3{,}016029+1{,}008665=4{,}024694\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=4{,}028204-4{,}024694=0{,}003510\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}003510\\cdot931{,}5\\approx3{,}27\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,27 MeV.</p></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "procedur"
@@ -187917,7 +187917,7 @@ window.BANK = [
     "rättSvar": 3.269564999999495,
     "tolerans": 0.08173912499998738,
     "självrättning": true,
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -187934,7 +187934,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Vid fusion omvandlas 1,0 g massa till energi. Hur mycket energi frigörs i TJ?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=0{,}0010\\ \\mathrm{kg}\\]</p></li><li><p>\\[E=0{,}0010\\cdot(3{,}0\\cdot10^8)^2\\]</p><p>\\[E\\approx9\\cdot10^{13}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=90\\ \\mathrm{TJ}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 TJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><p>Massan är 1,0 g, alltså 0,0010 kg.</p><div class=\"facit-matte\">\\[E=0{,}0010\\cdot(3{,}00\\cdot10^8)^2=9{,}0\\cdot10^{13}\\ \\mathrm{J}\\]</div><p>Det är 90 TJ, eftersom 1 TJ är \\(10^{12}\\) J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 TJ.</p></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "procedur"
@@ -187943,7 +187943,7 @@ window.BANK = [
     "rättSvar": 90,
     "tolerans": 2.25,
     "självrättning": true,
-    "ledtrad": "<p>Omvandla g till kg innan du använder E = mc².</p>",
+    "ledtrad": "<p>Vilken enhet måste massan ha i \\(E=mc^2\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -187962,7 +187962,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Varför frigörs energi när två väteisotoper fusionerar till helium?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Bindningsenergin per nukleon ökar kraftigt från de lättaste kärnorna till helium.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">När kärnorna binds hårdare minskar den totala massan, och massminskningen frigörs som energi.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Heliumkärnan är hårdare bunden, alltså har högre bindningsenergi per nukleon.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergin per nukleon ökar: \\(\\frac{E_b}{A}\\)</p><p>Nukleonerna är mycket hårdare bundna i helium än i väteisotoperna.</p></li><li><p class=\"facit-rubrik\">Massan minskar</p><p>När kärnorna binds hårdare minskar den totala massan. Skillnaden frigörs som energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Heliumkärnan är hårdare bunden, alltså har högre bindningsenergi per nukleon.</p></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "begrepp",
@@ -188008,7 +188008,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En fusionsreaktion frigör 17,6 MeV. Hur stor är energin i pJ?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=17{,}6\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx2{,}82\\cdot10^{-12}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_J/10^{-12}\\]</p><p>\\[E\\approx2{,}82\\ \\mathrm{pJ}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,82 pJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från MeV till joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=17{,}6\\cdot1{,}602\\cdot10^{-13}\\approx2{,}82\\cdot10^{-12}\\ \\mathrm{J}\\]</div><p>Det är 2,82 pJ, eftersom 1 pJ är \\(10^{-12}\\) J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,82 pJ.</p></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "procedur"
@@ -188017,7 +188017,7 @@ window.BANK = [
     "rättSvar": 2.8195200000000002,
     "tolerans": 0.07048800000000001,
     "självrättning": true,
-    "ledtrad": "<p>Omvandla MeV till J, sedan till pJ.</p>",
+    "ledtrad": "<p>Hur många joule är 1 MeV?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -188036,7 +188036,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken fördel har deuterium som fusionsbränsle?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Deuterium finns naturligt i vatten. Därför finns en stor tillgång på denna del av D–T-bränslet. Tritium, den andra delen, behöver däremot framställas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deuterium finns naturligt i vatten, så tillgången är stor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deuterium är en väteisotop</p><p>En liten del av vätet i allt vatten är deuterium. Därför räcker tillgången mycket länge. Tritium, som är den andra delen av bränslet, måste däremot tillverkas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deuterium finns naturligt i vatten, så tillgången är stor.</p></div>",
     "familj": "Fusion och energi",
     "formaga": [
       "begrepp"
@@ -188080,7 +188080,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<ol type=\"a\"><li>Reaktionen är ¹H + n → ²H + γ. Massorna på vänster sida är 1,007825 u och 1,0086649 u. Atommassan på höger sida är 2,0141018 u. Bestäm frigjord energi i MeV.</li><li>Reaktionen är ²H + n → ³H + γ. Massorna på vänster sida är 2,0141018 u och 1,0086649 u. Atommassan på höger sida är 3,0160493 u. Bestäm frigjord energi i MeV.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gammafotonen har ingen vilomassa. Massminskningen blir frigjord energi.</p><p>\\[m_{före}=2{,}0164899\\ \\mathrm u\\]</p><p>\\[m_{efter}=2{,}0141018\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0023881\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx2{,}22\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,22 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gammafotonen har ingen vilomassa. Massminskningen blir frigjord energi.</p><p>\\[m_{före}=3{,}0227667\\ \\mathrm u\\]</p><p>\\[m_{efter}=3{,}0160493\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0067174\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx6{,}26\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,26 MeV.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><p>Gammafotonen har ingen massa.</p><div class=\"facit-matte\">\\[m_{\\text{före}}=1{,}007825+1{,}0086649=2{,}0164899\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=2{,}0164899-2{,}0141018=0{,}0023881\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0023881\\cdot931{,}5\\approx2{,}22\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,22 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><p>Gammafotonen har ingen massa.</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2{,}0141018+1{,}0086649=3{,}0227667\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=3{,}0227667-3{,}0160493=0{,}0067174\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0067174\\cdot931{,}5\\approx6{,}26\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,26 MeV.</p></div></div></div>",
     "id": "9.414",
     "miniräknare": true,
     "geogebra": false,
@@ -188120,7 +188120,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Reaktionen är ¹H + n → ²H + γ. Massorna på vänster sida är 1,007825 u och 1,0086649 u. Atommassan på höger sida är 2,0141018 u. Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gammafotonen har ingen vilomassa. Massminskningen blir frigjord energi.</p><p>\\[m_{före}=2{,}0164899\\ \\mathrm u\\]</p><p>\\[m_{efter}=2{,}0141018\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0023881\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx2{,}22\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,22 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><p>Gammafotonen har ingen massa.</p><div class=\"facit-matte\">\\[m_{\\text{före}}=1{,}007825+1{,}0086649=2{,}0164899\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=2{,}0164899-2{,}0141018=0{,}0023881\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0023881\\cdot931{,}5\\approx2{,}22\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,22 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.2244912689996936,
         "självrättning": true,
@@ -188131,7 +188131,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Reaktionen är ¹H + n → ²H + γ. Massorna på vänster sida är 1,007825 u och 1,0086649 u. Atommassan på höger sida är 2,0141018 u. Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -188139,7 +188139,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Reaktionen är ²H + n → ³H + γ. Massorna på vänster sida är 2,0141018 u och 1,0086649 u. Atommassan på höger sida är 3,0160493 u. Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gammafotonen har ingen vilomassa. Massminskningen blir frigjord energi.</p><p>\\[m_{före}=3{,}0227667\\ \\mathrm u\\]</p><p>\\[m_{efter}=3{,}0160493\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0067174\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx6{,}26\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,26 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><p>Gammafotonen har ingen massa.</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2{,}0141018+1{,}0086649=3{,}0227667\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=3{,}0227667-3{,}0160493=0{,}0067174\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0067174\\cdot931{,}5\\approx6{,}26\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,26 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 6.257190925999883,
         "självrättning": true,
@@ -188150,13 +188150,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Reaktionen är ²H + n → ³H + γ. Massorna på vänster sida är 2,0141018 u och 1,0086649 u. Atommassan på höger sida är 3,0160493 u. Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket minskar massan i varje reaktion?</p>",
     "traningsniva": 2,
     "familjNyckel": "fusion__fusion_och_energi",
     "arbetsinsats": 2,
@@ -188169,7 +188169,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>I solens inre finns fria protoner. Protonerna behandlas som partiklar i en ideal gas. Temperaturen är 2,0·10⁷ K.</p><ol type=\"a\"><li>Bestäm en protons genomsnittliga rörelseenergi.</li><li>Vilken fart motsvarar denna rörelseenergi?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Temperaturen bestämmer den genomsnittliga rörelseenergin <em>per partikel</em>. För en proton i en ideal gas gäller</p><p>\\[\\begin{gathered}\\overline E_k=\\frac32kT\\\\=\\frac32\\cdot1{,}3806\\cdot10^{-23}\\cdot2{,}0\\cdot10^7\\\\\\approx4{,}1\\cdot10^{-16}\\,\\mathrm J.\\end{gathered}\\]</p></li><li><p>Detta är energin för en proton i genomsnitt. Antalet protoner skulle behövas för att beräkna hela gasens energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\cdot10^{-16}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den fart som motsvarar denna energi fås ur \\(E_k=mv^2/2\\). Använd protonens massa och den oavrundade energin från a).</p><p>\\[v=\\sqrt{\\frac{2E_k}{m_p}}=\\sqrt{\\frac{2\\cdot4{,}1418\\cdot10^{-16}}{1{,}6735\\cdot10^{-27}}}\\approx7{,}0\\cdot10^5\\,\\mathrm{m/s}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{5}\\) m/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig rörelseenergi: \\(E_k=\\frac{3}{2}kT\\)</p><div class=\"facit-matte\">\\[E_k=1{,}5\\cdot1{,}3806\\cdot10^{-23}\\cdot2{,}0\\cdot10^7\\approx4{,}1\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\cdot10^{-16}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot4{,}1\\cdot10^{-16}}{1{,}6735\\cdot10^{-27}}}\\approx7{,}0\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{5}\\) m/s.</p></div></div></div>",
     "id": "9.415",
     "miniräknare": true,
     "geogebra": false,
@@ -188209,7 +188209,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "I solens inre finns fria protoner vid temperaturen 2,0·10⁷ K. Behandla protonerna som partiklar i en ideal gas. Bestäm en protons genomsnittliga rörelseenergi.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Temperaturen bestämmer den genomsnittliga rörelseenergin <em>per partikel</em>. För en proton i en ideal gas gäller</p><p>\\[\\begin{gathered}\\overline E_k=\\frac32kT\\\\=\\frac32\\cdot1{,}3806\\cdot10^{-23}\\cdot2{,}0\\cdot10^7\\\\\\approx4{,}1\\cdot10^{-16}\\,\\mathrm J.\\end{gathered}\\]</p></li><li><p>Detta är energin för en proton i genomsnitt. Antalet protoner skulle behövas för att beräkna hela gasens energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\cdot10^{-16}\\) J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig rörelseenergi: \\(E_k=\\frac{3}{2}kT\\)</p><div class=\"facit-matte\">\\[E_k=1{,}5\\cdot1{,}3806\\cdot10^{-23}\\cdot2{,}0\\cdot10^7\\approx4{,}1\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\cdot10^{-16}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.1417999999999996e-16,
         "självrättning": true,
@@ -188220,7 +188220,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilket samband kopplar temperaturen till den genomsnittliga rörelseenergin hos en gaspartikel?</p>",
+        "ledtrad": "<p>Vilket samband kopplar temperaturen till den genomsnittliga rörelseenergin?</p>",
         "t": "<p>I solens inre finns fria protoner vid temperaturen 2,0·10⁷ K. Behandla protonerna som partiklar i en ideal gas. Bestäm en protons genomsnittliga rörelseenergi.</p>",
         "arbetsinsats": 1,
         "miniräknare": true,
@@ -188229,7 +188229,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En proton har rörelseenergin 4,1·10⁻¹⁶ J. Vilken fart har den?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_k=mv^2/2\\]</p><p>\\[v=\\sqrt{2E_k/m}\\]</p></li><li><p>\\[v=\\sqrt{2E_k/m}\\]</p><p>\\[v\\approx700000\\ \\mathrm{m/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{5}\\) m/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\frac{mv^2}{2}\\), lös ut \\(v=\\sqrt{\\frac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot4{,}1\\cdot10^{-16}}{1{,}6735\\cdot10^{-27}}}\\approx7{,}0\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{5}\\) m/s.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 699993.5976488126,
         "självrättning": true,
@@ -188240,14 +188240,14 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Lös ut v ur Eₖ = mv²/2.</p>",
+        "ledtrad": "<p>Hur beror rörelseenergin på farten? Vilken massa har en proton?</p>",
         "t": "<p>I solens inre finns fria protoner. Protonerna behandlas som partiklar i en ideal gas. Temperaturen är 2,0·10⁷ K.</p><p>En proton har rörelseenergin 4,1·10⁻¹⁶ J. Vilken fart har den?</p>",
         "arbetsinsats": 1,
         "miniräknare": true,
         "svarVardesiffror": 2
       }
     ],
-    "ledtrad": "<p>Temperaturen bestämmer den genomsnittliga rörelseenergin för en partikel i gasen. Använd Boltzmanns konstant.</p>",
+    "ledtrad": "<p>Vilket samband kopplar temperaturen till den genomsnittliga rörelseenergin?</p>",
     "traningsniva": 2,
     "familjNyckel": "fusion__fusion_och_energi",
     "arbetsinsats": 2,
@@ -188264,7 +188264,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(3/1/0)",
     "t": "<p>Reaktionen är ²H + ³H → ⁴He + n. Atommassorna före är 2,0141018 u och 3,0160493 u. Atommassorna efter är 4,0026033 u och 1,0086649 u.</p><ol type=\"a\"><li>Bestäm frigjord energi per reaktion i MeV.</li><li>Hur många reaktioner frigör samma energi som ett hus använder på ett år, 15 000 kWh?</li><li>Hur många kg D–T-bränsle förbrukas då?</li><li>En uran-235-atom har massan 235,04 u och ger 200 MeV vid klyvning. Hur många kg uran-235 ger samma energi?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=5{,}0301511\\ \\mathrm u\\]</p><p>\\[m_{efter}=5{,}0112682\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0188829\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx17{,}6\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,6 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=15000\\cdot3{,}6\\cdot10^6\\]</p><p>\\[E\\approx5{,}4\\cdot10^{10}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_r=17{,}59\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx2{,}82\\cdot10^{-12}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_r\\]</p><p>\\[N\\approx1{,}92\\cdot10^{22}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}92\\cdot10^{22}\\) reaktioner.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_r=5{,}0301511\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx8{,}35\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_r\\]</p><p>\\[m\\approx0{,}00016\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}60\\cdot10^{-4}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=200\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_r\\]</p><p>\\[N\\approx1{,}69\\cdot10^{21}\\]</p></li><li><p>\\[m_r=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_r\\]</p><p>\\[m\\approx0{,}000658\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}58\\cdot10^{-4}\\) kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2{,}0141018+3{,}0160493=5{,}0301511\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=4{,}0026033+1{,}0086649=5{,}0112682\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=5{,}0301511-5{,}0112682=0{,}0188829\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0188829\\cdot931{,}5\\approx17{,}6\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,6 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda energierna i joule</p><p>En kilowattimme är \\(3{,}6\\cdot10^6\\) J och 1 MeV är \\(1{,}602\\cdot10^{-13}\\) J.</p><div class=\"facit-matte\">\\[E=15\\,000\\cdot3{,}6\\cdot10^6=5{,}4\\cdot10^{10}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_1=17{,}59\\cdot1{,}602\\cdot10^{-13}\\approx2{,}818\\cdot10^{-12}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{5{,}4\\cdot10^{10}}{2{,}818\\cdot10^{-12}}\\approx1{,}92\\cdot10^{22}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}92\\cdot10^{22}\\) reaktioner.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av ett atompar: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{par}}=5{,}0301511\\cdot1{,}6605\\cdot10^{-27}\\approx8{,}353\\cdot10^{-27}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{par}}\\)</p><div class=\"facit-matte\">\\[m=1{,}916\\cdot10^{22}\\cdot8{,}353\\cdot10^{-27}\\approx1{,}60\\cdot10^{-4}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}60\\cdot10^{-4}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><p>Varje klyvning ger 200 MeV.</p><div class=\"facit-matte\">\\[E_1=200\\cdot1{,}602\\cdot10^{-13}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[N=\\frac{5{,}4\\cdot10^{10}}{3{,}204\\cdot10^{-11}}\\approx1{,}685\\cdot10^{21}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{atom}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m=1{,}685\\cdot10^{21}\\cdot3{,}903\\cdot10^{-25}\\approx6{,}58\\cdot10^{-4}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}58\\cdot10^{-4}\\) kg.</p></div></div></div>",
     "id": "9.416",
     "miniräknare": true,
     "geogebra": false,
@@ -188317,7 +188317,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=5{,}0301511\\ \\mathrm u\\]</p><p>\\[m_{efter}=5{,}0112682\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0188829\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx17{,}6\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,6 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2{,}0141018+3{,}0160493=5{,}0301511\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=4{,}0026033+1{,}0086649=5{,}0112682\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=5{,}0301511-5{,}0112682=0{,}0188829\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0188829\\cdot931{,}5\\approx17{,}6\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,6 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 17.589232521000344,
         "självrättning": true,
@@ -188328,7 +188328,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Reaktionen är ²H + ³H → ⁴He + n. Atommassorna före är 2,0141018 u och 3,0160493 u. Atommassorna efter är 4,0026033 u och 1,0086649 u.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -188336,7 +188336,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Ett hus behöver 15 000 kWh energi på ett år. En D–T-reaktion frigör 17,59 MeV. Hur många reaktioner frigör samma energi?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=15000\\cdot3{,}6\\cdot10^6\\]</p><p>\\[E\\approx5{,}4\\cdot10^{10}\\ \\mathrm{J}\\]</p></li><li><p>\\[E_r=17{,}59\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx2{,}82\\cdot10^{-12}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_r\\]</p><p>\\[N\\approx1{,}92\\cdot10^{22}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}92\\cdot10^{22}\\) reaktioner.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda energierna i joule</p><p>En kilowattimme är \\(3{,}6\\cdot10^6\\) J och 1 MeV är \\(1{,}602\\cdot10^{-13}\\) J.</p><div class=\"facit-matte\">\\[E=15\\,000\\cdot3{,}6\\cdot10^6=5{,}4\\cdot10^{10}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_1=17{,}59\\cdot1{,}602\\cdot10^{-13}\\approx2{,}818\\cdot10^{-12}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{5{,}4\\cdot10^{10}}{2{,}818\\cdot10^{-12}}\\approx1{,}92\\cdot10^{22}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}92\\cdot10^{22}\\) reaktioner.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.91630842345306e+22,
         "självrättning": true,
@@ -188347,7 +188347,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Omvandla båda energierna till J och dividera.</p>",
+        "ledtrad": "<p>Skriv båda energierna i joule.</p>",
         "t": "<p>Reaktionen är ²H + ³H → ⁴He + n. Atommassorna före är 2,0141018 u och 3,0160493 u. Atommassorna efter är 4,0026033 u och 1,0086649 u.</p><p>Ett hus behöver 15 000 kWh energi på ett år. En D–T-reaktion frigör 17,59 MeV. Hur många reaktioner frigör samma energi?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -188355,7 +188355,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Varje D–T-reaktion förbrukar en deuteriumatom på 2,0141018 u och en tritiumatom på 3,0160493 u. Hur många kg bränsle förbrukas vid 1,92·10²² reaktioner?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_r=5{,}0301511\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx8{,}35\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_r\\]</p><p>\\[m\\approx0{,}00016\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}60\\cdot10^{-4}\\) kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av ett atompar: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{par}}=5{,}0301511\\cdot1{,}6605\\cdot10^{-27}\\approx8{,}353\\cdot10^{-27}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{par}}\\)</p><div class=\"facit-matte\">\\[m=1{,}916\\cdot10^{22}\\cdot8{,}353\\cdot10^{-27}\\approx1{,}60\\cdot10^{-4}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}60\\cdot10^{-4}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.00016036926530976,
         "självrättning": true,
@@ -188366,7 +188366,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna massan av ett atompar i kg, sedan hela bränslemassan.</p>",
+        "ledtrad": "<p>Hur stor massa har ett atompar i kilogram?</p>",
         "t": "<p>Reaktionen är ²H + ³H → ⁴He + n. Atommassorna före är 2,0141018 u och 3,0160493 u. Atommassorna efter är 4,0026033 u och 1,0086649 u.</p><p>Varje D–T-reaktion förbrukar en deuteriumatom på 2,0141018 u och en tritiumatom på 3,0160493 u. Hur många kg bränsle förbrukas vid 1,92·10²² reaktioner?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -188374,7 +188374,7 @@ window.BANK = [
       {
         "etikett": "d",
         "fraga": "Varje klyvning av uran-235 ger 200 MeV. En uran-235-atom har massan 235,04 u. Hur många kg uran-235 klyvs för att frigöra 5,4·10¹⁰ J?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=200\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_r\\]</p><p>\\[N\\approx1{,}69\\cdot10^{21}\\]</p></li><li><p>\\[m_r=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_r\\]</p><p>\\[m\\approx0{,}000658\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}58\\cdot10^{-4}\\) kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal klyvningar: \\(N=\\frac{E}{E_1}\\)</p><p>Varje klyvning ger 200 MeV.</p><div class=\"facit-matte\">\\[E_1=200\\cdot1{,}602\\cdot10^{-13}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[N=\\frac{5{,}4\\cdot10^{10}}{3{,}204\\cdot10^{-11}}\\approx1{,}685\\cdot10^{21}\\]</div></li><li><p class=\"facit-rubrik\">Hela massan: \\(m=N\\cdot m_{\\text{atom}}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m=1{,}685\\cdot10^{21}\\cdot3{,}903\\cdot10^{-25}\\approx6{,}58\\cdot10^{-4}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}58\\cdot10^{-4}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.0006577818876404493,
         "självrättning": true,
@@ -188385,13 +188385,13 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Räkna antalet klyvningar, sedan atomernas sammanlagda massa.</p>",
+        "ledtrad": "<p>Hur många klyvningar behövs? Hur stor massa har en uranatom?</p>",
         "t": "<p>Reaktionen är ²H + ³H → ⁴He + n. Atommassorna före är 2,0141018 u och 3,0160493 u. Atommassorna efter är 4,0026033 u och 1,0086649 u.</p><p>Varje klyvning av uran-235 ger 200 MeV. En uran-235-atom har massan 235,04 u. Hur många kg uran-235 klyvs för att frigöra 5,4·10¹⁰ J?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket energi ger en reaktion? Hur stor massa går åt i den?</p>",
     "traningsniva": 3,
     "familjNyckel": "fusion__fusion_och_energi",
     "arbetsinsats": 4,
@@ -188404,7 +188404,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Reaktionen är ²H + ²H → ³He + n. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160293 u och 1,0086649 u.</p><ol type=\"a\"><li>Bestäm frigjord energi per reaktion i MeV.</li><li>Vilket massflöde deuterium krävs för värmeeffekten 1 500 MW?</li><li>Uran-235 har atommassan 235,04 u och ger 200 MeV per klyvning. Vilket massflöde krävs för samma värmeeffekt?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=4{,}0282036\\ \\mathrm u\\]</p><p>\\[m_{efter}=4{,}0246942\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0035094\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx3{,}27\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,27 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=3{,}269\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx5{,}24\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[\\dot N=P/E_r\\]</p><p>\\[\\dot N\\approx2{,}86\\cdot10^{21}\\ \\mathrm{s^{-1}}\\]</p></li><li><p>\\[m_r=4{,}0282036\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx6{,}69\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[\\dot m=\\dot N m_r\\]</p><p>\\[\\dot m\\approx1{,}92\\cdot10^{-5}\\ \\mathrm{kg/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}92\\cdot10^{-5}\\) kg/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=200\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[\\dot N=P/E_r\\]</p><p>\\[\\dot N\\approx4{,}68\\cdot10^{19}\\ \\mathrm{s^{-1}}\\]</p></li><li><p>\\[m_r=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[\\dot m=\\dot N m_r\\]</p><p>\\[\\dot m\\approx1{,}83\\cdot10^{-5}\\ \\mathrm{kg/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}83\\cdot10^{-5}\\) kg/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2\\cdot2{,}0141018=4{,}0282036\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=3{,}0160293+1{,}0086649=4{,}0246942\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=4{,}0282036-4{,}0246942=0{,}0035094\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0035094\\cdot931{,}5\\approx3{,}27\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,27 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal reaktioner per sekund: \\(N=\\frac{P}{E_1}\\)</p><div class=\"facit-matte\">\\[E_1=3{,}27\\cdot1{,}602\\cdot10^{-13}\\approx5{,}239\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[N=\\frac{1\\,500\\cdot10^6}{5{,}239\\cdot10^{-13}}\\approx2{,}863\\cdot10^{21}\\]</div></li><li><p class=\"facit-rubrik\">Massan per sekund</p><p>Varje reaktion förbrukar två deuteriumatomer, och 1 u är \\(1{,}6605\\cdot10^{-27}\\) kg.</p><div class=\"facit-matte\">\\[m_{\\text{par}}=4{,}0282036\\cdot1{,}6605\\cdot10^{-27}\\approx6{,}689\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m=2{,}863\\cdot10^{21}\\cdot6{,}689\\cdot10^{-27}\\approx1{,}92\\cdot10^{-5}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}92\\cdot10^{-5}\\) kg/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal klyvningar per sekund: \\(N=\\frac{P}{E_1}\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot1{,}602\\cdot10^{-13}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[N=\\frac{1\\,500\\cdot10^6}{3{,}204\\cdot10^{-11}}\\approx4{,}682\\cdot10^{19}\\]</div></li><li><p class=\"facit-rubrik\">Massan per sekund</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m=4{,}682\\cdot10^{19}\\cdot3{,}903\\cdot10^{-25}\\approx1{,}83\\cdot10^{-5}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}83\\cdot10^{-5}\\) kg/s.</p></div></div></div>",
     "id": "9.417",
     "miniräknare": true,
     "geogebra": false,
@@ -188451,7 +188451,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=4{,}0282036\\ \\mathrm u\\]</p><p>\\[m_{efter}=4{,}0246942\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0035094\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx3{,}27\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,27 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2\\cdot2{,}0141018=4{,}0282036\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=3{,}0160293+1{,}0086649=4{,}0246942\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=4{,}0282036-4{,}0246942=0{,}0035094\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0035094\\cdot931{,}5\\approx3{,}27\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,27 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 3.26897100600041,
         "självrättning": true,
@@ -188462,7 +188462,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Reaktionen är ²H + ²H → ³He + n. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160293 u och 1,0086649 u.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -188470,7 +188470,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "D–D-fusion ger värmeeffekten 1 500 MW. Varje reaktion förbrukar två deuteriumatomer, vardera 2,0141018 u, och ger 3,27 MeV. Hur många kg deuterium förbrukas per sekund?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=3{,}27\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx5{,}24\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[\\dot N=P/E_r\\]</p><p>\\[\\dot N\\approx2{,}86\\cdot10^{21}\\ \\mathrm{s^{-1}}\\]</p></li><li><p>\\[m_r=4{,}0282036\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx6{,}69\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[\\dot m=\\dot N m_r\\]</p><p>\\[\\dot m\\approx1{,}92\\cdot10^{-5}\\ \\mathrm{kg/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}92\\cdot10^{-5}\\) kg/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal reaktioner per sekund: \\(N=\\frac{P}{E_1}\\)</p><div class=\"facit-matte\">\\[E_1=3{,}27\\cdot1{,}602\\cdot10^{-13}\\approx5{,}239\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[N=\\frac{1\\,500\\cdot10^6}{5{,}239\\cdot10^{-13}}\\approx2{,}863\\cdot10^{21}\\]</div></li><li><p class=\"facit-rubrik\">Massan per sekund</p><p>Varje reaktion förbrukar två deuteriumatomer, och 1 u är \\(1{,}6605\\cdot10^{-27}\\) kg.</p><div class=\"facit-matte\">\\[m_{\\text{par}}=4{,}0282036\\cdot1{,}6605\\cdot10^{-27}\\approx6{,}689\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m=2{,}863\\cdot10^{21}\\cdot6{,}689\\cdot10^{-27}\\approx1{,}92\\cdot10^{-5}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}92\\cdot10^{-5}\\) kg/s.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.915275652510051e-05,
         "självrättning": true,
@@ -188481,7 +188481,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Dividera effekten med energi per reaktion. Multiplicera med massan som en reaktion förbrukar.</p>",
+        "ledtrad": "<p>Hur många reaktioner krävs varje sekund? Hur stor massa går åt i en reaktion?</p>",
         "t": "<p>Reaktionen är ²H + ²H → ³He + n. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160293 u och 1,0086649 u.</p><p>D–D-fusion ger värmeeffekten 1 500 MW. Varje reaktion förbrukar två deuteriumatomer, vardera 2,0141018 u, och ger 3,27 MeV. Hur många kg deuterium förbrukas per sekund?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -188489,7 +188489,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Uran-235-klyvning ger värmeeffekten 1 500 MW. Varje klyvning ger 200 MeV och förbrukar en atom på 235,04 u. Hur många kg uran-235 klyvs per sekund?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=200\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx3{,}2\\cdot10^{-11}\\ \\mathrm{J}\\]</p></li><li><p>\\[\\dot N=P/E_r\\]</p><p>\\[\\dot N\\approx4{,}68\\cdot10^{19}\\ \\mathrm{s^{-1}}\\]</p></li><li><p>\\[m_r=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx3{,}9\\cdot10^{-25}\\ \\mathrm{kg}\\]</p></li><li><p>\\[\\dot m=\\dot N m_r\\]</p><p>\\[\\dot m\\approx1{,}83\\cdot10^{-5}\\ \\mathrm{kg/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}83\\cdot10^{-5}\\) kg/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal klyvningar per sekund: \\(N=\\frac{P}{E_1}\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot1{,}602\\cdot10^{-13}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[N=\\frac{1\\,500\\cdot10^6}{3{,}204\\cdot10^{-11}}\\approx4{,}682\\cdot10^{19}\\]</div></li><li><p class=\"facit-rubrik\">Massan per sekund</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m=4{,}682\\cdot10^{19}\\cdot3{,}903\\cdot10^{-25}\\approx1{,}83\\cdot10^{-5}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}83\\cdot10^{-5}\\) kg/s.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.8271719101123593e-05,
         "självrättning": true,
@@ -188500,13 +188500,13 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Räkna antalet klyvningar per sekund och deras sammanlagda massa.</p>",
+        "ledtrad": "<p>Hur många klyvningar krävs varje sekund? Hur stor massa har en uranatom?</p>",
         "t": "<p>Reaktionen är ²H + ²H → ³He + n. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160293 u och 1,0086649 u.</p><p>Uran-235-klyvning ger värmeeffekten 1 500 MW. Varje klyvning ger 200 MeV och förbrukar en atom på 235,04 u. Hur många kg uran-235 klyvs per sekund?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Effekten är energin som frigörs varje sekund. Hur mycket ger en reaktion?</p>",
     "traningsniva": 3,
     "familjNyckel": "fusion__fusion_och_energi",
     "arbetsinsats": 3,
@@ -188519,7 +188519,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Reaktionen är ²H + ²H → ³H + ¹H. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160493 u och 1,007825 u.</p><ol type=\"a\"><li>Bestäm frigjord energi per reaktion i MeV.</li><li>Hur mycket energi frigörs när 1,0 kg deuterium reagerar helt?</li><li>Hur många kg deuterium krävs för 140 TWh el med verkningsgraden 40 %? 1 TWh = 3,6·10¹⁵ J.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=4{,}0282036\\ \\mathrm u\\]</p><p>\\[m_{efter}=4{,}0238743\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0043293\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx4{,}03\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,03 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_r=4{,}0282036\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx6{,}69\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[N=m/m_r\\]</p><p>\\[N\\approx1{,}5\\cdot10^{26}\\]</p></li><li><p>\\[E_r=4{,}033\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx6{,}46\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=N E_r\\]</p><p>\\[E\\approx9{,}66\\cdot10^{13}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}66\\cdot10^{13}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_{el}=140\\cdot3{,}6\\cdot10^{15}\\]</p><p>\\[E_{el}\\approx5{,}04\\cdot10^{17}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_{el}/0{,}40\\]</p><p>\\[E\\approx1{,}26\\cdot10^{18}\\ \\mathrm{J}\\]</p></li><li><p>\\[m=E/E_{per\\ kg}\\]</p><p>\\[m\\approx13000\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 000 kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2\\cdot2{,}0141018=4{,}0282036\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=3{,}0160493+1{,}007825=4{,}0238743\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=4{,}0282036-4{,}0238743=0{,}0043293\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0043293\\cdot931{,}5\\approx4{,}03\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,03 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\frac{m}{m_{\\text{par}}}\\)</p><p>Varje reaktion förbrukar två deuteriumatomer, och 1 u är \\(1{,}6605\\cdot10^{-27}\\) kg.</p><div class=\"facit-matte\">\\[m_{\\text{par}}=4{,}0282036\\cdot1{,}6605\\cdot10^{-27}\\approx6{,}689\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[N=\\frac{1{,}0}{6{,}689\\cdot10^{-27}}\\approx1{,}495\\cdot10^{26}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E_1=4{,}033\\cdot1{,}602\\cdot10^{-13}\\approx6{,}461\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E=1{,}495\\cdot10^{26}\\cdot6{,}461\\cdot10^{-13}\\approx9{,}66\\cdot10^{13}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}66\\cdot10^{13}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\frac{E_{\\text{nyttig}}}{E_{\\text{tillförd}}}\\), lös ut \\(E_{\\text{tillförd}}\\)</p><div class=\"facit-matte\">\\[E_{\\text{el}}=140\\cdot3{,}6\\cdot10^{15}=5{,}04\\cdot10^{17}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E=\\frac{5{,}04\\cdot10^{17}}{0{,}40}=1{,}26\\cdot10^{18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massan deuterium</p><p>Ett kilogram ger \\(9{,}66\\cdot10^{13}\\) J.</p><div class=\"facit-matte\">\\[m=\\frac{1{,}26\\cdot10^{18}}{9{,}66\\cdot10^{13}}\\approx13\\,000\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 000 kg.</p></div></div></div>",
     "id": "9.418",
     "miniräknare": true,
     "geogebra": false,
@@ -188566,7 +188566,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=4{,}0282036\\ \\mathrm u\\]</p><p>\\[m_{efter}=4{,}0238743\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0043293\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx4{,}03\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,03 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2\\cdot2{,}0141018=4{,}0282036\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=3{,}0160493+1{,}007825=4{,}0238743\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=4{,}0282036-4{,}0238743=0{,}0043293\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0043293\\cdot931{,}5\\approx4{,}03\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,03 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.0326996570001885,
         "självrättning": true,
@@ -188577,15 +188577,15 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Reaktionen är ²H + ²H → ³H + ¹H. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160493 u och 1,007825 u.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "D–D-fusion förbrukar två deuteriumatomer per reaktion. Varje atom väger 2,0141018 u och varje reaktion ger 4,03 MeV. Hur mycket energi frigörs när 1,0 kg deuterium reagerar helt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_r=4{,}0282036\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx6{,}69\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[N=m/m_r\\]</p><p>\\[N\\approx1{,}5\\cdot10^{26}\\]</p></li><li><p>\\[E_r=4{,}03\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx6{,}46\\cdot10^{-13}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=N E_r\\]</p><p>\\[E\\approx9{,}65\\cdot10^{13}\\ \\mathrm{J}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}65\\cdot10^{13}\\) J.</p></div>",
+        "fraga": "D–D-fusion förbrukar två deuteriumatomer per reaktion. Varje atom väger 2,0141018 u och varje reaktion ger 4,033 MeV. Hur mycket energi frigörs när 1,0 kg deuterium reagerar helt?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\frac{m}{m_{\\text{par}}}\\)</p><p>Varje reaktion förbrukar två deuteriumatomer, och 1 u är \\(1{,}6605\\cdot10^{-27}\\) kg.</p><div class=\"facit-matte\">\\[m_{\\text{par}}=4{,}0282036\\cdot1{,}6605\\cdot10^{-27}\\approx6{,}689\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[N=\\frac{1{,}0}{6{,}689\\cdot10^{-27}}\\approx1{,}495\\cdot10^{26}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E_1=4{,}033\\cdot1{,}602\\cdot10^{-13}\\approx6{,}461\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E=1{,}495\\cdot10^{26}\\cdot6{,}461\\cdot10^{-13}\\approx9{,}66\\cdot10^{13}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}66\\cdot10^{13}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 96519989213474.77,
         "självrättning": true,
@@ -188596,15 +188596,15 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>En reaktion förbrukar två atomer. Dela bränslemassan med massan av ett atompar.</p>",
-        "t": "<p>Reaktionen är ²H + ²H → ³H + ¹H. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160493 u och 1,007825 u.</p><p>D–D-fusion förbrukar två deuteriumatomer per reaktion. Varje atom väger 2,0141018 u och varje reaktion ger 4,03 MeV. Hur mycket energi frigörs när 1,0 kg deuterium reagerar helt?</p>",
+        "ledtrad": "<p>Hur många reaktioner blir det av 1,0 kg deuterium?</p>",
+        "t": "<p>Reaktionen är ²H + ²H → ³H + ¹H. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160493 u och 1,007825 u.</p><p>D–D-fusion förbrukar två deuteriumatomer per reaktion. Varje atom väger 2,0141018 u och varje reaktion ger 4,033 MeV. Hur mycket energi frigörs när 1,0 kg deuterium reagerar helt?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       },
       {
         "etikett": "c",
         "fraga": "Ett kg deuterium ger 9,66·10¹³ J vid fusion. Hur många kg behövs för 140 TWh el om verkningsgraden är 40 %? 1 TWh = 3,6·10¹⁵ J.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_{el}=140\\cdot3{,}6\\cdot10^{15}\\]</p><p>\\[E_{el}\\approx5{,}04\\cdot10^{17}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_{el}/0{,}40\\]</p><p>\\[E\\approx1{,}26\\cdot10^{18}\\ \\mathrm{J}\\]</p></li><li><p>\\[m=E/(9{,}66\\cdot10^{13})\\]</p><p>\\[m\\approx13000\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 000 kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\frac{E_{\\text{nyttig}}}{E_{\\text{tillförd}}}\\), lös ut \\(E_{\\text{tillförd}}\\)</p><div class=\"facit-matte\">\\[E_{\\text{el}}=140\\cdot3{,}6\\cdot10^{15}=5{,}04\\cdot10^{17}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E=\\frac{5{,}04\\cdot10^{17}}{0{,}40}=1{,}26\\cdot10^{18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massan deuterium</p><p>Ett kilogram ger \\(9{,}66\\cdot10^{13}\\) J.</p><div class=\"facit-matte\">\\[m=\\frac{1{,}26\\cdot10^{18}}{9{,}66\\cdot10^{13}}\\approx13\\,000\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 000 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 13043.478260869566,
         "självrättning": true,
@@ -188615,13 +188615,13 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Beräkna all frigjord energi från verkningsgraden innan du räknar bränslemassan.</p>",
+        "ledtrad": "<p>Hur mycket energi måste frigöras när bara 40 % blir el?</p>",
         "t": "<p>Reaktionen är ²H + ²H → ³H + ¹H. Atommassorna före är 2,0141018 u och 2,0141018 u. Atommassorna efter är 3,0160493 u och 1,007825 u.</p><p>Ett kg deuterium ger 9,66·10¹³ J vid fusion. Hur många kg behövs för 140 TWh el om verkningsgraden är 40 %? 1 TWh = 3,6·10¹⁵ J.</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket energi ger en reaktion? Hur stor massa går åt i den?</p>",
     "traningsniva": 3,
     "familjNyckel": "fusion__fusion_och_energi",
     "arbetsinsats": 3,
@@ -188634,7 +188634,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(2/1/0)",
     "t": "<p>Reaktionen är ⁶Li + ²H → 2 ⁴He. Atommassorna före är 6,0151229 u och 2,0141018 u. Atommassorna efter är 4,0026033 u och 4,0026033 u.</p><ol type=\"a\"><li>Bestäm frigjord energi per reaktion i MeV.</li><li>Hur många kg litium-6 behövs för att frigöra ett hushålls årsenergi, 3,8·10¹⁰ J?</li><li>Ett kg olja ger 5,0·10⁷ J. Hur många kg olja ger samma energi?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=8{,}0292247\\ \\mathrm u\\]</p><p>\\[m_{efter}=8{,}0052066\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0240181\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx22{,}4\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,4 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=22{,}37\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx3{,}58\\cdot10^{-12}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_r\\]</p><p>\\[N\\approx1{,}06\\cdot10^{22}\\]</p></li><li><p>\\[m_r=6{,}0151229\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx9{,}99\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_r\\]</p><p>\\[m\\approx0{,}000106\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}06\\cdot10^{-4}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=3{,}8\\cdot10^{10}/(5{,}0\\cdot10^7)\\]</p><p>\\[m\\approx760\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 760 kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=6{,}0151229+2{,}0141018=8{,}0292247\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=2\\cdot4{,}0026033=8{,}0052066\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=8{,}0292247-8{,}0052066=0{,}0240181\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0240181\\cdot931{,}5\\approx22{,}4\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,4 MeV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[E_1=22{,}4\\cdot1{,}602\\cdot10^{-13}\\approx3{,}588\\cdot10^{-12}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[N=\\frac{3{,}8\\cdot10^{10}}{3{,}588\\cdot10^{-12}}\\approx1{,}059\\cdot10^{22}\\]</div></li><li><p class=\"facit-rubrik\">Massan litium: \\(m=N\\cdot m_{\\text{atom}}\\)</p><p>En reaktion förbrukar en litiumatom, och 1 u är \\(1{,}6605\\cdot10^{-27}\\) kg.</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=6{,}0151229\\cdot1{,}6605\\cdot10^{-27}\\approx9{,}988\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m=1{,}059\\cdot10^{22}\\cdot9{,}988\\cdot10^{-27}\\approx1{,}06\\cdot10^{-4}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}06\\cdot10^{-4}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan olja: \\(m=\\frac{E}{\\text{energi per kilogram}}\\)</p><div class=\"facit-matte\">\\[m=\\frac{3{,}8\\cdot10^{10}}{5{,}0\\cdot10^7}=760\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 760 kg.</p></div></div></div>",
     "id": "9.419",
     "miniräknare": true,
     "geogebra": false,
@@ -188681,7 +188681,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Bestäm frigjord energi i MeV.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m_{före}=8{,}0292247\\ \\mathrm u\\]</p><p>\\[m_{efter}=8{,}0052066\\ \\mathrm u\\]</p><p>\\[\\Delta m=m_{före}-m_{efter}\\]</p><p>\\[\\Delta m=0{,}0240181\\ \\mathrm u\\]</p></li><li><p>\\[Q=\\Delta m\\cdot931{,}49\\]</p><p>\\[Q\\approx22{,}4\\ \\mathrm{MeV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,4 MeV.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=6{,}0151229+2{,}0141018=8{,}0292247\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=2\\cdot4{,}0026033=8{,}0052066\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=8{,}0292247-8{,}0052066=0{,}0240181\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0240181\\cdot931{,}5\\approx22{,}4\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,4 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 22.37261996900097,
         "självrättning": true,
@@ -188692,7 +188692,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+        "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
         "t": "<p>Reaktionen är ⁶Li + ²H → 2 ⁴He. Atommassorna före är 6,0151229 u och 2,0141018 u. Atommassorna efter är 4,0026033 u och 4,0026033 u.</p><p>Bestäm frigjord energi i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -188700,7 +188700,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En litium-6-atom på 6,0151229 u reagerar med deuterium och frigör 22,4 MeV. Hur många kg litium-6 behövs för att frigöra 3,8·10¹⁰ J?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E_r=22{,}4\\cdot1{,}602\\cdot10^{-13}\\]</p><p>\\[E_r\\approx3{,}59\\cdot10^{-12}\\ \\mathrm{J}\\]</p></li><li><p>\\[N=E/E_r\\]</p><p>\\[N\\approx1{,}06\\cdot10^{22}\\]</p></li><li><p>\\[m_r=6{,}0151229\\cdot1{,}6605\\cdot10^{-27}\\]</p><p>\\[m_r\\approx9{,}99\\cdot10^{-27}\\ \\mathrm{kg}\\]</p></li><li><p>\\[m=N m_r\\]</p><p>\\[m\\approx0{,}000106\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}06\\cdot10^{-4}\\) kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal reaktioner: \\(N=\\frac{E}{E_1}\\)</p><div class=\"facit-matte\">\\[E_1=22{,}4\\cdot1{,}602\\cdot10^{-13}\\approx3{,}588\\cdot10^{-12}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[N=\\frac{3{,}8\\cdot10^{10}}{3{,}588\\cdot10^{-12}}\\approx1{,}059\\cdot10^{22}\\]</div></li><li><p class=\"facit-rubrik\">Massan litium: \\(m=N\\cdot m_{\\text{atom}}\\)</p><p>En reaktion förbrukar en litiumatom, och 1 u är \\(1{,}6605\\cdot10^{-27}\\) kg.</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=6{,}0151229\\cdot1{,}6605\\cdot10^{-27}\\approx9{,}988\\cdot10^{-27}\\ \\mathrm{kg}\\]</div><div class=\"facit-matte\">\\[m=1{,}059\\cdot10^{22}\\cdot9{,}988\\cdot10^{-27}\\approx1{,}06\\cdot10^{-4}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}06\\cdot10^{-4}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.00010576852591267054,
         "självrättning": true,
@@ -188711,7 +188711,7 @@ window.BANK = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "ledtrad": "<p>Räkna antalet reaktioner och sedan massan av litiumatomerna.</p>",
+        "ledtrad": "<p>Hur många reaktioner krävs? Hur stor massa har en litiumatom?</p>",
         "t": "<p>Reaktionen är ⁶Li + ²H → 2 ⁴He. Atommassorna före är 6,0151229 u och 2,0141018 u. Atommassorna efter är 4,0026033 u och 4,0026033 u.</p><p>En litium-6-atom på 6,0151229 u reagerar med deuterium och frigör 22,4 MeV. Hur många kg litium-6 behövs för att frigöra 3,8·10¹⁰ J?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
@@ -188719,7 +188719,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Ett hushåll behöver 3,8·10¹⁰ J energi på ett år. Ett kg olja ger 5,0·10⁷ J. Hur många kg olja motsvarar årsbehovet?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[m=3{,}8\\cdot10^{10}/(5{,}0\\cdot10^7)\\]</p><p>\\[m\\approx760\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 760 kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan olja: \\(m=\\frac{E}{\\text{energi per kilogram}}\\)</p><div class=\"facit-matte\">\\[m=\\frac{3{,}8\\cdot10^{10}}{5{,}0\\cdot10^7}=760\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 760 kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 760,
         "självrättning": true,
@@ -188730,13 +188730,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela energibehovet med energin per kg.</p>",
+        "ledtrad": "<p>Hur mycket energi ger ett kilogram olja?</p>",
         "t": "<p>Reaktionen är ⁶Li + ²H → 2 ⁴He. Atommassorna före är 6,0151229 u och 2,0141018 u. Atommassorna efter är 4,0026033 u och 4,0026033 u.</p><p>Ett hushåll behöver 3,8·10¹⁰ J energi på ett år. Ett kg olja ger 5,0·10⁷ J. Hur många kg olja motsvarar årsbehovet?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Summera massorna före och efter reaktionen. Massminskningen motsvarar den frigjorda energin.</p>",
+    "ledtrad": "<p>Hur mycket energi ger en reaktion? Hur stor massa har en litiumatom?</p>",
     "traningsniva": 3,
     "familjNyckel": "fusion__fusion_och_energi",
     "arbetsinsats": 3,
@@ -188749,7 +188749,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Solen strålar ut 4,0·10²⁶ W och har massan 2,0·10³⁰ kg. Ett år är 3,156·10⁷ s.</p><ol type=\"a\"><li>Hur mycket massa omvandlas till energi på ett år?</li><li>Hur stor andel av solens massa är det?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=4{,}0\\cdot10^{26}\\cdot3{,}156\\cdot10^7\\]</p><p>\\[E\\approx1{,}26\\cdot10^{34}\\ \\mathrm{J}\\]</p></li><li><p>\\[m=E/c^2\\]</p><p>\\[m\\approx1{,}4\\cdot10^{17}\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}40\\cdot10^{17}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[andel=m/M\\]</p><p>\\[andel\\approx7{,}01\\cdot10^{-14}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}01\\cdot10^{-14}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=4{,}0\\cdot10^{26}\\cdot3{,}156\\cdot10^7\\approx1{,}262\\cdot10^{34}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{1{,}262\\cdot10^{34}}{(3{,}00\\cdot10^8)^2}\\approx1{,}40\\cdot10^{17}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}40\\cdot10^{17}\\) kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}40\\cdot10^{17}}{2{,}0\\cdot10^{30}}=7{,}0\\cdot10^{-14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{-14}\\).</p></div></div></div>",
     "id": "9.420",
     "miniräknare": true,
     "geogebra": false,
@@ -188789,7 +188789,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Hur mycket massa omvandlas till energi på ett år?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=4{,}0\\cdot10^{26}\\cdot3{,}156\\cdot10^7\\]</p><p>\\[E\\approx1{,}26\\cdot10^{34}\\ \\mathrm{J}\\]</p></li><li><p>\\[m=E/c^2\\]</p><p>\\[m\\approx1{,}4\\cdot10^{17}\\ \\mathrm{kg}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}40\\cdot10^{17}\\) kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=4{,}0\\cdot10^{26}\\cdot3{,}156\\cdot10^7\\approx1{,}262\\cdot10^{34}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{1{,}262\\cdot10^{34}}{(3{,}00\\cdot10^8)^2}\\approx1{,}40\\cdot10^{17}\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}40\\cdot10^{17}\\) kg.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 140266666666666660,
         "självrättning": true,
@@ -188800,7 +188800,7 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna årsenergin, sedan massan med E = mc².</p>",
+        "ledtrad": "<p>Hur mycket energi strålar solen ut på ett år?</p>",
         "t": "<p>Solen strålar ut 4,0·10²⁶ W och har massan 2,0·10³⁰ kg. Ett år är 3,156·10⁷ s.</p><p>Hur mycket massa omvandlas till energi på ett år?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
@@ -188808,7 +188808,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Solens massa är 2,0·10³⁰ kg. Den omvandlar 1,4·10¹⁷ kg till energi på ett år. Hur stor andel är det?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[andel=1{,}4\\cdot10^{17}/(2{,}0\\cdot10^{30})\\]</p><p>\\[andel\\approx7\\cdot10^{-14}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{-14}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}40\\cdot10^{17}}{2{,}0\\cdot10^{30}}=7{,}0\\cdot10^{-14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}0\\cdot10^{-14}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7e-14,
         "självrättning": true,
@@ -188819,13 +188819,13 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "ledtrad": "<p>Dela den omvandlade massan med hela massan.</p>",
+        "ledtrad": "<p>Jämför den omvandlade massan med hela solens massa.</p>",
         "t": "<p>Solen strålar ut 4,0·10²⁶ W och har massan 2,0·10³⁰ kg. Ett år är 3,156·10⁷ s.</p><p>Solens massa är 2,0·10³⁰ kg. Den omvandlar 1,4·10¹⁷ kg till energi på ett år. Hur stor andel är det?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
     ],
-    "ledtrad": "<p>Beräkna årsenergin, sedan massan med E = mc².</p>",
+    "ledtrad": "<p>Hur mycket energi strålar solen ut på ett år?</p>",
     "traningsniva": 2,
     "familjNyckel": "fusion__fusion_och_energi",
     "arbetsinsats": 2,
@@ -188840,7 +188840,7 @@ window.BANK = [
     "typ": "aktivitet hos spårämne",
     "poang": "(1/0/0)",
     "t": "<p>Teknetium-99m används som spårämne vid skelettundersökningar och har halveringstiden 6,0 h. En patient får en dos med aktiviteten 800 MBq.</p><p>Hur stor är aktiviteten efter ett dygn?</p><p>Bortse från att kroppen gör sig av med ämnet på andra sätt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Ett dygn är 24 h, alltså fyra halveringstider.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[A=800\\cdot\\left(\\tfrac12\\right)^4=50\\ \\mathrm{MBq}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(50\\ \\mathrm{MBq}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{24}{6{,}0}=4\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=800\\cdot\\left(\\frac{1}{2}\\right)^4=50\\ \\mathrm{MBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 MBq.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -188867,7 +188867,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vid nuklearmedicinska undersökningar används ofta gammastrålande spårämnen.</p><p>Varför väljs gammastrålare?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gammastrålningen kan ta sig ut ur kroppen och registreras av en kamera. Då kan man se var spårämnet finns. Dos per sönderfall beror också på energin och hur mycket som absorberas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gammastrålningen kan ta sig ut ur kroppen och registreras av en kamera.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammastrålning når ut ur kroppen</p><p>Alfa- och betastrålning stoppas till stor del i vävnaden. Gammastrålningen går däremot igenom kroppen och kan registreras av en kamera. Då syns det var spårämnet finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gammastrålningen kan ta sig ut ur kroppen och registreras av en kamera.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "begrepp",
@@ -188914,7 +188914,7 @@ window.BANK = [
     "typ": "annihilation vid PET",
     "poang": "(1/0/0)",
     "t": "<p>Vid PET-undersökning möter en positron en elektron. Elektronen och positronen försvinner och deras energi bildar två fotoner (ljuspartiklar). Varje foton har energin 511 keV.</p><p>Hur stor är fotonernas totala energi?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Båda fotonerna har samma energi.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=2\\cdot511=1022\\ \\mathrm{keV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1022\\ \\mathrm{keV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala energin: \\(E=2E_{\\text{foton}}\\)</p><div class=\"facit-matte\">\\[E=2\\cdot511=1\\,022\\ \\mathrm{keV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 022 keV.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -188941,7 +188941,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Spårämnen inom sjukvården har ofta halveringstider på några timmar.</p><p>Vad är fördelen med en kort halveringstid?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kort halveringstid gör att aktiviteten minskar snabbt efter undersökningen. Med samma startaktivitet och i övrigt samma förhållanden minskar det den långvariga bestrålningen av patienten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktiviteten minskar snabbt efter undersökningen, så patienten bestrålas under kortare tid.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kort halveringstid ger snabb minskning</p><p>När undersökningen är klar ska strålningen upphöra så snabbt som möjligt. Efter ett dygn är nästan allt borta om halveringstiden är några timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Aktiviteten minskar snabbt efter undersökningen, så patienten bestrålas under kortare tid.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "begrepp"
@@ -188987,7 +188987,7 @@ window.BANK = [
     "typ": "andel kvar efter transport",
     "poang": "(1/0/0)",
     "t": "<p>Fluor-18, som används vid PET, har halveringstiden 110 min. Dosen framställs på ett sjukhus och transporteras till ett annat. Transporten tar 330 min.</p><p>Hur stor andel av den ursprungliga aktiviteten finns kvar vid ankomsten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">330 min är tre halveringstider.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\left(\\tfrac12\\right)^3=\\tfrac18=12{,}5\\,\\%\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(12{,}5\\,\\%\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{330}{110}=3\\]</div></li><li><p class=\"facit-rubrik\">Andelen som är kvar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^3=0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 %.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -189014,7 +189014,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vid strålbehandling av en tumör riktas strålning in från flera olika håll mot samma punkt.</p><p>Varför gör man så?</p><div class=\"fig smal\"><svg style=\"width:100%;max-width:500px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"Tre strålar från olika håll möts i tumören\"><title>Strålbehandling från olika håll</title><ellipse cx=\"250\" cy=\"145\" rx=\"145\" ry=\"105\" fill=\"#e9f0f4\" stroke=\"#5b7081\" stroke-width=\"2\"/><path d=\"M35 145H405 M250 15V270 M90 25L410 265\" stroke=\"#2197af\" stroke-width=\"14\" opacity=\"0.32\"/><circle cx=\"250\" cy=\"145\" r=\"20\" fill=\"#c75745\" stroke=\"#8b382d\" stroke-width=\"2\"/><path d=\"M268 155L405 225\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.5\"/><text x=\"415\" y=\"234\" font-family=\"Arial\" font-size=\"18\" fill=\"#334155\">tumör</text><text x=\"250\" y=\"294\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"#334155\">Flera strålar ger hög sammanlagd dos i tumören.</text></svg></div>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Flera strålar möts i tumören, där deras dosbidrag ger en hög sammanlagd dos. Den friska vävnaden på vägen träffas normalt av färre strålar och får lägre dos.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tumören får en hög sammanlagd dos, medan den friska vävnaden runt omkring får en lägre dos.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålarna möts i tumören</p><p>Där läggs dosen från alla strålar ihop. Den friska vävnaden på vägen träffas bara av en eller några få strålar och får mycket lägre dos.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tumören får en hög sammanlagd dos, medan den friska vävnaden runt omkring får en lägre dos.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "begrepp",
@@ -189046,7 +189046,7 @@ window.BANK = [
         "kommentar": "En tumör har ingen halveringstid."
       }
     ],
-    "ledtrad": "<p>Var adderas doserna från de olika strålarna?</p>",
+    "ledtrad": "<p>Var läggs doserna från de olika strålarna ihop?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -189061,7 +189061,7 @@ window.BANK = [
     "typ": "jod-131 vid behandling",
     "poang": "(1/0/0)",
     "t": "<p>Vid behandling av sköldkörteln får en patient jod-131 med aktiviteten 500 MBq. Halveringstiden är 8,0 dygn.</p><p>Hur stor aktivitet finns kvar efter 20 dygn? Bortse från att kroppen gör sig av med jod.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">20 dygn är 2,5 halveringstider.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[A=500\\cdot\\left(\\tfrac12\\right)^{2{,}5}\\approx88\\ \\mathrm{MBq}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(88\\ \\mathrm{MBq}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{20}{8{,}0}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=500\\cdot\\left(\\frac{1}{2}\\right)^{2{,}5}\\approx88\\ \\mathrm{MBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 88 MBq.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur"
@@ -189070,7 +189070,7 @@ window.BANK = [
     "rättSvar": 88.3883476483,
     "tolerans": 2.209708691207961,
     "självrättning": true,
-    "ledtrad": "<p>Räkna ut antalet halveringstider först.</p>",
+    "ledtrad": "<p>Hur många halveringstider är 20 dygn?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -189088,7 +189088,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken typ av strålning används vid en vanlig röntgenbild av ett brutet ben?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Röntgenstrålning är elektromagnetisk strålning.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Skelettet absorberar mer än mjukdelarna och syns därför som ljusa partier på bilden.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Röntgenstrålning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Röntgenstrålning är elektromagnetisk strålning</p><p>Den går lätt igenom muskler och fett. Skelettet absorberar mer av den och syns därför ljust på bilden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Röntgenstrålning.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "begrepp"
@@ -189119,7 +189119,7 @@ window.BANK = [
         "kommentar": "Den används inte vid vanlig röntgen."
       }
     ],
-    "ledtrad": "<p>Strålningen ska passera mjukdelar men stoppas mer av skelett.</p>",
+    "ledtrad": "<p>Strålningen ska gå igenom mjukdelar men stoppas mer av skelettet.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -189133,7 +189133,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Orange ljus har frekvensen 5,0·10¹⁴ Hz. Bestäm våglängden i nm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\lambda=c/f=3{,}00\\cdot10^8/(5{,}0\\cdot10^{14})\\]</p><p>\\[\\lambda=6{,}0\\cdot10^{-7}\\ \\mathrm m=600\\ \\mathrm{nm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 nm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{c}{f}=\\frac{3{,}00\\cdot10^8}{5{,}0\\cdot10^{14}}=6{,}0\\cdot10^{-7}\\ \\mathrm{m}\\]</div><p>Det är 600 nm, eftersom 1 nm är \\(10^{-9}\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 nm.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "procedur"
@@ -189142,7 +189142,7 @@ window.BANK = [
     "rättSvar": 600.0,
     "tolerans": 15.0,
     "självrättning": true,
-    "ledtrad": "<p>Använd c = fλ. Högre frekvens betyder kortare våglängd.</p>",
+    "ledtrad": "<p>Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -189159,7 +189159,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En radiostation sänder med våglängden 3,2 m. Bestäm frekvensen i MHz.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[f=c/\\lambda=3{,}00\\cdot10^8/3{,}2\\]</p><p>\\[f=9{,}375\\cdot10^7\\ \\mathrm{Hz}\\approx94\\ \\mathrm{MHz}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 94 MHz.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{c}{\\lambda}=\\frac{3{,}00\\cdot10^8}{3{,}2}\\approx9{,}4\\cdot10^7\\ \\mathrm{Hz}\\]</div><p>Det är 94 MHz, eftersom 1 MHz är \\(10^6\\) Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 94 MHz.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "procedur"
@@ -189168,7 +189168,7 @@ window.BANK = [
     "rättSvar": 93.75,
     "tolerans": 2.34375,
     "självrättning": true,
-    "ledtrad": "<p>Använd c = fλ. Högre frekvens betyder kortare våglängd.</p>",
+    "ledtrad": "<p>Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -189213,7 +189213,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken typ av elektromagnetisk strålning har längst våglängd?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Ordningen från lång till kort våglängd är radio, mikrovågor, IR, synligt ljus, UV, röntgen och gamma.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Radiovågor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spektrumet från lång till kort våglängd</p><p>Ordningen är radiovågor, mikrovågor, infraröd strålning, synligt ljus, ultraviolett strålning, röntgenstrålning och gammastrålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radiovågor.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "begrepp"
@@ -189260,7 +189260,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilken typ av elektromagnetisk strålning har högst frekvens?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Alla elektromagnetiska vågor har samma fart i vakuum, så kortast våglängd ger högst frekvens.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Det är gammastrålning.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Gammastrålning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), så kortast våglängd ger högst frekvens</p><p>Alla elektromagnetiska vågor har samma fart i vakuum. Gammastrålning har kortast våglängd i spektrumet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gammastrålning.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "begrepp"
@@ -189307,7 +189307,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vilka delar av det elektromagnetiska spektrumet räknas som joniserande?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Det är energin per foton som avgör.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Kortvågig UV-strålning, röntgen och gamma har så hög fotonenergi att de kan slå loss elektroner.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Kortvågig UV, röntgen och gamma.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><p>För att jonisera en atom måste en enda foton ha så stor energi att den kan slå loss en elektron. Det har bara strålning med hög frekvens: kortvågig ultraviolett strålning, röntgenstrålning och gammastrålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kortvågig UV, röntgen och gamma.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "begrepp"
@@ -189338,7 +189338,7 @@ window.BANK = [
         "kommentar": "Bara fotoner med hög energi kan jonisera."
       }
     ],
-    "ledtrad": "<p>Det är fotonenergin, inte strålningens styrka, som avgör.</p>",
+    "ledtrad": "<p>Hur stor energi måste en foton ha för att slå loss en elektron?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -189352,7 +189352,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Ljus har frekvensen 6,0·10¹⁴ Hz. Bestäm energin hos en foton i eV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=6{,}63\\cdot10^{-34}\\cdot6\\cdot10^{14}\\]</p><p>\\[E\\approx3{,}98\\cdot10^{-19}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_{\\mathrm J}/(1{,}602\\cdot10^{-19})\\]</p><p>\\[E\\approx2{,}48\\ \\mathrm{eV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,48 eV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[E=6{,}63\\cdot10^{-34}\\cdot6{,}0\\cdot10^{14}\\approx3{,}98\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}98\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}48\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,48 eV.</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "procedur"
@@ -189361,7 +189361,7 @@ window.BANK = [
     "rättSvar": 2.4831460674157304,
     "tolerans": 0.06207865168539326,
     "självrättning": true,
-    "ledtrad": "<p>En foton har energin E = hf. Använd c = fλ om våglängden är given.</p>",
+    "ledtrad": "<p>Hur beror fotonens energi på frekvensen? Hur många joule är 1 eV?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -189378,7 +189378,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En UV-lampa sänder ut ljus med våglängden 250 nm. Bestäm energin hos en foton i eV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\lambda=2{,}5\\cdot10^{-7}\\ \\mathrm m\\]</p></li><li><p>\\[f=c/\\lambda\\]</p><p>\\[f\\approx1{,}2\\cdot10^{15}\\ \\mathrm{Hz}\\]</p></li><li><p>\\[E=6{,}63\\cdot10^{-34}\\cdot1{,}2\\cdot10^{15}\\]</p><p>\\[E\\approx7{,}96\\cdot10^{-19}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_{\\mathrm J}/(1{,}602\\cdot10^{-19})\\]</p><p>\\[E\\approx4{,}97\\ \\mathrm{eV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,97 eV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><p>Våglängden är 250 nm, alltså \\(250\\cdot10^{-9}\\) m.</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{250\\cdot10^{-9}}\\approx7{,}96\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{7{,}96\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx4{,}97\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,97 eV.</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "procedur"
@@ -189387,7 +189387,7 @@ window.BANK = [
     "rättSvar": 4.966292134831461,
     "tolerans": 0.12415730337078652,
     "självrättning": true,
-    "ledtrad": "<p>En foton har energin E = hf. Använd c = fλ om våglängden är given.</p>",
+    "ledtrad": "<p>Hur beror fotonens energi på våglängden? Hur många joule är 1 eV?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -189406,7 +189406,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Röntgenstrålning, ljus och radiovågor skiljer sig mycket åt.</p><p>Vad har de gemensamt i vakuum?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">All elektromagnetisk strålning rör sig med farten c ≈ 3,00·10⁸ m/s i vakuum.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Det som skiljer är frekvens och våglängd.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Samma utbredningsfart.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">All elektromagnetisk strålning har samma fart i vakuum: \\(c\\approx3{,}00\\cdot10^8\\ \\mathrm{m/s}\\)</p><p>Det som skiljer strålslagen åt är frekvensen och våglängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Samma utbredningsfart.</p></div>",
     "familj": "Det elektromagnetiska spektrumet",
     "formaga": [
       "begrepp"
@@ -189437,7 +189437,7 @@ window.BANK = [
         "kommentar": "Fotonenergin är proportionell mot frekvensen."
       }
     ],
-    "ledtrad": "<p>Vad heter konstanten c?</p>",
+    "ledtrad": "<p>Vad heter konstanten \\(c\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -189452,7 +189452,7 @@ window.BANK = [
     "typ": "fotonenergi och skada",
     "poang": "(1/0/0)",
     "t": "<p>UV-ljus kan orsaka kemiska förändringar i hudceller som mobilens radiovågor inte kan orsaka med en enda foton. Varför?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fotonenergin är E = hf. UV har mycket högre frekvens, så varje UV-foton bär mycket mer energi. Därför kan en UV-foton starta vissa kemiska förändringar som en radiofoton inte kan.</p></li><li><p>Detta jämför energin per foton. Radiovågor kan fortfarande avge energi genom uppvärmning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> UV-ljus har mycket högre frekvens, så varje UV-foton har mycket mer energi än en radiofoton.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><p>UV-ljus har mycket högre frekvens än radiovågor. Varje UV-foton har därför så stor energi att den ensam kan starta en kemisk förändring. En radiofoton har alldeles för liten energi för det.</p></li><li><p class=\"facit-rubrik\">Radiovågor kan ändå värma</p><p>Många radiofotoner tillsammans kan höja temperaturen, men ingen enskild foton bryter en kemisk bindning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> UV-ljus har mycket högre frekvens, så varje UV-foton har mycket mer energi än en radiofoton.</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "begrepp",
@@ -196479,7 +196479,7 @@ window.BANK = [
     "typ": "atomnummer i Rutherfords reaktion",
     "poang": "(1/0/0)",
     "t": "<p>En kärnreaktion är ¹⁴₇N + ⁴₂He → ¹⁷₈O + X.</p><p>Vilket atomnummer har partikeln X?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Laddningen, alltså summan av atomnumren, bevaras.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[7+2=8+Z\\Rightarrow Z=1\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 1. X är en proton, ¹₁H.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><div class=\"facit-matte\">\\[7+2=8+Z\\]</div><div class=\"facit-matte\">\\[Z=1\\]</div><p>Masstalet blir 1, så X är en proton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1. X är en proton, ¹₁H.</p></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -196488,7 +196488,7 @@ window.BANK = [
     "rättSvar": 1,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Summan av atomnumren är lika före och efter reaktionen.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -196504,7 +196504,7 @@ window.BANK = [
     "typ": "sönderfallskedja för neptunium",
     "poang": "(0/1/0)",
     "t": "<p>Neptunium-237 (atomnummer 93) sönderfaller i flera steg genom alfa- och beta-minus-sönderfall till vismut-209 (atomnummer 83).</p><p>Hur många beta-minus-sönderfall sker i kedjan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Masstalet ändras bara vid alfasönderfall.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Bestäm först antalet alfasönderfall och sedan hur många beta-minus som behövs för atomnumret.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\text{alfa: }\\frac{237-209}{4}=7\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[93-2\\cdot7+n_\\beta=83\\Rightarrow n_\\beta=4\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 4 beta-minus-sönderfall.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara alfasönderfallen ändrar masstalet: \\(A\\) minskar med 4 varje gång</p><div class=\"facit-matte\">\\[n_\\alpha=\\frac{237-209}{4}=7\\]</div></li><li><p class=\"facit-rubrik\">Atomnumret: alfa minskar \\(Z\\) med 2 och beta-minus ökar \\(Z\\) med 1</p><p>Efter sju alfasönderfall skulle atomnumret vara:</p><div class=\"facit-matte\">\\[93-7\\cdot2=79\\]</div><p>Vismut har atomnumret 83. Skillnaden kommer från beta-minus-sönderfallen.</p><div class=\"facit-matte\">\\[n_\\beta=83-79=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 beta-minus-sönderfall.</p></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [
       "procedur"
@@ -196513,7 +196513,7 @@ window.BANK = [
     "rättSvar": 4,
     "tolerans": 0,
     "självrättning": true,
-    "ledtrad": "<p>Bevara summan av masstalen och summan av atomnumren på var sida om pilen.</p>",
+    "ledtrad": "<p>Vilket av sönderfallen ändrar masstalet?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -196528,7 +196528,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En röd laser sänder ut ljus med våglängden 650 nm. Bestäm energin hos en foton i eV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\lambda=6{,}5\\cdot10^{-7}\\ \\mathrm m\\]</p></li><li><p>\\[f=c/\\lambda\\]</p><p>\\[f\\approx4{,}62\\cdot10^{14}\\ \\mathrm{Hz}\\]</p></li><li><p>\\[E=6{,}63\\cdot10^{-34}\\cdot4{,}615\\cdot10^{14}\\]</p><p>\\[E\\approx3{,}06\\cdot10^{-19}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_{\\mathrm J}/(1{,}602\\cdot10^{-19})\\]</p><p>\\[E\\approx1{,}91\\ \\mathrm{eV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,91 eV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><p>Våglängden är 650 nm, alltså \\(650\\cdot10^{-9}\\) m.</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{650\\cdot10^{-9}}\\approx3{,}06\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}06\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}91\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,91 eV.</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "procedur"
@@ -196537,7 +196537,7 @@ window.BANK = [
     "rättSvar": 1.9101123595505616,
     "tolerans": 0.05,
     "självrättning": true,
-    "ledtrad": "<p>En foton har energin E = hf. Använd c = fλ om våglängden är given.</p>",
+    "ledtrad": "<p>Hur beror fotonens energi på våglängden? Hur många joule är 1 eV?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -196554,7 +196554,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En blå lysdiod sänder ut fotoner med energin 2,7 eV. Bestäm våglängden i nm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=2{,}7\\cdot1{,}602\\cdot10^{-19}\\]</p><p>\\[E\\approx4{,}33\\cdot10^{-19}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=hc/\\lambda\\quad\\Rightarrow\\quad\\lambda=hc/E\\]</p></li><li><p>\\[\\lambda=hc/E\\]</p><p>\\[\\lambda\\approx4{,}6\\cdot10^{-7}\\ \\mathrm{m}\\]</p></li><li><p>\\[\\lambda=\\lambda_{\\mathrm m}\\cdot10^9\\]</p><p>\\[\\lambda\\approx460\\ \\mathrm{nm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 460 nm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=2{,}7\\cdot1{,}602\\cdot10^{-19}\\approx4{,}325\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{4{,}325\\cdot10^{-19}}\\approx4{,}60\\cdot10^{-7}\\ \\mathrm{m}\\]</div><p>Det är 460 nm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 460 nm.</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "procedur"
@@ -196563,7 +196563,7 @@ window.BANK = [
     "rättSvar": 459.8418643362463,
     "tolerans": 11.496046608406159,
     "självrättning": true,
-    "ledtrad": "<p>En foton har energin E = hf. Använd c = fλ om våglängden är given.</p>",
+    "ledtrad": "<p>Skriv energin i joule först. Hur beror våglängden på energin?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -196580,7 +196580,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>En mikrovågsugn använder frekvensen 2,45 GHz. Bestäm energin hos en foton i µeV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[E=6{,}63\\cdot10^{-34}\\cdot2{,}45\\cdot10^{9}\\]</p><p>\\[E\\approx1{,}62\\cdot10^{-24}\\ \\mathrm{J}\\]</p></li><li><p>\\[E=E_{\\mathrm J}/(1{,}602\\cdot10^{-19})\\]</p><p>\\[E\\approx1{,}01\\cdot10^{-5}\\ \\mathrm{eV}\\]</p></li><li><p>\\[E=E_{\\mathrm{eV}}\\cdot10^6\\]</p><p>\\[E\\approx10{,}1\\ \\mathrm{\\mu eV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,1 µeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><p>Frekvensen är 2,45 GHz, alltså \\(2{,}45\\cdot10^9\\) Hz.</p><div class=\"facit-matte\">\\[E=6{,}63\\cdot10^{-34}\\cdot2{,}45\\cdot10^9\\approx1{,}624\\cdot10^{-24}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}624\\cdot10^{-24}}{1{,}602\\cdot10^{-19}}\\approx1{,}01\\cdot10^{-5}\\ \\mathrm{eV}\\]</div><p>Det är 10,1 µeV, eftersom 1 µeV är \\(10^{-6}\\) eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,1 µeV.</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "procedur"
@@ -196589,7 +196589,7 @@ window.BANK = [
     "rättSvar": 10.139513108614233,
     "tolerans": 0.5,
     "självrättning": true,
-    "ledtrad": "<p>En foton har energin E = hf. Använd c = fλ om våglängden är given.</p>",
+    "ledtrad": "<p>Hur beror fotonens energi på frekvensen? Hur många joule är 1 eV?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -196606,7 +196606,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En röd laser ger effekten 5,0 mW och våglängden 650 nm. Hur många fotoner sänder den ut per sekund?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P=5{,}0\\cdot10^{-3}\\ \\mathrm W\\]</p><p>\\[\\lambda=650\\cdot10^{-9}\\ \\mathrm m\\]</p></li><li><p>\\[E_f=hc/\\lambda\\]</p><p>\\[E_f\\approx3{,}06\\cdot10^{-19}\\ \\mathrm{J}\\]</p></li><li><p>\\[n=P/E_f\\]</p><p>\\[n\\approx1{,}63\\cdot10^{16}\\]</p></li><li><p>Varje foton har mycket liten energi, så även denna svaga laser sänder ut många fotoner per sekund.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}63\\cdot10^{16}\\) fotoner per sekund.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{650\\cdot10^{-9}}\\approx3{,}06\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal fotoner per sekund: \\(N=\\frac{P}{E}\\)</p><p>Effekten 5,0 mW betyder att lasern sänder ut \\(5{,}0\\cdot10^{-3}\\) J varje sekund.</p><div class=\"facit-matte\">\\[N=\\frac{5{,}0\\cdot10^{-3}}{3{,}06\\cdot10^{-19}}\\approx1{,}63\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}63\\cdot10^{16}\\) fotoner per sekund.</p></div>",
     "familj": "Fotonenergi",
     "formaga": [
       "problemlösning",
@@ -196615,7 +196615,7 @@ window.BANK = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Bestäm energin per foton. Dividera effekten med den energin.</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur mycket energi sänder lasern ut på en sekund?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -201722,7 +201722,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vilken kraft håller månen kvar i sin bana runt jorden?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Jorden och månen attraherar varandra med gravitationen. Den har obegränsad räckvidd och verkar mellan alla massor.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Jorden och månen är i stort sett elektriskt neutrala, så den elektromagnetiska kraften mellan dem är försumbar.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationen verkar mellan alla massor</p><p>Gravitationen har obegränsad räckvidd, så den når från jorden till månen. Båda är nästan elektriskt neutrala, och därför är den elektriska kraften mellan dem försumbar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp"
@@ -201767,7 +201767,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Du står på ett golv. Golvet trycker uppåt på dina fötter, så att du inte sjunker igenom.</p><p>Vilken av de fyra fundamentala krafterna ligger bakom golvets kraft på dig?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Normalkraften uppstår när elektronskalen i fötternas och golvets atomer kommer nära varandra och stöter bort varandra.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Vardagens kontaktkrafter, som normalkraft och friktion, är elektromagnetiska krafter mellan atomer.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontaktkrafter är elektromagnetiska</p><p>När atomerna i fötterna kommer nära atomerna i golvet stöter deras elektroner bort varandra. Den repulsionen är normalkraften. Även friktionen är en elektromagnetisk kraft mellan atomer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp",
@@ -201813,7 +201813,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>I solens kärna omvandlas en del protoner till neutroner när vätekärnor fusioneras till helium.</p><p>Vilken kraft gör det möjligt för en proton att omvandlas till en neutron?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Omvandlingar mellan protoner och neutroner, som vid betasönderfall, sker genom den svaga kraften.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Den svaga kraften förmedlas av W- och Z-bosoner och kan ändra en kvarks typ, till exempel en uppkvark till en nedkvark.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den svaga kraften.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den svaga kraften kan omvandla kvarkar</p><p>När en proton blir en neutron ändras en uppkvark till en nedkvark. Det kan bara den svaga kraften åstadkomma, precis som vid betasönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den svaga kraften.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp"
@@ -201857,7 +201857,7 @@ window.BANK = [
   "niva": "C",
   "poang": "(0/1/0)",
   "t": "<p>I en väteatom attraherar protonen och elektronen varandra både elektriskt och med gravitationskraft.</p><p>Hur många gånger större är den elektriska kraften än gravitationskraften?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Skriv kvoten mellan Coulombs lag och gravitationslagen. Avståndet r finns i båda nämnarna:</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{F_e}{F_g}=\\frac{ke^2/r^2}{Gm_em_p/r^2}=\\frac{ke^2}{Gm_em_p}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2}{6{,}674\\cdot10^{-11}\\cdot9{,}109\\cdot10^{-31}\\cdot1{,}673\\cdot10^{-27}}\\approx2{,}3\\cdot10^{39}\\]</div></div><div class=\"facit-stycke\"><p>Avståndet tar ut sig, så kvoten gäller oberoende av avståndet. Gravitationen är helt försumbar i atomen.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2,3·10³⁹ gånger</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan krafterna: \\(\\frac{F_e}{F_g}=\\frac{ke^2/r^2}{Gm_em_p/r^2}=\\frac{ke^2}{Gm_em_p}\\)</p><p>Avståndet förkortas bort, så kvoten är densamma på alla avstånd.</p></li><li><p class=\"facit-rubrik\">Täljaren</p><div class=\"facit-matte\">\\[ke^2=8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2\\approx2{,}307\\cdot10^{-28}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren</p><div class=\"facit-matte\">\\[Gm_em_p=6{,}674\\cdot10^{-11}\\cdot9{,}109\\cdot10^{-31}\\cdot1{,}673\\cdot10^{-27}\\approx1{,}017\\cdot10^{-67}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{2{,}307\\cdot10^{-28}}{1{,}017\\cdot10^{-67}}\\approx2{,}27\\cdot10^{39}\\]</div><p>Gravitationen saknar alltså betydelse inne i atomen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,3·10³⁹ gånger större.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "procedur",
@@ -201866,7 +201866,7 @@ window.BANK = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Ställ upp kvoten mellan krafterna. Vad händer med avståndet? Konstanterna och partikelmassorna finns i formelsamlingen.</p>",
+  "ledtrad": "<p>Ställ upp kvoten mellan krafterna. Vad händer med avståndet?</p>",
   "spel": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
@@ -201883,7 +201883,7 @@ window.BANK = [
   "niva": "C",
   "poang": "(0/1/0)",
   "t": "<p>Två protoner i en atomkärna befinner sig 2,0 fm från varandra (1 fm = 10⁻¹⁵ m).</p><p>Hur stor är den elektriska repulsionen mellan dem?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Använd Coulombs lag med två protonladdningar e och avståndet 2,0 fm = 2,0·10⁻¹⁵ m:</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[F=\\frac{ke^2}{r^2}=\\frac{8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2}{(2{,}0\\cdot10^{-15})^2}\\ \\text{N}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[F\\approx58\\ \\text{N}\\]</div></div><div class=\"facit-stycke\"><p>Det är en stor kraft på en så liten partikel. Ändå hålls kärnan ihop, eftersom den starka kraften är ännu starkare på detta avstånd.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 58 N</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\cdot\\frac{Q_1Q_2}{r^2}\\)</p><p>Båda protonerna har elementarladdningen. Avståndet är \\(2{,}0\\cdot10^{-15}\\) m.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^9\\cdot\\frac{(1{,}602\\cdot10^{-19})^2}{(2{,}0\\cdot10^{-15})^2}\\approx58\\ \\mathrm{N}\\]</div><p>Det är en mycket stor kraft på en så liten partikel. Kärnan hålls ändå ihop, eftersom den starka kraften är ännu starkare på det avståndet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 58 N.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "procedur"
@@ -201891,7 +201891,7 @@ window.BANK = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Använd Coulombs lag med elementarladdningen. Glöm inte att omvandla femtometer till meter.</p>",
+  "ledtrad": "<p>Vilken laddning har en proton? Hur många meter är 2,0 fm?</p>",
   "spel": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
@@ -201910,7 +201910,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>När du drar en låda över ett golv bromsas den av friktion.</p><p>Vilken av de fyra fundamentala krafterna ligger bakom friktionen?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Friktion uppstår när atomerna i lådans och golvets ytor växelverkar elektriskt där ytorna är i kontakt.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontaktkrafter är elektromagnetiska</p><p>Där ytorna är i kontakt verkar elektriska krafter mellan atomerna i lådan och atomerna i golvet. De krafterna ger friktionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp"
@@ -201955,7 +201955,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Diagrammet visar ungefär hur starka de fyra fundamentala krafterna är i förhållande till varandra. Skalan är logaritmisk.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"290\" viewBox=\"0 0 480 290\" role=\"img\" aria-label=\"Stapeldiagram med logaritmisk skala över de fyra krafternas relativa styrka. Stapel A har styrkan 1, B ungefär 10 upphöjt till minus 2, C ungefär 10 upphöjt till minus 6 och D ungefär 10 upphöjt till minus 38.\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"250\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"80\" y1=\"250\" x2=\"450\" y2=\"250\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"76\" y1=\"50.0\" x2=\"450\" y2=\"50.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"70.0\" y=\"55.0\" font-family=\"Arial,sans-serif\" font-size=\"14.63\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"76\" y1=\"100.0\" x2=\"450\" y2=\"100.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"70.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14.63\" text-anchor=\"end\" fill=\"#172b3a\">10<tspan dy=\"-6\" font-size=\"11.25\">−10</tspan></text><line x1=\"76\" y1=\"150.0\" x2=\"450\" y2=\"150.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"70.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"14.63\" text-anchor=\"end\" fill=\"#172b3a\">10<tspan dy=\"-6\" font-size=\"11.25\">−20</tspan></text><line x1=\"76\" y1=\"200.0\" x2=\"450\" y2=\"200.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"70.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14.63\" text-anchor=\"end\" fill=\"#172b3a\">10<tspan dy=\"-6\" font-size=\"11.25\">−30</tspan></text><line x1=\"76\" y1=\"250.0\" x2=\"450\" y2=\"250.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"70.0\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"14.63\" text-anchor=\"end\" fill=\"#172b3a\">10<tspan dy=\"-6\" font-size=\"11.25\">−40</tspan></text><rect x=\"120\" y=\"50.0\" width=\"50\" height=\"200.0\" fill=\"#216d87\"/><text x=\"145.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"19.13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"205\" y=\"60.0\" width=\"50\" height=\"190.0\" fill=\"#3f8fb0\"/><text x=\"230.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"19.13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"290\" y=\"80.0\" width=\"50\" height=\"170.0\" fill=\"#7fb3c9\"/><text x=\"315.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"19.13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><rect x=\"375\" y=\"240.0\" width=\"50\" height=\"10.0\" fill=\"#c2410c\"/><text x=\"400.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"19.13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"265.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"15.75\" text-anchor=\"middle\" fill=\"#172b3a\">Relativ styrka mellan två protoner på kort avstånd</text></svg></div><p>Vilken stapel visar gravitationen?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Gravitationen är den överlägset svagaste kraften, ungefär 10⁻³⁸ gånger den starka kraften. Det är den lägsta stapeln, D.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">A är den starka kraften, B den elektromagnetiska och C den svaga.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Stapel D.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationen är den svagaste kraften</p><p>Den är cirka 10⁻³⁸ gånger den starka kraften. Den lägsta stapeln, D, visar därför gravitationen. A är den starka kraften, B den elektromagnetiska och C den svaga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stapel D.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp"
@@ -201999,7 +201999,7 @@ window.BANK = [
   "niva": "C",
   "poang": "(0/1/0)",
   "t": "<p>Två blykulor med massan 1,0 kg vardera ligger 0,10 m från varandra. De attraherar varandra med gravitationen.</p><p>Antag att varje kula fick lika många extra elektroner. Hur många extra elektroner skulle varje kula behöva för att den elektriska repulsionen ska bli lika stor som gravitationen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den elektriska repulsionen ska vara lika stor som gravitationen. Sätt Coulombs lag lika med gravitationslagen och lös ut laddningen:</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{kq^2}{r^2}=\\frac{Gm^2}{r^2}\\;\\Rightarrow\\;q=m\\sqrt{\\frac{G}{k}}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[q=1{,}0\\cdot\\sqrt{\\frac{6{,}674\\cdot10^{-11}}{8{,}99\\cdot10^9}}\\ \\text{C}\\approx8{,}6\\cdot10^{-11}\\ \\text{C}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[N=\\frac{q}{e}=\\frac{8{,}6\\cdot10^{-11}}{1{,}602\\cdot10^{-19}}\\approx5{,}4\\cdot10^8\\]</div></div><div class=\"facit-stycke\"><p>En kula med massan 1 kg innehåller ungefär 10²⁶ elektroner. Det räcker alltså med ett överskott på ungefär en elektron på 10¹⁸ för att den elektriska kraften ska bli lika stor som gravitationen. Därför märks gravitationen bara när föremålen är mycket nära neutrala.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 5,4·10⁸ elektroner</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krafterna är lika stora: \\(\\frac{kq^2}{r^2}=\\frac{Gm^2}{r^2}\\)</p><p>Avståndet förkortas bort.</p></li><li><p class=\"facit-rubrik\">Lös ut laddningen: \\(q=m\\sqrt{\\frac{G}{k}}\\)</p><div class=\"facit-matte\">\\[q=1{,}0\\cdot\\sqrt{\\frac{6{,}674\\cdot10^{-11}}{8{,}99\\cdot10^9}}\\approx8{,}616\\cdot10^{-11}\\ \\mathrm{C}\\]</div></li><li><p class=\"facit-rubrik\">Antal elektroner: \\(N=\\frac{q}{e}\\)</p><div class=\"facit-matte\">\\[N=\\frac{8{,}616\\cdot10^{-11}}{1{,}602\\cdot10^{-19}}\\approx5{,}4\\cdot10^8\\]</div><p>Varje kula innehåller mer än 10²⁶ elektroner. En mycket liten obalans i laddningen räcker alltså för att den elektriska kraften ska bli lika stor som gravitationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,4·10⁸ elektroner.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "problemlösning",
@@ -202008,7 +202008,7 @@ window.BANK = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Sätt Coulombkraften lika med gravitationskraften. Avståndet tar ut sig. Dela sedan laddningen med elementarladdningen.</p>",
+  "ledtrad": "<p>Sätt kraftformlerna lika. Hur många elektroner behövs för laddningen du får?</p>",
   "spel": true,
   "traningsniva": 4,
   "arbetsinsats": 3,
@@ -205315,7 +205315,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vilken bild visar en undersökning där patienten har fått ett radioaktivt spårämne?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 240\" role=\"img\" aria-label=\"Bild A: strålkälla utanför patienten och detektor på andra sidan. Bild B: strålkälla inuti patienten och detektor utanför.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"240\" fill=\"white\"/><text x=\"120\" y=\"25\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Bild A</text><text x=\"355\" y=\"25\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Bild B</text><circle cx=\"120\" cy=\"77\" r=\"14\" fill=\"#eef3f7\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"95\" y=\"94\" width=\"50\" height=\"80\" rx=\"12\" fill=\"#eef3f7\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M105 174L100 201\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M135 174L140 201\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"345\" cy=\"77\" r=\"14\" fill=\"#eef3f7\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"320\" y=\"94\" width=\"50\" height=\"80\" rx=\"12\" fill=\"#eef3f7\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M330 174L325 201\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M360 174L365 201\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"18\" y=\"112\" width=\"32\" height=\"36\" rx=\"5\" fill=\"#dbeaf7\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"35\" y=\"173\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">källa</text><rect x=\"195\" y=\"91\" width=\"12\" height=\"100\" rx=\"0\" fill=\"#d8e2ec\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"197\" y=\"220\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">detektor</text><path d=\"M53 130L91 130\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M83.02 134.16L91 130L83.02 125.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M150 130L188 130\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M180.02 134.16L188 130L180.02 125.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><circle cx=\"345\" cy=\"130\" r=\"7\" fill=\"#dc8151\" stroke=\"#985027\" stroke-width=\"2\"/><text x=\"345\" y=\"156\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#243447\">källa</text><path d=\"M358 130L422 130\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M414.02 134.16L422 130L414.02 125.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><rect x=\"430\" y=\"91\" width=\"12\" height=\"100\" rx=\"0\" fill=\"#d8e2ec\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"432\" y=\"220\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">detektor</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Bild B.</strong> Spårämnet finns inne i kroppen. En del av strålningen tar sig ut och registreras av en detektor.</p></li><li><p>I A kommer strålningen från en källa utanför kroppen, som vid en röntgenundersökning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bild B.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålkällan finns inne i kroppen</p><p>Ett spårämne sprids i kroppen och sänder ut strålning därifrån. En detektor utanför registrerar strålningen, som i bild B.</p></li><li><p class=\"facit-rubrik\">Jämför med bild A</p><p>Där kommer strålningen från en källa utanför kroppen, som vid en röntgenundersökning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bild B.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "begrepp",
@@ -205362,7 +205362,7 @@ window.BANK = [
   "typ": "kontrast och minskad transmission",
   "poang": "(1/0/0)",
   "t": "<p>Diagrammet visar hur många röntgenfotoner som når en detektor före och efter att ett kontrastmedel har tillförts. Hur många procent minskar antalet?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 285\" role=\"img\" aria-label=\"Antal registrerade fotoner: Före 800, Efter 300\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"285\" fill=\"white\"/><text x=\"65\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#243447\">Antal registrerade fotoner</text><path d=\"M65 230.0L450 230.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">0</text><path d=\"M65 193.0L450 193.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"198.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">200</text><path d=\"M65 156.0L450 156.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"161.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">400</text><path d=\"M65 119.0L450 119.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"124.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">600</text><path d=\"M65 82.0L450 82.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"87.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">800</text><path d=\"M65 45.0L450 45.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">1000</text><path d=\"M65 45L65 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 230L450 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"119.25\" y=\"82.0\" width=\"84\" height=\"148.0\" rx=\"0\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><text x=\"161.25\" y=\"72.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">800</text><text x=\"161.25\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Före</text><rect x=\"311.75\" y=\"174.5\" width=\"84\" height=\"55.5\" rx=\"0\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><text x=\"353.75\" y=\"164.5\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">300</text><text x=\"353.75\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Efter</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet minskar med \\(800-300=500\\) fotoner. Minskningen jämförs med antalet före:</p><p>\\[\\frac{500}{800}\\cdot100=62{,}5\\,\\%.\\]</p></li><li><p><strong>Minskningen är 62,5 %.</strong> Kontrastmedlet gör att mindre röntgenstrålning når detektorn i detta område.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62,5 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen</p><div class=\"facit-matte\">\\[800-300=500\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Jämför med antalet före.</p><div class=\"facit-matte\">\\[\\frac{500}{800}=0{,}625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62,5 %.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
@@ -205376,7 +205376,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Jämför minskningen med antalet fotoner före förändringen.</p>",
+  "ledtrad": "<p>Vad ska minskningen jämföras med?</p>",
   "svarFormat": "numeriskt",
   "svarEnhet": "%"
 },
@@ -205388,7 +205388,7 @@ window.BANK = [
   "typ": "dosbidrag från fyra strålar",
   "poang": "(1/0/0)",
   "t": "<p>En tumör bestrålas från fyra håll. Varje stråle ger dosen 0,8 Gy i tumören. Hur stor blir den totala dosen där?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" role=\"img\" aria-label=\"Fyra strålar, numrerade 1 till 4, riktas mot samma tumör.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"300\" fill=\"white\"/><ellipse cx=\"240\" cy=\"150\" rx=\"135\" ry=\"100\" fill=\"#eff4f7\" stroke=\"#596b7c\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"150\" r=\"25\" fill=\"#f8d6cc\" stroke=\"#b74738\" stroke-width=\"2\"/><text x=\"240\" y=\"155\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#243447\">tumör</text><path d=\"M35 150L209 150\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path d=\"M201.02 154.16L209 150L201.02 145.84\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><text x=\"45\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">1</text><path d=\"M240 15L240 118\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path d=\"M235.84 110.02L240 118L244.16 110.02\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><text x=\"307\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">2</text><path d=\"M445 150L272 150\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path d=\"M279.98 145.84L272 150L279.98 154.16\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><text x=\"433\" y=\"132\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">3</text><path d=\"M240 285L240 182\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><path d=\"M244.16 189.98L240 182L235.84 189.98\" fill=\"none\" stroke=\"#b74738\" stroke-width=\"3\"/><text x=\"306\" y=\"283\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">4</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla fyra strålarna träffar tumören. Deras dosbidrag adderas:</p><p>\\[D=4\\cdot0{,}8=3{,}2\\ \\mathrm{Gy}.\\]</p></li><li><p>Tumören får 3,2 Gy.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,2 Gy.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Doserna läggs ihop: \\(D=n\\cdot D_1\\)</p><p>Alla fyra strålarna går genom tumören.</p><div class=\"facit-matte\">\\[D=4\\cdot0{,}8=3{,}2\\ \\mathrm{Gy}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,2 Gy.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
@@ -205402,7 +205402,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur många av strålarna bidrar med dos i tumören?</p>",
+  "ledtrad": "<p>Hur många av strålarna träffar tumören?</p>",
   "svarFormat": "numeriskt",
   "svarEnhet": "Gy"
 },
@@ -205414,7 +205414,7 @@ window.BANK = [
   "typ": "halveringstid ur medicinsk aktivitetsgraf",
   "poang": "(1/0/0)",
   "t": "<p>Diagrammet visar aktiviteten hos ett spårämne. Hur lång är halveringstiden?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Aktiviteten är 160 MBq vid 0 h, 80 MBq vid 3 h, 40 MBq vid 6 h och 20 MBq vid 9 h.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><text x=\"65\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#243447\">Aktivitet (MBq)</text><path d=\"M70 240.0L430 240.0\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#243447\">0</text><path d=\"M70 195.0L430 195.0\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#243447\">40</text><path d=\"M70 150.0L430 150.0\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#243447\">80</text><path d=\"M70 105.0L430 105.0\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#243447\">120</text><path d=\"M70 60.0L430 60.0\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57\" y=\"65.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#243447\">160</text><path d=\"M70 60L70 240\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"70\" y=\"265\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">0</text><path d=\"M190 60L190 240\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"190\" y=\"265\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">3</text><path d=\"M310 60L310 240\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"310\" y=\"265\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">6</text><path d=\"M430 60L430 240\" fill=\"none\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"430\" y=\"265\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">9</text><path d=\"M70 45L70 240\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M70 240L440 240\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"438\" y=\"291\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#243447\">Tid (h)</text><path d=\"M70.00 60.00 L73.00 63.09 L76.00 66.13 L79.00 69.12 L82.00 72.05 L85.00 74.94 L88.00 77.77 L91.00 80.56 L94.00 83.30 L97.00 85.99 L100.00 88.64 L103.00 91.24 L106.00 93.79 L109.00 96.31 L112.00 98.77 L115.00 101.20 L118.00 103.59 L121.00 105.93 L124.00 108.23 L127.00 110.50 L130.00 112.72 L133.00 114.91 L136.00 117.06 L139.00 119.17 L142.00 121.24 L145.00 123.28 L148.00 125.29 L151.00 127.26 L154.00 129.20 L157.00 131.10 L160.00 132.97 L163.00 134.81 L166.00 136.62 L169.00 138.39 L172.00 140.14 L175.00 141.85 L178.00 143.54 L181.00 145.20 L184.00 146.83 L187.00 148.43 L190.00 150.00 L193.00 151.55 L196.00 153.07 L199.00 154.56 L202.00 156.03 L205.00 157.47 L208.00 158.89 L211.00 160.28 L214.00 161.65 L217.00 163.00 L220.00 164.32 L223.00 165.62 L226.00 166.90 L229.00 168.15 L232.00 169.39 L235.00 170.60 L238.00 171.79 L241.00 172.96 L244.00 174.12 L247.00 175.25 L250.00 176.36 L253.00 177.45 L256.00 178.53 L259.00 179.58 L262.00 180.62 L265.00 181.64 L268.00 182.64 L271.00 183.63 L274.00 184.60 L277.00 185.55 L280.00 186.49 L283.00 187.41 L286.00 188.31 L289.00 189.20 L292.00 190.07 L295.00 190.93 L298.00 191.77 L301.00 192.60 L304.00 193.41 L307.00 194.21 L310.00 195.00 L313.00 195.77 L316.00 196.53 L319.00 197.28 L322.00 198.01 L325.00 198.73 L328.00 199.44 L331.00 200.14 L334.00 200.83 L337.00 201.50 L340.00 202.16 L343.00 202.81 L346.00 203.45 L349.00 204.08 L352.00 204.69 L355.00 205.30 L358.00 205.90 L361.00 206.48 L364.00 207.06 L367.00 207.62 L370.00 208.18 L373.00 208.73 L376.00 209.26 L379.00 209.79 L382.00 210.31 L385.00 210.82 L388.00 211.32 L391.00 211.82 L394.00 212.30 L397.00 212.78 L400.00 213.24 L403.00 213.70 L406.00 214.15 L409.00 214.60 L412.00 215.03 L415.00 215.46 L418.00 215.89 L421.00 216.30 L424.00 216.71 L427.00 217.11 L430.00 217.50\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"150\" r=\"4\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Startaktiviteten är 160 MBq. Hälften är 80 MBq.</p></li><li><p>Kurvan når 80 MBq efter 3 h. <strong>Halveringstiden är därför 3 h.</strong> Samma tid går mellan 80 och 40 MBq.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 timmar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva startaktiviteten: \\(\\frac{A_0}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{160}{2}=80\\ \\mathrm{MBq}\\]</div></li><li><p class=\"facit-rubrik\">Läs av i diagrammet</p><p>Kurvan når 80 MBq efter 3 timmar. Det tar lika lång tid att gå från 80 MBq till 40 MBq.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 timmar.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
@@ -205428,7 +205428,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Läs av när aktiviteten första gången är hälften av startvärdet.</p>",
+  "ledtrad": "<p>När är aktiviteten hälften av startvärdet?</p>",
   "svarFormat": "numeriskt",
   "svarEnhet": "h"
 },
@@ -205440,7 +205440,7 @@ window.BANK = [
   "typ": "startaktivitet inför transport",
   "poang": "(1/0/0)",
   "t": "<p>Ett parti fluor-18 ska ha aktiviteten 180 MBq när det kommer fram efter 220 min. Halveringstiden är 110 min. Hur stor ska aktiviteten vara från början?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 185\" role=\"img\" aria-label=\"Ett preparat lämnar klockan 08:00 och kommer fram 11:40 efter 220 min. Startaktivitet okänd, slutaktivitet 180 MBq.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"185\" fill=\"white\"/><rect x=\"38\" y=\"61\" width=\"63\" height=\"75\" rx=\"9\" fill=\"#e4edf5\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"53\" y=\"48\" width=\"33\" height=\"13\" rx=\"0\" fill=\"#c5d4e0\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"70\" y=\"35\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">? MBq</text><text x=\"70\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">08:00</text><rect x=\"379\" y=\"61\" width=\"63\" height=\"75\" rx=\"9\" fill=\"#e4edf5\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"394\" y=\"48\" width=\"33\" height=\"13\" rx=\"0\" fill=\"#c5d4e0\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"410\" y=\"35\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">180 MBq</text><text x=\"410\" y=\"161\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">11:40</text><path d=\"M125 96L355 96\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M347.02 100.16L355 96L347.02 91.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><text x=\"240\" y=\"76\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">220 min</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Transporten tar \\(220/110=2\\) halveringstider. Då återstår \\(1/4\\) av startaktiviteten.</p></li><li><p>För att en fjärdedel ska vara 180 MBq måste startaktiviteten vara</p><p>\\[A_0=4\\cdot180=720\\ \\mathrm{MBq}.\\]</p></li><li><p>Startaktiviteten ska vara 720 MBq.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 720 MBq.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{220}{110}=2\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\), lös ut \\(A_0\\)</p><p>En fjärdedel är kvar när partiet kommer fram.</p><div class=\"facit-matte\">\\[A_0=4\\cdot180=720\\ \\mathrm{MBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 720 MBq.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
@@ -205454,7 +205454,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur stor del av startaktiviteten återstår efter två halveringar?</p>",
+  "ledtrad": "<p>Hur stor del av startaktiviteten är kvar när partiet kommer fram?</p>",
   "svarFormat": "numeriskt",
   "svarEnhet": "MBq"
 },
@@ -205466,7 +205466,7 @@ window.BANK = [
   "typ": "bakgrund i kamerans mätning",
   "poang": "(1/0/0)",
   "t": "<p>Kameran registrerar 180 pulser på 30 s med spårämnet på plats. Utan spårämnet registreras i genomsnitt 60 pulser på samma tid. Hur många av de 180 pulserna uppskattas komma från spårämnet?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 285\" role=\"img\" aria-label=\"Antal pulser under 30 s: Med spårämne 180, Utan spårämne 60\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"285\" fill=\"white\"/><text x=\"65\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#243447\">Antal pulser under 30 s</text><path d=\"M65 230.0L450 230.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"235.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">0</text><path d=\"M65 183.75L450 183.75\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"188.75\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">50</text><path d=\"M65 137.5L450 137.5\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"142.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">100</text><path d=\"M65 91.25L450 91.25\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"96.25\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">150</text><path d=\"M65 45.0L450 45.0\" fill=\"none\" stroke=\"#d6dfe8\" stroke-width=\"1\"/><text x=\"55\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">200</text><path d=\"M65 45L65 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 230L450 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"119.25\" y=\"63.5\" width=\"84\" height=\"166.5\" rx=\"0\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><text x=\"161.25\" y=\"53.5\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">180</text><text x=\"161.25\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Med spårämne</text><rect x=\"311.75\" y=\"174.5\" width=\"84\" height=\"55.5\" rx=\"0\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><text x=\"353.75\" y=\"164.5\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">60</text><text x=\"353.75\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Utan spårämne</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mätningen med spårämnet innehåller även pulser från bakgrunden. Dra därför bort bakgrundens bidrag för samma mättid:</p><p>\\[180-60=120.\\]</p></li><li><p><strong>Ungefär 120 pulser kommer från spårämnet.</strong> Detta är antalet registrerade pulser, inte spårämnets aktivitet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 120 pulser.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort bakgrunden: \\(N=N_{\\text{total}}-N_{\\text{bakgrund}}\\)</p><p>Båda mätningarna pågick lika länge.</p><div class=\"facit-matte\">\\[N=180-60=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 120 pulser.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
@@ -205493,7 +205493,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Två vävnadsprover absorberar lika mycket strålningsenergi. Vilket prov får störst absorberad dos?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 225\" role=\"img\" aria-label=\"Prov A har massan 10 g och absorberar 2 mJ. Prov B har massan 20 g och absorberar 2 mJ.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"225\" fill=\"white\"/><text x=\"120\" y=\"26\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Prov A</text><text x=\"360\" y=\"26\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Prov B</text><text x=\"120\" y=\"66\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">2 mJ absorberas</text><text x=\"360\" y=\"66\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">2 mJ absorberas</text><path d=\"M120 83L120 119\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M115.84 111.02L120 119L124.16 111.02\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M360 83L360 119\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M355.84 111.02L360 119L364.16 111.02\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><rect x=\"80\" y=\"130\" width=\"80\" height=\"65\" rx=\"5\" fill=\"#e6eff7\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"285\" y=\"130\" width=\"150\" height=\"65\" rx=\"5\" fill=\"#e6eff7\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"120\" y=\"170\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">10 g</text><text x=\"360\" y=\"170\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">20 g</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Prov A får störst dos.</strong> Dosen är absorberad energi per kilogram.</p><p>\\[D_A=\\frac{0{,}002}{0{,}010}=0{,}20\\ \\mathrm{Gy},\\qquad D_B=\\frac{0{,}002}{0{,}020}=0{,}10\\ \\mathrm{Gy}.\\]</p></li><li><p>Samma energi i halva massan ger dubbelt så stor dos.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Prov A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\frac{E}{m}\\)</p><div class=\"facit-matte\">\\[D_A=\\frac{0{,}002}{0{,}010}=0{,}20\\ \\mathrm{Gy}\\]</div><div class=\"facit-matte\">\\[D_B=\\frac{0{,}002}{0{,}020}=0{,}10\\ \\mathrm{Gy}\\]</div><p>Samma energi i halva massan ger dubbelt så stor dos.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Prov A.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "begrepp",
@@ -205508,7 +205508,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Jämför hur mycket energi varje kilogram får.</p>",
+  "ledtrad": "<p>Hur mycket energi får varje kilogram?</p>",
   "alternativ": [
     {
       "txt": "B, eftersom provet har större massa.",
@@ -205541,7 +205541,7 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>Tre spårämnen har halveringstiderna i tabellen. Efter 2 h ska minst 25 % av startaktiviteten finnas kvar. Efter 24 h ska högst 1 % finnas kvar. Vilket ämne uppfyller båda kraven?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 240\" role=\"img\" aria-label=\"Tabell: ämne A halveringstid 20 min, B 2 h och C 10 dygn.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"240\" fill=\"white\"/><text x=\"105\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">Ämne</text><text x=\"315\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">Halveringstid</text><rect x=\"45\" y=\"52\" width=\"390\" height=\"52\" rx=\"4\" fill=\"#edf3f8\" stroke=\"#cbd7e3\" stroke-width=\"2\"/><text x=\"105\" y=\"85\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">A</text><text x=\"315\" y=\"85\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">20 min</text><rect x=\"45\" y=\"109\" width=\"390\" height=\"52\" rx=\"4\" fill=\"white\" stroke=\"#cbd7e3\" stroke-width=\"2\"/><text x=\"105\" y=\"142\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">B</text><text x=\"315\" y=\"142\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">2 h</text><rect x=\"45\" y=\"166\" width=\"390\" height=\"52\" rx=\"4\" fill=\"#edf3f8\" stroke=\"#cbd7e3\" stroke-width=\"2\"/><text x=\"105\" y=\"199\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">C</text><text x=\"315\" y=\"199\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">10 dygn</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Ämne B uppfyller båda kraven.</strong> Efter 2 h har en halveringstid gått: 50 % finns kvar. Efter 24 h har tolv halveringstider gått:</p><p>\\[100\\cdot2^{-12}\\approx0{,}0244\\,\\%.\\]</p></li><li><p>A klarar inte det första kravet: efter sex halveringar återstår bara \\(100/64\\approx1{,}56\\,\\%\\).</p></li><li><p>C klarar inte det andra: efter ett dygn återstår \\(100\\cdot2^{-1/10}\\approx93{,}3\\,\\%\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ämne B.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som är kvar: \\(\\left(\\frac{1}{2}\\right)^n\\), där \\(n=\\frac{t}{T_{1/2}}\\)</p></li><li><p class=\"facit-rubrik\">Ämne A efter 2 h</p><p>Sex halveringstider har gått. Det är mindre än 25 %, så A räcker inte.</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^6\\approx0{,}0156\\]</div></li><li><p class=\"facit-rubrik\">Ämne B efter 2 h och 24 h</p><p>Efter 2 h har en halveringstid gått, och 50 % är kvar. Efter 24 h har tolv halveringstider gått, och mindre än 1 % är kvar.</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^{12}\\approx0{,}000244\\]</div></li><li><p class=\"facit-rubrik\">Ämne C efter 24 h</p><p>Bara en tiondels halveringstid har gått. Det är mycket mer än 1 %, så C finns kvar för länge.</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^{0{,}1}\\approx0{,}933\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ämne B.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "begrepp",
@@ -205556,7 +205556,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Kontrollera aktiviteten efter båda tiderna för varje ämne.</p>",
+  "ledtrad": "<p>Hur många halveringstider är 2 h och 24 h för varje ämne?</p>",
   "alternativ": [
     {
       "txt": "Ämne A",
@@ -205588,7 +205588,7 @@ window.BANK = [
   "typ": "Elementarpartikel i en atommodell",
   "poang": "(1/0/0)",
   "t": "<p>Vilken markerad del i atommodellen är en elementarpartikel?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 325\" role=\"img\" aria-label=\"A pekar på elektronen, B på protonen, C på atomkärnan. D är hela atomen.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"325\" fill=\"white\"/><ellipse cx=\"240\" cy=\"150\" rx=\"140\" ry=\"100\" fill=\"none\" stroke=\"#94a7b9\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"150\" r=\"43\" fill=\"#f1f5fa\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"222\" cy=\"150\" r=\"15\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"222\" y=\"156\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">p</text><circle cx=\"258\" cy=\"150\" r=\"15\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"258\" y=\"156\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">n</text><circle cx=\"380\" cy=\"150\" r=\"16\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"380\" y=\"156\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">e−</text><path d=\"M403 123L391 139\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"421\" y=\"118\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243447\">A</text><path d=\"M155 131L206 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"139\" y=\"128\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243447\">B</text><path d=\"M240 79L240 107\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"67\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243447\">C</text><text x=\"240\" y=\"280\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">D = hela atomen</text><text x=\"240\" y=\"306\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">Förenklad atommodell</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>A, elektronen, är en elementarpartikel.</strong> Den är inte uppbyggd av mindre partiklar enligt standardmodellen.</p></li><li><p>Protonen består av kvarkar. Atomkärnan består här av en proton och en neutron, och hela atomen innehåller dessutom en elektron.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, elektronen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En elementarpartikel består inte av mindre delar</p><p>Elektronen är en elementarpartikel. Protonen består av kvarkar, kärnan av protoner och neutroner och atomen av kärnan och elektroner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, elektronen.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "begrepp",
@@ -205636,7 +205636,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vilken bild visar kvarkinnehållet i en neutron?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 225\" role=\"img\" aria-label=\"Bild A: u, u, d. Bild B: u, d, d.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"225\" fill=\"white\"/><text x=\"130\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243447\">Bild A</text><text x=\"350\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243447\">Bild B</text><circle cx=\"130\" cy=\"133\" r=\"59\" fill=\"#f1f5fa\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"107\" cy=\"119\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"107\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">u</text><circle cx=\"153\" cy=\"119\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"153\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">u</text><circle cx=\"130\" cy=\"160\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"130\" y=\"166\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">d</text><circle cx=\"350\" cy=\"133\" r=\"59\" fill=\"#f1f5fa\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"327\" cy=\"119\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"327\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">u</text><circle cx=\"373\" cy=\"119\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"373\" y=\"125\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">d</text><circle cx=\"350\" cy=\"160\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"350\" y=\"166\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">d</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Bild B.</strong> En neutron innehåller en u-kvark och två d-kvarkar: udd.</p></li><li><p>Deras laddningar tar ut varandra: \\(\\frac{2}{3}e-\\frac{1}{3}e-\\frac{1}{3}e=0\\). Bild A visar protonens kvarkinnehåll, uud.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bild B.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop kvarkarnas laddningar: \\(u=+\\frac{2}{3}e\\) och \\(d=-\\frac{1}{3}e\\)</p><p>Neutronen är oladdad. Det stämmer med udd:</p><div class=\"facit-matte\">\\[\\frac{2}{3}-\\frac{1}{3}-\\frac{1}{3}=0\\]</div><p>Bild A visar uud, som är en proton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bild B.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "begrepp",
@@ -205651,7 +205651,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Jämför de två partiklarnas kvarkinnehåll i formelsamlingen.</p>",
+  "ledtrad": "<p>Vilken laddning ska kvarkarna ha tillsammans?</p>",
   "alternativ": [
     {
       "txt": "Bild B",
@@ -205684,7 +205684,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>En neutron omvandlas till en proton. En elektron och en antineutrino avges. Vilken förändring sker bland kvarkarna i neutronen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Neutron med udd omvandlas till proton med uud. En elektron och en antineutrino avges.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"250\" fill=\"white\"/><text x=\"100\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Neutron</text><text x=\"310\" y=\"30\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Proton</text><circle cx=\"100\" cy=\"120\" r=\"59\" fill=\"#f1f5fa\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"77\" cy=\"106\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"77\" y=\"112\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">u</text><circle cx=\"123\" cy=\"106\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"123\" y=\"112\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">d</text><circle cx=\"100\" cy=\"147\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"100\" y=\"153\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">d</text><circle cx=\"310\" cy=\"120\" r=\"59\" fill=\"#f1f5fa\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"287\" cy=\"106\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"287\" y=\"112\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">u</text><circle cx=\"333\" cy=\"106\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"333\" y=\"112\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">u</text><circle cx=\"310\" cy=\"147\" r=\"18\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"310\" y=\"153\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">d</text><path d=\"M171 118L238 118\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M230.02 122.16L238 118L230.02 113.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><text x=\"240\" y=\"222\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">En elektron och en antineutrino avges.</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>En d-kvark omvandlas till en u-kvark.</strong> Då ändras udd till uud.</p></li><li><p>Nukleonens laddning ökar från 0 till +e. Den avgivna elektronen har laddningen −e, så den sammanlagda laddningen är fortfarande noll. Antineutrinon är oladdad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En d-kvark omvandlas till en u-kvark.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför kvarkarna: udd blir uud</p><p>En d-kvark har blivit en u-kvark.</p></li><li><p class=\"facit-rubrik\">Laddningen bevaras: \\(0=+e-e+0\\)</p><p>Nukleonens laddning ökar från 0 till \\(+e\\). Elektronen tar med sig \\(-e\\), och antineutrinon är oladdad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En d-kvark omvandlas till en u-kvark.</p></div>",
   "familj": "Kvarkarnas laddning",
   "formaga": [
     "begrepp",
@@ -205732,7 +205732,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Figuren visar kvarkinnehållet i en neutron och en antineutron. Vilket påstående om antineutronen stämmer?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 245\" role=\"img\" aria-label=\"Neutron: u d d. Antineutron: anti-u anti-d anti-d.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"245\" fill=\"white\"/><rect x=\"20\" y=\"55\" width=\"200\" height=\"160\" rx=\"12\" fill=\"#edf3fb\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"260\" y=\"55\" width=\"200\" height=\"160\" rx=\"12\" fill=\"#edf3fb\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"120\" y=\"35\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">Neutron</text><text x=\"360\" y=\"35\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">Antineutron</text><text x=\"120\" y=\"95\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">u</text><text x=\"120\" y=\"140\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">d</text><text x=\"120\" y=\"185\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">d</text><text x=\"360\" y=\"95\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">anti-u</text><text x=\"360\" y=\"140\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">anti-d</text><text x=\"360\" y=\"185\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">anti-d</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Antineutronen är oladdad och består av antikvarkar.</strong> Antikvarkarna har motsatta laddningar mot motsvarande kvarkar.</p></li><li><p>Summan blir \\(-\\frac{2}{3}e+\\frac{1}{3}e+\\frac{1}{3}e=0\\). Noll laddning betyder alltså inte att neutronen och antineutronen är samma partikel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den är oladdad och består av antikvarkar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antikvarkar har motsatt laddning: \\(\\bar u=-\\frac{2}{3}e\\) och \\(\\bar d=+\\frac{1}{3}e\\)</p><div class=\"facit-matte\">\\[-\\frac{2}{3}+\\frac{1}{3}+\\frac{1}{3}=0\\]</div><p>Antineutronen är alltså oladdad, precis som neutronen. Ändå är de olika partiklar, eftersom den ena består av kvarkar och den andra av antikvarkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den är oladdad och består av antikvarkar.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "begrepp",
@@ -205747,7 +205747,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>En antipartikel har motsatt laddning mot sin motsvarande partikel. Vad blir summan här?</p>",
+  "ledtrad": "<p>En antipartikel har motsatt laddning mot sin partikel. Vad blir summan här?</p>",
   "alternativ": [
     {
       "txt": "Den är samma partikel som neutronen eftersom båda är oladdade.",
@@ -205779,7 +205779,7 @@ window.BANK = [
   "typ": "Räkna kvarkar i en atomkärna",
   "poang": "(1/0/0)",
   "t": "<p>Figuren visar en förenklad modell av en atom. Hur många kvarkar finns det i atomkärnan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 325\" role=\"img\" aria-label=\"Atomkärnan innehåller tre protoner och fyra neutroner. Tre elektroner finns utanför kärnan.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"325\" fill=\"white\"/><ellipse cx=\"240\" cy=\"150\" rx=\"173\" ry=\"112\" fill=\"none\" stroke=\"#94a7b9\" stroke-width=\"2\"/><ellipse cx=\"240\" cy=\"150\" rx=\"109\" ry=\"62\" fill=\"#f1f5fa\" stroke=\"#94a7b9\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"125\" r=\"17\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"200\" y=\"131\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">p</text><circle cx=\"240\" cy=\"125\" r=\"17\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"131\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">p</text><circle cx=\"280\" cy=\"125\" r=\"17\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"280\" y=\"131\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">p</text><circle cx=\"180\" cy=\"170\" r=\"17\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"180\" y=\"176\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">n</text><circle cx=\"220\" cy=\"170\" r=\"17\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"220\" y=\"176\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">n</text><circle cx=\"260\" cy=\"170\" r=\"17\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"260\" y=\"176\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">n</text><circle cx=\"300\" cy=\"170\" r=\"17\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"300\" y=\"176\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">n</text><circle cx=\"413.0\" cy=\"150.0\" r=\"16\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"413.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">e−</text><circle cx=\"153.5\" cy=\"246.99\" r=\"16\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"153.5\" y=\"252.99\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">e−</text><circle cx=\"153.5\" cy=\"53.01\" r=\"16\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"153.5\" y=\"59.01\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">e−</text><text x=\"240\" y=\"299\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">p = proton     n = neutron</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kärnan innehåller 3 protoner och 4 neutroner, alltså \\(3+4=7\\) partiklar.</p></li><li><p>Varje proton och neutron innehåller tre kvarkar. Antalet blir därför \\(7\\cdot3=\\mathbf{21}\\).</p></li><li><p>Elektronerna utanför kärnan består inte av kvarkar och räknas inte med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 kvarkar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal nukleoner: \\(A=Z+N\\)</p><div class=\"facit-matte\">\\[A=3+4=7\\]</div></li><li><p class=\"facit-rubrik\">Tre kvarkar i varje nukleon: \\(3A\\)</p><div class=\"facit-matte\">\\[3\\cdot7=21\\]</div><p>Elektronerna är elementarpartiklar och innehåller inga kvarkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 kvarkar.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "procedur"
@@ -205793,7 +205793,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur många protoner och neutroner finns i kärnan, och hur många kvarkar innehåller var och en?</p>",
+  "ledtrad": "<p>Hur många protoner och neutroner finns i kärnan, och hur många kvarkar består var och en av?</p>",
   "svarFormat": "antal_satt",
   "svarEnhet": null
 },
@@ -205806,7 +205806,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Saga säger: ”Alla oladdade partiklar är elementarpartiklar.” Vilken partikel i figuren visar att det är fel?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 230\" role=\"img\" aria-label=\"Neutron, foton och neutrino har alla laddningen noll.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"230\" fill=\"white\"/><rect x=\"20\" y=\"50\" width=\"130\" height=\"150\" rx=\"12\" fill=\"#edf3fb\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"85\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Neutron</text><circle cx=\"85\" cy=\"105\" r=\"27\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"85\" y=\"113\" font-family=\"Arial,sans-serif\" font-size=\"27\" text-anchor=\"middle\" fill=\"#243447\">n</text><text x=\"85\" y=\"175\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Laddning 0</text><rect x=\"175\" y=\"50\" width=\"130\" height=\"150\" rx=\"12\" fill=\"#edf3fb\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Foton</text><circle cx=\"240\" cy=\"105\" r=\"27\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"240\" y=\"113\" font-family=\"Arial,sans-serif\" font-size=\"27\" text-anchor=\"middle\" fill=\"#243447\">γ</text><text x=\"240\" y=\"175\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Laddning 0</text><rect x=\"330\" y=\"50\" width=\"130\" height=\"150\" rx=\"12\" fill=\"#edf3fb\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"395\" y=\"32\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">Neutrino</text><circle cx=\"395\" cy=\"105\" r=\"27\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"395\" y=\"113\" font-family=\"Arial,sans-serif\" font-size=\"27\" text-anchor=\"middle\" fill=\"#243447\">ν</text><text x=\"395\" y=\"175\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Laddning 0</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Neutronen.</strong> Den är oladdad men består av tre kvarkar. Den är därför ingen elementarpartikel.</p></li><li><p>Fotonen och neutrinon är elementarpartiklar enligt standardmodellen. Laddningen ensam avgör alltså inte om en partikel är elementar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En elementarpartikel består inte av mindre delar</p><p>Neutronen är oladdad men består av tre kvarkar. Den är alltså ingen elementarpartikel, och Saga har fel. Fotonen och neutrinon är däremot både oladdade och elementära.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronen.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "begrepp",
@@ -205854,7 +205854,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>En proton i en atomkärna omvandlas till en neutron. Samtidigt avges partikeln X och en oladdad neutrino. Vilken partikel kan X vara?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 245\" role=\"img\" aria-label=\"I en atomkärna: proton blir neutron plus X plus neutrino.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"245\" fill=\"white\"/><text x=\"75\" y=\"35\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"start\" fill=\"#243447\">I en atomkärna</text><circle cx=\"65\" cy=\"120\" r=\"27\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"65\" y=\"126\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">p</text><path d=\"M110 120L161 120\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><path d=\"M153.02 124.16L161 120L153.02 115.84\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"3\"/><circle cx=\"210\" cy=\"120\" r=\"27\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"210\" y=\"126\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">n</text><text x=\"257\" y=\"129\" font-family=\"Arial,sans-serif\" font-size=\"27\" text-anchor=\"middle\" fill=\"#243447\">+</text><circle cx=\"305\" cy=\"120\" r=\"27\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"305\" y=\"126\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">X</text><text x=\"351\" y=\"129\" font-family=\"Arial,sans-serif\" font-size=\"27\" text-anchor=\"middle\" fill=\"#243447\">+</text><circle cx=\"404\" cy=\"120\" r=\"27\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"404\" y=\"126\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">ν</text><text x=\"305\" y=\"182\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">okänd partikel</text><text x=\"404\" y=\"216\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">neutrino</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Laddningen måste vara lika stor före och efter omvandlingen.</p></li><li><p>Protonens laddning är +e. Neutronen och neutrinon är oladdade, så X måste bära hela laddningen +e.</p></li><li><p><strong>X är en positron</strong>, elektronens antipartikel med positiv laddning. Detta sker vid beta-plus-sönderfall i en atomkärna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras: \\(+e=0+q_X+0\\)</p><p>Protonen har laddningen \\(+e\\). Neutronen och neutrinon är oladdade, så X har laddningen \\(+e\\).</p></li><li><p class=\"facit-rubrik\">Vilken partikel är det?</p><p>Positronen är elektronens antipartikel och har laddningen \\(+e\\). Omvandlingen är ett beta-plus-sönderfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En positron.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "begrepp",
@@ -205869,7 +205869,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilken laddning måste X ha för att den sammanlagda laddningen ska bevaras?</p>",
+  "ledtrad": "<p>Vilken laddning måste X ha?</p>",
   "alternativ": [
     {
       "txt": "En elektron",
@@ -205902,7 +205902,7 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>I tabellen visas fyra partikelpar och deras kvarkinnehåll. Vilket par har den totala elektriska laddningen noll?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" role=\"img\" aria-label=\"A: uud och uud. B: udd och uud. C: uud och anti-u anti-u anti-d. D: udd och anti-u anti-u anti-d.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"300\" fill=\"white\"/><rect x=\"15\" y=\"15\" width=\"450\" height=\"265\" rx=\"0\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><rect x=\"15\" y=\"15\" width=\"450\" height=\"45\" rx=\"0\" fill=\"#e4f0f8\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"50\" y=\"44\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">Par</text><text x=\"160\" y=\"44\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">Partikel 1</text><text x=\"345\" y=\"44\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">Partikel 2</text><path d=\"M15 60L465 60\" fill=\"none\" stroke=\"#94a7b9\" stroke-width=\"1\"/><text x=\"50\" y=\"95\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">A</text><text x=\"160\" y=\"95\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">uud</text><text x=\"345\" y=\"95\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">uud</text><path d=\"M15 115L465 115\" fill=\"none\" stroke=\"#94a7b9\" stroke-width=\"1\"/><text x=\"50\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">B</text><text x=\"160\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">udd</text><text x=\"345\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">uud</text><path d=\"M15 170L465 170\" fill=\"none\" stroke=\"#94a7b9\" stroke-width=\"1\"/><text x=\"50\" y=\"205\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">C</text><text x=\"160\" y=\"205\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">uud</text><text x=\"345\" y=\"205\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">anti-u anti-u anti-d</text><path d=\"M15 225L465 225\" fill=\"none\" stroke=\"#94a7b9\" stroke-width=\"1\"/><text x=\"50\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">D</text><text x=\"160\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#243447\">udd</text><text x=\"345\" y=\"260\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">anti-u anti-u anti-d</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För uud blir laddningen \\(\\frac23e+\\frac23e-\\frac13e=+e\\). För udd är summan 0.</p></li><li><p>Antikvarkar har motsatta laddningar. För anti-u anti-u anti-d blir summan \\(-\\frac23e-\\frac23e+\\frac13e=-e\\).</p></li><li><p><strong>Par C</strong> har därför \\(+e-e=0\\). De andra parens laddningar är A: +2e, B: +e och D: −e.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Par C.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop kvarkarnas laddningar: \\(u=+\\frac{2}{3}e\\) och \\(d=-\\frac{1}{3}e\\)</p><p>Partikeln uud har laddningen \\(+e\\) och udd har laddningen 0.</p><div class=\"facit-matte\">\\[\\frac{2}{3}+\\frac{2}{3}-\\frac{1}{3}=1\\]</div><div class=\"facit-matte\">\\[\\frac{2}{3}-\\frac{1}{3}-\\frac{1}{3}=0\\]</div></li><li><p class=\"facit-rubrik\">Antikvarkar har motsatt laddning: \\(\\bar u=-\\frac{2}{3}e\\) och \\(\\bar d=+\\frac{1}{3}e\\)</p><p>Den partikel som består av två anti-u och en anti-d har laddningen \\(-e\\).</p></li><li><p class=\"facit-rubrik\">Jämför paren</p><p>Par C har laddningen \\(+e-e=0\\). De andra paren har laddningarna \\(+2e\\) (A), \\(+e\\) (B) och \\(-e\\) (D).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Par C.</p></div>",
   "familj": "Kvarkarnas laddning",
   "formaga": [
     "begrepp",
@@ -205917,7 +205917,7 @@ window.BANK = [
   "geogebra": false,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Bestäm först varje partikels laddning. Antikvarkarnas laddningar är motsatta kvarkarnas.</p>",
+  "ledtrad": "<p>Vilken laddning har varje partikel? Antikvarkar har motsatt laddning mot kvarkar.</p>",
   "alternativ": [
     {
       "txt": "Par B",
@@ -220487,7 +220487,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad krävs för att en uran-235-kärna ska klyvas i en kärnreaktor?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Kärnan fångar in en långsam neutron. Då blir den instabil och delas i två mindre kärnor och några neutroner.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Att kärnan fångar in en långsam neutron.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klyvningen startar med en neutron</p><p>Kärnan fångar in en långsam neutron och blir instabil. Den delas i två mindre kärnor, och några nya neutroner frigörs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att kärnan fångar in en långsam neutron.</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "begrepp"
@@ -220560,14 +220560,14 @@ window.BANK = [
   "typ": "atomnummer på okänt fragment",
   "poang": "(1/0/0)",
   "t": "<p>En klyvning kan skrivas \\[{}^{235}_{92}\\mathrm U+{}^{1}_{0}\\mathrm n\\rightarrow{}^{141}_{56}\\mathrm{Ba}+X+3\\,{}^{1}_{0}\\mathrm n.\\] Vilket atomnummer har \\(X\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Laddningen bevaras. Neutronerna har atomnummer 0.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[92=56+Z\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[Z=36\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 36 (krypton).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><p>Neutronerna saknar laddning och har atomnumret 0.</p><div class=\"facit-matte\">\\[92=56+Z\\]</div><div class=\"facit-matte\">\\[Z=36\\]</div><p>Atomnumret 36 är krypton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 (krypton).</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fission__fission_och_energiutvinning",
   "självrättning": true,
-  "ledtrad": "<p>Summan av atomnumren före ska vara lika med summan efter.</p>",
+  "ledtrad": "<p>Vilket atomnummer har en neutron? Summan av atomnumren är lika före och efter.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -220587,7 +220587,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Varför kan klyvningen av uran-235 bli en kedjereaktion?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Varje klyvning ger två eller tre nya neutroner. De kan i sin tur klyva nya urankärnor.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Varje klyvning frigör nya neutroner som kan klyva fler kärnor.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje klyvning ger två eller tre nya neutroner</p><p>Neutronerna kan träffa andra urankärnor och klyva dem. Då kommer nya neutroner, och klyvningarna kan fortsätta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje klyvning frigör nya neutroner som kan klyva fler kärnor.</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "begrepp"
@@ -220635,7 +220635,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad har moderatorn, till exempel vatten, för uppgift i en kärnreaktor?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Neutronerna från en klyvning är mycket snabba. Moderatorn bromsar dem, och långsamma neutroner fångas lättare in av uran-235.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Att bromsa neutronerna.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Långsamma neutroner fångas lättare in</p><p>Neutronerna från en klyvning är mycket snabba. När de krockar med moderatorns atomkärnor förlorar de fart. Då kan de lättare klyva nya urankärnor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att bromsa neutronerna.</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "begrepp"
@@ -220683,7 +220683,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad händer när styrstavarna sänks längre ner i en kärnreaktor?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Styrstavarna innehåller till exempel bor som fångar neutroner. Färre neutroner kan klyva uran, så antalet klyvningar per sekund minskar.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Antalet klyvningar minskar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Styrstavarna fångar neutroner</p><p>De innehåller till exempel bor. När stavarna sänks ner finns det färre neutroner som kan klyva uran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet klyvningar minskar.</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "begrepp"
@@ -220730,14 +220730,14 @@ window.BANK = [
   "typ": "energi från många klyvningar",
   "poang": "(1/0/0)",
   "t": "<p>Varje klyvning av uran-235 frigör 200 MeV. Hur mycket energi frigör 1 000 klyvningar?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Multiplicera energin per klyvning med antalet klyvningar. 1 GeV = 1 000 MeV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=1000\\cdot200\\ \\mathrm{MeV}=200\\,000\\ \\mathrm{MeV}=200\\ \\mathrm{GeV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 200 GeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=1\\,000\\cdot200=200\\,000\\ \\mathrm{MeV}\\]</div><p>Det är 200 GeV, eftersom 1 GeV är 1 000 MeV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 GeV.</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fission__fission_och_energiutvinning",
   "självrättning": true,
-  "ledtrad": "<p>1 GeV = 1 000 MeV.</p>",
+  "ledtrad": "<p>Hur mycket energi ger en klyvning? Hur många MeV är 1 GeV?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -220757,14 +220757,14 @@ window.BANK = [
   "typ": "MeV till pJ",
   "poang": "(1/0/0)",
   "t": "<p>En klyvning frigör 180 MeV. Hur stor är energin i pJ?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">1 eV = 1,602·10⁻¹⁹ J och 1 pJ = 10⁻¹² J.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=180\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J=2{,}88\\cdot10^{-11}\\ \\mathrm J\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E\\approx28{,}8\\ \\mathrm{pJ}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 28,8 pJ.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=180\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\approx2{,}88\\cdot10^{-11}\\ \\mathrm{J}\\]</div><p>Det är 28,8 pJ, eftersom 1 pJ är \\(10^{-12}\\) J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28,8 pJ.</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fission__fission_och_energiutvinning",
   "självrättning": true,
-  "ledtrad": "<p>Gör om MeV till eV och multiplicera med 1,602·10⁻¹⁹ J.</p>",
+  "ledtrad": "<p>Hur många joule är 1 eV?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -220785,14 +220785,14 @@ window.BANK = [
   "typ": "elektrisk effekt ur verkningsgrad",
   "poang": "(1/0/0)",
   "t": "<p>En reaktor utvecklar värmeeffekten 3 000 MW. Verkningsgraden till el är 33 %. Hur stor elektrisk effekt ger kraftverket?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den elektriska effekten är 33 % av värmeeffekten.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[P_{\\mathrm{el}}=0{,}33\\cdot3000\\ \\mathrm{MW}=990\\ \\mathrm{MW}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 990 MW.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\frac{P_{\\text{nyttig}}}{P_{\\text{tillförd}}}\\), lös ut \\(P_{\\text{nyttig}}\\)</p><div class=\"facit-matte\">\\[P=0{,}33\\cdot3\\,000=990\\ \\mathrm{MW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 990 MW.</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fission__fission_och_energiutvinning",
   "självrättning": true,
-  "ledtrad": "<p>Verkningsgraden anger hur stor andel som blir el.</p>",
+  "ledtrad": "<p>Hur stor andel av värmeeffekten blir el?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -220812,14 +220812,14 @@ window.BANK = [
   "typ": "energi ur massminskning",
   "poang": "(1/0/0)",
   "t": "<p>Vid en klyvning minskar massan med 0,20 u. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Massan 1 u motsvarar energin 931,5 MeV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=0{,}20\\cdot931{,}5\\ \\mathrm{MeV}=186{,}3\\ \\mathrm{MeV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 186,3 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}20\\cdot931{,}5=186{,}3\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 186,3 MeV.</p></div>",
   "familj": "Fission och energiutvinning",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fission__fission_och_energiutvinning",
   "självrättning": true,
-  "ledtrad": "<p>Multiplicera massminskningen med 931,5 MeV per u.</p>",
+  "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -220866,14 +220866,14 @@ window.BANK = [
   "typ": "masstal på partikeln X",
   "poang": "(1/0/0)",
   "t": "<p>Två deuteriumkärnor slås ihop: \\[{}^{2}_{1}\\mathrm H+{}^{2}_{1}\\mathrm H\\rightarrow{}^{3}_{2}\\mathrm{He}+X.\\] Vilket masstal har \\(X\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Masstalet bevaras.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[2+2=3+A\\Rightarrow A=1\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Atomnumret blir \\(1+1-2=0\\), så \\(X\\) är en neutron.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[2+2=3+A\\]</div><div class=\"facit-matte\">\\[A=1\\]</div><p>Atomnumret blir \\(1+1-2=0\\), så \\(X\\) är en neutron.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>Summan av masstalen före ska vara lika med summan efter.</p>",
+  "ledtrad": "<p>Summan av masstalen är lika före och efter reaktionen.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -220893,7 +220893,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>I solen sker reaktionen \\[{}^{3}_{2}\\mathrm{He}+{}^{3}_{2}\\mathrm{He}\\rightarrow{}^{4}_{2}\\mathrm{He}+2X.\\] Vilken partikel är \\(X\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Masstal: \\(6=4+2A\\), så \\(A=1\\). Atomnummer: \\(4=2+2Z\\), så \\(Z=1\\). En partikel med masstal 1 och atomnummer 1 är en proton.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> En proton.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[3+3=4+2A\\]</div><div class=\"facit-matte\">\\[A=1\\]</div></li><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><div class=\"facit-matte\">\\[2+2=2+2Z\\]</div><div class=\"facit-matte\">\\[Z=1\\]</div></li><li><p class=\"facit-rubrik\">Vilken partikel är det?</p><p>Masstal 1 och atomnummer 1 är en vätekärna, alltså en proton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En proton.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "begrepp",
@@ -220901,7 +220901,7 @@ window.BANK = [
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>Bestäm masstal och atomnummer för X med bevarandelagarna.</p>",
+  "ledtrad": "<p>Det bildas två likadana partiklar. Vilket masstal och atomnummer får var och en?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -220942,7 +220942,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Var sker fusion naturligt?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">I stjärnornas inre är temperaturen och trycket så höga att lätta kärnor kan slås ihop.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> I stjärnornas inre.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fusion kräver mycket hög temperatur</p><p>I en stjärnas inre är det flera miljoner grader varmt och trycket är mycket högt. Där kommer lätta kärnor så nära varandra att de kan slås ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I stjärnornas inre.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "begrepp"
@@ -220990,7 +220990,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vilket grundämne bildas när väte fusionerar i solen?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">I solen slås fyra vätekärnor (protoner) i flera steg ihop till en heliumkärna.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Helium.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra vätekärnor blir en heliumkärna</p><p>Protonerna slås ihop i flera steg. Två av dem blir neutroner på vägen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Helium.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "begrepp"
@@ -221037,14 +221037,14 @@ window.BANK = [
   "typ": "energi ur liten massminskning",
   "poang": "(1/0/0)",
   "t": "<p>Vid en fusionsreaktion minskar massan med 0,0034 u. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Massan 1 u motsvarar 931,5 MeV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=0{,}0034\\cdot931{,}5\\ \\mathrm{MeV}\\approx3{,}2\\ \\mathrm{MeV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 3,2 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0034\\cdot931{,}5\\approx3{,}2\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,2 MeV.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>Multiplicera med 931,5 MeV per u.</p>",
+  "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221065,14 +221065,14 @@ window.BANK = [
   "typ": "E = mc² med milligram",
   "poang": "(1/0/0)",
   "t": "<p>Vid fusion i en testreaktor omvandlas 2,0 mg massa till energi. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Använd \\(E=mc^2\\) med massan i kg: 2,0 mg = 2,0·10⁻⁶ kg.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^{-6}\\cdot(3{,}0\\cdot10^{8})^2\\ \\mathrm J=1{,}8\\cdot10^{11}\\ \\mathrm J=180\\ \\mathrm{GJ}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 180 GJ.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><p>Massan är 2,0 mg, alltså \\(2{,}0\\cdot10^{-6}\\) kg.</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^{-6}\\cdot(3{,}00\\cdot10^8)^2=1{,}8\\cdot10^{11}\\ \\mathrm{J}\\]</div><p>Det är 180 GJ, eftersom 1 GJ är \\(10^9\\) J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180 GJ.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>1 GJ = 10⁹ J.</p>",
+  "ledtrad": "<p>Vilken enhet måste massan ha i \\(E=mc^2\\)?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221093,7 +221093,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad har klyvning av uran-235 och fusion av väte till helium gemensamt?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">I just de här reaktionerna har produkterna tillsammans mindre massa än partiklarna hade före reaktionen. Masskillnaden motsvarar den energi som frigörs.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Massan minskar och energi frigörs.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\,c^2\\)</p><p>I båda reaktionerna har produkterna mindre massa än partiklarna hade före. Massminskningen motsvarar energin som frigörs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan minskar och energi frigörs.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "begrepp"
@@ -221140,14 +221140,14 @@ window.BANK = [
   "typ": "energi från många D–T-reaktioner",
   "poang": "(1/0/0)",
   "t": "<p>En D–T-reaktion frigör 17,6 MeV. Hur mycket energi frigör 2,0·10⁶ sådana reaktioner?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Gör om till joule med 1 eV = 1,602·10⁻¹⁹ J och multiplicera med antalet reaktioner.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^{6}\\cdot17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\approx5{,}6\\cdot10^{-6}\\ \\mathrm J\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 5,6 µJ.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från MeV till joule: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=17{,}6\\cdot1{,}602\\cdot10^{-13}\\approx2{,}82\\cdot10^{-12}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=2{,}0\\cdot10^6\\cdot2{,}82\\cdot10^{-12}\\approx5{,}6\\cdot10^{-6}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,6 µJ.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>1 µJ = 10⁻⁶ J.</p>",
+  "ledtrad": "<p>Hur många joule ger en reaktion?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221168,14 +221168,14 @@ window.BANK = [
   "typ": "energi per nukleon",
   "poang": "(1/0/0)",
   "t": "<p>En D–T-reaktion \\({}^{2}\\mathrm H+{}^{3}\\mathrm H\\) frigör 17,6 MeV. Hur mycket energi blir det per nukleon i bränslet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Deuterium har 2 nukleoner och tritium 3, sammanlagt 5.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{17{,}6}{5}\\ \\mathrm{MeV}\\approx3{,}5\\ \\mathrm{MeV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 MeV per nukleon.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal nukleoner: \\(A=2+3\\)</p><p>Deuterium har 2 nukleoner och tritium har 3, alltså 5 tillsammans.</p></li><li><p class=\"facit-rubrik\">Energi per nukleon: \\(\\frac{E}{A}\\)</p><div class=\"facit-matte\">\\[\\frac{17{,}6}{5}\\approx3{,}5\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 MeV per nukleon.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>Räkna nukleonerna i deuterium och tritium.</p>",
+  "ledtrad": "<p>Hur många nukleoner finns i deuterium och tritium tillsammans?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221197,7 +221197,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Varför är det svårt att bygga en fusionsreaktor som ger el?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Kärnorna stöter bort varandra. För att de ska komma tillräckligt nära måste bränslet vara över hundra miljoner grader varmt, och det heta plasmat måste hållas på plats utan att röra väggarna.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Bränslet måste vara extremt varmt och hållas inneslutet.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärnorna stöter bort varandra</p><p>Bränslet måste vara över hundra miljoner grader varmt för att kärnorna ska komma tillräckligt nära varandra.</p></li><li><p class=\"facit-rubrik\">Det heta bränslet måste hållas på plats</p><p>Vid så hög temperatur är bränslet ett plasma. Det får inte röra väggarna, för då kyls det av. Därför hålls det på plats med till exempel magnetfält.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bränslet måste vara extremt varmt och hållas inneslutet.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "begrepp"
@@ -221245,7 +221245,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vilken strålning ligger mellan synligt ljus och röntgenstrålning i det elektromagnetiska spektrumet?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Ordningen efter ökande frekvens är radiovågor, mikrovågor, IR, synligt ljus, UV, röntgen och gamma.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Ultraviolett strålning.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spektrumet efter ökande frekvens</p><p>Ordningen är radiovågor, mikrovågor, infraröd strålning, synligt ljus, ultraviolett strålning, röntgenstrålning och gammastrålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ultraviolett strålning.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
     "begrepp"
@@ -221337,13 +221337,13 @@ window.BANK = [
   "typ": "frekvens ur våglängd",
   "poang": "(1/0/0)",
   "t": "<p>En radiovåg har våglängden 2,0 m. Bestäm frekvensen.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Elektromagnetisk strålning rör sig med ljusfarten \\(c=3{,}0\\cdot10^{8}\\) m/s, och \\(c=\\lambda f\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[f=\\frac{3{,}0\\cdot10^{8}}{2{,}0}\\ \\mathrm{Hz}=1{,}5\\cdot10^{8}\\ \\mathrm{Hz}=150\\ \\mathrm{MHz}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 150 MHz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{c}{\\lambda}=\\frac{3{,}00\\cdot10^8}{2{,}0}=1{,}5\\cdot10^8\\ \\mathrm{Hz}\\]</div><p>Det är 150 MHz, eftersom 1 MHz är \\(10^6\\) Hz.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 MHz.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>\\(f=\\dfrac{c}{\\lambda}\\). 1 MHz = 10⁶ Hz.</p>",
+  "ledtrad": "<p>Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221363,13 +221363,13 @@ window.BANK = [
   "typ": "våglängd i mikrovågsugn",
   "poang": "(1/0/0)",
   "t": "<p>En mikrovågsugn använder frekvensen 2,45 GHz. Bestäm våglängden.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Använd \\(\\lambda=\\dfrac{c}{f}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\lambda=\\frac{3{,}0\\cdot10^{8}}{2{,}45\\cdot10^{9}}\\ \\mathrm m\\approx0{,}122\\ \\mathrm m=12{,}2\\ \\mathrm{cm}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 12,2 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><p>Frekvensen är 2,45 GHz, alltså \\(2{,}45\\cdot10^9\\) Hz.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{c}{f}=\\frac{3{,}00\\cdot10^8}{2{,}45\\cdot10^9}\\approx0{,}122\\ \\mathrm{m}\\]</div><p>Det är 12,2 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,2 cm.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>1 GHz = 10⁹ Hz.</p>",
+  "ledtrad": "<p>Vilket samband gäller mellan ljusfarten, frekvensen och våglängden?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221390,13 +221390,13 @@ window.BANK = [
   "typ": "fotonenergi ur frekvens",
   "poang": "(1/0/0)",
   "t": "<p>Ultraviolett strålning har frekvensen 1,0·10¹⁵ Hz. Bestäm energin hos en foton.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonenergin är \\(E=hf\\). Dela med 1,602·10⁻¹⁹ J för att få eV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot1{,}0\\cdot10^{15}}{1{,}602\\cdot10^{-19}}\\ \\mathrm{eV}\\approx4{,}1\\ \\mathrm{eV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 4,1 eV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[E=6{,}63\\cdot10^{-34}\\cdot1{,}0\\cdot10^{15}=6{,}63\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx4{,}1\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,1 eV.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>\\(h=6{,}63\\cdot10^{-34}\\) Js.</p>",
+  "ledtrad": "<p>Hur beror fotonens energi på frekvensen? Hur många joule är 1 eV?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221417,13 +221417,13 @@ window.BANK = [
   "typ": "joule till elektronvolt",
   "poang": "(1/0/0)",
   "t": "<p>En foton har energin 8,0·10⁻¹⁹ J. Hur stor är energin i eV?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">1 eV = 1,602·10⁻¹⁹ J.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=\\frac{8{,}0\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\ \\mathrm{eV}\\approx5{,}0\\ \\mathrm{eV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 5,0 eV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{8{,}0\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx5{,}0\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,0 eV.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Dela med 1,602·10⁻¹⁹.</p>",
+  "ledtrad": "<p>Hur många joule är 1 eV?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221445,7 +221445,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vilken av fotonerna har störst energi?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonenergin är \\(E=hf\\). Blått ljus har högst frekvens av alternativen och därmed störst fotonenergi.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> En foton blått ljus.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><p>Blått ljus har högst frekvens av alternativen. Därför har en foton av blått ljus störst energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton blått ljus.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "begrepp"
@@ -221538,13 +221538,13 @@ window.BANK = [
   "typ": "röntgenfoton i keV",
   "poang": "(1/0/0)",
   "t": "<p>Röntgenstrålning har våglängden 0,10 nm. Bestäm energin hos en foton.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Använd \\(E=\\dfrac{hc}{\\lambda}\\) och dela med 1,602·10⁻¹⁹ J för att få eV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}0\\cdot10^{8}}{0{,}10\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\ \\mathrm{eV}\\approx12\\,400\\ \\mathrm{eV}=12{,}4\\ \\mathrm{keV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 12,4 keV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><p>Våglängden är 0,10 nm, alltså \\(0{,}10\\cdot10^{-9}\\) m.</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{0{,}10\\cdot10^{-9}}=1{,}989\\cdot10^{-15}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}989\\cdot10^{-15}}{1{,}602\\cdot10^{-19}}\\approx12\\,400\\ \\mathrm{eV}\\]</div><p>Det är 12,4 keV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,4 keV.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>1 nm = 10⁻⁹ m och 1 keV = 1 000 eV.</p>",
+  "ledtrad": "<p>Hur beror fotonens energi på våglängden? Hur många joule är 1 eV?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221565,13 +221565,13 @@ window.BANK = [
   "typ": "halverad våglängd",
   "poang": "(1/0/0)",
   "t": "<p>Våglängden hos en foton halveras. Hur många gånger större blir fotonens energi?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">\\(E=\\dfrac{hc}{\\lambda}\\). Halva våglängden ger dubbelt så stor energi.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2 gånger större.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><p>Energin är omvänt proportionell mot våglängden. När våglängden halveras blir energin dubbelt så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 gånger större.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "begrepp"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Energin är omvänt proportionell mot våglängden.</p>",
+  "ledtrad": "<p>Hur ändras \\(\\frac{hc}{\\lambda}\\) när nämnaren halveras?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221616,7 +221616,7 @@ window.BANK = [
   "typ": "fem halveringstjocklekar",
   "poang": "(1/0/0)",
   "t": "<p>För en viss gammastrålning är halveringstjockleken 0,4 cm bly. Hur många procent av strålningen passerar 2,0 cm bly?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">2,0 cm är fem halveringstjocklekar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[100\\,\\%\\cdot\\left(\\tfrac12\\right)^5\\approx3{,}1\\,\\%\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 3,1 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}0}{0{,}4}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,1 %.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur"
@@ -221643,7 +221643,7 @@ window.BANK = [
   "typ": "tjocklek för en fjärdedel",
   "poang": "(1/0/0)",
   "t": "<p>Bara 25 % av strålningen ska passera en blyskärm. Halveringstjockleken är 1,2 cm. Hur tjock ska skärmen vara?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">25 % är en fjärdedel, alltså två halveringar: 100 % → 50 % → 25 %.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[d=2\\cdot1{,}2\\ \\mathrm{cm}=2{,}4\\ \\mathrm{cm}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\frac{1}{2}\\right)^n=0{,}25\\)</p><p>Från 100 % till 50 % och sedan till 25 % är två halveringar.</p></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=2\\cdot1{,}2=2{,}4\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 cm.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur"
@@ -221669,13 +221669,13 @@ window.BANK = [
   "typ": "antal halveringstjocklekar",
   "poang": "(1/0/0)",
   "t": "<p>Hur många halveringstjocklekar behövs för att bara \\(\\tfrac{1}{16}\\) av strålningen ska passera?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Varje halveringstjocklek halverar strålningen.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\left(\\tfrac12\\right)^4=\\tfrac1{16}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 4 halveringstjocklekar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^4=\\frac{1}{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 halveringstjocklekar.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "begrepp"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Hur många gånger ska 1 halveras för att bli 1/16?</p>",
+  "ledtrad": "<p>Hur många gånger ska 1 halveras för att bli \\(\\frac{1}{16}\\)?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221695,7 +221695,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad behövs för att stoppa betastrålning?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Betapartiklar är elektroner med stor fart. De går igenom papper men stoppas av några millimeter aluminium.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Några millimeter aluminium.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Betapartiklar är snabba elektroner</p><p>De går igenom papper men stoppas av några millimeter aluminium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Några millimeter aluminium.</p></div>",
   "familj": "Joniserande strålning och genomträngning",
   "formaga": [
     "begrepp"
@@ -221742,7 +221742,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vilken strålning joniserar flest atomer per centimeter längs sin väg?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Alfapartiklar har stor laddning och massa och växelverkar hela tiden med atomerna. De förlorar sin energi på en mycket kort sträcka.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Alfastrålning.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfapartiklar joniserar tätt</p><p>De är tunga och har laddningen \\(+2e\\). Därför påverkar de nästan varje atom de passerar och förlorar sin energi på en mycket kort sträcka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfastrålning.</p></div>",
   "familj": "Joniserande strålning och genomträngning",
   "formaga": [
     "begrepp"
@@ -221789,7 +221789,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Varför har gammastrålning så lång räckvidd i materia?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Gammastrålning består av fotoner utan laddning och massa. De växelverkar sällan med atomerna och kan därför gå långt innan de absorberas.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Gammafotoner saknar laddning och växelverkar sällan.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammafotoner är oladdade</p><p>Laddade partiklar påverkar atomernas elektroner hela tiden och bromsas snabbt. En gammafoton kan däremot gå långt innan den träffar något.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gammafotoner saknar laddning och växelverkar sällan.</p></div>",
   "familj": "Joniserande strålning och genomträngning",
   "formaga": [
     "begrepp"
@@ -221836,7 +221836,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Oscar undersöker en strålkälla. Strålningen går igenom ett papper men stoppas helt av 5 mm aluminium.</p><span class=\"fig smal\"><svg viewBox=\"0 0 540.00 150.00\" width=\"540\" height=\"150\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Strålning från en källa passerar ett papper men stoppas av 5 mm aluminium. Detektorn bakom aluminiet registrerar 0 pulser.\"><rect x=\"0\" y=\"0\" width=\"540.00\" height=\"150.00\" fill=\"#FFFFFF\"/><rect x=\"16\" y=\"50\" width=\"70\" height=\"44\" rx=\"6\" fill=\"#F4D9CB\" stroke=\"#B5532A\" stroke-width=\"1.6\"/><text x=\"51.0\" y=\"77.0\" font-family=\"IBM Plex Mono, monospace\" font-size=\"15\" font-weight=\"600\" fill=\"#2B2527\" text-anchor=\"middle\">Källa</text><rect x=\"210\" y=\"30\" width=\"4\" height=\"84\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"1.4\"/><text x=\"212.0\" y=\"134.0\" font-family=\"IBM Plex Mono, monospace\" font-size=\"13.75\" font-weight=\"600\" fill=\"#2B2527\" text-anchor=\"middle\">papper</text><rect x=\"340\" y=\"30\" width=\"16\" height=\"84\" fill=\"#C9CCD1\" stroke=\"#2B2527\" stroke-width=\"1.4\"/><text x=\"348.0\" y=\"134.0\" font-family=\"IBM Plex Mono, monospace\" font-size=\"13.75\" font-weight=\"600\" fill=\"#2B2527\" text-anchor=\"middle\">5 mm aluminium</text><line x1=\"90.0\" y1=\"72.0\" x2=\"328.0\" y2=\"72.0\" stroke=\"#2A5D9E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"336.0,72.0 326.0,76.5 326.0,67.5\" fill=\"#2A5D9E\"/><rect x=\"440\" y=\"48\" width=\"84\" height=\"48\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#2B2527\" stroke-width=\"1.4\"/><text x=\"482.0\" y=\"70.0\" font-family=\"IBM Plex Mono, monospace\" font-size=\"13.75\" font-weight=\"600\" fill=\"#2B2527\" text-anchor=\"middle\">Detektor</text><text x=\"482.0\" y=\"86.0\" font-family=\"IBM Plex Mono, monospace\" font-size=\"13.75\" font-weight=\"600\" fill=\"#B5532A\" text-anchor=\"middle\">0 pulser</text></svg></span><p>Vilken typ av strålning sänder källan ut?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Alfa hade stoppats av pappret. Gamma hade till stor del gått igenom 5 mm aluminium. Strålning som går igenom papper men stoppas av aluminium är beta.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Betastrålning.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen går igenom papper</p><p>Då är det inte alfastrålning, som stoppas av papper.</p></li><li><p class=\"facit-rubrik\">Strålningen stoppas av 5 mm aluminium</p><p>Då är det inte gammastrålning, som till stor del går igenom. Kvar är betastrålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Betastrålning.</p></div>",
   "familj": "Joniserande strålning och genomträngning",
   "formaga": [
     "begrepp",
@@ -221878,13 +221878,13 @@ window.BANK = [
   "typ": "pulser bakom skärm",
   "poang": "(1/0/0)",
   "t": "<p>En detektor registrerar 1 200 pulser per minut utan skärm. Sedan sätts en skärm som är tre halveringstjocklekar tjock emellan. Hur många pulser per minut registreras då?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Tre halveringar ger en åttondel.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[1200\\cdot\\left(\\tfrac12\\right)^3=150\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 150 pulser per minut.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[1\\,200\\cdot\\left(\\frac{1}{2}\\right)^3=150\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 pulser per minut.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Halvera tre gånger.</p>",
+  "ledtrad": "<p>Hur stor andel passerar en halveringstjocklek?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -221903,7 +221903,7 @@ window.BANK = [
   "typ": "betongvägg för en fjärdedel",
   "poang": "(1/0/0)",
   "t": "<p>Strålningen genom en betongvägg ska minska till en fjärdedel. Halveringstjockleken i betong är 4,5 cm. Hur tjock ska väggen vara?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">En fjärdedel är två halveringar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[d=2\\cdot4{,}5\\ \\mathrm{cm}=9{,}0\\ \\mathrm{cm}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 9,0 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\frac{1}{2}\\right)^n=\\frac{1}{4}\\)</p><p>Hälften av hälften är en fjärdedel. Det är två halveringar.</p></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=2\\cdot4{,}5=9{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,0 cm.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur"
@@ -222323,7 +222323,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>En patient får ett spårämne med aktiviteten 800 MBq. Hur stor är aktiviteten efter 12 h? Bortse från att kroppen gör sig av med ämnet på andra sätt.</p>",
   "kgInstruktion": "Teknetium-99m har halveringstiden 6,0 h.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">12 h är två halveringstider.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[800\\cdot\\left(\\tfrac12\\right)^2\\ \\mathrm{MBq}=200\\ \\mathrm{MBq}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 200 MBq.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{12}{6{,}0}=2\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=800\\cdot\\left(\\frac{1}{2}\\right)^2=200\\ \\mathrm{MBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 MBq.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
@@ -222349,7 +222349,7 @@ window.BANK = [
   "typ": "vinkeln mellan fotonerna vid PET",
   "poang": "(1/0/0)",
   "t": "<p>Vid en PET-undersökning möter en positron en elektron. De förintas och bildar två fotoner som rör sig åt motsatta håll. Hur stor är vinkeln mellan fotonernas riktningar?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonerna rör sig åt motsatta håll, längs samma linje. Det gör att kameran kan se var förintelsen skedde.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 180°.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonerna rör sig åt motsatta håll</p><p>Banorna ligger längs samma räta linje. Två detektorer mitt emot varandra registrerar fotonerna samtidigt. Då vet man att spårämnet finns någonstans på linjen mellan dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180°.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "begrepp"
@@ -222376,7 +222376,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Varför syns skelettet ljust på en röntgenbild?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Skelettet absorberar mer röntgenstrålning än mjukvävnaden. Där når mindre strålning detektorn, och bilden blir ljus.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Skelettet absorberar mer röntgenstrålning.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skelettet absorberar mer röntgenstrålning</p><p>Bakom skelettet når mindre strålning fram till detektorn. Där blir bilden ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skelettet absorberar mer röntgenstrålning.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "begrepp"
@@ -222423,7 +222423,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad använder en datortomograf (CT) för att göra snittbilder av kroppen?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Vid CT skickas röntgenstrålning genom kroppen från många olika vinklar. En dator räknar sedan fram snittbilder.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Röntgenstrålning från många olika vinklar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Röntgenbilder från många vinklar</p><p>Röntgenröret roterar runt patienten. En dator räknar sedan fram snittbilder av kroppen ur alla mätningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Röntgenstrålning från många olika vinklar.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "begrepp"
@@ -222469,13 +222469,13 @@ window.BANK = [
   "typ": "total dos vid strålbehandling",
   "poang": "(1/0/0)",
   "t": "<p>En tumör får dosen 2,0 Gy vid varje behandling. Patienten får 30 behandlingar. Hur stor blir den totala dosen i tumören?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Doserna från behandlingarna adderas.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[D=30\\cdot2{,}0\\ \\mathrm{Gy}=60\\ \\mathrm{Gy}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 60 Gy.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Doserna läggs ihop: \\(D=n\\cdot D_1\\)</p><div class=\"facit-matte\">\\[D=30\\cdot2{,}0=60\\ \\mathrm{Gy}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 Gy.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Multiplicera dosen per behandling med antalet behandlingar.</p>",
+  "ledtrad": "<p>Hur stor dos får tumören av alla behandlingar tillsammans?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -222495,7 +222495,7 @@ window.BANK = [
   "typ": "halveringstid ur två mätningar",
   "poang": "(1/0/0)",
   "t": "<p>Ett spårämne har aktiviteten 640 MBq. Efter 12 h har aktiviteten sjunkit till 160 MBq. Bestäm halveringstiden.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">640 → 320 → 160 MBq är två halveringar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[T_{1/2}=\\frac{12\\ \\mathrm h}{2}=6\\ \\mathrm h\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 6 h.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar</p><p>Aktiviteten har gått från 640 MBq till 320 MBq och sedan till 160 MBq. Det är två halveringar.</p></li><li><p class=\"facit-rubrik\">Halveringstiden: \\(T_{1/2}=\\frac{t}{n}\\)</p><div class=\"facit-matte\">\\[T_{1/2}=\\frac{12}{2}=6\\ \\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 h.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
@@ -222522,7 +222522,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Ett spårämne ska användas vid en undersökning som tar ungefär en timme. Vilken halveringstid är lämpligast?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Halveringstiden ska vara så lång att ämnet räcker under undersökningen, men så kort att patienten inte bestrålas i onödan efteråt. 6 timmar passar.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 6 timmar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räcker under undersökningen</p><p>Är halveringstiden några sekunder eller minuter hinner ämnet försvinna innan undersökningen är klar.</p></li><li><p class=\"facit-rubrik\">Försvinner snart efteråt</p><p>Är halveringstiden många dygn bestrålas patienten i onödan. Med 6 timmar är nästan allt borta efter två dygn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 timmar.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "begrepp",
@@ -222565,7 +222565,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Varför används inte alfastrålande ämnen som spårämnen när man vill ta bilder av kroppen?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Alfapartiklar stoppas efter någon tiondels millimeter i vävnaden. De når aldrig kameran utanför kroppen, men ger stor skada där de stoppas.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Alfastrålningen tar sig inte ut ur kroppen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfastrålning har mycket kort räckvidd</p><p>Alfapartiklarna stoppas redan efter någon tiondels millimeter i vävnaden. De når aldrig kameran, men avger all sin energi inne i kroppen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfastrålningen tar sig inte ut ur kroppen.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "begrepp"
@@ -222611,13 +222611,13 @@ window.BANK = [
   "typ": "absorberad dos ur energi och massa",
   "poang": "(1/0/0)",
   "t": "<p>Ett organ med massan 0,50 kg absorberar strålningsenergin 0,30 J. Hur stor absorberad dos får organet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Absorberad dos är absorberad energi per kilogram, \\(D=\\dfrac{E}{m}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[D=\\frac{0{,}30}{0{,}50}\\ \\mathrm{Gy}=0{,}60\\ \\mathrm{Gy}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,60 Gy.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\frac{E}{m}\\)</p><div class=\"facit-matte\">\\[D=\\frac{0{,}30}{0{,}50}=0{,}60\\ \\mathrm{Gy}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,60 Gy.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>1 Gy = 1 J/kg.</p>",
+  "ledtrad": "<p>Vad betyder enheten gray?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -222638,7 +222638,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Hur lång tid tar det innan bara 25 % av aktiviteten återstår?</p>",
   "kgInstruktion": "Jod-131 har halveringstiden 8,0 dygn.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">25 % återstår efter två halveringstider.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[t=2\\cdot8{,}0\\ \\text{dygn}=16\\ \\text{dygn}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 16 dygn.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar</p><p>En fjärdedel är kvar efter två halveringar.</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^2=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(t=n\\cdot T_{1/2}\\)</p><div class=\"facit-matte\">\\[t=2\\cdot8{,}0=16\\ \\mathrm{dygn}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 dygn.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
@@ -222664,13 +222664,13 @@ window.BANK = [
   "typ": "atomnummer på alfapartikeln",
   "poang": "(1/0/0)",
   "t": "<p>Americium-241 sönderfaller: \\[{}^{241}_{95}\\mathrm{Am}\\rightarrow{}^{237}_{93}\\mathrm{Np}+X.\\] Vilket atomnummer har \\(X\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Laddningen bevaras.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[95=93+Z\\Rightarrow Z=2\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Masstalet blir \\(241-237=4\\). \\(X\\) är en alfapartikel.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><div class=\"facit-matte\">\\[95=93+Z\\]</div><div class=\"facit-matte\">\\[Z=2\\]</div><p>Masstalet blir \\(241-237=4\\), så \\(X\\) är en alfapartikel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
   "familj": "Alfasönderfall",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Summan av atomnumren före ska vara lika med summan efter.</p>",
+  "ledtrad": "<p>Summan av atomnumren är lika före och efter sönderfallet.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -222690,14 +222690,14 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>I atmosfären bildas kol-14 genom reaktionen \\[{}^{14}_{7}\\mathrm N+{}^{1}_{0}\\mathrm n\\rightarrow{}^{14}_{6}\\mathrm C+X.\\] Vilken partikel är \\(X\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Masstal: \\(14+1=14+A\\), så \\(A=1\\). Atomnummer: \\(7+0=6+Z\\), så \\(Z=1\\). Det är en proton.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> En proton.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[14+1=14+A\\]</div><div class=\"facit-matte\">\\[A=1\\]</div></li><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><div class=\"facit-matte\">\\[7+0=6+Z\\]</div><div class=\"facit-matte\">\\[Z=1\\]</div></li><li><p class=\"facit-rubrik\">Vilken partikel är det?</p><p>Masstal 1 och atomnummer 1 är en vätekärna, alltså en proton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En proton.</p></div>",
   "familj": "Reaktionsformler och bevarandelagar",
   "formaga": [
     "begrepp",
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Bestäm masstal och atomnummer för X.</p>",
+  "ledtrad": "<p>Räkna ut vilket masstal och atomnummer \\(X\\) har.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -222738,14 +222738,14 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>År 1932 sköts protoner mot litium: \\[{}^{7}_{3}\\mathrm{Li}+{}^{1}_{1}\\mathrm H\\rightarrow 2X.\\] Vilken partikel är \\(X\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Masstal: \\(7+1=2A\\), så \\(A=4\\). Atomnummer: \\(3+1=2Z\\), så \\(Z=2\\). Det är en heliumkärna, alltså en alfapartikel.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> En alfapartikel.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras: summan av \\(A\\) är lika före och efter</p><div class=\"facit-matte\">\\[7+1=2A\\]</div><div class=\"facit-matte\">\\[A=4\\]</div></li><li><p class=\"facit-rubrik\">Laddningen bevaras: summan av \\(Z\\) är lika före och efter</p><div class=\"facit-matte\">\\[3+1=2Z\\]</div><div class=\"facit-matte\">\\[Z=2\\]</div></li><li><p class=\"facit-rubrik\">Vilken partikel är det?</p><p>Masstal 4 och atomnummer 2 är en heliumkärna, alltså en alfapartikel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En alfapartikel.</p></div>",
   "familj": "Reaktionsformler och bevarandelagar",
   "formaga": [
     "begrepp",
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Dela summan av masstalen och summan av atomnumren lika mellan de två partiklarna.</p>",
+  "ledtrad": "<p>Det bildas två likadana partiklar. Vilket masstal och atomnummer får var och en?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -222810,13 +222810,13 @@ window.BANK = [
   "typ": "energi ur massminskning, sönderfall",
   "poang": "(1/0/0)",
   "t": "<p>Vid en kärnreaktion minskar massan med 0,0050 u. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Massan 1 u motsvarar 931,5 MeV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=0{,}0050\\cdot931{,}5\\ \\mathrm{MeV}\\approx4{,}7\\ \\mathrm{MeV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 4,7 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}0050\\cdot931{,}5\\approx4{,}7\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,7 MeV.</p></div>",
   "familj": "Energi i kärnreaktioner",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Multiplicera med 931,5 MeV per u.</p>",
+  "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -222837,13 +222837,13 @@ window.BANK = [
   "typ": "massminskning i milligram",
   "poang": "(1/0/0)",
   "t": "<p>I en serie kärnreaktioner minskar massan totalt med 0,50 mg. Hur mycket energi har frigjorts?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Använd \\(E=mc^2\\) med massan i kg: 0,50 mg = 5,0·10⁻⁷ kg.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=5{,}0\\cdot10^{-7}\\cdot(3{,}0\\cdot10^{8})^2\\ \\mathrm J=4{,}5\\cdot10^{10}\\ \\mathrm J=45\\ \\mathrm{GJ}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 45 GJ.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><p>Massan är 0,50 mg, alltså \\(5{,}0\\cdot10^{-7}\\) kg.</p><div class=\"facit-matte\">\\[E=5{,}0\\cdot10^{-7}\\cdot(3{,}00\\cdot10^8)^2=4{,}5\\cdot10^{10}\\ \\mathrm{J}\\]</div><p>Det är 45 GJ, eftersom 1 GJ är \\(10^9\\) J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 GJ.</p></div>",
   "familj": "Energi i kärnreaktioner",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>1 mg = 10⁻⁶ kg och 1 GJ = 10⁹ J.</p>",
+  "ledtrad": "<p>Vilken enhet måste massan ha i \\(E=mc^2\\)?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -222864,7 +222864,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad bevaras alltid i en kärnreaktion?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Summan av masstalen är densamma före och efter reaktionen. Den totala laddningen bevaras också. Vid beta-minus-sönderfall ökar kärnans laddning med en elementarladdning, samtidigt som en elektron med motsatt laddning sänds ut.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Summan av masstalen och den totala elektriska laddningen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet bevaras</p><p>Summan av masstalen är lika före och efter reaktionen.</p></li><li><p class=\"facit-rubrik\">Laddningen bevaras</p><p>Vid beta-minus-sönderfall ökar kärnans laddning med en elementarladdning. Samtidigt sänds en elektron med motsatt laddning ut. Den totala laddningen är alltså densamma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan av masstalen och den totala elektriska laddningen.</p></div>",
   "familj": "Reaktionsformler och bevarandelagar",
   "formaga": [
     "begrepp"
@@ -222910,13 +222910,13 @@ window.BANK = [
   "typ": "alfa följt av beta-minus",
   "poang": "(1/0/0)",
   "t": "<p>Torium-232 har atomnumret 90. Kärnan alfasönderfaller och dotterkärnan beta-minus-sönderfaller sedan. Vilket atomnummer har kärnan efter båda sönderfallen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Alfasönderfall minskar atomnumret med 2. Beta-minus-sönderfall ökar det med 1.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[90-2+1=89\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 89 (aktinium).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomnumret: alfa minskar \\(Z\\) med 2 och beta-minus ökar \\(Z\\) med 1</p><div class=\"facit-matte\">\\[Z=90-2+1=89\\]</div><p>Atomnumret 89 är aktinium.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89 (aktinium).</p></div>",
   "familj": "Alfasönderfall",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Ta ett sönderfall i taget.</p>",
+  "ledtrad": "<p>Ta ett sönderfall i taget. Hur ändras atomnumret?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -222936,7 +222936,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad är en alfapartikel?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">En alfapartikel är en heliumkärna med två protoner och två neutroner.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> En heliumkärna.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alfapartikeln skrivs \\({}^{4}_{2}\\mathrm{He}\\)</p><p>Den har två protoner och två neutroner, precis som kärnan i en heliumatom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En heliumkärna.</p></div>",
   "familj": "Alfasönderfall",
   "formaga": [
     "begrepp"
@@ -222982,13 +222982,13 @@ window.BANK = [
   "typ": "massminskning ur massor",
   "poang": "(1/0/0)",
   "t": "<p>Den totala massan före en kärnreaktion är 4,0280 u och efter reaktionen 4,0026 u. Hur stor är massminskningen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Massminskningen är skillnaden mellan massan före och massan efter.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\Delta m=4{,}0280-4{,}0026=0{,}0254\\ \\mathrm u\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,0254 u.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=4{,}0280-4{,}0026=0{,}0254\\ \\mathrm{u}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0254 u.</p></div>",
   "familj": "Energi i kärnreaktioner",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Subtrahera massan efter från massan före.</p>",
+  "ledtrad": "<p>Jämför massan före med massan efter.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223008,7 +223008,7 @@ window.BANK = [
   "typ": "laddning hos antipartikel med tre antikvarkar",
   "poang": "(1/0/0)",
   "t": "<p>Partikeln Δ⁺⁺ består av tre uppkvarkar. Dess antipartikel består av tre anti-uppkvarkar. Vilken laddning har antipartikeln?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">En antikvark har motsatt laddning mot kvarken. En anti-uppkvark har laddningen \\(-\\tfrac23e\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[3\\cdot\\left(-\\tfrac23\\right)=-2\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2e\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En antikvark har motsatt laddning: \\(\\bar u=-\\frac{2}{3}e\\)</p><div class=\"facit-matte\">\\[3\\cdot\\left(-\\frac{2}{3}\\right)=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2e\\).</p></div>",
   "familj": "Kvarkarnas laddning",
   "formaga": [
     "procedur"
@@ -223034,14 +223034,14 @@ window.BANK = [
   "typ": "kvarkarnas andel av protonens massa",
   "poang": "(1/0/0)",
   "t": "<p>En proton har massan 938 MeV/c². Den består av två uppkvarkar med massan 2,2 MeV/c² var och en nedkvark med massan 4,7 MeV/c². Hur många procent av protonens massa utgörs av kvarkarnas egna massor?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Kvarkarnas sammanlagda massa är \\(2\\cdot2{,}2+4{,}7=9{,}1\\) MeV/c². Resten av protonens massa kommer från energin i den starka växelverkan.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{9{,}1}{938}\\cdot100\\,\\%\\approx1{,}0\\,\\%\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 1,0 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvarkarnas sammanlagda massa: \\(2m_u+m_d\\)</p><div class=\"facit-matte\">\\[2\\cdot2{,}2+4{,}7=9{,}1\\ \\mathrm{MeV}\\]</div><p>Enheten är MeV/c², precis som i uppgiften.</p></li><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{9{,}1}{938}\\approx0{,}0097\\]</div><p>Resten av protonens massa kommer från energin i den starka kraften mellan kvarkarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,0 %.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "procedur",
     "begrepp"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Summera kvarkarnas massor och jämför med protonens massa.</p>",
+  "ledtrad": "<p>Hur stor massa har de tre kvarkarna tillsammans?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223062,14 +223062,14 @@ window.BANK = [
   "typ": "fotoner från annihilation",
   "poang": "(0/1/0)",
   "t": "<p>En elektron och en positron i vila förintar varandra och bildar två lika fotoner. Bestäm våglängden hos en av fotonerna.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Varje foton får energin \\(m_ec^2\\), eftersom båda partiklarna har massan \\(m_e\\) och de två fotonerna delar lika.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E =9{,}11\\cdot10^{-31}\\cdot(3{,}00\\cdot10^{8})^2\\ \\mathrm J\\\\=8{,}20\\cdot10^{-14}\\ \\mathrm J\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{hc}{E} =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{8{,}20\\cdot10^{-14}}\\ \\mathrm m\\\\\\approx2{,}43\\cdot10^{-12}\\ \\mathrm m\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2,43 pm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa och energi: \\(E=mc^2\\)</p><p>Två partiklar med samma massa blir två lika fotoner. Varje foton får därför energin från en elektronmassa.</p><div class=\"facit-matte\">\\[E=9{,}11\\cdot10^{-31}\\cdot(3{,}00\\cdot10^8)^2\\approx8{,}20\\cdot10^{-14}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{8{,}20\\cdot10^{-14}}\\approx2{,}43\\cdot10^{-12}\\ \\mathrm{m}\\]</div><p>Det är 2,43 pm, eftersom 1 pm är \\(10^{-12}\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,43 pm.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Varje foton får energin från en partikels massa, \\(E=mc^2\\). Använd sedan \\(\\lambda=\\dfrac{hc}{E}\\).</p>",
+  "ledtrad": "<p>Hur stor energi får varje foton? Hur beror våglängden på energin?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223090,14 +223090,14 @@ window.BANK = [
   "typ": "längsta våglängd för parbildning",
   "poang": "(0/1/0)",
   "t": "<p>En gammafoton kan omvandlas till ett elektron–positronpar. Vilken är den längsta våglängd fotonen kan ha för att detta ska vara möjligt?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonen måste minst ha energin för två elektronmassor: \\(2\\cdot0{,}511=1{,}022\\) MeV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E =1{,}022\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\\\=1{,}637\\cdot10^{-13}\\ \\mathrm J\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{hc}{E} =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{1{,}637\\cdot10^{-13}}\\ \\mathrm m\\\\\\approx1{,}21\\cdot10^{-12}\\ \\mathrm m\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 1,21 pm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta energin: \\(E=2m_ec^2\\)</p><p>Fotonen måste ha energi till både elektronens och positronens massa. Varje massa motsvarar 0,511 MeV.</p><div class=\"facit-matte\">\\[E=2\\cdot0{,}511=1{,}022\\ \\mathrm{MeV}\\]</div><div class=\"facit-matte\">\\[E=1{,}022\\cdot1{,}602\\cdot10^{-13}\\approx1{,}637\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><p>Den lägsta energin ger den längsta våglängden.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{1{,}637\\cdot10^{-13}}\\approx1{,}21\\cdot10^{-12}\\ \\mathrm{m}\\]</div><p>Det är 1,21 pm, eftersom 1 pm är \\(10^{-12}\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,21 pm.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Lägsta energi ger längsta våglängd. Fotonen måste ha minst lika mycket energi som viloenergin hos en elektron och en positron tillsammans.</p>",
+  "ledtrad": "<p>Hur stor energi måste fotonen minst ha? Ger lägre energi längre eller kortare våglängd?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223118,14 +223118,14 @@ window.BANK = [
   "typ": "vilken kombination som inte är neutral",
   "poang": "(1/0/0)",
   "t": "<p>Fyra baryoner består av kvarkarna i alternativen. Uppkvarken har laddningen \\(+\\tfrac23e\\), ned- och s-kvarken \\(-\\tfrac13e\\). Vilken av baryonerna är <em>inte</em> oladdad?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Laddningarna blir: udd \\(\\tfrac23-\\tfrac13-\\tfrac13=0\\), uds \\(0\\), uss \\(\\tfrac23-\\tfrac23=0\\) och uud \\(\\tfrac43-\\tfrac13=+1\\).</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> uud (protonen).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvarkarnas laddningar: \\(u=+\\frac{2}{3}e\\), \\(d=s=-\\frac{1}{3}e\\)</p><p>Kombinationerna udd, uds och uss har alla en u-kvark och två kvarkar med laddningen \\(-\\frac{1}{3}e\\).</p><div class=\"facit-matte\">\\[\\frac{2}{3}-\\frac{1}{3}-\\frac{1}{3}=0\\]</div></li><li><p class=\"facit-rubrik\">Den som skiljer sig är uud</p><div class=\"facit-matte\">\\[\\frac{2}{3}+\\frac{2}{3}-\\frac{1}{3}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> uud (protonen).</p></div>",
   "familj": "Kvarkarnas laddning",
   "formaga": [
     "procedur",
     "begrepp"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Summera laddningarna för varje kombination.</p>",
+  "ledtrad": "<p>Lägg ihop laddningarna för varje kombination.</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223165,7 +223165,7 @@ window.BANK = [
   "typ": "kvarkar i en kol-12-kärna",
   "poang": "(0/1/0)",
   "t": "<p>En kol-12-kärna består av 6 protoner och 6 neutroner. En proton är uud och en neutron är udd. Hur många uppkvarkar och hur många nedkvarkar finns i kärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Protonerna bidrar med \\(6\\cdot2=12\\) uppkvarkar och \\(6\\cdot1=6\\) nedkvarkar. Neutronerna bidrar med 6 uppkvarkar och 12 nedkvarkar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[u: 12+6=18,\\quad d: 6+12=18\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 18 uppkvarkar och 18 nedkvarkar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal uppkvarkar: \\(2Z+N\\)</p><p>Varje proton har två uppkvarkar och varje neutron har en.</p><div class=\"facit-matte\">\\[2\\cdot6+6=18\\]</div></li><li><p class=\"facit-rubrik\">Antal nedkvarkar: \\(Z+2N\\)</p><p>Varje proton har en nedkvark och varje neutron har två.</p><div class=\"facit-matte\">\\[6+2\\cdot6=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 uppkvarkar och 18 nedkvarkar.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "procedur",
@@ -223210,7 +223210,7 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>Varför kan man aldrig observera en enskild fri kvark?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den starka kraften mellan kvarkar avtar inte med avståndet. När man försöker dra isär dem blir energin till slut så stor att nya kvark–antikvarkpar bildas, och man får nya sammansatta partiklar i stället för fria kvarkar.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den starka kraften blir inte svagare med avståndet, och energin bildar nya kvarkpar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kraften mellan kvarkar avtar inte med avståndet</p><p>Ju längre isär kvarkarna dras, desto mer energi krävs.</p></li><li><p class=\"facit-rubrik\">Energin blir nya kvarkar</p><p>Till slut är energin så stor att ett nytt kvark–antikvarkpar bildas. Då får man nya sammansatta partiklar i stället för en fri kvark.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den starka kraften blir inte svagare med avståndet, och energin bildar nya kvarkpar.</p></div>",
   "familj": "Elementarpartiklar och kvarkar",
   "formaga": [
     "begrepp",
@@ -223257,13 +223257,13 @@ window.BANK = [
   "typ": "kraft mellan proton och elektron i väteatom",
   "poang": "(0/1/0)",
   "t": "<p>I en väteatom är avståndet mellan protonen och elektronen ungefär 5,3·10⁻¹¹ m. Hur stor är den elektriska kraften mellan dem?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Använd Coulombs lag med \\(k=8{,}99\\cdot10^{9}\\) Nm²/C² och laddningen \\(e=1{,}602\\cdot10^{-19}\\) C.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}F =\\frac{8{,}99\\cdot10^{9}\\cdot(1{,}602\\cdot10^{-19})^2}{(5{,}3\\cdot10^{-11})^2}\\ \\mathrm N\\\\\\approx8{,}21\\cdot10^{-8}\\ \\mathrm N\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 82,1 nN.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\cdot\\frac{Q_1Q_2}{r^2}\\)</p><p>Båda partiklarna har elementarladdningen, men med motsatta tecken. Kraften är därför attraktiv.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^9\\cdot\\frac{(1{,}602\\cdot10^{-19})^2}{(5{,}3\\cdot10^{-11})^2}\\approx8{,}21\\cdot10^{-8}\\ \\mathrm{N}\\]</div><p>Det är 82,1 nN, eftersom 1 nN är \\(10^{-9}\\) N.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 82,1 nN.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>\\(F=\\dfrac{ke^2}{r^2}\\). 1 nN = 10⁻⁹ N.</p>",
+  "ledtrad": "<p>Vilka laddningar har protonen och elektronen?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223284,14 +223284,14 @@ window.BANK = [
   "typ": "avstånd där elektrisk kraft är lika med tyngden",
   "poang": "(0/1/0)",
   "t": "<p>Två elektroner stöter bort varandra elektriskt. På vilket avstånd är den elektriska kraften mellan dem lika stor som tyngdkraften på en elektron?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Sätt \\(\\dfrac{ke^2}{r^2}=mg\\) och lös ut r.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}r =\\sqrt{\\frac{ke^2}{mg}}\\\\=\\sqrt{\\frac{8{,}99\\cdot10^{9}\\cdot(1{,}602\\cdot10^{-19})^2}{9{,}11\\cdot10^{-31}\\cdot9{,}82}}\\ \\mathrm m\\\\\\approx5{,}1\\ \\mathrm m\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Gravitationen är så svag att två elektroner som är flera meter isär påverkar varandra lika mycket elektriskt som jorden drar i dem.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 5,1 m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krafterna är lika stora: \\(\\frac{ke^2}{r^2}=mg\\)</p></li><li><p class=\"facit-rubrik\">Lös ut avståndet: \\(r=\\sqrt{\\frac{ke^2}{mg}}\\)</p><div class=\"facit-matte\">\\[ke^2=8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2\\approx2{,}307\\cdot10^{-28}\\]</div><div class=\"facit-matte\">\\[mg=9{,}11\\cdot10^{-31}\\cdot9{,}82\\approx8{,}946\\cdot10^{-30}\\]</div><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{2{,}307\\cdot10^{-28}}{8{,}946\\cdot10^{-30}}}\\approx5{,}1\\ \\mathrm{m}\\]</div><p>Två elektroner som är flera meter från varandra påverkar alltså varandra lika mycket som hela jorden drar i dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,1 m.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Sätt den elektriska kraften lika med \\(mg\\).</p>",
+  "ledtrad": "<p>Sätt den elektriska kraften lika med tyngdkraften på en elektron.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223313,7 +223313,7 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>Den starka kraften är mycket starkare än den elektriska. Varför är då mycket stora kärnor, som uran, instabila?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den starka kraften har mycket kort räckvidd och verkar bara mellan nukleoner som ligger nära varandra. Den elektriska repulsionen verkar mellan alla protoner i kärnan. I en stor kärna växer repulsionen därför snabbare än den sammanhållande starka kraften.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den starka kraften verkar bara mellan närliggande nukleoner, men repulsionen verkar mellan alla protoner.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den starka kraften har kort räckvidd</p><p>Den verkar bara mellan nukleoner som ligger nära varandra. En nukleon i en stor kärna attraheras därför inte av alla de andra.</p></li><li><p class=\"facit-rubrik\">Den elektriska kraften har lång räckvidd</p><p>Varje proton stöts bort av alla andra protoner i kärnan. När kärnan blir större växer repulsionen snabbare än sammanhållningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den starka kraften verkar bara mellan närliggande nukleoner, men repulsionen verkar mellan alla protoner.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp",
@@ -223361,7 +223361,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vilken av de fyra fundamentala krafterna får en kompassnål att peka mot norr?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Magnetism är en del av den elektromagnetiska kraften.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Magnetism är en del av den elektromagnetiska kraften</p><p>Jordens magnetfält vrider kompassnålen, som själv är en liten magnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektromagnetiska kraften.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp"
@@ -223408,7 +223408,7 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>Neutriner påverkas bara av den svaga kraften och gravitationen. Vad följer av det?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den svaga kraften har extremt kort räckvidd och gravitationen är mycket svag. Neutriner växelverkar därför nästan aldrig med materia, och de flesta passerar rakt igenom hela jorden.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> De flesta neutriner passerar genom hela jorden utan att växelverka.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två krafter som sällan påverkar neutrinon</p><p>Den svaga kraften har extremt kort räckvidd, och gravitationen är mycket svag. Neutriner växelverkar därför nästan aldrig med materia.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De flesta neutriner passerar genom hela jorden utan att växelverka.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp",
@@ -223456,7 +223456,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vid fusion i solen ska två protoner komma tillräckligt nära varandra för att slås ihop. Vilka två krafter avgör om det lyckas?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den elektriska repulsionen trycker isär protonerna. Först när de är mycket nära varandra tar den starka kraften över och håller ihop dem.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den elektriska repulsionen och den starka kraften.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Protonerna stöter bort varandra</p><p>Båda är positivt laddade. Den elektriska repulsionen försöker hålla dem isär.</p></li><li><p class=\"facit-rubrik\">Den starka kraften håller ihop dem</p><p>Kommer protonerna tillräckligt nära varandra blir den starka kraften större än repulsionen. Då kan de slås ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektriska repulsionen och den starka kraften.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "begrepp"
@@ -223502,14 +223502,14 @@ window.BANK = [
   "typ": "elektrisk lägesenergi mellan protoner",
   "poang": "(0/1/0)",
   "t": "<p>Två protoner är 2,0 fm från varandra (1 fm = 10⁻¹⁵ m). Den elektriska lägesenergin är \\(E=\\dfrac{ke^2}{r}\\). Hur stor är den?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Beräkna energin i joule och dela med 1,602·10⁻¹³ J per MeV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E =\\frac{8{,}99\\cdot10^{9}\\cdot(1{,}602\\cdot10^{-19})^2}{2{,}0\\cdot10^{-15}}\\ \\mathrm J\\\\\\approx1{,}15\\cdot10^{-13}\\ \\mathrm J \\approx0{,}72\\ \\mathrm{MeV}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Så mycket energi måste protonerna ha för att komma så nära varandra. Det är därför fusion kräver mycket hög temperatur.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,72 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektrisk lägesenergi: \\(E=\\frac{ke^2}{r}\\)</p><div class=\"facit-matte\">\\[E=\\frac{8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2}{2{,}0\\cdot10^{-15}}\\approx1{,}154\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Från joule till megaelektronvolt: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}154\\cdot10^{-13}}{1{,}602\\cdot10^{-13}}\\approx0{,}72\\ \\mathrm{MeV}\\]</div><p>Så mycket energi behöver protonerna för att komma så nära varandra. Därför kräver fusion mycket hög temperatur.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,72 MeV.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Räkna ut energin i joule och gör sedan om till MeV.</p>",
+  "ledtrad": "<p>Hur många meter är 2,0 fm? Hur många joule är 1 MeV?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223530,14 +223530,14 @@ window.BANK = [
   "typ": "antal fotoner från en lysdiod",
   "poang": "(0/1/0)",
   "t": "<p>En lysdiod sänder ut 0,20 W grönt ljus med våglängden 530 nm. Hur många fotoner sänder den ut per sekund?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Energin per foton är \\(E=\\dfrac{hc}{\\lambda}\\). Antalet fotoner per sekund är effekten delad med energin per foton.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{530\\cdot10^{-9}}\\ \\mathrm J\\\\=3{,}75\\cdot10^{-19}\\ \\mathrm J\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[N=\\frac{0{,}20}{3{,}75\\cdot10^{-19}}\\approx5{,}3\\cdot10^{17}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 5,3·10¹⁷ fotoner per sekund.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{530\\cdot10^{-9}}\\approx3{,}75\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal fotoner per sekund: \\(N=\\frac{P}{E}\\)</p><p>Effekten 0,20 W betyder att lysdioden sänder ut 0,20 J varje sekund.</p><div class=\"facit-matte\">\\[N=\\frac{0{,}20}{3{,}75\\cdot10^{-19}}\\approx5{,}3\\cdot10^{17}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,3·10¹⁷ fotoner per sekund.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Effekten är energi per sekund.</p>",
+  "ledtrad": "<p>Hur stor energi har en foton? Hur mycket energi sänder lysdioden ut på en sekund?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223557,13 +223557,13 @@ window.BANK = [
   "typ": "våglängd ur fotonenergi",
   "poang": "(1/0/0)",
   "t": "<p>En foton har energin 2,5 eV. Bestäm våglängden.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Gör om energin till joule och använd \\(\\lambda=\\dfrac{hc}{E}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{2{,}5\\cdot1{,}602\\cdot10^{-19}}\\ \\mathrm m\\\\\\approx4{,}97\\cdot10^{-7}\\ \\mathrm m\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">497 nm är blågrönt ljus.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 497 nm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=2{,}5\\cdot1{,}602\\cdot10^{-19}=4{,}005\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{4{,}005\\cdot10^{-19}}\\approx4{,}97\\cdot10^{-7}\\ \\mathrm{m}\\]</div><p>Det är 497 nm, alltså blågrönt ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 497 nm.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Gör om energin från eV till joule innan du använder \\(\\lambda=\\dfrac{hc}{E}\\).</p>",
+  "ledtrad": "<p>Skriv energin i joule först. Hur beror våglängden på energin?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223584,14 +223584,14 @@ window.BANK = [
   "typ": "jämför röntgenfoton och ljusfoton",
   "poang": "(1/0/0)",
   "t": "<p>Hur många gånger större energi har en röntgenfoton med våglängden 0,10 nm än en foton synligt ljus med våglängden 500 nm?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonenergin är omvänt proportionell mot våglängden, \\(E=\\dfrac{hc}{\\lambda}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{E_{\\text{röntgen}}}{E_{\\text{ljus}}}=\\frac{500}{0{,}10}=5000\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 5 000 gånger.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><p>Energin är omvänt proportionell mot våglängden. Kvoten mellan energierna är därför kvoten mellan våglängderna, men omvänd.</p><div class=\"facit-matte\">\\[\\frac{E_{\\text{röntgen}}}{E_{\\text{ljus}}}=\\frac{\\lambda_{\\text{ljus}}}{\\lambda_{\\text{röntgen}}}\\]</div><div class=\"facit-matte\">\\[\\frac{500}{0{,}10}=5\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 000 gånger.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur",
     "begrepp"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Du behöver inte räkna ut energierna. Jämför våglängderna.</p>",
+  "ledtrad": "<p>Du behöver inte räkna ut energierna. Hur beror fotonens energi på våglängden?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223610,14 +223610,14 @@ window.BANK = [
   "typ": "längsta våglängd som bryter en bindning",
   "poang": "(0/1/0)",
   "t": "<p>Det krävs 4,5 eV för att bryta en viss kemisk bindning. Vilken är den längsta våglängd en foton kan ha för att ensam bryta bindningen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Längre våglängd ger lägre energi. Den längsta våglängden ger precis 4,5 eV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{hc}{E} =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{4{,}5\\cdot1{,}602\\cdot10^{-19}}\\ \\mathrm m\\\\\\approx2{,}76\\cdot10^{-7}\\ \\mathrm m\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">276 nm ligger i UV-området. Synligt ljus kan alltså inte bryta bindningen.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 276 nm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta energin i joule: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><p>Längre våglängd ger mindre energi. Den längsta våglängden ger alltså precis 4,5 eV.</p><div class=\"facit-matte\">\\[E=4{,}5\\cdot1{,}602\\cdot10^{-19}=7{,}209\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{7{,}209\\cdot10^{-19}}\\approx2{,}76\\cdot10^{-7}\\ \\mathrm{m}\\]</div><p>Det är 276 nm, alltså ultraviolett strålning. En foton av synligt ljus kan inte bryta bindningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 276 nm.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Vilken våglängd ger exakt 4,5 eV?</p>",
+  "ledtrad": "<p>Ger längre våglängd större eller mindre energi? Vilken energi behövs minst?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223638,13 +223638,13 @@ window.BANK = [
   "typ": "våglängd hos gammafoton",
   "poang": "(1/0/0)",
   "t": "<p>Kobolt-60 sänder ut gammafotoner med energin 1,33 MeV. Bestäm våglängden.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Använd \\(\\lambda=\\dfrac{hc}{E}\\) med energin i joule.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{1{,}33\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}}\\ \\mathrm m\\\\\\approx9{,}3\\cdot10^{-13}\\ \\mathrm m\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,93 pm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=1{,}33\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\approx2{,}131\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{2{,}131\\cdot10^{-13}}\\approx9{,}3\\cdot10^{-13}\\ \\mathrm{m}\\]</div><p>Det är 0,93 pm, eftersom 1 pm är \\(10^{-12}\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,93 pm.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Gör om energin från MeV till joule. Kom ihåg att 1 pm = 10⁻¹² m.</p>",
+  "ledtrad": "<p>Skriv energin i joule först. Hur beror våglängden på energin?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223665,14 +223665,14 @@ window.BANK = [
   "typ": "tid för ett visst antal fotoner",
   "poang": "(0/1/0)",
   "t": "<p>En laserpekare har effekten 1,0 mW och våglängden 650 nm. Hur lång tid tar det för den att sända ut 1,0·10¹⁸ fotoner?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Bestäm den totala energin för fotonerna och dela med effekten.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{foton}} =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{650\\cdot10^{-9}}\\ \\mathrm J\\\\=3{,}06\\cdot10^{-19}\\ \\mathrm J\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[t=\\frac{1{,}0\\cdot10^{18}\\cdot3{,}06\\cdot10^{-19}}{1{,}0\\cdot10^{-3}}\\ \\mathrm s\\approx306\\ \\mathrm s\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 306 s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{650\\cdot10^{-9}}=3{,}06\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Den totala energin</p><div class=\"facit-matte\">\\[E_{\\text{tot}}=1{,}0\\cdot10^{18}\\cdot3{,}06\\cdot10^{-19}=0{,}306\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\frac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{0{,}306}{1{,}0\\cdot10^{-3}}=306\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 306 s.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Effekt = energi / tid.</p>",
+  "ledtrad": "<p>Hur stor energi har alla fotonerna tillsammans?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223693,7 +223693,7 @@ window.BANK = [
   "typ": "icke heltal antal halveringstjocklekar",
   "poang": "(0/1/0)",
   "t": "<p>Halveringstjockleken i bly är 1,2 cm för en viss gammastrålning. Hur många procent av strålningen passerar 3,0 cm bly?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Intensiteten halveras för varje halveringstjocklek: \\(I=I_0\\cdot\\left(\\tfrac12\\right)^{d/d_{1/2}}\\), även när \\(d/d_{1/2}\\) inte är ett heltal.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">3,0 cm är \\(\\dfrac{3{,}0}{1{,}2}=2{,}5\\) halveringstjocklekar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[100\\,\\%\\cdot\\left(\\tfrac12\\right)^{2{,}5}\\approx17{,}7\\,\\%\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 17,7 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}0}{1{,}2}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^{2{,}5}\\approx0{,}177\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,7 %.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur"
@@ -223720,14 +223720,14 @@ window.BANK = [
   "typ": "tjocklek för en halv procent",
   "poang": "(0/1/0)",
   "t": "<p>Halveringstjockleken för en gammastrålning är 0,50 cm i ett material. Hur tjock skärm behövs för att bara 0,5 % ska passera?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Sök antalet halveringstjocklekar n så att \\(\\left(\\tfrac12\\right)^n=0{,}005\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[n=\\frac{\\lg(0{,}005)}{\\lg(0{,}5)}\\approx7{,}64\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[d=7{,}64\\cdot0{,}50\\ \\mathrm{cm}\\approx3{,}8\\ \\mathrm{cm}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 3,8 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(0{,}005=\\left(\\frac{1}{2}\\right)^n\\)</p><p>Logaritmera båda leden för att lösa ut n.</p><div class=\"facit-matte\">\\[n=\\frac{\\ln0{,}005}{\\ln0{,}5}\\approx7{,}64\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=7{,}64\\cdot0{,}50\\approx3{,}8\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,8 cm.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Lös \\(0{,}5^n=0{,}005\\) med logaritmer eller genom att pröva.</p>",
+  "ledtrad": "<p>Skriv andelen som en potens av en halv. Hur löser du ut exponenten?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223748,14 +223748,14 @@ window.BANK = [
   "typ": "två skärmar efter varandra",
   "poang": "(0/1/0)",
   "t": "<p>Strålningen passerar först 3,6 cm bly och sedan 13,5 cm betong. Halveringstjockleken är 1,2 cm i bly och 4,5 cm i betong. Hur många procent av strålningen passerar båda?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Varje material halverar strålningen en gång per halveringstjocklek, och halveringarna i de två skikten läggs ihop.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Blyet ger \\(3{,}6/1{,}2=3\\) halveringar och betongen \\(13{,}5/4{,}5=3\\) halveringar, totalt 6.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[100\\,\\%\\cdot\\left(\\tfrac12\\right)^6\\approx1{,}6\\,\\%\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar i blyet: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[\\frac{3{,}6}{1{,}2}=3\\]</div></li><li><p class=\"facit-rubrik\">Antal halveringar i betongen</p><div class=\"facit-matte\">\\[\\frac{13{,}5}{4{,}5}=3\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar båda: \\(\\left(\\frac{1}{2}\\right)^{3+3}\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^6\\approx0{,}0156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 %.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Räkna halveringarna i varje material och lägg ihop dem.</p>",
+  "ledtrad": "<p>Hur många halveringar ger varje material?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223776,14 +223776,14 @@ window.BANK = [
   "typ": "skärm med bakgrundsstrålning",
   "poang": "(0/1/0)",
   "t": "<p>Utan skärm registrerar en detektor 820 pulser per minut. Av dem är 20 pulser per minut bakgrundsstrålning. Sedan sätts en skärm som är två halveringstjocklekar tjock mellan källan och detektorn. Hur många pulser per minut registreras nu?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Bara strålningen från källan skärmas, alltså 800 pulser per minut. Bakgrunden finns kvar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[800\\cdot\\left(\\tfrac12\\right)^2+20=200+20=220\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 220 pulser per minut.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort bakgrunden</p><div class=\"facit-matte\">\\[820-20=800\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar skärmen: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[800\\cdot\\left(\\frac{1}{2}\\right)^2=200\\]</div></li><li><p class=\"facit-rubrik\">Lägg till bakgrunden igen</p><p>Bakgrundsstrålningen är oförändrad.</p><div class=\"facit-matte\">\\[200+20=220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 220 pulser per minut.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Dra bort bakgrunden först. Lägg tillbaka den efteråt.</p>",
+  "ledtrad": "<p>Vilken del av strålningen kommer från källan? Bakgrunden skärmas inte.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223803,7 +223803,7 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>En betakälla och en gammakälla ger lika många pulser bakom 1 mm aluminium. Vad händer om aluminiet byts mot 5 mm aluminium?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Betapartiklar stoppas av några millimeter aluminium, så betastrålningen minskar kraftigt. Gammastrålningen går nästan opåverkad igenom 5 mm aluminium.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Betastrålningen minskar kraftigt, men gammastrålningen ändras nästan inte.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Betastrålningen stoppas</p><p>Några millimeter aluminium räcker för att stoppa betapartiklarna.</p></li><li><p class=\"facit-rubrik\">Gammastrålningen går igenom</p><p>Fem millimeter aluminium stoppar bara en liten del av gammafotonerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Betastrålningen minskar kraftigt, men gammastrålningen ändras nästan inte.</p></div>",
   "familj": "Joniserande strålning och genomträngning",
   "formaga": [
     "begrepp",
@@ -223850,13 +223850,13 @@ window.BANK = [
   "typ": "halveringstjocklek ur mätning",
   "poang": "(1/0/0)",
   "t": "<p>Utan skärm registreras 960 pulser per minut från en gammakälla. Med en 6,0 cm tjock vägg emellan registreras 120 pulser per minut. Bakgrunden är försumbar. Bestäm väggens halveringstjocklek.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Varje halveringstjocklek halverar antalet pulser, så antalet halveringar ger halveringstjockleken.</p></div><div class=\"facit-stycke\"><p class=\"facit-metod\">960 → 480 → 240 → 120 är tre halveringar.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[d_{1/2}=\\frac{6{,}0\\ \\mathrm{cm}}{3}=2{,}0\\ \\mathrm{cm}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringar: \\(\\left(\\frac{1}{2}\\right)^n=\\frac{120}{960}\\)</p><p>Halvera steg för steg: 960, 480, 240, 120. Det är tre halveringar.</p></li><li><p class=\"facit-rubrik\">Halveringstjockleken: \\(d_{1/2}=\\frac{d}{n}\\)</p><div class=\"facit-matte\">\\[d_{1/2}=\\frac{6{,}0}{3}=2{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 cm.</p></div>",
   "familj": "Skärmning och halveringstjocklek",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Hur många gånger har pulserna halverats?</p>",
+  "ledtrad": "<p>Hur många gånger har antalet pulser halverats?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223876,13 +223876,13 @@ window.BANK = [
   "typ": "aktivitet efter icke heltal halveringstider",
   "poang": "(0/1/0)",
   "t": "<p>Ett teknetium-99m-preparat har aktiviteten 1 200 MBq klockan 06.00. Halveringstiden är 6,0 h. Hur stor är aktiviteten klockan 15.00?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Från 06.00 till 15.00 är det 9 h, alltså 1,5 halveringstider.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[A=1200\\cdot\\left(\\tfrac12\\right)^{1{,}5}\\ \\mathrm{MBq}\\approx424\\ \\mathrm{MBq}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 424 MBq.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><p>Från 06.00 till 15.00 går 9 timmar.</p><div class=\"facit-matte\">\\[n=\\frac{9}{6{,}0}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=1\\,200\\cdot\\left(\\frac{1}{2}\\right)^{1{,}5}\\approx424\\ \\mathrm{MBq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 424 MBq.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Hur många halveringstider är 9 h?</p>",
+  "ledtrad": "<p>Hur många timmar går från 06.00 till 15.00? Hur många halveringstider är det?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223903,14 +223903,14 @@ window.BANK = [
   "typ": "effektiv halveringstid",
   "poang": "(0/1/0)",
   "t": "<p>Ett spårämne har den fysikaliska halveringstiden 6,0 h. Kroppen utsöndrar dessutom ämnet så att hälften är borta efter 24 h. Den effektiva halveringstiden ges av \\[\\frac{1}{T_{\\text{eff}}}=\\frac{1}{T_{\\text{fys}}}+\\frac{1}{T_{\\text{bio}}}.\\] Bestäm \\(T_{\\text{eff}}\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Sätt in de två halveringstiderna.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{1}{T_{\\text{eff}}}=\\frac16+\\frac1{24}=\\frac{5}{24}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[T_{\\text{eff}}=\\frac{24}{5}\\ \\mathrm h=4{,}8\\ \\mathrm h\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 4,8 h.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effektiv halveringstid: \\(\\frac{1}{T_{\\text{eff}}}=\\frac{1}{T_{\\text{fys}}}+\\frac{1}{T_{\\text{bio}}}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{T_{\\text{eff}}}=\\frac{1}{6}+\\frac{1}{24}=\\frac{5}{24}\\]</div><div class=\"facit-matte\">\\[T_{\\text{eff}}=\\frac{24}{5}=4{,}8\\ \\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,8 h.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur",
     "modellering"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Lägg ihop de inverterade halveringstiderna och invertera sedan svaret.</p>",
+  "ledtrad": "<p>Lägg ihop de inverterade halveringstiderna och invertera sedan summan.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -223931,13 +223931,13 @@ window.BANK = [
   "typ": "aktivitet vid injektion",
   "poang": "(1/0/0)",
   "t": "<p>Fluor-18 har halveringstiden 110 min. Ett parti med aktiviteten 2,0 GBq tillverkas klockan 08.00. Patienten får injektionen klockan 11.40. Hur stor är aktiviteten då?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Från 08.00 till 11.40 är det 220 min, alltså två halveringstider.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[A=2000\\cdot\\left(\\tfrac12\\right)^2\\ \\mathrm{MBq}=500\\ \\mathrm{MBq}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 500 MBq.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstider: \\(n=\\frac{t}{T_{1/2}}\\)</p><p>Från 08.00 till 11.40 går 220 minuter.</p><div class=\"facit-matte\">\\[n=\\frac{220}{110}=2\\]</div></li><li><p class=\"facit-rubrik\">Aktivitet: \\(A=A_0\\cdot\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[A=2{,}0\\cdot\\left(\\frac{1}{2}\\right)^2=0{,}50\\ \\mathrm{GBq}\\]</div><p>Det är 500 MBq.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 MBq.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Räkna ut tiden i minuter. 1 GBq = 1 000 MBq.</p>",
+  "ledtrad": "<p>Hur många minuter går från 08.00 till 11.40?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223957,13 +223957,13 @@ window.BANK = [
   "typ": "ekvivalent dos från alfastrålning",
   "poang": "(1/0/0)",
   "t": "<p>Vid en behandling absorberar 2,0 kg vävnad energin 0,0070 J från alfastrålning. Viktningsfaktorn för alfa är 20. Hur stor ekvivalent dos får vävnaden?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Absorberad dos är energi per kilogram. Den ekvivalenta dosen får man genom att multiplicera med viktningsfaktorn.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[D=\\frac{0{,}0070}{2{,}0}\\ \\mathrm{Gy}=0{,}0035\\ \\mathrm{Gy}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}H =20\\cdot0{,}0035\\ \\mathrm{Sv} =0{,}070\\ \\mathrm{Sv}\\\\=70\\ \\mathrm{mSv}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 70 mSv.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absorberad dos: \\(D=\\frac{E}{m}\\)</p><div class=\"facit-matte\">\\[D=\\frac{0{,}0070}{2{,}0}=0{,}0035\\ \\mathrm{Gy}\\]</div></li><li><p class=\"facit-rubrik\">Ekvivalent dos: \\(H=w\\cdot D\\)</p><div class=\"facit-matte\">\\[H=20\\cdot0{,}0035=0{,}070\\ \\mathrm{Sv}\\]</div><p>Det är 70 mSv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 mSv.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Beräkna först absorberad dos i Gy.</p>",
+  "ledtrad": "<p>Hur mycket energi får varje kilogram vävnad?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -223983,14 +223983,14 @@ window.BANK = [
   "typ": "kortaste våglängd från röntgenrör",
   "poang": "(0/1/0)",
   "t": "<p>Ett röntgenrör accelererar elektroner genom spänningen 120 kV. Bestäm den kortaste våglängden hos röntgenstrålningen.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Den kortaste våglängden får en foton som får hela elektronens rörelseenergi, 120 keV.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{hc}{eU}\\\\=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{1{,}602\\cdot10^{-19}\\cdot120\\cdot10^{3}}\\ \\mathrm m\\\\\\approx1{,}03\\cdot10^{-11}\\ \\mathrm m\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 10,3 pm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronens rörelseenergi: \\(E_k=eU\\)</p><div class=\"facit-matte\">\\[E_k=1{,}602\\cdot10^{-19}\\cdot120\\cdot10^3\\approx1{,}922\\cdot10^{-14}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><p>Den kortaste våglängden får den foton som tar över hela energin.</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{1{,}922\\cdot10^{-14}}\\approx1{,}03\\cdot10^{-11}\\ \\mathrm{m}\\]</div><p>Det är 10,3 pm, eftersom 1 pm är \\(10^{-12}\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,3 pm.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Elektronens energi är \\(eU\\). Hela energin kan bli en foton.</p>",
+  "ledtrad": "<p>Hur stor energi får en elektron? Hela energin kan bli en foton.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -224011,14 +224011,14 @@ window.BANK = [
   "typ": "spänning för en viss våglängd",
   "poang": "(0/1/0)",
   "t": "<p>Ett röntgenrör ska kunna ge fotoner med våglängden 0,050 nm. Vilken spänning behövs minst?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Elektronens energi \\(eU\\) måste minst vara lika med fotonens energi \\(\\dfrac{hc}{\\lambda}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}U =\\frac{hc}{e\\lambda}\\\\=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{1{,}602\\cdot10^{-19}\\cdot0{,}050\\cdot10^{-9}}\\ \\mathrm V\\\\\\approx24{,}8\\ \\mathrm{kV}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 24,8 kV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{0{,}050\\cdot10^{-9}}=3{,}978\\cdot10^{-15}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Elektronens rörelseenergi: \\(E_k=eU\\), lös ut \\(U\\)</p><p>Elektronen måste ha minst lika stor energi som fotonen.</p><div class=\"facit-matte\">\\[U=\\frac{3{,}978\\cdot10^{-15}}{1{,}602\\cdot10^{-19}}\\approx24\\,800\\ \\mathrm{V}\\]</div><p>Det är 24,8 kV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,8 kV.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Sätt \\(eU=\\dfrac{hc}{\\lambda}\\) och lös ut U.</p>",
+  "ledtrad": "<p>Hur stor energi har fotonen? Vilken spänning ger en elektron så stor energi?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -224039,13 +224039,13 @@ window.BANK = [
   "typ": "tid per behandlingstillfälle",
   "poang": "(1/0/0)",
   "t": "<p>En tumör ska få totalt 60 Gy fördelat på 30 lika stora behandlingar. Maskinen ger dosen 4,0 Gy per minut i tumören. Hur lång tid tar varje behandling?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Varje behandling ger \\(60/30=2{,}0\\) Gy.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[t=\\frac{2{,}0}{4{,}0}\\ \\mathrm{min}=0{,}50\\ \\mathrm{min}=30\\ \\mathrm s\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 30 s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dosen vid varje behandling</p><div class=\"facit-matte\">\\[\\frac{60}{30}=2{,}0\\ \\mathrm{Gy}\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(t=\\frac{\\text{dos}}{\\text{dos per minut}}\\)</p><div class=\"facit-matte\">\\[t=\\frac{2{,}0}{4{,}0}=0{,}50\\ \\mathrm{min}\\]</div><p>Det är 30 s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 s.</p></div>",
   "familj": "Strålning i medicin",
   "formaga": [
     "procedur"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Bestäm först dosen per behandling.</p>",
+  "ledtrad": "<p>Hur stor dos ska tumören få vid varje behandling?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -224299,7 +224299,7 @@ window.BANK = [
   "typ": "energi per kilogram fusionsbränsle",
   "poang": "(0/1/0)",
   "t": "<p>En D–T-reaktion frigör 17,6 MeV. Bränslet i varje reaktion har massan 5,0 u. Hur mycket energi frigörs per kilogram bränsle?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Dela energin per reaktion med bränslets massa per reaktion.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\frac{17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J}{5{,}0\\cdot1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}}\\\\\\approx3{,}40\\cdot10^{14}\\ \\mathrm{J/kg}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Det är ungefär tio miljoner gånger mer än vid förbränning av kol.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 340 TJ per kg.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin per reaktion: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=17{,}6\\cdot1{,}602\\cdot10^{-13}\\approx2{,}820\\cdot10^{-12}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Bränslets massa per reaktion: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_1=5{,}0\\cdot1{,}6605\\cdot10^{-27}\\approx8{,}303\\cdot10^{-27}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Energi per kilogram: \\(\\frac{E_1}{m_1}\\)</p><div class=\"facit-matte\">\\[\\frac{2{,}820\\cdot10^{-12}}{8{,}303\\cdot10^{-27}}\\approx3{,}40\\cdot10^{14}\\ \\mathrm{J/kg}\\]</div><p>Det är 340 TJ per kilogram, cirka tio miljoner gånger mer än när kol förbränns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 340 TJ per kg.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur",
@@ -224307,7 +224307,7 @@ window.BANK = [
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>1 TJ = 10¹² J.</p>",
+  "ledtrad": "<p>Hur många joule ger en reaktion? Hur många kilogram bränsle går åt i den?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -224328,7 +224328,7 @@ window.BANK = [
   "typ": "reaktioner per sekund i ett kraftverk",
   "poang": "(0/1/0)",
   "t": "<p>Ett framtida fusionskraftverk ska ge värmeeffekten 500 MW med D–T-reaktioner. Varje reaktion frigör 17,6 MeV. Hur många reaktioner per sekund krävs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Effekten är energi per sekund. Dela med energin per reaktion.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}N =\\frac{500\\cdot10^{6}}{17{,}6\\cdot10^{6}\\cdot1{,}602\\cdot10^{-19}}\\\\\\approx1{,}77\\cdot10^{20}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 1,77·10²⁰ reaktioner per sekund.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin per reaktion: \\(1\\ \\mathrm{MeV}=1{,}602\\cdot10^{-13}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=17{,}6\\cdot1{,}602\\cdot10^{-13}\\approx2{,}82\\cdot10^{-12}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antal reaktioner per sekund: \\(N=\\frac{P}{E_1}\\)</p><div class=\"facit-matte\">\\[N=\\frac{500\\cdot10^6}{2{,}82\\cdot10^{-12}}\\approx1{,}77\\cdot10^{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,77·10²⁰ reaktioner per sekund.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur",
@@ -224336,7 +224336,7 @@ window.BANK = [
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>Gör om 17,6 MeV till joule.</p>",
+  "ledtrad": "<p>Effekten är energin som frigörs varje sekund. Hur mycket ger en reaktion?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -224356,14 +224356,14 @@ window.BANK = [
   "typ": "energi när två helium-3 slås ihop",
   "poang": "(0/1/0)",
   "t": "<p>I solen sker \\[{}^{3}\\mathrm{He}+{}^{3}\\mathrm{He}\\rightarrow{}^{4}\\mathrm{He}+2\\,{}^{1}\\mathrm H.\\] Atommassorna är 3,016029 u för helium-3, 4,002603 u för helium-4 och 1,007825 u för väte. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Massminskningen är massan före minus massan efter.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\Delta m\\\\=2\\cdot3{,}016029\\\\-4{,}002603-2\\cdot1{,}007825\\\\=0{,}013805\\ \\mathrm u\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E =0{,}013805\\cdot931{,}5\\ \\mathrm{MeV}\\\\\\approx12{,}9\\ \\mathrm{MeV}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 12,9 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2\\cdot3{,}016029=6{,}032058\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=4{,}002603+2\\cdot1{,}007825=6{,}018253\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=6{,}032058-6{,}018253=0{,}013805\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}013805\\cdot931{,}5\\approx12{,}9\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,9 MeV.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>Räkna med två heliumatomer före och två väteatomer efter.</p>",
+  "ledtrad": "<p>Hur många atomer av varje sort finns före och efter reaktionen?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -224384,14 +224384,14 @@ window.BANK = [
   "typ": "energi i D–³He-fusion",
   "poang": "(0/1/0)",
   "t": "<p>I reaktionen \\[{}^{2}\\mathrm H+{}^{3}\\mathrm{He}\\rightarrow{}^{4}\\mathrm{He}+{}^{1}\\mathrm H\\] är atommassorna 2,014102 u, 3,016029 u, 4,002603 u och 1,007825 u i samma ordning. Hur mycket energi frigörs?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Massminskningen är massan före minus massan efter.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\Delta m\\\\=2{,}014102+3{,}016029\\\\-4{,}002603-1{,}007825\\\\=0{,}019703\\ \\mathrm u\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E =0{,}019703\\cdot931{,}5\\ \\mathrm{MeV}\\\\\\approx18{,}4\\ \\mathrm{MeV}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 18,4 MeV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan före och efter</p><div class=\"facit-matte\">\\[m_{\\text{före}}=2{,}014102+3{,}016029=5{,}030131\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[m_{\\text{efter}}=4{,}002603+1{,}007825=5{,}010428\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=5{,}030131-5{,}010428=0{,}019703\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}019703\\cdot931{,}5\\approx18{,}4\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18,4 MeV.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur"
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>Summera massorna på varje sida.</p>",
+  "ledtrad": "<p>Hur mycket minskar massan? Hur många MeV motsvarar 1 u?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -224412,7 +224412,7 @@ window.BANK = [
   "typ": "andel av massan som blir energi",
   "poang": "(1/0/0)",
   "t": "<p>Vid D–T-fusion är massan före reaktionen 5,030151 u och massminskningen 0,018883 u. Hur många procent av massan omvandlas till energi?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Jämför massminskningen med massan före.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{0{,}018883}{5{,}030151}\\cdot100\\,\\%\\approx0{,}38\\,\\%\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,38 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\Delta m}{m_{\\text{före}}}\\)</p><div class=\"facit-matte\">\\[\\frac{0{,}018883}{5{,}030151}\\approx0{,}0038\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,38 %.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "procedur",
@@ -224420,7 +224420,7 @@ window.BANK = [
   ],
   "familjNyckel": "fusion__fusion_och_energi",
   "självrättning": true,
-  "ledtrad": "<p>Andel = del / helhet.</p>",
+  "ledtrad": "<p>Vad ska massminskningen jämföras med?</p>",
   "traningsniva": 2,
   "arbetsinsats": 1,
   "miniräknare": true,
@@ -224442,7 +224442,7 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>Varför krävs det energi för att slå ihop två järn-56-kärnor till en enda tyngre kärna?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Järn-56 har nästan högst bindningsenergi per nukleon av alla kärnor. Om järnkärnor slås ihop till tyngre kärnor minskar bindningsenergin per nukleon, och då krävs energi i stället för att energi frigörs.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Nukleonerna är svagare bundna i den nya kärnan än i järn-56.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergin per nukleon: \\(\\frac{E_b}{A}\\)</p><p>Järn-56 har nästan högst bindningsenergi per nukleon av alla kärnor. Tyngre kärnor har lägre.</p></li><li><p class=\"facit-rubrik\">Då måste energi tillföras</p><p>När två järnkärnor slås ihop blir nukleonerna svagare bundna än före. Skillnaden måste tillföras utifrån.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nukleonerna är svagare bundna i den nya kärnan än i järn-56.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "begrepp",
@@ -229213,14 +229213,14 @@ window.BANK = [
   "typ": "energin i en mol fotoner",
   "poang": "(0/1/0)",
   "t": "<p>Hur stor energi har en mol fotoner av grönt ljus med våglängden 500 nm?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Bestäm energin hos en foton med \\(E=\\dfrac{hc}{\\lambda}\\) och multiplicera med antalet fotoner.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{foton}} =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{500\\cdot10^{-9}}\\ \\mathrm J\\\\\\approx3{,}98\\cdot10^{-19}\\ \\mathrm J\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E =6{,}02\\cdot10^{23}\\cdot3{,}98\\cdot10^{-19}\\ \\mathrm J\\\\\\approx2{,}4\\cdot10^{5}\\ \\mathrm J =240\\ \\mathrm{kJ}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Det är ungefär lika mycket energi som det krävs för att bryta de kemiska bindningarna i en mol av många ämnen. Därför kan ljus driva kemiska reaktioner, till exempel fotosyntes.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 240 kJ.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{500\\cdot10^{-9}}\\approx3{,}98\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">En mol är \\(6{,}02\\cdot10^{23}\\) fotoner</p><div class=\"facit-matte\">\\[E_{\\text{tot}}=6{,}02\\cdot10^{23}\\cdot3{,}98\\cdot10^{-19}\\approx2{,}4\\cdot10^5\\ \\mathrm{J}\\]</div><p>Det är 240 kJ. Så mycket energi behövs för att bryta en mol av många kemiska bindningar. Därför kan ljus driva till exempel fotosyntesen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 240 kJ.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Räkna först ut energin för en enda foton.</p>",
+  "ledtrad": "<p>Hur stor energi har en enda foton? Hur många fotoner är en mol?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -229241,14 +229241,14 @@ window.BANK = [
   "typ": "våglängden när en radiostation byter frekvens",
   "poang": "(0/1/0)",
   "t": "<p>En radiostation byter sändningsfrekvens från 90 MHz till 100 MHz. Hur mycket kortare blir våglängden?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Våglängden fås ur \\(c=f\\lambda\\). Högre frekvens ger kortare våglängd.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda_{90}=\\frac{3{,}00\\cdot10^{8}}{90\\cdot10^{6}}\\ \\mathrm m\\approx3{,}33\\ \\mathrm m,\\\\\\lambda_{100}=\\frac{3{,}00\\cdot10^{8}}{100\\cdot10^{6}}\\ \\mathrm m=3{,}00\\ \\mathrm m\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\Delta\\lambda=3{,}33-3{,}00=0{,}33\\ \\mathrm m=33\\ \\mathrm{cm}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 33 cm kortare.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda_1=\\frac{3{,}00\\cdot10^8}{90\\cdot10^6}\\approx3{,}33\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_2=\\frac{3{,}00\\cdot10^8}{100\\cdot10^6}=3{,}00\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[3{,}33-3{,}00=0{,}33\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 33 cm kortare.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Beräkna våglängden för båda frekvenserna och jämför.</p>",
+  "ledtrad": "<p>Hur lång är våglängden vid varje frekvens?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -229269,14 +229269,14 @@ window.BANK = [
   "typ": "ljuseffekt ur antalet fotoner",
   "poang": "(0/1/0)",
   "t": "<p>En blå lysdiod sänder ut \\(4{,}0\\cdot10^{17}\\) fotoner per sekund med våglängden 470 nm. Hur stor ljuseffekt sänder den ut?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Effekt är energi per sekund. Multiplicera energin hos en foton med antalet fotoner per sekund.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E_{\\text{foton}} =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{470\\cdot10^{-9}}\\ \\mathrm J\\\\\\approx4{,}23\\cdot10^{-19}\\ \\mathrm J\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}P =4{,}0\\cdot10^{17}\\cdot4{,}23\\cdot10^{-19}\\ \\mathrm W\\\\\\approx0{,}17\\ \\mathrm W\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 0,17 W.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{470\\cdot10^{-9}}\\approx4{,}23\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekten är energin som sänds ut varje sekund: \\(P=NE\\)</p><div class=\"facit-matte\">\\[P=4{,}0\\cdot10^{17}\\cdot4{,}23\\cdot10^{-19}\\approx0{,}17\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,17 W.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur",
     "problemlösning"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Effekt = antal fotoner per sekund · energin per foton.</p>",
+  "ledtrad": "<p>Hur stor energi har en foton? Hur många sänds ut varje sekund?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -229298,14 +229298,14 @@ window.BANK = [
   "poang": "(0/1/0)",
   "t": "<p>En foton har energin 5,0 eV. Vilken typ av elektromagnetisk strålning är det?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Räkna om energin till joule och bestäm våglängden med \\(\\lambda=\\dfrac{hc}{E}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{5{,}0\\cdot1{,}602\\cdot10^{-19}}\\ \\mathrm m\\\\\\approx2{,}5\\cdot10^{-7}\\ \\mathrm m =250\\ \\mathrm{nm}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Synligt ljus har våglängder från ungefär 400 nm till 700 nm. 250 nm är kortare än violett ljus, alltså ultraviolett strålning.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Ultraviolett strålning.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=5{,}0\\cdot1{,}602\\cdot10^{-19}=8{,}01\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{8{,}01\\cdot10^{-19}}\\approx2{,}5\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med synligt ljus</p><p>Synligt ljus har våglängder från cirka 400 nm till 700 nm. Våglängden 250 nm är kortare än så, alltså ultraviolett strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ultraviolett strålning.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
     "procedur",
     "begrepp"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Bestäm våglängden och jämför med det synliga området, ungefär 400–700 nm.</p>",
+  "ledtrad": "<p>Vilken våglängd har fotonen? Jämför med det synliga området, cirka 400–700 nm.</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -229344,7 +229344,7 @@ window.BANK = [
   "typ": "energiintervallet för synligt ljus",
   "poang": "(0/1/0)",
   "t": "<p>Synligt ljus har våglängder från 400 nm till 700 nm. Mellan vilka energier ligger fotonerna i synligt ljus?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Energin är omvänt proportionell mot våglängden, \\(E=\\dfrac{hc}{\\lambda}\\). Den längsta våglängden, 700 nm, ger den lägsta energin.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E_{700} =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{700\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\ \\mathrm{eV}\\\\\\approx1{,}8\\ \\mathrm{eV}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E_{400} =\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^{8}}{400\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\ \\mathrm{eV}\\\\\\approx3{,}1\\ \\mathrm{eV}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Mellan ungefär 1,8 eV och 3,1 eV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><p>Den längsta våglängden ger den lägsta energin.</p><div class=\"facit-matte\">\\[E_{700}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{700\\cdot10^{-9}}\\approx2{,}84\\cdot10^{-19}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[E_{400}=\\frac{6{,}63\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}97\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Elektronvolt: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{700}=\\frac{2{,}84\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}8\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_{400}=\\frac{4{,}97\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}1\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan cirka 1,8 eV och 3,1 eV.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [
     "procedur",
@@ -229354,7 +229354,7 @@ window.BANK = [
     true,
     true
   ],
-  "ledtrad": "<p>Vilken ände av intervallet ger lägst energi? Beräkna båda och gör om till eV.</p>",
+  "ledtrad": "<p>Vilken ände av intervallet ger lägst energi?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,
@@ -229391,14 +229391,14 @@ window.BANK = [
   "typ": "blått ljus jämfört med mobilstrålning",
   "poang": "(0/1/0)",
   "t": "<p>En mobiltelefon sänder med frekvensen 900 MHz. Hur många gånger större energi har en foton av blått ljus med våglängden 450 nm än en foton från mobilen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonenergin är proportionell mot frekvensen, \\(E=hf\\). Det räcker därför att jämföra frekvenserna.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}f_{\\text{blått}} =\\frac{c}{\\lambda} =\\frac{3{,}00\\cdot10^{8}}{450\\cdot10^{-9}}\\ \\mathrm{Hz}\\\\\\approx6{,}67\\cdot10^{14}\\ \\mathrm{Hz}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\frac{E_{\\text{blått}}}{E_{\\text{mobil}}}=\\frac{6{,}67\\cdot10^{14}}{9{,}0\\cdot10^{8}}\\approx7{,}4\\cdot10^{5}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">En enda mobilfoton har alltså mycket liten energi. Den räcker inte för att bryta kemiska bindningar, vilket synligt ljus nästan gör och UV-ljus gör.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär \\(7{,}4\\cdot10^{5}\\) gånger större.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets frekvens: \\(f=\\frac{c}{\\lambda}\\)</p><div class=\"facit-matte\">\\[f=\\frac{3{,}00\\cdot10^8}{450\\cdot10^{-9}}\\approx6{,}67\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\), så energierna förhåller sig som frekvenserna</p><p>Mobilen sänder med 900 MHz, alltså \\(9{,}00\\cdot10^8\\) Hz.</p><div class=\"facit-matte\">\\[\\frac{6{,}67\\cdot10^{14}}{9{,}00\\cdot10^8}\\approx7{,}4\\cdot10^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(7{,}4\\cdot10^5\\) gånger större.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
     "procedur",
     "resonemang"
   ],
   "självrättning": true,
-  "ledtrad": "<p>Energin är proportionell mot frekvensen. Räkna ut ljusets frekvens först.</p>",
+  "ledtrad": "<p>Hur beror fotonens energi på frekvensen? Vilken frekvens har ljuset?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "miniräknare": true,

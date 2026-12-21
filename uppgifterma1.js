@@ -46251,7 +46251,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Funktionen \\(f(x)=2x+1\\) används bara för \\(0\\le x\\le6\\). Bestäm funktionens värdemängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger</p><p>Funktionen växer, så minsta värdet fås vid x = 0 och största vid x = 6.</p><div class=\"facit-matte\">\\[f(0)=2\\cdot0+1=1,\\qquad f(6)=2\\cdot6+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\le f(x)\\le13\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2x+1\\) växer när \\(x\\) växer, så ändpunkterna ger gränserna</p><p>Det minsta värdet fås vid \\(x=0\\) och det största vid \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut värdena i ändpunkterna</p><div class=\"facit-matte\">\\[f(0)=2\\cdot0+1=1\\]</div><div class=\"facit-matte\">\\[f(6)=2\\cdot6+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\le f(x)\\le13\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -46270,7 +46270,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.04",
@@ -47032,7 +47033,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Grafen till en sammanhängande, avtagande funktion börjar i den fyllda punkten \\((-2,5)\\) och slutar i den fyllda punkten \\((4,-1)\\). Grafen har inga vändpunkter.</p><p>Ange definitionsmängd och värdemängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grafen finns från \\(x=-2\\) till \\(x=4\\), och båda ändpunkterna är fyllda.</p></li><li><p>Alltså är definitionsmängden \\(-2\\le x\\le4\\).</p></li><li><p>Eftersom funktionen är sammanhängande och avtagande antar den alla värden från 5 ned till −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\le x\\le4\\) och \\(-1\\le f(x)\\le5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängden: grafen går från \\(x=-2\\) till \\(x=4\\)</p><p>Båda ändpunkterna är fyllda, så de ingår.</p><div class=\"facit-matte\">\\[-2\\le x\\le4\\]</div></li><li><p class=\"facit-rubrik\">Värdemängden: grafen går utan avbrott från höjden 5 ned till \\(-1\\)</p><p>Funktionen är avtagande och sammanhängande, så den tar varje värde mellan \\(-1\\) och 5. Ändpunkterna är fyllda, så även 5 och \\(-1\\) ingår.</p><div class=\"facit-matte\">\\[-1\\le f(x)\\le5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(-2\\le x\\le4\\), värdemängd \\(-1\\le f(x)\\le5\\).</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -47061,7 +47062,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.21",
@@ -47074,7 +47076,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Funktionen \\(f(x)=11-3x\\) har definitionsmängden \\(-2\\le x\\le a\\). Värdemängden är \\(-4\\le f(x)\\le17\\).</p><p>Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Funktionen är avtagande.</p></li><li><p>Vid definitionsmängdens vänstra ändpunkt fås \\(f(-2)=17\\), vilket stämmer med värdemängdens största värde.</p></li><li><div class=\"facit-berakning\"><p>Det minsta funktionsvärdet −4 måste därför höra till den högra ändpunkten</p><div class=\"facit-matte\">\\[x=a\\]:</div></div></li><li><div class=\"facit-matte\">\\[11-3a=-4\\Rightarrow-3a=-15\\Rightarrow a=5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(a=5\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)=11-3x\\) är avtagande, så vänstra ändpunkten ger det största värdet</p><div class=\"facit-matte\">\\[f(-2)=11-3\\cdot(-2)=17\\]</div><p>Det stämmer med värdemängdens största värde 17.</p></li><li><p class=\"facit-rubrik\">Högra ändpunkten \\(x=a\\) ska ge det minsta värdet \\(-4\\)</p><div class=\"facit-matte\">\\[11-3a=-4\\]</div><div class=\"facit-matte\">\\[-3a=-15\\]</div><div class=\"facit-matte\">\\[a=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -47092,7 +47094,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.22",
@@ -48726,7 +48729,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En triangel ska ha arean 30 m². Basen är \\(b\\) meter och höjden \\(h\\) meter.</p><p>a) Skriv basen \\(b\\) som funktion av höjden \\(h\\).<br>b) Basen ska vara minst 2 m och höjden minst 1 m. Vilken definitionsmängd har funktionen \\(b(h)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Triangelns area ger \\(\\frac{bh}{2}=30\\), alltså \\(b(h)=\\frac{60}{h}\\).</p></li><li><p>Villkoret \\(h\\ge1\\) ger den nedre gränsen.</p></li><li><p>Kravet \\(b\\ge2\\) ger \\(60/h\\ge2\\), alltså \\(h\\le30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(b(h)=60/h\\). b) \\(1\\le h\\le30\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{b\\cdot h}{2}=30\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2 och dela med \\(h\\)</p><div class=\"facit-matte\">\\[b\\cdot h=60\\]</div><div class=\"facit-matte\">\\[b(h)=\\frac{60}{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b(h)=\\dfrac{60}{h}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ska vara minst 1 m</p><div class=\"facit-matte\">\\[h\\ge1\\]</div></li><li><p class=\"facit-rubrik\">Basen ska vara minst 2 m</p><div class=\"facit-matte\">\\[\\frac{60}{h}\\ge2\\]</div><p>Multiplicera med \\(h\\), som är positivt, och dela med 2.</p><div class=\"facit-matte\">\\[60\\ge2h\\]</div><div class=\"facit-matte\">\\[h\\le30\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop de två villkoren</p><p>Med \\(h=30\\) blir basen exakt 2 m, så 30 ingår.</p><div class=\"facit-matte\">\\[1\\le h\\le30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\le h\\le30\\)</p></div></div></div></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -48746,19 +48749,19 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En triangel ska ha arean 30 m². Basen är \\(b\\) meter och höjden \\(h\\) meter.</p><div class=\"spel-en-del\">Skriv \\(b\\) som funktion av \\(h\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar:</strong> b(h)=60/h</p></div>",
-        "ledtrad": "<p>Utgå från sambandet \\(bh/2=30\\). Vilka villkor begränsar sedan \\(h\\)?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{b\\cdot h}{2}=30\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2 och dela med \\(h\\)</p><div class=\"facit-matte\">\\[b\\cdot h=60\\]</div><div class=\"facit-matte\">\\[b(h)=\\frac{60}{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b(h)=\\dfrac{60}{h}\\)</p></div>",
+        "ledtrad": "<p>Sätt in arean 30 i formeln för triangelns area och lös ut \\(b\\).</p>",
         "niva": "C"
       },
       {
         "etikett": "b",
-        "t": "<p>En triangel ska ha arean 30 m². Basen \\(b\\) beror på höjden \\(h\\) enligt</p><p>\\[b(h)=\\frac{60}{h}.\\]</p><div class=\"spel-en-del\">Basen ska vara minst 2 m och höjden minst 1 m. Vilken definitionsmängd har funktionen \\(b(h)\\)?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(h\\ge1\\) får vi den nedre gränsen.</p></li><li><p>Kravet \\(b\\ge2\\) ger \\(60/h\\ge2\\), och eftersom \\(h&gt;0\\) följer \\(h\\le30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\le h\\le30\\).</p></div>",
-        "ledtrad": "<p>Definitionsmängden gäller här variabeln \\(h\\). Använd både \\(h\\ge1\\) och kravet \\(b(h)=60/h\\ge2\\).</p>",
+        "t": "<p>En triangel ska ha arean 30 m². Basen är \\(b\\) meter och höjden \\(h\\) meter.</p><div class=\"spel-en-del\">Basen ska vara minst 2 m och höjden minst 1 m. Vilken definitionsmängd har funktionen \\(b(h)\\)?</div><p><em>Du kan använda att \\(b(h)=\\dfrac{60}{h}\\).</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ska vara minst 1 m</p><div class=\"facit-matte\">\\[h\\ge1\\]</div></li><li><p class=\"facit-rubrik\">Basen ska vara minst 2 m</p><div class=\"facit-matte\">\\[\\frac{60}{h}\\ge2\\]</div><p>Multiplicera med \\(h\\), som är positivt, och dela med 2.</p><div class=\"facit-matte\">\\[60\\ge2h\\]</div><div class=\"facit-matte\">\\[h\\le30\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop de två villkoren</p><p>Med \\(h=30\\) blir basen exakt 2 m, så 30 ingår.</p><div class=\"facit-matte\">\\[1\\le h\\le30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\le h\\le30\\)</p></div>",
+        "ledtrad": "<p>Höjden har ett krav direkt. Kravet på basen blir ett krav på \\(h\\) när du använder \\(b(h)\\).</p>",
         "niva": "C"
       }
     ],
-    "ledtrad": "<p>Utgå från triangelns areaformel och lös ut \\(b\\). Använd sedan kravet \\(b\\ge2\\) för att begränsa \\(h\\).</p>",
+    "ledtrad": "<p><strong>a)</strong> Sätt in arean 30 i formeln för triangelns area och lös ut \\(b\\).</p><p><strong>b)</strong> Höjden har ett krav direkt. Kravet på basen blir ett krav på \\(h\\) när du använder \\(b(h)\\).</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -48768,7 +48771,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.55",
@@ -49921,7 +49925,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=x+2\\) används för \\(0\\le x\\le5\\). Vilket är det minsta möjliga funktionsvärdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Funktionen \\(f(x)=x+2\\) är växande.</p></li><li><p>Det minsta tillåtna \\(x\\)-värdet är 0, så minimivärdet är \\(f(0)=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+2\\) blir större när \\(x\\) blir större</p><p>Det minsta värdet fås därför vid det minsta tillåtna \\(x\\), alltså \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=0+2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": false,
@@ -49939,7 +49943,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.77",
@@ -49951,8 +49956,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En buss har 48 sittplatser. Biljettintäkten är \\(I(n)=80n\\) kronor när \\(n\\) passagerare åker.</p><p>Ida anger definitionsmängden \\(0\\le n\\le48\\) och värdemängden \\(0\\le I(n)\\le3840\\). Förklara vad hon har missat i båda svaren och ange mängderna exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Gränserna är rätt, men olikheterna tillåter alla reella tal i intervallen.</p></li><li><p>Antalet passagerare måste vara ett heltal:</p></li></ol><p class=\"facit-svar\"><strong>Definitionsmängd: \\(n\\in\\{0,1,2,\\ldots,48\\}\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Intäkten kan därför bara öka i steg om 80 kr:</p></li></ol><p class=\"facit-svar\"><strong>Värdemängd: \\(I(n)\\in\\{0,80,160,\\ldots,3840\\}\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Exempelvis är varken 12,5 passagerare eller en intäkt på 100 kr möjlig.</p></li></ol></div></div>",
+    "t": "<p>En buss har 48 sittplatser. Biljettintäkten är \\(I(n)=80n\\) kronor när \\(n\\) passagerare åker.</p><p>Ida anger definitionsmängden \\(0\\le n\\le48\\) och värdemängden \\(0\\le I(n)\\le3840\\). Förklara vad Ida har missat i båda svaren och ange mängderna exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet passagerare är ett heltal</p><p>Olikheten \\(0\\le n\\le48\\) tillåter också till exempel \\(n=12{,}5\\), men det kan inte åka en halv passagerare. Gränserna 0 och 48 är rätt.</p><div class=\"facit-matte\">\\[n\\in\\{0,1,2,\\ldots,48\\}\\]</div></li><li><p class=\"facit-rubrik\">Intäkten ökar i steg om 80 kr</p><p>Varje ny passagerare ger 80 kr till, så en intäkt på till exempel 100 kr är omöjlig.</p><div class=\"facit-matte\">\\[I(48)=80\\cdot48=3840\\]</div><div class=\"facit-matte\">\\[I(n)\\in\\{0,80,160,\\ldots,3840\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ida har missat att antalet passagerare är ett heltal och att intäkten därför bara ändras i steg om 80 kr. Definitionsmängd \\(\\{0,1,2,\\ldots,48\\}\\), värdemängd \\(\\{0,80,160,\\ldots,3840\\}\\) kr.</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -49970,7 +49975,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.78",
@@ -49983,7 +49989,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En funktion består av punkterna \\((-2,5)\\), \\((0,1)\\), \\((4,5)\\) och \\((7,-3)\\).</p><p>Ange funktionens definitionsmängd och värdemängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Definitionsmängden består av punkternas första koordinater: \\(\\{-2,0,4,7\\}\\).</p></li><li><p>Värdemängden består av de olika andra koordinaterna: \\(\\{-3,1,5\\}\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängden är punkternas \\(x\\)-värden</p><p>De första koordinaterna är \\(-2\\), 0, 4 och 7.</p><div class=\"facit-matte\">\\[\\{-2,\\ 0,\\ 4,\\ 7\\}\\]</div></li><li><p class=\"facit-rubrik\">Värdemängden är punkternas \\(y\\)-värden, varje värde en gång</p><p>De andra koordinaterna är 5, 1, 5 och \\(-3\\). Värdet 5 finns två gånger men skrivs bara en gång.</p><div class=\"facit-matte\">\\[\\{-3,\\ 1,\\ 5\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(\\{-2,0,4,7\\}\\), värdemängd \\(\\{-3,1,5\\}\\).</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -50030,7 +50036,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.79",
@@ -50043,7 +50050,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett tryckeri tar 120 kr i startavgift och 15 kr per utskriven sida. En beställning måste innehålla minst en hel sida och får kosta högst 600 kr. Kostnaden är \\(K(n)=120+15n\\).</p><p>Bestäm beställningens exakta definitionsmängd och värdemängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Budgetvillkoret ger</p></li><li><p>\\(120+15n\\le600\\Rightarrow15n\\le480\\Rightarrow n\\le32\\).</p></li><li><p>Eftersom antalet sidor är ett positivt heltal blir</p></li></ol><p class=\"facit-svar\"><strong>Definitionsmängd: \\(\\{1,2,3,\\ldots,32\\}\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Kostnaden börjar vid \\(K(1)=135\\) kr och ökar i steg om 15 kr till \\(K(32)=600\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Värdemängd: \\(\\{135,150,165,\\ldots,600\\}\\) kr.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högst 600 kr ger det största antalet sidor</p><div class=\"facit-matte\">\\[120+15n\\le600\\]</div><div class=\"facit-matte\">\\[15n\\le480\\]</div><div class=\"facit-matte\">\\[n\\le32\\]</div></li><li><p class=\"facit-rubrik\">Antalet sidor är ett heltal från och med 1</p><div class=\"facit-matte\">\\[n\\in\\{1,2,3,\\ldots,32\\}\\]</div></li><li><p class=\"facit-rubrik\">Kostnaden ökar med 15 kr för varje sida</p><div class=\"facit-matte\">\\[K(1)=120+15\\cdot1=135\\]</div><div class=\"facit-matte\">\\[K(32)=120+15\\cdot32=600\\]</div><p>Däremellan blir kostnaden 150 kr, 165 kr och så vidare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(\\{1,2,3,\\ldots,32\\}\\), värdemängd \\(\\{135,150,165,\\ldots,600\\}\\) kr.</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -50076,7 +50083,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.80",
@@ -50088,8 +50096,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En fullsatt salong har 240 besökare. En vuxenbiljett kostar 90 kr och en barnbiljett 55 kr. Låt \\(x\\) vara antalet vuxna.</p><p>a) Skriv intäkten \\(I(x)\\).<br>b) Ange exakt definitionsmängd och värdemängd.<br>c) Ebba säger att alla intäkter mellan den minsta och den största är möjliga. Förklara varför hon har fel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Antalet barn är \\(240-x\\), så</p></li><li><div class=\"facit-matte\">\\[I(x)=90x+55(240-x)=35x+13\\,200\\].</div></li><li><p>Antalet vuxna är ett heltal:</p></li></ol><p class=\"facit-svar\"><strong>Definitionsmängd: \\(\\{0,1,2,\\ldots,240\\}\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(x\\) ökar med 1 ökar intäkten med 35 kr:</p></li></ol><p class=\"facit-svar\"><strong>Värdemängd: \\(\\{13\\,200,13\\,235,13\\,270,\\ldots,21\\,600\\}\\) kr.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Elevens påstående är fel eftersom bara intäkter i steg om 35 kr är möjliga; exempelvis 13 201 kr kan inte förekomma.</p></li></ol></div>",
+    "t": "<p>En fullsatt salong har 240 besökare. En vuxenbiljett kostar 90 kr och en barnbiljett 55 kr. Låt \\(x\\) vara antalet vuxna.</p><p>a) Skriv intäkten \\(I(x)\\).<br>b) Ange exakt definitionsmängd och värdemängd.<br>c) Ebba säger att alla intäkter mellan den minsta och den största är möjliga. Förklara varför Ebba har fel.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet barn är \\(240-x\\)</p><div class=\"facit-matte\">\\[I(x)=90x+55(240-x)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in och förenkla</p><div class=\"facit-matte\">\\[I(x)=90x+13\\,200-55x\\]</div><div class=\"facit-matte\">\\[I(x)=35x+13\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I(x)=35x+13\\,200\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet vuxna är ett heltal från 0 till 240</p><div class=\"facit-matte\">\\[x\\in\\{0,1,2,\\ldots,240\\}\\]</div></li><li><p class=\"facit-rubrik\">Minsta och största intäkt</p><div class=\"facit-matte\">\\[I(0)=13\\,200\\]</div><div class=\"facit-matte\">\\[I(240)=35\\cdot240+13\\,200\\]</div><div class=\"facit-matte\">\\[I(240)=21\\,600\\]</div></li><li><p class=\"facit-rubrik\">Intäkten ökar med 35 kr för varje vuxen</p><p>Möjliga intäkter är 13 200 kr, 13 235 kr, 13 270 kr och så vidare upp till 21 600 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(\\{0,1,2,\\ldots,240\\}\\), värdemängd \\(\\{13\\,200,\\ 13\\,235,\\ 13\\,270,\\ldots,\\ 21\\,600\\}\\) kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vuxen i stället för ett barn ger \\(90-55=35\\) kr mer</p><p>Intäkten blir alltid 13 200 kr plus ett helt antal gånger 35 kr. Till exempel går det inte att få 13 201 kr eller 13 220 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ebba har fel, eftersom intäkten bara kan ändras i steg om 35 kr.</p></div></div></div></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -50108,7 +50116,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.81",
@@ -50121,7 +50130,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rektangel har bredden \\(x\\) cm och längden \\(10-x\\) cm. Båda sidlängderna måste vara positiva. Bestäm en rimlig definitionsmängd för \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger</p><div class=\"facit-matte\">\\[x>0\\quad\\text{och}\\quad10-x>0\\ \\Rightarrow\\ x<10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0<x<10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda sidorna ska ha positiv längd</p><div class=\"facit-matte\">\\[x\\gt0\\]</div><div class=\"facit-matte\">\\[10-x\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten \\(10-x\\gt0\\)</p><div class=\"facit-matte\">\\[10\\gt x\\]</div><p>Bredden måste alltså vara mindre än 10 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\lt x\\lt10\\)</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -50134,13 +50143,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Översätt “båda sidlängderna är positiva” till två olikheter: en för \\(x\\) och en för \\(10-x\\).</p>",
+    "ledtrad": "<p>Skriv villkoret att båda sidorna är positiva som två olikheter, en för \\(x\\) och en för \\(10-x\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.82",
@@ -50153,7 +50163,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>I en triangel är vinklarna \\(x\\), \\(x+25\\) och \\(y\\) grader.</p><p>a) Skriv \\(y\\) som funktion av \\(x\\).<br>b) Bestäm funktionens definitionsmängd och värdemängd om alla vinklar ska vara positiva.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vinkelsumman ger \\(x+(x+25)+y=180\\), alltså \\(y=155-2x\\).</p></li><li><p>Alla vinklar ska vara positiva.</p></li><li><p>Kraven ger \\(x&gt;0\\) och \\(155-2x&gt;0\\), alltså \\(0&lt;x&lt;77{,}5\\).</p></li><li><p>När \\(x\\) rör sig i detta intervall får \\(y\\) alla värden mellan 155 och 0, utan ändpunkterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=155-2x\\), definitionsmängd \\(0&lt;x&lt;77{,}5\\), värdemängd \\(0&lt;y&lt;155\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+(x+25)+y=180\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ut \\(y\\)</p><div class=\"facit-matte\">\\[2x+25+y=180\\]</div><div class=\"facit-matte\">\\[y=155-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=155-2x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tre vinklarna ska vara större än 0</p><div class=\"facit-matte\">\\[x\\gt0\\]</div><div class=\"facit-matte\">\\[x+25\\gt0\\]</div><div class=\"facit-matte\">\\[155-2x\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten \\(155-2x\\gt0\\)</p><p>Villkoret \\(x+25\\gt0\\) gäller redan när \\(x\\gt0\\).</p><div class=\"facit-matte\">\\[155\\gt2x\\]</div><div class=\"facit-matte\">\\[x\\lt77{,}5\\]</div></li><li><p class=\"facit-rubrik\">Värdemängden: \\(y=155-2x\\) mellan ändpunkterna</p><p>\\(x=0\\) skulle ge \\(y=155\\) och \\(x=77{,}5\\) skulle ge \\(y=0\\). Ändpunkterna ingår inte, så inte heller 0 och 155.</p><div class=\"facit-matte\">\\[0\\lt y\\lt155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(0\\lt x\\lt77{,}5\\), värdemängd \\(0\\lt y\\lt155\\).</p></div></div></div></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -50186,7 +50196,7 @@ window.BANKMA1 = [
         "b) värdemängd"
       ]
     ],
-    "ledtrad": "<p>Använd att triangelns vinklar tillsammans är 180°. Därefter ska vart och ett av de tre vinkeluttrycken vara positivt.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vinklarna i en triangel är tillsammans 180°. Ställ upp en ekvation och lös ut \\(y\\).</p><p><strong>b)</strong> Varje vinkel ska vara större än 0. Vilka villkor ger det på \\(x\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -50195,29 +50205,33 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>I en triangel är vinklarna \\(x\\), \\(x+25\\) och \\(y\\) grader.</p><p>Skriv \\(y\\) som funktion av \\(x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vinkelsumman i en triangel är 180°:</p><div class=\"facit-matte\">\\[x+(x+25)+y=180\\Rightarrow y=155-2x\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[x+(x+25)+y=180\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ut \\(y\\)</p><div class=\"facit-matte\">\\[2x+25+y=180\\]</div><div class=\"facit-matte\">\\[y=155-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=155-2x\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Använd att triangelns vinklar tillsammans är 180°. Därefter ska vart och ett av de tre vinkeluttrycken vara positivt.</p>",
+        "ledtrad": "<p>Vinklarna i en triangel är tillsammans 180°. Ställ upp en ekvation och lös ut \\(y\\).</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>I en triangel är vinklarna \\(x\\), \\(x+25\\) och \\(y\\) grader.</p><p>Bestäm funktionens definitionsmängd och värdemängd om alla vinklar ska vara positiva.</p><p><em>Du kan använda \\(y=155-2x\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla vinklar ska vara positiva.</p></li><li><p>Därför krävs \\(x&gt;0\\) och \\(155-2x&gt;0\\), vilket ger \\(0&lt;x&lt;77{,}5\\).</p></li><li><p>Då varierar \\(y=155-2x\\) mellan 155 och 0 utan ändpunkterna: \\(0&lt;y&lt;155\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tre vinklarna ska vara större än 0</p><div class=\"facit-matte\">\\[x\\gt0\\]</div><div class=\"facit-matte\">\\[x+25\\gt0\\]</div><div class=\"facit-matte\">\\[155-2x\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten \\(155-2x\\gt0\\)</p><p>Villkoret \\(x+25\\gt0\\) gäller redan när \\(x\\gt0\\).</p><div class=\"facit-matte\">\\[155\\gt2x\\]</div><div class=\"facit-matte\">\\[x\\lt77{,}5\\]</div></li><li><p class=\"facit-rubrik\">Värdemängden: \\(y=155-2x\\) mellan ändpunkterna</p><p>\\(x=0\\) skulle ge \\(y=155\\) och \\(x=77{,}5\\) skulle ge \\(y=0\\). Ändpunkterna ingår inte, så inte heller 0 och 155.</p><div class=\"facit-matte\">\\[0\\lt y\\lt155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(0\\lt x\\lt77{,}5\\), värdemängd \\(0\\lt y\\lt155\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Använd att triangelns vinklar tillsammans är 180°. Därefter ska vart och ett av de tre vinkeluttrycken vara positivt.</p>",
+        "ledtrad": "<p>Varje vinkel ska vara större än 0. Vilka villkor ger det på \\(x\\)?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Definitionsmängd", "Värdemängd"]
+        "svarEtiketter": [
+          "Definitionsmängd",
+          "Värdemängd"
+        ]
       }
     ],
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.83",
@@ -50230,7 +50244,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Grafen visar en del av funktionen \\(f(x)=0{,}25(x-1)^2-2\\) för \\(-4\\le x\\le6\\).</p><span class=\"fig\"><svg width=\"460\" height=\"330\" viewBox=\"0 0 460 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem med rutnät och heltalsmarkeringar\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"86.7\" y1=\"25\" x2=\"86.7\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"118.3\" y1=\"25\" x2=\"118.3\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"25\" x2=\"150.0\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"181.7\" y1=\"25\" x2=\"181.7\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"213.3\" y1=\"25\" x2=\"213.3\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"245.0\" y1=\"25\" x2=\"245.0\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"276.7\" y1=\"25\" x2=\"276.7\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"308.3\" y1=\"25\" x2=\"308.3\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"340.0\" y1=\"25\" x2=\"340.0\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"371.7\" y1=\"25\" x2=\"371.7\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"403.3\" y1=\"25\" x2=\"403.3\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"435.0\" y1=\"25\" x2=\"435.0\" y2=\"285\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"285.0\" x2=\"435\" y2=\"285.0\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"261.4\" x2=\"435\" y2=\"261.4\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"237.7\" x2=\"435\" y2=\"237.7\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"214.1\" x2=\"435\" y2=\"214.1\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"190.5\" x2=\"435\" y2=\"190.5\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"166.8\" x2=\"435\" y2=\"166.8\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"143.2\" x2=\"435\" y2=\"143.2\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"119.5\" x2=\"435\" y2=\"119.5\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"95.9\" x2=\"435\" y2=\"95.9\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"72.3\" x2=\"435\" y2=\"72.3\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"48.6\" x2=\"435\" y2=\"48.6\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"25.0\" x2=\"435\" y2=\"25.0\" stroke=\"#E3E8ED\" stroke-width=\"1\"/><line x1=\"55\" y1=\"214.1\" x2=\"435\" y2=\"214.1\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"213.3\" y1=\"25\" x2=\"213.3\" y2=\"285\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"55.0\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">-5</text><text x=\"86.7\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">-4</text><text x=\"118.3\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">-3</text><text x=\"150.0\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">-2</text><text x=\"181.7\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">-1</text><text x=\"245.0\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">1</text><text x=\"276.7\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">2</text><text x=\"308.3\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">3</text><text x=\"340.0\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">4</text><text x=\"371.7\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">5</text><text x=\"403.3\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">6</text><text x=\"435.0\" y=\"231.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\">7</text><text x=\"205.3\" y=\"288.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">-3</text><text x=\"205.3\" y=\"264.4\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">-2</text><text x=\"205.3\" y=\"240.7\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">-1</text><text x=\"205.3\" y=\"193.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">1</text><text x=\"205.3\" y=\"169.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">2</text><text x=\"205.3\" y=\"146.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">3</text><text x=\"205.3\" y=\"122.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">4</text><text x=\"205.3\" y=\"98.9\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">5</text><text x=\"205.3\" y=\"75.3\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">6</text><text x=\"205.3\" y=\"51.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">7</text><text x=\"205.3\" y=\"28.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"9\">8</text><text x=\"431\" y=\"206.1\" font-family=\"monospace\" font-size=\"11\">x</text><text x=\"221.3\" y=\"37\" font-family=\"monospace\" font-size=\"11\">y</text><polyline points=\"55.0,48.6 57.5,54.3 60.1,59.8 62.6,65.3 65.1,70.7 67.7,76.1 70.2,81.3 72.7,86.5 75.3,91.6 77.8,96.6 80.3,101.6 82.9,106.5 85.4,111.3 87.9,116.0 90.5,120.6 93.0,125.2 95.5,129.7 98.1,134.1 100.6,138.5 103.1,142.8 105.7,147.0 108.2,151.1 110.7,155.1 113.3,159.1 115.8,163.0 118.3,166.8 120.9,170.6 123.4,174.2 125.9,177.8 128.5,181.3 131.0,184.8 133.5,188.1 136.1,191.4 138.6,194.7 141.1,197.8 143.7,200.9 146.2,203.8 148.7,206.8 151.3,209.6 153.8,212.4 156.3,215.0 158.9,217.6 161.4,220.2 163.9,222.6 166.5,225.0 169.0,227.3 171.5,229.6 174.1,231.7 176.6,233.8 179.1,235.8 181.7,237.7 184.2,239.6 186.7,241.4 189.3,243.1 191.8,244.7 194.3,246.2 196.9,247.7 199.4,249.1 201.9,250.4 204.5,251.7 207.0,252.9 209.5,254.0 212.1,255.0 214.6,255.9 217.1,256.8 219.7,257.6 222.2,258.3 224.7,258.9 227.3,259.5 229.8,260.0 232.3,260.4 234.9,260.8 237.4,261.0 239.9,261.2 242.5,261.3 245.0,261.4 247.5,261.3 250.1,261.2 252.6,261.0 255.1,260.8 257.7,260.4 260.2,260.0 262.7,259.5 265.3,258.9 267.8,258.3 270.3,257.6 272.9,256.8 275.4,255.9 277.9,255.0 280.5,254.0 283.0,252.9 285.5,251.7 288.1,250.4 290.6,249.1 293.1,247.7 295.7,246.2 298.2,244.7 300.7,243.1 303.3,241.4 305.8,239.6 308.3,237.7 310.9,235.8 313.4,233.8 315.9,231.7 318.5,229.6 321.0,227.3 323.5,225.0 326.1,222.6 328.6,220.2 331.1,217.6 333.7,215.0 336.2,212.4 338.7,209.6 341.3,206.8 343.8,203.8 346.3,200.9 348.9,197.8 351.4,194.7 353.9,191.4 356.5,188.1 359.0,184.8 361.5,181.3 364.1,177.8 366.6,174.2 369.1,170.6 371.7,166.8 374.2,163.0 376.7,159.1 379.3,155.1 381.8,151.1 384.3,147.0 386.9,142.8 389.4,138.5 391.9,134.1 394.5,129.7 397.0,125.2 399.5,120.6 402.1,116.0 404.6,111.3 407.1,106.5 409.7,101.6 412.2,96.6 414.7,91.6 417.3,86.5 419.8,81.3 422.3,76.1 424.9,70.7 427.4,65.3 429.9,59.8 432.5,54.3 435.0,48.6\" fill=\"none\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></svg></span><p>Bestäm funktionens värdemängd på det angivna intervallet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minsta värdet är \\(-2\\) vid \\(x=1\\).</p></li><li><p>Vid ändpunkterna fås \\(f(-4)=4{,}25\\) och \\(f(6)=4{,}25\\).</p></li><li><p><strong>\\(-2\\le f(x)\\le4{,}25\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parabeln har sin lägsta punkt där \\(x=1\\)</p><p>Kvadraten \\((x-1)^2\\) är aldrig negativ och är 0 när \\(x=1\\).</p><div class=\"facit-matte\">\\[f(1)=0{,}25\\cdot0-2=-2\\]</div></li><li><p class=\"facit-rubrik\">Det största värdet finns i en ändpunkt</p><div class=\"facit-matte\">\\[f(-4)=0{,}25\\cdot(-5)^2-2=4{,}25\\]</div><div class=\"facit-matte\">\\[f(6)=0{,}25\\cdot5^2-2=4{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\le f(x)\\le4{,}25\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -50249,7 +50263,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.84",
@@ -50262,7 +50277,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=2x+3\\) och har definitionsmängden \\(\\{0,1,2,3\\}\\).</p><p>Bestäm värdemängden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Funktionsvärdena är</p><div class=\"facit-matte\">\\[f(0)=3\\],</div></div></li><li><div class=\"facit-matte\">\\[f(1)=5\\],</div></li><li><p>\\(f(2)=7\\) och \\(f(3)=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Värdemängd: \\(\\{3,5,7,9\\}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in varje tal i definitionsmängden i \\(f(x)=2x+3\\)</p><div class=\"facit-matte\">\\[f(0)=2\\cdot0+3=3\\]</div><div class=\"facit-matte\">\\[f(1)=2\\cdot1+3=5\\]</div><div class=\"facit-matte\">\\[f(2)=2\\cdot2+3=7\\]</div><div class=\"facit-matte\">\\[f(3)=2\\cdot3+3=9\\]</div></li><li><p class=\"facit-rubrik\">Definitionsmängden har fyra tal, så värdemängden har fyra värden</p><div class=\"facit-matte\">\\[\\{3,\\ 5,\\ 7,\\ 9\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdemängden är \\(\\{3,5,7,9\\}\\).</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -50298,7 +50313,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.85",
@@ -50310,8 +50326,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En konsertsal har 280 platser. Vuxenbiljett kostar 180 kr och ungdomsbiljett 110 kr. Salen är full och \\(x\\) är antalet vuxna.</p><p>\\(I(x)=180x+110(280-x)\\).</p><p>a) Vad betyder \\(280-x\\)?<br>b) Hur många vuxna krävs för minst 45 000 kr?<br>c) Ange definitionsmängd och värdemängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(280-x\\) är antalet ungdomar.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[I(x)=70x+30\\,800\\].</div></li><li><p>Villkoret \\(I(x)\\ge45\\,000\\) ger \\(70x\\ge14\\,200\\), alltså \\(x\\ge202{,}857\\ldots\\).</p></li><li><p>Eftersom \\(x\\) är ett heltal krävs minst <strong>203 vuxna</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt definitionsmängd är \\(x\\in\\{0,1,2,\\ldots,280\\}\\).</p></li><li><p>Intäkten ökar med 70 kr per extra vuxen, så värdemängden är \\(\\{30\\,800,30\\,870,30\\,940,\\ldots,50\\,400\\}\\) kr.</p></li></ol></div></div></div>",
+    "t": "<p>En konsertsal har 280 platser. Vuxenbiljett kostar 180 kr och ungdomsbiljett 110 kr. Salen är full och \\(x\\) är antalet vuxna.</p><p>\\(I(x)=180x+110(280-x)\\).</p><p>a) Vad betyder \\(280-x\\)?<br>b) Hur många vuxna måste det minst vara för att intäkten ska bli 45 000 kr?<br>c) Ange definitionsmängd och värdemängd.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) av de 280 platserna har vuxna</p><p>På resten av platserna, \\(280-x\\), sitter ungdomar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(280-x\\) är antalet ungdomar.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla intäkten</p><div class=\"facit-matte\">\\[I(x)=180x+30\\,800-110x\\]</div><div class=\"facit-matte\">\\[I(x)=70x+30\\,800\\]</div></li><li><p class=\"facit-rubrik\">Intäkten ska vara minst 45 000 kr</p><div class=\"facit-matte\">\\[70x+30\\,800\\ge45\\,000\\]</div><div class=\"facit-matte\">\\[70x\\ge14\\,200\\]</div><div class=\"facit-matte\">\\[x\\ge202{,}857\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Antalet vuxna är ett heltal</p><p>202 vuxna räcker inte, så det behövs minst 203.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 203 vuxna.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet vuxna är ett heltal från 0 till 280</p><div class=\"facit-matte\">\\[x\\in\\{0,1,2,\\ldots,280\\}\\]</div></li><li><p class=\"facit-rubrik\">Minsta och största intäkt</p><div class=\"facit-matte\">\\[I(0)=110\\cdot280=30\\,800\\]</div><div class=\"facit-matte\">\\[I(280)=180\\cdot280=50\\,400\\]</div></li><li><p class=\"facit-rubrik\">En vuxen i stället för en ungdom ger \\(180-110=70\\) kr mer</p><p>Intäkten ändras därför i steg om 70 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(\\{0,1,2,\\ldots,280\\}\\), värdemängd \\(\\{30\\,800,\\ 30\\,870,\\ 30\\,940,\\ldots,\\ 50\\,400\\}\\) kr.</p></div></div></div></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -50353,7 +50369,7 @@ window.BANKMA1 = [
         "c) värdemängd"
       ]
     ],
-    "ledtrad": "<p>Förenkla först intäktsuttrycket. I del c: antal personer är heltal, så mängderna består bara av heltal och är inte hela intervall.</p>",
+    "ledtrad": "<p><strong>a)</strong> Salen är full. Vilka sitter på de platser som inte har vuxna?</p><p><strong>b)</strong> Förenkla \\(I(x)\\) först. Ställ sedan upp en olikhet med 45 000 kr.</p><p><strong>c)</strong> Antalet personer är ett heltal. Hur mycket ändras intäkten när en vuxen tar en ungdoms plats?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -50362,37 +50378,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En konsertsal har 280 platser. Vuxenbiljett kostar 180 kr och ungdomsbiljett 110 kr. Salen är full och \\(x\\) är antalet vuxna.</p><p>\\(I(x)=180x+110(280-x)\\).</p><p>Vad betyder \\(280-x\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(280-x\\) är antalet ungdomar.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) av de 280 platserna har vuxna</p><p>På resten av platserna, \\(280-x\\), sitter ungdomar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(280-x\\) är antalet ungdomar.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Förenkla först intäktsuttrycket. I del c: antal personer är heltal, så mängderna består bara av heltal och är inte hela intervall.</p>",
+        "ledtrad": "<p>Salen är full. Vilka sitter på de platser som inte har vuxna?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En konsertsal har 280 platser. Vuxenbiljett kostar 180 kr och ungdomsbiljett 110 kr. Salen är full och \\(x\\) är antalet vuxna.</p><p>\\(I(x)=180x+110(280-x)\\).</p><p>Hur många vuxna krävs för minst 45 000 kr?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[I(x)=70x+30\\,800\\].</div></li><li><p>Villkoret \\(I(x)\\ge45\\,000\\) ger \\(70x\\ge14\\,200\\), alltså \\(x\\ge202{,}857\\ldots\\).</p></li><li><p>Eftersom \\(x\\) är ett heltal krävs minst <strong>203 vuxna</strong>.</p></li></ol></div>",
+        "t": "<p>En konsertsal har 280 platser. Vuxenbiljett kostar 180 kr och ungdomsbiljett 110 kr. Salen är full och \\(x\\) är antalet vuxna.</p><p>\\(I(x)=180x+110(280-x)\\).</p><p>Hur många vuxna måste det minst vara för att intäkten ska bli 45 000 kr?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla intäkten</p><div class=\"facit-matte\">\\[I(x)=180x+30\\,800-110x\\]</div><div class=\"facit-matte\">\\[I(x)=70x+30\\,800\\]</div></li><li><p class=\"facit-rubrik\">Intäkten ska vara minst 45 000 kr</p><div class=\"facit-matte\">\\[70x+30\\,800\\ge45\\,000\\]</div><div class=\"facit-matte\">\\[70x\\ge14\\,200\\]</div><div class=\"facit-matte\">\\[x\\ge202{,}857\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Antalet vuxna är ett heltal</p><p>202 vuxna räcker inte, så det behövs minst 203.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 203 vuxna.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förenkla först intäktsuttrycket. I del c: antal personer är heltal, så mängderna består bara av heltal och är inte hela intervall.</p>",
+        "ledtrad": "<p>Förenkla \\(I(x)\\) först. Ställ sedan upp en olikhet med 45 000 kr.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>En konsertsal har 280 platser. Vuxenbiljett kostar 180 kr och ungdomsbiljett 110 kr. Salen är full och \\(x\\) är antalet vuxna.</p><p>\\(I(x)=180x+110(280-x)\\).</p><p>Ange definitionsmängd och värdemängd.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt definitionsmängd är \\(x\\in\\{0,1,2,\\ldots,280\\}\\).</p></li><li><p>Intäkten ökar med 70 kr per extra vuxen, så värdemängden är \\(\\{30\\,800,30\\,870,30\\,940,\\ldots,50\\,400\\}\\) kr.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet vuxna är ett heltal från 0 till 280</p><div class=\"facit-matte\">\\[x\\in\\{0,1,2,\\ldots,280\\}\\]</div></li><li><p class=\"facit-rubrik\">Minsta och största intäkt</p><div class=\"facit-matte\">\\[I(0)=110\\cdot280=30\\,800\\]</div><div class=\"facit-matte\">\\[I(280)=180\\cdot280=50\\,400\\]</div></li><li><p class=\"facit-rubrik\">En vuxen i stället för en ungdom ger \\(180-110=70\\) kr mer</p><p>Intäkten ändras därför i steg om 70 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(\\{0,1,2,\\ldots,280\\}\\), värdemängd \\(\\{30\\,800,\\ 30\\,870,\\ 30\\,940,\\ldots,\\ 50\\,400\\}\\) kr.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förenkla först intäktsuttrycket. I del c: antal personer är heltal, så mängderna består bara av heltal och är inte hela intervall.</p>",
+        "ledtrad": "<p>Antalet personer är ett heltal. Hur mycket ändras intäkten när en vuxen tar en ungdoms plats?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.86",
@@ -57345,7 +57362,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Höjden \\(h(t)\\) för en hissfärd registreras från det att hissen startar tills den stannar 35 sekunder senare.</p><p>Ange en rimlig definitionsmängd för tiden \\(t\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger</p><p>Tiden börjar vid 0 och slutar vid 35 sekunder.</p><div class=\"facit-matte\">\\[0\\le t\\le35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le t\\le35\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Registreringen pågår från start till stopp</p><p>Tiden räknas från \\(t=0\\) när hissen startar till \\(t=35\\) när den stannar. Båda tidpunkterna är med i mätningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le t\\le35\\)</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -57364,7 +57381,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.248",
@@ -57595,7 +57613,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Funktionen \\(f(x)=20-3x\\) beskriver mängden liter i en behållare efter \\(x\\) minuter. Modellen gäller tills behållaren är tom. Bestäm definitionsmängd och värdemängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Tom när</p><div class=\"facit-matte\">\\[20-3x=0\\Rightarrow x=\\frac{20}{3}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Definitionsmängd: \\(0\\le x\\le20/3\\). Värdemängd: \\(0\\le f(x)\\le20\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen börjar när \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=20-3\\cdot0=20\\]</div><p>Behållaren innehåller då 20 liter.</p></li><li><p class=\"facit-rubrik\">Behållaren är tom när \\(f(x)=0\\)</p><div class=\"facit-matte\">\\[20-3x=0\\]</div><div class=\"facit-matte\">\\[x=\\frac{20}{3}\\]</div></li><li><p class=\"facit-rubrik\">Mängden minskar hela tiden från 20 till 0 liter</p><p>Tiden går från 0 till \\(\\frac{20}{3}\\) minuter, och mängden från 0 till 20 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(0\\le x\\le\\frac{20}{3}\\), värdemängd \\(0\\le f(x)\\le20\\).</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -57626,7 +57644,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.253",
@@ -58070,7 +58089,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Funktionen \\(f(x)=kx+2\\) har definitionsmängden \\(-1\\le x\\le3\\) och värdemängden \\(-10\\le f(x)\\le6\\).</p><p>Bestäm \\(k\\) och motivera varför tecknet på \\(k\\) är bestämt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Definitionsintervallet har längden 4 och värdeintervallet har längden 16.</p></li><li><p>För en linjär funktion är längdfaktorn \\(|k|\\), så \\(|k|=\\frac{16}{4}=4\\).</p></li><li><p>Om \\(k=4\\) blir ändpunktsvärdena \\(f(-1)=-2\\) och \\(f(3)=14\\), vilket inte stämmer.</p></li><li><p>Funktionen måste i stället vara avtagande.</p></li><li><p>Med \\(k=-4\\) fås \\(f(-1)=6\\) och \\(f(3)=-10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(k=-4\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför intervallens längd</p><p>Definitionsmängden går från \\(-1\\) till 3 och har längden 4. Värdemängden går från \\(-10\\) till 6 och har längden 16.</p></li><li><p class=\"facit-rubrik\">\\(y\\) ändras med \\(|k|\\) för varje steg i \\(x\\)</p><div class=\"facit-matte\">\\[|k|=\\frac{16}{4}=4\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(k=4\\)</p><div class=\"facit-matte\">\\[f(-1)=4\\cdot(-1)+2=-2\\]</div><p>\\(-2\\) är ingen ändpunkt i värdemängden, så \\(k=4\\) stämmer inte.</p></li><li><p class=\"facit-rubrik\">Pröva \\(k=-4\\)</p><div class=\"facit-matte\">\\[f(-1)=-4\\cdot(-1)+2=6\\]</div><div class=\"facit-matte\">\\[f(3)=-4\\cdot3+2=-10\\]</div><p>Båda ändpunkterna stämmer. Det största värdet hör till den vänstra ändpunkten, så funktionen är avtagande och k är negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-4\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -58091,7 +58110,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.264",
@@ -60463,7 +60483,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=2x+1\\) används för \\(0\\le x\\le 4\\). Skriv värdemängden som ett intervall.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ändpunkterna ger \\(f(0)=1\\) och \\(f(4)=9\\).</p></li><li><p>Eftersom linjen är växande antar den alla värden däremellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\le f(x)\\le 9\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut värdena vid \\(x=0\\) och \\(x=4\\)</p><div class=\"facit-matte\">\\[f(0)=2\\cdot0+1=1\\]</div><div class=\"facit-matte\">\\[f(4)=2\\cdot4+1=9\\]</div></li><li><p class=\"facit-rubrik\">En rät linje tar alla värden mellan ändpunkternas</p><p>Linjen är växande, så värdemängden går från 1 till 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\le f(x)\\le9\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -60482,7 +60502,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.309",
@@ -60495,7 +60516,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=3x-2\\) används för \\(-1\\le x\\le 3\\). Skriv värdemängden som ett intervall.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f(-1)=-5\\) och \\(f(3)=7\\).</p></li><li><p>Funktionen är växande på hela intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\le f(x)\\le 7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut värdena vid \\(x=-1\\) och \\(x=3\\)</p><div class=\"facit-matte\">\\[f(-1)=3\\cdot(-1)-2=-5\\]</div><div class=\"facit-matte\">\\[f(3)=3\\cdot3-2=7\\]</div></li><li><p class=\"facit-rubrik\">Lutningen 3 är positiv</p><p>Funktionen är växande, så \\(-5\\) är det minsta och 7 det största värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\le f(x)\\le7\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -60514,7 +60535,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.310",
@@ -60527,7 +60549,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=-2x+8\\) används för \\(1\\le x\\le 5\\). Skriv värdemängden som ett intervall.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f(1)=6\\) och \\(f(5)=-2\\).</p></li><li><p>Eftersom funktionen är avtagande skrivs värdemängden från det minsta till det största värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\le f(x)\\le 6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut värdena vid \\(x=1\\) och \\(x=5\\)</p><div class=\"facit-matte\">\\[f(1)=-2\\cdot1+8=6\\]</div><div class=\"facit-matte\">\\[f(5)=-2\\cdot5+8=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv det minsta värdet först</p><p>Lutningen är negativ, så det största värdet kommer vid \\(x=1\\) och det minsta vid \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\le f(x)\\le6\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -60546,7 +60568,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.311",
@@ -60559,7 +60582,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=5-x\\) används för \\(-2\\le x\\le4\\). Vilket är det minsta möjliga funktionsvärdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Funktionen är avtagande, så det minsta värdet fås vid intervallets största \\(x\\)-värde.</p></li><li><div class=\"facit-matte\">\\[f(4)=5-4=1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(5-x\\) blir mindre när \\(x\\) blir större</p><p>Det minsta värdet fås därför vid det största tillåtna \\(x\\), alltså \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut \\(f(4)\\)</p><div class=\"facit-matte\">\\[f(4)=5-4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": false,
@@ -60578,7 +60601,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.312",
@@ -60591,7 +60615,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Funktionen \\(f(x)=4x+3\\) har värdemängden \\(-5\\le f(x)\\le 7\\) på ett intervall \\(a\\le x\\le 1\\). Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Eftersom lutningen är positiv hör värdemängdens minsta värde till</p><div class=\"facit-matte\">\\[x=a\\].</div></div></li><li><p>Därför \\(4a+3=-5\\), vilket ger \\(a=-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen 4 är positiv, så högra ändpunkten \\(x=1\\) ger det största värdet</p><div class=\"facit-matte\">\\[f(1)=4\\cdot1+3=7\\]</div><p>Det stämmer med värdemängdens största värde.</p></li><li><p class=\"facit-rubrik\">Det minsta värdet \\(-5\\) hör till \\(x=a\\)</p><div class=\"facit-matte\">\\[4a+3=-5\\]</div><div class=\"facit-matte\">\\[4a=-8\\]</div><div class=\"facit-matte\">\\[a=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-2\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -60610,7 +60634,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.313",
@@ -60623,7 +60648,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Funktionen \\(f(x)=10-3x\\) används för \\(0\\le x\\le3\\). Elias säger att värdemängden är \\(0\\le f(x)\\le 10\\). Förklara felet och ange rätt värdemängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eleven verkar ha antagit att det minsta värdet är 0 utan att beräkna intervallets högra ändpunkt.</p></li><li><p>Funktionen är avtagande: \\(f(0)=10\\) och \\(f(3)=1\\).</p></li><li><p>Därför är värdemängden <strong>\\(1\\le f(x)\\le 10\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut värdena i ändpunkterna</p><div class=\"facit-matte\">\\[f(0)=10-3\\cdot0=10\\]</div><div class=\"facit-matte\">\\[f(3)=10-3\\cdot3=1\\]</div></li><li><p class=\"facit-rubrik\">Funktionen når aldrig 0 på intervallet</p><p>Värdet 0 fås först när \\(x=\\frac{10}{3}\\), och det ligger utanför intervallet. Elias har antagit att funktionen går ned till 0 utan att räkna ut \\(f(3)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdemängden är \\(1\\le f(x)\\le10\\).</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -60644,7 +60669,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.314",
@@ -60657,7 +60683,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett samband ges av punkterna (-2,5), (0,1), (3,7). Vilket är det största värdet i värdemängden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger</p><p>Värdemängden är punkternas y-värden.</p><div class=\"facit-matte\">\\[\\{5,\\ 1,\\ 7\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdemängden är punkternas \\(y\\)-värden</p><div class=\"facit-matte\">\\[\\{1,\\ 5,\\ 7\\}\\]</div></li><li><p class=\"facit-rubrik\">Det största \\(y\\)-värdet finns i punkten \\((3,\\ 7)\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -60675,7 +60701,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.315",
@@ -60688,7 +60715,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett samband ges av punkterna \\((1,-3)\\), \\((4,2)\\) och \\((6,8)\\). Vilket är det största värdet i definitionsmängden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger</p><p>Definitionsmängden är punkternas x-värden.</p><div class=\"facit-matte\">\\[\\{1,\\ 4,\\ 6\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängden är punkternas \\(x\\)-värden</p><div class=\"facit-matte\">\\[\\{1,\\ 4,\\ 6\\}\\]</div></li><li><p class=\"facit-rubrik\">Det största \\(x\\)-värdet finns i punkten \\((6,\\ 8)\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -60706,7 +60733,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.316",
@@ -60719,7 +60747,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett samband ges av punkterna \\((0,10)\\), \\((2,6)\\) och \\((5,10)\\). Hur många <em>olika</em> värden finns i värdemängden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Funktionsvärdena är 10, 6 och 10.</p></li><li><p>En mängd innehåller varje värde bara en gång, så värdemängden är \\(\\{6,10\\}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 olika värden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv upp punkternas \\(y\\)-värden</p><p>10, 6 och 10</p></li><li><p class=\"facit-rubrik\">Värdet 10 finns två gånger men räknas en gång</p><div class=\"facit-matte\">\\[\\{6,\\ 10\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 olika värden.</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -60737,7 +60765,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.317",
@@ -60750,7 +60779,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En behållare med 120 liter vatten töms med 8 liter per minut. Volymen efter \\(t\\) minuter är \\(V(t)=120-8t\\) liter. Vilket är det största värde på \\(t\\) som är rimligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modellen är rimlig tills behållaren är tom:</p><div class=\"facit-matte\">\\[120-8t=0\\Rightarrow t=15\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 minuter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen gäller tills behållaren är tom</p><div class=\"facit-matte\">\\[V(t)=0\\]</div></li><li><p class=\"facit-rubrik\">Volymen blir 0 när \\(120-8t=0\\)</p><div class=\"facit-matte\">\\[120=8t\\]</div><div class=\"facit-matte\">\\[t=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 minuter.</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -60769,7 +60798,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.318",
@@ -60782,7 +60812,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En behållare med 210 liter vatten töms med 15 liter per minut. Volymen efter \\(t\\) minuter är \\(V(t)=210-15t\\) liter, från starten tills behållaren är tom. Ange en rimlig definitionsmängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Behållaren är tom när \\(210-15t=0\\), alltså vid \\(t=14\\) minuter.</p></li><li><p>Modellen gäller från \\(t=0\\) till och med den tidpunkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le t\\le14\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behållaren är tom när \\(V(t)=0\\)</p><div class=\"facit-matte\">\\[210-15t=0\\]</div><div class=\"facit-matte\">\\[15t=210\\]</div><div class=\"facit-matte\">\\[t=14\\]</div></li><li><p class=\"facit-rubrik\">Tiden går från start till tom behållare</p><p>Både \\(t=0\\) och \\(t=14\\) ingår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le t\\le14\\)</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -60801,7 +60831,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.319",
@@ -60815,7 +60846,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En behållare med 96 liter vatten töms med 6 liter per minut. Volymen är \\(V(t)=96-6t\\) liter, där \\(t\\) är tiden i minuter efter att tömningen börjar. Modellen gäller tills behållaren är tom.</p><p>Vilket påstående beskriver definitionsmängden bäst?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Behållaren blir tom när \\(96-6t=0\\), alltså vid \\(t=16\\).</p></li><li><p>Både startögonblicket och tömningsögonblicket ingår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le t\\le16\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behållaren blir tom när \\(96-6t=0\\)</p><div class=\"facit-matte\">\\[6t=96\\]</div><div class=\"facit-matte\">\\[t=16\\]</div></li><li><p class=\"facit-rubrik\">Både starten och den tomma behållaren ingår</p><p>Modellen gäller från \\(t=0\\) till och med \\(t=16\\). Efter 16 minuter skulle volymen bli negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le t\\le16\\)</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -60834,7 +60865,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
     ],
-    "alternativ": [{"txt": "\\(0\\le t&lt;16\\), eftersom tidpunkten då behållaren blir tom inte kan ingå i modellen.", "ratt": false, "kommentar": "Tidpunkten när volymen når 0 ingår: modellen gäller tills behållaren är tom."}, {"txt": "\\(t\\ge0\\), eftersom tiden kan fortsätta även efter att behållaren har blivit tom.", "ratt": false, "kommentar": "Efter 16 minuter skulle modellen ge negativ volym och gäller därför inte längre."}, {"txt": "\\(0\\le t\\le16\\), eftersom modellen gäller från start till den tid då volymen blir 0.", "ratt": true}, {"txt": "\\(0\\le t\\le96\\), eftersom 96 är den ursprungliga volymen i liter.", "ratt": false, "kommentar": "96 är startvolymen i liter. Behållaren töms på 96/6=16 minuter."}]
+    "alternativ": [
+      {
+        "txt": "\\(0\\le t&lt;16\\), eftersom tidpunkten då behållaren blir tom inte kan ingå i modellen.",
+        "ratt": false,
+        "kommentar": "Tidpunkten när volymen når 0 ingår: modellen gäller tills behållaren är tom."
+      },
+      {
+        "txt": "\\(t\\ge0\\), eftersom tiden kan fortsätta även efter att behållaren har blivit tom.",
+        "ratt": false,
+        "kommentar": "Efter 16 minuter skulle modellen ge negativ volym och gäller därför inte längre."
+      },
+      {
+        "txt": "\\(0\\le t\\le16\\), eftersom modellen gäller från start till den tid då volymen blir 0.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(0\\le t\\le96\\), eftersom 96 är den ursprungliga volymen i liter.",
+        "ratt": false,
+        "kommentar": "96 är startvolymen i liter. Behållaren töms på 96/6=16 minuter."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.320",
@@ -66744,7 +66796,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=2x+1\\) har definitionsmängden \\(0\\le x\\le5\\). Vilket är funktionens största värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Funktionen är linjär, så det största värdet antas i en ändpunkt: f(0) = 1 och</p><div class=\"facit-matte\">\\[f \\left(5\\right)=11\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>11</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen växer, så det största värdet finns vid \\(x=5\\)</p><p>När \\(x\\) ökar, ökar också \\(2x+1\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut \\(f(5)\\)</p><div class=\"facit-matte\">\\[f(5)=2\\cdot5+1=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": false,
@@ -66756,13 +66808,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna funktionsvärdet i båda ändpunkterna av definitionsmängden.</p>",
+    "ledtrad": "<p>Blir \\(2x+1\\) större eller mindre när \\(x\\) ökar? Vilket \\(x\\) ger då det största värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.505",
@@ -66775,7 +66828,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=2x+1\\) har definitionsmängden \\(0\\le x\\le5\\). Vilket är funktionens minsta värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Funktionen är linjär, så det minsta värdet antas i en ändpunkt: f(0) = 1 och</p><div class=\"facit-matte\">\\[f \\left(5\\right)=11\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>1</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det minsta värdet finns vid den vänstra ändpunkten</p><p>Funktionen är växande, så \\(x=0\\) ger det minsta värdet.</p></li><li><p class=\"facit-rubrik\">Räkna ut \\(f(0)\\)</p><div class=\"facit-matte\">\\[f(0)=2\\cdot0+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": false,
@@ -66787,13 +66840,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna funktionsvärdet i båda ändpunkterna av definitionsmängden.</p>",
+    "ledtrad": "<p>Funktionen växer. Vilken ände av intervallet \\(0\\le x\\le5\\) ger det minsta värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.506",
@@ -66806,7 +66860,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=-3x+20\\) har definitionsmängden \\(0\\le x\\le4\\). Vilket är funktionens minsta värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Funktionen är linjär, så det minsta värdet antas i en ändpunkt: f(0) = 20 och</p><div class=\"facit-matte\">\\[f \\left(4\\right)=8\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>8</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen \\(-3\\) är negativ, så funktionen är avtagande</p><p>Det minsta värdet fås vid den högra ändpunkten \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut \\(f(4)\\)</p><div class=\"facit-matte\">\\[f(4)=-3\\cdot4+20=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": false,
@@ -66818,13 +66872,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna funktionsvärdet i båda ändpunkterna av definitionsmängden.</p>",
+    "ledtrad": "<p>Ökar eller minskar \\(-3x+20\\) när \\(x\\) ökar? Vilken ändpunkt ger då det minsta värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.507",
@@ -66837,7 +66892,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(f(x)=-3x+20\\) har definitionsmängden \\(0\\le x\\le4\\). Vilket är funktionens största värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Funktionen är linjär, så det största värdet antas i en ändpunkt: f(0) = 20 och</p><div class=\"facit-matte\">\\[f \\left(4\\right)=8\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>20</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen är avtagande, så den vänstra ändpunkten ger det största värdet</p><div class=\"facit-matte\">\\[f(0)=-3\\cdot0+20=20\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den högra ändpunkten</p><div class=\"facit-matte\">\\[f(4)=-3\\cdot4+20=8\\]</div><p>8 är mindre än 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": false,
@@ -66849,13 +66904,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna funktionsvärdet i båda ändpunkterna av definitionsmängden.</p>",
+    "ledtrad": "<p>Räkna ut värdet både vid \\(x=0\\) och vid \\(x=4\\) och jämför.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.508",
@@ -66867,8 +66923,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilket x-värde kan <strong>inte</strong> ingå i definitionsmängden för \\(f(x)=\\frac{1}{x-3}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara 0</p><div class=\"facit-matte\">\\[x-3=0\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>Vilket värde på \\(x\\) kan <strong>inte</strong> ingå i definitionsmängden för \\(f(x)=\\frac{1}{x-3}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det går inte att dela med 0</p><p>Bråket saknar värde när nämnaren \\(x-3\\) är 0.</p></li><li><p class=\"facit-rubrik\">Nämnaren är 0 när \\(x=3\\)</p><div class=\"facit-matte\">\\[x-3=0\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -66880,13 +66936,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på vilka x-värden som är möjliga, och vilka y-värden de ger.</p>",
+    "ledtrad": "<p>Vad händer med ett bråk om nämnaren blir 0?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.509",
@@ -66899,7 +66956,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tåg kör med farten 120 km/h i högst 4 timmar. Sträckan i km efter \\(t\\) timmar är \\(s(t)=120t\\). Vilket är det största värdet i värdemängden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger</p><p>Största tiden är 4 h, och sträckan växer med tiden.</p><div class=\"facit-matte\">\\[s(4)=120\\cdot4=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden kan vara från 0 till 4 timmar</p><div class=\"facit-matte\">\\[0\\le t\\le4\\]</div></li><li><p class=\"facit-rubrik\">Sträckan växer med tiden, så \\(t=4\\) ger den längsta sträckan</p><div class=\"facit-matte\">\\[s(4)=120\\cdot4=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 km</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -66911,13 +66968,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på vilka x-värden som är möjliga, och vilka y-värden de ger.</p>",
+    "ledtrad": "<p>Hur länge kör tåget som längst? Hur långt hinner det då?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.510",
@@ -66929,8 +66987,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En biljett kostar 85 kr. Kostnaden K(x) beror på antalet köpta biljetter x, och högst 6 biljetter får köpas. Vilken är en rimlig definitionsmängd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängd: de x-värden som får användas. Värdemängd: de y-värden som funktionen ger</p><p>Antalet biljetter är ett heltal från 0 till 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x = 0, 1, 2, 3, 4, 5, 6</p></div>",
+    "t": "<p>En biljett kostar 85 kr. Kostnaden \\(K(x)\\) kr beror på antalet köpta biljetter \\(x\\), och högst 6 biljetter får köpas. Vilken är en rimlig definitionsmängd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet biljetter är ett heltal från 0 till 6</p><p>Det går inte att köpa en halv biljett, och högst 6 får köpas. Talen 0, 85, 170, … är kostnader, alltså värden på \\(K(x)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x = 0, 1, 2, 3, 4, 5, 6</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -66941,14 +66999,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Definitionsmängden hör till x-värdena och värdemängden till y-värdena.</p>",
+    "ledtrad": "<p>Definitionsmängden består av de \\(x\\) som är möjliga. Vad står \\(x\\) för här?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
     ],
-    "alternativ": [{"txt": "x = 0, 1, 2, 3, 4, 5, 6", "ratt": true}, {"txt": "x = 0, 85, 170, …, 510", "ratt": false, "kommentar": "De talen är kostnader, alltså värden på K(x), inte antal biljetter."}, {"txt": "\\(0\\le x\\le6\\) för alla reella x", "ratt": false, "kommentar": "Det går inte att köpa en halv biljett."}, {"txt": "Alla positiva tal", "ratt": false, "kommentar": "Högst 6 biljetter får köpas, och antalet måste vara ett heltal."}]
+    "alternativ": [
+      {
+        "txt": "x = 0, 1, 2, 3, 4, 5, 6",
+        "ratt": true
+      },
+      {
+        "txt": "x = 0, 85, 170, …, 510",
+        "ratt": false,
+        "kommentar": "De talen är kostnader, alltså värden på K(x), inte antal biljetter."
+      },
+      {
+        "txt": "\\(0\\le x\\le6\\) för alla reella x",
+        "ratt": false,
+        "kommentar": "Det går inte att köpa en halv biljett."
+      },
+      {
+        "txt": "Alla positiva tal",
+        "ratt": false,
+        "kommentar": "Högst 6 biljetter får köpas, och antalet måste vara ett heltal."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.511",
@@ -66961,7 +67040,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad beskriver värdemängden för en funktion?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Definitionsmängden gäller x-värden och värdemängden gäller y-värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla y-värden som funktionen kan anta.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdemängden hör till \\(y\\)-värdena</p><p>Definitionsmängden är alla \\(x\\)-värden man får sätta in. Värdemängden är alla \\(y\\)-värden som funktionen ger för dessa \\(x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla \\(y\\)-värden som funktionen kan anta.</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -66972,14 +67051,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Definitionsmängden hör till x-värdena och värdemängden till y-värdena.</p>",
+    "ledtrad": "<p>Vilken av mängderna hör till \\(x\\), och vilken hör till \\(y\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
     ],
-    "alternativ": [{"txt": "Alla x-värden man får sätta in", "ratt": false, "kommentar": "Det är definitionsmängden."}, {"txt": "Alla y-värden som funktionen kan anta", "ratt": true}, {"txt": "Grafens lutning", "ratt": false, "kommentar": "Lutningen är något annat."}, {"txt": "Skärningspunkten med y-axeln", "ratt": false, "kommentar": "Skärningspunkten är bara ett enda värde."}]
+    "alternativ": [
+      {
+        "txt": "Alla x-värden man får sätta in",
+        "ratt": false,
+        "kommentar": "Det är definitionsmängden."
+      },
+      {
+        "txt": "Alla y-värden som funktionen kan anta",
+        "ratt": true
+      },
+      {
+        "txt": "Grafens lutning",
+        "ratt": false,
+        "kommentar": "Lutningen är något annat."
+      },
+      {
+        "txt": "Skärningspunkten med y-axeln",
+        "ratt": false,
+        "kommentar": "Skärningspunkten är bara ett enda värde."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.512",
@@ -66991,8 +67091,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionen f(x) = x² har definitionsmängden alla reella tal. Vilken är värdemängden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett kvadrerat tal är aldrig negativt</p><p>\\(x^2\\ge0\\), och värdet 0 fås när \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\ge0\\)</p></div>",
+    "t": "<p>Funktionen \\(f(x)=x^2\\) har definitionsmängden alla reella tal. Vilken är värdemängden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett kvadrerat tal är aldrig negativt</p><div class=\"facit-matte\">\\[x^2\\ge0\\]</div></li><li><p class=\"facit-rubrik\">Värdet 0 fås när \\(x=0\\)</p><p>Alla positiva tal går också att få, till exempel 9 när \\(x=3\\). Därför ingår alla \\(y\\) från 0 och uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\ge0\\)</p></div>",
     "familj": "Bestämma definitions- och värdemängd",
     "geogebra": false,
     "miniräknare": true,
@@ -67003,14 +67103,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Definitionsmängden hör till x-värdena och värdemängden till y-värdena.</p>",
+    "ledtrad": "<p>Kan \\(x^2\\) bli negativt? Kan \\(x^2\\) bli 0?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
     ],
-    "alternativ": [{"txt": "\\(y\\le0\\)", "ratt": false, "kommentar": "x² är aldrig negativt."}, {"txt": "Alla reella tal", "ratt": false, "kommentar": "x² kan inte bli negativt."}, {"txt": "\\(y&gt;0\\)", "ratt": false, "kommentar": "x = 0 ger y = 0, så 0 ingår."}, {"txt": "\\(y\\ge0\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(y\\le0\\)",
+        "ratt": false,
+        "kommentar": "x² är aldrig negativt."
+      },
+      {
+        "txt": "Alla reella tal",
+        "ratt": false,
+        "kommentar": "x² kan inte bli negativt."
+      },
+      {
+        "txt": "\\(y&gt;0\\)",
+        "ratt": false,
+        "kommentar": "x = 0 ger y = 0, så 0 ingår."
+      },
+      {
+        "txt": "\\(y\\ge0\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.513",
@@ -67022,8 +67143,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En temperatur T(t) mäts varje timme under ett dygn, t = 0, 1, 2, …, 24. Vad innehåller definitionsmängden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Definitionsmängden är de tider som funktionen är definierad för.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiderna 0, 1, 2, …, 24.</p></div></div>",
+    "t": "<p>En temperatur \\(T(t)\\) mäts varje timme under ett dygn, vid \\(t=0,\\ 1,\\ 2,\\ \\ldots,\\ 24\\). Vad innehåller definitionsmängden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionsmängden är de tider då temperaturen mäts</p><p>Mätningen görs varje hel timme från \\(t=0\\) till \\(t=24\\). Temperaturerna hör till värdemängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiderna 0, 1, 2, …, 24.</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -67034,14 +67155,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Definitionsmängden hör till x-värdena och värdemängden till y-värdena.</p>",
+    "ledtrad": "<p>Vad står \\(t\\) för, och vilka värden kan \\(t\\) ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
     ],
-    "alternativ": [{"txt": "Alla uppmätta temperaturer", "ratt": false, "kommentar": "Temperaturerna är funktionsvärden och hör till värdemängden."}, {"txt": "Tiderna 0, 1, 2, …, 24", "ratt": true}, {"txt": "Bara t = 24", "ratt": false, "kommentar": "Alla mättider ingår, inte bara den sista."}, {"txt": "Alla tal mellan −∞ och ∞", "ratt": false, "kommentar": "Tiden går bara från 0 till 24."}]
+    "alternativ": [
+      {
+        "txt": "Alla uppmätta temperaturer",
+        "ratt": false,
+        "kommentar": "Temperaturerna är funktionsvärden och hör till värdemängden."
+      },
+      {
+        "txt": "Tiderna 0, 1, 2, …, 24",
+        "ratt": true
+      },
+      {
+        "txt": "Bara t = 24",
+        "ratt": false,
+        "kommentar": "Alla mättider ingår, inte bara den sista."
+      },
+      {
+        "txt": "Alla tal mellan −∞ och ∞",
+        "ratt": false,
+        "kommentar": "Tiden går bara från 0 till 24."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.548",
@@ -67055,7 +67197,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>En rektangulär hage byggs mot en lång vägg med 60 m staket på de tre andra sidorna. De två sidor som går ut från väggen är \\(x\\) m långa.</p><p>Hagens area är \\(A(x)=x(60-2x)\\).</p><p>Bestäm funktionens definitionsmängd och värdemängd i det här sammanhanget. Använd en graf eller en tabell.</p>",
     "kgInstruktion": "Skriv det största x som definitionsmängden närmar sig och sedan den största arean.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sidorna måste ha positiv längd: \\(x&gt;0\\) och \\(60-2x&gt;0\\).</p></li><li><p>Det ger \\(x&lt;30\\), så definitionsmängden är \\(0&lt;x&lt;30\\).</p></li><li><div class=\"facit-berakning\"><p>En värdetabell eller graf visar att arean är störst mitt mellan nollställena 0 och 30, alltså vid</p><div class=\"facit-matte\">\\[x=15\\]:</div></div></li><li><p>\\[A(15)=15\\cdot30=450\\text{ m}^2.\\]</p></li><li><p>Arean kan vara hur liten som helst men aldrig 0, så värdemängden är \\(0&lt;A\\le450\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> definitionsmängd \\(0&lt;x&lt;30\\), värdemängd \\(0&lt;A\\le450\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda sidorna som går ut från väggen och sidan längs väggen ska vara positiva</p><div class=\"facit-matte\">\\[x\\gt0\\]</div><div class=\"facit-matte\">\\[60-2x\\gt0\\]</div><div class=\"facit-matte\">\\[x\\lt30\\]</div></li><li><p class=\"facit-rubrik\">Gör en värdetabell för \\(A(x)=x(60-2x)\\)</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>10</td><td>15</td><td>20</td></tr><tr><th scope=\"row\">A(x)</th><td>400</td><td>450</td><td>400</td></tr></tbody></table><p>Med \\(x=5\\) och \\(x=25\\) blir arean 250. Värdena är symmetriska kring \\(x=15\\).</p></li><li><p class=\"facit-rubrik\">Arean är störst mitt emellan 0 och 30, vid \\(x=15\\)</p><div class=\"facit-matte\">\\[A(15)=15\\cdot30=450\\]</div><p>Nära \\(x=0\\) och \\(x=30\\) blir arean nästan 0, men aldrig exakt 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(0\\lt x\\lt30\\), värdemängd \\(0\\lt A(x)\\le450\\) m².</p></div>",
     "familj": "Definitionsmängd i sammanhang",
     "formaga": [
       "modellering",
@@ -67081,7 +67223,8 @@ window.BANKMA1 = [
       "Övre gräns för x",
       "Största area"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.514",
@@ -206617,7 +206760,7 @@ window.BANKMA1 = [
   "självrättning": true,
   "t": "<p>En våg avrundar massan till närmaste tiondels kilogram. Om massan ligger precis mitt emellan två visningar avrundar vågen uppåt. Vilket intervall innehåller precis de massor som visas som 2,4 kg?</p>",
   "ledtrad": "<p>Vilken visning får du vid exakt 2,35 kg och vid exakt 2,45 kg?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta gränserna mellan två visningar</p><p>Mitt emellan 2,3 och 2,4 ligger 2,35. Mitt emellan 2,4 och 2,5 ligger 2,45.</p></li><li><p class=\"facit-rubrik\">Pröva båda gränserna</p><p>2,35 avrundas uppåt till 2,4 och ingår. 2,45 avrundas uppåt till 2,5 och ingår inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> Från och med 2,35 kg till men inte med 2,45 kg.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränserna ligger mitt emellan två visningar</p><p>Mitt emellan 2,3 och 2,4 ligger 2,35. Mitt emellan 2,4 och 2,5 ligger 2,45.</p></li><li><p class=\"facit-rubrik\">Exakt 2,35 kg visas som 2,4 kg, men exakt 2,45 kg visas som 2,5 kg</p><p>2,35 avrundas uppåt till 2,4 och ingår. 2,45 avrundas uppåt till 2,5 och ingår inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från och med 2,35 kg till men inte med 2,45 kg.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -206647,7 +206790,8 @@ window.BANKMA1 = [
       "kommentar": "Det här är avståndet mellan grannvisningarna, inte de massor som visas som 2,4. Till exempel visas 2,32 kg som 2,3 kg. Gränserna ligger mitt emellan visningarna."
     }
   ],
-  "visaAlternativ": true
+  "visaAlternativ": true,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "2.657",
@@ -206667,7 +206811,7 @@ window.BANKMA1 = [
   "självrättning": true,
   "t": "<p>En maskin stansar ut kvadrater ur en remsa som är 12 cm bred. Kvadratens sida kan ställas in på varje helt antal millimeter från 10 mm upp till remsans hela bredd. Vilken av areorna i listan tillhör funktionens värdemängd?</p>",
   "ledtrad": "<p>Undersök vilken sidlängd varje area skulle kräva.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt inställningarna till millimeter</p><p>Sidan kan vara ett heltal mellan 10 och 120 mm. Arean i mm² måste då vara kvadraten av något av dessa heltal.</p></li><li><p class=\"facit-rubrik\">Pröva alternativen</p><p>12,25 cm² är 1 225 mm² = 35² mm². Arean 0,81 cm² kräver sidan 9 mm och 146,41 cm² kräver 121 mm. För 10,00 cm² krävs √1 000 mm, som inte är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 12,25 cm².</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan kan vara 10, 11, …, 120 mm</p><p>Sidan kan vara ett heltal mellan 10 och 120 mm. Arean i mm² måste då vara kvadraten av något av dessa heltal.</p></li><li><p class=\"facit-rubrik\">Vilken sida kräver varje area?</p><p>12,25 cm² är 1 225 mm² = 35² mm². Arean 0,81 cm² kräver sidan 9 mm och 146,41 cm² kräver 121 mm. För 10,00 cm² krävs √1 000 mm, som inte är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,25 cm².</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -206697,7 +206841,8 @@ window.BANKMA1 = [
       "kommentar": "12,25 cm² är 1 225 mm², och det är 35², så sidan är 35 mm. Det är ett helt antal millimeter mellan 10 och 120 mm."
     }
   ],
-  "visaAlternativ": true
+  "visaAlternativ": true,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "2.658",
@@ -206717,7 +206862,7 @@ window.BANKMA1 = [
   "självrättning": true,
   "t": "<p>En funktion har uttrycket \\(f(x)=(x-2)^2\\). I ett spel kan \\(x\\) bara vara ett av heltalen från 0 till och med 5. Hur många olika värden ingår i funktionens värdemängd?</p>",
   "ledtrad": "<p>Kan olika tillåtna x ge samma funktionsvärde?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna utfallen</p><p>För x = 0, 1, 2, 3, 4 och 5 blir funktionsvärdena i tur och ordning 4, 1, 0, 1, 4 och 9.</p></li><li><p class=\"facit-rubrik\">Räkna olika värden</p><p>Värdemängden är {0, 1, 4, 9}. Både 1 och 4 uppkommer två gånger men räknas bara en gång var.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4 olika värden.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0,\\ 1,\\ 2,\\ 3,\\ 4,\\ 5\\) i \\((x-2)^2\\)</p><p>För x = 0, 1, 2, 3, 4 och 5 blir funktionsvärdena i tur och ordning 4, 1, 0, 1, 4 och 9.</p></li><li><p class=\"facit-rubrik\">Värdena 1 och 4 kommer två gånger var men räknas en gång</p><p>Värdemängden är {0, 1, 4, 9}. Både 1 och 4 uppkommer två gånger men räknas bara en gång var.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 olika värden.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
@@ -206725,7 +206870,8 @@ window.BANKMA1 = [
   "kurs": [
     "1b",
     "1c"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "2.659",
@@ -206745,7 +206891,7 @@ window.BANKMA1 = [
   "självrättning": true,
   "t": "<p>Ett rektangulärt odlingsland har omkretsen 18 m. Den ena sidan betecknas med x meter och den andra ska vara minst 2 m lång. Sidan x ska vara minst lika lång som den andra sidan. Vilken är definitionsmängden för x i den här modellen?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rektangulärt odlingsland med en sida betecknad x och omkretsen 18 m.\" viewBox=\"0 0 286 139\" style=\"max-width:100%;height:auto\"><rect width=\"286\" height=\"139\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><rect x=\"57\" y=\"34\" width=\"172\" height=\"65\" fill=\"#ecf1f3\" stroke=\"#3b5565\" stroke-width=\"2.5\"/><text x=\"143\" y=\"25\" text-anchor=\"middle\">x</text><text x=\"143\" y=\"126\" text-anchor=\"middle\">Omkrets 18 m</text></g></svg></span>",
   "ledtrad": "<p>Skriv först den andra sidans längd med hjälp av x.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck den andra sidan med x</p><p>De två olika sidlängderna har summan 18/2 = 9 m. Den andra sidan är 9 − x.</p></li><li><p class=\"facit-rubrik\">Kombinera villkoren</p><p>9 − x ≥ 2 ger x ≤ 7. Villkoret x ≥ 9 − x ger x ≥ 4,5. Båda gränserna är tillåtna.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 4,5 ≤ x ≤ 7, där x mäts i meter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva omkretsen är 9 m, så den andra sidan är \\(9-x\\)</p><p>De två olika sidlängderna har summan 18/2 = 9 m. Den andra sidan är 9 − x.</p></li><li><p class=\"facit-rubrik\">Villkoren \\(9-x\\ge2\\) och \\(x\\ge9-x\\)</p><p>9 − x ≥ 2 ger x ≤ 7. Villkoret x ≥ 9 − x ger x ≥ 4,5. Båda gränserna är tillåtna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 ≤ x ≤ 7, där x mäts i meter.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -206775,7 +206921,8 @@ window.BANKMA1 = [
       "kommentar": "Gränserna är rätt, men ”minst 2 m” och ”minst lika lång” betyder att likhet är tillåten. Både x = 4,5 och x = 7 ska därför vara med."
     }
   ],
-  "visaAlternativ": true
+  "visaAlternativ": true,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.682",

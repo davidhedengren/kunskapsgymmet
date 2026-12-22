@@ -243926,7 +243926,7 @@ window.BANK = [
     "niva": "C",
     "typ": "hur mycket kallt vatten som behövs",
     "poang": "(0/1/0)",
-    "t": "<p>Du har 2,5 kg vatten vid 80 °C och vill få vatten vid 35 °C genom att hälla i kallt vatten vid 10 °C. Hur mycket kallt vatten behövs? Ingen värme går förlorad.</p>",
+    "t": "<p>Du har 2,5 kg vatten som är 80 °C varmt. Hur mycket vatten med temperaturen 10 °C ska du hälla i för att få 35 °C? Ingen värme går förlorad.</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värmebalans: \\(E_{\\text{avgiven}}=E_{\\text{upptagen}}\\)</p><div class=\"facit-matte\">\\[4180\\cdot2{,}5\\cdot(80-35)=4180\\cdot m\\cdot(35-10)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{2{,}5\\cdot45}{25}=4{,}5\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 kg.</p></div>",
     "familj": "Värmebalans och termisk jämvikt",

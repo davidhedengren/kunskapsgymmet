@@ -46123,7 +46123,7 @@ window.BANK2 = [
     "omr": "kosmologi",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Vad händer på lång sikt med avståndet mellan två galaxgrupper som följer universums expansion och inte är bundna till varandra av gravitationen?</p>",
+    "t": "<p>Två galaxgrupper följer universums expansion. Gravitationen binder dem inte till varandra. Vad händer med avståndet mellan dem på lång sikt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara gravitationellt bundna system behåller sin storlek</p><p>Obundna galaxgrupper följer med i expansionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet mellan dem ökar.</p></div>",
     "familj": "Universums framtid",
     "formaga": [

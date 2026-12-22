@@ -36,7 +36,7 @@ window.BANKMATF1 = [
     "typ": "skriva mängd med mängdbyggarnotation",
     "poang": "1/0/0",
     "t": "<p>Skriv med mängdsymboler mängden av alla reella tal som är mindre än 100.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Mängdbyggarnotation beskriver både vilket talområde elementen kommer från och vilket villkor de ska uppfylla.</p></li><li><p>Här ska elementen vara reella tal och villkoret är att talet ska vara mindre än 100.</p></li><li><p>En möjlig skrivning är därför</p></li><li><p><strong>\\(A=\\{x\\in\\mathbb R\\mid x&lt;100\\}\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=\\{x\\in\\mathbb R\\mid x\\lt100\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängden med mängdbyggare</p><p>Före strecket står vilka tal som får ingå, och efter strecket står villkoret.</p><div class=\"facit-matte\">\\[\\{x\\in\\mathbb R\\mid x\\lt100\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{x\\in\\mathbb R\\mid x\\lt100\\}\\).</p></div>",
     "id": "1.01",
     "miniräknare": true,
     "geogebra": false,
@@ -48,7 +48,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Skriv villkoret efter ett lodrätt streck: \\(\\{x\\in\\mathbb R\\mid\\ldots\\}\\).</p>",
+    "ledtrad": "<p>Vilka tal får ingå? Vilket villkor ska de uppfylla?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "mangder_venn"
@@ -123,7 +123,7 @@ window.BANKMATF1 = [
     "typ": "skriva mängder på listform",
     "poang": "3/0/0",
     "t": "<p>Skriv följande mängder på listform.</p><ol type=\"a\"><li>Veckans dagar.</li><li>Heltalen strikt mellan 1 och 2.</li><li>De naturliga talen från 1 till och med 3.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol type=\"a\"><li>På listform skriver vi ut alla element: <strong>\\(\\{\\text{måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag}\\}\\)</strong>.</li><li>Det finns inget heltal som är större än 1 och samtidigt mindre än 2. Mängden är därför <strong>\\(\\varnothing\\)</strong>.</li><li>De naturliga talen från 1 till och med 3 är <strong>\\(\\{1,2,3\\}\\)</strong>.</li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{\\text{måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag}\\}\\), \\(\\varnothing\\) och \\(\\{1,2,3\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp elementen</p><div class=\"facit-matte\">\\[\\{\\text{måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag}\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> {måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag}.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök om det finns några element</p><p>Inget heltal är större än 1 och mindre än 2. Mängden är tom.</p><div class=\"facit-matte\">\\[\\varnothing\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp elementen</p><div class=\"facit-matte\">\\[\\{1, 2, 3\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3\\}\\).</p></div></div></div>",
     "id": "1.03",
     "miniräknare": true,
     "geogebra": false,
@@ -135,7 +135,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Lista elementen inom klammerparenteser. Finns det några heltal strikt mellan 1 och 2?</p>",
+    "ledtrad": "<p>Skriv elementen inom klammerparenteser. Finns det heltal mellan 1 och 2?</p>",
     "traningsniva": 1,
     "spel": false,
     "omrTidigare": [
@@ -182,7 +182,7 @@ window.BANKMATF1 = [
     "typ": "snitt och union av ändliga mängder",
     "poang": "2/0/0",
     "t": "<p>Låt \\(A=\\{1,3,4,5,6,8\\}\\) och \\(B=\\{3,4,5,6,7,8,9\\}\\).</p><ol type=\"a\"><li>Bestäm \\(A\\cap B\\).</li><li>Bestäm \\(A\\cup B\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först operationen: union betyder ”i minst en”, snitt betyder ”i båda” och differens betyder ”i den första men inte i den andra”.</p></li></ol><ol type=\"a\"><li>Gemensamma element är 3, 4, 5, 6 och 8, alltså <strong>\\(A\\cap B=\\{3,4,5,6,8\\}\\)</strong>.</li><li>Alla element som finns i minst en av mängderna ger <strong>\\(A\\cup B=\\{1,3,4,5,6,7,8,9\\}\\)</strong>.</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cap B=\\{3,4,5,6,8\\}\\) och \\(A\\cup B=\\{1,3,4,5,6,7,8,9\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Bara 1 saknas i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 4, 5, 6, 8\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Skriv varje element en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4, 5, 6, 7, 8, 9\\}\\).</p></div></div></div>",
     "id": "1.04",
     "miniräknare": true,
     "geogebra": false,
@@ -214,19 +214,19 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Låt \\(A=\\{1,3,4,5,6,8\\}\\) och \\(B=\\{3,4,5,6,7,8,9\\}\\).</p><div class=\"spel-en-del\">Bestäm \\(A\\cap B\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Snittet innehåller bara de element som finns i båda mängderna.</p></li><li><p>De gemensamma elementen är 3, 4, 5, 6 och 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cap B=\\{3,4,5,6,8\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Bara 1 saknas i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 4, 5, 6, 8\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Låt \\(A=\\{1,3,4,5,6,8\\}\\) och \\(B=\\{3,4,5,6,7,8,9\\}\\).</p><div class=\"spel-en-del\">Bestäm \\(A\\cup B\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Unionen innehåller alla element som finns i minst en av mängderna.</p></li><li><p>Dubbletter skrivs bara en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cup B=\\{1,3,4,5,6,7,8,9\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Skriv varje element en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4, 5, 6, 7, 8, 9\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Snittet \\(A\\cap B\\) är de element som finns i båda mängderna, och unionen \\(A\\cup B\\) de som finns i minst en av dem.</p>",
+    "ledtrad": "<p>Vad betyder \\(\\cap\\) och vad betyder \\(\\cup\\)?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "mangder_venn"
@@ -301,7 +301,7 @@ window.BANKMATF1 = [
     "typ": "räkna med union, snitt och tom mängd",
     "poang": "4/0/0",
     "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><ol type=\"a\"><li>\\(A\\cup B\\)</li><li>\\(B\\cap C\\)</li><li>\\(C\\cup A\\)</li><li>\\(B\\cap(A\\cup C)\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först operationen: union betyder ”i minst en”, snitt betyder ”i båda” och differens betyder ”i den första men inte i den andra”.</p></li></ol><ol type=\"a\"><li><strong>\\(A\\)</strong>, eftersom \\(B\\subseteq A\\).</li><li><strong>\\(\\varnothing\\)</strong>.</li><li><strong>\\(A\\)</strong>.</li><li>\\(A\\cup C=A\\), och därför <strong>\\(B\\cap A=B\\)</strong>.</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cup B=\\{1,2,3,4,5,6,7\\}\\), \\(B\\cap C=\\varnothing\\), \\(C\\cup A=\\{1,2,3,4,5,6,7\\}\\) och \\(B\\cap(A\\cup C)=\\{1,3,5,7\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Alla element i \\(B\\) finns redan i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 4, 5, 6, 7\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>\\(C\\) har inga element, så det finns inga gemensamma element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>\\(C\\) har inga element, så unionen är \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 4, 5, 6, 7\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med parentesen</p><div class=\"facit-matte\">\\[A\\cup C=A\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Alla element i \\(B\\) finns i \\(A\\).</p><div class=\"facit-matte\">\\[B\\cap A=B\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div></div></div>",
     "id": "1.06",
     "miniräknare": true,
     "geogebra": false,
@@ -341,33 +341,33 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><div class=\"spel-en-del\">\\(A\\cup B\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Eftersom \\(B\\subseteq A\\) tillför \\(B\\) inga nya element till unionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cup B=\\{1,2,3,4,5,6,7\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Alla element i \\(B\\) finns redan i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 4, 5, 6, 7\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><div class=\"spel-en-del\">\\(B\\cap C\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Den tomma mängden har inga element och kan därför inte ha något gemensamt element med \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B\\cap C=\\varnothing\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>\\(C\\) har inga element, så det finns inga gemensamma element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><div class=\"spel-en-del\">\\(C\\cup A\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Att ta union med den tomma mängden förändrar inte mängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C\\cup A=A=\\{1,2,3,4,5,6,7\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>\\(C\\) har inga element, så unionen är \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 4, 5, 6, 7\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "d",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><div class=\"spel-en-del\">\\(B\\cap(A\\cup C)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Först är</p><div class=\"facit-matte\">\\[A\\cup C=A\\].</div></div></li><li><p>Därefter blir \\(B\\cap A=B\\), eftersom \\(B\\subseteq A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,3,5,7\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med parentesen</p><div class=\"facit-matte\">\\[A\\cup C=A\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Alla element i \\(B\\) finns i \\(A\\).</p><div class=\"facit-matte\">\\[B\\cap A=B\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Snittet \\(A\\cap B\\) är de element som finns i båda mängderna, och unionen \\(A\\cup B\\) de som finns i minst en av dem. Snittet med den tomma mängden är tomt.</p>",
+    "ledtrad": "<p>Vad händer när en mängd förenas med den tomma mängden? Och när man tar snittet med den?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -412,7 +412,7 @@ window.BANKMATF1 = [
     "typ": "komplement och differens i ändliga mängder",
     "poang": "5/0/0",
     "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><ol type=\"a\"><li>\\(A\\cap M\\)</li><li>\\(M^c\\)</li><li>\\(M\\cup A^c\\)</li><li>\\(M\\setminus A\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet består av de element i grundmängden som inte ligger i den aktuella mängden.</p></li><li><p>Börja därför med att hålla reda på hela grundmängden och stryk sedan elementen som redan finns i mängden.</p></li></ol><ol type=\"a\"><li><strong>\\(\\{0\\}\\)</strong>.</li><li><strong>\\(\\{1,2,4,5,\\allowbreak 6,8,9,10,\\allowbreak 12,13,15,16,\\allowbreak 17,18,19,20\\}\\)</strong>.</li><li>Eftersom \\(A^c=G\\setminus A\\) fås <strong>\\(\\{0,2,3,4,\\allowbreak 6,7,9,10,\\allowbreak 11,12,14,15,\\allowbreak 16,17,18,19\\}\\)</strong>.</li><li><strong>\\(\\{3,7,11,14\\}\\)</strong>.</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cap M=\\{0\\}\\), \\(M^c=\\{1,2,4,5,6,8,9,10,12,13,15,\\ldots,20\\}\\), \\(M\\cup A^c=\\{0,2,3,4,6,7,9,10,11,12,14,\\ldots,19\\}\\) och \\(M\\setminus A=\\{3,7,11,14\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Bara 0 finns i både \\(A\\) och \\(M\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Stryk 0, 3, 7, 11 och 14 ur \\(G\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 15, \\ldots, 20\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Stryk 0, 1, 5, 8, 13 och 20 ur \\(G\\).</p><div class=\"facit-matte\">\\[A^c=\\{2, 3, 4, 6, 7, 9, 10, 11, 12, 14, \\ldots, 19\\}\\]</div></li><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Av elementen i \\(M\\) är det bara 0 som inte redan finns i \\(A^c\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 2, 3, 4, 6, 7, 9, 10, 11, 12, 14, \\ldots, 19\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 0 ur \\(M\\), eftersom 0 finns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 7, 11, 14\\}\\).</p></div></div></div>",
     "id": "1.08",
     "miniräknare": true,
     "geogebra": false,
@@ -452,29 +452,29 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(A\\cap M\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Snittet består av de element som finns i både \\(A\\) och \\(M\\).</p></li><li><p>Det enda gemensamma elementet är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Bara 0 finns i både \\(A\\) och \\(M\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0\\}\\).</p></div>",
         "niva": "E"
       },
       {
         "etikett": "b",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(M^c\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> \\(M^c\\) består av alla element i grundmängden \\(G\\) som inte ligger i \\(M\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,2,4,5,\\allowbreak 6,8,9,10,\\allowbreak 12,13,15,16,\\allowbreak 17,18,19,20\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Stryk 0, 3, 7, 11 och 14 ur \\(G\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 15, \\ldots, 20\\}\\).</p></div>",
         "niva": "E"
       },
       {
         "etikett": "c",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(M\\cup A^c\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Bilda först \\(A^c=G\\setminus A\\), och lägg sedan till elementen i \\(M\\).</p></li><li><p>Varje element skrivs bara en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,2,3,4,\\allowbreak 6,7,9,10,\\allowbreak 11,12,14,15,\\allowbreak 16,17,18,19\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Stryk 0, 1, 5, 8, 13 och 20 ur \\(G\\).</p><div class=\"facit-matte\">\\[A^c=\\{2, 3, 4, 6, 7, 9, 10, 11, 12, 14, \\ldots, 19\\}\\]</div></li><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Av elementen i \\(M\\) är det bara 0 som inte redan finns i \\(A^c\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 2, 3, 4, 6, 7, 9, 10, 11, 12, 14, \\ldots, 19\\}\\).</p></div>",
         "niva": "E"
       },
       {
         "etikett": "d",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(M\\setminus A\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> \\(M\\setminus A\\) betyder elementen som ligger i \\(M\\) men inte i \\(A\\).</p></li><li><p>Elementet 0 tas därför bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3,7,11,14\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 0 ur \\(M\\), eftersom 0 finns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 7, 11, 14\\}\\).</p></div>",
         "niva": "E"
       }
     ],
-    "ledtrad": "<p>Snittet \\(A\\cap B\\) är de element som finns i båda mängderna, och unionen \\(A\\cup B\\) de som finns i minst en av dem. Komplementet är de element i grundmängden som inte finns i mängden. \\(A\\setminus B\\) är de element i A som inte finns i B.</p>",
+    "ledtrad": "<p>Vilka tal finns i grundmängden? Stryk sedan de tal som hör till mängden.</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -518,7 +518,7 @@ window.BANKMATF1 = [
     "typ": "symmetrisk differens med union och snitt",
     "poang": "2/1/0",
     "t": "<p>Låt \\(A=\\{2,3,4,5,6,7\\}\\) och \\(B=\\{2,4,6,8,10\\}\\). Bestäm</p><p>\\[C=(A\\cup B)\\setminus(A\\cap B).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först operationen: union betyder ”i minst en”, snitt betyder ”i båda” och differens betyder ”i den första men inte i den andra”.</p></li><li><p>\\(A\\cup B=\\{2,3,4,5,6,7,8,10\\}\\) och \\(A\\cap B=\\{2,4,6\\}\\).</p></li><li><p>När snittet tas bort återstår <strong>\\(C=\\{3,5,7,8,10\\}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=\\{3,5,7,8,10\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><div class=\"facit-matte\">\\[A\\cup B=\\{2, 3, 4, 5, 6, 7, 8, 10\\}\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><div class=\"facit-matte\">\\[A\\cap B=\\{2, 4, 6\\}\\]</div></li><li><p class=\"facit-rubrik\">Ta bort snittet från unionen</p><div class=\"facit-matte\">\\[C=\\{3, 5, 7, 8, 10\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=\\{3, 5, 7, 8, 10\\}\\).</p></div>",
     "id": "1.10",
     "miniräknare": true,
     "geogebra": false,
@@ -531,7 +531,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Bestäm \\(A\\cup B\\) och \\(A\\cap B\\) först, och ta sedan bort snittet från unionen.</p>",
+    "ledtrad": "<p>Vilka tal finns i minst en av mängderna? Vilka av dem finns i båda?</p>",
     "traningsniva": 3,
     "svarFormat": "mängd",
     "omrTidigare": [
@@ -548,7 +548,7 @@ window.BANKMATF1 = [
     "typ": "bevisa en mängdidentitet med elementmetoden",
     "poang": "0/2/0",
     "t": "<p>Visa med hjälp av medlemskap att</p><p>\\[A\\setminus(B\\cup C)=(A\\setminus B)\\cap(A\\setminus C).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Två mängder är lika om de innehåller exakt samma element.</p></li><li><p>Välj därför ett godtyckligt element \\(x\\) och översätt mängdoperationerna till villkor: \\(\\setminus\\) betyder ”och inte”, \\(\\cup\\) betyder ”eller” och \\(\\cap\\) betyder ”och”.</p></li></ol><p><strong>Vänsterledet:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[x\\in A\\setminus(B\\cup C)\\iff x\\in A\\ \\text{och}\\ x\\notin B\\cup C\\]</p></li><li><p>Att \\(x\\) inte ligger i \\(B\\cup C\\) betyder att \\(x\\) varken ligger i \\(B\\) eller i \\(C\\):</p></li><li><p>\\[x\\notin B\\cup C\\iff x\\notin B\\ \\text{och}\\ x\\notin C\\]</p></li><li><p>Vänsterledet ger alltså villkoret</p></li><li><p>\\[x\\in A\\ \\text{och}\\ x\\notin B\\ \\text{och}\\ x\\notin C.\\]</p></li></ol><p><strong>Högerledet:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[x\\in (A\\setminus B)\\cap(A\\setminus C)\\iff (x\\in A\\ \\text{och}\\ x\\notin B)\\ \\text{och}\\ (x\\in A\\ \\text{och}\\ x\\notin C)\\]</p></li><li><p>Villkoret \\(x\\in A\\) står två gånger och behöver bara skrivas en gång.</p></li><li><p>Högerledet ger alltså villkoret</p></li><li><p>\\[x\\in A\\ \\text{och}\\ x\\notin B\\ \\text{och}\\ x\\notin C.\\]</p></li><li><p><strong>Slutsats:</strong> Båda leden ger exakt samma villkor på \\(x\\).</p></li><li><div class=\"facit-berakning\"><p>Varje element i vänsterledet ligger alltså i högerledet och tvärtom, så</p><div class=\"facit-matte\">\\[A\\setminus(B\\cup C)=(A\\setminus B)\\cap(A\\setminus C)\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden ger villkoret \\(x\\in A\\), \\(x\\notin B\\) och \\(x\\notin C\\), så \\(A\\setminus(B\\cup C)=(A\\setminus B)\\cap(A\\setminus C)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ett godtyckligt element \\(x\\) i vänsterledet</p><div class=\"facit-matte\">\\[x\\in A\\text{ och }x\\notin B\\cup C\\]</div><p>Att \\(x\\) inte ligger i \\(B\\cup C\\) betyder att \\(x\\) varken ligger i \\(B\\) eller i \\(C\\).</p><div class=\"facit-matte\">\\[x\\in A\\text{ och }x\\notin B\\text{ och }x\\notin C\\]</div></li><li><p class=\"facit-rubrik\">Välj ett godtyckligt element \\(x\\) i högerledet</p><p>Då ligger \\(x\\) i både \\(A\\setminus B\\) och \\(A\\setminus C\\).</p><div class=\"facit-matte\">\\[(x\\in A\\text{ och }x\\notin B)\\text{ och }(x\\in A\\text{ och }x\\notin C)\\]</div><p>Villkoret \\(x\\in A\\) behöver bara skrivas en gång.</p><div class=\"facit-matte\">\\[x\\in A\\text{ och }x\\notin B\\text{ och }x\\notin C\\]</div></li><li><p class=\"facit-rubrik\">Jämför villkoren</p><p>Villkoren är desamma. Varje element i det ena ledet finns alltså i det andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden ger villkoret \\(x\\in A\\), \\(x\\notin B\\) och \\(x\\notin C\\). Mängderna är därför lika.</p></div>",
     "id": "1.316",
     "miniräknare": true,
     "geogebra": false,
@@ -561,7 +561,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Välj ett godtyckligt element \\(x\\). Översätt sedan medlemskap i union till ”eller”, medlemskap i snitt till ”och” och komplement till ”inte”. Visa att båda leden ger samma villkor.</p>",
+    "ledtrad": "<p>Vad betyder det med ord att \\(x\\) tillhör vänsterledet? Gäller samma villkor för högerledet?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "mangder_venn"
@@ -577,7 +577,7 @@ window.BANKMATF1 = [
     "typ": "beskriva samma mängd på flera sätt",
     "poang": "2/1/0",
     "t": "<p>Mängden \\(P=\\{2,4,6,8,10\\}\\) ska beskrivas på tre olika sätt: med ord, på listform och med mängdbyggarnotation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Läs villkoret som ett filter: vilka objekt får ingå och vilket talområde tillhör de?</p></li><li><p>Exempel:</p></li><li><p>Med ord: de positiva jämna heltalen mindre än 12.</p></li><li><div class=\"facit-berakning\"><p>Listform:</p><div class=\"facit-matte\">\\[P=\\{2,4,6,8,10\\}\\].</div></div></li><li><p>Mängdbyggarnotation: <strong>\\(P=\\{2n\\mid n\\in\\mathbb Z,\\ 1\\le n\\le5\\}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med ord: de positiva jämna heltalen mindre än 12. Listform: \\(\\{2,4,6,8,10\\}\\). Mängdbyggare: \\(\\{2n\\mid n\\in\\mathbb Z,\\ 1\\le n\\le5\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv mängden med ord</p><p>De positiva jämna heltalen som är mindre än 12.</p></li><li><p class=\"facit-rubrik\">Skriv mängden på listform</p><div class=\"facit-matte\">\\[\\{2, 4, 6, 8, 10\\}\\]</div></li><li><p class=\"facit-rubrik\">Skriv mängden med mängdbyggare</p><p>Jämna tal kan skrivas \\(2n\\), där \\(n\\) är ett heltal.</p><div class=\"facit-matte\">\\[\\{2n\\mid n\\in\\mathbb Z,\\ 1\\le n\\le5\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De positiva jämna heltalen som är mindre än 12, \\(\\{2, 4, 6, 8, 10\\}\\) och \\(\\{2n\\mid n\\in\\mathbb Z,\\ 1\\le n\\le5\\}\\).</p></div>",
     "id": "1.11",
     "miniräknare": true,
     "geogebra": false,
@@ -590,7 +590,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Rita gärna upp de relevanta delarna som disjunkta områden och kontrollera att varje element räknas exakt en gång.</p>",
+    "ledtrad": "<p>Vad har talen gemensamt? Hur kan ett jämnt tal skrivas med ett heltal \\(n\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "mangder_venn"
@@ -606,8 +606,8 @@ window.BANKMATF1 = [
     "typ": "skriva mängd med mängdbyggare",
     "poang": "2/0/0",
     "id": "1.111",
-    "t": "<p>Skriv mängden av alla jämna heltal mellan 2 och 20 med mängdbyggare.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi söker heltal som är jämna och ligger mellan 2 och 20.</p></li><li><p>Ett tydligt sätt är att skriva</p></li><li><p><strong>\\(A=\\{x\\mid x\\in\\mathbb{Z},\\ 2\\le x\\le 20\\ \\text{och}\\ x\\ \\text{är jämnt}\\}\\)</strong>.</p></li><li><div class=\"facit-berakning\"><p>Man kan också skriva</p><div class=\"facit-matte\">\\[A=\\{2n\\mid n\\in\\mathbb{Z},\\ 1\\le n\\le 10\\}\\].</div></div></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=\\{2n\\mid n\\in\\mathbb Z,\\ 1\\le n\\le10\\}\\).</p></div>",
+    "t": "<p>Skriv mängden av alla jämna heltal från 2 till och med 20 med mängdbyggare.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv de jämna talen som \\(2n\\)</p><div class=\"facit-matte\">\\[2n=2\\quad\\text{ger}\\quad n=1\\]</div><div class=\"facit-matte\">\\[2n=20\\quad\\text{ger}\\quad n=10\\]</div></li><li><p class=\"facit-rubrik\">Skriv mängden med mängdbyggare</p><div class=\"facit-matte\">\\[\\{2n\\mid n\\in\\mathbb Z,\\ 1\\le n\\le10\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2n\\mid n\\in\\mathbb Z,\\ 1\\le n\\le10\\}\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Mängder, element och mängdbyggare",
@@ -618,7 +618,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Skriv villkoret efter ett lodrätt streck, till exempel med \\(n=2k\\).</p>",
+    "ledtrad": "<p>Hur kan ett jämnt tal skrivas med ett heltal \\(n\\)? Vilka värden på \\(n\\) ger det första och det sista talet?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "mangder_venn"
@@ -635,7 +635,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.112",
     "t": "<p>Vilka element ingår i mängden</p><p>\\[B=\\{n\\mid n\\in\\mathbb{Z},\\ -3\\le n\\lt 4\\}?\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden består av alla heltal från \\(-3\\) upp till men inte med 4.</p></li><li><p>Därför är</p></li><li><p><strong>\\(B=\\{-3,-2,-1,0,1,2,3\\}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=\\{-3,-2,-1,0,1,2,3\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök gränserna</p><p>Talet \\(-3\\) ingår, eftersom \\(-3\\le n\\). Talet 4 ingår inte, eftersom \\(n\\lt4\\).</p></li><li><p class=\"facit-rubrik\">Räkna upp heltalen</p><div class=\"facit-matte\">\\[\\{-3, -2, -1, 0, 1, 2, 3\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-3, -2, -1, 0, 1, 2, 3\\}\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Mängder, element och mängdbyggare",
@@ -646,7 +646,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Gå igenom talen ett i taget och kontrollera om de uppfyller villkoret. Se upp med om gränserna ingår.</p>",
+    "ledtrad": "<p>Vilka av gränserna \\(-3\\) och 4 hör till mängden?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -808,7 +808,7 @@ window.BANKMATF1 = [
     "typ": "tre mängder med villkor",
     "poang": "1/1/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>Beskriv med mängdsymboler de element som ligger i både \\(B\\) och \\(C\\), men inte i \\(A\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där området i B och C men inte A är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_13_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_13_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_13_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_13_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_13_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_13_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Området ligger i både \\(B\\) och \\(C\\), men den del som också ligger i \\(A\\) ska inte vara med.</p></li><li><p>Därför är området <strong>\\((B\\cap C)\\setminus A\\)</strong>, vilket också kan skrivas <strong>\\(B\\cap C\\cap A^c\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\((B\\cap C)\\setminus A\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Elementen i både \\(B\\) och \\(C\\) är \\(B\\cap C\\).</p></li><li><p class=\"facit-rubrik\">Ta bort delen som ligger i \\(A\\)</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där området i B och C men inte A är markerat\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_13_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_13_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_13_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_13_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_13_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_13_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><div class=\"facit-matte\">\\[(B\\cap C)\\setminus A\\]</div><p>Samma mängd kan skrivas \\(B\\cap C\\cap A^c\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((B\\cap C)\\setminus A\\).</p></div>",
     "id": "1.13",
     "miniräknare": true,
     "geogebra": false,
@@ -820,7 +820,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Gå igenom området del för del: ligger det i A, i B, i C, eller utanför? Använd snitt, union, differens och komplement.</p>",
+    "ledtrad": "<p>Vilket område är gemensamt för \\(B\\) och \\(C\\)? Vilken del av det ska tas bort?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "mangder_venn"
@@ -1141,7 +1141,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "id": "1.165",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><p>Beskriv med mängdsymboler den del av \\(C\\) som ligger utanför både \\(A\\) och \\(B\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet består av de element i grundmängden som inte ligger i den aktuella mängden.</p></li><li><p>Börja därför med att hålla reda på hela grundmängden och stryk sedan elementen som redan finns i mängden.</p></li></ol><span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där delen av C utanför A och B är markerad\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_165_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_165_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_165_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/><circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"white\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"white\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi söker de element som ligger i \\(C\\), men inte i \\(A\\) och inte i \\(B\\).</p></li><li><p>Området kan skrivas <strong>\\(C\\setminus(A\\cup B)\\)</strong> eller <strong>\\(C\\cap A^c\\cap B^c\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C\\setminus(A\\cup B)\\) eller \\(C\\cap A^c\\cap B^c\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv det som ska tas bort</p><p>Elementen i minst en av \\(A\\) och \\(B\\) är \\(A\\cup B\\).</p></li><li><p class=\"facit-rubrik\">Ta bort det från \\(C\\)</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där delen av C utanför A och B är markerad\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_165_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_165_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_165_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/><circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"white\"/><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"white\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"260\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><div class=\"facit-matte\">\\[C\\setminus(A\\cup B)\\]</div><p>Samma mängd kan skrivas \\(C\\cap A^c\\cap B^c\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C\\setminus(A\\cup B)\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Mängder, element och mängdbyggare",
@@ -1152,7 +1152,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Gå igenom området del för del: ligger det i A, i B, i C, eller utanför? Använd snitt, union, differens och komplement.</p>",
+    "ledtrad": "<p>Vilket område täcker \\(A\\) och \\(B\\) tillsammans? Vad ska tas bort från \\(C\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "mangder_venn"
@@ -1167,8 +1167,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "skillnad mellan delmängd och element",
     "poang": "2/0/0",
-    "t": "<p>Låt \\(A=\\{1,\\{2\\},3\\}\\). Svara sant eller falskt.</p><p>a) Är talet \\(2\\) ett element i \\(A\\)?</p><p>b) Är mängden \\(\\{2\\}\\) ett element i \\(A\\)?</p>",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p><strong>Falskt.</strong> Elementen i \\(A\\) är talet 1, mängden \\(\\{2\\}\\) och talet 3. Talet 2 är inte ett av dessa element.</p></div><p><strong>b)</strong></p><div class=\"facit-v2\"><p><strong>Sant.</strong> Mängden \\(\\{2\\}\\) är ett av de tre elementen i \\(A\\). En mängd kan själv vara ett element i en annan mängd.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> a) Falskt. b) Sant.</p></div>",
+    "t": "<p>Låt \\(A=\\{1,\\{2\\},3\\}\\). Är påståendet sant eller falskt?</p><ol type=\"a\"><li>Talet \\(2\\) är ett element i \\(A\\).</li><li>Mängden \\(\\{2\\}\\) är ett element i \\(A\\).</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av elementen i \\(A\\)</p><p>Elementen är talet 1, mängden \\(\\{2\\}\\) och talet 3. Talet 2 är inte ett av dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av elementen i \\(A\\)</p><p>Elementen är talet 1, mängden \\(\\{2\\}\\) och talet 3. En mängd kan alltså själv vara ett element i en annan mängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sant.</p></div></div></div>",
     "id": "1.15",
     "miniräknare": true,
     "geogebra": false,
@@ -1196,22 +1196,22 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Låt \\(A=\\{1,\\{2\\},3\\}\\). Svara sant eller falskt.</p><p>Är talet \\(2\\) ett element i \\(A\\)?</p>",
-        "s": "<div class=\"facit-v2\"><p><strong>Falskt.</strong> Elementen i \\(A\\) är talet 1, mängden \\(\\{2\\}\\) och talet 3. Talet 2 är inte ett av dessa element.</p><p class=\"facit-svar\"><strong>Svar:</strong> Falskt.</p></div>",
+        "t": "<p>Låt \\(A=\\{1,\\{2\\},3\\}\\). Är påståendet sant eller falskt?</p><p>Talet \\(2\\) är ett element i \\(A\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av elementen i \\(A\\)</p><p>Elementen är talet 1, mängden \\(\\{2\\}\\) och talet 3. Talet 2 är inte ett av dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Låt \\(A=\\{1,\\{2\\},3\\}\\). Svara sant eller falskt.</p><p>Är mängden \\(\\{2\\}\\) ett element i \\(A\\)?</p>",
-        "s": "<div class=\"facit-v2\"><p><strong>Sant.</strong> Mängden \\(\\{2\\}\\) är ett av de tre elementen i \\(A\\). En mängd kan själv vara ett element i en annan mängd.</p><p class=\"facit-svar\"><strong>Svar:</strong> Sant.</p></div>",
+        "t": "<p>Låt \\(A=\\{1,\\{2\\},3\\}\\). Är påståendet sant eller falskt?</p><p>Mängden \\(\\{2\\}\\) är ett element i \\(A\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av elementen i \\(A\\)</p><p>Elementen är talet 1, mängden \\(\\{2\\}\\) och talet 3. En mängd kan alltså själv vara ett element i en annan mängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sant.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Skilj på talet \\(2\\) och mängden \\(\\{2\\}\\). Läs de tre elementen mellan de yttre klamrarna.</p>",
+    "ledtrad": "<p>Läs de tre elementen mellan de yttre klamrarna. Är 2 och \\(\\{2\\}\\) samma sak?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -1228,7 +1228,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.113",
     "t": "<p>Låt \\(A=\\{1,3,5,7,9\\}\\) och \\(B=\\{3,4,5,6\\}\\). Bestäm</p><ol type=\"a\"><li>\\(A\\cup B\\)</li><li>\\(A\\cap B\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Unionen innehåller alla element som finns i minst en av mängderna:</p></li><li><p>\\[A\\cup B=\\{1,3,4,5,6,7,9\\}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cup B=\\{1,3,4,5,6,7,9\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Snittet innehåller de element som finns i båda mängderna:</p></li><li><p>\\[A\\cap B=\\{3,5\\}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cap B=\\{3,5\\}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Talen 3 och 5 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4, 5, 6, 7, 9\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 5\\}\\).</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Union, snitt, differens och komplement",
@@ -1256,19 +1256,19 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Låt \\(A=\\{1,3,5,7,9\\}\\) och \\(B=\\{3,4,5,6\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(A\\cup B\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong></strong></p></li></ol><div class=\"spel-en-del\"></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Unionen innehåller alla element som finns i minst en av mängderna:</p></li><li><p>\\[A\\cup B=\\{1,3,4,5,6,7,9\\}.\\]</p></li><li><p><strong></strong></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cup B=\\{1,3,4,5,6,7,9\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Talen 3 och 5 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4, 5, 6, 7, 9\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Låt \\(A=\\{1,3,5,7,9\\}\\) och \\(B=\\{3,4,5,6\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(A\\cap B\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong></strong></p></li></ol><div class=\"spel-en-del\"></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Snittet innehåller de element som finns i båda mängderna:</p></li><li><p>\\[A\\cap B=\\{3,5\\}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cap B=\\{3,5\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 5\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Snittet \\(A\\cap B\\) är de element som finns i båda mängderna, och unionen \\(A\\cup B\\) de som finns i minst en av dem.</p>",
+    "ledtrad": "<p>Vad betyder \\(\\cup\\) och vad betyder \\(\\cap\\)?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "mangder_venn"
@@ -1285,7 +1285,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.114",
     "t": "<p>Grundmängden är \\(U=\\{1,2,3,4,5,6,7,8\\}\\) och \\(A=\\{2,4,6,8\\}\\).</p><ol type=\"a\"><li>Bestäm \\(U\\setminus A\\).</li><li>Bestäm komplementet \\(A^c\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom komplementet tas i förhållande till grundmängden \\(U\\), är \\(A^c\\) samma mängd som \\(U\\setminus A\\).</p></li><li><p>Vi tar alltså bort \\(2,4,6,8\\) ur \\(U\\):</p></li><li><p>\\[U\\setminus A=A^c=\\{1,3,5,7\\}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(U\\setminus A=A^c=\\{1,3,5,7\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 2, 4, 6 och 8 ur \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Komplementet \\(A^c\\) är samma mängd som \\(U\\setminus A\\). Ta bort 2, 4, 6 och 8 ur \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Union, snitt, differens och komplement",
@@ -1316,19 +1316,19 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Grundmängden är \\(U=\\{1,2,3,4,5,6,7,8\\}\\) och \\(A=\\{2,4,6,8\\}\\).</p><div class=\"spel-en-del\">Bestäm \\(U\\setminus A\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Ta bort alla element i \\(A\\) från grundmängden \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(U\\setminus A=\\{1,3,5,7\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 2, 4, 6 och 8 ur \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Grundmängden är \\(U=\\{1,2,3,4,5,6,7,8\\}\\) och \\(A=\\{2,4,6,8\\}\\).</p><div class=\"spel-en-del\">Bestäm komplementet \\(A^c\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Komplementet \\(A^c\\) tas här i förhållande till \\(U\\).</p></li><li><p>Det är därför samma mängd som \\(U\\setminus A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A^c=\\{1,3,5,7\\}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Komplementet \\(A^c\\) är samma mängd som \\(U\\setminus A\\). Ta bort 2, 4, 6 och 8 ur \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>\\(A\\setminus B\\) är de element i A som inte finns i B. Komplementet är de element i grundmängden som inte finns i mängden.</p>",
+    "ledtrad": "<p>Vilka element i \\(U\\) finns inte i \\(A\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "mangder_venn"
@@ -1374,7 +1374,7 @@ window.BANKMATF1 = [
     "typ": "symmetrisk differens via operationer",
     "poang": "2/0/0",
     "t": "<p>Låt \\(A=\\{1,2,3,4\\}\\) och \\(B=\\{3,4,5,6\\}\\). Bestäm \\((A\\cup B)\\setminus(A\\cap B)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Snittet innehåller bara element som finns i båda mängderna, medan unionen innehåller alla element som finns i minst en av dem.</p></li><li><p>Läs därför varje område i diagrammet utifrån vilket eller vilka cirklar det ligger i.</p></li><li><p>\\(A\\cup B=\\{1,2,3,4,5,6\\}\\) och \\(A\\cap B=\\{3,4\\}\\).</p></li><li><p>Tar vi bort snittet återstår</p></li><li><p><strong>\\(\\{1,2,5,6\\}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,2,5,6\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><div class=\"facit-matte\">\\[A\\cup B=\\{1, 2, 3, 4, 5, 6\\}\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><div class=\"facit-matte\">\\[A\\cap B=\\{3, 4\\}\\]</div></li><li><p class=\"facit-rubrik\">Ta bort snittet från unionen</p><p>Kvar är elementen som finns i exakt en av mängderna.</p><div class=\"facit-matte\">\\[\\{1, 2, 5, 6\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 5, 6\\}\\).</p></div>",
     "id": "1.146",
     "miniräknare": true,
     "geogebra": false,
@@ -1387,7 +1387,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Bestäm \\(A\\cup B\\) och \\(A\\cap B\\) först, och ta sedan bort snittet från unionen.</p>",
+    "ledtrad": "<p>Vilka tal finns i minst en av mängderna? Vilka av dem finns i båda?</p>",
     "traningsniva": 3,
     "svarFormat": "mängd",
     "omrTidigare": [
@@ -1404,7 +1404,7 @@ window.BANKMATF1 = [
     "typ": "bevisa mängdidentitet med symmetrisk differens",
     "poang": "0/1/2",
     "t": "<p>De två mängduttrycken nedan påstås beskriva samma mängd:</p><p>\\[(A\\setminus B)\\cup(B\\setminus A)=(A\\cup B)\\setminus(A\\cap B).\\]</p><p>Visa att påståendet stämmer. Utgå från ett godtyckligt element \\(x\\): förklara först vad det innebär att \\(x\\) tillhör vänsterledet och visa sedan att det är exakt samma villkor som att \\(x\\) tillhör högerledet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Idé:</strong> Visa att ett godtyckligt element \\(x\\) tillhör vänsterledet precis i samma fall som det tillhör högerledet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om \\(x\\) tillhör vänsterledet gäller</p></li><li><p>\\[x\\in(A\\setminus B)\\cup(B\\setminus A).\\]</p></li><li><p>Det betyder att antingen \\(x\\in A\\) och \\(x\\notin B\\), eller att \\(x\\in B\\) och \\(x\\notin A\\).</p></li><li><p>Med ord: <strong>\\(x\\) ligger i exakt en av mängderna \\(A\\) och \\(B\\)</strong>.</p></li><li><p>Högerledet är</p></li><li><p>\\[(A\\cup B)\\setminus(A\\cap B).\\]</p></li><li><p>Här måste \\(x\\) ligga i minst en av mängderna, eftersom \\(x\\in A\\cup B\\), men inte i båda, eftersom \\(x\\notin A\\cap B\\).</p></li><li><p>Det betyder också att \\(x\\) ligger i exakt en av \\(A\\) och \\(B\\).</p></li><li><p><strong>Slutsats:</strong> Båda leden innehåller exakt samma element, alltså är mängderna lika.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden består av de element som ligger i exakt en av mängderna \\(A\\) och \\(B\\). Mängderna är alltså lika.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka vänsterledet</p><p>Antingen ligger \\(x\\) i \\(A\\) men inte i \\(B\\), eller i \\(B\\) men inte i \\(A\\).</p><div class=\"facit-matte\">\\[x\\in A\\text{ och }x\\notin B\\qquad\\text{eller}\\qquad x\\in B\\text{ och }x\\notin A\\]</div><p>Elementet \\(x\\) ligger alltså i exakt en av mängderna.</p></li><li><p class=\"facit-rubrik\">Tolka högerledet</p><p>Eftersom \\(x\\in A\\cup B\\) ligger \\(x\\) i minst en av mängderna. Eftersom \\(x\\notin A\\cap B\\) ligger \\(x\\) inte i båda.</p><p>Elementet \\(x\\) ligger alltså i exakt en av mängderna.</p></li><li><p class=\"facit-rubrik\">Jämför villkoren</p><p>Villkoren är desamma. Varje element i det ena ledet finns alltså i det andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden består av de element som ligger i exakt en av mängderna \\(A\\) och \\(B\\). Mängderna är därför lika.</p></div>",
     "id": "1.331",
     "miniräknare": true,
     "geogebra": false,
@@ -1417,7 +1417,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Översätt vänsterledet till ord: \\(A\\setminus B\\) betyder ”i A men inte i B”. Vad betyder då hela vänsterledet? Gör sedan samma sak med högerledet.</p>",
+    "ledtrad": "<p>Vad betyder det med ord att \\(x\\) tillhör vänsterledet? Och högerledet?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "mangder_venn"
@@ -1505,7 +1505,7 @@ window.BANKMATF1 = [
     "typ": "antal delmängder och potensmängd",
     "poang": "0/2/2",
     "t": "<span class=\"fig\"><svg width=\"470\" height=\"300\" viewBox=\"0 0 480 305\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Delmängdsgitter för mängden med elementen a, b och c med alla åtta delmängder ordnade efter antal element\">\n<rect width=\"480\" height=\"305\" fill=\"white\"/>\n<line x1=\"265\" y1=\"235\" x2=\"150\" y2=\"205\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"265\" y1=\"235\" x2=\"265\" y2=\"205\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"265\" y1=\"235\" x2=\"380\" y2=\"205\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"175\" x2=\"150\" y2=\"140\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"175\" x2=\"265\" y2=\"140\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"265\" y1=\"175\" x2=\"150\" y2=\"140\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"265\" y1=\"175\" x2=\"380\" y2=\"140\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"380\" y1=\"175\" x2=\"265\" y2=\"140\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"380\" y1=\"175\" x2=\"380\" y2=\"140\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"110\" x2=\"265\" y2=\"75\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"265\" y1=\"110\" x2=\"265\" y2=\"75\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><line x1=\"380\" y1=\"110\" x2=\"265\" y2=\"75\" stroke=\"#c8c8c8\" stroke-width=\"1.4\"/><rect x=\"246\" y=\"235\" width=\"38\" height=\"30\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><text x=\"265\" y=\"256\" font-size=\"15\" text-anchor=\"middle\">∅</text><rect x=\"126\" y=\"175\" width=\"48\" height=\"30\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><text x=\"150\" y=\"196\" font-size=\"15\" text-anchor=\"middle\">{a}</text><rect x=\"241\" y=\"175\" width=\"48\" height=\"30\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><text x=\"265\" y=\"196\" font-size=\"15\" text-anchor=\"middle\">{b}</text><rect x=\"356\" y=\"175\" width=\"48\" height=\"30\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><text x=\"380\" y=\"196\" font-size=\"15\" text-anchor=\"middle\">{c}</text><rect x=\"116\" y=\"110\" width=\"68\" height=\"30\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><text x=\"150\" y=\"131\" font-size=\"15\" text-anchor=\"middle\">{a,b}</text><rect x=\"231\" y=\"110\" width=\"68\" height=\"30\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><text x=\"265\" y=\"131\" font-size=\"15\" text-anchor=\"middle\">{a,c}</text><rect x=\"346\" y=\"110\" width=\"68\" height=\"30\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><text x=\"380\" y=\"131\" font-size=\"15\" text-anchor=\"middle\">{b,c}</text><rect x=\"221\" y=\"45\" width=\"88\" height=\"30\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><text x=\"265\" y=\"66\" font-size=\"15\" text-anchor=\"middle\">{a,b,c}</text><text x=\"22\" y=\"255\" font-size=\"13\" fill=\"#888\">0 element</text><text x=\"22\" y=\"195\" font-size=\"13\" fill=\"#888\">1 element</text><text x=\"22\" y=\"130\" font-size=\"13\" fill=\"#888\">2 element</text><text x=\"22\" y=\"65\" font-size=\"13\" fill=\"#888\">3 element</text>\n<text x=\"265\" y=\"294\" font-size=\"14\" fill=\"#777\" text-anchor=\"middle\">Två val per element: med eller inte med.</text>\n</svg></span><p>Figuren visar samtliga delmängder till \\(\\{a,b,c\\}\\), ordnade efter antal element.</p><ol type=\"a\"><li>Förklara varför en mängd med \\(n\\) element har \\(2^n\\) delmängder.</li><li>Hur många delmängder har \\(\\{1,2,\\ldots,8\\}\\)?</li><li>Hur många av dessa har exakt tre element?</li><li>Visa att \\(\\binom n0+\\binom n1+\\cdots+\\binom nn=2^n\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En delmängd byggs genom att för varje element fatta ett oberoende beslut: ta med det eller inte.</p></li><li><p>Det är 2 val per element och \\(n\\) element, så multiplikationsprincipen ger</p></li><li><p>\\[\\underbrace{2\\cdot2\\cdots2}_{n\\ \\text{faktorer}}=2^n\\]</p></li><li><p>delmängder.</p></li><li><p>I figuren syns de \\(2^3=8\\) delmängderna till \\(\\{a,b,c\\}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje element kan tas med eller inte, vilket ger \\(2^n\\) val.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Här är \\(n=8\\), alltså <strong>\\(2^8=256\\)</strong> delmängder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2^8=256\\) delmängder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En delmängd med tre element bestäms av vilka tre av de åtta elementen som ingår:</p></li><li><p>\\[\\binom83=\\mathbf{56}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\binom83=56\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna delmängderna på två sätt.</p></li><li><p>Å ena sidan finns totalt \\(2^n\\) delmängder enligt a).</p></li><li><p>Å andra sidan kan vi sortera dem efter storlek: det finns \\(\\binom nk\\) delmängder med exakt \\(k\\) element, och varje delmängd har exakt en storlek.</p></li><li><p>Summerar vi över alla möjliga storlekar \\(k=0,1,\\ldots,n\\) får vi alltså varje delmängd räknad precis en gång:</p></li><li><p>\\[\\sum_{k=0}^{n}\\binom nk=2^n.\\]</p></li><li><p>Eftersom de två uttrycken räknar samma sak är de lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden räknar alla delmängder, så \\(\\sum_{k=0}^{n}\\binom nk=2^n\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje element är med eller inte med i delmängden. Det ger 2 val för vart och ett av de \\(n\\) elementen.</p><div class=\"facit-matte\">\\[2\\cdot2\\cdot\\ldots\\cdot2=2^n\\]</div><p>Figuren visar de \\(2^3=8\\) delmängderna till \\(\\{a, b, c\\}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje element kan vara med eller inte. Det ger \\(2^n\\) delmängder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En mängd med \\(n\\) element har \\(2^n\\) delmängder</p><div class=\"facit-matte\">\\[2^8=256\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 256 delmängder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>En delmängd bestäms av vilka tre element som är med.</p><div class=\"facit-matte\">\\[\\binom83=56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 delmängder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla delmängder på ett sätt</p><p>En mängd med \\(n\\) element har \\(2^n\\) delmängder.</p></li><li><p class=\"facit-rubrik\">Räkna dem på ett annat sätt</p><p>Dela upp delmängderna efter antal element. Det finns \\(\\binom nk\\) delmängder med exakt \\(k\\) element, och varje delmängd räknas en gång.</p><div class=\"facit-matte\">\\[\\binom n0+\\binom n1+\\cdots+\\binom nn\\]</div></li><li><p class=\"facit-rubrik\">De två sätten ger samma antal</p><div class=\"facit-matte\">\\[\\binom n0+\\binom n1+\\cdots+\\binom nn=2^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda leden räknar alla delmängder till en mängd med \\(n\\) element.</p></div></div></div>",
     "id": "1.169",
     "miniräknare": true,
     "geogebra": false,
@@ -1519,7 +1519,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Rita gärna upp de relevanta delarna som disjunkta områden och kontrollera att varje element räknas exakt en gång.</p>",
+    "ledtrad": "<p>Vilka två val finns för varje element när du bygger en delmängd?</p>",
     "traningsniva": 5,
     "spel": false,
     "omrTidigare": [
@@ -6461,7 +6461,7 @@ window.BANKMATF1 = [
     "typ": "bestämma binomialkoefficient",
     "poang": "1/0/0",
     "t": "<p>Bestäm koefficienten framför \\(a^4\\) i utvecklingen av \\((a+1)^5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Termen med \\(a^4\\) fås när en av de fem faktorerna bidrar med 1. Koefficienten är <strong>\\(\\binom51=5\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom5k a^{5-k}\\cdot1^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(a\\) ska vara 4, så \\(k=1\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom51\\cdot1^1=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
     "id": "1.22",
     "miniräknare": true,
     "geogebra": false,
@@ -6475,7 +6475,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
+    "ledtrad": "<p>Hur många av de fem parenteserna ska ge \\(a\\)? Vad ger resten?</p>",
     "traningsniva": 1
   },
   {
@@ -6485,7 +6485,7 @@ window.BANKMATF1 = [
     "typ": "bestämma parameter från koefficient i binomialutveckling",
     "poang": "0/2/0",
     "t": "<p>I utvecklingen av \\((1+ax)^7\\) är koefficienten framför \\(x^2\\) lika med 84.</p><p>Bestäm det positiva värdet på \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Koefficienten framför \\(x^2\\) är \\(\\binom{7}2a^2\\). Alltså</p><div class=\"facit-matte\">\\[\\binom{7}2a^2=84\\Rightarrow a^2=4\\]</div><p>Det positiva värdet är <strong>\\(a=2\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienten i \\(a\\)</p><p>Termen med \\(x^2\\) innehåller \\((ax)^2\\).</p><div class=\"facit-matte\">\\[\\binom72a^2=21a^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt koefficienten lika med det givna värdet</p><div class=\"facit-matte\">\\[21a^2=84\\]</div><div class=\"facit-matte\">\\[a^2=4\\]</div><p>Det positiva värdet söks.</p><div class=\"facit-matte\">\\[a=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\).</p></div>",
     "id": "1.400",
     "miniräknare": true,
     "geogebra": false,
@@ -6499,7 +6499,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv den term i binomialutvecklingen som ger den efterfrågade potensen. Sätt dess koefficient lika med det givna värdet och lös ekvationen.</p>",
+    "ledtrad": "<p>Vilken koefficient har termen med \\(x^2\\), uttryckt i \\(a\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -6509,7 +6509,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom med binomialsatsen",
     "poang": "1/2/0",
     "t": "<p>Utveckla \\(\\left(2x+\\frac{1}{2}y\\right)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Binomialsatsen summerar valen där den andra termen väljs från k av de 4 faktorerna. Exponenterna på de två valda termerna summerar till 4.</p><div class=\"facit-matte\">\\[(2x)^{4}(\\frac12y)^{0}+4(2x)^{3}(\\frac12y)^{1}+6(2x)^{2}(\\frac12y)^{2}+4(2x)^{1}(\\frac12y)^{3}+(2x)^{0}(\\frac12y)^{4}\\]</div><p>Med binomialsatsen:</p><div class=\"facit-matte\">\\[16x^4+16x^3y+6x^2y^2+xy^3+\\frac{1}{16}y^4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(16x^4+16x^3y+6x^2y^2+xy^3+\\tfrac{1}{16}y^4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(2x)^4+4(2x)^3\\cdot\\frac12y+6(2x)^2\\left(\\frac12y\\right)^2+4\\cdot2x\\left(\\frac12y\\right)^3+\\left(\\frac12y\\right)^4\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><div class=\"facit-matte\">\\[16x^4+4\\cdot8x^3\\cdot\\frac12y+6\\cdot4x^2\\cdot\\frac14y^2+4\\cdot2x\\cdot\\frac18y^3+\\frac1{16}y^4\\]</div><div class=\"facit-matte\">\\[=16x^4+16x^3y+6x^2y^2+xy^3+\\frac1{16}y^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16x^4+16x^3y+6x^2y^2+xy^3+\\frac{1}{16}y^4\\).</p></div>",
     "id": "1.30",
     "miniräknare": true,
     "geogebra": false,
@@ -6523,7 +6523,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialkoefficienterna och kontrollera att exponenterna på de två termerna tillsammans alltid summerar till binomets exponent.</p>",
+    "ledtrad": "<p>Vilka koefficienter har rad 4 i Pascals triangel? Vad händer med \\(\\frac12\\) när det upphöjs?</p>",
     "traningsniva": 3
   },
   {
@@ -6533,7 +6533,7 @@ window.BANKMATF1 = [
     "typ": "hantera tecken i binomialutveckling",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x^3\\) i \\((1-x)^9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den allmänna termen är \\(\\binom{9}j(-x)^j\\). För \\(j=3\\) blir koefficienten</p><div class=\"facit-matte\">\\[(-1)^3\\binom{9}{3}=-84\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> -84.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom9k(-x)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 3, så \\(k=3\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom93\\cdot(-1)^3=84\\cdot(-1)=-84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −84.</p></div>",
     "id": "1.401",
     "miniräknare": true,
     "geogebra": false,
@@ -6547,7 +6547,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
+    "ledtrad": "<p>Hur många av parenteserna ska ge \\(-x\\)? Vilket tecken får termen då?</p>",
     "traningsniva": 2
   },
   {
@@ -6557,7 +6557,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom",
     "poang": "1/1/0",
     "t": "<p>Utveckla \\((3x+2)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd binomialsatsen med första termen 3x och andra termen 2. Koefficienterna är 1, 4, 6, 4, 1. Beräkna även potenserna av 3 och 2 innan termerna förenklas.</p><div class=\"facit-matte\">\\[\\binom40(3x)^4+\\binom41(3x)^3(2)+\\binom42(3x)^2(2^2)+\\binom43(3x)(2^3)+2^4\\]</div><p><strong>\\(=81x^4+216x^3+216x^2+96x+16\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(81x^4+216x^3+216x^2+96x+16\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(3x)^4+4(3x)^3\\cdot2+6(3x)^2\\cdot2^2+4\\cdot3x\\cdot2^3+2^4\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><div class=\"facit-matte\">\\[81x^4+4\\cdot27x^3\\cdot2+6\\cdot9x^2\\cdot4+4\\cdot3x\\cdot8+16\\]</div><div class=\"facit-matte\">\\[=81x^4+216x^3+216x^2+96x+16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(81x^4+216x^3+216x^2+96x+16\\).</p></div>",
     "id": "1.31",
     "miniräknare": true,
     "geogebra": false,
@@ -6571,7 +6571,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialkoefficienterna och kontrollera att exponenterna på de två termerna tillsammans alltid summerar till binomets exponent.</p>",
+    "ledtrad": "<p>Vilka koefficienter har rad 4 i Pascals triangel? Vad blir \\((3x)^4\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -6658,7 +6658,7 @@ window.BANKMATF1 = [
     "typ": "bestämma exponent och parameter från två koefficienter",
     "poang": "0/1/2",
     "t": "<p>Ett polynom har formen \\((1+ax)^n\\) där \\(a>0\\) och \\(n\\) är ett heltal större än 2. Koefficienterna framför \\(x\\) och \\(x^2\\) är 22 respektive 220.</p><p>Bestäm \\(a\\) och \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Koefficienten framför \\(x\\) är \\(na\\), alltså</p><div class=\"facit-matte\">\\[na=22\\]</div><p>Koefficienten framför \\(x^2\\) är \\(\\binom{n}{2}a^2\\), alltså</p><div class=\"facit-matte\">\\[\\frac{n(n-1)}{2}a^2=220\\]</div><p>Dividera den andra ekvationen med</p><div class=\"facit-matte\">\\[(na)^2=22^2\\]:</div><div class=\"facit-matte\">\\[\\frac{n-1}{2n}=\\frac{220}{484}=\\frac5{11}\\]</div><p>Därför \\(11(n-1)=10n\\), så \\(n=11\\). Ur \\(na=22\\) fås sedan \\(a=2\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\) och \\(n=11\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp två ekvationer</p><div class=\"facit-matte\">\\[\\text{Koefficienten framför }x\\text{:}\\quad na=22\\]</div><div class=\"facit-matte\">\\[\\text{Koefficienten framför }x^2\\text{:}\\quad\\frac{n(n-1)}2a^2=220\\]</div></li><li><p class=\"facit-rubrik\">Uttryck \\(a\\) med \\(n\\) och sätt in</p><div class=\"facit-matte\">\\[a=\\frac{22}n\\]</div><div class=\"facit-matte\">\\[\\frac{n(n-1)}2\\cdot\\frac{22^2}{n^2}=220\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ekvationen</p><div class=\"facit-matte\">\\[\\frac{242(n-1)}n=220\\]</div><div class=\"facit-matte\">\\[242n-242=220n\\]</div><div class=\"facit-matte\">\\[22n=242\\]</div><div class=\"facit-matte\">\\[n=11\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac{22}{11}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\) och \\(n=11\\).</p></div>",
     "id": "1.403",
     "miniräknare": true,
     "geogebra": false,
@@ -6679,7 +6679,7 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Skriv uttryck för koefficienterna framför \\(x\\) och \\(x^2\\). Använd de två ekvationerna för att först eliminera en av de okända.</p>",
+    "ledtrad": "<p>Vilka två ekvationer ger koefficienterna? Hur kan du få bort \\(a\\)?</p>",
     "traningsniva": 5,
     "svarFormat": [
       "numeriskt",
@@ -6753,7 +6753,7 @@ window.BANKMATF1 = [
     "typ": "parameter i binomialkoefficient",
     "poang": "0/2/0",
     "t": "<p>I utvecklingen av \\((1+ax)^8\\) är koefficienten framför \\(x^3\\) fyra gånger så stor som koefficienten framför \\(x^2\\). Bestäm det värde på \\(a\\) som inte är noll.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Koefficienterna är \\(\\binom83a^3=56a^3\\) och \\(\\binom{8}{2}a^2=28a^2\\). Villkoret ger</p><div class=\"facit-matte\">\\[56a^3=4\\cdot28a^2\\]</div><p>För \\(a\\ne0\\): \\(56a=112\\), alltså <strong>\\(a=2\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(a\\)</p><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom82a^2=28a^2\\]</div><div class=\"facit-matte\">\\[x^3\\text{:}\\quad\\binom83a^3=56a^3\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^3\\) är fyra gånger så stor</p><div class=\"facit-matte\">\\[56a^3=4\\cdot28a^2\\]</div></li><li><p class=\"facit-rubrik\">Dividera med \\(56a^2\\), eftersom \\(a\\ne0\\)</p><div class=\"facit-matte\">\\[a=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\).</p></div>",
     "id": "1.44",
     "miniräknare": true,
     "geogebra": false,
@@ -6768,7 +6768,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv den term i binomialutvecklingen som ger den efterfrågade potensen. Sätt dess koefficient lika med det givna värdet och lös ekvationen.</p>",
+    "ledtrad": "<p>Vilka koefficienter har termerna med \\(x^2\\) och \\(x^3\\), uttryckta i \\(a\\)?</p>",
     "traningsniva": 4
   },
   {
@@ -6778,7 +6778,7 @@ window.BANKMATF1 = [
     "typ": "bestämma koefficient i binomialutveckling",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x^5\\) i utvecklingen av \\((2x-3)^8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En allmän term är \\(\\binom8k(2x)^{8-k}(-3)^k\\). För att få \\(x^5\\) måste \\(8-k=5\\), alltså \\(k=3\\). Koefficienten blir</p><div class=\"facit-matte\">\\[\\binom83 2^5(-3)^3=56\\cdot32\\cdot(-27)=\\mathbf{-48\\,384}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(-48\\,384\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom8k(2x)^{8-k}(-3)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 5.</p><div class=\"facit-matte\">\\[8-k=5\\]</div><div class=\"facit-matte\">\\[k=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom83\\cdot2^5\\cdot(-3)^3=56\\cdot32\\cdot(-27)=-48\\,384\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −48 384.</p></div>",
     "id": "1.49",
     "miniräknare": true,
     "geogebra": false,
@@ -6792,7 +6792,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
+    "ledtrad": "<p>Vilket \\(k\\) ger \\(x^5\\) i den allmänna termen? Vilket tecken får termen?</p>",
     "traningsniva": 3
   },
   {
@@ -6802,7 +6802,7 @@ window.BANKMATF1 = [
     "typ": "koefficient i enkel binomialutveckling",
     "poang": "1/1/0",
     "t": "<p>Bestäm koefficienten framför \\(x^3\\) i utvecklingen av \\((1+2x)^5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>För att få \\(x^3\\) väljs termen \\(2x\\) från exakt 3 av de 5 faktorerna. Det kan göras på \\(\\binom53\\) sätt.</p><div class=\"facit-matte\">\\[\\binom53 2^3=10\\cdot8=\\mathbf{80}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 80.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom5k(2x)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 3, så \\(k=3\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom53\\cdot2^3=10\\cdot8=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80.</p></div>",
     "id": "1.95",
     "miniräknare": false,
     "geogebra": false,
@@ -6816,7 +6816,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
+    "ledtrad": "<p>Hur många av de fem parenteserna ska ge \\(2x\\)? Vad händer med tvåan?</p>",
     "traningsniva": 3
   },
   {
@@ -6826,7 +6826,7 @@ window.BANKMATF1 = [
     "typ": "tecken i binomialkoefficient",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x^4\\) i utvecklingen av \\((2-x)^7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> För att få \\(x^4\\) måste termen \\(-x\\) väljas från exakt 4 av de 7 faktorerna. De övriga 3 faktorerna bidrar med talet 2. Termen blir</p><div class=\"facit-matte\">\\[\\binom74 2^3(-x)^4\\]</div><p>Eftersom \\((-1)^4=1\\) är koefficienten</p><div class=\"facit-matte\">\\[\\binom74 2^3=35\\cdot8=\\mathbf{280}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 280.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom7k\\cdot2^{7-k}(-x)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 4, så \\(k=4\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom74\\cdot2^3\\cdot(-1)^4=35\\cdot8\\cdot1=280\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 280.</p></div>",
     "id": "1.97",
     "miniräknare": false,
     "geogebra": false,
@@ -6840,7 +6840,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
+    "ledtrad": "<p>Hur många av de sju parenteserna ska ge \\(-x\\)? Vad ger de andra?</p>",
     "traningsniva": 2
   },
   {
@@ -6850,7 +6850,7 @@ window.BANKMATF1 = [
     "typ": "bestäm parameter från koefficient",
     "poang": "0/2/0",
     "t": "<p>I utvecklingen av \\((1+ax)^6\\) är koefficienten framför \\(x^2\\) lika med 60.</p><p>Bestäm alla reella värden på \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> I binomialutvecklingen fås \\(x^2\\)-termen genom att välja \\(ax\\) från exakt två av de sex faktorerna. Koefficienten är därför</p><div class=\"facit-matte\">\\[\\binom62 a^2=15a^2\\]</div><p>Villkoret säger att denna koefficient är 60:</p><div class=\"facit-matte\">\\[15a^2=60\\Rightarrow a^2=4\\]</div><p>Eftersom frågan gäller alla reella värden får vi <strong>\\(a=2\\) eller \\(a=-2\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-2\\) eller \\(a=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienten i \\(a\\)</p><div class=\"facit-matte\">\\[\\binom62a^2=15a^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt koefficienten lika med det givna värdet</p><div class=\"facit-matte\">\\[15a^2=60\\]</div><div class=\"facit-matte\">\\[a^2=4\\]</div><div class=\"facit-matte\">\\[a=\\pm2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-2\\) eller \\(a=2\\).</p></div>",
     "id": "1.98",
     "miniräknare": true,
     "geogebra": false,
@@ -6864,7 +6864,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv den term i binomialutvecklingen som ger den efterfrågade potensen. Sätt dess koefficient lika med det givna värdet och lös ekvationen.</p>",
+    "ledtrad": "<p>Vilken koefficient har termen med \\(x^2\\), uttryckt i \\(a\\)? Hur många lösningar får ekvationen?</p>",
     "traningsniva": 3,
     "svarFormat": "mängd",
     "svarsstruktur": "mängd"
@@ -6876,7 +6876,7 @@ window.BANKMATF1 = [
     "typ": "binomial identitet",
     "poang": "0/2/0",
     "t": "<p>Visa med binomialsatsen att \\[\\binom n0+\\binom n1+\\cdots+\\binom nn=2^n.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utgå från binomialsatsen \\[(a+b)^n=\\sum_{k=0}^n\\binom nk a^{n-k}b^k.\\] Sätt \\(a=1\\) och \\(b=1\\). Då blir vänsterledet \\(2^n\\) och alla potenser av 1 i högerledet blir 1:</p><div class=\"facit-matte\">\\[2^n=\\sum_{k=0}^n\\binom nk\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Sätt \\(a=b=1\\) i \\((a+b)^n=\\sum_{k=0}^n\\binom nk a^{n-k}b^k\\). Då blir vänsterledet \\(2^n\\) och högerledet \\(\\sum_{k=0}^n\\binom nk\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från binomialsatsen</p><div class=\"facit-matte\">\\[(a+b)^n=\\binom n0a^n+\\binom n1a^{n-1}b+\\cdots+\\binom nnb^n\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(a=1\\) och \\(b=1\\)</p><p>Alla potenser av 1 är 1, så bara binomialkoefficienterna är kvar i högerledet.</p><div class=\"facit-matte\">\\[(1+1)^n=\\binom n0+\\binom n1+\\cdots+\\binom nn\\]</div></li><li><p class=\"facit-rubrik\">Förenkla vänsterledet</p><div class=\"facit-matte\">\\[2^n=\\binom n0+\\binom n1+\\cdots+\\binom nn\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med \\(a=b=1\\) i binomialsatsen blir vänsterledet \\(2^n\\) och högerledet \\(\\binom n0+\\binom n1+\\cdots+\\binom nn\\).</p></div>",
     "id": "1.100",
     "miniräknare": true,
     "geogebra": false,
@@ -6889,7 +6889,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Utgå från binomialsatsen och välj värden på de två termerna som gör vänsterledet enkelt samtidigt som högerledet blir den summa du vill visa.</p>",
+    "ledtrad": "<p>Vilka värden på \\(a\\) och \\(b\\) gör att alla potenser i binomialsatsen blir 1?</p>",
     "traningsniva": 4
   },
   {
@@ -6899,7 +6899,7 @@ window.BANKMATF1 = [
     "typ": "bestäm exponent från koefficient",
     "poang": "0/2/0",
     "t": "<p>Koefficienten framför \\(x^2\\) i utvecklingen av \\((1+x)^n\\) är 45. Bestäm det positiva heltalet \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Koefficienten framför \\(x^2\\) är \\(\\binom n2\\). Därför</p><div class=\"facit-matte\">\\[\\frac{n(n-1)}2=45\\Rightarrow n(n-1)=90\\]</div><p>Två på varandra följande positiva heltal med produkten 90 är 9 och 10, alltså <strong>\\(n=10\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=10\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienten i \\(n\\)</p><div class=\"facit-matte\">\\[\\binom n2=\\frac{n(n-1)}2\\]</div></li><li><p class=\"facit-rubrik\">Sätt koefficienten lika med det givna värdet</p><div class=\"facit-matte\">\\[\\frac{n(n-1)}2=45\\]</div><div class=\"facit-matte\">\\[n^2-n-90=0\\]</div></li><li><p class=\"facit-rubrik\">Lös andragradsekvationen</p><div class=\"facit-matte\">\\[n=10\\quad\\text{eller}\\quad n=-9\\]</div><p>Talet \\(n\\) är positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=10\\).</p></div>",
     "id": "1.101",
     "miniräknare": true,
     "geogebra": false,
@@ -6913,7 +6913,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Koefficienten framför \\(x^2\\) i \\((1+x)^n\\) är \\(\\binom n2=\\frac{n(n-1)}{2}\\). Sätt den lika med 45.</p>",
+    "ledtrad": "<p>Vilken binomialkoefficient står framför \\(x^2\\)? Hur skrivs den med \\(n\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -6924,7 +6924,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.126",
     "t": "<p>Bestäm koefficienten framför \\(x^3\\) i utvecklingen av \\((x+2)^5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En allmän term i utvecklingen av \\((x+2)^5\\) är \\(\\binom{5}{k}x^{5-k}2^k\\). För att få \\(x^3\\) måste \\(5-k=3\\), alltså \\(k=2\\). Koefficienten blir därför</p><div class=\"facit-matte\">\\[\\binom{5}{2}\\cdot 2^2=10\\cdot4=40\\]</div><p class=\"facit-svar\"><strong>Koefficienten är 40.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom5kx^{5-k}\\cdot2^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><div class=\"facit-matte\">\\[5-k=3\\]</div><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom52\\cdot2^2=10\\cdot4=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Använda binomialsatsen",
@@ -6937,7 +6937,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
+    "ledtrad": "<p>Vilket \\(k\\) ger \\(x^3\\) i den allmänna termen? Vad ger de andra parenteserna?</p>",
     "traningsniva": 2
   },
   {
@@ -6948,7 +6948,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "id": "1.127",
     "t": "<p>Bestäm den konstanta termen i utvecklingen av</p><p>\\[\\left(2x^2+\\frac{1}{x}\\right)^6.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En allmän term är</p><div class=\"facit-matte\">\\[\\binom{6}{k}(2x^2)^{6-k}\\left(\\frac{1}{x}\\right)^k=\\binom{6}{k} 2^{6-k}x^{12-3k}\\]</div><p>Den konstanta termen fås när exponenten på \\(x\\) är 0:</p><div class=\"facit-matte\">\\[12-3k=0\\quad\\Rightarrow\\quad k=4\\]</div><p>Då blir termen</p><div class=\"facit-matte\">\\[\\binom{6}{4} 2^{2}=15\\cdot 4=60\\]</div><p class=\"facit-svar\"><strong>Den konstanta termen är 60.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv och förenkla den allmänna termen</p><div class=\"facit-matte\">\\[\\binom6k(2x^2)^{6-k}\\left(\\frac1x\\right)^k=\\binom6k\\cdot2^{6-k}x^{12-3k}\\]</div></li><li><p class=\"facit-rubrik\">Den konstanta termen har exponenten 0</p><div class=\"facit-matte\">\\[12-3k=0\\]</div><div class=\"facit-matte\">\\[k=4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termen</p><div class=\"facit-matte\">\\[\\binom64\\cdot2^2=15\\cdot4=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Använda binomialsatsen",
@@ -6961,7 +6961,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv en allmän term och bestäm vilket index som gör den sammanlagda exponenten av \\(x\\) lika med 0.</p>",
+    "ledtrad": "<p>Vilken exponent har \\(x\\) i den konstanta termen? För vilket \\(k\\) får den allmänna termen den exponenten?</p>",
     "traningsniva": 4
   },
   {
@@ -6971,7 +6971,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom",
     "poang": "2/0/0",
     "t": "<p>Utveckla \\((x+3)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje term byggs av ett visst antal x-faktorer och resten 3-faktorer. Multiplicera binomialkoefficienten med rätt potens av 3. Binomialkoefficienterna är 1, 4, 6, 4, 1:</p><div class=\"facit-matte\">\\[(x+3)^4=x^4+12x^3+54x^2+108x+81\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^4+12x^3+54x^2+108x+81\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[x^4+4x^3\\cdot3+6x^2\\cdot3^2+4x\\cdot3^3+3^4\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><div class=\"facit-matte\">\\[x^4+12x^3+54x^2+108x+81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^4+12x^3+54x^2+108x+81\\).</p></div>",
     "id": "1.143",
     "miniräknare": true,
     "geogebra": false,
@@ -6984,7 +6984,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialkoefficienterna och kontrollera att exponenterna på de två termerna tillsammans alltid summerar till binomets exponent.</p>",
+    "ledtrad": "<p>Vilka koefficienter har rad 4 i Pascals triangel? Vilken potens av 3 hör till varje term?</p>",
     "traningsniva": 2
   },
   {
@@ -6994,7 +6994,7 @@ window.BANKMATF1 = [
     "typ": "bestämma viss term",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 460 305\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pascals triangel till och med rad sju, där rad sju är markerad\">\n<rect width=\"460\" height=\"305\" fill=\"white\"/>\n<text x=\"230.0\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"34\" y=\"42\" font-size=\"13\" fill=\"#777\">n = 0</text><text x=\"207.0\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"253.0\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"34\" y=\"75\" font-size=\"13\" fill=\"#777\">n = 1</text><text x=\"184.0\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"230.0\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">2</text><text x=\"276.0\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"34\" y=\"108\" font-size=\"13\" fill=\"#777\">n = 2</text><text x=\"161.0\" y=\"141\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"207.0\" y=\"141\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">3</text><text x=\"253.0\" y=\"141\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">3</text><text x=\"299.0\" y=\"141\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"34\" y=\"141\" font-size=\"13\" fill=\"#777\">n = 3</text><text x=\"138.0\" y=\"174\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"184.0\" y=\"174\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">4</text><text x=\"230.0\" y=\"174\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">6</text><text x=\"276.0\" y=\"174\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">4</text><text x=\"322.0\" y=\"174\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"34\" y=\"174\" font-size=\"13\" fill=\"#777\">n = 4</text><text x=\"115.0\" y=\"207\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"161.0\" y=\"207\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">5</text><text x=\"207.0\" y=\"207\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">10</text><text x=\"253.0\" y=\"207\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">10</text><text x=\"299.0\" y=\"207\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">5</text><text x=\"345.0\" y=\"207\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"34\" y=\"207\" font-size=\"13\" fill=\"#777\">n = 5</text><text x=\"92.0\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"138.0\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">6</text><text x=\"184.0\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">15</text><text x=\"230.0\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">20</text><text x=\"276.0\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">15</text><text x=\"322.0\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">6</text><text x=\"368.0\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"400\">1</text><text x=\"34\" y=\"240\" font-size=\"13\" fill=\"#777\">n = 6</text><text x=\"69.0\" y=\"273\" font-size=\"15\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">1</text><text x=\"115.0\" y=\"273\" font-size=\"15\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">7</text><text x=\"161.0\" y=\"273\" font-size=\"15\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">21</text><text x=\"207.0\" y=\"273\" font-size=\"15\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">35</text><text x=\"253.0\" y=\"273\" font-size=\"15\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">35</text><text x=\"299.0\" y=\"273\" font-size=\"15\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">21</text><text x=\"345.0\" y=\"273\" font-size=\"15\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">7</text><text x=\"391.0\" y=\"273\" font-size=\"15\" text-anchor=\"middle\" fill=\"#B23A2E\" font-weight=\"700\">1</text><text x=\"34\" y=\"273\" font-size=\"13\" fill=\"#777\">n = 7</text>\n<text x=\"34\" y=\"298\" font-size=\"13\" fill=\"#777\">Rad n ger binomialkoefficienterna i (a+b)^n</text>\n</svg></span><p>Bestäm termen som innehåller \\(x^4\\) i utvecklingen av \\((2x-1)^7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En allmän term är</p><div class=\"facit-matte\">\\[\\binom7k(2x)^{7-k}(-1)^k\\]</div><p>För \\(x^4\\) krävs \\(7-k=4\\), alltså \\(k=3\\). Termen blir</p><div class=\"facit-matte\">\\[\\binom73(2x)^4(-1)^3=-35\\cdot16x^4=-560x^4\\]</div><p><strong>Termen är \\(-560x^4\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(-560x^4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom7k(2x)^{7-k}(-1)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><div class=\"facit-matte\">\\[7-k=4\\]</div><div class=\"facit-matte\">\\[k=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termen</p><div class=\"facit-matte\">\\[\\binom73(2x)^4(-1)^3=35\\cdot16x^4\\cdot(-1)=-560x^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-560x^4\\).</p></div>",
     "id": "1.144",
     "miniräknare": true,
     "geogebra": false,
@@ -7007,7 +7007,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
+    "ledtrad": "<p>Vilket \\(k\\) ger \\(x^4\\) i den allmänna termen? Vilket tal i den markerade raden hör till det?</p>",
     "traningsniva": 3,
     "svarFormat": "uttryck"
   },
@@ -7018,7 +7018,7 @@ window.BANKMATF1 = [
     "typ": "koefficient i enkelt binom",
     "poang": "1/1/0",
     "t": "<p>Bestäm koefficienten framför \\(x^2\\) i \\((1+2x)^6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Termen med \\(x^2\\) fås när två av de sex faktorerna bidrar med \\(2x\\):</p><div class=\"facit-matte\">\\[\\binom62 2^2=15\\cdot4=60\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom6k(2x)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 2, så \\(k=2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom62\\cdot2^2=15\\cdot4=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div>",
     "id": "1.157",
     "miniräknare": false,
     "geogebra": false,
@@ -7032,7 +7032,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>",
+    "ledtrad": "<p>Hur många av de sex parenteserna ska ge \\(2x\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -7042,7 +7042,7 @@ window.BANKMATF1 = [
     "typ": "bestäm parameter från koefficient",
     "poang": "0/2/0",
     "t": "<p>I utvecklingen av \\((1+ax)^5\\) är koefficienten framför \\(x^2\\) lika med 90. Bestäm positiva \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Koefficienten framför \\(x^2\\) är</p><div class=\"facit-matte\">\\[\\binom52a^2=10a^2\\]</div><div class=\"facit-matte\">\\[10a^2=90\\Rightarrow a^2=9\\]</div><p>Eftersom \\(a\\) är positivt är <strong>\\(a=3\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienten i \\(a\\)</p><div class=\"facit-matte\">\\[\\binom52a^2=10a^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt koefficienten lika med det givna värdet</p><div class=\"facit-matte\">\\[10a^2=90\\]</div><div class=\"facit-matte\">\\[a^2=9\\]</div><p>Talet \\(a\\) är positivt.</p><div class=\"facit-matte\">\\[a=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\).</p></div>",
     "id": "1.158",
     "miniräknare": true,
     "geogebra": false,
@@ -7057,7 +7057,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Koefficienten framför \\(x^2\\) fås när \\(ax\\) väljs ur exakt två faktorer. Sätt koefficienten lika med det givna värdet.</p>",
+    "ledtrad": "<p>Vilken koefficient har termen med \\(x^2\\), uttryckt i \\(a\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -7067,7 +7067,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom av grad fyra",
     "poang": "1/1/0",
     "t": "<p>Utveckla \\((2x+3)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Med binomialsatsen:</p><div class=\"facit-matte\">\\[(2x+3)^4=(2x)^4+4(2x)^3(3)+6(2x)^2(3^2)+4(2x)(3^3)+3^4\\]</div><div class=\"facit-matte\">\\[16x^4+96x^3+216x^2+216x+81\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(16x^4+96x^3+216x^2+216x+81\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(2x)^4+4(2x)^3\\cdot3+6(2x)^2\\cdot3^2+4\\cdot2x\\cdot3^3+3^4\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><div class=\"facit-matte\">\\[16x^4+4\\cdot8x^3\\cdot3+6\\cdot4x^2\\cdot9+4\\cdot2x\\cdot27+81\\]</div><div class=\"facit-matte\">\\[=16x^4+96x^3+216x^2+216x+81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16x^4+96x^3+216x^2+216x+81\\).</p></div>",
     "id": "1.179",
     "miniräknare": true,
     "geogebra": false,
@@ -7081,7 +7081,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv den term i binomialutvecklingen som ger den efterfrågade potensen. Räkna först därefter ut koefficienten.</p>",
+    "ledtrad": "<p>Vilka koefficienter har rad 4 i Pascals triangel? Vad blir \\((2x)^4\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -7091,7 +7091,7 @@ window.BANKMATF1 = [
     "typ": "koefficient framför x kubik",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x^3\\) i \\((2x-1)^6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En allmän term är</p><div class=\"facit-matte\">\\[\\binom6k(2x)^{6-k}(-1)^k\\]</div><p>För \\(x^3\\) krävs \\(6-k=3\\), alltså \\(k=3\\). Koefficienten blir</p><div class=\"facit-matte\">\\[\\binom63 2^3(-1)^3=20\\cdot8\\cdot(-1)=-160\\]</div><p class=\"facit-svar\"><strong>Svar: \\(-160\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom6k(2x)^{6-k}(-1)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><div class=\"facit-matte\">\\[6-k=3\\]</div><div class=\"facit-matte\">\\[k=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom63\\cdot2^3\\cdot(-1)^3=20\\cdot8\\cdot(-1)=-160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −160.</p></div>",
     "id": "1.180",
     "miniräknare": false,
     "geogebra": false,
@@ -7105,7 +7105,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv den term i binomialutvecklingen som ger den efterfrågade potensen. Räkna först därefter ut koefficienten.</p>",
+    "ledtrad": "<p>Vilket \\(k\\) ger \\(x^3\\) i den allmänna termen? Vilket tecken får termen?</p>",
     "traningsniva": 3
   },
   {
@@ -7115,7 +7115,7 @@ window.BANKMATF1 = [
     "typ": "koefficient i binomialutveckling",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x^4\\) i \\((1-3x)^6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Termen med \\(x^4\\) fås när fyra faktorer bidrar med \\(-3x\\):</p><div class=\"facit-matte\">\\[\\binom64(-3)^4x^4\\]</div><p>Koefficienten är</p><div class=\"facit-matte\">\\[15\\cdot81=1215\\]</div><p class=\"facit-svar\"><strong>Svar: 1215.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom6k(-3x)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 4, så \\(k=4\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom64\\cdot(-3)^4=15\\cdot81=1\\,215\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 215.</p></div>",
     "id": "1.181",
     "miniräknare": true,
     "geogebra": false,
@@ -7129,7 +7129,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv den term i binomialutvecklingen som ger den efterfrågade potensen. Räkna först därefter ut koefficienten.</p>",
+    "ledtrad": "<p>Hur många av de sex parenteserna ska ge \\(-3x\\)? Vilket tecken får termen?</p>",
     "traningsniva": 3
   },
   {
@@ -7139,7 +7139,7 @@ window.BANKMATF1 = [
     "typ": "första termer i binomialutveckling",
     "poang": "1/2/0",
     "t": "<p>Skriv de fyra första termerna i utvecklingen av \\((1+x)^8\\), ordnade efter stigande potens av \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Binomialkoefficienterna i början av rad 8 är \\(1,8,28,56\\). Därför börjar utvecklingen</p><div class=\"facit-matte\">\\[1+8x+28x^2+56x^3+\\cdots\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+8x+28x^2+56x^3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna de fyra första binomialkoefficienterna</p><div class=\"facit-matte\">\\[\\binom80=1\\qquad\\binom81=8\\qquad\\binom82=28\\qquad\\binom83=56\\]</div></li><li><p class=\"facit-rubrik\">Skriv termerna med stigande potens av \\(x\\)</p><div class=\"facit-matte\">\\[1+8x+28x^2+56x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+8x+28x^2+56x^3\\).</p></div>",
     "id": "1.182",
     "miniräknare": true,
     "geogebra": false,
@@ -7152,7 +7152,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Använd de första binomialkoefficienterna i rad 8 och skriv bara termerna för \\(x^0,x^1,x^2,x^3\\).</p>",
+    "ledtrad": "<p>Vilka är de fyra första talen i rad 8 i Pascals triangel?</p>",
     "traningsniva": 3,
     "svarFormat": "uttryck"
   },
@@ -7163,7 +7163,7 @@ window.BANKMATF1 = [
     "typ": "mittenterm i binomialutveckling",
     "poang": "0/2/0",
     "t": "<p>Bestäm mittentermen i utvecklingen av \\((a+b)^8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Det finns 9 termer, så mittentermen är den femte. Den motsvarar</p><div class=\"facit-matte\">\\[k=4\\]:</div><div class=\"facit-matte\">\\[\\binom84a^{8-4}b^4=70a^4b^4\\]</div><p class=\"facit-svar\"><strong>Mittentermen är \\(70a^4b^4\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vilken term som är i mitten</p><p>Utvecklingen har \\(8+1=9\\) termer. Den femte är i mitten. Eftersom den första termen har \\(k=0\\) har den femte \\(k=4\\).</p></li><li><p class=\"facit-rubrik\">Beräkna termen</p><div class=\"facit-matte\">\\[\\binom84a^{8-4}b^4=70a^4b^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(70a^4b^4\\).</p></div>",
     "id": "1.183",
     "miniräknare": true,
     "geogebra": false,
@@ -7176,7 +7176,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Utvecklingen av \\((a+b)^8\\) har 9 termer. Mittentermen är därför den femte termen.</p>",
+    "ledtrad": "<p>Hur många termer har utvecklingen? Vilket nummer har den i mitten?</p>",
     "traningsniva": 3,
     "svarFormat": "uttryck"
   },
@@ -7187,7 +7187,7 @@ window.BANKMATF1 = [
     "typ": "koefficient med negativa potenser",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x^4\\) i utvecklingen av</p><p>\\[\\left(x^2+\\frac{2}{x}\\right)^5.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En allmän term är</p><div class=\"facit-matte\">\\[\\binom5k(x^2)^{5-k}\\left(\\frac2x\\right)^k\\]</div><p>Potensen av \\(x\\) blir</p><div class=\"facit-matte\">\\[2(5-k)-k=10-3k\\]</div><p>Vi vill ha \\(10-3k=4\\), alltså \\(k=2\\). Koefficienten blir</p><div class=\"facit-matte\">\\[\\binom52 2^2=10\\cdot4=40\\]</div><p class=\"facit-svar\"><strong>Svar: 40.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv och förenkla den allmänna termen</p><div class=\"facit-matte\">\\[\\binom5k(x^2)^{5-k}\\left(\\frac2x\\right)^k=\\binom5k\\cdot2^kx^{10-3k}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><div class=\"facit-matte\">\\[10-3k=4\\]</div><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom52\\cdot2^2=10\\cdot4=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40.</p></div>",
     "id": "1.184",
     "miniräknare": true,
     "geogebra": false,
@@ -7201,7 +7201,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv den allmänna termen och lös först vilket index som ger rätt exponent på \\(x\\).</p>",
+    "ledtrad": "<p>Vilken exponent får \\(x\\) i den allmänna termen? När är den 4?</p>",
     "traningsniva": 4
   },
   {
@@ -30488,7 +30488,7 @@ window.BANKMATF1 = [
     "typ": "grundläggande mängdnotation",
     "poang": "1/0/0",
     "t": "<p>Bestäm \\(A\\cup B\\) om \\(A=\\{1,2,3\\}\\) och \\(B=\\{3,4,5\\}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Unionen innehåller alla element som finns i minst en av mängderna.</p></li><li><p>Talet 3 skrivs bara en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,2,3,4,5\\}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Talet 3 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 4, 5\\}\\).</p></div>",
     "id": "1.479",
     "miniräknare": true,
     "geogebra": false,
@@ -30502,7 +30502,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "mängd",
-    "ledtrad": "<p>Snittet \\(A\\cap B\\) är de element som finns i båda mängderna, och unionen \\(A\\cup B\\) de som finns i minst en av dem.</p>",
+    "ledtrad": "<p>Vilka tal finns i minst en av mängderna?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -30608,7 +30608,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>Låt \\(A=\\{1,2\\}\\) och \\(B=\\{1,2,3\\}\\). Är \\(A\\subset B\\)? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla element i \\(A\\) finns i \\(B\\), och \\(B\\) innehåller dessutom 3.</p></li><li><p>Alltså är \\(A\\) en äkta delmängd av \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ja.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delmängd: varje element i \\(A\\) ska finnas i \\(B\\)</p><p>1 och 2 finns i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, alla element i \\(A\\) finns i \\(B\\).</p></div>",
     "id": "1.483",
     "miniräknare": true,
     "geogebra": false,
@@ -30624,7 +30624,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>\\(A\\subset B\\) betyder att varje element i A också finns i B.</p>",
+    "ledtrad": "<p>Finns varje element i \\(A\\) också i \\(B\\)?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -32018,7 +32018,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom – rutin",
     "poang": "1/0/0",
     "t": "<p>Utveckla \\(\\left(x + 1\\right)^{2}\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd kvadreringsregeln: första termen i kvadrat, dubbla produkten och andra termen i kvadrat.</p><div class=\"facit-matte\">\\[(x+1)^{2}=x^2+2x+1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+2x+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 2, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[x^2+2x\\cdot1+1^2=x^2+2x+1\\]</div><p>Resultatet är detsamma som med första kvadreringsregeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+2x+1\\).</p></div>",
     "id": "1.533",
     "miniräknare": true,
     "geogebra": false,
@@ -32032,7 +32032,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialsatsen eller Pascals triangel: \\((a+b)^n=\\sum\\binom nk a^{n-k}b^k\\).</p>"
+    "ledtrad": "<p>Vilka koefficienter har rad 2 i Pascals triangel? Vilken regel känner du igen?</p>"
   },
   {
     "kap": 1,
@@ -32041,7 +32041,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom – rutin",
     "poang": "1/0/0",
     "t": "<p>Utveckla \\(\\left(x + 2\\right)^{2}\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd kvadreringsregeln: första termen i kvadrat, dubbla produkten och andra termen i kvadrat.</p><div class=\"facit-matte\">\\[(x+2)^{2}=x^2+4x+4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x+4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 2, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[x^2+2x\\cdot2+2^2=x^2+4x+4\\]</div><p>Resultatet är detsamma som med första kvadreringsregeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x+4\\).</p></div>",
     "id": "1.534",
     "miniräknare": true,
     "geogebra": false,
@@ -32055,7 +32055,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialsatsen eller Pascals triangel: \\((a+b)^n=\\sum\\binom nk a^{n-k}b^k\\).</p>"
+    "ledtrad": "<p>Vilka koefficienter har rad 2 i Pascals triangel? Vad blir den mittersta termen?</p>"
   },
   {
     "kap": 1,
@@ -32064,7 +32064,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom – rutin",
     "poang": "1/0/0",
     "t": "<p>Utveckla \\(\\left(x + 1\\right)^{3}\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd koefficienterna 1, 3, 3, 1. Förenkla potenserna i varje term.</p><div class=\"facit-matte\">\\[(x+1)^{3}=x^3+3x^2+3x+1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3+3x^2+3x+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[x^3+3x^2\\cdot1+3x\\cdot1^2+1^3=x^3+3x^2+3x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3+3x^2+3x+1\\).</p></div>",
     "id": "1.535",
     "miniräknare": true,
     "geogebra": false,
@@ -32078,7 +32078,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialsatsen eller Pascals triangel: \\((a+b)^n=\\sum\\binom nk a^{n-k}b^k\\).</p>"
+    "ledtrad": "<p>Vilka koefficienter har rad 3 i Pascals triangel?</p>"
   },
   {
     "kap": 1,
@@ -32086,7 +32086,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Saga räknar ut koefficienten framför \\(x^3\\) i \\((x+2)^5\\) och får \\(\\binom53=10\\). Saga har glömt bidraget från de parenteser som ger talet 2. Vilken faktor ska 10 multipliceras med för att koefficienten ska bli rätt?</p>",
-    "s": "<div class=\"facit-v2\"><p>Tre parenteser ger x och de två andra ger 2. De två tvåorna måste också multipliceras in. Binomialkoefficienten räknar bara antalet sätt att välja x-platserna.</p><div class=\"facit-matte\">\\[2\\cdot2=2^2=4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Faktorn är 4. Den rätta koefficienten blir 10 · 4 = 40.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna hur många parenteser som ger 2</p><p>Tre parenteser ger \\(x\\), så \\(5-3=2\\) parenteser ger 2.</p></li><li><p class=\"facit-rubrik\">Beräkna faktorn som saknas</p><div class=\"facit-matte\">\\[2\\cdot2=4\\]</div><p>Koefficienten är alltså \\(10\\cdot4=40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
     "id": "1.536",
     "miniräknare": false,
     "geogebra": false,
@@ -32110,7 +32110,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Bestäm konstanttermen i utvecklingen av \\(\\left(x+\\dfrac1x\\right)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En term är \\(\\binom{4}{k}x^k x^{-(4-k)}\\). Den är konstant när \\(2k=4\\), alltså \\(k=2\\).</p><div class=\"facit-matte\">\\[\\binom{4}{2}=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv och förenkla den allmänna termen</p><div class=\"facit-matte\">\\[\\binom4kx^{4-k}\\left(\\frac1x\\right)^k=\\binom4kx^{4-2k}\\]</div></li><li><p class=\"facit-rubrik\">Den konstanta termen har exponenten 0</p><div class=\"facit-matte\">\\[4-2k=0\\]</div><div class=\"facit-matte\">\\[k=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termen</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
     "id": "1.537",
     "miniräknare": true,
     "geogebra": false,
@@ -32121,7 +32121,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 3,
-    "ledtrad": "<p>När tar potenserna av x ut varandra?</p>",
+    "ledtrad": "<p>När tar potenserna av \\(x\\) ut varandra?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 6,
     "tolerans": 0,
@@ -32135,7 +32135,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom – rutin",
     "poang": "1/0/0",
     "t": "<p>Utveckla \\(\\left(2 x + 1\\right)^{3}\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd koefficienterna 1, 3, 3, 1. Förenkla potenserna i varje term.</p><div class=\"facit-matte\">\\[(2x+1)^{3}=8x^3+12x^2+6x+1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x^3+12x^2+6x+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(2x)^3+3(2x)^2\\cdot1+3\\cdot2x\\cdot1^2+1^3\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><div class=\"facit-matte\">\\[8x^3+12x^2+6x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x^3+12x^2+6x+1\\).</p></div>",
     "id": "1.538",
     "miniräknare": true,
     "geogebra": false,
@@ -32149,7 +32149,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialsatsen eller Pascals triangel: \\((a+b)^n=\\sum\\binom nk a^{n-k}b^k\\).</p>"
+    "ledtrad": "<p>Vilka koefficienter har rad 3 i Pascals triangel? Vad blir \\((2x)^3\\)?</p>"
   },
   {
     "kap": 1,
@@ -32181,7 +32181,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Utveckla \\((3x-1)^3\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd koefficienterna 1, 3, 3, 1. Förenkla potenserna i varje term. En udda potens av −1 ger ett minustecken.</p><div class=\"facit-matte\">\\[(3x-1)^{3}=27x^3-27x^2+9x-1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(27x^3-27x^2+9x-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(3x)^3+3(3x)^2(-1)+3\\cdot3x(-1)^2+(-1)^3\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><p>Udda potenser av \\(-1\\) är negativa.</p><div class=\"facit-matte\">\\[27x^3-27x^2+9x-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(27x^3-27x^2+9x-1\\).</p></div>",
     "id": "1.540",
     "miniräknare": true,
     "geogebra": false,
@@ -32191,7 +32191,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Glöm inte att höja både 3 och x till rätt potens.</p>",
+    "ledtrad": "<p>Vad blir \\((3x)^3\\)? Vilka termer får minustecken?</p>",
     "svarstyp": "uttryck",
     "rättSvar": "27*x^3 - 27*x^2 + 9*x - 1",
     "tolerans": null,
@@ -32204,7 +32204,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På hur många sätt kan man välja 3 av 8 elever till en grupp? Koppla svaret till en koefficient i \\((a+b)^8\\). Förklara sambandet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En grupp bestäms av vilka tre elever som väljs. I produkten av åtta faktorer a + b motsvarar detta att välja a från tre faktorer och b från de fem övriga.</p><div class=\"facit-matte\">\\[\\binom{8}{3}=56\\]</div><p>Det är också koefficienten framför \\(a^3b^5\\) i \\((a+b)^8\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 56</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><div class=\"facit-matte\">\\[\\binom83=56\\]</div></li><li><p class=\"facit-rubrik\">Jämför med utvecklingen av \\((a+b)^8\\)</p><p>För att få termen med \\(a^3b^5\\) väljs \\(a\\) ur 3 av de 8 parenteserna och \\(b\\) ur de andra. Det är samma sorts val som att välja 3 av 8 elever.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56. Talet är också koefficienten framför \\(a^3b^5\\) i \\((a+b)^8\\).</p></div>",
     "id": "1.541",
     "miniräknare": false,
     "geogebra": false,
@@ -32216,7 +32216,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Binomialkoefficienten räknar antalet sätt att välja.</p>",
+    "ledtrad": "<p>Spelar det någon roll i vilken ordning eleverna väljs? Hur väljs \\(a\\) ur de åtta parenteserna?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 56,
     "tolerans": 0,
@@ -32230,7 +32230,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I Pascals triangel är raden för potensen 5: \\(1,\\ 5,\\ 10,\\ 10,\\ 5,\\ 1\\). Talen är koefficienterna i \\((1+x)^5\\), från konstanttermen till termen med \\(x^5\\). Vilken är koefficienten framför \\(x^2\\)?</p>",
-    "s": "<div class=\"facit-v2\"><p>Raden börjar med koefficienten för x⁰. Koefficienten för x² är därför det tredje talet i raden.</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna från konstanttermen</p><table><tbody><tr><th>Term</th><td>\\(x^0\\)</td><td>\\(x^1\\)</td><td>\\(x^2\\)</td><td>\\(x^3\\)</td><td>\\(x^4\\)</td><td>\\(x^5\\)</td></tr><tr><th>Koefficient</th><td>1</td><td>5</td><td>10</td><td>10</td><td>5</td><td>1</td></tr></tbody></table><div class=\"facit-matte\">\\[\\binom52=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
     "id": "1.542",
     "miniräknare": false,
     "geogebra": false,
@@ -32241,7 +32241,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>Räkna platserna från x⁰, inte från x¹.</p>",
+    "ledtrad": "<p>Vilken potens av \\(x\\) hör till det första talet i raden?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
@@ -32255,7 +32255,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom – rutin",
     "poang": "1/0/0",
     "t": "<p>Utveckla \\(\\left(2 x + 1\\right)^{4}\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd koefficienterna 1, 4, 6, 4, 1. Förenkla potenserna i varje term.</p><div class=\"facit-matte\">\\[(2x+1)^{4}=16x^4+32x^3+24x^2+8x+1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(16x^4+32x^3+24x^2+8x+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(2x)^4+4(2x)^3\\cdot1+6(2x)^2\\cdot1^2+4\\cdot2x\\cdot1^3+1^4\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><div class=\"facit-matte\">\\[16x^4+32x^3+24x^2+8x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16x^4+32x^3+24x^2+8x+1\\).</p></div>",
     "id": "1.543",
     "miniräknare": true,
     "geogebra": false,
@@ -32269,7 +32269,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialsatsen eller Pascals triangel: \\((a+b)^n=\\sum\\binom nk a^{n-k}b^k\\).</p>"
+    "ledtrad": "<p>Vilka koefficienter har rad 4 i Pascals triangel? Vad blir \\((2x)^4\\)?</p>"
   },
   {
     "kap": 1,
@@ -32302,7 +32302,7 @@ window.BANKMATF1 = [
     "typ": "utveckla binom – rutin",
     "poang": "1/0/0",
     "t": "<p>Utveckla \\(\\left(2 x - 1\\right)^{3}\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd koefficienterna 1, 3, 3, 1. Förenkla potenserna i varje term. En udda potens av −1 ger ett minustecken.</p><div class=\"facit-matte\">\\[(2x-1)^{3}=8x^3-12x^2+6x-1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x^3-12x^2+6x-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(2x)^3+3(2x)^2(-1)+3\\cdot2x(-1)^2+(-1)^3\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><p>Udda potenser av \\(-1\\) är negativa.</p><div class=\"facit-matte\">\\[8x^3-12x^2+6x-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x^3-12x^2+6x-1\\).</p></div>",
     "id": "1.545",
     "miniräknare": true,
     "geogebra": false,
@@ -32316,7 +32316,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Använd binomialsatsen eller Pascals triangel: \\((a+b)^n=\\sum\\binom nk a^{n-k}b^k\\). Tecknen växlar eftersom \\(-1\\) upphöjs.</p>"
+    "ledtrad": "<p>Vad blir \\((2x)^3\\)? Vilka termer får minustecken?</p>"
   },
   {
     "kap": 1,
@@ -32324,7 +32324,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm summan av koefficienterna framför de jämna potenserna \\(x^0, x^2, x^4\\) och \\(x^6\\) i utvecklingen av \\((1+x)^6\\). Konstanttermen hör till \\(x^0\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd koefficienterna för just de fyra angivna potenserna. De är 1, 15, 15 och 1. Koefficienterna för x¹, x³ och x⁵ ska inte vara med.</p><div class=\"facit-matte\">\\[\\binom60+\\binom62+\\binom64+\\binom66=1+15+15+1=32\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj koefficienterna för de jämna potenserna</p><div class=\"facit-matte\">\\[\\binom60=1\\qquad\\binom62=15\\qquad\\binom64=15\\qquad\\binom66=1\\]</div></li><li><p class=\"facit-rubrik\">Addera dem</p><div class=\"facit-matte\">\\[1+15+15+1=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>",
     "id": "1.546",
     "miniräknare": false,
     "geogebra": false,
@@ -32335,7 +32335,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Välj vartannat tal i raden för potensen 6 i Pascals triangel.</p>",
+    "ledtrad": "<p>Vilka tal i rad 6 i Pascals triangel hör till de jämna potenserna?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 32,
     "tolerans": 0,
@@ -32347,8 +32347,8 @@ window.BANKMATF1 = [
     "omr": "binomialsatsen",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Utveckla \\((2x-1)^3\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Använd koefficienterna 1, 3, 3, 1. Förenkla potenserna i varje term. En udda potens av −1 ger ett minustecken.</p><div class=\"facit-matte\">\\[(2x-1)^{3}=8x^3-12x^2+6x-1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x^3-12x^2+6x-1\\).</p></div>",
+    "t": "<p>Utveckla \\((2x-5)^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(2x)^3+3(2x)^2(-5)+3\\cdot2x(-5)^2+(-5)^3\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje term</p><div class=\"facit-matte\">\\[8x^3+3\\cdot4x^2\\cdot(-5)+3\\cdot2x\\cdot25-125\\]</div><div class=\"facit-matte\">\\[=8x^3-60x^2+150x-125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x^3-60x^2+150x-125\\).</p></div>",
     "id": "1.547",
     "miniräknare": true,
     "geogebra": false,
@@ -32358,9 +32358,9 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Glöm inte att höja både 2 och x till rätt potens.</p>",
+    "ledtrad": "<p>Vad blir \\((2x)^3\\) och \\((-5)^2\\)? Vilka termer får minustecken?</p>",
     "svarstyp": "uttryck",
-    "rättSvar": "8*x^3 - 12*x^2 + 6*x - 1",
+    "rättSvar": "8*x^3 - 60*x^2 + 150*x - 125",
     "tolerans": null,
     "svarFormat": "uttryck",
     "spel": true
@@ -37775,7 +37775,7 @@ window.BANKMATF1 = [
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm kardinaltalet för \\(A=\\{-2,-1,0,1,2,3\\}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Räkna hur många olika element som står i mängden.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elementen är \\(-2,-1,0,1,2,3\\).</p></li><li><p>Det är sex element.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Glöm inte att 0 också är ett element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kardinaltalet är antalet element</p><p>Elementen är \\(-2\\), \\(-1\\), 0, 1, 2 och 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
     "id": "1.564",
     "miniräknare": true,
     "geogebra": false,
@@ -37790,7 +37790,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kardinaltalet är antalet element i mängden.</p>",
+    "ledtrad": "<p>Hur många olika element har mängden?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -37805,7 +37805,7 @@ window.BANKMATF1 = [
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
     "t": "<p>Hur många delmängder har mängden \\(\\{a,b,c\\}\\)? Räkna även med den tomma mängden och hela mängden.</p>",
-    "s": "<div class=\"facit-v2\"><p>För varje element finns två val: ta med det eller låt bli. Multiplicera antalet val för alla elementen.</p><p>\\[2^3=8.\\]</p><p>Den tomma mängden får du om inget element tas med. Hela mängden får du om alla tas med.</p><p class=\"facit-svar\"><strong>Svar:</strong> 8 delmängder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje element är med eller inte med i delmängden.</p><div class=\"facit-matte\">\\[2\\cdot2\\cdot2=2^3=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 delmängder.</p></div>",
     "id": "1.565",
     "miniräknare": false,
     "geogebra": false,
@@ -37820,7 +37820,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ett element kan antingen vara med eller inte vara med i en delmängd.</p>",
+    "ledtrad": "<p>Vilka val finns för varje element när du bygger en delmängd?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -37834,14 +37834,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
-    "t": "<p>Hur många delmängder har mängden \\(\\{a,b,c,d\\}\\)? Räkna även med den tomma mängden och hela mängden.</p>",
-    "s": "<div class=\"facit-v2\"><p>För varje element finns två val: ta med det eller låt bli. Multiplicera antalet val för alla elementen.</p><p>\\[2^4=16.\\]</p><p>Den tomma mängden får du om inget element tas med. Hela mängden får du om alla tas med.</p><p class=\"facit-svar\"><strong>Svar:</strong> 16 delmängder.</p></div>",
+    "t": "<p>Hur många delmängder till \\(\\{a,b,c,d\\}\\) har minst ett element?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje element är med eller inte med i delmängden.</p><div class=\"facit-matte\">\\[2^4=16\\]</div></li><li><p class=\"facit-rubrik\">Räkna bort den tomma mängden</p><div class=\"facit-matte\">\\[16-1=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 delmängder.</p></div>",
     "id": "1.566",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Mängder, element och mängdbyggare",
     "svarstyp": "numeriskt",
-    "rättSvar": 16,
+    "rättSvar": 15,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -37850,7 +37850,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ett element kan antingen vara med eller inte vara med i en delmängd.</p>",
+    "ledtrad": "<p>Hur många delmängder finns det i allt? Vilken av dem saknar element?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -37864,14 +37864,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
-    "t": "<p>Hur många delmängder har mängden \\(\\{a,b,c,d,e\\}\\)? Räkna även med den tomma mängden och hela mängden.</p>",
-    "s": "<div class=\"facit-v2\"><p>För varje element finns två val: ta med det eller låt bli. Multiplicera antalet val för alla elementen.</p><p>\\[2^5=32.\\]</p><p>Den tomma mängden får du om inget element tas med. Hela mängden får du om alla tas med.</p><p class=\"facit-svar\"><strong>Svar:</strong> 32 delmängder.</p></div>",
+    "t": "<p>En mängd har 64 delmängder, när den tomma mängden och hela mängden räknas med. Hur många element har mängden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En mängd med \\(n\\) element har \\(2^n\\) delmängder</p><div class=\"facit-matte\">\\[2^n=64\\]</div></li><li><p class=\"facit-rubrik\">Skriv 64 som en potens av 2</p><div class=\"facit-matte\">\\[2^n=2^6\\]</div><div class=\"facit-matte\">\\[n=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 element.</p></div>",
     "id": "1.567",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Mängder, element och mängdbyggare",
     "svarstyp": "numeriskt",
-    "rättSvar": 32,
+    "rättSvar": 6,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -37880,7 +37880,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ett element kan antingen vara med eller inte vara med i en delmängd.</p>",
+    "ledtrad": "<p>Hur beror antalet delmängder på antalet element?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -37895,7 +37895,7 @@ window.BANKMATF1 = [
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm \\(A\\cap B\\) om \\(A=\\{1,2,3,4,5\\}\\) och \\(B=\\{2,4,6\\}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Snittet innehåller precis de element som finns i båda mängderna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2 och 4 finns i både \\(A\\) och \\(B\\).</p></li><li><p>Inga andra element gör det.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Alla element i svaret ska kunna hittas i båda mängderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2,4\\}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>2 och 4 finns i både \\(A\\) och \\(B\\). Talet 6 finns bara i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2, 4\\}\\).</p></div>",
     "id": "1.568",
     "miniräknare": true,
     "geogebra": false,
@@ -37910,7 +37910,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "mängd",
-    "ledtrad": "<p>Snittet \\(A\\cap B\\) är de element som finns i båda mängderna, och unionen \\(A\\cup B\\) de som finns i minst en av dem.</p>",
+    "ledtrad": "<p>Vilka tal finns i båda mängderna?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -37924,14 +37924,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
-    "t": "<p>Bestäm \\(A\\cup B\\) om \\(A=\\{1,3,5\\}\\) och \\(B=\\{2,3,4\\}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Unionen innehåller alla element som ligger i minst en av mängderna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Samla elementen från båda mängderna och skriv varje element bara en gång.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Talet 3 ska inte räknas dubbelt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,2,3,4,5\\}\\)</p></div></div>",
+    "t": "<p>Bestäm \\(A\\cup B\\) om \\(A=\\{2,4,6\\}\\) och \\(B=\\{1,2,3,4\\}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>2 och 4 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 4, 6\\}\\).</p></div>",
     "id": "1.569",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Union, snitt, differens och komplement",
     "svarstyp": "mängd",
-    "rättSvar": "{1,2,3,4,5}",
+    "rättSvar": "{1,2,3,4,6}",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -37940,7 +37940,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "mängd",
-    "ledtrad": "<p>Snittet \\(A\\cap B\\) är de element som finns i båda mängderna, och unionen \\(A\\cup B\\) de som finns i minst en av dem.</p>",
+    "ledtrad": "<p>Vilka tal finns i minst en av mängderna?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -37955,7 +37955,7 @@ window.BANKMATF1 = [
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm \\(A\\setminus B\\) om \\(A=\\{1,2,3,4,5\\}\\) och \\(B=\\{2,5,7\\}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Mängddifferensen \\(A\\setminus B\\) betyder: element som ligger i \\(A\\), men inte i \\(B\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(A\\) tar vi bort 2 och 5 eftersom de också ligger i \\(B\\).</p></li><li><p>Kvar blir 1, 3 och 4.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att inget element i svaret finns i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,3,4\\}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 2 och 5 ur \\(A\\). Talet 7 påverkar inte, eftersom det inte finns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4\\}\\).</p></div>",
     "id": "1.570",
     "miniräknare": true,
     "geogebra": false,
@@ -37970,7 +37970,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "mängd",
-    "ledtrad": "<p>\\(A\\setminus B\\) är de element i A som inte finns i B.</p>",
+    "ledtrad": "<p>Vilka element i \\(A\\) finns också i \\(B\\)?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -37984,14 +37984,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
-    "t": "<p>Grundmängden är \\(U=\\{1,2,3,4,5,6\\}\\) och \\(A=\\{2,4,6\\}\\). Bestäm komplementet \\(A^c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Komplementet består av de element i grundmängden som inte ligger i \\(A\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ur \\(U\\) tar vi bort 2, 4 och 6.</p></li><li><p>Då återstår 1, 3 och 5.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Unionen av \\(A\\) och \\(A^c\\) ska bli hela \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,3,5\\}\\)</p></div></div>",
+    "t": "<p>Grundmängden är \\(U=\\{1,2,3,4,5,6\\}\\) och \\(A=\\{2,3,5\\}\\). Bestäm komplementet \\(A^c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Ta bort 2, 3 och 5 ur \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 4, 6\\}\\).</p></div>",
     "id": "1.571",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Union, snitt, differens och komplement",
     "svarstyp": "mängd",
-    "rättSvar": "{1,3,5}",
+    "rättSvar": "{1,4,6}",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -38000,7 +38000,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "mängd",
-    "ledtrad": "<p>Komplementet är de element i grundmängden som inte finns i mängden.</p>",
+    "ledtrad": "<p>Vilka element i grundmängden finns inte i \\(A\\)?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -38015,7 +38015,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>För två ändliga mängder gäller \\(|A|=30\\), \\(|B|=25\\) och \\(|A\\cup B|=45\\).</p><p>Hur många element finns i den symmetriska differensen \\((A\\setminus B)\\cup(B\\setminus A)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Inklusion–exklusion:</p><div class=\"facit-matte\">\\[|A\\cap B|=|A|+|B|-|A\\cup B|=30+25-45=10\\].</div></div></li><li><p>Den symmetriska differensen är de element som ligger i exakt en av mängderna, alltså unionen utan snittet:</p></li><li><p>\\[|A\\cup B|-|A\\cap B|=45-10=35.\\]</p></li><li><p>Kontroll: \\(|A\\setminus B|=20\\) och \\(|B\\setminus A|=15\\), och \\(20+15=35\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna antalet element i snittet</p><div class=\"facit-matte\">\\[|A\\cap B|=|A|+|B|-|A\\cup B|\\]</div><div class=\"facit-matte\">\\[|A\\cap B|=30+25-45=10\\]</div></li><li><p class=\"facit-rubrik\">Ta bort snittet från unionen</p><p>Kvar är elementen som finns i exakt en av mängderna.</p><div class=\"facit-matte\">\\[45-10=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 element.</p></div>",
     "familj": "Union, snitt, differens och komplement",
     "formaga": [
       "problemlösning",
@@ -38024,7 +38024,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Bestäm först snittets storlek med inklusion–exklusion. Rita ett Venndiagram.</p>",
+    "ledtrad": "<p>Hur många element räknas två gånger när antalen adderas? Vilka element ska inte vara med?</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
@@ -38039,7 +38039,7 @@ window.BANKMATF1 = [
     "typ": "union, snitt och differens",
     "poang": "3/0/0",
     "t": "<p>Låt \\(A=\\{2,3,5,7,11,13\\}\\) och \\(B=\\{1,2,11,18\\}\\).</p><ol type=\"a\"><li>Bestäm \\(A\\cup B\\).</li><li>Bestäm \\(A\\cap B\\).</li><li>Bestäm \\(A\\setminus B\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla element som finns i \\(A\\) eller \\(B\\) eller båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,\\ 2,\\ 3,\\ 5,\\ 7,\\ 11,\\ 13,\\ 18\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Element som finns i båda mängderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2,\\ 11\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Element i \\(A\\) som inte finns i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3,\\ 5,\\ 7,\\ 13\\}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>2 och 11 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 5, 7, 11, 13, 18\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2, 11\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 2 och 11 ur \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 5, 7, 13\\}\\).</p></div></div></div>",
     "id": "1.785",
     "miniräknare": true,
     "geogebra": false,
@@ -38078,7 +38078,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(A\\cup B\\).",
         "t": "<p>Låt \\(A=\\{2,3,5,7,11,13\\}\\) och \\(B=\\{1,2,11,18\\}\\).</p><p>Bestäm \\(A\\cup B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla element som finns i \\(A\\) eller \\(B\\) eller båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,\\ 2,\\ 3,\\ 5,\\ 7,\\ 11,\\ 13,\\ 18\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>2 och 11 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 5, 7, 11, 13, 18\\}\\).</p></div>",
         "ledtrad": "<p>Unionen innehåller allt som finns i någon av mängderna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38088,7 +38088,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(A\\cap B\\).",
         "t": "<p>Låt \\(A=\\{2,3,5,7,11,13\\}\\) och \\(B=\\{1,2,11,18\\}\\).</p><p>Bestäm \\(A\\cap B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Element som finns i båda mängderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2,\\ 11\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2, 11\\}\\).</p></div>",
         "ledtrad": "<p>Snittet innehåller det som är gemensamt.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38098,14 +38098,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Bestäm \\(A\\setminus B\\).",
         "t": "<p>Låt \\(A=\\{2,3,5,7,11,13\\}\\) och \\(B=\\{1,2,11,18\\}\\).</p><p>Bestäm \\(A\\setminus B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Element i \\(A\\) som inte finns i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3,\\ 5,\\ 7,\\ 13\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 2 och 11 ur \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 5, 7, 13\\}\\).</p></div>",
         "ledtrad": "<p>Ta bort elementen i \\(B\\) från \\(A\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Union, snitt och differens.</p>",
+    "ledtrad": "<p>Vad betyder \\(\\cup\\), \\(\\cap\\) och \\(\\setminus\\)?</p>",
     "traningsniva": 1
   },
   {
@@ -38115,7 +38115,7 @@ window.BANKMATF1 = [
     "typ": "differens åt båda hållen",
     "poang": "2/0/0",
     "t": "<p>Låt \\(A=\\{1,2,3,4,5\\}\\) och \\(B=\\{0,3,6\\}\\).</p><ol type=\"a\"><li>Bestäm \\(A\\cap B\\).</li><li>Bestäm \\(B\\setminus A\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Bara 3 finns i båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Element i \\(B\\) som inte finns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,\\ 6\\}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Bara 3 finns i båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 3 ur \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 6\\}\\).</p></div></div></div>",
     "id": "1.786",
     "miniräknare": true,
     "geogebra": false,
@@ -38150,7 +38150,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(A\\cap B\\).",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5\\}\\) och \\(B=\\{0,3,6\\}\\).</p><p>Bestäm \\(A\\cap B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bara 3 finns i båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Bara 3 finns i båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3\\}\\).</p></div>",
         "ledtrad": "<p>Vilka element är gemensamma?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38160,14 +38160,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(B\\setminus A\\).",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5\\}\\) och \\(B=\\{0,3,6\\}\\).</p><p>Bestäm \\(B\\setminus A\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Element i \\(B\\) som inte finns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,\\ 6\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 3 ur \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 6\\}\\).</p></div>",
         "ledtrad": "<p>Utgå från \\(B\\) och ta bort det som finns i \\(A\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Differensen beror på ordningen.</p>",
+    "ledtrad": "<p>Är \\(B\\setminus A\\) samma sak som \\(A\\setminus B\\)?</p>",
     "traningsniva": 1
   },
   {
@@ -38177,7 +38177,7 @@ window.BANKMATF1 = [
     "typ": "delmängder och tom differens",
     "poang": "3/0/0",
     "t": "<p>Låt \\(A=\\{a,b,c,d,e\\}\\) och \\(B=\\{a,b,c,d,e,f,g,h\\}\\).</p><ol type=\"a\"><li>Bestäm \\(A\\cap B\\).</li><li>Bestäm \\(A\\setminus B\\).</li><li>Bestäm \\(B\\setminus A\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(A\\subset B\\) är snittet lika med \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{a,\\ b,\\ c,\\ d,\\ e\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla element i \\(A\\) finns i \\(B\\), så differensen är tom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\emptyset\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>De element i \\(B\\) som inte är med i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{f,\\ g,\\ h\\}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Alla element i \\(A\\) finns i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{a, b, c, d, e\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Alla element i \\(A\\) finns i \\(B\\), så inget är kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort a, b, c, d och e ur \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{f, g, h\\}\\).</p></div></div></div>",
     "id": "1.787",
     "miniräknare": true,
     "geogebra": false,
@@ -38216,7 +38216,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(A\\cap B\\).",
         "t": "<p>Låt \\(A=\\{a,b,c,d,e\\}\\) och \\(B=\\{a,b,c,d,e,f,g,h\\}\\).</p><p>Bestäm \\(A\\cap B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(A\\subset B\\) är snittet lika med \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{a,\\ b,\\ c,\\ d,\\ e\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Alla element i \\(A\\) finns i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{a, b, c, d, e\\}\\).</p></div>",
         "ledtrad": "<p>Är \\(A\\) en delmängd av \\(B\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38226,7 +38226,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(A\\setminus B\\).",
         "t": "<p>Låt \\(A=\\{a,b,c,d,e\\}\\) och \\(B=\\{a,b,c,d,e,f,g,h\\}\\).</p><p>Bestäm \\(A\\setminus B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla element i \\(A\\) finns i \\(B\\), så differensen är tom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\emptyset\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Alla element i \\(A\\) finns i \\(B\\), så inget är kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div>",
         "ledtrad": "<p>Finns det något element i \\(A\\) som inte finns i \\(B\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38236,14 +38236,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Bestäm \\(B\\setminus A\\).",
         "t": "<p>Låt \\(A=\\{a,b,c,d,e\\}\\) och \\(B=\\{a,b,c,d,e,f,g,h\\}\\).</p><p>Bestäm \\(B\\setminus A\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De element i \\(B\\) som inte är med i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{f,\\ g,\\ h\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort a, b, c, d och e ur \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{f, g, h\\}\\).</p></div>",
         "ledtrad": "<p>Ta bort \\(A\\):s element från \\(B\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Jämför mängderna element för element.</p>",
+    "ledtrad": "<p>Finns alla element i den ena mängden också i den andra?</p>",
     "traningsniva": 2
   },
   {
@@ -38253,7 +38253,7 @@ window.BANKMATF1 = [
     "typ": "operationer med tre mängder",
     "poang": "3/0/0",
     "t": "<p>Låt \\(A=\\{1,3,4,6,7,9\\}\\), \\(B=\\{4,5,6,8\\}\\) och \\(C=\\{4,5,8\\}\\).</p><ol type=\"a\"><li>Bestäm \\(A\\cup B\\).</li><li>Bestäm \\(A\\setminus C\\).</li><li>Bestäm \\(C\\setminus B\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Allt som finns i \\(A\\) eller \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,\\ 3,\\ 4,\\ 5,\\ 6,\\ 7,\\ 8,\\ 9\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta bort 4, 5 och 8 från \\(A\\).</p></li><li><p>Bara 4 fanns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,\\ 3,\\ 6,\\ 7,\\ 9\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla element i \\(C\\) finns i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\emptyset\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>4 och 6 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4, 5, 6, 7, 8, 9\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Bara 4 finns i både \\(A\\) och \\(C\\). Ta bort 4 ur \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 6, 7, 9\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Alla element i \\(C\\) finns i \\(B\\), så inget är kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div></div></div>",
     "id": "1.788",
     "miniräknare": true,
     "geogebra": false,
@@ -38291,7 +38291,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(A\\cup B\\).",
         "t": "<p>Låt \\(A=\\{1,3,4,6,7,9\\}\\), \\(B=\\{4,5,6,8\\}\\) och \\(C=\\{4,5,8\\}\\).</p><p>Bestäm \\(A\\cup B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Allt som finns i \\(A\\) eller \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,\\ 3,\\ 4,\\ 5,\\ 6,\\ 7,\\ 8,\\ 9\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>4 och 6 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4, 5, 6, 7, 8, 9\\}\\).</p></div>",
         "ledtrad": "<p>Slå ihop mängderna och skriv varje element en gång.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38301,7 +38301,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(A\\setminus C\\).",
         "t": "<p>Låt \\(A=\\{1,3,4,6,7,9\\}\\), \\(B=\\{4,5,6,8\\}\\) och \\(C=\\{4,5,8\\}\\).</p><p>Bestäm \\(A\\setminus C\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta bort 4, 5 och 8 från \\(A\\).</p></li><li><p>Bara 4 fanns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,\\ 3,\\ 6,\\ 7,\\ 9\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Bara 4 finns i både \\(A\\) och \\(C\\). Ta bort 4 ur \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 6, 7, 9\\}\\).</p></div>",
         "ledtrad": "<p>Vilka av \\(C\\):s element finns i \\(A\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38311,14 +38311,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Bestäm \\(C\\setminus B\\).",
         "t": "<p>Låt \\(A=\\{1,3,4,6,7,9\\}\\), \\(B=\\{4,5,6,8\\}\\) och \\(C=\\{4,5,8\\}\\).</p><p>Bestäm \\(C\\setminus B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla element i \\(C\\) finns i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\emptyset\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Alla element i \\(C\\) finns i \\(B\\), så inget är kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div>",
         "ledtrad": "<p>Är \\(C\\) en delmängd av \\(B\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Använd definitionerna av union och differens.</p>",
+    "ledtrad": "<p>Vad betyder \\(\\cup\\) och vad betyder \\(\\setminus\\)?</p>",
     "traningsniva": 2
   },
   {
@@ -38328,7 +38328,7 @@ window.BANKMATF1 = [
     "typ": "komplement i grundmängd",
     "poang": "2/2/0",
     "t": "<p>Grundmängden är \\(G=\\{0,1,2,\\dots,10\\}\\). Låt \\(A=\\{1,3,4,6,7,9\\}\\) och \\(B=\\{4,5,6,8\\}\\). \\(A^{\\complement}\\) betecknar komplementet till \\(A\\) i \\(G\\).</p><ol type=\"a\"><li>Bestäm \\(A^{\\complement}\\).</li><li>Bestäm \\(A\\cap A^{\\complement}\\).</li><li>Bestäm \\(A^{\\complement}\\cap B\\).</li><li>Bestäm \\(A^{\\complement}\\cap B^{\\complement}\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Elementen i \\(G\\) som inte finns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,\\ 2,\\ 5,\\ 8,\\ 10\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett element kan inte både finnas och inte finnas i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\emptyset\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A^{\\complement}=\\{0,2,5,8,10\\}\\].</div></li><li><p>Snittet med \\(B\\) blir \\(\\{5,8\\}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5,\\ 8\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Element som varken finns i \\(A\\) eller \\(B\\): \\((A\\cup B)^{\\complement}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,\\ 2,\\ 10\\}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Ta bort 1, 3, 4, 6, 7 och 9 ur \\(G\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 2, 5, 8, 10\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Inget element kan både finnas i \\(A\\) och saknas i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><div class=\"facit-matte\">\\[A^{\\complement}=\\{0, 2, 5, 8, 10\\}\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Av dem finns 5 och 8 i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5, 8\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de två komplementen</p><div class=\"facit-matte\">\\[A^{\\complement}=\\{0, 2, 5, 8, 10\\}\\]</div><div class=\"facit-matte\">\\[B^{\\complement}=\\{0, 1, 2, 3, 7, 9, 10\\}\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 2, 10\\}\\).</p></div></div></div>",
     "id": "1.789",
     "miniräknare": true,
     "geogebra": false,
@@ -38371,7 +38371,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(A^{\\complement}\\).",
         "t": "<p>Grundmängden är \\(G=\\{0,1,2,\\dots,10\\}\\). Låt \\(A=\\{1,3,4,6,7,9\\}\\) och \\(B=\\{4,5,6,8\\}\\). \\(A^{\\complement}\\) betecknar komplementet till \\(A\\) i \\(G\\).</p><p>Bestäm \\(A^{\\complement}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elementen i \\(G\\) som inte finns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,\\ 2,\\ 5,\\ 8,\\ 10\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Ta bort 1, 3, 4, 6, 7 och 9 ur \\(G\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 2, 5, 8, 10\\}\\).</p></div>",
         "ledtrad": "<p>Vilka tal mellan 0 och 10 saknas i \\(A\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38381,7 +38381,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(A\\cap A^{\\complement}\\).",
         "t": "<p>Grundmängden är \\(G=\\{0,1,2,\\dots,10\\}\\). Låt \\(A=\\{1,3,4,6,7,9\\}\\) och \\(B=\\{4,5,6,8\\}\\). \\(A^{\\complement}\\) betecknar komplementet till \\(A\\) i \\(G\\).</p><p>Bestäm \\(A\\cap A^{\\complement}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett element kan inte både finnas och inte finnas i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\emptyset\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Inget element kan både finnas i \\(A\\) och saknas i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div>",
         "ledtrad": "<p>Kan ett element ligga i både \\(A\\) och dess komplement?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38391,7 +38391,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Bestäm \\(A^{\\complement}\\cap B\\).",
         "t": "<p>Grundmängden är \\(G=\\{0,1,2,\\dots,10\\}\\). Låt \\(A=\\{1,3,4,6,7,9\\}\\) och \\(B=\\{4,5,6,8\\}\\). \\(A^{\\complement}\\) betecknar komplementet till \\(A\\) i \\(G\\).</p><p>Bestäm \\(A^{\\complement}\\cap B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A^{\\complement}=\\{0,2,5,8,10\\}\\].</div></li><li><p>Snittet med \\(B\\) blir \\(\\{5,8\\}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5,\\ 8\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><div class=\"facit-matte\">\\[A^{\\complement}=\\{0, 2, 5, 8, 10\\}\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Av dem finns 5 och 8 i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5, 8\\}\\).</p></div>",
         "ledtrad": "<p>Bestäm komplementet först.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -38401,14 +38401,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Bestäm \\(A^{\\complement}\\cap B^{\\complement}\\).",
         "t": "<p>Grundmängden är \\(G=\\{0,1,2,\\dots,10\\}\\). Låt \\(A=\\{1,3,4,6,7,9\\}\\) och \\(B=\\{4,5,6,8\\}\\). \\(A^{\\complement}\\) betecknar komplementet till \\(A\\) i \\(G\\).</p><p>Bestäm \\(A^{\\complement}\\cap B^{\\complement}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Element som varken finns i \\(A\\) eller \\(B\\): \\((A\\cup B)^{\\complement}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0,\\ 2,\\ 10\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de två komplementen</p><div class=\"facit-matte\">\\[A^{\\complement}=\\{0, 2, 5, 8, 10\\}\\]</div><div class=\"facit-matte\">\\[B^{\\complement}=\\{0, 1, 2, 3, 7, 9, 10\\}\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 2, 10\\}\\).</p></div>",
         "ledtrad": "<p>Det är samma sak som komplementet till \\(A\\cup B\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Komplementet består av det som saknas i mängden.</p>",
+    "ledtrad": "<p>Vilka element i grundmängden saknas i mängden?</p>",
     "traningsniva": 3
   },
   {
@@ -38417,8 +38417,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "villkor med delmängder",
     "poang": "0/2/0",
-    "t": "<p>Låt \\(A=\\{1,2,3,4,5,6\\}\\), \\(B=\\{4,5,6,7,8,9\\}\\), \\(C=\\{2,4,6,8\\}\\), \\(D=\\{4,5\\}\\), \\(E=\\{5,6\\}\\) och \\(F=\\{4,6\\}\\).</p><p>Mängden \\(X\\) är en av mängderna \\(A\\)–\\(F\\) och uppfyller \\(X\\subset A\\), \\(X\\subset B\\) och \\(X\\not\\subset C\\). Vilka mängder kan \\(X\\) vara? Svara med bokstäverna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(X\\) måste ligga i \\(A\\cap B=\\{4,5,6\\}\\).</p></li><li><p>Det gör \\(D\\),</p></li><li><p>\\(E\\) och \\(F\\).</p></li><li><p>Av dessa är \\(F=\\{4,6\\}\\subset C\\), men \\(D\\) och \\(E\\) innehåller 5, som inte finns i \\(C\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D\\) och \\(E\\)</p></div>",
+    "t": "<p>Låt \\(A=\\{1,2,3,4,5,6\\}\\), \\(B=\\{4,5,6,7,8,9\\}\\), \\(C=\\{2,4,6,8\\}\\), \\(D=\\{4,5\\}\\), \\(E=\\{5,6\\}\\) och \\(F=\\{4,6\\}\\).</p><p>Mängden \\(X\\) är en av mängderna \\(A\\)–\\(F\\) och uppfyller \\(X\\subset A\\), \\(X\\subset B\\) och \\(X\\not\\subset C\\). Vilka mängder kan \\(X\\) vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>\\(X\\) är en delmängd av både \\(A\\) och \\(B\\). Alla element i \\(X\\) finns alltså i snittet.</p><div class=\"facit-matte\">\\[A\\cap B=\\{4, 5, 6\\}\\]</div></li><li><p class=\"facit-rubrik\">Pröva vilka mängder som är delmängder av snittet</p><div class=\"facit-matte\">\\[D=\\{4, 5\\}\\qquad E=\\{5, 6\\}\\qquad F=\\{4, 6\\}\\]</div></li><li><p class=\"facit-rubrik\">Ta bort delmängderna av \\(C\\)</p><p>4 och 6 finns i \\(C\\), så \\(F\\subset C\\). Talet 5 finns inte i \\(C\\), så \\(D\\) och \\(E\\) är inte delmängder av \\(C\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D\\) och \\(E\\).</p></div>",
+    "kgInstruktion": "Svara med mängdernas bokstäver.",
     "id": "1.790",
     "miniräknare": true,
     "geogebra": false,
@@ -38432,7 +38433,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "mängd",
-    "ledtrad": "<p>Både \\(A\\) och \\(B\\) ska innehålla \\(X\\). Vilka element får \\(X\\) då ha?</p>",
+    "ledtrad": "<p>Vilka element får \\(X\\) ha när både \\(A\\) och \\(B\\) ska innehålla alla dess element?</p>",
     "traningsniva": 3
   },
   {
@@ -38442,7 +38443,7 @@ window.BANKMATF1 = [
     "typ": "snitt av oändliga mängder",
     "poang": "0/2/0",
     "t": "<p>Låt \\(A=\\{x\\in\\mathbb Z\\mid 10\\text{ delar }x\\}\\) och \\(B=\\{x\\in\\mathbb Z\\mid 15\\text{ delar }x\\}\\). Beskriv \\(A\\cap B\\). Ange de fyra minsta positiva elementen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Ett tal ligger i båda mängderna om det är delbart med både 10 och 15, alltså med</p><div class=\"facit-matte\">\\[\\text{MGM}(10,15)=30\\].</div></div></li><li><div class=\"facit-matte\">\\[A\\cap B=\\{30k\\mid k\\in\\mathbb Z\\}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{30,\\ 60,\\ 90,\\ 120\\}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Talen ska vara delbara med både 10 och 15.</p></li><li><p class=\"facit-rubrik\">Bestäm den minsta gemensamma multipeln</p><div class=\"facit-matte\">\\[10=2\\cdot5\\qquad15=3\\cdot5\\]</div><div class=\"facit-matte\">\\[\\text{MGM}(10, 15)=2\\cdot3\\cdot5=30\\]</div></li><li><p class=\"facit-rubrik\">Beskriv snittet</p><p>Alla multiplar av 30 ligger i snittet.</p><div class=\"facit-matte\">\\[A\\cap B=\\{30k\\mid k\\in\\mathbb Z\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\cap B=\\{30k\\mid k\\in\\mathbb Z\\}\\). De fyra minsta positiva elementen är 30, 60, 90 och 120.</p></div>",
     "id": "1.791",
     "miniräknare": true,
     "geogebra": false,
@@ -38456,7 +38457,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "mängd",
-    "ledtrad": "<p>Vilka tal är delbara med både 10 och 15?</p>",
+    "ledtrad": "<p>Vilket är det minsta positiva talet som är delbart med både 10 och 15?</p>",
     "traningsniva": 3
   },
   {
@@ -38466,7 +38467,7 @@ window.BANKMATF1 = [
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm kardinaltalet för den tomma mängden \\(\\varnothing\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Kardinaltal betyder antal element.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den tomma mängden innehåller inga element.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Den tomma mängden är själv en mängd, men den har noll element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kardinaltalet är antalet element</p><p>Den tomma mängden har inga element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
     "id": "1.572",
     "miniräknare": true,
     "geogebra": false,
@@ -38481,7 +38482,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den tomma mängden har inga element.</p>",
+    "ledtrad": "<p>Vad menas med kardinaltal?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -38525,15 +38526,15 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "mängdlära – grundträning",
     "poang": "1/0/0",
-    "t": "<p>Låt \\(A=\\{2,4,6\\}\\) och \\(B=\\{1,2,3,4,5,6\\}\\). Är \\(A\\subset B\\)? Motivera ditt svar.</p>",
+    "t": "<p>Låt \\(A=\\{2,4,7\\}\\) och \\(B=\\{1,2,3,4,5,6\\}\\). Är \\(A\\subset B\\)? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> En äkta delmängd har alla sina element i den större mängden och är inte lika med den.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2, 4 och 6 finns alla i \\(B\\), och \\(B\\) innehåller dessutom andra element.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera varje element i \\(A\\) mot \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ja</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delmängd: varje element i \\(A\\) ska finnas i \\(B\\)</p><p>2 och 4 finns i \\(B\\), men 7 finns inte i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, 7 finns i \\(A\\) men inte i \\(B\\).</p></div>",
     "id": "1.574",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Mängder, element och mängdbyggare",
     "svarstyp": "kort_text",
-    "rättSvar": "ja",
+    "rättSvar": "nej",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -38543,7 +38544,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>\\(A\\subset B\\) betyder att varje element i A också finns i B.</p>",
+    "ledtrad": "<p>Gå igenom elementen i \\(A\\) ett i taget. Finns alla i \\(B\\)?</p>",
     "omrTidigare": [
       "mangder_venn"
     ],
@@ -38558,7 +38559,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Låt \\(M=\\{1,2,3,\\dots,10\\}\\).</p><p>Hur många delmängder till \\(M\\) innehåller både 1 och 2 men inte 3?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elementen 1, 2 och 3 är redan bestämda: 1 och 2 ska vara med och 3 ska inte vara med.</p></li><li><p>För vart och ett av de övriga sju elementen 4, 5, …, 10 finns två val: med eller inte med.</p></li><li><p>\\[2^7=128.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 delmängder</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på vilka element som är bestämda</p><p>1 och 2 är med och 3 är inte med. De andra 7 elementen, 4, 5, …, 10, kan väljas fritt.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje fritt element är med eller inte med.</p><div class=\"facit-matte\">\\[2^7=128\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 delmängder.</p></div>",
     "familj": "Mängder, element och mängdbyggare",
     "formaga": [
       "problemlösning",
@@ -38567,7 +38568,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Varje delmängd motsvarar ett val ”med” eller ”inte med” för varje element. Vilka element är redan bestämda?</p>",
+    "ledtrad": "<p>Vilka element är redan bestämda? Hur många val finns för vart och ett av de andra?</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
@@ -38582,7 +38583,7 @@ window.BANKMATF1 = [
     "typ": "skriva ut mängder från villkor",
     "poang": "5/0/0",
     "t": "<p>Skriv ut mängden genom att räkna upp alla element. \\(\\mathbb N\\) är de naturliga talen 0, 1, 2, …, \\(\\mathbb Z\\) heltalen och \\(\\mathbb R\\) de reella talen.</p><ol type=\"a\"><li>\\(\\{x\\in\\mathbb N\\mid x\\gt4\\text{ och }x\\lt8\\}\\)</li><li>\\(\\{x\\in\\mathbb Z\\mid x^3-x=0\\}\\)</li><li>\\(\\{x\\in\\mathbb R\\mid x^3+5x^2+6x=0\\}\\)</li><li>\\(\\{x\\in\\mathbb Z\\mid |x|\\lt3\\}\\)</li><li>\\(\\{x\\in\\mathbb Z\\mid x^2+2=0\\}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>De naturliga talen mellan 4 och 8 är 5, 6 och 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5,\\ 6,\\ 7\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^3-x=x(x-1)(x+1)=0\\), alltså \\(x=-1\\), 0 eller 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{−1,\\ 0,\\ 1\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x(x^2+5x+6)=x(x+2)(x+3)=0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{−3,\\ −2,\\ 0\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Heltalen med absolutbelopp mindre än 3 är −2, −1, 0, 1 och 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{−2,\\ −1,\\ 0,\\ 1,\\ 2\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^2=-2\\) saknar reella och därmed heltaliga lösningar.</p></li><li><p>Mängden är tom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\emptyset\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp de naturliga talen mellan 4 och 8</p><p>Gränserna 4 och 8 ingår inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5, 6, 7\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera ekvationen</p><div class=\"facit-matte\">\\[x^3-x=0\\]</div><div class=\"facit-matte\">\\[x(x-1)(x+1)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=1\\quad\\text{eller}\\quad x=-1\\]</div><p>Alla tre är heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-1, 0, 1\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera ekvationen</p><div class=\"facit-matte\">\\[x(x^2+5x+6)=0\\]</div><div class=\"facit-matte\">\\[x(x+2)(x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=-2\\quad\\text{eller}\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-3, -2, 0\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka absolutbeloppet</p><p>\\(|x|\\lt3\\) betyder att avståndet från \\(x\\) till 0 är mindre än 3.</p><div class=\"facit-matte\">\\[-3\\lt x\\lt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-2, -1, 0, 1, 2\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök om ekvationen har några lösningar</p><div class=\"facit-matte\">\\[x^2=-2\\]</div><p>En kvadrat är inte negativ för reella tal. Därför uppfyller inget heltal villkoret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div></div></div>",
     "id": "1.781",
     "miniräknare": true,
     "geogebra": false,
@@ -38629,7 +38630,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(\\{x\\in\\mathbb N\\mid x\\gt4\\text{ och }x\\lt8\\}\\)",
         "t": "<p>Skriv ut mängden genom att räkna upp alla element. \\(\\mathbb N\\) är de naturliga talen 0, 1, 2, …, \\(\\mathbb Z\\) heltalen och \\(\\mathbb R\\) de reella talen.</p><p>\\(\\{x\\in\\mathbb N\\mid x\\gt4\\text{ och }x\\lt8\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De naturliga talen mellan 4 och 8 är 5, 6 och 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5,\\ 6,\\ 7\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp de naturliga talen mellan 4 och 8</p><p>Gränserna 4 och 8 ingår inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5, 6, 7\\}\\).</p></div>",
         "ledtrad": "<p>Vilka naturliga tal ligger strikt mellan 4 och 8?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38639,7 +38640,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(\\{x\\in\\mathbb Z\\mid x^3-x=0\\}\\)",
         "t": "<p>Skriv ut mängden genom att räkna upp alla element. \\(\\mathbb N\\) är de naturliga talen 0, 1, 2, …, \\(\\mathbb Z\\) heltalen och \\(\\mathbb R\\) de reella talen.</p><p>\\(\\{x\\in\\mathbb Z\\mid x^3-x=0\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^3-x=x(x-1)(x+1)=0\\), alltså \\(x=-1\\), 0 eller 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{−1,\\ 0,\\ 1\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera ekvationen</p><div class=\"facit-matte\">\\[x^3-x=0\\]</div><div class=\"facit-matte\">\\[x(x-1)(x+1)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=1\\quad\\text{eller}\\quad x=-1\\]</div><p>Alla tre är heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-1, 0, 1\\}\\).</p></div>",
         "ledtrad": "<p>Faktorisera vänsterledet.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38649,7 +38650,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(\\{x\\in\\mathbb R\\mid x^3+5x^2+6x=0\\}\\)",
         "t": "<p>Skriv ut mängden genom att räkna upp alla element. \\(\\mathbb N\\) är de naturliga talen 0, 1, 2, …, \\(\\mathbb Z\\) heltalen och \\(\\mathbb R\\) de reella talen.</p><p>\\(\\{x\\in\\mathbb R\\mid x^3+5x^2+6x=0\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x(x^2+5x+6)=x(x+2)(x+3)=0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{−3,\\ −2,\\ 0\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera ekvationen</p><div class=\"facit-matte\">\\[x(x^2+5x+6)=0\\]</div><div class=\"facit-matte\">\\[x(x+2)(x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=-2\\quad\\text{eller}\\quad x=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-3, -2, 0\\}\\).</p></div>",
         "ledtrad": "<p>Bryt ut \\(x\\) och faktorisera.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38659,7 +38660,7 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "\\(\\{x\\in\\mathbb Z\\mid |x|\\lt3\\}\\)",
         "t": "<p>Skriv ut mängden genom att räkna upp alla element. \\(\\mathbb N\\) är de naturliga talen 0, 1, 2, …, \\(\\mathbb Z\\) heltalen och \\(\\mathbb R\\) de reella talen.</p><p>\\(\\{x\\in\\mathbb Z\\mid |x|\\lt3\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Heltalen med absolutbelopp mindre än 3 är −2, −1, 0, 1 och 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{−2,\\ −1,\\ 0,\\ 1,\\ 2\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka absolutbeloppet</p><p>\\(|x|\\lt3\\) betyder att avståndet från \\(x\\) till 0 är mindre än 3.</p><div class=\"facit-matte\">\\[-3\\lt x\\lt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-2, -1, 0, 1, 2\\}\\).</p></div>",
         "ledtrad": "<p>Vilka heltal ligger strikt mellan −3 och 3?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38669,14 +38670,14 @@ window.BANKMATF1 = [
         "etikett": "e",
         "fraga": "\\(\\{x\\in\\mathbb Z\\mid x^2+2=0\\}\\)",
         "t": "<p>Skriv ut mängden genom att räkna upp alla element. \\(\\mathbb N\\) är de naturliga talen 0, 1, 2, …, \\(\\mathbb Z\\) heltalen och \\(\\mathbb R\\) de reella talen.</p><p>\\(\\{x\\in\\mathbb Z\\mid x^2+2=0\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^2=-2\\) saknar reella och därmed heltaliga lösningar.</p></li><li><p>Mängden är tom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\emptyset\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök om ekvationen har några lösningar</p><div class=\"facit-matte\">\\[x^2=-2\\]</div><p>En kvadrat är inte negativ för reella tal. Därför uppfyller inget heltal villkoret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div>",
         "ledtrad": "<p>Kan en kvadrat vara negativ?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Pröva vilka element som uppfyller villkoret.</p>",
+    "ledtrad": "<p>Vilka tal får ingå? Vilka av dem uppfyller villkoret?</p>",
     "traningsniva": 2
   },
   {
@@ -38686,7 +38687,7 @@ window.BANKMATF1 = [
     "typ": "mängder ur uttryck",
     "poang": "3/0/0",
     "t": "<p>Skriv ut mängden genom att räkna upp alla element.</p><ol type=\"a\"><li>\\(\\{x^2\\mid x\\in\\{1,2,3\\}\\}\\)</li><li>\\(\\{x\\in\\mathbb N\\mid x\\text{ är ett primtal och }x\\lt12\\}\\)</li><li>\\(\\{5x\\mid x\\in\\mathbb Z,\\ |x|\\lt4\\}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvadrera varje element: 1, 4 och 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,\\ 4,\\ 9\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalen under 12 är 2, 3, 5, 7 och 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2,\\ 3,\\ 5,\\ 7,\\ 11\\}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x\\in\\{-3,\\dots,3\\}\\) ger \\(5x\\in\\{-15,-10,-5,0,5,10,15\\}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{−15,\\ −10,\\ −5,\\ 0,\\ 5,\\ 10,\\ 15\\}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in varje \\(x\\) i \\(x^2\\)</p><div class=\"facit-matte\">\\[1^2=1\\qquad2^2=4\\qquad3^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 4, 9\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp primtalen under 12</p><p>Talet 1 är inte ett primtal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2, 3, 5, 7, 11\\}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vilka \\(x\\) som är tillåtna</p><p>\\(|x|\\lt4\\) ger heltalen \\(-3\\), \\(-2\\), \\(-1\\), 0, 1, 2 och 3.</p></li><li><p class=\"facit-rubrik\">Multiplicera varje \\(x\\) med 5</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-15, -10, -5, 0, 5, 10, 15\\}\\).</p></div></div></div>",
     "id": "1.782",
     "miniräknare": true,
     "geogebra": false,
@@ -38725,7 +38726,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(\\{x^2\\mid x\\in\\{1,2,3\\}\\}\\)",
         "t": "<p>Skriv ut mängden genom att räkna upp alla element.</p><p>\\(\\{x^2\\mid x\\in\\{1,2,3\\}\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvadrera varje element: 1, 4 och 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1,\\ 4,\\ 9\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in varje \\(x\\) i \\(x^2\\)</p><div class=\"facit-matte\">\\[1^2=1\\qquad2^2=4\\qquad3^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 4, 9\\}\\).</p></div>",
         "ledtrad": "<p>Vad blir \\(x^2\\) för varje \\(x\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38735,7 +38736,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(\\{x\\in\\mathbb N\\mid x\\text{ är ett primtal och }x\\lt12\\}\\)",
         "t": "<p>Skriv ut mängden genom att räkna upp alla element.</p><p>\\(\\{x\\in\\mathbb N\\mid x\\text{ är ett primtal och }x\\lt12\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalen under 12 är 2, 3, 5, 7 och 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2,\\ 3,\\ 5,\\ 7,\\ 11\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp primtalen under 12</p><p>Talet 1 är inte ett primtal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{2, 3, 5, 7, 11\\}\\).</p></div>",
         "ledtrad": "<p>Kom ihåg att 1 inte är ett primtal.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38745,14 +38746,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(\\{5x\\mid x\\in\\mathbb Z,\\ |x|\\lt4\\}\\)",
         "t": "<p>Skriv ut mängden genom att räkna upp alla element.</p><p>\\(\\{5x\\mid x\\in\\mathbb Z,\\ |x|\\lt4\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x\\in\\{-3,\\dots,3\\}\\) ger \\(5x\\in\\{-15,-10,-5,0,5,10,15\\}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{−15,\\ −10,\\ −5,\\ 0,\\ 5,\\ 10,\\ 15\\}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vilka \\(x\\) som är tillåtna</p><p>\\(|x|\\lt4\\) ger heltalen \\(-3\\), \\(-2\\), \\(-1\\), 0, 1, 2 och 3.</p></li><li><p class=\"facit-rubrik\">Multiplicera varje \\(x\\) med 5</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{-15, -10, -5, 0, 5, 10, 15\\}\\).</p></div>",
         "ledtrad": "<p>Bestäm först vilka \\(x\\) som är tillåtna.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Elementen bildas av uttrycket före strecket.</p>",
+    "ledtrad": "<p>Uttrycket före strecket visar hur elementen bildas. Vilka \\(x\\) är tillåtna?</p>",
     "traningsniva": 2
   },
   {
@@ -38762,7 +38763,7 @@ window.BANKMATF1 = [
     "typ": "kardinaltal",
     "poang": "3/1/0",
     "t": "<p>Bestäm mängdens kardinaltal, alltså antalet element.</p><ol type=\"a\"><li>\\(\\{1,3,5,\\dots,97,99\\}\\)</li><li>\\(\\{x\\in\\mathbb Z\\mid x^2\\lt10\\}\\)</li><li>\\(\\{x\\in\\mathbb N\\mid 5x\\le20\\}\\)</li><li>\\(\\{ab+a\\mid a\\in\\{-1,0,1\\},\\ b\\in\\{-2,1,2\\}\\}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>De udda talen från 1 till 99 är 50 stycken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x\\in\\{-3,-2,-1,0,1,2,3\\}\\): 7 element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x\\le4\\): \\(x\\in\\{0,1,2,3,4\\}\\), 5 element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[ab+a=a(b+1)\\].</div></li><li><p>\\(a=0\\) ger 0.</p></li><li><p>\\(a=1\\) ger \\(-1,\\ 2,\\ 3\\).</p></li><li><p>\\(a=-1\\) ger \\(1,\\ -2,\\ -3\\).</p></li><li><p>Mängden är \\(\\{-3,-2,-1,0,1,2,3\\}\\): 7 element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de udda talen</p><p>Vartannat av talen från 1 till 100 är udda.</p><div class=\"facit-matte\">\\[\\frac{100}2=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp elementen</p><p>\\(3^2=9\\) är mindre än 10, men \\(4^2=16\\) är det inte.</p><div class=\"facit-matte\">\\[\\{-3, -2, -1, 0, 1, 2, 3\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös olikheten</p><div class=\"facit-matte\">\\[5x\\le20\\]</div><div class=\"facit-matte\">\\[x\\le4\\]</div></li><li><p class=\"facit-rubrik\">Räkna upp de naturliga talen</p><div class=\"facit-matte\">\\[\\{0, 1, 2, 3, 4\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(ab+a\\) för varje par</p><table><tbody><tr><th></th><th>\\(b=-2\\)</th><th>\\(b=1\\)</th><th>\\(b=2\\)</th></tr><tr><th>\\(a=-1\\)</th><td>\\(1\\)</td><td>\\(-2\\)</td><td>\\(-3\\)</td></tr><tr><th>\\(a=0\\)</th><td>\\(0\\)</td><td>\\(0\\)</td><td>\\(0\\)</td></tr><tr><th>\\(a=1\\)</th><td>\\(-1\\)</td><td>\\(2\\)</td><td>\\(3\\)</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Räkna varje värde en gång</p><div class=\"facit-matte\">\\[\\{-3, -2, -1, 0, 1, 2, 3\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div>",
     "id": "1.783",
     "miniräknare": true,
     "geogebra": false,
@@ -38804,7 +38805,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(\\{1,3,5,\\dots,97,99\\}\\)",
         "t": "<p>Bestäm mängdens kardinaltal, alltså antalet element.</p><p>\\(\\{1,3,5,\\dots,97,99\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De udda talen från 1 till 99 är 50 stycken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de udda talen</p><p>Vartannat av talen från 1 till 100 är udda.</p><div class=\"facit-matte\">\\[\\frac{100}2=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50.</p></div>",
         "ledtrad": "<p>Hur många udda tal finns det mellan 1 och 100?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38814,7 +38815,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(\\{x\\in\\mathbb Z\\mid x^2\\lt10\\}\\)",
         "t": "<p>Bestäm mängdens kardinaltal, alltså antalet element.</p><p>\\(\\{x\\in\\mathbb Z\\mid x^2\\lt10\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x\\in\\{-3,-2,-1,0,1,2,3\\}\\): 7 element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp elementen</p><p>\\(3^2=9\\) är mindre än 10, men \\(4^2=16\\) är det inte.</p><div class=\"facit-matte\">\\[\\{-3, -2, -1, 0, 1, 2, 3\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
         "ledtrad": "<p>Vilka heltal har kvadraten mindre än 10?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38824,7 +38825,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(\\{x\\in\\mathbb N\\mid 5x\\le20\\}\\)",
         "t": "<p>Bestäm mängdens kardinaltal, alltså antalet element.</p><p>\\(\\{x\\in\\mathbb N\\mid 5x\\le20\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x\\le4\\): \\(x\\in\\{0,1,2,3,4\\}\\), 5 element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös olikheten</p><div class=\"facit-matte\">\\[5x\\le20\\]</div><div class=\"facit-matte\">\\[x\\le4\\]</div></li><li><p class=\"facit-rubrik\">Räkna upp de naturliga talen</p><div class=\"facit-matte\">\\[\\{0, 1, 2, 3, 4\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
         "ledtrad": "<p>Glöm inte att 0 är ett naturligt tal.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38834,14 +38835,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "\\(\\{ab+a\\mid a\\in\\{-1,0,1\\},\\ b\\in\\{-2,1,2\\}\\}\\)",
         "t": "<p>Bestäm mängdens kardinaltal, alltså antalet element.</p><p>\\(\\{ab+a\\mid a\\in\\{-1,0,1\\},\\ b\\in\\{-2,1,2\\}\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[ab+a=a(b+1)\\].</div></li><li><p>\\(a=0\\) ger 0.</p></li><li><p>\\(a=1\\) ger \\(-1,\\ 2,\\ 3\\).</p></li><li><p>\\(a=-1\\) ger \\(1,\\ -2,\\ -3\\).</p></li><li><p>Mängden är \\(\\{-3,-2,-1,0,1,2,3\\}\\): 7 element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(ab+a\\) för varje par</p><table><tbody><tr><th></th><th>\\(b=-2\\)</th><th>\\(b=1\\)</th><th>\\(b=2\\)</th></tr><tr><th>\\(a=-1\\)</th><td>\\(1\\)</td><td>\\(-2\\)</td><td>\\(-3\\)</td></tr><tr><th>\\(a=0\\)</th><td>\\(0\\)</td><td>\\(0\\)</td><td>\\(0\\)</td></tr><tr><th>\\(a=1\\)</th><td>\\(-1\\)</td><td>\\(2\\)</td><td>\\(3\\)</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Räkna varje värde en gång</p><div class=\"facit-matte\">\\[\\{-3, -2, -1, 0, 1, 2, 3\\}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
         "ledtrad": "<p>Räkna ut alla värden och räkna varje värde bara en gång.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Ett element räknas bara en gång.</p>",
+    "ledtrad": "<p>Hur många olika element har mängden?</p>",
     "traningsniva": 3
   },
   {
@@ -38851,7 +38852,7 @@ window.BANKMATF1 = [
     "typ": "antal delmängder",
     "poang": "2/0/0",
     "t": "<p>Bestäm antalet delmängder (inklusive den tomma mängden och mängden själv).</p><ol type=\"a\"><li>\\(\\{a,b,c,d,e\\}\\)</li><li>\\(\\{x\\in\\mathbb N\\mid x\\text{ är ett primtal och }30\\lt x\\lt40\\}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Varje element är med eller inte:</p><div class=\"facit-matte\">\\[2^5=32\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden är \\(\\{31,37\\}\\), så antalet delmängder är \\(2^2=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje element är med eller inte med i delmängden.</p><div class=\"facit-matte\">\\[2^5=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp elementen</p><p>Primtalen mellan 30 och 40 är 31 och 37.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje element är med eller inte med i delmängden.</p><div class=\"facit-matte\">\\[2^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div>",
     "id": "1.784",
     "miniräknare": true,
     "geogebra": false,
@@ -38886,7 +38887,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(\\{a,b,c,d,e\\}\\)",
         "t": "<p>Bestäm antalet delmängder (inklusive den tomma mängden och mängden själv).</p><p>\\(\\{a,b,c,d,e\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Varje element är med eller inte:</p><div class=\"facit-matte\">\\[2^5=32\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje element är med eller inte med i delmängden.</p><div class=\"facit-matte\">\\[2^5=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>",
         "ledtrad": "<p>Hur många val finns för varje element?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38896,14 +38897,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(\\{x\\in\\mathbb N\\mid x\\text{ är ett primtal och }30\\lt x\\lt40\\}\\)",
         "t": "<p>Bestäm antalet delmängder (inklusive den tomma mängden och mängden själv).</p><p>\\(\\{x\\in\\mathbb N\\mid x\\text{ är ett primtal och }30\\lt x\\lt40\\}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden är \\(\\{31,37\\}\\), så antalet delmängder är \\(2^2=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp elementen</p><p>Primtalen mellan 30 och 40 är 31 och 37.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje element är med eller inte med i delmängden.</p><div class=\"facit-matte\">\\[2^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "ledtrad": "<p>Vilka primtal finns mellan 30 och 40?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>En mängd med \\(n\\) element har \\(2^n\\) delmängder.</p>",
+    "ledtrad": "<p>Hur många element har mängden? Vilka val finns för varje element?</p>",
     "traningsniva": 2
   },
   {
@@ -42758,7 +42759,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen – koefficienter",
     "poang": "1/0/0",
     "t": "<p>Bestäm koefficienten framför \\(x^2\\) i \\((x+1)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Koefficienten kommer från termen med två faktorer \\(x\\).</p><div class=\"facit-arbete\"><p>Binomialkoefficienten är</p><div class=\"facit-matte\">\\[\\binom42=6\\]</div><p>Alltså är termen \\(6x^2\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ur vilka parenteser \\(x\\) ska tas</p><p>Två av de fyra parenteserna ger \\(x\\). De andra ger 1.</p><div class=\"facit-matte\">\\[\\binom42\\cdot1^2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
     "id": "1.602",
     "miniräknare": false,
     "geogebra": false,
@@ -42773,7 +42774,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>"
+    "ledtrad": "<p>Hur många av de fyra parenteserna ska ge \\(x\\)?</p>"
   },
   {
     "kap": 1,
@@ -42782,7 +42783,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen – koefficienter",
     "poang": "1/0/0",
     "t": "<p>Uttrycket \\((x+2)^5\\) består av fem parenteser som multipliceras. På hur många sätt kan du välja de tre parenteser som ska ge \\(x\\)? De andra två ska ge 2.</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj tre av de fem platserna. Ordningen mellan de tre valda platserna spelar ingen roll. Talet 2 påverkar termens storlek, men inte antalet sådana val.</p><div class=\"facit-matte\">\\[\\binom53=\\frac{5\\cdot4\\cdot3}{3\\cdot2\\cdot1}=10\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Välj 3 av de 5 parenteserna.</p><div class=\"facit-matte\">\\[\\binom53=\\frac{5\\cdot4\\cdot3}{3\\cdot2\\cdot1}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 sätt.</p></div>",
     "id": "1.603",
     "miniräknare": false,
     "geogebra": false,
@@ -42797,7 +42798,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Det är ett urval av tre platser bland fem.</p>"
+    "ledtrad": "<p>Spelar det någon roll i vilken ordning parenteserna väljs?</p>"
   },
   {
     "kap": 1,
@@ -42806,7 +42807,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen – koefficienter",
     "poang": "1/1/0",
     "t": "<p>Bestäm koefficienten framför \\(x^2\\) i \\((2x+1)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Termen med \\(x^2\\) fås när två av de fyra faktorerna bidrar med \\(2x\\).</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[\\binom42(2x)^2=6\\cdot4x^2=24x^2\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom4k(2x)^{4-k}\\cdot1^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 2, så \\(k=2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom42\\cdot2^2=6\\cdot4=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div>",
     "id": "1.604",
     "miniräknare": false,
     "geogebra": false,
@@ -42821,7 +42822,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 3,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>"
+    "ledtrad": "<p>Hur många av de fyra parenteserna ska ge \\(2x\\)? Vad händer med tvåan?</p>"
   },
   {
     "kap": 1,
@@ -42830,7 +42831,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen – koefficienter",
     "poang": "1/1/0",
     "t": "<p>Bestäm koefficienten framför \\(x\\) i \\((3x-2)^3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Termen med \\(x\\) innehåller exakt en faktor \\(3x\\) och två faktorer \\(-2\\).</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[\\binom31(3x)(-2)^2=3\\cdot3\\cdot4\\,x=36x\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 36</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom3k(3x)^{3-k}(-2)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 1, så \\(k=2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom32\\cdot3\\cdot(-2)^2=3\\cdot3\\cdot4=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36.</p></div>",
     "id": "1.605",
     "miniräknare": false,
     "geogebra": false,
@@ -42845,7 +42846,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 3,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>"
+    "ledtrad": "<p>Hur många av parenteserna ska ge \\(3x\\)? Vad ger de andra?</p>"
   },
   {
     "kap": 1,
@@ -42854,7 +42855,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen – koefficienter",
     "poang": "1/0/0",
     "t": "<p>Bestäm den konstanta termen i \\((x+5)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Den konstanta termen fås när ingen faktor bidrar med \\(x\\).</p><div class=\"facit-arbete\"><p>Den konstanta termen är</p><div class=\"facit-matte\">\\[5^4=625\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 625</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta 5 ur varje parentes</p><p>Den konstanta termen innehåller inget \\(x\\).</p><div class=\"facit-matte\">\\[5^4=625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 625.</p></div>",
     "id": "1.606",
     "miniräknare": false,
     "geogebra": false,
@@ -42869,7 +42870,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den konstanta termen är den utan x.</p>"
+    "ledtrad": "<p>Vad ger varje parentes när termen inte ska innehålla \\(x\\)?</p>"
   },
   {
     "kap": 1,
@@ -42878,7 +42879,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen – koefficienter",
     "poang": "1/0/0",
     "t": "<p>Bestäm koefficienten framför \\(x^4\\) i \\((x-1)^5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> För \\(x^4\\) väljer vi fyra \\(x\\)-faktorer och en faktor \\(-1\\).</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[\\binom54 x^4(-1)=5(-1)x^4=-5x^4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> -5</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom5kx^{5-k}(-1)^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(x\\) ska vara 4, så \\(k=1\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom51\\cdot(-1)^1=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −5.</p></div>",
     "id": "1.607",
     "miniräknare": false,
     "geogebra": false,
@@ -42893,7 +42894,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den allmänna termen i \\((a+b)^n\\) är \\(\\binom nk a^{n-k}b^k\\). Välj k så att x får rätt exponent och glöm inte konstanterna och tecknen.</p>"
+    "ledtrad": "<p>Hur många av de fem parenteserna ska ge \\(-1\\)?</p>"
   },
   {
     "kap": 1,
@@ -42902,7 +42903,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen – koefficienter",
     "poang": "1/0/0",
     "t": "<p>Vilken är den största binomialkoefficienten i utvecklingen av \\((a+b)^6\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Koefficienterna i rad 6 i Pascals triangel är symmetriska och störst i mitten.</p><div class=\"facit-arbete\"><p>Raden är \\(1,6,15,20,15,6,1\\). Den största koefficienten är 20.</p><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv rad 6 i Pascals triangel</p><div class=\"facit-matte\">\\[1\\quad6\\quad15\\quad20\\quad15\\quad6\\quad1\\]</div></li><li><p class=\"facit-rubrik\">Det största talet står i mitten</p><div class=\"facit-matte\">\\[\\binom63=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20.</p></div>",
     "id": "1.608",
     "miniräknare": false,
     "geogebra": false,
@@ -42917,7 +42918,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Binomialkoefficienterna \\(\\binom6k\\) är störst i mitten av Pascals triangel.</p>"
+    "ledtrad": "<p>Var i en rad i Pascals triangel står det största talet?</p>"
   },
   {
     "kap": 1,
@@ -42926,7 +42927,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen – koefficienter",
     "poang": "1/0/0",
     "t": "<p>Hur många termer får den fullt utvecklade formen av \\((x+1)^7\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Exponenterna på \\(x\\) går från 7 ned till 0.</p><div class=\"facit-arbete\"><p>Det ger potenserna \\(x^7,x^6,\\ldots,x,1\\): totalt 8 termer.</p><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna potenserna av \\(x\\)</p><p>Exponenterna går från 7 ner till 0, och varje exponent ger en term.</p><div class=\"facit-matte\">\\[7+1=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 termer.</p></div>",
     "id": "1.609",
     "miniräknare": false,
     "geogebra": false,
@@ -42941,7 +42942,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Utvecklingen av \\((a+b)^n\\) har en term för varje k från 0 till n.</p>"
+    "ledtrad": "<p>Vilka potenser av \\(x\\) finns med i utvecklingen?</p>"
   },
   {
     "id": "1.637",
@@ -42950,7 +42951,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Bestäm den tredje termen i utvecklingen av \\((2x-y)^6\\), ordnad efter fallande potenser av \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den första termen har k = 0. Den tredje har därför k = 2: två faktorer −y och fyra faktorer 2x. De två minusfaktorerna ger ett positivt tecken. Den allmänna termen är \\(\\binom6k(2x)^{6-k}(-y)^k\\). Den tredje termen har</p><div class=\"facit-matte\">\\[k=2\\]:</div><div class=\"facit-matte\">\\[\\binom62(2x)^4(-y)^2=15\\cdot16x^4\\cdot y^2=240x^4y^2\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(240x^4y^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom6k(2x)^{6-k}(-y)^k\\]</div></li><li><p class=\"facit-rubrik\">Den tredje termen har \\(k=2\\)</p><div class=\"facit-matte\">\\[\\binom62(2x)^4(-y)^2=15\\cdot16x^4\\cdot y^2=240x^4y^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240x^4y^2\\).</p></div>",
     "familj": "Använda binomialsatsen",
     "formaga": [
       "procedur",
@@ -42959,7 +42960,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Den första termen har \\(k=0\\). Vilket \\(k\\) har den tredje? Tänk på tecknet hos \\((-y)^k\\).</p>",
+    "ledtrad": "<p>Den första termen har \\(k=0\\). Vilket \\(k\\) har den tredje? Vilket tecken får den?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "uttryck",
@@ -42975,7 +42976,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Bestäm de tre första termerna i utvecklingen av \\((3x-2)^5\\), ordnade efter fallande potenser av \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fallande x-potenser börjar med k = 0, där alla fem faktorer bidrar med 3x. Nästa två termer har en respektive två faktorer −2. \\(k=0\\): \\((3x)^5=243x^5\\). \\(k=1\\): \\(\\binom51(3x)^4(-2)=5\\cdot81x^4\\cdot(-2)=-810x^4\\). \\(k=2\\): \\(\\binom52(3x)^3(-2)^2=10\\cdot27x^3\\cdot4=1\\,080x^3\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(243x^5-810x^4+1\\,080x^3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom5k(3x)^{5-k}(-2)^k\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termerna för \\(k=0\\), 1 och 2</p><div class=\"facit-matte\">\\[k=0\\text{:}\\quad(3x)^5=243x^5\\]</div><div class=\"facit-matte\">\\[k=1\\text{:}\\quad5(3x)^4(-2)=5\\cdot81x^4\\cdot(-2)=-810x^4\\]</div><div class=\"facit-matte\">\\[k=2\\text{:}\\quad10(3x)^3(-2)^2=10\\cdot27x^3\\cdot4=1\\,080x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(243x^5-810x^4+1\\,080x^3\\).</p></div>",
     "familj": "Använda binomialsatsen",
     "formaga": [
       "procedur"
@@ -42983,7 +42984,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Använd \\(\\binom5k(3x)^{5-k}(-2)^k\\) för \\(k=0,1,2\\).</p>",
+    "ledtrad": "<p>Vilka värden på \\(k\\) ger de tre första termerna? Vilken av dem är negativ?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "uttryck",
@@ -42999,7 +43000,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Bestäm den konstanta termen i utvecklingen av \\[\\left(x^2-\\frac3x\\right)^9.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den allmänna termen är</p><div class=\"facit-matte\">\\[\\binom9k(x^2)^{9-k}\\left(-\\frac3x\\right)^k=\\binom9k(-3)^k x^{18-3k}\\]</div><p>Konstant term:</p><div class=\"facit-matte\">\\[18-3k=0\\Rightarrow k=6\\]</div><div class=\"facit-matte\">\\[\\binom96(-3)^6=84\\cdot729=61\\,236\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 61 236</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv och förenkla den allmänna termen</p><div class=\"facit-matte\">\\[\\binom9k(x^2)^{9-k}\\left(-\\frac3x\\right)^k=\\binom9k(-3)^kx^{18-3k}\\]</div></li><li><p class=\"facit-rubrik\">Den konstanta termen har exponenten 0</p><div class=\"facit-matte\">\\[18-3k=0\\]</div><div class=\"facit-matte\">\\[k=6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termen</p><div class=\"facit-matte\">\\[\\binom96(-3)^6=84\\cdot729=61\\,236\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 61 236.</p></div>",
     "familj": "Använda binomialsatsen",
     "formaga": [
       "problemlösning",
@@ -43008,7 +43009,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Skriv den allmänna termen och förenkla potensen av \\(x\\). För vilket \\(k\\) blir exponenten 0?</p>",
+    "ledtrad": "<p>Vilken exponent får \\(x\\) i den allmänna termen? När är den 0?</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
@@ -43023,7 +43024,7 @@ window.BANKMATF1 = [
     "typ": "bestämma viss term",
     "poang": "1/0/0",
     "t": "<p>Bestäm den 24:e termen i utvecklingen av \\((a+b)^{25}\\), när termerna ordnas efter fallande potenser av \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Term nummer \\(k+1\\) är \\(\\binom{25}{k}a^{25-k}b^k\\). Den 24:e termen har</p><div class=\"facit-matte\">\\[k=23\\]:</div><div class=\"facit-matte\">\\[\\binom{25}{23}a^2b^{23}=300a^2b^{23}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(300a^2b^{23}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom{25}ka^{25-k}b^k\\]</div></li><li><p class=\"facit-rubrik\">Den 24:e termen har \\(k=23\\)</p><p>Den första termen har \\(k=0\\), så term nummer \\(k+1\\) har värdet \\(k\\).</p><div class=\"facit-matte\">\\[\\binom{25}{23}a^2b^{23}=\\binom{25}2a^2b^{23}=300a^2b^{23}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(300a^2b^{23}\\).</p></div>",
     "id": "1.752",
     "miniräknare": true,
     "geogebra": false,
@@ -43036,7 +43037,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Den första termen har \\(k=0\\). Vilket \\(k\\) har den 24:e? Tänk på att \\(\\binom{25}{23}=\\binom{25}{2}\\).</p>",
+    "ledtrad": "<p>Den första termen har \\(k=0\\). Vilket \\(k\\) har den 24:e?</p>",
     "traningsniva": 2
   },
   {
@@ -43046,7 +43047,7 @@ window.BANKMATF1 = [
     "typ": "koefficient för viss potens",
     "poang": "1/0/0",
     "t": "<p>Bestäm koefficienten framför \\(y^3\\) i utvecklingen av \\((2+y)^{12}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj y från tre av de tolv faktorerna. De nio återstående bidrar alla med 2. Koefficienten är antalet positionsval gånger 2⁹. Termen med \\(y^3\\) är \\(\\binom{12}{3}2^9y^3=220\\cdot512\\,y^3=112\\,640y^3\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 112 640</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom{12}k\\cdot2^{12-k}y^k\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><p>Exponenten på \\(y\\) ska vara 3, så \\(k=3\\).</p></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom{12}3\\cdot2^9=220\\cdot512=112\\,640\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112 640.</p></div>",
     "id": "1.753",
     "miniräknare": true,
     "geogebra": false,
@@ -43059,7 +43060,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv den allmänna termen \\(\\binom{12}{k}2^{12-k}y^k\\). Vilket \\(k\\) ger \\(y^3\\)?</p>",
+    "ledtrad": "<p>Hur många av de tolv parenteserna ska ge \\(y\\)? Vad ger de andra?</p>",
     "traningsniva": 2
   },
   {
@@ -43069,7 +43070,7 @@ window.BANKMATF1 = [
     "typ": "term med kvadrerad variabel",
     "poang": "0/1/0",
     "t": "<p>Bestäm termen som innehåller \\(b^8\\) i utvecklingen av \\((a+b^2)^{12}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den allmänna termen är</p><div class=\"facit-matte\">\\[\\binom{12}{k}a^{12-k}(b^2)^k=\\binom{12}{k}a^{12-k}b^{2k}\\]</div><p>\\(2k=8\\) ger \\(k=4\\):</p><div class=\"facit-matte\">\\[\\binom{12}{4}a^8b^8=495a^8b^8\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(495a^8b^8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv och förenkla den allmänna termen</p><div class=\"facit-matte\">\\[\\binom{12}ka^{12-k}(b^2)^k=\\binom{12}ka^{12-k}b^{2k}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) så att exponenten blir rätt</p><div class=\"facit-matte\">\\[2k=8\\]</div><div class=\"facit-matte\">\\[k=4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termen</p><div class=\"facit-matte\">\\[\\binom{12}4a^8b^8=495a^8b^8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(495a^8b^8\\).</p></div>",
     "id": "1.754",
     "miniräknare": true,
     "geogebra": false,
@@ -43082,7 +43083,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilken potens av \\(b\\) ger \\((b^2)^k\\)?</p>",
+    "ledtrad": "<p>Vilken exponent får \\(b\\) när \\(b^2\\) upphöjs till \\(k\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -43092,7 +43093,7 @@ window.BANKMATF1 = [
     "typ": "konstant term",
     "poang": "0/2/0",
     "t": "<p>Bestäm den konstanta termen i utvecklingen av \\[\\left(8x+\\frac{1}{2x}\\right)^8.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En konstant term har total x-exponent noll. Bidragen från de åtta valda faktorerna är 8 − k positiva exponenter och k negativa, alltså 8 − 2k = 0. Allmän term:</p><div class=\"facit-matte\">\\[\\binom8k(8x)^{8-k}\\left(\\dfrac1{2x}\\right)^k=\\binom8k\\dfrac{8^{8-k}}{2^k}x^{8-2k}\\]</div><p>Konstant när</p><div class=\"facit-matte\">\\[k=4\\]:</div><div class=\"facit-matte\">\\[\\binom84\\cdot\\dfrac{8^4}{2^4}=70\\cdot256=17\\,920\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 17 920</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv och förenkla den allmänna termen</p><div class=\"facit-matte\">\\[\\binom8k(8x)^{8-k}\\left(\\frac1{2x}\\right)^k=\\binom8k\\cdot\\frac{8^{8-k}}{2^k}x^{8-2k}\\]</div></li><li><p class=\"facit-rubrik\">Den konstanta termen har exponenten 0</p><div class=\"facit-matte\">\\[8-2k=0\\]</div><div class=\"facit-matte\">\\[k=4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termen</p><div class=\"facit-matte\">\\[\\binom84\\cdot\\frac{8^4}{2^4}=70\\cdot4^4=70\\cdot256=17\\,920\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 920.</p></div>",
     "id": "1.755",
     "miniräknare": true,
     "geogebra": false,
@@ -43106,7 +43107,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förenkla potensen av \\(x\\) i den allmänna termen. När blir exponenten 0?</p>",
+    "ledtrad": "<p>Vilken exponent får \\(x\\) i den allmänna termen? När är den 0?</p>",
     "traningsniva": 4
   },
   {
@@ -43116,7 +43117,7 @@ window.BANKMATF1 = [
     "typ": "förenkla differenskvot med binomialsatsen",
     "poang": "2/0/0",
     "t": "<p>Förenkla \\[\\frac{(x+h)^3-x^3}{h},\\quad h\\neq0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utveckla täljaren med binomialsatsen. Subtraktionen tar bort x³. Varje term som återstår innehåller h, och h är inte noll, så denna faktor kan förkortas.</p><div class=\"facit-matte\">\\[(x+h)^3=x^3+3x^2h+3xh^2+h^3\\]</div><div class=\"facit-matte\">\\[\\dfrac{3x^2h+3xh^2+h^3}{h}=3x^2+3xh+h^2\\]</div><p>När \\(h\\to0\\) går uttrycket mot \\(3x^2\\), derivatan av \\(x^3\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2+3xh+h^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 3, 3, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(x+h)^3=x^3+3x^2h+3xh^2+h^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och förenkla täljaren</p><div class=\"facit-matte\">\\[\\frac{x^3+3x^2h+3xh^2+h^3-x^3}h=\\frac{3x^2h+3xh^2+h^3}h\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{h(3x^2+3xh+h^2)}h=3x^2+3xh+h^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^2+3xh+h^2\\).</p></div>",
     "id": "1.756",
     "miniräknare": true,
     "geogebra": false,
@@ -43130,7 +43131,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Utveckla \\((x+h)^3\\) med binomialsatsen.</p>",
+    "ledtrad": "<p>Vad blir \\((x+h)^3\\)? Vilken faktor har alla termer som är kvar i täljaren?</p>",
     "traningsniva": 2
   },
   {
@@ -43140,7 +43141,7 @@ window.BANKMATF1 = [
     "typ": "okänd parameter ur koefficient",
     "poang": "1/2/0",
     "t": "<p>Uttrycket \\((3x+2)^6\\) utvecklas.</p><ol type=\"a\"><li>Bestäm de tre första termerna, ordnade efter stigande potenser av \\(x\\).</li><li>Bestäm \\(a\\) så att koefficienten framför \\(x^2\\) i \\((1+ax)(3x+2)^6\\) blir noll.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Stigande potenser börjar med konstanttermen. I binomialsatsen använder vi k = 0, 1 och 2 faktorer 3x.</p><div class=\"facit-matte\">\\[2^6+\\binom61 2^5(3x)+\\binom62 2^4(3x)^2=64+576x+2\\,160x^2\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(64+576x+2\\,160x^2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>En term med x² uppstår antingen från 1 gånger x²-termen eller ax gånger x-termen. Inga andra kombinationer ger x².</p><div class=\"facit-matte\">\\[(3x+2)^6=64+576x+2\\,160x^2+\\dots\\]</div><p>\\(x^2\\)-termen i produkten: \\(1\\cdot2\\,160x^2+ax\\cdot576x\\).</p><div class=\"facit-matte\">\\[2\\,160+576a=0\\iff a=-\\dfrac{15}{4}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-\\dfrac{15}{4}\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom6k\\cdot2^{6-k}(3x)^k\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termerna för \\(k=0\\), 1 och 2</p><div class=\"facit-matte\">\\[k=0\\text{:}\\quad2^6=64\\]</div><div class=\"facit-matte\">\\[k=1\\text{:}\\quad6\\cdot2^5\\cdot3x=576x\\]</div><div class=\"facit-matte\">\\[k=2\\text{:}\\quad15\\cdot2^4\\cdot9x^2=2\\,160x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(64+576x+2\\,160x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av utvecklingen</p><div class=\"facit-matte\">\\[(3x+2)^6=64+576x+2\\,160x^2+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x^2\\) i produkten</p><div class=\"facit-matte\">\\[1\\cdot2\\,160x^2+ax\\cdot576x=(2\\,160+576a)x^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten ska vara noll</p><div class=\"facit-matte\">\\[2\\,160+576a=0\\]</div><div class=\"facit-matte\">\\[a=-\\frac{2\\,160}{576}=-\\frac{15}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-\\frac{15}{4}\\).</p></div></div></div>",
     "id": "1.757",
     "miniräknare": true,
     "geogebra": false,
@@ -43175,7 +43176,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm de tre första termerna, ordnade efter stigande potenser av \\(x\\).",
         "t": "<p>Uttrycket \\((3x+2)^6\\) utvecklas.</p><p>Bestäm de tre första termerna, ordnade efter stigande potenser av \\(x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Stigande potenser börjar med konstanttermen. I binomialsatsen använder vi k = 0, 1 och 2 faktorer 3x.</p><div class=\"facit-matte\">\\[2^6+\\binom61 2^5(3x)+\\binom62 2^4(3x)^2=64+576x+2\\,160x^2\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(64+576x+2\\,160x^2\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv den allmänna termen</p><div class=\"facit-matte\">\\[\\binom6k\\cdot2^{6-k}(3x)^k\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termerna för \\(k=0\\), 1 och 2</p><div class=\"facit-matte\">\\[k=0\\text{:}\\quad2^6=64\\]</div><div class=\"facit-matte\">\\[k=1\\text{:}\\quad6\\cdot2^5\\cdot3x=576x\\]</div><div class=\"facit-matte\">\\[k=2\\text{:}\\quad15\\cdot2^4\\cdot9x^2=2\\,160x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(64+576x+2\\,160x^2\\).</p></div>",
         "ledtrad": "<p>Använd \\(\\binom6k2^{6-k}(3x)^k\\) för \\(k=0,1,2\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -43185,14 +43186,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(a\\) så att koefficienten framför \\(x^2\\) i \\((1+ax)(3x+2)^6\\) blir noll.",
         "t": "<p>Uttrycket \\((3x+2)^6\\) utvecklas.</p><p>Det gäller att \\((3x+2)^6=64+576x+2\\,160x^2+\\dots\\)</p><p>Bestäm \\(a\\) så att koefficienten framför \\(x^2\\) i \\((1+ax)(3x+2)^6\\) blir noll.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>En term med x² uppstår antingen från 1 gånger x²-termen eller ax gånger x-termen. Inga andra kombinationer ger x².</p><div class=\"facit-matte\">\\[(3x+2)^6=64+576x+2\\,160x^2+\\dots\\]</div><p>\\(x^2\\)-termen i produkten: \\(1\\cdot2\\,160x^2+ax\\cdot576x\\).</p><div class=\"facit-matte\">\\[2\\,160+576a=0\\iff a=-\\dfrac{15}{4}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-\\dfrac{15}{4}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av utvecklingen</p><div class=\"facit-matte\">\\[(3x+2)^6=64+576x+2\\,160x^2+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x^2\\) i produkten</p><div class=\"facit-matte\">\\[1\\cdot2\\,160x^2+ax\\cdot576x=(2\\,160+576a)x^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten ska vara noll</p><div class=\"facit-matte\">\\[2\\,160+576a=0\\]</div><div class=\"facit-matte\">\\[a=-\\frac{2\\,160}{576}=-\\frac{15}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-\\frac{15}{4}\\).</p></div>",
         "ledtrad": "<p>Vilka par av termer i de två faktorerna ger tillsammans \\(x^2\\)?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Använd binomialsatsen.</p>",
+    "ledtrad": "<p>Vilka värden på \\(k\\) ger de tre första termerna? Vilka termer kan tillsammans ge \\(x^2\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -43202,7 +43203,7 @@ window.BANKMATF1 = [
     "typ": "parameter ur nollkoefficient",
     "poang": "0/2/0",
     "t": "<p>Konstanten \\(p\\neq0\\). Bestäm \\(p\\) så att koefficienten framför \\(x^2\\) i \\((1-x)(1-px)^6\\) blir noll.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>För x² i produkten behövs antingen 1 gånger x²-termen eller −x gånger x-termen. Likställ summan av koefficienterna med noll.</p><div class=\"facit-matte\">\\[(1-px)^6=1-6px+15p^2x^2-\\dots\\]</div><p>\\(x^2\\)-termen i produkten: \\(15p^2x^2+(-x)(-6px)=(15p^2+6p)x^2\\). \\(15p^2+6p=0\\iff p(15p+6)=0\\iff p=-\\dfrac25\\), eftersom \\(p\\neq0\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-\\dfrac25\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av utvecklingen</p><div class=\"facit-matte\">\\[(1-px)^6=1-6px+15p^2x^2-\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x^2\\) i produkten</p><div class=\"facit-matte\">\\[1\\cdot15p^2x^2+(-x)\\cdot(-6px)=(15p^2+6p)x^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten ska vara noll</p><div class=\"facit-matte\">\\[15p^2+6p=0\\]</div><div class=\"facit-matte\">\\[3p(5p+2)=0\\]</div><div class=\"facit-matte\">\\[p=0\\quad\\text{eller}\\quad p=-\\frac25\\]</div><p>Enligt uppgiften är \\(p\\ne0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-\\frac25\\).</p></div>",
     "id": "1.758",
     "miniräknare": true,
     "geogebra": false,
@@ -43216,7 +43217,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm de tre första termerna i \\((1-px)^6\\). Vilka produkter ger \\(x^2\\)?</p>",
+    "ledtrad": "<p>Vilka är de tre första termerna i \\((1-px)^6\\)? Vilka produkter ger \\(x^2\\)?</p>",
     "traningsniva": 4
   },
   {
@@ -43226,7 +43227,7 @@ window.BANKMATF1 = [
     "typ": "parameter ur given koefficient",
     "poang": "0/2/0",
     "t": "<p>Koefficienten framför \\(x\\) i \\((3+cx)(2+5x)^6\\) är 4 416. Bestäm \\(c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Bara konstanttermen och x-termen i det andra uttrycket kan bidra till x i produkten. Räkna de två möjliga bidragen och addera.</p><div class=\"facit-matte\">\\[(2+5x)^6=64+960x+\\dots\\]</div><p>\\(x\\)-termen: \\(3\\cdot960x+cx\\cdot64=(2\\,880+64c)x\\).</p><div class=\"facit-matte\">\\[2\\,880+64c=4\\,416\\iff c=24\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=24\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av utvecklingen</p><div class=\"facit-matte\">\\[(2+5x)^6=2^6+6\\cdot2^5\\cdot5x+\\cdots=64+960x+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x\\) i produkten</p><div class=\"facit-matte\">\\[3\\cdot960x+cx\\cdot64=(2\\,880+64c)x\\]</div></li><li><p class=\"facit-rubrik\">Sätt koefficienten lika med det givna värdet</p><div class=\"facit-matte\">\\[2\\,880+64c=4\\,416\\]</div><div class=\"facit-matte\">\\[64c=1\\,536\\]</div><div class=\"facit-matte\">\\[c=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=24\\).</p></div>",
     "id": "1.759",
     "miniräknare": true,
     "geogebra": false,
@@ -43240,7 +43241,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du behöver bara de två första termerna i \\((2+5x)^6\\).</p>",
+    "ledtrad": "<p>Vilka termer i de två faktorerna ger tillsammans \\(x\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -43250,7 +43251,7 @@ window.BANKMATF1 = [
     "typ": "förhållande mellan koefficienter",
     "poang": "0/8/0",
     "t": "<p>Konstanten \\(b\\neq0\\).</p><ol type=\"a\"><li>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((3+bx)^5\\) är dubbelt så stor som koefficienten framför \\(x\\).</li><li>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((2+bx)^7\\) är 6 gånger så stor som koefficienten framför \\(x\\).</li><li>Bestäm \\(b\\) om koefficienterna framför \\(x\\) och \\(x^2\\) i \\((1+bx)^6\\) är lika.</li><li>Bestäm \\(b\\) om koefficienten framför \\(x^3\\) i \\((1+bx)^{10}\\) är dubbelt så stor som koefficienten framför \\(x^2\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Binomialsatsen ger koefficienterna för x och x². Eftersom b inte är noll får vi dividera ekvationen med b.</p><div class=\"facit-matte\">\\[(3+bx)^5=243+405bx+270b^2x^2+\\dots\\]</div><div class=\"facit-matte\">\\[270b^2=2\\cdot405b\\iff b=3\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ta fram de två koefficienterna med binomialsatsen. Dividera sedan villkorsekvationen med b, som inte är noll.</p><div class=\"facit-matte\">\\[(2+bx)^7=128+448bx+672b^2x^2+\\dots\\]</div><div class=\"facit-matte\">\\[672b^2=6\\cdot448b\\iff b=4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Likställ de två koefficienterna. Eftersom b inte är noll kan faktorn b förkortas.</p><div class=\"facit-matte\">\\[(1+bx)^6=1+6bx+15b^2x^2+\\dots\\]</div><div class=\"facit-matte\">\\[15b^2=6b\\iff b=\\dfrac25\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac25\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ta fram koefficienterna för x² och x³. Dividera villkorsekvationen med b², som inte är noll.</p><div class=\"facit-matte\">\\[(1+bx)^{10}=1+10bx+45b^2x^2+120b^3x^3+\\dots\\]</div><div class=\"facit-matte\">\\[120b^3=2\\cdot45b^2\\iff b=\\dfrac34\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac34\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom51\\cdot3^4\\cdot b=405b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom52\\cdot3^3\\cdot b^2=270b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^2\\) är dubbelt så stor</p><div class=\"facit-matte\">\\[270b^2=2\\cdot405b\\]</div><p>Dividera med \\(270b\\).</p><div class=\"facit-matte\">\\[b=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom71\\cdot2^6\\cdot b=448b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom72\\cdot2^5\\cdot b^2=672b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^2\\) är 6 gånger så stor</p><div class=\"facit-matte\">\\[672b^2=6\\cdot448b\\]</div><p>Dividera med \\(672b\\).</p><div class=\"facit-matte\">\\[b=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom61b=6b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom62b^2=15b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienterna är lika</p><div class=\"facit-matte\">\\[15b^2=6b\\]</div><p>Dividera med \\(15b\\).</p><div class=\"facit-matte\">\\[b=\\frac6{15}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac25\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom{10}2b^2=45b^2\\]</div><div class=\"facit-matte\">\\[x^3\\text{:}\\quad\\binom{10}3b^3=120b^3\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^3\\) är dubbelt så stor</p><div class=\"facit-matte\">\\[120b^3=2\\cdot45b^2\\]</div><p>Dividera med \\(120b^2\\).</p><div class=\"facit-matte\">\\[b=\\frac{90}{120}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac34\\).</p></div></div></div>",
     "id": "1.760",
     "miniräknare": true,
     "geogebra": false,
@@ -43293,7 +43294,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((3+bx)^5\\) är dubbelt så stor som koefficienten framför \\(x\\).",
         "t": "<p>Konstanten \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((3+bx)^5\\) är dubbelt så stor som koefficienten framför \\(x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Binomialsatsen ger koefficienterna för x och x². Eftersom b inte är noll får vi dividera ekvationen med b.</p><div class=\"facit-matte\">\\[(3+bx)^5=243+405bx+270b^2x^2+\\dots\\]</div><div class=\"facit-matte\">\\[270b^2=2\\cdot405b\\iff b=3\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=3\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom51\\cdot3^4\\cdot b=405b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom52\\cdot3^3\\cdot b^2=270b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^2\\) är dubbelt så stor</p><div class=\"facit-matte\">\\[270b^2=2\\cdot405b\\]</div><p>Dividera med \\(270b\\).</p><div class=\"facit-matte\">\\[b=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=3\\).</p></div>",
         "ledtrad": "<p>Skriv de tre första termerna och jämför koefficienterna.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -43303,7 +43304,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((2+bx)^7\\) är 6 gånger så stor som koefficienten framför \\(x\\).",
         "t": "<p>Konstanten \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^2\\) i \\((2+bx)^7\\) är 6 gånger så stor som koefficienten framför \\(x\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ta fram de två koefficienterna med binomialsatsen. Dividera sedan villkorsekvationen med b, som inte är noll.</p><div class=\"facit-matte\">\\[(2+bx)^7=128+448bx+672b^2x^2+\\dots\\]</div><div class=\"facit-matte\">\\[672b^2=6\\cdot448b\\iff b=4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=4\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom71\\cdot2^6\\cdot b=448b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom72\\cdot2^5\\cdot b^2=672b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^2\\) är 6 gånger så stor</p><div class=\"facit-matte\">\\[672b^2=6\\cdot448b\\]</div><p>Dividera med \\(672b\\).</p><div class=\"facit-matte\">\\[b=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=4\\).</p></div>",
         "ledtrad": "<p>Skriv de tre första termerna och jämför koefficienterna.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -43313,7 +43314,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Bestäm \\(b\\) om koefficienterna framför \\(x\\) och \\(x^2\\) i \\((1+bx)^6\\) är lika.",
         "t": "<p>Konstanten \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienterna framför \\(x\\) och \\(x^2\\) i \\((1+bx)^6\\) är lika.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Likställ de två koefficienterna. Eftersom b inte är noll kan faktorn b förkortas.</p><div class=\"facit-matte\">\\[(1+bx)^6=1+6bx+15b^2x^2+\\dots\\]</div><div class=\"facit-matte\">\\[15b^2=6b\\iff b=\\dfrac25\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac25\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x\\text{:}\\quad\\binom61b=6b\\]</div><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom62b^2=15b^2\\]</div></li><li><p class=\"facit-rubrik\">Koefficienterna är lika</p><div class=\"facit-matte\">\\[15b^2=6b\\]</div><p>Dividera med \\(15b\\).</p><div class=\"facit-matte\">\\[b=\\frac6{15}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac25\\).</p></div>",
         "ledtrad": "<p>Skriv de tre första termerna och sätt koefficienterna lika.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -43323,14 +43324,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Bestäm \\(b\\) om koefficienten framför \\(x^3\\) i \\((1+bx)^{10}\\) är dubbelt så stor som koefficienten framför \\(x^2\\).",
         "t": "<p>Konstanten \\(b\\neq0\\).</p><p>Bestäm \\(b\\) om koefficienten framför \\(x^3\\) i \\((1+bx)^{10}\\) är dubbelt så stor som koefficienten framför \\(x^2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ta fram koefficienterna för x² och x³. Dividera villkorsekvationen med b², som inte är noll.</p><div class=\"facit-matte\">\\[(1+bx)^{10}=1+10bx+45b^2x^2+120b^3x^3+\\dots\\]</div><div class=\"facit-matte\">\\[120b^3=2\\cdot45b^2\\iff b=\\dfrac34\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac34\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck koefficienterna i \\(b\\)</p><div class=\"facit-matte\">\\[x^2\\text{:}\\quad\\binom{10}2b^2=45b^2\\]</div><div class=\"facit-matte\">\\[x^3\\text{:}\\quad\\binom{10}3b^3=120b^3\\]</div></li><li><p class=\"facit-rubrik\">Koefficienten framför \\(x^3\\) är dubbelt så stor</p><div class=\"facit-matte\">\\[120b^3=2\\cdot45b^2\\]</div><p>Dividera med \\(120b^2\\).</p><div class=\"facit-matte\">\\[b=\\frac{90}{120}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac34\\).</p></div>",
         "ledtrad": "<p>Skriv de fyra första termerna och jämför.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Koefficienten framför \\(x^k\\) i \\((m+bx)^n\\) är \\(\\binom nk m^{n-k}b^k\\).</p>",
+    "ledtrad": "<p>Vilken koefficient har \\(x^k\\) i \\((m+bx)^n\\)? Vad kan du dividera med när \\(b\\ne0\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -43340,7 +43341,7 @@ window.BANKMATF1 = [
     "typ": "kvot mellan binomialkoefficienter",
     "poang": "0/2/0",
     "t": "<p>Låt \\(p\\) och \\(q\\) vara koefficienterna framför \\(x^4\\) respektive \\(x^5\\) i \\((1+x)^{40}\\). Bestäm \\(\\dfrac pq\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>De två koefficienterna är kombinationstalen fyrtio över fyra och fyrtio över fem. Skriv dem med fakulteter och förkorta de gemensamma faktorerna. \\(p=\\binom{40}{4}\\) och \\(q=\\binom{40}{5}\\).</p><div class=\"facit-matte\">\\[\\dfrac pq=\\dfrac{40!/(4!\\,36!)}{40!/(5!\\,35!)}=\\dfrac{5!\\,35!}{4!\\,36!}=\\dfrac{5}{36}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{36}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv koefficienterna med fakulteter</p><div class=\"facit-matte\">\\[p=\\binom{40}4=\\frac{40!}{4!\\cdot36!}\\qquad q=\\binom{40}5=\\frac{40!}{5!\\cdot35!}\\]</div></li><li><p class=\"facit-rubrik\">Dividera och förkorta</p><div class=\"facit-matte\">\\[\\frac pq=\\frac{40!}{4!\\cdot36!}\\cdot\\frac{5!\\cdot35!}{40!}=\\frac{5!}{4!}\\cdot\\frac{35!}{36!}=\\frac5{36}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{36}\\).</p></div>",
     "id": "1.761",
     "miniräknare": true,
     "geogebra": false,
@@ -43354,7 +43355,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv båda som fakulteter och förkorta.</p>",
+    "ledtrad": "<p>Hur skrivs de två binomialkoefficienterna med fakulteter? Vilka faktorer kan förkortas?</p>",
     "traningsniva": 3
   },
   {
@@ -43364,7 +43365,7 @@ window.BANKMATF1 = [
     "typ": "koefficient i produkt",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x\\) i \\((1+2x)^7(3+2x)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>En x-term i produkten uppstår från en konstantterm gånger en x-term, i någon av de två ordningarna. Termer med högre x-potens kan inte bidra. \\((1+2x)^7=1+14x+\\dots\\) och \\((3+2x)^4=81+216x+\\dots\\) \\(x\\)-termen: \\(1\\cdot216x+14x\\cdot81=(216+1\\,134)x\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 1 350</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av de två utvecklingarna</p><div class=\"facit-matte\">\\[(1+2x)^7=1+7\\cdot2x+\\cdots=1+14x+\\cdots\\]</div><div class=\"facit-matte\">\\[(3+2x)^4=3^4+4\\cdot3^3\\cdot2x+\\cdots=81+216x+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x\\) i produkten</p><div class=\"facit-matte\">\\[1\\cdot216x+14x\\cdot81=216x+1\\,134x=1\\,350x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 350.</p></div>",
     "id": "1.762",
     "miniräknare": true,
     "geogebra": false,
@@ -43377,7 +43378,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du behöver bara konstanttermen och \\(x\\)-termen i varje faktor.</p>",
+    "ledtrad": "<p>Vilka termer i de två faktorerna ger tillsammans \\(x\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -43387,7 +43388,7 @@ window.BANKMATF1 = [
     "typ": "koefficient i produkt",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x\\) i \\((2+x)^4(2-3x)^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>För x i produkten behövs konstant gånger x eller x gånger konstant. Ta bara fram dessa termer i de två utvecklingarna. \\((2+x)^4=16+32x+\\dots\\) och \\((2-3x)^4=16-96x+\\dots\\) \\(x\\)-termen: \\(16\\cdot(-96)+32\\cdot16=-1\\,536+512=-1\\,024\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> −1 024</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av de två utvecklingarna</p><div class=\"facit-matte\">\\[(2+x)^4=2^4+4\\cdot2^3\\cdot x+\\cdots=16+32x+\\cdots\\]</div><div class=\"facit-matte\">\\[(2-3x)^4=2^4+4\\cdot2^3\\cdot(-3x)+\\cdots=16-96x+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x\\) i produkten</p><div class=\"facit-matte\">\\[16\\cdot(-96x)+32x\\cdot16=-1\\,536x+512x=-1\\,024x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1 024.</p></div>",
     "id": "1.763",
     "miniräknare": true,
     "geogebra": false,
@@ -43400,7 +43401,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du behöver bara konstanttermen och \\(x\\)-termen i varje faktor.</p>",
+    "ledtrad": "<p>Vilka termer i de två faktorerna ger tillsammans \\(x\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -43410,7 +43411,7 @@ window.BANKMATF1 = [
     "typ": "koefficient i produkt",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x^2\\) i \\((2-3x)^2(1+4x)^7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>För x² kan exponenterna väljas som 0 + 2, 1 + 1 eller 2 + 0. Beräkna alla tre bidragen och addera deras koefficienter. \\((2-3x)^2=4-12x+9x^2\\) och \\((1+4x)^7=1+28x+336x^2+\\dots\\) \\(x^2\\)-termen: \\(4\\cdot336-12\\cdot28+9\\cdot1=1\\,344-336+9=1\\,017\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 1 017</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av de två utvecklingarna</p><div class=\"facit-matte\">\\[(2-3x)^2=4-12x+9x^2\\]</div><div class=\"facit-matte\">\\[(1+4x)^7=1+28x+336x^2+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x^2\\) i produkten</p><div class=\"facit-matte\">\\[4\\cdot336x^2-12x\\cdot28x+9x^2\\cdot1=1\\,344x^2-336x^2+9x^2=1\\,017x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 017.</p></div>",
     "id": "1.764",
     "miniräknare": true,
     "geogebra": false,
@@ -43423,7 +43424,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka par av termer ger \\(x^2\\)? Det finns tre sådana par.</p>",
+    "ledtrad": "<p>Vilka par av termer ger \\(x^2\\)? Hur många sådana par finns det?</p>",
     "traningsniva": 3
   },
   {
@@ -43433,7 +43434,7 @@ window.BANKMATF1 = [
     "typ": "koefficient i produkt",
     "poang": "0/2/0",
     "t": "<p>Bestäm koefficienten framför \\(x^2\\) i \\((1-2x)^6(2+x)^7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ta bara fram konstant-, x- och x²-termerna. I produkten ger exponentparen 0 + 2, 1 + 1 och 2 + 0 koefficienten för x². \\((1-2x)^6=1-12x+60x^2+\\dots\\) och \\((2+x)^7=128+448x+672x^2+\\dots\\) \\(x^2\\)-termen: \\(1\\cdot672+(-12)\\cdot448+60\\cdot128=672-5\\,376+7\\,680=2\\,976\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 2 976</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av de två utvecklingarna</p><div class=\"facit-matte\">\\[(1-2x)^6=1-12x+60x^2-\\cdots\\]</div><div class=\"facit-matte\">\\[(2+x)^7=128+448x+672x^2+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x^2\\) i produkten</p><div class=\"facit-matte\">\\[1\\cdot672x^2-12x\\cdot448x+60x^2\\cdot128=672x^2-5\\,376x^2+7\\,680x^2=2\\,976x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 976.</p></div>",
     "id": "1.765",
     "miniräknare": true,
     "geogebra": false,
@@ -43446,7 +43447,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka par av termer ger \\(x^2\\)? Det finns tre sådana par.</p>",
+    "ledtrad": "<p>Vilka par av termer ger \\(x^2\\)? Hur många sådana par finns det?</p>",
     "traningsniva": 3
   },
   {
@@ -43456,7 +43457,7 @@ window.BANKMATF1 = [
     "typ": "första termerna i en produkt",
     "poang": "1/2/0",
     "t": "<p>Bestäm de fyra första termerna i \\((2+3x)(1-2x)^8\\), ordnade efter stigande potenser av \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utveckla först den andra faktorn till och med x³. Multiplicera därefter med 2 + 3x och samla lika potenser. Termer av högre grad påverkar inte de fyra första.</p><div class=\"facit-matte\">\\[(1-2x)^8=1-16x+112x^2-448x^3+\\dots\\]</div><p>Multiplicera med \\(2+3x\\): konstant 2, \\(x\\): \\(-32+3=-29\\), \\(x^2\\): \\(224-48=176\\), \\(x^3\\): \\(-896+336=-560\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-29x+176x^2-560x^3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv början av utvecklingen</p><div class=\"facit-matte\">\\[(1-2x)^8=1-16x+112x^2-448x^3+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(2+3x\\)</p><table><tbody><tr><th>Potens</th><th>Från 2</th><th>Från \\(3x\\)</th><th>Koefficient</th></tr><tr><td>\\(x^0\\)</td><td>\\(2\\)</td><td></td><td>\\(2\\)</td></tr><tr><td>\\(x^1\\)</td><td>\\(-32\\)</td><td>\\(3\\)</td><td>\\(-29\\)</td></tr><tr><td>\\(x^2\\)</td><td>\\(224\\)</td><td>\\(-48\\)</td><td>\\(176\\)</td></tr><tr><td>\\(x^3\\)</td><td>\\(-896\\)</td><td>\\(336\\)</td><td>\\(-560\\)</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-29x+176x^2-560x^3\\).</p></div>",
     "id": "1.766",
     "miniräknare": true,
     "geogebra": false,
@@ -43469,7 +43470,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Utveckla först \\((1-2x)^8\\) till och med \\(x^3\\).</p>",
+    "ledtrad": "<p>Hur många termer av \\((1-2x)^8\\) behövs? Vilka produkter ger samma potens av \\(x\\)?</p>",
     "traningsniva": 4
   },
   {
@@ -43479,7 +43480,7 @@ window.BANKMATF1 = [
     "typ": "parameter i kvadrerat binom",
     "poang": "0/3/0",
     "t": "<p>Utvecklingen av \\(\\left(k-\\dfrac x2\\right)^6\\) innehåller termen \\(960x^2\\), där \\(k\\gt0\\).</p><ol type=\"a\"><li>Bestäm \\(k\\).</li><li>Bestäm koefficienten framför \\(x^3\\) när \\(k=4\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>För x² behövs två faktorer −x/2 och fyra faktorer k. Sätt koefficienten lika med 960. Eftersom k är positivt väljs den positiva fjärderoten. \\(x^2\\)-termen: \\(\\binom62k^4\\left(-\\dfrac12\\right)^2x^2=\\dfrac{15}{4}k^4x^2\\).</p><div class=\"facit-matte\">\\[\\dfrac{15}{4}k^4=960\\iff k^4=256\\iff k=4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj −x/2 från tre av de sex faktorerna och 4 från de andra tre. Den udda potensen av −1/2 gör koefficienten negativ.</p><div class=\"facit-matte\">\\[\\binom63\\cdot4^3\\left(-\\dfrac12\\right)^3=20\\cdot64\\cdot\\left(-\\dfrac18\\right)=-160\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> −160</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck termen med \\(x^2\\) i \\(k\\)</p><div class=\"facit-matte\">\\[\\binom62k^4\\left(-\\frac x2\\right)^2=15k^4\\cdot\\frac{x^2}4=\\frac{15}4k^4x^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt koefficienten lika med det givna värdet</p><div class=\"facit-matte\">\\[\\frac{15}4k^4=960\\]</div><div class=\"facit-matte\">\\[k^4=256\\]</div><p>Talet \\(k\\) är positivt.</p><div class=\"facit-matte\">\\[k=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(k=4\\) i termen med \\(x^3\\)</p><div class=\"facit-matte\">\\[\\binom63\\cdot4^3\\cdot\\left(-\\frac x2\\right)^3=20\\cdot64\\cdot\\left(-\\frac18\\right)x^3=-160x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −160.</p></div></div></div>",
     "id": "1.767",
     "miniräknare": true,
     "geogebra": false,
@@ -43514,7 +43515,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(k\\).",
         "t": "<p>Utvecklingen av \\(\\left(k-\\dfrac x2\\right)^6\\) innehåller termen \\(960x^2\\), där \\(k\\gt0\\).</p><p>Bestäm \\(k\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>För x² behövs två faktorer −x/2 och fyra faktorer k. Sätt koefficienten lika med 960. Eftersom k är positivt väljs den positiva fjärderoten. \\(x^2\\)-termen: \\(\\binom62k^4\\left(-\\dfrac12\\right)^2x^2=\\dfrac{15}{4}k^4x^2\\).</p><div class=\"facit-matte\">\\[\\dfrac{15}{4}k^4=960\\iff k^4=256\\iff k=4\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck termen med \\(x^2\\) i \\(k\\)</p><div class=\"facit-matte\">\\[\\binom62k^4\\left(-\\frac x2\\right)^2=15k^4\\cdot\\frac{x^2}4=\\frac{15}4k^4x^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt koefficienten lika med det givna värdet</p><div class=\"facit-matte\">\\[\\frac{15}4k^4=960\\]</div><div class=\"facit-matte\">\\[k^4=256\\]</div><p>Talet \\(k\\) är positivt.</p><div class=\"facit-matte\">\\[k=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\).</p></div>",
         "ledtrad": "<p>Skriv \\(x^2\\)-termen med \\(k\\) och lös ekvationen.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -43524,14 +43525,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm koefficienten framför \\(x^3\\) när \\(k=4\\).",
         "t": "<p>Utvecklingen av \\(\\left(k-\\dfrac x2\\right)^6\\) innehåller termen \\(960x^2\\), där \\(k\\gt0\\).</p><p>Bestäm koefficienten framför \\(x^3\\) när \\(k=4\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj −x/2 från tre av de sex faktorerna och 4 från de andra tre. Den udda potensen av −1/2 gör koefficienten negativ.</p><div class=\"facit-matte\">\\[\\binom63\\cdot4^3\\left(-\\dfrac12\\right)^3=20\\cdot64\\cdot\\left(-\\dfrac18\\right)=-160\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> −160</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(k=4\\) i termen med \\(x^3\\)</p><div class=\"facit-matte\">\\[\\binom63\\cdot4^3\\cdot\\left(-\\frac x2\\right)^3=20\\cdot64\\cdot\\left(-\\frac18\\right)x^3=-160x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −160.</p></div>",
         "ledtrad": "<p>Använd \\(\\binom63k^3\\left(-\\tfrac12\\right)^3\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Allmän term: \\(\\binom6jk^{6-j}\\left(-\\tfrac x2\\right)^j\\).</p>",
+    "ledtrad": "<p>Hur ser den allmänna termen ut? Vilket värde på exponenten behövs?</p>",
     "traningsniva": 3
   },
   {
@@ -43541,7 +43542,7 @@ window.BANKMATF1 = [
     "typ": "binomialsatsen med rötter",
     "poang": "0/3/1",
     "t": "<p>Binomialsatsen kan användas för att räkna exakt med rötter.</p><ol type=\"a\"><li>Skriv \\((1+\\sqrt2)^5\\) på formen \\(a+b\\sqrt2\\). Ange \\(a\\).</li><li>Skriv \\((1+\\sqrt2)^5\\) på formen \\(a+b\\sqrt2\\). Ange \\(b\\).</li><li>Beräkna \\((3+\\sqrt8)^4-(3-\\sqrt8)^4\\) exakt.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Utveckla med koefficienterna 1, 5, 10, 10, 5, 1. Jämna potenser av roten ger heltal och udda potenser ger en multipel av roten. Samla de två typerna var för sig.</p><div class=\"facit-matte\">\\[(1+\\sqrt2)^5=1+5\\sqrt2+10\\cdot2+10\\cdot2\\sqrt2+5\\cdot4+4\\sqrt2=41+29\\sqrt2\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=41\\) (och \\(b=29\\))</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>För b behöver vi de udda rotpotenserna i binomialutvecklingen: den första, tredje och femte potensen. Förenkla dem till multipler av roten. Termerna med \\(\\sqrt2\\): \\(5\\sqrt2+20\\sqrt2+4\\sqrt2=29\\sqrt2\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=29\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>De jämna y-potenserna tar ut varandra när utvecklingarna subtraheras, medan de udda dubbleras. Ersätt sedan y med roten ur åtta.</p><div class=\"facit-matte\">\\[(3+y)^4-(3-y)^4=2\\left(4\\cdot27y+4\\cdot3y^3\\right)=216y+24y^3\\]</div><p>Med \\(y=\\sqrt8=2\\sqrt2\\): \\(432\\sqrt2+24\\cdot16\\sqrt2=816\\sqrt2\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(816\\sqrt2\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 5, 10, 10, 5, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[1+5\\sqrt2+10(\\sqrt2)^2+10(\\sqrt2)^3+5(\\sqrt2)^4+(\\sqrt2)^5\\]</div></li><li><p class=\"facit-rubrik\">Förenkla potenserna av \\(\\sqrt2\\)</p><div class=\"facit-matte\">\\[1+5\\sqrt2+20+20\\sqrt2+20+4\\sqrt2=41+29\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=41\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 5, 10, 10, 5, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[1+5\\sqrt2+10(\\sqrt2)^2+10(\\sqrt2)^3+5(\\sqrt2)^4+(\\sqrt2)^5\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(\\sqrt2\\)</p><p>Bara udda potenser av \\(\\sqrt2\\) ger termer med \\(\\sqrt2\\).</p><div class=\"facit-matte\">\\[5\\sqrt2+20\\sqrt2+4\\sqrt2=29\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=29\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(y=\\sqrt8\\) och utveckla</p><div class=\"facit-matte\">\\[(3+y)^4=81+108y+54y^2+12y^3+y^4\\]</div><div class=\"facit-matte\">\\[(3-y)^4=81-108y+54y^2-12y^3+y^4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><p>Termerna med jämna potenser av \\(y\\) tar ut varandra.</p><div class=\"facit-matte\">\\[216y+24y^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=\\sqrt8\\)</p><div class=\"facit-matte\">\\[216\\sqrt8+24\\cdot8\\sqrt8=408\\sqrt8=816\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(816\\sqrt2\\).</p></div></div></div>",
     "id": "1.768",
     "miniräknare": true,
     "geogebra": false,
@@ -43580,7 +43581,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Skriv \\((1+\\sqrt2)^5\\) på formen \\(a+b\\sqrt2\\). Ange \\(a\\).",
         "t": "<p>Binomialsatsen kan användas för att räkna exakt med rötter.</p><p>Skriv \\((1+\\sqrt2)^5\\) på formen \\(a+b\\sqrt2\\). Ange \\(a\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utveckla med koefficienterna 1, 5, 10, 10, 5, 1. Jämna potenser av roten ger heltal och udda potenser ger en multipel av roten. Samla de två typerna var för sig.</p><div class=\"facit-matte\">\\[(1+\\sqrt2)^5=1+5\\sqrt2+10\\cdot2+10\\cdot2\\sqrt2+5\\cdot4+4\\sqrt2=41+29\\sqrt2\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=41\\) (och \\(b=29\\))</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 5, 10, 10, 5, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[1+5\\sqrt2+10(\\sqrt2)^2+10(\\sqrt2)^3+5(\\sqrt2)^4+(\\sqrt2)^5\\]</div></li><li><p class=\"facit-rubrik\">Förenkla potenserna av \\(\\sqrt2\\)</p><div class=\"facit-matte\">\\[1+5\\sqrt2+20+20\\sqrt2+20+4\\sqrt2=41+29\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=41\\).</p></div>",
         "ledtrad": "<p>Utveckla och använd att \\((\\sqrt2)^2=2\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -43590,7 +43591,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Skriv \\((1+\\sqrt2)^5\\) på formen \\(a+b\\sqrt2\\). Ange \\(b\\).",
         "t": "<p>Binomialsatsen kan användas för att räkna exakt med rötter.</p><p>Skriv \\((1+\\sqrt2)^5\\) på formen \\(a+b\\sqrt2\\). Ange \\(b\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>För b behöver vi de udda rotpotenserna i binomialutvecklingen: den första, tredje och femte potensen. Förenkla dem till multipler av roten. Termerna med \\(\\sqrt2\\): \\(5\\sqrt2+20\\sqrt2+4\\sqrt2=29\\sqrt2\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=29\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 5, 10, 10, 5, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[1+5\\sqrt2+10(\\sqrt2)^2+10(\\sqrt2)^3+5(\\sqrt2)^4+(\\sqrt2)^5\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(\\sqrt2\\)</p><p>Bara udda potenser av \\(\\sqrt2\\) ger termer med \\(\\sqrt2\\).</p><div class=\"facit-matte\">\\[5\\sqrt2+20\\sqrt2+4\\sqrt2=29\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=29\\).</p></div>",
         "ledtrad": "<p>Samla de termer som innehåller en udda potens av \\(\\sqrt2\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -43600,14 +43601,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Beräkna \\((3+\\sqrt8)^4-(3-\\sqrt8)^4\\) exakt.",
         "t": "<p>Binomialsatsen kan användas för att räkna exakt med rötter.</p><p>Beräkna \\((3+\\sqrt8)^4-(3-\\sqrt8)^4\\) exakt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>De jämna y-potenserna tar ut varandra när utvecklingarna subtraheras, medan de udda dubbleras. Ersätt sedan y med roten ur åtta.</p><div class=\"facit-matte\">\\[(3+y)^4-(3-y)^4=2\\left(4\\cdot27y+4\\cdot3y^3\\right)=216y+24y^3\\]</div><p>Med \\(y=\\sqrt8=2\\sqrt2\\): \\(432\\sqrt2+24\\cdot16\\sqrt2=816\\sqrt2\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(816\\sqrt2\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(y=\\sqrt8\\) och utveckla</p><div class=\"facit-matte\">\\[(3+y)^4=81+108y+54y^2+12y^3+y^4\\]</div><div class=\"facit-matte\">\\[(3-y)^4=81-108y+54y^2-12y^3+y^4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><p>Termerna med jämna potenser av \\(y\\) tar ut varandra.</p><div class=\"facit-matte\">\\[216y+24y^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=\\sqrt8\\)</p><div class=\"facit-matte\">\\[216\\sqrt8+24\\cdot8\\sqrt8=408\\sqrt8=816\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(816\\sqrt2\\).</p></div>",
         "ledtrad": "<p>Vilka termer tar ut varandra när de två utvecklingarna subtraheras?</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Udda potenser av en rot ger rottermer.</p>",
+    "ledtrad": "<p>Vilka potenser av en kvadratrot blir heltal?</p>",
     "traningsniva": 4
   },
   {
@@ -43617,7 +43618,7 @@ window.BANKMATF1 = [
     "typ": "exakt beräkning med binomialsatsen",
     "poang": "1/1/0",
     "t": "<p>Beräkna \\(1\\,005^4\\) exakt genom att skriva \\(1\\,005=1\\,000+5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Binomialsatsen gör det möjligt att räkna med de enkla talen 1 000 och 5. Använd koefficienterna 1, 4, 6, 4, 1 och addera alla fem termer exakt.</p><div class=\"facit-matte\">\\[(1\\,000+5)^4=10^{12}+4\\cdot10^9\\cdot5+6\\cdot10^6\\cdot25+4\\cdot10^3\\cdot125+625\\]</div><div class=\"facit-matte\">\\[=1\\,000\\,000\\,000\\,000+20\\,000\\,000\\,000+150\\,000\\,000+500\\,000+625=1\\,020\\,150\\,500\\,625\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 020 150 500 625</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen: använd raden 1, 4, 6, 4, 1 i Pascals triangel</p><div class=\"facit-matte\">\\[(1\\,000+5)^4=1\\,000^4+4\\cdot1\\,000^3\\cdot5+6\\cdot1\\,000^2\\cdot5^2+4\\cdot1\\,000\\cdot5^3+5^4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna varje term</p><table><tbody><tr><th>Term</th><th>Värde</th></tr><tr><td>\\(1 000^4\\)</td><td>1 000 000 000 000</td></tr><tr><td>\\(4\\cdot1 000^3\\cdot5\\)</td><td>20 000 000 000</td></tr><tr><td>\\(6\\cdot1 000^2\\cdot25\\)</td><td>150 000 000</td></tr><tr><td>\\(4\\cdot1 000\\cdot125\\)</td><td>500 000</td></tr><tr><td>\\(5^4\\)</td><td>625</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Addera termerna</p><div class=\"facit-matte\">\\[1\\,020\\,150\\,500\\,625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 020 150 500 625.</p></div>",
     "id": "1.769",
     "miniräknare": false,
     "geogebra": false,
@@ -43630,7 +43631,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Utveckla \\((1\\,000+5)^4\\) och räkna term för term.</p>",
+    "ledtrad": "<p>Vilka koefficienter har rad 4 i Pascals triangel? Räkna term för term.</p>",
     "traningsniva": 3
   },
   {
@@ -43640,7 +43641,7 @@ window.BANKMATF1 = [
     "typ": "ekvation med binomialsatsen",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen \\((3+x)^4+(3-x)^4=386\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>När ett plusuttryck och ett minusuttryck adderas försvinner de udda x-potenserna. Efter faktorisering används att en kvadrat inte kan vara negativ. Termerna med udda potenser tar ut varandra:</p><div class=\"facit-matte\">\\[(3+x)^4+(3-x)^4=2(81+54x^2+x^4)\\]</div><div class=\"facit-matte\">\\[2(81+54x^2+x^4)=386\\iff x^4+54x^2-112=0\\iff(x^2-2)(x^2+56)=0\\]</div><div class=\"facit-matte\">\\[x^2=2\\iff x=\\pm\\sqrt2\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm\\sqrt2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med binomialsatsen</p><div class=\"facit-matte\">\\[(3+x)^4=81+108x+54x^2+12x^3+x^4\\]</div><div class=\"facit-matte\">\\[(3-x)^4=81-108x+54x^2-12x^3+x^4\\]</div></li><li><p class=\"facit-rubrik\">Addera och sätt in i ekvationen</p><p>Termerna med udda potenser tar ut varandra.</p><div class=\"facit-matte\">\\[162+108x^2+2x^4=386\\]</div><div class=\"facit-matte\">\\[x^4+54x^2-112=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(t=x^2\\) och lös andragradsekvationen</p><div class=\"facit-matte\">\\[t^2+54t-112=0\\]</div><div class=\"facit-matte\">\\[t=-27\\pm\\sqrt{27^2+112}=-27\\pm29\\]</div><div class=\"facit-matte\">\\[t=2\\quad\\text{eller}\\quad t=-56\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><p>En kvadrat är inte negativ, så \\(x^2=2\\).</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm\\sqrt2\\).</p></div>",
     "id": "1.770",
     "miniräknare": true,
     "geogebra": false,
@@ -43688,7 +43689,7 @@ window.BANKMATF1 = [
     "typ": "bestämma exponent och parameter",
     "poang": "0/2/1",
     "t": "<p>Utvecklingen av \\((1+ax)^n\\) börjar \\(1+8x+30x^2+\\dots\\)</p><ol type=\"a\"><li>Bestäm \\(n\\).</li><li>Bestäm koefficienten framför \\(x^3\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Binomialsatsen ger koefficienterna na och n(n − 1)a²/2. Använd den första för att uttrycka a med n och sätt in i den andra. \\(na=8\\) och \\(\\dfrac{n(n-1)}{2}a^2=30\\). Insättning av \\(a=\\dfrac8n\\): \\(\\dfrac{n(n-1)}{2}\\cdot\\dfrac{64}{n^2}=30\\iff32(n-1)=30n\\iff n=16\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=16\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Av x-koefficienten följer na = 8. Med n = 16 blir a = 1/2. Välj ax från tre av de sexton faktorerna. \\(n=16\\) och \\(a=\\dfrac{8}{16}=\\dfrac12\\): \\(\\binom{16}{3}\\left(\\dfrac12\\right)^3=\\dfrac{560}{8}=70\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 70</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp två ekvationer</p><div class=\"facit-matte\">\\[na=8\\]</div><div class=\"facit-matte\">\\[\\frac{n(n-1)}2a^2=30\\]</div></li><li><p class=\"facit-rubrik\">Uttryck \\(a\\) med \\(n\\) och sätt in</p><div class=\"facit-matte\">\\[a=\\frac8n\\]</div><div class=\"facit-matte\">\\[\\frac{n(n-1)}2\\cdot\\frac{64}{n^2}=30\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ekvationen</p><div class=\"facit-matte\">\\[\\frac{32(n-1)}n=30\\]</div><div class=\"facit-matte\">\\[32n-32=30n\\]</div><div class=\"facit-matte\">\\[n=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=16\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp två ekvationer och lös ut \\(n\\)</p><div class=\"facit-matte\">\\[na=8\\qquad\\frac{n(n-1)}2a^2=30\\]</div><p>Insättning av \\(a=\\frac8n\\) i den andra ekvationen ger \\(n=16\\).</p></li><li><p class=\"facit-rubrik\">Beräkna \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac8{16}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom{16}3\\left(\\frac12\\right)^3=\\frac{560}8=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70.</p></div></div></div>",
     "id": "1.772",
     "miniräknare": true,
     "geogebra": false,
@@ -43722,7 +43723,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(n\\).",
         "t": "<p>Utvecklingen av \\((1+ax)^n\\) börjar \\(1+8x+30x^2+\\dots\\)</p><p>Bestäm \\(n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Binomialsatsen ger koefficienterna na och n(n − 1)a²/2. Använd den första för att uttrycka a med n och sätt in i den andra. \\(na=8\\) och \\(\\dfrac{n(n-1)}{2}a^2=30\\). Insättning av \\(a=\\dfrac8n\\): \\(\\dfrac{n(n-1)}{2}\\cdot\\dfrac{64}{n^2}=30\\iff32(n-1)=30n\\iff n=16\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=16\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp två ekvationer</p><div class=\"facit-matte\">\\[na=8\\]</div><div class=\"facit-matte\">\\[\\frac{n(n-1)}2a^2=30\\]</div></li><li><p class=\"facit-rubrik\">Uttryck \\(a\\) med \\(n\\) och sätt in</p><div class=\"facit-matte\">\\[a=\\frac8n\\]</div><div class=\"facit-matte\">\\[\\frac{n(n-1)}2\\cdot\\frac{64}{n^2}=30\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ekvationen</p><div class=\"facit-matte\">\\[\\frac{32(n-1)}n=30\\]</div><div class=\"facit-matte\">\\[32n-32=30n\\]</div><div class=\"facit-matte\">\\[n=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=16\\).</p></div>",
         "ledtrad": "<p>Ställ upp två ekvationer med koefficienterna för \\(x\\) och \\(x^2\\).</p>",
         "niva": "A",
         "poang": "0/1/1",
@@ -43732,14 +43733,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm koefficienten framför \\(x^3\\).",
         "t": "<p>Utvecklingen av \\((1+ax)^n\\) börjar \\(1+8x+30x^2+\\dots\\)</p><p>Det gäller att \\(n=16\\).</p><p>Bestäm koefficienten framför \\(x^3\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Av x-koefficienten följer na = 8. Med n = 16 blir a = 1/2. Välj ax från tre av de sexton faktorerna. \\(n=16\\) och \\(a=\\dfrac{8}{16}=\\dfrac12\\): \\(\\binom{16}{3}\\left(\\dfrac12\\right)^3=\\dfrac{560}{8}=70\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 70</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp två ekvationer och lös ut \\(n\\)</p><div class=\"facit-matte\">\\[na=8\\qquad\\frac{n(n-1)}2a^2=30\\]</div><p>Insättning av \\(a=\\frac8n\\) i den andra ekvationen ger \\(n=16\\).</p></li><li><p class=\"facit-rubrik\">Beräkna \\(a\\)</p><div class=\"facit-matte\">\\[a=\\frac8{16}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom{16}3\\left(\\frac12\\right)^3=\\frac{560}8=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70.</p></div>",
         "ledtrad": "<p>Bestäm först \\(a\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Koefficienterna är \\(\\binom nk a^k\\).</p>",
+    "ledtrad": "<p>Vilka två ekvationer ger koefficienterna framför \\(x\\) och \\(x^2\\)?</p>",
     "traningsniva": 4
   },
   {
@@ -43749,7 +43750,7 @@ window.BANKMATF1 = [
     "typ": "lika koefficienter",
     "poang": "0/1/2",
     "t": "<p>Låt \\(n\\ge3\\) vara ett heltal. I utvecklingen av \\((2+x)^n\\) är koefficienterna framför \\(x^2\\) och \\(x^3\\) lika. Bestäm koefficienten framför \\(x^4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Binomialsatsen ger de två koefficienterna. Dividera likheten med den positiva x²-koefficienten för att lösa ut n. Använd sedan detta n för x⁴-koefficienten.</p><div class=\"facit-matte\">\\[\\binom n22^{n-2}=\\binom n32^{n-3}\\iff2=\\dfrac{n-2}{3}\\iff n=8\\]</div><p>Koefficienten för \\(x^4\\): \\(\\binom842^4=70\\cdot16=1\\,120\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 1 120</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt koefficienterna lika</p><div class=\"facit-matte\">\\[\\binom n2\\cdot2^{n-2}=\\binom n3\\cdot2^{n-3}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med \\(\\binom n2\\cdot2^{n-3}\\)</p><div class=\"facit-matte\">\\[2=\\frac{n-2}3\\]</div><div class=\"facit-matte\">\\[n=8\\]</div></li><li><p class=\"facit-rubrik\">Beräkna koefficienten</p><div class=\"facit-matte\">\\[\\binom84\\cdot2^4=70\\cdot16=1\\,120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 120.</p></div>",
     "id": "1.773",
     "miniräknare": true,
     "geogebra": false,
@@ -43762,7 +43763,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv kvoten mellan de två koefficienterna och förenkla.</p>",
+    "ledtrad": "<p>Hur skrivs de två koefficienterna med \\(n\\)? Vad kan förkortas när de sätts lika?</p>",
     "traningsniva": 4
   },
   {
@@ -43772,7 +43773,7 @@ window.BANKMATF1 = [
     "typ": "trinom genom faktorisering",
     "poang": "0/1/2",
     "t": "<p>Bestäm koefficienten framför \\(x^2\\) i \\((2x^2+3x+1)^7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Faktorisera först grunduttrycket till två binom. I produkten kan x² uppstå från konstant gånger x², x gånger x eller x² gånger konstant. \\(2x^2+3x+1=(1+x)(1+2x)\\), så uttrycket är \\((1+x)^7(1+2x)^7\\).</p><div class=\"facit-matte\">\\[(1+x)^7=1+7x+21x^2+\\dots\\]</div><div class=\"facit-matte\">\\[(1+2x)^7=1+14x+84x^2+\\dots\\]</div><p>\\(x^2\\): \\(84+7\\cdot14+21=203\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 203</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycket i parentesen</p><div class=\"facit-matte\">\\[2x^2+3x+1=(1+x)(1+2x)\\]</div><div class=\"facit-matte\">\\[(2x^2+3x+1)^7=(1+x)^7(1+2x)^7\\]</div></li><li><p class=\"facit-rubrik\">Skriv början av de två utvecklingarna</p><div class=\"facit-matte\">\\[(1+x)^7=1+7x+21x^2+\\cdots\\]</div><div class=\"facit-matte\">\\[(1+2x)^7=1+14x+84x^2+\\cdots\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna med \\(x^2\\) i produkten</p><div class=\"facit-matte\">\\[1\\cdot84x^2+7x\\cdot14x+21x^2\\cdot1=84x^2+98x^2+21x^2=203x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 203.</p></div>",
     "id": "1.774",
     "miniräknare": true,
     "geogebra": false,
@@ -43785,7 +43786,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktorisera trinomet först.</p>",
+    "ledtrad": "<p>Går det att faktorisera uttrycket i parentesen?</p>",
     "traningsniva": 5
   },
   {

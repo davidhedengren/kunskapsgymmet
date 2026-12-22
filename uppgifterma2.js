@@ -35799,7 +35799,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "exponentialekvation med decimalsvar",
     "t": "<p>Lös ekvationen \\(10^x=500\\).</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(10^x=a\\) betyder att \\(x=\\lg a\\)</p><div class=\"facit-matte\">\\[10^x=500\\Leftrightarrow x=\\lg500\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med miniräknare och avrunda till tre decimaler</p><div class=\"facit-matte\">\\[x\\approx2{,}699\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx2{,}699\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(10^x=500\\) betyder att \\(x=\\lg500\\)</p><div class=\"facit-matte\">\\[x=\\lg500\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(\\lg500\\) med räknaren</p><div class=\"facit-matte\">\\[x\\approx2{,}699\\]</div><p>Rimligt: 500 ligger mellan \\(10^2\\) och \\(10^3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx2{,}699\\)</p></div>",
     "familj": "Logaritm som invers till exponentialfunktion",
     "formaga": [
       "procedur"
@@ -35814,7 +35814,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 2.6989700043360187,
-    "tolerans": 0.0005
+    "tolerans": 0.0005,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1098",
@@ -35828,7 +35829,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "mellan vilka heltal en logaritm ligger",
     "t": "<p>Mellan vilka två heltal som följer på varandra ligger \\(\\lg 4500\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ringa in 4500 mellan två tiopotenser</p><div class=\"facit-matte\">\\[10^3=1000\\lt 4500\\lt 10\\,000=10^4\\]</div></li><li><p class=\"facit-rubrik\">lg av tiopotenserna är 3 och 4, och lg växer med talet</p><div class=\"facit-matte\">\\[3\\lt \\lg4500\\lt 4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 3 och 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">4500 ligger mellan \\(10^3\\) och \\(10^4\\)</p><div class=\"facit-matte\">\\[1000\\lt4500\\lt10\\,000\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg\\) växer med talet: \\(\\lg10^3=3\\) och \\(\\lg10^4=4\\)</p><div class=\"facit-matte\">\\[3\\lt\\lg4500\\lt4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 3 och 4.</p></div>",
     "familj": "Bestämma logaritmvärden",
     "formaga": [
       "begrepp"
@@ -35861,7 +35862,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "mindre heltal",
       "större heltal"
     ],
-    "kgInstruktion": "Skriv det mindre heltalet först."
+    "kgInstruktion": "Skriv det mindre heltalet först.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1099",
@@ -35934,7 +35936,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "logaritm av en produkt av tiopotenser",
     "t": "<p>Bestäm \\(\\lg\\left(10^{2{,}5}\\cdot10^{1{,}5}\\right)\\) utan räknare.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid multiplikation adderas exponenterna</p><div class=\"facit-matte\">\\[10^{2{,}5}\\cdot10^{1{,}5}=10^{4}\\]</div></li><li><p class=\"facit-rubrik\">lg av en tiopotens är exponenten</p><div class=\"facit-matte\">\\[\\lg10^{4}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen \\(10^a\\cdot10^b=10^{a+b}\\)</p><div class=\"facit-matte\">\\[10^{2{,}5}\\cdot10^{1{,}5}=10^{2{,}5+1{,}5}\\]</div><div class=\"facit-matte\">\\[=10^4\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg\\) av en tiopotens är exponenten</p><div class=\"facit-matte\">\\[\\lg10^4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Bestämma logaritmvärden",
     "formaga": [
       "procedur",
@@ -35950,7 +35952,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1102",
@@ -35993,7 +35996,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tiopotens med förskjuten exponent",
     "t": "<p>Lös ekvationen \\(10^{x-4}=0{,}1\\) utan räknare.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,1 som en tiopotens</p><div class=\"facit-matte\">\\[0{,}1=10^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas, så exponenterna måste vara lika</p><div class=\"facit-matte\">\\[x-4=-1\\Rightarrow x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv högerledet som en tiopotens: \\(0{,}1=10^{-1}\\)</p><div class=\"facit-matte\">\\[10^{x-4}=10^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas: exponenterna är lika</p><div class=\"facit-matte\">\\[x-4=-1\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Logaritm som invers till exponentialfunktion",
     "formaga": [
       "procedur"
@@ -36008,7 +36011,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1104",
@@ -36023,7 +36027,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "koncentration ur pH",
     "t": "<p>En läsk har pH 3,2. Bestäm vätejonkoncentrationen \\([\\mathrm H^+]\\) om \\(\\mathrm{pH}=-\\lg[\\mathrm H^+]\\).</p>",
     "kgInstruktion": "Svara i mol/dm³. Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt tecken så att \\(\\lg[\\mathrm H^+]\\) står ensam</p><div class=\"facit-matte\">\\[-\\lg[\\mathrm H^+]=3{,}2\\Rightarrow\\lg[\\mathrm H^+]=-3{,}2\\]</div></li><li><p class=\"facit-rubrik\">Skriv om till exponentialform</p><div class=\"facit-matte\">\\[[\\mathrm H^+]=10^{-3{,}2}\\approx6{,}3\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}3\\cdot10^{-4}\\) mol/dm³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\mathrm{pH}=3{,}2\\) ger \\(\\lg[\\mathrm H^+]=-3{,}2\\)</p><div class=\"facit-matte\">\\[-\\lg[\\mathrm H^+]=3{,}2\\]</div><div class=\"facit-matte\">\\[\\lg[\\mathrm H^+]=-3{,}2\\]</div></li><li><p class=\"facit-rubrik\">Skriv om till en tiopotens: \\([\\mathrm H^+]=10^{-3{,}2}\\)</p><div class=\"facit-matte\">\\[[\\mathrm H^+]\\approx6{,}3\\cdot10^{-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}3\\cdot10^{-4}\\) mol/dm³</p></div>",
     "familj": "Logaritm som invers till exponentialfunktion",
     "formaga": [
       "procedur"
@@ -36038,7 +36042,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 0.000630957344480193,
-    "tolerans": 5e-06
+    "tolerans": 5e-06,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1105",
@@ -36053,7 +36058,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "ljudnivå när intensiteten fördubblas",
     "t": "<p>Ljudnivån i decibel är \\(L=10\\cdot\\lg\\dfrac{I}{I_0}\\). Hur många decibel ökar ljudnivån när ljudintensiteten \\(I\\) fördubblas?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen är skillnaden mellan ljudnivåerna</p><div class=\"facit-matte\">\\[L_2-L_1=10\\lg\\frac{2I}{I_0}-10\\lg\\frac{I}{I_0}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmlagen \\(\\lg a-\\lg b=\\lg\\frac ab\\) ger \\(\\lg2\\)</p><div class=\"facit-matte\">\\[=10\\lg2\\approx3{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 3,0 dB</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen är \\(L_2-L_1\\) med intensiteten \\(2I\\)</p><div class=\"facit-matte\">\\[L_2-L_1=10\\lg\\frac{2I}{I_0}-10\\lg\\frac{I}{I_0}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmlagen \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[=10\\lg\\frac{2I/I_0}{I/I_0}\\]</div><div class=\"facit-matte\">\\[=10\\lg2\\]</div><div class=\"facit-matte\">\\[\\approx3{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,0 dB</p></div>",
     "familj": "Bestämma logaritmvärden",
     "formaga": [
       "procedur",
@@ -36069,7 +36074,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3.010299956639812,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1106",
@@ -36083,7 +36089,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "jämföra jordskalv på Richterskalan",
     "t": "<p>Ett jordskalvs magnitud kan beräknas med \\(M=\\lg\\dfrac{A}{A_0}\\), där \\(A\\) är utslaget på en seismograf. Hur många gånger större är utslaget vid ett skalv med \\(M=6\\) än vid ett med \\(M=4\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om varje magnitud till exponentialform</p><div class=\"facit-matte\">\\[\\frac{A_6}{A_0}=10^6,\\quad\\frac{A_4}{A_0}=10^4\\]</div></li><li><p class=\"facit-rubrik\">\\(A_0\\) tar ut varandra när utslagen jämförs</p><div class=\"facit-matte\">\\[\\frac{A_6}{A_4}=\\frac{10^6}{10^4}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 gånger större</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om varje magnitud: \\(\\frac{A}{A_0}=10^M\\)</p><div class=\"facit-matte\">\\[\\frac{A_6}{A_0}=10^6\\]</div><div class=\"facit-matte\">\\[\\frac{A_4}{A_0}=10^4\\]</div></li><li><p class=\"facit-rubrik\">\\(A_0\\) tar ut varandra när utslagen jämförs</p><div class=\"facit-matte\">\\[\\frac{A_6}{A_4}=\\frac{10^6}{10^4}\\]</div><div class=\"facit-matte\">\\[=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 gånger större</p></div>",
     "familj": "Bestämma logaritmvärden",
     "formaga": [
       "begrepp",
@@ -36099,7 +36105,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 100,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1107",
@@ -36113,7 +36120,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "logaritm av en kvadrat",
     "t": "<p>Lös ekvationen \\(\\lg\\left(x^2\\right)=2\\), där \\(x\\gt 0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om till exponentialform</p><div class=\"facit-matte\">\\[x^2=10^2=100\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(x\\gt 0\\) utesluter \\(x=-10\\)</p><div class=\"facit-matte\">\\[x=10\\quad(x\\gt 0)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\lg(x^2)=2\\) betyder \\(x^2=10^2\\)</p><div class=\"facit-matte\">\\[x^2=100\\]</div></li><li><p class=\"facit-rubrik\">\\(x=\\pm10\\), men villkoret \\(x\\gt0\\) utesluter \\(-10\\)</p><div class=\"facit-matte\">\\[x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
     "familj": "Logaritm som invers till exponentialfunktion",
     "formaga": [
       "procedur"
@@ -36128,7 +36135,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 10,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1108",

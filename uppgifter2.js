@@ -34007,7 +34007,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "laddning ur vinkel",
     "poang": "(0/2/0)",
-    "t": "<p>En kula med massan 5,0 g hänger i ett snöre i ett horisontellt elektriskt fält med styrkan \\(1{,}0\\cdot10^5\\) N/C. Snöret bildar vinkeln 20° med lodlinjen. Bestäm kulans laddning.</p>",
+    "t": "<p>En kula som väger 5,0 g hänger i ett snöre. Ett horisontellt elektriskt fält med styrkan \\(1{,}0\\cdot10^5\\) N/C får snöret att luta 20° från lodlinjen. Hur stor är kulans laddning?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kulan hänger stilla</p><p>Snörkraftens lodräta del är lika stor som tyngdkraften. Den vågräta delen är lika stor som den elektriska kraften.</p></li><li><p class=\"facit-rubrik\">Vinkeln mot lodlinjen: \\(\\tan v=\\dfrac{qE}{mg}\\), lös ut \\(q\\)</p><div class=\"facit-matte\">\\[q=\\frac{0{,}0050\\cdot9{,}82\\cdot\\tan20^\\circ}{1{,}0\\cdot10^5}\\approx1{,}8\\cdot10^{-7}\\ \\mathrm{C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulans laddning är 1,8·10⁻⁷ C.</p></div>",
     "id": "3.355",
     "miniräknare": true,

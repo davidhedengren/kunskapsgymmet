@@ -267138,7 +267138,7 @@ window.BANK = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "neutriner från solen",
-    "t": "<p>Fusionen i solen ger enorma mängder neutriner. Varje sekund går ungefär 65 miljarder neutriner från solen genom varje kvadratcentimeter av din kropp. Ändå märker du ingenting.</p><p>Varför?</p>",
+    "t": "<p>Varje sekund passerar ungefär 65 miljarder neutriner från solen genom varje kvadratcentimeter av din kropp. De bildas vid fusion i solen.</p><p>Varför märker du inte att de passerar?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Neutrinons egenskaper</p><p>Neutrinon är en lepton utan laddning och med mycket liten massa. Den påverkas inte av den elektromagnetiska kraften eller den starka kraften.</p></li><li><p class=\"facit-rubrik\">Därför märks den inte</p><p>Neutrinon växelverkar bara genom den svaga kraften, som har mycket kort räckvidd. Nästan alla neutriner går därför rakt igenom kroppen och hela jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutrinerna är oladdade och påverkas nästan bara av den svaga kraften, så de går rakt igenom kroppen.</p></div>",
     "familj": "Elementarpartiklar och kvarkar",
     "formaga": [

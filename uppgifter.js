@@ -181024,7 +181024,7 @@ window.BANK = [
     "niva": "E",
     "typ": "tryck ifrån varandra",
     "poang": "(1/0/0)",
-    "t": "<p>En pojke med massan 40 kg och hans pappa med massan 80 kg står på skridskor och trycker ifrån varandra. Pappan får accelerationen 0,75 m/s². Bortse från friktionen.</p><p>Bestäm storleken på pojkens acceleration.</p>",
+    "t": "<p>En pojke och hans pappa står på skridskor och skjuter ifrån mot varandra. Pojken väger 40 kg och pappan 80 kg. Pappans acceleration är 0,75 m/s².</p><p>Hur stor är pojkens acceleration? Bortse från friktionen.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för pappan</p><div class=\"facit-matte\">\\[F=80\\cdot0{,}75=60\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(\\vec F_{A\\text{ på }B}=-\\vec F_{B\\text{ på }A}\\): samma kraft på pojken</p><div class=\"facit-matte\">\\[a=\\frac{60}{40}=1{,}5\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 m/s².</p></div>",
     "familj": "Tredje lagen och rörelse",
     "formaga": [

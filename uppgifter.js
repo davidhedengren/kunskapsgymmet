@@ -125052,7 +125052,7 @@ window.BANK = [
     "niva": "C",
     "typ": "bilbälte vid krock",
     "poang": "(0/1/0)",
-    "t": "<p>En bil krockar med en vägg och studsar tillbaka. En passagerare med massan 75 kg sitter fastspänd och följer bilens rörelse, från 15 m/s framåt till 2,60 m/s bakåt på 0,15 s. Hur stor är medelkraften från bilbältet på passageraren?</p>",
+    "t": "<p>En bil krockar med en vägg och studsar tillbaka. En fastspänd passagerare väger 75 kg och följer med bilen. På 0,15 s ändras passagerarens hastighet från 15 m/s framåt till 2,60 m/s bakåt. Hur stor är medelkraften från bilbältet på passageraren?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Impulslagen: \\(F\\Delta t=mv-mv_0\\), framåt positivt</p><p>Hastigheten är 15 m/s före krocken och −2,60 m/s efter.</p><div class=\"facit-matte\">\\[F\\Delta t=75\\cdot(-2{,}60)-75\\cdot15=-1320\\ \\mathrm{Ns}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{-1320}{0{,}15}=-8800\\ \\mathrm{N}\\]</div><p>Minustecknet betyder att kraften är riktad bakåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 800 N bakåt.</p></div>",
     "id": "5.383",
     "miniräknare": true,

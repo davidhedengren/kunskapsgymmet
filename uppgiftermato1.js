@@ -3345,7 +3345,7 @@ window.BANKMATO1 = [
       "Polynomrötter, faktorisering och polynomekvationer",
       "Faktorisera och lösa polynomekvationer"
     ],
-    "ledtrad": "<p>Vilka tre faktorer ger nollställena? Vad ger punkten \\((0{,}6)\\) för konstanten framför dem?</p>",
+    "ledtrad": "<p>Vilka tre faktorer ger nollställena? Vad ger punkten \\((0,\\,6)\\) för konstanten framför dem?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -3834,7 +3834,7 @@ window.BANKMATO1 = [
       "Polynomrötter, faktorisering och polynomekvationer",
       "Faktorisera och lösa polynomekvationer"
     ],
-    "ledtrad": "<p>Vilka tre faktorer ger nollställena? Vad ger punkten \\((0{,}12)\\) för konstanten framför dem?</p>",
+    "ledtrad": "<p>Vilka tre faktorer ger nollställena? Vad ger punkten \\((0,\\,12)\\) för konstanten framför dem?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -20385,7 +20385,7 @@ window.BANKMATO1 = [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Hur ser tangentens ekvation ut med \\(a\\) kvar? Vad händer när du sätter in punkten \\((3{,}8)\\)?</p>",
+    "ledtrad": "<p>Hur ser tangentens ekvation ut med \\(a\\) kvar? Vad händer när du sätter in punkten \\((3,\\,8)\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -41712,7 +41712,7 @@ window.BANKMATO1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vilka koordinater har en punkt på kurvan? Hur skriver du avståndet till \\((0{,}3)\\) i kvadrat?</p>",
+    "ledtrad": "<p>Vilka koordinater har en punkt på kurvan? Hur skriver du avståndet till \\((0,\\,3)\\) i kvadrat?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
@@ -42056,7 +42056,7 @@ window.BANKMATO1 = [
       "resonemang"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilka funktioner har derivatan \\(4x-1\\)? Vad betyder punkten \\((2{,}5)\\) för \\(F\\)?</p>",
+    "ledtrad": "<p>Vilka funktioner har derivatan \\(4x-1\\)? Vad betyder punkten \\((2,\\,5)\\) för \\(F\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -43508,7 +43508,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilka funktioner har derivatan \\(2x\\)? Vad säger punkten \\((1{,}4)\\) om konstanten?</p>",
+    "ledtrad": "<p>Vilka funktioner har derivatan \\(2x\\)? Vad säger punkten \\((1,\\,4)\\) om konstanten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -45497,7 +45497,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilka koordinater har en punkt på parabeln? Hur skriver du avståndet till \\((0{,}3)\\) i kvadrat?</p>",
+    "ledtrad": "<p>Vilka koordinater har en punkt på parabeln? Hur skriver du avståndet till \\((0,\\,3)\\) i kvadrat?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
@@ -51738,7 +51738,7 @@ window.BANKMATO1 = [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Vilka koordinater har en punkt på parabeln? Hur skriver du avståndet till \\((0{,}6)\\) i kvadrat?</p>",
+    "ledtrad": "<p>Vilka koordinater har en punkt på parabeln? Hur skriver du avståndet till \\((0,\\,6)\\) i kvadrat?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -63105,7 +63105,7 @@ window.BANKMATO1 = [
       "resonemang"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Vad blir \\(Z\\) i \\((6{,}6)\\) och i hörnen på axlarna, uttryckt i \\(p\\)? Vilka olikheter ger det?</p>",
+    "ledtrad": "<p>Vad blir \\(Z\\) i \\((6,\\,6)\\) och i hörnen på axlarna, uttryckt i \\(p\\)? Vilka olikheter ger det?</p>",
     "traningsniva": 5,
     "arbetsinsats": 4,
     "spel": true,
@@ -66930,7 +66930,7 @@ window.BANKMATO1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad blir \\(Z\\) i \\((0{,}4)\\) och i \\((4{,}2)\\), uttryckt i \\(a\\)? Vad måste gälla för dem?</p>",
+    "ledtrad": "<p>Vad blir \\(Z\\) i \\((0,\\,4)\\) och i \\((4,\\,2)\\), uttryckt i \\(a\\)? Vad måste gälla för dem?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -89287,7 +89287,7 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vilket av talen i \\((1{,}2)\\) är \\(x\\), och vilket är \\(y\\)?</p>",
+    "ledtrad": "<p>Vilket av talen i \\((1,\\,2)\\) är \\(x\\), och vilket är \\(y\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -91596,7 +91596,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Vilken ekvation har tangenten i punkten där \\(x=a\\)? Vad händer när du sätter in \\((-4{,}0)\\)?</p>",
+    "ledtrad": "<p>Vilken ekvation har tangenten i punkten där \\(x=a\\)? Vad händer när du sätter in \\((-4,\\,0)\\)?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 3,
@@ -93330,7 +93330,7 @@ window.BANKMATO1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Vilka tre faktorer ger nollställena? Vad ger punkten \\((0{,}12)\\) för \\(k\\)?</p>",
+    "ledtrad": "<p>Vilka tre faktorer ger nollställena? Vad ger punkten \\((0,\\,12)\\) för \\(k\\)?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
@@ -101942,7 +101942,7 @@ window.BANKMATO1 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Hur skriver du \\(p(x)\\) med hjälp av nollställena? Vad ger punkten \\((0{,}3)\\) för \\(a\\)?</p>",
+  "ledtrad": "<p>Hur skriver du \\(p(x)\\) med hjälp av nollställena? Vad ger punkten \\((0,\\,3)\\) för \\(a\\)?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     1,
@@ -119395,7 +119395,7 @@ window.BANKMATO1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Vilka funktioner har derivatan \\(3x^2-4x\\)? Vad säger punkten \\((2{,}5)\\) om konstanten?</p>",
+  "ledtrad": "<p>Vilka funktioner har derivatan \\(3x^2-4x\\)? Vad säger punkten \\((2,\\,5)\\) om konstanten?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 14,
@@ -129674,7 +129674,7 @@ window.BANKMATO1 = [
     "självrättning": true,
     "t": "<p>Figuren visar kurvan \\(y=x^3\\) och kurvans tangent i punkten \\((1,\\,1)\\). Tangenten skär kurvan i ytterligare en punkt. Kurvan och tangenten begränsar tillsammans det skuggade området.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 340\" width=\"400\" height=\"340\" role=\"img\" aria-label=\"Kurvan y = x³ och dess tangent i punkten (1, 1). Tangenten skär kurvan en gång till, till vänster om y-axeln. Området mellan kurvan och tangenten är skuggat.\" style=\"max-width:100%;height:auto\"><title>Kurvan y = x³ och dess tangent i punkten (1, 1). Tangenten skär kurvan en gång till, till vänster om y-axeln. Området mellan kurvan och tangenten är skuggat.</title><rect width=\"400\" height=\"340\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"124.7\" x2=\"383.0\" y2=\"124.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,124.7 383.0,128.8 383.0,120.7\" fill=\"#203746\"/><line x1=\"232.7\" y1=\"300.0\" x2=\"232.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"232.7,8.0 236.7,17.0 228.6,17.0\" fill=\"#203746\"/><text x=\"390.0\" y=\"115.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"241.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polygon points=\"108.2,246.6 109.8,242.1 111.3,237.7 112.9,233.4 114.4,229.3 116.0,225.2 117.6,221.2 119.1,217.4 120.7,213.6 122.2,209.9 123.8,206.4 125.3,202.9 126.9,199.6 128.4,196.3 130.0,193.2 131.6,190.1 133.1,187.1 134.7,184.3 136.2,181.5 137.8,178.8 139.3,176.1 140.9,173.6 142.4,171.2 144.0,168.8 145.6,166.5 147.1,164.3 148.7,162.2 150.2,160.2 151.8,158.2 153.3,156.3 154.9,154.5 156.4,152.7 158.0,151.0 159.6,149.4 161.1,147.9 162.7,146.4 164.2,145.0 165.8,143.6 167.3,142.3 168.9,141.1 170.4,139.9 172.0,138.8 173.6,137.8 175.1,136.8 176.7,135.8 178.2,134.9 179.8,134.1 181.3,133.3 182.9,132.5 184.4,131.8 186.0,131.1 187.6,130.5 189.1,129.9 190.7,129.4 192.2,128.9 193.8,128.4 195.3,128.0 196.9,127.6 198.4,127.2 200.0,126.9 201.6,126.6 203.1,126.3 204.7,126.1 206.2,125.9 207.8,125.7 209.3,125.5 210.9,125.4 212.4,125.2 214.0,125.1 215.6,125.0 217.1,124.9 218.7,124.9 220.2,124.8 221.8,124.8 223.3,124.8 224.9,124.7 226.4,124.7 228.0,124.7 229.6,124.7 231.1,124.7 232.7,124.7 234.2,124.7 235.8,124.7 237.3,124.7 238.9,124.7 240.4,124.7 242.0,124.7 243.6,124.6 245.1,124.6 246.7,124.5 248.2,124.5 249.8,124.4 251.3,124.3 252.9,124.2 254.4,124.0 256.0,123.9 257.6,123.7 259.1,123.5 260.7,123.3 262.2,123.1 263.8,122.8 265.3,122.5 266.9,122.2 268.4,121.8 270.0,121.4 271.6,121.0 273.1,120.5 274.7,120.0 276.2,119.5 277.8,118.9 279.3,118.3 280.9,117.6 282.4,116.9 284.0,116.1 285.6,115.3 287.1,114.5 288.7,113.6 290.2,112.6 291.8,111.6 293.3,110.6 294.9,109.5 294.9,109.5 293.3,110.6 291.8,111.7 290.2,112.9 288.7,114.0 287.1,115.2 285.6,116.3 284.0,117.5 282.4,118.6 280.9,119.7 279.3,120.9 277.8,122.0 276.2,123.2 274.7,124.3 273.1,125.5 271.6,126.6 270.0,127.8 268.4,128.9 266.9,130.0 265.3,131.2 263.8,132.3 262.2,133.5 260.7,134.6 259.1,135.8 257.6,136.9 256.0,138.0 254.4,139.2 252.9,140.3 251.3,141.5 249.8,142.6 248.2,143.8 246.7,144.9 245.1,146.0 243.6,147.2 242.0,148.3 240.4,149.5 238.9,150.6 237.3,151.8 235.8,152.9 234.2,154.0 232.7,155.2 231.1,156.3 229.6,157.5 228.0,158.6 226.4,159.8 224.9,160.9 223.3,162.0 221.8,163.2 220.2,164.3 218.7,165.5 217.1,166.6 215.6,167.8 214.0,168.9 212.4,170.1 210.9,171.2 209.3,172.3 207.8,173.5 206.2,174.6 204.7,175.8 203.1,176.9 201.6,178.1 200.0,179.2 198.4,180.3 196.9,181.5 195.3,182.6 193.8,183.8 192.2,184.9 190.7,186.1 189.1,187.2 187.6,188.3 186.0,189.5 184.4,190.6 182.9,191.8 181.3,192.9 179.8,194.1 178.2,195.2 176.7,196.3 175.1,197.5 173.6,198.6 172.0,199.8 170.4,200.9 168.9,202.1 167.3,203.2 165.8,204.3 164.2,205.5 162.7,206.6 161.1,207.8 159.6,208.9 158.0,210.1 156.4,211.2 154.9,212.4 153.3,213.5 151.8,214.6 150.2,215.8 148.7,216.9 147.1,218.1 145.6,219.2 144.0,220.4 142.4,221.5 140.9,222.6 139.3,223.8 137.8,224.9 136.2,226.1 134.7,227.2 133.1,228.4 131.6,229.5 130.0,230.6 128.4,231.8 126.9,232.9 125.3,234.1 123.8,235.2 122.2,236.4 120.7,237.5 119.1,238.6 117.6,239.8 116.0,240.9 114.4,242.1 112.9,243.2 111.3,244.4 109.8,245.5 108.2,246.6\" fill=\"#0b6fa4\" fill-opacity=\"0.22\" stroke=\"none\"/><polyline points=\"93.6,294.9 95.0,289.8 96.4,284.8 97.8,279.9 99.2,275.1 100.6,270.5 102.0,265.9 103.4,261.4 104.8,257.0 106.2,252.7 107.6,248.5 109.0,244.4 110.4,240.4 111.8,236.4 113.2,232.6 114.6,228.8 116.0,225.2 117.4,221.6 118.8,218.1 120.2,214.7 121.6,211.4 123.0,208.2 124.4,205.0 125.8,201.9 127.2,198.9 128.6,196.0 130.0,193.2 131.4,190.4 132.8,187.7 134.2,185.1 135.6,182.6 137.0,180.1 138.4,177.7 139.8,175.4 141.2,173.1 142.6,170.9 144.0,168.8 145.4,166.8 146.8,164.8 148.2,162.8 149.6,161.0 151.0,159.2 152.4,157.4 153.8,155.7 155.2,154.1 156.6,152.6 158.0,151.0 159.4,149.6 160.8,148.2 162.2,146.8 163.6,145.5 165.0,144.3 166.4,143.1 167.8,142.0 169.2,140.9 170.6,139.8 172.0,138.8 173.4,137.9 174.8,137.0 176.2,136.1 177.6,135.3 179.0,134.5 180.4,133.7 181.8,133.0 183.2,132.4 184.6,131.7 186.0,131.1 187.4,130.6 188.8,130.0 190.2,129.5 191.6,129.1 193.0,128.7 194.4,128.2 195.8,127.9 197.2,127.5 198.6,127.2 200.0,126.9 201.4,126.6 202.8,126.4 204.2,126.2 205.6,126.0 207.0,125.8 208.4,125.6 209.8,125.5 211.2,125.3 212.6,125.2 214.0,125.1 215.4,125.0 216.8,125.0 218.2,124.9 219.6,124.8 221.0,124.8 222.4,124.8 223.8,124.7 225.2,124.7 226.6,124.7 228.0,124.7 229.4,124.7 230.8,124.7 232.2,124.7 233.6,124.7 235.0,124.7 236.4,124.7 237.8,124.7 239.2,124.7 240.6,124.7 242.0,124.7 243.4,124.6 244.8,124.6 246.2,124.5 247.6,124.5 249.0,124.4 250.4,124.3 251.8,124.3 253.2,124.2 254.6,124.0 256.0,123.9 257.4,123.7 258.8,123.6 260.2,123.4 261.6,123.2 263.0,122.9 264.4,122.7 265.8,122.4 267.2,122.1 268.6,121.8 270.0,121.4 271.4,121.0 272.8,120.6 274.2,120.2 275.6,119.7 277.0,119.2 278.4,118.7 279.8,118.1 281.2,117.5 282.6,116.8 284.0,116.1 285.4,115.4 286.8,114.7 288.2,113.9 289.6,113.0 291.0,112.1 292.4,111.2 293.8,110.2 295.2,109.2 296.6,108.2 298.0,107.1 299.4,105.9 300.8,104.7 302.2,103.4 303.6,102.1 305.0,100.8 306.4,99.3 307.8,97.9 309.2,96.3 310.6,94.8 312.0,93.1 313.4,91.4 314.8,89.6 316.2,87.8 317.6,85.9 319.0,84.0 320.4,82.0 321.8,79.9 323.2,77.7 324.6,75.5 326.0,73.3 327.4,70.9 328.8,68.5 330.2,66.0 331.6,63.4 333.0,60.8 334.4,58.1 335.8,55.3 337.2,52.4 338.6,49.5 340.0,46.5 341.4,43.4 342.8,40.2 344.2,36.9 345.6,33.6 347.0,30.1 348.4,26.6 349.8,23.0 351.2,19.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"46.0,292.4 47.4,291.3 48.8,290.3 50.2,289.3 51.6,288.3 53.0,287.2 54.4,286.2 55.8,285.2 57.2,284.1 58.6,283.1 60.0,282.1 61.4,281.1 62.8,280.0 64.2,279.0 65.6,278.0 67.0,276.9 68.4,275.9 69.8,274.9 71.2,273.9 72.6,272.8 74.0,271.8 75.4,270.8 76.8,269.7 78.2,268.7 79.6,267.7 81.0,266.7 82.4,265.6 83.8,264.6 85.2,263.6 86.6,262.5 88.0,261.5 89.4,260.5 90.8,259.5 92.2,258.4 93.6,257.4 95.0,256.4 96.4,255.3 97.8,254.3 99.2,253.3 100.6,252.3 102.0,251.2 103.4,250.2 104.8,249.2 106.2,248.1 107.6,247.1 109.0,246.1 110.4,245.0 111.8,244.0 113.2,243.0 114.6,242.0 116.0,240.9 117.4,239.9 118.8,238.9 120.2,237.8 121.6,236.8 123.0,235.8 124.4,234.8 125.8,233.7 127.2,232.7 128.6,231.7 130.0,230.6 131.4,229.6 132.8,228.6 134.2,227.6 135.6,226.5 137.0,225.5 138.4,224.5 139.8,223.4 141.2,222.4 142.6,221.4 144.0,220.4 145.4,219.3 146.8,218.3 148.2,217.3 149.6,216.2 151.0,215.2 152.4,214.2 153.8,213.2 155.2,212.1 156.6,211.1 158.0,210.1 159.4,209.0 160.8,208.0 162.2,207.0 163.6,205.9 165.0,204.9 166.4,203.9 167.8,202.9 169.2,201.8 170.6,200.8 172.0,199.8 173.4,198.7 174.8,197.7 176.2,196.7 177.6,195.7 179.0,194.6 180.4,193.6 181.8,192.6 183.2,191.5 184.6,190.5 186.0,189.5 187.4,188.5 188.8,187.4 190.2,186.4 191.6,185.4 193.0,184.3 194.4,183.3 195.8,182.3 197.2,181.3 198.6,180.2 200.0,179.2 201.4,178.2 202.8,177.1 204.2,176.1 205.6,175.1 207.0,174.1 208.4,173.0 209.8,172.0 211.2,171.0 212.6,169.9 214.0,168.9 215.4,167.9 216.8,166.9 218.2,165.8 219.6,164.8 221.0,163.8 222.4,162.7 223.8,161.7 225.2,160.7 226.6,159.6 228.0,158.6 229.4,157.6 230.8,156.6 232.2,155.5 233.6,154.5 235.0,153.5 236.4,152.4 237.8,151.4 239.2,150.4 240.6,149.4 242.0,148.3 243.4,147.3 244.8,146.3 246.2,145.2 247.6,144.2 249.0,143.2 250.4,142.2 251.8,141.1 253.2,140.1 254.6,139.1 256.0,138.0 257.4,137.0 258.8,136.0 260.2,135.0 261.6,133.9 263.0,132.9 264.4,131.9 265.8,130.8 267.2,129.8 268.6,128.8 270.0,127.8 271.4,126.7 272.8,125.7 274.2,124.7 275.6,123.6 277.0,122.6 278.4,121.6 279.8,120.5 281.2,119.5 282.6,118.5 284.0,117.5 285.4,116.4 286.8,115.4 288.2,114.4 289.6,113.3 291.0,112.3 292.4,111.3 293.8,110.3 295.2,109.2 296.6,108.2 298.0,107.2 299.4,106.1 300.8,105.1 302.2,104.1 303.6,103.1 305.0,102.0 306.4,101.0 307.8,100.0 309.2,98.9 310.6,97.9 312.0,96.9 313.4,95.9 314.8,94.8 316.2,93.8 317.6,92.8 319.0,91.7 320.4,90.7 321.8,89.7 323.2,88.7 324.6,87.6 326.0,86.6 327.4,85.6 328.8,84.5 330.2,83.5 331.6,82.5 333.0,81.5 334.4,80.4 335.8,79.4 337.2,78.4 338.6,77.3 340.0,76.3 341.4,75.3 342.8,74.2 344.2,73.2 345.6,72.2 347.0,71.2 348.4,70.1 349.8,69.1 351.2,68.1 352.6,67.0 354.0,66.0 355.4,65.0 356.8,64.0 358.2,62.9 359.6,61.9 361.0,60.9 362.4,59.8 363.8,58.8 365.2,57.8 366.6,56.8 368.0,55.7 369.4,54.7 370.8,53.7 372.2,52.6 373.6,51.6 375.0,50.6 376.4,49.6 377.8,48.5 379.2,47.5 380.6,46.5 382.0,45.4\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"294.9\" cy=\"109.5\" r=\"5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"285.9\" y=\"100.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 1)</text><circle cx=\"108.2\" cy=\"246.6\" r=\"5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"339.7\" y=\"33.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = x³</text><text x=\"307.3\" y=\"176.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">tangent</text></svg></span><p>a) Bestäm tangentens ekvation.</p><p>b) Bestäm \\(x\\)-koordinaten för den andra skärningspunkten mellan tangenten och kurvan.</p><p>c) Beräkna det skuggade områdets area.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan ger tangentens lutning: \\(y^{\\prime}=3x^2\\)</p><div class=\"facit-matte\">\\[k=3\\cdot1^2=3\\]</div></li><li><p class=\"facit-rubrik\">Enpunktsformeln: \\(y-y_1=k(x-x_1)\\) med punkten \\((1,\\,1)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&y-1=3(x-1)\\\\&y=3x-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x-2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en skärningspunkt har kurvan och tangenten samma \\(y\\)-värde</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^3=3x-2\\\\&x^3-3x+2=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x=1\\) är en dubbelrot eftersom linjen tangerar kurvan där</p><p>Polynomet har därför faktorn \\((x-1)^2=x^2-2x+1\\). Den tredje faktorn har formen \\((x+c)\\).</p><div class=\"facit-matte\">\\[x^3-3x+2=(x^2-2x+1)(x+c)\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermerna ger \\(c\\)</p><p>Vänsterledets konstantterm är 2 och högerledets är \\(1\\cdot c\\), så \\(c=2\\). Kontroll:</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x^2-2x+1)(x+2)\\\\&=x^3+2x^2-2x^2-4x+x+2\\\\&=x^3-3x+2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\((x-1)^2(x+2)=0\\)</p><p>Lösningarna är \\(x=1\\), som är tangeringspunkten, och \\(x=-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kurvan ligger över tangenten mellan \\(x=-2\\) och \\(x=1\\)</p><p>Pröva med \\(x=0\\): kurvan ger \\(0^3=0\\) och tangenten ger \\(3\\cdot0-2=-2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 340\" width=\"400\" height=\"340\" role=\"img\" aria-label=\"Kurvan y = x³ och dess tangent i punkten (1, 1). Tangenten skär kurvan en gång till, till vänster om y-axeln. Området mellan kurvan och tangenten är skuggat. Den andra skärningspunkten är (−2, −8).\" style=\"max-width:100%;height:auto\"><title>Kurvan y = x³ och dess tangent i punkten (1, 1). Tangenten skär kurvan en gång till, till vänster om y-axeln. Området mellan kurvan och tangenten är skuggat. Den andra skärningspunkten är (−2, −8).</title><rect width=\"400\" height=\"340\" fill=\"#fff\"/><line x1=\"108.2\" y1=\"300.0\" x2=\"108.2\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"170.4\" y1=\"300.0\" x2=\"170.4\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"232.7\" y1=\"300.0\" x2=\"232.7\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"294.9\" y1=\"300.0\" x2=\"294.9\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"357.1\" y1=\"300.0\" x2=\"357.1\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"277.1\" x2=\"382.0\" y2=\"277.1\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"246.6\" x2=\"382.0\" y2=\"246.6\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"216.2\" x2=\"382.0\" y2=\"216.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"185.7\" x2=\"382.0\" y2=\"185.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"155.2\" x2=\"382.0\" y2=\"155.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"124.7\" x2=\"382.0\" y2=\"124.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"94.2\" x2=\"382.0\" y2=\"94.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"63.7\" x2=\"382.0\" y2=\"63.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"33.2\" x2=\"382.0\" y2=\"33.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"124.7\" x2=\"383.0\" y2=\"124.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"392.0,124.7 383.0,128.8 383.0,120.7\" fill=\"#203746\"/><line x1=\"232.7\" y1=\"300.0\" x2=\"232.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"232.7,8.0 236.7,17.0 228.6,17.0\" fill=\"#203746\"/><line x1=\"108.2\" y1=\"120.7\" x2=\"108.2\" y2=\"128.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"108.2\" y=\"142.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"170.4\" y1=\"120.7\" x2=\"170.4\" y2=\"128.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"170.4\" y=\"142.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"232.7\" y1=\"120.7\" x2=\"232.7\" y2=\"128.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"294.9\" y1=\"120.7\" x2=\"294.9\" y2=\"128.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"294.9\" y=\"142.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"357.1\" y1=\"120.7\" x2=\"357.1\" y2=\"128.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"357.1\" y=\"142.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"228.7\" y1=\"277.1\" x2=\"236.7\" y2=\"277.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.7\" y=\"281.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−10</text><line x1=\"228.7\" y1=\"246.6\" x2=\"236.7\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.7\" y=\"251.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−8</text><line x1=\"228.7\" y1=\"216.2\" x2=\"236.7\" y2=\"216.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.7\" y=\"220.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><line x1=\"228.7\" y1=\"185.7\" x2=\"236.7\" y2=\"185.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.7\" y=\"190.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"228.7\" y1=\"155.2\" x2=\"236.7\" y2=\"155.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.7\" y=\"159.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"228.7\" y1=\"124.7\" x2=\"236.7\" y2=\"124.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"228.7\" y1=\"94.2\" x2=\"236.7\" y2=\"94.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.7\" y=\"98.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"228.7\" y1=\"63.7\" x2=\"236.7\" y2=\"63.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.7\" y=\"68.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"228.7\" y1=\"33.2\" x2=\"236.7\" y2=\"33.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.7\" y=\"37.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"390.0\" y=\"115.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"241.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polygon points=\"108.2,246.6 109.8,242.1 111.3,237.7 112.9,233.4 114.4,229.3 116.0,225.2 117.6,221.2 119.1,217.4 120.7,213.6 122.2,209.9 123.8,206.4 125.3,202.9 126.9,199.6 128.4,196.3 130.0,193.2 131.6,190.1 133.1,187.1 134.7,184.3 136.2,181.5 137.8,178.8 139.3,176.1 140.9,173.6 142.4,171.2 144.0,168.8 145.6,166.5 147.1,164.3 148.7,162.2 150.2,160.2 151.8,158.2 153.3,156.3 154.9,154.5 156.4,152.7 158.0,151.0 159.6,149.4 161.1,147.9 162.7,146.4 164.2,145.0 165.8,143.6 167.3,142.3 168.9,141.1 170.4,139.9 172.0,138.8 173.6,137.8 175.1,136.8 176.7,135.8 178.2,134.9 179.8,134.1 181.3,133.3 182.9,132.5 184.4,131.8 186.0,131.1 187.6,130.5 189.1,129.9 190.7,129.4 192.2,128.9 193.8,128.4 195.3,128.0 196.9,127.6 198.4,127.2 200.0,126.9 201.6,126.6 203.1,126.3 204.7,126.1 206.2,125.9 207.8,125.7 209.3,125.5 210.9,125.4 212.4,125.2 214.0,125.1 215.6,125.0 217.1,124.9 218.7,124.9 220.2,124.8 221.8,124.8 223.3,124.8 224.9,124.7 226.4,124.7 228.0,124.7 229.6,124.7 231.1,124.7 232.7,124.7 234.2,124.7 235.8,124.7 237.3,124.7 238.9,124.7 240.4,124.7 242.0,124.7 243.6,124.6 245.1,124.6 246.7,124.5 248.2,124.5 249.8,124.4 251.3,124.3 252.9,124.2 254.4,124.0 256.0,123.9 257.6,123.7 259.1,123.5 260.7,123.3 262.2,123.1 263.8,122.8 265.3,122.5 266.9,122.2 268.4,121.8 270.0,121.4 271.6,121.0 273.1,120.5 274.7,120.0 276.2,119.5 277.8,118.9 279.3,118.3 280.9,117.6 282.4,116.9 284.0,116.1 285.6,115.3 287.1,114.5 288.7,113.6 290.2,112.6 291.8,111.6 293.3,110.6 294.9,109.5 294.9,109.5 293.3,110.6 291.8,111.7 290.2,112.9 288.7,114.0 287.1,115.2 285.6,116.3 284.0,117.5 282.4,118.6 280.9,119.7 279.3,120.9 277.8,122.0 276.2,123.2 274.7,124.3 273.1,125.5 271.6,126.6 270.0,127.8 268.4,128.9 266.9,130.0 265.3,131.2 263.8,132.3 262.2,133.5 260.7,134.6 259.1,135.8 257.6,136.9 256.0,138.0 254.4,139.2 252.9,140.3 251.3,141.5 249.8,142.6 248.2,143.8 246.7,144.9 245.1,146.0 243.6,147.2 242.0,148.3 240.4,149.5 238.9,150.6 237.3,151.8 235.8,152.9 234.2,154.0 232.7,155.2 231.1,156.3 229.6,157.5 228.0,158.6 226.4,159.8 224.9,160.9 223.3,162.0 221.8,163.2 220.2,164.3 218.7,165.5 217.1,166.6 215.6,167.8 214.0,168.9 212.4,170.1 210.9,171.2 209.3,172.3 207.8,173.5 206.2,174.6 204.7,175.8 203.1,176.9 201.6,178.1 200.0,179.2 198.4,180.3 196.9,181.5 195.3,182.6 193.8,183.8 192.2,184.9 190.7,186.1 189.1,187.2 187.6,188.3 186.0,189.5 184.4,190.6 182.9,191.8 181.3,192.9 179.8,194.1 178.2,195.2 176.7,196.3 175.1,197.5 173.6,198.6 172.0,199.8 170.4,200.9 168.9,202.1 167.3,203.2 165.8,204.3 164.2,205.5 162.7,206.6 161.1,207.8 159.6,208.9 158.0,210.1 156.4,211.2 154.9,212.4 153.3,213.5 151.8,214.6 150.2,215.8 148.7,216.9 147.1,218.1 145.6,219.2 144.0,220.4 142.4,221.5 140.9,222.6 139.3,223.8 137.8,224.9 136.2,226.1 134.7,227.2 133.1,228.4 131.6,229.5 130.0,230.6 128.4,231.8 126.9,232.9 125.3,234.1 123.8,235.2 122.2,236.4 120.7,237.5 119.1,238.6 117.6,239.8 116.0,240.9 114.4,242.1 112.9,243.2 111.3,244.4 109.8,245.5 108.2,246.6\" fill=\"#0b6fa4\" fill-opacity=\"0.22\" stroke=\"none\"/><polyline points=\"93.6,294.9 95.0,289.8 96.4,284.8 97.8,279.9 99.2,275.1 100.6,270.5 102.0,265.9 103.4,261.4 104.8,257.0 106.2,252.7 107.6,248.5 109.0,244.4 110.4,240.4 111.8,236.4 113.2,232.6 114.6,228.8 116.0,225.2 117.4,221.6 118.8,218.1 120.2,214.7 121.6,211.4 123.0,208.2 124.4,205.0 125.8,201.9 127.2,198.9 128.6,196.0 130.0,193.2 131.4,190.4 132.8,187.7 134.2,185.1 135.6,182.6 137.0,180.1 138.4,177.7 139.8,175.4 141.2,173.1 142.6,170.9 144.0,168.8 145.4,166.8 146.8,164.8 148.2,162.8 149.6,161.0 151.0,159.2 152.4,157.4 153.8,155.7 155.2,154.1 156.6,152.6 158.0,151.0 159.4,149.6 160.8,148.2 162.2,146.8 163.6,145.5 165.0,144.3 166.4,143.1 167.8,142.0 169.2,140.9 170.6,139.8 172.0,138.8 173.4,137.9 174.8,137.0 176.2,136.1 177.6,135.3 179.0,134.5 180.4,133.7 181.8,133.0 183.2,132.4 184.6,131.7 186.0,131.1 187.4,130.6 188.8,130.0 190.2,129.5 191.6,129.1 193.0,128.7 194.4,128.2 195.8,127.9 197.2,127.5 198.6,127.2 200.0,126.9 201.4,126.6 202.8,126.4 204.2,126.2 205.6,126.0 207.0,125.8 208.4,125.6 209.8,125.5 211.2,125.3 212.6,125.2 214.0,125.1 215.4,125.0 216.8,125.0 218.2,124.9 219.6,124.8 221.0,124.8 222.4,124.8 223.8,124.7 225.2,124.7 226.6,124.7 228.0,124.7 229.4,124.7 230.8,124.7 232.2,124.7 233.6,124.7 235.0,124.7 236.4,124.7 237.8,124.7 239.2,124.7 240.6,124.7 242.0,124.7 243.4,124.6 244.8,124.6 246.2,124.5 247.6,124.5 249.0,124.4 250.4,124.3 251.8,124.3 253.2,124.2 254.6,124.0 256.0,123.9 257.4,123.7 258.8,123.6 260.2,123.4 261.6,123.2 263.0,122.9 264.4,122.7 265.8,122.4 267.2,122.1 268.6,121.8 270.0,121.4 271.4,121.0 272.8,120.6 274.2,120.2 275.6,119.7 277.0,119.2 278.4,118.7 279.8,118.1 281.2,117.5 282.6,116.8 284.0,116.1 285.4,115.4 286.8,114.7 288.2,113.9 289.6,113.0 291.0,112.1 292.4,111.2 293.8,110.2 295.2,109.2 296.6,108.2 298.0,107.1 299.4,105.9 300.8,104.7 302.2,103.4 303.6,102.1 305.0,100.8 306.4,99.3 307.8,97.9 309.2,96.3 310.6,94.8 312.0,93.1 313.4,91.4 314.8,89.6 316.2,87.8 317.6,85.9 319.0,84.0 320.4,82.0 321.8,79.9 323.2,77.7 324.6,75.5 326.0,73.3 327.4,70.9 328.8,68.5 330.2,66.0 331.6,63.4 333.0,60.8 334.4,58.1 335.8,55.3 337.2,52.4 338.6,49.5 340.0,46.5 341.4,43.4 342.8,40.2 344.2,36.9 345.6,33.6 347.0,30.1 348.4,26.6 349.8,23.0 351.2,19.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"46.0,292.4 47.4,291.3 48.8,290.3 50.2,289.3 51.6,288.3 53.0,287.2 54.4,286.2 55.8,285.2 57.2,284.1 58.6,283.1 60.0,282.1 61.4,281.1 62.8,280.0 64.2,279.0 65.6,278.0 67.0,276.9 68.4,275.9 69.8,274.9 71.2,273.9 72.6,272.8 74.0,271.8 75.4,270.8 76.8,269.7 78.2,268.7 79.6,267.7 81.0,266.7 82.4,265.6 83.8,264.6 85.2,263.6 86.6,262.5 88.0,261.5 89.4,260.5 90.8,259.5 92.2,258.4 93.6,257.4 95.0,256.4 96.4,255.3 97.8,254.3 99.2,253.3 100.6,252.3 102.0,251.2 103.4,250.2 104.8,249.2 106.2,248.1 107.6,247.1 109.0,246.1 110.4,245.0 111.8,244.0 113.2,243.0 114.6,242.0 116.0,240.9 117.4,239.9 118.8,238.9 120.2,237.8 121.6,236.8 123.0,235.8 124.4,234.8 125.8,233.7 127.2,232.7 128.6,231.7 130.0,230.6 131.4,229.6 132.8,228.6 134.2,227.6 135.6,226.5 137.0,225.5 138.4,224.5 139.8,223.4 141.2,222.4 142.6,221.4 144.0,220.4 145.4,219.3 146.8,218.3 148.2,217.3 149.6,216.2 151.0,215.2 152.4,214.2 153.8,213.2 155.2,212.1 156.6,211.1 158.0,210.1 159.4,209.0 160.8,208.0 162.2,207.0 163.6,205.9 165.0,204.9 166.4,203.9 167.8,202.9 169.2,201.8 170.6,200.8 172.0,199.8 173.4,198.7 174.8,197.7 176.2,196.7 177.6,195.7 179.0,194.6 180.4,193.6 181.8,192.6 183.2,191.5 184.6,190.5 186.0,189.5 187.4,188.5 188.8,187.4 190.2,186.4 191.6,185.4 193.0,184.3 194.4,183.3 195.8,182.3 197.2,181.3 198.6,180.2 200.0,179.2 201.4,178.2 202.8,177.1 204.2,176.1 205.6,175.1 207.0,174.1 208.4,173.0 209.8,172.0 211.2,171.0 212.6,169.9 214.0,168.9 215.4,167.9 216.8,166.9 218.2,165.8 219.6,164.8 221.0,163.8 222.4,162.7 223.8,161.7 225.2,160.7 226.6,159.6 228.0,158.6 229.4,157.6 230.8,156.6 232.2,155.5 233.6,154.5 235.0,153.5 236.4,152.4 237.8,151.4 239.2,150.4 240.6,149.4 242.0,148.3 243.4,147.3 244.8,146.3 246.2,145.2 247.6,144.2 249.0,143.2 250.4,142.2 251.8,141.1 253.2,140.1 254.6,139.1 256.0,138.0 257.4,137.0 258.8,136.0 260.2,135.0 261.6,133.9 263.0,132.9 264.4,131.9 265.8,130.8 267.2,129.8 268.6,128.8 270.0,127.8 271.4,126.7 272.8,125.7 274.2,124.7 275.6,123.6 277.0,122.6 278.4,121.6 279.8,120.5 281.2,119.5 282.6,118.5 284.0,117.5 285.4,116.4 286.8,115.4 288.2,114.4 289.6,113.3 291.0,112.3 292.4,111.3 293.8,110.3 295.2,109.2 296.6,108.2 298.0,107.2 299.4,106.1 300.8,105.1 302.2,104.1 303.6,103.1 305.0,102.0 306.4,101.0 307.8,100.0 309.2,98.9 310.6,97.9 312.0,96.9 313.4,95.9 314.8,94.8 316.2,93.8 317.6,92.8 319.0,91.7 320.4,90.7 321.8,89.7 323.2,88.7 324.6,87.6 326.0,86.6 327.4,85.6 328.8,84.5 330.2,83.5 331.6,82.5 333.0,81.5 334.4,80.4 335.8,79.4 337.2,78.4 338.6,77.3 340.0,76.3 341.4,75.3 342.8,74.2 344.2,73.2 345.6,72.2 347.0,71.2 348.4,70.1 349.8,69.1 351.2,68.1 352.6,67.0 354.0,66.0 355.4,65.0 356.8,64.0 358.2,62.9 359.6,61.9 361.0,60.9 362.4,59.8 363.8,58.8 365.2,57.8 366.6,56.8 368.0,55.7 369.4,54.7 370.8,53.7 372.2,52.6 373.6,51.6 375.0,50.6 376.4,49.6 377.8,48.5 379.2,47.5 380.6,46.5 382.0,45.4\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"294.9\" cy=\"109.5\" r=\"5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"285.9\" y=\"100.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 1)</text><circle cx=\"108.2\" cy=\"246.6\" r=\"5\" fill=\"#203746\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"118.2\" y=\"260.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(−2, −8)</text><text x=\"339.7\" y=\"33.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = x³</text><text x=\"307.3\" y=\"176.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">tangent</text></svg></span></li><li><p class=\"facit-rubrik\">Area mellan två grafer: \\(A=\\displaystyle\\int_a^b(\\text{övre}-\\text{undre})\\,dx\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A=\\int_{-2}^{1}\\left(x^3-(3x-2)\\right)\\,dx\\\\&\\phantom{A}=\\int_{-2}^{1}(x^3-3x+2)\\,dx\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion: \\(F(x)=\\dfrac{x^4}{4}-\\dfrac{3x^2}{2}+2x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&F(1)=\\tfrac14-\\tfrac32+2=\\tfrac34\\\\&F(-2)=\\tfrac{16}{4}-\\tfrac{12}{2}-4=-6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Integralens värde: \\(F(1)-F(-2)\\)</p><div class=\"facit-matte\">\\[A=\\tfrac34-(-6)=\\tfrac{27}{4}=6{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac{27}{4}=6{,}75\\) areaenheter</p></div></div></div></div>",
-    "ledtrad": "<p>Vilken lutning har kurvan i \\((1{,}1)\\)? Vilken ekvation ger tangentens skärningspunkter med kurvan?</p>",
+    "ledtrad": "<p>Vilken lutning har kurvan i \\((1,\\,1)\\)? Vilken ekvation ger tangentens skärningspunkter med kurvan?</p>",
     "rättSvar": [
       "y=3x-2",
       -2,
@@ -154508,7 +154508,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vilka faktorer ger nollställena? Vad ger punkten \\((0{,}20)\\) för konstanten framför dem?</p>",
+    "ledtrad": "<p>Vilka faktorer ger nollställena? Vad ger punkten \\((0,\\,20)\\) för konstanten framför dem?</p>",
     "tillagd": "ma3 faktorisera_polynom 2026-12-08",
     "kgInstruktion": "Svara som en produkt."
   },
@@ -163217,7 +163217,7 @@ window.BANKMATO1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vilka tre faktorer ger nollställena? Vad ger punkten \\((0{,}12)\\) för konstanten framför dem?</p>",
+    "ledtrad": "<p>Vilka tre faktorer ger nollställena? Vad ger punkten \\((0,\\,12)\\) för konstanten framför dem?</p>",
     "tillagd": "ma3 polynom 2026-12-08"
   },
   {
@@ -165134,7 +165134,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vilken lutning har kurvan i \\((1{,}1)\\)? Vilka av linjerna går genom punkten?</p>",
+    "ledtrad": "<p>Vilken lutning har kurvan i \\((1,\\,1)\\)? Vilka av linjerna går genom punkten?</p>",
     "tillagd": "ma3 problemlosning_derivata 2026-12-08"
   },
   {
@@ -170725,7 +170725,7 @@ window.BANKMATO1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vilka koordinater har en punkt på linjen? Hur skriver du avståndet till \\((5{,}0)\\) i kvadrat?</p>",
+    "ledtrad": "<p>Vilka koordinater har en punkt på linjen? Hur skriver du avståndet till \\((5,\\,0)\\) i kvadrat?</p>",
     "tillagd": "ma3 fler_extremvarde 2026-12-08",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -184278,7 +184278,7 @@ window.BANKMATO1 = [
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Vilken ekvation har tangenten i punkten \\((a,3^a)\\)? Vad händer när du sätter in \\((1{,}0)\\)?</p>",
+    "ledtrad": "<p>Vilken ekvation har tangenten i punkten \\((a,3^a)\\)? Vad händer när du sätter in \\((1,\\,0)\\)?</p>",
     "tillagd": "ma3 derivata_a_x 2026-12-09"
   },
   {
@@ -184353,7 +184353,7 @@ window.BANKMATO1 = [
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Vilken lutning har linjen genom \\((0{,}1)\\) och \\((-4{,}0)\\)? Vad är kurvans lutning i \\((0{,}1)\\)?</p>",
+    "ledtrad": "<p>Vilken lutning har linjen genom \\((0,\\,1)\\) och \\((-4,\\,0)\\)? Vad är kurvans lutning i \\((0,\\,1)\\)?</p>",
     "tillagd": "ma3 derivata_a_x 2026-12-09"
   },
   {
@@ -196331,7 +196331,7 @@ window.BANKMATO1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Vilken lutning har tangenten i \\((1{,}1)\\)? För vilket \\(x\\) är \\(y=0\\) på tangenten?</p>",
+    "ledtrad": "<p>Vilken lutning har tangenten i \\((1,\\,1)\\)? För vilket \\(x\\) är \\(y=0\\) på tangenten?</p>",
     "tillagd": "ma3 derivata potens 2 2026-12-11"
   },
   {

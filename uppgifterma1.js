@@ -91511,7 +91511,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec v-(3,\\ 4)=(5-3,\\ 12-4)\\\\&=(2,\\ 8)\\\\&|(2,\\ 8)|=\\sqrt{68}=2\\sqrt{17}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x=-5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec v-(3,\\ 4)=(-5-3,\\ 12-4)\\\\&=(-8,\\ 8)\\\\&|(-8,\\ 8)|=\\sqrt{128}=8\\sqrt2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\sqrt{17}\\) när \\(x=5\\) och \\(8\\sqrt2\\) när \\(x=-5\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad blir \\((5{,}12)-(3{,}4)\\)? Vad blir \\((-5{,}12)-(3{,}4)\\)?</p>",
+        "ledtrad": "<p>Vad blir \\((5,\\,12)-(3,\\,4)\\)? Vad blir \\((-5,\\,12)-(3,\\,4)\\)?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
@@ -97941,7 +97941,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur långa är kateterna om du ritar en rätvinklig triangel mellan \\((1{,}1)\\) och \\((3{,}4)\\)?</p>",
+    "ledtrad": "<p>Hur långa är kateterna om du ritar en rätvinklig triangel mellan \\((1,\\,1)\\) och \\((3,\\,4)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -100121,7 +100121,7 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vilken vektor ger nollvektorn när du lägger ihop den med \\((-5{,}2)\\)?</p>",
+    "ledtrad": "<p>Vilken vektor ger nollvektorn när du lägger ihop den med \\((-5,\\,2)\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -117061,23 +117061,23 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Det är fel eftersom P(inte A) = 0,6",
+        "txt": "Det är fel eftersom \\(P(\\text{inte }A)=0{,}6\\)",
         "ratt": true
       },
       {
         "txt": "Det är rätt eftersom händelserna är lika sannolika",
         "ratt": false,
-        "kommentar": "\\(P(A)\\) och P(inte A) ska tillsammans bli 1."
+        "kommentar": "\\(P(A)\\) och \\(P(\\text{inte }A)\\) ska tillsammans bli 1."
       },
       {
-        "txt": "Det är fel eftersom P(inte A) = −0,4",
+        "txt": "Det är fel eftersom \\(P(\\text{inte }A)=-0{,}4\\)",
         "ratt": false,
         "kommentar": "En sannolikhet kan inte vara negativ."
       },
       {
         "txt": "Det går inte att avgöra",
         "ratt": false,
-        "kommentar": "P(inte A) = 1 − 0,4 = 0,6."
+        "kommentar": "\\(P(\\text{inte }A)=1-0{,}4=0{,}6\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -178839,7 +178839,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilka av vektorerna är ett positivt tal gånger \\((4{,}6)\\)? När är talet mindre än 1?</p>",
+    "ledtrad": "<p>Vilka av vektorerna är ett positivt tal gånger \\((4,\\,6)\\)? När är talet mindre än 1?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,

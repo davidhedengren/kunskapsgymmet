@@ -216,14 +216,16 @@ window.BANKMATF1 = [
         "t": "<p>Låt \\(A=\\{1,3,4,5,6,8\\}\\) och \\(B=\\{3,4,5,6,7,8,9\\}\\).</p><div class=\"spel-en-del\">Bestäm \\(A\\cap B\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Bara 1 saknas i \\(B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 4, 5, 6, 8\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad betyder \\(\\cap\\)? Vilka tal finns i båda mängderna?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Låt \\(A=\\{1,3,4,5,6,8\\}\\) och \\(B=\\{3,4,5,6,7,8,9\\}\\).</p><div class=\"spel-en-del\">Bestäm \\(A\\cup B\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Skriv varje element en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4, 5, 6, 7, 8, 9\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad betyder \\(\\cup\\)? Hur många gånger skrivs ett tal som finns i båda?</p>"
       }
     ],
     "ledtrad": "<p>Vad betyder \\(\\cap\\) och vad betyder \\(\\cup\\)?</p>",
@@ -343,28 +345,32 @@ window.BANKMATF1 = [
         "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><div class=\"spel-en-del\">\\(A\\cup B\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Alla element i \\(B\\) finns redan i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 4, 5, 6, 7\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad betyder \\(\\cup\\)? Finns det något i \\(B\\) som inte redan finns i \\(A\\)?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><div class=\"spel-en-del\">\\(B\\cap C\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>\\(C\\) har inga element, så det finns inga gemensamma element.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\varnothing\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad betyder \\(\\cap\\)? Vilka element har den tomma mängden?</p>"
       },
       {
         "etikett": "c",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><div class=\"spel-en-del\">\\(C\\cup A\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>\\(C\\) har inga element, så unionen är \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 3, 4, 5, 6, 7\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad händer när en mängd förenas med den tomma mängden?</p>"
       },
       {
         "etikett": "d",
         "t": "<p>Låt \\(A=\\{1,2,3,4,5,6,7\\}\\), \\(B=\\{1,3,5,7\\}\\) och \\(C=\\varnothing\\). Bestäm</p><div class=\"spel-en-del\">\\(B\\cap(A\\cup C)\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med parentesen</p><div class=\"facit-matte\">\\[A\\cup C=A\\]</div></li><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Alla element i \\(B\\) finns i \\(A\\).</p><div class=\"facit-matte\">\\[B\\cap A=B\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad blir parentesen först? Vilka element har den gemensamt med \\(B\\)?</p>"
       }
     ],
     "ledtrad": "<p>Vad händer när en mängd förenas med den tomma mängden? Och när man tar snittet med den?</p>",
@@ -453,25 +459,29 @@ window.BANKMATF1 = [
         "etikett": "a",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(A\\cap M\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p><p>Bara 0 finns i både \\(A\\) och \\(M\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0\\}\\).</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilka tal finns i båda mängderna?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(M^c\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Stryk 0, 3, 7, 11 och 14 ur \\(G\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 15, \\ldots, 20\\}\\).</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilka tal finns i grundmängden? Vilka av dem hör till \\(M\\)?</p>"
       },
       {
         "etikett": "c",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(M\\cup A^c\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Stryk 0, 1, 5, 8, 13 och 20 ur \\(G\\).</p><div class=\"facit-matte\">\\[A^c=\\{2, 3, 4, 6, 7, 9, 10, 11, 12, 14, \\ldots, 19\\}\\]</div></li><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Av elementen i \\(M\\) är det bara 0 som inte redan finns i \\(A^c\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{0, 2, 3, 4, 6, 7, 9, 10, 11, 12, 14, \\ldots, 19\\}\\).</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilka tal ligger utanför \\(A\\)? Vilka tal i \\(M\\) saknas bland dem?</p>"
       },
       {
         "etikett": "d",
         "t": "<p>Låt grundmängden vara \\(G=\\{0,1,2,\\ldots,20\\}\\), \\(A=\\{0,1,5,8,13,20\\}\\) och \\(M=\\{0,3,7,11,14\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(M\\setminus A\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 0 ur \\(M\\), eftersom 0 finns i \\(A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 7, 11, 14\\}\\).</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilka tal i \\(M\\) finns också i \\(A\\)? Vad händer med dem?</p>"
       }
     ],
     "ledtrad": "<p>Vilka tal finns i grundmängden? Stryk sedan de tal som hör till mängden.</p>",
@@ -958,19 +968,22 @@ window.BANKMATF1 = [
         "etikett": "a",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där antalen 14, 9, 11 och 6 är utsatta\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><p>Diagrammet visar hur 40 elever fördelar sig i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Hur många tillhör \\(A\\cap B\\)?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av området där \\(A\\) och \\(B\\) överlappar</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 elever.</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilket område hör till båda mängderna?</p>"
       },
       {
         "etikett": "b",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där antalen 14, 9, 11 och 6 är utsatta\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><p>Diagrammet visar hur 40 elever fördelar sig i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Hur många tillhör \\(A\\cup B\\)?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i unionen</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p><div class=\"facit-matte\">\\[14+9+11=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 elever.</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilka tre områden ligger i minst en av mängderna?</p>"
       },
       {
         "etikett": "c",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där antalen 14, 9, 11 och 6 är utsatta\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></span><p>Diagrammet visar hur 40 elever fördelar sig i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Hur många tillhör ingen av mängderna?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av området utanför båda mängderna</p><p><svg width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs><clipPath id=\"c115a\"><circle cx=\"170\" cy=\"138\" r=\"86\"/></clipPath></defs><g clip-path=\"url(#c115a)\"><circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"138\" r=\"86\" fill=\"none\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"120\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"34\" y=\"42\" font-size=\"16\">U</text>\n<text x=\"128\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">14</text><text x=\"210\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">9</text><text x=\"292\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">11</text><text x=\"355\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">6</text></svg></p><p>Kontroll: de tre områdena i mängderna innehåller 34 elever, och \\(40-34=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 elever.</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilket område ligger utanför båda cirklarna?</p>"
       }
     ],
     "ledtrad": "<p>Vilka områden i diagrammet hör till varje fråga?</p>",
@@ -1053,19 +1066,22 @@ window.BANKMATF1 = [
         "etikett": "a",
         "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"249\" viewBox=\"0 0 420 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där talen 1, 3, 5, 7, 9 och 11 är utplacerade\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"255\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"140\" r=\"88\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"139\" y=\"94\" font-size=\"18\">A</text>\n<text x=\"279\" y=\"94\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"112\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">1</text>\n<text x=\"126\" y=\"180\" font-size=\"17\" text-anchor=\"middle\">3</text>\n<text x=\"214\" y=\"126\" font-size=\"17\" text-anchor=\"middle\">5</text>\n<text x=\"214\" y=\"172\" font-size=\"17\" text-anchor=\"middle\">7</text>\n<text x=\"312\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">9</text>\n<text x=\"366\" y=\"248\" font-size=\"17\" text-anchor=\"middle\">11</text>\n</svg></span><p>I diagrammet är elementen i grundmängden utplacerade i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Skriv mängden \\(A\\cap B\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: talen där \\(A\\) och \\(B\\) överlappar</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"121.4\" y=\"58.9\" font-size=\"18\">A</text>\n<text x=\"288.6\" y=\"58.9\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{5, 7\\}\\).</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilka element står i det område som hör till båda mängderna?</p>"
       },
       {
         "etikett": "b",
         "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"249\" viewBox=\"0 0 420 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där talen 1, 3, 5, 7, 9 och 11 är utplacerade\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"255\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"140\" r=\"88\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"139\" y=\"94\" font-size=\"18\">A</text>\n<text x=\"279\" y=\"94\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"112\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">1</text>\n<text x=\"126\" y=\"180\" font-size=\"17\" text-anchor=\"middle\">3</text>\n<text x=\"214\" y=\"126\" font-size=\"17\" text-anchor=\"middle\">5</text>\n<text x=\"214\" y=\"172\" font-size=\"17\" text-anchor=\"middle\">7</text>\n<text x=\"312\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">9</text>\n<text x=\"366\" y=\"248\" font-size=\"17\" text-anchor=\"middle\">11</text>\n</svg></span><p>I diagrammet är elementen i grundmängden utplacerade i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Skriv mängden \\(A\\setminus B\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: talen i \\(A\\) som ligger utanför \\(B\\)</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"121.4\" y=\"58.9\" font-size=\"18\">A</text>\n<text x=\"288.6\" y=\"58.9\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3\\}\\).</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilka element står i \\(A\\) men inte i \\(B\\)?</p>"
       },
       {
         "etikett": "c",
         "t": "<span class=\"fig smal\"><svg fill=\"#243447\" width=\"360\" height=\"249\" viewBox=\"0 0 420 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder där talen 1, 3, 5, 7, 9 och 11 är utplacerade\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"255\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"140\" r=\"88\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"258\" cy=\"140\" r=\"88\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"139\" y=\"94\" font-size=\"18\">A</text>\n<text x=\"279\" y=\"94\" font-size=\"18\">B</text>\n<text x=\"32\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"112\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">1</text>\n<text x=\"126\" y=\"180\" font-size=\"17\" text-anchor=\"middle\">3</text>\n<text x=\"214\" y=\"126\" font-size=\"17\" text-anchor=\"middle\">5</text>\n<text x=\"214\" y=\"172\" font-size=\"17\" text-anchor=\"middle\">7</text>\n<text x=\"312\" y=\"134\" font-size=\"17\" text-anchor=\"middle\">9</text>\n<text x=\"366\" y=\"248\" font-size=\"17\" text-anchor=\"middle\">11</text>\n</svg></span><p>I diagrammet är elementen i grundmängden utplacerade i mängderna \\(A\\) och \\(B\\).</p><div class=\"spel-en-del\">Skriv mängden \\((A\\cup B)^c\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: talen utanför unionen</p><p><svg fill=\"#243447\" width=\"360\" height=\"223\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där A snitt B är markerat\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_161_s_1_A2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"170\" cy=\"130\" r=\"75\"/></clipPath>\n<clipPath id=\"matf1_1_161_s_1_B2clip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"250\" cy=\"130\" r=\"75\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_161_s_1_A2clip)\"><circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#E7B07A\"/></g>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"121.4\" y=\"58.9\" font-size=\"18\">A</text>\n<text x=\"288.6\" y=\"58.9\" font-size=\"18\">B</text>\n<text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n</svg></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{11\\}\\).</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Vilka element står utanför båda cirklarna?</p>"
       }
     ],
     "ledtrad": "<p>I vilket område står varje tal?</p>",
@@ -1200,7 +1216,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av elementen i \\(A\\)</p><p>Elementen är talet 1, mängden \\(\\{2\\}\\) och talet 3. Talet 2 är inte ett av dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "ledtrad": "<p>Vilka är de tre elementen mellan de yttre klamrarna? Står talet 2 där utan egna klamrar?</p>"
       },
       {
         "etikett": "b",
@@ -1208,7 +1225,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av elementen i \\(A\\)</p><p>Elementen är talet 1, mängden \\(\\{2\\}\\) och talet 3. En mängd kan alltså själv vara ett element i en annan mängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sant.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "ledtrad": "<p>Vilka är de tre elementen mellan de yttre klamrarna? Kan en mängd vara ett element?</p>"
       }
     ],
     "ledtrad": "<p>Läs de tre elementen mellan de yttre klamrarna. Är 2 och \\(\\{2\\}\\) samma sak?</p>",
@@ -1258,14 +1276,16 @@ window.BANKMATF1 = [
         "t": "<p>Låt \\(A=\\{1,3,5,7,9\\}\\) och \\(B=\\{3,4,5,6\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(A\\cup B\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Unionen: element som finns i minst en av mängderna</p><p>Talen 3 och 5 finns i båda, men skrivs en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 4, 5, 6, 7, 9\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad betyder \\(\\cup\\)? Hur många gånger skrivs ett tal som finns i båda?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Låt \\(A=\\{1,3,5,7,9\\}\\) och \\(B=\\{3,4,5,6\\}\\). Bestäm</p><div class=\"spel-en-del\">\\(A\\cap B\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snittet: element som finns i båda mängderna</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{3, 5\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad betyder \\(\\cap\\)? Vilka tal finns i båda mängderna?</p>"
       }
     ],
     "ledtrad": "<p>Vad betyder \\(\\cup\\) och vad betyder \\(\\cap\\)?</p>",
@@ -1318,14 +1338,16 @@ window.BANKMATF1 = [
         "t": "<p>Grundmängden är \\(U=\\{1,2,3,4,5,6,7,8\\}\\) och \\(A=\\{2,4,6,8\\}\\).</p><div class=\"spel-en-del\">Bestäm \\(U\\setminus A\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Differensen: ta bort elementen som finns i den andra mängden</p><p>Ta bort 2, 4, 6 och 8 ur \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad betyder \\(\\setminus\\)? Vilka element i \\(U\\) finns inte i \\(A\\)?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Grundmängden är \\(U=\\{1,2,3,4,5,6,7,8\\}\\) och \\(A=\\{2,4,6,8\\}\\).</p><div class=\"spel-en-del\">Bestäm komplementet \\(A^c\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: element i grundmängden som inte finns i mängden</p><p>Komplementet \\(A^c\\) är samma mängd som \\(U\\setminus A\\). Ta bort 2, 4, 6 och 8 ur \\(U\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\{1, 3, 5, 7\\}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad betyder komplement? Vilka element i grundmängden ligger utanför \\(A\\)?</p>"
       }
     ],
     "ledtrad": "<p>Vilka element i \\(U\\) finns inte i \\(A\\)?</p>",
@@ -1472,7 +1494,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i \\(A\\)</p><div class=\"facit-matte\">\\[19+12+8+x=45\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[39+x=45\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i \\(A\\)</p><div class=\"facit-matte\">\\[19+12+8+x=45\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[39+x=45\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div>",
+        "ledtrad": "<p>Vilka områden ligger inne i \\(A\\)? Vad ska deras summa bli?</p>"
       },
       {
         "etikett": "b",
@@ -1480,7 +1503,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i bara en mängd</p><div class=\"facit-matte\">\\[19+14+11=44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i bara en mängd</p><div class=\"facit-matte\">\\[19+14+11=44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44.</p></div>",
+        "ledtrad": "<p>Vilka områden ligger i bara en cirkel?</p>"
       },
       {
         "etikett": "c",
@@ -1488,7 +1512,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet i mitten</p><p>Områdena i \\(A\\) har summan 45.</p><div class=\"facit-matte\">\\[x=45-19-12-8=6\\]</div></li><li><p class=\"facit-rubrik\">Addera områdena där minst två mängder överlappar</p><div class=\"facit-matte\">\\[12+8+6+6=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm antalet i mitten</p><p>Områdena i \\(A\\) har summan 45.</p><div class=\"facit-matte\">\\[x=45-19-12-8=6\\]</div></li><li><p class=\"facit-rubrik\">Addera områdena där minst två mängder överlappar</p><div class=\"facit-matte\">\\[12+8+6+6=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32.</p></div>",
+        "ledtrad": "<p>Vilka områden ligger i två cirklar? Vilket ligger i alla tre?</p>"
       }
     ],
     "omrTidigare": [
@@ -2139,14 +2164,16 @@ window.BANKMATF1 = [
         "t": "<span class=\"fig smal\"><svg height=\"223\" width=\"360\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder och antal i varje område\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"123\" y=\"136\" font-size=\"18\">18</text><text x=\"206\" y=\"136\" font-size=\"18\">7</text><text x=\"292\" y=\"136\" font-size=\"18\">11</text><text x=\"340\" y=\"214\" font-size=\"18\">4</text>\n</svg></span><p>Diagrammet visar antalet elever i varje område. \\(A\\) och \\(B\\) är två grupper.</p><p>Hur många elever tillhör minst en av grupperna (\\(A\\cup B\\))?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena i unionen</p><div class=\"facit-matte\">\\[18+7+11=36\\]</div><p>De 4 utanför tillhör ingen av grupperna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 elever.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vilka tre områden ligger i minst en av grupperna?</p>"
       },
       {
         "etikett": "b",
         "t": "<span class=\"fig smal\"><svg height=\"223\" width=\"360\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med två mängder och antal i varje område\">\n<rect x=\"18\" y=\"18\" width=\"384\" height=\"224\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"170\" cy=\"130\" r=\"75\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"250\" cy=\"130\" r=\"75\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"126\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"284\" y=\"70\" font-size=\"18\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"34\" y=\"40\" font-size=\"16\">U</text>\n<text x=\"123\" y=\"136\" font-size=\"18\">18</text><text x=\"206\" y=\"136\" font-size=\"18\">7</text><text x=\"292\" y=\"136\" font-size=\"18\">11</text><text x=\"340\" y=\"214\" font-size=\"18\">4</text>\n</svg></span><p>Diagrammet visar antalet elever i varje område. \\(A\\) och \\(B\\) är två grupper.</p><p>Hur många elever tillhör exakt en av grupperna?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena som ligger i bara en grupp</p><div class=\"facit-matte\">\\[18+11=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 elever.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vilka två områden ligger i bara en av grupperna?</p>"
       }
     ],
     "ledtrad": "<p>Vilka områden i diagrammet hör till varje fråga?</p>",
@@ -2258,14 +2285,16 @@ window.BANKMATF1 = [
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder och angivna antal i varje del\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"210\" y=\"251\" font-size=\"17\">C</text><text x=\"28\" y=\"35\" font-size=\"15\">U = 60</text>\n<text x=\"122\" y=\"116\" font-size=\"16\">12</text><text x=\"286\" y=\"116\" font-size=\"16\">8</text><text x=\"214\" y=\"222\" font-size=\"16\">10</text>\n<text x=\"209\" y=\"92\" font-size=\"16\">5</text><text x=\"168\" y=\"170\" font-size=\"16\">6</text><text x=\"255\" y=\"170\" font-size=\"16\">4</text>\n<text x=\"210\" y=\"142\" font-size=\"16\" font-weight=\"700\">3</text>\n</svg></span><p>Diagrammet visar hur 60 personer fördelar sig i mängderna \\(A\\), \\(B\\) och \\(C\\).</p><div class=\"spel-en-del\">Hur många tillhör exakt två av mängderna?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera områdena där exakt två mängder överlappar</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där de områden som tillhör exakt två mängder är markerade\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_166_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"251\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><p>Området i mitten ligger i alla tre och ska inte vara med.</p><div class=\"facit-matte\">\\[5+6+4=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 personer.</p></div>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Vilka områden ligger i två cirklar men inte i den tredje?</p>"
       },
       {
         "etikett": "b",
         "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram med tre mängder och angivna antal i varje del\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"210\" y=\"251\" font-size=\"17\">C</text><text x=\"28\" y=\"35\" font-size=\"15\">U = 60</text>\n<text x=\"122\" y=\"116\" font-size=\"16\">12</text><text x=\"286\" y=\"116\" font-size=\"16\">8</text><text x=\"214\" y=\"222\" font-size=\"16\">10</text>\n<text x=\"209\" y=\"92\" font-size=\"16\">5</text><text x=\"168\" y=\"170\" font-size=\"16\">6</text><text x=\"255\" y=\"170\" font-size=\"16\">4</text>\n<text x=\"210\" y=\"142\" font-size=\"16\" font-weight=\"700\">3</text>\n</svg></span><p>Diagrammet visar hur 60 personer fördelar sig i mängderna \\(A\\), \\(B\\) och \\(C\\).</p><div class=\"spel-en-del\">Hur många tillhör ingen av mängderna?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera alla områden i de tre mängderna</p><p><svg width=\"360\" height=\"234\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Venn-diagram där de områden som tillhör exakt två mängder är markerade\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<defs>\n<clipPath id=\"matf1_1_166_s_1_Aclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"165\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Bclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"265\" cy=\"118\" r=\"82\"/></clipPath>\n<clipPath id=\"matf1_1_166_s_1_Cclip\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"215\" cy=\"184\" r=\"72\"/></clipPath>\n</defs>\n<g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E7B07A\"/></g><g clip-path=\"url(#matf1_1_166_s_1_Aclip)\"><g clip-path=\"url(#matf1_1_166_s_1_Bclip)\"><circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"white\"/></g></g>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"none\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text>\n<text x=\"302\" y=\"56\" font-size=\"17\" stroke=\"#fff\" stroke-width=\"3.7\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text>\n<text x=\"210\" y=\"251\" font-size=\"17\">C</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">U</text>\n</svg></p><div class=\"facit-matte\">\\[12+8+10+5+6+4+3=48\\]</div></li><li><p class=\"facit-rubrik\">Resten tillhör ingen av mängderna</p><div class=\"facit-matte\">\\[60-48=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 personer.</p></div>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Hur många personer finns i cirklarna tillsammans? Hur många finns det totalt?</p>"
       }
     ],
     "ledtrad": "<p>Vilka områden ligger i exakt två mängder? Vilka personer finns inte i något av områdena?</p>",
@@ -2352,7 +2381,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 4,
         "poang": "0/2/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna multiplarna av 2, 3 och 5</p><p>Avrunda nedåt till heltal.</p><div class=\"facit-matte\">\\[|T_2|=\\frac{1\\,000}{2}=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\quad\\text{eftersom}\\quad\\frac{1\\,000}{3}\\approx333{,}3\\]</div><div class=\"facit-matte\">\\[|T_5|=\\frac{1\\,000}{5}=200\\]</div></li><li><p class=\"facit-rubrik\">Räkna multiplarna av 6, 10, 15 och 30</p><table><tbody><tr><th>Delbara med</th><th>Samma som delbara med</th><th>Antal</th></tr><tr><td>2 och 3</td><td>6</td><td>166</td></tr><tr><td>2 och 5</td><td>10</td><td>100</td></tr><tr><td>3 och 5</td><td>15</td><td>66</td></tr><tr><td>2, 3 och 5</td><td>30</td><td>33</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Dra bort det som har räknats två gånger och lägg tillbaka det gemensamma</p><p>De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div></li><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>Summan är antalet tal som är delbara med minst ett av talen 2, 3 och 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 734.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna multiplarna av 2, 3 och 5</p><p>Avrunda nedåt till heltal.</p><div class=\"facit-matte\">\\[|T_2|=\\frac{1\\,000}{2}=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\quad\\text{eftersom}\\quad\\frac{1\\,000}{3}\\approx333{,}3\\]</div><div class=\"facit-matte\">\\[|T_5|=\\frac{1\\,000}{5}=200\\]</div></li><li><p class=\"facit-rubrik\">Räkna multiplarna av 6, 10, 15 och 30</p><table><tbody><tr><th>Delbara med</th><th>Samma som delbara med</th><th>Antal</th></tr><tr><td>2 och 3</td><td>6</td><td>166</td></tr><tr><td>2 och 5</td><td>10</td><td>100</td></tr><tr><td>3 och 5</td><td>15</td><td>66</td></tr><tr><td>2, 3 och 5</td><td>30</td><td>33</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Dra bort det som har räknats två gånger och lägg tillbaka det gemensamma</p><p>De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div></li><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>Summan är antalet tal som är delbara med minst ett av talen 2, 3 och 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 734.</p></div>",
+        "ledtrad": "<p>Vilka tal räknas två gånger när du adderar antalen? Vad händer med de tal som är delbara med alla tre?</p>"
       },
       {
         "etikett": "b",
@@ -2360,7 +2390,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 4,
         "poang": "0/1/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna multiplarna av 2, 3 och 5</p><p>Avrunda nedåt till heltal.</p><div class=\"facit-matte\">\\[|T_2|=\\frac{1\\,000}{2}=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\quad\\text{eftersom}\\quad\\frac{1\\,000}{3}\\approx333{,}3\\]</div><div class=\"facit-matte\">\\[|T_5|=\\frac{1\\,000}{5}=200\\]</div></li><li><p class=\"facit-rubrik\">Räkna multiplarna av 6, 10, 15 och 30</p><table><tbody><tr><th>Delbara med</th><th>Samma som delbara med</th><th>Antal</th></tr><tr><td>2 och 3</td><td>6</td><td>166</td></tr><tr><td>2 och 5</td><td>10</td><td>100</td></tr><tr><td>3 och 5</td><td>15</td><td>66</td></tr><tr><td>2, 3 och 5</td><td>30</td><td>33</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Dra bort det som har räknats två gånger och lägg tillbaka det gemensamma</p><p>De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div></li><li><p class=\"facit-rubrik\">Resten av talen är inte delbara med något av dem</p><div class=\"facit-matte\">\\[1\\,000-734=266\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 266.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna multiplarna av 2, 3 och 5</p><p>Avrunda nedåt till heltal.</p><div class=\"facit-matte\">\\[|T_2|=\\frac{1\\,000}{2}=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\quad\\text{eftersom}\\quad\\frac{1\\,000}{3}\\approx333{,}3\\]</div><div class=\"facit-matte\">\\[|T_5|=\\frac{1\\,000}{5}=200\\]</div></li><li><p class=\"facit-rubrik\">Räkna multiplarna av 6, 10, 15 och 30</p><table><tbody><tr><th>Delbara med</th><th>Samma som delbara med</th><th>Antal</th></tr><tr><td>2 och 3</td><td>6</td><td>166</td></tr><tr><td>2 och 5</td><td>10</td><td>100</td></tr><tr><td>3 och 5</td><td>15</td><td>66</td></tr><tr><td>2, 3 och 5</td><td>30</td><td>33</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Dra bort det som har räknats två gånger och lägg tillbaka det gemensamma</p><p>De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div></li><li><p class=\"facit-rubrik\">Resten av talen är inte delbara med något av dem</p><div class=\"facit-matte\">\\[1\\,000-734=266\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 266.</p></div>",
+        "ledtrad": "<p>Hur många av de 1 000 talen är delbara med minst ett av talen? Hur kan du använda komplementet?</p>"
       }
     ],
     "omrTidigare": [
@@ -2773,14 +2804,16 @@ window.BANKMATF1 = [
         "t": "<p>På ett evenemang provar 64 personer aktivitet A och 51 personer aktivitet B. 23 provar båda. Totalt deltar 110 personer.</p><div class=\"spel-en-del\">Hur många provar exakt en av aktiviteterna?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna dem som bara provar en aktivitet</p><div class=\"facit-matte\">\\[\\text{Bara A:}\\quad64-23=41\\]</div><div class=\"facit-matte\">\\[\\text{Bara B:}\\quad51-23=28\\]</div></li><li><p class=\"facit-rubrik\">Addera antalen</p><div class=\"facit-matte\">\\[41+28=69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69 personer.</p></div>",
         "niva": "C",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Hur många provar bara A, och hur många provar bara B?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>På ett evenemang provar 64 personer aktivitet A och 51 personer aktivitet B. 23 provar båda. Totalt deltar 110 personer.</p><div class=\"spel-en-del\">Hur många provar ingen av aktiviteterna?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inklusion–exklusion: dra bort dem som räknas två gånger</p><p>Antalet som provar minst en aktivitet är</p><div class=\"facit-matte\">\\[64+51-23=92\\]</div></li><li><p class=\"facit-rubrik\">Resten provar ingen av aktiviteterna</p><div class=\"facit-matte\">\\[110-92=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 personer.</p></div>",
         "niva": "C",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Hur många provar minst en aktivitet? Hur många räknas två gånger om 64 och 51 adderas?</p>"
       }
     ],
     "ledtrad": "<p>Hur många deltagare räknas två gånger om antalen för A och B adderas?</p>",
@@ -4292,7 +4325,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: \\(\\binom nk=\\dfrac{n!}{k!\\,(n-k)!}\\)</p><p>Förkorta med \\(7!\\). Kvar i täljaren blir fyra faktorer.</p><div class=\"facit-matte\">\\[\\binom{11}{4}=\\frac{11\\cdot10\\cdot9\\cdot8}{4!}=330\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 330</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: \\(\\binom nk=\\dfrac{n!}{k!\\,(n-k)!}\\)</p><p>Förkorta med \\(7!\\). Kvar i täljaren blir fyra faktorer.</p><div class=\"facit-matte\">\\[\\binom{11}{4}=\\frac{11\\cdot10\\cdot9\\cdot8}{4!}=330\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 330</p></div>",
+        "ledtrad": "<p>Hur skrivs kombinationstalet med fakulteter? Vad kan du förkorta innan du multiplicerar?</p>"
       },
       {
         "etikett": "b",
@@ -4300,7 +4334,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: \\(\\binom nk=\\dfrac{n!}{k!\\,(n-k)!}\\)</p><p>Förkorta med \\(15!\\). Kvar i täljaren blir fem faktorer.</p><div class=\"facit-matte\">\\[\\binom{20}{5}=\\frac{20\\cdot19\\cdot18\\cdot17\\cdot16}{5!}=15\\,504\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 504</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: \\(\\binom nk=\\dfrac{n!}{k!\\,(n-k)!}\\)</p><p>Förkorta med \\(15!\\). Kvar i täljaren blir fem faktorer.</p><div class=\"facit-matte\">\\[\\binom{20}{5}=\\frac{20\\cdot19\\cdot18\\cdot17\\cdot16}{5!}=15\\,504\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 504</p></div>",
+        "ledtrad": "<p>Hur många faktorer blir kvar i täljaren när du har förkortat med 15!?</p>"
       },
       {
         "etikett": "c",
@@ -4308,7 +4343,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri: \\(\\binom nk=\\binom{n}{n-k}\\)</p><p>Att välja 13 av 17 är samma sak som att välja vilka 4 som lämnas kvar.</p><div class=\"facit-matte\">\\[\\binom{17}{13}=\\binom{17}{4}=\\frac{17\\cdot16\\cdot15\\cdot14}{4!}=2\\,380\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 380</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri: \\(\\binom nk=\\binom{n}{n-k}\\)</p><p>Att välja 13 av 17 är samma sak som att välja vilka 4 som lämnas kvar.</p><div class=\"facit-matte\">\\[\\binom{17}{13}=\\binom{17}{4}=\\frac{17\\cdot16\\cdot15\\cdot14}{4!}=2\\,380\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 380</p></div>",
+        "ledtrad": "<p>Att välja 13 av 17 är samma sak som att välja bort hur många?</p>"
       }
     ],
     "omrTidigare": [
@@ -4359,13 +4395,15 @@ window.BANKMATF1 = [
         "etikett": "a",
         "t": "<p>Av 33 elever ska 9 delta i en aktivitet.</p><div class=\"spel-en-del\">Hur många olika köordningar kan 9 av eleverna bilda?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Permutationer: ordningen spelar roll</p><p>I en kö har varje plats betydelse.</p><div class=\"facit-matte\">\\[P(33,\\,9)=\\frac{33!}{24!}=13\\,995\\,229\\,248\\,000\\]</div><p>En miniräknare visar oftast \\(1{,}399522925\\cdot10^{13}\\). Ett rätt avrundat svar i grundpotensform godtas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\,995\\,229\\,248\\,000\\approx1{,}40\\cdot10^{13}\\).</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Blir det en ny kö om två av de valda eleverna byter plats?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Av 33 elever ska 9 delta i en aktivitet.</p><div class=\"spel-en-del\">Hur många olika grupper om 9 elever kan väljas om ordningen inte spelar roll?</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kombinationer: ordningen spelar ingen roll</p><p>Samma nio elever bildar samma grupp, hur de än väljs.</p><div class=\"facit-matte\">\\[\\binom{33}{9}=\\frac{33!}{9!\\cdot24!}=38\\,567\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 567 100 grupper.</p></div>",
-        "niva": "E"
+        "niva": "E",
+        "ledtrad": "<p>Blir det en ny grupp om två av de valda eleverna byter plats? Hur många köer ger samma grupp?</p>"
       }
     ],
     "ledtrad": "<p>Blir det ett nytt resultat om två av de valda eleverna byter plats?</p>",
@@ -4423,7 +4461,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri: \\(\\binom nk=\\binom{n}{n-k}\\)</p><p>Att välja 8 av 9 är samma sak som att välja den enda som lämnas kvar.</p><div class=\"facit-matte\">\\[\\binom98=\\binom91=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri: \\(\\binom nk=\\binom{n}{n-k}\\)</p><p>Att välja 8 av 9 är samma sak som att välja den enda som lämnas kvar.</p><div class=\"facit-matte\">\\[\\binom98=\\binom91=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
+        "ledtrad": "<p>Att välja 8 av 9 är samma sak som att välja bort hur många?</p>"
       },
       {
         "etikett": "b",
@@ -4431,7 +4470,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 1,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri: \\(\\binom nk=\\binom{n}{n-k}\\)</p><p>Att välja 18 av 20 är samma sak som att välja vilka 2 som lämnas kvar.</p><div class=\"facit-matte\">\\[\\binom{20}{18}=\\binom{20}{2}=\\frac{20\\cdot19}{2!}=190\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 190</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri: \\(\\binom nk=\\binom{n}{n-k}\\)</p><p>Att välja 18 av 20 är samma sak som att välja vilka 2 som lämnas kvar.</p><div class=\"facit-matte\">\\[\\binom{20}{18}=\\binom{20}{2}=\\frac{20\\cdot19}{2!}=190\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 190</p></div>",
+        "ledtrad": "<p>Att välja 18 av 20 är samma sak som att välja bort hur många?</p>"
       },
       {
         "etikett": "c",
@@ -4439,7 +4479,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri: \\(\\binom nk=\\binom{n}{n-k}\\)</p><p>Att välja 102 av 105 är samma sak som att välja vilka 3 som lämnas kvar.</p><div class=\"facit-matte\">\\[\\binom{105}{102}=\\binom{105}{3}=\\frac{105\\cdot104\\cdot103}{3!}=187\\,460\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 187 460</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetri: \\(\\binom nk=\\binom{n}{n-k}\\)</p><p>Att välja 102 av 105 är samma sak som att välja vilka 3 som lämnas kvar.</p><div class=\"facit-matte\">\\[\\binom{105}{102}=\\binom{105}{3}=\\frac{105\\cdot104\\cdot103}{3!}=187\\,460\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 187 460</p></div>",
+        "ledtrad": "<p>Att välja 102 av 105 är samma sak som att välja bort hur många?</p>"
       }
     ],
     "omrTidigare": [
@@ -4832,7 +4873,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordna \\(n\\) olika bokstäver: \\(n!\\)</p><p>Alla sex bokstäver är olika och används en gång var.</p><div class=\"facit-matte\">\\[6!=720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 720 ord</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordna \\(n\\) olika bokstäver: \\(n!\\)</p><p>Alla sex bokstäver är olika och används en gång var.</p><div class=\"facit-matte\">\\[6!=720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 720 ord</p></div>",
+        "ledtrad": "<p>På hur många sätt kan sex olika bokstäver ordnas?</p>"
       },
       {
         "etikett": "b",
@@ -4840,7 +4882,8 @@ window.BANKMATF1 = [
         "niva": "A",
         "traningsniva": 5,
         "poang": "0/1/2",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna orden som kommer före KNOTAF</p><p>I bokstavsordning är bokstäverna A, F, K, N, O, T. Gå igenom KNOTAF en bokstav i taget och räkna orden som har en tidigare bokstav på den platsen.</p><p>Första bokstaven A eller F, i stället för K: \\(2\\cdot5!=240\\) ord.</p><p>Först K, sedan A eller F i stället för N: \\(2\\cdot4!=48\\) ord.</p><p>Först KN, sedan A eller F i stället för O: \\(2\\cdot3!=12\\) ord.</p><p>Först KNO, sedan A eller F i stället för T: \\(2\\cdot2!=4\\) ord.</p><p>Efter KNOT kommer AF före FA, så där finns inga fler ord att räkna.</p><div class=\"facit-matte\">\\[240+48+12+4=304\\]</div></li><li><p class=\"facit-rubrik\">KNOTAF kommer direkt efter dessa ord</p><div class=\"facit-matte\">\\[304+1=305\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> KNOTAF är ord nummer 305.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna orden som kommer före KNOTAF</p><p>I bokstavsordning är bokstäverna A, F, K, N, O, T. Gå igenom KNOTAF en bokstav i taget och räkna orden som har en tidigare bokstav på den platsen.</p><p>Första bokstaven A eller F, i stället för K: \\(2\\cdot5!=240\\) ord.</p><p>Först K, sedan A eller F i stället för N: \\(2\\cdot4!=48\\) ord.</p><p>Först KN, sedan A eller F i stället för O: \\(2\\cdot3!=12\\) ord.</p><p>Först KNO, sedan A eller F i stället för T: \\(2\\cdot2!=4\\) ord.</p><p>Efter KNOT kommer AF före FA, så där finns inga fler ord att räkna.</p><div class=\"facit-matte\">\\[240+48+12+4=304\\]</div></li><li><p class=\"facit-rubrik\">KNOTAF kommer direkt efter dessa ord</p><div class=\"facit-matte\">\\[304+1=305\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> KNOTAF är ord nummer 305.</p></div>",
+        "ledtrad": "<p>Hur många ord börjar på en bokstav som kommer före K? Hur fortsätter du med nästa bokstav?</p>"
       }
     ],
     "omrTidigare": [
@@ -5673,7 +5716,8 @@ window.BANKMATF1 = [
         "poang": "0/2/0",
         "fraga": "På hur många sätt kan du välja om minst en burk av varje smak måste ingå?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta först en burk av varje smak</p><div class=\"facit-matte\">\\[12-4=8\\]</div></li><li><p class=\"facit-rubrik\">Visa fördelningen med stjärnor och streck</p><p>De 8 andra burkarna är stjärnor. Tre streck skiljer smakerna åt. Då finns \\(8+3=11\\) platser i rad.</p></li><li><p class=\"facit-rubrik\">Välj platserna för strecken</p><div class=\"facit-matte\">\\[\\binom{11}{3}=165\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 165 sätt.</p></div>",
-        "t": "<p>Du köper 12 burkar läsk. Butiken har fyra smaker och tillräckligt många burkar av varje. Bara antalet burkar av varje smak spelar roll.</p><p>På hur många sätt kan du välja om minst en burk av varje smak måste ingå?</p>"
+        "t": "<p>Du köper 12 burkar läsk. Butiken har fyra smaker och tillräckligt många burkar av varje. Bara antalet burkar av varje smak spelar roll.</p><p>På hur många sätt kan du välja om minst en burk av varje smak måste ingå?</p>",
+        "ledtrad": "<p>Hur många burkar är kvar att välja fritt när en av varje smak redan är vald?</p>"
       }
     ],
     "omrTidigare": [
@@ -6638,14 +6682,16 @@ window.BANKMATF1 = [
         "t": "<p>Utveckla.</p><div class=\"spel-en-del\">\\((2x+x^2)^5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) ur parentesen</p><div class=\"facit-matte\">\\[(2x+x^2)^5=x^5(2+x)^5\\]</div></li><li><p class=\"facit-rubrik\">Binomialsatsen med koefficienterna 1, 5, 10, 10, 5, 1</p><div class=\"facit-matte\">\\[(2+x)^5=32+80x+80x^2+40x^3+10x^4+x^5\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera varje term med \\(x^5\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32x^5+80x^6+80x^7+40x^8+10x^9+x^{10}\\)</p></div>",
         "niva": "C",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Vilka binomialkoefficienter hör till exponenten 5? Vad blir exponenten på \\(x\\) i varje term?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Utveckla.</p><div class=\"spel-en-del\">\\((2x-y)^5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Binomialsatsen med koefficienterna 1, 5, 10, 10, 5, 1</p><p>Den andra termen är \\(-y\\). En udda potens av \\(-y\\) ger minustecken.</p><div class=\"facit-matte\">\\[(2x-y)^5=(2x)^5-5(2x)^4y+10(2x)^3y^2-10(2x)^2y^3+5(2x)y^4-y^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32x^5-80x^4y+80x^3y^2-40x^2y^3+10xy^4-y^5\\)</p></div>",
         "niva": "C",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Vilka binomialkoefficienter hör till exponenten 5? I vilka termer blir tecknet minus?</p>"
       }
     ],
     "ledtrad": "<p>Vilka binomialkoefficienter hör till exponenten 5? Vad händer med koefficienterna 2 och \\(-1\\) i varje term?</p>",
@@ -6731,7 +6777,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj vilka faktorer som ger \\(y\\)</p><p>I produkten av elva parenteser måste fyra bidra med \\(y\\) och de övriga sju med \\(x\\). De fyra platserna kan väljas på \\(\\binom{11}{4}=330\\) sätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är 330.</p></div>",
         "niva": "C",
         "traningsniva": 3,
-        "fraga": "Bestäm koefficienten framför \\(x^7y^4\\) i \\((x+y)^{11}\\)."
+        "fraga": "Bestäm koefficienten framför \\(x^7y^4\\) i \\((x+y)^{11}\\).",
+        "ledtrad": "<p>Hur många av de 11 parenteserna ska bidra med ett \\(y\\)?</p>"
       },
       {
         "etikett": "b",
@@ -6739,7 +6786,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"spel-en-del\"><p>För \\(y^8\\) behövs fyra faktorer \\(y^2\\), alltså fem faktorer \\(2x\\). Koefficienten blir <strong>\\(\\binom94 2^5=4032\\)</strong>.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> Koefficienten är 4032.</p></div>",
         "niva": "C",
         "traningsniva": 3,
-        "fraga": "Bestäm koefficienten framför \\(x^5y^8\\) i \\((2x+y^2)^9\\)."
+        "fraga": "Bestäm koefficienten framför \\(x^5y^8\\) i \\((2x+y^2)^9\\).",
+        "ledtrad": "<p>Hur många av de 9 parenteserna ska bidra med \\(y^2\\) för att det ska bli \\(y^8\\)? Vad händer med tvåan framför \\(x\\)?</p>"
       }
     ],
     "ledtrad": "<p>Hur ser den allmänna termen ut? Vilket värde på \\(k\\) ger rätt exponent på \\(x\\)?</p>",
@@ -7250,7 +7298,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{25}{5}=53\\,130\\]</div><p>Alla rader är lika sannolika.</p></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><p>Exakt en rad har alla fem vinnarnumren.</p><div class=\"facit-matte\">\\[P(5\\text{ rätt})=\\frac{1}{53\\,130}\\approx0{,}0000188\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{53\\,130}\\), cirka 0,00188 %.</p></div>",
         "niva": "E",
         "poang": "2/0/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "ledtrad": "<p>Hur många olika rader med 5 nummer finns det? Hur många av dem har alla rätt?</p>"
       },
       {
         "kgInstruktion": "Du kan svara med exakt bråk, decimaltal eller procent.",
@@ -7259,7 +7308,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla möjliga urval</p><div class=\"facit-matte\">\\[\\binom{25}{5}=53\\,130\\]</div><p>Alla rader är lika sannolika.</p></li><li><p class=\"facit-rubrik\">Dela upp i fall efter antalet rätt</p><div class=\"facit-matte\">\\[\\text{3 rätt:}\\quad\\binom53\\binom{20}{2}=10\\cdot190=1900\\]</div><div class=\"facit-matte\">\\[\\text{4 rätt:}\\quad\\binom54\\binom{20}{1}=5\\cdot20=100\\]</div><div class=\"facit-matte\">\\[\\text{5 rätt:}\\quad\\binom55=1\\]</div></li><li><p class=\"facit-rubrik\">Dela antalet gynnsamma urval med antalet möjliga</p><div class=\"facit-matte\">\\[P=\\frac{1900+100+1}{53\\,130}=\\frac{2001}{53\\,130}=\\frac{29}{770}\\approx0{,}0377\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{29}{770}\\), cirka 3,77 %.</p></div>",
         "niva": "C",
         "poang": "0/2/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Vilka antal rätt räknas som ”minst 3 rätt”? Varifrån väljs de nummer som är fel?</p>"
       }
     ],
     "ledtrad": "<p>Hur många rader med 5 nummer finns det? Vilka antal rätt räknas som ”minst 3 rätt”?</p>",
@@ -7686,7 +7736,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stegen i en kortaste väg</p><p>Vägen har 3 steg åt höger och 2 steg upp, alltså 5 steg.</p></li><li><p class=\"facit-rubrik\">Välj vilka steg som går upp</p><div class=\"facit-matte\">\\[\\binom52=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 vägar.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "ledtrad": "<p>Hur många steg åt höger och hur många steg uppåt har varje väg? Vad skiljer två vägar åt?</p>"
       },
       {
         "etikett": "b",
@@ -7694,7 +7745,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp vägen vid punkten</p><div class=\"facit-matte\">\\[\\text{Till punkten, 2 åt höger och 1 upp:}\\quad\\binom31=3\\]</div><div class=\"facit-matte\">\\[\\text{Från punkten, 1 åt höger och 1 upp:}\\quad\\binom21=2\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: varje val kan kombineras med de andra</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 vägar.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Hur många vägar går från A till mittpunkten? Hur många går därifrån till B?</p>"
       }
     ],
     "ledtrad": "<p>Hur många steg har en kortaste väg? Vad skiljer två olika vägar åt?</p>",
@@ -8287,7 +8339,8 @@ window.BANKMATF1 = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "fraga": "<p>Är 693 delbart med 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 3: undersök siffersumman</p><div class=\"facit-matte\">\\[6+9+3=18\\]</div><p>18 är delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 3.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 3: undersök siffersumman</p><div class=\"facit-matte\">\\[6+9+3=18\\]</div><p>18 är delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 3.</p></div>",
+        "ledtrad": "<p>Vad är siffersumman? Vad ska den vara delbar med?</p>"
       },
       {
         "etikett": "b",
@@ -8295,7 +8348,8 @@ window.BANKMATF1 = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "fraga": "<p>Är 693 delbart med 9?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[6+9+3=18\\]</div><p>18 är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 9.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[6+9+3=18\\]</div><p>18 är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 9.</p></div>",
+        "ledtrad": "<p>Vad är siffersumman? Vad ska den vara delbar med?</p>"
       },
       {
         "etikett": "c",
@@ -8303,7 +8357,8 @@ window.BANKMATF1 = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "fraga": "<p>Är 693 delbart med 11?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 11: växla mellan plus och minus</p><div class=\"facit-matte\">\\[6-9+3=0\\]</div><p>0 är delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 11.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 11: växla mellan plus och minus</p><div class=\"facit-matte\">\\[6-9+3=0\\]</div><p>0 är delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 11.</p></div>",
+        "ledtrad": "<p>Vad blir summan av siffrorna om du byter tecken på varannan?</p>"
       }
     ],
     "omrTidigare": [
@@ -8793,7 +8848,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 4: undersök de två sista siffrorna</p><div class=\"facit-matte\">\\[72=4\\cdot18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 4.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Är talet delbart med 4?"
+        "fraga": "Är talet delbart med 4?",
+        "ledtrad": "<p>Vilka siffror avgör om ett tal är delbart med 4?</p>"
       },
       {
         "etikett": "b",
@@ -8801,7 +8857,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[2+7+7+2=18\\]</div><p>18 är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 9.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Är talet delbart med 9?"
+        "fraga": "Är talet delbart med 9?",
+        "ledtrad": "<p>Vad är siffersumman? Vad ska den vara delbar med?</p>"
       },
       {
         "etikett": "c",
@@ -8809,7 +8866,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 11: växla mellan plus och minus</p><div class=\"facit-matte\">\\[2-7+7-2=0\\]</div><p>0 är delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 11.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Är talet delbart med 11?"
+        "fraga": "Är talet delbart med 11?",
+        "ledtrad": "<p>Vad blir summan av siffrorna om du byter tecken på varannan?</p>"
       }
     ],
     "ledtrad": "<p>Vilka siffror behöver man titta på för 4, för 9 och för 11?</p>",
@@ -11064,28 +11122,32 @@ window.BANKMATF1 = [
         "t": "<p>Förenkla.</p><div class=\"spel-en-del\">\\(21+15+38\\pmod5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[21\\equiv1\\qquad15\\equiv0\\qquad38\\equiv3\\pmod5\\]</div><div class=\"facit-matte\">\\[21+15+38\\equiv1+0+3=4\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vilken rest ger varje term vid division med 5?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Förenkla.</p><div class=\"spel-en-del\">\\(13\\cdot11\\pmod5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[13\\equiv3\\qquad11\\equiv1\\pmod5\\]</div><div class=\"facit-matte\">\\[13\\cdot11\\equiv3\\cdot1=3\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vilken rest ger varje faktor vid division med 5?</p>"
       },
       {
         "etikett": "c",
         "t": "<p>Förenkla.</p><div class=\"spel-en-del\">\\(2^{30}\\pmod3\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt basen mot \\(-1\\)</p><div class=\"facit-matte\">\\[2\\equiv-1\\pmod3\\]</div><div class=\"facit-matte\">\\[2^{30}\\equiv(-1)^{30}=1\\pmod3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Vilken rest ger \\(2^2\\) vid division med 3?</p>"
       },
       {
         "etikett": "d",
         "t": "<p>Förenkla.</p><div class=\"spel-en-del\">\\(2^{30}\\pmod5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[2^4=16\\equiv1\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten med hjälp av \\(2^4\\)</p><div class=\"facit-matte\">\\[30=7\\cdot4+2\\]</div><div class=\"facit-matte\">\\[2^{30}=(2^4)^7\\cdot2^2\\equiv1^7\\cdot4=4\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Vilken potens av 2 är kongruent med 1 eller \\(-1\\) modulo 5?</p>"
       }
     ],
     "ledtrad": "<p>Vilken rest ger varje tal? Finns det en potens som är kongruent med 1 eller \\(-1\\)?</p>",
@@ -11897,7 +11959,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
-        "fraga": "Bestäm en explicit formel för \\(a_n\\)."
+        "fraga": "Bestäm en explicit formel för \\(a_n\\).",
+        "ledtrad": "<p>Hur skiljer sig varje term från ett kvadrattal? Vilket kvadrattal hör till term nummer \\(n\\)?</p>"
       },
       {
         "etikett": "b",
@@ -11906,7 +11969,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2,
-        "fraga": "Talföljden har den explicita formeln \\(a_n=n^2+1\\). Bestäm \\(a_{20}\\)."
+        "fraga": "Talföljden har den explicita formeln \\(a_n=n^2+1\\). Bestäm \\(a_{20}\\).",
+        "ledtrad": "<p>Vilket värde har \\(n\\) för den sökta termen?</p>"
       }
     ],
     "omrTidigare": [
@@ -11976,7 +12040,8 @@ window.BANKMATF1 = [
         "poang": "1/0/0",
         "traningsniva": 1,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Femte termen", "Sjätte termen", "Sjunde termen"]
+        "svarEtiketter": ["Femte termen", "Sjätte termen", "Sjunde termen"],
+        "ledtrad": "<p>Vad är skillnaden mellan två termer som följer på varandra?</p>"
       },
       {
         "etikett": "b",
@@ -11984,7 +12049,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en aritmetisk talföljd är differensen mellan termerna konstant</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 1
+        "traningsniva": 1,
+        "ledtrad": "<p>Är skillnaden mellan termerna lika stor hela tiden? Är kvoten det?</p>"
       }
     ],
     "omrTidigare": [
@@ -12467,7 +12533,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4,
-        "fraga": "Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens."
+        "fraga": "Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens.",
+        "ledtrad": "<p>Kan \\(\\frac{1}{k(k+1)}\\) skrivas som en differens av två enkla bråk? Vad tar ut varandra i summan?</p>"
       },
       {
         "etikett": "b",
@@ -12476,7 +12543,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
-        "fraga": "Använd formeln \\(S_n=\\dfrac{n}{n+1}\\) för att bestämma \\(S_{99}\\)."
+        "fraga": "Använd formeln \\(S_n=\\dfrac{n}{n+1}\\) för att bestämma \\(S_{99}\\).",
+        "ledtrad": "<p>Vilket värde har \\(n\\)?</p>"
       }
     ],
     "omrTidigare": [
@@ -13130,14 +13198,16 @@ window.BANKMATF1 = [
         "t": "<p>Talföljden \\(1,3,9,\\ldots,19683\\) innehåller 10 termer.</p><div class=\"spel-en-del\">Ange en formel för den \\(n\\):te termen.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 3 gånger så stor som den föregående, så \\(a_1=1\\) och \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=1\\cdot3^{n-1}=3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3^{n-1}\\).</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad ska en term multipliceras med för att ge nästa? Hur många gånger har det gjorts vid term nummer \\(n\\)?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>Talföljden \\(1,3,9,\\ldots,19683\\) innehåller 10 termer.</p><div class=\"spel-en-del\">Beräkna summan av de 10 termerna.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Här är \\(a_1=1\\), \\(k=3\\) och \\(n=10\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{1\\cdot(3^{10}-1)}{3-1}=\\frac{59\\,048}{2}=29\\,524\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 524.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad är första termen, kvoten och antalet termer?</p>"
       }
     ],
     "ledtrad": "<p>Hur kommer man från en term till nästa? Samma kvot används både i formeln för \\(a_n\\) och i summan.</p>",
@@ -13262,14 +13332,16 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Nionde termen", "Tionde termen"]
+        "svarEtiketter": ["Nionde termen", "Tionde termen"],
+        "ledtrad": "<p>Vad är skillnaden mellan de två första termerna? Hur många steg är det från den första till den tionde?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>En aritmetisk talföljd har 10 termer. De två första är 4 och 11.</p><div class=\"spel-en-del\">Bestäm summan av alla termer.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><p>Den sista termen är \\(a_{10}=4+9\\cdot7=67\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(4+67)}{2}=355\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 355.</p></div>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Vad är den sista termen? Vad är medelvärdet av den första och den sista?</p>"
       }
     ],
     "ledtrad": "<p>Vad är skillnaden mellan de två första termerna? Vilka termer behöver du för att beräkna summan?</p>",
@@ -13634,7 +13706,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_5\\) till \\(a_{12}\\) är det 7 steg</p><div class=\"facit-matte\">\\[7d=46-18=28\\]</div><div class=\"facit-matte\">\\[d=4\\]</div></li><li><p class=\"facit-rubrik\">Gå 4 steg bakåt från \\(a_5\\)</p><div class=\"facit-matte\">\\[a_1=18-4\\cdot4=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Hur stor är differensen? Hur många steg bakåt är det från \\(a_5\\) till \\(a_1\\)?</p>"
       },
       {
         "etikett": "d",
@@ -13642,7 +13715,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\(a_5\\) till \\(a_{12}\\) är det 7 steg</p><div class=\"facit-matte\">\\[7d=46-18=28\\]</div><div class=\"facit-matte\">\\[d=4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med \\(a_{12}=a_1+11d\\)</p><p>Fyra steg bakåt från \\(a_5\\) ger \\(a_1=18-4\\cdot4=2\\).</p><div class=\"facit-matte\">\\[2+11\\cdot4=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=4\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Hur många steg är det från \\(a_5\\) till \\(a_{12}\\)? Hur mycket har termerna ökat?</p>"
       }
     ],
     "omrTidigare": [
@@ -14110,7 +14184,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "fraga": "Är följden aritmetisk eller geometrisk?"
+        "fraga": "Är följden aritmetisk eller geometrisk?",
+        "ledtrad": "<p>Är skillnaden mellan termerna lika stor hela tiden? Är kvoten det?</p>"
       },
       {
         "etikett": "q",
@@ -14119,7 +14194,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "fraga": "Följden är geometrisk. Bestäm kvoten \\(q\\)."
+        "fraga": "Följden är geometrisk. Bestäm kvoten \\(q\\).",
+        "ledtrad": "<p>Vad får du när du delar en term med termen före?</p>"
       }
     ],
     "omrTidigare": [
@@ -17503,7 +17579,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
-        "fraga": "Bestäm följdens gränsvärde."
+        "fraga": "Bestäm följdens gränsvärde.",
+        "ledtrad": "<p>Vad gäller för \\(P_n\\) och \\(P_{n+1}\\) när talföljden har nått sitt gränsvärde?</p>"
       },
       {
         "etikett": "b",
@@ -17512,7 +17589,8 @@ window.BANKMATF1 = [
         "niva": "A",
         "poang": "0/0/2",
         "traningsniva": 5,
-        "fraga": "Visa att följden konvergerar mot 100 och förklara varför startvärdet inte påverkar gränsvärdet."
+        "fraga": "Visa att följden konvergerar mot 100 och förklara varför startvärdet inte påverkar gränsvärdet.",
+        "ledtrad": "<p>Vad händer med avståndet \\(P_n-100\\) i varje steg?</p>"
       }
     ],
     "omrTidigare": [
@@ -17706,7 +17784,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
-        "fraga": "Skriv en rekursionsformel för saldot \\(a_n\\)."
+        "fraga": "Skriv en rekursionsformel för saldot \\(a_n\\).",
+        "ledtrad": "<p>Vad händer först med saldot under ett år? Vad läggs till efter det?</p>"
       },
       {
         "etikett": "b",
@@ -17715,7 +17794,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "fraga": "Ett konto följer rekursionen \\(a_0=10000\\), \\(a_{n+1}=1{,}03a_n+2000\\). Bestäm \\(a_3\\)."
+        "fraga": "Ett konto följer rekursionen \\(a_0=10000\\), \\(a_{n+1}=1{,}03a_n+2000\\). Bestäm \\(a_3\\).",
+        "ledtrad": "<p>Vad blir \\(a_1\\)? Hur kommer du vidare till \\(a_2\\) och \\(a_3\\)?</p>"
       }
     ],
     "omrTidigare": [
@@ -17796,7 +17876,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
-        "fraga": "Skriv en explicit formel för \\(a_n\\)."
+        "fraga": "Skriv en explicit formel för \\(a_n\\).",
+        "ledtrad": "<p>Hur kommer man från en term till nästa? Hur många gånger har det gjorts vid term nummer \\(n\\)?</p>"
       },
       {
         "etikett": "b",
@@ -17805,7 +17886,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "fraga": "Följden har formeln \\(a_n=4\\cdot3^{n-1}\\). Bestäm \\(a_7\\)."
+        "fraga": "Följden har formeln \\(a_n=4\\cdot3^{n-1}\\). Bestäm \\(a_7\\).",
+        "ledtrad": "<p>Vilket värde har \\(n\\)? Vad blir exponenten?</p>"
       }
     ],
     "omrTidigare": [
@@ -17869,7 +17951,8 @@ window.BANKMATF1 = [
         "poang": "2/0/0",
         "traningsniva": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Andra termen", "Tredje termen", "Fjärde termen"]
+        "svarEtiketter": ["Andra termen", "Tredje termen", "Fjärde termen"],
+        "ledtrad": "<p>Vad får du när du sätter in \\(a_1\\) i rekursionsformeln? Hur fortsätter du?</p>"
       },
       {
         "etikett": "b",
@@ -17877,7 +17960,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visa att formeln gäller för \\(n=1\\)</p><div class=\"facit-matte\">\\[4\\cdot3^{1-1}-2=4-2=2=a_1\\]</div></li><li><p class=\"facit-rubrik\">Anta att formeln gäller för \\(n=p\\)</p><div class=\"facit-matte\">\\[a_p=4\\cdot3^{p-1}-2\\]</div></li><li><p class=\"facit-rubrik\">Visa att formeln då gäller för \\(n=p+1\\)</p><div class=\"facit-matte\">\\[a_{p+1}=3a_p+4=3\\left(4\\cdot3^{p-1}-2\\right)+4\\]</div><div class=\"facit-matte\">\\[a_{p+1}=4\\cdot3^p-6+4=4\\cdot3^p-2\\]</div><p>Det är formeln med \\(n=p+1\\).</p></li><li><p class=\"facit-rubrik\">Dra slutsatsen med induktionsprincipen</p><p>Formeln gäller för \\(n=1\\). Om den gäller för ett tal gäller den också för nästa. Därför gäller den för alla \\(n\\ge1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln gäller för \\(n=1\\), och om den gäller för \\(n=p\\) gäller den för \\(n=p+1\\). Enligt induktionsprincipen är \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div>",
         "niva": "A",
         "poang": "0/1/3",
-        "traningsniva": 5
+        "traningsniva": 5,
+        "ledtrad": "<p>Vad ska du visa för \\(n=1\\)? Vad får du anta när du visar formeln för nästa tal?</p>"
       }
     ],
     "omrTidigare": [
@@ -18089,7 +18173,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
-        "fraga": "Skriv en rekursionsformel för saldot \\(S_n\\)."
+        "fraga": "Skriv en rekursionsformel för saldot \\(S_n\\).",
+        "ledtrad": "<p>Vad händer först med saldot under ett år? Vad läggs till efter det?</p>"
       },
       {
         "etikett": "b",
@@ -18098,7 +18183,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "fraga": "Saldot följer \\(S_0=5000\\), \\(S_{n+1}=1{,}04S_n+1200\\). Bestäm \\(S_3\\)."
+        "fraga": "Saldot följer \\(S_0=5000\\), \\(S_{n+1}=1{,}04S_n+1200\\). Bestäm \\(S_3\\).",
+        "ledtrad": "<p>Vad blir \\(S_1\\)? Hur kommer du vidare till \\(S_2\\) och \\(S_3\\)?</p>"
       }
     ],
     "omrTidigare": [
@@ -18285,7 +18371,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om följden närmar sig ett gränsvärde \\(L\\) ändras termerna nästan inte längre</p><p>\\[L=0{,}5L+6\\quad\\Rightarrow\\quad0{,}5L=6\\quad\\Rightarrow\\quad L=12\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvärdet är 12.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "traningsniva": 3
+        "traningsniva": 3,
+        "ledtrad": "<p>Vad gäller för \\(a_n\\) och \\(a_{n+1}\\) när \\(n\\) är mycket stort?</p>"
       },
       {
         "etikett": "b",
@@ -18293,7 +18380,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera formeln mot rekursionen</p><p>Rekursionen ger \\(a_1=0{,}5\\cdot20+6=16\\), och formeln ger \\(a_1=12+8\\cdot0{,}5=16\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(n=5\\) i formeln</p><p>\\[a_5=12+8\\cdot0{,}5^5=12+\\frac8{32}=12{,}25\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5=12{,}25\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2
+        "traningsniva": 2,
+        "ledtrad": "<p>Vilket värde har \\(n\\)? Vad blir potensen?</p>"
       }
     ],
     "ledtrad": "<p>Vad händer med \\(a_n\\) och \\(a_{n+1}\\) när \\(n\\) är mycket stort? Vilket värde ska \\(n\\) ha i formeln?</p>",
@@ -25601,7 +25689,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Rummet är 20 °C, så skillnaden i starten är \\(80-20=60\\).</p><div class=\"facit-matte\">\\[T-20=60e^{-0{,}10t}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T(t)=20+60e^{-0{,}10t}\\).</p></div>",
         "niva": "C",
         "traningsniva": 3,
-        "poang": "1/1/0"
+        "poang": "1/1/0",
+        "ledtrad": "<p>Vilken temperatur närmar sig kaffet? Hur stor är temperaturskillnaden i starten?</p>"
       },
       {
         "etikett": "b",
@@ -25609,7 +25698,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i lösningen</p><p>Skillnaden mot rummet är 60 °C i starten, så \\(T(t)=20+60e^{-0{,}10t}\\).</p><div class=\"facit-matte\">\\[50=20+60e^{-0{,}10t}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}10t}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{0{,}10}\\approx6{,}93\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 6,9 minuter.</p></div>",
         "niva": "C",
         "traningsniva": 4,
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Hur stor är temperaturskillnaden vid 50 °C jämfört med i starten?</p>"
       }
     ],
     "omrTidigare": [
@@ -26008,7 +26098,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=200e^{kt}\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(N(8)=500\\)</p><div class=\"facit-matte\">\\[500=200e^{8k}\\]</div><div class=\"facit-matte\">\\[e^{8k}=2{,}5\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln2{,}5}{8}\\approx0{,}115\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{\\ln2{,}5}{8}\\approx0{,}115\\) per timme.</p></div>",
         "niva": "C",
         "traningsniva": 3,
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Hur många gånger fler bakterier finns det efter 8,0 h? Vilken ekvation ger det för \\(k\\)?</p>"
       },
       {
         "etikett": "b",
@@ -26016,7 +26107,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Startvärdet är 200, så \\(N(t)=200e^{kt}\\).</p></li><li><p class=\"facit-rubrik\">Använd att \\(N(8)=500\\)</p><div class=\"facit-matte\">\\[e^{8k}=\\frac{500}{200}=2{,}5\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln2{,}5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=200e^{\\frac{\\ln2{,}5}{8}t}\\).</p></div>",
         "niva": "C",
         "traningsniva": 3,
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Vilken funktionstyp följer av att tillväxthastigheten är proportionell mot antalet? Vad är startvärdet?</p>"
       },
       {
         "etikett": "c",
@@ -26025,7 +26117,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ändras med samma faktor under lika långa tider</p><p>På 8 timmar multipliceras antalet med 2,5. Ett dygn är tre sådana perioder.</p><div class=\"facit-matte\">\\[N(24)=200\\cdot2{,}5^3=3\\,125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 100 bakterier.</p></div>",
         "niva": "C",
         "traningsniva": 3,
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "ledtrad": "<p>Hur många timmar är 1,0 dygn? Hur många perioder på 8,0 h är det?</p>"
       }
     ],
     "omrTidigare": [
@@ -26106,7 +26199,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "fraga": "Utan skörd gäller \\(A'=0{,}05A\\). Bestäm \\(A(t)\\)."
+        "fraga": "Utan skörd gäller \\(A'=0{,}05A\\). Bestäm \\(A(t)\\).",
+        "ledtrad": "<p>Vilken funktionstyp följer av att tillväxthastigheten är proportionell mot mängden? Vad är startvärdet?</p>"
       },
       {
         "etikett": "b",
@@ -26115,7 +26209,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "fraga": "Utan skörd gäller \\(A'=0{,}05A\\). Hur många kilogram alger finns efter 5 dygn enligt modellen?"
+        "fraga": "Utan skörd gäller \\(A'=0{,}05A\\). Hur många kilogram alger finns efter 5 dygn enligt modellen?",
+        "ledtrad": "<p>Vad blir exponenten när \\(t=5\\)?</p>"
       },
       {
         "etikett": "c",
@@ -26124,7 +26219,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 4,
         "poang": "0/2/0",
-        "fraga": "När 5 kg alger skördas per dygn från början blir modellen \\(A'=0{,}05A-5\\). Hur många kilogram alger finns efter 5 dygn?"
+        "fraga": "När 5 kg alger skördas per dygn från början blir modellen \\(A'=0{,}05A-5\\). Hur många kilogram alger finns efter 5 dygn?",
+        "ledtrad": "<p>Vilken mängd alger skulle vara oförändrad trots skörden? Hur långt från den är startmängden?</p>"
       }
     ],
     "omrTidigare": [
@@ -29137,7 +29233,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot0-1=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-1\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Bestäm lutningen i punkten \\((0,1)\\)."
+        "fraga": "Bestäm lutningen i punkten \\((0,1)\\).",
+        "ledtrad": "<p>Vad anger högerledet i en punkt? Vilken koordinat är \\(x\\) och vilken är \\(y\\)?</p>"
       },
       {
         "etikett": "b",
@@ -29145,7 +29242,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot1-0=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 2.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Bestäm lutningen i punkten \\((1,0)\\)."
+        "fraga": "Bestäm lutningen i punkten \\((1,0)\\).",
+        "ledtrad": "<p>Vad anger högerledet i en punkt? Vilken koordinat är \\(x\\) och vilken är \\(y\\)?</p>"
       },
       {
         "etikett": "c",
@@ -29153,7 +29251,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot2-3=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 1.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Bestäm lutningen i punkten \\((2,3)\\)."
+        "fraga": "Bestäm lutningen i punkten \\((2,3)\\).",
+        "ledtrad": "<p>Vad anger högerledet i en punkt? Vilken koordinat är \\(x\\) och vilken är \\(y\\)?</p>"
       }
     ],
     "ledtrad": "<p>Vad anger högerledet i en punkt?</p>",
@@ -29236,19 +29335,22 @@ window.BANKMATF1 = [
         "etikett": "a",
         "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Approximera \\(y(1)\\) med Eulers metod och \\(h=0{,}5\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}5\\cdot(-y_n)=0{,}5y_n\\]</div><p>Två steg behövs för att nå \\(x=1\\).</p><div class=\"facit-matte\">\\[y(1)\\approx0{,}5^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}25\\).</p></div>",
-        "niva": "C"
+        "niva": "C",
+        "ledtrad": "<p>Hur många steg behövs? Med vilken faktor ändras värdet i varje steg?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Approximera \\(y(1)\\) med Eulers metod och \\(h=0{,}25\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}25\\cdot(-y_n)=0{,}75y_n\\]</div><p>Fyra steg behövs för att nå \\(x=1\\).</p><div class=\"facit-matte\">\\[y(1)\\approx0{,}75^4\\approx0{,}3164\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}3164\\).</p></div>",
-        "niva": "C"
+        "niva": "C",
+        "ledtrad": "<p>Hur många steg behövs när \\(h=0{,}25\\)? Med vilken faktor ändras värdet i varje steg?</p>"
       },
       {
         "etikett": "c",
         "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Det exakta värdet är \\(e^{-1}\\approx0{,}3679\\). Vilken av steglängderna \\(h=0{,}5\\) och \\(h=0{,}25\\) ger den bästa approximationen av \\(y(1)\\) med Eulers metod? Ange steglängden.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför närmevärdena med det exakta värdet</p><p>Med \\(h=0{,}5\\) är närmevärdet \\(0{,}5^2=0{,}25\\) och med \\(h=0{,}25\\) är det \\(0{,}75^4\\approx0{,}3164\\).</p><div class=\"facit-matte\">\\[0{,}3679-0{,}25=0{,}1179\\]</div><div class=\"facit-matte\">\\[0{,}3679-0{,}3164=0{,}0515\\]</div><p>Felet är minst med den mindre steglängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}25\\) ger den bästa approximationen.</p></div>",
-        "niva": "C"
+        "niva": "C",
+        "ledtrad": "<p>Vilka närmevärden ger de två steglängderna? Vilket ligger närmast det exakta värdet?</p>"
       }
     ],
     "ledtrad": "<p>Med vilken faktor ändras värdet i varje steg? Hur många steg behövs?</p>",
@@ -29393,7 +29495,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2-0^2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 2.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Bestäm lutningen i punkten \\((0,2)\\)."
+        "fraga": "Bestäm lutningen i punkten \\((0,2)\\).",
+        "ledtrad": "<p>Vad anger högerledet i en punkt? Vilken koordinat ska kvadreras?</p>"
       },
       {
         "etikett": "b",
@@ -29401,7 +29504,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=1-1^2=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 0.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Bestäm lutningen i punkten \\((1,1)\\)."
+        "fraga": "Bestäm lutningen i punkten \\((1,1)\\).",
+        "ledtrad": "<p>Vad anger högerledet i en punkt? Vilken koordinat ska kvadreras?</p>"
       },
       {
         "etikett": "c",
@@ -29409,7 +29513,8 @@ window.BANKMATF1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=3-2^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-1\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Bestäm lutningen i punkten \\((2,3)\\)."
+        "fraga": "Bestäm lutningen i punkten \\((2,3)\\).",
+        "ledtrad": "<p>Vad anger högerledet i en punkt? Vilken koordinat ska kvadreras?</p>"
       }
     ],
     "ledtrad": "<p>Vad anger högerledet i en punkt?</p>",
@@ -30366,14 +30471,16 @@ window.BANKMATF1 = [
         "t": "<p>GeoGebra ger ett närmevärde \\(y(4)\\approx7{,}82\\), medan en analytisk lösning ger \\(y(4)=8{,}00\\).</p><div class=\"spel-en-del\">Bestäm det absoluta felet.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut fel är skillnaden mellan exakt värde och närmevärde</p><div class=\"facit-matte\">\\[|7{,}82-8{,}00|=0{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det absoluta felet är 0,18.</p></div>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Hur långt från det analytiska värdet ligger närmevärdet?</p>"
       },
       {
         "etikett": "b",
         "t": "<p>GeoGebra ger ett närmevärde \\(y(4)\\approx7{,}82\\), medan en analytisk lösning ger \\(y(4)=8{,}00\\).</p><div class=\"spel-en-del\">Bestäm det relativa felet i procent.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativt fel är det absoluta felet delat med det exakta värdet</p><p>Det absoluta felet är \\(8{,}00-7{,}82=0{,}18\\).</p><div class=\"facit-matte\">\\[\\frac{0{,}18}{8{,}00}=0{,}0225\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det relativa felet är 2,25 %.</p></div>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "ledtrad": "<p>Hur stort är det absoluta felet? Vilket värde ska det jämföras med?</p>"
       }
     ],
     "ledtrad": "<p>Vilket värde ska det relativa felet jämföras med?</p>",

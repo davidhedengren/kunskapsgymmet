@@ -12574,8 +12574,11 @@ function diffekvFamiljRatt(anv,facit){
         const key=c.toLowerCase()+(n||({"₁":"1","₂":"2"}[sub])||"");
         if(!names.includes(key))names.push(key);
         if(names.length>2)throw Error("För många konstanter");
-        return ["u","v"][names.indexOf(key)];
+        // Ccos3x, C_1e^x och Dx skrivs ihop: sätt ut gångertecknet.
+        const ihop=/^[a-z(]/i.test(all.slice(at+m.length));
+        return ["u","v"][names.indexOf(key)]+(ihop?"*":"");
       });
+      s=s.replace(/([xe\d)])\s*(?=(?:sin|cos)(?![a-z]*h))/g,"$1*");
       s=s.replace(/e\^(-?\d*(?:[.,]\d+)?x)(?![a-z])/gi,"e^($1)");
       const e=nerdamer(tillNerdamer(normalizeMathInput(s))).expand();
       const constants=["u","v"].filter(v=>e.variables().includes(v));

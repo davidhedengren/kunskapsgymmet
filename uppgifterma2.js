@@ -17531,7 +17531,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>De två trianglarna är likformiga.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"Två likformiga trianglar, den lilla har sidorna 3, 4 och 5 och den stora 6, 8 och x\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"70.0,120.0 40.0,210.0 160.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"39.8\" y=\"164.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"100.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"126.3\" y=\"158.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text><polygon points=\"270.0,30.0 210.0,210.0 450.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><text x=\"224.8\" y=\"119.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"330.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">8</text><text x=\"371.3\" y=\"113.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">x</text></svg></div><p>Bestäm \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den stora triangelns sidor är dubbelt så långa: \\(6=2\\cdot3\\) och \\(8=2\\cdot4\\).</p></li><li><div class=\"facit-matte\">\\[x=2\\cdot5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan: \\(\\frac63=\\frac84\\)</p><div class=\"facit-matte\">\\[\\frac63=2\\]</div><div class=\"facit-matte\">\\[\\frac84=2\\]</div><p>Den stora triangelns sidor är dubbelt så långa.</p></li><li><p class=\"facit-rubrik\">\\(x\\) motsvarar \\(5\\): \\(x=2\\cdot5\\)</p><div class=\"facit-matte\">\\[x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\).</p></div>",
   "familj": "Motsvarande sidor och längdskala",
   "formaga": [
     "procedur"
@@ -17546,7 +17546,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 10,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.637",
@@ -17560,7 +17561,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>En modellbil är byggd i skala 1:20. Modellen är 21 cm lång.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"170\" viewBox=\"0 0 420 170\" role=\"img\" aria-label=\"Modellbil 21 cm lång i skala 1:20\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M60 110 L90 75 L200 75 L240 110 Z\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><rect x=\"40\" y=\"110\" width=\"230\" height=\"30\" rx=\"8\" fill=\"#216d87\"/><circle cx=\"85\" cy=\"142\" r=\"14\" fill=\"#374151\"/><circle cx=\"225\" cy=\"142\" r=\"14\" fill=\"#374151\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"270.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"155.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">21 cm</text><text x=\"350.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">skala 1:20</text></svg></div><p>Hur lång är den riktiga bilen?</p>",
   "kgInstruktion": "Svara i meter.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skalan 1:20 betyder att den riktiga bilen är 20 gånger så lång som modellen.</p></li><li><div class=\"facit-matte\">\\[20\\cdot21=420\\ \\text{cm}=4{,}2\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,2 m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:20\\): verkligheten är \\(20\\) gånger så lång</p><div class=\"facit-matte\">\\[20\\cdot21=420\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet: \\(100\\text{ cm}=1\\text{ m}\\)</p><div class=\"facit-matte\">\\[420\\text{ cm}=4{,}2\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,2 m.</p></div>",
   "familj": "Motsvarande sidor och längdskala",
   "formaga": [
     "procedur",
@@ -17576,7 +17577,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4.2,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.638",
@@ -17590,7 +17592,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>Ett foto som är 10 cm brett och 15 cm högt förstoras så att det blir 20 cm brett. Förstoringen är likformig.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Ett foto 10 gånger 15 cm och en förstoring som är 20 cm bred\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"100\" width=\"60\" height=\"90\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"150\" y=\"10\" width=\"120\" height=\"180\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"60.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">10 cm</text><text x=\"14.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">15</text><text x=\"210.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">20 cm</text><text x=\"290.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">?</text></svg></div><p>Bestäm förstoringens höjd.</p>",
   "kgInstruktion": "Svara i cm.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bredden fördubblas, så längdskalan är 2. Höjden fördubblas också.</p></li><li><div class=\"facit-matte\">\\[2\\cdot15=30\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan ur bredderna: \\(\\frac{20}{10}\\)</p><div class=\"facit-matte\">\\[\\frac{20}{10}=2\\]</div></li><li><p class=\"facit-rubrik\">Höjden förstoras lika mycket: \\(2\\cdot15\\)</p><div class=\"facit-matte\">\\[2\\cdot15=30\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm.</p></div>",
   "familj": "Motsvarande sidor och längdskala",
   "formaga": [
     "procedur"
@@ -17605,7 +17607,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 30,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.639",
@@ -17619,7 +17622,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>De två trianglarna i figuren är likformiga.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 290\" role=\"img\" aria-label=\"Två likformiga trianglar. Sidan AB är 4 cm och motsvarande sida DE är 12 cm. Sidan BC är 3 cm och sidan EF söks.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"123.9,176.7 84.2,240.0 140.3,240.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"326.7,50.0 207.6,240.0 375.8,240.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"109.4\" y=\"178.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"70.0\" y=\"249.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"127.5\" y=\"252.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"336.0\" y=\"43.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"206.8\" y=\"260.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text><text x=\"390.3\" y=\"248.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">F</text><text x=\"76.8\" y=\"201.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4 cm</text><text x=\"237.3\" y=\"138.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">12 cm</text><text x=\"112\" y=\"229\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">3 cm</text></svg></div><p>Bestäm längden av sidan \\(EF\\).</p>",
   "kgInstruktion": "Svara i cm.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför motsvarande sidor</p><p>Den stora triangeln har tre gånger så långa sidor som den lilla.</p><div class=\"facit-matte\">\\[\\frac{DE}{AB}=\\frac{12}{4}=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna den motsvarande sidan EF</p><div class=\"facit-matte\">\\[EF=3\\cdot BC=3\\cdot3=9\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan EF är 9 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan: \\(\\frac{DE}{AB}=\\frac{12}{4}\\)</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div></li><li><p class=\"facit-rubrik\">\\(EF\\) motsvarar \\(BC\\): \\(EF=3\\cdot BC\\)</p><div class=\"facit-matte\">\\[EF=3\\cdot3\\]</div><div class=\"facit-matte\">\\[EF=9\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan EF är 9 cm.</p></div>",
   "familj": "Motsvarande sidor och längdskala",
   "formaga": [
     "begrepp",
@@ -17635,7 +17638,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 9,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.640",
@@ -17649,7 +17653,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>På en ritning i skala 1:50 är ett rum 8 cm långt.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\" role=\"img\" aria-label=\"Ritning av ett rum som är 8 cm långt i skala 1:50\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"50\" y=\"40\" width=\"240\" height=\"140\" fill=\"#f8fafc\" stroke=\"#172b3a\" stroke-width=\"3\"/><rect x=\"200\" y=\"40\" width=\"40\" height=\"6\" fill=\"#fff\"/><line x1=\"50.0\" y1=\"196.0\" x2=\"290.0\" y2=\"196.0\" stroke=\"#216d87\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">8 cm</text><text x=\"330.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\">1:50</text></svg></div><p>Bestäm rummets längd i verkligheten.</p>",
   "kgInstruktion": "Svara i meter.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:50: verkligheten är 50 gånger större</p><div class=\"facit-matte\">\\[8\\cdot50=400\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till meter</p><div class=\"facit-matte\">\\[400\\ \\mathrm{cm}=4\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:50\\): verkligheten är \\(50\\) gånger så lång</p><div class=\"facit-matte\">\\[8\\cdot50=400\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet: \\(100\\text{ cm}=1\\text{ m}\\)</p><div class=\"facit-matte\">\\[400\\text{ cm}=4\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 m</p></div>",
   "familj": "Motsvarande sidor och längdskala",
   "formaga": [
     "procedur",
@@ -17665,7 +17669,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.641",
@@ -17678,7 +17683,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Två rektanglar är likformiga. Den lilla är 2 cm bred och 5 cm lång. Den stora är 6 cm bred.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" role=\"img\" aria-label=\"Två likformiga rektanglar. Den lilla är 2 cm bred och 5 cm lång, den stora 6 cm bred med okänd längd.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"112.7,216.0 135.6,216.0 135.6,158.7 112.7,158.7\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"158.5,216.0 227.3,216.0 227.3,44.0 158.5,44.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"124.1\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2 cm</text><text x=\"104.7\" y=\"192.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">5 cm</text><text x=\"192.9\" y=\"236.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6 cm</text><text x=\"237.3\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">?</text></svg></div><p>Bestäm den stora rektangelns längd.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan ur bredderna</p><div class=\"facit-matte\">\\[\\frac62=3\\]</div></li><li><p class=\"facit-rubrik\">Längden förstoras lika mycket</p><div class=\"facit-matte\">\\[3\\cdot5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan ur bredderna: \\(\\frac62\\)</p><div class=\"facit-matte\">\\[\\frac62=3\\]</div></li><li><p class=\"facit-rubrik\">Längden förstoras lika mycket: \\(3\\cdot5\\)</p><div class=\"facit-matte\">\\[3\\cdot5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
   "familj": "Motsvarande sidor och längdskala",
   "formaga": [
     "procedur"
@@ -17693,7 +17698,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 15,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.642",
@@ -17707,7 +17713,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>Två trädgårdsland är likformiga trianglar. Längdskalan från det lilla till det stora landet är 3. Det lilla landet har omkretsen 12 m.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 290\" role=\"img\" aria-label=\"Två trädgårdsland formade som likformiga trianglar. Det stora landets sidor är tre gånger så långa.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"94.6,159.2 50.0,206.3 124.2,206.3\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"298.2,63.8 190.9,226.2 410.0,187.6\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"79.8\" y=\"161.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"35.3\" y=\"214.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"110.5\" y=\"217.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"308.4\" y=\"57.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"189.8\" y=\"246.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text><text x=\"425.0\" y=\"193.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">F</text></svg></div><p>Bestäm det stora landets omkrets.</p>",
   "kgInstruktion": "Svara i meter.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen följer längdskalan</p><p>Alla sidor blir tre gånger så långa, så omkretsen blir också tre gånger så stor.</p></li><li><p class=\"facit-rubrik\">Multiplicera</p><div class=\"facit-matte\">\\[3\\cdot12=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 m</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen följer längdskalan \\(3\\)</p><p>Alla sidor blir tre gånger så långa, så omkretsen blir också tre gånger så stor.</p></li><li><p class=\"facit-rubrik\">Den stora omkretsen \\(=3\\cdot12\\)</p><div class=\"facit-matte\">\\[3\\cdot12=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 m</p></div>",
   "familj": "Motsvarande sidor och längdskala",
   "formaga": [
     "begrepp",
@@ -17723,7 +17729,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 36,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.643",
@@ -17737,7 +17744,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>En 1 m lång pinne kastar en 2 m lång skugga. Vid samma tid kastar en flaggstång en 16 m lång skugga.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"En pinne med skuggan 2 m och en flaggstång med skuggan 16 m i samma solljus\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"460.0\" y2=\"200.0\" stroke=\"#6b7280\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"452\" cy=\"32\" r=\"16\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><line x1=\"120.0\" y1=\"168.0\" x2=\"56.0\" y2=\"200.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"120.0\" y1=\"200.0\" x2=\"56.0\" y2=\"200.0\" stroke=\"#374151\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"200.0\" x2=\"120.0\" y2=\"168.0\" stroke=\"#8b5a2b\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#216d87\" font-weight=\"bold\">1 m</text><text x=\"88.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">2 m</text><text x=\"120.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\">pinne</text><line x1=\"400.0\" y1=\"80.0\" x2=\"160.0\" y2=\"200.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"400.0\" y1=\"200.0\" x2=\"160.0\" y2=\"200.0\" stroke=\"#374151\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"400.0\" y1=\"200.0\" x2=\"400.0\" y2=\"80.0\" stroke=\"#216d87\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">16 m</text><text x=\"400.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\">flaggstång</text></svg></div><p>Bestäm flaggstångens höjd.</p>",
   "kgInstruktion": "Svara i meter.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Solstrålarna är parallella, så pinnen med skugga och flaggstången med skugga bildar likformiga trianglar. Skuggan är dubbelt så lång som föremålet.</p></li><li><div class=\"facit-matte\">\\[\\text{höjd}=\\frac{16}{2}=8\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pinnen: skuggan är \\(\\frac21=2\\) gånger höjden</p><p>Solstrålarna är parallella, så föremålen bildar likformiga trianglar med sina skuggor.</p></li><li><p class=\"facit-rubrik\">Flaggstången har samma förhållande: \\(\\text{höjd}=\\frac{16}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{16}{2}=8\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m.</p></div>",
   "familj": "Indirekt mätning",
   "formaga": [
     "procedur"
@@ -17752,7 +17759,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 8,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.644",
@@ -17766,7 +17774,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>En 1,5 m lång person står i solen och har en 3 m lång skugga. Samtidigt är skuggan av ett träd 18 m lång.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" role=\"img\" aria-label=\"En person med skuggan 3 m och ett träd med skuggan 18 m\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"200.0\" x2=\"460.0\" y2=\"200.0\" stroke=\"#6b7280\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"452\" cy=\"32\" r=\"16\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><line x1=\"120.0\" y1=\"168.0\" x2=\"56.0\" y2=\"200.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"120.0\" y1=\"200.0\" x2=\"56.0\" y2=\"200.0\" stroke=\"#374151\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"200.0\" x2=\"120.0\" y2=\"168.0\" stroke=\"#8b5a2b\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#216d87\" font-weight=\"bold\">1,5 m</text><text x=\"88.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">3 m</text><text x=\"120.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\">person</text><line x1=\"400.0\" y1=\"80.0\" x2=\"160.0\" y2=\"200.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"400.0\" y1=\"200.0\" x2=\"160.0\" y2=\"200.0\" stroke=\"#374151\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"400.0\" y1=\"200.0\" x2=\"400.0\" y2=\"80.0\" stroke=\"#216d87\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">18 m</text><text x=\"400.0\" y=\"70.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\">träd</text></svg></div><p>Bestäm trädets höjd.</p>",
   "kgInstruktion": "Svara i meter.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Trädets skugga är 6 gånger så lång som personens, eftersom \\(18/3=6\\). Då är trädet 6 gånger så högt.</p></li><li><div class=\"facit-matte\">\\[6\\cdot1{,}5=9\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skuggornas längdskala: \\(\\frac{18}{3}\\)</p><p>Solstrålarna är parallella, så föremålen bildar likformiga trianglar med sina skuggor.</p><div class=\"facit-matte\">\\[\\frac{18}{3}=6\\]</div></li><li><p class=\"facit-rubrik\">Trädet är lika många gånger högre: \\(6\\cdot1{,}5\\)</p><div class=\"facit-matte\">\\[6\\cdot1{,}5=9\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m.</p></div>",
   "familj": "Indirekt mätning",
   "formaga": [
     "procedur"
@@ -17781,7 +17789,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 9,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.645",
@@ -17794,7 +17803,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Två trianglar har två vinklar som är lika stora: båda har vinklarna 50° och 70°.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"210\" viewBox=\"0 0 440 210\" role=\"img\" aria-label=\"Två trianglar som båda har vinklarna 50 och 70 grader men olika storlek\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"30,180 150,180 66,90\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><polygon points=\"200,180 410,180 263,22\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><text x=\"58.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">70°</text><text x=\"108.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">50°</text><text x=\"240.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">70°</text><text x=\"364.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">50°</text></svg></div><p>Avgör om trianglarna är likformiga. Motivera ditt svar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vinkelsumman i en triangel är 180°, så den tredje vinkeln är 60° i båda. Alla tre vinklar är lika, och då är trianglarna likformiga. Storleken spelar ingen roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman: den tredje vinkeln \\(=180^\\circ-50^\\circ-70^\\circ\\)</p><div class=\"facit-matte\">\\[180^\\circ-50^\\circ-70^\\circ=60^\\circ\\]</div><p>Båda trianglarna har vinklarna \\(50^\\circ\\), \\(60^\\circ\\) och \\(70^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Samma vinklar ger likformiga trianglar</p><p>Trianglar med samma vinklar är likformiga. Storleken spelar ingen roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, eftersom vinklarna är lika stora</p></div>",
   "familj": "Indirekt mätning",
   "formaga": [
     "begrepp",
@@ -17830,7 +17839,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Lika omkrets har inget med likformighet att göra."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.646",
@@ -17872,7 +17882,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Alla sidor i en kvadrat fördubblas.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"200\" viewBox=\"0 0 380 200\" role=\"img\" aria-label=\"En liten kvadrat och en kvadrat med dubbelt så långa sidor uppdelad i fyra små kvadrater\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"110\" width=\"60\" height=\"60\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"170\" y=\"50\" width=\"120\" height=\"120\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"230.0\" y1=\"50.0\" x2=\"230.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"170.0\" y1=\"110.0\" x2=\"290.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/></svg></div><p>Hur många gånger större blir arean?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Som figuren visar får fyra kopior av den lilla kvadraten plats i den stora. Areaskalan är \\(2^2=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan \\(2\\) ger areaskalan \\(2^2\\)</p><div class=\"facit-matte\">\\[2^2=4\\]</div><p>Figuren visar att fyra kopior av den lilla kvadraten får plats i den stora.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger</p></div>",
   "familj": "Areaskala",
   "formaga": [
     "begrepp"
@@ -17907,7 +17917,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Sidorna blir längre, så arean ökar."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.500",
@@ -25842,7 +25853,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "självrättning": true,
     "t": "<p>En 1,6 m hög stolpe har en 2,4 m lång skugga. Samtidigt har ett träd en 5,4 m lång skugga på samma plana mark. Bestäm trädets höjd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"Två lodräta föremål med skuggor; solstrålarna är parallella\" style=\"width:100%;max-width:500px\"><title>Två lodräta föremål med skuggor; solstrålarna är parallella</title><rect width=\"500\" height=\"300\" rx=\"12\" fill=\"#fff\"/><line x1=\"45\" y1=\"230\" x2=\"480\" y2=\"230\" stroke=\"#334b63\" stroke-width=\"2\"/><line x1=\"75\" y1=\"230\" x2=\"75\" y2=\"166\" stroke=\"#146a96\" stroke-width=\"4\"/><line x1=\"250\" y1=\"230\" x2=\"250\" y2=\"86\" stroke=\"#146a96\" stroke-width=\"4\"/><line x1=\"75\" y1=\"166\" x2=\"171\" y2=\"230\" stroke=\"#b77323\" stroke-width=\"2\"/><line x1=\"250\" y1=\"86\" x2=\"466\" y2=\"230\" stroke=\"#b77323\" stroke-width=\"2\"/><text x=\"68\" y=\"190\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172e46\">1,6 m</text><text x=\"123\" y=\"259\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">2,4 m</text><text x=\"358\" y=\"259\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">5,4 m</text><text x=\"232\" y=\"140\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">h</text></svg></span>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Solstrålarna ger likformiga trianglar.</strong></p><div class=\"facit-matte\">\\[\\frac{h}{5{,}4}=\\frac{1{,}6}{2{,}4}\\]</div><div class=\"facit-matte\">\\[h=5{,}4\\cdot\\frac{1{,}6}{2{,}4}=3{,}6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 3,6 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar: \\(\\frac{h}{5{,}4}=\\frac{1{,}6}{2{,}4}\\)</p><p>Solstrålarna är parallella, så föremålen bildar likformiga trianglar med sina skuggor.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\): \\(h=5{,}4\\cdot\\frac{1{,}6}{2{,}4}\\)</p><div class=\"facit-matte\">\\[h=3{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,6 m.</p></div>",
     "ledtrad": "<p>Förhållandet mellan höjd och skugga är detsamma.</p>",
     "rättSvar": 3.6,
     "svarFormat": "numeriskt",
@@ -25856,7 +25867,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     },
     "svarEnhet": "m",
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Geometri och samband"
+    "familjTidigare": "Geometri och samband",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.09",
@@ -40743,7 +40755,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "höjd ur skuggor",
     "t": "<p>En 1,2 m lång pinne kastar en 1,5 m lång skugga. Samtidigt kastar en flaggstång en 11 m lång skugga. Bestäm flaggstångens höjd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"En flaggstång med okänd höjd h och skugga 11 m, bredvid en pinne på 1,2 m med skugga 1,5 m.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"95.8\" y1=\"182.0\" x2=\"95.8\" y2=\"48.0\" stroke=\"#172b3a\" stroke-width=\"4\"/><line x1=\"95.8\" y1=\"48.0\" x2=\"263.3\" y2=\"182.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"301.4\" y1=\"182.0\" x2=\"301.4\" y2=\"163.7\" stroke=\"#172b3a\" stroke-width=\"4\"/><line x1=\"301.4\" y1=\"163.7\" x2=\"324.2\" y2=\"182.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"88.2\" y1=\"182.0\" x2=\"331.8\" y2=\"182.0\" stroke=\"#7a8794\" stroke-width=\"2\"/><text x=\"82.1\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">h</text><text x=\"179.5\" y=\"203.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">11 m</text><text x=\"272.9\" y=\"177.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,2 m</text><text x=\"312.8\" y=\"203.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,5 m</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Solstrålarna ger likformiga trianglar</p><div class=\"facit-matte\">\\[\\frac{h}{11}=\\frac{1{,}2}{1{,}5}\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[h=11\\cdot0{,}8=8{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,8 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar: \\(\\frac{h}{11}=\\frac{1{,}2}{1{,}5}\\)</p><p>Solstrålarna är parallella, så föremålen bildar likformiga trianglar med sina skuggor.</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{1{,}5}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\): \\(h=11\\cdot0{,}8\\)</p><div class=\"facit-matte\">\\[h=8{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,8 m</p></div>",
     "familj": "Indirekt mätning",
     "formaga": [
       "procedur",
@@ -40760,7 +40772,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 8.8,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2010",
@@ -40773,8 +40786,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "typ": "verklig area ur kartans skala",
-    "t": "<p>På en karta i skala 1 : 25 000 har ett skogsområde arean 8 cm². Hur stor är skogsområdets verkliga area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan är längdskalan i kvadrat</p><div class=\"facit-matte\">\\[25\\,000^2=625\\,000\\,000\\]</div></li><li><p class=\"facit-rubrik\">Verklig area</p><div class=\"facit-matte\">\\[8\\cdot625\\,000\\,000=5\\,000\\,000\\,000\\ \\text{cm}^2\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet</p><div class=\"facit-matte\">\\[1\\ \\text{km}^2=10^{10}\\ \\text{cm}^2\\ \\Rightarrow\\ 5\\cdot10^9\\ \\text{cm}^2=0{,}5\\ \\text{km}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 km²</p></div>",
+    "t": "<p>På en karta i skala 1 : 25 000 har ett skogsområde arean 8 cm². Hur stor är skogsområdets verkliga area?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan \\(=(\\text{längdskalan})^2=25\\,000^2\\)</p><div class=\"facit-matte\">\\[25\\,000^2=625\\,000\\,000\\]</div></li><li><p class=\"facit-rubrik\">Verklig area: \\(8\\cdot625\\,000\\,000\\text{ cm}^2\\)</p><div class=\"facit-matte\">\\[8\\cdot625\\,000\\,000=5\\cdot10^{9}\\text{ cm}^2\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet: \\(1\\text{ km}^2=10^{10}\\text{ cm}^2\\)</p><p>\\(1\\text{ km}=10^5\\text{ cm}\\), så \\(1\\text{ km}^2=(10^5)^2\\text{ cm}^2\\).</p><div class=\"facit-matte\">\\[\\frac{5\\cdot10^9}{10^{10}}=0{,}5\\text{ km}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 km²</p></div>",
     "familj": "Areaskala",
     "formaga": [
       "problemlösning",
@@ -40791,7 +40804,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 0.5,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "km²"
+    "svarEnhet": "km²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2011",
@@ -40805,7 +40819,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "motsvarande sida i likformiga trianglar",
     "t": "<p>De två rätvinkliga trianglarna i figuren är likformiga. Bestäm sidan \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" role=\"img\" aria-label=\"Två likformiga rätvinkliga trianglar. Den lilla har sidorna 6, 8 och 10. Den stora har sidorna 13,5, x och 22,5.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"76.1,182.0 155.5,182.0 76.1,122.4\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"185.3,182.0 363.9,182.0 185.3,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"89.1,182.0 89.1,169.0 76.1,169.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"198.3,182.0 198.3,169.0 185.3,169.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"115.8\" y=\"203.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">8</text><text x=\"62.4\" y=\"157.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6</text><text x=\"127.3\" y=\"141.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">10</text><text x=\"274.6\" y=\"203.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"160.5\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">13,5</text><text x=\"288.8\" y=\"101.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">22,5</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm längdskalan</p><div class=\"facit-matte\">\\[\\frac{13{,}5}{6}=2{,}25\\quad\\text{och}\\quad\\frac{22{,}5}{10}=2{,}25\\]</div></li><li><p class=\"facit-rubrik\">Motsvarande sida</p><div class=\"facit-matte\">\\[x=2{,}25\\cdot8=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan: \\(\\frac{13{,}5}{6}\\) och \\(\\frac{22{,}5}{10}\\)</p><div class=\"facit-matte\">\\[\\frac{13{,}5}{6}=2{,}25\\]</div><div class=\"facit-matte\">\\[\\frac{22{,}5}{10}=2{,}25\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) motsvarar \\(8\\): \\(x=2{,}25\\cdot8\\)</p><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
     "familj": "Motsvarande sidor och längdskala",
     "formaga": [
       "procedur",
@@ -40821,7 +40835,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 18,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2012",
@@ -40835,7 +40850,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "areaskala vid förstoring",
     "t": "<p>Ett foto förstoras så att alla sidor blir 5 gånger så långa. Hur många gånger större blir fotots area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan är längdskalan i kvadrat</p><div class=\"facit-matte\">\\[5^2=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 gånger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan \\(=(\\text{längdskalan})^2\\)</p><p>Både bredden och höjden blir 5 gånger så stora.</p><div class=\"facit-matte\">\\[5^2=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 gånger</p></div>",
     "familj": "Areaskala",
     "formaga": [
       "begrepp"
@@ -40850,7 +40865,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 25,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2013",
@@ -40864,7 +40880,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "höjd med spegelmetoden",
     "t": "<p>Lea lägger en spegel på marken 14 m från ett träd. Hon går bakåt tills hon ser trädets topp i spegeln. Då står hon 2,0 m från spegeln, och hennes ögon är 1,6 m över marken. Bestäm trädets höjd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" role=\"img\" aria-label=\"Lea står 2,0 m från en spegel på marken med ögonen 1,6 m upp. Trädet står 14 m från spegeln och har höjden h. Ljusstrålen studsar i spegeln.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"117.1\" y1=\"192.0\" x2=\"117.1\" y2=\"171.4\" stroke=\"#172b3a\" stroke-width=\"4\"/><line x1=\"322.9\" y1=\"192.0\" x2=\"322.9\" y2=\"48.0\" stroke=\"#2e8b57\" stroke-width=\"4\"/><line x1=\"110.7\" y1=\"192.0\" x2=\"333.1\" y2=\"192.0\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"117.1\" y1=\"171.4\" x2=\"142.9\" y2=\"192.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"142.9\" y1=\"192.0\" x2=\"322.9\" y2=\"48.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"88.6\" y=\"186.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,6 m</text><text x=\"130.0\" y=\"213.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2,0 m</text><text x=\"232.9\" y=\"213.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">14 m</text><text x=\"336.6\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">h</text><circle cx=\"142.9\" cy=\"192.0\" r=\"3.5\" fill=\"#172b3a\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika vinklar mot spegeln ger likformiga trianglar</p><div class=\"facit-matte\">\\[\\frac{h}{14}=\\frac{1{,}6}{2{,}0}\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[h=14\\cdot0{,}8=11{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,2 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar: \\(\\frac{h}{14}=\\frac{1{,}6}{2{,}0}\\)</p><p>Lea och trädet står lodrätt, och ljuset har samma vinkel mot marken på båda sidor om spegeln.</p><div class=\"facit-matte\">\\[\\frac{1{,}6}{2{,}0}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\): \\(h=14\\cdot0{,}8\\)</p><div class=\"facit-matte\">\\[h=11{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,2 m</p></div>",
     "familj": "Indirekt mätning",
     "formaga": [
       "procedur"
@@ -40880,7 +40896,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 11.2,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2014",
@@ -40895,7 +40912,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "pris proportionellt mot dukens area",
     "t": "<p>Tyget till en rund duk med diametern 60 cm kostar 90 kr. Vad kostar tyget till en rund duk med diametern 90 cm, om priset är proportionellt mot arean?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskala och areaskala</p><div class=\"facit-matte\">\\[\\frac{90}{60}=1{,}5\\ \\Rightarrow\\ 1{,}5^2=2{,}25\\]</div></li><li><p class=\"facit-rubrik\">Priset</p><div class=\"facit-matte\">\\[90\\cdot2{,}25=202{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 202,50 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan: \\(\\frac{90}{60}\\)</p><div class=\"facit-matte\">\\[\\frac{90}{60}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Areaskalan \\(=(\\text{längdskalan})^2\\)</p><div class=\"facit-matte\">\\[1{,}5^2=2{,}25\\]</div></li><li><p class=\"facit-rubrik\">Priset följer arean: \\(90\\cdot2{,}25\\)</p><div class=\"facit-matte\">\\[90\\cdot2{,}25=202{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 202,5 kr</p></div>",
     "familj": "Areaskala",
     "formaga": [
       "begrepp",
@@ -40912,7 +40929,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 202.5,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2015",
@@ -40926,7 +40944,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "verklig längd ur modellskala",
     "t": "<p>En modellbil i skala 1 : 18 är 25 cm lång. Bestäm den verkliga bilens längd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med 18</p><div class=\"facit-matte\">\\[25\\cdot18=450\\ \\text{cm}=4{,}5\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:18\\): verkligheten är \\(18\\) gånger så lång</p><div class=\"facit-matte\">\\[25\\cdot18=450\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Byt enhet: \\(100\\text{ cm}=1\\text{ m}\\)</p><div class=\"facit-matte\">\\[450\\text{ cm}=4{,}5\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 m</p></div>",
     "familj": "Motsvarande sidor och längdskala",
     "formaga": [
       "procedur",
@@ -40943,7 +40961,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 4.5,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2016",
@@ -40957,7 +40976,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "sida ur areaförhållande",
     "t": "<p>Två likformiga trianglar har areorna 12 cm² och 75 cm². En sida i den mindre triangeln är 4,4 cm. Bestäm längden av motsvarande sida i den större triangeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan</p><div class=\"facit-matte\">\\[\\frac{75}{12}=6{,}25\\]</div></li><li><p class=\"facit-rubrik\">Längdskalan är kvadratroten</p><div class=\"facit-matte\">\\[\\sqrt{6{,}25}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sidan</p><div class=\"facit-matte\">\\[4{,}4\\cdot2{,}5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan \\(=\\frac{75}{12}\\)</p><div class=\"facit-matte\">\\[\\frac{75}{12}=6{,}25\\]</div></li><li><p class=\"facit-rubrik\">Längdskalan \\(=\\sqrt{\\text{areaskalan}}\\)</p><div class=\"facit-matte\">\\[\\sqrt{6{,}25}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Den större sidan \\(=4{,}4\\cdot2{,}5\\)</p><div class=\"facit-matte\">\\[4{,}4\\cdot2{,}5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 cm</p></div>",
     "familj": "Areaskala",
     "formaga": [
       "problemlösning",
@@ -40974,7 +40993,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 11,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2017",
@@ -54697,7 +54717,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "höjden på en flaggstång med ögonhöjd och lyktstolpe",
     "t": "<p>Lina vill bestämma höjden på en flaggstång. Hon ställer sig så att toppen på en lyktstolpe och toppen på flaggstången ligger i linje när hon tittar. Hennes ögon är 1,6 m över marken. Lyktstolpen är 3,0 m hög och står 4,0 m från henne. Flaggstången står ytterligare 12,0 m bort. Alla tre står på samma vågräta mark. Hur hög är flaggstången?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 290\" role=\"img\" aria-label=\"Lina till vänster, en lyktstolpe 4,0 m bort och en flaggstång ytterligare 12,0 m bort. Hennes ögonhöjd är 1,6 m och lyktstolpen 3,0 m hög. En streckad synlinje går från ögat över lyktans topp till flaggstångens topp. Flaggstångens höjd är h.\" style=\"width:100%;max-width:540px\"><rect x=\"1\" y=\"1\" width=\"538\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20\" y1=\"245\" x2=\"520\" y2=\"245\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"70\" y1=\"245\" x2=\"70\" y2=\"216.4\" stroke=\"#172b3a\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"213.1\" r=\"5\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"158\" y1=\"245\" x2=\"158\" y2=\"179\" stroke=\"#7a8794\" stroke-width=\"4\"/><circle cx=\"158\" cy=\"179\" r=\"5\" fill=\"#d9622b\"/><line x1=\"422\" y1=\"245\" x2=\"422\" y2=\"86.6\" stroke=\"#172b3a\" stroke-width=\"3\"/><polygon points=\"422,86.6 456,94.30000000000001 422,102\" fill=\"#2f6fca\"/><line x1=\"70\" y1=\"209.8\" x2=\"422\" y2=\"86.6\" stroke=\"#7a8794\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"263\" x2=\"158\" y2=\"263\" stroke=\"#7a8794\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"257\" x2=\"70\" y2=\"269\" stroke=\"#7a8794\"/><line x1=\"158\" y1=\"257\" x2=\"158\" y2=\"269\" stroke=\"#7a8794\"/><text x=\"114.0\" y=\"281.0\" font-family=\"Arial,sans-serif\" font-size=\"17.72\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4,0 m</text><line x1=\"158\" y1=\"263\" x2=\"422\" y2=\"263\" stroke=\"#7a8794\" stroke-width=\"1.3\"/><line x1=\"158\" y1=\"257\" x2=\"158\" y2=\"269\" stroke=\"#7a8794\"/><line x1=\"422\" y1=\"257\" x2=\"422\" y2=\"269\" stroke=\"#7a8794\"/><text x=\"290.0\" y=\"281.0\" font-family=\"Arial,sans-serif\" font-size=\"17.72\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">12,0 m</text><text x=\"64.0\" y=\"227.4\" font-family=\"Arial,sans-serif\" font-size=\"17.72\" text-anchor=\"end\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,6 m</text><text x=\"166.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"17.72\" text-anchor=\"start\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">3,0 m</text><text x=\"414.0\" y=\"165.8\" font-family=\"Arial,sans-serif\" font-size=\"21.81\" text-anchor=\"end\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">h</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar ovanför ögonhöjden</p><p>Dra en vågrät linje i ögonhöjd. Synlinjen bildar två likformiga trianglar med spetsen i ögat: en upp till lyktans topp och en upp till flaggstångens topp.</p></li><li><p class=\"facit-rubrik\">Höjder över ögonhöjden</p><p>Lyktans topp ligger \\(3{,}0-1{,}6=1{,}4\\) m över ögonhöjden. Kalla flaggstångens höjd över ögonhöjden \\(y\\).</p></li><li><p class=\"facit-rubrik\">Proportionen</p><div class=\"facit-matte\">\\[\\frac{y}{1{,}4}=\\frac{4{,}0+12{,}0}{4{,}0}=4\\ \\Rightarrow\\ y=5{,}6\\]</div></li><li><p class=\"facit-rubrik\">Flaggstångens höjd</p><div class=\"facit-matte\">\\[h=1{,}6+5{,}6=7{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,2 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågrät linje i ögonhöjd \\(1{,}6\\) m</p><p>Synlinjen bildar två likformiga trianglar med spetsen i ögat: en upp till lyktstolpens topp och en upp till flaggstångens topp.</p></li><li><p class=\"facit-rubrik\">Höjder över ögonhöjden: \\(3{,}0-1{,}6\\) och \\(y\\)</p><div class=\"facit-matte\">\\[3{,}0-1{,}6=1{,}4\\]</div><p>Kalla flaggstångens höjd över ögonhöjden \\(y\\).</p></li><li><p class=\"facit-rubrik\">Likformiga trianglar: \\(\\frac{y}{1{,}4}=\\frac{4{,}0+12{,}0}{4{,}0}\\)</p><div class=\"facit-matte\">\\[\\frac{y}{1{,}4}=4\\]</div><div class=\"facit-matte\">\\[y=5{,}6\\]</div></li><li><p class=\"facit-rubrik\">Flaggstångens höjd: \\(h=1{,}6+y\\)</p><div class=\"facit-matte\">\\[h=1{,}6+5{,}6\\]</div><div class=\"facit-matte\">\\[h=7{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,2 m</p></div>",
     "familj": "Indirekt mätning",
     "formaga": [
       "problemlösning",
@@ -54714,7 +54734,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 7.2,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2170",
@@ -54728,7 +54749,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/2/0",
     "typ": "två rätvinkliga trianglar med gemensam vinkel",
     "t": "<p>Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"En rätvinklig triangel med kateten 6 och hypotenusan 10. En sträcka med längden 3 står vinkelrätt mot hypotenusan och når den längre kateten. Sträckan x går längs den längre kateten från den punkten till hörnet.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"90.7,48.0 309.3,212.0 90.7,212.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"221.9\" y1=\"146.4\" x2=\"172.7\" y2=\"212.0\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><polyline points=\"90.7,199.0 103.7,199.0 103.7,212.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"232.3,154.2 224.5,164.6 214.1,156.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"77.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6</text><text x=\"211.5\" y=\"119.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">10</text><text x=\"210.5\" y=\"194.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">3</text><text x=\"241.0\" y=\"234.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar</p><p>Den lilla och den stora triangeln har en gemensam spetsig vinkel och var sin rät vinkel. De är alltså likformiga (vinkel–vinkel).</p></li><li><p class=\"facit-rubrik\">Motsvarande sidor</p><p>Sträckan 3 ligger mitt emot den gemensamma vinkeln, liksom kateten 6. Sträckan \\(x\\) är den lilla triangelns hypotenusa och motsvarar hypotenusan 10.</p><div class=\"facit-matte\">\\[\\frac{x}{10}=\\frac{3}{6}\\ \\Rightarrow\\ x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam spetsig vinkel och var sin rät vinkel</p><p>Den lilla och den stora triangeln har samma vinklar och är därför likformiga.</p></li><li><p class=\"facit-rubrik\">Motsvarande sidor: \\(3\\leftrightarrow6\\) och \\(x\\leftrightarrow10\\)</p><p>3 och 6 ligger mitt emot den gemensamma vinkeln. \\(x\\) och 10 är hypotenusorna.</p></li><li><p class=\"facit-rubrik\">Likformiga trianglar: \\(\\frac{x}{10}=\\frac36\\)</p><div class=\"facit-matte\">\\[x=10\\cdot\\frac36\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Motsvarande sidor och längdskala",
     "formaga": [
       "problemlösning",
@@ -54744,7 +54765,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 5,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2171",

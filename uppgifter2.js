@@ -29644,7 +29644,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna centripetalacceleration",
     "poang": "(2/0/0)",
-    "t": "<p>En provkapsel i en centrifug rör sig med farten 32 m/s i en cirkel med radien 2,4 m.</p><p>Bestäm centripetalaccelerationen.</p>",
+    "t": "<p>En provkapsel rör sig i en cirkel i en centrifug. Farten är 32 m/s och radien är 2,4 m.</p><p>Hur stor är kapselns centripetalacceleration?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Centripetalacceleration: \\(a_c=\\dfrac{v^2}{r}\\)</p><div class=\"facit-matte\">\\[a_c=\\frac{32^2}{2{,}4}\\approx427\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Centripetalaccelerationen är cirka 430 m/s².</p></div>",
     "familj": "Fart, varvtal och centripetalacceleration",
     "familjNyckel": "cirkel__centripetalacceleration_och_centripetalkraft",

@@ -107405,7 +107405,7 @@ window.BANKMATO2 = [
   "självrättning": true,
   "t": "<p>En elev uppskattar längden på en båge med radien 20 cm och medelpunktsvinkeln \\(72^\\circ\\). Eleven skriver \\(s=20\\cdot72=1\\,440\\) cm. Vilken kontroll ger både en förklaring till felet och rätt båglängd?</p>",
   "ledtrad": "<p>Hur stor del av ett helt varv är 72°?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera andelen av cirkeln</p><p>72/360 = 1/5. Bågen är en femtedel av omkretsen \\(40\\pi\\) cm, alltså \\(8\\pi\\) cm.</p></li><li><p class=\"facit-rubrik\">Förklara felet</p><p>I \\(s=rv\\) ska \\(v\\) anges i radianer. Här är \\(72^\\circ=2\\pi/5\\) rad, vilket också ger \\(s=8\\pi\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bågen är en femtedel av omkretsen och har längden \\(8\\pi\\) cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera andelen av cirkeln</p><p>\\(\\frac{72}{360}=\\frac{1}{5}\\). Bågen är en femtedel av omkretsen \\(40\\pi\\) cm, alltså \\(8\\pi\\) cm.</p></li><li><p class=\"facit-rubrik\">Förklara felet</p><p>I \\(s=rv\\) ska \\(v\\) anges i radianer. Här är \\(72^\\circ=2\\pi/5\\) rad, vilket också ger \\(s=8\\pi\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bågen är en femtedel av omkretsen och har längden \\(8\\pi\\) cm.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,

@@ -80923,7 +80923,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2=121\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{121}\\]</div></li><li><p class=\"facit-rubrik\">\\(11^2=121\\) och \\((-11)^2=121\\)</p><div class=\"facit-matte\">\\[x=-11\\quad\\text{eller}\\quad x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-11\\) eller \\(x=11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{121}\\]</div></li><li><p class=\"facit-rubrik\">\\(11^2=121\\) och \\((-11)^2=121\\)</p><div class=\"facit-matte\">\\[x=-11\\ \\text{eller}\\ x=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-11\\) eller \\(x=11\\)</p></div>",
     "familj": "Isolera potensen och ta roten",
     "formaga": [
       "procedur"
@@ -80954,7 +80954,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Exponenten är jämn. Vilka två tal har kvadraten 121?</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1807",
@@ -81058,7 +81059,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^4=625\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt[4]{625}\\]</div></li><li><p class=\"facit-rubrik\">\\(5^4=625\\)</p><div class=\"facit-matte\">\\[x=-5\\quad\\text{eller}\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) eller \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt[4]{625}\\]</div></li><li><p class=\"facit-rubrik\">\\(5^4=625\\)</p><div class=\"facit-matte\">\\[x=-5\\ \\text{eller}\\ x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) eller \\(x=5\\)</p></div>",
     "familj": "Isolera potensen och ta roten",
     "formaga": [
       "procedur"
@@ -81089,7 +81090,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Exponenten är jämn, så det finns två lösningar. Vilket positivt tal upphöjt till 4 blir 625?</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1811",
@@ -81276,7 +81278,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\((x+1)^2=36\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x+1\\) som bas</p><div class=\"facit-matte\">\\[x+1=6\\quad\\text{eller}\\quad x+1=-6\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\) i båda fallen</p><div class=\"facit-matte\">\\[x=5\\quad\\text{eller}\\quad x=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\((x+1)^2=36\\) ger \\(x+1=\\pm\\sqrt{36}\\)</p><div class=\"facit-matte\">\\[x+1=6\\ \\text{eller}\\ x+1=-6\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\) i båda fallen</p><div class=\"facit-matte\">\\[x=6-1=5\\]</div><div class=\"facit-matte\">\\[x=-6-1=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-7\\)</p></div>",
     "familj": "Skiftade potensekvationer och två rötter",
     "formaga": [
       "procedur"
@@ -81307,7 +81309,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Parentesen \\(x+1\\) kan vara antingen 6 eller \\(-6\\). Glöm inte den negativa roten.</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1817",
@@ -81321,7 +81324,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2=0{,}49\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{0{,}49}\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}7^2=0{,}49\\)</p><div class=\"facit-matte\">\\[x=-0{,}7\\quad\\text{eller}\\quad x=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-0{,}7\\) eller \\(x=0{,}7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{0{,}49}\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}7^2=0{,}49\\)</p><div class=\"facit-matte\">\\[x=-0{,}7\\ \\text{eller}\\ x=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-0{,}7\\) eller \\(x=0{,}7\\)</p></div>",
     "familj": "Isolera potensen och ta roten",
     "formaga": [
       "procedur"
@@ -81352,7 +81355,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilket tal har kvadraten 49? Var hamnar decimalkommat?</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1818",
@@ -81366,7 +81370,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(5x^2=180\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x^2=36\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=-6\\quad\\text{eller}\\quad x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\) eller \\(x=6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x^2=36\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{36}\\]</div><div class=\"facit-matte\">\\[x=-6\\ \\text{eller}\\ x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\) eller \\(x=6\\)</p></div>",
     "familj": "Isolera potensen och ta roten",
     "formaga": [
       "procedur"
@@ -81397,7 +81401,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Få potensen ensam genom att dela med 5. Hur många lösningar har en jämn potensekvation?</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1819",
@@ -81471,7 +81476,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(2(x-3)^2=50\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[(x-3)^2=25\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x-3\\) som bas</p><div class=\"facit-matte\">\\[x-3=5\\quad\\text{eller}\\quad x-3=-5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=8\\quad\\text{eller}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\) eller \\(x=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[(x-3)^2=25\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\((x-3)^2=25\\) ger \\(x-3=\\pm\\sqrt{25}\\)</p><div class=\"facit-matte\">\\[x-3=5\\ \\text{eller}\\ x-3=-5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=3+5=8\\]</div><div class=\"facit-matte\">\\[x=3-5=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\) eller \\(x=-2\\)</p></div>",
     "familj": "Skiftade potensekvationer och två rötter",
     "formaga": [
       "procedur"
@@ -81502,7 +81507,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Dela med 2 först. Vilka två värden kan parentesen \\(x-3\\) ha?</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1822",
@@ -81608,7 +81614,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\((2x-1)^2=81\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(2x-1\\) som bas</p><div class=\"facit-matte\">\\[2x-1=9\\quad\\text{eller}\\quad 2x-1=-9\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=10\\quad\\Rightarrow\\quad x=5\\\\&2x=-8\\quad\\Rightarrow\\quad x=-4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\((2x-1)^2=81\\) ger \\(2x-1=\\pm\\sqrt{81}\\)</p><div class=\"facit-matte\">\\[2x-1=9\\ \\text{eller}\\ 2x-1=-9\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(2x-1=9\\)</p><div class=\"facit-matte\">\\[2x=10\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(2x-1=-9\\)</p><div class=\"facit-matte\">\\[2x=-8\\]</div><div class=\"facit-matte\">\\[x=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-4\\)</p></div>",
     "familj": "Skiftade potensekvationer och två rötter",
     "formaga": [
       "procedur"
@@ -81639,7 +81645,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Parentesen kan vara 9 eller \\(-9\\). Lös två enkla ekvationer.</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1826",
@@ -81715,7 +81722,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\(\\left(x^2-13\\right)^2=144\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x^2-13\\) som bas</p><div class=\"facit-matte\">\\[x^2-13=12\\quad\\text{eller}\\quad x^2-13=-12\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2=25\\quad\\text{eller}\\quad x^2=1\\]</div></li><li><p class=\"facit-rubrik\">Båda har två lösningar</p><div class=\"facit-matte\">\\[x=\\pm5\\quad\\text{eller}\\quad x=\\pm1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\), \\(x=-1\\), \\(x=1\\) eller \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\((x^2-13)^2=144\\) ger \\(x^2-13=\\pm\\sqrt{144}\\)</p><div class=\"facit-matte\">\\[x^2-13=12\\ \\text{eller}\\ x^2-13=-12\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2=25\\ \\text{eller}\\ x^2=1\\]</div></li><li><p class=\"facit-rubrik\">Båda har två lösningar: \\(x^2=25\\) ger \\(x=\\pm5\\) och \\(x^2=1\\) ger \\(x=\\pm1\\)</p><p>Alla fyra lösningarna ger rätt värde i parentesen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\), \\(x=-1\\), \\(x=1\\) eller \\(x=5\\)</p></div>",
     "familj": "Skiftade potensekvationer och två rötter",
     "formaga": [
       "procedur",
@@ -81755,7 +81762,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Parentesen kan vara 12 eller \\(-12\\). Varje fall ger en ny ekvation med \\(x^2\\).</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1829",
@@ -81769,7 +81777,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\(x^5=9x^3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i ett led och bryt ut \\(x^3\\)</p><div class=\"facit-matte\">\\[x^5-9x^3=x^3\\left(x^2-9\\right)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x^3=0\\) eller \\(x^2=9\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=0\\) eller \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i ett led och bryt ut \\(x^3\\)</p><div class=\"facit-matte\">\\[x^5-9x^3=0\\]</div><div class=\"facit-matte\">\\[x^3\\left(x^2-9\\right)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x^3=0\\) eller \\(x^2=9\\)</p><div class=\"facit-matte\">\\[x^3=0\\ \\text{ger}\\ x=0\\]</div><div class=\"facit-matte\">\\[x^2=9\\ \\text{ger}\\ x=\\pm3\\]</div><p>Om man delar med \\(x^3\\) försvinner lösningen \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=0\\) eller \\(x=3\\)</p></div>",
     "familj": "Isolera potensen och ta roten",
     "formaga": [
       "procedur",
@@ -81805,7 +81813,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Dela inte med \\(x^3\\), för då försvinner en lösning. Bryt ut i stället.</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1830",
@@ -81850,8 +81859,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Värdet på en maskin minskar från 200 000 kr till 120 000 kr på 5 år. Värdet minskar med lika många procent varje år. Med hur många procent minskar värdet per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(K=K_0\\cdot a^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&200\\,000\\cdot a^5=120\\,000\\\\&a^5=0{,}6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(a\\) är positiv</p><div class=\"facit-matte\">\\[a=0{,}6^{1/5}\\approx0{,}9029\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn är mindre än 1. Minskningen i procent</p><div class=\"facit-matte\">\\[1-0{,}9029=0{,}0971\\approx9{,}7\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar med cirka 9,7 % per år.</p></div>",
+    "t": "<p>Värdet på en maskin minskar från 200 000 kr till 120 000 kr på 5 år. Värdet minskar med lika många procent varje år. Med hur många procent minskar värdet per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(K=K_0\\cdot a^n\\)</p><div class=\"facit-matte\">\\[200\\,000\\cdot a^5=120\\,000\\]</div><div class=\"facit-matte\">\\[a^5=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[a=0{,}6^{1/5}\\approx0{,}9029\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn är mindre än 1: minskningen är \\(1-a\\)</p><div class=\"facit-matte\">\\[1-0{,}9029=0{,}0971\\]</div><div class=\"facit-matte\">\\[0{,}0971\\approx9{,}7\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar med cirka 9,7 % per år.</p></div>",
     "familj": "Isolera potensen och ta roten",
     "formaga": [
       "procedur",
@@ -81869,7 +81878,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Bestäm först förändringsfaktorn. Hur många procent minskning motsvarar den?</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1832",
@@ -81883,7 +81893,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ekvationen \\((x-a)^2=k\\) har lösningarna \\(x=-2\\) och \\(x=12\\). Bestäm \\(a\\) och \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\)</p><p>Lösningarna är \\(x=a\\pm\\sqrt{k}\\). De ligger lika långt från \\(a\\) på var sin sida.</p></li><li><p class=\"facit-rubrik\">\\(a\\) ligger mitt emellan lösningarna</p><div class=\"facit-matte\">\\[a=\\frac{-2+12}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Avståndet till lösningarna är \\(\\sqrt k\\)</p><div class=\"facit-matte\">\\[\\sqrt k=12-5=7\\quad\\Rightarrow\\quad k=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(k=49\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningarna är \\(x=a\\pm\\sqrt{k}\\)</p><p>De ligger lika långt från \\(a\\) på var sin sida.</p></li><li><p class=\"facit-rubrik\">\\(a\\) ligger mitt emellan lösningarna</p><div class=\"facit-matte\">\\[a=\\frac{-2+12}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Avståndet till lösningarna är \\(\\sqrt k\\)</p><div class=\"facit-matte\">\\[\\sqrt k=12-5=7\\]</div><div class=\"facit-matte\">\\[k=7^2=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\) och \\(k=49\\)</p></div>",
     "familj": "Skiftade potensekvationer och två rötter",
     "formaga": [
       "problemlösning",
@@ -81915,7 +81925,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "k"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1833",
@@ -81961,7 +81972,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen \\(2(x-1)^4-30=132\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få potensen ensam</p><div class=\"facit-matte\">\\[\\begin{aligned}&2(x-1)^4=162\\\\&(x-1)^4=81\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x-1\\) som bas</p><div class=\"facit-matte\">\\[x-1=3\\quad\\text{eller}\\quad x-1=-3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=4\\quad\\text{eller}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få \\((x-1)^4\\) ensam</p><div class=\"facit-matte\">\\[2(x-1)^4=162\\]</div><div class=\"facit-matte\">\\[(x-1)^4=81\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\((x-1)^4=81\\) ger \\(x-1=\\pm\\sqrt[4]{81}\\)</p><div class=\"facit-matte\">\\[x-1=3\\ \\text{eller}\\ x-1=-3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=1+3=4\\]</div><div class=\"facit-matte\">\\[x=1-3=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=-2\\)</p></div>",
     "familj": "Skiftade potensekvationer och två rötter",
     "formaga": [
       "procedur",
@@ -81993,7 +82004,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Få \\((x-1)^4\\) ensam steg för steg. Exponenten är jämn, så parentesen kan vara positiv eller negativ.</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1835",
@@ -82007,7 +82019,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En kub har kanten 20 cm. Ett klot har samma volym som kuben. Bestäm klotets radie.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[V=20^3=8\\,000\\text{ cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{4\\pi r^3}{3}=8\\,000\\\\&r^3=\\frac{3\\cdot8\\,000}{4\\pi}\\approx1\\,909{,}9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[r\\approx1\\,909{,}9^{1/3}\\approx12{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är cirka 12,4 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[V=20^3=8\\,000\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=8\\,000\\]</div><div class=\"facit-matte\">\\[r^3=\\frac{3\\cdot8\\,000}{4\\pi}\\approx1\\,909{,}9\\]</div></li><li><p class=\"facit-rubrik\">Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[r=\\sqrt[3]{1\\,909{,}9}\\approx12{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är cirka 12,4 cm.</p></div>",
     "familj": "Isolera potensen och ta roten",
     "formaga": [
       "problemlösning",
@@ -82025,7 +82037,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Räkna ut kubens volym. Sätt den lika med klotets volym och lös ut \\(r^3\\).</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1836",
@@ -82039,7 +82052,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Lös ekvationen \\(x^6-9x^3+8=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(t=x^3\\). Då är \\(x^6=t^2\\)</p><div class=\"facit-matte\">\\[t^2-9t+8=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(t=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=4{,}5\\pm\\sqrt{20{,}25-8}\\\\&t=4{,}5\\pm3{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till \\(x\\): Udda exponent: \\(x^n=a\\) har en lösning, \\(x=\\sqrt[n]{a}\\)</p><div class=\"facit-matte\">\\[x^3=1\\Rightarrow x=1,\\qquad x^3=8\\Rightarrow x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(t=x^3\\). Då är \\(x^6=t^2\\)</p><div class=\"facit-matte\">\\[t^2-9t+8=0\\]</div></li><li><p class=\"facit-rubrik\">Lös med pq-formeln: \\(t=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-9\\) och \\(q=8\\).</p><div class=\"facit-matte\">\\[t=4{,}5\\pm\\sqrt{20{,}25-8}\\]</div><div class=\"facit-matte\">\\[t=4{,}5\\pm3{,}5\\]</div><div class=\"facit-matte\">\\[t=1\\ \\text{eller}\\ t=8\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till \\(x\\) med udda exponent: \\(x^3=a\\) ger \\(x=\\sqrt[3]{a}\\)</p><div class=\"facit-matte\">\\[x^3=1\\ \\text{ger}\\ x=1\\]</div><div class=\"facit-matte\">\\[x^3=8\\ \\text{ger}\\ x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=2\\)</p></div>",
     "familj": "Skiftade potensekvationer och två rötter",
     "formaga": [
       "problemlösning",
@@ -82071,7 +82084,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Skriv \\(x^6\\) som \\(\\left(x^3\\right)^2\\). Vilken ekvation får du om du kallar \\(x^3\\) för \\(t\\)?</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1837",
@@ -82085,7 +82099,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Lös ekvationen \\(\\left(x^2-2x\\right)^2=9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^n=a\\) med \\(a\\gt0\\) har två lösningar, \\(x=\\pm\\sqrt[n]{a}\\), med \\(x^2-2x\\) som bas</p><div class=\"facit-matte\">\\[x^2-2x=3\\quad\\text{eller}\\quad x^2-2x=-3\\]</div></li><li><p class=\"facit-rubrik\">Första fallet med pq-formeln: \\(x^2-2x-3=0\\)</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+3}=1\\pm2\\quad\\Rightarrow\\quad x=3\\ \\text{eller}\\ x=-1\\]</div></li><li><p class=\"facit-rubrik\">Andra fallet: \\(x^2-2x+3=0\\)</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1-3}=1\\pm\\sqrt{-2}\\]</div></li><li><p class=\"facit-rubrik\">Roten ur ett negativt tal är inte reell</p><p>Det andra fallet ger inga reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\((x^2-2x)^2=9\\) ger \\(x^2-2x=\\pm\\sqrt{9}\\)</p><div class=\"facit-matte\">\\[x^2-2x=3\\ \\text{eller}\\ x^2-2x=-3\\]</div></li><li><p class=\"facit-rubrik\">Första fallet: \\(x^2-2x-3=0\\) med pq-formeln</p><p>Här är \\(p=-2\\) och \\(q=-3\\).</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+3}\\]</div><div class=\"facit-matte\">\\[x=1\\pm2\\]</div><div class=\"facit-matte\">\\[x=3\\ \\text{eller}\\ x=-1\\]</div></li><li><p class=\"facit-rubrik\">Andra fallet: \\(x^2-2x+3=0\\)</p><p>Här är \\(p=-2\\) och \\(q=3\\).</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1-3}\\]</div><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{-2}\\]</div><p>Roten ur ett negativt tal är inte reell, så fallet ger inga lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=3\\)</p></div>",
     "familj": "Skiftade potensekvationer och två rötter",
     "formaga": [
       "problemlösning",
@@ -82117,7 +82131,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Parentesen kan vara 3 eller \\(-3\\). Lös båda andragradsekvationerna och pröva om de har reella lösningar.</p>",
-    "tillagd": "ma2 potensekvationer 2026-12-09"
+    "tillagd": "ma2 potensekvationer 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1305",

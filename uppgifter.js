@@ -237216,7 +237216,7 @@ window.BANK = [
     "niva": "C",
     "typ": "kula som går igenom en kloss",
     "poang": "(0/1/0)",
-    "t": "<p>En kula med massan 10 g och farten 500 m/s går rakt igenom en träkloss med massan 1,0 kg som ligger stilla på is. Kulan kommer ut med farten 200 m/s. Vilken fart får klossen?</p>",
+    "t": "<p>En träkloss med massan 1,0 kg ligger stilla på is. En kula som väger 10 g går rakt igenom klossen. Kulans fart är 500 m/s när den går in och 200 m/s när den kommer ut. Vilken fart får klossen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1+m_2v_2=m_1u_1+m_2u_2\\)</p><div class=\"facit-matte\">\\[0{,}010\\cdot500=0{,}010\\cdot200+1{,}0\\cdot u\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(u\\)</p><div class=\"facit-matte\">\\[u=\\frac{5{,}0-2{,}0}{1{,}0}=3{,}0\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 m/s.</p></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "familjNyckel": "blandat_energi__energi_och_rorelsemangd",

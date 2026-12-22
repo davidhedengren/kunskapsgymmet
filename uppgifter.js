@@ -259097,7 +259097,7 @@ window.BANK = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En fjäder är 14,0 cm lång när den dras med kraften 1,5 N och 18,0 cm lång när den dras med kraften 3,5 N. Hur lång är fjädern utan last?</p>",
+  "t": "<p>När du drar i en fjäder med kraften 1,5 N blir den 14,0 cm lång. Ökar du kraften till 3,5 N blir den 18,0 cm lång. Hur lång är fjädern utan last?</p>",
   "ledtrad": "<p>Hur mycket längre blev fjädern av de extra 2,0 N? Hur mycket förlänger 1,5 N den?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: förlängningen är proportionell mot kraften, \\(F=k\\cdot\\Delta x\\)</p><p>När kraften ökar med 2,0 N ökar längden med 4,0 cm.</p><div class=\"facit-matte\">\\[k=\\frac{2{,}0\\ \\text{N}}{4{,}0\\ \\text{cm}}=0{,}50\\ \\text{N/cm}\\]</div></li><li><p class=\"facit-rubrik\">Förlängningen vid 1,5 N: \\(\\Delta x=\\dfrac{F}{k}\\)</p><div class=\"facit-matte\">\\[\\Delta x=\\frac{1{,}5}{0{,}50}=3{,}0\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Längden utan last: \\(L_0=L-\\Delta x\\)</p><div class=\"facit-matte\">\\[L_0=14{,}0-3{,}0=11{,}0\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern är 11,0 cm lång utan last.</p></div>",
   "svarstyp": "numeriskt",

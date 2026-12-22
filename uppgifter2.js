@@ -49656,7 +49656,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "spaltavstånd ur mönstrets bredd",
     "poang": "(0/2/0)",
-    "t": "<p>Laserljus med våglängden 633 nm belyser en dubbelspalt. Interferensmönstret på en skärm 3,0 m bort består av 11 maximum som tillsammans har bredden 52 mm (från första till sista maximum). Bestäm spaltavståndet.</p>",
+    "t": "<p>En laser med våglängden 633 nm lyser genom en dubbelspalt. På en skärm 3,0 m bort ser du 11 ljusa band i följd. Det är 52 mm mellan mitten av det första och mitten av det sista bandet. Hur långt är det mellan spalterna?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet mellan två maximum</p><p>Mellan 11 maximum finns 10 mellanrum.</p><div class=\"facit-matte\">\\[\\Delta y=\\frac{52}{10}=5{,}2\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet mellan två ljusa band: \\(\\Delta y=\\dfrac{\\lambda L}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{633\\cdot10^{-9}\\cdot3{,}0}{5{,}2\\cdot10^{-3}}\\approx3{,}7\\cdot10^{-4}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spaltavståndet är 0,37 mm.</p></div>",
     "id": "4.432",
     "miniräknare": true,

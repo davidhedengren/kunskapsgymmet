@@ -116449,7 +116449,7 @@ window.BANK = [
     "omr": "aktivitet",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Aktiviteten är 600 Bq vid tiden 3,5 timmar och 300 Bq vid tiden 9,0 timmar. Bestäm halveringstiden i timmar.</p>",
+    "t": "<p>Efter 3,5 timmar är aktiviteten 600 Bq. Efter 9,0 timmar är den 300 Bq. Hur lång är halveringstiden?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halveringstiden är tiden det tar för aktiviteten att halveras</p><p>600 Bq har blivit 300 Bq, alltså en halvering.</p><div class=\"facit-matte\">\\[T_{1/2}=9{,}0-3{,}5=5{,}5\\ \\mathrm h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,5 h</p></div>",
     "familj": "Halveringstid ur diagram och mätdata",
     "formaga": [

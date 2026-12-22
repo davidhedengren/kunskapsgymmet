@@ -32252,7 +32252,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "sidan i en kvadrat ur arean",
     "t": "<p>En kvadratisk matta har arean 81 m². Bestäm mattans sidlängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><p>En sida kan inte vara negativ, så bara den positiva roten gäller.</p><div class=\"facit-matte\">\\[x^2=81\\quad\\Rightarrow\\quad x=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(x^2=81\\)</p><p>Kalla sidan \\(x\\) m.</p></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x=\\pm\\sqrt{81}=\\pm9\\)</p><p>En sida kan inte vara negativ, så \\(x=9\\). Kontroll: \\(9\\cdot9=81\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -32263,12 +32263,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Kalla sidan x och ställ upp en ekvation. Sidan måste vara positiv.</p>",
+    "ledtrad": "<p>Kalla sidan \\(x\\). Vilket positivt tal har kvadraten 81?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 9,
     "tolerans": 0,
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1074",
@@ -32283,7 +32284,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "rektangel med sidorna x och x + 2",
     "t": "<p>En rektangel har sidorna \\(x\\) cm och \\(x+2\\) cm. Arean är 63 cm². Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"330\" height=\"230\" viewBox=\"0 0 330 230\" role=\"img\" aria-label=\"En rektangel med sidorna x + 2 och x och arean 63 kvadratcentimeter.\"><title>En rektangel med sidorna x + 2 och x och arean 63 kvadratcentimeter.</title><rect x=\"1\" y=\"1\" width=\"328\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"50\" width=\"230\" height=\"150\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"185.0\" y=\"131.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">63 cm²</text><text x=\"185.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">x + 2</text><text x=\"56.0\" y=\"131.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">x</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x(x+2)=63\\]</div></li><li><div class=\"facit-matte\">\\[x^2+2x-63=0\\]</div></li><li><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+63}=-1\\pm8\\]</div></li><li><div class=\"facit-matte\">\\[x=7\\quad(x=-9\\ \\text{förkastas})\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(x(x+2)=63\\)</p><div class=\"facit-matte\">\\[x^2+2x=63\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: lägg till \\(1\\) i båda leden</p><div class=\"facit-matte\">\\[x^2+2x+1=64\\]</div><div class=\"facit-matte\">\\[(x+1)^2=64\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x+1=8\\) eller \\(x+1=-8\\)</p><div class=\"facit-matte\">\\[x=7\\]</div><div class=\"facit-matte\">\\[x=-9\\]</div><p>\\(x=-9\\) ger negativa sidor. Med \\(x=7\\) är sidorna 7 cm och 9 cm, och \\(7\\cdot9=63\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -32298,7 +32299,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 7,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1075",
@@ -32313,7 +32315,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tal i kvadrat",
     "t": "<p>Kvadraten av ett tal är 81. Bestäm vilka värden talet kan ha.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x^2=81\\quad\\Rightarrow\\quad x=\\pm9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9\\) eller \\(-9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla talet \\(x\\): \\(x^2=81\\)</p><p>Både ett positivt och ett negativt tal har positiv kvadrat.</p></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x=\\pm\\sqrt{81}\\)</p><div class=\"facit-matte\">\\[x=\\pm9\\]</div><div class=\"facit-matte\">\\[(-9)^2=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9\\) eller \\(-9\\)</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur"
@@ -32324,7 +32326,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Både ett positivt och ett negativt tal ger en positiv kvadrat.</p>",
+    "ledtrad": "<p>Kalla talet \\(x\\) och lös \\(x^2=81\\). Både ett positivt och ett negativt tal ger positiv kvadrat.</p>",
     "svarstyp": "mängd",
     "rättSvar": [
       -9,
@@ -32342,7 +32344,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1076",
@@ -32357,7 +32360,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "talet gånger talet plus tre",
     "t": "<p>Produkten av ett tal och talet plus 3 är 40. Bestäm vilka värden talet kan ha.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x(x+3)=40\\]</div></li><li><div class=\"facit-matte\">\\[x^2+3x-40=0\\]</div></li><li><div class=\"facit-matte\">\\[x=-1{,}5\\pm\\sqrt{2{,}25+40}=-1{,}5\\pm6{,}5\\]</div></li><li><div class=\"facit-matte\">\\[x=5\\quad\\text{eller}\\quad x=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 eller \\(-8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet \\(x\\) och talet plus 3: \\(x(x+3)=40\\)</p><div class=\"facit-matte\">\\[x^2+3x-40=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=3\\) och \\(q=-40\\).</p><div class=\"facit-matte\">\\[x=-1{,}5\\pm\\sqrt{2{,}25+40}\\]</div><div class=\"facit-matte\">\\[x=-1{,}5\\pm6{,}5\\]</div></li><li><p class=\"facit-rubrik\">Båda rötterna fungerar, även \\(x=-8\\)</p><p>Talet behöver inte vara positivt: \\((-8)\\cdot(-5)=40\\) och \\(5\\cdot8=40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 eller \\(-8\\)</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur"
@@ -32368,7 +32371,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Kalla talet x. Det andra talet är x + 3.</p>",
+    "ledtrad": "<p>Kalla talet \\(x\\). Det andra talet är \\(x+3\\).</p>",
     "svarstyp": "mängd",
     "rättSvar": [
       5,
@@ -32386,7 +32389,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1077",
@@ -32401,7 +32405,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "radie ur cirkelns area",
     "t": "<p>En cirkel har arean \\(36\\pi\\) cm². Bestäm radien.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi r^2=36\\pi\\quad\\Rightarrow\\quad r^2=36\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><p>Radien är positiv.</p><div class=\"facit-matte\">\\[r=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi r^2=36\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(\\pi\\)</p><div class=\"facit-matte\">\\[r^2=36\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(r=\\pm6\\)</p><p>En radie är positiv, så \\(r=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 cm</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -32417,7 +32421,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 6,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1078",
@@ -32432,7 +32437,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "Pythagoras med x och x + 1",
     "t": "<p>En rätvinklig triangel har kateterna \\(x\\) och \\(x+1\\) och hypotenusan 29. Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x^2+(x+1)^2=29^2\\]</div></li><li><div class=\"facit-matte\">\\[2x^2+2x+1=841\\]</div></li><li><div class=\"facit-matte\">\\[x^2+x-420=0\\]</div></li><li><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+420}=-0{,}5\\pm20{,}5\\]</div></li><li><div class=\"facit-matte\">\\[x=20\\quad(x=-21\\ \\text{förkastas})\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(x^2+(x+1)^2=29^2\\)</p><div class=\"facit-matte\">\\[x^2+x^2+2x+1=841\\]</div><div class=\"facit-matte\">\\[2x^2+2x-840=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2 så att \\(x^2\\) får koefficienten 1</p><div class=\"facit-matte\">\\[x^2+x-420=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=1\\) och \\(q=-420\\).</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+420}\\]</div><div class=\"facit-matte\">\\[x=-0{,}5\\pm20{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=20\\) och \\(x=-21\\)</p><p>En katet kan inte vara negativ. Kontroll: \\(20^2+21^2=400+441=841=29^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -32443,11 +32448,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Använd Pythagoras sats och förenkla till en andragradsekvation.</p>",
+    "ledtrad": "<p>Pythagoras sats ger \\(x^2+(x+1)^2=29^2\\). Förenkla till en andragradsekvation.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 20,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1079",
@@ -32462,7 +32468,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "teckna rätt ekvation",
     "t": "<p>Summan av två tal är 10 och produkten är 21. Det ena talet kallas \\(x\\). Vilken ekvation beskriver situationen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det andra talet är \\(10-x\\). Produkten är \\(x(10-x)=21\\).</p></li><li><p>(Talen är 3 och 7.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(10-x)=21\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan 10: det andra talet är \\(10-x\\)</p><p>Talen ska tillsammans bli 10, så det andra är \\(10-x\\).</p></li><li><p class=\"facit-rubrik\">Produkten 21: \\(x(10-x)=21\\)</p><p>Ekvationen \\(x(10-x)=21\\) har lösningarna 3 och 7. De har summan 10 och produkten 21.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(10-x)=21\\)</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "begrepp",
@@ -32474,7 +32480,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Uttryck det andra talet med x.</p>",
+    "ledtrad": "<p>Det ena talet är \\(x\\). Hur skriver du det andra med hjälp av summan 10?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -32498,7 +32504,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det står ingenstans att talet ska kvadreras."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1080",
@@ -32513,7 +32520,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "rektangel ur omkrets och area",
     "t": "<p>En rektangel har omkretsen 20 cm och arean 24 cm². Bestäm sidorna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längd plus bredd är 10, så sidorna är \\(x\\) och \\(10-x\\).</p></li><li><div class=\"facit-matte\">\\[x(10-x)=24\\]</div></li><li><div class=\"facit-matte\">\\[x^2-10x+24=0\\]</div></li><li><div class=\"facit-matte\">\\[x=5\\pm1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 cm och 6 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva omkretsen: sidorna är \\(x\\) och \\(10-x\\)</p><div class=\"facit-matte\">\\[x(10-x)=24\\]</div><div class=\"facit-matte\">\\[x^2-10x+24=0\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera: två tal med summan \\(-10\\) och produkten \\(24\\)</p><div class=\"facit-matte\">\\[(x-4)(x-6)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x=4\\) eller \\(x=6\\)</p><p>Båda rötterna ger samma rektangel. Kontroll: \\(4\\cdot6=24\\) och \\(2\\cdot(4+6)=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 cm och 6 cm</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -32524,7 +32531,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Halva omkretsen är summan av längd och bredd.</p>",
+    "ledtrad": "<p>Halva omkretsen är 10 cm. Kalla den ena sidan \\(x\\).</p>",
     "svarstyp": "mängd",
     "rättSvar": [
       4,
@@ -32546,7 +32553,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "cm",
       "cm"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1081",
@@ -32561,7 +32569,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadraten minus tre gånger talet",
     "t": "<p>Om man tar kvadraten av ett tal och drar bort tre gånger talet får man 10. Bestäm vilka värden talet kan ha.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x^2-3x=10\\]</div></li><li><div class=\"facit-matte\">\\[x^2-3x-10=0\\]</div></li><li><div class=\"facit-matte\">\\[x=1{,}5\\pm\\sqrt{2{,}25+10}=1{,}5\\pm3{,}5\\]</div></li><li><div class=\"facit-matte\">\\[x=5\\quad\\text{eller}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 eller \\(-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadraten minus tre gånger talet: \\(x^2-3x=10\\)</p><div class=\"facit-matte\">\\[x^2-3x-10=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-3\\) och \\(q=-10\\).</p><div class=\"facit-matte\">\\[x=1{,}5\\pm\\sqrt{2{,}25+10}\\]</div><div class=\"facit-matte\">\\[x=1{,}5\\pm3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Båda rötterna stämmer</p><div class=\"facit-matte\">\\[5^2-3\\cdot5=10\\]</div><div class=\"facit-matte\">\\[(-2)^2-3\\cdot(-2)=4+6=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 eller \\(-2\\)</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur"
@@ -32572,7 +32580,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Översätt texten till en ekvation steg för steg.</p>",
+    "ledtrad": "<p>Kalla talet \\(x\\). ”Kvadraten av talet” är \\(x^2\\) och ”tre gånger talet” är \\(3x\\).</p>",
     "svarstyp": "mängd",
     "rättSvar": [
       5,
@@ -32590,7 +32598,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1082",
@@ -32605,7 +32614,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "förlängd kvadratisk altan",
     "t": "<p>En kvadratisk altan förlängs 2 m åt ena hållet. Då blir arean 120 m². Hur lång var altanens sida från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x(x+2)=120\\]</div></li><li><div class=\"facit-matte\">\\[x^2+2x-120=0\\]</div></li><li><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+120}=-1\\pm11\\]</div></li><li><div class=\"facit-matte\">\\[x=10\\quad(x=-12\\ \\text{förkastas})\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nya altanen: \\(x\\) m bred och \\(x+2\\) m lång</p><div class=\"facit-matte\">\\[x(x+2)=120\\]</div><div class=\"facit-matte\">\\[x^2+2x-120=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=2\\) och \\(q=-120\\).</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+120}\\]</div><div class=\"facit-matte\">\\[x=-1\\pm11\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=10\\) och \\(x=-12\\)</p><p>En sida kan inte vara negativ. Kontroll: \\(10\\cdot12=120\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 m</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -32616,12 +32625,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Kalla den ursprungliga sidan x. Den nya altanen är x m bred och x + 2 m lång.</p>",
+    "ledtrad": "<p>Kalla den ursprungliga sidan \\(x\\). Den nya altanen är \\(x\\) m bred och \\(x+2\\) m lång.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1083",
@@ -32636,7 +32646,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "sidor som är på varandra följande heltal",
     "t": "<p>Sidorna i en rektangel är två på varandra följande heltal (i cm). Arean är 56 cm². Bestäm sidorna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x(x+1)=56\\]</div></li><li><div class=\"facit-matte\">\\[x^2+x-56=0\\]</div></li><li><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+56}=-0{,}5\\pm7{,}5\\]</div></li><li><div class=\"facit-matte\">\\[x=7\\quad(x=-8\\ \\text{förkastas})\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 cm och 8 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heltal i följd: \\(x\\) och \\(x+1\\)</p><div class=\"facit-matte\">\\[x(x+1)=56\\]</div><div class=\"facit-matte\">\\[x^2+x-56=0\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera: två tal med summan \\(1\\) och produkten \\(-56\\)</p><div class=\"facit-matte\">\\[(x+8)(x-7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x=7\\) eller \\(x=-8\\)</p><p>En sida kan inte vara negativ. Sidorna är 7 cm och 8 cm, och \\(7\\cdot8=56\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 cm och 8 cm</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -32647,7 +32657,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Kalla den kortare sidan x. Den längre är x + 1.</p>",
+    "ledtrad": "<p>Kalla den kortare sidan \\(x\\). Den längre är \\(x+1\\).</p>",
     "svarstyp": "mängd",
     "rättSvar": [
       7,
@@ -32669,7 +32679,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "cm",
       "cm"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1084",
@@ -32684,7 +32695,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadratisk duk med decimalsvar",
     "t": "<p>En kvadratisk duk har arean 2,25 m². Bestäm dukens sidlängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><p>En sida kan inte vara negativ, så bara den positiva roten gäller.</p><div class=\"facit-matte\">\\[x^2=2{,}25\\quad\\Rightarrow\\quad x=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(x^2=2{,}25\\)</p><p>Kalla sidan \\(x\\) m.</p></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x=\\pm\\sqrt{2{,}25}=\\pm1{,}5\\)</p><p>En sida är positiv, så \\(x=1{,}5\\). Kontroll: \\(1{,}5\\cdot1{,}5=2{,}25\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 m</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -32695,12 +32706,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Dra roten ur. Sidan måste vara positiv.</p>",
+    "ledtrad": "<p>Kalla sidan \\(x\\). Lös \\(x^2=2{,}25\\). Sidan måste vara positiv.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1.5,
     "tolerans": 0,
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1085",

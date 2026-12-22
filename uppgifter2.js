@@ -18791,7 +18791,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "ström ur flödestäthet",
     "poang": "(1/0/0)",
-    "t": "<p>Hur stor ström krävs i en lång rak ledare för att flödestätheten ska vara 50 µT på avståndet 12 cm?</p>",
+    "t": "<p>På 12 cm avstånd från en lång rak ledare är den magnetiska flödestätheten 50 µT. Hur stor ström går genom ledaren?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet kring en lång rak ledare: \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{2\\pi\\cdot0{,}12\\cdot50\\cdot10^{-6}}{4\\pi\\cdot10^{-7}}=30\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen måste vara 30 A.</p></div>",
     "id": "3.367",
     "miniräknare": true,

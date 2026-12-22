@@ -43974,7 +43974,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "funktionsvärde med negativt x",
     "t": "<p>Vilket värde har \\(f(x)=x^2-3x+2\\) när \\(x=-1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\) med parentes</p><div class=\"facit-matte\">\\[f(-1)=(-1)^2-3\\cdot(-1)+2\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut; \\(-3\\cdot(-1)=+3\\)</p><div class=\"facit-matte\">\\[=1+3+2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\) med parentes</p><div class=\"facit-matte\">\\[f(-1)=(-1)^2-3\\cdot(-1)+2\\]</div></li><li><p class=\"facit-rubrik\">\\((-1)^2=1\\) och \\(-3\\cdot(-1)=3\\)</p><div class=\"facit-matte\">\\[f(-1)=1+3+2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "procedur"
@@ -43989,7 +43989,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 6,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1160",
@@ -44004,7 +44005,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "uppåt eller nedåt",
     "t": "<p>Är parabeln \\(y=-2x^2+x+5\\) uppåtvänd eller nedåtvänd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet framför \\(x^2\\) avgör hur parabeln vänder</p><p>Koefficienten framför \\(x^2\\) är \\(-2\\), som är negativ. Parabeln är nedåtvänd och har en högsta punkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nedåtvänd</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koefficienten för \\(x^2\\) är \\(-2\\)</p><p>Den är negativ. För stora positiva och negativa \\(x\\) blir \\(-2x^2\\) mycket negativt, så grafen går nedåt åt båda hållen.</p></li><li><p class=\"facit-rubrik\">Exempel: \\(x=\\pm10\\)</p><div class=\"facit-matte\">\\[-2\\cdot100+10+5=-185\\]</div><div class=\"facit-matte\">\\[-2\\cdot100-10+5=-205\\]</div><p>Parabeln är nedåtvänd och har en högsta punkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nedåtvänd</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "begrepp"
@@ -44029,7 +44030,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "txt": "Nedåtvänd",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1161",
@@ -44044,7 +44046,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "skärning med y-axeln",
     "t": "<p>Var skär grafen till \\(f(x)=3x^2-x-7\\) \\(y\\)-axeln? Ange \\(y\\)-värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På y-axeln är \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=3\\cdot0-0-7=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På \\(y\\)-axeln är \\(x=0\\)</p><div class=\"facit-matte\">\\[f(0)=3\\cdot0^2-0-7\\]</div><div class=\"facit-matte\">\\[=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-7\\)</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "procedur"
@@ -44059,7 +44061,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -7,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1162",
@@ -44075,7 +44078,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "nollställen ur faktoriserad form",
     "t": "<p>Var skär grafen till \\(f(x)=(x-1)(x+6)\\) \\(x\\)-axeln?</p>",
     "kgInstruktion": "Ange \\(x\\)-värdena.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär x-axeln där \\(f(x)=0\\); använd nollproduktmetoden</p><div class=\"facit-matte\">\\[x-1=0\\quad\\text{eller}\\quad x+6=0\\]</div></li><li><p class=\"facit-rubrik\">Lös varje enkel ekvation</p><div class=\"facit-matte\">\\[x=1\\quad\\text{eller}\\quad x=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=-6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär \\(x\\)-axeln där \\((x-1)(x+6)=0\\)</p><p>En produkt är 0 när någon av faktorerna är 0.</p></li><li><p class=\"facit-rubrik\">Sätt varje faktor lika med 0</p><div class=\"facit-matte\">\\[x-1=0\\ \\text{ger}\\ x=1\\]</div><div class=\"facit-matte\">\\[x+6=0\\ \\text{ger}\\ x=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=-6\\)</p></div>",
     "familj": "Bestämma andragradsfunktion från nollställen",
     "formaga": [
       "procedur"
@@ -44104,7 +44107,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1163",
@@ -44119,7 +44123,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "punkt på grafen",
     "t": "<p>Ligger punkten \\((2,\\ 3)\\) på grafen till \\(y=x^2-1\\)? Motivera ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i funktionen</p><div class=\"facit-matte\">\\[2^2-1=3\\]</div></li><li><p class=\"facit-rubrik\">Jämför med punktens y-värde 3</p><p>y-värdet stämmer, så punkten ligger på grafen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(y=x^2-1\\)</p><div class=\"facit-matte\">\\[y=2^2-1=3\\]</div></li><li><p class=\"facit-rubrik\">Jämför med punktens \\(y\\)-koordinat 3</p><p>Värdena är lika, så punkten ligger på grafen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "begrepp",
@@ -44145,7 +44149,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "txt": "Ja",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1164",
@@ -44160,7 +44165,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "nollställen utan x-term",
     "t": "<p>Bestäm nollställena till \\(f(x)=2x^2-8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena är där \\(f(x)=0\\)</p><div class=\"facit-matte\">\\[2x^2-8=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\) och dra roten ur</p><div class=\"facit-matte\">\\[x^2=4\\Rightarrow x=\\pm2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: \\(2x^2-8=0\\)</p><div class=\"facit-matte\">\\[2x^2=8\\]</div><div class=\"facit-matte\">\\[x^2=4\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2=4\\) har två lösningar</p><div class=\"facit-matte\">\\[x=-2\\ \\text{eller}\\ x=2\\]</div><p>Kontroll: \\(2\\cdot4-8=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) eller \\(x=2\\)</p></div>",
     "familj": "Bestämma andragradsfunktion från nollställen",
     "formaga": [
       "procedur"
@@ -44189,7 +44194,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1165",
@@ -44204,7 +44210,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "när funktionen har ett visst värde",
     "t": "<p>För vilka \\(x\\) är \\(f(x)=x^2-4x\\) lika med 5?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt funktionsuttrycket lika med 5</p><div class=\"facit-matte\">\\[x^2-4x=5\\]</div></li><li><p class=\"facit-rubrik\">Flytta över 5 så att högerledet blir 0</p><div class=\"facit-matte\">\\[x^2-4x-5=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(p=-4\\) och \\(q=-5\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+5}=2\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x^2-4x=5\\) och samla allt i ett led</p><div class=\"facit-matte\">\\[x^2-4x-5=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-4\\) och \\(q=-5\\).</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+5}\\]</div><div class=\"facit-matte\">\\[x=2\\pm3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-1\\)</p><div class=\"facit-matte\">\\[(-1)^2-4\\cdot(-1)=1+4=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-1\\)</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "procedur"
@@ -44233,7 +44239,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1166",
@@ -44248,7 +44255,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "a ur en punkt på grafen",
     "t": "<p>Grafen till \\(f(x)=ax^2-3\\) går genom punkten \\((2,\\ 13)\\). Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((2,\\ 13)\\) ger \\(f(2)=13\\)</p><div class=\"facit-matte\">\\[13=a\\cdot2^2-3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut a</p><div class=\"facit-matte\">\\[4a=16\\Rightarrow a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((2,\\ 13)\\) ger \\(f(2)=13\\)</p><div class=\"facit-matte\">\\[a\\cdot2^2-3=13\\]</div><div class=\"facit-matte\">\\[4a-3=13\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[4a=16\\]</div><div class=\"facit-matte\">\\[a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
     "familj": "Parameterfamiljer av andragradsfunktioner",
     "formaga": [
       "procedur"
@@ -44263,7 +44270,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1167",
@@ -44278,7 +44286,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "nedåtvänd funktion ur nollställen",
     "t": "<p>En andragradsfunktion har nollställena 1 och 5, och koefficienten framför \\(x^2\\) är \\(-1\\). Skriv funktionen på formen \\(f(x)=ax^2+bx+c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena 1 och 5 ger faktorerna \\((x-1)\\) och \\((x-5)\\); a är −1</p><div class=\"facit-matte\">\\[f(x)=-(x-1)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Utveckla och multiplicera med −1</p><div class=\"facit-matte\">\\[=-(x^2-6x+5)=-x^2+6x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-x^2+6x-5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena 1 och 5 och \\(a=-1\\) ger faktorformen</p><div class=\"facit-matte\">\\[f(x)=-(x-1)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera parenteserna</p><div class=\"facit-matte\">\\[(x-1)(x-5)=x^2-5x-x+5\\]</div><div class=\"facit-matte\">\\[=x^2-6x+5\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken på varje term</p><div class=\"facit-matte\">\\[f(x)=-x^2+6x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-x^2+6x-5\\)</p></div>",
     "familj": "Bestämma andragradsfunktion från nollställen",
     "formaga": [
       "procedur"
@@ -44293,7 +44301,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "-x^2+6x-5",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1168",
@@ -44308,7 +44317,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "parameter för ett enda nollställe",
     "t": "<p>För vilka värden på \\(k\\) har \\(f(x)=x^2+kx+9\\) exakt ett nollställe?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt ett nollställe: uttrycket under rottecknet är 0</p><p>Exakt ett nollställe betyder att uttrycket under rottecknet i pq-formeln är 0.</p></li><li><p class=\"facit-rubrik\">Med \\(p=k\\) och \\(q=9\\) i pq-formeln</p><div class=\"facit-matte\">\\[\\left(\\frac k2\\right)^2-9=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut k</p><div class=\"facit-matte\">\\[k^2=36\\Rightarrow k=\\pm6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\pm6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt ett nollställe: uttrycket under rottecknet i pq-formeln är 0</p><p>I \\(x^2+kx+9=0\\) är \\(p=k\\) och \\(q=9\\).</p><div class=\"facit-matte\">\\[\\left(\\frac{k}{2}\\right)^2-9=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[\\frac{k^2}{4}=9\\]</div><div class=\"facit-matte\">\\[k^2=36\\]</div><div class=\"facit-matte\">\\[k=-6\\ \\text{eller}\\ k=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(k=6\\)</p><div class=\"facit-matte\">\\[x^2+6x+9=(x+3)^2\\]</div><p>Enda nollstället är \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-6\\) eller \\(k=6\\)</p></div>",
     "familj": "Parameterfamiljer av andragradsfunktioner",
     "formaga": [
       "procedur",
@@ -44338,7 +44347,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1169",
@@ -44353,7 +44363,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "konstant ur minsta värde",
     "t": "<p>Funktionen \\(f(x)=x^2-6x+c\\) har minsta värdet 2. Bestäm \\(c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettera, eller sätt in symmetrilinjen \\(x=3\\)</p><div class=\"facit-matte\">\\[f(x)=(x-3)^2-9+c\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten är minst 0, så minsta värdet får man när \\(x=3\\)</p><p>Minsta värdet är \\(c-9\\).</p></li><li><p class=\"facit-rubrik\">Sätt minsta värdet till 2</p><div class=\"facit-matte\">\\[c-9=2\\Rightarrow c=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettera: \\((x-3)^2=x^2-6x+9\\)</p><div class=\"facit-matte\">\\[f(x)=(x-3)^2-9+c\\]</div></li><li><p class=\"facit-rubrik\">\\((x-3)^2\\ge0\\), så minsta värdet är \\(c-9\\)</p><p>Det antas när \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Minsta värdet ska vara 2</p><div class=\"facit-matte\">\\[c-9=2\\]</div><div class=\"facit-matte\">\\[c=11\\]</div><p>Kontroll: \\(f(3)=9-18+11=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=11\\)</p></div>",
     "familj": "Parameterfamiljer av andragradsfunktioner",
     "formaga": [
       "procedur"
@@ -44368,7 +44378,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 11,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1170",
@@ -44383,7 +44394,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "funktion ur två villkor",
     "t": "<p>En andragradsfunktion \\(f(x)=x^2+bx+c\\) uppfyller \\(f(0)=3\\) och \\(f(1)=0\\). Bestäm funktionen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)\\) ger konstanttermen c direkt</p><div class=\"facit-matte\">\\[f(0)=c=3\\]</div></li><li><p class=\"facit-rubrik\">\\(f(1)=0\\) ger en ekvation för b</p><div class=\"facit-matte\">\\[f(1)=1+b+3=0\\Rightarrow b=-4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=-4\\) och \\(c=3\\)</p><div class=\"facit-matte\">\\[f(x)=x^2-4x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=x^2-4x+3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)\\) ger konstanttermen \\(c\\)</p><div class=\"facit-matte\">\\[f(0)=0+0+c=3\\]</div><div class=\"facit-matte\">\\[c=3\\]</div></li><li><p class=\"facit-rubrik\">\\(f(1)=0\\) ger en ekvation för \\(b\\)</p><div class=\"facit-matte\">\\[1+b+3=0\\]</div><div class=\"facit-matte\">\\[b=-4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=-4\\) och \\(c=3\\)</p><div class=\"facit-matte\">\\[f(x)=x^2-4x+3\\]</div><p>Kontroll: \\(f(1)=1-4+3=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=x^2-4x+3\\)</p></div>",
     "familj": "Bestämma andragradsfunktion från nollställen",
     "formaga": [
       "procedur"
@@ -44398,7 +44409,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "x^2-4x+3",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1171",

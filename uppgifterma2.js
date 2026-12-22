@@ -59394,7 +59394,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Skriv \\(\\frac12\\lg49\\) som logaritmen av ett heltal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn blir en exponent: \\(p\\lg a=\\lg a^p\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac12\\lg49=\\lg49^{1/2}\\\\&=\\lg\\sqrt{49}=\\lg7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn blir en exponent: \\(p\\lg a=\\lg a^p\\)</p><div class=\"facit-matte\">\\[\\frac{1}{2}\\lg49=\\lg49^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Exponenten \\(\\frac{1}{2}\\) är kvadratroten</p><div class=\"facit-matte\">\\[=\\lg\\sqrt{49}\\]</div><div class=\"facit-matte\">\\[=\\lg7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lg7\\)</p></div>",
     "familj": "Förenkla med logaritmlagarna",
     "formaga": [
       "procedur"
@@ -59410,7 +59410,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Att upphöja till en halv är samma sak som att dra kvadratroten.</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1303",
@@ -59423,7 +59424,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(\\lg x+\\lg4=\\lg20\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slå ihop vänsterledet med \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg(4x)=\\lg20\\]</div></li><li><p class=\"facit-rubrik\">Lika logaritmer har lika tal innanför</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x=20\\\\&x=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg x+\\lg4=\\lg(4x)\\)</p><div class=\"facit-matte\">\\[\\lg(4x)=\\lg20\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(4x)=\\lg20\\) ger \\(4x=20\\)</p><div class=\"facit-matte\">\\[4x=20\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur"
@@ -59439,7 +59440,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Skriv vänsterledet som en enda logaritm. Vad måste då gälla för talen innanför?</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1304",
@@ -59452,7 +59454,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(\\lg x-\\lg2=\\lg9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{x}{2}=\\lg9\\]</div></li><li><p class=\"facit-rubrik\">Talen innanför logaritmerna är lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{x}{2}=9\\\\&x=18\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{x}{2}=\\lg9\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg\\frac{x}{2}=\\lg9\\) ger \\(\\frac{x}{2}=9\\)</p><div class=\"facit-matte\">\\[\\frac{x}{2}=9\\]</div><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=18\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur"
@@ -59468,7 +59470,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Slå ihop vänsterledet till logaritmen av en kvot.</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1305",
@@ -59481,7 +59484,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal \\(a\\) gör att \\(\\lg2+\\lg a=\\lg6\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg2+\\lg a=\\lg(2a)\\)</p><div class=\"facit-matte\">\\[\\lg(2a)=\\lg6\\]</div></li><li><p class=\"facit-rubrik\">Talen innanför måste vara lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a=6\\\\&a=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg2+\\lg a=\\lg(2a)\\)</p><div class=\"facit-matte\">\\[\\lg(2a)=\\lg6\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(2a)=\\lg6\\) ger \\(2a=6\\)</p><div class=\"facit-matte\">\\[2a=6\\]</div><div class=\"facit-matte\">\\[a=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur"
@@ -59497,7 +59500,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vad blir \\(\\lg2+\\lg a\\) skrivet som en enda logaritm?</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1306",
@@ -59510,7 +59514,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(\\lg x+\\lg5=2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg(5x)=2\\]</div></li><li><p class=\"facit-rubrik\">Logaritmens definition: \\(\\lg y=2\\) betyder \\(y=10^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x=100\\\\&x=20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg x+\\lg5=\\lg(5x)\\)</p><div class=\"facit-matte\">\\[\\lg(5x)=2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(5x)=2\\) betyder \\(5x=10^2\\)</p><div class=\"facit-matte\">\\[5x=100\\]</div><div class=\"facit-matte\">\\[x=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=20\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur"
@@ -59526,7 +59530,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Slå ihop vänsterledet. Vilket tal har logaritmen 2?</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1307",
@@ -59539,7 +59544,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(\\lg(4x)-\\lg2=2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg(4x)-\\lg2=\\lg\\frac{4x}{2}=\\lg(2x)\\)</p><div class=\"facit-matte\">\\[\\lg(2x)=2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(2x)=2\\) betyder \\(2x=10^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=100\\\\&x=50\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=50\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg(4x)-\\lg2=\\lg\\frac{4x}{2}\\)</p><div class=\"facit-matte\">\\[=\\lg(2x)\\]</div><div class=\"facit-matte\">\\[\\lg(2x)=2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(2x)=2\\) betyder \\(2x=10^2\\)</p><div class=\"facit-matte\">\\[2x=100\\]</div><div class=\"facit-matte\">\\[x=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=50\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur"
@@ -59555,7 +59560,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Förenkla kvoten innanför logaritmen först.</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1308",
@@ -59568,7 +59574,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(\\lg x+\\lg(4x)=2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg x+\\lg(4x)=\\lg(4x^2)\\)</p><div class=\"facit-matte\">\\[\\lg(4x^2)=2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(4x^2)=2\\) betyder \\(4x^2=10^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x^2=100\\\\&x^2=25\\\\&x=\\pm5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg x\\) finns bara för \\(x\\gt 0\\)</p><p>\\(x=-5\\) är ingen lösning. Kontroll: \\(\\lg5+\\lg20=\\lg100=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg x+\\lg(4x)=\\lg(4x^2)\\)</p><div class=\"facit-matte\">\\[\\lg(4x^2)=2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(4x^2)=2\\) betyder \\(4x^2=10^2\\)</p><div class=\"facit-matte\">\\[4x^2=100\\]</div><div class=\"facit-matte\">\\[x^2=25\\]</div><div class=\"facit-matte\">\\[x=\\pm5\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg x\\) finns bara för \\(x\\gt0\\)</p><p>\\(x=-5\\) är ingen lösning. Pröva: \\(\\lg5+\\lg20=\\lg100=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur"
@@ -59583,8 +59589,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Slå ihop till en logaritm och lös ut x². Vilka x går att sätta in i lg x?</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "ledtrad": "<p>Slå ihop till en logaritm och lös ut \\(x^2\\). Vilka \\(x\\) går att sätta in i \\(\\lg x\\)?</p>",
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1309",
@@ -59648,7 +59655,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>Lös ekvationen \\(\\lg(x+2)+\\lg(x-1)=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\lg\\big((x+2)(x-1)\\big)=1\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg y=1\\) betyder \\(y=10\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+2)(x-1)=10\\\\&x^2+x-2=10\\\\&x^2+x-12=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-\\frac12\\pm\\sqrt{\\frac14+12}=-\\frac12\\pm\\frac72\\\\&x_1=3,\\quad x_2=-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda logaritmerna kräver \\(x\\gt 1\\)</p><p>\\(x=-4\\) ger \\(\\lg(-2)\\), som inte finns. Kontroll: \\(\\lg5+\\lg2=\\lg10=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktlagen: \\(\\lg\\big((x+2)(x-1)\\big)=1\\)</p><p>\\(\\lg y=1\\) betyder \\(y=10\\):</p><div class=\"facit-matte\">\\[(x+2)(x-1)=10\\]</div><div class=\"facit-matte\">\\[x^2+x-2=10\\]</div><div class=\"facit-matte\">\\[x^2+x-12=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(p=1\\) och \\(q=-12\\)</p><div class=\"facit-matte\">\\[x=-\\frac{1}{2}\\pm\\sqrt{\\frac{1}{4}+12}\\]</div><div class=\"facit-matte\">\\[=-\\frac{1}{2}\\pm\\frac{7}{2}\\]</div><div class=\"facit-matte\">\\[x=3\\]</div><p>eller</p><div class=\"facit-matte\">\\[x=-4\\]</div></li><li><p class=\"facit-rubrik\">Båda logaritmerna kräver \\(x\\gt1\\)</p><p>\\(x=-4\\) ger \\(\\lg(-2)\\), som inte finns. Pröva: \\(\\lg5+\\lg2=\\lg10=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur",
@@ -59665,7 +59672,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv vänsterledet som en logaritm. Pröva sedan lösningarna i den ursprungliga ekvationen.</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1311",
@@ -59678,7 +59686,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>Lös ekvationen \\(\\lg(x+6)-\\lg(x-3)=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg a-\\lg b=\\lg\\frac{a}{b}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{x+6}{x-3}=1\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg y=1\\) betyder \\(y=10\\). Multiplicera sedan med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{x+6}{x-3}=10\\\\&x+6=10x-30\\\\&36=9x\\\\&x=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: logaritmerna kräver \\(x\\gt 3\\)</p><div class=\"facit-matte\">\\[\\lg10-\\lg1=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotlagen: \\(\\lg\\frac{x+6}{x-3}=1\\)</p><p>\\(\\lg y=1\\) betyder \\(y=10\\):</p><div class=\"facit-matte\">\\[\\frac{x+6}{x-3}=10\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(x-3\\)</p><div class=\"facit-matte\">\\[x+6=10x-30\\]</div><div class=\"facit-matte\">\\[36=9x\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Logaritmerna kräver \\(x\\gt3\\), och \\(4\\gt3\\)</p><div class=\"facit-matte\">\\[\\lg10-\\lg1=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur",
@@ -59695,7 +59703,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Slå ihop vänsterledet till logaritmen av en kvot. Vilket tal har logaritmen 1?</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1312",
@@ -59708,7 +59717,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>Lös ekvationen \\(2\\lg(x-1)=\\lg(x+11)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(p\\lg a=\\lg a^p\\)</p><div class=\"facit-matte\">\\[\\lg(x-1)^2=\\lg(x+11)\\]</div></li><li><p class=\"facit-rubrik\">Talen innanför är lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-1)^2=x+11\\\\&x^2-2x+1=x+11\\\\&x^2-3x-10=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=\\frac32\\pm\\sqrt{\\frac94+10}=\\frac32\\pm\\frac72\\\\&x_1=5,\\quad x_2=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(x-1)\\) kräver \\(x\\gt 1\\)</p><p>\\(x=-2\\) är ingen lösning. Kontroll: \\(2\\lg4=\\lg16\\) och \\(\\lg(5+11)=\\lg16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenslagen: \\(2\\lg(x-1)=\\lg(x-1)^2\\)</p><div class=\"facit-matte\">\\[(x-1)^2=x+11\\]</div><div class=\"facit-matte\">\\[x^2-2x+1=x+11\\]</div><div class=\"facit-matte\">\\[x^2-3x-10=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(p=-3\\) och \\(q=-10\\)</p><div class=\"facit-matte\">\\[x=\\frac{3}{2}\\pm\\sqrt{\\frac{9}{4}+10}\\]</div><div class=\"facit-matte\">\\[=\\frac{3}{2}\\pm\\frac{7}{2}\\]</div><div class=\"facit-matte\">\\[x=5\\]</div><p>eller</p><div class=\"facit-matte\">\\[x=-2\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg(x-1)\\) kräver \\(x\\gt1\\)</p><p>\\(x=-2\\) är ingen lösning. Pröva: \\(2\\lg4=\\lg16\\) och \\(\\lg(5+11)=\\lg16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Lösa logaritmekvationer",
     "formaga": [
       "procedur",
@@ -59725,7 +59734,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Flytta upp 2 som exponent. Glöm inte att pröva lösningarna.</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1313",
@@ -59943,7 +59953,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ljudnivån i decibel ges av \\(L=10\\lg\\frac{I}{I_0}\\), där \\(I\\) är ljudets intensitet och \\(I_0\\) är en konstant.</p><p>Hur mycket ökar ljudnivån när intensiteten blir 100 gånger så stor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten \\(100I\\) och produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&L_{\\text{ny}}=10\\lg\\frac{100I}{I_0}=10\\left(\\lg100+\\lg\\frac{I}{I_0}\\right)\\\\&=10\\cdot2+10\\lg\\frac{I}{I_0}=20+L\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med 20 dB.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten \\(100I\\) och produktlagen</p><div class=\"facit-matte\">\\[L_{\\text{ny}}=10\\lg\\frac{100I}{I_0}\\]</div><div class=\"facit-matte\">\\[=10\\left(\\lg100+\\lg\\frac{I}{I_0}\\right)\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg100=2\\)</p><div class=\"facit-matte\">\\[=10\\cdot2+10\\lg\\frac{I}{I_0}\\]</div><div class=\"facit-matte\">\\[=20+L\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med 20 dB.</p></div>",
     "familj": "Tillämpa logaritmlagarna",
     "formaga": [
       "procedur",
@@ -59961,7 +59971,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv \\(\\lg\\frac{100I}{I_0}\\) som en summa av två logaritmer.</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1321",
@@ -59974,7 +59985,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>För ljudnivån gäller \\(L=10\\lg\\frac{I}{I_0}\\) dB, där \\(I\\) är intensiteten.</p><p>Hur många gånger större måste intensiteten bli för att ljudnivån ska öka med 30 dB?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten blir \\(k\\) gånger så stor. Produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10\\lg\\frac{kI}{I_0}=10\\lg k+10\\lg\\frac{I}{I_0}\\\\&\\text{ökningen är }10\\lg k\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(10\\lg k=30\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\lg k=3\\\\&k=10^3=1000\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000 gånger större.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten \\(kI\\) och produktlagen</p><div class=\"facit-matte\">\\[10\\lg\\frac{kI}{I_0}=10\\lg k+10\\lg\\frac{I}{I_0}\\]</div><p>Ökningen är termen \\(10\\lg k\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(10\\lg k=30\\)</p><div class=\"facit-matte\">\\[\\lg k=3\\]</div><div class=\"facit-matte\">\\[k=10^3=1000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000 gånger större.</p></div>",
     "familj": "Tillämpa logaritmlagarna",
     "formaga": [
       "procedur",
@@ -59991,7 +60002,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv ljudnivån för intensiteten \\(kI\\) med produktlagen. Vilken term är ökningen?</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1322",
@@ -60004,7 +60016,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>pH-värdet i en lösning är \\(\\text{pH}=-\\lg c\\), där \\(c\\) är koncentrationen av vätejoner i mol/dm³.</p><p>I lösning A är koncentrationen 1000 gånger så stor som i lösning B. Hur mycket lägre pH har lösning A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koncentrationen i A är \\(1000c\\), där \\(c\\) är koncentrationen i B. Produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{pH}_A=-\\lg(1000c)=-(\\lg1000+\\lg c)\\\\&=-3-\\lg c=\\text{pH}_B-3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> pH är 3 lägre i lösning A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koncentrationen i A är \\(1000c\\)</p><div class=\"facit-matte\">\\[\\text{pH}_A=-\\lg(1000c)\\]</div><div class=\"facit-matte\">\\[=-(\\lg1000+\\lg c)\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg1000=3\\)</p><div class=\"facit-matte\">\\[=-3-\\lg c\\]</div><div class=\"facit-matte\">\\[=\\text{pH}_B-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> pH är 3 lägre i lösning A.</p></div>",
     "familj": "Tillämpa logaritmlagarna",
     "formaga": [
       "procedur",
@@ -60021,7 +60033,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv \\(\\lg(1000c)\\) som en summa av två logaritmer.</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1323",
@@ -60034,7 +60047,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett jordskalvs magnitud beräknas med \\(M=\\lg\\frac{A}{A_0}\\), där \\(A\\) är det största utslaget på en seismograf och \\(A_0\\) är ett jämförelseutslag.</p><p>Ett skalv har magnituden 4,6. Vid ett annat skalv blir utslaget 10 gånger så stort. Vilken magnitud har det skalvet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utslaget blir \\(10A\\). Produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&M_{\\text{ny}}=\\lg\\frac{10A}{A_0}=\\lg10+\\lg\\frac{A}{A_0}\\\\&=1+4{,}6=5{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnituden 5,6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utslaget \\(10A\\) och produktlagen</p><div class=\"facit-matte\">\\[M_{\\text{ny}}=\\lg\\frac{10A}{A_0}\\]</div><div class=\"facit-matte\">\\[=\\lg10+\\lg\\frac{A}{A_0}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg10=1\\)</p><div class=\"facit-matte\">\\[=1+4{,}6=5{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnituden 5,6.</p></div>",
     "familj": "Tillämpa logaritmlagarna",
     "formaga": [
       "procedur",
@@ -60051,7 +60064,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Utslaget blir tio gånger så stort. Vad är \\(\\lg10\\)?</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1324",
@@ -60094,7 +60108,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>Ljudnivån i decibel är \\(L=10\\lg\\frac{I}{I_0}\\), där \\(I\\) är intensiteten och \\(I_0\\) en konstant.</p><p>En högtalare ger ljudnivån 70 dB vid en viss plats. Två likadana högtalare ger dubbelt så stor intensitet där. Hur hög blir ljudnivån med två högtalare? Det gäller att \\(\\lg2\\approx0{,}30\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla intensiteten. Produktlagen \\(\\lg a+\\lg b=\\lg(ab)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&L_2=10\\lg\\frac{2I}{I_0}=10\\lg2+10\\lg\\frac{I}{I_0}\\\\&\\approx10\\cdot0{,}30+70=73\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 73 dB.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbla intensiteten och produktlagen</p><div class=\"facit-matte\">\\[L_2=10\\lg\\frac{2I}{I_0}\\]</div><div class=\"facit-matte\">\\[=10\\lg2+10\\lg\\frac{I}{I_0}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\lg2\\approx0{,}30\\)</p><div class=\"facit-matte\">\\[\\approx10\\cdot0{,}30+70\\]</div><div class=\"facit-matte\">\\[=73\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 73 dB.</p></div>",
     "familj": "Tillämpa logaritmlagarna",
     "formaga": [
       "modellering",
@@ -60112,7 +60126,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Intensiteten fördubblas. Skriv den nya ljudnivån som en summa där den ena termen är 70 dB.</p>",
-    "tillagd": "ma2 logaritmlagar 2026-12-07"
+    "tillagd": "ma2 logaritmlagar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1326",

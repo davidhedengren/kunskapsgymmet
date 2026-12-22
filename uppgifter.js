@@ -89517,7 +89517,7 @@ window.BANK = [
     "omr": "falt",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>En partikel med laddningen −7,5 nC befinner sig i ett elektriskt fält och påverkas av en elektrisk kraft på 52 µN.</p>\n<p>Hur starkt är det elektriska fältet där partikeln befinner sig?</p>",
+    "t": "<p>Ett elektriskt fält påverkar en partikel med kraften 52 µN. Partikelns laddning är −7,5 nC.</p>\n<p>Hur stor är fältstyrkan vid partikeln?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältstyrka: \\(E=\\dfrac{F}{|q|}\\)</p><p>Kraften är 52 µN = \\(52\\cdot10^{-6}\\) N och laddningens storlek 7,5 nC = \\(7{,}5\\cdot10^{-9}\\) C.</p><div class=\"facit-matte\">\\[E=\\frac{52\\cdot10^{-6}}{7{,}5\\cdot10^{-9}}\\approx6{,}9\\cdot10^{3}\\ \\mathrm{V/m}\\]</div><p>Laddningen är negativ. Det påverkar kraftens riktning men inte fältets styrka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,9 kV/m.</p></div>",
     "familj": "Fältstyrka och kraft (E = F/q)",
     "formaga": [

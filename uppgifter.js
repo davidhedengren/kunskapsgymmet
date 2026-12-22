@@ -2638,7 +2638,7 @@ window.BANK = [
     "typ": "omvandla vardagliga energienheter till joule och kilowattimmar, ur text, sökt energi",
     "poang": "(5/0/0)",
     "t": "<ol type=\"a\"><li>En dags mat innehåller 2000 kcal. Hur många joule motsvarar det?</li><li>En dags mat innehåller 2000 kcal. Hur många kWh motsvarar det?</li><li>En lampa på 60 W är tänd i 5,0 timmar. Hur många kWh använder den?</li><li>En lampa på 60 W är tänd i 5,0 timmar. Hur många joule använder den?</li><li>Vid ett alfasönderfall frigörs 5,0 MeV. Hur mycket energi frigörs totalt vid 10¹² sådana sönderfall?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier till joule: \\(1\\ \\mathrm{kcal}=4184\\ \\mathrm J\\)</p><p>Med tabellvärdet 4186 J/kcal blir svaret 8 372 000 J. Båda omvandlingsfaktorerna godtas.</p><div class=\"facit-matte\">\\[E=2000\\cdot4184\\ \\mathrm J=8\\,368\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,368\\,000\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier till joule: \\(1\\ \\mathrm{kcal}=4184\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=2000\\cdot4184\\ \\mathrm J=8\\,368\\,000\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Joule till kWh: \\(1\\ \\mathrm{kWh}=3{,}6\\cdot10^6\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{8\\,368\\,000}{3{,}6\\cdot10^6}\\ \\mathrm{kWh}\\approx2{,}32\\ \\mathrm{kWh}\\]</div><p>Med 4186 J/kcal blir det i stället cirka 2,33 kWh. Skillnaden beror på tabellvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,32 kWh (2,33 kWh med 4186 J/kcal).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid konstant effekt: \\(E=Pt\\)</p><p>60 W = 0,060 kW. Med kilowatt och timmar blir energin direkt i kilowattimmar.</p><div class=\"facit-matte\">\\[E=0{,}060\\ \\mathrm{kW}\\cdot5{,}0\\ \\mathrm h=0{,}30\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}30\\ \\mathrm{kWh}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden i sekunder: \\(t=5{,}0\\cdot3600\\ \\mathrm s\\)</p><div class=\"facit-matte\">\\[t=18\\,000\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Energi vid konstant effekt: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=60\\ \\mathrm W\\cdot18\\,000\\ \\mathrm s=1\\,080\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}08\\cdot10^6\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi per händelse: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=5{,}0\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[E_1=8{,}01\\cdot10^{-13}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Total energi: \\(E_{\\text{tot}}=NE_1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_{\\text{tot}}&=10^{12}\\cdot8{,}01\\cdot10^{-13}\\ \\mathrm J\\\\&=0{,}801\\ \\mathrm J\\end{aligned}\\]</div><p>Med det avrundade tabellvärdet 1,60·10⁻¹⁹ J/eV blir svaret 0,800 J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,801 J (0,800 J med det avrundade tabellvärdet).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier till joule: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=2000\\cdot4186\\ \\mathrm J=8\\,372\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,372\\,000\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier till joule: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=2000\\cdot4186\\ \\mathrm J=8\\,372\\,000\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Joule till kWh: \\(1\\ \\mathrm{kWh}=3{,}6\\cdot10^6\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{8\\,372\\,000}{3{,}6\\cdot10^6}\\ \\mathrm{kWh}\\approx2{,}33\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,33 kWh.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid konstant effekt: \\(E=Pt\\)</p><p>60 W = 0,060 kW. Med kilowatt och timmar blir energin direkt i kilowattimmar.</p><div class=\"facit-matte\">\\[E=0{,}060\\ \\mathrm{kW}\\cdot5{,}0\\ \\mathrm h=0{,}30\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}30\\ \\mathrm{kWh}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden i sekunder: \\(t=5{,}0\\cdot3600\\ \\mathrm s\\)</p><div class=\"facit-matte\">\\[t=18\\,000\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Energi vid konstant effekt: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=60\\ \\mathrm W\\cdot18\\,000\\ \\mathrm s=1\\,080\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}08\\cdot10^6\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi per händelse: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=5{,}0\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[E_1=8{,}01\\cdot10^{-13}\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Total energi: \\(E_{\\text{tot}}=NE_1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}E_{\\text{tot}}&=10^{12}\\cdot8{,}01\\cdot10^{-13}\\ \\mathrm J\\\\&=0{,}801\\ \\mathrm J\\end{aligned}\\]</div><p>Med det avrundade tabellvärdet 1,60·10⁻¹⁹ J/eV blir svaret 0,800 J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,801 J (0,800 J med det avrundade tabellvärdet).</p></div></div></div>",
     "familj": "Prefix och tiopotenser",
     "formaga": [
       "procedur"
@@ -2646,8 +2646,8 @@ window.BANK = [
     "familjNyckel": "enheter__prefix_tiopotenser_och_storleksordning",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      8368000,
-      2.32,
+      8372000,
+      2.3255555555555554,
       0.3,
       1080000,
       0.801
@@ -2685,7 +2685,7 @@ window.BANK = [
       {
         "etikett": "a",
         "t": "<p>Matens energi är 2 000 kcal. Hur mycket energi är det i J?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier till joule: \\(1\\ \\mathrm{kcal}=4184\\ \\mathrm J\\)</p><p>Med tabellvärdet 4186 J/kcal blir svaret 8 372 000 J. Båda omvandlingsfaktorerna godtas.</p><div class=\"facit-matte\">\\[E=2000\\cdot4184\\ \\mathrm J=8\\,368\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,368\\,000\\ \\mathrm J\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier till joule: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=2000\\cdot4186\\ \\mathrm J=8\\,372\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,372\\,000\\ \\mathrm J\\).</p></div>",
         "ledtrad": "<p>Vad betyder en kilokalori uttryckt i joule?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -2693,12 +2693,13 @@ window.BANK = [
         "arbetsinsats": 1,
         "fraga": "Matens energi är 2 000 kcal. Hur mycket energi är det i J?",
         "tolerans": 0,
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "1 kcal = 4 186 J."
       },
       {
         "etikett": "b",
         "t": "<p>Matens energi är 2 000 kcal. Hur mycket energi är det i kWh?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier till joule: \\(1\\ \\mathrm{kcal}=4184\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=2000\\cdot4184\\ \\mathrm J=8\\,368\\,000\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Joule till kWh: \\(1\\ \\mathrm{kWh}=3{,}6\\cdot10^6\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{8\\,368\\,000}{3{,}6\\cdot10^6}\\ \\mathrm{kWh}\\approx2{,}32\\ \\mathrm{kWh}\\]</div><p>Med 4186 J/kcal blir det i stället cirka 2,33 kWh. Skillnaden beror på tabellvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,32 kWh (2,33 kWh med 4186 J/kcal).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier till joule: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=2000\\cdot4186\\ \\mathrm J=8\\,372\\,000\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Joule till kWh: \\(1\\ \\mathrm{kWh}=3{,}6\\cdot10^6\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E=\\frac{8\\,372\\,000}{3{,}6\\cdot10^6}\\ \\mathrm{kWh}\\approx2{,}33\\ \\mathrm{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,33 kWh.</p></div>",
         "ledtrad": "<p>Hur stor del av en kWh motsvarar matens energi i joule?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -2706,7 +2707,8 @@ window.BANK = [
         "arbetsinsats": 1,
         "tolerans": 0.005,
         "fraga": "Matens energi är 2 000 kcal. Hur mycket energi är det i kWh?",
-        "miniräknare": true
+        "miniräknare": true,
+        "kgInstruktion": "1 kcal = 4 186 J."
       },
       {
         "etikett": "c",
@@ -2755,10 +2757,10 @@ window.BANK = [
     ],
     "svarTabell": {
       "0": [
-        8372000
+        8368000
       ],
       "1": [
-        2.3255555555555554
+        2.3244444444444445
       ],
       "4": [
         0.7999999999999999
@@ -2770,7 +2772,8 @@ window.BANK = [
       null,
       null,
       null
-    ]
+    ],
+    "kgInstruktion": "1 kcal = 4 186 J."
   },
   {
     "id": "2.30",
@@ -3013,7 +3016,7 @@ window.BANK = [
     "typ": "omvandla effekter till watt, ur text, sökt effekt",
     "poang": "(6/0/0)",
     "t": "<p>Omvandla effekten till watt.</p><ol type=\"a\"><li>2,4 kW</li><li>850 MW</li><li>45 mW</li><li>1,5 hk</li><li>0,60 kW</li><li>12 GW</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo: \\(1\\ \\mathrm{kW}=10^3\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[2{,}4\\ \\mathrm{kW}=2{,}4\\cdot1000\\ \\mathrm W=2400\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2400\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega: \\(1\\ \\mathrm{MW}=10^6\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[850\\ \\mathrm{MW}=850\\cdot10^6\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(850\\,000\\,000\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Milli: \\(1\\ \\mathrm{mW}=10^{-3}\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[45\\ \\mathrm{mW}=45\\cdot10^{-3}\\ \\mathrm W=0{,}045\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}045\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hästkrafter: \\(1\\ \\mathrm{hk}\\approx735\\ \\mathrm W\\)</p><p>Med tabellvärdet 735,5 W/hk blir resultatet 1103,25 W. Båda tabellvärdena ger cirka 1,10 kW.</p><div class=\"facit-matte\">\\[1{,}5\\ \\mathrm{hk}\\approx1{,}5\\cdot735\\ \\mathrm W=1102{,}5\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1102{,}5\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo: \\(1\\ \\mathrm{kW}=10^3\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[0{,}60\\ \\mathrm{kW}=0{,}60\\cdot1000\\ \\mathrm W=600\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(600\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">f)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Giga: \\(1\\ \\mathrm{GW}=10^9\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[12\\ \\mathrm{GW}=12\\cdot10^9\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\,000\\,000\\,000\\ \\mathrm W\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo: \\(1\\ \\mathrm{kW}=10^3\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[2{,}4\\ \\mathrm{kW}=2{,}4\\cdot1000\\ \\mathrm W=2400\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2400\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega: \\(1\\ \\mathrm{MW}=10^6\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[850\\ \\mathrm{MW}=850\\cdot10^6\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(850\\,000\\,000\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Milli: \\(1\\ \\mathrm{mW}=10^{-3}\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[45\\ \\mathrm{mW}=45\\cdot10^{-3}\\ \\mathrm W=0{,}045\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}045\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hästkrafter: \\(1\\ \\mathrm{hk}=735{,}5\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[1{,}5\\ \\mathrm{hk}=1{,}5\\cdot735{,}5\\ \\mathrm W\\approx1103\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1103\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo: \\(1\\ \\mathrm{kW}=10^3\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[0{,}60\\ \\mathrm{kW}=0{,}60\\cdot1000\\ \\mathrm W=600\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(600\\ \\mathrm W\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">f)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Giga: \\(1\\ \\mathrm{GW}=10^9\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[12\\ \\mathrm{GW}=12\\cdot10^9\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\,000\\,000\\,000\\ \\mathrm W\\).</p></div></div></div>",
     "familj": "Prefix och tiopotenser",
     "formaga": [
       "procedur"
@@ -3024,7 +3027,7 @@ window.BANK = [
       2400,
       850000000,
       0.045,
-      1102.5,
+      1103.25,
       600,
       12000000000
     ],
@@ -3032,7 +3035,7 @@ window.BANK = [
       0,
       0,
       0,
-      0,
+      1,
       0,
       0
     ],
@@ -3097,13 +3100,14 @@ window.BANK = [
       {
         "etikett": "d",
         "t": "<p>Omvandla effekten till watt.</p><p>1,5 hk</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hästkrafter: \\(1\\ \\mathrm{hk}\\approx735\\ \\mathrm W\\)</p><p>Med tabellvärdet 735,5 W/hk blir resultatet 1103,25 W. Båda tabellvärdena ger cirka 1,10 kW.</p><div class=\"facit-matte\">\\[1{,}5\\ \\mathrm{hk}\\approx1{,}5\\cdot735\\ \\mathrm W=1102{,}5\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1102{,}5\\ \\mathrm W\\).</p></div>",
-        "ledtrad": "<p>Vilken effekt motsvarar en hästkraft enligt uppgiften?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hästkrafter: \\(1\\ \\mathrm{hk}=735{,}5\\ \\mathrm W\\)</p><div class=\"facit-matte\">\\[1{,}5\\ \\mathrm{hk}=1{,}5\\cdot735{,}5\\ \\mathrm W\\approx1103\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1103\\ \\mathrm W\\).</p></div>",
+        "ledtrad": "<p>Hur många watt är en hästkraft? Hur många hästkrafter ska du räkna om?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "fraga": "1,5 hk"
+        "fraga": "1,5 hk",
+        "kgInstruktion": "1 hk = 735,5 W."
       },
       {
         "etikett": "e",
@@ -3135,10 +3139,11 @@ window.BANK = [
     ],
     "svarTabell": {
       "3": [
-        1103.25
+        1102.5
       ]
     },
-    "spelIntro": "<p>Omvandla effekten till watt.</p>"
+    "spelIntro": "<p>Omvandla effekten till watt.</p>",
+    "kgInstruktion": "1 hk = 735,5 W."
   },
   {
     "id": "2.211",
@@ -3175,7 +3180,7 @@ window.BANK = [
     "typ": "omvandla energier till joule, ur text, sökt energi",
     "poang": "(6/0/0)",
     "t": "<p>Omvandla energin till joule.</p><ol type=\"a\"><li>45 kJ</li><li>2,5 MJ</li><li>3,0 kWh</li><li>250 Wh</li><li>1,5 mJ</li><li>500 kcal</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo: \\(1\\ \\mathrm{kJ}=1000\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[45\\ \\mathrm{kJ}=45\\cdot1000\\ \\mathrm J=45\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\,000\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega: \\(1\\ \\mathrm{MJ}=10^6\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[2{,}5\\ \\mathrm{MJ}=2{,}5\\cdot10^6\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\cdot10^6\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilowattimmar: \\(1\\ \\mathrm{kWh}=3{,}6\\cdot10^6\\ \\mathrm J\\)</p><p>En watt är en joule per sekund. En kWh är därför 1000 W gånger 3600 s.</p><div class=\"facit-matte\">\\[3{,}0\\ \\mathrm{kWh}=3{,}0\\cdot3{,}6\\cdot10^6\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\,800\\,000\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wattimmar: \\(1\\ \\mathrm{Wh}=3600\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[250\\ \\mathrm{Wh}=250\\cdot3600\\ \\mathrm J=900\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(900\\,000\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Milli: \\(1\\ \\mathrm{mJ}=10^{-3}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}1{,}5\\ \\mathrm{mJ}&=1{,}5\\cdot10^{-3}\\ \\mathrm J\\\\&=0{,}0015\\ \\mathrm J\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0015\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">f)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier: \\(1\\ \\mathrm{kcal}=4184\\ \\mathrm J\\)</p><p>Med tabellvärdet 4186 J/kcal blir resultatet 2 093 000 J. Skillnaden kommer från omvandlingsfaktorn.</p><div class=\"facit-matte\">\\[500\\ \\mathrm{kcal}=500\\cdot4184\\ \\mathrm J=2\\,092\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,092\\,000\\ \\mathrm J\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo: \\(1\\ \\mathrm{kJ}=1000\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[45\\ \\mathrm{kJ}=45\\cdot1000\\ \\mathrm J=45\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\,000\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega: \\(1\\ \\mathrm{MJ}=10^6\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[2{,}5\\ \\mathrm{MJ}=2{,}5\\cdot10^6\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\cdot10^6\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilowattimmar: \\(1\\ \\mathrm{kWh}=3{,}6\\cdot10^6\\ \\mathrm J\\)</p><p>En watt är en joule per sekund. En kWh är därför 1000 W gånger 3600 s.</p><div class=\"facit-matte\">\\[3{,}0\\ \\mathrm{kWh}=3{,}0\\cdot3{,}6\\cdot10^6\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\,800\\,000\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wattimmar: \\(1\\ \\mathrm{Wh}=3600\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[250\\ \\mathrm{Wh}=250\\cdot3600\\ \\mathrm J=900\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(900\\,000\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Milli: \\(1\\ \\mathrm{mJ}=10^{-3}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}1{,}5\\ \\mathrm{mJ}&=1{,}5\\cdot10^{-3}\\ \\mathrm J\\\\&=0{,}0015\\ \\mathrm J\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0015\\ \\mathrm J\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">f)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[500\\ \\mathrm{kcal}=500\\cdot4186\\ \\mathrm J=2\\,093\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,093\\,000\\ \\mathrm J\\).</p></div></div></div>",
     "familj": "Prefix och tiopotenser",
     "formaga": [
       "procedur"
@@ -3188,7 +3193,7 @@ window.BANK = [
       10800000,
       900000,
       0.0015,
-      2092000
+      2093000
     ],
     "tolerans": [
       0,
@@ -3281,13 +3286,14 @@ window.BANK = [
       {
         "etikett": "f",
         "t": "<p>Omvandla energin till joule.</p><p>500 kcal</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier: \\(1\\ \\mathrm{kcal}=4184\\ \\mathrm J\\)</p><p>Med tabellvärdet 4186 J/kcal blir resultatet 2 093 000 J. Skillnaden kommer från omvandlingsfaktorn.</p><div class=\"facit-matte\">\\[500\\ \\mathrm{kcal}=500\\cdot4184\\ \\mathrm J=2\\,092\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,092\\,000\\ \\mathrm J\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilokalorier: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[500\\ \\mathrm{kcal}=500\\cdot4186\\ \\mathrm J=2\\,093\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,093\\,000\\ \\mathrm J\\).</p></div>",
         "ledtrad": "<p>Hur många kalorier är en kilokalori? Hur många joule är en kalori?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "fraga": "500 kcal"
+        "fraga": "500 kcal",
+        "kgInstruktion": "1 kcal = 4 186 J."
       }
     ],
     "miniräknare": true,
@@ -3297,10 +3303,11 @@ window.BANK = [
     ],
     "svarTabell": {
       "5": [
-        2093000
+        2092000
       ]
     },
-    "spelIntro": "<p>Omvandla energin till joule.</p>"
+    "spelIntro": "<p>Omvandla energin till joule.</p>",
+    "kgInstruktion": "1 kcal = 4 186 J."
   },
   {
     "id": "2.212",
@@ -8051,7 +8058,7 @@ window.BANK = [
     "poang": "(0/3/0)",
     "t": "<p>Ett slutet föremål har massan 3,5 kg.</p><ol type=\"a\"><li>Hur stor måste föremålets volym vara för att det ska flyta i vatten?</li><li>Hur stor måste volymen vara för att det ska flyta i etanol?</li><li>Flyter föremålet i vatten om volymen är exakt lika med gränsvärdet i a)? Förklara.</li></ol>",
     "kgInstruktion": "Vattnets densitet är 998 kg/m³. Etanolens densitet är 789 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytvillkor: \\(\\dfrac{m}{V}\\lt \\rho_v\\)</p><p>För att en del ska ligga ovanför ytan måste medeldensiteten vara lägre än vätskans.</p><div class=\"facit-matte\">\\[V\\gt \\frac m{\\rho_v}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in massan och vattnets densitet</p><div class=\"facit-matte\">\\[\\begin{aligned}V&\\gt \\frac{3{,}5}{998}\\ \\mathrm{m^3}\\\\\\frac{3{,}5}{998}\\ \\mathrm{m^3}&\\approx3{,}507\\ \\mathrm{dm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen måste vara större än den oavrundade gränsen 3,5/998 m³ (cirka 3,507 dm³).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytvillkor: \\(V\\gt \\dfrac{m}{\\rho_e}\\)</p><p>Etanol har lägre densitet än vatten, så föremålet behöver större volym.</p><div class=\"facit-matte\">\\[\\begin{aligned}V&\\gt \\frac{3{,}5}{789}\\ \\mathrm{m^3}\\\\\\frac{3{,}5}{789}\\ \\mathrm{m^3}&\\approx4{,}436\\ \\mathrm{dm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen måste vara större än den oavrundade gränsen 3,5/789 m³ (cirka 4,436 dm³).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsfallet: \\(V=\\dfrac{m}{\\rho_{\\mathrm{vätska}}}\\)</p><p>Vid gränsen är föremålet neutralt flytande helt nedsänkt. Det uppfyller inte kravet att en del ska ligga ovanför ytan.</p><div class=\"facit-matte\">\\[\\rho_{\\mathrm{föremål}}=\\rho_{\\mathrm{vätska}}\\]</div></li><li><p class=\"facit-rubrik\">Ett strikt gränsvärde är inte en minsta volym</p><p>Varje volym över gränsen kan minskas lite och ändå ligga över den. Därför finns inget minsta värde som uppfyller kravet i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Volymen måste vara strikt större än respektive gräns, som inte ingår.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytvillkor: \\(\\dfrac{m}{V}\\lt \\rho_v\\)</p><p>För att en del ska ligga ovanför ytan måste medeldensiteten vara lägre än vätskans.</p><div class=\"facit-matte\">\\[V\\gt \\frac m{\\rho_v}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in massan och vattnets densitet</p><div class=\"facit-matte\">\\[\\begin{aligned}V&\\gt \\frac{3{,}5}{998}\\ \\mathrm{m^3}\\\\\\frac{3{,}5}{998}\\ \\mathrm{m^3}&\\approx3{,}507\\ \\mathrm{dm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen måste vara större än den oavrundade gränsen \\(\\frac{3{,}5}{998}\\) m³ (cirka 3,507 dm³).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytvillkor: \\(V\\gt \\dfrac{m}{\\rho_e}\\)</p><p>Etanol har lägre densitet än vatten, så föremålet behöver större volym.</p><div class=\"facit-matte\">\\[\\begin{aligned}V&\\gt \\frac{3{,}5}{789}\\ \\mathrm{m^3}\\\\\\frac{3{,}5}{789}\\ \\mathrm{m^3}&\\approx4{,}436\\ \\mathrm{dm^3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen måste vara större än den oavrundade gränsen \\(\\frac{3{,}5}{789}\\) m³ (cirka 4,436 dm³).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsfallet: \\(V=\\dfrac{m}{\\rho_{\\mathrm{vätska}}}\\)</p><p>Vid gränsen är föremålet neutralt flytande helt nedsänkt. Det uppfyller inte kravet att en del ska ligga ovanför ytan.</p><div class=\"facit-matte\">\\[\\rho_{\\mathrm{föremål}}=\\rho_{\\mathrm{vätska}}\\]</div></li><li><p class=\"facit-rubrik\">Ett strikt gränsvärde är inte en minsta volym</p><p>Varje volym över gränsen kan minskas lite och ändå ligga över den. Därför finns inget minsta värde som uppfyller kravet i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Volymen måste vara strikt större än respektive gräns, som inte ingår.</p></div></div></div>",
     "familj": "Densitet, flytförmåga och modeller",
     "formaga": [
       "resonemang"
@@ -12181,7 +12188,7 @@ window.BANK = [
     "typ": "avläsa lutning i läge–tid-diagram",
     "poang": "(2/0/0)",
     "t": "<p>Diagrammet visar en radiostyrd bils läge längs en rak bana.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"270\" viewBox=\"0 0 470 270\" role=\"img\" aria-label=\"Diagram med t (s) från 0 till 6 på den vågräta axeln och x (m) från 0 till 25 på den lodräta. Grafen är en rät linje från (0; 4) till (6; 25).\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"45.00\" y1=\"45\" x2=\"45.00\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"76.67\" y1=\"45\" x2=\"76.67\" y2=\"225\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"108.33\" y1=\"45\" x2=\"108.33\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"140.00\" y1=\"45\" x2=\"140.00\" y2=\"225\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"171.67\" y1=\"45\" x2=\"171.67\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"203.33\" y1=\"45\" x2=\"203.33\" y2=\"225\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"235.00\" y1=\"45\" x2=\"235.00\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"266.67\" y1=\"45\" x2=\"266.67\" y2=\"225\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"298.33\" y1=\"45\" x2=\"298.33\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"330.00\" y1=\"45\" x2=\"330.00\" y2=\"225\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"361.67\" y1=\"45\" x2=\"361.67\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"393.33\" y1=\"45\" x2=\"393.33\" y2=\"225\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"425.00\" y1=\"45\" x2=\"425.00\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"225.00\" x2=\"425\" y2=\"225.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"217.80\" x2=\"425\" y2=\"217.80\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"210.60\" x2=\"425\" y2=\"210.60\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"203.40\" x2=\"425\" y2=\"203.40\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"196.20\" x2=\"425\" y2=\"196.20\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"189.00\" x2=\"425\" y2=\"189.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"181.80\" x2=\"425\" y2=\"181.80\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"174.60\" x2=\"425\" y2=\"174.60\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"167.40\" x2=\"425\" y2=\"167.40\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"160.20\" x2=\"425\" y2=\"160.20\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"153.00\" x2=\"425\" y2=\"153.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"145.80\" x2=\"425\" y2=\"145.80\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"138.60\" x2=\"425\" y2=\"138.60\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"131.40\" x2=\"425\" y2=\"131.40\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"124.20\" x2=\"425\" y2=\"124.20\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"117.00\" x2=\"425\" y2=\"117.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"109.80\" x2=\"425\" y2=\"109.80\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"102.60\" x2=\"425\" y2=\"102.60\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"95.40\" x2=\"425\" y2=\"95.40\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"88.20\" x2=\"425\" y2=\"88.20\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"81.00\" x2=\"425\" y2=\"81.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"73.80\" x2=\"425\" y2=\"73.80\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"66.60\" x2=\"425\" y2=\"66.60\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"59.40\" x2=\"425\" y2=\"59.40\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"52.20\" x2=\"425\" y2=\"52.20\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"45.00\" x2=\"425\" y2=\"45.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"225.0\" x2=\"425\" y2=\"225.0\" stroke=\"#374151\" stroke-width=\"1.6\"/><line x1=\"45.0\" y1=\"45\" x2=\"45.0\" y2=\"225\" stroke=\"#374151\" stroke-width=\"1.6\"/><polyline points=\"45.0,196.2 425.0,45.0\" fill=\"none\" stroke=\"#176b87\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"425\" y=\"258\" text-anchor=\"end\" font-size=\"13\" font-family=\"Arial\">t (s)</text><text x=\"12\" y=\"33\" font-size=\"13\" font-family=\"Arial\">x (m)</text><text x=\"45.00\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">0</text><text x=\"108.33\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">1</text><text x=\"171.67\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">2</text><text x=\"235.00\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">3</text><text x=\"298.33\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">4</text><text x=\"361.67\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">5</text><text x=\"425.00\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">6</text><text x=\"37\" y=\"229.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">0</text><text x=\"37\" y=\"193.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">5</text><text x=\"37\" y=\"157.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">10</text><text x=\"37\" y=\"121.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">15</text><text x=\"37\" y=\"85.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">20</text><text x=\"37\" y=\"49.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">25</text></svg></span><p>Bestäm bilens hastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på linjen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(0\\ \\mathrm s;\\ 4\\ \\mathrm m)\\\\&(6\\ \\mathrm s;\\ 25\\ \\mathrm m)\\end{aligned}\\]</div><p>Startläget är 4 m, inte 0.</p></li><li><p class=\"facit-rubrik\">Hastigheten är grafens lutning: \\(v=\\dfrac{\\Delta x}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[v=\\frac{25-4}{6-0}=\\frac{21}{6}=3{,}5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Varför inte 25/6?</p><p>Då räknas startläget som en förflyttning. Det är bara lägesändringen, 21 m, som tillhör de 6 sekunderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på linjen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(0\\ \\mathrm s;\\ 4\\ \\mathrm m)\\\\&(6\\ \\mathrm s;\\ 25\\ \\mathrm m)\\end{aligned}\\]</div><p>Startläget är 4 m, inte 0.</p></li><li><p class=\"facit-rubrik\">Hastigheten är grafens lutning: \\(v=\\dfrac{\\Delta x}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[v=\\frac{25-4}{6-0}=\\frac{21}{6}=3{,}5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Varför inte \\(\\frac{25}{6}\\)?</p><p>Då räknas startläget som en förflyttning. Det är bara lägesändringen, 21 m, som tillhör de 6 sekunderna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 m/s.</p></div>",
     "familj": "Hastighet ur s-t-diagram",
     "formaga": [
       "procedur"
@@ -18354,7 +18361,7 @@ window.BANK = [
     "niva": "C",
     "typ": "visa två ekvivalenta metoder för medelhastighet vid konstant acceleration",
     "poang": "(0/3/0)",
-    "t": "<p>En bils fart ökar från 14,0 m/s till 24,35 m/s under 4,5 s. Bilen kör hela tiden i samma riktning. Det är inte känt hur farten ändras mellan ändpunkterna. Leo räknar medelfarten som (14,0 + 24,35)/2 = 19,175 m/s.</p><ol type=\"a\"><li>Vilket antagande gör Leos metod giltig?</li><li>Visa med ett annat möjligt fartförlopp att ändpunktsvärdena inte ensamma bestämmer medelfarten.</li></ol>",
+    "t": "<p>En bils fart ökar från 14,0 m/s till 24,35 m/s under 4,5 s. Bilen kör hela tiden i samma riktning. Det är inte känt hur farten ändras mellan ändpunkterna. Leo räknar medelfarten som \\(\\frac{14{,}0+24{,}35}{2}=19{,}175\\) m/s.</p><ol type=\"a\"><li>Vilket antagande gör Leos metod giltig?</li><li>Visa med ett annat möjligt fartförlopp att ändpunktsvärdena inte ensamma bestämmer medelfarten.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet vid konstant acceleration: \\(v_m=\\dfrac{v_0+v}{2}\\)</p><p>Formeln förutsätter konstant acceleration. Då är \\(v\\)-t-grafen en rät linje och arean under den en parallelltrapets, vars medelhöjd är medelvärdet av start- och slutfarten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att accelerationen är konstant.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett annat möjligt förlopp</p><p>Låt bilen hålla 14,0 m/s i 4,0 s och sedan öka jämnt till 24,35 m/s under de sista 0,5 s.</p></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) och sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=14\\cdot4{,}0+\\frac{14+24{,}35}{2}\\cdot0{,}5\\\\&\\approx65{,}59\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet: \\(v_m=\\dfrac{s}{t}\\)</p><div class=\"facit-matte\">\\[v_m=\\frac{65{,}59}{4{,}5}\\approx14{,}58\\ \\mathrm{m/s}\\]</div><p>Samma start- och slutfart och samma tid ger alltså en annan medelfart än 19,175 m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelfarten blir cirka 14,6 m/s i stället, så ändpunkterna räcker inte.</p></div></div></div>",
     "familj": "Sträcka vid konstant acceleration",
     "formaga": [
@@ -40532,7 +40539,7 @@ window.BANK = [
     "niva": "C",
     "typ": "avgöra hur fjäderkonstanten ändras när en fjäder klipps itu och beräkna förlängningen, ur diagram, sökt fjäderkonstant och förlängning",
     "poang": "(0/3/0)",
-    "t": "<p>En jämnt uppbyggd fjäder har \\(k=120\\) N/m. Den klipps mitt itu och en vikt med massan 1,5 kg hängs stilla i ena halvan. Bortse från fjäderns massa. Anta att varje halva fungerar som en fjäder. Theo skriver: ”Halva fjädern får \\(k=60\\) N/m. Förlängningen blir 1,5 · 9,82/60 ≈ 25 cm.” Förklara felet och bestäm rätt fjäderkonstant och förlängning.</p><span class=\"fig\"><svg height=\"215\" width=\"380\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"55.900 8.608 308.371 174.628\" role=\"img\" aria-label=\"Hel fjäder med ett klippmärke på mitten. Bredvid hänger ena halvan av fjädern med en vikt på 1,5 kg.\"><line x1=\"70\" y1=\"26\" x2=\"350\" y2=\"26\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"70\" y1=\"26\" x2=\"78\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"80\" y1=\"26\" x2=\"88\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"90\" y1=\"26\" x2=\"98\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"100\" y1=\"26\" x2=\"108\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"110\" y1=\"26\" x2=\"118\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"120\" y1=\"26\" x2=\"128\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"130\" y1=\"26\" x2=\"138\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"140\" y1=\"26\" x2=\"148\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"150\" y1=\"26\" x2=\"158\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"160\" y1=\"26\" x2=\"168\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"170\" y1=\"26\" x2=\"178\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"180\" y1=\"26\" x2=\"188\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"190\" y1=\"26\" x2=\"198\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"200\" y1=\"26\" x2=\"208\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"210\" y1=\"26\" x2=\"218\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"220\" y1=\"26\" x2=\"228\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"230\" y1=\"26\" x2=\"238\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"240\" y1=\"26\" x2=\"248\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"250\" y1=\"26\" x2=\"258\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"260\" y1=\"26\" x2=\"268\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"270\" y1=\"26\" x2=\"278\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"280\" y1=\"26\" x2=\"288\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"290\" y1=\"26\" x2=\"298\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"300\" y1=\"26\" x2=\"308\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"310\" y1=\"26\" x2=\"318\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"320\" y1=\"26\" x2=\"328\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"26\" x2=\"338\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"340\" y1=\"26\" x2=\"348\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><polyline points=\"130,26 120,29.75 140,37.25 120,44.75 140,52.25 120,59.75 140,67.25 120,74.75 140,82.25 120,89.75 140,97.25 120,104.75 140,112.25 120,119.75 140,127.25 120,134.75 130,146\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"104\" y1=\"86\" x2=\"156\" y2=\"86\" stroke=\"#5C575E\" stroke-width=\"1.2\" stroke-linecap=\"square\" stroke-dasharray=\"4 3\"/><text x=\"98\" y=\"90\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">klipp</text><text x=\"130\" y=\"172\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">hel fjäder</text><polyline points=\"290,26 280,29.75 300,37.25 280,44.75 300,52.25 280,59.75 300,67.25 280,74.75 290,86\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"290\" y1=\"86\" x2=\"290\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linecap=\"square\"/><rect x=\"262\" y=\"96\" width=\"56\" height=\"36\" rx=\"3\" fill=\"#ECEFF3\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"290\" y=\"118\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#2B2527\">1,5 kg</text><text x=\"290\" y=\"172\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">ena halvan</text></svg></span>",
+    "t": "<p>En jämnt uppbyggd fjäder har \\(k=120\\) N/m. Den klipps mitt itu och en vikt med massan 1,5 kg hängs stilla i ena halvan. Bortse från fjäderns massa. Anta att varje halva fungerar som en fjäder. Theo skriver: ”Halva fjädern får \\(k=60\\) N/m. Förlängningen blir \\(\\frac{1{,}5\\cdot9{,}82}{60}\\approx25\\) cm.” Förklara felet och bestäm rätt fjäderkonstant och förlängning.</p><span class=\"fig\"><svg height=\"215\" width=\"380\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"55.900 8.608 308.371 174.628\" role=\"img\" aria-label=\"Hel fjäder med ett klippmärke på mitten. Bredvid hänger ena halvan av fjädern med en vikt på 1,5 kg.\"><line x1=\"70\" y1=\"26\" x2=\"350\" y2=\"26\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"70\" y1=\"26\" x2=\"78\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"80\" y1=\"26\" x2=\"88\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"90\" y1=\"26\" x2=\"98\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"100\" y1=\"26\" x2=\"108\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"110\" y1=\"26\" x2=\"118\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"120\" y1=\"26\" x2=\"128\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"130\" y1=\"26\" x2=\"138\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"140\" y1=\"26\" x2=\"148\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"150\" y1=\"26\" x2=\"158\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"160\" y1=\"26\" x2=\"168\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"170\" y1=\"26\" x2=\"178\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"180\" y1=\"26\" x2=\"188\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"190\" y1=\"26\" x2=\"198\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"200\" y1=\"26\" x2=\"208\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"210\" y1=\"26\" x2=\"218\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"220\" y1=\"26\" x2=\"228\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"230\" y1=\"26\" x2=\"238\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"240\" y1=\"26\" x2=\"248\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"250\" y1=\"26\" x2=\"258\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"260\" y1=\"26\" x2=\"268\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"270\" y1=\"26\" x2=\"278\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"280\" y1=\"26\" x2=\"288\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"290\" y1=\"26\" x2=\"298\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"300\" y1=\"26\" x2=\"308\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"310\" y1=\"26\" x2=\"318\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"320\" y1=\"26\" x2=\"328\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"26\" x2=\"338\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"340\" y1=\"26\" x2=\"348\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><polyline points=\"130,26 120,29.75 140,37.25 120,44.75 140,52.25 120,59.75 140,67.25 120,74.75 140,82.25 120,89.75 140,97.25 120,104.75 140,112.25 120,119.75 140,127.25 120,134.75 130,146\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"104\" y1=\"86\" x2=\"156\" y2=\"86\" stroke=\"#5C575E\" stroke-width=\"1.2\" stroke-linecap=\"square\" stroke-dasharray=\"4 3\"/><text x=\"98\" y=\"90\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">klipp</text><text x=\"130\" y=\"172\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">hel fjäder</text><polyline points=\"290,26 280,29.75 300,37.25 280,44.75 300,52.25 280,59.75 300,67.25 280,74.75 290,86\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"290\" y1=\"86\" x2=\"290\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linecap=\"square\"/><rect x=\"262\" y=\"96\" width=\"56\" height=\"36\" rx=\"3\" fill=\"#ECEFF3\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"290\" y=\"118\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#2B2527\">1,5 kg</text><text x=\"290\" y=\"172\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">ena halvan</text></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela fjädern är två halvor i serie: Seriekoppling: \\(\\dfrac{1}{k_s}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{120}=\\frac{1}{k_h}+\\frac{1}{k_h}=\\frac{2}{k_h}\\\\&\\Rightarrow\\  k_h=240\\ \\mathrm{N/m}\\end{aligned}\\]</div><p>Theo har vänt på sambandet. En halva förlängs bara hälften så mycket av samma kraft, så den är dubbelt så styv.</p></li><li><p class=\"facit-rubrik\">Jämvikt för vikten: \\(kx=mg\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{1{,}5\\cdot9{,}82}{240}\\approx0{,}0614\\ \\mathrm m=6{,}14\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=240\\) N/m och förlängningen 6,14 cm.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
@@ -52336,7 +52343,7 @@ window.BANK = [
     "typ": "två bogserbåtar",
     "poang": "(0/1/0)",
     "t": "<p>En bogserbåt drar ett fartyg med kraften \\(F_1\\), så att farten ökar med 4,0 km/h på 10 s. När en andra bogserbåt hjälper till med kraften \\(F_2\\) ökar farten med 16,0 km/h på 10 s. Bestäm \\(\\dfrac{F_1}{F_2}\\). Bortse från motstånd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\): \\(F\\propto a\\propto\\Delta v\\) vid samma tid och massa</p><div class=\"facit-matte\">\\[\\frac{F_1}{F_1+F_2}=\\frac{4{,}0}{16{,}0}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut kvoten</p><div class=\"facit-matte\">\\[\\begin{aligned}&4F_1=F_1+F_2\\\\&\\Rightarrow\\ \\frac{F_1}{F_2}=\\frac{1}{3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1/3 ≈ 0,333.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\): \\(F\\propto a\\propto\\Delta v\\) vid samma tid och massa</p><div class=\"facit-matte\">\\[\\frac{F_1}{F_1+F_2}=\\frac{4{,}0}{16{,}0}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut kvoten</p><div class=\"facit-matte\">\\[\\begin{aligned}&4F_1=F_1+F_2\\\\&\\Rightarrow\\ \\frac{F_1}{F_2}=\\frac{1}{3}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{3}\\approx0{,}333\\).</p></div>",
     "id": "4.730",
     "miniräknare": true,
     "geogebra": false,
@@ -57055,7 +57062,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/3/0)",
     "t": "<p>När en pilbåge spänns ökar kraften jämnt från 0 till 300 N medan strängen dras ut 0,55 m. Bågen skjuter iväg en pil med massan 25 g.</p><ol type=\"a\"><li>Rita en graf över kraften som funktion av utdragningen och bestäm arbetet med hjälp av arean under grafen.</li><li>Vilken fart får pilen om allt arbete blir rörelseenergi?</li><li>Vilken fart får pilen om 80 % av arbetet blir rörelseenergi?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita grafen</p><p>Kraften ökar linjärt, så grafen är en rät linje från (0 m, 0 N) till (0,55 m, 300 N).</p><div class=\"fig\"><svg height=\"360\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 0 430 250\" role=\"img\" aria-label=\"Kraft–förlängningsdiagram med en rät linje från noll till 300 newton vid 0,55 meter.\">\n    <defs><marker id=\"pil-axel-55\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#2B2527\"/></marker></defs>\n    <line x1=\"58\" y1=\"205\" x2=\"395\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" marker-end=\"url(#pil-axel-55)\"/>\n    <line x1=\"58\" y1=\"205\" x2=\"58\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"2\" marker-end=\"url(#pil-axel-55)\"/>\n    <path d=\"M58 205 L360 45 L360 205 Z\" fill=\"#B43123\" fill-opacity=\"0.12\" stroke=\"none\"/>\n    <line x1=\"58\" y1=\"205\" x2=\"360\" y2=\"45\" stroke=\"#B43123\" stroke-width=\"3\"/>\n    <line x1=\"360\" y1=\"45\" x2=\"360\" y2=\"205\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/>\n    <line x1=\"58\" y1=\"45\" x2=\"360\" y2=\"45\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/>\n    <text x=\"398\" y=\"243\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#2B2527\">x / m</text>\n    <text x=\"45\" y=\"24\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#2B2527\">F / N</text>\n    <text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#2B2527\">0,55</text>\n    <text x=\"48\" y=\"50\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#2B2527\">300</text>\n    <text x=\"253\" y=\"160\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#B43123\">area = lagrad energi</text>\n  </svg></div></li><li><p class=\"facit-rubrik\">Arbetet är arean under grafen, en triangel: \\(W=\\dfrac{s\\cdot F}{2}\\)</p><div class=\"facit-matte\">\\[W=\\frac{0{,}55\\cdot300}{2}=82{,}5\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 82,5 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(\\dfrac{mv^2}{2}=W\\)</p><p>Massan är 25 g = 0,025 kg.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2W}{m}}=\\sqrt{\\frac{2\\cdot82{,}5}{0{,}025}}\\approx81{,}2\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 81,2 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pilens rörelseenergi: \\(E_k=0{,}80\\cdot W\\)</p><div class=\"facit-matte\">\\[E_k=0{,}80\\cdot82{,}5=66{,}0\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot66{,}0}{0{,}025}}\\approx72{,}7\\ \\mathrm{m/s}\\]</div><p>Farten minskar bara med faktorn √0,80, eftersom energin beror på farten i kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 72,7 m/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita grafen</p><p>Kraften ökar linjärt, så grafen är en rät linje från (0 m, 0 N) till (0,55 m, 300 N).</p><div class=\"fig\"><svg height=\"360\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 0 430 250\" role=\"img\" aria-label=\"Kraft–förlängningsdiagram med en rät linje från noll till 300 newton vid 0,55 meter.\">\n    <defs><marker id=\"pil-axel-55\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#2B2527\"/></marker></defs>\n    <line x1=\"58\" y1=\"205\" x2=\"395\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"2\" marker-end=\"url(#pil-axel-55)\"/>\n    <line x1=\"58\" y1=\"205\" x2=\"58\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"2\" marker-end=\"url(#pil-axel-55)\"/>\n    <path d=\"M58 205 L360 45 L360 205 Z\" fill=\"#B43123\" fill-opacity=\"0.12\" stroke=\"none\"/>\n    <line x1=\"58\" y1=\"205\" x2=\"360\" y2=\"45\" stroke=\"#B43123\" stroke-width=\"3\"/>\n    <line x1=\"360\" y1=\"45\" x2=\"360\" y2=\"205\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/>\n    <line x1=\"58\" y1=\"45\" x2=\"360\" y2=\"45\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/>\n    <text x=\"398\" y=\"243\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#2B2527\">x / m</text>\n    <text x=\"45\" y=\"24\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#2B2527\">F / N</text>\n    <text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#2B2527\">0,55</text>\n    <text x=\"48\" y=\"50\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#2B2527\">300</text>\n    <text x=\"253\" y=\"160\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14\" fill=\"#B43123\">area = lagrad energi</text>\n  </svg></div></li><li><p class=\"facit-rubrik\">Arbetet är arean under grafen, en triangel: \\(W=\\dfrac{s\\cdot F}{2}\\)</p><div class=\"facit-matte\">\\[W=\\frac{0{,}55\\cdot300}{2}=82{,}5\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 82,5 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(\\dfrac{mv^2}{2}=W\\)</p><p>Massan är 25 g = 0,025 kg.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2W}{m}}=\\sqrt{\\frac{2\\cdot82{,}5}{0{,}025}}\\approx81{,}2\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 81,2 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pilens rörelseenergi: \\(E_k=0{,}80\\cdot W\\)</p><div class=\"facit-matte\">\\[E_k=0{,}80\\cdot82{,}5=66{,}0\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot66{,}0}{0{,}025}}\\approx72{,}7\\ \\mathrm{m/s}\\]</div><p>Farten minskar bara med faktorn \\(\\sqrt{0{,}80}\\), eftersom energin beror på farten i kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 72,7 m/s.</p></div></div></div>",
     "familj": "Fjäderenergi",
     "formaga": [
       "modellering",
@@ -61985,7 +61992,7 @@ window.BANK = [
     "typ": "generalisera impuls vid två slags stöt",
     "poang": "(0/2/3)",
     "t": "<p>Två klossar med massorna \\(m\\) och \\(M\\) krockar rakt. Klossen \\(M\\) står stilla, och klossen \\(m\\) har farten \\(u\\).</p><ol type=\"a\" style=\"display:grid;gap:0.85rem\"><li>Visa att impulsen på \\(M\\) är dubbelt så stor om stöten är elastisk som om klossarna fastnar i varandra.</li><li>Vad kan du säga om medelkrafterna om krockarna tar lika lång tid? Gäller samma sak för de största krafterna?</li><li>Kontrollera förhållandet mellan impulserna för \\(m=2{,}0\\) kg, \\(M=3{,}0\\) kg och \\(u=4{,}0\\) m/s.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1u_1+m_2u_2=(m_1+m_2)v\\), impulsen på \\(M\\): \\(I_{\\text{oel}}=Mv\\)</p><div class=\"facit-matte\">\\[I_{\\text{oel}}=\\frac{mMu}{m+M}\\]</div></li><li><p class=\"facit-rubrik\">Elastisk stöt: \\(v_2=\\dfrac{2mu}{m+M}\\)</p><div class=\"facit-matte\">\\[I_{\\text{el}}=Mv_2=\\frac{2mMu}{m+M}=2I_{\\text{oel}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Impulsen är dubbelt så stor vid elastisk stöt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelkraft: \\(F=\\dfrac{I}{\\Delta t}\\)</p><p>Samma kontakttid ger dubbelt så stor medelkraft. De största krafterna beror på kraftförloppet och kan inte jämföras med dessa uppgifter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelkraften dubbleras. Om största kraften går inget att säga.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[I_{\\text{oel}}=3{,}0\\cdot\\frac{2{,}0\\cdot4{,}0}{5{,}0}=4{,}8\\ \\mathrm{N\\,s}\\]</div><div class=\"facit-matte\">\\[I_{\\text{el}}=3{,}0\\cdot\\frac{2\\cdot2{,}0\\cdot4{,}0}{5{,}0}=9{,}6\\ \\mathrm{N\\,s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,6/4,8 = 2.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1u_1+m_2u_2=(m_1+m_2)v\\), impulsen på \\(M\\): \\(I_{\\text{oel}}=Mv\\)</p><div class=\"facit-matte\">\\[I_{\\text{oel}}=\\frac{mMu}{m+M}\\]</div></li><li><p class=\"facit-rubrik\">Elastisk stöt: \\(v_2=\\dfrac{2mu}{m+M}\\)</p><div class=\"facit-matte\">\\[I_{\\text{el}}=Mv_2=\\frac{2mMu}{m+M}=2I_{\\text{oel}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Impulsen är dubbelt så stor vid elastisk stöt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelkraft: \\(F=\\dfrac{I}{\\Delta t}\\)</p><p>Samma kontakttid ger dubbelt så stor medelkraft. De största krafterna beror på kraftförloppet och kan inte jämföras med dessa uppgifter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelkraften dubbleras. Om största kraften går inget att säga.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[I_{\\text{oel}}=3{,}0\\cdot\\frac{2{,}0\\cdot4{,}0}{5{,}0}=4{,}8\\ \\mathrm{N\\,s}\\]</div><div class=\"facit-matte\">\\[I_{\\text{el}}=3{,}0\\cdot\\frac{2\\cdot2{,}0\\cdot4{,}0}{5{,}0}=9{,}6\\ \\mathrm{N\\,s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9{,}6}{4{,}8}=2\\).</p></div></div></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "formaga": [
       "modellering",
@@ -63047,8 +63054,8 @@ window.BANK = [
     "niva": "A",
     "typ": "momentan effekt och generalisering",
     "poang": "(2/2/3)",
-    "t": "<p>En bil med massan 1200 kg ökar farten från stillastående till 25 m/s på 10 s med konstant acceleration. Bortse från luftmotstånd och friktion.</p><ol type=\"a\"><li>Hur stor är bilens drivkraft?</li><li>Hur stor är effekten efter 2,0 s, efter 6,0 s och precis innan 10 s har gått?</li><li>Hur stor är medeleffekten? Jämför med effekten precis innan 10 s.</li><li>En massa \\(m\\) ökar farten med konstant acceleration från \\(v_0\\) till \\(v_1\\) under tiden \\(T\\). Härled kvoten mellan medeleffekten och effekten i slutet. När är kvoten 1/2?</li><li>Kan bilen få samma konstanta acceleration med konstant effekt? Kan en motor ge konstant effekt ända från stillastående om drivkraften har ett största värde? Motivera ditt svar.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{25}{10}=2{,}5\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[F=1200\\cdot2{,}5=3000\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3000 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=at\\) och effekt: \\(P=Fv\\)</p><div class=\"facit-matte\">\\[P(2{,}0)=3000\\cdot5{,}0=15\\ \\mathrm{kW}\\]</div><div class=\"facit-matte\">\\[P(6{,}0)=3000\\cdot15=45\\ \\mathrm{kW}\\]</div><div class=\"facit-matte\">\\[P(10)=3000\\cdot25=75\\ \\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 kW, 45 kW och 75 kW.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\) och medeleffekt: \\(P=\\dfrac{\\Delta E_k}{t}\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{1200\\cdot25^2}{2}=375\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[P_{\\text{medel}}=\\frac{375\\,000}{10}=37{,}5\\ \\mathrm{kW}\\]</div><p>Effekten ökar linjärt från 0 till 75 kW, så medelvärdet är hälften av sluteffekten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,5 kW, hälften av sluteffekten.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant kraft \\(F=\\dfrac{m(v_1-v_0)}{T}\\) i \\(P=Fv\\) och \\(P_{\\text{medel}}=\\dfrac{\\Delta E_k}{T}\\)</p><div class=\"facit-matte\">\\[P_{\\text{slut}}=\\frac{m(v_1-v_0)v_1}{T}\\]</div><div class=\"facit-matte\">\\[P_{\\text{medel}}=\\frac{m(v_1^2-v_0^2)}{2T}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(v_1^2-v_0^2=(v_1-v_0)(v_1+v_0)\\)</p><div class=\"facit-matte\">\\[\\frac{P_{\\text{medel}}}{P_{\\text{slut}}}=\\frac{v_1+v_0}{2v_1}\\]</div><p>Kvoten är \\(\\frac{1}{2}\\) när \\(v_0=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{v_1+v_0}{2v_1}\\), som är 1/2 när \\(v_0=0\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=Fv\\), alltså \\(F=\\dfrac{P}{v}\\)</p><p>Konstant acceleration kräver konstant kraft, och då ökar \\(P\\) med farten. Med konstant effekt blir \\(F=\\dfrac{P}{v}\\), som växer utan gräns när \\(v\\) närmar sig noll. En begränsad drivkraft räcker då inte nära vila.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, och nej: konstant effekt från vila kräver obegränsad kraft.</p></div></div></div>",
+    "t": "<p>En bil med massan 1200 kg ökar farten från stillastående till 25 m/s på 10 s med konstant acceleration. Bortse från luftmotstånd och friktion.</p><ol type=\"a\"><li>Hur stor är bilens drivkraft?</li><li>Hur stor är effekten efter 2,0 s, efter 6,0 s och precis innan 10 s har gått?</li><li>Hur stor är medeleffekten? Jämför med effekten precis innan 10 s.</li><li>En massa \\(m\\) ökar farten med konstant acceleration från \\(v_0\\) till \\(v_1\\) under tiden \\(T\\). Härled kvoten mellan medeleffekten och effekten i slutet. När är kvoten \\(\\frac{1}{2}\\)?</li><li>Kan bilen få samma konstanta acceleration med konstant effekt? Kan en motor ge konstant effekt ända från stillastående om drivkraften har ett största värde? Motivera ditt svar.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{25}{10}=2{,}5\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[F=1200\\cdot2{,}5=3000\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3000 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=at\\) och effekt: \\(P=Fv\\)</p><div class=\"facit-matte\">\\[P(2{,}0)=3000\\cdot5{,}0=15\\ \\mathrm{kW}\\]</div><div class=\"facit-matte\">\\[P(6{,}0)=3000\\cdot15=45\\ \\mathrm{kW}\\]</div><div class=\"facit-matte\">\\[P(10)=3000\\cdot25=75\\ \\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 kW, 45 kW och 75 kW.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\) och medeleffekt: \\(P=\\dfrac{\\Delta E_k}{t}\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{1200\\cdot25^2}{2}=375\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[P_{\\text{medel}}=\\frac{375\\,000}{10}=37{,}5\\ \\mathrm{kW}\\]</div><p>Effekten ökar linjärt från 0 till 75 kW, så medelvärdet är hälften av sluteffekten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,5 kW, hälften av sluteffekten.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant kraft \\(F=\\dfrac{m(v_1-v_0)}{T}\\) i \\(P=Fv\\) och \\(P_{\\text{medel}}=\\dfrac{\\Delta E_k}{T}\\)</p><div class=\"facit-matte\">\\[P_{\\text{slut}}=\\frac{m(v_1-v_0)v_1}{T}\\]</div><div class=\"facit-matte\">\\[P_{\\text{medel}}=\\frac{m(v_1^2-v_0^2)}{2T}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(v_1^2-v_0^2=(v_1-v_0)(v_1+v_0)\\)</p><div class=\"facit-matte\">\\[\\frac{P_{\\text{medel}}}{P_{\\text{slut}}}=\\frac{v_1+v_0}{2v_1}\\]</div><p>Kvoten är \\(\\frac{1}{2}\\) när \\(v_0=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{v_1+v_0}{2v_1}\\), som är \\(\\frac{1}{2}\\) när \\(v_0=0\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=Fv\\), alltså \\(F=\\dfrac{P}{v}\\)</p><p>Konstant acceleration kräver konstant kraft, och då ökar \\(P\\) med farten. Med konstant effekt blir \\(F=\\dfrac{P}{v}\\), som växer utan gräns när \\(v\\) närmar sig noll. En begränsad drivkraft räcker då inte nära vila.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, och nej: konstant effekt från vila kräver obegränsad kraft.</p></div></div></div>",
     "familj": "Effekt och fart (P = F·v)",
     "formaga": [
       "modellering",
@@ -70260,7 +70267,8 @@ window.BANK = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Hydrostatisk modell av blodtryck"
-    ]
+    ],
+    "kgInstruktion": "1 mmHg = 133,3 Pa."
   },
   {
     "id": "6.64",
@@ -74095,7 +74103,8 @@ window.BANK = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Höjdbidrag till blodtryck"
-    ]
+    ],
+    "kgInstruktion": "1 mmHg = 133,3 Pa."
   },
   {
     "id": "6.111",
@@ -80332,7 +80341,7 @@ window.BANK = [
       {
         "txt": "Etanol, som har ångbildningsvärmet nära 840 kJ/kg.",
         "ratt": true,
-        "kommentar": "Mätningen ger 4000/5,0 = 800 kJ/kg, vilket ligger närmast etanol."
+        "kommentar": "Mätningen ger \\(\\frac{4000}{5{,}0}=800\\) kJ/kg, vilket ligger närmast etanol."
       },
       {
         "txt": "Vatten, som har ångbildningsvärmet cirka 2260 kJ/kg.",
@@ -81031,7 +81040,7 @@ window.BANK = [
     "omr": "kopplingar",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Mats ansluter en resistor på 0,10 Ω till ett verkligt 9,0 V-batteri. Han räknar ut strömmen som 9,0/0,10 = 90 A.</p><p>Förklara varför strömmen kan bli mindre än 90 A.</p>",
+    "t": "<p>Mats ansluter en resistor på 0,10 Ω till ett verkligt 9,0 V-batteri. Han räknar ut strömmen som \\(\\frac{9{,}0}{0{,}10}=90\\) A.</p><p>Förklara varför strömmen kan bli mindre än 90 A.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Batteriet bidrar också med resistans</p><p>Ett verkligt batteri kan beskrivas med ems och en inre resistans \\(r\\). Den ligger i samma strömväg som den yttre resistorn.</p></li><li><p class=\"facit-rubrik\">Ström i hela kretsen: \\(I=\\dfrac{\\mathcal E}{R+r}\\)</p><p>När \\(r\\) är positiv är nämnaren större än 0,10 Ω. Strömmen blir därför mindre än 90 A.</p><div class=\"facit-matte\">\\[I=\\frac{9{,}0}{0{,}10+r}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Batteriets inre resistans begränsar också strömmen.</p></div>",
     "familj": "Ems, polspänning och inre resistans",
     "formaga": [
@@ -81060,7 +81069,7 @@ window.BANK = [
     "familjTidigare": [
       "EMK och inre resistans"
     ],
-    "spelIntro": "<p>Mats ansluter en resistor på 0,10 Ω till ett verkligt 9,0 V-batteri. Han räknar ut strömmen som 9,0/0,10 = 90 A.</p>",
+    "spelIntro": "<p>Mats ansluter en resistor på 0,10 Ω till ett verkligt 9,0 V-batteri. Han räknar ut strömmen som \\(\\frac{9{,}0}{0{,}10}=90\\) A.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -135139,7 +135148,7 @@ window.BANK = [
     "niva": "C",
     "typ": "bestämma acceleration hastighet eller tid vid konstant acceleration, ur text eller tabell",
     "poang": "(2/1/0)",
-    "t": "<p>En vagn har accelerationen +2,0 m/s² under de första 3,0 s och −1,0 m/s² under nästa 6,0 s. Startfarten är 4,0 m/s.</p><ol type=\"a\"><li>Bestäm slutfarten och medelaccelerationen under hela förloppet.</li><li>Leon tar medelvärdet (2,0 − 1,0)/2 = 0,50 m/s². Förklara felet.</li></ol>",
+    "t": "<p>En vagn har accelerationen +2,0 m/s² under de första 3,0 s och −1,0 m/s² under nästa 6,0 s. Startfarten är 4,0 m/s.</p><ol type=\"a\"><li>Bestäm slutfarten och medelaccelerationen under hela förloppet.</li><li>Leon tar medelvärdet \\(\\frac{2{,}0-1{,}0}{2}=0{,}50\\) m/s². Förklara felet.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) för varje del</p><div class=\"facit-matte\">\\[v_1=4{,}0+2{,}0\\cdot3{,}0=10\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v_2=10+(-1{,}0)\\cdot6{,}0=4{,}0\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a_m=\\dfrac{\\Delta v}{\\Delta t}\\) för hela tiden</p><div class=\"facit-matte\">\\[a_m=\\frac{4{,}0-4{,}0}{3{,}0+6{,}0}=0\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutfarten är 4,0 m/s och medelaccelerationen 0 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationerna verkar olika länge</p><p>Varje acceleration ska vägas med sin tid. Det vanliga medelvärdet fungerar bara när tiderna är lika långa.</p></li><li><p class=\"facit-rubrik\">Tidsvägt medelvärde: \\(a_m=\\dfrac{a_1t_1+a_2t_2}{t_1+t_2}\\)</p><div class=\"facit-matte\">\\[a_m=\\frac{2{,}0\\cdot3{,}0+(-1{,}0)\\cdot6{,}0}{9{,}0}=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Leon har inte tagit hänsyn till att tiderna är olika långa.</p></div></div></div>",
     "familj": "Hastighet och tid vid konstant acceleration",
     "formaga": [
@@ -137606,7 +137615,7 @@ window.BANK = [
     "niva": "C",
     "typ": "friktion under upp- och nedfärd",
     "poang": "(0/2/0)",
-    "t": "<p>En kloss med massan 4,0 kg skjuts uppför ett plan som lutar 37°. Klossen stannar efter 2,5 m och glider sedan ner igen. Friktionstalet är 2/7.</p><ol type=\"a\" style=\"display:grid;gap:0.85rem\"><li>Vilken fart hade klossen när den sköts iväg?</li><li>Vilken fart har klossen när den är tillbaka vid startpunkten?</li></ol>",
+    "t": "<p>En kloss med massan 4,0 kg skjuts uppför ett plan som lutar 37°. Klossen stannar efter 2,5 m och glider sedan ner igen. Friktionstalet är \\(\\frac{2}{7}\\).</p><ol type=\"a\" style=\"display:grid;gap:0.85rem\"><li>Vilken fart hade klossen när den sköts iväg?</li><li>Vilken fart har klossen när den är tillbaka vid startpunkten?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen uppför: \\(\\dfrac{mv_0^2}{2}=mgs\\sin\\alpha+\\mu mg\\cos\\alpha\\cdot s\\)</p><p>Klossen stannar efter 2,5 m. Massan förkortas bort.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(v_0\\)</p><div class=\"facit-matte\">\\[v_0=\\sqrt{2\\cdot9{,}82\\cdot2{,}5\\left(\\sin37^\\circ+\\tfrac27\\cos37^\\circ\\right)}\\approx6{,}38\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,38 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen nedför: \\(\\dfrac{mv^2}{2}=mgs\\sin\\alpha-\\mu mg\\cos\\alpha\\cdot s\\)</p><p>Klossen startar från vila i vändläget och glider 2,5 m ned.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot2{,}5\\left(\\sin37^\\circ-\\tfrac27\\cos37^\\circ\\right)}\\approx4{,}28\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,28 m/s.</p></div></div></div>",
     "familj": "Nettoarbete och energiförluster",
     "formaga": [
@@ -137644,12 +137653,12 @@ window.BANK = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En kloss med massan 4,0 kg skjuts uppför ett plan som lutar 37°. Klossen stannar efter 2,5 m och glider sedan ner igen. Friktionstalet är 2/7.</p>",
+    "spelIntro": "<p>En kloss med massan 4,0 kg skjuts uppför ett plan som lutar 37°. Klossen stannar efter 2,5 m och glider sedan ner igen. Friktionstalet är \\(\\frac{2}{7}\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Vilken fart hade klossen när den sköts iväg?",
-        "t": "<p>En kloss med massan 4,0 kg skjuts uppför ett plan som lutar 37°. Klossen stannar efter 2,5 m och glider sedan ner igen. Friktionstalet är 2/7.</p><p>Vilken fart hade klossen när den sköts iväg?</p>",
+        "t": "<p>En kloss med massan 4,0 kg skjuts uppför ett plan som lutar 37°. Klossen stannar efter 2,5 m och glider sedan ner igen. Friktionstalet är \\(\\frac{2}{7}\\).</p><p>Vilken fart hade klossen när den sköts iväg?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen uppför: \\(\\dfrac{mv_0^2}{2}=mgs\\sin\\alpha+\\mu mg\\cos\\alpha\\cdot s\\)</p><p>Klossen stannar efter 2,5 m. Massan förkortas bort.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(v_0\\)</p><div class=\"facit-matte\">\\[v_0=\\sqrt{2\\cdot9{,}82\\cdot2{,}5\\left(\\sin37^\\circ+\\tfrac27\\cos37^\\circ\\right)}\\approx6{,}38\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,38 m/s.</p></div>",
         "ledtrad": "<p>Vilka krafter tar rörelseenergi på vägen upp?</p>",
         "niva": "C",
@@ -137664,7 +137673,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Vilken fart har klossen när den är tillbaka vid startpunkten?",
-        "t": "<p>En kloss med massan 4,0 kg skjuts uppför ett plan som lutar 37°. Klossen stannar efter 2,5 m och glider sedan ner igen. Friktionstalet är 2/7.</p><p>Vilken fart har klossen när den är tillbaka vid startpunkten?</p>",
+        "t": "<p>En kloss med massan 4,0 kg skjuts uppför ett plan som lutar 37°. Klossen stannar efter 2,5 m och glider sedan ner igen. Friktionstalet är \\(\\frac{2}{7}\\).</p><p>Vilken fart har klossen när den är tillbaka vid startpunkten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen nedför: \\(\\dfrac{mv^2}{2}=mgs\\sin\\alpha-\\mu mg\\cos\\alpha\\cdot s\\)</p><p>Klossen startar från vila i vändläget och glider 2,5 m ned.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{2\\cdot9{,}82\\cdot2{,}5\\left(\\sin37^\\circ-\\tfrac27\\cos37^\\circ\\right)}\\approx4{,}28\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,28 m/s.</p></div>",
         "ledtrad": "<p>Vilken av krafterna gör positivt arbete på vägen ned?</p>",
         "niva": "C",
@@ -140912,22 +140921,22 @@ window.BANK = [
     "spel": true,
     "alternativ": [
       {
-        "txt": "V₂=2,60·(130/180)·(333/293)≈2,13 L, eftersom tryckkvoten minskar volymen.",
+        "txt": "\\(V_2=2{,}60\\cdot\\frac{130}{180}\\cdot\\frac{333}{293}\\approx2{,}13\\) L, eftersom tryckkvoten minskar volymen.",
         "ratt": true,
         "kommentar": "Tryckkvoten ska minska volymen och temperaturkvoten ska öka den."
       },
       {
-        "txt": "V₂=2,60·(180/130)·(333/293)≈4,09 L, eftersom tryckkvoten ökar volymen.",
+        "txt": "\\(V_2=2{,}60\\cdot\\frac{180}{130}\\cdot\\frac{333}{293}\\approx4{,}09\\) L, eftersom tryckkvoten ökar volymen.",
         "ratt": false,
         "kommentar": "Tryckkvoten är vänd åt fel håll; högre tryck ska i sig minska volymen."
       },
       {
-        "txt": "V₂=2,60·(130/180)·(293/333)≈1,65 L, eftersom temperaturkvoten minskar volymen.",
+        "txt": "\\(V_2=2{,}60\\cdot\\frac{130}{180}\\cdot\\frac{293}{333}\\approx1{,}65\\) L, eftersom temperaturkvoten minskar volymen.",
         "ratt": false,
         "kommentar": "Temperaturkvoten är vänd åt fel håll; högre temperatur ska i sig öka volymen."
       },
       {
-        "txt": "V₂=2,60·(130/180)·(60/20)≈5,63 L, eftersom temperaturkvoten kan tas i °C.",
+        "txt": "\\(V_2=2{,}60\\cdot\\frac{130}{180}\\cdot\\frac{60}{20}\\approx5{,}63\\) L, eftersom temperaturkvoten kan tas i °C.",
         "ratt": false,
         "kommentar": "Temperaturkvoten måste beräknas med absoluta temperaturer i kelvin."
       }
@@ -141429,14 +141438,14 @@ window.BANK = [
     "typ": "utsläppt gasmängd",
     "poang": "(0/1/0)",
     "t": "<p>En stel tank med volymen 1,00 m³ innehåller luft vid temperaturen 273 K. Temperaturen hålls konstant. Det absoluta trycket sänks från 20,0 atm till 15,0 atm genom att luft släpps ut.</p><p>Antalet utsläppta molekyler kan skrivas \\(\\Delta N=a\\cdot10^{26}\\). Bestäm koefficienten \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckminskning i pascal: \\(1\\ \\text{atm}=101\\,325\\ \\text{Pa}\\)</p><div class=\"facit-matte\">\\[\\Delta p=(20{,}0-15{,}0)\\cdot101\\,325\\approx506\\,600\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Allmänna gaslagen: \\(\\Delta p\\cdot V=\\Delta n\\cdot RT\\), lös ut \\(\\Delta n\\)</p><div class=\"facit-matte\">\\[\\Delta n=\\frac{506\\,600\\cdot1{,}00}{8{,}31\\cdot273}\\approx223{,}3\\ \\mathrm{mol}\\]</div></li><li><p class=\"facit-rubrik\">Antal molekyler: \\(\\Delta N=\\Delta n\\cdot N_A\\)</p><div class=\"facit-matte\">\\[\\Delta N=223{,}3\\cdot6{,}02\\cdot10^{23}\\approx1{,}34\\cdot10^{26}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,34.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckminskning i pascal: \\(1\\ \\text{atm}=101\\,300\\ \\text{Pa}\\)</p><div class=\"facit-matte\">\\[\\Delta p=(20{,}0-15{,}0)\\cdot101\\,300=506\\,500\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Allmänna gaslagen: \\(\\Delta p\\cdot V=\\Delta n\\cdot RT\\), lös ut \\(\\Delta n\\)</p><div class=\"facit-matte\">\\[\\Delta n=\\frac{506\\,500\\cdot1{,}00}{8{,}31\\cdot273}\\approx223{,}3\\ \\mathrm{mol}\\]</div></li><li><p class=\"facit-rubrik\">Antal molekyler: \\(\\Delta N=\\Delta n\\cdot N_A\\)</p><div class=\"facit-matte\">\\[\\Delta N=223{,}3\\cdot6{,}02\\cdot10^{23}\\approx1{,}34\\cdot10^{26}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,34.</p></div>",
     "familj": "Ideala gaslagen och gasmängd",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "gaslagen__utslappt_gasmangd",
     "svarstyp": "numeriskt",
-    "rättSvar": 1.34437193372211,
+    "rättSvar": 1.3440402357369865,
     "tolerans": 0.005,
     "självrättning": true,
     "miniräknare": true,
@@ -141462,7 +141471,8 @@ window.BANK = [
         1.3444285183415619,
         1.3447603121516165
       ]
-    }
+    },
+    "kgInstruktion": "1 atm = 101,3 kPa."
   },
   {
     "id": "9.117",
@@ -149216,7 +149226,7 @@ window.BANK = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Vilka sidor har en triangel med tangens 3/4? Hur stor del av dragkraften verkar längs planet?</p>",
+    "ledtrad": "<p>Vilka sidor har en triangel med tangens \\(\\frac{3}{4}\\)? Hur stor del av dragkraften verkar längs planet?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
@@ -149262,7 +149272,7 @@ window.BANK = [
     "niva": "C",
     "typ": "två massor och friktionsarbete",
     "poang": "(0/3/0)",
-    "t": "<p>En kloss med massan \\(m\\) ligger på ett plan där \\(\\tan\\theta=\\dfrac{4}{3}\\). Den är förbunden med en tråd som går över en trissa till en hängande vikt med massan \\(4m\\). Tråden kan inte töjas, och tråden och trissan är lätta. Vikten släpps och drar klossen uppför planet. Friktionstalet mellan klossen och planet är 7/24.</p><span class=\"fig\"><svg width=\"560\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\" role=\"img\" aria-label=\"Kloss på lutande plan förbunden med hängande massa\"><rect width=\"560\" height=\"330\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"18.38\" stroke-linejoin=\"round\"><path d=\"M60 295L216.00000000000003 87.00000000000003 M60 295H390\" stroke=\"#333\" stroke-width=\"3\" fill=\"none\"/><path d=\"M105 295 A45 45 0 0 0 87.0 259.0\" fill=\"none\" stroke=\"#6a8760\" stroke-width=\"2\"/><text x=\"116\" y=\"280\">θ</text><circle cx=\"229.00000000000003\" cy=\"78.00000000000003\" r=\"23\" fill=\"#eee\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M165.6 124.19999999999999 L210.60000000000002 64.20000000000003 A23 23 0 0 1 252.00000000000003 78.00000000000003 V240\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><g transform=\"translate(165.0 155.0) rotate(-53.13010235415598)\"><rect x=\"-25\" y=\"-36\" width=\"50\" height=\"36\" fill=\"#e7edf1\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"150.6\" y=\"149.2\" text-anchor=\"middle\">m</text><rect x=\"227.00000000000003\" y=\"240\" width=\"50\" height=\"42\" rx=\"3\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"252.00000000000003\" y=\"266\" text-anchor=\"middle\">4m</text></g></svg></span><p>Ta fram den gemensamma farten när den hängande vikten har sjunkit sträckan \\(l\\).</p>",
+    "t": "<p>En kloss med massan \\(m\\) ligger på ett plan där \\(\\tan\\theta=\\dfrac{4}{3}\\). Den är förbunden med en tråd som går över en trissa till en hängande vikt med massan \\(4m\\). Tråden kan inte töjas, och tråden och trissan är lätta. Vikten släpps och drar klossen uppför planet. Friktionstalet mellan klossen och planet är \\(\\frac{7}{24}\\).</p><span class=\"fig\"><svg width=\"560\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 330\" role=\"img\" aria-label=\"Kloss på lutande plan förbunden med hängande massa\"><rect width=\"560\" height=\"330\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"18.38\" stroke-linejoin=\"round\"><path d=\"M60 295L216.00000000000003 87.00000000000003 M60 295H390\" stroke=\"#333\" stroke-width=\"3\" fill=\"none\"/><path d=\"M105 295 A45 45 0 0 0 87.0 259.0\" fill=\"none\" stroke=\"#6a8760\" stroke-width=\"2\"/><text x=\"116\" y=\"280\">θ</text><circle cx=\"229.00000000000003\" cy=\"78.00000000000003\" r=\"23\" fill=\"#eee\" stroke=\"#333\" stroke-width=\"3\"/><path d=\"M165.6 124.19999999999999 L210.60000000000002 64.20000000000003 A23 23 0 0 1 252.00000000000003 78.00000000000003 V240\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><g transform=\"translate(165.0 155.0) rotate(-53.13010235415598)\"><rect x=\"-25\" y=\"-36\" width=\"50\" height=\"36\" fill=\"#e7edf1\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"150.6\" y=\"149.2\" text-anchor=\"middle\">m</text><rect x=\"227.00000000000003\" y=\"240\" width=\"50\" height=\"42\" rx=\"3\" fill=\"white\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"252.00000000000003\" y=\"266\" text-anchor=\"middle\">4m</text></g></svg></span><p>Ta fram den gemensamma farten när den hängande vikten har sjunkit sträckan \\(l\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelns sinus och cosinus: \\(\\tan\\theta=\\dfrac43\\Rightarrow\\sin\\theta=0{,}8,\\ \\cos\\theta=0{,}6\\)</p></li><li><p class=\"facit-rubrik\">Energiprincipen för systemet: \\(\\dfrac{5mv^2}{2}=4mgl-mgl\\sin\\theta-\\mu mg\\cos\\theta\\cdot l\\)</p><div class=\"facit-matte\">\\[\\frac{5mv^2}{2}=mgl\\left(4-0{,}8-\\frac{7}{24}\\cdot0{,}6\\right)=\\frac{121}{40}mgl\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v^2=\\frac{121}{100}gl\\ \\Rightarrow\\ v=\\frac{11}{10}\\sqrt{gl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=\\dfrac{11}{10}\\sqrt{gl}\\).</p></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "formaga": [
@@ -150612,8 +150622,8 @@ window.BANK = [
     "niva": "C",
     "typ": "Densitet:  En kula består av en aluminiumkärna och ett stålskal. Kärnans radie är hälften av kulans ytterradie. Densiteterna är 2,70 och 7,80 g/cm³. En elev beräknar mede",
     "poang": "(0/3/0)",
-    "t": "<p>En kula består av en aluminiumkärna och ett stålskal. Kärnans radie är hälften av kulans ytterradie. Vera beräknar medeldensiteten som (2,70 + 7,80)/2. Förklara felet och bestäm rätt medeldensitet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 240\" width=\"430\" height=\"240\" role=\"img\" aria-label=\"Genomskärning av en kula med en aluminiumkärna och ett stålskal. Kärnans radie är hälften av ytterradien R.\" style=\"max-width:100%;height:auto\"><title>Genomskärning av en kula med en aluminiumkärna och ett stålskal. Kärnans radie är hälften av ytterradien R.</title><rect width=\"430\" height=\"240\" fill=\"#fff\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"96.0\" fill=\"#9aa8b4\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"48.0\" fill=\"#d5dce2\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"226.0\" y2=\"120.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"3.5\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"1\"/><text x=\"232.0\" y=\"125.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">R</text><line x1=\"130.0\" y1=\"120.0\" x2=\"82.0\" y2=\"120.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"106.0\" y=\"112.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">R/2</text><line x1=\"300.0\" y1=\"50.0\" x2=\"190.8\" y2=\"50.8\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"182.8,50.9 190.8,47.2 190.8,54.4\" fill=\"#526777\"/><text x=\"304.0\" y=\"48.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">stål</text><text x=\"304.0\" y=\"66.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">7,80 g/cm³</text><line x1=\"300.0\" y1=\"196.0\" x2=\"152.0\" y2=\"146.5\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"144.4,144.0 153.1,143.1 150.8,150.0\" fill=\"#526777\"/><text x=\"304.0\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">aluminium</text><text x=\"304.0\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">2,70 g/cm³</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotvolym: \\(V\\propto r^3\\)</p><p>Halva radien ger en åttondel av volymen. Stålskalet upptar de återstående sju åttondelarna.</p><div class=\"facit-matte\">\\[\\frac{V_a}{V_{\\mathrm{tot}}}=\\left(\\frac12\\right)^3=\\frac18\\]</div></li><li><p class=\"facit-rubrik\">Medeldensitet: \\(\\rho_{\\mathrm{medel}}=\\dfrac{m_{\\mathrm{tot}}}{V_{\\mathrm{tot}}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\rho_{\\mathrm{medel}}&=2{,}70\\cdot\\frac18+7{,}80\\cdot\\frac78\\\\&=7{,}1625\\ \\mathrm{g/cm^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Det vanliga medelvärdet kräver lika stora volymer</p><p>Uttrycket \\(\\frac{2{,}70+7{,}80}{2}\\) skulle passa om varje material upptog halva totalvolymen. Det gör de inte här.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeldensiteten är cirka 7,16 g/cm³. Densiteterna ska viktas med volymandelarna 1/8 och 7/8.</p></div>",
+    "t": "<p>En kula består av en aluminiumkärna och ett stålskal. Kärnans radie är hälften av kulans ytterradie. Vera beräknar medeldensiteten som \\(\\frac{2{,}70+7{,}80}{2}\\). Förklara felet och bestäm rätt medeldensitet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 240\" width=\"430\" height=\"240\" role=\"img\" aria-label=\"Genomskärning av en kula med en aluminiumkärna och ett stålskal. Kärnans radie är hälften av ytterradien R.\" style=\"max-width:100%;height:auto\"><title>Genomskärning av en kula med en aluminiumkärna och ett stålskal. Kärnans radie är hälften av ytterradien R.</title><rect width=\"430\" height=\"240\" fill=\"#fff\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"96.0\" fill=\"#9aa8b4\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"48.0\" fill=\"#d5dce2\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"226.0\" y2=\"120.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"3.5\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"1\"/><text x=\"232.0\" y=\"125.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">R</text><line x1=\"130.0\" y1=\"120.0\" x2=\"82.0\" y2=\"120.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"106.0\" y=\"112.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">R/2</text><line x1=\"300.0\" y1=\"50.0\" x2=\"190.8\" y2=\"50.8\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"182.8,50.9 190.8,47.2 190.8,54.4\" fill=\"#526777\"/><text x=\"304.0\" y=\"48.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">stål</text><text x=\"304.0\" y=\"66.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">7,80 g/cm³</text><line x1=\"300.0\" y1=\"196.0\" x2=\"152.0\" y2=\"146.5\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"144.4,144.0 153.1,143.1 150.8,150.0\" fill=\"#526777\"/><text x=\"304.0\" y=\"200.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">aluminium</text><text x=\"304.0\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">2,70 g/cm³</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotvolym: \\(V\\propto r^3\\)</p><p>Halva radien ger en åttondel av volymen. Stålskalet upptar de återstående sju åttondelarna.</p><div class=\"facit-matte\">\\[\\frac{V_a}{V_{\\mathrm{tot}}}=\\left(\\frac12\\right)^3=\\frac18\\]</div></li><li><p class=\"facit-rubrik\">Medeldensitet: \\(\\rho_{\\mathrm{medel}}=\\dfrac{m_{\\mathrm{tot}}}{V_{\\mathrm{tot}}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\rho_{\\mathrm{medel}}&=2{,}70\\cdot\\frac18+7{,}80\\cdot\\frac78\\\\&=7{,}1625\\ \\mathrm{g/cm^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Det vanliga medelvärdet kräver lika stora volymer</p><p>Uttrycket \\(\\frac{2{,}70+7{,}80}{2}\\) skulle passa om varje material upptog halva totalvolymen. Det gör de inte här.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medeldensiteten är cirka 7,16 g/cm³. Densiteterna ska viktas med volymandelarna \\(\\frac{1}{8}\\) och \\(\\frac{7}{8}\\).</p></div>",
     "familj": "Densitet, flytförmåga och modeller",
     "formaga": [
       "resonemang"
@@ -152277,7 +152287,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 hk = 735,5 W."
       },
       {
         "etikett": "b",
@@ -152288,7 +152299,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 hk = 735,5 W."
       },
       {
         "etikett": "c",
@@ -152299,7 +152311,8 @@ window.BANK = [
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 hk = 735,5 W."
       }
     ],
     "ledtrad": "<p>Hur stort arbete uträttas, och på hur lång tid? Hur många watt är en hästkraft?</p>",
@@ -152311,7 +152324,8 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "1 hk = 735,5 W."
   },
   {
     "kap": 5,
@@ -152677,7 +152691,8 @@ window.BANK = [
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 hk = 735,5 W."
       },
       {
         "etikett": "c",
@@ -152712,7 +152727,8 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "1 hk = 735,5 W."
   },
   {
     "kap": 5,
@@ -152770,7 +152786,8 @@ window.BANK = [
     "familjNyckel": "effekt__energi_i_kwh_och_vardagen",
     "arbetsinsats": 2,
     "spel": true,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "kgInstruktion": "1 kcal = 4 186 J."
   },
   {
     "kap": 5,
@@ -152843,7 +152860,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 hk = 735,5 W."
       },
       {
         "etikett": "c",
@@ -152883,7 +152901,8 @@ window.BANK = [
       3,
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "1 hk = 735,5 W."
   },
   {
     "kap": 5,
@@ -153102,7 +153121,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 hk = 735,5 W."
       },
       {
         "etikett": "b",
@@ -153113,7 +153133,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 hk = 735,5 W."
       }
     ],
     "ledtrad": "<p>Vilka energier ökar i varje fall? Hur många watt är en hästkraft?</p>",
@@ -153124,7 +153145,8 @@ window.BANK = [
     "svarVardesiffror": [
       3,
       3
-    ]
+    ],
+    "kgInstruktion": "1 hk = 735,5 W."
   },
   {
     "kap": 5,
@@ -153319,7 +153341,8 @@ window.BANK = [
     "familjNyckel": "effekt__effekt_och_fart_p_fv",
     "arbetsinsats": 3,
     "spel": true,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "kgInstruktion": "1 hk = 735,5 W."
   },
   {
     "kap": 5,
@@ -154339,7 +154362,8 @@ window.BANK = [
     "familjNyckel": "effekt__effekt_och_fart_p_fv",
     "arbetsinsats": 3,
     "spel": true,
-    "svarVardesiffror": 3
+    "svarVardesiffror": 3,
+    "kgInstruktion": "1 hk = 735,5 W."
   },
   {
     "kap": 5,
@@ -159696,7 +159720,7 @@ window.BANK = [
         "fraga": "Ett föremål släpps och glider 10 m nedför ett plan. Planet lutar vinkeln \\(\\alpha\\), där \\(\\tan\\alpha=\\dfrac{4}{3}\\). Efter 10 m är farten 7,0 m/s. Hur stort är friktionstalet?",
         "t": "<p>Bortse från luftmotståndet.</p><p>Ett föremål släpps och glider 10 m nedför ett plan. Planet lutar vinkeln \\(\\alpha\\), där \\(\\tan\\alpha=\\dfrac{4}{3}\\). Efter 10 m är farten 7,0 m/s. Hur stort är friktionstalet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelns sinus och cosinus: \\(\\tan\\alpha=\\dfrac43\\Rightarrow\\sin\\alpha=0{,}8,\\ \\cos\\alpha=0{,}6\\)</p></li><li><p class=\"facit-rubrik\">Energiprincipen med friktion: \\(\\dfrac{v^2}{2}=gs(\\sin\\alpha-\\mu\\cos\\alpha)\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{0{,}8-\\dfrac{7{,}0^2}{2\\cdot9{,}82\\cdot10}}{0{,}6}\\approx0{,}918\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,918.</p></div>",
-        "ledtrad": "<p>Vilka sidor har en triangel där tangens är 4/3? Vad blir sinus och cosinus då?</p>",
+        "ledtrad": "<p>Vilka sidor har en triangel där tangens är \\(\\frac{4}{3}\\)? Vad blir sinus och cosinus då?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 4,
@@ -174343,7 +174367,7 @@ window.BANK = [
     "niva": "C",
     "typ": "temperatur vid kompression i motor",
     "poang": "(0/2/0)",
-    "t": "<p>Gasmängden är oförändrad. Alla tryck är absoluta.</p><ol type=\"a\"><li>Luft med temperaturen 25 °C komprimeras i en cylinder så att volymen minskar med 88 % och trycket blir 18 gånger så stort. Bestäm temperaturen i kelvin.</li><li>Luft med temperaturen 17 °C och trycket 100 kPa pressas ihop till 1/8 av volymen och trycket blir 3,5 MPa. Bestäm temperaturen i kelvin.</li></ol>",
+    "t": "<p>Gasmängden är oförändrad. Alla tryck är absoluta.</p><ol type=\"a\"><li>Luft med temperaturen 25 °C komprimeras i en cylinder så att volymen minskar med 88 % och trycket blir 18 gånger så stort. Bestäm temperaturen i kelvin.</li><li>Luft med temperaturen 17 °C och trycket 100 kPa pressas ihop till \\(\\frac{1}{8}\\) av volymen och trycket blir 3,5 MPa. Bestäm temperaturen i kelvin.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Allmänna gaslagen: \\(\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}\\), lös ut \\(T_2\\)</p><p>Starttemperaturen är 298,15 K. Trycket ändras med faktorn 18 och volymen med faktorn 0,12, eftersom 12 % är kvar.</p><div class=\"facit-matte\">\\[T_2=T_1\\cdot\\frac{p_2}{p_1}\\cdot\\frac{V_2}{V_1}=298{,}15\\cdot18\\cdot0{,}12\\approx644\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 644 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Allmänna gaslagen: \\(\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}\\), lös ut \\(T_2\\)</p><p>Starttemperaturen är 290,15 K. Sluttrycket är 3,5 MPa = 3 500 kPa.</p><div class=\"facit-matte\">\\[T_2=T_1\\cdot\\frac{p_2}{p_1}\\cdot\\frac{V_2}{V_1}=290{,}15\\cdot\\frac{3\\,500}{100}\\cdot\\frac{1}{8}\\approx1\\,270\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,27 · 10³ K.</p></div></div></div>",
     "id": "6.531",
     "miniräknare": true,
@@ -174392,8 +174416,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Luft med temperaturen 17 °C och trycket 100 kPa pressas ihop till 1/8 av volymen och trycket blir 3,5 MPa. Bestäm temperaturen i kelvin.",
-        "t": "<p>Gasmängden är oförändrad. Alla tryck är absoluta.</p><p>Luft med temperaturen 17 °C och trycket 100 kPa pressas ihop till 1/8 av volymen och trycket blir 3,5 MPa. Bestäm temperaturen i kelvin.</p>",
+        "fraga": "Luft med temperaturen 17 °C och trycket 100 kPa pressas ihop till \\(\\frac{1}{8}\\) av volymen och trycket blir 3,5 MPa. Bestäm temperaturen i kelvin.",
+        "t": "<p>Gasmängden är oförändrad. Alla tryck är absoluta.</p><p>Luft med temperaturen 17 °C och trycket 100 kPa pressas ihop till \\(\\frac{1}{8}\\) av volymen och trycket blir 3,5 MPa. Bestäm temperaturen i kelvin.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Allmänna gaslagen: \\(\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}\\), lös ut \\(T_2\\)</p><p>Starttemperaturen är 290,15 K. Sluttrycket är 3,5 MPa = 3 500 kPa.</p><div class=\"facit-matte\">\\[T_2=T_1\\cdot\\frac{p_2}{p_1}\\cdot\\frac{V_2}{V_1}=290{,}15\\cdot\\frac{3\\,500}{100}\\cdot\\frac{1}{8}\\approx1\\,270\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,27 · 10³ K.</p></div>",
         "ledtrad": "<p>Hur många kilopascal är 3,5 MPa? Med vilken faktor ändras trycket?</p>",
         "niva": "C",
@@ -175450,7 +175474,8 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 atm = 101,3 kPa."
       }
     ],
     "ledtrad": "<p>Vilken form av gaslagen innehåller antalet molekyler?</p>",
@@ -175488,7 +175513,8 @@ window.BANK = [
         1.3444285183415619e+26,
         1.3447603121516165e+26
       ]
-    }
+    },
+    "kgInstruktion": "1 atm = 101,3 kPa."
   },
   {
     "kap": 6,
@@ -185585,7 +185611,7 @@ window.BANK = [
       {
         "txt": "Mätningen är osäker: laddningen måste motsvara ett helt antal elektroner.",
         "ratt": true,
-        "kommentar": "2,4/1,6 = 1,5, och ett halvt antal elektroner går inte."
+        "kommentar": "\\(\\frac{2{,}4}{1{,}6}=1{,}5\\), och ett halvt antal elektroner går inte."
       },
       {
         "txt": "Dammkornet saknar 1,5 elektroner.",
@@ -190271,7 +190297,7 @@ window.BANK = [
     "typ": "energi i mat och lyftarbete",
     "poang": "(0/3/0)",
     "t": "<ol type=\"a\"><li>Ett glas mjölk innehåller 80 kcal. En person med massan 65 kg går uppför trappor, så att höjden ökar 125 m. Hur stor andel av ett glas mjölk motsvarar lyftarbetet? Anta att all energi blir lyftarbete.</li><li>En glass innehåller 280 kcal. En person med massan 75 kg kan använda 20 % av energin till att lyfta sig själv. Hur högt kan personen ta sig?</li><li>En glass innehåller 280 kcal, och 20 % av energin kan användas till arbete. Varje lyft med en hantel kräver kraften 20,0 N längs 45,0 cm. Hur många hela lyft krävs för att använda all den energin?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftarbete från vila till vila: \\(W=mgh\\)</p><div class=\"facit-matte\">\\[W=65\\cdot9{,}82\\cdot125=79\\,787{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{glas}}=80\\cdot4186=334\\,880\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{W}{E_{\\text{glas}}}\\)</p><div class=\"facit-matte\">\\[\\frac{79\\,787{,}5}{334\\,880}\\approx0{,}238\\]</div><p>Ungefär en fjärdedel av ett glas i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,238.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\), och 20 % blir arbete</p><div class=\"facit-matte\">\\[E=0{,}20\\cdot280\\cdot4186=234\\,416\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lyftarbete: \\(mgh=E\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{E}{mg}=\\frac{234\\,416}{75\\cdot9{,}82}\\approx318\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 318 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\), och 20 % blir arbete</p><div class=\"facit-matte\">\\[E=0{,}20\\cdot280\\cdot4186=234\\,416\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Arbete: \\(W=Fs\\) för ett lyft</p><p>45,0 cm = 0,450 m.</p><div class=\"facit-matte\">\\[W_1=20{,}0\\cdot0{,}450=9{,}00\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal lyft: \\(n=\\dfrac{E}{W_1}\\)</p><div class=\"facit-matte\">\\[n=\\frac{234\\,416}{9{,}00}\\approx26046{,}2\\]</div><p>26 046 lyft räcker inte riktigt. Avrunda uppåt. Med 1 kcal = 4184 J blir svaret 26 034, som också godkänns.</p><div class=\"facit-matte\">\\[n_{\\min}=26047\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 047 lyft.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftarbete från vila till vila: \\(W=mgh\\)</p><div class=\"facit-matte\">\\[W=65\\cdot9{,}82\\cdot125=79\\,787{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{glas}}=80\\cdot4186=334\\,880\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{W}{E_{\\text{glas}}}\\)</p><div class=\"facit-matte\">\\[\\frac{79\\,787{,}5}{334\\,880}\\approx0{,}238\\]</div><p>Ungefär en fjärdedel av ett glas i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,238.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\), och 20 % blir arbete</p><div class=\"facit-matte\">\\[E=0{,}20\\cdot280\\cdot4186=234\\,416\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lyftarbete: \\(mgh=E\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{E}{mg}=\\frac{234\\,416}{75\\cdot9{,}82}\\approx318\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 318 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\), och 20 % blir arbete</p><div class=\"facit-matte\">\\[E=0{,}20\\cdot280\\cdot4186=234\\,416\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Arbete: \\(W=Fs\\) för ett lyft</p><p>45,0 cm = 0,450 m.</p><div class=\"facit-matte\">\\[W_1=20{,}0\\cdot0{,}450=9{,}00\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal lyft: \\(n=\\dfrac{E}{W_1}\\)</p><div class=\"facit-matte\">\\[n=\\frac{234\\,416}{9{,}00}\\approx26046{,}2\\]</div><p>26 046 lyft räcker inte riktigt. Avrunda uppåt.</p><div class=\"facit-matte\">\\[n_{\\min}=26047\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 047 lyft.</p></div></div></div>",
     "id": "5.498",
     "miniräknare": true,
     "geogebra": false,
@@ -190315,7 +190341,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur stor andel av ett glas mjölk motsvarar lyftarbetet?",
         "t": "<p>Ett glas mjölk innehåller 80 kcal. En person med massan 65 kg går uppför trappor, så att höjden ökar 125 m. Anta att all energi blir lyftarbete.</p><p>Hur stor andel av ett glas mjölk motsvarar lyftarbetet?</p>",
-        "kgInstruktion": "Svara med ett decimaltal.",
+        "kgInstruktion": "1 kcal = 4 186 J. Svara med ett decimaltal.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftarbete från vila till vila: \\(W=mgh\\)</p><div class=\"facit-matte\">\\[W=65\\cdot9{,}82\\cdot125=79\\,787{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_{\\text{glas}}=80\\cdot4186=334\\,880\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{W}{E_{\\text{glas}}}\\)</p><div class=\"facit-matte\">\\[\\frac{79\\,787{,}5}{334\\,880}\\approx0{,}238\\]</div><p>Ungefär en fjärdedel av ett glas i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,238.</p></div>",
         "ledtrad": "<p>Hur stort är lyftarbetet? Hur många joule är 80 kcal?</p>",
         "niva": "C",
@@ -190332,18 +190358,20 @@ window.BANK = [
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 kcal = 4 186 J."
       },
       {
         "etikett": "c",
         "fraga": "Hur många hela lyft krävs för att använda all den energin?",
         "t": "<p>En glass innehåller 280 kcal, och 20 % av energin kan användas till arbete. Varje lyft med en hantel kräver kraften 20,0 N längs 45,0 cm.</p><p>Hur många hela lyft krävs för att använda all den energin?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\), och 20 % blir arbete</p><div class=\"facit-matte\">\\[E=0{,}20\\cdot280\\cdot4186=234\\,416\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Arbete: \\(W=Fs\\) för ett lyft</p><p>45,0 cm = 0,450 m.</p><div class=\"facit-matte\">\\[W_1=20{,}0\\cdot0{,}450=9{,}00\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal lyft: \\(n=\\dfrac{E}{W_1}\\)</p><div class=\"facit-matte\">\\[n=\\frac{234\\,416}{9{,}00}\\approx26046{,}2\\]</div><p>26 046 lyft räcker inte riktigt. Avrunda uppåt. Med 1 kcal = 4184 J blir svaret 26 034, som också godkänns.</p><div class=\"facit-matte\">\\[n_{\\min}=26047\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 047 lyft.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiomvandling: \\(1\\ \\mathrm{kcal}=4186\\ \\mathrm J\\), och 20 % blir arbete</p><div class=\"facit-matte\">\\[E=0{,}20\\cdot280\\cdot4186=234\\,416\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Arbete: \\(W=Fs\\) för ett lyft</p><p>45,0 cm = 0,450 m.</p><div class=\"facit-matte\">\\[W_1=20{,}0\\cdot0{,}450=9{,}00\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Antal lyft: \\(n=\\dfrac{E}{W_1}\\)</p><div class=\"facit-matte\">\\[n=\\frac{234\\,416}{9{,}00}\\approx26046{,}2\\]</div><p>26 046 lyft räcker inte riktigt. Avrunda uppåt.</p><div class=\"facit-matte\">\\[n_{\\min}=26047\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 047 lyft.</p></div>",
         "ledtrad": "<p>Dividera den tillgängliga energin med arbetet per lyft. Vilket heltal räcker minst?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "1 kcal = 4 186 J."
       }
     ],
     "ledtrad": "<p>Hur många joule är en kalori? Hur beror lyftarbetet på höjden?</p>",
@@ -190360,7 +190388,8 @@ window.BANK = [
       null,
       3,
       null
-    ]
+    ],
+    "kgInstruktion": "1 kcal = 4 186 J."
   },
   {
     "kap": 5,
@@ -199302,7 +199331,7 @@ window.BANK = [
       {
         "txt": "Dubbelt avstånd ger en fjärdedel så stor kraft.",
         "ratt": true,
-        "kommentar": "Både 0,04/0,16 och 0,01/0,04 är 1/4."
+        "kommentar": "Både \\(\\frac{0{,}04}{0{,}16}\\) och \\(\\frac{0{,}01}{0{,}04}\\) är \\(\\frac{1}{4}\\)."
       },
       {
         "txt": "Dubbelt avstånd ger hälften så stor kraft.",
@@ -199349,7 +199378,7 @@ window.BANK = [
       {
         "txt": "F, alltså oförändrad.",
         "ratt": true,
-        "kommentar": "Faktorn 4 från laddningen tar ut faktorn 1/4 från avståndet."
+        "kommentar": "Faktorn 4 från laddningen tar ut faktorn \\(\\frac{1}{4}\\) från avståndet."
       },
       {
         "txt": "2F.",
@@ -201313,7 +201342,22 @@ window.BANK = [
   "traningsniva": 1,
   "arbetsinsats": 1,
   "ledtrad": "<p>Vad innebär större massa när volymen är lika stor?</p>",
-  "alternativ": [{"txt": "A", "ratt": false, "kommentar": "A har densiteten 25/10 = 2,5 g/cm³."}, {"txt": "B", "ratt": true}, {"txt": "C", "ratt": false, "kommentar": "C har densiteten 60/10 = 6,0 g/cm³."}]
+  "alternativ": [
+    {
+      "txt": "A",
+      "ratt": false,
+      "kommentar": "A har densiteten \\(\\frac{25}{10}=2{,}5\\) g/cm³."
+    },
+    {
+      "txt": "B",
+      "ratt": true
+    },
+    {
+      "txt": "C",
+      "ratt": false,
+      "kommentar": "C har densiteten \\(\\frac{60}{10}=6{,}0\\) g/cm³."
+    }
+  ]
 },
 {
   "id": "2.328",
@@ -201420,7 +201464,27 @@ window.BANK = [
   "traningsniva": 2,
   "arbetsinsats": 1,
   "ledtrad": "<p>Vad väger 1 cm³ enligt varje rad i tabellen?</p>",
-  "alternativ": [{"txt": "A", "ratt": false, "kommentar": "A ger 27/10 = 2,7 g/cm³, samma som B och D."}, {"txt": "B", "ratt": false, "kommentar": "B ger 54/20 = 2,7 g/cm³, samma som A och D."}, {"txt": "C", "ratt": true}, {"txt": "D", "ratt": false, "kommentar": "D ger 108/40 = 2,7 g/cm³, samma som A och B."}]
+  "alternativ": [
+    {
+      "txt": "A",
+      "ratt": false,
+      "kommentar": "A ger \\(\\frac{27}{10}=2{,}7\\) g/cm³, samma som B och D."
+    },
+    {
+      "txt": "B",
+      "ratt": false,
+      "kommentar": "B ger \\(\\frac{54}{20}=2{,}7\\) g/cm³, samma som A och D."
+    },
+    {
+      "txt": "C",
+      "ratt": true
+    },
+    {
+      "txt": "D",
+      "ratt": false,
+      "kommentar": "D ger \\(\\frac{108}{40}=2{,}7\\) g/cm³, samma som A och B."
+    }
+  ]
 },
 {
   "id": "2.332",
@@ -205568,7 +205632,7 @@ window.BANK = [
     {
       "txt": "Ämne A",
       "ratt": false,
-      "kommentar": "Efter 2 h har sex halveringstider gått. Bara 1/64, ungefär 1,6 %, återstår."
+      "kommentar": "Efter 2 h har sex halveringstider gått. Bara \\(\\frac{1}{64}\\), ungefär 1,6 %, återstår."
     },
     {
       "txt": "Ämne C",
@@ -206013,7 +206077,7 @@ window.BANK = [
     {
       "txt": "Band A, eftersom det utför mer arbete per sekund.",
       "ratt": true,
-      "kommentar": "6000/12 = 500 W, medan 9000/30 = 300 W."
+      "kommentar": "\\(\\frac{6000}{12}=500\\) W, medan \\(\\frac{9000}{30}=300\\) W."
     },
     {
       "txt": "Det går inte att avgöra utan att veta bandens hastigheter.",
@@ -212912,7 +212976,7 @@ window.BANK = [
       {
         "txt": "A sträcks 2,5 gånger så mycket som B",
         "ratt": true,
-        "kommentar": "A är mjukare. En kraft på 10 N skulle förlänga A med 5 cm och B med 2 cm. Kvoten blir 5/2 = 2,5."
+        "kommentar": "A är mjukare. En kraft på 10 N skulle förlänga A med 5 cm och B med 2 cm. Kvoten blir \\(\\frac{5}{2}=2{,}5\\)."
       },
       {
         "txt": "Båda sträcks lika mycket",
@@ -255749,7 +255813,7 @@ window.BANK = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Jorden kan delas in i en kärna och en mantel runt kärnan, se figuren. Jorden har radien 6 370 km och kärnan radien 3 480 km. Jordens medeldensitet är 5 510 kg/m³ och mantelns medeldensitet är 4 500 kg/m³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 270\" width=\"440\" height=\"270\" role=\"img\" aria-label=\"Genomskärning av jorden i en enkel modell: en kärna med radien 3 480 km och en mantel ut till radien 6 370 km. Manteln har densiteten 4 500 kg/m³. Kärnans densitet är okänd.\" style=\"max-width:100%;height:auto\"><title>Genomskärning av jorden i en enkel modell: en kärna med radien 3 480 km och en mantel ut till radien 6 370 km. Manteln har densiteten 4 500 kg/m³. Kärnans densitet är okänd.</title><rect width=\"440\" height=\"270\" fill=\"#fff\"/><circle cx=\"150\" cy=\"140\" r=\"112\" fill=\"#e7c9a3\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"140\" r=\"61.2\" fill=\"#d9822b\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"262.0\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"150.0\" cy=\"140.0\" r=\"3.5\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"1\"/><text x=\"268.0\" y=\"145.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 370 km</text><line x1=\"150.0\" y1=\"140.0\" x2=\"88.8\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"121.4\" y=\"132.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3 480 km</text><line x1=\"310.0\" y1=\"70.0\" x2=\"177.7\" y2=\"107.8\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"170.0,110.0 176.7,104.3 178.7,111.3\" fill=\"#526777\"/><text x=\"314.0\" y=\"66.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">kärna</text><text x=\"314.0\" y=\"84.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">densitet ?</text><line x1=\"310.0\" y1=\"210.0\" x2=\"239.9\" y2=\"199.2\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"232.0,198.0 240.5,195.7 239.4,202.8\" fill=\"#526777\"/><text x=\"314.0\" y=\"206.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">mantel</text><text x=\"314.0\" y=\"224.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">4 500 kg/m³</text></svg></span><ol type=\"a\"><li>Hur många procent av jordens volym är kärna?</li><li>Vilken medeldensitet har kärnan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&R=6\\,370\\ \\mathrm{km}\\\\&r=3\\,480\\ \\mathrm{km}\\end{aligned}\\]</div><p>Sökt: hur stor del av jordens volym som är kärna.</p></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><p>Kärnans andel är kärnans volym delad med hela jordens volym. Faktorn 4π/3 förkortas bort.</p><div class=\"facit-matte\">\\[\\frac{V_{\\text{kärna}}}{V_{\\text{jord}}}=\\frac{\\frac{4\\pi r^3}{3}}{\\frac{4\\pi R^3}{3}}=\\left(\\frac rR\\right)^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in radierna</p><div class=\"facit-matte\">\\[\\left(\\frac{3\\,480}{6\\,370}\\right)^3\\approx0{,}1630\\]</div><p>Enheterna tar ut varandra, så radierna kan sättas in i km.</p></li><li><p class=\"facit-rubrik\">Volymprocent: \\(\\dfrac{V_{\\text{kärna}}}{V_{\\text{jord}}}\\cdot100\\,\\%\\)</p><div class=\"facit-matte\">\\[0{,}1630\\cdot100\\,\\%\\approx16{,}3\\,\\%\\]</div><p>Kärnan sträcker sig mer än halvvägs ut, men den är ändå bara ungefär en sjättedel av volymen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,3 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\rho_{\\text{jord}}=5\\,510\\ \\mathrm{kg/m^3}\\\\&\\rho_{\\text{mantel}}=4\\,500\\ \\mathrm{kg/m^3}\\end{aligned}\\]</div><p>Kärnan är 16,3 % av jordens volym, så manteln är 83,7 %.</p><p>Sökt: kärnans medeldensitet.</p></li><li><p class=\"facit-rubrik\">Tänk dig 1 m³ av jorden</p><p>Den består av 0,163 m³ kärna och 0,837 m³ mantel, och den har massan 5 510 kg.</p></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><p>Jordens massa är kärnans massa plus mantelns massa.</p><div class=\"facit-matte\">\\[5\\,510=\\rho_{\\text{kärna}}\\cdot0{,}163+4\\,500\\cdot0{,}837\\]</div></li><li><p class=\"facit-rubrik\">Lös ut kärnans densitet</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}163\\,\\rho_{\\text{kärna}}=5\\,510-3766{,}5\\\\&\\rho_{\\text{kärna}}=\\frac{1743{,}5}{0{,}163}\\approx10\\,696\\ \\mathrm{kg/m^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Är svaret rimligt?</p><p>Kärnan får mer än dubbelt så stor densitet som manteln och ungefär fyra gånger så stor som vanligt berg (cirka 2 700 kg/m³). Det stämmer med att kärnan till största delen är järn och nickel, som pressas ihop av det höga trycket djupt inne i jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1·10⁴ kg/m³, alltså cirka 11 000 kg/m³.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&R=6\\,370\\ \\mathrm{km}\\\\&r=3\\,480\\ \\mathrm{km}\\end{aligned}\\]</div><p>Sökt: hur stor del av jordens volym som är kärna.</p></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><p>Kärnans andel är kärnans volym delad med hela jordens volym. Faktorn \\(\\frac{4\\pi}{3}\\) förkortas bort.</p><div class=\"facit-matte\">\\[\\frac{V_{\\text{kärna}}}{V_{\\text{jord}}}=\\frac{\\frac{4\\pi r^3}{3}}{\\frac{4\\pi R^3}{3}}=\\left(\\frac rR\\right)^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in radierna</p><div class=\"facit-matte\">\\[\\left(\\frac{3\\,480}{6\\,370}\\right)^3\\approx0{,}1630\\]</div><p>Enheterna tar ut varandra, så radierna kan sättas in i km.</p></li><li><p class=\"facit-rubrik\">Volymprocent: \\(\\dfrac{V_{\\text{kärna}}}{V_{\\text{jord}}}\\cdot100\\,\\%\\)</p><div class=\"facit-matte\">\\[0{,}1630\\cdot100\\,\\%\\approx16{,}3\\,\\%\\]</div><p>Kärnan sträcker sig mer än halvvägs ut, men den är ändå bara ungefär en sjättedel av volymen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,3 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\rho_{\\text{jord}}=5\\,510\\ \\mathrm{kg/m^3}\\\\&\\rho_{\\text{mantel}}=4\\,500\\ \\mathrm{kg/m^3}\\end{aligned}\\]</div><p>Kärnan är 16,3 % av jordens volym, så manteln är 83,7 %.</p><p>Sökt: kärnans medeldensitet.</p></li><li><p class=\"facit-rubrik\">Tänk dig 1 m³ av jorden</p><p>Den består av 0,163 m³ kärna och 0,837 m³ mantel, och den har massan 5 510 kg.</p></li><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><p>Jordens massa är kärnans massa plus mantelns massa.</p><div class=\"facit-matte\">\\[5\\,510=\\rho_{\\text{kärna}}\\cdot0{,}163+4\\,500\\cdot0{,}837\\]</div></li><li><p class=\"facit-rubrik\">Lös ut kärnans densitet</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}163\\,\\rho_{\\text{kärna}}=5\\,510-3766{,}5\\\\&\\rho_{\\text{kärna}}=\\frac{1743{,}5}{0{,}163}\\approx10\\,696\\ \\mathrm{kg/m^3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Är svaret rimligt?</p><p>Kärnan får mer än dubbelt så stor densitet som manteln och ungefär fyra gånger så stor som vanligt berg (cirka 2 700 kg/m³). Det stämmer med att kärnan till största delen är järn och nickel, som pressas ihop av det höga trycket djupt inne i jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1·10⁴ kg/m³, alltså cirka 11 000 kg/m³.</p></div></div></div></div>",
     "ledtrad": "<p>Jordens massa är kärnans massa plus mantelns massa. Hur stor del av jordens volym är kärna?</p>",
     "rättSvar": [
       16.30494862879369,
@@ -255784,7 +255848,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur många procent av jordens volym är kärna?",
         "t": "<p>Jorden kan delas in i en kärna och en mantel runt kärnan, se figuren. Jorden har radien 6 370 km och kärnan radien 3 480 km. Jordens medeldensitet är 5 510 kg/m³ och mantelns medeldensitet är 4 500 kg/m³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 270\" width=\"440\" height=\"270\" role=\"img\" aria-label=\"Genomskärning av jorden i en enkel modell: en kärna med radien 3 480 km och en mantel ut till radien 6 370 km. Manteln har densiteten 4 500 kg/m³. Kärnans densitet är okänd.\" style=\"max-width:100%;height:auto\"><title>Genomskärning av jorden i en enkel modell: en kärna med radien 3 480 km och en mantel ut till radien 6 370 km. Manteln har densiteten 4 500 kg/m³. Kärnans densitet är okänd.</title><rect width=\"440\" height=\"270\" fill=\"#fff\"/><circle cx=\"150\" cy=\"140\" r=\"112\" fill=\"#e7c9a3\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"140\" r=\"61.2\" fill=\"#d9822b\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"140.0\" x2=\"262.0\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"150.0\" cy=\"140.0\" r=\"3.5\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"1\"/><text x=\"268.0\" y=\"145.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 370 km</text><line x1=\"150.0\" y1=\"140.0\" x2=\"88.8\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"121.4\" y=\"132.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3 480 km</text><line x1=\"310.0\" y1=\"70.0\" x2=\"177.7\" y2=\"107.8\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"170.0,110.0 176.7,104.3 178.7,111.3\" fill=\"#526777\"/><text x=\"314.0\" y=\"66.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">kärna</text><text x=\"314.0\" y=\"84.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">densitet ?</text><line x1=\"310.0\" y1=\"210.0\" x2=\"239.9\" y2=\"199.2\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"232.0,198.0 240.5,195.7 239.4,202.8\" fill=\"#526777\"/><text x=\"314.0\" y=\"206.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\">mantel</text><text x=\"314.0\" y=\"224.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">4 500 kg/m³</text></svg></span><p>Hur många procent av jordens volym är kärna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&R=6\\,370\\ \\mathrm{km}\\\\&r=3\\,480\\ \\mathrm{km}\\end{aligned}\\]</div><p>Sökt: hur stor del av jordens volym som är kärna.</p></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><p>Kärnans andel är kärnans volym delad med hela jordens volym. Faktorn 4π/3 förkortas bort.</p><div class=\"facit-matte\">\\[\\frac{V_{\\text{kärna}}}{V_{\\text{jord}}}=\\frac{\\frac{4\\pi r^3}{3}}{\\frac{4\\pi R^3}{3}}=\\left(\\frac rR\\right)^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in radierna</p><div class=\"facit-matte\">\\[\\left(\\frac{3\\,480}{6\\,370}\\right)^3\\approx0{,}1630\\]</div><p>Enheterna tar ut varandra, så radierna kan sättas in i km.</p></li><li><p class=\"facit-rubrik\">Volymprocent: \\(\\dfrac{V_{\\text{kärna}}}{V_{\\text{jord}}}\\cdot100\\,\\%\\)</p><div class=\"facit-matte\">\\[0{,}1630\\cdot100\\,\\%\\approx16{,}3\\,\\%\\]</div><p>Kärnan sträcker sig mer än halvvägs ut, men den är ändå bara ungefär en sjättedel av volymen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,3 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&R=6\\,370\\ \\mathrm{km}\\\\&r=3\\,480\\ \\mathrm{km}\\end{aligned}\\]</div><p>Sökt: hur stor del av jordens volym som är kärna.</p></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><p>Kärnans andel är kärnans volym delad med hela jordens volym. Faktorn \\(\\frac{4\\pi}{3}\\) förkortas bort.</p><div class=\"facit-matte\">\\[\\frac{V_{\\text{kärna}}}{V_{\\text{jord}}}=\\frac{\\frac{4\\pi r^3}{3}}{\\frac{4\\pi R^3}{3}}=\\left(\\frac rR\\right)^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in radierna</p><div class=\"facit-matte\">\\[\\left(\\frac{3\\,480}{6\\,370}\\right)^3\\approx0{,}1630\\]</div><p>Enheterna tar ut varandra, så radierna kan sättas in i km.</p></li><li><p class=\"facit-rubrik\">Volymprocent: \\(\\dfrac{V_{\\text{kärna}}}{V_{\\text{jord}}}\\cdot100\\,\\%\\)</p><div class=\"facit-matte\">\\[0{,}1630\\cdot100\\,\\%\\approx16{,}3\\,\\%\\]</div><p>Kärnan sträcker sig mer än halvvägs ut, men den är ändå bara ungefär en sjättedel av volymen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,3 %.</p></div>",
         "ledtrad": "<p>Hur beror ett klots volym på radien? Jämför kärnans volym med hela jordens.</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -276035,7 +276099,7 @@ window.BANK = [
       {
         "txt": "Lamporna har samma verkningsgrad",
         "ratt": false,
-        "kommentar": "A: 6/60 = 0,10. B: 4/10 = 0,40. De är olika."
+        "kommentar": "A: \\(\\frac{6}{60}=0{,}10\\). B: \\(\\frac{4}{10}=0{,}40\\). De är olika."
       }
     ],
     "visaAlternativ": true,

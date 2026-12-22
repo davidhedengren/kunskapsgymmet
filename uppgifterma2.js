@@ -29882,7 +29882,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "bestäm p och q",
     "t": "<p>Ekvationen \\(x^2-6x+5=0\\) ska lösas med pq-formeln. Vilka värden har \\(p\\) och \\(q\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalform: \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2+(-6)x+5=0\\quad\\Rightarrow\\quad p=-6,\\ q=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-6,\\ q=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln används på formen \\(x^2+px+q=0\\)</p><p>Skriv minustecknet som en del av koefficienten:</p><div class=\"facit-matte\">\\[x^2+(-6)x+5=0\\]</div></li><li><p class=\"facit-rubrik\">Tecknet hör till talet: \\(-6x\\) ger \\(p=-6\\)</p><p>Konstanttermen är \\(+5\\), så \\(q=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=-6\\) och \\(q=5\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "begrepp"
@@ -29914,7 +29914,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "p",
       "q"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1013",
@@ -29929,7 +29930,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "delarna i pq-formeln",
     "t": "<p>Ekvationen \\(x^2-8x+7=0\\) ska lösas med pq-formeln. Beräkna \\(-\\dfrac p2\\) och \\(\\left(\\dfrac p2\\right)^2-q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p=-8,\\quad q=7\\]</div></li><li><div class=\"facit-matte\">\\[-\\frac p2=4\\]</div></li><li><div class=\"facit-matte\">\\[\\left(\\frac p2\\right)^2-q=16-7=9\\]</div></li><li><p>Lösningarna blir \\(x=4\\pm3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 och 9</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=-8\\) och \\(q=7\\).</p></li><li><p class=\"facit-rubrik\">Första termen: \\(-\\frac{p}{2}=-\\frac{-8}{2}\\)</p><div class=\"facit-matte\">\\[-\\frac{p}{2}=4\\]</div></li><li><p class=\"facit-rubrik\">Under rottecknet: \\(\\left(\\frac{p}{2}\\right)^2-q=(-4)^2-7\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{p}{2}\\right)^2-q=16-7=9\\]</div><p>Lösningarna blir alltså \\(x=4\\pm3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{p}{2}=4\\) och \\(\\left(\\frac{p}{2}\\right)^2-q=9\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "begrepp",
@@ -29944,7 +29945,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>\\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p>",
+    "ledtrad": "<p><p>Läs av \\(p\\) och \\(q\\) med tecken. Halva \\(p\\) i kvadrat, minus \\(q\\), står under rottecknet.</p></p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       4,
@@ -29962,7 +29963,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "−p/2",
       "(p/2)² − q"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1014",
@@ -29977,7 +29979,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "dela med koefficienten först",
     "t": "<p>Ekvationen \\(2x^2+8x-10=0\\) ska lösas med pq-formeln. Vilken ekvation ska du använda formeln på?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela alla termer med 2 så att koefficienten framför \\(x^2\\) blir 1.</p></li><li><div class=\"facit-matte\">\\[x^2+4x-5=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x-5=0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln kräver att koefficienten framför \\(x^2\\) är 1</p><p>Här är koefficienten 2.</p></li><li><p class=\"facit-rubrik\">Dela alla tre termerna med 2</p><div class=\"facit-matte\">\\[\\frac{2x^2}{2}+\\frac{8x}{2}-\\frac{10}{2}=0\\]</div><div class=\"facit-matte\">\\[x^2+4x-5=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x-5=0\\)</p></div>",
     "familj": "Ekvationer där x²-termen har en koefficient",
     "formaga": [
       "begrepp"
@@ -29988,7 +29990,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>pq-formeln kräver att koefficienten framför x² är 1.</p>",
+    "ledtrad": "<p><p>Pq-formeln kräver att koefficienten framför \\(x^2\\) är 1.</p></p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -30012,7 +30014,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Konstanttermen ska också delas med 2."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1015",
@@ -30027,7 +30030,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "pq-formeln med heltalsrötter",
     "t": "<p>Bestäm alla \\(x\\) som uppfyller \\(x^2+2x-15=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+15}\\]</div></li><li><div class=\"facit-matte\">\\[=-1\\pm4\\]</div></li><li><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=-5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=2\\) och \\(q=-15\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=-1\\)</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+15}\\]</div><div class=\"facit-matte\">\\[x=-1\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(-1+4\\) och \\(-1-4\\)</p><div class=\"facit-matte\">\\[x=-1+4=3\\]</div><div class=\"facit-matte\">\\[x=-1-4=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=-5\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur"
@@ -30038,7 +30041,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>\\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p>",
+    "ledtrad": "<p><p>Jämför med \\(x^2+px+q=0\\). Eftersom \\(q\\) är negativt blir talet under rottecknet större än \\(\\left(\\frac{p}{2}\\right)^2\\).</p></p>",
     "svarstyp": "mängd",
     "rättSvar": [
       3,
@@ -30056,7 +30059,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1016",
@@ -30071,7 +30075,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "två positiva rötter",
     "t": "<p>Lös ekvationen \\(x^2-10x+16=0\\) med pq-formeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x=5\\pm\\sqrt{25-16}\\]</div></li><li><div class=\"facit-matte\">\\[=5\\pm3\\]</div></li><li><div class=\"facit-matte\">\\[x=8\\quad\\text{eller}\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\) eller \\(x=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=-10\\) och \\(q=16\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=5\\)</p><div class=\"facit-matte\">\\[x=5\\pm\\sqrt{25-16}\\]</div><div class=\"facit-matte\">\\[x=5\\pm3\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(5+3\\) och \\(5-3\\)</p><div class=\"facit-matte\">\\[x=5-3=2\\]</div><div class=\"facit-matte\">\\[x=5+3=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=2\\)</p><div class=\"facit-matte\">\\[4-20+16=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) eller \\(x=8\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur"
@@ -30082,7 +30086,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>\\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p>",
+    "ledtrad": "<p><p>Vilket tecken får \\(-\\frac{p}{2}\\) när koefficienten framför \\(x\\) är negativ?</p></p>",
     "svarstyp": "mängd",
     "rättSvar": [
       2,
@@ -30100,7 +30104,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1017",
@@ -30115,7 +30120,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "dubbelrot",
     "t": "<p>Ekvationen \\(x^2+6x+9=0\\) har bara en lösning. Bestäm den.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2+6x+9=0,\\quad p=6,\\ q=9\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9-9}=-3\\pm0=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=6\\) och \\(q=9\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=-3\\)</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9-9}\\]</div><div class=\"facit-matte\">\\[x=-3\\pm0\\]</div></li><li><p class=\"facit-rubrik\">Under rottecknet står 0, så plus och minus ger samma tal</p><div class=\"facit-matte\">\\[x=-3\\]</div><p>Kontroll: \\(x^2+6x+9=(x+3)^2\\), som bara är 0 när \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur"
@@ -30130,7 +30135,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -3,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1018",
@@ -30145,7 +30151,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "negativt under rottecknet",
     "t": "<p>När Sam använder pq-formeln på \\(x^2+2x+5=0\\) får han \\(x=-1\\pm\\sqrt{-4}\\). Hur många reella lösningar har ekvationen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten ur ett negativt tal är inte ett reellt tal</p><p>\\(\\sqrt{-4}\\) saknas bland de reella talen, så ekvationen har inga reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inga reella lösningar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln gav \\(\\sqrt{-4}\\) under rottecknet</p><p>Talet under rottecknet är negativt.</p></li><li><p class=\"facit-rubrik\">Inget reellt tal i kvadrat blir negativt</p><p>\\(\\sqrt{-4}\\) finns inte bland de reella talen, så ekvationen har inga reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inga reella lösningar</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "begrepp"
@@ -30175,7 +30181,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det kräver ett positivt tal under rottecknet."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1019",
@@ -30191,7 +30198,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "exakt svar med rot",
     "t": "<p>Lös ekvationen \\(x^2-4x-1=0\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x^2-4x-1=0,\\quad p=-4,\\ q=-1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+1}=2\\pm\\sqrt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2+\\sqrt5\\) eller \\(x=2-\\sqrt5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=-4\\) och \\(q=-1\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=2\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+1}\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt5\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt5\\) är inget heltal, så roten står kvar</p><div class=\"facit-matte\">\\[x=2+\\sqrt5\\]</div><div class=\"facit-matte\">\\[x=2-\\sqrt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2+\\sqrt5\\) eller \\(x=2-\\sqrt5\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur"
@@ -30202,7 +30209,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>\\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p>",
+    "ledtrad": "<p><p>Talet under rottecknet blir inte en kvadrat. Låt roten stå kvar i svaret.</p></p>",
     "svarstyp": "mängd",
     "rättSvar": [
       "2+sqrt(5)",
@@ -30220,7 +30227,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1020",
@@ -30236,7 +30244,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "svar med decimaler",
     "t": "<p>Bestäm lösningarna till \\(x^2+3x-2=0\\) med pq-formeln.</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x=-1{,}5\\pm\\sqrt{2{,}25+2}=-1{,}5\\pm\\sqrt{4{,}25}\\]</div></li><li><div class=\"facit-matte\">\\[x\\approx0{,}56\\quad\\text{eller}\\quad x\\approx-3{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx0{,}56\\) eller \\(x\\approx-3{,}56\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=3\\) och \\(q=-2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=-1{,}5\\)</p><div class=\"facit-matte\">\\[x=-1{,}5\\pm\\sqrt{2{,}25+2}\\]</div><div class=\"facit-matte\">\\[x=-1{,}5\\pm\\sqrt{4{,}25}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut med räknare: \\(\\sqrt{4{,}25}\\approx2{,}062\\)</p><div class=\"facit-matte\">\\[x\\approx-1{,}5+2{,}062\\approx0{,}56\\]</div><div class=\"facit-matte\">\\[x\\approx-1{,}5-2{,}062\\approx-3{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx0{,}56\\) eller \\(x\\approx-3{,}56\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur"
@@ -30247,7 +30255,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>\\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p>",
+    "ledtrad": "<p><p>Halva \\(p\\) blir ett decimaltal. Samla allt under rottecknet innan du tar roten med räknare.</p></p>",
     "svarstyp": "mängd",
     "rättSvar": [
       0.56,
@@ -30265,7 +30273,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1021",
@@ -30280,7 +30289,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "dela med 3 och lös",
     "t": "<p>Ekvationen \\(3x^2-12x+9=0\\) har två lösningar. Bestäm dem.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela med 3:</p></li><li><div class=\"facit-matte\">\\[x^2-4x+3=0\\]</div></li><li><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div></li><li><div class=\"facit-matte\">\\[x=3\\quad\\text{eller}\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela alla termer med 3 så att \\(x^2\\) får koefficienten 1</p><div class=\"facit-matte\">\\[x^2-4x+3=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=-4\\) och \\(q=3\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=2\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}\\]</div><div class=\"facit-matte\">\\[x=2\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(2+1\\) och \\(2-1\\)</p><div class=\"facit-matte\">\\[x=2-1=1\\]</div><div class=\"facit-matte\">\\[x=2+1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=3\\)</p></div>",
     "familj": "Ekvationer där x²-termen har en koefficient",
     "formaga": [
       "procedur"
@@ -30309,7 +30318,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1022",
@@ -30324,7 +30334,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "skriv om till normalform först",
     "t": "<p>Lös ekvationen \\(x^2=4x+12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x^2-4x-12=0\\]</div></li><li><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+12}=2\\pm4\\]</div></li><li><div class=\"facit-matte\">\\[x=6\\quad\\text{eller}\\quad x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) eller \\(x=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(4x+12\\) från båda leden</p><div class=\"facit-matte\">\\[x^2-4x-12=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=-4\\) och \\(q=-12\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=2\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+12}\\]</div><div class=\"facit-matte\">\\[x=2\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(2+4\\) och \\(2-4\\)</p><div class=\"facit-matte\">\\[x=2+4=6\\]</div><div class=\"facit-matte\">\\[x=2-4=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x^2=4x+12\\) med \\(x=-2\\)</p><div class=\"facit-matte\">\\[(-2)^2=4\\]</div><div class=\"facit-matte\">\\[4\\cdot(-2)+12=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) eller \\(x=-2\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur"
@@ -30353,7 +30363,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1023",
@@ -30368,7 +30379,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "hitta felet i pq-formeln",
     "t": "<p>Ella löser \\(x^2+6x-16=0\\) och skriver \\[x=3\\pm\\sqrt{9+16}.\\] Vad är fel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(p=6\\) ger \\(-\\dfrac p2=-3\\).</p></li><li><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9+16}=-3\\pm5\\]</div></li><li><p>Lösningarna är \\(x=2\\) och \\(x=-8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ska stå \\(-3\\) framför ±.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Här är \\(p=6\\), så \\(-\\frac{p}{2}=-3\\)</p><p>Ella har glömt minustecknet framför \\(\\frac{p}{2}\\).</p></li><li><p class=\"facit-rubrik\">Rätt insättning</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9+16}\\]</div><div class=\"facit-matte\">\\[x=-3\\pm5\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(-3+5\\) och \\(-3-5\\)</p><p>Lösningarna är \\(x=2\\) och \\(x=-8\\).</p><div class=\"facit-matte\">\\[2^2+6\\cdot2-16=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ska stå \\(-3\\) framför ±.</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "begrepp"
@@ -30403,7 +30414,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Kontrollera tecknet på \\(-\\dfrac p2\\)."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1024",
@@ -54845,7 +54857,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "rektangelns sidor ur arean",
     "t": "<p>En rektangel är 3 cm längre än den är bred. Arean är 40 cm².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"190\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"En rektangel med arean 40 kvadratcentimeter. Bredden är x och längden är x + 3.\"><title>En rektangel med arean 40 kvadratcentimeter. Bredden är x och längden är x + 3.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"80\" y=\"40\" width=\"200\" height=\"110\" fill=\"#eef5f9\" stroke=\"#216d87\" stroke-width=\"2.5\"/><text x=\"180.0\" y=\"101.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\" font-weight=\"bold\">40 cm²</text><text x=\"180.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">x + 3</text><text x=\"64.0\" y=\"101.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">x</text></svg></span><p>Bestäm rektangelns bredd och längd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är bredd gånger längd</p><div class=\"facit-matte\">\\[x(x+3)=40\\]</div></li><li><p class=\"facit-rubrik\">Skriv ekvationen på formen \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2+3x-40=0\\]</div></li><li><p class=\"facit-rubrik\">Lös med pq-formeln, där \\(p=3\\) och \\(q=-40\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}x=-\\frac32\\pm\\sqrt{\\frac94+\\frac{160}4}\\\\=-\\frac32\\pm\\frac{13}2\\end{gathered}\\]</div><p>Lösningarna är \\(x=5\\) och \\(x=-8\\).</p></li><li><p class=\"facit-rubrik\">En sida kan inte vara negativ</p><p>Bredden är 5 cm och längden 5 + 3 = 8 cm. Kontroll: \\(5\\cdot8=40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 5 cm och längden 8 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla bredden \\(x\\) cm. Längden är \\(x+3\\) cm</p><p>Arean är bredd gånger längd:</p><div class=\"facit-matte\">\\[x(x+3)=40\\]</div></li><li><p class=\"facit-rubrik\">Skriv ekvationen på formen \\(x^2+px+q=0\\)</p><div class=\"facit-matte\">\\[x^2+3x-40=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=3\\) och \\(q=-40\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=-\\frac{3}{2}\\)</p><div class=\"facit-matte\">\\[x=-\\frac{3}{2}\\pm\\sqrt{\\frac{9}{4}+\\frac{160}{4}}\\]</div><div class=\"facit-matte\">\\[x=-\\frac{3}{2}\\pm\\frac{13}{2}\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=5\\) och \\(x=-8\\)</p><p>En sida kan inte vara negativ, så bredden är 5 cm och längden \\(5+3=8\\) cm.</p><div class=\"facit-matte\">\\[5\\cdot8=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden är 5 cm och längden 8 cm.</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur"
@@ -54877,7 +54889,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1218",
@@ -54893,7 +54906,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "produkt som är lika med 4",
     "t": "<p>Lös ekvationen \\((x-1)(x-3)=4\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerledet är 4, inte 0, så multiplicera först ut</p><div class=\"facit-matte\">\\[x^2-4x+3=4\\]</div></li><li><p class=\"facit-rubrik\">Samla allt i vänsterledet</p><div class=\"facit-matte\">\\[x^2-4x-1=0\\]</div></li><li><p class=\"facit-rubrik\">Lös med pq-formeln, där \\(p=-4\\) och \\(q=-1\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+1}=2\\pm\\sqrt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2+\\sqrt5\\) eller \\(x=2-\\sqrt5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerledet är 4, inte 0, så multiplicera först ut</p><div class=\"facit-matte\">\\[x^2-4x+3=4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[x^2-4x-1=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=-4\\) och \\(q=-1\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=2\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+1}\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2+\\sqrt5\\) eller \\(x=2-\\sqrt5\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur",
@@ -54920,7 +54933,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "x",
       "x"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1219",
@@ -54935,7 +54949,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "konstanten ger exakt en lösning",
     "t": "<p>Ekvationen \\(x^2+6x+c=0\\) har exakt en lösning. Bestäm \\(c\\) och lösningen \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv upp pq-formeln med \\(p=6\\) och \\(q=c\\)</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9-c}\\]</div></li><li><p class=\"facit-rubrik\">Det blir bara en lösning när rotuttrycket är 0</p><p>Om rotuttrycket är 0 ger plus och minus samma värde.</p><div class=\"facit-matte\">\\[9-c=0\\quad\\Rightarrow\\quad c=9\\]</div></li><li><p class=\"facit-rubrik\">Bestäm lösningen</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt0=-3\\]</div><p>Kontroll: \\(x^2+6x+9=(x+3)^2\\), som bara är 0 när \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=9\\) och \\(x=-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=6\\) och \\(q=c\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=-3\\)</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9-c}\\]</div></li><li><p class=\"facit-rubrik\">En enda lösning när talet under rottecknet är 0</p><p>Då ger plus och minus samma värde.</p><div class=\"facit-matte\">\\[9-c=0\\]</div><div class=\"facit-matte\">\\[c=9\\]</div></li><li><p class=\"facit-rubrik\">Lösningen är \\(-\\frac{p}{2}\\)</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt0=-3\\]</div><p>Kontroll: \\(x^2+6x+9=(x+3)^2\\), som bara är 0 när \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=9\\) och \\(x=-3\\)</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "begrepp",
@@ -54969,7 +54983,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1220",
@@ -54984,7 +54999,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "en lösning är känd",
     "t": "<p>\\(x=2\\) är en lösning till ekvationen \\(x^2+bx-14=0\\). Bestäm \\(b\\) och ekvationens andra lösning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En lösning gör vänsterledet lika med 0</p><div class=\"facit-matte\">\\[\\begin{gathered}2^2+2b-14=0\\quad \\Rightarrow 2b=10\\\\\\Rightarrow b=5\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Lös hela ekvationen \\(x^2+5x-14=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[\\begin{gathered}x=-\\frac52\\pm\\sqrt{\\frac{25}4+\\frac{56}4}\\\\=-\\frac52\\pm\\frac92\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Den ena lösningen är den kända</p><p>Plustecknet ger \\(x=2\\), och minustecknet ger \\(x=-7\\). Kontroll: \\((-7)^2+5\\cdot(-7)-14=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=5\\), och den andra lösningen är \\(x=-7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=2\\) gör vänsterledet lika med 0</p><div class=\"facit-matte\">\\[2^2+2b-14=0\\]</div><div class=\"facit-matte\">\\[2b=10\\]</div><div class=\"facit-matte\">\\[b=5\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=5\\) och \\(q=-14\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=-\\frac{5}{2}\\)</p><div class=\"facit-matte\">\\[x=-\\frac{5}{2}\\pm\\sqrt{\\frac{25}{4}+\\frac{56}{4}}\\]</div><div class=\"facit-matte\">\\[x=-\\frac{5}{2}\\pm\\frac{9}{2}\\]</div></li><li><p class=\"facit-rubrik\">Plustecknet ger den kända lösningen \\(x=2\\)</p><p>Minustecknet ger den andra:</p><div class=\"facit-matte\">\\[x=-\\frac{5}{2}-\\frac{9}{2}=-7\\]</div><div class=\"facit-matte\">\\[(-7)^2+5\\cdot(-7)-14=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=5\\), och den andra lösningen är \\(x=-7\\).</p></div>",
     "familj": "Lösa med pq-formeln",
     "formaga": [
       "procedur"
@@ -55016,7 +55031,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1221",
@@ -55030,9 +55046,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "typ": "fel när pq-formeln används direkt",
-    "t": "<p>Oscar löser ekvationen \\(2x^2-8x+6=0\\) så här:</p><p>\\[p=-8,\\ q=6:\\quad x=4\\pm\\sqrt{16-6}=4\\pm\\sqrt{10}\\]</p><p>Vad är felet?</p>",
+    "t": "<p>Oscar löser ekvationen \\(2x^2-8x+6=0\\) så här:</p><p>\\[p=-8,\\ q=6\\]</p><p>\\[x=4\\pm\\sqrt{16-6}=4\\pm\\sqrt{10}\\]</p><p>Vad är felet?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln kräver att koefficienten framför \\(x^2\\) är 1</p><p>Ekvationen har 2 framför \\(x^2\\). Man måste först dela hela ekvationen med 2, annars blir p och q fel.</p></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x^2-4x+3=0\\]</div></li><li><p class=\"facit-rubrik\">Använd pq-formeln med \\(p=-4\\) och \\(q=3\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div><p>Lösningarna är \\(x=1\\) och \\(x=3\\). Kontroll: \\(2\\cdot1-8+6=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven har inte delat med 2 först. Rätt lösning är \\(x=1\\) eller \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pq-formeln kräver att koefficienten framför \\(x^2\\) är 1</p><p>Ekvationen har 2 framför \\(x^2\\). Oscar läste av \\(p\\) och \\(q\\) utan att dela med 2 först.</p></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x^2-4x+3=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=-4\\) och \\(q=3\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=2\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}\\]</div><div class=\"facit-matte\">\\[x=2\\pm1\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=1\\) och \\(x=3\\)</p><div class=\"facit-matte\">\\[2\\cdot1^2-8\\cdot1+6=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oscar har inte delat med 2 först. Rätt lösning är \\(x=1\\) eller \\(x=3\\).</p></div>",
     "familj": "Ekvationer där x²-termen har en koefficient",
     "formaga": [
       "begrepp",
@@ -55068,7 +55084,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Sätt in x = 1: 2 − 8 + 6 = 0. Ekvationen har alltså lösningen 1, som eleven inte fick."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1222",
@@ -55084,7 +55101,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "koefficient framför x² ger bråk",
     "t": "<p>Lös ekvationen \\(3x^2=2(x+4)\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut och samla alla termer i vänsterledet</p><div class=\"facit-matte\">\\[3x^2-2x-8=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3 så att \\(x^2\\)-termen får koefficienten 1</p><div class=\"facit-matte\">\\[x^2-\\frac23x-\\frac83=0\\]</div></li><li><p class=\"facit-rubrik\">Lös med pq-formeln, där \\(p=-\\frac23\\) och \\(q=-\\frac83\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}x=\\frac13\\pm\\sqrt{\\frac19+\\frac{24}9}\\\\=\\frac13\\pm\\frac53\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla 6/3 och kontrollera lösningen x = 2</p><p>\\(x=\\frac63=2\\) och \\(x=-\\frac43\\). Kontroll: \\(3\\cdot2^2=12\\) och \\(2(2+4)=12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) eller \\(x=-\\frac43\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut högerledet och samla alla termer i vänsterledet</p><div class=\"facit-matte\">\\[3x^2=2x+8\\]</div><div class=\"facit-matte\">\\[3x^2-2x-8=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3 så att \\(x^2\\) får koefficienten 1</p><div class=\"facit-matte\">\\[x^2-\\frac{2}{3}x-\\frac{8}{3}=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=-\\frac{2}{3}\\) och \\(q=-\\frac{8}{3}\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac{p}{2}=\\frac{1}{3}\\)</p><div class=\"facit-matte\">\\[x=\\frac{1}{3}\\pm\\sqrt{\\frac{1}{9}+\\frac{24}{9}}\\]</div><div class=\"facit-matte\">\\[x=\\frac{1}{3}\\pm\\frac{5}{3}\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(\\frac{1}{3}+\\frac{5}{3}\\) och \\(\\frac{1}{3}-\\frac{5}{3}\\)</p><div class=\"facit-matte\">\\[x=\\frac{6}{3}=2\\]</div><div class=\"facit-matte\">\\[x=-\\frac{4}{3}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=2\\) i \\(3x^2=2(x+4)\\)</p><div class=\"facit-matte\">\\[3\\cdot2^2=12\\]</div><div class=\"facit-matte\">\\[2(2+4)=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\) eller \\(x=-\\frac43\\)</p></div>",
     "familj": "Ekvationer där x²-termen har en koefficient",
     "formaga": [
       "procedur"
@@ -55110,7 +55127,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "x",
       "x"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1235",

@@ -224784,7 +224784,7 @@ window.BANK = [
     "niva": "E",
     "typ": "kol och väte i stora stjärnor",
     "poang": "(1/0/0)",
-    "t": "<p>I stora stjärnor sker bland annat reaktionen \\[{}^{12}\\mathrm C+{}^{1}\\mathrm H\\rightarrow{}^{13}\\mathrm N+\\gamma.\\] Kol-12 har atommassan 12,000000 u, väte 1,007825 u och kväve-13 13,005739 u. Hur mycket energi frigörs?</p>",
+    "t": "<p>I stora stjärnor kan följande reaktion ske. \\[{}^{12}\\mathrm C+{}^{1}\\mathrm H\\rightarrow{}^{13}\\mathrm N+\\gamma.\\] Atommassorna är 12,000000 u för kol-12, 1,007825 u för väte och 13,005739 u för kväve-13. Hur mycket energi frigörs?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}m_{\\text{före}}:\\ 12{,}000000\\ \\mathrm u\\ \\text{och}\\ 1{,}007825\\ \\mathrm u\\\\m_{\\text{efter}}=13{,}005739\\ \\mathrm u\\\\\\text{Sökt: frigjord energi }E\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Massminskning: \\(\\Delta m=m_{\\text{före}}-m_{\\text{efter}}\\)</p><div class=\"facit-matte\">\\[\\Delta m=12{,}000000+1{,}007825-13{,}005739=0{,}002086\\ \\mathrm u\\]</div></li><li><p class=\"facit-rubrik\">Massa och energi: \\(E=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E=0{,}002086\\cdot931{,}5\\ \\mathrm{MeV}\\approx1{,}94\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,94 MeV.</p></div>",
     "familj": "Fusion och energi",
     "familjNyckel": "fusion__fusion_och_energi",

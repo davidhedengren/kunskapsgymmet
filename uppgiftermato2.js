@@ -1377,8 +1377,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm exakt.</p><p>a) \\(\\sin210^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos300^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan135^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos180^\\circ+\\sin270^\\circ\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(210^\\circ=180^\\circ+30^\\circ\\) ligger i tredje kvadranten</p><p>Där är sinus (y-koordinaten) negativ.</p></li><li><p class=\"facit-rubrik\">Referensvinkeln \\(30^\\circ\\): \\(\\sin30^\\circ=\\tfrac12\\)</p><div class=\"facit-matte\">\\[\\sin210^\\circ=-\\sin30^\\circ=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac12\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(300^\\circ=360^\\circ-60^\\circ\\) ligger i fjärde kvadranten</p><p>Där är cosinus (x-koordinaten) positiv.</p></li><li><p class=\"facit-rubrik\">Referensvinkeln \\(60^\\circ\\): \\(\\cos60^\\circ=\\tfrac12\\)</p><div class=\"facit-matte\">\\[\\cos300^\\circ=\\cos60^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(135^\\circ=180^\\circ-45^\\circ\\) ligger i andra kvadranten</p><p>Sinus är positiv och cosinus negativ, så tangens är negativ.</p></li><li><p class=\"facit-rubrik\">Samma belopp som \\(\\tan45^\\circ=1\\)</p><div class=\"facit-matte\">\\[\\tan135^\\circ=-\\tan45^\\circ=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten vid \\(180^\\circ\\) är \\((-1,\\ 0)\\)</p><div class=\"facit-matte\">\\[\\cos180^\\circ=-1\\]</div></li><li><p class=\"facit-rubrik\">Punkten vid \\(270^\\circ\\) är \\((0,\\ -1)\\)</p><div class=\"facit-matte\">\\[\\sin270^\\circ=-1\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de två värdena</p><div class=\"facit-matte\">\\[\\cos180^\\circ+\\sin270^\\circ=-1+(-1)=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div></div>",
+    "t": "<p>Bestäm exakt.</p><p>a) \\(\\sin210^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos300^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan315^\\circ\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos180^\\circ+\\sin270^\\circ\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(210^\\circ=180^\\circ+30^\\circ\\) ligger i tredje kvadranten</p><p>Där är sinus (y-koordinaten) negativ.</p></li><li><p class=\"facit-rubrik\">Referensvinkeln \\(30^\\circ\\): \\(\\sin30^\\circ=\\tfrac12\\)</p><div class=\"facit-matte\">\\[\\sin210^\\circ=-\\sin30^\\circ=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac12\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(300^\\circ=360^\\circ-60^\\circ\\) ligger i fjärde kvadranten</p><p>Där är cosinus (x-koordinaten) positiv.</p></li><li><p class=\"facit-rubrik\">Referensvinkeln \\(60^\\circ\\): \\(\\cos60^\\circ=\\tfrac12\\)</p><div class=\"facit-matte\">\\[\\cos300^\\circ=\\cos60^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(315^\\circ=360^\\circ-45^\\circ\\) ligger i fjärde kvadranten</p><p>Sinus är negativ och cosinus positiv, så tangens är negativ.</p></li><li><p class=\"facit-rubrik\">Samma belopp som \\(\\tan45^\\circ=1\\)</p><div class=\"facit-matte\">\\[\\tan315^\\circ=-\\tan45^\\circ=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten vid \\(180^\\circ\\) är \\((-1,\\ 0)\\)</p><div class=\"facit-matte\">\\[\\cos180^\\circ=-1\\]</div></li><li><p class=\"facit-rubrik\">Punkten vid \\(270^\\circ\\) är \\((0,\\ -1)\\)</p><div class=\"facit-matte\">\\[\\sin270^\\circ=-1\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de två värdena</p><div class=\"facit-matte\">\\[\\cos180^\\circ+\\sin270^\\circ=-1+(-1)=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div></div>",
     "familj": "Exakta trigonometriska värden i enhetscirkeln",
     "formaga": [
       "procedur",
@@ -1438,8 +1438,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\tan135^\\circ\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(135^\\circ=180^\\circ-45^\\circ\\) ligger i andra kvadranten</p><p>Sinus är positiv och cosinus negativ, så tangens är negativ.</p></li><li><p class=\"facit-rubrik\">Samma belopp som \\(\\tan45^\\circ=1\\)</p><div class=\"facit-matte\">\\[\\tan135^\\circ=-\\tan45^\\circ=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+        "fraga": "<p>\\(\\tan315^\\circ\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(315^\\circ=360^\\circ-45^\\circ\\) ligger i fjärde kvadranten</p><p>Sinus är negativ och cosinus positiv, så tangens är negativ.</p></li><li><p class=\"facit-rubrik\">Samma belopp som \\(\\tan45^\\circ=1\\)</p><div class=\"facit-matte\">\\[\\tan315^\\circ=-\\tan45^\\circ=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -8494,20 +8494,20 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla \\(1-\\sin^2x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Flytta \\(\\sin^2x\\) till högerledet.</p></li><li><p class=\"facit-rubrik\">Läs av \\(1-\\sin^2x\\)</p><div class=\"facit-matte\">\\[1-\\sin^2x=\\cos^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^2x\\)</p></div>",
+    "t": "<p>Förenkla \\(5-5\\sin^2x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><p>Flytta \\(\\sin^2x\\) till högerledet.</p></li><li><p class=\"facit-rubrik\">Bryt ut 5 och byt \\(1-\\sin^2x\\) mot \\(\\cos^2x\\)</p><div class=\"facit-matte\">\\[5-5\\sin^2x=5(1-\\sin^2x)=5\\cos^2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cos^2x\\)</p></div>",
     "familj": "Trigonometriska ettan och identiteter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "cos(x)^2",
+    "rättSvar": "5cos(x)^2",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilket samband finns mellan \\(\\sin^2x\\) och \\(\\cos^2x\\)?</p>",
+    "ledtrad": "<p>Vad kan du bryta ut? Vilket samband finns mellan \\(\\sin^2x\\) och \\(\\cos^2x\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -9810,8 +9810,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös i intervallet \\(0\\le x&lt;360^\\circ\\).</p><p>a) \\(\\sin2x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos3x=1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin(x-45^\\circ)=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos(2x+60^\\circ)=0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin w=0\\) när \\(w=180^\\circ n\\), med \\(w=2x\\)</p><div class=\"facit-matte\">\\[2x=180^\\circ n\\ \\Rightarrow\\ x=90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\cos w=1\\) när \\(w=360^\\circ n\\), med \\(w=3x\\)</p><div class=\"facit-matte\">\\[3x=360^\\circ n\\ \\Rightarrow\\ x=120^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 120^\\circ,\\ 240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 120^\\circ,\\ 240^\\circ\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin w=0\\) när \\(w=180^\\circ n\\), med \\(w=x-45^\\circ\\)</p><div class=\"facit-matte\">\\[x-45^\\circ=180^\\circ n\\ \\Rightarrow\\ x=45^\\circ+180^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=45^\\circ,\\ 225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=225^\\circ\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\cos w=0\\) när \\(w=90^\\circ+180^\\circ n\\), med \\(w=2x+60^\\circ\\)</p><div class=\"facit-matte\">\\[2x+60^\\circ=90^\\circ+180^\\circ n\\ \\Rightarrow\\ x=15^\\circ+90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=15^\\circ,\\ 105^\\circ,\\ 195^\\circ,\\ 285^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=15^\\circ,\\ 105^\\circ,\\ 195^\\circ,\\ 285^\\circ\\)</p></div></div>",
+    "t": "<p>Lös i intervallet \\(0\\le x&lt;360^\\circ\\).</p><p>a) \\(\\tan2x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos3x=1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin(x-45^\\circ)=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos(2x+60^\\circ)=0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tan w=0\\) när \\(w=180^\\circ n\\), med \\(w=2x\\)</p><div class=\"facit-matte\">\\[2x=180^\\circ n\\ \\Rightarrow\\ x=90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\cos w=1\\) när \\(w=360^\\circ n\\), med \\(w=3x\\)</p><div class=\"facit-matte\">\\[3x=360^\\circ n\\ \\Rightarrow\\ x=120^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 120^\\circ,\\ 240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 120^\\circ,\\ 240^\\circ\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin w=0\\) när \\(w=180^\\circ n\\), med \\(w=x-45^\\circ\\)</p><div class=\"facit-matte\">\\[x-45^\\circ=180^\\circ n\\ \\Rightarrow\\ x=45^\\circ+180^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=45^\\circ,\\ 225^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=225^\\circ\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\cos w=0\\) när \\(w=90^\\circ+180^\\circ n\\), med \\(w=2x+60^\\circ\\)</p><div class=\"facit-matte\">\\[2x+60^\\circ=90^\\circ+180^\\circ n\\ \\Rightarrow\\ x=15^\\circ+90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=15^\\circ,\\ 105^\\circ,\\ 195^\\circ,\\ 285^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=15^\\circ,\\ 105^\\circ,\\ 195^\\circ,\\ 285^\\circ\\)</p></div></div>",
     "familj": "Trigonometriska ekvationer med multipel vinkel och fas",
     "formaga": [
       "procedur"
@@ -9903,8 +9903,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin2x=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin w=0\\) när \\(w=180^\\circ n\\), med \\(w=2x\\)</p><div class=\"facit-matte\">\\[2x=180^\\circ n\\ \\Rightarrow\\ x=90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\)</p></div>",
+        "fraga": "<p>\\(\\tan2x=0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tan w=0\\) när \\(w=180^\\circ n\\), med \\(w=2x\\)</p><div class=\"facit-matte\">\\[2x=180^\\circ n\\ \\Rightarrow\\ x=90^\\circ n\\]</div></li><li><p class=\"facit-rubrik\">Välj i intervallet</p><div class=\"facit-matte\">\\[x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ,\\ 90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -40756,13 +40756,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Derivera \\(f(x)=\\sin4x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[f'(x)=4\\cos4x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=4\\cos4x\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=\\sin7x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[f'(x)=7\\cos7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=7\\cos7x\\)</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "uttryck",
-    "rättSvar": "4cos(4x)",
+    "rättSvar": "7cos(7x)",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -48923,8 +48923,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna.</p>\n<p>a) \\(\\displaystyle\\int_0^2(3x^2+1)\\,dx\\)<br>\nb) \\(\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx\\)<br>\nc) \\(\\displaystyle\\int_1^e\\frac{1}{x}\\,dx\\)<br>\nd) \\(\\displaystyle\\int_0^1 e^{2x}\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><div class=\"facit-matte\">\\[F(x)=x^3+x.\\]</div><p>Derivatan är \\(3x^2+1\\), som i integranden.</p></li><li><p class=\"facit-rubrik\">Sätt in övre minus undre gräns</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+1)\\,dx=F(2)-F(0).\\]</div><div class=\"facit-matte\">\\[=(8+2)-0=10.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>Eftersom derivatan av \\(\\sin x\\) är \\(\\cos x\\) väljer vi \\(F(x)=\\sin x\\).</p></li><li><p class=\"facit-rubrik\">Sätt in gränserna</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}\\cos x\\,dx=\\sin\\frac\\pi2-\\sin0.\\]</div><div class=\"facit-matte\">\\[=1-0=1.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>På intervallet \\(1\\le x\\le e\\) är \\(x\\) positivt, så vi kan välja \\(F(x)=\\ln x\\).</p></li><li><p class=\"facit-rubrik\">Sätt in gränserna</p><div class=\"facit-matte\">\\[\\int_1^e\\frac1x\\,dx=\\ln e-\\ln1=1-0=1.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kompensera den inre derivatan</p><p>Derivatan av \\(e^{2x}\\) är \\(2e^{2x}\\). Därför väljer vi \\(F(x)=\\frac12e^{2x}\\).</p></li><li><p class=\"facit-rubrik\">Sätt in gränserna</p><div class=\"facit-matte\">\\[\\int_0^1e^{2x}\\,dx=\\frac12e^2-\\frac12e^0.\\]</div><div class=\"facit-matte\">\\[=\\frac{e^2-1}{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^2-1}{2}\\).</p></div></div></div></div>",
+    "t": "<p>Beräkna.</p>\n<p>a) \\(\\displaystyle\\int_0^2(3x^2+1)\\,dx\\)<br>\nb) \\(\\displaystyle\\int_0^{\\pi/2}\\cos x\\,dx\\)<br>\nc) \\(\\displaystyle\\int_1^e\\frac{3}{x}\\,dx\\)<br>\nd) \\(\\displaystyle\\int_0^1 e^{2x}\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><div class=\"facit-matte\">\\[F(x)=x^3+x.\\]</div><p>Derivatan är \\(3x^2+1\\), som i integranden.</p></li><li><p class=\"facit-rubrik\">Sätt in övre minus undre gräns</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+1)\\,dx=F(2)-F(0).\\]</div><div class=\"facit-matte\">\\[=(8+2)-0=10.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>Eftersom derivatan av \\(\\sin x\\) är \\(\\cos x\\) väljer vi \\(F(x)=\\sin x\\).</p></li><li><p class=\"facit-rubrik\">Sätt in gränserna</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}\\cos x\\,dx=\\sin\\frac\\pi2-\\sin0.\\]</div><div class=\"facit-matte\">\\[=1-0=1.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>På intervallet \\(1\\le x\\le e\\) är \\(x\\) positivt, så vi kan välja \\(F(x)=3\\ln x\\).</p></li><li><p class=\"facit-rubrik\">Sätt in gränserna</p><div class=\"facit-matte\">\\[\\int_1^e\\frac3x\\,dx=3\\ln e-3\\ln1=3-0=3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kompensera den inre derivatan</p><p>Derivatan av \\(e^{2x}\\) är \\(2e^{2x}\\). Därför väljer vi \\(F(x)=\\frac12e^{2x}\\).</p></li><li><p class=\"facit-rubrik\">Sätt in gränserna</p><div class=\"facit-matte\">\\[\\int_0^1e^{2x}\\,dx=\\frac12e^2-\\frac12e^0.\\]</div><div class=\"facit-matte\">\\[=\\frac{e^2-1}{2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^2-1}{2}\\).</p></div></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
@@ -48933,7 +48933,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       10,
       1,
-      1,
+      3,
       "(e^2-1)/(2)"
     ],
     "tolerans": [
@@ -48983,8 +48983,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\displaystyle\\int_1^e\\frac{1}{x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>På intervallet \\(1\\le x\\le e\\) är \\(x\\) positivt, så vi kan välja \\(F(x)=\\ln x\\).</p></li><li><p class=\"facit-rubrik\">Sätt in gränserna</p><div class=\"facit-matte\">\\[\\int_1^e\\frac1x\\,dx=\\ln e-\\ln1=1-0=1.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+        "fraga": "<p>\\(\\displaystyle\\int_1^e\\frac{3}{x}\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>På intervallet \\(1\\le x\\le e\\) är \\(x\\) positivt, så vi kan välja \\(F(x)=3\\ln x\\).</p></li><li><p class=\"facit-rubrik\">Sätt in gränserna</p><div class=\"facit-matte\">\\[\\int_1^e\\frac3x\\,dx=3\\ln e-3\\ln1=3-0=3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -49394,15 +49394,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna.</p><p>a) \\(\\int_0^2(3x^2+1)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^3(2x-4)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_{-1}^{1}x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^4\\sqrt{x}\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+1)\\,dx=\\left[x^3+x\\right]_0^2=(8+2)-0=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^3(2x-4)\\,dx=\\left[x^2-4x\\right]_1^3=(9-12)-(1-4)=0\\]</div><p>Arean under \\(x\\)-axeln är lika stor som arean över den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-1}^{1}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-1}^{1}=\\frac13-\\left(-\\frac13\\right)=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\sqrt x\\) som \\(x^{1/2}\\)</p><div class=\"facit-matte\">\\[\\int_0^4x^{1/2}\\,dx=\\left[\\frac23x^{3/2}\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac23\\cdot4^{3/2}-0=\\frac23\\cdot8=\\frac{16}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{16}{3}\\).</p></div></div></div>",
+    "t": "<p>Beräkna.</p><p>a) \\(\\int_0^2(3x^2+4)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^3(2x-4)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_{-1}^{1}x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^4\\sqrt{x}\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+4)\\,dx=\\left[x^3+4x\\right]_0^2=(8+8)-0=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^3(2x-4)\\,dx=\\left[x^2-4x\\right]_1^3=(9-12)-(1-4)=0\\]</div><p>Arean under \\(x\\)-axeln är lika stor som arean över den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-1}^{1}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-1}^{1}=\\frac13-\\left(-\\frac13\\right)=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\sqrt x\\) som \\(x^{1/2}\\)</p><div class=\"facit-matte\">\\[\\int_0^4x^{1/2}\\,dx=\\left[\\frac23x^{3/2}\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac23\\cdot4^{3/2}-0=\\frac23\\cdot8=\\frac{16}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{16}{3}\\).</p></div></div></div>",
     "familj": "Beräkna bestämda integraler",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      10,
+      16,
       0,
       "2/3",
       "16/3"
@@ -49436,8 +49436,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_0^2(3x^2+1)\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+1)\\,dx=\\left[x^3+x\\right]_0^2=(8+2)-0=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
+        "fraga": "<p>\\(\\int_0^2(3x^2+4)\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+4)\\,dx=\\left[x^3+4x\\right]_0^2=(8+8)-0=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -50574,8 +50574,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna.</p><p>a) \\(\\int_0^2 3x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^3(2x+1)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^1 e^x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^{\\pi/6}\\cos x\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^23x^2\\,dx=\\left[x^3\\right]_0^2=8-0=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^3(2x+1)\\,dx=\\left[x^2+x\\right]_1^3=(9+3)-(1+1)=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^x\\,dx=\\left[e^x\\right]_0^1=e^1-e^0=e-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/6}=\\frac12-0=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div></div>",
+    "t": "<p>Beräkna.</p><p>a) \\(\\int_0^2 3x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^3(2x+1)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^2 e^x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^{\\pi/6}\\cos x\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^23x^2\\,dx=\\left[x^3\\right]_0^2=8-0=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^3(2x+1)\\,dx=\\left[x^2+x\\right]_1^3=(9+3)-(1+1)=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2e^x\\,dx=\\left[e^x\\right]_0^2=e^2-e^0=e^2-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^2-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/6}=\\frac12-0=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
@@ -50584,7 +50584,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       8,
       10,
-      "e-1",
+      "e^2-1",
       0.5
     ],
     "tolerans": [
@@ -50634,8 +50634,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\int_0^1 e^x\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^x\\,dx=\\left[e^x\\right]_0^1=e^1-e^0=e-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e-1\\).</p></div>",
+        "fraga": "<p>\\(\\int_0^2 e^x\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2e^x\\,dx=\\left[e^x\\right]_0^2=e^2-e^0=e^2-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^2-1\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -51715,8 +51715,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna.</p><p>a) \\(\\int_0^3 2x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^2 3x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi}\\sin x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^{\\ln3}e^x\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^32x\\,dx=\\left[x^2\\right]_0^3=9-0=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^23x^2\\,dx=\\left[x^3\\right]_1^2=8-1=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_0^{\\pi}=1-(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\ln3}e^x\\,dx=\\left[e^x\\right]_0^{\\ln3}=3-1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
+    "t": "<p>Beräkna.</p><p>a) \\(\\int_0^3 2x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^2 3x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_{\\pi/2}^{\\pi}\\sin x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^{\\ln3}e^x\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^32x\\,dx=\\left[x^2\\right]_0^3=9-0=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^23x^2\\,dx=\\left[x^3\\right]_1^2=8-1=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{\\pi/2}^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_{\\pi/2}^{\\pi}=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\ln3}e^x\\,dx=\\left[e^x\\right]_0^{\\ln3}=3-1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
@@ -51725,7 +51725,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       9,
       7,
-      2,
+      1,
       2
     ],
     "tolerans": [
@@ -51775,8 +51775,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\int_0^{\\pi}\\sin x\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_0^{\\pi}=1-(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+        "fraga": "<p>\\(\\int_{\\pi/2}^{\\pi}\\sin x\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{\\pi/2}^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_{\\pi/2}^{\\pi}=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -54123,13 +54123,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^2 3x^2\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till en potens: \\(\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3\\]</div></li><li><p class=\"facit-rubrik\">Integralens värde: \\(\\int_a^bf(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\Big[x^3\\Big]_0^2=8-0=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+    "t": "<p>Beräkna \\(\\int_0^3 3x^2\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till en potens: \\(\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3\\]</div></li><li><p class=\"facit-rubrik\">Integralens värde: \\(\\int_a^bf(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\Big[x^3\\Big]_0^3=27-0=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
     "familj": "Beräkna bestämda integraler",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 8,
+    "rättSvar": 27,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -54216,20 +54216,20 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^{\\pi}\\sin x\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En primitiv funktion till \\(\\sin x\\) är \\(-\\cos x\\)</p></li><li><p class=\"facit-rubrik\">Integralens värde: \\(\\int_a^bf(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\Big[-\\cos x\\Big]_0^\\pi=-\\cos\\pi+\\cos0=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "t": "<p>Beräkna \\(\\int_0^{\\pi/2}\\sin x\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En primitiv funktion till \\(\\sin x\\) är \\(-\\cos x\\)</p></li><li><p class=\"facit-rubrik\">Integralens värde: \\(\\int_a^bf(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\Big[-\\cos x\\Big]_0^{\\pi/2}=-\\cos\\frac{\\pi}{2}+\\cos0=0+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 1,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(\\sin x\\)? Vad är den för \\(0\\) och för \\(\\pi\\)?</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(\\sin x\\)? Vad är den för \\(0\\) och för \\(\\frac{\\pi}{2}\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -54247,20 +54247,20 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_1^{e}\\frac1x\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En primitiv funktion till \\(\\frac1x\\) är \\(\\ln x\\) när \\(x>0\\)</p></li><li><p class=\"facit-rubrik\">Integralens värde: \\(\\int_a^bf(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\Big[\\ln x\\Big]_1^e=\\ln e-\\ln1=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+    "t": "<p>Beräkna \\(\\int_1^{e^3}\\frac1x\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En primitiv funktion till \\(\\frac1x\\) är \\(\\ln x\\) när \\(x>0\\)</p></li><li><p class=\"facit-rubrik\">Integralens värde: \\(\\int_a^bf(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\Big[\\ln x\\Big]_1^{e^3}=\\ln e^3-\\ln1=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Beräkna bestämda integraler",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 1,
+    "rättSvar": 3,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är den för \\(1\\) och för \\(e\\)?</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är den för \\(1\\) och för \\(e^3\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -85578,13 +85578,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\((1+i)^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln och \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[(1+i)^2=1+2i+i^2=1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\)</p></div>",
+    "t": "<p>Beräkna \\((2+i)^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln och \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[(2+i)^2=4+4i+i^2=4+4i-1=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\)</p></div>",
     "familj": "Potenser av komplexa tal med de Moivres formel",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "2i",
+    "rättSvar": "3+4i",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -88068,7 +88068,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>Ett polynom med reella koefficienter har rötterna \\(2+3i\\) och \\(2-3i\\). Bilda ett andragradspolynom med koefficienten 1 framför \\(x^2\\) som har just dessa två rötter.</p>",
+        "fraga": "<p>Polynomet har också roten \\(2-3i\\). Bilda ett andragradspolynom med koefficienten 1 framför \\(x^2\\) som har just dessa två rötter.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rot \\(r\\) ger faktorn \\(x-r\\)</p><div class=\"facit-matte\">\\[(x-(2+3i))(x-(2-3i))\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera de konjugerade faktorerna först</p><div class=\"facit-matte\">\\[(x-2-3i)(x-2+3i)=(x-2)^2+9\\]</div><div class=\"facit-matte\">\\[(x-2)^2+9=x^2-4x+13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-4x+13\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",

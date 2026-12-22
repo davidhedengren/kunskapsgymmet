@@ -671,8 +671,7 @@ window.BANK = [
     "miniräknare": true,
     "geogebra": false,
     "spel": false,
-    "manuellKomplettering": true,
-    "kgInstruktion": "Mässingens densitet är 8,4 g/cm³. Vattnets densitet är 998 kg/m³."
+    "manuellKomplettering": true
   },
   {
     "id": "2.7",
@@ -701,8 +700,7 @@ window.BANK = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Sammansatt densitet och ihåliga föremål"
-    ],
-    "kgInstruktion": "Blyets densitet är 11,3 g/cm³. Kopparns densitet är 8,96 g/cm³. Aluminiumets densitet är 2,70 g/cm³."
+    ]
   },
   {
     "id": "2.8",
@@ -1030,7 +1028,7 @@ window.BANK = [
       {
         "etikett": "b",
         "t": "<p>En skärm har 19,8 kvadratiska bildpunkter per mm. Hur bred är en bildpunkt i µm?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bildpunktsbredd: \\(b=1/p\\)</p><p>I detta kort är 19,8 bildpunkter per mm det givna värdet. En bildpunkt upptar därför 1/19,8 mm.</p><div class=\"facit-matte\">\\[b=\\frac{1}{19{,}8}\\ \\mathrm{mm}\\approx0{,}050505\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Millimeter till mikrometer: \\(1\\ \\mathrm{mm}=1000\\ \\mu\\mathrm m\\)</p><div class=\"facit-matte\">\\[b=\\frac{1000}{19{,}8}\\ \\mu\\mathrm m\\approx50{,}5\\ \\mu\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 50,5 µm med det givna värdet.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bildpunktsbredd: \\(b=1/p\\)</p><p>Skärmen har 19,8 bildpunkter per mm. En bildpunkt upptar därför 1/19,8 mm.</p><div class=\"facit-matte\">\\[b=\\frac{1}{19{,}8}\\ \\mathrm{mm}\\approx0{,}050505\\ \\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Millimeter till mikrometer: \\(1\\ \\mathrm{mm}=1000\\ \\mu\\mathrm m\\)</p><div class=\"facit-matte\">\\[b=\\frac{1000}{19{,}8}\\ \\mu\\mathrm m\\approx50{,}5\\ \\mu\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 50,5 µm med det givna värdet.</p></div>",
         "ledtrad": "<p>Hur stor del av en millimeter är en bildpunkt? Hur många mikrometer är en millimeter?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -4905,8 +4903,7 @@ window.BANK = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Sammansatt densitet och ihåliga föremål"
-    ],
-    "kgInstruktion": "Guldets densitet är 19,3 g/cm³. Kopparns densitet är 8,93 g/cm³."
+    ]
   },
   {
     "id": "2.52",
@@ -7880,7 +7877,7 @@ window.BANK = [
         "traningsniva": 2,
         "arbetsinsats": 1,
         "poang": "(1/0/0)",
-        "kgInstruktion": "Vattnets densitet är 1000 kg/m³. Luft har densiteten 1,29 kg/m³."
+        "kgInstruktion": "Luft har densiteten 1,29 kg/m³."
       },
       {
         "etikett": "b",
@@ -8552,8 +8549,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Omvandla densitetsenheter"
-    ],
-    "kgInstruktion": "Aluminiumets densitet är 2,7 g/cm³."
+    ]
   },
   {
     "id": "2.108",
@@ -8583,8 +8579,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Omvandla densitetsenheter"
-    ],
-    "kgInstruktion": "Stålets densitet är 7850 kg/m³."
+    ]
   },
   {
     "id": "2.275",
@@ -8705,8 +8700,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Omvandla densitetsenheter"
-    ],
-    "kgInstruktion": "Blyets densitet är 11,3 g/cm³."
+    ]
   },
   {
     "id": "2.112",
@@ -8766,8 +8760,7 @@ window.BANK = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Omvandla densitetsenheter"
-    ],
-    "kgInstruktion": "Kopparns densitet är 8,96 g/cm³."
+    ]
   },
   {
     "id": "2.114",
@@ -8855,8 +8848,7 @@ window.BANK = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Densitet – begrepp och modellering"
-    ],
-    "kgInstruktion": "Aluminiumets densitet är 2,70 g/cm³."
+    ]
   },
   {
     "id": "2.117",
@@ -12501,7 +12493,7 @@ window.BANK = [
     "typ": "bestämma acceleration tid och sträcka ur ett v-t-diagram med tre faser, ur diagram, sökt acceleration tid och sträcka",
     "poang": "(3/0/0)",
     "t": "<p>Diagrammet visar farten hos en linbanevagn på väg upp mot toppen.</p><span class=\"fig\"><svg height=\"380.68\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 -8 500 307\"><rect x=\"54\" y=\"26\" width=\"432\" height=\"220\" fill=\"#fff\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"251.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"54\" y1=\"202\" x2=\"486\" y2=\"202\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"207.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">1</text><line x1=\"54\" y1=\"158\" x2=\"486\" y2=\"158\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"163.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"54\" y1=\"114\" x2=\"486\" y2=\"114\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"119.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">3</text><line x1=\"54\" y1=\"70\" x2=\"486\" y2=\"70\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"75.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"54\" y1=\"26\" x2=\"486\" y2=\"26\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"31.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">5</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"54\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"126\" y1=\"26\" x2=\"126\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"126\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"198\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">20</text><line x1=\"270\" y1=\"26\" x2=\"270\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"270\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">30</text><line x1=\"342\" y1=\"26\" x2=\"342\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"342\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">40</text><line x1=\"414\" y1=\"26\" x2=\"414\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"414\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">50</text><line x1=\"486\" y1=\"26\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"486\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">60</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"16\" y=\"12\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">v (m/s)</text><text font-size=\"16\" x=\"486\" y=\"291\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">t (s)</text><polyline points=\"54.00,246.00 126.00,70.00 414.00,70.00 486.00,246.00\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"54.00\" cy=\"246.00\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"126.00\" cy=\"70.00\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"414.00\" cy=\"70.00\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"486.00\" cy=\"246.00\" r=\"3.3\" fill=\"#B43123\"/></svg></span><ol type=\"a\"><li>Bestäm accelerationen under 0–10 s.</li><li>Hur många sekunder varar den konstanta positiva farten?</li><li>Bestäm hela sträckan.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{4-0}{10-0}=0{,}40\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,40 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant fart syns som en vågrät del: \\(a=0\\)</p><p>Den vågräta delen går från 10 s till 50 s.</p></li><li><p class=\"facit-rubrik\">Tiden är skillnaden</p><div class=\"facit-matte\">\\[50-10=40\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar triangel \\(\\dfrac{bh}{2}\\) och en rektangel rektangel \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{10\\cdot4}{2}+40\\cdot4+\\frac{10\\cdot4}{2}\\\\&=20+160+20\\\\&=200\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{4-0}{10-0}=0{,}40\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,40 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant fart syns som en vågrät del: \\(a=0\\)</p><p>Den vågräta delen går från 10 s till 50 s.</p></li><li><p class=\"facit-rubrik\">Tiden är skillnaden</p><div class=\"facit-matte\">\\[50-10=40\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar med arean \\(\\dfrac{bh}{2}\\) och en rektangel med arean \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{10\\cdot4}{2}+40\\cdot4+\\frac{10\\cdot4}{2}\\\\&=20+160+20\\\\&=200\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 m.</p></div></div></div>",
     "familj": "Acceleration ur v-t-diagram",
     "formaga": [
       "procedur"
@@ -12569,7 +12561,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Bestäm hela sträckan.",
         "t": "<p>Diagrammet visar farten hos en linbanevagn på väg upp mot toppen.</p><span class=\"fig\"><svg height=\"380.68\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 -8 500 307\"><rect x=\"54\" y=\"26\" width=\"432\" height=\"220\" fill=\"#fff\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"251.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"54\" y1=\"202\" x2=\"486\" y2=\"202\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"207.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">1</text><line x1=\"54\" y1=\"158\" x2=\"486\" y2=\"158\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"163.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"54\" y1=\"114\" x2=\"486\" y2=\"114\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"119.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">3</text><line x1=\"54\" y1=\"70\" x2=\"486\" y2=\"70\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"75.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"54\" y1=\"26\" x2=\"486\" y2=\"26\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"46\" y=\"31.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">5</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"54\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"126\" y1=\"26\" x2=\"126\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"126\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"198\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">20</text><line x1=\"270\" y1=\"26\" x2=\"270\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"270\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">30</text><line x1=\"342\" y1=\"26\" x2=\"342\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"342\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">40</text><line x1=\"414\" y1=\"26\" x2=\"414\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"414\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">50</text><line x1=\"486\" y1=\"26\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"486\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-weight=\"400\" fill=\"#5C575E\">60</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><text font-size=\"16\" x=\"16\" y=\"12\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">v (m/s)</text><text font-size=\"16\" x=\"486\" y=\"291\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"600\" fill=\"#2B2527\">t (s)</text><polyline points=\"54.00,246.00 126.00,70.00 414.00,70.00 486.00,246.00\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"54.00\" cy=\"246.00\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"126.00\" cy=\"70.00\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"414.00\" cy=\"70.00\" r=\"3.3\" fill=\"#B43123\"/><circle cx=\"486.00\" cy=\"246.00\" r=\"3.3\" fill=\"#B43123\"/></svg></span><p>Bestäm hela sträckan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar triangel \\(\\dfrac{bh}{2}\\) och en rektangel rektangel \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{10\\cdot4}{2}+40\\cdot4+\\frac{10\\cdot4}{2}\\\\&=20+160+20\\\\&=200\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar med arean \\(\\dfrac{bh}{2}\\) och en rektangel med arean \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{10\\cdot4}{2}+40\\cdot4+\\frac{10\\cdot4}{2}\\\\&=20+160+20\\\\&=200\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 m.</p></div>",
         "ledtrad": "<p>Hur lång tid varar den vågräta delen jämfört med hela resan?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -15058,7 +15050,7 @@ window.BANK = [
     "typ": "bestämma avstånd mellan stationer ur v-t-diagram, ur diagram, sökt sträcka",
     "poang": "(3/0/0)",
     "t": "<p>Diagrammet visar ett tåg som kör mellan två stationer.</p><span class=\"fig\"><svg width=\"560\" height=\"310\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 310\" role=\"img\" aria-label=\"Rörelsediagram\"><rect width=\"560\" height=\"310\" fill=\"white\"/><line x1=\"65.00\" y1=\"45\" x2=\"65.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"100.00\" y1=\"45\" x2=\"100.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"135.00\" y1=\"45\" x2=\"135.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"170.00\" y1=\"45\" x2=\"170.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"205.00\" y1=\"45\" x2=\"205.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"240.00\" y1=\"45\" x2=\"240.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"275.00\" y1=\"45\" x2=\"275.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"310.00\" y1=\"45\" x2=\"310.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"345.00\" y1=\"45\" x2=\"345.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"380.00\" y1=\"45\" x2=\"380.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"415.00\" y1=\"45\" x2=\"415.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"450.00\" y1=\"45\" x2=\"450.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"485.00\" y1=\"45\" x2=\"485.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"520.00\" y1=\"45\" x2=\"520.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"255.00\" x2=\"520\" y2=\"255.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"241.00\" x2=\"520\" y2=\"241.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"227.00\" x2=\"520\" y2=\"227.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"213.00\" x2=\"520\" y2=\"213.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"199.00\" x2=\"520\" y2=\"199.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"185.00\" x2=\"520\" y2=\"185.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"171.00\" x2=\"520\" y2=\"171.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"157.00\" x2=\"520\" y2=\"157.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"143.00\" x2=\"520\" y2=\"143.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"129.00\" x2=\"520\" y2=\"129.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"115.00\" x2=\"520\" y2=\"115.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"101.00\" x2=\"520\" y2=\"101.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"87.00\" x2=\"520\" y2=\"87.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"73.00\" x2=\"520\" y2=\"73.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"59.00\" x2=\"520\" y2=\"59.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"45.00\" x2=\"520\" y2=\"45.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><path d=\"M 65 45 V 255 M 65 255.0 H 520\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"15\" y=\"24\" font-family=\"sans-serif\" font-size=\"21.2\">v (m/s)</text><text x=\"520\" y=\"301\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"21.2\">t (s)</text><polyline points=\"65.0,255.0 135.0,45.0 415.0,45.0 520.0,255.0\" fill=\"none\" stroke=\"#245e9b\" stroke-width=\"3\"/><text x=\"65.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">0</text><text x=\"135.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><text x=\"205.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">40</text><text x=\"275.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">60</text><text x=\"345.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">80</text><text x=\"415.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">100</text><text x=\"485.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">120</text><text x=\"57\" y=\"259.00\" text-anchor=\"end\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">0</text><text x=\"57\" y=\"189.00\" text-anchor=\"end\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text><text x=\"57\" y=\"119.00\" text-anchor=\"end\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><text x=\"57\" y=\"49.00\" text-anchor=\"end\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">30</text></svg></span><ol type=\"a\"><li>Bestäm retardationens storlek under inbromsningen.</li><li>Bestäm stationsavståndet.</li><li>Bestäm medelfarten under hela färden.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två punkter på den fallande delen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(100\\ \\mathrm s;\\ 30\\ \\mathrm{m/s})\\\\&(130\\ \\mathrm s;\\ 0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{0-30}{130-100}=-1\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Retardationen är storleken: \\(b=|a|\\)</p><div class=\"facit-matte\">\\[b=1\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar triangel \\(\\dfrac{bh}{2}\\) och en rektangel rektangel \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{20\\cdot30}{2}+80\\cdot30+\\frac{30\\cdot30}{2}\\\\&=300+2400+450\\\\&=3150\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3150 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{20\\cdot30}{2}+80\\cdot30+\\frac{30\\cdot30}{2}\\\\&=3150\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Medelfart: \\(\\text{medelfart}=\\dfrac{\\text{total sträcka}}{\\text{total tid}}\\)</p><div class=\"facit-matte\">\\[\\text{medelfart}=\\frac{3150}{130}\\approx24{,}23\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,23 m/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två punkter på den fallande delen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(100\\ \\mathrm s;\\ 30\\ \\mathrm{m/s})\\\\&(130\\ \\mathrm s;\\ 0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{0-30}{130-100}=-1\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Retardationen är storleken: \\(b=|a|\\)</p><div class=\"facit-matte\">\\[b=1\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar med arean \\(\\dfrac{bh}{2}\\) och en rektangel med arean \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{20\\cdot30}{2}+80\\cdot30+\\frac{30\\cdot30}{2}\\\\&=300+2400+450\\\\&=3150\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3150 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{20\\cdot30}{2}+80\\cdot30+\\frac{30\\cdot30}{2}\\\\&=3150\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Medelfart: \\(\\text{medelfart}=\\dfrac{\\text{total sträcka}}{\\text{total tid}}\\)</p><div class=\"facit-matte\">\\[\\text{medelfart}=\\frac{3150}{130}\\approx24{,}23\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,23 m/s.</p></div></div></div>",
     "familj": "Sträcka och förflyttning ur v-t-diagram",
     "formaga": [
       "procedur"
@@ -15122,7 +15114,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Bestäm stationsavståndet.",
         "t": "<p>Diagrammet visar ett tåg som kör mellan två stationer.</p><span class=\"fig\"><svg width=\"560\" height=\"310\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 310\" role=\"img\" aria-label=\"Rörelsediagram\"><rect width=\"560\" height=\"310\" fill=\"white\"/><line x1=\"65.00\" y1=\"45\" x2=\"65.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"100.00\" y1=\"45\" x2=\"100.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"135.00\" y1=\"45\" x2=\"135.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"170.00\" y1=\"45\" x2=\"170.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"205.00\" y1=\"45\" x2=\"205.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"240.00\" y1=\"45\" x2=\"240.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"275.00\" y1=\"45\" x2=\"275.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"310.00\" y1=\"45\" x2=\"310.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"345.00\" y1=\"45\" x2=\"345.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"380.00\" y1=\"45\" x2=\"380.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"415.00\" y1=\"45\" x2=\"415.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"450.00\" y1=\"45\" x2=\"450.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"485.00\" y1=\"45\" x2=\"485.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"520.00\" y1=\"45\" x2=\"520.00\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"255.00\" x2=\"520\" y2=\"255.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"241.00\" x2=\"520\" y2=\"241.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"227.00\" x2=\"520\" y2=\"227.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"213.00\" x2=\"520\" y2=\"213.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"199.00\" x2=\"520\" y2=\"199.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"185.00\" x2=\"520\" y2=\"185.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"171.00\" x2=\"520\" y2=\"171.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"157.00\" x2=\"520\" y2=\"157.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"143.00\" x2=\"520\" y2=\"143.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"129.00\" x2=\"520\" y2=\"129.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"115.00\" x2=\"520\" y2=\"115.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"101.00\" x2=\"520\" y2=\"101.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"87.00\" x2=\"520\" y2=\"87.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"73.00\" x2=\"520\" y2=\"73.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"59.00\" x2=\"520\" y2=\"59.00\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"45.00\" x2=\"520\" y2=\"45.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><path d=\"M 65 45 V 255 M 65 255.0 H 520\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"15\" y=\"24\" font-family=\"sans-serif\" font-size=\"21.2\">v (m/s)</text><text x=\"520\" y=\"301\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"21.2\">t (s)</text><polyline points=\"65.0,255.0 135.0,45.0 415.0,45.0 520.0,255.0\" fill=\"none\" stroke=\"#245e9b\" stroke-width=\"3\"/><text x=\"65.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">0</text><text x=\"135.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><text x=\"205.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">40</text><text x=\"275.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">60</text><text x=\"345.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">80</text><text x=\"415.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">100</text><text x=\"485.00\" y=\"277\" text-anchor=\"middle\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">120</text><text x=\"57\" y=\"259.00\" text-anchor=\"end\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">0</text><text x=\"57\" y=\"189.00\" text-anchor=\"end\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text><text x=\"57\" y=\"119.00\" text-anchor=\"end\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">20</text><text x=\"57\" y=\"49.00\" text-anchor=\"end\" font-size=\"18.38\" font-family=\"sans-serif\" fill=\"#5C575E\">30</text></svg></span><p>Bestäm stationsavståndet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar triangel \\(\\dfrac{bh}{2}\\) och en rektangel rektangel \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{20\\cdot30}{2}+80\\cdot30+\\frac{30\\cdot30}{2}\\\\&=300+2400+450\\\\&=3150\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3150 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar med arean \\(\\dfrac{bh}{2}\\) och en rektangel med arean \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{20\\cdot30}{2}+80\\cdot30+\\frac{30\\cdot30}{2}\\\\&=300+2400+450\\\\&=3150\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3150 m.</p></div>",
         "ledtrad": "<p>Hur stor är ytan under starten, den jämna farten och inbromsningen?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -15806,7 +15798,7 @@ window.BANK = [
     "typ": "bestämma sträcka och medelhastighet ur trefasigt v-t-diagram, ur diagram, sökt sträcka",
     "poang": "(3/0/0)",
     "t": "<p>Diagrammet visar en truck som kör i tre faser.</p><span class=\"fig\"><svg width=\"560\" height=\"310\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 310\" role=\"img\" aria-label=\"Rörelsediagram\"><rect width=\"560\" height=\"310\" fill=\"white\"/><line x1=\"65.00\" y1=\"45\" x2=\"65.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"100.00\" y1=\"45\" x2=\"100.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"135.00\" y1=\"45\" x2=\"135.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"170.00\" y1=\"45\" x2=\"170.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"205.00\" y1=\"45\" x2=\"205.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"240.00\" y1=\"45\" x2=\"240.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"275.00\" y1=\"45\" x2=\"275.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"310.00\" y1=\"45\" x2=\"310.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"345.00\" y1=\"45\" x2=\"345.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"380.00\" y1=\"45\" x2=\"380.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"415.00\" y1=\"45\" x2=\"415.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"450.00\" y1=\"45\" x2=\"450.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"485.00\" y1=\"45\" x2=\"485.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"520.00\" y1=\"45\" x2=\"520.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"65\" y1=\"255.00\" x2=\"520\" y2=\"255.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"234.00\" x2=\"520\" y2=\"234.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"213.00\" x2=\"520\" y2=\"213.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"192.00\" x2=\"520\" y2=\"192.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"171.00\" x2=\"520\" y2=\"171.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"150.00\" x2=\"520\" y2=\"150.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"129.00\" x2=\"520\" y2=\"129.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"108.00\" x2=\"520\" y2=\"108.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"87.00\" x2=\"520\" y2=\"87.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"66.00\" x2=\"520\" y2=\"66.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"45.00\" x2=\"520\" y2=\"45.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><path d=\"M 65 45 V 255 M 65 255.0 H 520\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text font-size=\"21.2\" x=\"15\" y=\"24\" font-family=\"sans-serif\">v (m/s)</text><text font-size=\"21.2\" x=\"520\" y=\"301\" text-anchor=\"end\" font-family=\"sans-serif\">t (s)</text><polyline points=\"65.0,255.0 240.0,45.0 380.0,45.0 520.0,255.0\" fill=\"none\" stroke=\"#245e9b\" stroke-width=\"3\"/><text font-size=\"17.03\" x=\"65.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">0</text><text font-size=\"17.03\" x=\"135.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">2</text><text font-size=\"17.03\" x=\"205.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">4</text><text font-size=\"17.03\" x=\"275.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">6</text><text font-size=\"17.03\" x=\"345.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">8</text><text font-size=\"17.03\" x=\"415.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text><text font-size=\"17.03\" x=\"485.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">12</text><text font-size=\"17.03\" x=\"57\" y=\"259.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">0</text><text font-size=\"17.03\" x=\"57\" y=\"238.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">1</text><text font-size=\"17.03\" x=\"57\" y=\"217.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">2</text><text font-size=\"17.03\" x=\"57\" y=\"196.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">3</text><text font-size=\"17.03\" x=\"57\" y=\"175.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">4</text><text font-size=\"17.03\" x=\"57\" y=\"154.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">5</text><text font-size=\"17.03\" x=\"57\" y=\"133.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">6</text><text font-size=\"17.03\" x=\"57\" y=\"112.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">7</text><text font-size=\"17.03\" x=\"57\" y=\"91.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">8</text><text font-size=\"17.03\" x=\"57\" y=\"70.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">9</text><text font-size=\"17.03\" x=\"57\" y=\"49.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text></svg></span><ol type=\"a\"><li>Bestäm accelerationen under 0–5 s.</li><li>Bestäm hela sträckan.</li><li>Bestäm medelfarten under hela förloppet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{10-0}{5-0}=2\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delarna: 5 s ökning, 4 s konstant, 4 s bromsning</p><p>Höjden är 10 m/s.</p></li><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar triangel \\(\\dfrac{bh}{2}\\) och en rektangel rektangel \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{5\\cdot10}{2}+4\\cdot10+\\frac{4\\cdot10}{2}\\\\&=25+40+20\\\\&=85\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 85 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen</p><div class=\"facit-matte\">\\[s=\\frac{5\\cdot10}{2}+4\\cdot10+\\frac{4\\cdot10}{2}=85\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Medelfart: \\(\\text{medelfart}=\\dfrac{\\text{total sträcka}}{\\text{total tid}}\\)</p><div class=\"facit-matte\">\\[\\text{medelfart}=\\frac{85}{13}\\approx6{,}54\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,54 m/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{10-0}{5-0}=2\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delarna: 5 s ökning, 4 s konstant, 4 s bromsning</p><p>Höjden är 10 m/s.</p></li><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar med arean \\(\\dfrac{bh}{2}\\) och en rektangel med arean \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{5\\cdot10}{2}+4\\cdot10+\\frac{4\\cdot10}{2}\\\\&=25+40+20\\\\&=85\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 85 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen</p><div class=\"facit-matte\">\\[s=\\frac{5\\cdot10}{2}+4\\cdot10+\\frac{4\\cdot10}{2}=85\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Medelfart: \\(\\text{medelfart}=\\dfrac{\\text{total sträcka}}{\\text{total tid}}\\)</p><div class=\"facit-matte\">\\[\\text{medelfart}=\\frac{85}{13}\\approx6{,}54\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,54 m/s.</p></div></div></div>",
     "familj": "Sträcka och förflyttning ur v-t-diagram",
     "formaga": [
       "procedur"
@@ -15870,7 +15862,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Bestäm hela sträckan.",
         "t": "<p>Diagrammet visar en truck som kör i tre faser.</p><span class=\"fig\"><svg width=\"560\" height=\"310\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 310\" role=\"img\" aria-label=\"Rörelsediagram\"><rect width=\"560\" height=\"310\" fill=\"white\"/><line x1=\"65.00\" y1=\"45\" x2=\"65.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"100.00\" y1=\"45\" x2=\"100.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"135.00\" y1=\"45\" x2=\"135.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"170.00\" y1=\"45\" x2=\"170.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"205.00\" y1=\"45\" x2=\"205.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"240.00\" y1=\"45\" x2=\"240.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"275.00\" y1=\"45\" x2=\"275.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"310.00\" y1=\"45\" x2=\"310.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"345.00\" y1=\"45\" x2=\"345.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"380.00\" y1=\"45\" x2=\"380.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"415.00\" y1=\"45\" x2=\"415.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"450.00\" y1=\"45\" x2=\"450.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"485.00\" y1=\"45\" x2=\"485.00\" y2=\"255\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"520.00\" y1=\"45\" x2=\"520.00\" y2=\"255\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"65\" y1=\"255.00\" x2=\"520\" y2=\"255.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"234.00\" x2=\"520\" y2=\"234.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"213.00\" x2=\"520\" y2=\"213.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"192.00\" x2=\"520\" y2=\"192.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"171.00\" x2=\"520\" y2=\"171.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"150.00\" x2=\"520\" y2=\"150.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"129.00\" x2=\"520\" y2=\"129.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"108.00\" x2=\"520\" y2=\"108.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"87.00\" x2=\"520\" y2=\"87.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"66.00\" x2=\"520\" y2=\"66.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"65\" y1=\"45.00\" x2=\"520\" y2=\"45.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><path d=\"M 65 45 V 255 M 65 255.0 H 520\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text font-size=\"21.2\" x=\"15\" y=\"24\" font-family=\"sans-serif\">v (m/s)</text><text font-size=\"21.2\" x=\"520\" y=\"301\" text-anchor=\"end\" font-family=\"sans-serif\">t (s)</text><polyline points=\"65.0,255.0 240.0,45.0 380.0,45.0 520.0,255.0\" fill=\"none\" stroke=\"#245e9b\" stroke-width=\"3\"/><text font-size=\"17.03\" x=\"65.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">0</text><text font-size=\"17.03\" x=\"135.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">2</text><text font-size=\"17.03\" x=\"205.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">4</text><text font-size=\"17.03\" x=\"275.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">6</text><text font-size=\"17.03\" x=\"345.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">8</text><text font-size=\"17.03\" x=\"415.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text><text font-size=\"17.03\" x=\"485.00\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#5C575E\">12</text><text font-size=\"17.03\" x=\"57\" y=\"259.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">0</text><text font-size=\"17.03\" x=\"57\" y=\"238.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">1</text><text font-size=\"17.03\" x=\"57\" y=\"217.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">2</text><text font-size=\"17.03\" x=\"57\" y=\"196.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">3</text><text font-size=\"17.03\" x=\"57\" y=\"175.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">4</text><text font-size=\"17.03\" x=\"57\" y=\"154.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">5</text><text font-size=\"17.03\" x=\"57\" y=\"133.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">6</text><text font-size=\"17.03\" x=\"57\" y=\"112.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">7</text><text font-size=\"17.03\" x=\"57\" y=\"91.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">8</text><text font-size=\"17.03\" x=\"57\" y=\"70.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">9</text><text font-size=\"17.03\" x=\"57\" y=\"49.00\" text-anchor=\"end\" font-family=\"sans-serif\" fill=\"#5C575E\">10</text></svg></span><p>Bestäm hela sträckan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delarna: 5 s ökning, 4 s konstant, 4 s bromsning</p><p>Höjden är 10 m/s.</p></li><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar triangel \\(\\dfrac{bh}{2}\\) och en rektangel rektangel \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{5\\cdot10}{2}+4\\cdot10+\\frac{4\\cdot10}{2}\\\\&=25+40+20\\\\&=85\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 85 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delarna: 5 s ökning, 4 s konstant, 4 s bromsning</p><p>Höjden är 10 m/s.</p></li><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar med arean \\(\\dfrac{bh}{2}\\) och en rektangel med arean \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{5\\cdot10}{2}+4\\cdot10+\\frac{4\\cdot10}{2}\\\\&=25+40+20\\\\&=85\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 85 m.</p></div>",
         "ledtrad": "<p>Hur stora är de två trianglarna och rektangeln mellan dem?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -19995,7 +19987,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Diagrammet visar farten hos ett tåg.</p><span class=\"fig bred\"><svg height=\"380.68\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 -8 500 307\"><rect x=\"54\" y=\"26\" width=\"432\" height=\"220\" fill=\"#fff\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"251.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"54\" y1=\"172.66666666666669\" x2=\"486\" y2=\"172.66666666666669\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"178.27\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">5</text><line x1=\"54\" y1=\"99.33333333333334\" x2=\"486\" y2=\"99.33333333333334\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"104.93\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"54\" y1=\"26\" x2=\"486\" y2=\"26\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"31.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">15</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"54\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"108\" y1=\"26\" x2=\"108\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"108\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"162\" y1=\"26\" x2=\"162\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"162\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">20</text><line x1=\"216\" y1=\"26\" x2=\"216\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"216\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">30</text><line x1=\"270\" y1=\"26\" x2=\"270\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"270\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">40</text><line x1=\"324\" y1=\"26\" x2=\"324\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"324\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">50</text><line x1=\"378\" y1=\"26\" x2=\"378\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"378\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">60</text><line x1=\"432\" y1=\"26\" x2=\"432\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"432\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">70</text><line x1=\"486\" y1=\"26\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"486\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">80</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><text x=\"16\" y=\"12\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">v (m/s)</text><text x=\"486\" y=\"291\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">t (s)</text><polyline points=\"54,246 162,26 378,26 486,246\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg></span>\n<ol type=\"a\"><li>Beskriv rörelsen i tre faser.</li><li>Bestäm accelerationen i första fasen.</li>\n<li>Bestäm den totala sträckan ur arean.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela vid brytpunkterna</p><p>0–20 s: farten ökar. 20–60 s: konstant 15 m/s. 60–80 s: tåget bromsar till stillastående.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ökning, konstant fart och inbromsning.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{15-0}{20-0}=0{,}75\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,75 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar triangel \\(\\dfrac{bh}{2}\\) och en rektangel rektangel \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{20\\cdot15}{2}+40\\cdot15+\\frac{20\\cdot15}{2}\\\\&=150+600+150\\\\&=900\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 900 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela vid brytpunkterna</p><p>0–20 s: farten ökar. 20–60 s: konstant 15 m/s. 60–80 s: tåget bromsar till stillastående.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ökning, konstant fart och inbromsning.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{15-0}{20-0}=0{,}75\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,75 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: två trianglar med arean \\(\\dfrac{bh}{2}\\) och en rektangel med arean \\(bh\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}s&=\\frac{20\\cdot15}{2}+40\\cdot15+\\frac{20\\cdot15}{2}\\\\&=150+600+150\\\\&=900\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 900 m.</p></div></div></div>",
     "familj": "Sträcka och förflyttning ur v-t-diagram",
     "formaga": [
       "begrepp",
@@ -53967,7 +53959,7 @@ window.BANK = [
         "fraga": "En proton har farten 2,0 · 10⁶ m/s. Beräkna protonens rörelsemängd.",
         "t": "<p>En proton har farten 2,0 · 10⁶ m/s.</p><p>Beräkna protonens rörelsemängd.</p>",
         "kgInstruktion": "Skriv rörelsemängden som a · 10⁻²¹ kg·m/s och svara bara med talet a. Protonens massa är 1,673·10⁻²⁷ kg.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängd: \\(p=mv\\)</p><div class=\"facit-matte\">\\[p=1{,}673\\cdot10^{-27}\\cdot2{,}0\\cdot10^{6}\\]</div><div class=\"facit-matte\">\\[p=3{,}346\\cdot10^{-21}\\ \\mathrm{kg\\cdot m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,35.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängd: \\(p=mv\\)</p><div class=\"facit-matte\">\\[p=1{,}673\\cdot10^{-27}\\cdot2{,}0\\cdot10^{6}\\]</div><div class=\"facit-matte\">\\[p=3{,}346\\cdot10^{-21}\\ \\mathrm{kg\\cdot m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,35. Rörelsemängden är alltså 3,35 · 10⁻²¹ kg·m/s.</p></div>",
         "ledtrad": "<p>Vilken massa har en proton? Vad händer med tiopotenserna när du multiplicerar?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -63380,8 +63372,8 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "2,5 liter vatten faller 1,8 m. Hur mycket lägesenergi förlorar vattnet?",
-        "t": "<p>I ett modellkraftverk faller vatten 1,8 m. Varje sekund passerar 2,5 liter vatten. Av lägesenergin blir 78 % elektrisk energi.</p><p>2,5 liter vatten faller 1,8 m. Hur mycket lägesenergi förlorar vattnet?</p>",
+        "fraga": "Hur mycket lägesenergi förlorar vattnet varje sekund?",
+        "t": "<p>I ett modellkraftverk faller vatten 1,8 m. Varje sekund passerar 2,5 liter vatten. Av lägesenergin blir 78 % elektrisk energi.</p><p>Hur mycket lägesenergi förlorar vattnet varje sekund?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massa: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=1{,}0\\cdot2{,}5=2{,}5\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E_p=mgh\\)</p><div class=\"facit-matte\">\\[E_p=2{,}5\\cdot9{,}82\\cdot1{,}8\\approx44{,}2\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44,2 J.</p></div>",
         "ledtrad": "<p>Vilken massa har 2,5 liter vatten?</p>",
         "niva": "E",
@@ -68340,8 +68332,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur många gånger behöver pumpkolven tryckas ned 25 cm för att bilen ska höjas 15 cm?",
-        "t": "<p>En hydraulisk domkraft har en pumpkolv med arean 4,0 cm² och en lyftkolv med arean 120 cm². Varje gång pumpkolven trycks ned rör den sig 25 cm. Bilen ska höjas 15 cm.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-9\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"18.17\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: A = 4,0 cm²</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: A = 120 cm²</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"bil\"><path d=\"M382 105h35l16-20h57l23 20h18v33H382z\" fill=\"#4F79A8\" stroke=\"#28435E\" stroke-width=\"2\"/><circle cx=\"414\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><circle cx=\"499\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><path d=\"M431 88h51l17 17h-82z\" fill=\"#DCEBF6\" stroke=\"#28435E\" stroke-width=\"2\"/></g><line x1=\"76\" y1=\"112\" x2=\"76\" y2=\"180\" stroke=\"#6D5BA7\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-9)\"/><text x=\"66\" y=\"100\" text-anchor=\"middle\">25 cm</text><line x1=\"555\" y1=\"180\" x2=\"555\" y2=\"112\" stroke=\"#6D5BA7\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-9)\"/><text x=\"566\" y=\"152\" text-anchor=\"start\">15 cm</text></g></svg><p>Hur många gånger behöver pumpkolven tryckas ned 25 cm för att bilen ska höjas 15 cm?</p>",
+        "fraga": "Hur många gånger behöver pumpkolven tryckas ned för att bilen ska komma så högt?",
+        "t": "<p>En hydraulisk domkraft har en pumpkolv med arean 4,0 cm² och en lyftkolv med arean 120 cm². Varje gång pumpkolven trycks ned rör den sig 25 cm. Bilen ska höjas 15 cm.</p><svg width=\"620\" height=\"330\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 330\" role=\"img\" aria-label=\"Hydrauliskt system med en liten pumpkolv och en större lyftkolv\"><defs><marker id=\"hyd-arrow-9\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"context-stroke\"/></marker></defs><rect width=\"620\" height=\"330\" rx=\"18\" fill=\"#F7F9FC\"/><g font-family=\"Arial, sans-serif\" font-size=\"18.17\" fill=\"#25313C\" stroke-linejoin=\"round\"><path d=\"M92 170h80v82h202v-82h164v126H92z\" fill=\"#CBE7F5\"/><path d=\"M92 161v135h446V161M172 161v91h202v-91\" fill=\"none\" stroke=\"#354552\" stroke-width=\"3\"/><rect x=\"87\" y=\"151\" width=\"90\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><rect x=\"369\" y=\"151\" width=\"174\" height=\"14\" rx=\"3\" fill=\"#D9DEE3\" stroke=\"#354552\" stroke-width=\"2\"/><text x=\"132\" y=\"320\" text-anchor=\"middle\">pumpkolv: A = 4,0 cm²</text><text x=\"456\" y=\"320\" text-anchor=\"middle\">lyftkolv: A = 120 cm²</text><text x=\"307\" y=\"278\" text-anchor=\"middle\" fill=\"#256A8A\">olja</text><g aria-label=\"bil\"><path d=\"M382 105h35l16-20h57l23 20h18v33H382z\" fill=\"#4F79A8\" stroke=\"#28435E\" stroke-width=\"2\"/><circle cx=\"414\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><circle cx=\"499\" cy=\"139\" r=\"10\" fill=\"#29333D\"/><path d=\"M431 88h51l17 17h-82z\" fill=\"#DCEBF6\" stroke=\"#28435E\" stroke-width=\"2\"/></g><line x1=\"76\" y1=\"112\" x2=\"76\" y2=\"180\" stroke=\"#6D5BA7\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-9)\"/><text x=\"66\" y=\"100\" text-anchor=\"middle\">25 cm</text><line x1=\"555\" y1=\"180\" x2=\"555\" y2=\"112\" stroke=\"#6D5BA7\" stroke-width=\"4\" stroke-linecap=\"round\" marker-end=\"url(#hyd-arrow-9)\"/><text x=\"566\" y=\"152\" text-anchor=\"start\">15 cm</text></g></svg><p>Hur många gånger behöver pumpkolven tryckas ned för att bilen ska komma så högt?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen under lyftkolven: \\(V=A\\cdot s\\)</p><div class=\"facit-matte\">\\[V=120\\cdot15=1800\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Volymen för varje pumptag</p><div class=\"facit-matte\">\\[V_1=4{,}0\\cdot25=100\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Antalet pumptag</p><div class=\"facit-matte\">\\[\\frac{1800}{100}=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pumpkolven behöver tryckas ned 18 gånger.</p></div>",
         "ledtrad": "<p>Hur stor volym olja behövs under lyftkolven? Hur stor volym flyttas varje gång pumpkolven trycks ned?</p>",
         "niva": "E",
@@ -70388,8 +70380,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Vattnet i en sjö har densiteten 998 kg/m³. Lufttrycket vid ytan är 101,3 kPa. På vilket djup är det totala trycket tre gånger lufttrycket vid ytan?",
-        "t": "<p>En öppen simbassäng är 3,5 m djup. Lufttrycket är 101,3 kPa.</p><p>Vattnet i en sjö har densiteten 998 kg/m³. Lufttrycket vid ytan är 101,3 kPa. På vilket djup är det totala trycket tre gånger lufttrycket vid ytan?</p>",
+        "fraga": "På vilket djup i en sjö är det totala trycket tre gånger så stort som lufttrycket?",
+        "t": "<p>En öppen simbassäng är 3,5 m djup. Lufttrycket är 101,3 kPa.</p><p>På vilket djup i en sjö är det totala trycket tre gånger så stort som lufttrycket?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnets bidrag: \\(\\Delta p=3p_0-p_0=2p_0\\)</p><p>Luften bidrar med ett lufttryck. Vattnet ska bidra med två.</p><div class=\"facit-matte\">\\[\\Delta p=2\\cdot101\\,300=202\\,600\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{202\\,600}{998\\cdot9{,}82}\\approx20{,}7\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20,7 m.</p></div>",
         "ledtrad": "<p>Lufttrycket står för en tredjedel. Hur mycket ska vattnet bidra med?</p>",
         "niva": "C",
@@ -70398,7 +70390,8 @@ window.BANK = [
         "poang": "(0/1/0)",
         "formaga": [
           "procedur"
-        ]
+        ],
+        "kgInstruktion": "Vattnets densitet är 998 kg/m³."
       }
     ],
     "familjTidigare": [
@@ -72245,8 +72238,8 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "En instängd gas har volymen 2,00 liter vid trycket 100 kPa. Trycket ökar till 200 kPa utan att temperaturen ändras. Vilken blir gasens volym?",
-        "t": "<p>En instängd gas förändras. Alla tryck är absoluta.</p><p>En instängd gas har volymen 2,00 liter vid trycket 100 kPa. Trycket ökar till 200 kPa utan att temperaturen ändras. Vilken blir gasens volym?</p>",
+        "fraga": "Gasen har volymen 2,00 liter vid trycket 100 kPa. Trycket ökar till 200 kPa utan att temperaturen ändras. Vilken blir gasens volym?",
+        "t": "<p>En instängd gas förändras. Alla tryck är absoluta.</p><p>Gasen har volymen 2,00 liter vid trycket 100 kPa. Trycket ökar till 200 kPa utan att temperaturen ändras. Vilken blir gasens volym?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Boyles lag: \\(p_1V_1=p_2V_2\\), lös ut \\(V_2\\)</p><div class=\"facit-matte\">\\[V_2=2{,}00\\cdot\\frac{100}{200}=1{,}00\\ \\mathrm{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,00 liter.</p></div>",
         "ledtrad": "<p>Vad händer med volymen när trycket fördubblas?</p>",
         "niva": "E",
@@ -72277,8 +72270,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En instängd gas har volymen 4,00 liter, trycket 150 kPa och temperaturen 300 K. Senare är volymen 9,00 liter och trycket 100 kPa. Trycken är absoluta. Vilken blir gasens temperatur?",
-        "t": "<p>En instängd gas förändras. Alla tryck är absoluta.</p><p>En instängd gas har volymen 4,00 liter, trycket 150 kPa och temperaturen 300 K. Senare är volymen 9,00 liter och trycket 100 kPa. Trycken är absoluta. Vilken blir gasens temperatur?</p>",
+        "fraga": "Gasen har volymen 4,00 liter, trycket 150 kPa och temperaturen 300 K. Senare är volymen 9,00 liter och trycket 100 kPa. Vilken blir gasens temperatur?",
+        "t": "<p>En instängd gas förändras. Alla tryck är absoluta.</p><p>Gasen har volymen 4,00 liter, trycket 150 kPa och temperaturen 300 K. Senare är volymen 9,00 liter och trycket 100 kPa. Vilken blir gasens temperatur?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Allmänna gaslagen: \\(\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}\\), lös ut \\(T_2\\)</p><div class=\"facit-matte\">\\[T_2=T_1\\cdot\\frac{p_2V_2}{p_1V_1}=300\\cdot\\frac{100\\cdot9{,}00}{150\\cdot4{,}00}=450\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 K.</p></div>",
         "ledtrad": "<p>Hur många gånger större blir tryck gånger volym?</p>",
         "niva": "C",
@@ -72889,8 +72882,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Trycket under en klack är 5,401 MPa. Under en elefants fötter är trycket 491 kPa. Hur många gånger större är trycket under klacken än under elefantens fötter?",
-        "t": "<p>En smal klack med kontaktytan 1,0 cm² bär hela tyngden av en person med massan 55 kg. En elefant med massan 4000 kg står stilla med den totala kontaktytan 800 cm².</p><p>Trycket under en klack är 5,401 MPa. Under en elefants fötter är trycket 491 kPa. Hur många gånger större är trycket under klacken än under elefantens fötter?</p>",
+        "fraga": "Trycket är 5,401 MPa under klacken och 491 kPa under elefantens fötter. Hur många gånger så stort är trycket under klacken som under elefantens fötter?",
+        "t": "<p>En smal klack med kontaktytan 1,0 cm² bär hela tyngden av en person med massan 55 kg. En elefant med massan 4000 kg står stilla med den totala kontaktytan 800 cm².</p><p>Trycket är 5,401 MPa under klacken och 491 kPa under elefantens fötter. Hur många gånger så stort är trycket under klacken som under elefantens fötter?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför trycken: \\(\\dfrac{p_1}{p_2}\\)</p><p>Klacken ger 5,40 MPa = 5400 kPa och elefanten 491 kPa.</p><div class=\"facit-matte\">\\[\\frac{5400}{491}\\approx11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 gånger så stort.</p></div>",
         "ledtrad": "<p>Hur många kilopascal är 5,401 MPa?</p>",
         "niva": "E",
@@ -73842,8 +73835,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "På ett visst djup är vattnets övertryck 101,3 kPa. Lufttrycket vid ytan är också 101,3 kPa. Hur stort är det totala trycket (absoluttrycket) på detta djup?",
-        "t": "<p> Lufttrycket ovanför ytan är 101,3 kPa.</p><p>På ett visst djup är vattnets övertryck 101,3 kPa. Lufttrycket vid ytan är också 101,3 kPa. Hur stort är det totala trycket (absoluttrycket) på detta djup?</p>",
+        "fraga": "På ett visst djup är vattnets övertryck 101,3 kPa. Hur stort är det totala trycket (absoluttrycket) på detta djup?",
+        "t": "<p> Lufttrycket ovanför ytan är 101,3 kPa.</p><p>På ett visst djup är vattnets övertryck 101,3 kPa. Hur stort är det totala trycket (absoluttrycket) på detta djup?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\Delta p\\)</p><p>Övertrycket är lika stort som lufttrycket.</p><div class=\"facit-matte\">\\[p=101{,}3+101{,}3=202{,}6\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(202{,}6\\,\\mathrm{kPa}\\).</p></div>",
         "ledtrad": "<p>Vilka två tryck verkar på punkten? Vad blir de tillsammans?</p>",
         "niva": "E",
@@ -79237,15 +79230,14 @@ window.BANK = [
         "kgInstruktion": "Luftens densitet är 1,2 kg/m³."
       },
       {
-        "kgInstruktion": "Luftens densitet är 1,2 kg/m³.",
         "etikett": "b",
-        "fraga": "Luften i bastun har massan 14,4 kg och värms 60 K. Hur mycket energi tar luften upp?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Luftens massa är 1,2 · 12 = 14,4 kg.</p><div class=\"facit-matte\">\\[E=1005\\cdot14{,}4\\cdot60=868\\,320\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 868 kJ.</p></div>",
+        "fraga": "Luften har massan 14,4 kg. Hur mycket energi tar luften upp?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Luftens massa är 14,4 kg.</p><div class=\"facit-matte\">\\[E=1005\\cdot14{,}4\\cdot60=868\\,320\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 868 kJ.</p></div>",
         "ledtrad": "<p>Behövs effekten här, eller räcker massan, värmekapaciteten och temperaturändringen?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "(1/0/0)",
-        "t": "<p>En bastu rymmer 12 m³ luft. Luften värms 60 K. Luftens specifika värmekapacitet är 1005 J/(kg·K). Anta att effekten 6,0 kW bara värmer luften och att ingen luft byts ut.</p><p>Luften i bastun har massan 14,4 kg och värms 60 K. Hur mycket energi tar luften upp?</p>",
+        "t": "<p>En bastu rymmer 12 m³ luft. Luften värms 60 K. Luftens specifika värmekapacitet är 1005 J/(kg·K). Anta att effekten 6,0 kW bara värmer luften och att ingen luft byts ut.</p><p>Luften har massan 14,4 kg. Hur mycket energi tar luften upp?</p>",
         "arbetsinsats": 2
       },
       {
@@ -81222,7 +81214,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Strömmen är 0,0182 A. Bestäm effekten.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><p>Kortet ger både spänning och ström.</p><div class=\"facit-matte\">\\[P=6{,}0\\cdot0{,}0182=0{,}1092\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}1092\\ \\mathrm W\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><p>Både spänningen och strömmen är givna.</p><div class=\"facit-matte\">\\[P=6{,}0\\cdot0{,}0182=0{,}1092\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}1092\\ \\mathrm W\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.1092,
         "självrättning": true,
@@ -83590,7 +83582,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Kraften mellan två laddade kulor är 0,24 mN när avståndet är 3,0 cm. Laddningarna ändras inte. Hur stor blir kraften om avståndet fördubblas?",
+        "fraga": "Kraften mellan kulorna är 0,24 mN. Laddningarna ändras inte. Hur stor blir kraften om avståndet fördubblas?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbelt avstånd ger \\(2^2=4\\) gånger så stor nämnare</p><p>Vid avståndet 3,0 cm är kraften 0,24 mN. Nu blir den en fjärdedel så stor.</p><div class=\"facit-matte\">\\[F=\\frac{0{,}24}{4}=0{,}060\\ \\mathrm{mN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,060 mN.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.05993333333333333,
@@ -83603,7 +83595,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Avståndet står i kvadrat i nämnaren. Hur ändras nämnaren när avståndet fördubblas?</p>",
-        "t": "<p>Två kulor har laddningarna +4,0 nC och +6,0 nC och är 3,0 cm från varandra.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+4,0 nC</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+6,0 nC</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">3,0 cm</text></svg></div><p>Kraften mellan två laddade kulor är 0,24 mN när avståndet är 3,0 cm. Laddningarna ändras inte. Hur stor blir kraften om avståndet fördubblas?</p>",
+        "t": "<p>Två kulor har laddningarna +4,0 nC och +6,0 nC och är 3,0 cm från varandra.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+4,0 nC</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+6,0 nC</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">3,0 cm</text></svg></div><p>Kraften mellan kulorna är 0,24 mN. Laddningarna ändras inte. Hur stor blir kraften om avståndet fördubblas?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -84559,7 +84551,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En tråd har resistansen 0,701 Ω. Hur stort blir spänningsfallet när strömmen är 3,0 A?",
+        "fraga": "Tråden har resistansen 0,701 Ω. Hur stort blir spänningsfallet när strömmen är 3,0 A?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Trådens resistans är 0,70 Ω.</p><div class=\"facit-matte\">\\[U=0{,}70\\cdot3{,}0=2{,}1\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,1 V.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.1029999999999998,
@@ -84572,7 +84564,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilken spänning behövs för att driva 3,0 A genom tråden?</p>",
-        "t": "<p>En rund koppartråd är 8,0 m lång och har diametern 0,50 mm.</p><p>En tråd har resistansen 0,701 Ω. Hur stort blir spänningsfallet när strömmen är 3,0 A?</p>",
+        "t": "<p>En rund koppartråd är 8,0 m lång och har diametern 0,50 mm.</p><p>Tråden har resistansen 0,701 Ω. Hur stort blir spänningsfallet när strömmen är 3,0 A?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -88615,7 +88607,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "c",
-        "fraga": "En positiv laddning q uppfyller \\(q^2=2{,}00\\cdot10^{-16}\\,\\mathrm{C^2}\\). Hur stor är laddningen?",
+        "fraga": "Varje kula har den positiva laddningen q, där \\(q^2=2{,}00\\cdot10^{-16}\\,\\mathrm{C^2}\\). Hur stor är laddningen?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra roten ur \\(q^2\\)</p><p>Laddningen är positiv, så bara den positiva roten gäller.</p><div class=\"facit-matte\">\\[q=\\sqrt{2{,}0\\cdot10^{-16}}\\approx1{,}4\\cdot10^{-8}\\ \\mathrm{C}\\]</div><p>\\(1{,}4\\cdot10^{-8}\\) C = 14 nC.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 nC.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 14.142135623730951,
@@ -88628,11 +88620,11 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad är roten ur \\(2{,}00\\cdot10^{-16}\\)? Hur många nC är det?</p>",
-        "t": "<p>Två små kulor har lika stora positiva laddningar och stöter bort varandra med kraften 0,50 mN. Avståndet är 6,0 cm.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+q</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+q</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">6,0 cm</text></svg></div><p>En positiv laddning q uppfyller \\(q^2=2{,}00\\cdot10^{-16}\\,\\mathrm{C^2}\\). Hur stor är laddningen?</p>"
+        "t": "<p>Två små kulor har lika stora positiva laddningar och stöter bort varandra med kraften 0,50 mN. Avståndet är 6,0 cm.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+q</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+q</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">6,0 cm</text></svg></div><p>Varje kula har den positiva laddningen q, där \\(q^2=2{,}00\\cdot10^{-16}\\,\\mathrm{C^2}\\). Hur stor är laddningen?</p>"
       },
       {
         "etikett": "d",
-        "fraga": "En kula har laddningen +14 nC. Hur många elektroner saknas jämfört med en oladdad kula?",
+        "fraga": "Varje kula har laddningen +14 nC. Hur många elektroner saknas på en av kulorna, jämfört med när den är oladdad?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddning och antal elementarladdningar: \\(q=ne\\), lös ut \\(n\\)</p><p>Laddningen är 14 nC = \\(14\\cdot10^{-9}\\) C.</p><div class=\"facit-matte\">\\[n=\\frac{14\\cdot10^{-9}}{1{,}602\\cdot10^{-19}}\\approx8{,}7\\cdot10^{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,7 · 10¹⁰ elektroner.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 87390761548.06491,
@@ -88645,7 +88637,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många laddningar av storleken e behövs för den givna laddningen?</p>",
-        "t": "<p>Två små kulor har lika stora positiva laddningar och stöter bort varandra med kraften 0,50 mN. Avståndet är 6,0 cm.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+q</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+q</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">6,0 cm</text></svg></div><p>En kula har laddningen +14 nC. Hur många elektroner saknas jämfört med en oladdad kula?</p>"
+        "t": "<p>Två små kulor har lika stora positiva laddningar och stöter bort varandra med kraften 0,50 mN. Avståndet är 6,0 cm.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+q</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+q</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">6,0 cm</text></svg></div><p>Varje kula har laddningen +14 nC. Hur många elektroner saknas på en av kulorna, jämfört med när den är oladdad?</p>"
       }
     ],
     "geogebra": false,
@@ -89104,7 +89096,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En tråd har resistansen 0,0541 Ω. Vilken spänning behövs för att strömmen ska bli 0,15 A?",
+        "fraga": "Tråden har resistansen 0,0541 Ω. Vilken spänning behövs för att strömmen ska bli 0,15 A?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\)</p><p>Trådens resistans är 0,0541 Ω.</p><div class=\"facit-matte\">\\[U=0{,}0541\\cdot0{,}15\\approx0{,}0081\\ \\mathrm{V}\\]</div><p>0,0081 V = 8,1 mV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0081 V, alltså 8,1 mV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.008115,
@@ -89117,7 +89109,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Resistansen och strömmen är kända. Vilken lag ger spänningen?</p>",
-        "t": "<p>En rund koppartråd är 2,5 m lång och har radien 0,50 mm.</p><p>En tråd har resistansen 0,0541 Ω. Vilken spänning behövs för att strömmen ska bli 0,15 A?</p>",
+        "t": "<p>En rund koppartråd är 2,5 m lång och har radien 0,50 mm.</p><p>Tråden har resistansen 0,0541 Ω. Vilken spänning behövs för att strömmen ska bli 0,15 A?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -89818,7 +89810,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Två metallkulor har vardera laddningen +4,0 µC. Dras kulorna mot varandra eller stöter de bort varandra?",
+        "fraga": "Efter kontakten har kulorna laddningen +4,0 µC var. Dras de mot varandra eller stöter de bort varandra?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningar med samma tecken stöter bort varandra</p><p>Efter kontakten är båda kulorna positivt laddade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kulorna stöter bort varandra.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Kulorna stöter bort varandra.",
@@ -89848,7 +89840,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilka tecken har kulornas laddningar efter kontakten?</p>",
-        "t": "<p>Två lika stora metallkulor har laddningarna +12 µC och −4,0 µC. De nuddar varandra och skiljs sedan åt.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+12 µC</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#2563a5\">−</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">−4,0 µC</text></svg></div><p>Två metallkulor har vardera laddningen +4,0 µC. Dras kulorna mot varandra eller stöter de bort varandra?</p>",
+        "t": "<p>Två lika stora metallkulor har laddningarna +12 µC och −4,0 µC. De nuddar varandra och skiljs sedan åt.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+12 µC</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#e0edf9\" stroke=\"#2563a5\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#2563a5\">−</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">−4,0 µC</text></svg></div><p>Efter kontakten har kulorna laddningen +4,0 µC var. Dras de mot varandra eller stöter de bort varandra?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -91938,7 +91930,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En lampa med resistansen 6,0 Ω är seriekopplad med en kabel som har resistansen 0,516 Ω. Spänningskällan ger 12 V. Bestäm spänningen över kabeln och över lampan.",
+        "fraga": "Lampan har resistansen 6,0 Ω och är seriekopplad med kabeln, som har resistansen 0,516 Ω. Bestäm spänningen över kabeln och över lampan.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(R=R_1+R_2\\)</p><p>Lampan och kabeln är seriekopplade. Kabelns resistans är 0,516 Ω.</p><div class=\"facit-matte\">\\[R=6{,}0+0{,}516=6{,}516\\ \\mathrm{Ω}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I=\\frac{12}{6{,}516}\\approx1{,}842\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för kabeln och lampan</p><p>Kabeln:</p><div class=\"facit-matte\">\\[U=0{,}516\\cdot1{,}842\\approx0{,}95\\ \\mathrm{V}\\]</div><p>Lampan:</p><div class=\"facit-matte\">\\[U=6{,}0\\cdot1{,}842\\approx11{,}05\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,95 V över kabeln och 11,05 V över lampan.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
@@ -91965,7 +91957,7 @@ window.BANK = [
           "Kabeln",
           "Lampan"
         ],
-        "t": "<p>En lampa är märkt 12 V, 24 W. Den ska anslutas till en spänningskälla på 12 V med en 15 m lång kabel. Kabeln har två kopparledare, vardera med arean 1,0 mm².</p><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"260\" viewBox=\"0 0 500 260\" role=\"img\" aria-label=\"En spänningskälla på 12 V seriekopplad med lampans 6,0 ohm och kabelns 0,516 ohm\"><rect width=\"500\" height=\"260\" fill=\"#fff\"/><path d=\"M90 110 V70 H188 M232 70 H400 V185 H320 M210 185 H90 V128 M65 110 H115 M75 128 H105\" fill=\"none\" stroke=\"#305777\" stroke-width=\"2.5\"/><circle cx=\"210\" cy=\"70\" r=\"22\" fill=\"#fff3c3\" stroke=\"#305777\" stroke-width=\"2\"/><path d=\"M194 54 L226 86 M194 86 L226 54\" stroke=\"#305777\" stroke-width=\"2\"/><rect x=\"210\" y=\"172\" width=\"110\" height=\"26\" fill=\"#e6eff7\" stroke=\"#305777\" stroke-width=\"2\"/><text x=\"210\" y=\"26\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243747\">Lampa: 6,0 Ω</text><text x=\"265\" y=\"226\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243747\">Kabel: 0,516 Ω</text><text x=\"18\" y=\"125\" font-size=\"19\" fill=\"#243747\">12 V</text></svg><p>En lampa med resistansen 6,0 Ω är seriekopplad med en kabel som har resistansen 0,516 Ω. Spänningskällan ger 12 V. Bestäm spänningen över kabeln och över lampan.</p>",
+        "t": "<p>En lampa är märkt 12 V, 24 W. Den ska anslutas till en spänningskälla på 12 V med en 15 m lång kabel. Kabeln har två kopparledare, vardera med arean 1,0 mm².</p><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"260\" viewBox=\"0 0 500 260\" role=\"img\" aria-label=\"En spänningskälla på 12 V seriekopplad med lampans 6,0 ohm och kabelns 0,516 ohm\"><rect width=\"500\" height=\"260\" fill=\"#fff\"/><path d=\"M90 110 V70 H188 M232 70 H400 V185 H320 M210 185 H90 V128 M65 110 H115 M75 128 H105\" fill=\"none\" stroke=\"#305777\" stroke-width=\"2.5\"/><circle cx=\"210\" cy=\"70\" r=\"22\" fill=\"#fff3c3\" stroke=\"#305777\" stroke-width=\"2\"/><path d=\"M194 54 L226 86 M194 86 L226 54\" stroke=\"#305777\" stroke-width=\"2\"/><rect x=\"210\" y=\"172\" width=\"110\" height=\"26\" fill=\"#e6eff7\" stroke=\"#305777\" stroke-width=\"2\"/><text x=\"210\" y=\"26\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243747\">Lampa: 6,0 Ω</text><text x=\"265\" y=\"226\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243747\">Kabel: 0,516 Ω</text><text x=\"18\" y=\"125\" font-size=\"19\" fill=\"#243747\">12 V</text></svg><p>Lampan har resistansen 6,0 Ω och är seriekopplad med kabeln, som har resistansen 0,516 Ω. Bestäm spänningen över kabeln och över lampan.</p>",
         "kgInstruktion": "Svara först med spänningen över kabeln och sedan över lampan.",
         "arbetsinsats": 1
       }
@@ -93354,7 +93346,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Ett lampbyte sparar 74,5 kWh per år. Hur stor blir den årliga besparingen?",
+        "fraga": "Bytet sparar 74,5 kWh per år. Hur stor blir den årliga besparingen?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elkostnad: \\(K=E\\cdot\\text{pris per kWh}\\)</p><div class=\"facit-matte\">\\[K_{\\mathrm{sparad}}=74{,}5\\cdot2{,}5=186{,}25\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(186{,}25\\ \\mathrm{kr}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 186.25,
@@ -93367,7 +93359,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur omvandlar elpriset den sparade energin till pengar?</p>",
-        "t": "<p>En glödlampa på 60 W byts mot en LED-lampa på 9,0 W som lyser lika starkt. Lampan används 4,0 timmar per dag under 365 dagar. Elpriset är 2,5 kr/kWh och LED-lampan kostar 45 kr.</p><p>Ett lampbyte sparar 74,5 kWh per år. Hur stor blir den årliga besparingen?</p>",
+        "t": "<p>En glödlampa på 60 W byts mot en LED-lampa på 9,0 W som lyser lika starkt. Lampan används 4,0 timmar per dag under 365 dagar. Elpriset är 2,5 kr/kWh och LED-lampan kostar 45 kr.</p><p>Bytet sparar 74,5 kWh per år. Hur stor blir den årliga besparingen?</p>",
         "arbetsinsats": 1
       },
       {
@@ -93897,7 +93889,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Med kupévärme använder bilen 20,5 kWh per 100 km. Hur långt räcker batteriet?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räckvidd: \\(s=E/\\text{energi per km}\\)</p><p>Kortet ger redan det totala energibehovet 20,5 kWh per 100 km.</p><div class=\"facit-matte\">\\[s=\\frac{60}{20{,}5}\\cdot100\\approx293\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(293\\ \\mathrm{km}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räckvidd: \\(s=E/\\text{energi per km}\\)</p><p>Det totala energibehovet är 20,5 kWh per 100 km.</p><div class=\"facit-matte\">\\[s=\\frac{60}{20{,}5}\\cdot100\\approx293\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(293\\ \\mathrm{km}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 292.6829268292683,
         "självrättning": true,
@@ -97764,12 +97756,12 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Spänningen över en krets är 9,0 V och ersättningsresistansen är 300 Ω. Hur stor ström går i kretsen?",
+        "fraga": "Spänningen över kretsen är 9,0 V och ersättningsresistansen är 300 Ω. Hur stor ström går i kretsen?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><p>Ersättningsresistansen är 300 Ω.</p><div class=\"facit-matte\">\\[I=\\frac{9{,}0}{300}=0{,}030\\ \\mathrm{A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,030 A.</p></div>",
         "ledtrad": "<p>Vilken lag kopplar ihop 9,0 V, 300 Ω och strömmen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
-        "t": "<p>Figuren visar en krets.</p><span class=\"fig\"><svg height=\"269\" width=\"500\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"54.286 10.714 393.571 211.429\"><line x1=\"120\" y1=\"48\" x2=\"120\" y2=\"122\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"120\" y1=\"138\" x2=\"120\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"105\" y1=\"122\" x2=\"135\" y2=\"122\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"/><line x1=\"114\" y1=\"138\" x2=\"126\" y2=\"138\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"/><text x=\"98\" y=\"135\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"12.91\" font-weight=\"600\" fill=\"#B43123\">9,0 V</text><line x1=\"120\" y1=\"48\" x2=\"430\" y2=\"48\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"48\" x2=\"430\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"210\" x2=\"120\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"197\" y=\"38\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"225\" y=\"30\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.91\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 120 Ω</text><rect x=\"327\" y=\"38\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"355\" y=\"30\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.91\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 180 Ω</text></svg></span><p>Spänningen över en krets är 9,0 V och ersättningsresistansen är 300 Ω. Hur stor ström går i kretsen?</p>",
+        "t": "<p>Figuren visar en krets.</p><span class=\"fig\"><svg height=\"269\" width=\"500\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"54.286 10.714 393.571 211.429\"><line x1=\"120\" y1=\"48\" x2=\"120\" y2=\"122\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"120\" y1=\"138\" x2=\"120\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"105\" y1=\"122\" x2=\"135\" y2=\"122\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"/><line x1=\"114\" y1=\"138\" x2=\"126\" y2=\"138\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"/><text x=\"98\" y=\"135\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"12.91\" font-weight=\"600\" fill=\"#B43123\">9,0 V</text><line x1=\"120\" y1=\"48\" x2=\"430\" y2=\"48\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"48\" x2=\"430\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"210\" x2=\"120\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"197\" y=\"38\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"225\" y=\"30\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.91\" font-weight=\"600\" fill=\"#2B2527\">R₁ = 120 Ω</text><rect x=\"327\" y=\"38\" width=\"56\" height=\"20\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"355\" y=\"30\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.91\" font-weight=\"600\" fill=\"#2B2527\">R₂ = 180 Ω</text></svg></span><p>Spänningen över kretsen är 9,0 V och ersättningsresistansen är 300 Ω. Hur stor ström går i kretsen?</p>",
         "traningsniva": 1,
         "arbetsinsats": 1
       }
@@ -101991,7 +101983,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Två laddade partiklar påverkar varandra med kraften \\(4{,}214\\cdot10^{-5}\\,\\mathrm N\\). Avståndet mellan dem fördubblas. Hur stor blir kraften när avståndet fördubblas?",
+        "fraga": "Partiklarna påverkar varandra med kraften \\(4{,}214\\cdot10^{-5}\\,\\mathrm N\\). Hur stor blir kraften om avståndet fördubblas?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbelt avstånd ger \\(2^2=4\\) gånger så stor nämnare</p><p>Kraften är \\(4{,}21\\cdot10^{-5}\\) N från början. Nu blir den en fjärdedel så stor.</p><div class=\"facit-matte\">\\[F=\\frac{4{,}21\\cdot10^{-5}}{4}\\approx1{,}05\\cdot10^{-5}\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,05 · 10⁻⁵ N.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.0535156249999999e-05,
@@ -102004,7 +101996,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Avståndet står i kvadrat i nämnaren. Hur ändras nämnaren när avståndet fördubblas?</p>",
-        "t": "<p>Två partiklar har laddningarna +6,0 nC och +5,0 nC och ligger 8,0 cm från varandra.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+6,0 nC</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+5,0 nC</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">8,0 cm</text></svg></div><p>Två laddade partiklar påverkar varandra med kraften \\(4{,}214\\cdot10^{-5}\\,\\mathrm N\\). Avståndet mellan dem fördubblas. Hur stor blir kraften när avståndet fördubblas?</p>",
+        "t": "<p>Två partiklar har laddningarna +6,0 nC och +5,0 nC och ligger 8,0 cm från varandra.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+6,0 nC</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+5,0 nC</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">8,0 cm</text></svg></div><p>Partiklarna påverkar varandra med kraften \\(4{,}214\\cdot10^{-5}\\,\\mathrm N\\). Hur stor blir kraften om avståndet fördubblas?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -102312,7 +102304,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Efter kontakten har två kulor laddningen +5,0 µC vardera. Hur stor är kraften efter kontakten?",
+        "fraga": "Efter kontakten har kulorna laddningen +5,0 µC var. Hur stor är kraften mellan dem då?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\dfrac{|q_1q_2|}{r^2}\\)</p><p>Båda kulorna har laddningen 5,0 µC = \\(5{,}0\\cdot10^{-6}\\) C.</p><div class=\"facit-matte\">\\[F=8{,}99\\cdot10^{9}\\cdot\\frac{(5{,}0\\cdot10^{-6})^2}{0{,}050^2}\\approx89{,}9\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Jämför produkterna \\(q_1q_2\\)</p><p>Före kontakten är produkten 8,0 · 2,0 = 16. Efter kontakten är den 5,0 · 5,0 = 25. Kraften ökar därför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,9 N.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 89.89999999999999,
@@ -102325,7 +102317,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad blir laddningarnas produkt nu? Är avståndet detsamma?</p>",
-        "t": "<p>Två likadana metallkulor har laddningarna +8,0 µC och +2,0 µC och ligger 5,0 cm från varandra. De får nudda varandra och flyttas sedan tillbaka till samma avstånd.</p><p>Efter kontakten har två kulor laddningen +5,0 µC vardera. Hur stor är kraften efter kontakten?</p>",
+        "t": "<p>Två likadana metallkulor har laddningarna +8,0 µC och +2,0 µC och ligger 5,0 cm från varandra. De får nudda varandra och flyttas sedan tillbaka till samma avstånd.</p><p>Efter kontakten har kulorna laddningen +5,0 µC var. Hur stor är kraften mellan dem då?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -102672,7 +102664,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Ett batteri har ems 1,525 V och inre resistans 0,25 Ω. Bestäm polspänningen vid 1,5 A.",
+        "fraga": "Batteriet har ems 1,525 V och inre resistans 0,25 Ω. Bestäm polspänningen vid 1,5 A.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Polspänning: \\(U=\\mathcal E-rI\\)</p><div class=\"facit-matte\">\\[U=1{,}525-0{,}25\\cdot1{,}5=1{,}150\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}150\\ \\mathrm V\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.15,
@@ -102685,7 +102677,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stort blir spänningsfallet inne i batteriet vid 1,5 A?</p>",
-        "t": "<p>Ett batteri har polspänningen 1,45 V vid 0,30 A och 1,30 V vid 0,90 A.</p><p>Ett batteri har ems 1,525 V och inre resistans 0,25 Ω. Bestäm polspänningen vid 1,5 A.</p>",
+        "t": "<p>Ett batteri har polspänningen 1,45 V vid 0,30 A och 1,30 V vid 0,90 A.</p><p>Batteriet har ems 1,525 V och inre resistans 0,25 Ω. Bestäm polspänningen vid 1,5 A.</p>",
         "arbetsinsats": 1
       }
     ],
@@ -103692,7 +103684,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Den elektriska kraften på en kula är lika stor som tyngdkraften på ett föremål med massan 1,22 mg. Vad betyder jämförelsen mellan elektrisk kraft och tyngdkraft?",
+        "fraga": "Den elektriska kraften på kulan är lika stor som tyngdkraften på ett föremål med massan 1,22 mg. Vad betyder jämförelsen mellan elektrisk kraft och tyngdkraft?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krafterna är lika stora: \\(F_g=F_e\\)</p><p>Ett föremål med massan 1,22 mg har en tyngdkraft som är lika stor som den elektriska kraften på kulan. Kulans egen massa kan vara en annan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Krafterna är lika stora för den angivna massan. Den säger inget om kulans egen massa.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Krafterna är lika stora för den angivna massan.",
@@ -103722,7 +103714,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilka två krafter är lika stora i uppgift b?</p>",
-        "t": "<p>En kula med laddningen +4,0 nC placeras i ett elektriskt fält med styrkan 3000 V/m.</p><p>Den elektriska kraften på en kula är lika stor som tyngdkraften på ett föremål med massan 1,22 mg. Vad betyder jämförelsen mellan elektrisk kraft och tyngdkraft?</p>",
+        "t": "<p>En kula med laddningen +4,0 nC placeras i ett elektriskt fält med styrkan 3000 V/m.</p><p>Den elektriska kraften på kulan är lika stor som tyngdkraften på ett föremål med massan 1,22 mg. Vad betyder jämförelsen mellan elektrisk kraft och tyngdkraft?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -104284,7 +104276,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Ett preparat med jod-131 får inget mer jod. Varför fortsätter aktiviteten att minska?",
+        "fraga": "Inget nytt jod-131 tillförs. Varför fortsätter aktiviteten att minska?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärnorna sönderfaller och blir färre</p><p>Inget nytt jod tillförs. När det finns färre radioaktiva kärnor kvar minskar aktiviteten.</p></li><li><p class=\"facit-rubrik\">Halveringstiden avgör hur snabbt det går</p><p>Med några dygns halveringstid hinner ämnet samlas i organet och ge effekt där. Efter några veckor är aktiviteten låg, så patienten bestrålas inte i onödan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De radioaktiva kärnorna fortsätter att sönderfalla.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "De radioaktiva kärnorna fortsätter att sönderfalla.",
@@ -104314,7 +104306,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad händer om ämnet sönderfaller mycket snabbt? Vad händer om det sönderfaller mycket långsamt?</p>",
-        "t": "<p>Ett jod-131-preparat har startaktiviteten 400 MBq och halveringstiden 8,0 dygn. Bortse från att kroppen gör sig av med jod på andra sätt.</p><p>Ett preparat med jod-131 får inget mer jod. Varför fortsätter aktiviteten att minska?</p>",
+        "t": "<p>Ett jod-131-preparat har startaktiviteten 400 MBq och halveringstiden 8,0 dygn. Bortse från att kroppen gör sig av med jod på andra sätt.</p><p>Inget nytt jod-131 tillförs. Varför fortsätter aktiviteten att minska?</p>",
         "miniräknare": true
       }
     ],
@@ -105871,8 +105863,8 @@ window.BANK = [
     "omr": "stralning_materia",
     "niva": "C",
     "poang": "(2/1/0)",
-    "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><ol type=\"a\"><li>Hur många procent passerar ett 2,4 cm tjockt blyskikt?</li><li>Hur många procent passerar ett 6 cm tjockt blyskikt?</li><li>Hur tjockt blyskikt behövs för att bara 1,0 % ska passera?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}4}{1{,}2}=2\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{6}{1{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(0{,}010=\\left(\\frac{1}{2}\\right)^n\\)</p><p>Logaritmera båda leden för att lösa ut n.</p><div class=\"facit-matte\">\\[n=\\frac{\\ln0{,}010}{\\ln0{,}5}\\approx6{,}64\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=6{,}64\\cdot1{,}2\\approx8{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,0 cm.</p></div></div></div>",
+    "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><ol type=\"a\"><li>Hur många procent passerar ett 2,4 cm tjockt blyskikt?</li><li>Hur många procent passerar ett 4,8 cm tjockt blyskikt?</li><li>Hur tjockt blyskikt behövs för att bara 1,0 % ska passera?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}4}{1{,}2}=2\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{4{,}8}{1{,}2}=4\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^4=0{,}0625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,25 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som passerar: \\(0{,}010=\\left(\\frac{1}{2}\\right)^n\\)</p><p>Logaritmera båda leden för att lösa ut n.</p><div class=\"facit-matte\">\\[n=\\frac{\\ln0{,}010}{\\ln0{,}5}\\approx6{,}64\\]</div></li><li><p class=\"facit-rubrik\">Tjockleken: \\(d=n\\cdot d_{1/2}\\)</p><div class=\"facit-matte\">\\[d=6{,}64\\cdot1{,}2\\approx8{,}0\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,0 cm.</p></div></div></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [
       "procedur",
@@ -105882,7 +105874,7 @@ window.BANK = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       25.0,
-      3.125,
+      6.25,
       7.972627427729669
     ],
     "tolerans": [
@@ -105936,10 +105928,10 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur många procent passerar ett 6 cm tjockt blyskikt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{6}{1{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^5=0{,}03125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,125 %.</p></div>",
+        "fraga": "Hur många procent passerar ett 4,8 cm tjockt blyskikt?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal halveringstjocklekar: \\(n=\\frac{d}{d_{1/2}}\\)</p><div class=\"facit-matte\">\\[n=\\frac{4{,}8}{1{,}2}=4\\]</div></li><li><p class=\"facit-rubrik\">Andelen som passerar: \\(\\left(\\frac{1}{2}\\right)^n\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^4=0{,}0625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,25 %.</p></div>",
         "svarstyp": "numeriskt",
-        "rättSvar": 3.125,
+        "rättSvar": 6.25,
         "självrättning": true,
         "svarFormat": "numeriskt",
         "svarEnhet": "%",
@@ -105948,8 +105940,8 @@ window.BANK = [
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "ledtrad": "<p>Hur många gånger ryms 1,2 cm i 6 cm?</p>",
-        "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur många procent passerar ett 6 cm tjockt blyskikt?</p>",
+        "ledtrad": "<p>Hur många gånger ryms 1,2 cm i 4,8 cm?</p>",
+        "t": "<p>Gammastrålningen halveras för varje 1,2 cm bly den passerar. Detta kallas halveringstjocklek.</p><p>Hur många procent passerar ett 4,8 cm tjockt blyskikt?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -108501,7 +108493,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En deuteriumkärna har massdefekten 0,002388 u. Bestäm bindningsenergin i MeV.",
+        "fraga": "Deuteriumatomens kärna har massdefekten 0,002388 u. Bestäm bindningsenergin i MeV.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi: \\(E_b=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><p>Massdefekten är 0,002388 u.</p><div class=\"facit-matte\">\\[E_b=0{,}002388\\cdot931{,}5\\approx2{,}224\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,224 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.22442200000026,
@@ -108514,13 +108506,13 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
-        "t": "<p>En deuteriumatom, ²₁H, har massan 2,014102 u.</p><p>En deuteriumkärna har massdefekten 0,002388 u. Bestäm bindningsenergin i MeV.</p>",
+        "t": "<p>En deuteriumatom, ²₁H, har massan 2,014102 u.</p><p>Deuteriumatomens kärna har massdefekten 0,002388 u. Bestäm bindningsenergin i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "d",
-        "fraga": "En deuteriumkärna har 2 nukleoner och bindningsenergin 2,224 MeV. Bestäm bindningsenergin per nukleon i MeV.",
+        "fraga": "Deuteriumatomens kärna har 2 nukleoner och bindningsenergin 2,224 MeV. Bestäm bindningsenergin per nukleon i MeV.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi per nukleon: \\(\\frac{E_b}{A}\\)</p><p>Kärnan har en proton och en neutron, alltså 2 nukleoner. Bindningsenergin är 2,224 MeV.</p><div class=\"facit-matte\">\\[\\frac{2{,}224}{2}=1{,}112\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,112 MeV per nukleon.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 1.112,
@@ -108533,7 +108525,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många nukleoner har kärnan?</p>",
-        "t": "<p>En deuteriumatom, ²₁H, har massan 2,014102 u.</p><p>En deuteriumkärna har 2 nukleoner och bindningsenergin 2,224 MeV. Bestäm bindningsenergin per nukleon i MeV.</p>",
+        "t": "<p>En deuteriumatom, ²₁H, har massan 2,014102 u.</p><p>Deuteriumatomens kärna har 2 nukleoner och bindningsenergin 2,224 MeV. Bestäm bindningsenergin per nukleon i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -109452,7 +109444,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "En atom har 2 protoner, 2 neutroner och atommassan 4,002602 u. Bestäm bindningsenergin per nukleon i MeV.",
+        "fraga": "Helium-4 har 2 protoner och 2 neutroner. Bestäm bindningsenergin per nukleon i MeV.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massdefekt: \\(\\Delta m=m_{\\text{fria}}-m_{\\text{atom}}\\)</p><p>Räkna varje proton tillsammans med en elektron som en väteatom.</p><div class=\"facit-matte\">\\[2\\cdot1{,}007825+2\\cdot1{,}008665=4{,}032980\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=4{,}032980-4{,}002602=0{,}030378\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Bindningsenergi: \\(E_b=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E_b=0{,}030378\\cdot931{,}5\\approx28{,}30\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Bindningsenergi per nukleon: \\(\\frac{E_b}{A}\\)</p><div class=\"facit-matte\">\\[\\frac{28{,}30}{4}\\approx7{,}07\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,07 MeV per nukleon.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7.074276749999952,
@@ -109465,13 +109457,13 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Räkna med två väteatomer och två neutroner. Hur många nukleoner är det?</p>",
-        "t": "<p>Helium-4 har atommassan 4,002602 u och uran-238 har atommassan 238,050788 u.</p><p>En atom har 2 protoner, 2 neutroner och atommassan 4,002602 u. Bestäm bindningsenergin per nukleon i MeV.</p>",
+        "t": "<p>Helium-4 har atommassan 4,002602 u och uran-238 har atommassan 238,050788 u.</p><p>Helium-4 har 2 protoner och 2 neutroner. Bestäm bindningsenergin per nukleon i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
       {
         "etikett": "b",
-        "fraga": "En atom har 92 protoner, 146 neutroner och atommassan 238,050788 u. Bestäm bindningsenergin per nukleon i MeV.",
+        "fraga": "Uran-238 har 92 protoner och 146 neutroner. Bestäm bindningsenergin per nukleon i MeV.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massdefekt: \\(\\Delta m=m_{\\text{fria}}-m_{\\text{atom}}\\)</p><p>Uran-238 har 92 protoner och 238 − 92 = 146 neutroner.</p><div class=\"facit-matte\">\\[92\\cdot1{,}007825+146\\cdot1{,}008665=239{,}984990\\ \\mathrm{u}\\]</div><div class=\"facit-matte\">\\[\\Delta m=239{,}984990-238{,}050788=1{,}934202\\ \\mathrm{u}\\]</div></li><li><p class=\"facit-rubrik\">Bindningsenergi: \\(E_b=\\Delta m\\cdot931{,}5\\ \\mathrm{MeV/u}\\)</p><div class=\"facit-matte\">\\[E_b=1{,}934202\\cdot931{,}5\\approx1\\,801{,}7\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Bindningsenergi per nukleon: \\(\\frac{E_b}{A}\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,801{,}7}{238}\\approx7{,}57\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Jämför kärnorna</p><p>Helium-4 har 7,07 MeV per nukleon. Uran-238 har alltså störst bindningsenergi per nukleon.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,57 MeV per nukleon.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7.570206567226776,
@@ -109484,7 +109476,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Uran har atomnumret 92. Hur många neutroner har kärnan?</p>",
-        "t": "<p>Helium-4 har atommassan 4,002602 u och uran-238 har atommassan 238,050788 u.</p><p>En atom har 92 protoner, 146 neutroner och atommassan 238,050788 u. Bestäm bindningsenergin per nukleon i MeV.</p>",
+        "t": "<p>Helium-4 har atommassan 4,002602 u och uran-238 har atommassan 238,050788 u.</p><p>Uran-238 har 92 protoner och 146 neutroner. Bestäm bindningsenergin per nukleon i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -114128,7 +114120,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En järnkärnas massa uppskattas till 55,935 u och volymen är 4,05·10⁻⁴³ m³. Bestäm massan i kg och densiteten i kg/m³.",
+        "fraga": "Kärnans volym är 4,05·10⁻⁴³ m³. Bestäm massan i kg och densiteten i kg/m³.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från u till kilogram: \\(1\\ \\mathrm u=1{,}66054\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m=55{,}935\\cdot1{,}66054\\cdot10^{-27}\\approx9{,}29\\cdot10^{-26}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\frac{m}{V}\\)</p><p>Radien \\(1{,}2\\cdot56^{1/3}\\approx4{,}591\\) fm ger volymen \\(4{,}053\\cdot10^{-43}\\) m³.</p><div class=\"facit-matte\">\\[\\rho=\\frac{9{,}288\\cdot10^{-26}}{4{,}053\\cdot10^{-43}}\\approx2{,}29\\cdot10^{17}\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massan är \\(9{,}29\\cdot10^{-26}\\) kg och densiteten är \\(2{,}29\\cdot10^{17}\\) kg/m³.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": [
@@ -114150,7 +114142,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många kilogram är 1 u? Hur hänger densitet, massa och volym ihop?</p>",
-        "t": "<p>Järn-56 har masstalet 56. Kärnradien uppskattas med r = 1,2·A^(1/3) fm. Antag att kärnan är ett klot med massan 55,935 u.</p><div class=\"fig smal\"><svg width=\"440\" height=\"220\" viewBox=\"0 0 440 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En klotformad atomkärna med radien r markerad från centrum till kanten\"><circle cx=\"210\" cy=\"110\" r=\"78\" fill=\"#e1edf8\" stroke=\"#315775\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"110\" r=\"3\" fill=\"#315775\"/><line x1=\"210\" y1=\"110\" x2=\"288\" y2=\"110\" stroke=\"#315775\" stroke-width=\"2\"/><text x=\"249\" y=\"98\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243747\">r</text><text x=\"210\" y=\"208\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243747\">atomkärna</text></svg></div><p>En järnkärnas massa uppskattas till 55,935 u och volymen är 4,05·10⁻⁴³ m³. Bestäm massan i kg och densiteten i kg/m³.</p>",
+        "t": "<p>Järn-56 har masstalet 56. Kärnradien uppskattas med r = 1,2·A^(1/3) fm. Antag att kärnan är ett klot med massan 55,935 u.</p><div class=\"fig smal\"><svg width=\"440\" height=\"220\" viewBox=\"0 0 440 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En klotformad atomkärna med radien r markerad från centrum till kanten\"><circle cx=\"210\" cy=\"110\" r=\"78\" fill=\"#e1edf8\" stroke=\"#315775\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"110\" r=\"3\" fill=\"#315775\"/><line x1=\"210\" y1=\"110\" x2=\"288\" y2=\"110\" stroke=\"#315775\" stroke-width=\"2\"/><text x=\"249\" y=\"98\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243747\">r</text><text x=\"210\" y=\"208\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243747\">atomkärna</text></svg></div><p>Kärnans volym är 4,05·10⁻⁴³ m³. Bestäm massan i kg och densiteten i kg/m³.</p>",
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
@@ -114161,7 +114153,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En järnkärna har densiteten 2,29·10¹⁷ kg/m³. Hur många gånger större är kärnans densitet?",
+        "fraga": "Järnkärnan har densiteten 2,29·10¹⁷ kg/m³. Hur många gånger så stor är den som densiteten hos vanligt järn?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför densiteterna</p><p>Järnets densitet är 7 870 kg/m³.</p><div class=\"facit-matte\">\\[\\frac{2{,}29\\cdot10^{17}}{7\\,870}\\approx2{,}91\\cdot10^{13}\\]</div></li><li><p class=\"facit-rubrik\">Var massan finns</p><p>Kärnan är alltså mycket tätare än atomen som helhet. Det mesta av atomens volym innehåller bara elektroner, som har mycket liten massa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}91\\cdot10^{13}\\) gånger. Nästan all massa finns i kärnan.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 29097839898348.156,
@@ -114174,7 +114166,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilken densitet har vanligt järn? Vad ska du dela med?</p>",
-        "t": "<p>Järn-56 har masstalet 56. Kärnradien uppskattas med r = 1,2·A^(1/3) fm. Antag att kärnan är ett klot med massan 55,935 u.</p><div class=\"fig smal\"><svg width=\"440\" height=\"220\" viewBox=\"0 0 440 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En klotformad atomkärna med radien r markerad från centrum till kanten\"><circle cx=\"210\" cy=\"110\" r=\"78\" fill=\"#e1edf8\" stroke=\"#315775\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"110\" r=\"3\" fill=\"#315775\"/><line x1=\"210\" y1=\"110\" x2=\"288\" y2=\"110\" stroke=\"#315775\" stroke-width=\"2\"/><text x=\"249\" y=\"98\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243747\">r</text><text x=\"210\" y=\"208\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243747\">atomkärna</text></svg></div><p>En järnkärna har densiteten 2,29·10¹⁷ kg/m³. Hur många gånger större är kärnans densitet?</p>",
+        "t": "<p>Järn-56 har masstalet 56. Kärnradien uppskattas med r = 1,2·A^(1/3) fm. Antag att kärnan är ett klot med massan 55,935 u.</p><div class=\"fig smal\"><svg width=\"440\" height=\"220\" viewBox=\"0 0 440 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En klotformad atomkärna med radien r markerad från centrum till kanten\"><circle cx=\"210\" cy=\"110\" r=\"78\" fill=\"#e1edf8\" stroke=\"#315775\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"110\" r=\"3\" fill=\"#315775\"/><line x1=\"210\" y1=\"110\" x2=\"288\" y2=\"110\" stroke=\"#315775\" stroke-width=\"2\"/><text x=\"249\" y=\"98\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243747\">r</text><text x=\"210\" y=\"208\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243747\">atomkärna</text></svg></div><p>Järnkärnan har densiteten 2,29·10¹⁷ kg/m³. Hur många gånger så stor är den som densiteten hos vanligt järn?</p>",
         "arbetsinsats": 1,
         "miniräknare": true,
         "kgInstruktion": "Järnets densitet är 7 870 kg/m³."
@@ -114650,7 +114642,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Vid ett radioaktivt sönderfall frigörs energi. Vart tar energin vägen?",
+        "fraga": "Vid sönderfallet frigörs energi. Vart tar energin vägen?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin bevaras</p><p>Massminskningen motsvarar energi som produkterna får. Det mesta blir rörelseenergi. En del kan sändas ut som gammafotoner eller följa med en neutrino.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.",
@@ -114680,7 +114672,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilka partiklar finns efter sönderfallet, och hur rör de sig?</p>",
-        "t": "<p>Vid ett sönderfall minskar massan med 0,0056 u.</p><p>Vid ett radioaktivt sönderfall frigörs energi. Vart tar energin vägen?</p>",
+        "t": "<p>Vid ett sönderfall minskar massan med 0,0056 u.</p><p>Vid sönderfallet frigörs energi. Vart tar energin vägen?</p>",
         "miniräknare": true
       }
     ],
@@ -118198,7 +118190,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Gamma och alfa ger samma absorberade dos i en vävnad. Varför kan alfa ge större biologisk skada?",
+        "fraga": "Den absorberade dosen är lika stor i båda fallen. Varför kan alfa ändå ge större biologisk skada?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma energi på olika lång sträcka</p><p>Samma absorberade dos betyder samma energi per kilogram vävnad. En alfapartikel lämnar sin energi längs en mycket kort sträcka. De celler som träffas skadas då mer, och därför har alfastrålning en större viktfaktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alfapartiklarna avger sin energi på en mycket kortare sträcka och kan därför skada cellerna mer.</p></div>",
         "svarstyp": "alternativ",
         "rättSvar": "Alfapartiklarna avger sin energi tätt på en kort sträcka.",
@@ -118228,8 +118220,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Energin per kilogram är lika stor. Hur lång sträcka fördelas den på i vävnaden?</p>",
-        "t": "<p>En vävnad får 4,0 mGy av gamma eller alfa.</p><p>Gamma och alfa ger samma absorberade dos i en vävnad. Varför kan alfa ge större biologisk skada?</p>",
-        "kgInstruktion": "Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.",
+        "t": "<p>En vävnad får 4,0 mGy av gamma eller alfa.</p><p>Den absorberade dosen är lika stor i båda fallen. Varför kan alfa ändå ge större biologisk skada?</p>",
         "miniräknare": true
       }
     ],
@@ -122025,7 +122016,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En kabel har två delar i serie: en koppardel på 0,0552 Ω och en aluminiumdel på 0,0877 Ω. Hur stor spänning ligger över aluminiumdelen?",
+        "fraga": "Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Hur stor är spänningen över aluminiumdelen?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\) för hela kabeln</p><p>Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Spänningen är 95 mV = 0,095 V.</p><div class=\"facit-matte\">\\[I=\\frac{0{,}095}{0{,}0552+0{,}0877}\\approx0{,}665\\ \\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Ohms lag: \\(U=RI\\) för aluminiumdelen</p><p>Strömmen är lika stor i hela kabeln.</p><div class=\"facit-matte\">\\[U=0{,}0877\\cdot0{,}665\\approx0{,}0583\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0583 V, alltså 58,3 mV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 0.05830300909727082,
@@ -122038,7 +122029,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad är delarnas resistans tillsammans? Hur stor del av den är aluminiumet?</p>",
-        "t": "<p>En kabel består av 5,0 m koppar följt av 5,0 m aluminium. Båda delarna har diametern 1,4 mm. Spänningen över hela kabeln är 95 mV.</p><p>En kabel har två delar i serie: en koppardel på 0,0552 Ω och en aluminiumdel på 0,0877 Ω. Hur stor spänning ligger över aluminiumdelen?</p>",
+        "t": "<p>En kabel består av 5,0 m koppar följt av 5,0 m aluminium. Båda delarna har diametern 1,4 mm. Spänningen över hela kabeln är 95 mV.</p><p>Koppardelen har resistansen 0,0552 Ω och aluminiumdelen 0,0877 Ω. Hur stor är spänningen över aluminiumdelen?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -127301,8 +127292,7 @@ window.BANK = [
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2,
-        "arbetsinsats": 2,
-        "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K)."
+        "arbetsinsats": 2
       },
       {
         "etikett": "b",
@@ -130962,7 +130952,7 @@ window.BANK = [
         "poang": "(0/1/0)",
         "traningsniva": 3,
         "arbetsinsats": 2,
-        "kgInstruktion": "Silvrets specifika värmekapacitet är 0,235 kJ/(kg·K) och smältvärmet är 105 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg."
+        "kgInstruktion": "Silvrets specifika värmekapacitet är 0,235 kJ/(kg·K) och smältvärmet är 105 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K)."
       },
       {
         "etikett": "b",
@@ -132431,7 +132421,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Ett batteri har ems 9,0 V och inre resistans 2,0 Ω. Två yttre resistorer på 10,9 Ω och 30 Ω är parallellkopplade. Bestäm polspänningen.",
+        "fraga": "Den anslutna resistorn har resistansen 10,9 Ω. En resistor på 30 Ω kopplas parallellt med den. Bestäm den nya polspänningen.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellresistans: \\(R_{\\rm ers}=R_1R_2/(R_1+R_2)\\)</p><p>Den ena resistansen är 10,9 Ω.</p><div class=\"facit-matte\">\\[R_{\\rm ers}=\\frac{10{,}9\\cdot30}{10{,}9+30}\\approx7{,}995\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Polspänning: \\(U=\\mathcal E R_{\\rm ers}/(R_{\\rm ers}+r)\\)</p><p>Behåll full precision i ersättningsresistansen.</p><div class=\"facit-matte\">\\[U=\\frac{9{,}0R_{\\rm ers}}{R_{\\rm ers}+2{,}0}\\approx7{,}20\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}20\\ \\mathrm V\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7.199119373776908,
@@ -132444,7 +132434,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad blir de två yttre resistorerna ihop? Hur stor ström går genom batteriet?</p>",
-        "t": "<p>Ett batteris polspänning är 9,0 V utan belastning och 7,6 V med en resistor ansluten. Den inre resistansen är 2,0 Ω.</p><p>Ett batteri har ems 9,0 V och inre resistans 2,0 Ω. Två yttre resistorer på 10,9 Ω och 30 Ω är parallellkopplade. Bestäm polspänningen.</p>",
+        "t": "<p>Ett batteris polspänning är 9,0 V utan belastning och 7,6 V med en resistor ansluten. Den inre resistansen är 2,0 Ω.</p><p>Den anslutna resistorn har resistansen 10,9 Ω. En resistor på 30 Ω kopplas parallellt med den. Bestäm den nya polspänningen.</p>",
         "arbetsinsats": 1
       }
     ],
@@ -132500,7 +132490,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Hur mycket energi använder den?",
+        "fraga": "Hur mycket energi använder torktumlaren?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>45 min = 2 700 s. Sökt: torktumlarens energi.</p></li><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=230\\cdot16=3680\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=3680\\cdot2700=9\\,936\\,000\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9\\,936\\,000\\ \\mathrm J\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 9936000,
@@ -132513,12 +132503,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stor effekt har torktumlaren? Hur många sekunder används den?</p>",
-        "t": "<p>En torktumlare drar 16 A vid 230 V och används i 45 minuter. En dator drar 2,7 A vid 120 V.</p><p>Hur mycket energi använder den?</p>",
+        "t": "<p>En torktumlare drar 16 A vid 230 V och används i 45 minuter. En dator drar 2,7 A vid 120 V.</p><p>Hur mycket energi använder torktumlaren?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
-        "fraga": "Hur länge kan den användas med energin 9,9 MJ?",
+        "fraga": "Hur länge kan datorn användas med energin 9,9 MJ?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Energin är 9,9 MJ = 9,9·10⁶ J.</p></li><li><p class=\"facit-rubrik\">Elektrisk effekt: \\(P=UI\\)</p><div class=\"facit-matte\">\\[P=120\\cdot2{,}7=324\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[t=\\frac{9{,}9\\cdot10^6}{324}\\approx30\\,556\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Omvandla tiden till timmar</p><div class=\"facit-matte\">\\[t=\\frac{9{,}9\\cdot10^6}{324\\cdot3600}\\approx8{,}49\\ \\mathrm h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}49\\ \\mathrm h\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 8.487654320987653,
@@ -132531,7 +132521,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stor effekt har datorn? Hur många joule använder den varje sekund?</p>",
-        "t": "<p>En torktumlare drar 16 A vid 230 V och används i 45 minuter. En dator drar 2,7 A vid 120 V.</p><p>Hur länge kan den användas med energin 9,9 MJ?</p>",
+        "t": "<p>En torktumlare drar 16 A vid 230 V och används i 45 minuter. En dator drar 2,7 A vid 120 V.</p><p>Hur länge kan datorn användas med energin 9,9 MJ?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -132629,8 +132619,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Varje blixt ger 4,7 GJ och det sker 45 blixtar per sekund. Hur stor blir den totala energin under 365,25 dagar?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla den givna tiden</p><div class=\"facit-matte\">\\[t=365{,}25\\cdot24\\cdot3600=31\\,557\\,600\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Antal blixtar: \\(N=\\text{antal per sekund}\\cdot t\\)</p><div class=\"facit-matte\">\\[N=45\\cdot31\\,557\\,600=1\\,420\\,092\\,000\\]</div></li><li><p class=\"facit-rubrik\">Total energi: \\(E_{\\mathrm{år}}=NE_{\\mathrm{blixt}}\\)</p><p>Kortet ger energin 4,7 GJ per blixt.</p><div class=\"facit-matte\">\\[\\begin{aligned}E_{\\mathrm{år}}&=1\\,420\\,092\\,000\\cdot4{,}7\\cdot10^9\\\\&\\approx6{,}67\\cdot10^{18}\\ \\mathrm J\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}67\\cdot10^{18}\\ \\mathrm J\\).</p></div>",
+        "fraga": "Varje blixt ger energin 4,7 GJ. Hur stor blir den totala energin under 365,25 dagar?",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla den givna tiden</p><div class=\"facit-matte\">\\[t=365{,}25\\cdot24\\cdot3600=31\\,557\\,600\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Antal blixtar: \\(N=\\text{antal per sekund}\\cdot t\\)</p><div class=\"facit-matte\">\\[N=45\\cdot31\\,557\\,600=1\\,420\\,092\\,000\\]</div></li><li><p class=\"facit-rubrik\">Total energi: \\(E_{\\mathrm{år}}=NE_{\\mathrm{blixt}}\\)</p><p>Varje blixt ger energin 4,7 GJ.</p><div class=\"facit-matte\">\\[\\begin{aligned}E_{\\mathrm{år}}&=1\\,420\\,092\\,000\\cdot4{,}7\\cdot10^9\\\\&\\approx6{,}67\\cdot10^{18}\\ \\mathrm J\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}67\\cdot10^{18}\\ \\mathrm J\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 6674432400000000000,
         "självrättning": true,
@@ -132642,7 +132632,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många blixtar sker på den givna tiden och hur mycket energi ger varje blixt?</p>",
-        "t": "<p>Vid en blixt är spänningen 300 kV och strömmen 30 kA under 0,52 s. Antag att värdena är konstanta. Det sker i genomsnitt 45 sådana blixtar per sekund på jorden.</p><p>Varje blixt ger 4,7 GJ och det sker 45 blixtar per sekund. Hur stor blir den totala energin under 365,25 dagar?</p>",
+        "t": "<p>Vid en blixt är spänningen 300 kV och strömmen 30 kA under 0,52 s. Antag att värdena är konstanta. Det sker i genomsnitt 45 sådana blixtar per sekund på jorden.</p><p>Varje blixt ger energin 4,7 GJ. Hur stor blir den totala energin under 365,25 dagar?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -132770,7 +132760,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Ett batteri kan ge 660 Wh. Två strålkastare använder 36 W vardera. Hur länge kan de lysa med denna energi?",
+        "fraga": "Batteriet kan ge energin 660 Wh. Hur länge räcker den till strålkastarna?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera båda lampornas effekt</p><div class=\"facit-matte\">\\[P=2\\cdot36=72\\ \\mathrm W\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><p>Energin 660 Wh divideras med effekten i W. Då fås tiden i timmar.</p><div class=\"facit-matte\">\\[t=\\frac{660}{72}\\approx9{,}17\\ \\mathrm h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}17\\ \\mathrm h\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 9.166666666666666,
@@ -132783,7 +132773,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Båda lamporna använder energi samtidigt. Vilken är deras totala effekt?</p>",
-        "t": "<p>Ett bilbatteri är märkt 55 Ah och 12 V. Två strålkastare har effekten 36 W vardera.</p><p>Ett batteri kan ge 660 Wh. Två strålkastare använder 36 W vardera. Hur länge kan de lysa med denna energi?</p>",
+        "t": "<p>Ett bilbatteri är märkt 55 Ah och 12 V. Två strålkastare har effekten 36 W vardera.</p><p>Batteriet kan ge energin 660 Wh. Hur länge räcker den till strålkastarna?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -132912,7 +132902,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Ett batteri med massan 15 g tar upp värmen 221 J. Dess specifika värmekapacitet är 975 J/(kg·°C). Hur mycket ökar temperaturen?",
+        "fraga": "Batteriet tar upp värmen 221 J. Hur mycket ökar batteriets temperatur?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>15 g = 0,015 kg. Batteriet tar upp värmen 221 J.</p></li><li><p class=\"facit-rubrik\">Uppvärmning: \\(Q=mc\\Delta T\\)</p><p>Temperaturändringen har samma talvärde i K och °C.</p><div class=\"facit-matte\">\\[\\Delta T=\\frac{221}{0{,}015\\cdot975}\\approx15{,}1\\ \\mathrm K\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen ökar med cirka \\(15\\ ^\\circ\\mathrm C\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 15.11111111111111,
@@ -132925,7 +132915,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket energi krävs för att värma batteriet en grad?</p>",
-        "t": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·°C).</p><p>Ett batteri med massan 15 g tar upp värmen 221 J. Dess specifika värmekapacitet är 975 J/(kg·°C). Hur mycket ökar temperaturen?</p>",
+        "t": "<p>Ett batteri laddas med 13,5 mA vid 2,30 V under 4,2 timmar. Vid urladdning ger det 18 mA vid 1,60 V under 2,4 timmar. Batteriet har massan 15 g och specifika värmekapaciteten 975 J/(kg·°C).</p><p>Batteriet tar upp värmen 221 J. Hur mycket ökar batteriets temperatur?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -133264,7 +133254,7 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Kopparns resistivitet är 1,7·10⁻⁸ Ωm och strömmen 18 A. Vilken effekt blir värme i kabeln?",
+        "fraga": "Kopparns resistivitet är 1,7·10⁻⁸ Ωm. Vilken effekt blir värme i kabeln?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Strömmen går genom både fram- och återledare: L = 2 · 3,5 = 7,0 m. Radien är 1,628/2 = 0,814 mm = 0,000814 m.</p></li><li><p class=\"facit-rubrik\">Cirkulär area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}000814^2\\approx2{,}08\\cdot10^{-6}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Ledningsresistans: \\(R=\\rho L/A\\)</p><div class=\"facit-matte\">\\[R=\\frac{1{,}7\\cdot10^{-8}\\cdot7{,}0}{\\pi\\cdot0{,}000814^2}\\approx0{,}05717\\ \\Omega\\]</div></li><li><p class=\"facit-rubrik\">Effekt i en resistor: \\(P=I^2R\\)</p><p>Använd den oavrundade resistansen.</p><div class=\"facit-matte\">\\[P=18^2\\cdot\\frac{1{,}7\\cdot10^{-8}\\cdot7{,}0}{\\pi\\cdot0{,}000814^2}\\approx18{,}522\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18{,}5\\ \\mathrm W\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 18.522230698196534,
@@ -133277,12 +133267,12 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur lång koppartråd går strömmen igenom, fram och tillbaka? Hur stor är trådens area?</p>",
-        "t": "<p>En 3,5 m lång kabel har två runda kopparledare med diametern 1,628 mm vardera. Strömmen är 18 A.</p><p>Kopparns resistivitet är 1,7·10⁻⁸ Ωm och strömmen 18 A. Vilken effekt blir värme i kabeln?</p>",
+        "t": "<p>En 3,5 m lång kabel har två runda kopparledare med diametern 1,628 mm vardera. Strömmen är 18 A.</p><p>Kopparns resistivitet är 1,7·10⁻⁸ Ωm. Vilken effekt blir värme i kabeln?</p>",
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
-        "fraga": "I en kabel blir 18,5 W värme. Den används under 360 timmar. Elpriset är 2,0 kr/kWh. Vad kostar energin som blir värme?",
+        "fraga": "I kabeln blir 18,5 W värme. Den används under 360 timmar. Elpriset är 2,0 kr/kWh. Vad kostar energin som blir värme?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Effekten är 18,5 W = 0,0185 kW.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=0{,}0185\\cdot360=6{,}66\\ \\mathrm{kWh}\\]</div></li><li><p class=\"facit-rubrik\">Elkostnad: \\(K=E\\cdot\\text{pris per kWh}\\)</p><div class=\"facit-matte\">\\[K=6{,}66\\cdot2{,}0=13{,}32\\ \\mathrm{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13{,}32\\ \\mathrm{kr}\\).</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 13.319999999999999,
@@ -133295,7 +133285,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många kilowatt är 18,5 W? Hur många kWh blir det?</p>",
-        "t": "<p>En 3,5 m lång kabel har två runda kopparledare med diametern 1,628 mm vardera. Strömmen är 18 A.</p><p>I en kabel blir 18,5 W värme. Den används under 360 timmar. Elpriset är 2,0 kr/kWh. Vad kostar energin som blir värme?</p>",
+        "t": "<p>En 3,5 m lång kabel har två runda kopparledare med diametern 1,628 mm vardera. Strömmen är 18 A.</p><p>I kabeln blir 18,5 W värme. Den används under 360 timmar. Elpriset är 2,0 kr/kWh. Vad kostar energin som blir värme?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -149891,8 +149881,7 @@ window.BANK = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": false,
-    "manuellKomplettering": true,
-    "kgInstruktion": "Silvrets densitet är 10,5 g/cm³."
+    "manuellKomplettering": true
   },
   {
     "id": "2.166",
@@ -152141,8 +152130,8 @@ window.BANK = [
       },
       {
         "etikett": "d",
-        "fraga": "En hiss utan motvikt har en korg med massan 900 kg. Motorn kan ge högst 42 kW. Hissen ska lyftas 25 m på 12 s med konstant fart. Hur många personer med massan 75 kg var kan hissen högst ta?",
-        "t": "<p>Lyften sker utan motvikt. Bortse från energiförluster.</p><p>En hiss utan motvikt har en korg med massan 900 kg. Motorn kan ge högst 42 kW. Hissen ska lyftas 25 m på 12 s med konstant fart. Hur många personer med massan 75 kg var kan hissen högst ta?</p>",
+        "fraga": "En hiss har en korg med massan 900 kg. Motorn kan ge högst 42 kW. Hissen ska lyftas 25 m på 12 s med konstant fart. Hur många personer med massan 75 kg var kan hissen högst ta?",
+        "t": "<p>Lyften sker utan motvikt. Bortse från energiförluster.</p><p>En hiss har en korg med massan 900 kg. Motorn kan ge högst 42 kW. Hissen ska lyftas 25 m på 12 s med konstant fart. Hur många personer med massan 75 kg var kan hissen högst ta?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyft med konstant fart: \\(P=mg\\dfrac{h}{t}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m_{\\max}=\\frac{Pt}{gh}=\\frac{42\\,000\\cdot12}{9{,}82\\cdot25}\\approx2053\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal personer: \\(n=\\dfrac{m_{\\max}-m_{\\text{korg}}}{75}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2053-900}{75}\\approx15{,}4\\]</div><p>Avrunda nedåt så att effekten räcker.</p><div class=\"facit-matte\">\\[n=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 personer.</p></div>",
         "ledtrad": "<p>Hur mycket arbete klarar motorn på 12 s? Vilken massa kan den då lyfta 25 m?</p>",
         "niva": "C",
@@ -161032,7 +161021,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En kärna har massdefekten 0,040366 u. Bestäm bindningsenergin i MeV.",
+        "fraga": "Kärnan har massdefekten 0,040366 u. Bestäm bindningsenergin i MeV.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi: \\(E_b=\\Delta m\\cdot931{,}49\\ \\mathrm{MeV/u}\\)</p><p>Massdefekten är 0,0403660 u.</p><div class=\"facit-matte\">\\[E_b=0{,}0403660\\cdot931{,}49\\approx37{,}6\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,6 MeV.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 37.60052534,
@@ -161045,7 +161034,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många MeV motsvarar 1 u?</p>",
-        "t": "<p>Beryllium-7 har 4 protoner, 3 neutroner och atommassan 7,0169287 u.</p><p>En kärna har massdefekten 0,040366 u. Bestäm bindningsenergin i MeV.</p>",
+        "t": "<p>Beryllium-7 har 4 protoner, 3 neutroner och atommassan 7,0169287 u.</p><p>Kärnan har massdefekten 0,040366 u. Bestäm bindningsenergin i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -161359,7 +161348,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En kärna har 6 nukleoner och den totala bindningsenergin 32 MeV. Bestäm bindningsenergin per nukleon i MeV.",
+        "fraga": "Kärnan har 6 nukleoner och den totala bindningsenergin 32 MeV. Bestäm bindningsenergin per nukleon i MeV.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi per nukleon: \\(\\frac{E_b}{A}\\)</p><p>Bindningsenergin är cirka 32,0 MeV.</p><div class=\"facit-matte\">\\[\\frac{32{,}0}{6}\\approx5{,}33\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,33 MeV per nukleon.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 5.333333333333333,
@@ -161372,7 +161361,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Ska du dela med antalet protoner, antalet neutroner eller alla nukleoner?</p>",
-        "t": "<p>Litium-6 har 3 protoner, 3 neutroner och atommassan 6,0151229 u.</p><p>En kärna har 6 nukleoner och den totala bindningsenergin 32 MeV. Bestäm bindningsenergin per nukleon i MeV.</p>",
+        "t": "<p>Litium-6 har 3 protoner, 3 neutroner och atommassan 6,0151229 u.</p><p>Kärnan har 6 nukleoner och den totala bindningsenergin 32 MeV. Bestäm bindningsenergin per nukleon i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -161448,7 +161437,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En kärna har 206 nukleoner och den totala bindningsenergin 1 622,3 MeV. Bestäm bindningsenergin per nukleon i MeV.",
+        "fraga": "Kärnan har 206 nukleoner och den totala bindningsenergin 1 622,3 MeV. Bestäm bindningsenergin per nukleon i MeV.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi per nukleon: \\(\\frac{E_b}{A}\\)</p><p>Bindningsenergin är 1 622,3 MeV.</p><div class=\"facit-matte\">\\[\\frac{1\\,622{,}3}{206}\\approx7{,}88\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,88 MeV per nukleon.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 7.87378640776699,
@@ -161461,7 +161450,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många nukleoner har bly-206? Brukar värdet för tunga kärnor vara större eller mindre än 10 MeV?</p>",
-        "t": "<p>Bly-206 har 82 protoner, 124 neutroner och atommassan 205,9744653 u.</p><p>En kärna har 206 nukleoner och den totala bindningsenergin 1 622,3 MeV. Bestäm bindningsenergin per nukleon i MeV.</p>",
+        "t": "<p>Bly-206 har 82 protoner, 124 neutroner och atommassan 205,9744653 u.</p><p>Kärnan har 206 nukleoner och den totala bindningsenergin 1 622,3 MeV. Bestäm bindningsenergin per nukleon i MeV.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -162775,7 +162764,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En reserv innehåller 3,08·10⁷ kg uran-235. Hur mycket energi frigörs om allt klyvs?",
+        "fraga": "Reserven innehåller 3,08·10⁷ kg uran-235. Hur mycket energi frigörs om allt klyvs?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Massan av en atom: \\(1\\ \\mathrm u=1{,}6605\\cdot10^{-27}\\ \\mathrm{kg}\\)</p><div class=\"facit-matte\">\\[m_{\\text{atom}}=235{,}04\\cdot1{,}6605\\cdot10^{-27}\\approx3{,}903\\cdot10^{-25}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal atomer: \\(N=\\frac{m}{m_{\\text{atom}}}\\)</p><div class=\"facit-matte\">\\[N=\\frac{3{,}08\\cdot10^7}{3{,}903\\cdot10^{-25}}\\approx7{,}891\\cdot10^{31}\\]</div></li><li><p class=\"facit-rubrik\">Energin från en klyvning: \\(1\\ \\mathrm{eV}=1{,}602\\cdot10^{-19}\\ \\mathrm J\\)</p><div class=\"facit-matte\">\\[E_1=200\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=3{,}204\\cdot10^{-11}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Hela energin: \\(E=NE_1\\)</p><div class=\"facit-matte\">\\[E=7{,}891\\cdot10^{31}\\cdot3{,}204\\cdot10^{-11}\\approx2{,}53\\cdot10^{21}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}53\\cdot10^{21}\\) J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.528497715201795e+21,
@@ -162788,7 +162777,7 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Hur många atomer finns i reserven? Hur mycket energi ger en klyvning?</p>",
-        "t": "<p>En uranreserv innehåller 4,4·10⁶ ton naturligt uran, varav 0,700 % är uran-235. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Ett år är 3,156·10⁷ s.</p><p>En reserv innehåller 3,08·10⁷ kg uran-235. Hur mycket energi frigörs om allt klyvs?</p>",
+        "t": "<p>En uranreserv innehåller 4,4·10⁶ ton naturligt uran, varav 0,700 % är uran-235. En uran-235-atom har massan 235,04 u och varje klyvning ger 200 MeV. Ett år är 3,156·10⁷ s.</p><p>Reserven innehåller 3,08·10⁷ kg uran-235. Hur mycket energi frigörs om allt klyvs?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       },
@@ -163829,7 +163818,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "Ett prov har 1,91·10¹⁷ radioaktiva kärnor och sönderfallskonstanten 5,67·10⁻⁴ s⁻¹. Bestäm aktiviteten.",
+        "fraga": "Provet har 1,91·10¹⁷ radioaktiva kärnor och sönderfallskonstanten 5,67·10⁻⁴ s⁻¹. Bestäm aktiviteten.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktivitet: \\(A=\\lambda N\\)</p><div class=\"facit-matte\">\\[A=5{,}67\\cdot10^{-4}\\cdot1{,}91\\cdot10^{17}\\approx1{,}08\\cdot10^{14}\\ \\mathrm{Bq}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}08\\cdot10^{14}\\) Bq.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 108297000000000,
@@ -163842,7 +163831,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stor andel av kärnorna sönderfaller varje sekund?</p>",
-        "t": "<p>Ett rent kol-11-prov har massan 3,50 µg och halveringstiden 20,39 minuter. En atom har massan 11,011 u.</p><p>Ett prov har 1,91·10¹⁷ radioaktiva kärnor och sönderfallskonstanten 5,67·10⁻⁴ s⁻¹. Bestäm aktiviteten.</p>",
+        "t": "<p>Ett rent kol-11-prov har massan 3,50 µg och halveringstiden 20,39 minuter. En atom har massan 11,011 u.</p><p>Provet har 1,91·10¹⁷ radioaktiva kärnor och sönderfallskonstanten 5,67·10⁻⁴ s⁻¹. Bestäm aktiviteten.</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -164370,7 +164359,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En källa har aktiviteten 622 Bq. Hur stor blir värmeeffekten om all denna energi blir värme?",
+        "fraga": "Tallriken har aktiviteten 622 Bq. Hur stor blir värmeeffekten om all energi från sönderfallen blir värme?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från ett sönderfall i joule</p><div class=\"facit-matte\">\\[E_1=4{,}27\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\approx6{,}84\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: sönderfall per sekund gånger energin per sönderfall, \\(P=AE_1\\)</p><div class=\"facit-matte\">\\[P=622\\cdot6{,}84\\cdot10^{-13}\\approx4{,}25\\cdot10^{-10}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}25\\cdot10^{-10}\\) W.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 4.2548158799999997e-10,
@@ -164383,7 +164372,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många sönderfall sker varje sekund? Hur mycket energi ger varje sönderfall?</p>",
-        "t": "<p>En uran-glaserad tallrik innehåller 50,0 mg uran-238. En atom har massan 238,05 u och halveringstiden är 4,468·10⁹ år. Varje sönderfall frigör 4,27 MeV.</p><p>En källa har aktiviteten 622 Bq. Hur stor blir värmeeffekten om all denna energi blir värme?</p>",
+        "t": "<p>En uran-glaserad tallrik innehåller 50,0 mg uran-238. En atom har massan 238,05 u och halveringstiden är 4,468·10⁹ år. Varje sönderfall frigör 4,27 MeV.</p><p>Tallriken har aktiviteten 622 Bq. Hur stor blir värmeeffekten om all energi från sönderfallen blir värme?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -164485,7 +164474,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En källa har aktiviteten 6,97·10¹⁵ Bq. Hur stor blir värmeeffekten om all denna energi blir värme?",
+        "fraga": "Värmekällan har aktiviteten 6,97·10¹⁵ Bq. Hur stor blir värmeeffekten om all energi från sönderfallen blir värme?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin från ett sönderfall i joule</p><div class=\"facit-matte\">\\[E_1=5{,}59\\cdot10^6\\cdot1{,}602\\cdot10^{-19}\\approx8{,}955\\cdot10^{-13}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: sönderfall per sekund gånger energin per sönderfall, \\(P=AE_1\\)</p><div class=\"facit-matte\">\\[P=6{,}97\\cdot10^{15}\\cdot8{,}955\\cdot10^{-13}\\approx6\\,240\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 240 W.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 6268.625999999999,
@@ -164498,7 +164487,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur många sönderfall sker varje sekund? Hur mycket energi ger varje sönderfall?</p>",
-        "t": "<p>En rymdsond använder 11,0 kg plutonium-238 som värmekälla. En atom har massan 238,05 u och halveringstiden är 87,7 år. Varje sönderfall frigör 5,59 MeV.</p><p>En källa har aktiviteten 6,97·10¹⁵ Bq. Hur stor blir värmeeffekten om all denna energi blir värme?</p>",
+        "t": "<p>En rymdsond använder 11,0 kg plutonium-238 som värmekälla. En atom har massan 238,05 u och halveringstiden är 87,7 år. Varje sönderfall frigör 5,59 MeV.</p><p>Värmekällan har aktiviteten 6,97·10¹⁵ Bq. Hur stor blir värmeeffekten om all energi från sönderfallen blir värme?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       },
@@ -166145,7 +166134,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En tumör har massan 0,15 kg och får dosen 14 Gy. Hur mycket strålningsenergi absorberar den?",
+        "fraga": "Dosen är 14 Gy. Hur mycket strålningsenergi absorberar den andra tumören?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut energin: \\(E=Dm\\)</p><p>Dosen är 14 Gy.</p><div class=\"facit-matte\">\\[E=14\\,\\mathrm{J/kg}\\cdot0{,}15\\,\\mathrm{kg}=2{,}1\\,\\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,1 J.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.1,
@@ -166158,7 +166147,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Dosen anger energin per kilogram. Hur mycket energi tar hela tumören upp?</p>",
-        "t": "<p>Två tumörer får samma absorberade dos. Den ena har massan 0,12 kg och absorberar 1,7 J. Den andra har massan 0,15 kg.</p><p>En tumör har massan 0,15 kg och får dosen 14 Gy. Hur mycket strålningsenergi absorberar den?</p>",
+        "t": "<p>Två tumörer får samma absorberade dos. Den ena har massan 0,12 kg och absorberar 1,7 J. Den andra har massan 0,15 kg.</p><p>Dosen är 14 Gy. Hur mycket strålningsenergi absorberar den andra tumören?</p>",
         "arbetsinsats": 1,
         "miniräknare": true
       }
@@ -166372,7 +166361,7 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En tumör behöver absorbera energin 0,257 J. Alla protonerna tas upp i tumören. Hur lång tid behövs?",
+        "fraga": "Tumören behöver absorbera energin 0,257 J. Hur lång tid behöver den bestrålas?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: antalet protoner per sekund gånger energin per proton</p><div class=\"facit-matte\">\\[E_p=4{,}0\\cdot10^6\\cdot1{,}602\\cdot10^{-19}=6{,}408\\cdot10^{-13}\\ \\mathrm{J}\\]</div><div class=\"facit-matte\">\\[P=1{,}8\\cdot10^{10}\\cdot6{,}408\\cdot10^{-13}\\approx0{,}01153\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\), lös ut \\(t\\)</p><p>Tumören ska ta upp 0,257 J.</p><div class=\"facit-matte\">\\[t=\\frac{0{,}257}{0{,}01153}\\approx22{,}3\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,3 s.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 22.281176307393537,
@@ -166385,7 +166374,7 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "0/1/0",
         "ledtrad": "<p>Hur mycket energi ger strålen varje sekund?</p>",
-        "t": "<p>En tumör med massan 0,015 kg behöver ekvivalent dos 240 Sv. Strålen ger 1,8·10¹⁰ protoner per sekund med energin 4,0 MeV per proton. Alla protonerna absorberas. Strålningens viktfaktor är 14.</p><p>En tumör behöver absorbera energin 0,257 J. Alla protonerna tas upp i tumören. Hur lång tid behövs?</p>",
+        "t": "<p>En tumör med massan 0,015 kg behöver ekvivalent dos 240 Sv. Strålen ger 1,8·10¹⁰ protoner per sekund med energin 4,0 MeV per proton. Alla protonerna absorberas. Strålningens viktfaktor är 14.</p><p>Tumören behöver absorbera energin 0,257 J. Hur lång tid behöver den bestrålas?</p>",
         "arbetsinsats": 2,
         "miniräknare": true
       }
@@ -169712,8 +169701,8 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Övertrycket i en ven, ett blodkärl, är 1,33 kPa. Hur högt över venen behöver vätskeytan ligga för att precis balansera övertrycket?",
-        "t": "<p>En droppvätska har densiteten 1,02 g/cm³. Vener är blodkärl.</p><p>Övertrycket i en ven, ett blodkärl, är 1,33 kPa. Hur högt över venen behöver vätskeytan ligga för att precis balansera övertrycket?</p>",
+        "fraga": "Övertrycket i en ven är 1,33 kPa. Hur högt över venen behöver vätskeytan ligga för att precis balansera övertrycket?",
+        "t": "<p>En droppvätska har densiteten 1,02 g/cm³. Vener är blodkärl.</p><p>Övertrycket i en ven är 1,33 kPa. Hur högt över venen behöver vätskeytan ligga för att precis balansera övertrycket?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätsketryck: \\(\\Delta p=\\rho gh\\), lös ut \\(h\\)</p><p>Trycket är 1,33 kPa = 1330 Pa. Densiteten är 1,02 g/cm³ = 1020 kg/m³.</p><div class=\"facit-matte\">\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{1330}{1020\\cdot9{,}82}\\approx0{,}133\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}133\\,\\mathrm{m}\\).</p></div>",
         "ledtrad": "<p>Hur många pascal är 1,33 kPa? Hur hög pelare av vätskan ger det trycket?</p>",
         "niva": "E",
@@ -169723,8 +169712,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En droppvätska med densiteten 1,02 g/cm³ har sin yta 0,610 m över en ven, ett blodkärl. Vätskepelarens tryck balanserar precis venens övertryck. Hur hög kvicksilverpelare ger samma övertryck?",
-        "t": "<p>En droppvätska har densiteten 1,02 g/cm³. Vener är blodkärl.</p><p>En droppvätska med densiteten 1,02 g/cm³ har sin yta 0,610 m över en ven, ett blodkärl. Vätskepelarens tryck balanserar precis venens övertryck. Hur hög kvicksilverpelare ger samma övertryck?</p>",
+        "fraga": "Droppvätskan har sin yta 0,610 m över en ven. Vätskepelarens tryck balanserar precis venens övertryck. Hur hög kvicksilverpelare ger samma övertryck?",
+        "t": "<p>En droppvätska har densiteten 1,02 g/cm³. Vener är blodkärl.</p><p>Droppvätskan har sin yta 0,610 m över en ven. Vätskepelarens tryck balanserar precis venens övertryck. Hur hög kvicksilverpelare ger samma övertryck?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pelarna ger lika stort tryck: \\(\\rho_1h_1=\\rho_2h_2\\)</p><p>Droppvätskans densitet är 1020 kg/m³. Tyngdaccelerationen g förkortas bort. Höjden är 0,610 m = 610 mm.</p><div class=\"facit-matte\">\\[13\\,600h=1020\\cdot610\\]</div><div class=\"facit-matte\">\\[h=\\frac{1020\\cdot610}{13\\,600}\\approx45{,}8\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45{,}8\\,\\mathrm{mm}\\).</p></div>",
         "ledtrad": "<p>Pelarna ger lika stort tryck. Vad gäller då för densitet gånger höjd?</p>",
         "niva": "C",
@@ -171089,8 +171078,8 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "En metallbit hänger i en kraftmätare. Mätaren visar 0,624 N i luft och 0,544 N när föremålet är helt under vatten. Vilken densitet har föremålet?",
-        "t": "<p>Föremålen hänger i en kraftmätare och hålls helt under ytan vid mätningen i vatten. Bortse från luftens lyftkraft.</p><p>En metallbit hänger i en kraftmätare. Mätaren visar 0,624 N i luft och 0,544 N när föremålet är helt under vatten. Vilken densitet har föremålet?</p>",
+        "fraga": "För en metallbit visar mätaren 0,624 N i luft och 0,544 N i vatten. Vilken densitet har metallbiten?",
+        "t": "<p>Föremålen hänger i en kraftmätare och hålls helt under ytan vid mätningen i vatten. Bortse från luftens lyftkraft.</p><p>För en metallbit visar mätaren 0,624 N i luft och 0,544 N i vatten. Vilken densitet har metallbiten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften är skillnaden: \\(F_L=F_\\text{luft}-F_\\text{vatten}\\)</p><div class=\"facit-matte\">\\[F_L=0{,}624-0{,}544=0{,}080\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tyngd delat med lyftkraft: \\(\\dfrac{F_g}{F_L}=\\dfrac{\\rho Vg}{\\rho_\\text{vatten}Vg}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\rho=1000\\cdot\\frac{0{,}624}{0{,}080}=7800\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 800 kg/m³.</p></div>",
         "ledtrad": "<p>Hur stor är lyftkraften jämfört med tyngdkraften?</p>",
         "niva": "C",
@@ -171101,8 +171090,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En månsten hänger i en kraftmätare. Mätaren visar 91,1 N i luft och 60,1 N när föremålet är helt under vatten. Vilken densitet har föremålet?",
-        "t": "<p>Föremålen hänger i en kraftmätare och hålls helt under ytan vid mätningen i vatten. Bortse från luftens lyftkraft.</p><p>En månsten hänger i en kraftmätare. Mätaren visar 91,1 N i luft och 60,1 N när föremålet är helt under vatten. Vilken densitet har föremålet?</p>",
+        "fraga": "För en månsten visar mätaren 91,1 N i luft och 60,1 N i vatten. Vilken densitet har månstenen?",
+        "t": "<p>Föremålen hänger i en kraftmätare och hålls helt under ytan vid mätningen i vatten. Bortse från luftens lyftkraft.</p><p>För en månsten visar mätaren 91,1 N i luft och 60,1 N i vatten. Vilken densitet har månstenen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften är skillnaden: \\(F_L=F_\\text{luft}-F_\\text{vatten}\\)</p><div class=\"facit-matte\">\\[F_L=91{,}1-60{,}1=31{,}0\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tyngd delat med lyftkraft: \\(\\dfrac{F_g}{F_L}=\\dfrac{\\rho Vg}{\\rho_\\text{vatten}Vg}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\rho=1000\\cdot\\frac{91{,}1}{31{,}0}\\approx2940\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 940 kg/m³.</p></div>",
         "ledtrad": "<p>Hur stor är lyftkraften jämfört med tyngdkraften?</p>",
         "niva": "C",
@@ -171113,8 +171102,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En krona hänger i en kraftmätare. Mätaren visar 144 N i luft och 132 N när föremålet är helt under vatten. Vilken densitet har föremålet?",
-        "t": "<p>Föremålen hänger i en kraftmätare och hålls helt under ytan vid mätningen i vatten. Bortse från luftens lyftkraft.</p><p>En krona hänger i en kraftmätare. Mätaren visar 144 N i luft och 132 N när föremålet är helt under vatten. Vilken densitet har föremålet?</p>",
+        "fraga": "För en krona visar mätaren 144 N i luft och 132 N i vatten. Vilken densitet har kronan?",
+        "t": "<p>Föremålen hänger i en kraftmätare och hålls helt under ytan vid mätningen i vatten. Bortse från luftens lyftkraft.</p><p>För en krona visar mätaren 144 N i luft och 132 N i vatten. Vilken densitet har kronan?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften är skillnaden: \\(F_L=F_\\text{luft}-F_\\text{vatten}\\)</p><div class=\"facit-matte\">\\[F_L=144-132=12\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tyngd delat med lyftkraft: \\(\\dfrac{F_g}{F_L}=\\dfrac{\\rho Vg}{\\rho_\\text{vatten}Vg}=\\dfrac{\\rho}{\\rho_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\rho=1000\\cdot\\frac{144}{12}=12\\,000\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 000 kg/m³.</p></div>",
         "ledtrad": "<p>Hur stor är lyftkraften jämfört med tyngdkraften?</p>",
         "niva": "C",
@@ -171185,8 +171174,8 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Ett stålblock med massan 18 ton lyfts med konstant fart helt under vatten. Hur stor är kraften från vajern?",
-        "t": "<p>Ett stålblock och en staty lyfts med konstant fart. Bortse från vattenmotståndet.</p><p>Ett stålblock med massan 18 ton lyfts med konstant fart helt under vatten. Hur stor är kraften från vajern?</p>",
+        "fraga": "Stålblocket har massan 18 ton och är helt under vatten. Hur stor är kraften från vajern?",
+        "t": "<p>Ett stålblock och en staty lyfts med konstant fart. Bortse från vattenmotståndet.</p><p>Stålblocket har massan 18 ton och är helt under vatten. Hur stor är kraften från vajern?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=18\\,000\\cdot9{,}82=176\\,760\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho Vg\\)</p><p>Volymen är 18 000/7850 ≈ 2,293 m³.</p><div class=\"facit-matte\">\\[F_L=1000\\cdot2{,}293\\cdot9{,}82\\approx22\\,500\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(F+F_L=F_g\\)</p><div class=\"facit-matte\">\\[F=176\\,760-22\\,500\\approx154\\,000\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 154 kN.</p></div>",
         "ledtrad": "<p>Vilken volym har 18 ton stål? Hur mycket av tyngden bär vattnet?</p>",
         "niva": "C",
@@ -171197,8 +171186,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En staty med massan 70 kg och volymen 30 liter lyfts med konstant fart helt under vatten. Hur stor är kraften från vajern?",
-        "t": "<p>Ett stålblock och en staty lyfts med konstant fart. Bortse från vattenmotståndet.</p><p>En staty med massan 70 kg och volymen 30 liter lyfts med konstant fart helt under vatten. Hur stor är kraften från vajern?</p>",
+        "fraga": "Statyn har massan 70 kg och volymen 30 liter och är helt under vatten. Hur stor är kraften från vajern?",
+        "t": "<p>Ett stålblock och en staty lyfts med konstant fart. Bortse från vattenmotståndet.</p><p>Statyn har massan 70 kg och volymen 30 liter och är helt under vatten. Hur stor är kraften från vajern?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=70\\cdot9{,}82=687{,}4\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\(F_L=\\rho Vg\\)</p><p>Volymen är 30 liter = 0,030 m³.</p><div class=\"facit-matte\">\\[F_L=1000\\cdot0{,}030\\cdot9{,}82=294{,}6\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(F+F_L=F_g\\)</p><div class=\"facit-matte\">\\[F=687{,}4-294{,}6\\approx393\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 393 N.</p></div>",
         "ledtrad": "<p>Hur stor är statyns tyngdkraft? Hur stor tyngdkraft har 30 liter vatten?</p>",
         "niva": "E",
@@ -171209,8 +171198,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En staty med massan 70 kg hänger stilla i en vajer ovanför vattenytan. Hur stor är kraften från vajern?",
-        "t": "<p>Ett stålblock och en staty lyfts med konstant fart. Bortse från vattenmotståndet.</p><p>En staty med massan 70 kg hänger stilla i en vajer ovanför vattenytan. Hur stor är kraften från vajern?</p>",
+        "fraga": "Statyn har massan 70 kg. Den hänger stilla i vajern ovanför vattenytan. Hur stor är kraften från vajern?",
+        "t": "<p>Ett stålblock och en staty lyfts med konstant fart. Bortse från vattenmotståndet.</p><p>Statyn har massan 70 kg. Den hänger stilla i vajern ovanför vattenytan. Hur stor är kraften från vajern?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant fart: \\(F=mg\\)</p><p>Statyn är ovanför vattnet, så vajern bär hela tyngden.</p><div class=\"facit-matte\">\\[F=70\\cdot9{,}82\\approx687\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 687 N.</p></div>",
         "ledtrad": "<p>Finns det någon lyftkraft från vattnet nu?</p>",
         "niva": "E",
@@ -172500,8 +172489,8 @@ window.BANK = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Ett föremål hänger stilla i en kraftmätare. Mätaren visar 300 N i luft och 200 N när föremålet är helt under alkohol med densiteten 700 kg/m³. Vilken densitet har föremålet?",
-        "t": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p><p>Ett föremål hänger stilla i en kraftmätare. Mätaren visar 300 N i luft och 200 N när föremålet är helt under alkohol med densiteten 700 kg/m³. Vilken densitet har föremålet?</p>",
+        "fraga": "För en sten visar mätaren 300 N i luft och 200 N i alkohol med densiteten 700 kg/m³. Vilken densitet har stenen?",
+        "t": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p><p>För en sten visar mätaren 300 N i luft och 200 N i alkohol med densiteten 700 kg/m³. Vilken densitet har stenen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften är skillnaden: \\(F_L=F_\\text{luft}-F_\\text{alkohol}\\)</p><div class=\"facit-matte\">\\[F_L=300-200=100\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Tyngd delat med lyftkraft: \\(\\dfrac{F_g}{F_L}=\\dfrac{\\rho Vg}{\\rho_\\text{alkohol}Vg}=\\dfrac{\\rho}{\\rho_\\text{alkohol}}\\)</p><div class=\"facit-matte\">\\[\\rho=700\\cdot\\frac{300}{100}=2100\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 100 kg/m³.</p></div>",
         "ledtrad": "<p>Hur stor är lyftkraften jämfört med tyngdkraften?</p>",
         "niva": "C",
@@ -172511,8 +172500,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En kloss hänger stilla i en kraftmätare. Mätaren visar 300 N i luft, 265 N när klossen är helt under vatten och 275 N helt under olja. Vilken densitet har oljan?",
-        "t": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p><p>En kloss hänger stilla i en kraftmätare. Mätaren visar 300 N i luft, 265 N när klossen är helt under vatten och 275 N helt under olja. Vilken densitet har oljan?</p>",
+        "fraga": "För en kloss visar mätaren 300 N i luft, 265 N i vatten och 275 N i olja. Vilken densitet har oljan?",
+        "t": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p><p>För en kloss visar mätaren 300 N i luft, 265 N i vatten och 275 N i olja. Vilken densitet har oljan?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftkraften i varje vätska: \\(F_L=F_\\text{luft}-F_\\text{vätska}\\)</p><p>Vatten:</p><div class=\"facit-matte\">\\[300-265=35\\ \\mathrm{N}\\]</div><p>Olja:</p><div class=\"facit-matte\">\\[300-275=25\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Samma volym: \\(\\dfrac{\\rho_\\text{olja}}{\\rho_\\text{vatten}}=\\dfrac{F_\\text{olja}}{F_\\text{vatten}}\\)</p><div class=\"facit-matte\">\\[\\rho_\\text{olja}=1000\\cdot\\frac{25}{35}\\approx714\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(714\\,\\mathrm{kg/m^3}\\).</p></div>",
         "ledtrad": "<p>Hur stor är lyftkraften i vatten? Hur stor är den i olja?</p>",
         "niva": "C",
@@ -172523,8 +172512,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En kula hänger stilla i en kraftmätare. Mätaren visar 15,2 N när kulan är helt under etanol och 13,7 N helt under vatten. Hur stor volym har kulan?",
-        "t": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p><p>En kula hänger stilla i en kraftmätare. Mätaren visar 15,2 N när kulan är helt under etanol och 13,7 N helt under vatten. Hur stor volym har kulan?</p>",
+        "fraga": "För en kula visar mätaren 15,2 N i etanol och 13,7 N i vatten. Hur stor volym har kulan?",
+        "t": "<p>Tre föremål undersöks med en kraftmätare. De hänger stilla och är helt under vätskeytan vid mätningarna.</p><p>För en kula visar mätaren 15,2 N i etanol och 13,7 N i vatten. Hur stor volym har kulan?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i lyftkraft</p><p>Kraftmätaren visar mindre i vatten, eftersom lyftkraften är större där.</p><div class=\"facit-matte\">\\[15{,}2-13{,}7=1{,}5\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Arkimedes princip: \\((\\rho_\\text{vatten}-\\rho_\\text{etanol})Vg=1{,}5\\)</p><div class=\"facit-matte\">\\[V=\\frac{1{,}5}{(1000-790)\\cdot9{,}82}\\approx7{,}27\\cdot10^{-4}\\ \\mathrm{m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,27 · 10⁻⁴ m³, alltså 0,727 liter.</p></div>",
         "ledtrad": "<p>Hur mycket större är lyftkraften i vatten än i etanol?</p>",
         "niva": "C",
@@ -173135,7 +173124,7 @@ window.BANK = [
         "poang": "(1/0/0)",
         "traningsniva": 2,
         "arbetsinsats": 2,
-        "kgInstruktion": "Vattnets densitet är 1000 kg/m³. Luftens densitet är 1,29 kg/m³."
+        "kgInstruktion": "Vattnets densitet är 1000 kg/m³."
       },
       {
         "etikett": "c",
@@ -173147,7 +173136,7 @@ window.BANK = [
         "poang": "(0/1/0)",
         "traningsniva": 4,
         "arbetsinsats": 3,
-        "kgInstruktion": "Vattnets densitet är 1 000 kg/m³. Luftens densitet är 1,29 kg/m³."
+        "kgInstruktion": "Vattnets densitet är 1 000 kg/m³."
       }
     ],
     "ledtrad": "<p>Vad trängs undan, luft eller vatten? Är ballongens volym densamma?</p>",
@@ -186474,7 +186463,7 @@ window.BANK = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Motverkar jonernas rörelse elektronernas ström, eller förstärker den den?</p>",
+    "ledtrad": "<p>Motverkar jonernas rörelse elektronernas ström, eller bidrar den till strömmen?</p>",
     "traningsniva": 3,
     "svarEnhet": "A",
     "familjNyckel": "strom__strom_och_laddning_i_kretsar",
@@ -190874,8 +190863,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En kraft på 140 N i rörelseriktningen uträttar arbetet 462 J. Hur långt flyttas föremålet?",
-        "t": "<p>En skottkärra skjuts 2,80 m med en konstant kraft på 165 N i rörelseriktningen.</p><p>En kraft på 140 N i rörelseriktningen uträttar arbetet 462 J. Hur långt flyttas föremålet?</p>",
+        "fraga": "En annan gång är kraften 140 N och arbetet 462 J. Hur långt flyttas kärran då?",
+        "t": "<p>En skottkärra skjuts 2,80 m med en konstant kraft på 165 N i rörelseriktningen.</p><p>En annan gång är kraften 140 N och arbetet 462 J. Hur långt flyttas kärran då?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbete: \\(W=Fs\\), lös ut \\(s\\)</p><div class=\"facit-matte\">\\[s=\\frac{W}{F}=\\frac{462}{140}=3{,}30\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,30 m.</p></div>",
         "ledtrad": "<p>Arbetet och kraften är kända. Hur många meter räcker arbetet till?</p>",
         "niva": "E",
@@ -190885,8 +190874,8 @@ window.BANK = [
       },
       {
         "etikett": "c",
-        "fraga": "En kraft i rörelseriktningen uträttar arbetet 462 J på 1,8 m. Hur stor är kraften?",
-        "t": "<p>En skottkärra skjuts 2,80 m med en konstant kraft på 165 N i rörelseriktningen.</p><p>En kraft i rörelseriktningen uträttar arbetet 462 J på 1,8 m. Hur stor är kraften?</p>",
+        "fraga": "En annan gång flyttas kärran 1,8 m och arbetet är 462 J. Hur stor är kraften då?",
+        "t": "<p>En skottkärra skjuts 2,80 m med en konstant kraft på 165 N i rörelseriktningen.</p><p>En annan gång flyttas kärran 1,8 m och arbetet är 462 J. Hur stor är kraften då?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbete: \\(W=Fs\\), lös ut \\(F\\)</p><div class=\"facit-matte\">\\[F=\\frac{W}{s}=\\frac{462}{1{,}8}\\approx257\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 257 N.</p></div>",
         "ledtrad": "<p>Arbetet är fördelat på 1,8 m. Hur stor kraft blir det?</p>",
         "niva": "E",
@@ -193090,8 +193079,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En astronaut rör sig rakt mot ett rymdskepp med farten 1,28 m/s. Syret räcker i 2,00 minuter. Hur långt från skeppet kan astronauten högst vara för att hinna tillbaka?",
-        "t": "<p>En astronaut har massan 75 kg och svävar stilla bredvid ett rymdskepp med en verktygslåda med massan 12 kg. Astronauten kastar lådan rakt bort från skeppet med farten 8,00 m/s.</p><p>En astronaut rör sig rakt mot ett rymdskepp med farten 1,28 m/s. Syret räcker i 2,00 minuter. Hur långt från skeppet kan astronauten högst vara för att hinna tillbaka?</p>",
+        "fraga": "Därefter rör sig astronauten rakt mot skeppet med farten 1,28 m/s. Syret räcker i 2,00 minuter. Hur långt från skeppet kan astronauten högst vara för att hinna tillbaka?",
+        "t": "<p>En astronaut har massan 75 kg och svävar stilla bredvid ett rymdskepp med en verktygslåda med massan 12 kg. Astronauten kastar lådan rakt bort från skeppet med farten 8,00 m/s.</p><p>Därefter rör sig astronauten rakt mot skeppet med farten 1,28 m/s. Syret räcker i 2,00 minuter. Hur långt från skeppet kan astronauten högst vara för att hinna tillbaka?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\)</p><p>Tiden är 2,00 minuter = 120 s.</p><div class=\"facit-matte\">\\[s=1{,}28\\cdot120=153{,}6\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högst 154 m.</p></div>",
         "ledtrad": "<p>Hur långt hinner astronauten på 2,00 minuter?</p>",
         "niva": "E",
@@ -193224,8 +193213,8 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Två skridskoåkare glider tillsammans med farten 0,167 m/s. Hur lång tid tar det innan de stannar?",
-        "t": "<p>En skridskoåkare med massan 70 kg åker åt vänster med farten 2,00 m/s. En annan med massan 65 kg åker åt höger med farten 2,50 m/s. De krockar och håller fast i varandra. Efter krocken glider de tillsammans. Friktionstalet mellan skridskorna och isen är 0,05.</p><p>Två skridskoåkare glider tillsammans med farten 0,167 m/s. Hur lång tid tar det innan de stannar?</p>",
+        "fraga": "Direkt efter krocken är åkarnas fart 0,167 m/s. Hur lång tid tar det innan de stannar?",
+        "t": "<p>En skridskoåkare med massan 70 kg åker åt vänster med farten 2,00 m/s. En annan med massan 65 kg åker åt höger med farten 2,50 m/s. De krockar och håller fast i varandra. Efter krocken glider de tillsammans. Friktionstalet mellan skridskorna och isen är 0,05.</p><p>Direkt efter krocken är åkarnas fart 0,167 m/s. Hur lång tid tar det innan de stannar?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktion: \\(F_f=\\mu mg\\) och Newtons andra lag: \\(F=ma\\)</p><p>Massan förkortas bort när accelerationens storlek räknas ut.</p><div class=\"facit-matte\">\\[a=\\mu g=0{,}05\\cdot9{,}82=0{,}491\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0-at\\) med \\(v=0\\)</p><div class=\"facit-matte\">\\[t=\\frac{v_0}{a}=\\frac{0{,}167}{0{,}491}\\approx0{,}340\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,340 s.</p></div>",
         "ledtrad": "<p>Hur stor är accelerationen när bara friktionen bromsar?</p>",
         "niva": "C",
@@ -196020,7 +196009,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "En plastkula med massan 2,0 g påverkas av en elektrisk kraft på 0,056 N. Hur många gånger större är den elektriska kraften än tyngdkraften?",
+        "fraga": "Den elektriska kraften på varje kula är 0,056 N. Hur många gånger så stor är den som tyngdkraften på kulan?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><p>Massan är 2,0 g = 0,0020 kg.</p><div class=\"facit-matte\">\\[F_g=0{,}0020\\cdot9{,}82\\approx0{,}0196\\ \\mathrm{N}\\]</div></li><li><p class=\"facit-rubrik\">Jämför krafterna: \\(\\dfrac{F_e}{F_g}\\)</p><p>Den elektriska kraften är 0,056 N.</p><div class=\"facit-matte\">\\[\\frac{F_e}{F_g}=\\frac{0{,}056}{0{,}0196}\\approx2{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,9 gånger.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 2.8513238289205702,
@@ -196033,7 +196022,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stor är tyngdkraften på en kula?</p>",
-        "t": "<p>Två plastkulor med massan 2,0 g vardera har laddningen −50,0 nC och ligger 2,0 cm från varandra.</p><p>En plastkula med massan 2,0 g påverkas av en elektrisk kraft på 0,056 N. Hur många gånger större är den elektriska kraften än tyngdkraften?</p>",
+        "t": "<p>Två plastkulor med massan 2,0 g vardera har laddningen −50,0 nC och ligger 2,0 cm från varandra.</p><p>Den elektriska kraften på varje kula är 0,056 N. Hur många gånger så stor är den som tyngdkraften på kulan?</p>",
         "arbetsinsats": 1
       }
     ],
@@ -196136,7 +196125,7 @@ window.BANK = [
       },
       {
         "etikett": "b",
-        "fraga": "Två kulor har tillsammans +25 nC. Den större av deras laddningar är +15 nC. Hur stor är den mindre laddningen?",
+        "fraga": "Den större av kulornas laddningar är +15 nC. Hur stor är den mindre?",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laddningen bevaras: \\(q_1+q_2=25\\) nC, lös ut \\(q_2\\)</p><p>Den större laddningen är 15 nC.</p><div class=\"facit-matte\">\\[q_2=25-15=10\\ \\mathrm{nC}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 nC.</p></div>",
         "svarstyp": "numeriskt",
         "rättSvar": 10,
@@ -196149,7 +196138,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stora är de två laddningarna tillsammans?</p>",
-        "t": "<p>En metallkula A har laddningen +25 nC. En oladdad metallkula B får nudda A, och laddningen delas mellan dem. Kulorna är olika stora. När de förs isär till 5,0 cm avstånd stöter de bort varandra med kraften \\(5{,}4\\cdot10^{-4}\\,\\mathrm N\\).</p><p>Två kulor har tillsammans +25 nC. Den större av deras laddningar är +15 nC. Hur stor är den mindre laddningen?</p>",
+        "t": "<p>En metallkula A har laddningen +25 nC. En oladdad metallkula B får nudda A, och laddningen delas mellan dem. Kulorna är olika stora. När de förs isär till 5,0 cm avstånd stöter de bort varandra med kraften \\(5{,}4\\cdot10^{-4}\\,\\mathrm N\\).</p><p>Den större av kulornas laddningar är +15 nC. Hur stor är den mindre?</p>",
         "arbetsinsats": 1
       }
     ],

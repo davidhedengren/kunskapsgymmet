@@ -6864,16 +6864,16 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><p>a) Bestäm \\(f(-2)\\).<br>b) Bestäm \\(f(1)\\).<br>c) Bestäm \\(f(2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot \\(-2\\) med parentes</p><div class=\"facit-matte\">\\[f(-2)=-(-2)^3+4\\cdot(-2)\\]</div></li><li><p class=\"facit-rubrik\">\\((-2)^3=-8\\), och minus framför gör det till \\(+8\\)</p><div class=\"facit-matte\">\\[=8-8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 1</p><div class=\"facit-matte\">\\[f(1)=-1^3+4\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Potensen beräknas före minustecknet framför</p><div class=\"facit-matte\">\\[=-1+4=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 2</p><div class=\"facit-matte\">\\[f(2)=-2^3+4\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">\\(-2^3\\) betyder \\(-(2\\cdot2\\cdot2)\\)</p><div class=\"facit-matte\">\\[=-8+8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div></div>",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><p>a) Bestäm \\(f(-2)\\).<br>b) Bestäm \\(f(3)\\).<br>c) Bestäm \\(f(-3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot \\(-2\\) med parentes</p><div class=\"facit-matte\">\\[f(-2)=-(-2)^3+4\\cdot(-2)\\]</div></li><li><p class=\"facit-rubrik\">\\((-2)^3=-8\\), och minus framför gör det till \\(+8\\)</p><div class=\"facit-matte\">\\[=8-8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 3</p><div class=\"facit-matte\">\\[f(3)=-3^3+4\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Potensen beräknas före minustecknet framför</p><div class=\"facit-matte\">\\[=-27+12=-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot \\(-3\\) med parentes</p><div class=\"facit-matte\">\\[f(-3)=-(-3)^3+4\\cdot(-3)\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^3=-27\\), och minus framför gör det till \\(+27\\)</p><div class=\"facit-matte\">\\[=27-12=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div></div>",
     "familj": "Funktionsvärden",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
       0,
-      3,
-      0
+      -15,
+      15
     ],
     "tolerans": null,
     "självrättning": true,
@@ -6905,8 +6905,8 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><div class=\"spel-en-del\">Bestäm \\(f(1)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 1</p><div class=\"facit-matte\">\\[f(1)=-1^3+4\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Potensen beräknas före minustecknet framför</p><div class=\"facit-matte\">\\[=-1+4=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><div class=\"spel-en-del\">Bestäm \\(f(3)\\).</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 3</p><div class=\"facit-matte\">\\[f(3)=-3^3+4\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Potensen beräknas före minustecknet framför</p><div class=\"facit-matte\">\\[=-27+12=-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15\\)</p></div>",
         "ledtrad": "<p>Vad blir de två termerna var för sig?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -6914,15 +6914,15 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><div class=\"spel-en-del\">Bestäm \\(f(2)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot 2</p><div class=\"facit-matte\">\\[f(2)=-2^3+4\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">\\(-2^3\\) betyder \\(-(2\\cdot2\\cdot2)\\)</p><div class=\"facit-matte\">\\[=-8+8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
-        "ledtrad": "<p>Hör minustecknet till potensen eller till basen?</p>",
+        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=- x^{3} + 4 x\\).</p><div class=\"spel-en-del\">Bestäm \\(f(-3)\\).</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt x mot \\(-3\\) med parentes</p><div class=\"facit-matte\">\\[f(-3)=-(-3)^3+4\\cdot(-3)\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^3=-27\\), och minus framför gör det till \\(+27\\)</p><div class=\"facit-matte\">\\[=27-12=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
+        "ledtrad": "<p>Vad är \\((-3)^3\\)? Vad gör minustecknet framför?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Vad blir \\(x^3\\) och \\(4x\\) för varje \\(x\\)-värde? Vad är \\((-2)^3\\)?</p>",
+    "ledtrad": "<p>Vad blir \\(x^3\\) och \\(4x\\) för varje \\(x\\)-värde? Vad är \\((-2)^3\\) och \\((-3)^3\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
     "spel": true,
@@ -13743,7 +13743,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Derivera. Endast svar krävs.</p><p>a) \\(f_1(x)=3 x^{4} - 2 x^{2} + 5 x - 7\\)<br>b) \\(f_2(x)=5 x^{3} + 4 x\\)<br>c) \\(f_3(x)=3 - 2 x^{5}\\)<br></p>",
+    "t": "<p>Derivera.</p><p>a) \\(f_1(x)=3 x^{4} - 2 x^{2} + 5 x - 7\\)<br>b) \\(f_2(x)=5 x^{3} + 4 x\\)<br>c) \\(f_3(x)=3 - 2 x^{5}\\)<br></p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\) på varje term</p><div class=\"facit-matte\">\\[(3x^4)'=12x^3,\\quad (-2x^2)'=-4x\\]</div><p>Exponenten flyttas fram som faktor och minskas med 1. Konstanten \\(-7\\) har derivatan 0.</p></li><li><p class=\"facit-rubrik\">\\(5x\\) ger 5 och konstanten \\(-7\\) ger 0</p><div class=\"facit-matte\">\\[f_1'(x)=12x^3-4x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_1'(x)=12x^3-4x+5\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten flyttas fram och minskas med 1</p><div class=\"facit-matte\">\\[(5x^3)'=5\\cdot3x^2=15x^2\\]</div><p>Koefficienten 5 multipliceras med exponenten 3, och den linjära termen 4x ger talet 4.</p></li><li><p class=\"facit-rubrik\">Linjär term: \\((4x)'=4\\)</p><div class=\"facit-matte\">\\[f_2'(x)=15x^2+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_2'(x)=15x^2+4\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanten 3 försvinner vid derivering</p><div class=\"facit-matte\">\\[(3)'=0\\]</div><p>En konstant ändras aldrig, så 3 ger derivatan 0. Minustecknet följer med till derivatan.</p></li><li><p class=\"facit-rubrik\">Minustecknet följer med koefficienten</p><div class=\"facit-matte\">\\[(-2x^5)'=-2\\cdot5x^4=-10x^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_3'(x)=-10x^4\\)</p></div></div>",
     "familj": "Negativa exponenter",
     "geogebra": false,
@@ -13774,7 +13774,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_1(x)=3 x^{4} - 2 x^{2} + 5 x - 7\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_1(x)=3 x^{4} - 2 x^{2} + 5 x - 7\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\) på varje term</p><div class=\"facit-matte\">\\[(3x^4)'=12x^3,\\quad (-2x^2)'=-4x\\]</div><p>Exponenten flyttas fram som faktor och minskas med 1. Konstanten \\(-7\\) har derivatan 0.</p></li><li><p class=\"facit-rubrik\">\\(5x\\) ger 5 och konstanten \\(-7\\) ger 0</p><div class=\"facit-matte\">\\[f_1'(x)=12x^3-4x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_1'(x)=12x^3-4x+5\\)</p></div>",
         "ledtrad": "<p>Vad händer med exponenten när du deriverar en potens? Vad blir det av konstanten?</p>",
         "niva": "E",
@@ -13782,7 +13782,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_2(x)=5 x^{3} + 4 x\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_2(x)=5 x^{3} + 4 x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten flyttas fram och minskas med 1</p><div class=\"facit-matte\">\\[(5x^3)'=5\\cdot3x^2=15x^2\\]</div><p>Koefficienten 5 multipliceras med exponenten 3, och den linjära termen 4x ger talet 4.</p></li><li><p class=\"facit-rubrik\">Linjär term: \\((4x)'=4\\)</p><div class=\"facit-matte\">\\[f_2'(x)=15x^2+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_2'(x)=15x^2+4\\)</p></div>",
         "ledtrad": "<p>Vad är derivatan av en term som bara innehåller \\(x\\)?</p>",
         "niva": "E",
@@ -13790,7 +13790,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_3(x)=3 - 2 x^{5}\\)<br/></div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_3(x)=3 - 2 x^{5}\\)<br/></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstanten 3 försvinner vid derivering</p><div class=\"facit-matte\">\\[(3)'=0\\]</div><p>En konstant ändras aldrig, så 3 ger derivatan 0. Minustecknet följer med till derivatan.</p></li><li><p class=\"facit-rubrik\">Minustecknet följer med koefficienten</p><div class=\"facit-matte\">\\[(-2x^5)'=-2\\cdot5x^4=-10x^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_3'(x)=-10x^4\\)</p></div>",
         "ledtrad": "<p>Vad är derivatan av en konstant? Vilket tecken får den andra termen?</p>",
         "niva": "E",
@@ -13920,7 +13920,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Derivera. Endast svar krävs.</p><p>a) \\(f_1(x)=x^{6} - 4 x^{3} + 2 x\\)<br>b) \\(f_2(x)=\\frac{x^{4}}{2} - 3 x^{2}\\)<br>c) \\(f_3(x)=7 x^{2} - 5 x + 1\\)<br></p>",
+    "t": "<p>Derivera.</p><p>a) \\(f_1(x)=x^{6} - 4 x^{3} + 2 x\\)<br>b) \\(f_2(x)=\\frac{x^{4}}{2} - 3 x^{2}\\)<br>c) \\(f_3(x)=7 x^{2} - 5 x + 1\\)<br></p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[(x^6)'=6x^5,\\quad (-4x^3)'=-12x^2,\\quad (2x)'=2\\]</div><p>Varje term deriveras för sig: exponenten blir faktor och minskar med 1.</p></li><li><p class=\"facit-rubrik\">Lägg ihop de deriverade termerna</p><div class=\"facit-matte\">\\[f_1'(x)=6x^5-12x^2+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_1'(x)=6x^5-12x^2+2\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråket som en koefficient</p><div class=\"facit-matte\">\\[\\frac{x^4}{2}=\\tfrac12x^4\\]</div><p>Ett bråk med talnämnare är bara en koefficient: \\(\\tfrac{x^4}{2}=\\tfrac12\\cdot x^4\\).</p></li><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\tfrac12\\cdot4x^3=2x^3,\\qquad (-3x^2)'=-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_2'(x)=2x^3-6x\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andragradstermen ger \\(7\\cdot2x\\)</p><div class=\"facit-matte\">\\[(7x^2)'=14x\\]</div><p>Andragradstermen ger 14x, den linjära termen ger \\(-5\\) och konstanten 1 ger 0.</p></li><li><p class=\"facit-rubrik\">\\(-5x\\) ger \\(-5\\), konstanten 1 ger 0</p><div class=\"facit-matte\">\\[f_3'(x)=14x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_3'(x)=14x-5\\)</p></div></div>",
     "familj": "Negativa exponenter",
     "geogebra": false,
@@ -13951,7 +13951,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_1(x)=x^{6} - 4 x^{3} + 2 x\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_1(x)=x^{6} - 4 x^{3} + 2 x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[(x^6)'=6x^5,\\quad (-4x^3)'=-12x^2,\\quad (2x)'=2\\]</div><p>Varje term deriveras för sig: exponenten blir faktor och minskar med 1.</p></li><li><p class=\"facit-rubrik\">Lägg ihop de deriverade termerna</p><div class=\"facit-matte\">\\[f_1'(x)=6x^5-12x^2+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_1'(x)=6x^5-12x^2+2\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -13959,7 +13959,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_2(x)=\\frac{x^{4}}{2} - 3 x^{2}\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_2(x)=\\frac{x^{4}}{2} - 3 x^{2}\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråket som en koefficient</p><div class=\"facit-matte\">\\[\\frac{x^4}{2}=\\tfrac12x^4\\]</div><p>Ett bråk med talnämnare är bara en koefficient: \\(\\tfrac{x^4}{2}=\\tfrac12\\cdot x^4\\).</p></li><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\)</p><div class=\"facit-matte\">\\[\\tfrac12\\cdot4x^3=2x^3,\\qquad (-3x^2)'=-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_2'(x)=2x^3-6x\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -13967,7 +13967,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_3(x)=7 x^{2} - 5 x + 1\\)<br/></div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_3(x)=7 x^{2} - 5 x + 1\\)<br/></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andragradstermen ger \\(7\\cdot2x\\)</p><div class=\"facit-matte\">\\[(7x^2)'=14x\\]</div><p>Andragradstermen ger 14x, den linjära termen ger \\(-5\\) och konstanten 1 ger 0.</p></li><li><p class=\"facit-rubrik\">\\(-5x\\) ger \\(-5\\), konstanten 1 ger 0</p><div class=\"facit-matte\">\\[f_3'(x)=14x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_3'(x)=14x-5\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -14127,7 +14127,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Derivera. Endast svar krävs.</p><p>a) \\(f_1(x)=4 x^{\\frac{3}{2}} - 2 \\sqrt{x}\\)<br>b) \\(f_2(x)=2 x^{2} + \\frac{3}{x}\\)<br>c) \\(f_3(x)=- x + \\frac{5}{x^{2}}\\)<br></p>",
+    "t": "<p>Derivera.</p><p>a) \\(f_1(x)=4 x^{\\frac{3}{2}} - 2 \\sqrt{x}\\)<br>b) \\(f_2(x)=2 x^{2} + \\frac{3}{x}\\)<br>c) \\(f_3(x)=- x + \\frac{5}{x^{2}}\\)<br></p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som potens</p><div class=\"facit-matte\">\\[f_1(x)=4x^{3/2}-2x^{1/2}\\]</div><p>Med roten skriven som potens fungerar potensregeln även för bråkexponenter.</p></li><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\) med bråkexponenter</p><div class=\"facit-matte\">\\[4\\cdot\\tfrac32x^{1/2}=6\\sqrt x,\\qquad -2\\cdot\\tfrac12x^{-1/2}=-\\frac1{\\sqrt x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_1'(x)=6\\sqrt{x}-\\dfrac{1}{\\sqrt{x}}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\tfrac3x\\) som \\(3x^{-1}\\)</p><div class=\"facit-matte\">\\[f_2(x)=2x^2+3x^{-1}\\]</div><p>Ett bråk med x i nämnaren skrivs som en negativ exponent innan man deriverar.</p></li><li><p class=\"facit-rubrik\">Negativ exponent: \\(-1\\) flyttas fram</p><div class=\"facit-matte\">\\[4x+3\\cdot(-1)x^{-2}=4x-\\frac{3}{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_2'(x)=4x-\\dfrac{3}{x^2}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\tfrac5{x^2}\\) som \\(5x^{-2}\\)</p><div class=\"facit-matte\">\\[f_3(x)=-x+5x^{-2}\\]</div><p>Den negativa exponenten \\(-2\\) flyttas fram och blir \\(-3\\) efter deriveringen.</p></li><li><p class=\"facit-rubrik\">Derivera: \\(-x\\) ger \\(-1\\)</p><div class=\"facit-matte\">\\[-1+5\\cdot(-2)x^{-3}=-1-\\frac{10}{x^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_3'(x)=-1-\\dfrac{10}{x^3}\\)</p></div></div>",
     "familj": "Rötter och bråkexponenter",
     "geogebra": false,
@@ -14158,7 +14158,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_1(x)=4 x^{\\frac{3}{2}} - 2 \\sqrt{x}\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_1(x)=4 x^{\\frac{3}{2}} - 2 \\sqrt{x}\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som potens</p><div class=\"facit-matte\">\\[f_1(x)=4x^{3/2}-2x^{1/2}\\]</div><p>Med roten skriven som potens fungerar potensregeln även för bråkexponenter.</p></li><li><p class=\"facit-rubrik\">Potensregeln: \\((ax^n)'=anx^{n-1}\\) med bråkexponenter</p><div class=\"facit-matte\">\\[4\\cdot\\tfrac32x^{1/2}=6\\sqrt x,\\qquad -2\\cdot\\tfrac12x^{-1/2}=-\\frac1{\\sqrt x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_1'(x)=6\\sqrt{x}-\\dfrac{1}{\\sqrt{x}}\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -14166,7 +14166,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_2(x)=2 x^{2} + \\frac{3}{x}\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_2(x)=2 x^{2} + \\frac{3}{x}\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\tfrac3x\\) som \\(3x^{-1}\\)</p><div class=\"facit-matte\">\\[f_2(x)=2x^2+3x^{-1}\\]</div><p>Ett bråk med x i nämnaren skrivs som en negativ exponent innan man deriverar.</p></li><li><p class=\"facit-rubrik\">Negativ exponent: \\(-1\\) flyttas fram</p><div class=\"facit-matte\">\\[4x+3\\cdot(-1)x^{-2}=4x-\\frac{3}{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_2'(x)=4x-\\dfrac{3}{x^2}\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -14174,7 +14174,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_3(x)=- x + \\frac{5}{x^{2}}\\)<br/></div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_3(x)=- x + \\frac{5}{x^{2}}\\)<br/></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\tfrac5{x^2}\\) som \\(5x^{-2}\\)</p><div class=\"facit-matte\">\\[f_3(x)=-x+5x^{-2}\\]</div><p>Den negativa exponenten \\(-2\\) flyttas fram och blir \\(-3\\) efter deriveringen.</p></li><li><p class=\"facit-rubrik\">Derivera: \\(-x\\) ger \\(-1\\)</p><div class=\"facit-matte\">\\[-1+5\\cdot(-2)x^{-3}=-1-\\frac{10}{x^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_3'(x)=-1-\\dfrac{10}{x^3}\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -14339,7 +14339,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Derivera. Endast svar krävs.</p><p>a) \\(f_1(x)=2 x^{5} + x^{3} - 8\\)<br>b) \\(f_2(x)=- 3 x^{4} + 6 x^{2}\\)<br>c) \\(f_3(x)=x^{\\frac{5}{2}} + 2 \\sqrt{x}\\)<br></p>",
+    "t": "<p>Derivera.</p><p>a) \\(f_1(x)=2 x^{5} + x^{3} - 8\\)<br>b) \\(f_2(x)=- 3 x^{4} + 6 x^{2}\\)<br>c) \\(f_3(x)=x^{\\frac{5}{2}} + 2 \\sqrt{x}\\)<br></p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Term för term</p><div class=\"facit-matte\">\\[(2x^5)'=10x^4,\\quad (x^3)'=3x^2,\\quad (-8)'=0\\]</div><p>Exponenterna 5 och 3 blir faktorer, och konstanten \\(-8\\) försvinner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_1'(x)=10x^4+3x^2\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behåll tecknen på koefficienterna</p><div class=\"facit-matte\">\\[-3\\cdot4x^3=-12x^3,\\qquad 6\\cdot2x=12x\\]</div><p>Tecknen på koefficienterna följer med: \\(-3\\) gånger 4 blir \\(-12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_2'(x)=-12x^3+12x\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(2\\sqrt x\\) som \\(2x^{1/2}\\)</p><div class=\"facit-matte\">\\[f_3(x)=x^{5/2}+2x^{1/2}\\]</div><p>Roten skrivs som \\(x^{1/2}\\) så att potensregeln kan användas på båda termerna.</p></li><li><p class=\"facit-rubrik\">Potensregeln med exponenterna \\(\\tfrac52\\) och \\(\\tfrac12\\)</p><div class=\"facit-matte\">\\[\\tfrac52x^{3/2}+2\\cdot\\tfrac12x^{-1/2}=\\tfrac52x^{3/2}+\\frac1{\\sqrt x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_3'(x)=\\tfrac52x^{3/2}+\\dfrac{1}{\\sqrt{x}}\\)</p></div></div>",
     "familj": "Rötter och bråkexponenter",
     "geogebra": false,
@@ -14370,7 +14370,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_1(x)=2 x^{5} + x^{3} - 8\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_1(x)=2 x^{5} + x^{3} - 8\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Term för term</p><div class=\"facit-matte\">\\[(2x^5)'=10x^4,\\quad (x^3)'=3x^2,\\quad (-8)'=0\\]</div><p>Exponenterna 5 och 3 blir faktorer, och konstanten \\(-8\\) försvinner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_1'(x)=10x^4+3x^2\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -14378,7 +14378,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_2(x)=- 3 x^{4} + 6 x^{2}\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_2(x)=- 3 x^{4} + 6 x^{2}\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Behåll tecknen på koefficienterna</p><div class=\"facit-matte\">\\[-3\\cdot4x^3=-12x^3,\\qquad 6\\cdot2x=12x\\]</div><p>Tecknen på koefficienterna följer med: \\(-3\\) gånger 4 blir \\(-12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_2'(x)=-12x^3+12x\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -14386,7 +14386,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f_3(x)=x^{\\frac{5}{2}} + 2 \\sqrt{x}\\)<br/></div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(f_3(x)=x^{\\frac{5}{2}} + 2 \\sqrt{x}\\)<br/></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(2\\sqrt x\\) som \\(2x^{1/2}\\)</p><div class=\"facit-matte\">\\[f_3(x)=x^{5/2}+2x^{1/2}\\]</div><p>Roten skrivs som \\(x^{1/2}\\) så att potensregeln kan användas på båda termerna.</p></li><li><p class=\"facit-rubrik\">Potensregeln med exponenterna \\(\\tfrac52\\) och \\(\\tfrac12\\)</p><div class=\"facit-matte\">\\[\\tfrac52x^{3/2}+2\\cdot\\tfrac12x^{-1/2}=\\tfrac52x^{3/2}+\\frac1{\\sqrt x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f_3'(x)=\\tfrac52x^{3/2}+\\dfrac{1}{\\sqrt{x}}\\)</p></div>",
         "ledtrad": "<p>Skriv vid behov rötter och bråk som potenser. Använd sedan \\((cx^n)^{\\prime}=cnx^{n-1}\\) på varje term. Vad händer med en konstant?</p>",
         "niva": "E",
@@ -15435,7 +15435,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "4/0/0",
-    "t": "<p>Derivera. Endast svar krävs.</p><p>a) \\(2e^{3x}\\)<br>b) \\(5e^{-0{,}5x}\\)<br>c) \\(7^x\\)<br>d) \\(3\\cdot2^x\\).</p>",
+    "t": "<p>Derivera.</p><p>a) \\(2e^{3x}\\)<br>b) \\(5e^{-0{,}5x}\\)<br>c) \\(7^x\\)<br>d) \\(3\\cdot2^x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\), här \\(k=3\\)</p><div class=\"facit-matte\">\\[(2e^{3x})'=2\\cdot3e^{3x}=6e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6e^{3x}\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\(-0{,}5\\) från exponenten</p><div class=\"facit-matte\">\\[(5e^{-0{,}5x})'=5\\cdot(-0{,}5)e^{-0{,}5x}=-2{,}5e^{-0{,}5x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2{,}5e^{-0{,}5x}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(a^x\\) är \\(a^x\\ln a\\)</p><div class=\"facit-matte\">\\[(7^x)'=7^x\\ln7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7^x\\ln7\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\(\\ln2\\) tillkommer, 3 står kvar</p><div class=\"facit-matte\">\\[(3\\cdot2^x)'=3\\cdot2^x\\ln2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cdot2^x\\ln2\\)</p></div></div>",
     "familj": "Derivera a^x",
     "geogebra": false,
@@ -15469,7 +15469,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(2e^{3x}\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(2e^{3x}\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\), här \\(k=3\\)</p><div class=\"facit-matte\">\\[(2e^{3x})'=2\\cdot3e^{3x}=6e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6e^{3x}\\)</p></div>",
         "ledtrad": "<p>Vilken faktor kommer från exponenten \\(3x\\)? Vad händer med faktorn 2?</p>",
         "niva": "E",
@@ -15477,7 +15477,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(5e^{-0{,}5x}\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(5e^{-0{,}5x}\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\(-0{,}5\\) från exponenten</p><div class=\"facit-matte\">\\[(5e^{-0{,}5x})'=5\\cdot(-0{,}5)e^{-0{,}5x}=-2{,}5e^{-0{,}5x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2{,}5e^{-0{,}5x}\\)</p></div>",
         "ledtrad": "<p>Vad händer med exponentens koefficient när du deriverar? Vilket tecken får svaret?</p>",
         "niva": "E",
@@ -15485,7 +15485,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(7^x\\)</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(7^x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(a^x\\) är \\(a^x\\ln a\\)</p><div class=\"facit-matte\">\\[(7^x)'=7^x\\ln7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7^x\\ln7\\)</p></div>",
         "ledtrad": "<p>Vilken faktor får du när basen är ett annat tal än \\(e\\)?</p>",
         "niva": "E",
@@ -15493,7 +15493,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "d",
-        "t": "<p>Derivera. Endast svar krävs.</p><div class=\"spel-en-del\">\\(3\\cdot2^x\\).</div>",
+        "t": "<p>Derivera.</p><div class=\"spel-en-del\">\\(3\\cdot2^x\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\(\\ln2\\) tillkommer, 3 står kvar</p><div class=\"facit-matte\">\\[(3\\cdot2^x)'=3\\cdot2^x\\ln2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cdot2^x\\ln2\\)</p></div>",
         "ledtrad": "<p>Vilken faktor får du när du deriverar \\(2^x\\)? Vad händer med faktorn 3?</p>",
         "niva": "E",
@@ -25153,8 +25153,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Derivera funktionerna.</p><p>a) \\(f(x)=\\frac{x^{4}}{2} + 7\\)</p><p>b) \\(f(x)=x + \\frac{5}{x}\\)</p><p>c) \\(f(x)=x^{\\frac{3}{2}}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac{x^4}2=\\tfrac12x^4\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac12\\cdot4x^3=2x^3\\]</div><p>Konstanten 7 ger 0.</p><p>Bråket är koefficienten \\(\\tfrac12\\). Gånger exponenten 4 blir det 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac5x=5x^{-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=1+5\\cdot(-1)x^{-2}=1-\\frac5{x^2}\\]</div><p>Linjära termen x ger 1, och \\(\\tfrac5x=5x^{-1}\\) ger \\(-5x^{-2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-\\dfrac{5}{x^2}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(\\tfrac32\\) blir faktor, ny exponent \\(\\tfrac12\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac32x^{1/2}=\\frac{3\\sqrt x}{2}\\]</div><p>Exponenten \\(\\tfrac32\\) flyttas fram och minskas till \\(\\tfrac12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3\\sqrt{x}}{2}\\)</p></div></div>",
+    "t": "<p>Derivera funktionerna.</p><p>a) \\(f(x)=\\frac{x^{4}}{2} + 7\\)</p><p>b) \\(f(x)=x + \\frac{5}{x}\\)</p><p>c) \\(f(x)=x^{\\frac{5}{2}}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac{x^4}2=\\tfrac12x^4\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac12\\cdot4x^3=2x^3\\]</div><p>Konstanten 7 ger 0.</p><p>Bråket är koefficienten \\(\\tfrac12\\). Gånger exponenten 4 blir det 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\tfrac5x=5x^{-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=1+5\\cdot(-1)x^{-2}=1-\\frac5{x^2}\\]</div><p>Linjära termen x ger 1, och \\(\\tfrac5x=5x^{-1}\\) ger \\(-5x^{-2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-\\dfrac{5}{x^2}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(\\tfrac52\\) blir faktor, ny exponent \\(\\tfrac32\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac52x^{3/2}=\\frac{5x\\sqrt x}{2}\\]</div><p>Exponenten \\(\\tfrac52\\) flyttas fram och minskas till \\(\\tfrac32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x\\sqrt{x}}{2}\\)</p></div></div>",
     "familj": "Rötter och bråkexponenter",
     "geogebra": false,
     "miniräknare": true,
@@ -25162,7 +25162,7 @@ window.BANKMATO1 = [
     "rättSvar": [
       "2x^(3)",
       "1-(5)/(x^(2))",
-      "(3sqrt(x))/(2)"
+      "(5x^(3/2))/(2)"
     ],
     "tolerans": null,
     "självrättning": true,
@@ -25200,9 +25200,9 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Derivera funktionen.</p><div class=\"spel-en-del\">\\(f(x)=x^{\\frac{3}{2}}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(\\tfrac32\\) blir faktor, ny exponent \\(\\tfrac12\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac32x^{1/2}=\\frac{3\\sqrt x}{2}\\]</div><p>Exponenten \\(\\tfrac32\\) flyttas fram och minskas till \\(\\tfrac12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3\\sqrt{x}}{2}\\)</p></div>",
-        "ledtrad": "<p>Vad händer med exponenten \\(\\frac32\\) när du använder potensregeln?</p>",
+        "t": "<p>Derivera funktionen.</p><div class=\"spel-en-del\">\\(f(x)=x^{\\frac{5}{2}}\\)</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponenten \\(\\tfrac52\\) blir faktor, ny exponent \\(\\tfrac32\\)</p><div class=\"facit-matte\">\\[f'(x)=\\tfrac52x^{3/2}=\\frac{5x\\sqrt x}{2}\\]</div><p>Exponenten \\(\\tfrac52\\) flyttas fram och minskas till \\(\\tfrac32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x\\sqrt{x}}{2}\\)</p></div>",
+        "ledtrad": "<p>Vad händer med exponenten \\(\\frac52\\) när du använder potensregeln?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -30978,7 +30978,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><p>a) \\(f(x)=3 x^{2}\\)<br>b) \\(f(x)=4 x^{3} - 2 x\\)<br>c) \\(f(x)=5\\)<br></p>",
+    "t": "<p>Bestäm alla primitiva funktioner.</p><p>a) \\(f(x)=3 x^{2}\\)<br>b) \\(f(x)=4 x^{3} - 2 x\\)<br>c) \\(f(x)=5\\)<br></p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) med \\(n=2\\)</p><div class=\"facit-matte\">\\[3\\cdot\\frac{x^3}{3}=x^3\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3+C\\]</div><p>Konstanten försvinner när F deriveras, så C kan vara vilket tal som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+C\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) term för term</p><div class=\"facit-matte\">\\[4\\cdot\\frac{x^4}{4}=x^4,\\qquad -2\\cdot\\frac{x^2}{2}=-x^2\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^4-x^2+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^4-x^2+C\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En konstant k har den primitiva funktionen kx</p><div class=\"facit-matte\">\\[(5x)'=5\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=5x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5x+C\\)</p></div></div>",
     "familj": "Konstanten i primitiva funktioner",
     "geogebra": false,
@@ -31009,7 +31009,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=3 x^{2}\\)</div>",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=3 x^{2}\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) med \\(n=2\\)</p><div class=\"facit-matte\">\\[3\\cdot\\frac{x^3}{3}=x^3\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3+C\\]</div><p>Konstanten försvinner när F deriveras, så C kan vara vilket tal som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+C\\)</p></div>",
         "ledtrad": "<p>Vilken potens av \\(x\\) får derivatan \\(3x^2\\)? Vilken konstant kan du lägga till?</p>",
         "niva": "E",
@@ -31017,7 +31017,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=4 x^{3} - 2 x\\)</div>",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=4 x^{3} - 2 x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) term för term</p><div class=\"facit-matte\">\\[4\\cdot\\frac{x^4}{4}=x^4,\\qquad -2\\cdot\\frac{x^2}{2}=-x^2\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^4-x^2+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^4-x^2+C\\)</p></div>",
         "ledtrad": "<p>Vilken potens av \\(x\\) får derivatan \\(4x^3\\), och vilken får derivatan \\(2x\\)?</p>",
         "niva": "E",
@@ -31025,7 +31025,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=5\\)<br/></div>",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=5\\)<br/></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En konstant k har den primitiva funktionen kx</p><div class=\"facit-matte\">\\[(5x)'=5\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=5x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5x+C\\)</p></div>",
         "ledtrad": "<p>Vilken funktion har den konstanta derivatan 5?</p>",
         "niva": "E",
@@ -31222,7 +31222,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><p>a) \\(f(x)=x^{4} + 2 x\\)<br>b) \\(f(x)=6 x^{2} - 3\\)<br>c) \\(f(x)=e^{x}\\)<br></p>",
+    "t": "<p>Bestäm alla primitiva funktioner.</p><p>a) \\(f(x)=x^{4} + 2 x\\)<br>b) \\(f(x)=6 x^{2} - 3\\)<br>c) \\(f(x)=e^{x}\\)<br></p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) term för term</p><div class=\"facit-matte\">\\[\\frac{x^5}{5}\\quad\\text{och}\\quad2\\cdot\\frac{x^2}{2}=x^2\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{x^5}{5}+x^2+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\dfrac{x^5}{5}+x^2+C\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) och konstanten −3</p><div class=\"facit-matte\">\\[6\\cdot\\frac{x^3}{3}=2x^3,\\qquad -3\\ \\to\\ -3x\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=2x^3-3x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2x^3-3x+C\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är sin egen derivata</p><div class=\"facit-matte\">\\[(e^x)'=e^x\\]</div><p>Alltså är \\(e^x\\) också en primitiv funktion till \\(e^x\\).</p></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=e^x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^x+C\\)</p></div></div>",
     "familj": "Konstanten i primitiva funktioner",
     "geogebra": false,
@@ -31253,7 +31253,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=x^{4} + 2 x\\)</div>",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=x^{4} + 2 x\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) term för term</p><div class=\"facit-matte\">\\[\\frac{x^5}{5}\\quad\\text{och}\\quad2\\cdot\\frac{x^2}{2}=x^2\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{x^5}{5}+x^2+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\dfrac{x^5}{5}+x^2+C\\)</p></div>",
         "ledtrad": "<p>Vilken exponent får \\(x^4\\) när du går baklänges? Vad ska du dela med?</p>",
         "niva": "E",
@@ -31261,7 +31261,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=6 x^{2} - 3\\)</div>",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=6 x^{2} - 3\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) och konstanten −3</p><div class=\"facit-matte\">\\[6\\cdot\\frac{x^3}{3}=2x^3,\\qquad -3\\ \\to\\ -3x\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=2x^3-3x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2x^3-3x+C\\)</p></div>",
         "ledtrad": "<p>Vilken funktion har derivatan \\(6x^2\\)? Vilken har derivatan 3?</p>",
         "niva": "E",
@@ -31269,7 +31269,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=e^{x}\\)<br/></div>",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=e^{x}\\)<br/></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är sin egen derivata</p><div class=\"facit-matte\">\\[(e^x)'=e^x\\]</div><p>Alltså är \\(e^x\\) också en primitiv funktion till \\(e^x\\).</p></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=e^x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^x+C\\)</p></div>",
         "ledtrad": "<p>Vilken funktion har derivatan \\(e^x\\)? Vad händer om du lägger till en konstant?</p>",
         "niva": "E",
@@ -31457,55 +31457,80 @@ window.BANKMATO1 = [
     ]
   },
   {
-  "id": "3.16",
-  "kap": 3,
-  "omr": "primitiva",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "3/0/0",
-  "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><p>a) \\(f(x)=\\frac{2}{x^{2}}\\)<br>b) \\(f(x)=3 e^{2 x}\\)<br>c) \\(f(x)=7 \\sqrt{x}\\)<br></p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2/x² med negativ exponent</p><div class=\"facit-matte\">\\[f(x)=2x^{-2},\\qquad x\\ne0.\\]</div></li><li><p class=\"facit-rubrik\">Öka exponenten −2 till −1 och dividera med −1</p><p>Öka exponenten med 1 och dividera med den nya exponenten:</p><div class=\"facit-matte\">\\[F(x)=\\frac{2x^{-1}}{-1}+C=-\\frac2x+C.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 2/x²</p><div class=\"facit-matte\">\\[\\left(-2x^{-1}+C\\right)\\prime=2x^{-2}=\\frac2{x^2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac2x+C\\), på ett intervall som inte innehåller 0.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kompensera för faktorn 2 i exponenten</p><p>Derivatan av \\(e^{2x}\\) är \\(2e^{2x}\\). En primitiv funktion till \\(3e^{2x}\\) behöver därför faktorn \\(3/2\\):</p><div class=\"facit-matte\">\\[F(x)=\\frac32e^{2x}+C.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 3e²ˣ</p><div class=\"facit-matte\">\\[F\\prime(x)=\\frac32\\cdot2e^{2x}=3e^{2x}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac32e^{2x}+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadratroten med exponenten 1/2</p><div class=\"facit-matte\">\\[f(x)=7x^{1/2}.\\]</div></li><li><p class=\"facit-rubrik\">Öka exponenten till 3/2 och dividera med 3/2</p><div class=\"facit-matte\">\\[\\begin{aligned}F(x)&=7\\frac{x^{3/2}}{3/2}+C\\\\&=\\frac{14}{3}x^{3/2}+C.\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 7√x</p><div class=\"facit-matte\">\\[F\\prime(x)=\\frac{14}{3}\\cdot\\frac32x^{1/2}=7\\sqrt x.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac{14}{3}x^{3/2}+C\\), för \\(x\\ge0\\).</p></div></div></div></div>",
-  "familj": "Konstanten i primitiva funktioner",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "flera_delar",
-  "rättSvar": [
-    "F(x)=-(2)/(x)+C",
-    "F(x)=(3e^(2x))/(2)+C",
-    "F(x)=(14x^((3)/(2)))/(3)+C"
-  ],
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "procedur"
-  ],
-  "svarFormat": [
-    "primitiva",
-    "primitiva",
-    "primitiva"
-  ],
-  "svarsstruktur": "ordnad",
-  "svarEtiketter": [
-    "a",
-    "b",
-    "c"
-  ],
-  "spelDelning": "deluppgifter",
-  "spelDelar": [{"etikett": "a", "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=\\frac{2}{x^{2}}\\)</div>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2/x² med negativ exponent</p><div class=\"facit-matte\">\\[f(x)=2x^{-2},\\qquad x\\ne0.\\]</div></li><li><p class=\"facit-rubrik\">Öka exponenten −2 till −1 och dividera med −1</p><p>Öka exponenten med 1 och dividera med den nya exponenten:</p><div class=\"facit-matte\">\\[F(x)=\\frac{2x^{-1}}{-1}+C=-\\frac2x+C.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 2/x²</p><div class=\"facit-matte\">\\[\\left(-2x^{-1}+C\\right)\\prime=2x^{-2}=\\frac2{x^2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac2x+C\\), på ett intervall som inte innehåller 0.</p></div>", "ledtrad": "<p>Hur skriver du \\(\\frac2{x^2}\\) som en potens? Vad blir exponenten när du ökar den med 1?</p>", "niva": "E", "poang": "1/0/0"}, {"etikett": "b", "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=3 e^{2 x}\\)</div>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kompensera för faktorn 2 i exponenten</p><p>Derivatan av \\(e^{2x}\\) är \\(2e^{2x}\\). En primitiv funktion till \\(3e^{2x}\\) behöver därför faktorn \\(3/2\\):</p><div class=\"facit-matte\">\\[F(x)=\\frac32e^{2x}+C.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 3e²ˣ</p><div class=\"facit-matte\">\\[F\\prime(x)=\\frac32\\cdot2e^{2x}=3e^{2x}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac32e^{2x}+C\\).</p></div>", "ledtrad": "<p>Vad är derivatan av \\(e^{2x}\\)? Vilken faktor behövs framför för att få \\(3e^{2x}\\)?</p>", "niva": "E", "poang": "1/0/0"}, {"etikett": "c", "t": "<p>Bestäm alla primitiva funktioner. Endast svar krävs.</p><div class=\"spel-en-del\">\\(f(x)=7 \\sqrt{x}\\)<br/></div>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadratroten med exponenten 1/2</p><div class=\"facit-matte\">\\[f(x)=7x^{1/2}.\\]</div></li><li><p class=\"facit-rubrik\">Öka exponenten till 3/2 och dividera med 3/2</p><div class=\"facit-matte\">\\[\\begin{aligned}F(x)&=7\\frac{x^{3/2}}{3/2}+C\\\\&=\\frac{14}{3}x^{3/2}+C.\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 7√x</p><div class=\"facit-matte\">\\[F\\prime(x)=\\frac{14}{3}\\cdot\\frac32x^{1/2}=7\\sqrt x.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac{14}{3}x^{3/2}+C\\), för \\(x\\ge0\\).</p></div>", "ledtrad": "<p>Hur skriver du \\(\\sqrt x\\) som en potens? Vad blir exponenten när du ökar den med 1?</p>", "niva": "E", "poang": "1/0/0"}],
-  "ledtrad": "<p>Hur skriver du bråket och roten som potenser? Hur kan du kontrollera varje svar?</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 3,
-  "spel": true,
-  "omrTidigare": [
-    "primitiva_funktioner"
-  ],
-  "familjTidigare": [
-    "Förstå konstanten i primitiva funktioner"
-  ]
-},
+    "id": "3.16",
+    "kap": 3,
+    "omr": "primitiva",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "3/0/0",
+    "t": "<p>Bestäm alla primitiva funktioner.</p><p>a) \\(f(x)=\\frac{2}{x^{2}}\\)<br>b) \\(f(x)=3 e^{2 x}\\)<br>c) \\(f(x)=7 \\sqrt{x}\\)<br></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2/x² med negativ exponent</p><div class=\"facit-matte\">\\[f(x)=2x^{-2},\\qquad x\\ne0.\\]</div></li><li><p class=\"facit-rubrik\">Öka exponenten −2 till −1 och dividera med −1</p><p>Öka exponenten med 1 och dividera med den nya exponenten:</p><div class=\"facit-matte\">\\[F(x)=\\frac{2x^{-1}}{-1}+C=-\\frac2x+C.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 2/x²</p><div class=\"facit-matte\">\\[\\left(-2x^{-1}+C\\right)\\prime=2x^{-2}=\\frac2{x^2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac2x+C\\), på ett intervall som inte innehåller 0.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kompensera för faktorn 2 i exponenten</p><p>Derivatan av \\(e^{2x}\\) är \\(2e^{2x}\\). En primitiv funktion till \\(3e^{2x}\\) behöver därför faktorn \\(3/2\\):</p><div class=\"facit-matte\">\\[F(x)=\\frac32e^{2x}+C.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 3e²ˣ</p><div class=\"facit-matte\">\\[F\\prime(x)=\\frac32\\cdot2e^{2x}=3e^{2x}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac32e^{2x}+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadratroten med exponenten 1/2</p><div class=\"facit-matte\">\\[f(x)=7x^{1/2}.\\]</div></li><li><p class=\"facit-rubrik\">Öka exponenten till 3/2 och dividera med 3/2</p><div class=\"facit-matte\">\\[\\begin{aligned}F(x)&=7\\frac{x^{3/2}}{3/2}+C\\\\&=\\frac{14}{3}x^{3/2}+C.\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 7√x</p><div class=\"facit-matte\">\\[F\\prime(x)=\\frac{14}{3}\\cdot\\frac32x^{1/2}=7\\sqrt x.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac{14}{3}x^{3/2}+C\\), för \\(x\\ge0\\).</p></div></div></div></div>",
+    "familj": "Konstanten i primitiva funktioner",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      "F(x)=-(2)/(x)+C",
+      "F(x)=(3e^(2x))/(2)+C",
+      "F(x)=(14x^((3)/(2)))/(3)+C"
+    ],
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarFormat": [
+      "primitiva",
+      "primitiva",
+      "primitiva"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=\\frac{2}{x^{2}}\\)</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2/x² med negativ exponent</p><div class=\"facit-matte\">\\[f(x)=2x^{-2},\\qquad x\\ne0.\\]</div></li><li><p class=\"facit-rubrik\">Öka exponenten −2 till −1 och dividera med −1</p><p>Öka exponenten med 1 och dividera med den nya exponenten:</p><div class=\"facit-matte\">\\[F(x)=\\frac{2x^{-1}}{-1}+C=-\\frac2x+C.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 2/x²</p><div class=\"facit-matte\">\\[\\left(-2x^{-1}+C\\right)\\prime=2x^{-2}=\\frac2{x^2}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac2x+C\\), på ett intervall som inte innehåller 0.</p></div>",
+        "ledtrad": "<p>Hur skriver du \\(\\frac2{x^2}\\) som en potens? Vad blir exponenten när du ökar den med 1?</p>",
+        "niva": "E",
+        "poang": "1/0/0"
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=3 e^{2 x}\\)</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kompensera för faktorn 2 i exponenten</p><p>Derivatan av \\(e^{2x}\\) är \\(2e^{2x}\\). En primitiv funktion till \\(3e^{2x}\\) behöver därför faktorn \\(3/2\\):</p><div class=\"facit-matte\">\\[F(x)=\\frac32e^{2x}+C.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 3e²ˣ</p><div class=\"facit-matte\">\\[F\\prime(x)=\\frac32\\cdot2e^{2x}=3e^{2x}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac32e^{2x}+C\\).</p></div>",
+        "ledtrad": "<p>Vad är derivatan av \\(e^{2x}\\)? Vilken faktor behövs framför för att få \\(3e^{2x}\\)?</p>",
+        "niva": "E",
+        "poang": "1/0/0"
+      },
+      {
+        "etikett": "c",
+        "t": "<p>Bestäm alla primitiva funktioner.</p><div class=\"spel-en-del\">\\(f(x)=7 \\sqrt{x}\\)<br/></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv kvadratroten med exponenten 1/2</p><div class=\"facit-matte\">\\[f(x)=7x^{1/2}.\\]</div></li><li><p class=\"facit-rubrik\">Öka exponenten till 3/2 och dividera med 3/2</p><div class=\"facit-matte\">\\[\\begin{aligned}F(x)&=7\\frac{x^{3/2}}{3/2}+C\\\\&=\\frac{14}{3}x^{3/2}+C.\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att derivatan blir 7√x</p><div class=\"facit-matte\">\\[F\\prime(x)=\\frac{14}{3}\\cdot\\frac32x^{1/2}=7\\sqrt x.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac{14}{3}x^{3/2}+C\\), för \\(x\\ge0\\).</p></div>",
+        "ledtrad": "<p>Hur skriver du \\(\\sqrt x\\) som en potens? Vad blir exponenten när du ökar den med 1?</p>",
+        "niva": "E",
+        "poang": "1/0/0"
+      }
+    ],
+    "ledtrad": "<p>Hur skriver du bråket och roten som potenser? Hur kan du kontrollera varje svar?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 3,
+    "spel": true,
+    "omrTidigare": [
+      "primitiva_funktioner"
+    ],
+    "familjTidigare": [
+      "Förstå konstanten i primitiva funktioner"
+    ]
+  },
   {
     "id": "3.17",
     "kap": 3,
@@ -55895,7 +55920,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "4/0/0",
-    "t": "<p>Bestäm exakt. Endast svar krävs.</p><p>a) \\(\\sin30^\\circ\\)<br>b) \\(\\cos60^\\circ\\)<br>c) \\(\\sin45^\\circ\\)<br>d) \\(\\cos135^\\circ\\).</p>",
+    "t": "<p>Bestäm exakt.</p><p>a) \\(\\sin30^\\circ\\)<br>b) \\(\\cos60^\\circ\\)<br>c) \\(\\sin45^\\circ\\)<br>d) \\(\\cos135^\\circ\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde för \\(30^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin30^\\circ=\\frac12\\]</div><p>y-koordinaten för punkten vid 30°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac12\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde för \\(60^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos60^\\circ=\\frac12\\]</div><p>x-koordinaten för punkten vid 60°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac12\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde för \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin45^\\circ=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac{\\sqrt2}{2}\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(135^\\circ\\) ligger i andra kvadranten, referensvinkel \\(45^\\circ\\)</p><p>Där är x-koordinaten, alltså cosinus, negativ.</p></li><li><p class=\"facit-rubrik\">Referensvinkeln ger beloppet</p><div class=\"facit-matte\">\\[\\cos135^\\circ=-\\cos45^\\circ=-\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\tfrac{\\sqrt2}{2}\\)</p></div></div>",
     "familj": "Symmetri och exakta värden i enhetscirkeln",
     "geogebra": false,
@@ -55930,7 +55955,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Bestäm exakt. Endast svar krävs.</p><div class=\"spel-en-del\">\\(\\sin30^\\circ\\)</div>",
+        "t": "<p>Bestäm exakt.</p><div class=\"spel-en-del\">\\(\\sin30^\\circ\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde för \\(30^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin30^\\circ=\\frac12\\]</div><p>y-koordinaten för punkten vid 30°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac12\\)</p></div>",
         "ledtrad": "<p>Hur långa är sidorna om du delar en liksidig triangel med sidan 2 mitt itu?</p>",
         "niva": "E",
@@ -55938,7 +55963,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Bestäm exakt. Endast svar krävs.</p><div class=\"spel-en-del\">\\(\\cos60^\\circ\\)</div>",
+        "t": "<p>Bestäm exakt.</p><div class=\"spel-en-del\">\\(\\cos60^\\circ\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde för \\(60^\\circ\\)</p><div class=\"facit-matte\">\\[\\cos60^\\circ=\\frac12\\]</div><p>x-koordinaten för punkten vid 60°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac12\\)</p></div>",
         "ledtrad": "<p>Använd en rätvinklig triangel med vinklarna \\(30^\\circ\\) och \\(60^\\circ\\), där hypotenusan är 2 och den kortaste kateten 1. Vilken katet ligger intill vinkeln \\(60^\\circ\\)?</p>",
         "niva": "E",
@@ -55946,7 +55971,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Bestäm exakt. Endast svar krävs.</p><div class=\"spel-en-del\">\\(\\sin45^\\circ\\)</div>",
+        "t": "<p>Bestäm exakt.</p><div class=\"spel-en-del\">\\(\\sin45^\\circ\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde för \\(45^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin45^\\circ=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac{\\sqrt2}{2}\\)</p></div>",
         "ledtrad": "<p>Använd en rätvinklig triangel med två vinklar på \\(45^\\circ\\) och kateterna 1. Hur lång är hypotenusan?</p>",
         "niva": "E",
@@ -55954,7 +55979,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "d",
-        "t": "<p>Bestäm exakt. Endast svar krävs.</p><div class=\"spel-en-del\">\\(\\cos135^\\circ\\).</div>",
+        "t": "<p>Bestäm exakt.</p><div class=\"spel-en-del\">\\(\\cos135^\\circ\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(135^\\circ\\) ligger i andra kvadranten, referensvinkel \\(45^\\circ\\)</p><p>Där är x-koordinaten, alltså cosinus, negativ.</p></li><li><p class=\"facit-rubrik\">Referensvinkeln ger beloppet</p><div class=\"facit-matte\">\\[\\cos135^\\circ=-\\cos45^\\circ=-\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\tfrac{\\sqrt2}{2}\\)</p></div>",
         "ledtrad": "<p>I vilken kvadrant ligger \\(135^\\circ\\)? Vilket tecken har \\(x\\)-koordinaten där?</p>",
         "niva": "E",
@@ -56166,7 +56191,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Figuren visar en punkt \\(P\\) på enhetscirkeln.</p><span class=\"fig bred\"><svg aria-label=\"Enhetscirkel\" height=\"300\" role=\"img\" viewBox=\"0 0 360 300\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"300\" width=\"360\" x=\"0\" y=\"0\"></rect><defs><marker id=\"uc406arr\" markerHeight=\"8\" markerWidth=\"8\" orient=\"auto\" refX=\"6.5\" refY=\"4\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\"></path></marker></defs><circle cx=\"165\" cy=\"145\" fill=\"none\" r=\"92\" stroke=\"#2B2527\" stroke-width=\"1.9\"></circle><line marker-end=\"url(#uc406arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"38\" x2=\"309\" y1=\"145\" y2=\"145\"></line><line marker-end=\"url(#uc406arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"165\" x2=\"165\" y1=\"266\" y2=\"24\"></line><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"314\" y=\"161\">x</text><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"151\" y=\"24\">y</text><circle cx=\"165\" cy=\"145\" fill=\"#2B2527\" r=\"3.7\"></circle><line stroke=\"#5C575E\" stroke-width=\"1.7\" x1=\"165\" x2=\"119\" y1=\"145\" y2=\"65.3\"></line><circle cx=\"119\" cy=\"65.3\" fill=\"#2B2527\" r=\"4.3\"></circle><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" x=\"109\" y=\"57.3\">P</text><path d=\"M 196 145 L 195.7 141 L 194.9 137 L 193.6 133.1 L 191.8 129.5 L 189.6 126.1 L 186.9 123.1 L 183.9 120.4 L 180.5 118.2 L 176.9 116.4 L 173 115.1 L 169 114.3 L 165 114 L 161 114.3 L 157 115.1 L 153.1 116.4 L 149.5 118.2\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.45\"></path><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" x=\"188.5\" y=\"108.3\">120°</text></svg></span><p>Bestäm exakt<div class=\"spel-en-del\">\\(\\cos 120^\\circ\\),</div></p>",
+        "t": "<p>Figuren visar en punkt \\(P\\) på enhetscirkeln.</p><span class=\"fig bred\"><svg aria-label=\"Enhetscirkel\" height=\"300\" role=\"img\" viewBox=\"0 0 360 300\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"300\" width=\"360\" x=\"0\" y=\"0\"></rect><defs><marker id=\"uc406arr\" markerHeight=\"8\" markerWidth=\"8\" orient=\"auto\" refX=\"6.5\" refY=\"4\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\"></path></marker></defs><circle cx=\"165\" cy=\"145\" fill=\"none\" r=\"92\" stroke=\"#2B2527\" stroke-width=\"1.9\"></circle><line marker-end=\"url(#uc406arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"38\" x2=\"309\" y1=\"145\" y2=\"145\"></line><line marker-end=\"url(#uc406arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"165\" x2=\"165\" y1=\"266\" y2=\"24\"></line><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"314\" y=\"161\">x</text><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"151\" y=\"24\">y</text><circle cx=\"165\" cy=\"145\" fill=\"#2B2527\" r=\"3.7\"></circle><line stroke=\"#5C575E\" stroke-width=\"1.7\" x1=\"165\" x2=\"119\" y1=\"145\" y2=\"65.3\"></line><circle cx=\"119\" cy=\"65.3\" fill=\"#2B2527\" r=\"4.3\"></circle><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" x=\"109\" y=\"57.3\">P</text><path d=\"M 196 145 L 195.7 141 L 194.9 137 L 193.6 133.1 L 191.8 129.5 L 189.6 126.1 L 186.9 123.1 L 183.9 120.4 L 180.5 118.2 L 176.9 116.4 L 173 115.1 L 169 114.3 L 165 114 L 161 114.3 L 157 115.1 L 153.1 116.4 L 149.5 118.2\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.45\"></path><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" x=\"188.5\" y=\"108.3\">120°</text></svg></span><p>Bestäm exakt<div class=\"spel-en-del\">\\(\\cos 120^\\circ\\).</div></p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(120^\\circ\\) ligger i andra kvadranten, referensvinkel \\(60^\\circ\\)</p><p>Där är x-koordinaten negativ.</p></li><li><p class=\"facit-rubrik\">\\(\\cos v\\) är x-koordinaten</p><div class=\"facit-matte\">\\[\\cos120^\\circ=-\\cos60^\\circ=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\tfrac12\\)</p></div>",
         "ledtrad": "<p>Vilken av koordinaterna är cosinus? Vilket tecken har den i andra kvadranten?</p>",
         "niva": "E",
@@ -56387,7 +56412,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Figuren visar en punkt \\(P\\) på enhetscirkeln.</p><span class=\"fig bred\"><svg aria-label=\"Enhetscirkel\" height=\"300\" role=\"img\" viewBox=\"0 0 360 300\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"300\" width=\"360\" x=\"0\" y=\"0\"></rect><defs><marker id=\"uc411arr\" markerHeight=\"8\" markerWidth=\"8\" orient=\"auto\" refX=\"6.5\" refY=\"4\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\"></path></marker></defs><circle cx=\"165\" cy=\"145\" fill=\"none\" r=\"92\" stroke=\"#2B2527\" stroke-width=\"1.9\"></circle><line marker-end=\"url(#uc411arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"38\" x2=\"309\" y1=\"145\" y2=\"145\"></line><line marker-end=\"url(#uc411arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"165\" x2=\"165\" y1=\"266\" y2=\"24\"></line><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"314\" y=\"161\">x</text><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"151\" y=\"24\">y</text><circle cx=\"165\" cy=\"145\" fill=\"#2B2527\" r=\"3.7\"></circle><line stroke=\"#5C575E\" stroke-width=\"1.7\" x1=\"165\" x2=\"85.3\" y1=\"145\" y2=\"191\"></line><circle cx=\"85.3\" cy=\"191\" fill=\"#2B2527\" r=\"4.3\"></circle><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" x=\"75.3\" y=\"209\">P</text><path d=\"M 196 145 L 195.7 140.8 L 194.9 136.7 L 193.5 132.7 L 191.5 129 L 189.1 125.5 L 186.3 122.5 L 183 119.8 L 179.4 117.6 L 175.6 115.9 L 171.6 114.7 L 167.4 114.1 L 163.2 114.1 L 159 114.6 L 155 115.7 L 151.1 117.3 L 147.5 119.4 L 144.2 122 L 141.3 125.1 L 138.8 128.5 L 136.8 132.2 L 135.3 136.1 L 134.4 140.2 L 134 144.4 L 134.2 148.6 L 135 152.7 L 136.3 156.7 L 138.2 160.5\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.45\"></path><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" x=\"152.8\" y=\"103.6\">210°</text></svg></span><p>Bestäm exakt<div class=\"spel-en-del\">\\(\\cos 210^\\circ\\),</div></p>",
+        "t": "<p>Figuren visar en punkt \\(P\\) på enhetscirkeln.</p><span class=\"fig bred\"><svg aria-label=\"Enhetscirkel\" height=\"300\" role=\"img\" viewBox=\"0 0 360 300\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"300\" width=\"360\" x=\"0\" y=\"0\"></rect><defs><marker id=\"uc411arr\" markerHeight=\"8\" markerWidth=\"8\" orient=\"auto\" refX=\"6.5\" refY=\"4\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\"></path></marker></defs><circle cx=\"165\" cy=\"145\" fill=\"none\" r=\"92\" stroke=\"#2B2527\" stroke-width=\"1.9\"></circle><line marker-end=\"url(#uc411arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"38\" x2=\"309\" y1=\"145\" y2=\"145\"></line><line marker-end=\"url(#uc411arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"165\" x2=\"165\" y1=\"266\" y2=\"24\"></line><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"314\" y=\"161\">x</text><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"151\" y=\"24\">y</text><circle cx=\"165\" cy=\"145\" fill=\"#2B2527\" r=\"3.7\"></circle><line stroke=\"#5C575E\" stroke-width=\"1.7\" x1=\"165\" x2=\"85.3\" y1=\"145\" y2=\"191\"></line><circle cx=\"85.3\" cy=\"191\" fill=\"#2B2527\" r=\"4.3\"></circle><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" x=\"75.3\" y=\"209\">P</text><path d=\"M 196 145 L 195.7 140.8 L 194.9 136.7 L 193.5 132.7 L 191.5 129 L 189.1 125.5 L 186.3 122.5 L 183 119.8 L 179.4 117.6 L 175.6 115.9 L 171.6 114.7 L 167.4 114.1 L 163.2 114.1 L 159 114.6 L 155 115.7 L 151.1 117.3 L 147.5 119.4 L 144.2 122 L 141.3 125.1 L 138.8 128.5 L 136.8 132.2 L 135.3 136.1 L 134.4 140.2 L 134 144.4 L 134.2 148.6 L 135 152.7 L 136.3 156.7 L 138.2 160.5\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.45\"></path><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" x=\"152.8\" y=\"103.6\">210°</text></svg></span><p>Bestäm exakt<div class=\"spel-en-del\">\\(\\cos 210^\\circ\\).</div></p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(210^\\circ\\) ligger i tredje kvadranten, referensvinkel \\(30^\\circ\\)</p><p>Där är både x- och y-koordinaten negativa.</p></li><li><p class=\"facit-rubrik\">\\(\\cos v\\) är x-koordinaten</p><div class=\"facit-matte\">\\[\\cos210^\\circ=-\\cos30^\\circ=-\\frac{\\sqrt3}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\tfrac{\\sqrt3}{2}\\)</p></div>",
         "ledtrad": "<p>Vilken av koordinaterna är cosinus? Vilket tecken har den i tredje kvadranten?</p>",
         "niva": "E",
@@ -56581,7 +56606,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Figuren visar en punkt \\(P\\) på enhetscirkeln.</p><span class=\"fig bred\"><svg aria-label=\"Enhetscirkel\" height=\"300\" role=\"img\" viewBox=\"0 0 360 300\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"300\" width=\"360\" x=\"0\" y=\"0\"></rect><defs><marker id=\"uc416arr\" markerHeight=\"8\" markerWidth=\"8\" orient=\"auto\" refX=\"6.5\" refY=\"4\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\"></path></marker></defs><circle cx=\"165\" cy=\"145\" fill=\"none\" r=\"92\" stroke=\"#2B2527\" stroke-width=\"1.9\"></circle><line marker-end=\"url(#uc416arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"38\" x2=\"309\" y1=\"145\" y2=\"145\"></line><line marker-end=\"url(#uc416arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"165\" x2=\"165\" y1=\"266\" y2=\"24\"></line><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"314\" y=\"161\">x</text><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"151\" y=\"24\">y</text><circle cx=\"165\" cy=\"145\" fill=\"#2B2527\" r=\"3.7\"></circle><line stroke=\"#5C575E\" stroke-width=\"1.7\" x1=\"165\" x2=\"211\" y1=\"145\" y2=\"224.7\"></line><circle cx=\"211\" cy=\"224.7\" fill=\"#2B2527\" r=\"4.3\"></circle><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" x=\"221\" y=\"242.7\">P</text><path d=\"M 196 145 L 195.7 140.7 L 194.8 136.6 L 193.4 132.5 L 191.4 128.8 L 188.9 125.3 L 186 122.2 L 182.7 119.5 L 179 117.3 L 175.1 115.7 L 170.9 114.6 L 166.7 114 L 162.4 114.1 L 158.2 114.8 L 154.1 116 L 150.2 117.7 L 146.6 120 L 143.4 122.8 L 140.5 126 L 138.2 129.5 L 136.3 133.3 L 134.9 137.4 L 134.2 141.6 L 134 145.9 L 134.4 150.1 L 135.4 154.3 L 137 158.2 L 139 162 L 141.6 165.4 L 144.6 168.4 L 148 171 L 151.8 173 L 155.7 174.6 L 159.9 175.6 L 164.1 176 L 168.4 175.8 L 172.6 175.1 L 176.7 173.7 L 180.5 171.8\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.45\"></path><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" x=\"124.3\" y=\"125.5\">300°</text></svg></span><p>Bestäm exakt<div class=\"spel-en-del\">\\(\\cos 300^\\circ\\),</div></p>",
+        "t": "<p>Figuren visar en punkt \\(P\\) på enhetscirkeln.</p><span class=\"fig bred\"><svg aria-label=\"Enhetscirkel\" height=\"300\" role=\"img\" viewBox=\"0 0 360 300\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"300\" width=\"360\" x=\"0\" y=\"0\"></rect><defs><marker id=\"uc416arr\" markerHeight=\"8\" markerWidth=\"8\" orient=\"auto\" refX=\"6.5\" refY=\"4\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2B2527\"></path></marker></defs><circle cx=\"165\" cy=\"145\" fill=\"none\" r=\"92\" stroke=\"#2B2527\" stroke-width=\"1.9\"></circle><line marker-end=\"url(#uc416arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"38\" x2=\"309\" y1=\"145\" y2=\"145\"></line><line marker-end=\"url(#uc416arr)\" stroke=\"#2B2527\" stroke-width=\"1.8\" x1=\"165\" x2=\"165\" y1=\"266\" y2=\"24\"></line><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"314\" y=\"161\">x</text><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" x=\"151\" y=\"24\">y</text><circle cx=\"165\" cy=\"145\" fill=\"#2B2527\" r=\"3.7\"></circle><line stroke=\"#5C575E\" stroke-width=\"1.7\" x1=\"165\" x2=\"211\" y1=\"145\" y2=\"224.7\"></line><circle cx=\"211\" cy=\"224.7\" fill=\"#2B2527\" r=\"4.3\"></circle><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" x=\"221\" y=\"242.7\">P</text><path d=\"M 196 145 L 195.7 140.7 L 194.8 136.6 L 193.4 132.5 L 191.4 128.8 L 188.9 125.3 L 186 122.2 L 182.7 119.5 L 179 117.3 L 175.1 115.7 L 170.9 114.6 L 166.7 114 L 162.4 114.1 L 158.2 114.8 L 154.1 116 L 150.2 117.7 L 146.6 120 L 143.4 122.8 L 140.5 126 L 138.2 129.5 L 136.3 133.3 L 134.9 137.4 L 134.2 141.6 L 134 145.9 L 134.4 150.1 L 135.4 154.3 L 137 158.2 L 139 162 L 141.6 165.4 L 144.6 168.4 L 148 171 L 151.8 173 L 155.7 174.6 L 159.9 175.6 L 164.1 176 L 168.4 175.8 L 172.6 175.1 L 176.7 173.7 L 180.5 171.8\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"1.45\"></path><text fill=\"#2B2527\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" x=\"124.3\" y=\"125.5\">300°</text></svg></span><p>Bestäm exakt<div class=\"spel-en-del\">\\(\\cos 300^\\circ\\).</div></p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(300^\\circ\\) ligger i fjärde kvadranten, referensvinkel \\(60^\\circ\\)</p><p>Där är x-koordinaten positiv.</p></li><li><p class=\"facit-rubrik\">\\(\\cos v\\) är x-koordinaten</p><div class=\"facit-matte\">\\[\\cos300^\\circ=\\cos60^\\circ=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac12\\)</p></div>",
         "ledtrad": "<p>Vilken av koordinaterna är cosinus? Vilket tecken har den i fjärde kvadranten?</p>",
         "niva": "E",
@@ -57929,7 +57954,7 @@ window.BANKMATO1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vad blir \\(2x-3y\\) i varje hörnpunkt? Är det det största eller det minsta värdet som söks?</p>",
+    "ledtrad": "<p>Vad blir \\(2x-3y\\) i varje hörnpunkt? Söks det största eller det minsta värdet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -129122,12 +129147,12 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>a) Förenkla \\(\\dfrac{x^2-49}{x+2}\\cdot\\dfrac{x+2}{x-7}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-5}+\\dfrac{1}{x-1}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-49)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-49=(x+7)(x-7)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+7)(x-7)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+2)\\) och \\((x-7)\\)</p><div class=\"facit-matte\">\\[x+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\\\&=\\dfrac{x^2-4}{x+3}\\cdot\\dfrac{x+3}{x-2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+2)(x-2)(x+3)}{(x+3)(x-2)}\\\\&=x+2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-5)(x-1)\\).</p><div class=\"facit-matte\">\\[\\dfrac{2(x-1)}{(x-5)(x-1)}+\\dfrac{(x-5)}{(x-5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x-2+x-5}{(x-5)(x-1)}\\\\&=\\dfrac{3x-7}{(x-5)(x-1)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(3x-7\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x-7}{(x-5)(x-1)}\\)</p></div></div></div></div>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-49}{x+2}\\cdot\\dfrac{x+2}{x-7}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-36}{x+4}\\div\\dfrac{x-6}{x+4}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-5}+\\dfrac{1}{x-1}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-49)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-49=(x+7)(x-7)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+7)(x-7)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+2)\\) och \\((x-7)\\)</p><div class=\"facit-matte\">\\[x+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-36}{x+4}\\div\\dfrac{x-6}{x+4}\\\\&=\\dfrac{x^2-36}{x+4}\\cdot\\dfrac{x+4}{x-6}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+6)(x-6)(x+4)}{(x+4)(x-6)}\\\\&=x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-5)(x-1)\\).</p><div class=\"facit-matte\">\\[\\dfrac{2(x-1)}{(x-5)(x-1)}+\\dfrac{(x-5)}{(x-5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x-2+x-5}{(x-5)(x-1)}\\\\&=\\dfrac{3x-7}{(x-5)(x-1)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(3x-7\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x-7}{(x-5)(x-1)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Vilka faktorer har täljaren? Hur skriver du en division som en multiplikation, och vilken gemensam nämnare kan två bråk få?</p>",
     "rättSvar": [
       "x+7",
-      "x+2",
+      "x+6",
       "(3x-7)/((x-5)(x-1))"
     ],
     "svarFormat": [
@@ -129162,9 +129187,9 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\\\&=\\dfrac{x^2-4}{x+3}\\cdot\\dfrac{x+3}{x-2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+2)(x-2)(x+3)}{(x+3)(x-2)}\\\\&=x+2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
-        "ledtrad": "<p>Vad blir bråket efter divisionstecknet när du inverterar det? Hur faktoriserar du \\(x^2-4\\)?</p>",
+        "fraga": "Förenkla \\(\\dfrac{x^2-36}{x+4}\\div\\dfrac{x-6}{x+4}\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-36}{x+4}\\div\\dfrac{x-6}{x+4}\\\\&=\\dfrac{x^2-36}{x+4}\\cdot\\dfrac{x+4}{x-6}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+6)(x-6)(x+4)}{(x+4)(x-6)}\\\\&=x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div>",
+        "ledtrad": "<p>Vad blir bråket efter divisionstecknet när du inverterar det? Hur faktoriserar du \\(x^2-36\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -176920,7 +176945,7 @@ window.BANKMATO1 = [
         "etikett": "b",
         "fraga": "\\(f(x)=-5e^{-0{,}4x}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-5\\cdot(-0{,}4)e^{-0{,}4x}=-0{,}4\\cdot\\left(-5e^{-0{,}4x}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Det är \\(-0{,}4\\) gånger \\(f(x)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=-0{,}4f(x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}4\\)</p></div>",
-        "ledtrad": "<p>Vilket tal kommer från exponenten? Är det det talet eller \\(-5\\) som blir \\(k\\)?</p>",
+        "ledtrad": "<p>Vilket tal kommer från exponenten? Vilket av det talet och \\(-5\\) blir \\(k\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,

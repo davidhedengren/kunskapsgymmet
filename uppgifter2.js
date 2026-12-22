@@ -52193,7 +52193,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken fart ska elektronen ha för att få den våglängden? Hur får den den farten?</p>",
+    "ledtrad": "<p>Vilken fart ska elektronen ha för att få den våglängden? Vad ger elektronen den farten?</p>",
     "traningsniva": 3,
     "svarEnhet": "V",
     "familjNyckel": "de_broglie__materievagor"
@@ -57893,8 +57893,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur många fotoner innehåller en puls?",
-        "t": "<p>En pulsad laser med våglängden 652 nm används för att fästa näthinnan. En puls varar 20,0 ms och har medeleffekten 0,600 W.</p>En puls innehåller 12,0 mJ.<p>Hur många fotoner innehåller en puls?</p>",
+        "fraga": "Hur många fotoner är det?",
+        "t": "<p>En pulsad laser med våglängden 652 nm används för att fästa näthinnan. En puls varar 20,0 ms och har medeleffekten 0,600 W.</p>En puls innehåller 12,0 mJ.<p>Hur många fotoner är det?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{652\\cdot10^{-9}}\\approx3{,}047\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner i en puls med energin 0,0120 J</p><div class=\"facit-matte\">\\[\\frac{0{,}0120}{3{,}047\\cdot10^{-19}}\\approx3{,}94\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En puls innehåller 3,94·10¹⁶ fotoner.</p></div>",
         "ledtrad": "<p>Hur stor energi har en foton? Hur många sådana ryms i pulsens energi?</p>",
         "niva": "E",

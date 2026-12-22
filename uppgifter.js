@@ -117084,7 +117084,7 @@ window.BANK = [
     "omr": "straldoser",
     "niva": "E",
     "poang": "(1/0/0)",
-    "t": "<p>Vid en undersökning med ett radioaktivt ämne får patientens njurar den absorberade dosen 3,5 mGy från gammastrålning. Bestäm den ekvivalenta dosen i mSv.</p>",
+    "t": "<p>Vid en undersökning får en patients njurar en absorberad dos på 3,5 mGy från gammastrålning. Hur stor är den ekvivalenta dosen?</p>",
     "kgInstruktion": "Gammastrålning har viktfaktorn 1.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvivalent dos: \\(H=w_R\\cdot D\\)</p><p>Gammastrålning har viktfaktorn 1.</p><div class=\"facit-matte\">\\[H=1\\cdot3{,}5=3{,}5\\ \\mathrm{mSv}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 mSv.</p></div>",
     "familj": "Ekvivalent dos (Sv)",

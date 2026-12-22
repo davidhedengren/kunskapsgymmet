@@ -69980,7 +69980,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal ska stå i rutan för att likheten ska gälla?</p><div class=\"facit-matte\">\\[x^2-14x+\\square=(x-7)^2\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((x-7)^2=x^2-2\\cdot7x+7^2\\)</p><div class=\"facit-matte\">\\[(x-7)^2=x^2-14x+49\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Talet i rutan är \\(7^2=49\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet i rutan är 49.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x-7)^2=x^2-2\\cdot7x+7^2\\]</div><div class=\"facit-matte\">\\[=x^2-14x+49\\]</div></li><li><p class=\"facit-rubrik\">Rutan är halva \\(x\\)-koefficienten i kvadrat</p><div class=\"facit-matte\">\\[7^2=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet i rutan är 49.</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -69996,7 +69996,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Utveckla \\((x-7)^2\\) med kvadreringsregeln. Vilken konstantterm får du?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1583",
@@ -70008,7 +70009,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(x^2+8x+20\\) på formen \\((x+a)^2+b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+8x=(x+4)^2-16\\]</div></li><li><p class=\"facit-rubrik\">Lägg till konstanttermen</p><div class=\"facit-matte\">\\[x^2+8x+20=(x+4)^2-16+20=(x+4)^2+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+8x+20=(x+4)^2+4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(4\\): \\((x+4)^2=x^2+8x+16\\)</p><p>Kvadraten ger konstanten 16, men uttrycket har 20.</p></li><li><p class=\"facit-rubrik\">Lägg till det som fattas: \\(20-16=4\\)</p><div class=\"facit-matte\">\\[x^2+8x+20=(x+4)^2+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+8x+20=(x+4)^2+4\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -70024,7 +70025,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Halva koefficienten framför \\(x\\) är 4. Vad blir \\((x+4)^2\\) när du utvecklar?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1584",
@@ -70036,7 +70038,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Kvadratkomplettera \\(x^2-2x+6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2-2x=(x-1)^2-1\\]</div></li><li><p class=\"facit-rubrik\">Lägg till konstanttermen</p><div class=\"facit-matte\">\\[x^2-2x+6=(x-1)^2-1+6=(x-1)^2+5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: utveckla \\((x-1)^2+5\\)</p><div class=\"facit-matte\">\\[x^2-2x+1+5=x^2-2x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-2x+6=(x-1)^2+5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-1\\): \\((x-1)^2=x^2-2x+1\\)</p><div class=\"facit-matte\">\\[x^2-2x=(x-1)^2-1\\]</div></li><li><p class=\"facit-rubrik\">Lägg till konstanten 6</p><div class=\"facit-matte\">\\[x^2-2x+6=(x-1)^2-1+6\\]</div><div class=\"facit-matte\">\\[=(x-1)^2+5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: utveckla \\((x-1)^2+5\\)</p><div class=\"facit-matte\">\\[x^2-2x+1+5=x^2-2x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-2x+6=(x-1)^2+5\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -70052,7 +70054,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Halva koefficienten framför \\(x\\) är \\(-1\\). Hur mycket ger \\((x-1)^2\\) i konstantterm?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1585",
@@ -70064,7 +70067,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar \\(x^2+4x\\) som en kvadrat och två rektanglar. Med hörnet nere till höger blir det en hel kvadrat med sidan \\(x+2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" role=\"img\" aria-label=\"En kvadrat x² och två rektanglar 2x. Hörnet nere till höger, 2 gånger 2, saknas och är streckat.\" style=\"max-width:100%;height:auto\"><title>En kvadrat x² och två rektanglar 2x. Hörnet nere till höger, 2 gånger 2, saknas och är streckat.</title><rect width=\"340\" height=\"260\" fill=\"#fff\"/><rect x=\"80.0\" y=\"40.0\" width=\"150.0\" height=\"150.0\" rx=\"0\" fill=\"#d9ecf2\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"155.0\" y=\"122.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">x²</text><rect x=\"230.0\" y=\"40.0\" width=\"50.0\" height=\"150.0\" rx=\"0\" fill=\"#fbe3d6\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"255.0\" y=\"122.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">2x</text><rect x=\"80.0\" y=\"190.0\" width=\"150.0\" height=\"50.0\" rx=\"0\" fill=\"#fbe3d6\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"155.0\" y=\"222.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">2x</text><rect x=\"230\" y=\"190\" width=\"50\" height=\"50\" fill=\"none\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"255.0\" y=\"222.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"155.0\" y=\"30.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"255.0\" y=\"30.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">2</text><text x=\"68.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"68.0\" y=\"220.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\">2</text></svg></span><p>Hur stor area har hörnet som saknas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hörnets sidor är 2 och 2</p><p>Det sitter där de två rektanglarnas korta sidor möts.</p></li><li><p class=\"facit-rubrik\">Arean: \\(2\\cdot2=4\\)</p><div class=\"facit-matte\">\\[x^2+4x+4=(x+2)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hörnet har arean 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hörnets sidor är 2 och 2</p><p>Hörnet sitter där de två rektanglarnas korta sidor möts.</p></li><li><p class=\"facit-rubrik\">Hörnets area: \\(2\\cdot2=4\\)</p><p>Med hörnet blir figuren en hel kvadrat:</p><div class=\"facit-matte\">\\[x^2+4x+4=(x+2)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hörnet har arean 4.</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "begrepp"
@@ -70080,7 +70083,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilka mått har hörnet? Titta på de korta sidorna hos rektanglarna.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1586",
@@ -70092,7 +70096,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket uttryck är lika med \\(x^2-8x+10\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2-8x=(x-4)^2-16\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 10</p><div class=\"facit-matte\">\\[x^2-8x+10=(x-4)^2-16+10=(x-4)^2-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-4)^2-6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-4\\): \\((x-4)^2=x^2-8x+16\\)</p><p>Kvadraten ger konstanten 16, men uttrycket har 10.</p></li><li><p class=\"facit-rubrik\">Dra bort det som är för mycket: \\(16-10=6\\)</p><div class=\"facit-matte\">\\[x^2-8x+10=(x-4)^2-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-4)^2-6\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur",
@@ -70130,7 +70134,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Utveckla \\((x-4)^2\\). Hur mycket skiljer konstanttermen från 10?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1587",
@@ -70142,7 +70147,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen är \\(f(x)=(x+5)^2-3\\). Bestäm koordinaterna för funktionens minimipunkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>\\((x+5)^2\\) är minst 0, och det blir 0 när \\(x=-5\\).</p></li><li><p class=\"facit-rubrik\">Minsta värdet</p><div class=\"facit-matte\">\\[f(-5)=0-3=-3\\]</div></li><li><p class=\"facit-rubrik\">Minimipunkten</p><p>\\((-5,\\ -3)\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkten är \\((-5,\\ -3)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x+5)^2\\ge0\\)</p><p>Kvadraten är 0 när \\(x=-5\\).</p></li><li><p class=\"facit-rubrik\">Minimipunktens \\(y\\)-koordinat är \\(f(-5)\\)</p><div class=\"facit-matte\">\\[f(-5)=0-3=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkten är \\((-5,\\ -3)\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70173,7 +70178,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "\\(x\\)",
       "\\(y\\)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1588",
@@ -70185,7 +70191,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket är det minsta värdet av \\(f(x)=(x-1)^2+12\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>\\((x-1)^2\\) kan bli 0 men aldrig negativt.</p></li><li><p class=\"facit-rubrik\">Minsta värdet antas när \\(x=1\\)</p><div class=\"facit-matte\">\\[f(1)=0+12=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 12.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x-1)^2\\ge0\\)</p><p>\\((x-1)^2\\) kan bli 0, men aldrig mindre.</p></li><li><p class=\"facit-rubrik\">Minsta värdet antas när \\(x=1\\)</p><div class=\"facit-matte\">\\[f(1)=0+12=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 12.</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70201,7 +70207,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Hur litet kan \\((x-1)^2\\) bli?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1589",
@@ -70213,7 +70220,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ekvationen \\(x^2-2x-24=0\\) kan skrivas \\((x-1)^2=25\\). Lös ekvationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om \\(u^2=25\\) är \\(u=5\\) eller \\(u=-5\\)</p><div class=\"facit-matte\">\\[x-1=5\\quad\\text{eller}\\quad x-1=-5\\]</div></li><li><p class=\"facit-rubrik\">Lös båda</p><div class=\"facit-matte\">\\[x=6\\quad\\text{eller}\\quad x=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) och \\(x=6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\((x-1)^2=25\\) ger \\(x-1=\\pm5\\)</p><div class=\"facit-matte\">\\[x-1=\\pm\\sqrt{25}=\\pm5\\]</div></li><li><p class=\"facit-rubrik\">Plusfallet och minusfallet</p><div class=\"facit-matte\">\\[x=1+5=6\\]</div><div class=\"facit-matte\">\\[x=1-5=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=6\\) i \\(x^2-2x-24=0\\)</p><div class=\"facit-matte\">\\[36-12-24=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) eller \\(x=6\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70244,7 +70251,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilka tal har kvadraten 25? Parentesen \\(x-1\\) kan vara vilket som helst av dem.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1590",
@@ -70256,7 +70264,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För vilket \\(x\\) antar \\(f(x)=(x-3)^2+1\\) sitt minsta värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>Funktionen är minst när \\((x-3)^2=0\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(x-3=0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet antas när \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x-3)^2\\ge0\\)</p><p>Funktionen är minst när \\((x-3)^2=0\\).</p></li><li><p class=\"facit-rubrik\">Kvadraten är 0 när \\(x-3=0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div><p>Då är \\(f(3)=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet antas när \\(x=3\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70272,7 +70280,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>För vilket \\(x\\) blir parentesen 0?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1591",
@@ -70284,7 +70293,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen är \\(g(x)=10-(x+2)^2\\). Vilket är funktionens största värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((x+2)^2\\ge0\\), så \\(-(x+2)^2\\le0\\)</p><p>Det som dras bort från 10 är aldrig negativt.</p></li><li><p class=\"facit-rubrik\">Största värdet när \\(x=-2\\)</p><div class=\"facit-matte\">\\[g(-2)=10-0=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 10.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((x+2)^2\\ge0\\), så \\(-(x+2)^2\\le0\\)</p><p>Det som dras bort från 10 är aldrig negativt.</p></li><li><p class=\"facit-rubrik\">Största värdet när kvadraten är 0, vid \\(x=-2\\)</p><div class=\"facit-matte\">\\[g(-2)=10-0=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 10.</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "begrepp"
@@ -70300,7 +70309,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Från 10 dras en kvadrat bort. När dras det minsta möjliga bort?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1592",
@@ -70312,7 +70322,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal måste du lägga till \\(x^2+16x\\) för att få en jämn kvadrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva koefficienten i kvadrat: \\(\\left(\\frac{16}2\\right)^2\\)</p><div class=\"facit-matte\">\\[8^2=64\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[x^2+16x+64=(x+8)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man ska lägga till 64.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är 8</p><div class=\"facit-matte\">\\[\\frac{16}{2}=8\\]</div></li><li><p class=\"facit-rubrik\">Lägg till \\(8^2=64\\): \\((x+8)^2=x^2+16x+64\\)</p><div class=\"facit-matte\">\\[x^2+16x+64=(x+8)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man ska lägga till 64.</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -70328,7 +70338,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Ta halva koefficienten framför \\(x\\) och kvadrera den.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1593",
@@ -70340,7 +70351,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Utveckla \\((x-6)^2+2\\) och förenkla.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x-6)^2=x^2-12x+36\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 2</p><div class=\"facit-matte\">\\[x^2-12x+36+2=x^2-12x+38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-12x+38\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x-6)^2=x^2-12x+36\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 2 och samla konstanterna</p><div class=\"facit-matte\">\\[x^2-12x+36+2\\]</div><div class=\"facit-matte\">\\[=x^2-12x+38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-12x+38\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -70356,7 +70367,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Använd kvadreringsregeln på parentesen och lägg sedan till 2.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1594",
@@ -70369,7 +70381,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "2/0/0",
     "t": "<p>Skriv \\(x^2+5x+4\\) på formen \\((x+a)^2+b\\).</p>",
     "kgInstruktion": "Du kan skriva decimaltal eller bråk, till exempel 2,5 eller 5/2.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+5x=(x+2{,}5)^2-6{,}25\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[x^2+5x+4=(x+2{,}5)^2-6{,}25+4=(x+2{,}5)^2-2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+5x+4=(x+2{,}5)^2-2{,}25\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(2{,}5\\): \\((x+2{,}5)^2=x^2+5x+6{,}25\\)</p><div class=\"facit-matte\">\\[x^2+5x=(x+2{,}5)^2-6{,}25\\]</div></li><li><p class=\"facit-rubrik\">Lägg till konstanten 4</p><div class=\"facit-matte\">\\[x^2+5x+4\\]</div><div class=\"facit-matte\">\\[=(x+2{,}5)^2-6{,}25+4\\]</div><div class=\"facit-matte\">\\[=(x+2{,}5)^2-2{,}25\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=0\\)</p><div class=\"facit-matte\">\\[2{,}5^2-2{,}25=6{,}25-2{,}25=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+5x+4=(x+2{,}5)^2-2{,}25\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -70385,7 +70397,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Halva koefficienten framför \\(x\\) är 2,5. Vad blir \\(2{,}5^2\\)?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1595",
@@ -70397,7 +70410,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(x^2+2x-8=0\\) med kvadratkomplettering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+2x=(x+1)^2-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv om ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+1)^2-1-8=0\\\\&(x+1)^2=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x+1=3\\) eller \\(x+1=-3\\)</p><div class=\"facit-matte\">\\[x=2\\quad\\text{eller}\\quad x=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) och \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(1\\): \\((x+1)^2=x^2+2x+1\\)</p><div class=\"facit-matte\">\\[x^2+2x=(x+1)^2-1\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen blir \\((x+1)^2=9\\)</p><div class=\"facit-matte\">\\[(x+1)^2-1-8=0\\]</div><div class=\"facit-matte\">\\[(x+1)^2=9\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x+1=\\pm3\\)</p><div class=\"facit-matte\">\\[x=-1+3=2\\]</div><div class=\"facit-matte\">\\[x=-1-3=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) eller \\(x=2\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70428,7 +70441,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv \\(x^2+2x\\) som en kvadrat minus ett tal. Flytta sedan över konstanten.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1596",
@@ -70440,7 +70454,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm minimipunkten till \\(f(x)=x^2-10x+30\\) med kvadratkomplettering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2-10x+30=(x-5)^2-25+30=(x-5)^2+5\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>Den är 0 när \\(x=5\\), och då är \\(f(5)=5\\).</p></li><li><p class=\"facit-rubrik\">Minimipunkten</p><p>\\((5,\\ 5)\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkten är \\((5,\\ 5)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-5\\): \\((x-5)^2=x^2-10x+25\\)</p><div class=\"facit-matte\">\\[f(x)=(x-5)^2-25+30\\]</div><div class=\"facit-matte\">\\[f(x)=(x-5)^2+5\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x-5)^2\\ge0\\)</p><p>Den är 0 när \\(x=5\\), och då är \\(f(5)=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkten är \\((5,\\ 5)\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70471,7 +70485,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "\\(x\\)",
       "\\(y\\)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1597",
@@ -70483,7 +70498,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm det minsta värdet av \\(f(x)=x^2+12x+50\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+12x+50=(x+6)^2-36+50=(x+6)^2+14\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>Det minsta värdet antas när \\(x=-6\\) och är 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 14.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(6\\): \\((x+6)^2=x^2+12x+36\\)</p><div class=\"facit-matte\">\\[f(x)=(x+6)^2-36+50\\]</div><div class=\"facit-matte\">\\[f(x)=(x+6)^2+14\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x+6)^2\\ge0\\)</p><p>Det minsta värdet antas när \\(x=-6\\) och är 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 14.</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70499,7 +70514,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Kvadratkomplettera med halva koefficienten 6. Vilket tal blir kvar utanför kvadraten?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1598",
@@ -70512,7 +70528,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(x^2-6x+4=0\\) med kvadratkomplettering.</p>",
     "kgInstruktion": "Du kan svara exakt, till exempel 3+sqrt(5), eller med närmevärden.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2-6x=(x-3)^2-9\\]</div></li><li><p class=\"facit-rubrik\">Skriv om ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-3)^2-9+4=0\\\\&(x-3)^2=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x-3=\\pm\\sqrt5\\)</p><div class=\"facit-matte\">\\[x=3+\\sqrt5\\approx5{,}24\\quad\\text{eller}\\quad x=3-\\sqrt5\\approx0{,}76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3-\\sqrt5\\) och \\(x=3+\\sqrt5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-3\\): \\((x-3)^2=x^2-6x+9\\)</p><div class=\"facit-matte\">\\[x^2-6x=(x-3)^2-9\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen blir \\((x-3)^2=5\\)</p><div class=\"facit-matte\">\\[(x-3)^2-9+4=0\\]</div><div class=\"facit-matte\">\\[(x-3)^2=5\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x-3=\\pm\\sqrt5\\)</p><div class=\"facit-matte\">\\[x=3+\\sqrt5\\approx5{,}24\\]</div><div class=\"facit-matte\">\\[x=3-\\sqrt5\\approx0{,}76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3-\\sqrt5\\) eller \\(x=3+\\sqrt5\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70543,7 +70559,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv vänsterledet som \\((x-3)^2\\) plus ett tal. Vilket tal har kvadraten 5?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1599",
@@ -70555,7 +70572,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm talen \\(a\\) och \\(b\\) så att \\(x^2-14x+a=(x+b)^2-1\\) för alla \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(-14x\\) ger \\(b=-7\\)</p><p>\\((x-7)^2=x^2-14x+49\\).</p></li><li><p class=\"facit-rubrik\">Konstanttermen: \\(49-1\\)</p><div class=\"facit-matte\">\\[a=48\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[(x-7)^2-1=x^2-14x+48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=48\\) och \\(b=-7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Termen \\(-14x\\) ger halva \\(x\\)-koefficienten \\(-7\\), så \\(b=-7\\)</p><div class=\"facit-matte\">\\[(x-7)^2=x^2-14x+49\\]</div></li><li><p class=\"facit-rubrik\">Konstanttermen: \\(a=49-1\\)</p><div class=\"facit-matte\">\\[(x-7)^2-1=x^2-14x+48\\]</div><div class=\"facit-matte\">\\[a=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=48\\) och \\(b=-7\\).</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur",
@@ -70587,7 +70604,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "\\(a\\)",
       "\\(b\\)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1600",
@@ -70599,7 +70617,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Funktionen \\(f(x)=x^2+bx\\) har sin minimipunkt där \\(x=4\\). Bestäm \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+bx=\\left(x+\\frac b2\\right)^2-\\frac{b^2}4\\]</div></li><li><p class=\"facit-rubrik\">Minimum när \\(x+\\frac b2=0\\)</p><p>Då är \\(x=-\\frac b2\\), och det ska vara 4.</p></li><li><p class=\"facit-rubrik\">Lös \\(-\\frac b2=4\\)</p><div class=\"facit-matte\">\\[b=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(\\frac{b}{2}\\)</p><div class=\"facit-matte\">\\[x^2+bx=\\left(x+\\frac{b}{2}\\right)^2-\\frac{b^2}{4}\\]</div></li><li><p class=\"facit-rubrik\">Minimum när \\(x+\\frac{b}{2}=0\\)</p><p>Då är \\(x=-\\frac{b}{2}\\), och det ska vara 4.</p></li><li><p class=\"facit-rubrik\">Lös \\(-\\frac{b}{2}=4\\)</p><div class=\"facit-matte\">\\[b=-8\\]</div><p>Kontroll: \\(x^2-8x=(x-4)^2-16\\) har minimum vid \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-8\\)</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "begrepp",
@@ -70616,7 +70634,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Var antas minimum när funktionen skrivs \\(\\left(x+\\frac b2\\right)^2\\) minus ett tal?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1601",
@@ -70628,7 +70647,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>För vilka värden på \\(b\\) är \\(x^2+bx+9\\) en jämn kvadrat, det vill säga kan skrivas som \\((x+c)^2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((x+c)^2=x^2+2cx+c^2\\)</p><p>Konstanttermen ger \\(c^2=9\\), så \\(c=3\\) eller \\(c=-3\\).</p></li><li><p class=\"facit-rubrik\">\\(b=2c\\)</p><p>\\(c=3\\) ger \\(b=6\\), och \\(c=-3\\) ger \\(b=-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-6\\) eller \\(b=6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((x+c)^2=x^2+2cx+c^2\\)</p><p>Konstanttermen ska vara 9, så \\(c^2=9\\).</p><div class=\"facit-matte\">\\[c=\\pm3\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-koefficienten är \\(b=2c\\)</p><p>\\(c=3\\) ger \\(b=6\\), och \\(c=-3\\) ger \\(b=-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-6\\) eller \\(b=6\\).</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "begrepp",
@@ -70660,7 +70679,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Utveckla \\((x+c)^2\\) och jämför konstanttermen med 9. Hur många \\(c\\) finns det?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1602",
@@ -70672,7 +70692,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Skriv \\(x^2+18x+90\\) på formen \\((x+a)^2+b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+18x=(x+9)^2-81\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 90</p><div class=\"facit-matte\">\\[x^2+18x+90=(x+9)^2-81+90=(x+9)^2+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+18x+90=(x+9)^2+9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(9\\): \\((x+9)^2=x^2+18x+81\\)</p><p>Kvadraten ger konstanten 81, men uttrycket har 90.</p></li><li><p class=\"facit-rubrik\">Lägg till det som fattas: \\(90-81=9\\)</p><div class=\"facit-matte\">\\[x^2+18x+90=(x+9)^2+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+18x+90=(x+9)^2+9\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -70688,7 +70708,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Halva koefficienten framför \\(x\\) är 9. Vad är \\(9^2\\)?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1603",
@@ -70700,7 +70721,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Har ekvationen \\(x^2+4x+7=0\\) några reella lösningar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+4x+7=(x+2)^2-4+7=(x+2)^2+3\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>Därför är \\((x+2)^2+3\\ge3\\) för alla \\(x\\), och vänsterledet kan aldrig bli 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, eftersom \\((x+2)^2+3\\) alltid är minst 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(2\\): \\((x+2)^2=x^2+4x+4\\)</p><div class=\"facit-matte\">\\[x^2+4x+7=(x+2)^2-4+7\\]</div><div class=\"facit-matte\">\\[=(x+2)^2+3\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x+2)^2\\ge0\\)</p><p>Därför är \\((x+2)^2+3\\ge3\\) för alla \\(x\\), och vänsterledet kan aldrig bli 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, eftersom \\((x+2)^2+3\\) alltid är minst 3.</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "resonemang",
@@ -70738,7 +70759,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Kvadratkomplettera vänsterledet. Hur litet kan det bli?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1604",
@@ -70750,7 +70772,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Skriv \\(2x^2+12x+7\\) på formen \\(a(x+b)^2+c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 ur termerna med \\(x\\)</p><div class=\"facit-matte\">\\[2x^2+12x+7=2(x^2+6x)+7\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+6x=(x+3)^2-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\big((x+3)^2-9\\big)+7\\\\&=2(x+3)^2-18+7=2(x+3)^2-11\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+12x+7=2(x+3)^2-11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 ur termerna med \\(x\\)</p><div class=\"facit-matte\">\\[2x^2+12x+7=2(x^2+6x)+7\\]</div></li><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(3\\): \\((x+3)^2=x^2+6x+9\\)</p><div class=\"facit-matte\">\\[x^2+6x=(x+3)^2-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och samla konstanterna</p><div class=\"facit-matte\">\\[2\\big((x+3)^2-9\\big)+7\\]</div><div class=\"facit-matte\">\\[=2(x+3)^2-18+7\\]</div><div class=\"facit-matte\">\\[=2(x+3)^2-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x^2+12x+7=2(x+3)^2-11\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -70766,7 +70788,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Bryt först ut 2 ur \\(2x^2+12x\\). Kvadratkomplettera sedan det som står i parentesen.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1605",
@@ -70778,7 +70801,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En boll kastas uppåt. Höjden är \\(h(t)=-5t^2+20t+1\\) meter efter \\(t\\) sekunder. Bestäm bollens största höjd med kvadratkomplettering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(-5\\) ur termerna med \\(t\\)</p><div class=\"facit-matte\">\\[h(t)=-5(t^2-4t)+1\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(t^2+bt=\\left(t+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[t^2-4t=(t-2)^2-4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-5\\)</p><div class=\"facit-matte\">\\[h(t)=-5(t-2)^2+20+1=-5(t-2)^2+21\\]</div></li><li><p class=\"facit-rubrik\">\\(-5(t-2)^2\\le0\\)</p><p>Höjden är störst när \\(t=2\\), och den är då 21 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollens största höjd är 21 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(-5\\) ur termerna med \\(t\\)</p><div class=\"facit-matte\">\\[h(t)=-5(t^2-4t)+1\\]</div></li><li><p class=\"facit-rubrik\">Halva \\(t\\)-koefficienten är \\(-2\\): \\((t-2)^2=t^2-4t+4\\)</p><div class=\"facit-matte\">\\[t^2-4t=(t-2)^2-4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-5\\)</p><div class=\"facit-matte\">\\[h(t)=-5(t-2)^2+20+1\\]</div><div class=\"facit-matte\">\\[h(t)=-5(t-2)^2+21\\]</div></li><li><p class=\"facit-rubrik\">\\(-5(t-2)^2\\) är aldrig större än 0</p><p>Höjden är störst när \\(t=2\\), och den är då 21 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollens största höjd är 21 m.</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur",
@@ -70796,7 +70819,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Bryt ut \\(-5\\) först. Hur stort kan \\(-5\\) gånger en kvadrat bli?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1606",
@@ -70808,7 +70832,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Bestäm \\(k\\) så att minimipunkten till \\(f(x)=x^2-10x+k\\) ligger på linjen \\(y=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[f(x)=(x-5)^2-25+k\\]</div></li><li><p class=\"facit-rubrik\">Minsta värdet är \\(k-25\\)</p><p>Det antas när \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Minimipunkten ligger på \\(y=3\\)</p><div class=\"facit-matte\">\\[k-25=3\\quad\\Rightarrow\\quad k=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=28\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-5\\): \\((x-5)^2=x^2-10x+25\\)</p><div class=\"facit-matte\">\\[f(x)=(x-5)^2-25+k\\]</div></li><li><p class=\"facit-rubrik\">Minsta värdet \\(k-25\\) antas när \\(x=5\\)</p><p>Minimipunkten är \\((5,\\ k-25)\\).</p></li><li><p class=\"facit-rubrik\">Minimipunkten ligger på \\(y=3\\)</p><div class=\"facit-matte\">\\[k-25=3\\]</div><div class=\"facit-matte\">\\[k=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=28\\)</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur",
@@ -70825,7 +70849,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Kvadratkomplettera med \\(k\\) kvar. Vilket värde har funktionen i minimipunkten?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1607",
@@ -70837,7 +70862,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En hage mot en vägg byggs med 40 m stängsel. Väggen behöver inget stängsel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 160\" width=\"380\" height=\"160\" role=\"img\" aria-label=\"En rektangulär hage mot en vägg, med två sidor x\" style=\"max-width:100%;height:auto\"><title>En rektangulär hage mot en vägg, med två sidor x</title><rect width=\"380\" height=\"160\" fill=\"#fff\"/><line x1=\"50.0\" y1=\"34.0\" x2=\"330.0\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"5\"/><text x=\"190.0\" y=\"24.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">vägg</text><polyline points=\"110,34 110,140 270,140 270,34\" fill=\"#eaf4e4\" stroke=\"#203746\" stroke-width=\"2.4\"/><text x=\"100.0\" y=\"92.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"280.0\" y=\"92.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\">x</text></svg></span><p>Arean är \\(A(x)=x(40-2x)\\) m². Bestäm den största möjliga arean med kvadratkomplettering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla och bryt ut \\(-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A(x)=40x-2x^2\\\\&=-2(x^2-20x)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2-20x=(x-10)^2-100\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\)</p><div class=\"facit-matte\">\\[A(x)=-2(x-10)^2+200\\]</div></li><li><p class=\"facit-rubrik\">Största arean</p><p>När \\(x=10\\) blir kvadraten 0 och arean 200 m². Hagen är då 10 m gånger 20 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 200 m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla och bryt ut \\(-2\\)</p><div class=\"facit-matte\">\\[A(x)=40x-2x^2\\]</div><div class=\"facit-matte\">\\[=-2(x^2-20x)\\]</div></li><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-10\\): \\((x-10)^2=x^2-20x+100\\)</p><div class=\"facit-matte\">\\[x^2-20x=(x-10)^2-100\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\)</p><div class=\"facit-matte\">\\[A(x)=-2(x-10)^2+200\\]</div></li><li><p class=\"facit-rubrik\">Arean är störst när kvadraten är 0, vid \\(x=10\\)</p><p>Arean är då 200 m², och hagen är 10 m gånger 20 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 200 m².</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "problemlösning",
@@ -70855,7 +70880,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv arean som \\(-2\\) gånger en kvadrat plus ett tal. När blir kvadraten 0?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1608",
@@ -70867,7 +70893,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\(2x^2-8x-10=0\\) med kvadratkomplettering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera med 2</p><div class=\"facit-matte\">\\[x^2-4x-5=0\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-2)^2-4-5=0\\\\&(x-2)^2=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x-2=\\pm3\\)</p><div class=\"facit-matte\">\\[x=5\\quad\\text{eller}\\quad x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2 så att \\(x^2\\)-termen får koefficienten 1</p><div class=\"facit-matte\">\\[x^2-4x-5=0\\]</div></li><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-2\\): \\((x-2)^2=x^2-4x+4\\)</p><div class=\"facit-matte\">\\[(x-2)^2-4-5=0\\]</div><div class=\"facit-matte\">\\[(x-2)^2=9\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x-2=\\pm3\\)</p><div class=\"facit-matte\">\\[x=2+3=5\\]</div><div class=\"facit-matte\">\\[x=2-3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=5\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -70898,7 +70924,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Gör koefficienten framför \\(x^2\\) till 1 först. Kvadratkomplettera sedan.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1609",
@@ -70910,7 +70937,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Funktionen är \\(f(x)=-2x^2+12x-10\\). Bestäm funktionens största värde och för vilket \\(x\\) det antas.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(-2\\)</p><div class=\"facit-matte\">\\[f(x)=-2(x^2-6x)-10\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2-6x=(x-3)^2-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\)</p><div class=\"facit-matte\">\\[f(x)=-2(x-3)^2+18-10=-2(x-3)^2+8\\]</div></li><li><p class=\"facit-rubrik\">\\(-2(x-3)^2\\le0\\)</p><p>Största värdet är 8 och antas när \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största värdet är 8, när \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(-2\\) ur termerna med \\(x\\)</p><div class=\"facit-matte\">\\[f(x)=-2(x^2-6x)-10\\]</div></li><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-3\\): \\((x-3)^2=x^2-6x+9\\)</p><div class=\"facit-matte\">\\[x^2-6x=(x-3)^2-9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\)</p><div class=\"facit-matte\">\\[f(x)=-2(x-3)^2+18-10\\]</div><div class=\"facit-matte\">\\[f(x)=-2(x-3)^2+8\\]</div></li><li><p class=\"facit-rubrik\">\\(-2(x-3)^2\\) är aldrig större än 0</p><p>Största värdet är 8 och antas när \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största värdet är 8, när \\(x=3\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur",
@@ -70942,7 +70969,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "\\(x\\)",
       "största värdet"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1610",
@@ -70955,7 +70983,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/2/0",
     "t": "<p>För vilka värden på \\(k\\) saknar ekvationen \\(x^2+6x+k=0\\) reella lösningar?</p>",
     "kgInstruktion": "Skriv svaret som en olikhet, till exempel k<2.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2+6x+k=(x+3)^2-9+k\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen blir \\((x+3)^2=9-k\\)</p><p>En kvadrat kan inte vara negativ.</p></li><li><p class=\"facit-rubrik\">Ingen lösning när \\(9-k\\lt0\\)</p><div class=\"facit-matte\">\\[k\\gt9\\]</div></li><li><p class=\"facit-rubrik\">Gränsfallet \\(k=9\\)</p><p>Då är \\((x+3)^2=0\\), som har lösningen \\(x=-3\\). Därför ingår inte 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\gt9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(3\\): \\((x+3)^2=x^2+6x+9\\)</p><div class=\"facit-matte\">\\[x^2+6x+k=(x+3)^2-9+k\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen blir \\((x+3)^2=9-k\\)</p><p>En kvadrat kan inte vara negativ.</p></li><li><p class=\"facit-rubrik\">Inga lösningar när högerledet är negativt</p><div class=\"facit-matte\">\\[9-k\\lt0\\]</div><div class=\"facit-matte\">\\[k\\gt9\\]</div></li><li><p class=\"facit-rubrik\">Gränsfallet \\(k=9\\) ger en lösning</p><p>Då är \\((x+3)^2=0\\), som har lösningen \\(x=-3\\). Därför ingår inte 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\gt9\\)</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "resonemang",
@@ -70972,7 +71000,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Kvadratkomplettera och flytta över allt utom kvadraten. När kan en kvadrat inte vara lika med högerledet?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1611",
@@ -70984,7 +71013,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två tal har summan 14. Vilket är det minsta värde som summan av talens kvadrater kan ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla talen \\(x\\) och \\(14-x\\)</p><div class=\"facit-matte\">\\[S(x)=x^2+(14-x)^2=2x^2-28x+196\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 2 och kvadratkomplettera</p><div class=\"facit-matte\">\\[\\begin{aligned}&S(x)=2(x^2-14x)+196\\\\&=2\\big((x-7)^2-49\\big)+196=2(x-7)^2+98\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>Det minsta värdet är 98, när båda talen är 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 98.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla talen \\(x\\) och \\(14-x\\)</p><div class=\"facit-matte\">\\[S(x)=x^2+(14-x)^2\\]</div><div class=\"facit-matte\">\\[=2x^2-28x+196\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 2 ur termerna med \\(x\\)</p><div class=\"facit-matte\">\\[S(x)=2(x^2-14x)+196\\]</div></li><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-7\\): \\((x-7)^2=x^2-14x+49\\)</p><div class=\"facit-matte\">\\[S(x)=2\\big((x-7)^2-49\\big)+196\\]</div><div class=\"facit-matte\">\\[=2(x-7)^2+98\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten är 0 när \\(x=7\\)</p><p>Det minsta värdet är 98, när båda talen är 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 98.</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "problemlösning",
@@ -71001,7 +71030,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Kalla det ena talet \\(x\\). Skriv summan av kvadraterna som en funktion av \\(x\\) och kvadratkomplettera.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1612",
@@ -71013,7 +71043,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Bestäm det minsta värde som \\(x^4-4x^2+10\\) kan anta.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se \\(x^4\\) som \\((x^2)^2\\)</p><div class=\"facit-matte\">\\[x^4-4x^2=(x^2)^2-4x^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettera i \\(x^2\\): \\((x^2)^2-4x^2=(x^2-2)^2-4\\)</p><div class=\"facit-matte\">\\[x^4-4x^2+10=(x^2-2)^2-4+10=(x^2-2)^2+6\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>\\((x^2-2)^2=0\\) när \\(x^2=2\\), det vill säga \\(x=\\pm\\sqrt2\\). Då är värdet 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se \\(x^4\\) som \\((x^2)^2\\)</p><div class=\"facit-matte\">\\[x^4-4x^2=(x^2)^2-4x^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettera i \\(x^2\\): \\((x^2-2)^2=x^4-4x^2+4\\)</p><div class=\"facit-matte\">\\[x^4-4x^2+10\\]</div><div class=\"facit-matte\">\\[=(x^2-2)^2-4+10\\]</div><div class=\"facit-matte\">\\[=(x^2-2)^2+6\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten är 0 när \\(x^2=2\\)</p><p>Det vill säga \\(x=\\pm\\sqrt2\\). Då är värdet 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 6.</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "problemlösning",
@@ -71030,7 +71060,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Kalla \\(x^2\\) för \\(t\\). Kvadratkomplettera \\(t^2-4t+10\\). Kan \\(t\\) anta det värde som behövs?</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1613",
@@ -71042,7 +71073,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Parabeln \\(y=x^2-4x+7\\) ligger hela tiden ovanför linjen \\(y=2x-10\\). Bestäm det minsta avståndet i \\(y\\)-led mellan dem.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet i \\(y\\)-led för ett visst \\(x\\)</p><div class=\"facit-matte\">\\[d(x)=(x^2-4x+7)-(2x-10)=x^2-6x+17\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2\\)</p><div class=\"facit-matte\">\\[d(x)=(x-3)^2-9+17=(x-3)^2+8\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är alltid \\(\\ge0\\)</p><p>Avståndet är minst när \\(x=3\\) och är då 8. Eftersom \\(d(x)\\ge8\\gt0\\) ligger parabeln alltid ovanför linjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta avståndet är 8.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet i \\(y\\)-led: \\(d(x)=\\text{parabeln}-\\text{linjen}\\)</p><div class=\"facit-matte\">\\[d(x)=(x^2-4x+7)-(2x-10)\\]</div><div class=\"facit-matte\">\\[=x^2-6x+17\\]</div></li><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-3\\): \\((x-3)^2=x^2-6x+9\\)</p><div class=\"facit-matte\">\\[d(x)=(x-3)^2-9+17\\]</div><div class=\"facit-matte\">\\[=(x-3)^2+8\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är minst när \\(x=3\\)</p><p>Då är det 8. Eftersom \\(d(x)\\ge8\\gt0\\) ligger parabeln alltid ovanför linjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta avståndet är 8.</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "problemlösning",
@@ -71059,7 +71090,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Skriv avståndet i \\(y\\)-led som parabelns \\(y\\) minus linjens \\(y\\). Kvadratkomplettera.</p>",
-    "tillagd": "ma2 kvadratkomplettering 2026-12-09"
+    "tillagd": "ma2 kvadratkomplettering 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1614",

@@ -20734,7 +20734,7 @@ window.BANKMATF1 = [
     "typ": "konvergens för generaliserad integral med x upphöjt till minus p",
     "poang": "0/2/0",
     "t": "<p>För vilka värden på parametern \\(p\\) konvergerar den generaliserade integralen \\(\\displaystyle\\int_1^\\infty x^{-p}\\,dx\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv integralen med en övre gräns \\(R\\):</p></li><li><p>\\[\\int_1^R x^{-p}\\,dx=\\frac{R^{1-p}-1}{1-p}\\qquad(p\\ne1).\\]</p></li><li><p>När \\(R\\to\\infty\\) blir gränsvärdet ändligt exakt när exponenten \\(1-p&lt;0\\), det vill säga när <strong>\\(p&gt;1\\)</strong>.</p></li><li><p>För \\(p=1\\) får vi \\(\\int_1^R\\frac{1}{x}\\,dx=\\ln R\\), som går mot oändligheten.</p></li><li><p>Alltså konvergerar integralen exakt för <strong>\\(p&gt;1\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar för \\(p\\gt1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\), \\(p\\ne1\\)</p><div class=\"facit-matte\">\\[\\int_1^bx^{-p}\\,dx=\\left[\\frac{x^{1-p}}{1-p}\\right]_1^b=\\frac{b^{1-p}-1}{1-p}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>Om \\(p\\gt1\\) är exponenten \\(1-p\\) negativ. Då går \\(b^{1-p}\\) mot 0, och integralen konvergerar.</p><p>Om \\(p\\lt1\\) är exponenten positiv. Då växer \\(b^{1-p}\\) obegränsat, och integralen divergerar.</p></li><li><p class=\"facit-rubrik\">Undersök fallet \\(p=1\\)</p><div class=\"facit-matte\">\\[\\int_1^b\\frac1x\\,dx=\\ln b\\]</div><p>\\(\\ln b\\) växer obegränsat, så integralen divergerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar för \\(p\\gt1\\).</p></div>",
     "id": "3.04",
     "miniräknare": true,
     "geogebra": false,
@@ -20749,7 +20749,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Beräkna integralen med en variabel som gräns och undersök när gränsvärdet blir ändligt. Jämför exponenten med 1.</p>",
+    "ledtrad": "<p>Vad blir integralen från 1 till \\(b\\)? För vilka \\(p\\) har uttrycket ett gränsvärde när \\(b\\to\\infty\\)?</p>",
     "traningsniva": 4
   },
   {
@@ -20805,7 +20805,7 @@ window.BANKMATF1 = [
     "typ": "beräkna konvergent generaliserad integral",
     "poang": "0/2/0",
     "t": "<p>Beräkna \\(\\displaystyle\\int_0^\\infty e^{-3x}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom intervallet är obegränsat skriver vi integralen som ett gränsvärde:</p></li><li><p>\\[\\int_0^\\infty e^{-3x}\\,dx=\\lim_{R\\to\\infty}\\int_0^R e^{-3x}\\,dx.\\]</p></li><li><p>\\[=\\lim_{R\\to\\infty}\\left[-\\frac13e^{-3x}\\right]_0^R=\\lim_{R\\to\\infty}\\left(\\frac13-\\frac13e^{-3R}\\right)=\\mathbf{\\frac13}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac13\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_0^be^{-3x}\\,dx=\\left[-\\frac{e^{-3x}}{3}\\right]_0^b=\\frac13-\\frac{e^{-3b}}{3}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(e^{-3b}\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_0^\\infty e^{-3x}\\,dx=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\).</p></div>",
     "id": "3.05",
     "miniräknare": false,
     "geogebra": false,
@@ -20819,7 +20819,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "bråk",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>",
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>",
     "traningsniva": 2
   },
   {
@@ -20853,7 +20853,7 @@ window.BANKMATF1 = [
     "typ": "parameter och konvergens nära noll",
     "poang": "0/2/0",
     "t": "<p>För vilka reella \\(a\\) konvergerar \\(\\displaystyle\\int_0^1 x^a\\,dx\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(a\\ne-1\\): \\(\\int_\\varepsilon^1 x^a\\,dx=\\frac{1-\\varepsilon^{a+1}}{a+1}\\).</p></li><li><p>När \\(\\varepsilon\\to0^+\\) är gränsvärdet ändligt exakt om \\(a+1\\gt 0\\).</p></li><li><p>För \\(a=-1\\) divergerar logaritmen.</p></li><li><p>Alltså <strong>\\(a\\gt -1\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar för \\(a\\gt-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen från en undre gräns \\(t\\), \\(a\\ne-1\\)</p><div class=\"facit-matte\">\\[\\int_t^1x^a\\,dx=\\left[\\frac{x^{a+1}}{a+1}\\right]_t^1=\\frac{1-t^{a+1}}{a+1}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(t\\to0^+\\)</p><p>Om \\(a\\gt-1\\) är exponenten \\(a+1\\) positiv. Då går \\(t^{a+1}\\) mot 0, och integralen konvergerar.</p><p>Om \\(a\\lt-1\\) är exponenten negativ. Då växer \\(t^{a+1}\\) obegränsat, och integralen divergerar.</p></li><li><p class=\"facit-rubrik\">Undersök fallet \\(a=-1\\)</p><div class=\"facit-matte\">\\[\\int_t^1\\frac1x\\,dx=-\\ln t\\]</div><p>\\(-\\ln t\\) växer obegränsat, så integralen divergerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar för \\(a\\gt-1\\).</p></div>",
     "id": "3.06",
     "miniräknare": true,
     "geogebra": false,
@@ -20869,7 +20869,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Beräkna integralen med en variabel som gräns och undersök när gränsvärdet blir ändligt. Jämför exponenten med 1.</p>",
+    "ledtrad": "<p>Vad blir integralen från \\(t\\) till 1? För vilka \\(a\\) har uttrycket ett gränsvärde när \\(t\\) går mot 0?</p>",
     "traningsniva": 4
   },
   {
@@ -20903,7 +20903,7 @@ window.BANKMATF1 = [
     "typ": "tolka och beräkna generaliserad integral med graf",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg height=\"260\" width=\"390\" viewBox=\"0 0 390 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen y lika med 1 genom x kvadrat och det oändliga området från x lika med 1\">\n<rect width=\"390\" height=\"260\" fill=\"white\"/>\n<line x1=\"80\" y1=\"35\" x2=\"80\" y2=\"225\" stroke=\"#e2e2e2\"/><text x=\"76\" y=\"242\" font-size=\"13\">1</text><line x1=\"142\" y1=\"35\" x2=\"142\" y2=\"225\" stroke=\"#e2e2e2\"/><text x=\"138\" y=\"242\" font-size=\"13\">2</text><line x1=\"204\" y1=\"35\" x2=\"204\" y2=\"225\" stroke=\"#e2e2e2\"/><text x=\"200\" y=\"242\" font-size=\"13\">3</text><line x1=\"266\" y1=\"35\" x2=\"266\" y2=\"225\" stroke=\"#e2e2e2\"/><text x=\"262\" y=\"242\" font-size=\"13\">4</text><line x1=\"328\" y1=\"35\" x2=\"328\" y2=\"225\" stroke=\"#e2e2e2\"/><text x=\"324\" y=\"242\" font-size=\"13\">5</text><line x1=\"60\" y1=\"215.0\" x2=\"350\" y2=\"215.0\" stroke=\"#e2e2e2\"/><line x1=\"60\" y1=\"178.75\" x2=\"350\" y2=\"178.75\" stroke=\"#e2e2e2\"/><line x1=\"60\" y1=\"142.5\" x2=\"350\" y2=\"142.5\" stroke=\"#e2e2e2\"/><line x1=\"60\" y1=\"106.25\" x2=\"350\" y2=\"106.25\" stroke=\"#e2e2e2\"/><line x1=\"60\" y1=\"70.0\" x2=\"350\" y2=\"70.0\" stroke=\"#e2e2e2\"/>\n<line x1=\"55\" y1=\"215\" x2=\"355\" y2=\"215\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"230\" x2=\"80\" y2=\"25\" stroke=\"#222\" stroke-width=\"2\"/>\n<path d=\"M 80,215 L 80.0,70.0 L 83.1,83.5 L 86.2,95.2 L 89.3,105.4 L 92.4,114.3 L 95.5,122.2 L 98.6,129.2 L 101.7,135.4 L 104.8,141.0 L 107.9,146.0 L 111.0,150.6 L 114.1,154.6 L 117.2,158.4 L 120.3,161.7 L 123.4,164.8 L 126.5,167.7 L 129.6,170.2 L 132.7,172.6 L 135.8,174.8 L 138.9,176.9 L 142.0,178.8 L 145.1,180.5 L 148.2,182.1 L 151.3,183.6 L 154.4,185.0 L 157.5,186.4 L 160.6,187.6 L 163.7,188.7 L 166.8,189.8 L 169.9,190.8 L 173.0,191.8 L 176.1,192.7 L 179.2,193.6 L 182.3,194.4 L 185.4,195.1 L 188.5,195.8 L 191.6,196.5 L 194.7,197.1 L 197.8,197.8 L 200.9,198.3 L 204.0,198.9 L 207.1,199.4 L 210.2,199.9 L 213.3,200.4 L 216.4,200.8 L 219.5,201.3 L 222.6,201.7 L 225.7,202.1 L 228.8,202.5 L 231.9,202.8 L 235.0,203.2 L 238.1,203.5 L 241.2,203.8 L 244.3,204.1 L 247.4,204.4 L 250.5,204.7 L 253.6,205.0 L 256.7,205.2 L 259.8,205.5 L 262.9,205.7 L 266.0,205.9 L 269.1,206.2 L 272.2,206.4 L 275.3,206.6 L 278.4,206.8 L 281.5,207.0 L 284.6,207.2 L 287.7,207.3 L 290.8,207.5 L 293.9,207.7 L 297.0,207.8 L 300.1,208.0 L 303.2,208.1 L 306.3,208.3 L 309.4,208.4 L 312.5,208.6 L 315.6,208.7 L 318.7,208.8 L 321.8,209.0 L 324.9,209.1 L 328.0,209.2 L 328,215 Z\" fill=\"#999\" fill-opacity=\".25\"/>\n<path d=\"M 80.0,70.0 L 83.1,83.5 L 86.2,95.2 L 89.3,105.4 L 92.4,114.3 L 95.5,122.2 L 98.6,129.2 L 101.7,135.4 L 104.8,141.0 L 107.9,146.0 L 111.0,150.6 L 114.1,154.6 L 117.2,158.4 L 120.3,161.7 L 123.4,164.8 L 126.5,167.7 L 129.6,170.2 L 132.7,172.6 L 135.8,174.8 L 138.9,176.9 L 142.0,178.8 L 145.1,180.5 L 148.2,182.1 L 151.3,183.6 L 154.4,185.0 L 157.5,186.4 L 160.6,187.6 L 163.7,188.7 L 166.8,189.8 L 169.9,190.8 L 173.0,191.8 L 176.1,192.7 L 179.2,193.6 L 182.3,194.4 L 185.4,195.1 L 188.5,195.8 L 191.6,196.5 L 194.7,197.1 L 197.8,197.8 L 200.9,198.3 L 204.0,198.9 L 207.1,199.4 L 210.2,199.9 L 213.3,200.4 L 216.4,200.8 L 219.5,201.3 L 222.6,201.7 L 225.7,202.1 L 228.8,202.5 L 231.9,202.8 L 235.0,203.2 L 238.1,203.5 L 241.2,203.8 L 244.3,204.1 L 247.4,204.4 L 250.5,204.7 L 253.6,205.0 L 256.7,205.2 L 259.8,205.5 L 262.9,205.7 L 266.0,205.9 L 269.1,206.2 L 272.2,206.4 L 275.3,206.6 L 278.4,206.8 L 281.5,207.0 L 284.6,207.2 L 287.7,207.3 L 290.8,207.5 L 293.9,207.7 L 297.0,207.8 L 300.1,208.0 L 303.2,208.1 L 306.3,208.3 L 309.4,208.4 L 312.5,208.6 L 315.6,208.7 L 318.7,208.8 L 321.8,209.0 L 324.9,209.1 L 328.0,209.2\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/>\n<text x=\"250\" y=\"92\" font-size=\"16\">y = 1/x²</text>\n<text x=\"350\" y=\"207\" font-size=\"15\">x</text><text x=\"88\" y=\"32\" font-size=\"15\">y</text>\n</svg></span><p>Grafen visar \\(f(x)=1/x^2\\). Bestäm arean av det obegränsade området mellan grafen, \\(x\\)-axeln och linjen \\(x=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Arean skrivs som den generaliserade integralen</p></li><li><p>\\[\\int_1^\\infty \\frac{1}{x^2}\\,dx=\\lim_{b\\to\\infty}\\left[-\\frac{1}{x}\\right]_1^b.\\]</p></li><li><p>\\[\\lim_{b\\to\\infty}\\left(1-\\frac1b\\right)=\\mathbf{1}.\\]</p></li><li><p>Integralen konvergerar alltså trots att området sträcker sig oändligt långt åt höger.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 1 areaenhet.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en integral</p><div class=\"facit-matte\">\\[A=\\int_1^\\infty\\frac{1}{x^2}\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_1^b\\frac{1}{x^2}\\,dx=\\left[-\\frac1x\\right]_1^b=1-\\frac1b\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac1b\\) går mot 0. Arean är alltså ändlig, trots att området är oändligt långt.</p><div class=\"facit-matte\">\\[A=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 1 areaenhet.</p></div>",
     "id": "3.16",
     "miniräknare": false,
     "geogebra": false,
@@ -20917,7 +20917,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(\\int_1^\\infty\\frac1{x^2}\\,dx\\). Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>",
+    "ledtrad": "<p>Vilken integral ger arean? Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)?</p>",
     "traningsniva": 1
   },
   {
@@ -20927,7 +20927,7 @@ window.BANKMATF1 = [
     "typ": "parameter i generaliserad integral där integranden går mot oändligheten",
     "poang": "0/1/2",
     "t": "<p>För vilka reella värden på \\(p\\gt 0\\) konvergerar integralen</p><p>\\[\\int_0^2 \\frac{1}{(2-x)^p}\\,dx?\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Problemet finns vid</p><div class=\"facit-matte\">\\[x=2\\].</div></div></li><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[u=2-x\\].</div></div></li><li><p>Då får vi samma konvergensfråga som för</p></li><li><p>\\[\\int_0^2 u^{-p}\\,du.\\]</p></li><li><p>För \\(p\\ne1\\) är en primitiv funktion \\(u^{1-p}/(1-p)\\).</p></li><li><p>När \\(u\\to0^+\\) går \\(u^{1-p}\\to0\\) exakt när \\(1-p\\gt 0\\), alltså när \\(p&lt;1\\).</p></li><li><p>För \\(p=1\\) uppstår \\(\\ln u\\), som divergerar.</p></li><li><p>Eftersom \\(p\\gt 0\\) är svaret <strong>\\(0\\lt p\\lt 1\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar för \\(0\\lt p\\lt1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\lt2\\), \\(p\\ne1\\)</p><p>Integranden är inte definierad för \\(x=2\\).</p><div class=\"facit-matte\">\\[\\int_0^b(2-x)^{-p}\\,dx=\\left[-\\frac{(2-x)^{1-p}}{1-p}\\right]_0^b=\\frac{2^{1-p}-(2-b)^{1-p}}{1-p}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to2^-\\)</p><p>\\(2-b\\) går mot 0.</p><p>Om \\(p\\lt1\\) är exponenten \\(1-p\\) positiv. Då går \\((2-b)^{1-p}\\) mot 0, och integralen konvergerar.</p><p>Om \\(p\\gt1\\) är exponenten negativ. Då växer \\((2-b)^{1-p}\\) obegränsat, och integralen divergerar.</p></li><li><p class=\"facit-rubrik\">Undersök fallet \\(p=1\\)</p><div class=\"facit-matte\">\\[\\int_0^b\\frac{1}{2-x}\\,dx=\\left[-\\ln(2-x)\\right]_0^b=\\ln2-\\ln(2-b)\\]</div><p>\\(-\\ln(2-b)\\) växer obegränsat, så integralen divergerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar för \\(0\\lt p\\lt1\\).</p></div>",
     "id": "3.17",
     "miniräknare": true,
     "geogebra": false,
@@ -20943,7 +20943,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Beräkna integralen med en variabel som gräns och undersök när gränsvärdet blir ändligt. Jämför exponenten med 1. Problemet ligger vid \\(x=2\\).</p>",
+    "ledtrad": "<p>För vilket \\(x\\) är integranden inte definierad? Vad blir integralen om man slutar strax innan?</p>",
     "traningsniva": 5
   },
   {
@@ -20954,7 +20954,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "3.25",
     "t": "<p>Avgör om integralen konvergerar och bestäm i så fall dess värde:</p><p>\\[\\int_1^{\\infty}\\frac{1}{x^3}\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi skriver integralen som ett gränsvärde:</p></li><li><p>\\[\\int_1^{\\infty}\\frac{1}{x^3}\\,dx=\\lim_{b\\to\\infty}\\int_1^b x^{-3}\\,dx.\\]</p></li><li><p>En primitiv funktion är \\(-\\frac{1}{2x^2}\\).</p></li><li><p>Alltså</p></li><li><p>\\[\\lim_{b\\to\\infty}\\left[-\\frac{1}{2x^2}\\right]_1^b=\\lim_{b\\to\\infty}\\left(-\\frac{1}{2b^2}+\\frac{1}{2}\\right)=\\frac{1}{2}.\\]</p></li><li><p>Integralen <strong>konvergerar</strong> och värdet är <strong>\\(1/2\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar och värdet är \\(\\dfrac12\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_1^bx^{-3}\\,dx=\\left[-\\frac{1}{2x^2}\\right]_1^b=\\frac12-\\frac{1}{2b^2}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac{1}{2b^2}\\) går mot 0, så gränsvärdet är ändligt.</p><div class=\"facit-matte\">\\[\\int_1^\\infty\\frac{1}{x^3}\\,dx=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar och värdet är \\(\\frac12\\).</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Generaliserade integraler",
@@ -20967,7 +20967,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>",
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>",
     "traningsniva": 2
   },
   {
@@ -20977,7 +20977,7 @@ window.BANKMATF1 = [
     "typ": "generaliserad integral med potensfunktion",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg width=\"440\" height=\"270\" viewBox=\"0 0 450 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till y lika med ett genom x i kvadrat med det obegränsade området från x lika med 2 markerat\">\n<rect width=\"450\" height=\"280\" fill=\"white\"/>\n<path d=\"M 151.3,212.0 L 151.3,192.2 L 152.6,192.6 L 153.9,193.0 L 155.2,193.4 L 156.5,193.8 L 157.8,194.2 L 159.1,194.5 L 160.4,194.8 L 161.7,195.2 L 163.0,195.5 L 164.2,195.8 L 165.5,196.1 L 166.8,196.4 L 168.1,196.7 L 169.4,197.0 L 170.7,197.2 L 172.0,197.5 L 173.3,197.8 L 174.6,198.0 L 175.9,198.3 L 177.2,198.5 L 178.5,198.7 L 179.8,199.0 L 181.1,199.2 L 182.4,199.4 L 183.6,199.6 L 184.9,199.8 L 186.2,200.0 L 187.5,200.2 L 188.8,200.4 L 190.1,200.6 L 191.4,200.7 L 192.7,200.9 L 194.0,201.1 L 195.3,201.3 L 196.6,201.4 L 197.9,201.6 L 199.2,201.7 L 200.5,201.9 L 201.8,202.0 L 203.0,202.2 L 204.3,202.3 L 205.6,202.5 L 206.9,202.6 L 208.2,202.7 L 209.5,202.9 L 210.8,203.0 L 212.1,203.1 L 213.4,203.3 L 214.7,203.4 L 216.0,203.5 L 217.3,203.6 L 218.6,203.7 L 219.9,203.8 L 221.2,203.9 L 222.4,204.1 L 223.7,204.2 L 225.0,204.3 L 226.3,204.4 L 227.6,204.5 L 228.9,204.6 L 230.2,204.7 L 231.5,204.7 L 232.8,204.8 L 234.1,204.9 L 235.4,205.0 L 236.7,205.1 L 238.0,205.2 L 239.3,205.3 L 240.6,205.4 L 241.9,205.4 L 243.1,205.5 L 244.4,205.6 L 245.7,205.7 L 247.0,205.7 L 248.3,205.8 L 249.6,205.9 L 250.9,206.0 L 252.2,206.0 L 253.5,206.1 L 254.8,206.2 L 256.1,206.2 L 257.4,206.3 L 258.7,206.4 L 260.0,206.4 L 261.3,206.5 L 262.5,206.5 L 263.8,206.6 L 265.1,206.7 L 266.4,206.7 L 267.7,206.8 L 269.0,206.8 L 270.3,206.9 L 271.6,206.9 L 272.9,207.0 L 274.2,207.0 L 275.5,207.1 L 276.8,207.1 L 278.1,207.2 L 279.4,207.2 L 280.7,207.3 L 281.9,207.3 L 283.2,207.4 L 284.5,207.4 L 285.8,207.5 L 287.1,207.5 L 288.4,207.6 L 289.7,207.6 L 291.0,207.7 L 292.3,207.7 L 293.6,207.7 L 294.9,207.8 L 296.2,207.8 L 297.5,207.9 L 298.8,207.9 L 300.1,207.9 L 301.4,208.0 L 302.6,208.0 L 303.9,208.1 L 305.2,208.1 L 306.5,208.1 L 307.8,208.2 L 309.1,208.2 L 310.4,208.2 L 311.7,208.3 L 313.0,208.3 L 314.3,208.3 L 315.6,208.4 L 316.9,208.4 L 318.2,208.4 L 319.5,208.5 L 320.8,208.5 L 322.0,208.5 L 323.3,208.6 L 324.6,208.6 L 325.9,208.6 L 327.2,208.6 L 328.5,208.7 L 329.8,208.7 L 331.1,208.7 L 332.4,208.8 L 333.7,208.8 L 335.0,208.8 L 336.3,208.8 L 337.6,208.9 L 338.9,208.9 L 340.2,208.9 L 341.4,208.9 L 342.7,209.0 L 344.0,209.0 L 345.3,209.0 L 346.6,209.0 L 347.9,209.1 L 349.2,209.1 L 350.5,209.1 L 351.8,209.1 L 353.1,209.2 L 354.4,209.2 L 355.7,209.2 L 357.0,209.2 L 358.3,209.2 L 359.6,209.3 L 360.8,209.3 L 362.1,209.3 L 363.4,209.3 L 364.7,209.4 L 366.0,209.4 L 367.3,209.4 L 368.6,209.4 L 369.9,209.4 L 371.2,209.5 L 372.5,209.5 L 373.8,209.5 L 375.1,209.5 L 376.4,209.5 L 377.7,209.5 L 379.0,209.6 L 380.3,209.6 L 381.5,209.6 L 382.8,209.6 L 384.1,209.6 L 385.4,209.6 L 386.7,209.7 L 388.0,209.7 L 389.3,209.7 L 390.6,209.7 L 391.9,209.7 L 393.2,209.7 L 394.5,209.8 L 395.8,209.8 L 397.1,209.8 L 398.4,209.8 L 399.7,209.8 L 400.9,209.8 L 402.2,209.9 L 403.5,209.9 L 404.8,209.9 L 406.1,209.9 L 407.4,209.9 L 408.7,209.9 L 410.0,209.9 L 410.0,212.0 Z\" fill=\"#2C62A8\" fill-opacity=\".22\"/>\n<line x1=\"151.3\" y1=\"212\" x2=\"151.3\" y2=\"192.2\" stroke=\"#2C62A8\" stroke-width=\"1.8\"/>\n<path d=\"M 62.0,38.0 L 63.3,38.0 L 64.7,38.0 L 66.0,38.0 L 67.4,38.0 L 68.7,38.0 L 70.0,41.1 L 71.4,51.6 L 72.7,61.0 L 74.0,69.7 L 75.4,77.7 L 76.7,85.0 L 78.1,91.7 L 79.4,97.9 L 80.7,103.6 L 82.1,108.9 L 83.4,113.9 L 84.8,118.4 L 86.1,122.7 L 87.4,126.7 L 88.8,130.4 L 90.1,133.9 L 91.4,137.2 L 92.8,140.2 L 94.1,143.1 L 95.5,145.8 L 96.8,148.4 L 98.1,150.8 L 99.5,153.1 L 100.8,155.2 L 102.2,157.3 L 103.5,159.2 L 104.8,161.0 L 106.2,162.7 L 107.5,164.4 L 108.8,166.0 L 110.2,167.4 L 111.5,168.9 L 112.9,170.2 L 114.2,171.5 L 115.5,172.7 L 116.9,173.9 L 118.2,175.0 L 119.6,176.1 L 120.9,177.1 L 122.2,178.1 L 123.6,179.1 L 124.9,180.0 L 126.2,180.8 L 127.6,181.7 L 128.9,182.5 L 130.3,183.2 L 131.6,184.0 L 132.9,184.7 L 134.3,185.4 L 135.6,186.0 L 137.0,186.7 L 138.3,187.3 L 139.6,187.9 L 141.0,188.4 L 142.3,189.0 L 143.6,189.5 L 145.0,190.0 L 146.3,190.5 L 147.7,191.0 L 149.0,191.5 L 150.3,191.9 L 151.7,192.3 L 153.0,192.8 L 154.4,193.2 L 155.7,193.6 L 157.0,193.9 L 158.4,194.3 L 159.7,194.7 L 161.0,195.0 L 162.4,195.4 L 163.7,195.7 L 165.1,196.0 L 166.4,196.3 L 167.7,196.6 L 169.1,196.9 L 170.4,197.2 L 171.8,197.5 L 173.1,197.7 L 174.4,198.0 L 175.8,198.2 L 177.1,198.5 L 178.4,198.7 L 179.8,199.0 L 181.1,199.2 L 182.5,199.4 L 183.8,199.6 L 185.1,199.8 L 186.5,200.0 L 187.8,200.2 L 189.2,200.4 L 190.5,200.6 L 191.8,200.8 L 193.2,201.0 L 194.5,201.2 L 195.8,201.3 L 197.2,201.5 L 198.5,201.7 L 199.9,201.8 L 201.2,202.0 L 202.5,202.1 L 203.9,202.3 L 205.2,202.4 L 206.6,202.6 L 207.9,202.7 L 209.2,202.9 L 210.6,203.0 L 211.9,203.1 L 213.2,203.2 L 214.6,203.4 L 215.9,203.5 L 217.3,203.6 L 218.6,203.7 L 219.9,203.8 L 221.3,204.0 L 222.6,204.1 L 224.0,204.2 L 225.3,204.3 L 226.6,204.4 L 228.0,204.5 L 229.3,204.6 L 230.6,204.7 L 232.0,204.8 L 233.3,204.9 L 234.7,205.0 L 236.0,205.1 L 237.3,205.1 L 238.7,205.2 L 240.0,205.3 L 241.4,205.4 L 242.7,205.5 L 244.0,205.6 L 245.4,205.6 L 246.7,205.7 L 248.0,205.8 L 249.4,205.9 L 250.7,205.9 L 252.1,206.0 L 253.4,206.1 L 254.7,206.2 L 256.1,206.2 L 257.4,206.3 L 258.8,206.4 L 260.1,206.4 L 261.4,206.5 L 262.8,206.6 L 264.1,206.6 L 265.4,206.7 L 266.8,206.7 L 268.1,206.8 L 269.5,206.8 L 270.8,206.9 L 272.1,207.0 L 273.5,207.0 L 274.8,207.1 L 276.2,207.1 L 277.5,207.2 L 278.8,207.2 L 280.2,207.3 L 281.5,207.3 L 282.8,207.4 L 284.2,207.4 L 285.5,207.5 L 286.9,207.5 L 288.2,207.6 L 289.5,207.6 L 290.9,207.7 L 292.2,207.7 L 293.6,207.7 L 294.9,207.8 L 296.2,207.8 L 297.6,207.9 L 298.9,207.9 L 300.2,207.9 L 301.6,208.0 L 302.9,208.0 L 304.3,208.1 L 305.6,208.1 L 306.9,208.1 L 308.3,208.2 L 309.6,208.2 L 311.0,208.2 L 312.3,208.3 L 313.6,208.3 L 315.0,208.4 L 316.3,208.4 L 317.6,208.4 L 319.0,208.5 L 320.3,208.5 L 321.7,208.5 L 323.0,208.5 L 324.3,208.6 L 325.7,208.6 L 327.0,208.6 L 328.4,208.7 L 329.7,208.7 L 331.0,208.7 L 332.4,208.8 L 333.7,208.8 L 335.0,208.8 L 336.4,208.8 L 337.7,208.9 L 339.1,208.9 L 340.4,208.9 L 341.7,208.9 L 343.1,209.0 L 344.4,209.0 L 345.8,209.0 L 347.1,209.1 L 348.4,209.1 L 349.8,209.1 L 351.1,209.1 L 352.4,209.1 L 353.8,209.2 L 355.1,209.2 L 356.5,209.2 L 357.8,209.2 L 359.1,209.3 L 360.5,209.3 L 361.8,209.3 L 363.2,209.3 L 364.5,209.3 L 365.8,209.4 L 367.2,209.4 L 368.5,209.4 L 369.8,209.4 L 371.2,209.5 L 372.5,209.5 L 373.9,209.5 L 375.2,209.5 L 376.5,209.5 L 377.9,209.5 L 379.2,209.6 L 380.6,209.6 L 381.9,209.6 L 383.2,209.6 L 384.6,209.6 L 385.9,209.7 L 387.2,209.7 L 388.6,209.7 L 389.9,209.7 L 391.3,209.7 L 392.6,209.7 L 393.9,209.8 L 395.3,209.8 L 396.6,209.8 L 398.0,209.8 L 399.3,209.8 L 400.6,209.8 L 402.0,209.9 L 403.3,209.9 L 404.6,209.9 L 406.0,209.9 L 407.3,209.9 L 408.7,209.9 L 410.0,209.9\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/>\n<line x1=\"48\" y1=\"212\" x2=\"426\" y2=\"212\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"62\" y1=\"24\" x2=\"62\" y2=\"228\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"89.7\" y1=\"212\" x2=\"89.7\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"89.7\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">1</text><line x1=\"151.3\" y1=\"212\" x2=\"151.3\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">2</text><line x1=\"212.9\" y1=\"212\" x2=\"212.9\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"212.9\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">3</text><line x1=\"274.5\" y1=\"212\" x2=\"274.5\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"274.5\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">4</text><line x1=\"336.1\" y1=\"212\" x2=\"336.1\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"336.1\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">5</text><line x1=\"397.7\" y1=\"212\" x2=\"397.7\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"397.7\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">6</text><line x1=\"57\" y1=\"172.5\" x2=\"62\" y2=\"172.5\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"52\" y=\"177.5\" font-size=\"14.97\" text-anchor=\"end\">0,5</text><line x1=\"57\" y1=\"132.9\" x2=\"62\" y2=\"132.9\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"52\" y=\"137.9\" font-size=\"14.97\" text-anchor=\"end\">1</text><line x1=\"57\" y1=\"93.4\" x2=\"62\" y2=\"93.4\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"52\" y=\"98.4\" font-size=\"14.97\" text-anchor=\"end\">1,5</text><line x1=\"57\" y1=\"53.8\" x2=\"62\" y2=\"53.8\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"52\" y=\"58.8\" font-size=\"14.97\" text-anchor=\"end\">2</text>\n<text x=\"432\" y=\"217\" font-size=\"16.12\">x</text><text x=\"56\" y=\"18\" font-size=\"16.12\">y</text>\n<text x=\"151.3\" y=\"250\" font-size=\"14.97\" fill=\"#B23A2E\" text-anchor=\"middle\">start x = 2</text>\n<path d=\"M404 206 l12 6 -12 6\" fill=\"none\" stroke=\"#B23A2E\" stroke-width=\"1.6\"/>\n<text x=\"414\" y=\"198\" font-size=\"14.97\" fill=\"#B23A2E\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"3.3\" stroke-linejoin=\"round\" paint-order=\"stroke\">området fortsätter</text>\n<text x=\"80\" y=\"42\" font-size=\"18.43\">y = 1/x²</text>\n</svg></span><p>Beräkna \\(\\int_2^{\\infty}\\frac1{x^2}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En oändlig eller singulär integral beräknas som ett gränsvärde.</p></li><li><p>Ersätt därför den problematiska gränsen med en variabel, integrera på ett vanligt intervall och undersök sedan om gränsvärdet blir ändligt.</p></li><li><p>\\[\\int_2^{\\infty}\\frac1{x^2}dx=\\lim_{b\\to\\infty}\\left[-\\frac{1}{x}\\right]_2^b=\\lim_{b\\to\\infty}\\left(\\frac12-\\frac1b\\right)=\\frac12.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac12\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_2^b\\frac{1}{x^2}\\,dx=\\left[-\\frac1x\\right]_2^b=\\frac12-\\frac1b\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac1b\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_2^\\infty\\frac{1}{x^2}\\,dx=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div>",
     "id": "3.35",
     "miniräknare": false,
     "geogebra": false,
@@ -20990,7 +20990,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "bråk",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>",
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>",
     "traningsniva": 1
   },
   {
@@ -21000,7 +21000,7 @@ window.BANKMATF1 = [
     "typ": "exponentialintegral till oändligheten",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg width=\"440\" height=\"270\" viewBox=\"0 0 450 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till y lika med e upphöjt till minus två x med det obegränsade området från x lika med 0 markerat\">\n<rect width=\"450\" height=\"280\" fill=\"white\"/>\n<path d=\"M 62.0,212.0 L 62.0,56.6 L 63.7,61.5 L 65.5,66.3 L 67.2,70.9 L 69.0,75.3 L 70.7,79.6 L 72.4,83.8 L 74.2,87.8 L 75.9,91.7 L 77.7,95.5 L 79.4,99.2 L 81.1,102.7 L 82.9,106.2 L 84.6,109.5 L 86.4,112.7 L 88.1,115.9 L 89.8,118.9 L 91.6,121.8 L 93.3,124.7 L 95.1,127.4 L 96.8,130.1 L 98.5,132.7 L 100.3,135.2 L 102.0,137.6 L 103.8,139.9 L 105.5,142.2 L 107.2,144.4 L 109.0,146.5 L 110.7,148.6 L 112.5,150.6 L 114.2,152.5 L 115.9,154.4 L 117.7,156.2 L 119.4,158.0 L 121.2,159.7 L 122.9,161.3 L 124.6,162.9 L 126.4,164.5 L 128.1,166.0 L 129.9,167.4 L 131.6,168.8 L 133.3,170.2 L 135.1,171.5 L 136.8,172.8 L 138.6,174.0 L 140.3,175.2 L 142.0,176.4 L 143.8,177.5 L 145.5,178.6 L 147.3,179.6 L 149.0,180.6 L 150.7,181.6 L 152.5,182.6 L 154.2,183.5 L 156.0,184.4 L 157.7,185.3 L 159.4,186.1 L 161.2,186.9 L 162.9,187.7 L 164.7,188.5 L 166.4,189.2 L 168.1,189.9 L 169.9,190.6 L 171.6,191.3 L 173.4,192.0 L 175.1,192.6 L 176.8,193.2 L 178.6,193.8 L 180.3,194.4 L 182.1,194.9 L 183.8,195.5 L 185.5,196.0 L 187.3,196.5 L 189.0,197.0 L 190.8,197.4 L 192.5,197.9 L 194.2,198.4 L 196.0,198.8 L 197.7,199.2 L 199.5,199.6 L 201.2,200.0 L 202.9,200.4 L 204.7,200.7 L 206.4,201.1 L 208.2,201.4 L 209.9,201.8 L 211.6,202.1 L 213.4,202.4 L 215.1,202.7 L 216.9,203.0 L 218.6,203.3 L 220.3,203.6 L 222.1,203.8 L 223.8,204.1 L 225.6,204.3 L 227.3,204.6 L 229.0,204.8 L 230.8,205.0 L 232.5,205.2 L 234.3,205.5 L 236.0,205.7 L 237.7,205.9 L 239.5,206.1 L 241.2,206.2 L 243.0,206.4 L 244.7,206.6 L 246.4,206.8 L 248.2,206.9 L 249.9,207.1 L 251.7,207.3 L 253.4,207.4 L 255.1,207.5 L 256.9,207.7 L 258.6,207.8 L 260.4,208.0 L 262.1,208.1 L 263.8,208.2 L 265.6,208.3 L 267.3,208.4 L 269.1,208.6 L 270.8,208.7 L 272.5,208.8 L 274.3,208.9 L 276.0,209.0 L 277.8,209.1 L 279.5,209.2 L 281.2,209.2 L 283.0,209.3 L 284.7,209.4 L 286.5,209.5 L 288.2,209.6 L 289.9,209.7 L 291.7,209.7 L 293.4,209.8 L 295.2,209.9 L 296.9,209.9 L 298.6,210.0 L 300.4,210.1 L 302.1,210.1 L 303.9,210.2 L 305.6,210.2 L 307.3,210.3 L 309.1,210.3 L 310.8,210.4 L 312.6,210.5 L 314.3,210.5 L 316.0,210.5 L 317.8,210.6 L 319.5,210.6 L 321.3,210.7 L 323.0,210.7 L 324.7,210.8 L 326.5,210.8 L 328.2,210.8 L 330.0,210.9 L 331.7,210.9 L 333.4,210.9 L 335.2,211.0 L 336.9,211.0 L 338.7,211.0 L 340.4,211.1 L 342.1,211.1 L 343.9,211.1 L 345.6,211.2 L 347.4,211.2 L 349.1,211.2 L 350.8,211.2 L 352.6,211.3 L 354.3,211.3 L 356.1,211.3 L 357.8,211.3 L 359.5,211.3 L 361.3,211.4 L 363.0,211.4 L 364.8,211.4 L 366.5,211.4 L 368.2,211.4 L 370.0,211.5 L 371.7,211.5 L 373.5,211.5 L 375.2,211.5 L 376.9,211.5 L 378.7,211.5 L 380.4,211.6 L 382.2,211.6 L 383.9,211.6 L 385.6,211.6 L 387.4,211.6 L 389.1,211.6 L 390.9,211.6 L 392.6,211.6 L 394.3,211.7 L 396.1,211.7 L 397.8,211.7 L 399.6,211.7 L 401.3,211.7 L 403.0,211.7 L 404.8,211.7 L 406.5,211.7 L 408.3,211.7 L 410.0,211.7 L 410.0,212.0 Z\" fill=\"#2C62A8\" fill-opacity=\".22\"/>\n<line x1=\"62.0\" y1=\"212\" x2=\"62.0\" y2=\"56.6\" stroke=\"#2C62A8\" stroke-width=\"1.8\"/>\n<path d=\"M 62.0,56.6 L 63.3,60.4 L 64.7,64.1 L 66.0,67.7 L 67.4,71.2 L 68.7,74.6 L 70.0,78.0 L 71.4,81.2 L 72.7,84.4 L 74.0,87.5 L 75.4,90.5 L 76.7,93.5 L 78.1,96.4 L 79.4,99.2 L 80.7,101.9 L 82.1,104.6 L 83.4,107.2 L 84.8,109.8 L 86.1,112.3 L 87.4,114.7 L 88.8,117.0 L 90.1,119.4 L 91.4,121.6 L 92.8,123.8 L 94.1,125.9 L 95.5,128.0 L 96.8,130.1 L 98.1,132.1 L 99.5,134.0 L 100.8,135.9 L 102.2,137.8 L 103.5,139.6 L 104.8,141.3 L 106.2,143.0 L 107.5,144.7 L 108.8,146.4 L 110.2,148.0 L 111.5,149.5 L 112.9,151.0 L 114.2,152.5 L 115.5,154.0 L 116.9,155.4 L 118.2,156.7 L 119.6,158.1 L 120.9,159.4 L 122.2,160.7 L 123.6,161.9 L 124.9,163.1 L 126.2,164.3 L 127.6,165.5 L 128.9,166.6 L 130.3,167.7 L 131.6,168.8 L 132.9,169.9 L 134.3,170.9 L 135.6,171.9 L 137.0,172.9 L 138.3,173.8 L 139.6,174.7 L 141.0,175.6 L 142.3,176.5 L 143.6,177.4 L 145.0,178.2 L 146.3,179.1 L 147.7,179.9 L 149.0,180.6 L 150.3,181.4 L 151.7,182.1 L 153.0,182.9 L 154.4,183.6 L 155.7,184.3 L 157.0,184.9 L 158.4,185.6 L 159.7,186.2 L 161.0,186.9 L 162.4,187.5 L 163.7,188.1 L 165.1,188.7 L 166.4,189.2 L 167.7,189.8 L 169.1,190.3 L 170.4,190.8 L 171.8,191.4 L 173.1,191.9 L 174.4,192.4 L 175.8,192.8 L 177.1,193.3 L 178.4,193.7 L 179.8,194.2 L 181.1,194.6 L 182.5,195.0 L 183.8,195.5 L 185.1,195.9 L 186.5,196.3 L 187.8,196.6 L 189.2,197.0 L 190.5,197.4 L 191.8,197.7 L 193.2,198.1 L 194.5,198.4 L 195.8,198.7 L 197.2,199.1 L 198.5,199.4 L 199.9,199.7 L 201.2,200.0 L 202.5,200.3 L 203.9,200.6 L 205.2,200.8 L 206.6,201.1 L 207.9,201.4 L 209.2,201.6 L 210.6,201.9 L 211.9,202.1 L 213.2,202.4 L 214.6,202.6 L 215.9,202.8 L 217.3,203.1 L 218.6,203.3 L 219.9,203.5 L 221.3,203.7 L 222.6,203.9 L 224.0,204.1 L 225.3,204.3 L 226.6,204.5 L 228.0,204.7 L 229.3,204.8 L 230.6,205.0 L 232.0,205.2 L 233.3,205.3 L 234.7,205.5 L 236.0,205.7 L 237.3,205.8 L 238.7,206.0 L 240.0,206.1 L 241.4,206.3 L 242.7,206.4 L 244.0,206.5 L 245.4,206.7 L 246.7,206.8 L 248.0,206.9 L 249.4,207.0 L 250.7,207.2 L 252.1,207.3 L 253.4,207.4 L 254.7,207.5 L 256.1,207.6 L 257.4,207.7 L 258.8,207.8 L 260.1,207.9 L 261.4,208.0 L 262.8,208.1 L 264.1,208.2 L 265.4,208.3 L 266.8,208.4 L 268.1,208.5 L 269.5,208.6 L 270.8,208.7 L 272.1,208.7 L 273.5,208.8 L 274.8,208.9 L 276.2,209.0 L 277.5,209.0 L 278.8,209.1 L 280.2,209.2 L 281.5,209.3 L 282.8,209.3 L 284.2,209.4 L 285.5,209.5 L 286.9,209.5 L 288.2,209.6 L 289.5,209.6 L 290.9,209.7 L 292.2,209.7 L 293.6,209.8 L 294.9,209.9 L 296.2,209.9 L 297.6,210.0 L 298.9,210.0 L 300.2,210.1 L 301.6,210.1 L 302.9,210.2 L 304.3,210.2 L 305.6,210.2 L 306.9,210.3 L 308.3,210.3 L 309.6,210.4 L 311.0,210.4 L 312.3,210.4 L 313.6,210.5 L 315.0,210.5 L 316.3,210.6 L 317.6,210.6 L 319.0,210.6 L 320.3,210.7 L 321.7,210.7 L 323.0,210.7 L 324.3,210.8 L 325.7,210.8 L 327.0,210.8 L 328.4,210.8 L 329.7,210.9 L 331.0,210.9 L 332.4,210.9 L 333.7,210.9 L 335.0,211.0 L 336.4,211.0 L 337.7,211.0 L 339.1,211.0 L 340.4,211.1 L 341.7,211.1 L 343.1,211.1 L 344.4,211.1 L 345.8,211.2 L 347.1,211.2 L 348.4,211.2 L 349.8,211.2 L 351.1,211.2 L 352.4,211.3 L 353.8,211.3 L 355.1,211.3 L 356.5,211.3 L 357.8,211.3 L 359.1,211.3 L 360.5,211.4 L 361.8,211.4 L 363.2,211.4 L 364.5,211.4 L 365.8,211.4 L 367.2,211.4 L 368.5,211.4 L 369.8,211.5 L 371.2,211.5 L 372.5,211.5 L 373.9,211.5 L 375.2,211.5 L 376.5,211.5 L 377.9,211.5 L 379.2,211.5 L 380.6,211.6 L 381.9,211.6 L 383.2,211.6 L 384.6,211.6 L 385.9,211.6 L 387.2,211.6 L 388.6,211.6 L 389.9,211.6 L 391.3,211.6 L 392.6,211.6 L 393.9,211.7 L 395.3,211.7 L 396.6,211.7 L 398.0,211.7 L 399.3,211.7 L 400.6,211.7 L 402.0,211.7 L 403.3,211.7 L 404.6,211.7 L 406.0,211.7 L 407.3,211.7 L 408.7,211.7 L 410.0,211.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/>\n<line x1=\"48\" y1=\"212\" x2=\"426\" y2=\"212\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"62\" y1=\"24\" x2=\"62\" y2=\"228\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"62.0\" y1=\"212\" x2=\"62.0\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"62.0\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">0</text><line x1=\"170.8\" y1=\"212\" x2=\"170.8\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"170.8\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">1</text><line x1=\"279.5\" y1=\"212\" x2=\"279.5\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"279.5\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">2</text><line x1=\"388.2\" y1=\"212\" x2=\"388.2\" y2=\"217\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"388.2\" y=\"233\" font-size=\"14.97\" text-anchor=\"middle\">3</text><line x1=\"57\" y1=\"173.2\" x2=\"62\" y2=\"173.2\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"52\" y=\"178.2\" font-size=\"14.97\" text-anchor=\"end\">0,25</text><line x1=\"57\" y1=\"134.3\" x2=\"62\" y2=\"134.3\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"52\" y=\"139.3\" font-size=\"14.97\" text-anchor=\"end\">0,5</text><line x1=\"57\" y1=\"95.5\" x2=\"62\" y2=\"95.5\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"52\" y=\"100.5\" font-size=\"14.97\" text-anchor=\"end\">0,75</text><line x1=\"57\" y1=\"56.6\" x2=\"62\" y2=\"56.6\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"52\" y=\"61.6\" font-size=\"14.97\" text-anchor=\"end\">1</text>\n<text x=\"432\" y=\"217\" font-size=\"16.12\">x</text><text x=\"56\" y=\"18\" font-size=\"16.12\">y</text>\n<text x=\"62.0\" y=\"250\" font-size=\"14.97\" fill=\"#B23A2E\" text-anchor=\"middle\">start x = 0</text>\n<path d=\"M404 206 l12 6 -12 6\" fill=\"none\" stroke=\"#B23A2E\" stroke-width=\"1.6\"/>\n<text x=\"414\" y=\"198\" font-size=\"14.97\" fill=\"#B23A2E\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"3.3\" stroke-linejoin=\"round\" paint-order=\"stroke\">området fortsätter</text>\n<text x=\"80\" y=\"42\" font-size=\"18.43\">y = e⁻²ˣ</text>\n</svg></span><p>Beräkna \\(\\int_0^{\\infty}e^{-2x}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En oändlig eller singulär integral beräknas som ett gränsvärde.</p></li><li><p>Ersätt därför den problematiska gränsen med en variabel, integrera på ett vanligt intervall och undersök sedan om gränsvärdet blir ändligt.</p></li><li><p>\\[\\int_0^{\\infty}e^{-2x}dx=\\lim_{b\\to\\infty}\\left[-\\frac12e^{-2x}\\right]_0^b=\\frac12.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac12\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_0^be^{-2x}\\,dx=\\left[-\\frac{e^{-2x}}{2}\\right]_0^b=\\frac12-\\frac{e^{-2b}}{2}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(e^{-2b}\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_0^\\infty e^{-2x}\\,dx=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div>",
     "id": "3.36",
     "miniräknare": false,
     "geogebra": false,
@@ -21013,7 +21013,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "bråk",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>",
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>",
     "traningsniva": 1
   },
   {
@@ -21023,7 +21023,7 @@ window.BANKMATF1 = [
     "typ": "avgöra divergens p=1",
     "poang": "2/0/0",
     "t": "<p>Avgör om den generaliserade integralen</p><p>\\[\\int_1^{\\infty}\\frac{1}{x}\\,dx\\]</p><p>konvergerar eller divergerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Ersätt den oändliga övre gränsen med en parameter.</p></li><li><p>\\[\\int_1^b\\frac{1}{x}\\,dx=[\\ln x]_1^b=\\ln b.\\]</p></li><li><p>När \\(b\\to\\infty\\) gäller \\(\\ln b\\to\\infty\\).</p></li><li><p>Gränsvärdet är alltså inte ändligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: integralen divergerar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_1^b\\frac1x\\,dx=\\left[\\ln x\\right]_1^b=\\ln b\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\ln b\\) växer obegränsat, så det finns inget gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar.</p></div>",
     "id": "3.37",
     "miniräknare": false,
     "geogebra": false,
@@ -21038,7 +21038,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": null,
-    "ledtrad": "<p>Ersätt den problematiska gränsen med en parameter. Integralen konvergerar bara om det beräknade gränsvärdet blir ändligt.</p>",
+    "ledtrad": "<p>Vad blir integralen från 1 till \\(b\\)? Finns det ett gränsvärde när \\(b\\) växer?</p>",
     "traningsniva": 2
   },
   {
@@ -21048,7 +21048,7 @@ window.BANKMATF1 = [
     "typ": "generaliserad integral där integranden går mot oändligheten vid noll",
     "poang": "0/2/0",
     "t": "<p>Avgör om \\(\\int_0^1\\frac1{\\sqrt{x}}\\,dx\\) konvergerar och bestäm i så fall värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En oändlig eller singulär integral beräknas som ett gränsvärde.</p></li><li><p>Ersätt därför den problematiska gränsen med en variabel, integrera på ett vanligt intervall och undersök sedan om gränsvärdet blir ändligt.</p></li><li><p>Integranden är obegränsad vid \\(x=0\\), så</p></li><li><p>\\[\\int_0^1 x^{-1/2}\\,dx=\\lim_{a\\to0^+}[2\\sqrt{x}]_a^1=2.\\]</p></li><li><p>Integralen <strong>konvergerar till 2</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar och värdet är 2.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen från en undre gräns \\(a\\)</p><p>Integranden är inte definierad för \\(x=0\\).</p><div class=\"facit-matte\">\\[\\int_a^1x^{-1/2}\\,dx=\\left[2\\sqrt x\\right]_a^1=2-2\\sqrt a\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(a\\to0^+\\)</p><p>\\(2\\sqrt a\\) går mot 0, så gränsvärdet är ändligt.</p><div class=\"facit-matte\">\\[\\int_0^1\\frac{1}{\\sqrt x}\\,dx=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar och värdet är 2.</p></div>",
     "id": "3.38",
     "miniräknare": false,
     "geogebra": false,
@@ -21062,7 +21062,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Integranden är inte definierad vid gränsen. Ersätt gränsen med en variabel, beräkna integralen och undersök gränsvärdet.</p>",
+    "ledtrad": "<p>För vilket \\(x\\) är integranden inte definierad? Vad händer om man börjar strax efter?</p>",
     "traningsniva": 3
   },
   {
@@ -21072,7 +21072,7 @@ window.BANKMATF1 = [
     "typ": "jämföra generaliserade integraler med olika exponenter",
     "poang": "0/2/0",
     "t": "<p>För vilka av \\(p=0{,}8\\), \\(p=1\\) och \\(p=1{,}4\\) konvergerar \\(\\int_1^{\\infty}x^{-p}\\,dx\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi använder att en integral av typen \\(\\int_1^{\\infty}x^{-p}dx\\) konvergerar när \\(p\\gt1\\).</p></li><li><p>Därför divergerar fallen \\(p=0{,}8\\) och \\(p=1\\), medan <strong>\\(p=1{,}4\\)</strong> ger en konvergent integral.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Bara för \\(p=1{,}4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\), \\(p\\ne1\\)</p><div class=\"facit-matte\">\\[\\int_1^bx^{-p}\\,dx=\\frac{b^{1-p}-1}{1-p}\\]</div></li><li><p class=\"facit-rubrik\">Undersök de tre värdena när \\(b\\to\\infty\\)</p><table><tbody><tr><th>\\(p\\)</th><th>Uttryck som avgör</th><th>Integralen</th></tr><tr><td>\\(0{,}8\\)</td><td>\\(b^{0{,}2}\\) växer obegränsat</td><td>divergerar</td></tr><tr><td>\\(1\\)</td><td>\\(\\ln b\\) växer obegränsat</td><td>divergerar</td></tr><tr><td>\\(1{,}4\\)</td><td>\\(b^{-0{,}4}\\) går mot 0</td><td>konvergerar</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara för \\(p=1{,}4\\).</p></div>",
     "id": "3.39",
     "miniräknare": false,
     "geogebra": false,
@@ -21087,7 +21087,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Beräkna integralen med en variabel som gräns och undersök när gränsvärdet blir ändligt. Jämför exponenten med 1.</p>",
+    "ledtrad": "<p>Vad blir integralen från 1 till \\(b\\)? Vilket tecken har exponenten i svaret?</p>",
     "traningsniva": 3
   },
   {
@@ -21097,7 +21097,7 @@ window.BANKMATF1 = [
     "typ": "generaliserad integral från 3 till oändligheten",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\int_3^{\\infty}x^{-2}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> En integral med övre gränsen \\(\\infty\\) är ett gränsvärde.</p></li><li><p>Integrera först till en ändlig gräns \\(b\\).</p></li><li><p>\\[\\int_3^b x^{-2}\\,dx=\\left[-\\frac{1}{x}\\right]_3^b=-\\frac1b+\\frac13.\\]</p></li><li><p>När \\(b\\to\\infty\\) går \\(1/b\\to0\\).</p></li><li><p>Integralen konvergerar därför till</p></li><li><p>\\[\\frac13.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1/3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_3^bx^{-2}\\,dx=\\left[-\\frac1x\\right]_3^b=\\frac13-\\frac1b\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac1b\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_3^\\infty x^{-2}\\,dx=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\).</p></div>",
     "id": "3.59",
     "miniräknare": false,
     "geogebra": false,
@@ -21110,7 +21110,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "bråk",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>",
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>",
     "traningsniva": 2
   },
   {
@@ -21145,7 +21145,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Avgör om \\(\\int_0^{\\infty}e^x\\,dx\\) konvergerar eller divergerar.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En oändlig eller singulär integral beräknas som ett gränsvärde.</p></li><li><p>Ersätt därför den problematiska gränsen med en variabel, integrera på ett vanligt intervall och undersök sedan om gränsvärdet blir ändligt.</p></li><li><p>\\[\\int_0^b e^x dx=e^b-1.\\]</p></li><li><p>När \\(b\\to\\infty\\) går detta mot oändligheten.</p></li><li><p>Integralen <strong>divergerar</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_0^be^x\\,dx=\\left[e^x\\right]_0^b=e^b-1\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(e^b\\) växer obegränsat, så det finns inget gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar.</p></div>",
     "id": "3.60",
     "miniräknare": false,
     "geogebra": false,
@@ -21160,7 +21160,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": null,
-    "ledtrad": "<p>Ersätt den problematiska gränsen med en parameter. Integralen konvergerar bara om det beräknade gränsvärdet blir ändligt.</p>",
+    "ledtrad": "<p>Vad blir integralen från 0 till \\(b\\)? Finns det ett gränsvärde när \\(b\\) växer?</p>",
     "traningsniva": 1,
     "alternativ": [
       {
@@ -21181,7 +21181,7 @@ window.BANKMATF1 = [
     "typ": "generaliserad integral med problem vid x lika med noll",
     "poang": "0/2/0",
     "t": "<p>Avgör om \\(\\int_{-1}^{1}\\frac1{x^2}\\,dx\\) konvergerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Integranden är inte definierad vid \\(x=0\\), så intervallet måste delas där.</p></li><li><p>Det räcker att undersöka ena sidan:</p></li><li><p>\\[\\int_0^1\\frac{1}{x^2}\\,dx=\\lim_{a\\to0^+}\\int_a^1 x^{-2}\\,dx\\]</p></li><li><p>\\[=\\lim_{a\\to0^+}\\left[-\\frac1x\\right]_a^1=\\lim_{a\\to0^+}\\left(-1+\\frac1a\\right)=\\infty.\\]</p></li><li><p>Eftersom redan den högra delen divergerar gör hela integralen det.</p></li></ol><p class=\"facit-svar\"><strong>Svar: integralen divergerar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela integralen vid \\(x=0\\)</p><p>Integranden är inte definierad för \\(x=0\\). Integralen konvergerar bara om båda delarna gör det.</p><div class=\"facit-matte\">\\[\\int_{-1}^0\\frac{1}{x^2}\\,dx+\\int_0^1\\frac{1}{x^2}\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Undersök den högra delen</p><div class=\"facit-matte\">\\[\\int_a^1\\frac{1}{x^2}\\,dx=\\left[-\\frac1x\\right]_a^1=\\frac1a-1\\]</div><p>När \\(a\\to0^+\\) växer \\(\\frac1a\\) obegränsat. Den högra delen divergerar, och då gör hela integralen det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar.</p></div>",
     "id": "3.61",
     "miniräknare": false,
     "geogebra": false,
@@ -21196,7 +21196,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": null,
-    "ledtrad": "<p>Integranden är inte definierad vid \\(x=0\\), som ligger inne i intervallet. Dela integralen där och undersök varje del.</p>",
+    "ledtrad": "<p>Är integranden definierad i hela intervallet? Hur kan intervallet delas upp?</p>",
     "traningsniva": 4
   },
   {
@@ -21232,7 +21232,7 @@ window.BANKMATF1 = [
     "typ": "avgöra divergens för generaliserad integral",
     "poang": "2/0/0",
     "t": "<p>Avgör om integralen</p><p>\\[\\int_1^{\\infty}\\frac{1}{\\sqrt{x}}\\,dx\\]</p><p>konvergerar eller divergerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Integranden är \\(x^{-1/2}\\).</p></li><li><p>För en integral av typen \\(\\int_1^{\\infty}x^{-p}dx\\) krävs \\(p\\gt 1\\) för konvergens.</p></li><li><p>Här är \\(p=\\frac12\\), så integralen <strong>divergerar</strong>.</p></li><li><p>Man kan också se det direkt:</p></li><li><p>\\[\\int_1^b x^{-1/2}dx=2\\sqrt b-2\\to\\infty.\\]</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_1^bx^{-1/2}\\,dx=\\left[2\\sqrt x\\right]_1^b=2\\sqrt b-2\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(2\\sqrt b\\) växer obegränsat, så det finns inget gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar.</p></div>",
     "id": "3.87",
     "miniräknare": false,
     "geogebra": false,
@@ -21247,7 +21247,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": null,
-    "ledtrad": "<p>Ersätt den problematiska gränsen med en parameter. Integralen konvergerar bara om det beräknade gränsvärdet blir ändligt.</p>",
+    "ledtrad": "<p>Vad blir integralen från 1 till \\(b\\)? Finns det ett gränsvärde när \\(b\\) växer?</p>",
     "traningsniva": 2
   },
   {
@@ -21256,8 +21256,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "konvergent generaliserad integral vid noll",
     "poang": "0/2/0",
-    "t": "<p>Avgör om integralen konvergerar och bestäm i så fall värdet:</p><p>\\[\\int_0^1\\frac{1}{\\sqrt{x}}\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Integralen är generaliserad eftersom integranden går mot oändligheten när \\(x\\to0^+\\).</p></li><li><p>\\[\\int_0^1 x^{-1/2}\\,dx=\\lim_{a\\to0^+}\\left[2\\sqrt{x}\\right]_a^1\\]</p></li><li><p>\\[=\\lim_{a\\to0^+}(2-2\\sqrt a)=2.\\]</p></li></ol><p class=\"facit-svar\"><strong>Integralen konvergerar och värdet är 2.</strong></p></div>",
+    "t": "<p>Avgör om integralen konvergerar och bestäm i så fall värdet:</p><p>\\[\\int_0^{27}\\frac{1}{\\sqrt[3]{x}}\\,dx.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen från en undre gräns \\(a\\)</p><p>Integranden är inte definierad för \\(x=0\\).</p><div class=\"facit-matte\">\\[\\int_a^{27}x^{-1/3}\\,dx=\\left[\\frac{3x^{2/3}}{2}\\right]_a^{27}=\\frac{27}{2}-\\frac{3a^{2/3}}{2}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(a\\to0^+\\)</p><p>\\(a^{2/3}\\) går mot 0, så gränsvärdet är ändligt.</p><div class=\"facit-matte\">\\[\\int_0^{27}\\frac{1}{\\sqrt[3]{x}}\\,dx=\\frac{27}{2}=13{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar och värdet är 13,5.</p></div>",
     "id": "3.88",
     "miniräknare": false,
     "geogebra": false,
@@ -21271,7 +21271,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Integranden är inte definierad vid gränsen. Ersätt gränsen med en variabel, beräkna integralen och undersök gränsvärdet.</p>",
+    "ledtrad": "<p>För vilket \\(x\\) är integranden inte definierad? Hur kan den skrivas som en potens?</p>",
     "traningsniva": 3
   },
   {
@@ -21281,7 +21281,7 @@ window.BANKMATF1 = [
     "typ": "parameter i generaliserad integral",
     "poang": "0/2/0",
     "t": "<p>För vilka reella värden på \\(a\\) konvergerar</p><p>\\[\\int_1^{\\infty}\\frac{1}{x^{a+2}}\\,dx?\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En oändlig eller singulär integral beräknas som ett gränsvärde.</p></li><li><p>Ersätt därför den problematiska gränsen med en variabel, integrera på ett vanligt intervall och undersök sedan om gränsvärdet blir ändligt.</p></li><li><p>Integralen har formen</p></li><li><p>\\[\\int_1^{\\infty}x^{-p}dx\\]</p></li><li><p>med</p></li><li><p>\\[p=a+2.\\]</p></li><li><p>En sådan integral konvergerar när \\(p\\gt 1\\).</p></li><li><p>Alltså</p></li><li><p>\\[a+2\\gt 1\\Rightarrow a\\gt -1.\\]</p></li></ol><p class=\"facit-svar\"><strong>Integralen konvergerar för \\(a\\gt -1\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med integralen av \\(\\frac{1}{x^p}\\)</p><p>\\(\\int_1^\\infty\\frac{1}{x^p}\\,dx\\) konvergerar bara när \\(p\\gt1\\). Här är \\(p=a+2\\).</p><div class=\"facit-matte\">\\[a+2\\gt1\\]</div><div class=\"facit-matte\">\\[a\\gt-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar för \\(a\\gt-1\\).</p></div>",
     "id": "3.89",
     "miniräknare": true,
     "geogebra": false,
@@ -21297,7 +21297,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "intervall",
-    "ledtrad": "<p>Beräkna integralen med en variabel som gräns och undersök när gränsvärdet blir ändligt. Jämför exponenten med 1.</p>",
+    "ledtrad": "<p>För vilka exponenter \\(p\\) konvergerar \\(\\int_1^\\infty\\frac{1}{x^p}\\,dx\\)?</p>",
     "traningsniva": 4
   },
   {
@@ -21307,7 +21307,7 @@ window.BANKMATF1 = [
     "typ": "generaliserad integral från 3 till oändligheten",
     "poang": "2/0/0",
     "t": "<p>Beräkna</p><p>\\[\\int_3^{\\infty}\\frac1{x^3}\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En oändlig eller singulär integral beräknas som ett gränsvärde.</p></li><li><p>Ersätt därför den problematiska gränsen med en variabel, integrera på ett vanligt intervall och undersök sedan om gränsvärdet blir ändligt.</p></li><li><p>\\[\\int_3^{\\infty}x^{-3}dx=\\lim_{b\\to\\infty}\\left[-\\frac1{2x^2}\\right]_3^b.\\]</p></li><li><p>\\[=0-\\left(-\\frac1{18}\\right)=\\frac1{18}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Integralen konvergerar till \\(\\frac1{18}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_3^bx^{-3}\\,dx=\\left[-\\frac{1}{2x^2}\\right]_3^b=\\frac{1}{18}-\\frac{1}{2b^2}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac{1}{2b^2}\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_3^\\infty\\frac{1}{x^3}\\,dx=\\frac{1}{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{18}\\).</p></div>",
     "id": "3.106",
     "miniräknare": false,
     "geogebra": false,
@@ -21321,7 +21321,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "bråk",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>",
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>",
     "traningsniva": 2
   },
   {
@@ -21331,7 +21331,7 @@ window.BANKMATF1 = [
     "typ": "exponentialintegral med faktor",
     "poang": "2/0/0",
     "t": "<p>Beräkna</p><p>\\[\\int_0^{\\infty}2e^{-2x}\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En oändlig eller singulär integral beräknas som ett gränsvärde.</p></li><li><p>Ersätt därför den problematiska gränsen med en variabel, integrera på ett vanligt intervall och undersök sedan om gränsvärdet blir ändligt.</p></li><li><p>En primitiv funktion är \\(-e^{-2x}\\).</p></li><li><p>Därför</p></li><li><p>\\[\\int_0^{\\infty}2e^{-2x}dx=\\lim_{b\\to\\infty}[-e^{-2x}]_0^b=0-(-1)=1.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 1.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_0^b2e^{-2x}\\,dx=\\left[-e^{-2x}\\right]_0^b=1-e^{-2b}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(e^{-2b}\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_0^\\infty2e^{-2x}\\,dx=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
     "id": "3.107",
     "miniräknare": false,
     "geogebra": false,
@@ -21345,7 +21345,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>",
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>",
     "traningsniva": 1
   },
   {
@@ -21380,7 +21380,7 @@ window.BANKMATF1 = [
     "typ": "parameter, konvergens och optimering av generaliserade integraler",
     "poang": "0/1/2",
     "t": "<p>För parametern \\(p\\) definieras</p><p>\\[I(p)=\\int_0^1 x^{-p}\\,dx+\\int_1^{\\infty}x^{-(p+1)}\\,dx.\\]</p><ol type=\"a\"><li>Bestäm för vilka reella \\(p\\) som \\(I(p)\\) är definierad.</li><li>Bestäm \\(I(p)\\) för dessa värden på \\(p\\).</li><li>Bestäm det minsta möjliga värdet på \\(I(p)\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> De två generaliserade integralerna ger var sitt villkor på \\(p\\).</p></li></ol><ol type=\"a\"><li>För \\(\\int_0^1x^{-p}dx\\) krävs \\(p&lt;1\\). För \\(\\int_1^\\infty x^{-(p+1)}dx\\) krävs \\(p+1&gt;1\\), alltså \\(p&gt;0\\). Därför är <strong>\\(0\\lt p&lt;1\\)</strong>.</li><li>På detta intervall får vi <ol class=\"facit-steglista\" role=\"list\"><li><p>\\[I(p)=\\frac{1}{1-p}+\\frac{1}{p}=\\frac{1}{p(1-p)}.\\]</p></li></ol></li><li>Produkten \\(p(1-p)\\) är som störst när \\(p=1/2\\), där den är \\(1/4\\). Alltså är \\(I(p)\\) som minst <strong>4</strong>.</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\lt p&lt;1\\), \\(I(p)=1/[p(1-p)]\\), minsta värdet är \\(4\\) vid \\(p=1/2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök den första integralen</p><p>\\(\\int_0^1x^{-p}\\,dx\\) konvergerar när exponenten \\(-p\\) är större än \\(-1\\).</p><div class=\"facit-matte\">\\[p\\lt1\\]</div></li><li><p class=\"facit-rubrik\">Undersök den andra integralen</p><p>\\(\\int_1^\\infty x^{-(p+1)}\\,dx\\) konvergerar när \\(p+1\\gt1\\).</p><div class=\"facit-matte\">\\[p\\gt0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I(p)\\) är definierad för \\(0\\lt p\\lt1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralerna var för sig</p><div class=\"facit-matte\">\\[\\int_0^1x^{-p}\\,dx=\\left[\\frac{x^{1-p}}{1-p}\\right]_0^1=\\frac{1}{1-p}\\]</div><div class=\"facit-matte\">\\[\\int_1^\\infty x^{-p-1}\\,dx=\\left[-\\frac{x^{-p}}{p}\\right]_1^\\infty=\\frac1p\\]</div></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[I(p)=\\frac{1}{1-p}+\\frac1p=\\frac{p+1-p}{p(1-p)}=\\frac{1}{p(1-p)}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(I(p)=\\frac{1}{p(1-p)}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök när nämnaren är störst</p><p>\\(I(p)\\) är som minst när nämnaren \\(p(1-p)\\) är som störst. Nämnaren är en andragradsfunktion med nollställena 0 och 1. Den är störst mitt emellan, för \\(p=0{,}5\\).</p><div class=\"facit-matte\">\\[I(0{,}5)=\\frac{1}{0{,}5\\cdot0{,}5}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 4.</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Generaliserade integraler",
@@ -21395,7 +21395,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "traningsniva": 5,
-    "ledtrad": "<p>Undersök de två integralerna var för sig först. När båda konvergensvillkoren är uppfyllda kan du förenkla summan och sedan söka dess minsta värde.</p>"
+    "ledtrad": "<p>För vilka \\(p\\) konvergerar den första integralen? Och den andra?</p>"
   },
   {
     "kap": 3,
@@ -21404,7 +21404,7 @@ window.BANKMATF1 = [
     "typ": "implicit derivering för tangentlutning",
     "poang": "0/2/0",
     "t": "<p>Kurvan \\(x^2+y^2=25\\) betraktas nära punkten \\((3,4)\\).</p><p>Bestäm tangentens lutning med implicit derivering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Definiera den storhet som förändras och skriv sambandet mellan storheterna innan du deriverar.</p></li><li><p>Sätt in numeriska värden först efter deriveringen för att behålla sambandet tydligt.</p></li><li><p>Derivera båda led med avseende på \\(x\\):</p></li><li><p>\\[2x+2yy'=0\\Rightarrow y'=-\\frac xy.\\]</p></li><li><p>I punkten blir</p></li><li><p>\\[y'=-\\frac{3}{4}=-0{,}75.\\]</p></li><li><p><strong>Kontroll:</strong> Radien till \\((3,4)\\) har lutningen \\(\\tfrac43\\), och tangenten är vinkelrät mot den: \\(\\tfrac43\\cdot\\left(-\\tfrac34\\right)=-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(-0{,}75\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera båda leden med avseende på \\(x\\)</p><p>\\(y\\) beror på \\(x\\). Kedjeregeln ger därför att derivatan av \\(y^2\\) är \\(2y\\cdot y'\\).</p><div class=\"facit-matte\">\\[2x+2y\\cdot y'=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(y'\\)</p><div class=\"facit-matte\">\\[y'=-\\frac xy\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((3,\\ 4)\\)</p><div class=\"facit-matte\">\\[y'=-\\frac34=-0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(-0{,}75\\).</p></div>",
     "id": "3.190",
     "miniräknare": false,
     "geogebra": false,
@@ -21418,7 +21418,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera båda leden med avseende på \\(x\\). När du deriverar en term med \\(y\\) måste kedjeregeln ge en faktor \\(y'\\).</p>",
+    "ledtrad": "<p>Vad blir derivatan av \\(y^2\\) med avseende på \\(x\\), när \\(y\\) beror på \\(x\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -21535,7 +21535,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet för cirkelarea",
     "poang": "2/0/0",
     "t": "<p>Radien i en cirkel ökar med 0,5 cm/s. Bestäm hur snabbt arean ökar när radien är 4 cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Definiera den storhet som förändras och skriv sambandet mellan storheterna innan du deriverar.</p></li><li><p>Sätt in numeriska värden först efter deriveringen för att behålla sambandet tydligt.</p></li><li><p>\\[A=\\pi r^2\\Rightarrow \\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p></li><li><div class=\"facit-berakning\"><p>Vid</p><div class=\"facit-matte\">\\[r=4\\]:</div></div></li><li><p>\\[\\frac{dA}{dt}=2\\pi\\cdot 4\\cdot 0{,}5\\approx 12{,}57\\text{ cm}^2/\\text{s}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4\\pi\\approx12{,}6\\) cm²/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4\\cdot0{,}5=4\\pi\\approx12{,}6\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4\\pi\\) cm²/s, alltså cirka 12,6 cm²/s.</p></div>",
     "id": "3.191",
     "miniräknare": true,
     "geogebra": false,
@@ -21548,7 +21548,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -21720,7 +21720,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En konformad behållare har höjd 12 cm och toppradie 5 cm. Vätskans djup ökar med 0,6 cm/s.</p><p>Bestäm hur snabbt vätskans volym ökar när djupet är 6 cm.</p>",
     "kgInstruktion": "Svara i cm³/s.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Radien är inte konstant.</p></li><li><p>Likformighet ger \\(r/h=5/12\\), alltså \\(r=\\frac{5}{12}h\\).</p></li><li><div class=\"facit-berakning\"><p>Volymen är</p><div class=\"facit-matte\">\\[V=\\frac13\\pi r^2h=\\frac13\\pi(\\frac{5}{12})^2h^3\\].</div></div></li><li><p>Derivering ger</p></li><li><p>\\[\\frac{dV}{dt}=\\pi\\left(\\frac{5}{12}\\right)^2h^2\\frac{dh}{dt}.\\]</p></li><li><p>Insättning ger \\(11{,}78\\text{ cm}^3/\\text{s}\\).</p></li><li><p><strong>Kontroll:</strong> Enheten blir cm² · cm/s = cm³/s, och derivatan är positiv eftersom volymen ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med ungefär 11,8 cm³/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[\\frac rh=\\frac5{12}\\]</div><div class=\"facit-matte\">\\[r=\\frac{5h}{12}\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot\\left(\\frac{5h}{12}\\right)^2\\cdot h=\\frac{25\\pi h^3}{432}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{25\\pi h^2}{144}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{25\\pi\\cdot6^2}{144}\\cdot0{,}6=3{,}75\\pi\\approx11{,}8\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med cirka 11,8 cm³/s.</p></div>",
     "id": "3.193",
     "miniräknare": true,
     "geogebra": false,
@@ -21735,7 +21735,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Likformighet ger radien uttryckt i djupet. Skriv konens volym med bara h och derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur stor är radien jämfört med djupet? Hur kan volymen skrivas med bara djupet \\(h\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -21840,7 +21840,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter två fordon",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"220\" viewBox=\"0 0 420 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två bilar på vinkelräta vägar\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"225\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<rect x=\"182\" y=\"25\" width=\"56\" height=\"205\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"25\" y=\"102\" width=\"370\" height=\"56\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"170\" y=\"90\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.6\"/>\n<circle cx=\"210\" cy=\"70\" r=\"4.5\" fill=\"#8b1e3f\"/><rect x=\"198\" y=\"57\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#c95477\" stroke=\"#8b1e3f\"/>\n<circle cx=\"318\" cy=\"130\" r=\"4.5\" fill=\"#0e5d9e\"/><rect x=\"306\" y=\"121\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"210\" y1=\"130\" x2=\"210\" y2=\"70\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"130\" x2=\"318\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"70\" x2=\"318\" y2=\"130\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"192\" y=\"103\" font-size=\"15\">y</text>\n<text x=\"260\" y=\"124\" font-size=\"15\">x</text>\n<text x=\"256\" y=\"96\" font-size=\"15\">s</text>\n<line x1=\"210\" y1=\"54\" x2=\"210\" y2=\"32\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"210,28 205,38 215,38\" fill=\"#8b1e3f\"/>\n<line x1=\"334\" y1=\"130\" x2=\"356\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"360,130 350,125 350,135\" fill=\"#0e5d9e\"/>\n<text x=\"116\" y=\"50\" font-size=\"12\">90 km/h</text><text x=\"307\" y=\"166\" font-size=\"12\">v km/h</text>\n<text x=\"223\" y=\"145\" font-size=\"13\">korsning</text>\n<text x=\"195\" y=\"50\" font-size=\"13\">A</text>\n<text x=\"334\" y=\"145\" font-size=\"13\">B</text>\n</svg></span><p>Två raka vägar korsar varandra vinkelrätt. Bil A är 300 m norr om korsningen och kör söderut med 90 km/h. Bil B är 400 m öster om korsningen och kör österut. I detta ögonblick ökar avståndet mellan bilarna med 18 km/h.</p><p>Bestäm bil B:s hastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg width=\"360\" height=\"220\" viewBox=\"0 0 420 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till bilar på vinkelräta vägar\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"225\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<rect x=\"182\" y=\"25\" width=\"56\" height=\"205\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"25\" y=\"102\" width=\"370\" height=\"56\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"170\" y=\"90\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.6\"/>\n<circle cx=\"210\" cy=\"70\" r=\"4.5\" fill=\"#8b1e3f\"/><rect x=\"198\" y=\"57\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#c95477\" stroke=\"#8b1e3f\"/>\n<circle cx=\"318\" cy=\"130\" r=\"4.5\" fill=\"#0e5d9e\"/><rect x=\"306\" y=\"121\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"210\" y1=\"130\" x2=\"210\" y2=\"70\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"130\" x2=\"318\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"70\" x2=\"318\" y2=\"130\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"192\" y=\"103\" font-size=\"15\">y</text>\n<text x=\"260\" y=\"124\" font-size=\"15\">x</text>\n<text x=\"256\" y=\"96\" font-size=\"15\">s</text>\n<line x1=\"210\" y1=\"54\" x2=\"210\" y2=\"32\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"210,28 205,38 215,38\" fill=\"#8b1e3f\"/>\n<line x1=\"334\" y1=\"130\" x2=\"356\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"360,130 350,125 350,135\" fill=\"#0e5d9e\"/>\n<text x=\"116\" y=\"50\" font-size=\"12\">90 km/h</text><text x=\"307\" y=\"166\" font-size=\"12\">v km/h</text>\n<text x=\"223\" y=\"145\" font-size=\"13\">korsning</text>\n<text x=\"195\" y=\"50\" font-size=\"13\">A</text>\n<text x=\"334\" y=\"145\" font-size=\"13\">B</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt <strong>x</strong> vara bil B:s avstånd från korsningen, <strong>y</strong> bil A:s avstånd från korsningen och <strong>s</strong> avståndet mellan bilarna.</p></li><li><p>Vi räknar i km.</p></li><li><p>I detta ögonblick är</p></li><li><p>\\[x=0{,}4,\\qquad y=0{,}3,\\qquad s=0{,}5.\\]</p></li><li><div class=\"facit-berakning\"><p>Bil A närmar sig korsningen, alltså</p><div class=\"facit-matte\">\\[y'=-90\\].</div></div></li><li><div class=\"facit-berakning\"><p>Bil B kör bort från korsningen, så</p><div class=\"facit-matte\">\\[x'=v\\].</div></div></li><li><div class=\"facit-berakning\"><p>Dessutom är</p><div class=\"facit-matte\">\\[s'=18\\].</div></div></li><li><p>Av figuren ser vi en rätvinklig triangel, så Pythagoras sats ger</p></li><li><p>\\[s^2=x^2+y^2.\\]</p></li><li><p>Derivera med avseende på tiden:</p></li><li><p>\\[2ss'=2xx'+2yy'\\quad\\Rightarrow\\quad ss'=xx'+yy'.\\]</p></li><li><p>Sätt in värdena:</p></li><li><p>\\[0{,}5\\cdot18=0{,}4v+0{,}3\\cdot(-90).\\]</p></li><li><p>Det ger</p></li><li><p>\\[9=0{,}4v-27\\Rightarrow 0{,}4v=36\\Rightarrow v=90.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: bil B kör \\(90\\ \\text{km/h}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inför beteckningar</p><p><svg width=\"360\" height=\"220\" viewBox=\"0 0 420 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till bilar på vinkelräta vägar\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"225\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<rect x=\"182\" y=\"25\" width=\"56\" height=\"205\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"25\" y=\"102\" width=\"370\" height=\"56\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"170\" y=\"90\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.6\"/>\n<circle cx=\"210\" cy=\"70\" r=\"4.5\" fill=\"#8b1e3f\"/><rect x=\"198\" y=\"57\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#c95477\" stroke=\"#8b1e3f\"/>\n<circle cx=\"318\" cy=\"130\" r=\"4.5\" fill=\"#0e5d9e\"/><rect x=\"306\" y=\"121\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"210\" y1=\"130\" x2=\"210\" y2=\"70\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"130\" x2=\"318\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"70\" x2=\"318\" y2=\"130\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"192\" y=\"103\" font-size=\"15\">y</text>\n<text x=\"260\" y=\"124\" font-size=\"15\">x</text>\n<text x=\"256\" y=\"96\" font-size=\"15\">s</text>\n<line x1=\"210\" y1=\"54\" x2=\"210\" y2=\"32\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"210,28 205,38 215,38\" fill=\"#8b1e3f\"/>\n<line x1=\"334\" y1=\"130\" x2=\"356\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"360,130 350,125 350,135\" fill=\"#0e5d9e\"/>\n<text x=\"116\" y=\"50\" font-size=\"12\">90 km/h</text><text x=\"307\" y=\"166\" font-size=\"12\">v km/h</text>\n<text x=\"223\" y=\"145\" font-size=\"13\">korsning</text>\n<text x=\"195\" y=\"50\" font-size=\"13\">A</text>\n<text x=\"334\" y=\"145\" font-size=\"13\">B</text>\n</svg></p><p>\\(x\\) är bil B:s avstånd till korsningen, \\(y\\) är bil A:s avstånd till korsningen och \\(s\\) är avståndet mellan bilarna.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{0{,}4^2+0{,}3^2}=0{,}5\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Bil A närmar sig korsningen, så \\(\\frac{dy}{dt}=-90\\) km/h.</p><div class=\"facit-matte\">\\[0{,}5\\cdot18=0{,}4\\cdot\\frac{dx}{dt}+0{,}3\\cdot(-90)\\]</div><div class=\"facit-matte\">\\[0{,}4\\cdot\\frac{dx}{dt}=9+27=36\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=90\\ \\mathrm{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bil B kör med hastigheten 90 km/h.</p></div>",
     "id": "3.09",
     "miniräknare": true,
     "geogebra": false,
@@ -21855,7 +21855,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet ges av Pythagoras sats. Derivera sambandet med avseende på tiden och sätt in värdena först efteråt. Tänk på enheterna km/h och m.</p>",
+    "ledtrad": "<p>Vilket samband gäller mellan de tre avstånden? Vilka av dem minskar just nu?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -21870,7 +21870,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter ballong",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ballong och cyklist\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"220\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"35\" y1=\"195\" x2=\"385\" y2=\"195\" stroke=\"#666\" stroke-width=\"2\"/>\n<ellipse cx=\"230\" cy=\"70\" rx=\"28\" ry=\"34\" fill=\"#f0c36d\" stroke=\"#916d1b\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"104\" x2=\"230\" y2=\"130\" stroke=\"#916d1b\" stroke-width=\"2\"/>\n<rect x=\"220\" y=\"130\" width=\"20\" height=\"15\" fill=\"#d9a65e\" stroke=\"#916d1b\"/>\n<circle cx=\"302\" cy=\"195\" r=\"4\" fill=\"#333\"/>\n<circle cx=\"324\" cy=\"195\" r=\"4\" fill=\"#333\"/>\n<line x1=\"302\" y1=\"195\" x2=\"324\" y2=\"195\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"312\" y1=\"187\" x2=\"312\" y2=\"178\" stroke=\"#333\" stroke-width=\"2\"/>\n<circle cx=\"312\" cy=\"171\" r=\"6\" fill=\"#333\"/>\n<line x1=\"230\" y1=\"195\" x2=\"230\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<line x1=\"230\" y1=\"195\" x2=\"312\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"145\" x2=\"230\" y2=\"195\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"145\" x2=\"312\" y2=\"195\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"265\" y=\"188\" font-size=\"15\">x</text>\n<text x=\"214\" y=\"168\" font-size=\"15\">y</text>\n<text x=\"270\" y=\"154\" font-size=\"15\">s</text>\n<line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"25\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"230,21 225,31 235,31\" fill=\"#8b1e3f\"/>\n<text x=\"238\" y=\"33\" font-size=\"12\">1,5 m/s</text>\n<line x1=\"334\" y1=\"195\" x2=\"354\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"358,195 348,190 348,200\" fill=\"#0e5d9e\"/>\n<text x=\"300\" y=\"181\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" paint-order=\"stroke\">6,0 m/s</text>\n<text x=\"239\" y=\"122\" font-size=\"13\">ballong</text>\n<text x=\"316\" y=\"166\" font-size=\"13\">cyklist</text>\n</svg></span><p>En ballong stiger lodrätt med 1,5 m/s. När den är 18 m över marken passerar en cyklist rakt under den och fortsätter horisontellt med 6,0 m/s.</p><p>Hur snabbt ökar avståndet mellan dem 4,0 s senare?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till ballong och cyklist\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"220\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"35\" y1=\"195\" x2=\"385\" y2=\"195\" stroke=\"#666\" stroke-width=\"2\"/>\n<ellipse cx=\"230\" cy=\"70\" rx=\"28\" ry=\"34\" fill=\"#f0c36d\" stroke=\"#916d1b\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"104\" x2=\"230\" y2=\"130\" stroke=\"#916d1b\" stroke-width=\"2\"/>\n<rect x=\"220\" y=\"130\" width=\"20\" height=\"15\" fill=\"#d9a65e\" stroke=\"#916d1b\"/>\n<circle cx=\"302\" cy=\"195\" r=\"4\" fill=\"#333\"/>\n<circle cx=\"324\" cy=\"195\" r=\"4\" fill=\"#333\"/>\n<line x1=\"302\" y1=\"195\" x2=\"324\" y2=\"195\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"312\" y1=\"187\" x2=\"312\" y2=\"178\" stroke=\"#333\" stroke-width=\"2\"/>\n<circle cx=\"312\" cy=\"171\" r=\"6\" fill=\"#333\"/>\n<line x1=\"230\" y1=\"195\" x2=\"230\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<line x1=\"230\" y1=\"195\" x2=\"312\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"145\" x2=\"230\" y2=\"195\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"145\" x2=\"312\" y2=\"195\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"265\" y=\"188\" font-size=\"15\">x</text>\n<text x=\"214\" y=\"168\" font-size=\"15\">y</text>\n<text x=\"270\" y=\"154\" font-size=\"15\">s</text>\n<line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"25\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"230,21 225,31 235,31\" fill=\"#8b1e3f\"/>\n<text x=\"238\" y=\"33\" font-size=\"12\">1,5 m/s</text>\n<line x1=\"334\" y1=\"195\" x2=\"354\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"358,195 348,190 348,200\" fill=\"#0e5d9e\"/>\n<text x=\"300\" y=\"181\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" paint-order=\"stroke\">6,0 m/s</text>\n<text x=\"239\" y=\"122\" font-size=\"13\">ballong</text>\n<text x=\"316\" y=\"166\" font-size=\"13\">cyklist</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt <strong>x</strong> vara cyklistens horisontella avstånd från punkten rakt under ballongen, <strong>y</strong> ballongens höjd över marken och <strong>s</strong> avståndet mellan ballongen och cyklisten.</p></li><li><p>Efter 4,0 s är</p></li><li><p>\\[x=6{,}0\\cdot4{,}0=24\\ \\text{m},\\qquad y=18+1{,}5\\cdot4{,}0=24\\ \\text{m}.\\]</p></li><li><p>Dessutom är \\(x'=6{,}0\\) m/s och \\(y'=1{,}5\\) m/s.</p></li><li><p>Pythagoras sats ger</p></li><li><p>\\[s^2=x^2+y^2.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[ss'=xx'+yy'.\\]</p></li><li><p>När \\(x=y=24\\) blir</p></li><li><p>\\[s=\\sqrt{24^2+24^2}=24\\sqrt2.\\]</p></li><li><p>Sätt in:</p></li><li><p>\\[(24\\sqrt2)s'=24\\cdot6{,}0+24\\cdot1{,}5=180.\\]</p></li><li><p>Alltså</p></li><li><p>\\[s'=\\frac{180}{24\\sqrt2}=\\frac{7{,}5}{\\sqrt2}\\approx5{,}3.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: avståndet ökar med ungefär \\(5{,}3\\ \\text{m/s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm avstånden efter 4,0 s</p><p><svg width=\"360\" height=\"215\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till ballong och cyklist\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"220\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"35\" y1=\"195\" x2=\"385\" y2=\"195\" stroke=\"#666\" stroke-width=\"2\"/>\n<ellipse cx=\"230\" cy=\"70\" rx=\"28\" ry=\"34\" fill=\"#f0c36d\" stroke=\"#916d1b\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"104\" x2=\"230\" y2=\"130\" stroke=\"#916d1b\" stroke-width=\"2\"/>\n<rect x=\"220\" y=\"130\" width=\"20\" height=\"15\" fill=\"#d9a65e\" stroke=\"#916d1b\"/>\n<circle cx=\"302\" cy=\"195\" r=\"4\" fill=\"#333\"/>\n<circle cx=\"324\" cy=\"195\" r=\"4\" fill=\"#333\"/>\n<line x1=\"302\" y1=\"195\" x2=\"324\" y2=\"195\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"312\" y1=\"187\" x2=\"312\" y2=\"178\" stroke=\"#333\" stroke-width=\"2\"/>\n<circle cx=\"312\" cy=\"171\" r=\"6\" fill=\"#333\"/>\n<line x1=\"230\" y1=\"195\" x2=\"230\" y2=\"122\" stroke=\"#999\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<line x1=\"230\" y1=\"195\" x2=\"312\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"145\" x2=\"230\" y2=\"195\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"145\" x2=\"312\" y2=\"195\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"265\" y=\"188\" font-size=\"15\">x</text>\n<text x=\"214\" y=\"168\" font-size=\"15\">y</text>\n<text x=\"270\" y=\"154\" font-size=\"15\">s</text>\n<line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"25\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"230,21 225,31 235,31\" fill=\"#8b1e3f\"/>\n<text x=\"238\" y=\"33\" font-size=\"12\">1,5 m/s</text>\n<line x1=\"334\" y1=\"195\" x2=\"354\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"358,195 348,190 348,200\" fill=\"#0e5d9e\"/>\n<text x=\"300\" y=\"181\" font-size=\"12\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" paint-order=\"stroke\">6,0 m/s</text>\n<text x=\"239\" y=\"122\" font-size=\"13\">ballong</text>\n<text x=\"316\" y=\"166\" font-size=\"13\">cyklist</text>\n</svg></p><div class=\"facit-matte\">\\[x=6{,}0\\cdot4{,}0=24\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[y=18+1{,}5\\cdot4{,}0=24\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{24^2+24^2}=24\\sqrt2\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[24\\sqrt2\\cdot\\frac{ds}{dt}=24\\cdot6{,}0+24\\cdot1{,}5=180\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{180}{24\\sqrt2}\\approx5{,}3\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet ökar med cirka 5,3 m/s.</p></div>",
     "id": "3.10",
     "miniräknare": true,
     "geogebra": false,
@@ -21885,7 +21885,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet ges av Pythagoras sats. Derivera sambandet med avseende på tiden och sätt in värdena först efteråt.</p>",
+    "ledtrad": "<p>Var befinner sig ballongen och cyklisten efter 4,0 s? Vilket samband gäller mellan avstånden?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -21899,7 +21899,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter konisk tank",
     "poang": "0/2/1",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"235\" viewBox=\"0 0 410 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Upp-och-nedvänd konisk tank\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"245\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<line x1=\"95\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"315\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"95\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n\n<polygon points=\"167,160 243,160 205,220\" fill=\"#a8d8ff\" opacity=\"0.9\" stroke=\"#4a90d9\" stroke-width=\"2\"/>\n<line x1=\"167\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2d76c2\" stroke-width=\"3\"/>\n\n<line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"160\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"194\" font-size=\"14\" fill=\"#7f1f3d\">h</text>\n<line x1=\"205\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<text x=\"221\" y=\"152\" font-size=\"14\" fill=\"#1f5687\">r</text>\n\n\n<line x1=\"352\" y1=\"48\" x2=\"352\" y2=\"220\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"346\" y1=\"48\" x2=\"358\" y2=\"48\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"346\" y1=\"220\" x2=\"358\" y2=\"220\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"138\" font-size=\"13\" fill=\"#56606b\">3,0 m</text>\n\n<line x1=\"205\" y1=\"34\" x2=\"315\" y2=\"34\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"205\" y1=\"29\" x2=\"205\" y2=\"39\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"315\" y1=\"29\" x2=\"315\" y2=\"39\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<text x=\"235\" y=\"26\" font-size=\"13\" fill=\"#56606b\">1,5 m</text>\n\n<line x1=\"338\" y1=\"24\" x2=\"338\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<line x1=\"338\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<polygon points=\"296,75 307,69 307,81\" fill=\"#3b97ff\"/>\n<text x=\"286\" y=\"18\" font-size=\"13\" fill=\"#2d76c2\">50 liter/min</text>\n</svg></span><p>En upp-och-nedvänd konisk tank har höjden 3,0 m och toppradien 1,5 m. Vatten pumpas in med 50 liter/min.</p><p>Hur snabbt stiger vattennivån när djupet är 2,0 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg width=\"360\" height=\"235\" viewBox=\"0 0 410 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till konisk tank\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"245\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<line x1=\"95\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"315\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"95\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n\n<polygon points=\"167,160 243,160 205,220\" fill=\"#a8d8ff\" opacity=\"0.9\" stroke=\"#4a90d9\" stroke-width=\"2\"/>\n<line x1=\"167\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2d76c2\" stroke-width=\"3\"/>\n\n<line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"160\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"194\" font-size=\"14\" fill=\"#7f1f3d\">h</text>\n<line x1=\"205\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<text x=\"221\" y=\"152\" font-size=\"14\" fill=\"#1f5687\">r</text>\n\n\n<line x1=\"352\" y1=\"48\" x2=\"352\" y2=\"220\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"346\" y1=\"48\" x2=\"358\" y2=\"48\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"346\" y1=\"220\" x2=\"358\" y2=\"220\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"138\" font-size=\"13\" fill=\"#56606b\">3,0 m</text>\n\n<line x1=\"205\" y1=\"34\" x2=\"315\" y2=\"34\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"205\" y1=\"29\" x2=\"205\" y2=\"39\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"315\" y1=\"29\" x2=\"315\" y2=\"39\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<text x=\"235\" y=\"26\" font-size=\"13\" fill=\"#56606b\">1,5 m</text>\n\n<line x1=\"338\" y1=\"24\" x2=\"338\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<line x1=\"338\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<polygon points=\"296,75 307,69 307,81\" fill=\"#3b97ff\"/>\n<text x=\"286\" y=\"18\" font-size=\"13\" fill=\"#2d76c2\">50 liter/min</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymen ökar med \\(50\\) liter/min = \\(0{,}050\\ \\text{m}^3/\\text{min}\\).</p></li><li><p>Av likformighet i figuren gäller</p></li><li><p>\\[\\frac{r}{h}=\\frac{1{,}5}{3{,}0}=\\frac12\\quad\\Rightarrow\\quad r=\\frac h2.\\]</p></li><li><p>Volymen av vattnet är</p></li><li><p>\\[V=\\frac13\\pi r^2h=\\frac13\\pi\\left(\\frac h2\\right)^2h=\\frac{\\pi}{12}h^3.\\]</p></li><li><p>Derivera med avseende på tiden:</p></li><li><p>\\[\\frac{dV}{dt}=\\frac{\\pi}{4}h^2\\frac{dh}{dt}.\\]</p></li><li><p>När \\(h=2{,}0\\) m får vi</p></li><li><p>\\[0{,}050=\\frac{\\pi}{4}\\cdot 2^2\\cdot\\frac{dh}{dt}=\\pi\\frac{dh}{dt}.\\]</p></li><li><p>Alltså</p></li><li><p>\\[\\frac{dh}{dt}=\\frac{0{,}050}{\\pi}\\approx0{,}0159.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: vattennivån stiger med ungefär \\(0{,}0159\\ \\text{m/min}\\), alltså cirka \\(1{,}59\\ \\text{cm/min}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv flödet i kubikmeter</p><p>50 liter är 0,050 m³.</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}050\\ \\mathrm{m^3/min}\\]</div></li><li><p class=\"facit-rubrik\">Likformighet ger radien</p><p><svg width=\"360\" height=\"235\" viewBox=\"0 0 410 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till konisk tank\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"245\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<line x1=\"95\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"315\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"95\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n\n<polygon points=\"167,160 243,160 205,220\" fill=\"#a8d8ff\" opacity=\"0.9\" stroke=\"#4a90d9\" stroke-width=\"2\"/>\n<line x1=\"167\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2d76c2\" stroke-width=\"3\"/>\n\n<line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"160\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"194\" font-size=\"14\" fill=\"#7f1f3d\">h</text>\n<line x1=\"205\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<text x=\"221\" y=\"152\" font-size=\"14\" fill=\"#1f5687\">r</text>\n\n\n<line x1=\"352\" y1=\"48\" x2=\"352\" y2=\"220\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"346\" y1=\"48\" x2=\"358\" y2=\"48\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"346\" y1=\"220\" x2=\"358\" y2=\"220\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"138\" font-size=\"13\" fill=\"#56606b\">3,0 m</text>\n\n<line x1=\"205\" y1=\"34\" x2=\"315\" y2=\"34\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"205\" y1=\"29\" x2=\"205\" y2=\"39\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<line x1=\"315\" y1=\"29\" x2=\"315\" y2=\"39\" stroke=\"#aab2bd\" stroke-width=\"1.5\"/>\n<text x=\"235\" y=\"26\" font-size=\"13\" fill=\"#56606b\">1,5 m</text>\n\n<line x1=\"338\" y1=\"24\" x2=\"338\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<line x1=\"338\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<polygon points=\"296,75 307,69 307,81\" fill=\"#3b97ff\"/>\n<text x=\"286\" y=\"18\" font-size=\"13\" fill=\"#2d76c2\">50 liter/min</text>\n</svg></p><div class=\"facit-matte\">\\[\\frac rh=\\frac{1{,}5}{3{,}0}=\\frac12\\]</div><div class=\"facit-matte\">\\[r=\\frac h2\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot\\left(\\frac h2\\right)^2\\cdot h=\\frac{\\pi h^3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{\\pi h^2}{4}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[0{,}050=\\frac{\\pi\\cdot2{,}0^2}{4}\\cdot\\frac{dh}{dt}=\\pi\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{0{,}050}{\\pi}\\approx0{,}016\\ \\mathrm{m/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattennivån stiger med cirka 1,6 cm/min.</p></div>",
     "id": "3.11",
     "miniräknare": true,
     "geogebra": false,
@@ -21914,7 +21914,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Likformighet ger radien uttryckt i djupet. Skriv konens volym med bara h och derivera med avseende på tiden. Tänk på enheterna: 50 liter är 0,050 m³.</p>",
+    "ledtrad": "<p>Hur stor är vattenytans radie jämfört med djupet? Vilken volymenhet passar ihop med meter?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -21928,7 +21928,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter stege",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"340\" height=\"215\" viewBox=\"0 0 380 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stege mot vägg\">\n<rect x=\"10\" y=\"10\" width=\"360\" height=\"220\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"45\" y=\"195\" width=\"275\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"320\" y=\"35\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#9c5e2d\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"127\" y1=\"188\" x2=\"307\" y2=\"92\" stroke=\"#d8b48a\" stroke-width=\"1.8\" opacity=\"0.55\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"195\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"320\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"310\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<circle cx=\"115\" cy=\"195\" r=\"4.2\" fill=\"#666\"/>\n<circle cx=\"320\" cy=\"85\" r=\"4.2\" fill=\"#666\"/>\n<text x=\"198\" y=\"133\" font-size=\"13\" fill=\"#6d421f\">5,0 m</text>\n<text x=\"205\" y=\"188\" font-size=\"13\" fill=\"#1f5687\">x = 3,0 m</text>\n<text x=\"328\" y=\"145\" font-size=\"13\" fill=\"#7f1f3d\">y</text>\n<line x1=\"118\" y1=\"208\" x2=\"142\" y2=\"208\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"146,208 136,203 136,213\" fill=\"#2e8b57\"/>\n<text x=\"77\" y=\"223\" font-size=\"12\" fill=\"#2e8b57\">0,80 m/s</text>\n</svg></span><p>En 5,0 m lång stege står mot en lodrät vägg. Stegens fot glider bort från väggen med hastigheten 0,80 m/s.</p><p>Hur snabbt rör sig stegens övre ände nedåt när foten är 3,0 m från väggen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><span class=\"fig smal\"><svg width=\"340\" height=\"215\" viewBox=\"0 0 380 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till stege mot vägg\">\n<rect x=\"10\" y=\"10\" width=\"360\" height=\"220\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"45\" y=\"195\" width=\"275\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"320\" y=\"35\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#9c5e2d\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"127\" y1=\"188\" x2=\"307\" y2=\"92\" stroke=\"#d8b48a\" stroke-width=\"1.8\" opacity=\"0.55\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"195\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"320\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"310\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<circle cx=\"115\" cy=\"195\" r=\"4.2\" fill=\"#666\"/>\n<circle cx=\"320\" cy=\"85\" r=\"4.2\" fill=\"#666\"/>\n<text x=\"198\" y=\"133\" font-size=\"13\" fill=\"#6d421f\">5,0 m</text>\n<text x=\"205\" y=\"188\" font-size=\"13\" fill=\"#1f5687\">x = 3,0 m</text>\n<text x=\"328\" y=\"145\" font-size=\"13\" fill=\"#7f1f3d\">y</text>\n<line x1=\"118\" y1=\"208\" x2=\"142\" y2=\"208\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"146,208 136,203 136,213\" fill=\"#2e8b57\"/>\n<text x=\"77\" y=\"223\" font-size=\"12\" fill=\"#2e8b57\">0,80 m/s</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara stegens fotavstånd från väggen och \\(y\\) höjden upp på väggen.</p></li><li><p>Eftersom stegen är 5,0 m lång gäller</p></li><li><p>\\[x^2+y^2=25.\\]</p></li><li><p>När \\(x=3{,}0\\) m fås</p></li><li><p>\\[y=\\sqrt{25-9}=4{,}0\\ \\text{m}.\\]</p></li><li><p>Derivera sambandet:</p></li><li><p>\\[2xx'+2yy'=0\\quad\\Rightarrow\\quad xx'+yy'=0.\\]</p></li><li><p>Här är \\(x'=0{,}80\\) m/s.</p></li><li><p>Sätt in värdena:</p></li><li><p>\\[3{,}0\\cdot0{,}80+4{,}0y'=0.\\]</p></li><li><p>Alltså</p></li><li><p>\\[y'=-0{,}60\\ \\text{m/s}.\\]</p></li><li><p>Minustecknet visar att höjden minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: stegens övre ände rör sig nedåt med \\(0{,}60\\ \\text{m/s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p><svg width=\"340\" height=\"215\" viewBox=\"0 0 380 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till stege mot vägg\">\n<rect x=\"10\" y=\"10\" width=\"360\" height=\"220\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"45\" y=\"195\" width=\"275\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"320\" y=\"35\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#9c5e2d\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"127\" y1=\"188\" x2=\"307\" y2=\"92\" stroke=\"#d8b48a\" stroke-width=\"1.8\" opacity=\"0.55\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"195\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"320\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"310\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<circle cx=\"115\" cy=\"195\" r=\"4.2\" fill=\"#666\"/>\n<circle cx=\"320\" cy=\"85\" r=\"4.2\" fill=\"#666\"/>\n<text x=\"198\" y=\"133\" font-size=\"13\" fill=\"#6d421f\">5,0 m</text>\n<text x=\"205\" y=\"188\" font-size=\"13\" fill=\"#1f5687\">x = 3,0 m</text>\n<text x=\"328\" y=\"145\" font-size=\"13\" fill=\"#7f1f3d\">y</text>\n<line x1=\"118\" y1=\"208\" x2=\"142\" y2=\"208\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"146,208 136,203 136,213\" fill=\"#2e8b57\"/>\n<text x=\"77\" y=\"223\" font-size=\"12\" fill=\"#2e8b57\">0,80 m/s</text>\n</svg></p><div class=\"facit-matte\">\\[x^2+y^2=5{,}0^2=25\\]</div><div class=\"facit-matte\">\\[y=\\sqrt{25-3{,}0^2}=4{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><p>Stegens längd är konstant, så högerledets derivata är 0.</p><div class=\"facit-matte\">\\[2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2\\cdot3{,}0\\cdot0{,}80+2\\cdot4{,}0\\cdot\\frac{dy}{dt}=0\\]</div><div class=\"facit-matte\">\\[\\frac{dy}{dt}=-\\frac{4{,}8}{8{,}0}=-0{,}60\\ \\mathrm{m/s}\\]</div><p>Minustecknet visar att höjden minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stegens övre ände rör sig nedåt med 0,60 m/s.</p></div>",
     "id": "3.19",
     "miniräknare": true,
     "geogebra": false,
@@ -21943,7 +21943,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Pythagoras sats ger \\(x^2+y^2=L^2\\). Derivera med avseende på tiden: \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\).</p>",
+    "ledtrad": "<p>Vilket samband gäller mellan fotens avstånd och höjden på väggen? Vad händer med stegens längd?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -21957,7 +21957,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter växande cirkel",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg width=\"255\" height=\"180\" viewBox=\"0 0 285 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Växande cirkelfläck\">\n<rect x=\"10\" y=\"10\" width=\"265\" height=\"185\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<circle cx=\"140\" cy=\"102\" r=\"58\" fill=\"#eef7ff\" stroke=\"#2c62a8\" stroke-width=\"2.4\"/>\n<circle cx=\"140\" cy=\"102\" r=\"3.7\" fill=\"#2c62a8\"/>\n<line x1=\"140\" y1=\"102\" x2=\"194\" y2=\"102\" stroke=\"#b45f32\" stroke-width=\"2.4\"/>\n<polygon points=\"198,102 188,97 188,107\" fill=\"#b45f32\"/>\n<text x=\"162\" y=\"94\" font-size=\"14\" fill=\"#7a3d19\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">r = 6,0 cm</text>\n</svg></span><p>En cirkelformad fläck växer så att radien ökar med 0,40 cm/s. Hur snabbt ökar fläckens area när radien är 6,0 cm?</p>",
-    "s": "<div class=\"facit-v2\"><p>Arean är \\(A=\\pi r^2\\). Kedjeregeln ger \\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p><p>Sätt in \\(r=6{,}0\\) cm och \\(dr/dt=0{,}40\\) cm/s:</p><p>\\[\\frac{dA}{dt}=2\\pi\\cdot6{,}0\\cdot0{,}40\\]\\[=4{,}8\\pi\\text{ cm}^2/\\text{s}.\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\pi\\text{ cm}^2/\\text{s}\\approx15{,}08\\text{ cm}^2/\\text{s}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot6{,}0\\cdot0{,}40=4{,}8\\pi\\approx15\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4{,}8\\pi\\) cm²/s, alltså cirka 15 cm²/s.</p></div>",
     "id": "3.20",
     "miniräknare": true,
     "geogebra": false,
@@ -21971,7 +21971,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22013,7 +22013,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "3.27",
     "t": "<span class=\"fig smal\"><svg width=\"240\" height=\"190\" viewBox=\"0 0 260 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kvadrat vars sida ökar\">\n<rect x=\"10\" y=\"10\" width=\"240\" height=\"190\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"70\" y=\"50\" width=\"110\" height=\"110\" fill=\"#eef6ff\" stroke=\"#2c62a8\" stroke-width=\"2.5\"/>\n<text x=\"118\" y=\"42\" font-size=\"14\" fill=\"#2c62a8\">s</text>\n<text x=\"55\" y=\"110\" font-size=\"14\" fill=\"#2c62a8\">s</text>\n<line x1=\"125\" y1=\"44\" x2=\"125\" y2=\"30\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"125,26 120,36 130,36\" fill=\"#2e8b57\"/>\n<line x1=\"186\" y1=\"105\" x2=\"200\" y2=\"105\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"204,105 194,100 194,110\" fill=\"#2e8b57\"/>\n<line x1=\"125\" y1=\"166\" x2=\"125\" y2=\"180\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"125,184 120,174 130,174\" fill=\"#2e8b57\"/>\n<line x1=\"64\" y1=\"105\" x2=\"50\" y2=\"105\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"46,105 56,100 56,110\" fill=\"#2e8b57\"/>\n<text x=\"186\" y=\"92\" font-size=\"12\" fill=\"#2e8b57\">0,6 cm/s</text>\n</svg></span><p>Sidan \\(s\\) i en kvadrat ökar med hastigheten \\(0{,}6\\ \\text{cm/s}\\).</p><p>Hur snabbt ökar kvadratens area när \\(s=5{,}0\\ \\text{cm}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Arean är</p><div class=\"facit-matte\">\\[A=s^2\\].</div></div></li><li><p>Derivera med avseende på tiden:</p></li><li><p>\\[\\frac{dA}{dt}=2s\\frac{ds}{dt}.\\]</p></li><li><p>Sätt in \\(s=5{,}0\\) och \\(ds/dt=0{,}6\\):</p></li><li><p>\\[\\frac{dA}{dt}=2\\cdot5{,}0\\cdot0{,}6=6{,}0.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: arean ökar med \\(6{,}0\\ \\text{cm}^2/\\text{s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av sidan</p><div class=\"facit-matte\">\\[A=s^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\cdot5{,}0\\cdot0{,}6=6{,}0\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 6,0 cm²/s.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22026,7 +22026,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=s^2\\), så \\(\\frac{dA}{dt}=2s\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22040,7 +22040,7 @@ window.BANKMATF1 = [
     "typ": "cirkelns area via diameter",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg width=\"255\" height=\"180\" viewBox=\"0 0 285 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med diameter\">\n<rect x=\"10\" y=\"10\" width=\"265\" height=\"185\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<circle cx=\"140\" cy=\"102\" r=\"58\" fill=\"#eef7ff\" stroke=\"#2c62a8\" stroke-width=\"2.4\"/>\n<line x1=\"82\" y1=\"102\" x2=\"198\" y2=\"102\" stroke=\"#b45f32\" stroke-width=\"2.4\"/>\n<polygon points=\"78,102 88,97 88,107\" fill=\"#b45f32\"/>\n<polygon points=\"202,102 192,97 192,107\" fill=\"#b45f32\"/>\n<text x=\"128\" y=\"94\" font-size=\"14\" fill=\"#7a3d19\">d = 16,0 cm</text>\n</svg></span><p>Diametern i en cirkel ökar med 0,60 cm/s. Hur snabbt ökar arean när diametern är 16,0 cm?</p>",
-    "s": "<div class=\"facit-v2\"><p>Radien är halva diametern. Därför är arean \\[A=\\pi\\left(\\frac d2\\right)^2=\\frac{\\pi d^2}{4}.\\]</p><p>Med kedjeregeln får vi \\[\\frac{dA}{dt}=\\frac{\\pi d}{2}\\frac{dd}{dt}.\\]</p><p>Sätt in diametern 16,0 cm och dess ökning 0,60 cm/s:</p><p>\\[\\frac{dA}{dt}=\\frac{\\pi}{2}\\cdot16{,}0\\cdot0{,}60\\]\\[=4{,}8\\pi\\text{ cm}^2/\\text{s}.\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8\\pi\\text{ cm}^2/\\text{s}\\approx15{,}08\\text{ cm}^2/\\text{s}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av diametern</p><div class=\"facit-matte\">\\[A=\\pi\\left(\\frac d2\\right)^2=\\frac{\\pi d^2}{4}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac{\\pi d}{2}\\cdot\\frac{dd}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac{\\pi\\cdot16{,}0}{2}\\cdot0{,}60=4{,}8\\pi\\approx15\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4{,}8\\pi\\) cm²/s, alltså cirka 15 cm²/s.</p></div>",
     "id": "3.44",
     "miniräknare": true,
     "geogebra": false,
@@ -22053,7 +22053,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv arean med diametern: \\(A=\\frac{\\pi d^2}{4}\\). Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur kan arean skrivas med diametern i stället för radien?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22067,7 +22067,7 @@ window.BANKMATF1 = [
     "typ": "sfärens volym",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg width=\"270\" height=\"180\" viewBox=\"0 0 300 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sfär\">\n<rect x=\"10\" y=\"10\" width=\"280\" height=\"185\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<circle cx=\"145\" cy=\"102\" r=\"60\" fill=\"#f8fbff\" stroke=\"#6b6b6b\" stroke-width=\"2.3\"/>\n<ellipse cx=\"145\" cy=\"102\" rx=\"60\" ry=\"18\" fill=\"none\" stroke=\"#b3bcc8\" stroke-width=\"1.2\"/>\n<line x1=\"145\" y1=\"102\" x2=\"200\" y2=\"102\" stroke=\"#b45f32\" stroke-width=\"2.3\"/>\n<polygon points=\"204,102 194,97 194,107\" fill=\"#b45f32\"/>\n<text x=\"168\" y=\"94\" font-size=\"14\" fill=\"#7a3d19\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">r = 5,0 cm</text>\n</svg></span><p>Radien i en sfär ökar med 0,20 cm/s. Hur snabbt ökar volymen när radien är 5,0 cm?</p>",
-    "s": "<div class=\"facit-v2\"><p>Sfärens volym är \\(V=4\\pi r^3/3\\). Kedjeregeln ger \\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}.\\]</p><p>Sätt in \\(r=5{,}0\\) cm och \\(dr/dt=0{,}20\\) cm/s:</p><p>\\[\\frac{dV}{dt}=4\\pi\\cdot5{,}0^2\\cdot0{,}20\\]\\[=20\\pi\\text{ cm}^3/\\text{s}.\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\pi\\text{ cm}^3/\\text{s}\\approx62{,}83\\text{ cm}^3/\\text{s}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot5{,}0^2\\cdot0{,}20=20\\pi\\approx63\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(20\\pi\\) cm³/s, alltså cirka 63 cm³/s.</p></div>",
     "id": "3.45",
     "miniräknare": true,
     "geogebra": false,
@@ -22080,7 +22080,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\), så \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22094,7 +22094,7 @@ window.BANKMATF1 = [
     "typ": "kubens volym",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg width=\"255\" height=\"200\" viewBox=\"0 0 290 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kub\">\n<rect x=\"10\" y=\"10\" width=\"270\" height=\"200\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<polygon points=\"90,145 160,145 160,75 90,75\" fill=\"#eef6ff\" stroke=\"#666\" stroke-width=\"2.3\"/>\n<polygon points=\"160,145 215,110 215,40 160,75\" fill=\"#d9ebff\" stroke=\"#666\" stroke-width=\"2.3\"/>\n<polygon points=\"90,75 160,75 215,40 145,40\" fill=\"#f7fbff\" stroke=\"#666\" stroke-width=\"2.3\"/>\n<line x1=\"90\" y1=\"145\" x2=\"145\" y2=\"110\" stroke=\"#666\" stroke-width=\"2.3\"/>\n<line x1=\"145\" y1=\"110\" x2=\"215\" y2=\"110\" stroke=\"#666\" stroke-width=\"2.3\"/>\n<line x1=\"145\" y1=\"110\" x2=\"145\" y2=\"40\" stroke=\"#666\" stroke-width=\"2.3\"/>\n<text x=\"121\" y=\"68\" font-size=\"14\" fill=\"#2c62a8\">a</text>\n</svg></span><p>Kantlängden \\(a\\) i en kub ökar med 0,10 cm/s. Hur snabbt ökar kubens volym när \\(a=6{,}0\\) cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Volymen är</p><div class=\"facit-matte\">\\[V=a^3\\].</div></div></li><li><p>Derivera:</p></li><li><p>\\[\\frac{dV}{dt}=3a^2\\frac{da}{dt}.\\]</p></li><li><p>Sätt in \\(a=6{,}0\\) cm och \\(da/dt=0{,}10\\) cm/s:</p></li><li><p>\\[\\frac{dV}{dt}=3\\cdot6{,}0^2\\cdot0{,}10=10{,}8.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: volymen ökar med \\(10{,}8\\ \\text{cm}^3/\\text{s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av kantlängden</p><div class=\"facit-matte\">\\[V=a^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3a^2\\cdot\\frac{da}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\cdot6{,}0^2\\cdot0{,}10=10{,}8\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med 10,8 cm³/s.</p></div>",
     "id": "3.46",
     "miniräknare": true,
     "geogebra": false,
@@ -22107,7 +22107,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=s^3\\), så \\(\\frac{dV}{dt}=3s^2\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på kantlängden? Vilken regel behövs när kantlängden i sin tur beror på tiden?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22120,7 +22120,7 @@ window.BANKMATF1 = [
     "typ": "stege mot vägg",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"340\" height=\"215\" viewBox=\"0 0 380 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stege mot vägg\">\n<rect x=\"10\" y=\"10\" width=\"360\" height=\"220\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"45\" y=\"195\" width=\"275\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"320\" y=\"35\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#9c5e2d\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"127\" y1=\"188\" x2=\"307\" y2=\"92\" stroke=\"#d8b48a\" stroke-width=\"1.8\" opacity=\"0.55\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"195\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"320\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"310\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<circle cx=\"115\" cy=\"195\" r=\"4.2\" fill=\"#666\"/>\n<circle cx=\"320\" cy=\"85\" r=\"4.2\" fill=\"#666\"/>\n<text x=\"198\" y=\"133\" font-size=\"13\" fill=\"#6d421f\">10 m</text>\n<text x=\"205\" y=\"188\" font-size=\"13\" fill=\"#1f5687\">x = 6,0 m</text>\n<text x=\"328\" y=\"145\" font-size=\"13\" fill=\"#7f1f3d\">y</text>\n<line x1=\"118\" y1=\"208\" x2=\"142\" y2=\"208\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"146,208 136,203 136,213\" fill=\"#2e8b57\"/>\n<text x=\"77\" y=\"223\" font-size=\"12\" fill=\"#2e8b57\">0,50 m/s</text>\n</svg></span><p>En 10 m lång stege står mot en vägg. Foten glider bort från väggen med 0,50 m/s. Hur snabbt rör sig stegens överände nedåt när foten är 6,0 m från väggen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg width=\"340\" height=\"215\" viewBox=\"0 0 380 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till stege 10 m\">\n<rect x=\"10\" y=\"10\" width=\"360\" height=\"220\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"45\" y=\"195\" width=\"275\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"320\" y=\"35\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#9c5e2d\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"127\" y1=\"188\" x2=\"307\" y2=\"92\" stroke=\"#d8b48a\" stroke-width=\"1.8\" opacity=\"0.55\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"195\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"320\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"310\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<circle cx=\"115\" cy=\"195\" r=\"4.2\" fill=\"#666\"/>\n<circle cx=\"320\" cy=\"85\" r=\"4.2\" fill=\"#666\"/>\n<text x=\"198\" y=\"133\" font-size=\"13\" fill=\"#6d421f\">10 m</text>\n<text x=\"205\" y=\"188\" font-size=\"13\" fill=\"#1f5687\">x = 6,0 m</text>\n<text x=\"328\" y=\"145\" font-size=\"13\" fill=\"#7f1f3d\">y</text>\n<line x1=\"118\" y1=\"208\" x2=\"142\" y2=\"208\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"146,208 136,203 136,213\" fill=\"#2e8b57\"/>\n<text x=\"77\" y=\"223\" font-size=\"12\" fill=\"#2e8b57\">0,50 m/s</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Med beteckningarna i figuren gäller</p></li><li><p>\\[x^2+y^2=10^2=100.\\]</p></li><li><p>När \\(x=6{,}0\\) m är</p></li><li><p>\\[y=\\sqrt{100-36}=8{,}0\\ \\text{m}.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[xx'+yy'=0.\\]</p></li><li><div class=\"facit-berakning\"><p>Sätt in</p><div class=\"facit-matte\">\\[x=6{,}0\\],</div></div></li><li><p>\\(x'=0{,}50\\) och \\(y=8{,}0\\):</p></li><li><p>\\[6{,}0\\cdot0{,}50+8{,}0y'=0.\\]</p></li><li><p>Då fås</p></li><li><p>\\[y'=-0{,}375\\ \\text{m/s}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: överänden rör sig nedåt med \\(0{,}375\\ \\text{m/s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p><svg width=\"340\" height=\"215\" viewBox=\"0 0 380 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till stege 10 m\">\n<rect x=\"10\" y=\"10\" width=\"360\" height=\"220\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"45\" y=\"195\" width=\"275\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"320\" y=\"35\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#9c5e2d\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<line x1=\"127\" y1=\"188\" x2=\"307\" y2=\"92\" stroke=\"#d8b48a\" stroke-width=\"1.8\" opacity=\"0.55\"/>\n<line x1=\"115\" y1=\"195\" x2=\"320\" y2=\"195\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"320\" y1=\"195\" x2=\"320\" y2=\"85\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"300\" y2=\"185\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<line x1=\"310\" y1=\"185\" x2=\"310\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.4\"/>\n<circle cx=\"115\" cy=\"195\" r=\"4.2\" fill=\"#666\"/>\n<circle cx=\"320\" cy=\"85\" r=\"4.2\" fill=\"#666\"/>\n<text x=\"198\" y=\"133\" font-size=\"13\" fill=\"#6d421f\">10 m</text>\n<text x=\"205\" y=\"188\" font-size=\"13\" fill=\"#1f5687\">x = 6,0 m</text>\n<text x=\"328\" y=\"145\" font-size=\"13\" fill=\"#7f1f3d\">y</text>\n<line x1=\"118\" y1=\"208\" x2=\"142\" y2=\"208\" stroke=\"#2e8b57\" stroke-width=\"2.3\"/>\n<polygon points=\"146,208 136,203 136,213\" fill=\"#2e8b57\"/>\n<text x=\"77\" y=\"223\" font-size=\"12\" fill=\"#2e8b57\">0,50 m/s</text>\n</svg></p><div class=\"facit-matte\">\\[x^2+y^2=10^2=100\\]</div><div class=\"facit-matte\">\\[y=\\sqrt{100-6{,}0^2}=8{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><p>Stegens längd är konstant, så högerledets derivata är 0.</p><div class=\"facit-matte\">\\[2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2\\cdot6{,}0\\cdot0{,}50+2\\cdot8{,}0\\cdot\\frac{dy}{dt}=0\\]</div><div class=\"facit-matte\">\\[\\frac{dy}{dt}=-\\frac{6{,}0}{16}=-0{,}375\\ \\mathrm{m/s}\\]</div><p>Minustecknet visar att höjden minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Överänden rör sig nedåt med 0,375 m/s.</p></div>",
     "id": "3.47",
     "miniräknare": true,
     "geogebra": false,
@@ -22135,7 +22135,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Pythagoras sats ger \\(x^2+y^2=L^2\\). Derivera med avseende på tiden: \\(2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0\\).</p>",
+    "ledtrad": "<p>Vilken storhet är konstant? Hur högt upp på väggen når stegen just nu?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22149,7 +22149,7 @@ window.BANKMATF1 = [
     "typ": "kon med likformighet",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"235\" viewBox=\"0 0 410 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Konisk behållare\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"245\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<line x1=\"95\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"315\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"95\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n\n<polygon points=\"167,160 243,160 205,220\" fill=\"#a8d8ff\" opacity=\"0.9\" stroke=\"#4a90d9\" stroke-width=\"2\"/>\n<line x1=\"167\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2d76c2\" stroke-width=\"3\"/>\n\n<line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"160\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"194\" font-size=\"14\" fill=\"#7f1f3d\">h</text>\n<line x1=\"205\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<text x=\"221\" y=\"152\" font-size=\"14\" fill=\"#1f5687\">r = h/3</text>\n\n\n\n\n<line x1=\"338\" y1=\"24\" x2=\"338\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<line x1=\"338\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<polygon points=\"296,75 307,69 307,81\" fill=\"#3b97ff\"/>\n<text x=\"286\" y=\"18\" font-size=\"13\" fill=\"#2d76c2\">dV/dt = 2,0 dm³/s</text>\n</svg></span><p>Vatten fylls i en konisk behållare. För vattenytan gäller hela tiden \\(r=h/3\\). Vattenvolymen ökar med 2,0 dm³/s.</p><p>Bestäm \\(dh/dt\\) när \\(h=6\\) dm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><span class=\"fig smal\"><svg width=\"360\" height=\"235\" viewBox=\"0 0 410 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till konisk behållare\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"245\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<line x1=\"95\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"315\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"95\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n\n<polygon points=\"167,160 243,160 205,220\" fill=\"#a8d8ff\" opacity=\"0.9\" stroke=\"#4a90d9\" stroke-width=\"2\"/>\n<line x1=\"167\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2d76c2\" stroke-width=\"3\"/>\n\n<line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"160\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"194\" font-size=\"14\" fill=\"#7f1f3d\">h</text>\n<line x1=\"205\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<text x=\"221\" y=\"152\" font-size=\"14\" fill=\"#1f5687\">r = h/3</text>\n\n\n\n\n<line x1=\"338\" y1=\"24\" x2=\"338\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<line x1=\"338\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<polygon points=\"296,75 307,69 307,81\" fill=\"#3b97ff\"/>\n<text x=\"286\" y=\"18\" font-size=\"13\" fill=\"#2d76c2\">dV/dt = 2,0 dm³/s</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymen i konen är</p></li><li><p>\\[V=\\frac13\\pi r^2h.\\]</p></li><li><p>Eftersom \\(r=h/3\\) får vi</p></li><li><p>\\[V=\\frac13\\pi\\left(\\frac h3\\right)^2h=\\frac{\\pi}{27}h^3.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[\\frac{dV}{dt}=\\frac{\\pi}{9}h^2\\frac{dh}{dt}.\\]</p></li><li><p>När \\(h=6\\) dm gäller</p></li><li><p>\\[2{,}0=\\frac{\\pi}{9}\\cdot36\\frac{dh}{dt}=4\\pi\\frac{dh}{dt}.\\]</p></li><li><p>Alltså</p></li><li><p>\\[\\frac{dh}{dt}=\\frac{1}{2\\pi}\\approx0{,}159.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(dh/dt\\approx0{,}159\\ \\text{dm/s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><p><svg width=\"360\" height=\"235\" viewBox=\"0 0 410 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till konisk behållare\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"245\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<line x1=\"95\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"315\" y1=\"48\" x2=\"205\" y2=\"220\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n<line x1=\"95\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"#626262\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n\n<polygon points=\"167,160 243,160 205,220\" fill=\"#a8d8ff\" opacity=\"0.9\" stroke=\"#4a90d9\" stroke-width=\"2\"/>\n<line x1=\"167\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2d76c2\" stroke-width=\"3\"/>\n\n<line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"160\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"194\" font-size=\"14\" fill=\"#7f1f3d\">h</text>\n<line x1=\"205\" y1=\"160\" x2=\"243\" y2=\"160\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<text x=\"221\" y=\"152\" font-size=\"14\" fill=\"#1f5687\">r = h/3</text>\n\n\n\n\n<line x1=\"338\" y1=\"24\" x2=\"338\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<line x1=\"338\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"#3b97ff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<polygon points=\"296,75 307,69 307,81\" fill=\"#3b97ff\"/>\n<text x=\"286\" y=\"18\" font-size=\"13\" fill=\"#2d76c2\">dV/dt = 2,0 dm³/s</text>\n</svg></p><div class=\"facit-matte\">\\[r=\\frac h3\\]</div><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot\\left(\\frac h3\\right)^2\\cdot h=\\frac{\\pi h^3}{27}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{\\pi h^2}{9}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2{,}0=\\frac{\\pi\\cdot6^2}{9}\\cdot\\frac{dh}{dt}=4\\pi\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{2{,}0}{4\\pi}\\approx0{,}16\\ \\mathrm{dm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dh}{dt}\\approx0{,}16\\) dm/s.</p></div>",
     "id": "3.48",
     "miniräknare": true,
     "geogebra": false,
@@ -22163,7 +22163,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv konens volym med bara h, eftersom \\(r=h/3\\). Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur kan volymen skrivas med bara höjden \\(h\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22176,7 +22176,7 @@ window.BANKMATF1 = [
     "typ": "rektangel area",
     "poang": "2/0/0",
     "t": "<p>En rektangels längd ökar med 2 cm/s och bredden ökar med 1 cm/s. Hur snabbt ökar arean när längden är 8 cm och bredden 5 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Skriv först ett samband mellan de geometriska storheterna.</p></li><li><p>Derivera sedan hela sambandet med avseende på tiden, så att varje storhet som förändras ger en tidsderivata, och sätt in det aktuella ögonblickets värden sist.</p></li><li><div class=\"facit-matte\">\\[A=lb\\].</div></li><li><p>Produktregeln ger</p></li><li><p>\\[A'=l'b+lb'=2\\cdot5+8\\cdot1=18.\\]</p></li><li><p><strong>18 cm²/s</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 18 cm²/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med längden och bredden</p><div class=\"facit-matte\">\\[A=l\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac{dl}{dt}\\cdot b+l\\cdot\\frac{db}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\cdot5+8\\cdot1=18\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 18 cm²/s.</p></div>",
     "id": "3.66",
     "miniräknare": true,
     "geogebra": false,
@@ -22189,7 +22189,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=lb\\). Derivera med produktregeln med avseende på tiden.</p>",
+    "ledtrad": "<p>Både längden och bredden ändras. Vilken deriveringsregel behövs för en produkt?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22203,7 +22203,7 @@ window.BANKMATF1 = [
     "typ": "cylinder volym",
     "poang": "2/0/0",
     "t": "<p>En cylindrisk behållare har konstant radie 3 dm. Vattenhöjden ökar med 0,4 dm/min. Hur snabbt ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Skriv först ett samband mellan de geometriska storheterna.</p></li><li><p>Derivera sedan hela sambandet med avseende på tiden, så att varje storhet som förändras ger en tidsderivata, och sätt in det aktuella ögonblickets värden sist.</p></li><li><div class=\"facit-matte\">\\[V=\\pi r^2h=9\\pi h\\].</div></li><li><p>Därför</p></li><li><p>\\[V'=9\\pi h'=9\\pi\\cdot0{,}4=3{,}6\\pi\\text{ dm}^3/\\text{min}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(3{,}6\\pi\\approx11{,}3\\) dm³/min.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\pi r^2h=\\pi\\cdot3^2\\cdot h=9\\pi h\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=9\\pi\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=9\\pi\\cdot0{,}4=3{,}6\\pi\\approx11{,}3\\ \\mathrm{dm^3/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(3{,}6\\pi\\) dm³/min, alltså cirka 11,3 dm³/min.</p></div>",
     "id": "3.67",
     "miniräknare": true,
     "geogebra": false,
@@ -22216,7 +22216,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant r. Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Vilken av storheterna i volymformeln är konstant?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22230,7 +22230,7 @@ window.BANKMATF1 = [
     "typ": "skugga likformiga trianglar",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"370\" height=\"210\" viewBox=\"0 0 420 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Person som går bort från en gatlykta\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"211\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"35\" y=\"185\" width=\"355\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<line x1=\"90\" y1=\"55\" x2=\"90\" y2=\"185\" stroke=\"#555\" stroke-width=\"5\"/>\n<circle cx=\"105\" cy=\"47\" r=\"7\" fill=\"#f3ca62\" stroke=\"#a77b13\"/>\n<line x1=\"240\" y1=\"185\" x2=\"240\" y2=\"128\" stroke=\"#333\" stroke-width=\"3\"/>\n<circle cx=\"240\" cy=\"118\" r=\"10\" fill=\"#333\"/>\n<line x1=\"105\" y1=\"47\" x2=\"305\" y2=\"185\" stroke=\"#d8a62a\" stroke-width=\"2.4\"/>\n<line x1=\"90\" y1=\"185\" x2=\"240\" y2=\"185\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"240\" y1=\"185\" x2=\"305\" y2=\"185\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"156\" y=\"177\" font-size=\"14\" fill=\"#1f5687\">x</text>\n<text x=\"266\" y=\"177\" font-size=\"14\" fill=\"#7f1f3d\">s</text>\n<text x=\"98\" y=\"117\" font-size=\"13\" fill=\"#555\">6,0 m</text>\n<text x=\"250\" y=\"150\" font-size=\"13\" fill=\"#555\">1,8 m</text>\n<line x1=\"240\" y1=\"205\" x2=\"260\" y2=\"205\" stroke=\"#2e8b57\" stroke-width=\"2.2\"/><polygon points=\"264,205 254,200 254,210\" fill=\"#2e8b57\"/>\n</svg></span><p>En 1,8 m lång person går bort från en 6,0 m hög gatlykta med 1,5 m/s. Hur snabbt växer personens skugga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><span class=\"fig smal\"><svg width=\"370\" height=\"210\" viewBox=\"0 0 420 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till gatlykta och skugga\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"211\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"35\" y=\"185\" width=\"355\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<line x1=\"90\" y1=\"55\" x2=\"90\" y2=\"185\" stroke=\"#555\" stroke-width=\"5\"/>\n<circle cx=\"105\" cy=\"47\" r=\"7\" fill=\"#f3ca62\" stroke=\"#a77b13\"/>\n<line x1=\"240\" y1=\"185\" x2=\"240\" y2=\"128\" stroke=\"#333\" stroke-width=\"3\"/>\n<circle cx=\"240\" cy=\"118\" r=\"10\" fill=\"#333\"/>\n<line x1=\"105\" y1=\"47\" x2=\"305\" y2=\"185\" stroke=\"#d8a62a\" stroke-width=\"2.4\"/>\n<line x1=\"90\" y1=\"185\" x2=\"240\" y2=\"185\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"240\" y1=\"185\" x2=\"305\" y2=\"185\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"156\" y=\"177\" font-size=\"14\" fill=\"#1f5687\">x</text>\n<text x=\"266\" y=\"177\" font-size=\"14\" fill=\"#7f1f3d\">s</text>\n<text x=\"98\" y=\"117\" font-size=\"13\" fill=\"#555\">6,0 m</text>\n<text x=\"250\" y=\"150\" font-size=\"13\" fill=\"#555\">1,8 m</text>\n<line x1=\"240\" y1=\"205\" x2=\"260\" y2=\"205\" stroke=\"#2e8b57\" stroke-width=\"2.2\"/><polygon points=\"264,205 254,200 254,210\" fill=\"#2e8b57\"/>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara personens avstånd till lyktan och \\(s\\) skuggans längd.</p></li><li><p>Av likformiga trianglar i figuren får vi</p></li><li><p>\\[\\frac{6{,}0}{x+s}=\\frac{1{,}8}{s}.\\]</p></li><li><p>Korsmultiplicera:</p></li><li><p>\\[6{,}0s=1{,}8(x+s)=1{,}8x+1{,}8s.\\]</p></li><li><p>Alltså</p></li><li><p>\\[4{,}2s=1{,}8x\\quad\\Rightarrow\\quad s=\\frac{1{,}8}{4{,}2}x=\\frac37x.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[s'=\\frac37x'.\\]</p></li><li><p>Eftersom \\(x'=1{,}5\\) m/s blir</p></li><li><p>\\[s'=\\frac37\\cdot1{,}5=\\frac{9}{14}\\approx0{,}643.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: skuggan växer med ungefär \\(0{,}64\\ \\text{m/s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformiga trianglar</p><p><svg width=\"370\" height=\"210\" viewBox=\"0 0 420 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till gatlykta och skugga\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"211\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"35\" y=\"185\" width=\"355\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<line x1=\"90\" y1=\"55\" x2=\"90\" y2=\"185\" stroke=\"#555\" stroke-width=\"5\"/>\n<circle cx=\"105\" cy=\"47\" r=\"7\" fill=\"#f3ca62\" stroke=\"#a77b13\"/>\n<line x1=\"240\" y1=\"185\" x2=\"240\" y2=\"128\" stroke=\"#333\" stroke-width=\"3\"/>\n<circle cx=\"240\" cy=\"118\" r=\"10\" fill=\"#333\"/>\n<line x1=\"105\" y1=\"47\" x2=\"305\" y2=\"185\" stroke=\"#d8a62a\" stroke-width=\"2.4\"/>\n<line x1=\"90\" y1=\"185\" x2=\"240\" y2=\"185\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"240\" y1=\"185\" x2=\"305\" y2=\"185\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"156\" y=\"177\" font-size=\"14\" fill=\"#1f5687\">x</text>\n<text x=\"266\" y=\"177\" font-size=\"14\" fill=\"#7f1f3d\">s</text>\n<text x=\"98\" y=\"117\" font-size=\"13\" fill=\"#555\">6,0 m</text>\n<text x=\"250\" y=\"150\" font-size=\"13\" fill=\"#555\">1,8 m</text>\n<line x1=\"240\" y1=\"205\" x2=\"260\" y2=\"205\" stroke=\"#2e8b57\" stroke-width=\"2.2\"/><polygon points=\"264,205 254,200 254,210\" fill=\"#2e8b57\"/>\n</svg></p><p>\\(x\\) är personens avstånd till lyktan och \\(s\\) är skuggans längd.</p><div class=\"facit-matte\">\\[\\frac{x+s}{6{,}0}=\\frac{s}{1{,}8}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(s\\)</p><div class=\"facit-matte\">\\[1{,}8(x+s)=6{,}0s\\]</div><div class=\"facit-matte\">\\[1{,}8x=4{,}2s\\]</div><div class=\"facit-matte\">\\[s=\\frac{1{,}8x}{4{,}2}=\\frac{3x}{7}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac37\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac37\\cdot1{,}5\\approx0{,}64\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skuggan växer med cirka 0,64 m/s.</p></div>",
     "id": "3.68",
     "miniräknare": true,
     "geogebra": false,
@@ -22245,7 +22245,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Likformiga trianglar ger ett samband mellan personens avstånd till lyktan och skuggans längd. Derivera det med avseende på tiden.</p>",
+    "ledtrad": "<p>Vilka två trianglar i figuren är likformiga? Vilket samband ger de mellan personens avstånd och skuggans längd?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22259,7 +22259,7 @@ window.BANKMATF1 = [
     "typ": "sfär area mot volym",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"270\" height=\"180\" viewBox=\"0 0 300 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sfär med växande volym\">\n<rect x=\"10\" y=\"10\" width=\"280\" height=\"185\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<circle cx=\"145\" cy=\"102\" r=\"60\" fill=\"#f8f8ff\" stroke=\"#555\" stroke-width=\"2.2\"/>\n<ellipse cx=\"145\" cy=\"102\" rx=\"60\" ry=\"18\" fill=\"none\" stroke=\"#aaa\" stroke-width=\"1.3\"/>\n<line x1=\"145\" y1=\"102\" x2=\"200\" y2=\"102\" stroke=\"#b45f32\" stroke-width=\"2.2\"/>\n<polygon points=\"204,102 194,97 194,107\" fill=\"#b45f32\"/>\n<text x=\"168\" y=\"94\" font-size=\"14\">r = 3 cm</text>\n\n</svg></span><p>Volymen av en sfär ökar med 12 cm³/s. Hur snabbt ökar radien när \\(r=3\\) cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Volymen är</p><div class=\"facit-matte\">\\[V=\\frac43\\pi r^3\\].</div></div></li><li><p>Derivera:</p></li><li><p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}.\\]</p></li><li><p>Sätt in \\(dV/dt=12\\) cm³/s och \\(r=3\\) cm:</p></li><li><p>\\[12=4\\pi\\cdot3^2\\frac{dr}{dt}=36\\pi\\frac{dr}{dt}.\\]</p></li><li><p>Alltså</p></li><li><p>\\[\\frac{dr}{dt}=\\frac{12}{36\\pi}=\\frac{1}{3\\pi}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(dr/dt=\\frac{1}{3\\pi}\\ \\text{cm/s}\\approx0{,}106\\ \\text{cm/s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[12=4\\pi\\cdot3^2\\cdot\\frac{dr}{dt}=36\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{12}{36\\pi}=\\frac{1}{3\\pi}\\approx0{,}106\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med \\(\\frac{1}{3\\pi}\\) cm/s, alltså cirka 0,11 cm/s.</p></div>",
     "id": "3.69",
     "miniräknare": true,
     "geogebra": false,
@@ -22272,7 +22272,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\), så \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\). Lös ut \\(dr/dt\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på radien? Vilken förändringshastighet är känd och vilken söks?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22287,7 +22287,7 @@ window.BANKMATF1 = [
     "typ": "omkrets cirkel",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg width=\"260\" height=\"180\" viewBox=\"0 0 290 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med minskande radie\">\n<rect x=\"10\" y=\"10\" width=\"270\" height=\"185\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<circle cx=\"140\" cy=\"105\" r=\"58\" fill=\"#f7fbff\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"140\" cy=\"105\" r=\"3.5\" fill=\"#2C62A8\"/>\n<line x1=\"140\" y1=\"105\" x2=\"194\" y2=\"105\" stroke=\"#b45f32\" stroke-width=\"2.2\"/>\n<polygon points=\"198,105 188,100 188,110\" fill=\"#b45f32\"/>\n<text x=\"163\" y=\"97\" font-size=\"14\" fill=\"#243247\">r</text>\n<text x=\"140\" y=\"180\" text-anchor=\"middle\" font-size=\"12\" fill=\"#243247\">dr/dt = −0,12 m/s</text>\n</svg></span><p>Radien i en cirkel minskar med 0,12 m/s. Med vilken hastighet minskar omkretsen?</p>",
-    "s": "<div class=\"facit-v2\"><p>Omkretsen är \\(O=2\\pi r\\), så \\[\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}.\\]</p><p>Radien minskar, alltså är \\(dr/dt=-0{,}12\\) m/s. Det ger</p><p>\\[\\frac{dO}{dt}=-0{,}24\\pi\\text{ m/s}.\\]</p><p>Minustecknet visar att omkretsen minskar. Den efterfrågade minskningshastigheten är storleken:</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}24\\pi\\text{ m/s}\\approx0{,}75\\text{ m/s}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv omkretsen som en funktion av radien</p><div class=\"facit-matte\">\\[O=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Radien minskar, så \\(\\frac{dr}{dt}\\) är negativ.</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot(-0{,}12)=-0{,}24\\pi\\approx-0{,}75\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omkretsen minskar med \\(0{,}24\\pi\\) m/s, alltså cirka 0,75 m/s.</p></div>",
     "id": "3.79",
     "miniräknare": true,
     "geogebra": false,
@@ -22300,7 +22300,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Omkretsen är \\(O=2\\pi r\\), så \\(\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror omkretsen på radien? Behöver man veta hur stor radien är?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22314,7 +22314,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet cirkel via omkrets",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg width=\"255\" height=\"180\" viewBox=\"0 0 285 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med växande omkrets\">\n<rect x=\"10\" y=\"10\" width=\"265\" height=\"185\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<circle cx=\"140\" cy=\"102\" r=\"58\" fill=\"#eef7ff\" stroke=\"#2c62a8\" stroke-width=\"2.4\"/>\n<circle cx=\"140\" cy=\"102\" r=\"3.7\" fill=\"#2c62a8\"/>\n<line x1=\"140\" y1=\"102\" x2=\"194\" y2=\"102\" stroke=\"#b45f32\" stroke-width=\"2.4\"/>\n<polygon points=\"198,102 188,97 188,107\" fill=\"#b45f32\"/>\n<text x=\"162\" y=\"94\" font-size=\"14\" fill=\"#7a3d19\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">r = 5,0 cm</text>\n</svg></span><p>En cirkels omkrets ökar med \\(0{,}80\\pi\\) cm/s. Hur snabbt ökar cirkelns area när radien är 5,0 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Omkretsen är</p><div class=\"facit-matte\">\\[O=2\\pi r\\].</div></div></li><li><p>Derivera:</p></li><li><p>\\[\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}.\\]</p></li><li><div class=\"facit-berakning\"><p>Sätt in</p><div class=\"facit-matte\">\\[dO/dt=0{,}80\\pi\\]:</div></div></li><li><p>\\[0{,}80\\pi=2\\pi\\frac{dr}{dt}\\Rightarrow \\frac{dr}{dt}=0{,}40\\ \\text{cm/s}.\\]</p></li><li><p>Arean är \\(A=\\pi r^2\\), så</p></li><li><p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p></li><li><p>När \\(r=5{,}0\\) cm blir</p></li><li><p>\\[\\frac{dA}{dt}=2\\pi\\cdot5{,}0\\cdot0{,}40=4\\pi.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(4\\pi\\ \\text{cm}^2/\\text{s}\\approx12{,}6\\ \\text{cm}^2/\\text{s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm hur snabbt radien ökar</p><div class=\"facit-matte\">\\[O=2\\pi r\\]</div><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[0{,}80\\pi=2\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=0{,}40\\ \\mathrm{cm/s}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hur snabbt arean ökar</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot5{,}0\\cdot0{,}40=4\\pi\\approx12{,}6\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(4\\pi\\) cm²/s, alltså cirka 12,6 cm²/s.</p></div>",
     "id": "3.98",
     "miniräknare": true,
     "geogebra": false,
@@ -22329,7 +22329,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Omkretsen är \\(O=2\\pi r\\), så \\(\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}\\). Använd det för att bestämma \\(dr/dt\\) och sedan \\(dA/dt\\).</p>",
+    "ledtrad": "<p>Hur snabbt ökar radien? Hur kan det användas för arean?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22370,7 +22370,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet båt och rep",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"220\" viewBox=\"0 0 410 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Båt som dras mot en kaj\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"230\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"300\" y=\"35\" width=\"34\" height=\"180\" rx=\"3\" fill=\"#d8dde6\" stroke=\"#8f98a3\"/>\n<rect x=\"35\" y=\"183\" width=\"265\" height=\"8\" rx=\"4\" fill=\"#82bfe9\"/>\n<polygon points=\"110,185 155,185 145,170 120,170\" fill=\"#9c5e2d\" stroke=\"#6b3b1a\"/>\n<line x1=\"300\" y1=\"70\" x2=\"145\" y2=\"170\" stroke=\"#b45f32\" stroke-width=\"2.6\"/>\n<line x1=\"145\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"300\" y1=\"170\" x2=\"300\" y2=\"70\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"163\" font-size=\"14\" fill=\"#1f5687\">x</text>\n<text x=\"311\" y=\"123\" font-size=\"14\" fill=\"#7f1f3d\">3 m</text>\n<text x=\"224\" y=\"113\" font-size=\"14\" fill=\"#7a3d19\">s</text>\n<line x1=\"169\" y1=\"177\" x2=\"150\" y2=\"177\" stroke=\"#2e8b57\" stroke-width=\"2.2\"/>\n<polygon points=\"146,177 156,172 156,182\" fill=\"#2e8b57\"/>\n<text x=\"154\" y=\"195\" font-size=\"12\" fill=\"#2e8b57\">båten rör sig mot kajen</text>\n</svg></span><p>Ett rep går från toppen av en kaj ned till en båt. Fästpunkten på kajen ligger 3,0 m över vattenytan. Repet dras in med hastigheten 0,60 m/s.</p><p>Hur snabbt närmar sig båten kajen när den är 4,0 m från kajen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg width=\"360\" height=\"220\" viewBox=\"0 0 410 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till båt och rep\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"230\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"300\" y=\"35\" width=\"34\" height=\"180\" rx=\"3\" fill=\"#d8dde6\" stroke=\"#8f98a3\"/>\n<rect x=\"35\" y=\"183\" width=\"265\" height=\"8\" rx=\"4\" fill=\"#82bfe9\"/>\n<polygon points=\"110,185 155,185 145,170 120,170\" fill=\"#9c5e2d\" stroke=\"#6b3b1a\"/>\n<line x1=\"300\" y1=\"70\" x2=\"145\" y2=\"170\" stroke=\"#b45f32\" stroke-width=\"2.6\"/>\n<line x1=\"145\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"300\" y1=\"170\" x2=\"300\" y2=\"70\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"163\" font-size=\"14\" fill=\"#1f5687\">x</text>\n<text x=\"311\" y=\"123\" font-size=\"14\" fill=\"#7f1f3d\">3 m</text>\n<text x=\"224\" y=\"113\" font-size=\"14\" fill=\"#7a3d19\">s</text>\n<line x1=\"169\" y1=\"177\" x2=\"150\" y2=\"177\" stroke=\"#2e8b57\" stroke-width=\"2.2\"/>\n<polygon points=\"146,177 156,172 156,182\" fill=\"#2e8b57\"/>\n<text x=\"154\" y=\"195\" font-size=\"12\" fill=\"#2e8b57\">båten rör sig mot kajen</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara båtens horisontella avstånd till kajen och \\(s\\) repets längd.</p></li><li><p>Av figuren gäller Pythagoras sats:</p></li><li><p>\\[s^2=x^2+3^2=x^2+9.\\]</p></li><li><p>Derivera med avseende på tiden:</p></li><li><p>\\[2ss'=2xx'\\quad\\Rightarrow\\quad ss'=xx'.\\]</p></li><li><p>När \\(x=4{,}0\\) m är</p></li><li><p>\\[s=\\sqrt{4^2+3^2}=5{,}0\\ \\text{m}.\\]</p></li><li><p>Repet blir kortare, alltså är \\(s'=-0{,}60\\) m/s.</p></li><li><p>Sätt in:</p></li><li><p>\\[5{,}0\\cdot(-0{,}60)=4{,}0x'.\\]</p></li><li><p>Det ger</p></li><li><p>\\[x'=-0{,}75\\ \\text{m/s}.\\]</p></li><li><p>Minustecknet visar att avståndet minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: båten närmar sig kajen med \\(0{,}75\\ \\text{m/s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p><svg width=\"360\" height=\"220\" viewBox=\"0 0 410 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till båt och rep\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"230\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"300\" y=\"35\" width=\"34\" height=\"180\" rx=\"3\" fill=\"#d8dde6\" stroke=\"#8f98a3\"/>\n<rect x=\"35\" y=\"183\" width=\"265\" height=\"8\" rx=\"4\" fill=\"#82bfe9\"/>\n<polygon points=\"110,185 155,185 145,170 120,170\" fill=\"#9c5e2d\" stroke=\"#6b3b1a\"/>\n<line x1=\"300\" y1=\"70\" x2=\"145\" y2=\"170\" stroke=\"#b45f32\" stroke-width=\"2.6\"/>\n<line x1=\"145\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"300\" y1=\"170\" x2=\"300\" y2=\"70\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"214\" y=\"163\" font-size=\"14\" fill=\"#1f5687\">x</text>\n<text x=\"311\" y=\"123\" font-size=\"14\" fill=\"#7f1f3d\">3 m</text>\n<text x=\"224\" y=\"113\" font-size=\"14\" fill=\"#7a3d19\">s</text>\n<line x1=\"169\" y1=\"177\" x2=\"150\" y2=\"177\" stroke=\"#2e8b57\" stroke-width=\"2.2\"/>\n<polygon points=\"146,177 156,172 156,182\" fill=\"#2e8b57\"/>\n<text x=\"154\" y=\"195\" font-size=\"12\" fill=\"#2e8b57\">båten rör sig mot kajen</text>\n</svg></p><p>\\(x\\) är båtens avstånd till kajen och \\(s\\) är repets längd.</p><div class=\"facit-matte\">\\[s^2=x^2+3{,}0^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{4{,}0^2+3{,}0^2}=5{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Repet blir kortare, så \\(\\frac{ds}{dt}=-0{,}60\\) m/s.</p><div class=\"facit-matte\">\\[5{,}0\\cdot(-0{,}60)=4{,}0\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=-\\frac{3{,}0}{4{,}0}=-0{,}75\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båten närmar sig kajen med 0,75 m/s.</p></div>",
     "id": "3.100",
     "miniräknare": true,
     "geogebra": false,
@@ -22385,7 +22385,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet ges av Pythagoras sats. Derivera sambandet med avseende på tiden och sätt in värdena först efteråt. Repets längd är hypotenusan och kajens höjd är konstant.</p>",
+    "ledtrad": "<p>Vilken sida i triangeln är konstant? Vilka två ändras?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22399,7 +22399,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet sfär",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"270\" height=\"180\" viewBox=\"0 0 300 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sfär med växande volym\">\n<rect x=\"10\" y=\"10\" width=\"280\" height=\"185\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<circle cx=\"145\" cy=\"102\" r=\"60\" fill=\"#f8f8ff\" stroke=\"#555\" stroke-width=\"2.2\"/>\n<ellipse cx=\"145\" cy=\"102\" rx=\"60\" ry=\"18\" fill=\"none\" stroke=\"#aaa\" stroke-width=\"1.3\"/>\n<line x1=\"145\" y1=\"102\" x2=\"200\" y2=\"102\" stroke=\"#b45f32\" stroke-width=\"2.2\"/>\n<polygon points=\"204,102 194,97 194,107\" fill=\"#b45f32\"/>\n<text x=\"168\" y=\"94\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">r = 2,0 cm</text>\n\n</svg></span><p>Volymen av en sfär ökar med \\(30\\text{ cm}^3/\\text{s}\\). Hur snabbt ökar radien när \\(r=2{,}0\\) cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Volymen av en sfär är</p><div class=\"facit-matte\">\\[V=\\frac43\\pi r^3\\].</div></div></li><li><p>Då</p></li><li><p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}.\\]</p></li><li><p>Sätt in \\(dV/dt=30\\) cm³/s och \\(r=2{,}0\\) cm:</p></li><li><p>\\[30=4\\pi\\cdot2^2\\frac{dr}{dt}=16\\pi\\frac{dr}{dt}.\\]</p></li><li><p>Alltså</p></li><li><p>\\[\\frac{dr}{dt}=\\frac{30}{16\\pi}=\\frac{15}{8\\pi}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(dr/dt=\\frac{15}{8\\pi}\\ \\text{cm/s}\\approx0{,}597\\ \\text{cm/s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[30=4\\pi\\cdot2{,}0^2\\cdot\\frac{dr}{dt}=16\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{30}{16\\pi}\\approx0{,}60\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,60 cm/s.</p></div>",
     "id": "3.101",
     "miniräknare": true,
     "geogebra": false,
@@ -22413,7 +22413,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\), så \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\). Lös ut \\(dr/dt\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på radien? Vilken förändringshastighet är känd och vilken söks?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22428,7 +22428,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet för kvadrat via diagonal",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg width=\"240\" height=\"190\" viewBox=\"0 0 260 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kvadrat med diagonal d\">\n<rect x=\"10\" y=\"10\" width=\"240\" height=\"190\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"70\" y=\"50\" width=\"110\" height=\"110\" fill=\"#eef6ff\" stroke=\"#2c62a8\" stroke-width=\"2.5\"/>\n<line x1=\"70\" y1=\"160\" x2=\"180\" y2=\"50\" stroke=\"#b45f32\" stroke-width=\"2.4\"/>\n<text x=\"122\" y=\"101\" font-size=\"14\" fill=\"#7a3d19\">d</text>\n</svg></span><p>En kvadrats diagonal \\(d\\) ökar med 0,80 cm/s. Hur snabbt ökar kvadratens area när diagonalen är 10 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För en kvadrat gäller \\(A=\\frac{d^2}{2}\\), eftersom \\(d=s\\sqrt2\\).</p></li><li><p>Derivera:</p></li><li><p>\\[\\frac{dA}{dt}=d\\frac{dd}{dt}.\\]</p></li><li><p>Sätt in \\(d=10\\) cm och \\(dd/dt=0{,}80\\) cm/s:</p></li><li><p>\\[\\frac{dA}{dt}=10\\cdot0{,}80=8{,}0.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: arean ökar med \\(8{,}0\\ \\text{cm}^2/\\text{s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av diagonalen</p><p>Pythagoras sats ger sambandet mellan sidan \\(s\\) och diagonalen \\(d\\).</p><div class=\"facit-matte\">\\[d^2=s^2+s^2=2s^2\\]</div><div class=\"facit-matte\">\\[A=s^2=\\frac{d^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=d\\cdot\\frac{dd}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=10\\cdot0{,}80=8{,}0\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 8,0 cm²/s.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22442,7 +22442,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvadratens area är \\(A=d^2/2\\), uttryckt med diagonalen. Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur kan kvadratens area skrivas med diagonalen \\(d\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22458,7 +22458,7 @@ window.BANKMATF1 = [
     "typ": "cylinder med känt inflöde",
     "poang": "2/0/0",
     "t": "<span class=\"fig smal\"><svg width=\"270\" height=\"200\" viewBox=\"0 0 300 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cylinder med konstant radie\">\n<rect x=\"10\" y=\"10\" width=\"280\" height=\"200\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<ellipse cx=\"145\" cy=\"55\" rx=\"52\" ry=\"16\" fill=\"#f8fbff\" stroke=\"#555\" stroke-width=\"2\"/>\n<line x1=\"93\" y1=\"55\" x2=\"93\" y2=\"165\" stroke=\"#555\" stroke-width=\"2\"/>\n<line x1=\"197\" y1=\"55\" x2=\"197\" y2=\"165\" stroke=\"#555\" stroke-width=\"2\"/>\n<ellipse cx=\"145\" cy=\"165\" rx=\"52\" ry=\"16\" fill=\"#eef6ff\" stroke=\"#555\" stroke-width=\"2\"/>\n<line x1=\"145\" y1=\"165\" x2=\"145\" y2=\"55\" stroke=\"#b45f32\" stroke-width=\"2\"/>\n<text x=\"154\" y=\"111\" font-size=\"14\">h</text>\n<line x1=\"145\" y1=\"55\" x2=\"193\" y2=\"55\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<text x=\"153\" y=\"47\" font-size=\"13\" stroke=\"#fff\" stroke-width=\"2.9\" stroke-linejoin=\"round\" paint-order=\"stroke\">r = 2 dm</text>\n</svg></span><p>En cylindrisk behållare har konstant radie 2 dm. Volymen ökar med 1,6 dm³/min.</p><p>Hur snabbt stiger vätskenivån?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Volymen av en cylinder är</p><div class=\"facit-matte\">\\[V=\\pi r^2h\\].</div></div></li><li><p>Här är \\(r=2\\) dm konstant, så</p></li><li><p>\\[V=4\\pi h.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[\\frac{dV}{dt}=4\\pi\\frac{dh}{dt}.\\]</p></li><li><p>Sätt in \\(dV/dt=1{,}6\\) dm³/min:</p></li><li><p>\\[1{,}6=4\\pi\\frac{dh}{dt}\\Rightarrow \\frac{dh}{dt}=\\frac{0{,}4}{\\pi}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(dh/dt=\\frac{0{,}4}{\\pi}\\ \\text{dm/min}\\approx0{,}127\\ \\text{dm/min}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\pi r^2h=\\pi\\cdot2^2\\cdot h=4\\pi h\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[1{,}6=4\\pi\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{1{,}6}{4\\pi}\\approx0{,}13\\ \\mathrm{dm/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskenivån stiger med cirka 0,13 dm/min.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22470,7 +22470,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant r. Derivera med avseende på tiden. Lös ut \\(dh/dt\\).</p>",
+    "ledtrad": "<p>Vilken av storheterna i volymformeln är konstant? Vilken förändringshastighet söks?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22485,7 +22485,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter två fordon ny variant",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"220\" viewBox=\"0 0 420 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två fordon på vinkelräta vägar\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"225\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<rect x=\"182\" y=\"25\" width=\"56\" height=\"205\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"25\" y=\"102\" width=\"370\" height=\"56\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"170\" y=\"90\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.6\"/>\n<circle cx=\"210\" cy=\"70\" r=\"4.5\" fill=\"#8b1e3f\"/><rect x=\"198\" y=\"57\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#c95477\" stroke=\"#8b1e3f\"/>\n<circle cx=\"318\" cy=\"130\" r=\"4.5\" fill=\"#0e5d9e\"/><rect x=\"306\" y=\"121\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"210\" y1=\"130\" x2=\"210\" y2=\"70\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"130\" x2=\"318\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"70\" x2=\"318\" y2=\"130\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"192\" y=\"103\" font-size=\"15\">y</text>\n<text x=\"260\" y=\"124\" font-size=\"15\">x</text>\n<text x=\"256\" y=\"96\" font-size=\"15\">s</text>\n<line x1=\"210\" y1=\"54\" x2=\"210\" y2=\"32\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"210,28 205,38 215,38\" fill=\"#8b1e3f\"/>\n<line x1=\"334\" y1=\"130\" x2=\"356\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"360,130 350,125 350,135\" fill=\"#0e5d9e\"/>\n<text x=\"116\" y=\"50\" font-size=\"12\">72 km/h</text><text x=\"307\" y=\"166\" font-size=\"12\">v km/h</text>\n<text x=\"223\" y=\"145\" font-size=\"13\">korsning</text>\n<text x=\"195\" y=\"50\" font-size=\"13\">A</text>\n<text x=\"334\" y=\"145\" font-size=\"13\">B</text>\n</svg></span><p>Två vägar korsar varandra vinkelrätt. En buss är 500 m väster om korsningen och kör österut med 72 km/h. En lastbil är 1200 m norr om korsningen och kör norrut. I detta ögonblick ökar avståndet mellan dem med 84 km/h.</p><p>Bestäm lastbilens hastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><span class=\"fig smal\"><svg width=\"360\" height=\"220\" viewBox=\"0 0 420 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till två fordon på vinkelräta vägar\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"225\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<rect x=\"182\" y=\"25\" width=\"56\" height=\"205\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"25\" y=\"102\" width=\"370\" height=\"56\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"170\" y=\"90\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.6\"/>\n<circle cx=\"210\" cy=\"70\" r=\"4.5\" fill=\"#8b1e3f\"/><rect x=\"198\" y=\"57\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#c95477\" stroke=\"#8b1e3f\"/>\n<circle cx=\"318\" cy=\"130\" r=\"4.5\" fill=\"#0e5d9e\"/><rect x=\"306\" y=\"121\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"210\" y1=\"130\" x2=\"210\" y2=\"70\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"130\" x2=\"318\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"70\" x2=\"318\" y2=\"130\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"192\" y=\"103\" font-size=\"15\">x</text>\n<text x=\"260\" y=\"124\" font-size=\"15\">y</text>\n<text x=\"256\" y=\"96\" font-size=\"15\">s</text>\n<line x1=\"210\" y1=\"54\" x2=\"210\" y2=\"32\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"210,28 205,38 215,38\" fill=\"#8b1e3f\"/>\n<line x1=\"334\" y1=\"130\" x2=\"356\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"360,130 350,125 350,135\" fill=\"#0e5d9e\"/>\n<text x=\"116\" y=\"50\" font-size=\"12\">72 km/h</text><text x=\"307\" y=\"166\" font-size=\"12\">v km/h</text>\n<text x=\"223\" y=\"145\" font-size=\"13\">korsning</text>\n<text x=\"195\" y=\"50\" font-size=\"13\">A</text>\n<text x=\"334\" y=\"145\" font-size=\"13\">B</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi räknar i km.</p></li><li><p>Låt \\(x\\) vara bussens avstånd till korsningen och \\(y\\) lastbilens avstånd till korsningen.</p></li><li><div class=\"facit-berakning\"><p>Då är</p><div class=\"facit-matte\">\\[x=0{,}5\\],</div></div></li><li><div class=\"facit-matte\">\\[y=1{,}2\\].</div></li><li><div class=\"facit-berakning\"><p>Bussen närmar sig korsningen, så</p><div class=\"facit-matte\">\\[x'=-72\\].</div></div></li><li><div class=\"facit-berakning\"><p>Lastbilen kör bort från korsningen, så</p><div class=\"facit-matte\">\\[y'=v\\].</div></div></li><li><p>Avståndet mellan dem betecknas \\(s\\), och \\(s'=84\\).</p></li><li><p>Pythagoras ger \\(s^2=x^2+y^2\\), alltså \\(ss'=xx'+yy'\\).</p></li><li><p>Först är \\(s=\\sqrt{0{,}5^2+1{,}2^2}=1{,}3\\) km.</p></li><li><p>Sätt in:</p></li><li><p>\\[1{,}3\\cdot84=0{,}5\\cdot(-72)+1{,}2v.\\]</p></li><li><p>Det ger \\(109{,}2=-36+1{,}2v\\), alltså \\(1{,}2v=145{,}2\\) och</p></li><li><p>\\[v=121.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: lastbilen kör \\(121\\ \\text{km/h}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inför beteckningar</p><p><svg width=\"360\" height=\"220\" viewBox=\"0 0 420 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till två fordon på vinkelräta vägar\">\n<rect x=\"15\" y=\"15\" width=\"390\" height=\"225\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<rect x=\"182\" y=\"25\" width=\"56\" height=\"205\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"25\" y=\"102\" width=\"370\" height=\"56\" fill=\"#ececec\" stroke=\"#777\"/>\n<rect x=\"170\" y=\"90\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.6\"/>\n<circle cx=\"210\" cy=\"70\" r=\"4.5\" fill=\"#8b1e3f\"/><rect x=\"198\" y=\"57\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#c95477\" stroke=\"#8b1e3f\"/>\n<circle cx=\"318\" cy=\"130\" r=\"4.5\" fill=\"#0e5d9e\"/><rect x=\"306\" y=\"121\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"210\" y1=\"130\" x2=\"210\" y2=\"70\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"130\" x2=\"318\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"70\" x2=\"318\" y2=\"130\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"192\" y=\"103\" font-size=\"15\">x</text>\n<text x=\"260\" y=\"124\" font-size=\"15\">y</text>\n<text x=\"256\" y=\"96\" font-size=\"15\">s</text>\n<line x1=\"210\" y1=\"54\" x2=\"210\" y2=\"32\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<polygon points=\"210,28 205,38 215,38\" fill=\"#8b1e3f\"/>\n<line x1=\"334\" y1=\"130\" x2=\"356\" y2=\"130\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<polygon points=\"360,130 350,125 350,135\" fill=\"#0e5d9e\"/>\n<text x=\"116\" y=\"50\" font-size=\"12\">72 km/h</text><text x=\"307\" y=\"166\" font-size=\"12\">v km/h</text>\n<text x=\"223\" y=\"145\" font-size=\"13\">korsning</text>\n<text x=\"195\" y=\"50\" font-size=\"13\">A</text>\n<text x=\"334\" y=\"145\" font-size=\"13\">B</text>\n</svg></p><p>\\(x\\) är bussens avstånd till korsningen, \\(y\\) är lastbilens avstånd till korsningen och \\(s\\) är avståndet mellan dem.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{0{,}5^2+1{,}2^2}=1{,}3\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Bussen närmar sig korsningen, så \\(\\frac{dx}{dt}=-72\\) km/h.</p><div class=\"facit-matte\">\\[1{,}3\\cdot84=0{,}5\\cdot(-72)+1{,}2\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[1{,}2\\cdot\\frac{dy}{dt}=109{,}2+36=145{,}2\\]</div><div class=\"facit-matte\">\\[\\frac{dy}{dt}=121\\ \\mathrm{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lastbilen kör med hastigheten 121 km/h.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22499,7 +22499,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet ges av Pythagoras sats. Derivera sambandet med avseende på tiden och sätt in värdena först efteråt. Tänk på enheterna km/h och m.</p>",
+    "ledtrad": "<p>Vilket samband gäller mellan de tre avstånden? Vilka ökar och vilka minskar?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22514,7 +22514,7 @@ window.BANKMATF1 = [
     "typ": "konisk behållare med sambandet r lika med 2h",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Konisk behållare med spetsen nedåt och vatten till höjden 2,0 dm\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#243447\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"288\" rx=\"9\" fill=\"white\" stroke=\"#ccd6df\"/><path d=\"M55 72 L190 242 L325 72\" fill=\"none\" stroke=\"#425466\" stroke-width=\"2\"/><ellipse cx=\"190\" cy=\"72\" rx=\"135\" ry=\"32\" fill=\"none\" stroke=\"#425466\" stroke-width=\"2\"/><path d=\"M110 141 L190 242 L270 141 A80 19 0 0 0 110 141\" fill=\"#55aadd\" fill-opacity=\".3\"/><ellipse cx=\"190\" cy=\"141\" rx=\"80\" ry=\"19\" fill=\"#55aadd\" fill-opacity=\".24\" stroke=\"#2674a2\"/><path d=\"M190 141 V242 M190 141 H270\" stroke=\"#243447\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"203\" y=\"192\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">h = 2,0 dm</text><text x=\"218\" y=\"111\">r = 2h</text><text x=\"190\" y=\"271\" text-anchor=\"middle\">Vatten fylls på: 3,0 dm³/s</text></svg></span><p>I en konisk behållare gäller hela tiden sambandet \\(r=2h\\) för vätskans yta. Volymen ökar med 3,0 dm³/s.</p><p>Bestäm \\(dh/dt\\) när \\(h=2{,}0\\) dm.</p>",
-    "s": "<div class=\"facit-v2\"><p>Med \\(r=2h\\) blir vätskans volym</p>\\[V=\\frac13\\pi(2h)^2h=\\frac43\\pi h^3.\\]<p>Derivera med avseende på tiden:</p>\\[\\frac{dV}{dt}=4\\pi h^2\\frac{dh}{dt}.\\]<p>Sätt in \\(dV/dt=3\\) dm³/s och \\(h=2\\) dm:</p>\\[3=16\\pi\\frac{dh}{dt}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(dh/dt=3/(16\\pi)\\approx0{,}0597\\) dm/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot(2h)^2\\cdot h=\\frac{4\\pi h^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi h^2\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[3{,}0=4\\pi\\cdot2{,}0^2\\cdot\\frac{dh}{dt}=16\\pi\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{3{,}0}{16\\pi}\\approx0{,}060\\ \\mathrm{dm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dh}{dt}\\approx0{,}060\\) dm/s.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22528,7 +22528,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv konens volym med bara h, eftersom \\(r=2h\\). Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur kan volymen skrivas med bara höjden \\(h\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22543,7 +22543,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter strålkastare och vägg",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"220\" viewBox=\"0 0 410 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Strålkastare som lyser mot en vägg\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"230\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"65\" y=\"205\" width=\"280\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"305\" y=\"45\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<circle cx=\"105\" cy=\"205\" r=\"6\" fill=\"#444\"/>\n<line x1=\"105\" y1=\"205\" x2=\"305\" y2=\"120\" stroke=\"#d8a62a\" stroke-width=\"3\"/>\n<circle cx=\"305\" cy=\"120\" r=\"5\" fill=\"#f3ca62\" stroke=\"#a77b13\"/>\n<line x1=\"105\" y1=\"205\" x2=\"305\" y2=\"205\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"305\" y1=\"205\" x2=\"305\" y2=\"120\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"194\" y=\"198\" font-size=\"14\" fill=\"#1f5687\">12 m</text>\n<text x=\"314\" y=\"166\" font-size=\"14\" fill=\"#7f1f3d\">y</text>\n<path d=\"M123 205 A18 18 0 0 0 121.566 197.959\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/>\n<text x=\"128\" y=\"198\" font-size=\"13\" fill=\"#333\">v</text>\n</svg></span><p>En strålkastare står på marken 12 m från en lodrät vägg. Ljuskäglans träffpunkt på väggen rör sig uppåt med 3,0 m/s.</p><p>Hur snabbt ändras vinkeln \\(v\\) mellan marken och ljusstrålen när träffpunkten ligger 5,0 m över marken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><span class=\"fig smal\"><svg width=\"360\" height=\"220\" viewBox=\"0 0 410 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till strålkastare och vägg\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"230\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"65\" y=\"205\" width=\"280\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"305\" y=\"45\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<circle cx=\"105\" cy=\"205\" r=\"6\" fill=\"#444\"/>\n<line x1=\"105\" y1=\"205\" x2=\"305\" y2=\"120\" stroke=\"#d8a62a\" stroke-width=\"3\"/>\n<circle cx=\"305\" cy=\"120\" r=\"5\" fill=\"#f3ca62\" stroke=\"#a77b13\"/>\n<line x1=\"105\" y1=\"205\" x2=\"305\" y2=\"205\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"305\" y1=\"205\" x2=\"305\" y2=\"120\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"194\" y=\"198\" font-size=\"14\" fill=\"#1f5687\">12 m</text>\n<text x=\"314\" y=\"166\" font-size=\"14\" fill=\"#7f1f3d\">y</text>\n<path d=\"M87 197 A18 18 0 0 1 96 181\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/>\n<text x=\"92\" y=\"186\" font-size=\"13\" fill=\"#333\">v</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(y\\) vara höjden på väggen och \\(v\\) vinkeln mellan marken och ljusstrålen.</p></li><li><p>Av figuren gäller</p></li><li><p>\\[\\tan v=\\frac{y}{12}.\\]</p></li><li><p>Derivera med avseende på tiden:</p></li><li><p>\\[\\sec^2(v)\\,v'=\\frac{1}{12}y'.\\]</p></li><li><p>När \\(y=5{,}0\\) m gäller \\(\\tan v=5/12\\).</p></li><li><p>Då får vi från en 5-12-13-triangel att</p></li><li><p>\\[\\sec^2(v)=\\left(\\frac{13}{12}\\right)^2=\\frac{169}{144}.\\]</p></li><li><p>Sätt in \\(y'=3{,}0\\) m/s:</p></li><li><p>\\[\\frac{169}{144}v'=\\frac{3{,}0}{12}=\\frac14.\\]</p></li><li><p>Alltså</p></li><li><p>\\[v'=\\frac14\\cdot\\frac{144}{169}=\\frac{36}{169}\\approx0{,}213.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: vinkeln ändras med ungefär \\(0{,}213\\ \\text{rad/s}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens ger sambandet mellan vinkeln och höjden</p><p><svg width=\"360\" height=\"220\" viewBox=\"0 0 410 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till strålkastare och vägg\">\n<rect x=\"10\" y=\"10\" width=\"390\" height=\"230\" rx=\"10\" fill=\"#fcfcfd\" stroke=\"#d8dde6\"/>\n<rect x=\"65\" y=\"205\" width=\"280\" height=\"8\" rx=\"4\" fill=\"#d6c7b2\"/>\n<rect x=\"305\" y=\"45\" width=\"8\" height=\"168\" rx=\"4\" fill=\"#d8dde6\"/>\n<circle cx=\"105\" cy=\"205\" r=\"6\" fill=\"#444\"/>\n<line x1=\"105\" y1=\"205\" x2=\"305\" y2=\"120\" stroke=\"#d8a62a\" stroke-width=\"3\"/>\n<circle cx=\"305\" cy=\"120\" r=\"5\" fill=\"#f3ca62\" stroke=\"#a77b13\"/>\n<line x1=\"105\" y1=\"205\" x2=\"305\" y2=\"205\" stroke=\"#2a72b5\" stroke-width=\"2.4\"/>\n<line x1=\"305\" y1=\"205\" x2=\"305\" y2=\"120\" stroke=\"#a92d51\" stroke-width=\"2.4\"/>\n<text x=\"194\" y=\"198\" font-size=\"14\" fill=\"#1f5687\">12 m</text>\n<text x=\"314\" y=\"166\" font-size=\"14\" fill=\"#7f1f3d\">y</text>\n<path d=\"M87 197 A18 18 0 0 1 96 181\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/>\n<text x=\"92\" y=\"186\" font-size=\"13\" fill=\"#333\">v</text>\n</svg></p><div class=\"facit-matte\">\\[\\tan v=\\frac{y}{12}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><p>Derivatan av \\(\\tan v\\) är \\(\\frac{1}{\\cos^2v}\\), och kedjeregeln ger faktorn \\(\\frac{dv}{dt}\\).</p><div class=\"facit-matte\">\\[\\frac{1}{\\cos^2v}\\cdot\\frac{dv}{dt}=\\frac{1}{12}\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(\\cos v\\) när \\(y=5{,}0\\) m</p><div class=\"facit-matte\">\\[\\sqrt{12^2+5{,}0^2}=13\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\cos v=\\frac{12}{13}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dv}{dt}=\\left(\\frac{12}{13}\\right)^2\\cdot\\frac{3{,}0}{12}=\\frac{36}{169}\\approx0{,}21\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln ökar med cirka 0,21 rad/s.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22557,7 +22557,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(\\tan v=\\frac{y}{12}\\), där y är höjden på väggen. Derivera båda leden med avseende på tiden.</p>",
+    "ledtrad": "<p>Vilken trigonometrisk funktion ger ett samband mellan vinkeln, höjden och avståndet 12 m?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22572,7 +22572,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter helikopter",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Helikopter och observatör på marken\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></span><p>En helikopter flyger horisontellt på höjden 1,2 km. När den är 1,6 km horisontellt från en observatör på marken ökar avståndet mellan observatören och helikoptern med 150 km/h.</p><p>Bestäm helikopterns hastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><span class=\"fig smal\"><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till helikopter\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara det horisontella avståndet från observatören till punkten rakt under helikoptern och \\(s\\) avståndet till helikoptern.</p></li><li><p>Höjden är konstant 1,2 km.</p></li><li><p>Vi har sambandet</p></li><li><p>\\[s^2=x^2+1{,}2^2.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[2ss'=2xx'\\quad\\Rightarrow\\quad ss'=xx'.\\]</p></li><li><p>När \\(x=1{,}6\\) km blir</p></li><li><p>\\[s=\\sqrt{1{,}6^2+1{,}2^2}=2{,}0\\ \\text{km}.\\]</p></li><li><p>Eftersom \\(s'=150\\) km/h får vi</p></li><li><p>\\[2{,}0\\cdot150=1{,}6x'.\\]</p></li><li><p>Alltså</p></li><li><p>\\[x'=\\frac{300}{1{,}6}=187{,}5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: helikopterns hastighet är \\(187{,}5\\ \\text{km/h}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till helikopter\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></p><p>\\(x\\) är det vågräta avståndet och \\(s\\) är avståndet till helikoptern.</p><div class=\"facit-matte\">\\[s^2=x^2+1{,}2^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{1{,}6^2+1{,}2^2}=2{,}0\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2{,}0\\cdot150=1{,}6\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=\\frac{300}{1{,}6}=187{,}5\\ \\mathrm{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Helikopterns hastighet är 187,5 km/h, alltså cirka 190 km/h.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22586,7 +22586,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet ges av Pythagoras sats. Derivera sambandet med avseende på tiden och sätt in värdena först efteråt. Höjden är konstant, så bara den vågräta sträckan ändras.</p>",
+    "ledtrad": "<p>Vilken sida i triangeln är konstant? Vilka två ändras?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22628,7 +22628,7 @@ window.BANKMATF1 = [
     "typ": "cirkelns omkrets från areaändring",
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg width=\"260\" height=\"180\" viewBox=\"0 0 290 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cirkel med växande area\">\n<rect x=\"10\" y=\"10\" width=\"270\" height=\"185\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<circle cx=\"140\" cy=\"105\" r=\"58\" fill=\"#f7fbff\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"140\" cy=\"105\" r=\"3.5\" fill=\"#2C62A8\"/>\n<line x1=\"140\" y1=\"105\" x2=\"194\" y2=\"105\" stroke=\"#b45f32\" stroke-width=\"2.2\"/>\n<polygon points=\"198,105 188,100 188,110\" fill=\"#b45f32\"/>\n<text x=\"163\" y=\"97\" font-size=\"14\">r</text>\n\n</svg></span><p>En cirkels area ökar med \\(6\\pi\\ \\text{cm}^2/\\text{s}\\). Hur snabbt ökar omkretsen när radien är 3,0 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi använder först sambandet för arean:</p></li><li><p>\\[A=\\pi r^2\\Rightarrow \\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p></li><li><p>När \\(r=3{,}0\\) cm och \\(dA/dt=6\\pi\\) får vi</p></li><li><p>\\[6\\pi=2\\pi\\cdot3{,}0\\cdot\\frac{dr}{dt}.\\]</p></li><li><p>Därför är \\(dr/dt=1{,}0\\) cm/s.</p></li><li><p>Omkretsen är \\(O=2\\pi r\\), alltså</p></li><li><p>\\[\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}=2\\pi\\cdot1{,}0=2\\pi.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: omkretsen ökar med \\(2\\pi\\ \\text{cm/s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm hur snabbt radien ökar</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[6\\pi=2\\pi\\cdot3{,}0\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=1{,}0\\ \\mathrm{cm/s}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hur snabbt omkretsen ökar</p><div class=\"facit-matte\">\\[O=2\\pi r\\]</div><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}=2\\pi\\cdot1{,}0=2\\pi\\approx6{,}3\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omkretsen ökar med \\(2\\pi\\) cm/s, alltså cirka 6,3 cm/s.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22641,7 +22641,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\). Bestäm \\(dr/dt\\) och använd sedan \\(\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur snabbt ökar radien? Hur kan det användas för omkretsen?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22737,7 +22737,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En konformad behållare har höjd 15 cm och toppradie 6 cm. Vätskedjupet ökar med 0,4 cm/s.</p><p>Bestäm \\(dV/dt\\) när djupet är 5 cm.</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Likformighet ger</p><div class=\"facit-matte\">\\[r=(6/15)h=0{,}4h\\].</div></div></li><li><p>\\[V=\\frac13\\pi r^2h=\\frac13\\pi(0{,}4h)^2h.\\]</p></li><li><p>Derivera med avseende på tiden:</p></li><li><p>\\[\\frac{dV}{dt}=\\pi(0{,}4)^2h^2\\frac{dh}{dt}.\\]</p></li><li><p>Med \\(h=5\\) och \\(dh/dt=0{,}4\\) fås</p></li><li><p>\\[\\frac{dV}{dt}=\\pi\\cdot0{,}16\\cdot25\\cdot0{,}4=1{,}6\\pi.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(1{,}6\\pi\\,\\text{cm}^3/\\text{s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[\\frac rh=\\frac{6}{15}=0{,}4\\]</div><div class=\"facit-matte\">\\[r=0{,}4h\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac{\\pi\\cdot(0{,}4h)^2\\cdot h}{3}=\\frac{0{,}16\\pi h^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}16\\pi h^2\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}16\\pi\\cdot5^2\\cdot0{,}4=1{,}6\\pi\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dV}{dt}=1{,}6\\pi\\) cm³/s.</p></div>",
     "id": "3.205",
     "miniräknare": true,
     "geogebra": false,
@@ -22752,7 +22752,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Likformighet ger radien uttryckt i djupet. Skriv konens volym med bara h och derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur stor är radien jämfört med djupet? Hur kan volymen skrivas med bara djupet \\(h\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -22767,7 +22767,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet för rektangelarea",
     "poang": "2/0/0",
     "t": "<p>En rektangel har längden 1,2 m och bredden 0,60 m. Längden minskar med 0,06 m/s samtidigt som bredden ökar med 0,08 m/s.</p><p>Hur snabbt förändras rektangelns area i detta ögonblick?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Arean beror på två storheter som båda förändras.</p></li><li><p>\\[A=lb\\quad\\Rightarrow\\quad A'=l'b+lb'.\\]</p></li><li><div class=\"facit-berakning\"><p>Sätt in</p><div class=\"facit-matte\">\\[l=1{,}2\\],</div></div></li><li><div class=\"facit-matte\">\\[b=0{,}60\\],</div></li><li><p>\\(l'=-0{,}06\\) och \\(b'=0{,}08\\):</p></li><li><p>\\[A'=(-0{,}06)(0{,}60)+(1{,}2)(0{,}08)=0{,}060.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: arean ökar med \\(0{,}060\\,\\text{m}^2/\\text{s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med längden och bredden</p><div class=\"facit-matte\">\\[A=l\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac{dl}{dt}\\cdot b+l\\cdot\\frac{db}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Längden minskar, så \\(\\frac{dl}{dt}=-0{,}06\\) m/s.</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=-0{,}06\\cdot0{,}60+1{,}2\\cdot0{,}08=0{,}06\\ \\mathrm{m^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med 0,06 m²/s.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22781,7 +22781,7 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "traningsniva": 1,
-    "ledtrad": "<p>Derivera \\(A=lb\\) med avseende på tiden. Kom ihåg produktregeln eftersom både \\(l\\) och \\(b\\) ändras.</p>",
+    "ledtrad": "<p>Både längden och bredden ändras. Vilken av derivatorna är negativ?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -22795,7 +22795,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet med konstant area",
     "poang": "0/2/0",
     "t": "<p>En rektangel har konstant area 100 cm². I ett visst ögonblick är basen 16 cm och minskar med 1,0 cm/s.</p><p>Hur snabbt måste höjden öka i detta ögonblick?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom arean är konstant gäller \\(A=bh=100\\) och därför \\(A'=0\\).</p></li><li><p>När \\(b=16\\) är \\(h=100/16=6{,}25\\) cm.</p></li><li><p>Derivera:</p></li><li><p>\\[0=A'=b'h+bh'.\\]</p></li><li><p>\\[0=(-1{,}0)(6{,}25)+16h'\\Rightarrow h'=\\frac{6{,}25}{16}=0{,}390625.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: höjden ökar med cirka \\(0{,}391\\,\\text{cm/s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm höjden</p><div class=\"facit-matte\">\\[b\\cdot h=100\\]</div><div class=\"facit-matte\">\\[h=\\frac{100}{16}=6{,}25\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><p>Arean är konstant, så dess derivata är 0.</p><div class=\"facit-matte\">\\[\\frac{db}{dt}\\cdot h+b\\cdot\\frac{dh}{dt}=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[-1{,}0\\cdot6{,}25+16\\cdot\\frac{dh}{dt}=0\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{6{,}25}{16}\\approx0{,}39\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjden måste öka med cirka 0,39 cm/s.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22809,7 +22809,7 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "traningsniva": 3,
-    "ledtrad": "<p>Konstant area betyder \\(dA/dt=0\\). Bestäm först den aktuella höjden ur \\(bh=100\\), och derivera sedan produkten.</p>",
+    "ledtrad": "<p>Vad är areans derivata när arean är konstant?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -22823,7 +22823,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet för vinkel i stege",
     "poang": "0/1/2",
     "t": "<p>En 13 m lång stege lutar mot en lodrät vägg. När stegens fot är 12 m från väggen glider foten bort från väggen med 5,0 m/s.</p><p>Låt \\(v\\) vara vinkeln mellan marken och stegen. Bestäm \\(dv/dt\\) i detta ögonblick.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Koppla vinkeln direkt till det horisontella avståndet.</p></li><li><p>Eftersom stegens längd är konstant gäller</p></li><li><p>\\[\\cos v=\\frac{x}{13}.\\]</p></li><li><p>Derivera med avseende på tiden:</p></li><li><p>\\[-\\sin v\\,v'=\\frac{x'}{13}.\\]</p></li><li><p>När \\(x=12\\) ger 5–12–13-triangeln \\(\\sin v=5/13\\).</p></li><li><p>Med \\(x'=5\\) fås</p></li><li><p>\\[-\\frac5{13}v'=\\frac5{13}\\Rightarrow v'=-1.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(dv/dt=-1{,}0\\,\\text{rad/s}\\).</strong> Vinkeln minskar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus ger sambandet mellan vinkeln och avståndet \\(x\\)</p><div class=\"facit-matte\">\\[\\cos v=\\frac{x}{13}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[-\\sin v\\cdot\\frac{dv}{dt}=\\frac{1}{13}\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(\\sin v\\) när \\(x=12\\) m</p><div class=\"facit-matte\">\\[\\sqrt{13^2-12^2}=5\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\sin v=\\frac{5}{13}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[-\\frac{5}{13}\\cdot\\frac{dv}{dt}=\\frac{5{,}0}{13}\\]</div><div class=\"facit-matte\">\\[\\frac{dv}{dt}=-1{,}0\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dv}{dt}=-1{,}0\\) rad/s. Vinkeln minskar.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22837,7 +22837,7 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "traningsniva": 5,
-    "ledtrad": "<p>Välj en trigonometrisk relation där stegens konstanta längd och fotens avstånd ingår. Derivera relationen med avseende på tiden.</p>",
+    "ledtrad": "<p>Vilken trigonometrisk funktion ger ett samband mellan vinkeln, stegens längd och fotens avstånd till väggen?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -22851,7 +22851,7 @@ window.BANKMATF1 = [
     "typ": "vinkelhastighet för kamera",
     "poang": "0/3/0",
     "t": "<p>En kamera står 5,0 m från en rak löparbana, mitt för en punkt som ligger 10 m före mållinjen. Kameran vrids så att den hela tiden är riktad mot en löpare.</p><p>När löparen passerar mållinjen springer hon med 5,0 m/s. Hur stor är kamerans vinkelhastighet då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara löparens avstånd längs banan från punkten närmast kameran och \\(v\\) kamerans vridningsvinkel.</p></li><li><p>Då</p></li><li><p>\\[\\tan v=\\frac{x}{5}.\\]</p></li><li><p>Derivera:</p></li><li><p>\\[\\sec^2 v\\,v'=\\frac{x'}5.\\]</p></li><li><p>Vid mållinjen är \\(x=10\\) och \\(x'=5\\).</p></li><li><p>Eftersom \\(\\tan v=2\\) är \\(\\sec^2v=1+\\tan^2v=5\\).</p></li><li><p>Alltså</p></li><li><p>\\[5v'=1\\Rightarrow v'=0{,}20.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(0{,}20\\,\\text{rad/s}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens ger sambandet mellan vinkeln och sträckan</p><p>\\(x\\) är löparens avstånd från punkten mitt för kameran, och \\(v\\) är vinkeln som kameran har vridits.</p><div class=\"facit-matte\">\\[\\tan v=\\frac{x}{5{,}0}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><p>Derivatan av \\(\\tan v\\) är \\(\\frac{1}{\\cos^2v}\\), och kedjeregeln ger faktorn \\(\\frac{dv}{dt}\\).</p><div class=\"facit-matte\">\\[\\frac{1}{\\cos^2v}\\cdot\\frac{dv}{dt}=\\frac{1}{5{,}0}\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(\\cos^2v\\) vid mållinjen, där \\(x=10\\) m</p><p>Avståndet från kameran till löparen är \\(\\sqrt{10^2+5{,}0^2}=\\sqrt{125}\\) m.</p><div class=\"facit-matte\">\\[\\cos^2v=\\frac{5{,}0^2}{125}=0{,}20\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dv}{dt}=0{,}20\\cdot\\frac{5{,}0}{5{,}0}=0{,}20\\ \\mathrm{rad/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kamerans vinkelhastighet är 0,20 rad/s.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -22865,7 +22865,7 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "traningsniva": 4,
-    "ledtrad": "<p>Använd \\(\\tan v=x/5\\). När du deriverar \\(\\tan v\\) med avseende på tiden får du \\(\\sec^2(v)\\,dv/dt\\).</p>",
+    "ledtrad": "<p>Vilken trigonometrisk funktion ger ett samband mellan vinkeln, sträckan längs banan och avståndet 5,0 m?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -23450,7 +23450,7 @@ window.BANKMATF1 = [
     "typ": "värdera CAS-resultat för generaliserad integral",
     "poang": "0/2/0",
     "t": "<p>Ett CAS ger värdet \\(-1\\) för en primitiv funktion när du undersöker \\(\\int_1^\\infty \\frac{1}{x^{1/2}}\\,dx\\). Förklara varför man inte kan acceptera detta som integralens värde och avgör om integralen konvergerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En generaliserad integral måste behandlas som ett gränsvärde:</p></li><li><p>\\[\\int_1^R x^{-1/2}dx=2\\sqrt R-2.\\]</p></li><li><p>När \\(R\\to\\infty\\) går uttrycket mot \\(\\infty\\).</p></li><li><p>Integralen <strong>divergerar</strong>.</p></li><li><p>Ett CAS-uttryck för en primitiv funktion ersätter inte konvergensprövningen.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar, eftersom \\(2\\sqrt R-2\\to\\infty\\). CAS-värdet är inte integralens värde.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_1^bx^{-1/2}\\,dx=\\left[2\\sqrt x\\right]_1^b=2\\sqrt b-2\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(2\\sqrt b\\) växer obegränsat, så det finns inget gränsvärde.</p></li><li><p class=\"facit-rubrik\">Förklara verktygets svar</p><p>Ett värde på en primitiv funktion är inte integralens värde. Dessutom är integranden positiv, så integralen kan inte vara negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar, eftersom \\(2\\sqrt b-2\\) växer obegränsat. Värdet \\(-1\\) är därför inte integralens värde.</p></div>",
     "id": "3.13",
     "miniräknare": true,
     "geogebra": false,
@@ -23464,7 +23464,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Bestäm först om du söker lutning, startvärde, ett funktionsvärde eller ett x-värde. Sätt sedan in rätt storhet på rätt plats.</p>",
+    "ledtrad": "<p>Vad blir integralen från 1 till \\(b\\)? Räcker det att veta den primitiva funktionens värde i den undre gränsen?</p>",
     "traningsniva": 4,
     "spel": false,
     "omrTidigare": [
@@ -23508,7 +23508,7 @@ window.BANKMATF1 = [
     "typ": "granska felaktigt CAS-resultat för generaliserad integral",
     "poang": "0/2/0",
     "t": "<p>Ett CAS ger resultatet</p><p>\\[\\int_0^2\\frac{1}{(x-1)^2}\\,dx=-2.\\]</p><p>Förklara varför resultatet inte kan användas som värde på den generaliserade integralen och avgör om integralen konvergerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Integranden går mot oändligheten när \\(x\\to1\\).</p></li><li><p>Integralen måste därför delas upp:</p></li><li><p>\\[\\int_0^1\\frac{dx}{(x-1)^2}+\\int_1^2\\frac{dx}{(x-1)^2}.\\]</p></li><li><p>Redan den första delen divergerar eftersom en primitiv funktion är \\(-1/(x-1)\\), som går mot \\(+\\infty\\) när \\(x\\to1^-\\).</p></li><li><p>Även den andra delen divergerar.</p></li><li><p>Integralen är alltså <strong>divergent</strong>.</p></li><li><div class=\"facit-berakning\"><p>CAS-resultatet kommer av att man formellt satt in ändpunkterna utan att ta hänsyn till att integranden går mot oändligheten vid</p><div class=\"facit-matte\">\\[x=1\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integranden är obegränsad vid \\(x=1\\) och integralen divergerar. Värdet \\(-2\\) är därför fel.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela integralen vid \\(x=1\\)</p><p>Integranden är inte definierad för \\(x=1\\).</p><div class=\"facit-matte\">\\[\\int_0^1\\frac{1}{(x-1)^2}\\,dx+\\int_1^2\\frac{1}{(x-1)^2}\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Undersök den första delen</p><div class=\"facit-matte\">\\[\\int_0^b\\frac{1}{(x-1)^2}\\,dx=\\left[-\\frac{1}{x-1}\\right]_0^b=\\frac{1}{1-b}-1\\]</div><p>När \\(b\\to1^-\\) växer \\(\\frac{1}{1-b}\\) obegränsat. Den första delen divergerar, och då gör hela integralen det.</p></li><li><p class=\"facit-rubrik\">Förklara verktygets svar</p><p>Verktyget har satt in gränserna 0 och 2 direkt i den primitiva funktionen, trots att integranden inte är definierad för \\(x=1\\). Integranden är dessutom positiv, så värdet kan inte vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen divergerar, eftersom integranden är obegränsad nära \\(x=1\\). Värdet \\(-2\\) är därför fel.</p></div>",
     "id": "3.23",
     "miniräknare": true,
     "geogebra": false,
@@ -23522,7 +23522,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Rita området och markera integrationsgränserna. Är det översta minus nedersta, eller behöver intervallet delas vid ett nollställe?</p>",
+    "ledtrad": "<p>Är integranden definierad i hela intervallet? Kan integralen av en positiv funktion vara negativ?</p>",
     "traningsniva": 4,
     "spel": false,
     "omrTidigare": [
@@ -24899,14 +24899,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "analysera maximal tillväxthastighet i logistisk modell",
     "poang": "0/2/0",
-    "t": "<p>En logistisk modell skrivs \\(P'=0{,}16P(1-P/160)\\).</p><p>För vilka positiva värden på \\(P\\) är tillväxthastigheten störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Betrakta högerledet som en andragradsfunktion av \\(P\\): \\(0{,}16P-0{,}00100P^2\\).</p></li><li><p>Parabeln är nedåtvänd och har sitt maximum mitt mellan nollställena 0 och 160.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P=80\\).</p></div>",
+    "t": "<p>Antalet abborrar \\(P\\) i en sjö följer modellen \\(P'=0{,}4P\\left(1-\\frac{P}{2\\,600}\\right)\\).</p><p>Vid vilket antal abborrar är tillväxthastigheten störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst när \\(P=\\frac K2\\)</p><p>Högerledet är en andragradsfunktion av \\(P\\) med nollställena 0 och 2 600. Den har sitt största värde mitt emellan nollställena.</p><div class=\"facit-matte\">\\[P=\\frac{2\\,600}{2}=1\\,300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 300 abborrar.</p></div>",
     "id": "4.359",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Logistisk tillväxt",
     "svarstyp": "numeriskt",
-    "rättSvar": 80,
+    "rättSvar": 1300,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -24915,7 +24915,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Betrakta högerledet som en nedåtvänd andragradsfunktion av \\(P\\). Var ligger dess maximum mellan nollställena?</p>",
+    "ledtrad": "<p>Hur stor är den största möjliga populationen? Vad gäller för högerledets graf mellan sina nollställen?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "forsta_ordningen"
@@ -30170,7 +30170,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En population följer \\(P'=0{,}30P(1-P/1200)\\).</p><p>Bestäm den positiva jämviktsnivån.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Jämvikt betyder</p><div class=\"facit-matte\">\\[P'=0\\].</div></div></li><li><p>Faktorerna ger \\(P=0\\) eller \\(1-P/1200=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> den positiva jämvikten är \\(P=1200\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är \\(P'=0\\)</p><div class=\"facit-matte\">\\[0{,}30P\\left(1-\\frac{P}{1\\,200}\\right)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en av faktorerna är 0</p><p>\\(P=0\\) eller</p><div class=\"facit-matte\">\\[1-\\frac{P}{1\\,200}=0\\]</div><div class=\"facit-matte\">\\[P=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den positiva jämvikten är \\(P=1\\,200\\).</p></div>",
     "id": "4.309",
     "miniräknare": false,
     "geogebra": false,
@@ -30184,7 +30184,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vid jämvikt är förändringshastigheten noll. Sätt högerledet lika med 0. Den positiva jämvikten är när parentesen är noll.</p>",
+    "ledtrad": "<p>Vad är \\(P'\\) när populationen inte förändras?</p>",
     "traningsniva": 2,
     "typ": "bestämma positiv jämviktsnivå i logistisk modell",
     "omrTidigare": [
@@ -37314,14 +37314,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
-    "t": "<p>Radien i en cirkel är 60 cm och ökar med 30 cm/s. Hur snabbt ökar arean just då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}=2\\pi\\cdot60\\cdot30.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11309{,}7\\) cm²/s (avrundat).</p></div>",
+    "t": "<p>En pizzadeg kavlas ut och är hela tiden cirkelformad. Radien ökar med 0,50 cm/s.</p><p>Hur snabbt ökar degens area när radien är 12 cm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot12\\cdot0{,}50=12\\pi\\approx38\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(12\\pi\\) cm²/s, alltså cirka 38 cm²/s.</p></div>",
     "id": "3.246",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
     "svarstyp": "numeriskt",
-    "rättSvar": 11309.733552923255,
+    "rättSvar": 37.69911184307752,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -37330,7 +37330,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -37344,7 +37344,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
     "t": "<p>Radien i en cirkel är 5 cm och ökar med 2 cm/s. Hur snabbt ökar arean just då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}=2\\pi\\cdot5\\cdot2.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(62{,}8319\\) cm²/s (avrundat).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot5\\cdot2=20\\pi\\approx63\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(20\\pi\\) cm²/s, alltså cirka 63 cm²/s.</p></div>",
     "id": "3.247",
     "miniräknare": true,
     "geogebra": false,
@@ -37359,7 +37359,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -37372,8 +37372,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
-    "t": "<p>Radien i en cirkel är 10 cm och ökar med 3 cm/s. Hur snabbt ökar arean just då?</p>",
-    "s": "<div class=\"facit-v2\"><p>Cirkelns area är \\(A=\\pi r^2\\). Derivera med avseende på tiden:</p>\\[A^{\\prime}=2\\pi r r^{\\prime}.\\]<p>Sätt in radien och dess förändringshastighet:</p>\\[A^{\\prime}=2\\pi\\cdot10\\cdot3=60\\pi\\ \\text{cm}^2/\\text{s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\pi\\ \\text{cm}^2/\\text{s}\\).</p></div>",
+    "t": "<p>En cirkelformad isfläck på en damm smälter från kanten. Radien minskar med 3,0 m per dygn.</p><p>Hur snabbt minskar isens area när radien är 10 m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Radien minskar, så \\(\\frac{dr}{dt}\\) är negativ.</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot10\\cdot(-3{,}0)=-60\\pi\\approx-190\\ \\mathrm{m^2/dygn}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean minskar med \\(60\\pi\\) m²/dygn, alltså cirka 190 m²/dygn.</p></div>",
     "id": "3.248",
     "miniräknare": true,
     "geogebra": false,
@@ -37388,11 +37388,11 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på radien? Vilket tecken har radiens derivata när isen smälter?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
-    "svarEnhet": "cm²/s"
+    "svarEnhet": "m²/dygn"
   },
   {
     "kap": 3,
@@ -37400,14 +37400,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
-    "t": "<p>Sidan i en kvadrat är 5 cm och minskar med 0,6 cm/s. Bestäm areans förändringshastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dA}{dt}=2s\\frac{ds}{dt}=2\\cdot5\\cdot(-0{,}6).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\) cm²/s (avrundat).</p></div>",
+    "t": "<p>En kvadrat på en skärm zoomas ut. Sidan är 20 cm och minskar med 0,8 cm/s.</p><p>Bestäm areans förändringshastighet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av sidan</p><div class=\"facit-matte\">\\[A=s^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Sidan minskar, så \\(\\frac{ds}{dt}\\) är negativ.</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\cdot20\\cdot(-0{,}8)=-32\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-32\\) cm²/s. Arean minskar.</p></div>",
     "id": "3.249",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
     "svarstyp": "numeriskt",
-    "rättSvar": -6.0,
+    "rättSvar": -32,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -37416,7 +37416,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=s^2\\), så \\(\\frac{dA}{dt}=2s\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på sidan? Vilket tecken har sidans derivata när sidan minskar?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -37429,7 +37429,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
     "t": "<p>Sidan i en kvadrat är 8 cm och ökar med 0,4 cm/s. Bestäm areans förändringshastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dA}{dt}=2s\\frac{ds}{dt}=2\\cdot8\\cdot(0{,}4).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}4\\) cm²/s (avrundat).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av sidan</p><div class=\"facit-matte\">\\[A=s^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\cdot8\\cdot0{,}4=6{,}4\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,4 cm²/s.</p></div>",
     "id": "3.250",
     "miniräknare": true,
     "geogebra": false,
@@ -37444,7 +37444,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=s^2\\), så \\(\\frac{dA}{dt}=2s\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -37457,7 +37457,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
     "t": "<p>Sidan i en kvadrat är 12 cm och minskar med 0,5 cm/s. Bestäm areans förändringshastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dA}{dt}=2s\\frac{ds}{dt}=2\\cdot12\\cdot(-0{,}5).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12\\) cm²/s (avrundat).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av sidan</p><div class=\"facit-matte\">\\[A=s^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Sidan minskar, så \\(\\frac{ds}{dt}\\) är negativ.</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\cdot12\\cdot(-0{,}5)=-12\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-12\\) cm²/s. Arean minskar.</p></div>",
     "id": "3.251",
     "miniräknare": true,
     "geogebra": false,
@@ -37472,7 +37472,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=s^2\\), så \\(\\frac{dA}{dt}=2s\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på sidan? Vilket tecken har sidans derivata när sidan minskar?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -37484,14 +37484,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
-    "t": "<p>Sidan i en kub är 3 cm och ökar med 4 cm/s. Hur snabbt ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dV}{dt}=3s^2\\frac{ds}{dt}=3\\cdot3^2\\cdot4.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(108\\) cm³/s (avrundat).</p></div>",
+    "t": "<p>En kubformad isbit smälter så att den hela tiden är en kub. Sidan är 3,0 cm och minskar med 0,20 cm/min.</p><p>Hur snabbt minskar volymen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Sidan minskar, så \\(\\frac{ds}{dt}\\) är negativ.</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\cdot3{,}0^2\\cdot(-0{,}20)=-5{,}4\\ \\mathrm{cm^3/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen minskar med 5,4 cm³/min.</p></div>",
     "id": "3.252",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
     "svarstyp": "numeriskt",
-    "rättSvar": 108,
+    "rättSvar": 5.4,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -37500,12 +37500,12 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=s^3\\), så \\(\\frac{dV}{dt}=3s^2\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på sidan? Vilket tecken har sidans derivata när isen smälter?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
   ,
-  "svarEnhet": "cm³/s"
+  "svarEnhet": "cm³/min"
 },
   {
     "kap": 3,
@@ -37514,7 +37514,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
     "t": "<p>Sidan i en kub är 5 cm och ökar med 1 cm/s. Hur snabbt ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dV}{dt}=3s^2\\frac{ds}{dt}=3\\cdot5^2\\cdot1.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75\\) cm³/s (avrundat).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\cdot5^2\\cdot1=75\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med 75 cm³/s.</p></div>",
     "id": "3.253",
     "miniräknare": true,
     "geogebra": false,
@@ -37529,7 +37529,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=s^3\\), så \\(\\frac{dV}{dt}=3s^2\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -37543,7 +37543,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
     "t": "<p>Sidan i en kub är 2 cm och ökar med 0,5 cm/s. Hur snabbt ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dV}{dt}=3s^2\\frac{ds}{dt}=3\\cdot2^2\\cdot0{,}5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\) cm³/s (avrundat).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\cdot2^2\\cdot0{,}5=6\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med 6 cm³/s.</p></div>",
     "id": "3.254",
     "miniräknare": true,
     "geogebra": false,
@@ -37558,7 +37558,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=s^3\\), så \\(\\frac{dV}{dt}=3s^2\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -37572,7 +37572,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
     "t": "<p>Radien i ett klot är 2 cm och ökar med 1 cm/s. Hur snabbt ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi\\cdot2^2\\cdot1.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50{,}2655\\) cm³/s (avrundat).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot2^2\\cdot1=16\\pi\\approx50\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(16\\pi\\) cm³/s, alltså cirka 50 cm³/s.</p></div>",
     "id": "3.255",
     "miniräknare": true,
     "geogebra": false,
@@ -37587,7 +37587,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\), så \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -37600,8 +37600,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
-    "t": "<p>Radien i ett klot är 3 cm och ökar med 0,5 cm/s. Hur snabbt ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi\\cdot3^2\\cdot0{,}5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(56{,}5487\\) cm³/s (avrundat).</p></div>",
+    "t": "<p>En klotformad såpbubbla blåses upp. Radien är 3,0 cm och ökar med 0,5 cm/s.</p><p>Hur snabbt ökar bubblans volym?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot3{,}0^2\\cdot0{,}5=18\\pi\\approx57\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(18\\pi\\) cm³/s, alltså cirka 57 cm³/s.</p></div>",
     "id": "3.256",
     "miniräknare": true,
     "geogebra": false,
@@ -37616,7 +37616,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\), så \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -37629,8 +37629,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
-    "t": "<p>En cylinder har konstant radie 2 cm. Höjden ökar med 3 cm/s. Hur snabbt ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dV}{dt}=\\pi r^2\\frac{dh}{dt}=\\pi\\cdot(2)^2\\cdot3.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(37{,}6991\\) cm³/s (avrundat).</p></div>",
+    "t": "<p>Juice hälls i ett cylinderformat glas med innerradien 2 cm. Ytan stiger med 3 cm/s.</p><p>Hur snabbt ökar juicens volym?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\pi r^2h=\\pi\\cdot2^2\\cdot h=4\\pi h\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot3=12\\pi\\approx38\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(12\\pi\\) cm³/s, alltså cirka 38 cm³/s.</p></div>",
     "id": "3.257",
     "miniräknare": true,
     "geogebra": false,
@@ -37645,7 +37645,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant r. Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Vilken av storheterna i volymformeln är konstant?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -37658,8 +37658,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
-    "t": "<p>En cylinder har konstant radie 0,5 cm. Höjden ökar med 4 cm/s. Hur snabbt ökar volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dV}{dt}=\\pi r^2\\frac{dh}{dt}=\\pi\\cdot(0{,}5)^2\\cdot4.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}1416\\) cm³/s (avrundat).</p></div>",
+    "t": "<p>En cylinderformad spruta har innerradien 0,5 cm. Kolven dras ut med hastigheten 4 cm/s.</p><p>Hur snabbt ökar vätskans volym i sprutan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\pi r^2h=\\pi\\cdot0{,}5^2\\cdot h=0{,}25\\pi h\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}25\\pi\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}25\\pi\\cdot4=\\pi\\approx3{,}1\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(\\pi\\) cm³/s, alltså cirka 3,1 cm³/s.</p></div>",
     "id": "3.258",
     "miniräknare": true,
     "geogebra": false,
@@ -37674,7 +37674,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant r. Derivera med avseende på tiden.</p>",
+    "ledtrad": "<p>Vilken form har vätskan i sprutan? Vilken storhet är konstant?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -37687,7 +37687,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
     "t": "<p>En cirkel har radien 4 cm. Radien förändras med 2 cm/s. Bestäm omkretsens förändringshastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}=2\\pi\\cdot(2).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12{,}5664\\) cm/s (avrundat).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv omkretsen som en funktion av radien</p><div class=\"facit-matte\">\\[O=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot2=4\\pi\\approx12{,}6\\ \\mathrm{cm/s}\\]</div><p>Radien 4 cm påverkar inte svaret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\pi\\) cm/s, alltså cirka 12,6 cm/s.</p></div>",
     "id": "3.259",
     "miniräknare": true,
     "geogebra": false,
@@ -37702,7 +37702,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Omkretsen är \\(O=2\\pi r\\), så \\(\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror omkretsen på radien? Behöver man veta hur stor radien är?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -37716,7 +37716,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter – grundrutin",
     "poang": "1/0/0",
     "t": "<p>En cirkel har radien 7 cm. Radien minskar med 1,0 cm/s. Bestäm omkretsens förändringshastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först sambandet mellan storheterna och derivera med avseende på tiden.</p></li><li><p>\\[\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}=2\\pi\\cdot(-1).\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6{,}2832\\) cm/s (avrundat).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv omkretsen som en funktion av radien</p><div class=\"facit-matte\">\\[O=2\\pi r\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Radien minskar, så \\(\\frac{dr}{dt}\\) är negativ.</p><div class=\"facit-matte\">\\[\\frac{dO}{dt}=2\\pi\\cdot(-1{,}0)=-2\\pi\\approx-6{,}3\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\pi\\) cm/s, alltså cirka \\(-6{,}3\\) cm/s. Omkretsen minskar.</p></div>",
     "id": "3.260",
     "miniräknare": true,
     "geogebra": false,
@@ -37731,7 +37731,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Omkretsen är \\(O=2\\pi r\\), så \\(\\frac{dO}{dt}=2\\pi\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror omkretsen på radien? Vilket tecken har radiens derivata när radien minskar?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -46862,8 +46862,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterad förändringshastighet – grundfall",
     "poang": "1/0/0",
-    "t": "<p>Radien i en cirkel ökar med 30 cm/s. Hur snabbt ökar arean när radien är 60 cm?</p>",
-    "s": "<div class=\"facit-v2\"><p>Cirkelns area är \\(A=\\pi r^2\\). Derivera med avseende på tiden:</p>\\[A^{\\prime}=2\\pi r r^{\\prime}.\\]<p>Sätt in radien och dess förändringshastighet:</p>\\[A^{\\prime}=2\\pi\\cdot60\\cdot30=3600\\pi\\ \\text{cm}^2/\\text{s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3600\\pi\\ \\text{cm}^2/\\text{s}\\).</p></div>",
+    "t": "<p>Ljuset från en strålkastare bildar en cirkel på ett scengolv. Cirkelns radie ökar med 30 cm/s.</p><p>Hur snabbt ökar den belysta arean när radien är 60 cm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot60\\cdot30=3\\,600\\pi\\approx11\\,300\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(3\\,600\\pi\\) cm²/s, alltså cirka 11 300 cm²/s.</p></div>",
     "id": "3.261",
     "miniräknare": true,
     "geogebra": false,
@@ -46877,7 +46877,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=\\pi r^2\\). Derivera med avseende på tiden: \\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror arean på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -46890,7 +46890,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet – grundfall",
     "poang": "1/0/0",
     "t": "<p>Sidan i en kvadrat minskar med 6,0 mm/s. Bestäm areans förändringshastighet i cm²/s när sidan är 5,0 cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Använd samma längdenhet innan du deriverar.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(6{,}0\\text{ mm/s}=0{,}60\\text{ cm/s}\\), alltså \\(ds/dt=-0{,}60\\).</p></li><li><div class=\"facit-matte\">\\[A=s^2\\Rightarrow dA/dt=2s\\,ds/dt\\].</div></li><li><p>\\[2\\cdot5{,}0\\cdot(-0{,}60)=-6{,}0.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\ \\mathrm{cm^2/s}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv hastigheten i cm/s</p><p>6,0 mm är 0,60 cm. Sidan minskar, så derivatan är negativ.</p><div class=\"facit-matte\">\\[\\frac{ds}{dt}=-0{,}60\\ \\mathrm{cm/s}\\]</div></li><li><p class=\"facit-rubrik\">Skriv arean som en funktion av sidan</p><div class=\"facit-matte\">\\[A=s^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\cdot5{,}0\\cdot(-0{,}60)=-6{,}0\\ \\mathrm{cm^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6{,}0\\) cm²/s. Arean minskar.</p></div>",
     "id": "3.262",
     "miniräknare": true,
     "geogebra": false,
@@ -46904,7 +46904,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arean är \\(A=s^2\\), så \\(\\frac{dA}{dt}=2s\\frac{ds}{dt}\\). Skriv om mm/s till cm/s först.</p>",
+    "ledtrad": "<p>Vilken längdenhet passar ihop med cm²/s? Vilket tecken har sidans derivata?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -46917,7 +46917,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet – grundfall",
     "poang": "1/0/0",
     "t": "<p>Sidan i en kub ökar med 4,0 cm/s. Hur snabbt ökar volymen när sidan är 3,0 cm?</p>",
-    "s": "<div class=\"facit-v2\"><p>Volymen är \\(V=s^3\\). Eftersom sidan ändras med tiden får vi</p>\\[\\frac{dV}{dt}=3s^2\\frac{ds}{dt}.\\]<p>Med \\(s=3\\) cm och \\(ds/dt=4\\) cm/s blir det</p>\\[\\frac{dV}{dt}=3\\cdot3^2\\cdot4=108\\ \\text{cm}^3/\\text{s}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med 108 cm³/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3\\cdot3{,}0^2\\cdot4{,}0=108\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med 108 cm³/s.</p></div>",
     "id": "3.263",
     "miniräknare": true,
     "geogebra": false,
@@ -46931,7 +46931,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=s^3\\), så \\(\\frac{dV}{dt}=3s^2\\frac{ds}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på sidan? Vilken regel behövs när sidan i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -46944,7 +46944,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet – grundfall",
     "poang": "1/0/0",
     "t": "<p>Radien i ett klot ökar med 5,0 cm/s. Hur snabbt ökar volymen när radien är 24 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Utgå från</p><div class=\"facit-matte\">\\[V=\\frac43\\pi r^3\\].</div></div></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi\\cdot24^2\\cdot5=11520\\pi.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11520\\pi\\approx36\\,191\\ \\mathrm{cm^3/s}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot24^2\\cdot5{,}0=11\\,520\\pi\\approx36\\,000\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(11\\,520\\pi\\) cm³/s, alltså cirka 36 000 cm³/s.</p></div>",
     "id": "3.264",
     "miniräknare": true,
     "geogebra": false,
@@ -46958,7 +46958,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\frac{4\\pi r^3}{3}\\), så \\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\).</p>",
+    "ledtrad": "<p>Hur beror volymen på radien? Vilken regel behövs när radien i sin tur beror på tiden?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -46971,14 +46971,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterad förändringshastighet – grundfall",
     "poang": "1/0/0",
-    "t": "<p>Vattenvolymen i ett cylinderformat mätglas ökar med 3,0 cm³/s. Radien är konstant 0,50 cm. Hur snabbt stiger vattenytan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> När radien är konstant är</p><div class=\"facit-matte\">\\[V=\\pi r^2h\\].</div></div></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{dV}{dt}=\\pi r^2\\frac{dh}{dt}.\\]</p></li><li><p>\\[3=\\pi(0{,}50)^2\\frac{dh}{dt}=0{,}25\\pi\\frac{dh}{dt}.\\]</p></li><li><p>Alltså \\(dh/dt=12/\\pi\\) cm/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{12}{\\pi}\\approx3{,}82\\ \\mathrm{cm/s}\\)</p></div></div>",
+    "t": "<p>En cylinderformad regntunna har radien 30 cm. Under ett skyfall rinner det ner 9,0 liter vatten per minut i tunnan.</p><p>Hur snabbt stiger vattenytan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv flödet i kubikcentimeter</p><p>9,0 liter är 9 000 cm³.</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=9\\,000\\ \\mathrm{cm^3/min}\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\pi r^2h=\\pi\\cdot30^2\\cdot h=900\\pi h\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=900\\pi\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[9000=900\\pi\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{9\\,000}{900\\pi}\\approx3{,}2\\ \\mathrm{cm/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattenytan stiger med cirka 3,2 cm/min.</p></div>",
     "id": "3.265",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
     "svarstyp": "numeriskt",
-    "rättSvar": 3.819718634205488,
+    "rättSvar": 3.183098861837907,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -46986,11 +46986,11 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant r. Derivera med avseende på tiden. Lös ut \\(dh/dt\\).</p>",
+    "ledtrad": "<p>Vilken av storheterna i volymformeln är konstant? Hur många kubikcentimeter är en liter?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
-    "svarEnhet": "cm/s"
+    "svarEnhet": "cm/min"
   },
   {
     "kap": 3,
@@ -46999,7 +46999,7 @@ window.BANKMATF1 = [
     "typ": "relaterad förändringshastighet – grundfall",
     "poang": "1/0/0",
     "t": "<p>Radien i en cylinder ökar med 70 mm/s. Höjden är konstant 20 cm och radien är 6,0 cm. Hur snabbt ändras volymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Omvandla först</p><div class=\"facit-matte\">\\[70\\text{ mm/s}=7{,}0\\text{ cm/s}\\].</div></div></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V=\\pi r^2h\\), där \\(h\\) är konstant.</p></li><li><p>\\[\\frac{dV}{dt}=2\\pi rh\\frac{dr}{dt}=2\\pi\\cdot6\\cdot20\\cdot7=1680\\pi.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1680\\pi\\approx5\\,278\\ \\mathrm{cm^3/s}\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv hastigheten i cm/s</p><p>70 mm är 7,0 cm.</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=7{,}0\\ \\mathrm{cm/s}\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\pi r^2h=20\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=40\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=40\\pi\\cdot6{,}0\\cdot7{,}0=1\\,680\\pi\\approx5\\,300\\ \\mathrm{cm^3/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen ökar med \\(1\\,680\\pi\\) cm³/s, alltså cirka 5 300 cm³/s.</p></div>",
     "id": "3.266",
     "miniräknare": true,
     "geogebra": false,
@@ -47013,7 +47013,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Volymen är \\(V=\\pi r^2h\\) med konstant h. Derivera med avseende på tiden och skriv om mm/s till cm/s.</p>",
+    "ledtrad": "<p>Vilken av storheterna i volymformeln är konstant? Vilken längdenhet passar bäst?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ],
@@ -47027,7 +47027,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>En cirkels area ökar med konstant hastighet. Är radien då tvungen att öka med konstant hastighet? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Relatera \\(dA/dt\\) till \\(dr/dt\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}.\\]</p></li><li><p>Om \\(dA/dt\\) är konstant får vi \\(dr/dt=(dA/dt)/(2\\pi r)\\).</p></li><li><p>Eftersom \\(r\\) förändras är \\(dr/dt\\) inte konstant.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Sätt uttrycket för förändringshastigheten i relation till den föränderliga storheten.</p></li><li><p class=\"facit-not\">Om storleken beror på radien kan hastigheten normalt inte vara konstant när radien ändras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> nej</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{1}{2\\pi r}\\cdot\\frac{dA}{dt}\\]</div><p>\\(\\frac{dA}{dt}\\) är konstant, men nämnaren blir större när radien växer. Då blir \\(\\frac{dr}{dt}\\) mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, radien ökar allt långsammare.</p></div>",
     "id": "3.267",
     "miniräknare": false,
     "geogebra": false,
@@ -47042,7 +47042,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>\\(\\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}\\). Vad händer med \\(\\frac{dr}{dt}\\) när r växer men \\(\\frac{dA}{dt}\\) är konstant?</p>",
+    "ledtrad": "<p>Vad händer med \\(\\frac{dr}{dt}\\) när radien växer men \\(\\frac{dA}{dt}\\) är konstant?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -47055,7 +47055,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>Ett klots volym minskar med konstant hastighet. Är radien då tvungen att minska med konstant hastighet? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Relatera \\(dV/dt\\) till \\(dr/dt\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}.\\]</p></li><li><p>För konstant \\(dV/dt\\) beror \\(dr/dt\\) på \\(1/r^2\\), alltså ändras radialhastigheten när radien ändras.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Sätt uttrycket för förändringshastigheten i relation till den föränderliga storheten.</p></li><li><p class=\"facit-not\">Om storleken beror på radien kan hastigheten normalt inte vara konstant när radien ändras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> nej</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\frac{dr}{dt}\\)</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{1}{4\\pi r^2}\\cdot\\frac{dV}{dt}\\]</div><p>\\(\\frac{dV}{dt}\\) är konstant, men nämnaren blir mindre när radien minskar. Då ändras radien snabbare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, radien minskar allt snabbare.</p></div>",
     "id": "3.268",
     "miniräknare": false,
     "geogebra": false,
@@ -47070,7 +47070,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>\\(\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}\\). Vad händer med \\(\\frac{dr}{dt}\\) när r ändras men \\(\\frac{dV}{dt}\\) är konstant?</p>",
+    "ledtrad": "<p>Vad händer med \\(\\frac{dr}{dt}\\) när radien ändras men \\(\\frac{dV}{dt}\\) är konstant?</p>",
     "omrTidigare": [
       "derivata_tillampningar"
     ]
@@ -47081,9 +47081,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade hastigheter",
     "poang": "2/0/0",
-    "t": "<p>Arean av en cirkel minskar med 0,55 m²/s. Bestäm \\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\) när radien är 7,5 m.</p>",
+    "t": "<p>Arean av en cirkel minskar med 0,55 m²/s. Bestäm \\(\\dfrac{dr}{dt}\\) när radien är 7,5 m.</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\pi r^2\\Rightarrow\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=2\\pi r\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\].</div></li><li><p>\\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=\\dfrac{-0{,}55}{2\\pi\\cdot7{,}5}\\approx-0{,}012\\) m/s \\(=-1{,}2\\) cm/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1,2 cm/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av radien</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Arean minskar, så \\(\\frac{dA}{dt}=-0{,}55\\) m²/s.</p><div class=\"facit-matte\">\\[-0{,}55=2\\pi\\cdot7{,}5\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=-\\frac{0{,}55}{15\\pi}\\approx-0{,}0117\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dr}{dt}\\approx-1{,}2\\) cm/s.</p></div>",
     "id": "3.289",
     "miniräknare": true,
     "geogebra": false,
@@ -47096,7 +47096,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera \\(A=\\pi r^2\\) med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur beror arean på radien? Vilket tecken har areans derivata?</p>",
     "traningsniva": 2,
     "svarEnhet": "cm/s"
   },
@@ -47108,7 +47108,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Radien i en cirkel ökar med 12 mm/h. Hur snabbt ökar arean när arean är 25 cm²?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(r=\\sqrt{25/\\pi}\\approx2{,}82\\) cm och \\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=1{,}2\\) cm/h.</p></li><li><div class=\"facit-matte\">\\[\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=2\\pi r\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\approx2\\pi\\cdot2{,}82\\cdot1{,}2\\approx21\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 21 cm²/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[\\pi r^2=25\\]</div><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{25}{\\pi}}\\approx2{,}82\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Radien ökar med 12 mm/h, alltså 1,2 cm/h.</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}\\approx2\\pi\\cdot2{,}82\\cdot1{,}2\\approx21\\ \\mathrm{cm^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 21 cm²/h.</p></div>",
     "id": "3.290",
     "miniräknare": true,
     "geogebra": false,
@@ -47121,7 +47121,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm radien ur arean. Se upp med enheterna.</p>",
+    "ledtrad": "<p>Hur stor är radien när arean är 25 cm²? Vilken längdenhet passar bäst?</p>",
     "traningsniva": 3,
     "svarEnhet": "cm²/h"
   },
@@ -47132,7 +47132,7 @@ window.BANKMATF1 = [
     "typ": "relaterade hastigheter",
     "poang": "2/0/0",
     "t": "<p>Arean av en kvadrat ökar med 1,00 m²/min. Hur snabbt ökar sidan när sidan är 25 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=x^2\\Rightarrow\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=2x\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}\\].</div></li><li><div class=\"facit-matte\">\\[\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=\\dfrac{1{,}00}{2\\cdot0{,}25}=2{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 m/min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av sidan</p><div class=\"facit-matte\">\\[A=s^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Sidan är 25 cm, alltså 0,25 m.</p><div class=\"facit-matte\">\\[1{,}00=2\\cdot0{,}25\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{1{,}00}{0{,}50}=2{,}0\\ \\mathrm{m/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan ökar med 2,0 m/min.</p></div>",
     "id": "3.291",
     "miniräknare": true,
     "geogebra": false,
@@ -47145,7 +47145,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera \\(A=x^2\\) med avseende på tiden och räkna i meter.</p>",
+    "ledtrad": "<p>Hur beror arean på sidan? Vilken längdenhet passar ihop med m²/min?</p>",
     "traningsniva": 2,
     "svarEnhet": "m/min"
   },
@@ -47155,8 +47155,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade hastigheter",
     "poang": "1/1/0",
-    "t": "<p>Den totala begränsningsarean av en kub minskar med 9,0 cm²/s. Bestäm \\(\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}\\) för kubens sida \\(x\\) när volymen är 125 cm³.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V=125\\Rightarrow x=5{,}0\\) cm.</p></li><li><div class=\"facit-matte\">\\[A=6x^2\\Rightarrow\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=12x\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}\\].</div></li><li><div class=\"facit-matte\">\\[\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=\\dfrac{-9{,}0}{12\\cdot5{,}0}=-0{,}15\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −0,15 cm/s</p></div>",
+    "t": "<p>Den totala begränsningsarean av en kub minskar med 9,0 cm²/s. Bestäm \\(\\dfrac{dx}{dt}\\) för kubens sida \\(x\\) när volymen är 125 cm³.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sidan</p><div class=\"facit-matte\">\\[x^3=125\\]</div><div class=\"facit-matte\">\\[x=5{,}0\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skriv begränsningsarean som en funktion av sidan</p><p>Kuben har sex kvadratiska sidoytor.</p><div class=\"facit-matte\">\\[A=6x^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=12x\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Arean minskar, så \\(\\frac{dA}{dt}=-9{,}0\\) cm²/s.</p><div class=\"facit-matte\">\\[-9{,}0=12\\cdot5{,}0\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=-\\frac{9{,}0}{60}=-0{,}15\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dx}{dt}=-0{,}15\\) cm/s.</p></div>",
     "id": "3.292",
     "miniräknare": true,
     "geogebra": false,
@@ -47169,7 +47169,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En kub har sex sidoytor. Bestäm sidan ur volymen.</p>",
+    "ledtrad": "<p>Hur lång är kubens sida? Hur beror den totala begränsningsarean på sidan?</p>",
     "traningsniva": 3,
     "svarEnhet": "cm/s"
   },
@@ -47180,7 +47180,7 @@ window.BANKMATF1 = [
     "typ": "relaterade hastigheter",
     "poang": "0/2/0",
     "t": "<p>En kub har volymen 0,125 m³, och volymen ökar med 0,25 m³/h. Hur snabbt ökar kubens totala begränsningsarea?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x=\\sqrt[3]{0{,}125}=0{,}5\\) m.</p></li><li><p>\\(V=x^3\\Rightarrow\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=\\dfrac{0{,}25}{3\\cdot0{,}5^2}=\\dfrac13\\) m/h.</p></li><li><div class=\"facit-matte\">\\[A=6x^2\\Rightarrow\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=12x\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=12\\cdot0{,}5\\cdot\\dfrac13=2{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 m²/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sidan</p><div class=\"facit-matte\">\\[x^3=0{,}125\\]</div><div class=\"facit-matte\">\\[x=0{,}50\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hur snabbt sidan ökar</p><div class=\"facit-matte\">\\[V=x^3\\]</div><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3x^2\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[0{,}25=3\\cdot0{,}50^2\\cdot\\frac{dx}{dt}=0{,}75\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=\\frac13\\ \\mathrm{m/h}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hur snabbt begränsningsarean ökar</p><div class=\"facit-matte\">\\[A=6x^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=12x\\cdot\\frac{dx}{dt}=12\\cdot0{,}50\\cdot\\frac13=2{,}0\\ \\mathrm{m^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Begränsningsarean ökar med 2,0 m²/h.</p></div>",
     "id": "3.293",
     "miniräknare": true,
     "geogebra": false,
@@ -47193,7 +47193,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gå via kubens sida: bestäm först hur snabbt sidan växer.</p>",
+    "ledtrad": "<p>Hur snabbt ökar kubens sida? Hur beror begränsningsarean på sidan?</p>",
     "traningsniva": 3,
     "svarEnhet": "m²/h"
   },
@@ -47203,9 +47203,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "relaterade hastigheter",
     "poang": "1/1/0",
-    "t": "<p>En sfärisk ballong har volymen 50 liter. Genom ett litet hål minskar volymen med 0,75 liter per minut. Bestäm \\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\) i detta ögonblick.</p>",
+    "t": "<p>En sfärisk ballong har volymen 50 liter. Genom ett litet hål minskar volymen med 0,75 liter per minut. Bestäm \\(\\dfrac{dr}{dt}\\) i detta ögonblick.</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna i dm: \\(V=\\tfrac43\\pi r^3=50\\Rightarrow r\\approx2{,}285\\) dm.</p></li><li><p>\\(\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=4\\pi r^2\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\Rightarrow\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=\\dfrac{-0{,}75}{4\\pi\\cdot2{,}285^2}\\approx-0{,}011\\) dm/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1,1 mm/min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><p>En liter är 1 dm³.</p><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=50\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{150}{4\\pi}}\\approx2{,}285\\ \\mathrm{dm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Volymen minskar, så \\(\\frac{dV}{dt}=-0{,}75\\) dm³/min.</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx-\\frac{0{,}75}{4\\pi\\cdot2{,}285^2}\\approx-0{,}0114\\ \\mathrm{dm/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dr}{dt}\\approx-1{,}1\\) mm/min.</p></div>",
     "id": "3.294",
     "miniräknare": true,
     "geogebra": false,
@@ -47218,7 +47218,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>1 liter är 1 dm³. Bestäm radien ur volymen.</p>",
+    "ledtrad": "<p>Vilken längdenhet passar ihop med liter? Hur stor är radien när volymen är 50 liter?</p>",
     "traningsniva": 3,
     "svarEnhet": "mm/min"
   },
@@ -47230,7 +47230,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Vatten rinner ner i ett cylinderformat mätglas med radien 0,50 cm med hastigheten 3,0 cm³/s. Hur snabbt stiger vattenytan när vattnet står 7,0 cm högt?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V=\\pi r^2h=0{,}25\\pi h\\Rightarrow\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=0{,}25\\pi\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\].</div></li><li><p>\\(\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}=\\dfrac{3{,}0}{0{,}25\\pi}\\approx3{,}8\\) cm/s.</p></li><li><p>Höjden 7,0 cm påverkar inte svaret, eftersom glaset är lika brett överallt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3,8 cm/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\pi r^2h=\\pi\\cdot0{,}50^2\\cdot h=0{,}25\\pi h\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}25\\pi\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[3{,}0=0{,}25\\pi\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{3{,}0}{0{,}25\\pi}\\approx3{,}8\\ \\mathrm{cm/s}\\]</div><p>Höjden 7,0 cm påverkar inte svaret, eftersom glaset är lika brett överallt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattenytan stiger med cirka 3,8 cm/s.</p></div>",
     "id": "3.295",
     "miniräknare": true,
     "geogebra": false,
@@ -47244,7 +47244,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uttryck volymen som funktion av höjden. Behöver du verkligen höjden 7,0 cm?</p>",
+    "ledtrad": "<p>Hur beror volymen på höjden? Behövs höjden 7,0 cm?</p>",
     "traningsniva": 2,
     "svarEnhet": "cm/s"
   },
@@ -47256,7 +47256,7 @@ window.BANKMATF1 = [
     "poang": "0/2/1",
     "t": "<p>En konformad vas står med spetsen nedåt. Vasens höjd är dubbelt så stor som öppningens diameter. Man fyller på vatten med 30 cm³/s. Hur snabbt stiger vattenytan när vattnet står 5,0 cm högt?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vattnet bildar en mindre kon med samma form: höjden är fyra gånger radien,</p><div class=\"facit-matte\">\\[r=\\dfrac h4\\].</div></div></li><li><div class=\"facit-matte\">\\[V=\\dfrac{\\pi r^2h}{3}=\\dfrac{\\pi h^3}{48}\\Rightarrow\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=\\dfrac{\\pi h^2}{16}\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\].</div></li><li><div class=\"facit-matte\">\\[\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}=\\dfrac{30\\cdot16}{\\pi\\cdot5{,}0^2}\\approx6{,}1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 6,1 cm/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><p>Höjden är dubbelt så stor som diametern, alltså fyra gånger så stor som radien.</p><div class=\"facit-matte\">\\[r=\\frac h4\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot\\left(\\frac h4\\right)^2\\cdot h=\\frac{\\pi h^3}{48}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{\\pi h^2}{16}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[30=\\frac{\\pi\\cdot5{,}0^2}{16}\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{30\\cdot16}{25\\pi}\\approx6{,}1\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattenytan stiger med cirka 6,1 cm/s.</p></div>",
     "id": "3.296",
     "miniräknare": true,
     "geogebra": false,
@@ -47270,7 +47270,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uttryck radien i höjden med hjälp av likformighet, så att volymen bara beror på \\(h\\).</p>",
+    "ledtrad": "<p>Hur många gånger så stor som radien är höjden? Hur kan volymen skrivas med bara höjden \\(h\\)?</p>",
     "traningsniva": 4,
     "svarEnhet": "cm/s"
   },
@@ -47282,7 +47282,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p><ol type=\"a\"><li>Hur snabbt ökar kubens sida?</li><li>Hur snabbt ökar klotets radie?</li></ol>",
     "kgInstruktion": "a) Avrunda till två värdesiffror. b) Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V=x^3\\Rightarrow\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=\\dfrac{4{,}0}{3\\cdot12^2}\\approx0{,}0093\\) cm/s \\(=93\\) µm/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 93 µm/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Klotets volym är \\(12^3=1\\,728\\) cm³, så \\(r=\\sqrt[3]{\\dfrac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\) cm.</p></li><li><p>\\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=\\dfrac{4{,}0}{4\\pi r^2}\\approx0{,}0057\\) cm/s \\(=57\\) µm/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 57 µm/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[4{,}0=3\\cdot12^2\\cdot\\frac{ds}{dt}=432\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{4{,}0}{432}\\approx0{,}0093\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan ökar med cirka 0,093 mm/s, alltså 93 µm/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm klotets radie</p><div class=\"facit-matte\">\\[V=12^3=1\\,728\\ \\mathrm{cm^3}\\]</div><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=1\\,728\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac{4{,}0}{4\\pi\\cdot7{,}44^2}\\approx0{,}0057\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,057 mm/s, alltså 57 µm/s.</p></div></div></div>",
     "id": "3.297",
     "miniräknare": true,
     "geogebra": false,
@@ -47321,8 +47321,8 @@ window.BANKMATF1 = [
         "fraga": "Hur snabbt ökar kubens sida?",
         "t": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p><p>Hur snabbt ökar kubens sida?</p>",
         "kgInstruktion": "Avrunda till två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V=x^3\\Rightarrow\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}=\\dfrac{4{,}0}{3\\cdot12^2}\\approx0{,}0093\\) cm/s \\(=93\\) µm/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 93 µm/s</p></div>",
-        "ledtrad": "<p>Derivera \\(V=x^3\\). 1 cm = 10 000 µm.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[4{,}0=3\\cdot12^2\\cdot\\frac{ds}{dt}=432\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{4{,}0}{432}\\approx0{,}0093\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan ökar med cirka 0,093 mm/s, alltså 93 µm/s.</p></div>",
+        "ledtrad": "<p>Hur beror kubens volym på sidan?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -47332,13 +47332,13 @@ window.BANKMATF1 = [
         "fraga": "Hur snabbt ökar klotets radie?",
         "t": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p><p>Hur snabbt ökar klotets radie?</p>",
         "kgInstruktion": "Avrunda till två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Klotets volym är \\(12^3=1\\,728\\) cm³, så \\(r=\\sqrt[3]{\\dfrac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\) cm.</p></li><li><p>\\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=\\dfrac{4{,}0}{4\\pi r^2}\\approx0{,}0057\\) cm/s \\(=57\\) µm/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 57 µm/s</p></div>",
-        "ledtrad": "<p>Bestäm klotets radie ur volymen \\(12^3\\) cm³.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm klotets radie</p><div class=\"facit-matte\">\\[V=12^3=1\\,728\\ \\mathrm{cm^3}\\]</div><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=1\\,728\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac{4{,}0}{4\\pi\\cdot7{,}44^2}\\approx0{,}0057\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,057 mm/s, alltså 57 µm/s.</p></div>",
+        "ledtrad": "<p>Hur stor är klotets volym? Vilken radie ger den volymen?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Derivera volymformlerna med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur beror varje volym på sidan eller radien? Vad vet man om klotets volym?</p>",
     "traningsniva": 3
   },
   {
@@ -47349,7 +47349,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><ol type=\"a\"><li>Hur snabbt ökar arean innanför vågen efter 2,0 s?</li><li>Hur snabbt ökar arean innanför vågen efter 4,0 s?</li></ol>",
     "kgInstruktion": "a) Avrunda till två värdesiffror. b) Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(r=t\\), så \\(\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=2\\pi r\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=2\\pi\\cdot2{,}0\\cdot1{,}0\\approx13\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 13 m²/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(r=4{,}0\\) m: \\(\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=2\\pi\\cdot4{,}0\\cdot1{,}0\\approx25\\).</p></li><li><p>Areaökningen växer alltså med tiden trots att vågen rör sig med konstant fart.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 25 m²/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot2{,}0=2{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot2{,}0\\cdot1{,}0=4\\pi\\approx12{,}6\\ \\mathrm{m^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 13 m²/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot4{,}0=4{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4{,}0\\cdot1{,}0=8\\pi\\approx25\\ \\mathrm{m^2/s}\\]</div><p>Arean ökar allt snabbare trots att vågens fart är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 25 m²/s.</p></div></div></div>",
     "id": "3.298",
     "miniräknare": true,
     "geogebra": false,
@@ -47383,9 +47383,9 @@ window.BANKMATF1 = [
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p>",
     "spelDelar": [{"etikett": "a", "fraga": "Hur snabbt ökar arean innanför vågen efter 2,0 s?", "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><p>Hur snabbt ökar arean innanför vågen efter 2,0 s?</p>",
-"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(r=t\\), så \\(\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=2\\pi r\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=2\\pi\\cdot2{,}0\\cdot1{,}0\\approx13\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 13 m²/s</p></div>", "ledtrad": "<p>Hur stor är radien efter 2,0 s?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 1}, {"etikett": "b", "fraga": "Hur snabbt ökar arean innanför vågen efter 4,0 s?", "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><p>Hur snabbt ökar arean innanför vågen efter 4,0 s?</p>",
-"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(r=4{,}0\\) m: \\(\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=2\\pi\\cdot4{,}0\\cdot1{,}0\\approx25\\).</p></li><li><p>Areaökningen växer alltså med tiden trots att vågen rör sig med konstant fart.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 25 m²/s</p></div>", "ledtrad": "<p>Hur stor är radien efter 4,0 s?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 1}],
-    "ledtrad": "<p>Derivera \\(A=\\pi r^2\\) med avseende på tiden.</p>",
+"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot2{,}0=2{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot2{,}0\\cdot1{,}0=4\\pi\\approx12{,}6\\ \\mathrm{m^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 13 m²/s.</p></div>", "ledtrad": "<p>Hur långt har vågen hunnit efter 2,0 s?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 1}, {"etikett": "b", "fraga": "Hur snabbt ökar arean innanför vågen efter 4,0 s?", "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><p>Hur snabbt ökar arean innanför vågen efter 4,0 s?</p>",
+"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot4{,}0=4{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4{,}0\\cdot1{,}0=8\\pi\\approx25\\ \\mathrm{m^2/s}\\]</div><p>Arean ökar allt snabbare trots att vågens fart är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 25 m²/s.</p></div>", "ledtrad": "<p>Hur långt har vågen hunnit efter 4,0 s?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 1}],
+    "ledtrad": "<p>Hur stor är radien vid de två tidpunkterna?</p>",
     "traningsniva": 1
   },
   {
@@ -47394,9 +47394,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "relaterade hastigheter",
     "poang": "2/0/0",
-    "t": "<p>En klotformad vattenmelon med radien 15 cm har glömts på en hylla. Radien minskar med 0,70 cm per vecka. Bestäm \\(\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}\\) i detta ögonblick.</p>",
+    "t": "<p>En klotformad vattenmelon med radien 15 cm har glömts på en hylla. Radien minskar med 0,70 cm per vecka. Bestäm \\(\\dfrac{dV}{dt}\\) i detta ögonblick.</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V=\\tfrac43\\pi r^3\\Rightarrow\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=4\\pi r^2\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=4\\pi\\cdot15^2\\cdot(-0{,}70)\\approx-2\\,000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka −2 000 cm³/vecka</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klotets volym som en funktion av radien</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Radien minskar, så \\(\\frac{dr}{dt}=-0{,}70\\) cm/vecka.</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi\\cdot15^2\\cdot(-0{,}70)=-630\\pi\\approx-2\\,000\\ \\mathrm{cm^3/vecka}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dV}{dt}\\approx-2\\,000\\) cm³/vecka.</p></div>",
     "id": "3.299",
     "miniräknare": true,
     "geogebra": false,
@@ -47409,7 +47409,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Derivera klotets volymformel med avseende på tiden.</p>",
+    "ledtrad": "<p>Hur beror volymen på radien? Vilket tecken har radiens derivata?</p>",
     "traningsniva": 2,
     "svarEnhet": "cm³/vecka"
   },
@@ -47421,7 +47421,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Luft pumpas in i en sfärisk ballong med hastigheten \\(6\\pi\\) m³/min. Hur snabbt ökar ballongens area när radien är 2,0 m?</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=4\\pi r^2\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\Rightarrow\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=\\dfrac{6\\pi}{4\\pi\\cdot4}=\\dfrac38\\) m/min.</p></li><li><div class=\"facit-matte\">\\[A=4\\pi r^2\\Rightarrow\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=8\\pi r\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=8\\pi\\cdot2\\cdot\\dfrac38=6\\pi\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\pi\\) m²/min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm hur snabbt radien ökar</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}\\]</div><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[6\\pi=4\\pi\\cdot2{,}0^2\\cdot\\frac{dr}{dt}=16\\pi\\cdot\\frac{dr}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac{6}{16}=\\frac38\\ \\mathrm{m/min}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hur snabbt arean ökar</p><div class=\"facit-matte\">\\[A=4\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=8\\pi r\\cdot\\frac{dr}{dt}=8\\pi\\cdot2{,}0\\cdot\\frac38=6\\pi\\ \\mathrm{m^2/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med \\(6\\pi\\) m²/min.</p></div>",
     "id": "3.300",
     "miniräknare": false,
     "geogebra": false,
@@ -47434,7 +47434,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först hur snabbt radien växer. Använd sedan areaformeln.</p>",
+    "ledtrad": "<p>Hur snabbt ökar radien? Hur beror klotets area på radien?</p>",
     "traningsniva": 3,
     "svarEnhet": "m²/min"
   },
@@ -47446,7 +47446,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Olja från ett läckande fartyg bildar en cirkulär fläck med den konstanta tjockleken 6,0 cm. När diametern är 300 m ökar den med 4,0 m/h. Hur snabbt läcker oljan ut då?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V=0{,}060\\cdot\\pi r^2\\), där \\(r=150\\) m och \\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=2{,}0\\) m/h.</p></li><li><div class=\"facit-matte\">\\[\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=0{,}060\\cdot2\\pi r\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=0{,}060\\cdot2\\pi\\cdot150\\cdot2{,}0\\approx110\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 110 m³/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av radien</p><p>Fläcken är en mycket låg cylinder med höjden 0,060 m.</p><div class=\"facit-matte\">\\[V=0{,}060\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}12\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Radien är hälften av diametern, alltså 150 m. Den ökar med 2,0 m/h.</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=0{,}12\\pi\\cdot150\\cdot2{,}0=36\\pi\\approx113\\ \\mathrm{m^3/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oljan läcker ut med cirka 110 m³/h.</p></div>",
     "id": "3.301",
     "miniräknare": true,
     "geogebra": false,
@@ -47459,7 +47459,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Fläcken är en mycket platt cylinder. Diametern ökar dubbelt så snabbt som radien.</p>",
+    "ledtrad": "<p>Vilken geometrisk form har fläcken? Hur snabbt ökar radien när diametern ökar med 4,0 m/h?</p>",
     "traningsniva": 3,
     "svarEnhet": "m³/h"
   },
@@ -47471,7 +47471,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>Vete rinner ut ur en silo med konstant hastighet och bildar en konformad hög. Högens bottenradie är hela tiden tre gånger så stor som höjden. Efter 1,0 minut är högen 20 cm hög. Hur snabbt ökar höjden då?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=3h\\Rightarrow V=\\dfrac{\\pi(3h)^2h}{3}=3\\pi h^3\\].</div></li><li><p>Efter 1,0 min är \\(V=3\\pi\\cdot0{,}20^3\\) m³, så flödet är \\(\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=3\\pi\\cdot0{,}20^3\\) m³/min.</p></li><li><p>\\(\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=9\\pi h^2\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\Rightarrow\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}=\\dfrac{3\\pi\\cdot0{,}008}{9\\pi\\cdot0{,}04}\\approx0{,}067\\) m/min \\(\\approx1{,}1\\) mm/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,1 mm/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[r=3h\\]</div><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac{\\pi\\cdot(3h)^2\\cdot h}{3}=3\\pi h^3\\]</div></li><li><p class=\"facit-rubrik\">Bestäm flödet</p><p>Efter 1,0 minut är höjden 20 cm.</p><div class=\"facit-matte\">\\[V=3\\pi\\cdot20^3=24\\,000\\pi\\ \\mathrm{cm^3}\\]</div><p>Flödet är konstant.</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=24\\,000\\pi\\ \\mathrm{cm^3/min}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=9\\pi h^2\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[24\\,000\\pi=9\\pi\\cdot20^2\\cdot\\frac{dh}{dt}=3\\,600\\pi\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=\\frac{24\\,000}{3\\,600}\\approx6{,}7\\ \\mathrm{cm/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjden ökar med cirka 6,7 cm/min, alltså 1,1 mm/s.</p></div>",
     "id": "3.302",
     "miniräknare": true,
     "geogebra": false,
@@ -47485,7 +47485,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Det konstanta flödet får du ur högens volym efter 1,0 minut.</p>",
+    "ledtrad": "<p>Hur kan flödet bestämmas ur högens volym efter 1,0 minut? Hur kan volymen skrivas med bara höjden?</p>",
     "traningsniva": 5,
     "svarEnhet": "mm/s"
   },
@@ -47495,9 +47495,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "relaterade hastigheter",
     "poang": "0/2/1",
-    "t": "<span class=\"fig\"><svg width=\"380\" height=\"210\" viewBox=\"0 0 380 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett tråg format som ett prisma. Gaveln är en likbent triangel med spetsen nedåt, bredden 3,0 m upptill och djupet 4,0 m. Tråget är 10,0 m långt. Vattnet står 1,0 m över botten.\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\"/><g transform=\"translate(44,0)\"><polygon points=\"40,40 130,40 85,190\" fill=\"none\" stroke=\"#172033\" stroke-width=\"1.8\"/><polygon points=\"200,15 290,15 245,165\" fill=\"none\" stroke=\"#172033\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"40\" y1=\"40\" x2=\"200\" y2=\"15\" stroke=\"#172033\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"40\" x2=\"290\" y2=\"15\" stroke=\"#172033\" stroke-width=\"1.5\"/><line x1=\"85\" y1=\"190\" x2=\"245\" y2=\"165\" stroke=\"#172033\" stroke-width=\"1.5\"/><polygon points=\"73.75,152.5 96.25,152.5 85,190\" fill=\"#5aa0e6\" fill-opacity=\"0.55\" stroke=\"#2f78c4\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"22\" y2=\"190\" stroke=\"#172033\" stroke-width=\"1\"/><text x=\"16\" y=\"120\" text-anchor=\"end\" font-size=\"13\" fill=\"#172033\">4,0 m</text><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"#172033\">3,0 m</text><text x=\"214\" y=\"196\" font-size=\"13\" fill=\"#172033\">10,0 m</text><line x1=\"104\" y1=\"152.5\" x2=\"104\" y2=\"190\" stroke=\"#2f78c4\" stroke-width=\"1\"/><text x=\"110\" y=\"177\" font-size=\"12\" fill=\"#2f78c4\">1,0 m</text></g></svg></span><p>Ett tråg har formen av ett prisma, 10,0 m långt. Gaveln är en likbent triangel med spetsen nedåt, 3,0 m bred upptill och 4,0 m djup. Vatten rinner ut i botten med 5,0 m³/min. Bestäm \\(\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\) när vattnet står 1,0 m över botten.</p>",
+    "t": "<span class=\"fig\"><svg width=\"380\" height=\"210\" viewBox=\"0 0 380 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett tråg format som ett prisma. Gaveln är en likbent triangel med spetsen nedåt, bredden 3,0 m upptill och djupet 4,0 m. Tråget är 10,0 m långt. Vattnet står 1,0 m över botten.\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\"/><g transform=\"translate(44,0)\"><polygon points=\"40,40 130,40 85,190\" fill=\"none\" stroke=\"#172033\" stroke-width=\"1.8\"/><polygon points=\"200,15 290,15 245,165\" fill=\"none\" stroke=\"#172033\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"40\" y1=\"40\" x2=\"200\" y2=\"15\" stroke=\"#172033\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"40\" x2=\"290\" y2=\"15\" stroke=\"#172033\" stroke-width=\"1.5\"/><line x1=\"85\" y1=\"190\" x2=\"245\" y2=\"165\" stroke=\"#172033\" stroke-width=\"1.5\"/><polygon points=\"73.75,152.5 96.25,152.5 85,190\" fill=\"#5aa0e6\" fill-opacity=\"0.55\" stroke=\"#2f78c4\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"22\" y2=\"190\" stroke=\"#172033\" stroke-width=\"1\"/><text x=\"16\" y=\"120\" text-anchor=\"end\" font-size=\"13\" fill=\"#172033\">4,0 m</text><text x=\"85\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"#172033\">3,0 m</text><text x=\"214\" y=\"196\" font-size=\"13\" fill=\"#172033\">10,0 m</text><line x1=\"104\" y1=\"152.5\" x2=\"104\" y2=\"190\" stroke=\"#2f78c4\" stroke-width=\"1\"/><text x=\"110\" y=\"177\" font-size=\"12\" fill=\"#2f78c4\">1,0 m</text></g></svg></span><p>Ett tråg har formen av ett prisma, 10,0 m långt. Gaveln är en likbent triangel med spetsen nedåt, 3,0 m bred upptill och 4,0 m djup. Vatten rinner ut i botten med 5,0 m³/min. Bestäm \\(\\dfrac{dh}{dt}\\) när vattnet står 1,0 m över botten.</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2\"><p>Likformighet ger vattenytans bredd \\(3h/4\\). Vattnets volym är gavelarean gånger längden:</p>\\[V=\\frac12\\cdot\\frac{3h}{4}\\cdot h\\cdot10=\\frac{15h^2}{4}.\\]<p>Derivera med avseende på tiden:</p>\\[\\frac{dV}{dt}=7{,}5h\\frac{dh}{dt}.\\]<p>Volymen minskar med 5,0 m³/min. Vid h=1,0 m blir därför</p>\\[\\frac{dh}{dt}=\\frac{-5{,}0}{7{,}5\\cdot1{,}0}\\approx-0{,}67\\text{ m/min}.\\]<p>Vattennivån sjunker med cirka 0,67 m/min.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{dh}{dt}\\approx-0{,}67\\) m/min. Vattennivån sjunker med ungefär 0,67 m/min.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger vattenytans bredd</p><div class=\"facit-matte\">\\[\\frac bh=\\frac{3{,}0}{4{,}0}\\]</div><div class=\"facit-matte\">\\[b=0{,}75h\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av djupet</p><div class=\"facit-matte\">\\[V=\\frac{b\\cdot h}{2}\\cdot10{,}0=\\frac{0{,}75h^2}{2}\\cdot10{,}0=3{,}75h^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=7{,}5h\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Volymen minskar, så \\(\\frac{dV}{dt}=-5{,}0\\) m³/min.</p><div class=\"facit-matte\">\\[-5{,}0=7{,}5\\cdot1{,}0\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=-\\frac{5{,}0}{7{,}5}\\approx-0{,}67\\ \\mathrm{m/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dh}{dt}\\approx-0{,}67\\) m/min. Vattennivån sjunker.</p></div>",
     "id": "3.303",
     "miniräknare": true,
     "geogebra": false,
@@ -47511,7 +47511,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd likformighet för att uttrycka vattenytans bredd i djupet \\(h\\).</p>",
+    "ledtrad": "<p>Hur bred är vattenytan jämfört med djupet \\(h\\)? Hur kan volymen skrivas med bara \\(h\\)?</p>",
     "traningsniva": 4,
     "svarEnhet": "m/min"
   },
@@ -47521,9 +47521,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "vätska i kon",
     "poang": "1/3/0",
-    "t": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p><ol type=\"a\"><li>Bestäm \\(\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\) när vattnet står 5,0 m högt.</li><li>Bestäm \\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\) för vattenytans radie när vattnet står 5,0 m högt.</li></ol>",
+    "t": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p><ol type=\"a\"><li>Bestäm \\(\\dfrac{dh}{dt}\\) när vattnet står 5,0 m högt.</li><li>Bestäm \\(\\dfrac{dr}{dt}\\) för vattenytans radie när vattnet står 5,0 m högt.</li></ol>",
     "kgInstruktion": "a) Avrunda till två värdesiffror. b) Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Likformighet: \\(r=\\dfrac{3}{8}h\\), så \\(V=\\dfrac{\\pi}{3}\\left(\\dfrac{3h}{8}\\right)^2h=\\dfrac{3\\pi h^3}{64}\\).</p></li><li><p>\\(\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=\\dfrac{9\\pi h^2}{64}\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\Rightarrow\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}=\\dfrac{-0{,}20\\cdot64}{9\\pi\\cdot25}\\approx-0{,}018\\) m/h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka −1,8 cm/h</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\dfrac38h\\],</div></li><li><p>\\(V=\\dfrac{3\\pi h^3}{64}\\) och \\(\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}=\\dfrac{-0{,}20\\cdot64}{9\\pi\\cdot25}\\approx-0{,}0181\\) m/h.</p></li><li><p>\\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=\\dfrac38\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\approx-0{,}0068\\) m/h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka −0,68 cm/h</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[\\frac rh=\\frac{3{,}0}{8{,}0}\\]</div><div class=\"facit-matte\">\\[r=\\frac{3h}{8}\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot\\left(\\frac{3h}{8}\\right)^2\\cdot h=\\frac{3\\pi h^3}{64}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{9\\pi h^2}{64}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Volymen minskar, så \\(\\frac{dV}{dt}=-0{,}20\\) m³/h.</p><div class=\"facit-matte\">\\[-0{,}20=\\frac{9\\pi\\cdot5{,}0^2}{64}\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=-\\frac{0{,}20\\cdot64}{225\\pi}\\approx-0{,}018\\ \\mathrm{m/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dh}{dt}\\approx-1{,}8\\) cm/h.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[r=\\frac{3h}{8}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac38\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hur snabbt höjden ändras</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac{3\\pi h^3}{64}\\]</div><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{9\\pi h^2}{64}\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=-\\frac{0{,}20\\cdot64}{9\\pi\\cdot5{,}0^2}\\approx-0{,}0181\\ \\mathrm{m/h}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna radiens förändringshastighet</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac38\\cdot(-0{,}0181)\\approx-0{,}0068\\ \\mathrm{m/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dr}{dt}\\approx-0{,}68\\) cm/h.</p></div></div></div>",
     "id": "3.304",
     "miniräknare": true,
     "geogebra": false,
@@ -47559,27 +47559,27 @@ window.BANKMATF1 = [
     "spelIntro": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p>",
     "spelDelar": [{
         "etikett": "a",
-        "fraga": "Bestäm \\(\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\) när vattnet står 5,0 m högt.",
-        "t": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p><p>Bestäm \\(\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\) när vattnet står 5,0 m högt.</p>",
+        "fraga": "Bestäm \\(\\dfrac{dh}{dt}\\) när vattnet står 5,0 m högt.",
+        "t": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p><p>Bestäm \\(\\dfrac{dh}{dt}\\) när vattnet står 5,0 m högt.</p>",
         "kgInstruktion": "Avrunda till två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Likformighet: \\(r=\\dfrac{3}{8}h\\), så \\(V=\\dfrac{\\pi}{3}\\left(\\dfrac{3h}{8}\\right)^2h=\\dfrac{3\\pi h^3}{64}\\).</p></li><li><p>\\(\\dfrac{\\mathrm{d}V}{\\mathrm{d}t}=\\dfrac{9\\pi h^2}{64}\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\Rightarrow\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}=\\dfrac{-0{,}20\\cdot64}{9\\pi\\cdot25}\\approx-0{,}018\\) m/h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka −1,8 cm/h</p></div>",
-        "ledtrad": "<p>Uttryck vattenytans radie i höjden med likformighet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[\\frac rh=\\frac{3{,}0}{8{,}0}\\]</div><div class=\"facit-matte\">\\[r=\\frac{3h}{8}\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot\\left(\\frac{3h}{8}\\right)^2\\cdot h=\\frac{3\\pi h^3}{64}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{9\\pi h^2}{64}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Volymen minskar, så \\(\\frac{dV}{dt}=-0{,}20\\) m³/h.</p><div class=\"facit-matte\">\\[-0{,}20=\\frac{9\\pi\\cdot5{,}0^2}{64}\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=-\\frac{0{,}20\\cdot64}{225\\pi}\\approx-0{,}018\\ \\mathrm{m/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dh}{dt}\\approx-1{,}8\\) cm/h.</p></div>",
+        "ledtrad": "<p>Hur kan volymen skrivas med bara höjden \\(h\\)?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       },
       {
         "etikett": "b",
-        "fraga": "Bestäm \\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\) för vattenytans radie när vattnet står 5,0 m högt.",
-        "t": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p><p>Bestäm \\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}\\) för vattenytans radie när vattnet står 5,0 m högt.</p>",
+        "fraga": "Bestäm \\(\\dfrac{dr}{dt}\\) för vattenytans radie när vattnet står 5,0 m högt.",
+        "t": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p><p>Bestäm \\(\\dfrac{dr}{dt}\\) för vattenytans radie när vattnet står 5,0 m högt.</p>",
         "kgInstruktion": "Avrunda till två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\dfrac38h\\],</div></li><li><p>\\(V=\\dfrac{3\\pi h^3}{64}\\) och \\(\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}=\\dfrac{-0{,}20\\cdot64}{9\\pi\\cdot25}\\approx-0{,}0181\\) m/h.</p></li><li><p>\\(\\dfrac{\\mathrm{d}r}{\\mathrm{d}t}=\\dfrac38\\dfrac{\\mathrm{d}h}{\\mathrm{d}t}\\approx-0{,}0068\\) m/h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka −0,68 cm/h</p></div>",
-        "ledtrad": "<p>Radien och höjden hänger ihop genom likformighet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[r=\\frac{3h}{8}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac38\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hur snabbt höjden ändras</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac{3\\pi h^3}{64}\\]</div><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{9\\pi h^2}{64}\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=-\\frac{0{,}20\\cdot64}{9\\pi\\cdot5{,}0^2}\\approx-0{,}0181\\ \\mathrm{m/h}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna radiens förändringshastighet</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac38\\cdot(-0{,}0181)\\approx-0{,}0068\\ \\mathrm{m/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dr}{dt}\\approx-0{,}68\\) cm/h.</p></div>",
+        "ledtrad": "<p>Hur beror vattenytans radie på höjden?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }],
-    "ledtrad": "<p>Använd likformighet mellan vattnet och hela konen.</p>",
+    "ledtrad": "<p>Hur stor är vattenytans radie jämfört med djupet? Vilket tecken har volymens derivata?</p>",
     "traningsniva": 4
   },
   {
@@ -47588,9 +47588,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "relaterade hastigheter",
     "poang": "0/2/0",
-    "t": "<p>Kroppens hudarea \\(A\\) m² kan uppskattas med Mostellers formel \\[A=\\frac{\\sqrt{hm}}{60},\\] där \\(h\\) är längden i cm och \\(m\\) massan i kg. Bengt är 165 cm lång och går ned 2,0 kg i månaden. Bestäm \\(\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}\\) när han väger 70 kg.</p>",
+    "t": "<p>Kroppens hudarea \\(A\\) m² kan uppskattas med Mostellers formel \\[A=\\frac{\\sqrt{hm}}{60},\\] där \\(h\\) är längden i cm och \\(m\\) massan i kg. Bengt är 165 cm lång och går ned 2,0 kg i månaden. Bestäm \\(\\dfrac{dA}{dt}\\) när han väger 70 kg.</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(h=165\\) konstant: \\(\\dfrac{\\mathrm{d}A}{\\mathrm{d}t}=\\dfrac{1}{60}\\cdot\\dfrac{h}{2\\sqrt{hm}}\\cdot\\dfrac{\\mathrm{d}m}{\\mathrm{d}t}=\\dfrac{165}{120\\sqrt{165\\cdot70}}\\cdot(-2{,}0)\\approx-0{,}026\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka −0,026 m²/månad</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en funktion av massan</p><p>Längden är konstant, 165 cm.</p><div class=\"facit-matte\">\\[A=\\frac{\\sqrt{165m}}{60}=\\frac{\\sqrt{165}}{60}\\cdot\\sqrt m\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac{\\sqrt{165}}{60}\\cdot\\frac{1}{2\\sqrt m}\\cdot\\frac{dm}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Massan minskar, så \\(\\frac{dm}{dt}=-2{,}0\\) kg/månad.</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac{\\sqrt{165}}{60}\\cdot\\frac{1}{2\\sqrt{70}}\\cdot(-2{,}0)\\approx-0{,}026\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dA}{dt}\\approx-0{,}026\\) m²/månad.</p></div>",
     "id": "3.305",
     "miniräknare": true,
     "geogebra": false,
@@ -47603,7 +47603,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Längden är konstant. Derivera med kedjeregeln.</p>",
+    "ledtrad": "<p>Vilken av storheterna i formeln är konstant? Vilken deriveringsregel behövs för en rot?</p>",
     "traningsniva": 3,
     "svarEnhet": "m²/månad"
   },
@@ -47614,7 +47614,7 @@ window.BANKMATF1 = [
     "typ": "triangel med två varierande sidor",
     "poang": "0/4/0",
     "t": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p><ol type=\"a\"><li>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</li><li>Bestäm hur snabbt triangelns area förändras.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s^2=x^2+y^2\\Rightarrow2s\\,s^{\\prime}=2x\\,x^{\\prime}+2y\\,y^{\\prime}\\].</div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[s=20\\].</div></div></li><li><div class=\"facit-matte\">\\[s^{\\prime}=\\dfrac{12\\cdot3{,}0+16\\cdot(-3{,}0)}{20}=-0{,}60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −0,60 cm/h (hypotenusan minskar)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{xy}{2}\\Rightarrow A^{\\prime}=\\dfrac{x^{\\prime}y+xy^{\\prime}}{2}=\\dfrac{3{,}0\\cdot16+12\\cdot(-3{,}0)}{2}=6{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h (arean ökar)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{12^2+16^2}=20\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[20\\cdot\\frac{ds}{dt}=12\\cdot3{,}0+16\\cdot(-3{,}0)=-12\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=-\\frac{12}{20}=-0{,}60\\ \\mathrm{cm/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}60\\) cm/h. Hypotenusan minskar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med kateterna</p><div class=\"facit-matte\">\\[A=\\frac{xy}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(\\frac{dx}{dt}\\cdot y+x\\cdot\\frac{dy}{dt}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(3{,}0\\cdot16+12\\cdot(-3{,}0)\\right)=6{,}0\\ \\mathrm{cm^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h. Arean ökar.</p></div></div></div>",
     "id": "3.306",
     "miniräknare": true,
     "geogebra": false,
@@ -47648,8 +47648,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p>",
-    "spelDelar": [{"etikett": "a", "fraga": "Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)", "t": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s^2=x^2+y^2\\Rightarrow2s\\,s^{\\prime}=2x\\,x^{\\prime}+2y\\,y^{\\prime}\\].</div></li><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[s=20\\].</div></div></li><li><div class=\"facit-matte\">\\[s^{\\prime}=\\dfrac{12\\cdot3{,}0+16\\cdot(-3{,}0)}{20}=-0{,}60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −0,60 cm/h (hypotenusan minskar)</p></div>", "ledtrad": "<p>Derivera Pythagoras sats med avseende på tiden.</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3}, {"etikett": "b", "fraga": "Bestäm hur snabbt triangelns area förändras.", "t": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt triangelns area förändras.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\dfrac{xy}{2}\\Rightarrow A^{\\prime}=\\dfrac{x^{\\prime}y+xy^{\\prime}}{2}=\\dfrac{3{,}0\\cdot16+12\\cdot(-3{,}0)}{2}=6{,}0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h (arean ökar)</p></div>", "ledtrad": "<p>Arean är en produkt av två storheter som båda ändras. Använd produktregeln.</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3}],
-    "ledtrad": "<p>Båda kateterna ändras samtidigt.</p>",
+    "spelDelar": [{"etikett": "a", "fraga": "Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)", "t": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{12^2+16^2}=20\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[20\\cdot\\frac{ds}{dt}=12\\cdot3{,}0+16\\cdot(-3{,}0)=-12\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=-\\frac{12}{20}=-0{,}60\\ \\mathrm{cm/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}60\\) cm/h. Hypotenusan minskar.</p></div>", "ledtrad": "<p>Vilket samband gäller mellan kateterna och hypotenusan?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3}, {"etikett": "b", "fraga": "Bestäm hur snabbt triangelns area förändras.", "t": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt triangelns area förändras.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med kateterna</p><div class=\"facit-matte\">\\[A=\\frac{xy}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(\\frac{dx}{dt}\\cdot y+x\\cdot\\frac{dy}{dt}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(3{,}0\\cdot16+12\\cdot(-3{,}0)\\right)=6{,}0\\ \\mathrm{cm^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h. Arean ökar.</p></div>", "ledtrad": "<p>Vilken deriveringsregel behövs när båda kateterna ändras?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3}],
+    "ledtrad": "<p>Vilket samband gäller mellan sidorna? Hur beror arean på kateterna?</p>",
     "traningsniva": 3
   },
   {
@@ -47658,24 +47658,24 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "relaterade hastigheter",
     "poang": "0/2/0",
-    "t": "<p>En rektangel har arean 100 cm². Basen är 16 cm och minskar med 1,0 cm/s. Hur snabbt måste höjden öka för att arean ska vara konstant?</p>",
+    "t": "<p>En gas är innesluten i en cylinder med en rörlig kolv. Temperaturen är konstant, och då är produkten av trycket \\(p\\) och volymen \\(V\\) konstant.</p><p>Just nu är trycket 150 kPa och volymen 2,0 dm³. Volymen minskar med 0,10 dm³/s. Hur snabbt ökar trycket?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(h=\\dfrac{100}{16}=6{,}25\\) cm.</p></li><li><p>\\(A=bh\\) konstant ger \\(0=b^{\\prime}h+bh^{\\prime}\\).</p></li><li><div class=\"facit-matte\">\\[h^{\\prime}=-\\dfrac{b^{\\prime}h}{b}=\\dfrac{1{,}0\\cdot6{,}25}{16}\\approx0{,}39\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,39 cm/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><p>Produkten \\(pV\\) är konstant, så dess derivata är 0.</p><div class=\"facit-matte\">\\[\\frac{dp}{dt}\\cdot V+p\\cdot\\frac{dV}{dt}=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Volymen minskar, så \\(\\frac{dV}{dt}=-0{,}10\\) dm³/s.</p><div class=\"facit-matte\">\\[\\frac{dp}{dt}\\cdot2{,}0+150\\cdot(-0{,}10)=0\\]</div><div class=\"facit-matte\">\\[\\frac{dp}{dt}=\\frac{15}{2{,}0}=7{,}5\\ \\mathrm{kPa/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trycket ökar med 7,5 kPa/s.</p></div>",
     "id": "3.307",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.39,
+    "rättSvar": 7.5,
     "tolerans": 0.006,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Om arean är konstant är dess derivata noll. Använd produktregeln.</p>",
+    "ledtrad": "<p>Vad är derivatan av produkten \\(pV\\) när den är konstant?</p>",
     "traningsniva": 3,
-    "svarEnhet": "cm/s"
+    "svarEnhet": "kPa/s"
   },
   {
     "kap": 3,
@@ -47685,7 +47685,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"220\" height=\"220\" viewBox=\"0 0 220 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En kvadrat med sidan 12 cm. I mitten ligger en cirkel med radien 3,0 cm. Området mellan cirkeln och kvadraten är skuggat.\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\"/><path d=\"M20,20 H200 V200 H20 Z M155,110 A45,45 0 1,0 65,110 A45,45 0 1,0 155,110 Z\" fill=\"#5aa0e6\" fill-opacity=\"0.35\" fill-rule=\"evenodd\" stroke=\"none\"/><rect x=\"20\" y=\"20\" width=\"180\" height=\"180\" fill=\"none\" stroke=\"#172033\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"110\" r=\"45\" fill=\"none\" stroke=\"#172033\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"110\" x2=\"155\" y2=\"110\" stroke=\"#172033\" stroke-width=\"1.2\"/><circle cx=\"110\" cy=\"110\" r=\"2.2\" fill=\"#172033\"/><text x=\"132\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" fill=\"#172033\">3,0 cm</text><text x=\"110\" y=\"214\" text-anchor=\"middle\" font-size=\"13\" fill=\"#172033\">12 cm</text></svg></span><p>En cirkel med radien 3,0 cm ligger mitt i en kvadrat med sidan 12 cm. Cirkelns radie ökar med 4,0 cm/min samtidigt som kvadratens sida ökar med 2,0 cm/min. Hur snabbt förändras arean av området mellan cirkeln och kvadraten?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2\"><p>Områdets area är \\(A=x^2-\\pi r^2\\). Både x och r ändras med tiden:</p>\\[A^{\\prime}=2xx^{\\prime}-2\\pi rr^{\\prime}.\\]<p>Kvadratens area ökar med \\(2\\cdot12\\cdot2=48\\) cm²/min. Cirkelns area ökar med \\(2\\pi\\cdot3\\cdot4=24\\pi\\) cm²/min.</p>\\[A^{\\prime}=48-24\\pi\\approx-27\\text{ cm}^2/\\text{min}.\\]<p>Området mellan figurerna minskar alltså med cirka 27 cm²/min.</p><p class=\"facit-svar\"><strong>Svar:</strong> Arean minskar med ungefär 27 cm²/min.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean som en differens</p><p>\\(s\\) är kvadratens sida och \\(r\\) är cirkelns radie.</p><div class=\"facit-matte\">\\[A=s^2-\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2s\\cdot\\frac{ds}{dt}-2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\cdot12\\cdot2{,}0-2\\pi\\cdot3{,}0\\cdot4{,}0=48-24\\pi\\approx-27\\ \\mathrm{cm^2/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean minskar med cirka 27 cm²/min.</p></div>",
     "id": "3.308",
     "miniräknare": true,
     "geogebra": false,
@@ -47698,7 +47698,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv det skuggade områdets area som kvadratens area minus cirkelns.</p>",
+    "ledtrad": "<p>Hur kan områdets area skrivas med kvadratens sida och cirkelns radie?</p>",
     "traningsniva": 3,
     "svarEnhet": "cm²/min"
   },
@@ -47708,9 +47708,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "relaterade hastigheter",
     "poang": "0/2/0",
-    "t": "<p>En 5,0 m lång stege lutar mot en vertikal vägg. När stegens fot är 3,0 m från väggen glider foten bort från väggen med 10 m/s. Bestäm hastigheten \\(\\dfrac{\\mathrm{d}y}{\\mathrm{d}t}\\) för stegens övre ände längs väggen.</p><span class=\"fig\"><svg style=\"width:100%;max-width:380px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" role=\"img\" aria-label=\"Stege mot en vägg. Längd 5 meter, foten 3 meter från väggen. Positiv y-riktning är uppåt.\"><rect width=\"380\" height=\"290\" fill=\"white\"/><path d=\"M80 30V240H330\" fill=\"none\" stroke=\"#172033\" stroke-width=\"3\"/><path d=\"M80 40L230 240\" stroke=\"#246b91\" stroke-width=\"6\"/><path d=\"M92 240V228H80\" fill=\"none\" stroke=\"#172033\"/><g font-family=\"sans-serif\" font-size=\"17\" fill=\"#172033\"><text x=\"170\" y=\"130\">5,0 m</text><text x=\"140\" y=\"268\">3,0 m</text><text x=\"32\" y=\"140\">y</text><text x=\"243\" y=\"215\">10 m/s</text></g><path d=\"M245 232H325L315 226\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/><path d=\"M325 232L315 238\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/><path d=\"M45 110V45L39 55\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/><path d=\"M45 45L51 55\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/></svg></span>",
+    "t": "<p>En 5,0 m lång stege lutar mot en vertikal vägg. När stegens fot är 3,0 m från väggen glider foten bort från väggen med 10 m/s. Bestäm hastigheten \\(\\dfrac{dy}{dt}\\) för stegens övre ände längs väggen.</p><span class=\"fig\"><svg style=\"width:100%;max-width:380px\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" role=\"img\" aria-label=\"Stege mot en vägg. Längd 5 meter, foten 3 meter från väggen. Positiv y-riktning är uppåt.\"><rect width=\"380\" height=\"290\" fill=\"white\"/><path d=\"M80 30V240H330\" fill=\"none\" stroke=\"#172033\" stroke-width=\"3\"/><path d=\"M80 40L230 240\" stroke=\"#246b91\" stroke-width=\"6\"/><path d=\"M92 240V228H80\" fill=\"none\" stroke=\"#172033\"/><g font-family=\"sans-serif\" font-size=\"17\" fill=\"#172033\"><text x=\"170\" y=\"130\">5,0 m</text><text x=\"140\" y=\"268\">3,0 m</text><text x=\"32\" y=\"140\">y</text><text x=\"243\" y=\"215\">10 m/s</text></g><path d=\"M245 232H325L315 226\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/><path d=\"M325 232L315 238\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/><path d=\"M45 110V45L39 55\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/><path d=\"M45 45L51 55\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/></svg></span>",
     "kgInstruktion": "Uppåt längs väggen räknas som positiv riktning.",
-    "s": "<div class=\"facit-v2\"><p>Stegens längd är konstant. Pythagoras sats ger \\(x^2+y^2=25\\). När x=3 m är</p>\\[y=\\sqrt{25-9}=4\\text{ m}.\\]<p>Derivera sambandet med avseende på tiden:</p>\\[2x\\frac{dx}{dt}+2y\\frac{dy}{dt}=0.\\]\\[\\frac{dy}{dt}=-\\frac{x}{y}\\frac{dx}{dt}=-\\frac34\\cdot10=-7{,}5\\text{ m/s}.\\]<p>Minustecknet betyder att stegens övre ände rör sig nedåt.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{dy}{dt}=-7{,}5\\) m/s. Stegens övre ände rör sig nedåt med 7,5 m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[x^2+y^2=5{,}0^2=25\\]</div><div class=\"facit-matte\">\\[y=\\sqrt{25-3{,}0^2}=4{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><p>Stegens längd är konstant, så högerledets derivata är 0.</p><div class=\"facit-matte\">\\[2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}=0\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2\\cdot3{,}0\\cdot10+2\\cdot4{,}0\\cdot\\frac{dy}{dt}=0\\]</div><div class=\"facit-matte\">\\[\\frac{dy}{dt}=-\\frac{60}{8{,}0}=-7{,}5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dy}{dt}=-7{,}5\\) m/s. Stegens övre ände rör sig nedåt.</p></div>",
     "id": "3.309",
     "miniräknare": true,
     "geogebra": false,
@@ -47723,7 +47723,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Stegens längd är konstant. Derivera Pythagoras sats.</p>",
+    "ledtrad": "<p>Vilken storhet är konstant? Hur högt upp på väggen når stegen just nu?</p>",
     "traningsniva": 3,
     "svarEnhet": "m/s"
   },
@@ -47735,7 +47735,7 @@ window.BANKMATF1 = [
     "poang": "0/1/1",
     "t": "<p>En stege lutar mot en lodrät vägg. När foten är 1,8 m från väggen glider foten bort med 8,2 m/s samtidigt som den övre änden glider nedåt med 7,6 m/s. Hur lång är stegen?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^2+y^2=L^2\\) med \\(L\\) konstant ger \\(x\\,x^{\\prime}+y\\,y^{\\prime}=0\\).</p></li><li><p>\\(1{,}8\\cdot8{,}2+y\\cdot(-7{,}6)=0\\iff y=\\dfrac{1{,}8\\cdot8{,}2}{7{,}6}\\approx1{,}94\\) m.</p></li><li><p>\\(L=\\sqrt{1{,}8^2+1{,}94^2}\\approx2{,}6\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2,6 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p>\\(x\\) är fotens avstånd till väggen, \\(y\\) är höjden på väggen och \\(L\\) är stegens längd.</p><div class=\"facit-matte\">\\[x^2+y^2=L^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><p>Stegens längd är konstant, så högerledets derivata är 0.</p><div class=\"facit-matte\">\\[2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}=0\\]</div></li><li><p class=\"facit-rubrik\">Bestäm höjden på väggen</p><p>Den övre änden glider nedåt, så \\(\\frac{dy}{dt}=-7{,}6\\) m/s.</p><div class=\"facit-matte\">\\[2\\cdot1{,}8\\cdot8{,}2+2y\\cdot(-7{,}6)=0\\]</div><div class=\"facit-matte\">\\[y=\\frac{29{,}52}{15{,}2}\\approx1{,}94\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna stegens längd</p><div class=\"facit-matte\">\\[L\\approx\\sqrt{1{,}8^2+1{,}94^2}\\approx2{,}6\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stegen är cirka 2,6 m lång.</p></div>",
     "id": "3.310",
     "miniräknare": true,
     "geogebra": false,
@@ -47748,7 +47748,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Stegens längd är konstant. Använd sambandet mellan hastigheterna för att bestämma höjden.</p>",
+    "ledtrad": "<p>Vilket samband ger de två hastigheterna? Vilken sida i triangeln kan man då bestämma?</p>",
     "traningsniva": 4,
     "svarEnhet": "m"
   },
@@ -47760,7 +47760,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>Två cyklister lämnar samma punkt samtidigt med farterna 12 m/s och 16 m/s. Vinkeln mellan deras raka färdvägar är 120°. Hur snabbt ökar avståndet mellan dem efter 2,0 minuter?</p>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter tiden \\(t\\) är sträckorna \\(12t\\) och \\(16t\\).</p></li><li><div class=\"facit-berakning\"><p>Cosinussatsen ger</p><div class=\"facit-matte\">\\[s^2=(12t)^2+(16t)^2-2\\cdot12t\\cdot16t\\cos120°=592t^2\\].</div></div></li><li><p>\\(s=\\sqrt{592}\\,t\\approx24{,}3t\\), så \\(s^{\\prime}\\approx24\\) m/s, oberoende av tiden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 24 m/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv sträckorna som funktioner av tiden</p><p>Efter \\(t\\) sekunder har cyklisterna kommit \\(12t\\) meter och \\(16t\\) meter.</p></li><li><p class=\"facit-rubrik\">Cosinussatsen</p><div class=\"facit-matte\">\\[s^2=(12t)^2+(16t)^2-2\\cdot12t\\cdot16t\\cdot\\cos120^\\circ\\]</div><div class=\"facit-matte\">\\[s^2=144t^2+256t^2+192t^2=592t^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{592}\\cdot t\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden</p><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\sqrt{592}\\approx24\\ \\mathrm{m/s}\\]</div><p>Derivatan är konstant, så tiden 2,0 minuter påverkar inte svaret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet ökar med cirka 24 m/s.</p></div>",
     "id": "3.311",
     "miniräknare": true,
     "geogebra": false,
@@ -47774,7 +47774,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uttryck avståndet med cosinussatsen som funktion av tiden.</p>",
+    "ledtrad": "<p>Hur långt har cyklisterna kommit efter \\(t\\) sekunder? Vilken sats gäller i en triangel med vinkeln 120°?</p>",
     "traningsniva": 4,
     "svarEnhet": "m/s"
   },
@@ -47785,7 +47785,7 @@ window.BANKMATF1 = [
     "typ": "generaliserad integral – standardfall",
     "poang": "1/0/0",
     "t": "<p>Beräkna den generaliserade integralen \\(\\int_0^\\infty e^{-x}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Ersätt \\(\\infty\\) med en övre gräns \\(b\\) och ta gränsvärdet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\int_0^b e^{-x}dx=[-e^{-x}]_0^b=1-e^{-b}.\\]</p></li><li><p>När \\(b\\to\\infty\\) går \\(e^{-b}\\to0\\), så integralen blir 1.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Konvergens kräver ett ändligt gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_0^be^{-x}\\,dx=\\left[-e^{-x}\\right]_0^b=1-e^{-b}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(e^{-b}\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_0^\\infty e^{-x}\\,dx=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
     "id": "3.269",
     "miniräknare": false,
     "geogebra": false,
@@ -47800,7 +47800,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>"
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>"
   },
   {
     "kap": 3,
@@ -47808,14 +47808,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "generaliserad integral – standardfall",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_1^\\infty \\frac{1}{x^2}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Skriv integralen som ett gränsvärde.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\int_1^b x^{-2}dx=[-x^{-1}]_1^b=1-\\frac1b.\\]</p></li><li><p>Gränsvärdet är 1.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Konvergens kräver ett ändligt gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div>",
+    "t": "<p>Beräkna \\(\\displaystyle\\int_4^\\infty\\frac{8}{x^2}\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_4^b\\frac{8}{x^2}\\,dx=\\left[-\\frac8x\\right]_4^b=2-\\frac8b\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac8b\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_4^\\infty\\frac{8}{x^2}\\,dx=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
     "id": "3.270",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Generaliserade integraler",
     "svarstyp": "numeriskt",
-    "rättSvar": 1,
+    "rättSvar": 2,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -47823,7 +47823,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>"
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>"
   },
   {
     "kap": 3,
@@ -47831,14 +47831,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "generaliserad integral – standardfall",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_1^\\infty \\frac{1}{x^3}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Integrera först på intervallet \\(1\\le x\\le b\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\int_1^b x^{-3}dx=\\left[-\\frac1{2x^2}\\right]_1^b=\\frac12-\\frac1{2b^2}.\\]</p></li><li><p>När \\(b\\to\\infty\\) fås \\(1/2\\).</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Konvergens kräver ett ändligt gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1/2</p></div></div>",
+    "t": "<p>Beräkna \\(\\displaystyle\\int_2^\\infty\\frac{1}{x^3}\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_2^bx^{-3}\\,dx=\\left[-\\frac{1}{2x^2}\\right]_2^b=\\frac18-\\frac{1}{2b^2}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac{1}{2b^2}\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_2^\\infty\\frac{1}{x^3}\\,dx=\\frac18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac18\\).</p></div>",
     "id": "3.271",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Generaliserade integraler",
     "svarstyp": "bråk",
-    "rättSvar": "1/2",
+    "rättSvar": "1/8",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -47846,7 +47846,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "bråk",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>"
+    "ledtrad": "<p>Vilken övre gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>"
   },
   {
     "kap": 3,
@@ -47854,8 +47854,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "generaliserad integral – standardfall",
     "poang": "1/0/0",
-    "t": "<p>Är \\(\\int_1^\\infty \\frac1x\\,dx\\) konvergent eller divergent? Svara konvergent eller divergent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Beräkna integralen till en ändlig övre gräns och studera sedan gränsvärdet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\int_1^b\\frac1x dx=\\ln b.\\]</p></li><li><p>Eftersom \\(\\ln b\\to\\infty\\) finns inget ändligt gränsvärde.</p></li><li><p>Integralen divergerar.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Konvergens kräver ett ändligt gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> divergent</p></div></div>",
+    "t": "<p>Är \\(\\displaystyle\\int_2^\\infty\\frac5x\\,dx\\) konvergent eller divergent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_2^b\\frac5x\\,dx=\\left[5\\ln x\\right]_2^b=5\\ln b-5\\ln2\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(5\\ln b\\) växer obegränsat, så det finns inget gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen är divergent.</p></div>",
+    "kgInstruktion": "Svara med ett ord: konvergent eller divergent.",
     "id": "3.272",
     "miniräknare": false,
     "geogebra": false,
@@ -47870,7 +47871,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten. Den primitiva funktionen är \\(\\ln x\\).</p>"
+    "ledtrad": "<p>Vad blir integralen från 2 till \\(b\\)? Finns det ett gränsvärde när \\(b\\) växer?</p>"
   },
   {
     "kap": 3,
@@ -47878,9 +47879,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "generaliserad integral – standardfall",
     "poang": "1/0/0",
-    "t": "<p>Är \\(\\int_1^\\infty \\frac1{\\sqrt{x}}\\,dx\\) konvergent eller divergent? Motivera ditt svar.</p>",
+    "t": "<p>Är \\(\\displaystyle\\int_1^\\infty\\frac{1}{\\sqrt[3]{x}}\\,dx\\) konvergent eller divergent? Motivera ditt svar.</p>",
     "kgInstruktion": "Svara med ett ord: konvergent eller divergent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Skriv integranden som \\(x^{-1/2}\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\int_1^b x^{-1/2}dx=2\\sqrt b-2.\\]</p></li><li><p>Uttrycket växer obegränsat när \\(b\\to\\infty\\), alltså divergerar integralen.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Konvergens kräver ett ändligt gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> divergent</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_1^bx^{-1/3}\\,dx=\\left[\\frac{3x^{2/3}}{2}\\right]_1^b=\\frac{3b^{2/3}}{2}-\\frac32\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(b^{2/3}\\) växer obegränsat, så det finns inget gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen är divergent.</p></div>",
     "id": "3.273",
     "miniräknare": false,
     "geogebra": false,
@@ -47896,7 +47897,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Ersätt \\(\\infty\\) med en variabel b, beräkna integralen och låt b gå mot oändligheten.</p>"
+    "ledtrad": "<p>Hur kan integranden skrivas som en potens? Finns det ett gränsvärde när den övre gränsen växer?</p>"
   },
   {
     "kap": 3,
@@ -47904,14 +47905,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "generaliserad integral – standardfall",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\int_0^1 \\frac1{\\sqrt{x}}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Problemet finns vid</p><div class=\"facit-matte\">\\[x=0\\].</div></div></li><li><p class=\"facit-metod\">Ersätt därför den undre gränsen med \\(a&gt;0\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\int_a^1x^{-1/2}dx=[2\\sqrt x]_a^1=2-2\\sqrt a.\\]</p></li><li><p>När \\(a\\to0^+\\) fås 2.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Konvergens kräver ett ändligt gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div></div>",
+    "t": "<p>Beräkna \\(\\displaystyle\\int_0^9\\frac{1}{\\sqrt x}\\,dx\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen från en undre gräns \\(a\\)</p><p>Integranden är inte definierad för \\(x=0\\).</p><div class=\"facit-matte\">\\[\\int_a^9x^{-1/2}\\,dx=\\left[2\\sqrt x\\right]_a^9=6-2\\sqrt a\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(a\\to0^+\\)</p><p>\\(2\\sqrt a\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_0^9\\frac{1}{\\sqrt x}\\,dx=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
     "id": "3.274",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Generaliserade integraler",
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 6,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -47919,7 +47920,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Integranden är inte definierad vid gränsen. Ersätt gränsen med en variabel, beräkna integralen och undersök gränsvärdet.</p>"
+    "ledtrad": "<p>För vilket \\(x\\) är integranden inte definierad? Vad händer om man börjar strax efter?</p>"
   },
   {
     "kap": 3,
@@ -47928,7 +47929,7 @@ window.BANKMATF1 = [
     "typ": "generaliserad integral – standardfall",
     "poang": "1/0/0",
     "t": "<p>Beräkna den generaliserade integralen \\(\\int_0^1\\ln x\\,dx\\).</p><p>Du får använda att \\(F(x)=x\\ln x-x\\) är en primitiv funktion och att \\(\\lim_{x\\to0^+}x\\ln x=0\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Funktionen är inte definierad vid 0. Börja därför integralen vid ett positivt tal \\(a\\) och låt sedan \\(a\\) gå mot 0.</p>\\[\\int_a^1\\ln x\\,dx=-1-a\\ln a+a.\\]<p>Det givna gränsvärdet ger \\(a\\ln a\\to0\\), och även \\(a\\to0\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Integralen konvergerar till \\(-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen från en undre gräns \\(a\\)</p><p>\\(\\ln x\\) är inte definierad för \\(x=0\\).</p><div class=\"facit-matte\">\\[\\int_a^1\\ln x\\,dx=\\left[x\\ln x-x\\right]_a^1=-1-a\\ln a+a\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(a\\to0^+\\)</p><p>Enligt uppgiften går \\(a\\ln a\\) mot 0. Även \\(a\\) går mot 0.</p><div class=\"facit-matte\">\\[\\int_0^1\\ln x\\,dx=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div>",
     "id": "3.275",
     "miniräknare": false,
     "geogebra": false,
@@ -47943,7 +47944,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in gränserna i den givna primitiva funktionen. Låt sedan den undre gränsen närma sig 0 från höger.</p>"
+    "ledtrad": "<p>Vad blir integralen från \\(a\\) till 1? Vad händer med varje term när \\(a\\) går mot 0?</p>"
   },
   {
     "kap": 3,
@@ -47953,7 +47954,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>Är \\(\\int_0^1 \\frac1{x^2}\\,dx\\) konvergent eller divergent? Motivera ditt svar.</p>",
     "kgInstruktion": "Svara med ett ord: konvergent eller divergent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Undersök beteendet när den undre gränsen närmar sig 0.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\int_a^1x^{-2}dx=\\left[-\\frac1x\\right]_a^1=-1+\\frac1a.\\]</p></li><li><p>När \\(a\\to0^+\\) går uttrycket mot \\(\\infty\\).</p></li><li><p>Integralen divergerar.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Konvergens kräver ett ändligt gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> divergent</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen från en undre gräns \\(a\\)</p><p>Integranden är inte definierad för \\(x=0\\).</p><div class=\"facit-matte\">\\[\\int_a^1x^{-2}\\,dx=\\left[-\\frac1x\\right]_a^1=\\frac1a-1\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(a\\to0^+\\)</p><p>\\(\\frac1a\\) växer obegränsat, så det finns inget gränsvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen är divergent.</p></div>",
     "id": "3.276",
     "miniräknare": false,
     "geogebra": false,
@@ -47969,7 +47970,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Integranden är inte definierad vid gränsen. Ersätt gränsen med en variabel, beräkna integralen och undersök gränsvärdet.</p>"
+    "ledtrad": "<p>För vilket \\(x\\) är integranden inte definierad? Finns det ett gränsvärde när den undre gränsen närmar sig det värdet?</p>"
   },
   {
     "kap": 3,
@@ -47978,7 +47979,7 @@ window.BANKMATF1 = [
     "typ": "beräkna konvergenta integraler",
     "poang": "3/1/0",
     "t": "<p>Integralerna är konvergenta. Beräkna deras värden exakt.</p><ol type=\"a\"><li>\\(\\displaystyle\\int_2^\\infty\\frac{1}{x^2}\\,dx\\)</li><li>\\(\\displaystyle\\int_0^\\infty4e^{-4x}\\,dx\\)</li><li>\\(\\displaystyle\\int_1^\\infty\\frac{dx}{x^4}\\)</li><li>\\(\\displaystyle\\int_{-\\infty}^0e^{2x}\\,dx\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\left[-\\dfrac1x\\right]_2^b=\\dfrac12-\\dfrac1b\\to\\dfrac12\\) när \\(b\\to\\infty\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac12\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\left[-e^{-4x}\\right]_0^b=1-e^{-4b}\\to1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\left[-\\dfrac{1}{3x^3}\\right]_1^b\\to\\dfrac13\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac13\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\left[\\dfrac{e^{2x}}{2}\\right]_a^0=\\dfrac12-\\dfrac{e^{2a}}{2}\\to\\dfrac12\\) när \\(a\\to-\\infty\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac12\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_2^b\\frac{1}{x^2}\\,dx=\\left[-\\frac1x\\right]_2^b=\\frac12-\\frac1b\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac1b\\) går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_0^b4e^{-4x}\\,dx=\\left[-e^{-4x}\\right]_0^b=1-e^{-4b}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(e^{-4b}\\) går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_1^bx^{-4}\\,dx=\\left[-\\frac{1}{3x^3}\\right]_1^b=\\frac13-\\frac{1}{3b^3}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac{1}{3b^3}\\) går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen från en undre gräns \\(a\\)</p><div class=\"facit-matte\">\\[\\int_a^0e^{2x}\\,dx=\\left[\\frac{e^{2x}}{2}\\right]_a^0=\\frac12-\\frac{e^{2a}}{2}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(a\\to-\\infty\\)</p><p>\\(e^{2a}\\) går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div></div>",
     "id": "3.322",
     "miniräknare": false,
     "geogebra": false,
@@ -48021,7 +48022,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(\\displaystyle\\int_2^\\infty\\frac{1}{x^2}\\,dx\\)",
         "t": "<p>Integralen är konvergent. Beräkna dess värde exakt.</p><p>\\(\\displaystyle\\int_2^\\infty\\frac{1}{x^2}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\left[-\\dfrac1x\\right]_2^b=\\dfrac12-\\dfrac1b\\to\\dfrac12\\) när \\(b\\to\\infty\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac12\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_2^b\\frac{1}{x^2}\\,dx=\\left[-\\frac1x\\right]_2^b=\\frac12-\\frac1b\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac1b\\) går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div>",
         "ledtrad": "<p>Integrera till en övre gräns \\(b\\) och låt \\(b\\to\\infty\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -48031,7 +48032,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(\\displaystyle\\int_0^\\infty4e^{-4x}\\,dx\\)",
         "t": "<p>Integralen är konvergent. Beräkna dess värde exakt.</p><p>\\(\\displaystyle\\int_0^\\infty4e^{-4x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\left[-e^{-4x}\\right]_0^b=1-e^{-4b}\\to1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_0^b4e^{-4x}\\,dx=\\left[-e^{-4x}\\right]_0^b=1-e^{-4b}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(e^{-4b}\\) går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
         "ledtrad": "<p>Vad händer med \\(e^{-4b}\\) när \\(b\\) växer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -48041,7 +48042,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(\\displaystyle\\int_1^\\infty\\frac{dx}{x^4}\\)",
         "t": "<p>Integralen är konvergent. Beräkna dess värde exakt.</p><p>\\(\\displaystyle\\int_1^\\infty\\frac{dx}{x^4}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\left[-\\dfrac{1}{3x^3}\\right]_1^b\\to\\dfrac13\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac13\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen till en övre gräns \\(b\\)</p><div class=\"facit-matte\">\\[\\int_1^bx^{-4}\\,dx=\\left[-\\frac{1}{3x^3}\\right]_1^b=\\frac13-\\frac{1}{3b^3}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(b\\to\\infty\\)</p><p>\\(\\frac{1}{3b^3}\\) går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\).</p></div>",
         "ledtrad": "<p>Skriv integranden som \\(x^{-4}\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -48051,14 +48052,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "\\(\\displaystyle\\int_{-\\infty}^0e^{2x}\\,dx\\)",
         "t": "<p>Integralen är konvergent. Beräkna dess värde exakt.</p><p>\\(\\displaystyle\\int_{-\\infty}^0e^{2x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\left[\\dfrac{e^{2x}}{2}\\right]_a^0=\\dfrac12-\\dfrac{e^{2a}}{2}\\to\\dfrac12\\) när \\(a\\to-\\infty\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac12\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna integralen från en undre gräns \\(a\\)</p><div class=\"facit-matte\">\\[\\int_a^0e^{2x}\\,dx=\\left[\\frac{e^{2x}}{2}\\right]_a^0=\\frac12-\\frac{e^{2a}}{2}\\]</div></li><li><p class=\"facit-rubrik\">Låt \\(a\\to-\\infty\\)</p><p>\\(e^{2a}\\) går mot 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div>",
         "ledtrad": "<p>Låt den undre integrationsgränsen gå mot minus oändligheten. Vad händer då med \\(e^{2x}\\)?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>En generaliserad integral beräknas som ett gränsvärde.</p>",
+    "ledtrad": "<p>Vilken gräns kan man räkna med i stället för \\(\\infty\\)? Vad händer när den gränsen växer?</p>",
     "traningsniva": 3
   },
   {
@@ -48650,7 +48651,7 @@ window.BANKMATF1 = [
     "typ": "logistisk tillväxt – grundtolkning",
     "poang": "1/0/0",
     "t": "<p>En population modelleras av \\(P'=2{,}0P(1-P/160)\\). Vilket är modellens maximala populationsvärde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> I standardformen \\(P'=kP(1-P/K)\\) är \\(K\\) bärförmågan.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[K=160\\].</div></div></li><li><p>När \\(P=160\\) blir tillväxthastigheten 0.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att tillväxthastigheten är 0 vid \\(P=0\\) och \\(P=K\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(P'=kP\\left(1-\\frac PK\\right)\\)</p><p>\\(K\\) är den största populationen som miljön kan försörja.</p><div class=\"facit-matte\">\\[K=160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160.</p></div>",
     "id": "4.492",
     "miniräknare": false,
     "geogebra": false,
@@ -48665,7 +48666,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I den logistiska modellen \\(P'=kP\\left(1-\\frac PK\\right)\\) är K den största populationen, och tillväxten är störst vid \\(P=K/2\\).</p>",
+    "ledtrad": "<p>Vilket tal i modellen anger hur stor populationen som mest kan bli?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ],
@@ -48680,7 +48681,7 @@ window.BANKMATF1 = [
     "typ": "logistisk tillväxt – grundtolkning",
     "poang": "1/0/0",
     "t": "<p>För \\(P'=2{,}0P(1-P/160)\\), vid vilket populationsvärde är tillväxthastigheten störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Högerledet är en nedåtvänd andragradsfunktion av \\(P\\) med nollställen 0 och 160.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Maxpunkten ligger mitt mellan nollställena:</p><div class=\"facit-matte\">\\[P=80\\].</div></div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att tillväxthastigheten är 0 vid \\(P=0\\) och \\(P=K\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst när \\(P=\\frac K2\\)</p><p>Högerledet är en andragradsfunktion av \\(P\\) med nollställena 0 och 160. Den har sitt största värde mitt emellan nollställena.</p><div class=\"facit-matte\">\\[P=\\frac{160}{2}=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80.</p></div>",
     "id": "4.493",
     "miniräknare": false,
     "geogebra": false,
@@ -48695,7 +48696,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I den logistiska modellen \\(P'=kP\\left(1-\\frac PK\\right)\\) är K den största populationen, och tillväxten är störst vid \\(P=K/2\\).</p>",
+    "ledtrad": "<p>Vad gäller för högerledets graf mellan sina nollställen?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ],
@@ -48710,7 +48711,7 @@ window.BANKMATF1 = [
     "typ": "logistisk tillväxt – grundtolkning",
     "poang": "1/0/0",
     "t": "<p>För \\(P'=2{,}0P(1-P/160)\\), hur stor är tillväxthastigheten när \\(P=40\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Sätt in populationsvärdet direkt i differentialekvationens högerled.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P'=2\\cdot40\\left(1-\\frac{40}{160}\\right)=80\\cdot0{,}75=60.\\]</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att tillväxthastigheten är 0 vid \\(P=0\\) och \\(P=K\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(P=40\\) i differentialekvationen</p><div class=\"facit-matte\">\\[P'=2{,}0\\cdot40\\cdot\\left(1-\\frac{40}{160}\\right)=80\\cdot0{,}75=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div>",
     "id": "4.494",
     "miniräknare": false,
     "geogebra": false,
@@ -48725,7 +48726,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in \\(P=40\\) i högerledet.</p>",
+    "ledtrad": "<p>Vilket värde ska sättas in i högerledet?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ],
@@ -48740,7 +48741,7 @@ window.BANKMATF1 = [
     "typ": "logistisk tillväxt – grundtolkning",
     "poang": "1/0/0",
     "t": "<p>För \\(P'=2{,}0P(1-P/160)\\), vilket annat populationsvärde än 40 ger samma tillväxthastighet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Den logistiska tillväxthastigheten är symmetrisk kring \\(K/2\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>40 ligger 40 under 80.</p></li><li><div class=\"facit-berakning\"><p>Det symmetriska värdet ligger 40 över 80:</p><div class=\"facit-matte\">\\[P=120\\].</div></div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att tillväxthastigheten är 0 vid \\(P=0\\) och \\(P=K\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är symmetrisk kring \\(\\frac K2\\)</p><div class=\"facit-matte\">\\[\\frac K2=\\frac{160}{2}=80\\]</div><p>40 ligger 40 under 80. Det andra värdet ligger lika långt över 80.</p><div class=\"facit-matte\">\\[P=80+40=120\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[2{,}0\\cdot40\\cdot\\left(1-\\frac{40}{160}\\right)=60\\]</div><div class=\"facit-matte\">\\[2{,}0\\cdot120\\cdot\\left(1-\\frac{120}{160}\\right)=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120.</p></div>",
     "id": "4.495",
     "miniräknare": false,
     "geogebra": false,
@@ -48755,7 +48756,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tillväxthastigheten är symmetrisk kring \\(K/2\\). Vilket värde ligger lika långt från 80 som 40?</p>",
+    "ledtrad": "<p>Kring vilket värde är tillväxthastigheten symmetrisk?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ],
@@ -48769,8 +48770,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "logistisk tillväxt – grundtolkning",
     "poang": "1/0/0",
-    "t": "<p>En logistisk modell är \\(P'=0{,}12P(1-P/500)\\). Vilket är det maximala populationsvärdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Läs av \\(K\\) i faktorn \\(1-P/K\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Här är</p><div class=\"facit-matte\">\\[K=500\\].</div></div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att tillväxthastigheten är 0 vid \\(P=0\\) och \\(P=K\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500</p></div></div>",
+    "t": "<p>Antalet harar \\(P\\) på en ö följer modellen \\(P'=0{,}12P\\left(1-\\frac{P}{500}\\right)\\).</p><p>Hur många harar kan ön som mest försörja?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(P'=kP\\left(1-\\frac PK\\right)\\)</p><p>\\(K\\) är den största populationen som miljön kan försörja.</p><div class=\"facit-matte\">\\[K=500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 harar.</p></div>",
     "id": "4.496",
     "miniräknare": false,
     "geogebra": false,
@@ -48785,7 +48786,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I den logistiska modellen \\(P'=kP\\left(1-\\frac PK\\right)\\) är K den största populationen, och tillväxten är störst vid \\(P=K/2\\).</p>",
+    "ledtrad": "<p>Vilket tal i modellen anger hur stor populationen som mest kan bli?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ],
@@ -48800,7 +48801,7 @@ window.BANKMATF1 = [
     "typ": "logistisk tillväxt – grundtolkning",
     "poang": "1/0/0",
     "t": "<p>För \\(P'=0{,}12P(1-P/500)\\), vid vilket värde på \\(P\\) växer populationen snabbast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Maximal tillväxthastighet inträffar vid halva bärförmågan.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[K/2=500/2=250\\].</div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att tillväxthastigheten är 0 vid \\(P=0\\) och \\(P=K\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst när \\(P=\\frac K2\\)</p><p>Högerledet är en andragradsfunktion av \\(P\\) med nollställena 0 och 500. Den har sitt största värde mitt emellan nollställena.</p><div class=\"facit-matte\">\\[P=\\frac{500}{2}=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250.</p></div>",
     "id": "4.497",
     "miniräknare": false,
     "geogebra": false,
@@ -48815,7 +48816,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I den logistiska modellen \\(P'=kP\\left(1-\\frac PK\\right)\\) är K den största populationen, och tillväxten är störst vid \\(P=K/2\\).</p>",
+    "ledtrad": "<p>Vad gäller för högerledets graf mellan sina nollställen?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ],
@@ -48830,7 +48831,7 @@ window.BANKMATF1 = [
     "typ": "logistisk tillväxt – grundtolkning",
     "poang": "1/0/0",
     "t": "<p>För \\(P'=0{,}12P(1-P/500)\\), hur stor är tillväxthastigheten när \\(P=250\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Sätt in \\(P=250\\) i högerledet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[0{,}12\\cdot250\\left(1-\\frac{250}{500}\\right)=30\\cdot0{,}5=15.\\]</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att tillväxthastigheten är 0 vid \\(P=0\\) och \\(P=K\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(P=250\\) i differentialekvationen</p><div class=\"facit-matte\">\\[P'=0{,}12\\cdot250\\cdot\\left(1-\\frac{250}{500}\\right)=30\\cdot0{,}5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p></div>",
     "id": "4.498",
     "miniräknare": false,
     "geogebra": false,
@@ -48845,7 +48846,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in \\(P=250\\) i högerledet.</p>",
+    "ledtrad": "<p>Vilket värde ska sättas in i högerledet?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ],
@@ -48859,14 +48860,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "logistisk tillväxt – grundtolkning",
     "poang": "1/0/0",
-    "t": "<p>En logistisk population har \\(K=3600\\), \\(P=400\\) och tillväxthastigheten 20 individer/vecka. Bestäm proportionalitetskonstanten \\(k\\) i \\(P'=kP(1-P/K)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Sätt in de givna värdena och lös en enkel ekvation för \\(k\\).</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[20=k\\cdot400\\left(1-\\frac{400}{3600}\\right)=k\\cdot400\\cdot\\frac89.\\]</p></li><li><p>\\[k=\\frac{20}{400\\cdot8/9}=0{,}05625.\\]</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att tillväxthastigheten är 0 vid \\(P=0\\) och \\(P=K\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,05625</p></div></div>",
+    "t": "<p>En fågelkoloni växer enligt modellen \\(P'=kP\\left(1-\\frac PK\\right)\\) med \\(K=2\\,400\\). När kolonin har 600 fåglar ökar den med 36 fåglar per vecka.</p><p>Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i differentialekvationen</p><div class=\"facit-matte\">\\[36=k\\cdot600\\cdot\\left(1-\\frac{600}{2\\,400}\\right)\\]</div><div class=\"facit-matte\">\\[36=k\\cdot600\\cdot0{,}75=450k\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{36}{450}=0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}08\\) per vecka.</p></div>",
     "id": "4.499",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Logistisk tillväxt",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.05625,
+    "rättSvar": 0.08,
     "tolerans": 1e-05,
     "självrättning": true,
     "formaga": [
@@ -48875,7 +48876,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in värdena i \\(P'=kP(1-P/K)\\) och lös ut k.</p>",
+    "ledtrad": "<p>Vilka tre storheter i differentialekvationen är kända?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ],
@@ -48891,7 +48892,7 @@ window.BANKMATF1 = [
     "poang": "1/3/0",
     "t": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><ol type=\"a\"><li>Hur stor är tillväxthastigheten när \\(y=30\\)?</li><li>Vid vilken annan populationsstorlek är tillväxthastigheten densamma som vid \\(y=30\\)?</li><li>Hur stor är den största möjliga tillväxthastigheten?</li></ol>",
     "kgInstruktion": "a) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y^{\\prime}=2{,}0\\cdot30\\left(1-\\dfrac{30}{160}\\right)=60\\cdot\\dfrac{130}{160}=48{,}75\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 48,8 individer per år</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2y\\left(1-\\dfrac{y}{160}\\right)=48{,}75\\iff y^2-160y+3\\,900=0\\iff y=80\\pm50\\].</div></li><li><div class=\"facit-berakning\"><p>Den andra lösningen är</p><div class=\"facit-matte\">\\[y=130\\].</div></div></li><li><p>Kurvan \\(y^{\\prime}(y)\\) är en parabel som är symmetrisk kring \\(y=80\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 individer</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Tillväxten är störst när \\(y=\\dfrac{M}{2}=80\\): \\(y^{\\prime}=2{,}0\\cdot80\\cdot\\dfrac12=80\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 individer per år</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=30\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2{,}0\\cdot30\\cdot\\left(1-\\frac{30}{160}\\right)=48{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48,75 individer per år, alltså cirka 48,8 individer per år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är symmetrisk kring \\(\\frac M2\\)</p><div class=\"facit-matte\">\\[\\frac M2=\\frac{160}{2}=80\\]</div><p>30 ligger 50 under 80. Den andra populationsstorleken ligger lika långt över 80.</p><div class=\"facit-matte\">\\[y=80+50=130\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 individer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{160}{2}=80\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=80\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2{,}0\\cdot80\\cdot\\left(1-\\frac{80}{160}\\right)=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 individer per år.</p></div></div></div>",
     "id": "4.523",
     "miniräknare": true,
     "geogebra": false,
@@ -48931,8 +48932,8 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är tillväxthastigheten när \\(y=30\\)?",
         "t": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Hur stor är tillväxthastigheten när \\(y=30\\)?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y^{\\prime}=2{,}0\\cdot30\\left(1-\\dfrac{30}{160}\\right)=60\\cdot\\dfrac{130}{160}=48{,}75\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 48,8 individer per år</p></div>",
-        "ledtrad": "<p>Sätt in \\(y=30\\) i högerledet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=30\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2{,}0\\cdot30\\cdot\\left(1-\\frac{30}{160}\\right)=48{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48,75 individer per år, alltså cirka 48,8 individer per år.</p></div>",
+        "ledtrad": "<p>Vilket värde ska sättas in i högerledet?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -48941,8 +48942,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Tillväxthastigheten är 48,75 individer per år när \\(y=30\\). Vilket annat antal individer ger samma tillväxthastighet?",
         "t": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Tillväxthastigheten är 48,75 individer per år när \\(y=30\\). Vilket annat antal individer ger samma tillväxthastighet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2y\\left(1-\\dfrac{y}{160}\\right)=48{,}75\\iff y^2-160y+3\\,900=0\\iff y=80\\pm50\\].</div></li><li><div class=\"facit-berakning\"><p>Den andra lösningen är</p><div class=\"facit-matte\">\\[y=130\\].</div></div></li><li><p>Kurvan \\(y^{\\prime}(y)\\) är en parabel som är symmetrisk kring \\(y=80\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 individer</p></div>",
-        "ledtrad": "<p>Högerledet är ett andragradsuttryck i \\(y\\). Var ligger dess symmetrilinje?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är symmetrisk kring \\(\\frac M2\\)</p><div class=\"facit-matte\">\\[\\frac M2=\\frac{160}{2}=80\\]</div><p>30 ligger 50 under 80. Den andra populationsstorleken ligger lika långt över 80.</p><div class=\"facit-matte\">\\[y=80+50=130\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 individer.</p></div>",
+        "ledtrad": "<p>Kring vilket värde på \\(y\\) är tillväxthastigheten symmetrisk?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -48951,14 +48952,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur stor är den största möjliga tillväxthastigheten?",
         "t": "<p>En population växer enligt den logistiska ekvationen \\[y^{\\prime}=2{,}0\\,y\\left(1-\\frac{y}{160}\\right),\\] där \\(y\\) är antalet individer efter \\(t\\) år.</p><p>Hur stor är den största möjliga tillväxthastigheten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tillväxten är störst när \\(y=\\dfrac{M}{2}=80\\): \\(y^{\\prime}=2{,}0\\cdot80\\cdot\\dfrac12=80\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 individer per år</p></div>",
-        "ledtrad": "<p>För vilket \\(y\\) har parabeln \\(2y(1-y/160)\\) sitt maximum?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{160}{2}=80\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=80\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2{,}0\\cdot80\\cdot\\left(1-\\frac{80}{160}\\right)=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 individer per år.</p></div>",
+        "ledtrad": "<p>Vid vilken populationsstorlek är tillväxthastigheten störst?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Tillväxthastigheten är en andragradsfunktion av \\(y\\).</p>",
+    "ledtrad": "<p>Hur beror tillväxthastigheten på \\(y\\)? Kring vilket värde är den symmetrisk?</p>",
     "traningsniva": 3
   },
   {
@@ -48968,7 +48969,7 @@ window.BANKMATF1 = [
     "typ": "tolka logistisk differentialekvation",
     "poang": "2/1/0",
     "t": "<p>En björnstam i ett område växer enligt \\[P^{\\prime}=0{,}8P\\left(1-\\frac{P}{100}\\right),\\] där \\(P\\) är antalet björnar efter \\(t\\) år.</p><ol type=\"a\"><li>Hur många björnar kan området som mest försörja?</li><li>Hur många björnar finns det när stammen växer som snabbast?</li><li>Hur snabbt växer björnstammen när den växer som snabbast?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Bärförmågan är talet i nämnaren:</p><div class=\"facit-matte\">\\[M=100\\].</div></div></li><li><div class=\"facit-berakning\"><p>Där är</p><div class=\"facit-matte\">\\[P^{\\prime}=0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 björnar</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den logistiska tillväxten är störst vid halva bärförmågan:</p><div class=\"facit-matte\">\\[P=\\dfrac{100}{2}=50\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 björnar</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(P=50\\): \\(P^{\\prime}=0{,}8\\cdot50\\cdot\\left(1-\\dfrac{50}{100}\\right)=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 björnar per år</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><p>\\(M\\) är den största populationen som miljön kan försörja.</p><div class=\"facit-matte\">\\[M=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 björnar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[P=\\frac{100}{2}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 björnar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[P=\\frac{100}{2}=50\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(P=50\\) i differentialekvationen</p><div class=\"facit-matte\">\\[P'=0{,}8\\cdot50\\cdot\\left(1-\\frac{50}{100}\\right)=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 björnar per år.</p></div></div></div>",
     "id": "4.524",
     "miniräknare": true,
     "geogebra": false,
@@ -49006,8 +49007,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många björnar kan området som mest försörja?",
         "t": "<p>En björnstam i ett område växer enligt \\[P^{\\prime}=0{,}8P\\left(1-\\frac{P}{100}\\right),\\] där \\(P\\) är antalet björnar efter \\(t\\) år.</p><p>Hur många björnar kan området som mest försörja?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Bärförmågan är talet i nämnaren:</p><div class=\"facit-matte\">\\[M=100\\].</div></div></li><li><div class=\"facit-berakning\"><p>Där är</p><div class=\"facit-matte\">\\[P^{\\prime}=0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 björnar</p></div>",
-        "ledtrad": "<p>För vilket \\(P\\gt0\\) blir tillväxten noll?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><p>\\(M\\) är den största populationen som miljön kan försörja.</p><div class=\"facit-matte\">\\[M=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 björnar.</p></div>",
+        "ledtrad": "<p>Vilket tal i modellen anger den största populationen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -49016,8 +49017,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många björnar finns det när stammen växer som snabbast?",
         "t": "<p>En björnstam i ett område växer enligt \\[P^{\\prime}=0{,}8P\\left(1-\\frac{P}{100}\\right),\\] där \\(P\\) är antalet björnar efter \\(t\\) år.</p><p>Hur många björnar finns det när stammen växer som snabbast?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den logistiska tillväxten är störst vid halva bärförmågan:</p><div class=\"facit-matte\">\\[P=\\dfrac{100}{2}=50\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 björnar</p></div>",
-        "ledtrad": "<p>Högerledet är en parabel i \\(P\\) med nollställen i 0 och 100.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[P=\\frac{100}{2}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 björnar.</p></div>",
+        "ledtrad": "<p>Vad gäller för högerledets graf mellan sina nollställen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -49026,14 +49027,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur snabbt växer björnstammen när den växer som snabbast?",
         "t": "<p>En björnstam i ett område växer enligt \\[P^{\\prime}=0{,}8P\\left(1-\\frac{P}{100}\\right),\\] där \\(P\\) är antalet björnar efter \\(t\\) år.</p><p>Hur snabbt växer björnstammen när den växer som snabbast?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(P=50\\): \\(P^{\\prime}=0{,}8\\cdot50\\cdot\\left(1-\\dfrac{50}{100}\\right)=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 björnar per år</p></div>",
-        "ledtrad": "<p>Bestäm först vid vilket antal tillväxten är störst.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[P=\\frac{100}{2}=50\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(P=50\\) i differentialekvationen</p><div class=\"facit-matte\">\\[P'=0{,}8\\cdot50\\cdot\\left(1-\\frac{50}{100}\\right)=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 björnar per år.</p></div>",
+        "ledtrad": "<p>Vid vilket antal björnar är tillväxten snabbast?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Jämför med \\(y^{\\prime}=ky\\left(1-\\dfrac{y}{M}\\right)\\).</p>",
+    "ledtrad": "<p>Vilket tal i modellen anger hur många björnar området kan försörja?</p>",
     "traningsniva": 2
   },
   {
@@ -49121,7 +49122,7 @@ window.BANKMATF1 = [
     "typ": "symmetri i logistisk tillväxthastighet",
     "poang": "1/2/0",
     "t": "<p>En population växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><ol type=\"a\"><li>Hur stor är tillväxthastigheten när \\(y=400\\)?</li><li>Bestäm lösningen \\(y(t)\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y^{\\prime}=2\\cdot400\\cdot(1-0{,}8)=160\\].</div></li><li><p>Samma värde fås för \\(y=100\\), eftersom 100 och 400 ligger symmetriskt kring 250.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 individer per timme</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=\\dfrac{1}{0{,}002}=500\\],</div></li><li><p>\\(k=2\\) och \\(y(0)=50\\).</p></li><li><p>Den logistiska lösningen är</p></li><li><p>\\[y=\\frac{M}{1+\\left(\\frac{M}{y_0}-1\\right)e^{-kt}}=\\frac{500}{1+9e^{-2t}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\dfrac{500}{1+9e^{-2t}}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=400\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2\\cdot400\\cdot(1-0{,}002\\cdot400)=800\\cdot0{,}2=160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 individer per timme.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[k=2\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}002}=500\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{500}{50}-1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac{500}{1+9e^{-2t}}\\).</p></div></div></div>",
     "id": "4.526",
     "miniräknare": true,
     "geogebra": false,
@@ -49156,8 +49157,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur stor är tillväxthastigheten när \\(y=400\\)?",
         "t": "<p>En population växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><p>Hur stor är tillväxthastigheten när \\(y=400\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y^{\\prime}=2\\cdot400\\cdot(1-0{,}8)=160\\].</div></li><li><p>Samma värde fås för \\(y=100\\), eftersom 100 och 400 ligger symmetriskt kring 250.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 individer per timme</p></div>",
-        "ledtrad": "<p>Sätt in \\(y=400\\) i differentialekvationen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=400\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=2\\cdot400\\cdot(1-0{,}002\\cdot400)=800\\cdot0{,}2=160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 individer per timme.</p></div>",
+        "ledtrad": "<p>Vilket värde ska sättas in i högerledet?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -49166,14 +49167,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm lösningen \\(y(t)\\).",
         "t": "<p>En population växer enligt \\(y^{\\prime}=2y(1-0{,}002y)\\), där \\(y\\) är antalet individer efter \\(t\\) timmar. Vid \\(t=0\\) finns 50 individer.</p><p>Bestäm lösningen \\(y(t)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=\\dfrac{1}{0{,}002}=500\\],</div></li><li><p>\\(k=2\\) och \\(y(0)=50\\).</p></li><li><p>Den logistiska lösningen är</p></li><li><p>\\[y=\\frac{M}{1+\\left(\\frac{M}{y_0}-1\\right)e^{-kt}}=\\frac{500}{1+9e^{-2t}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\dfrac{500}{1+9e^{-2t}}\\)</p></div>",
-        "ledtrad": "<p>Bestäm \\(M\\) och \\(k\\) och använd den allmänna logistiska lösningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[k=2\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}002}=500\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{500}{50}-1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac{500}{1+9e^{-2t}}\\).</p></div>",
+        "ledtrad": "<p>Vilka värden har \\(k\\), \\(M\\) och \\(y(0)\\)?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Jämför med \\(y^{\\prime}=ky\\left(1-\\dfrac{y}{M}\\right)\\).</p>",
+    "ledtrad": "<p>Hur stort är \\(M\\) när \\(\\frac1M=0{,}002\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -49184,7 +49185,7 @@ window.BANKMATF1 = [
     "poang": "1/3/0",
     "t": "<p>En population växer logistiskt med bärförmågan 3 600 individer. Från början finns 400 individer, och då växer populationen med 20 individer per vecka.</p><ol type=\"a\"><li>Bestäm proportionalitetskonstanten \\(k\\).</li><li>Hur många individer finns efter ett år (52 veckor)?</li></ol>",
     "kgInstruktion": "b) Avrunda till tiotal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[20=k\\cdot400\\left(1-\\dfrac{400}{3\\,600}\\right)=k\\cdot400\\cdot\\dfrac89\\iff k=\\dfrac{20\\cdot9}{3\\,200}=0{,}05625\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}05625\\) per vecka</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(k=\\dfrac{20}{400\\cdot\\frac89}=0{,}05625\\): \\(y=\\dfrac{3\\,600}{1+8e^{-0{,}05625t}}\\).</p></li><li><div class=\"facit-matte\">\\[y(52)=\\dfrac{3\\,600}{1+8e^{-2{,}925}}\\approx2\\,520\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2 520 individer</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in startvärdena i \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\frac89\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{20\\cdot9}{400\\cdot8}=0{,}05625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}05625\\) per vecka.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur startvärdena</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[k=0{,}05625\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{3\\,600}{400}-1=8\\]</div><div class=\"facit-matte\">\\[y=\\frac{3\\,600}{1+8e^{-0{,}05625t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 52 veckor</p><div class=\"facit-matte\">\\[y(52)=\\frac{3\\,600}{1+8e^{-0{,}05625\\cdot52}}\\approx2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 520 individer.</p></div></div></div>",
     "id": "4.527",
     "miniräknare": true,
     "geogebra": false,
@@ -49217,8 +49218,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm proportionalitetskonstanten \\(k\\).",
         "t": "<p>En population växer logistiskt med bärförmågan 3 600 individer. Från början finns 400 individer, och då växer populationen med 20 individer per vecka.</p><p>Bestäm proportionalitetskonstanten \\(k\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[20=k\\cdot400\\left(1-\\dfrac{400}{3\\,600}\\right)=k\\cdot400\\cdot\\dfrac89\\iff k=\\dfrac{20\\cdot9}{3\\,200}=0{,}05625\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}05625\\) per vecka</p></div>",
-        "ledtrad": "<p>Sätt in \\(y=400\\) och \\(y^{\\prime}=20\\) i den logistiska ekvationen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in startvärdena i \\(y'=ky\\left(1-\\frac yM\\right)\\)</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\frac89\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[k=\\frac{20\\cdot9}{400\\cdot8}=0{,}05625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}05625\\) per vecka.</p></div>",
+        "ledtrad": "<p>Vilka storheter i differentialekvationen är kända vid starten?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -49228,13 +49229,13 @@ window.BANKMATF1 = [
         "fraga": "Hur många individer finns efter ett år (52 veckor)?",
         "t": "<p>En population växer logistiskt med bärförmågan 3 600 individer. Från början finns 400 individer, och då växer populationen med 20 individer per vecka.</p><p>Hur många individer finns efter ett år (52 veckor)?</p>",
         "kgInstruktion": "Avrunda till tiotal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(k=\\dfrac{20}{400\\cdot\\frac89}=0{,}05625\\): \\(y=\\dfrac{3\\,600}{1+8e^{-0{,}05625t}}\\).</p></li><li><div class=\"facit-matte\">\\[y(52)=\\dfrac{3\\,600}{1+8e^{-2{,}925}}\\approx2\\,520\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2 520 individer</p></div>",
-        "ledtrad": "<p>Bestäm först \\(k\\) och ställ upp den logistiska lösningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur startvärdena</p><div class=\"facit-matte\">\\[20=k\\cdot400\\cdot\\left(1-\\frac{400}{3\\,600}\\right)\\]</div><div class=\"facit-matte\">\\[k=0{,}05625\\]</div></li><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{3\\,600}{400}-1=8\\]</div><div class=\"facit-matte\">\\[y=\\frac{3\\,600}{1+8e^{-0{,}05625t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 52 veckor</p><div class=\"facit-matte\">\\[y(52)=\\frac{3\\,600}{1+8e^{-0{,}05625\\cdot52}}\\approx2\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 520 individer.</p></div>",
+        "ledtrad": "<p>Hur bestäms \\(k\\) ur startvärdena? Vilken lösning har den logistiska ekvationen?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Använd \\(y^{\\prime}=ky\\left(1-\\dfrac{y}{M}\\right)\\).</p>",
+    "ledtrad": "<p>Vilka storheter i den logistiska ekvationen är kända från början?</p>",
     "traningsniva": 3
   },
   {
@@ -49245,7 +49246,7 @@ window.BANKMATF1 = [
     "poang": "1/5/0",
     "t": "<p>En bakterieodling har från början 500 bakterier och kan som mest rymma 10 000. Tillväxten är logistisk med \\(k=0{,}085\\ \\text{h}^{-1}\\).</p><ol type=\"a\"><li>Hur många bakterier finns efter 50 timmar?</li><li>Efter hur lång tid har antalet nått 90 % av det maximala?</li><li>Hur stor är tillväxthastigheten efter 10 timmar?</li></ol>",
     "kgInstruktion": "a) Avrunda till hundratal. b) Avrunda till hela timmar. c) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y=\\dfrac{10\\,000}{1+19e^{-0{,}085t}}\\), eftersom \\(\\dfrac{10\\,000}{500}-1=19\\).</p></li><li><div class=\"facit-matte\">\\[y(50)=\\dfrac{10\\,000}{1+19e^{-4{,}25}}\\approx7\\,900\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 7 900 bakterier</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{10\\,000}{1+19e^{-0{,}085t}}=9\\,000\\iff 19e^{-0{,}085t}=\\dfrac19\\iff t=\\dfrac{\\ln171}{0{,}085}\\approx60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 60 timmar</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(10)=\\dfrac{10\\,000}{1+19e^{-0{,}85}}\\approx1\\,096\\].</div></li><li><div class=\"facit-matte\">\\[y^{\\prime}=0{,}085\\cdot1\\,096\\left(1-\\dfrac{1\\,096}{10\\,000}\\right)\\approx83\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 83 bakterier per timme</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{10\\,000}{500}-1=19\\]</div><div class=\"facit-matte\">\\[y=\\frac{10\\,000}{1+19e^{-0{,}085t}}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna antalet efter 50 timmar</p><div class=\"facit-matte\">\\[y(50)=\\frac{10\\,000}{1+19e^{-0{,}085\\cdot50}}\\approx7\\,900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7 900 bakterier.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt antalet lika med 90 % av 10 000</p><div class=\"facit-matte\">\\[\\frac{10\\,000}{1+19e^{-0{,}085t}}=9\\,000\\]</div><div class=\"facit-matte\">\\[1+19e^{-0{,}085t}=\\frac{10}{9}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}085t}=\\frac{1}{171}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[-0{,}085t=-\\ln171\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln171}{0{,}085}\\approx60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 60 timmar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna antalet efter 10 timmar</p><div class=\"facit-matte\">\\[y(10)=\\frac{10\\,000}{1+19e^{-0{,}085\\cdot10}}\\approx1\\,096\\]</div></li><li><p class=\"facit-rubrik\">Sätt in antalet i differentialekvationen</p><div class=\"facit-matte\">\\[y'\\approx0{,}085\\cdot1\\,096\\cdot\\left(1-\\frac{1\\,096}{10\\,000}\\right)\\approx83\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 83 bakterier per timme.</p></div></div></div>",
     "id": "4.528",
     "miniräknare": true,
     "geogebra": false,
@@ -49283,8 +49284,8 @@ window.BANKMATF1 = [
         "fraga": "Hur många bakterier finns efter 50 timmar?",
         "t": "<p>En bakterieodling har från början 500 bakterier och kan som mest rymma 10 000. Tillväxten är logistisk med \\(k=0{,}085\\ \\text{h}^{-1}\\).</p><p>Hur många bakterier finns efter 50 timmar?</p>",
         "kgInstruktion": "Avrunda till hundratal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y=\\dfrac{10\\,000}{1+19e^{-0{,}085t}}\\), eftersom \\(\\dfrac{10\\,000}{500}-1=19\\).</p></li><li><div class=\"facit-matte\">\\[y(50)=\\dfrac{10\\,000}{1+19e^{-4{,}25}}\\approx7\\,900\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 7 900 bakterier</p></div>",
-        "ledtrad": "<p>Ställ upp den logistiska lösningen med \\(M\\), \\(y_0\\) och \\(k\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{10\\,000}{500}-1=19\\]</div><div class=\"facit-matte\">\\[y=\\frac{10\\,000}{1+19e^{-0{,}085t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 50 timmar</p><div class=\"facit-matte\">\\[y(50)=\\frac{10\\,000}{1+19e^{-0{,}085\\cdot50}}\\approx7\\,900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7 900 bakterier.</p></div>",
+        "ledtrad": "<p>Vilken lösning har den logistiska ekvationen?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -49294,8 +49295,8 @@ window.BANKMATF1 = [
         "fraga": "Efter hur lång tid har antalet nått 90 % av det maximala?",
         "t": "<p>En bakterieodling har från början 500 bakterier och kan som mest rymma 10 000. Tillväxten är logistisk med \\(k=0{,}085\\ \\text{h}^{-1}\\).</p><p>Efter hur lång tid har antalet nått 90 % av det maximala?</p>",
         "kgInstruktion": "Avrunda till hela timmar.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{10\\,000}{1+19e^{-0{,}085t}}=9\\,000\\iff 19e^{-0{,}085t}=\\dfrac19\\iff t=\\dfrac{\\ln171}{0{,}085}\\approx60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 60 timmar</p></div>",
-        "ledtrad": "<p>Sätt lösningen lika med 9 000 och lös ut \\(t\\) med logaritmer.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{10\\,000}{500}-1=19\\]</div><div class=\"facit-matte\">\\[y=\\frac{10\\,000}{1+19e^{-0{,}085t}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt antalet lika med 90 % av 10 000</p><div class=\"facit-matte\">\\[\\frac{10\\,000}{1+19e^{-0{,}085t}}=9\\,000\\]</div><div class=\"facit-matte\">\\[1+19e^{-0{,}085t}=\\frac{10}{9}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}085t}=\\frac{1}{171}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[-0{,}085t=-\\ln171\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln171}{0{,}085}\\approx60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 60 timmar.</p></div>",
+        "ledtrad": "<p>Hur många bakterier är 90 % av det maximala antalet?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -49305,13 +49306,13 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är tillväxthastigheten efter 10 timmar?",
         "t": "<p>En bakterieodling har från början 500 bakterier och kan som mest rymma 10 000. Tillväxten är logistisk med \\(k=0{,}085\\ \\text{h}^{-1}\\).</p><p>Hur stor är tillväxthastigheten efter 10 timmar?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(10)=\\dfrac{10\\,000}{1+19e^{-0{,}85}}\\approx1\\,096\\].</div></li><li><div class=\"facit-matte\">\\[y^{\\prime}=0{,}085\\cdot1\\,096\\left(1-\\dfrac{1\\,096}{10\\,000}\\right)\\approx83\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 83 bakterier per timme</p></div>",
-        "ledtrad": "<p>Räkna ut \\(y(10)\\) och sätt in i differentialekvationen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{10\\,000}{500}-1=19\\]</div><div class=\"facit-matte\">\\[y=\\frac{10\\,000}{1+19e^{-0{,}085t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 10 timmar</p><div class=\"facit-matte\">\\[y(10)=\\frac{10\\,000}{1+19e^{-0{,}085\\cdot10}}\\approx1\\,096\\]</div></li><li><p class=\"facit-rubrik\">Sätt in antalet i differentialekvationen</p><div class=\"facit-matte\">\\[y'\\approx0{,}085\\cdot1\\,096\\cdot\\left(1-\\frac{1\\,096}{10\\,000}\\right)\\approx83\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 83 bakterier per timme.</p></div>",
+        "ledtrad": "<p>Hur många bakterier finns efter 10 timmar? Hur kan differentialekvationen användas sedan?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Den logistiska lösningen är \\(y=\\frac{K}{1+Ce^{-kt}}\\), där C bestäms av startvärdet.</p>",
+    "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Hur bestämmer startvärdet konstanten?</p>",
     "traningsniva": 3
   },
   {
@@ -49322,7 +49323,7 @@ window.BANKMATF1 = [
     "poang": "2/4/0",
     "t": "<p>100 fiskar sätts ut i en damm som kan rymma högst 6 000 fiskar. Tillväxten är logistisk med \\(k=0{,}012\\) per vecka.</p><ol type=\"a\"><li>Hur stor är den största tillväxthastigheten?</li><li>Efter hur många veckor växer beståndet som snabbast?</li><li>Hur många fiskar finns efter ett år (52 veckor)?</li></ol>",
     "kgInstruktion": "b) Avrunda till hela veckor. c) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Störst vid \\(y=3\\,000\\): \\(y^{\\prime}=0{,}012\\cdot3\\,000\\cdot\\dfrac12=18\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 fiskar per vecka</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Snabbast vid</p><div class=\"facit-matte\">\\[y=3\\,000\\].</div></div></li><li><div class=\"facit-matte\">\\[\\dfrac{6\\,000}{1+59e^{-0{,}012t}}=3\\,000\\iff59e^{-0{,}012t}=1\\iff t=\\dfrac{\\ln59}{0{,}012}\\approx340\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 340 veckor</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(52)=\\dfrac{6\\,000}{1+59e^{-0{,}624}}\\approx184\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 184 fiskar</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{6\\,000}{2}=3\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\,000\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=0{,}012\\cdot3\\,000\\cdot\\left(1-\\frac{3\\,000}{6\\,000}\\right)=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 fiskar per vecka.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{6\\,000}{100}-1=59\\]</div><div class=\"facit-matte\">\\[y=\\frac{6\\,000}{1+59e^{-0{,}012t}}\\]</div></li><li><p class=\"facit-rubrik\">Tillväxten är snabbast när \\(y=\\frac M2=3\\,000\\)</p><div class=\"facit-matte\">\\[\\frac{6\\,000}{1+59e^{-0{,}012t}}=3\\,000\\]</div><div class=\"facit-matte\">\\[1+59e^{-0{,}012t}=2\\]</div><div class=\"facit-matte\">\\[e^{-0{,}012t}=\\frac{1}{59}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln59}{0{,}012}\\approx340\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 340 veckor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{6\\,000}{100}-1=59\\]</div><div class=\"facit-matte\">\\[y=\\frac{6\\,000}{1+59e^{-0{,}012t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 52 veckor</p><div class=\"facit-matte\">\\[y(52)=\\frac{6\\,000}{1+59e^{-0{,}012\\cdot52}}\\approx184\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 184 fiskar.</p></div></div></div>",
     "id": "4.529",
     "miniräknare": true,
     "geogebra": false,
@@ -49359,8 +49360,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur stor är den största tillväxthastigheten?",
         "t": "<p>100 fiskar sätts ut i en damm som kan rymma högst 6 000 fiskar. Tillväxten är logistisk med \\(k=0{,}012\\) per vecka.</p><p>Hur stor är den största tillväxthastigheten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Störst vid \\(y=3\\,000\\): \\(y^{\\prime}=0{,}012\\cdot3\\,000\\cdot\\dfrac12=18\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 fiskar per vecka</p></div>",
-        "ledtrad": "<p>Vid vilket antal är logistisk tillväxt snabbast?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{6\\,000}{2}=3\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\,000\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=0{,}012\\cdot3\\,000\\cdot\\left(1-\\frac{3\\,000}{6\\,000}\\right)=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 fiskar per vecka.</p></div>",
+        "ledtrad": "<p>Vid vilket antal fiskar är tillväxthastigheten störst?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -49370,8 +49371,8 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många veckor växer beståndet som snabbast?",
         "t": "<p>100 fiskar sätts ut i en damm som kan rymma högst 6 000 fiskar. Tillväxten är logistisk med \\(k=0{,}012\\) per vecka.</p><p>Efter hur många veckor växer beståndet som snabbast?</p>",
         "kgInstruktion": "Avrunda till hela veckor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Snabbast vid</p><div class=\"facit-matte\">\\[y=3\\,000\\].</div></div></li><li><div class=\"facit-matte\">\\[\\dfrac{6\\,000}{1+59e^{-0{,}012t}}=3\\,000\\iff59e^{-0{,}012t}=1\\iff t=\\dfrac{\\ln59}{0{,}012}\\approx340\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 340 veckor</p></div>",
-        "ledtrad": "<p>Bestäm vid vilket antal tillväxten är störst och när det antalet nås.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{6\\,000}{100}-1=59\\]</div><div class=\"facit-matte\">\\[y=\\frac{6\\,000}{1+59e^{-0{,}012t}}\\]</div></li><li><p class=\"facit-rubrik\">Tillväxten är snabbast när \\(y=\\frac M2=3\\,000\\)</p><div class=\"facit-matte\">\\[\\frac{6\\,000}{1+59e^{-0{,}012t}}=3\\,000\\]</div><div class=\"facit-matte\">\\[1+59e^{-0{,}012t}=2\\]</div><div class=\"facit-matte\">\\[e^{-0{,}012t}=\\frac{1}{59}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln59}{0{,}012}\\approx340\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 340 veckor.</p></div>",
+        "ledtrad": "<p>Vilket antal ska lösningen \\(y(t)\\) sättas lika med?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -49381,13 +49382,13 @@ window.BANKMATF1 = [
         "fraga": "Hur många fiskar finns efter ett år (52 veckor)?",
         "t": "<p>100 fiskar sätts ut i en damm som kan rymma högst 6 000 fiskar. Tillväxten är logistisk med \\(k=0{,}012\\) per vecka.</p><p>Hur många fiskar finns efter ett år (52 veckor)?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(52)=\\dfrac{6\\,000}{1+59e^{-0{,}624}}\\approx184\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 184 fiskar</p></div>",
-        "ledtrad": "<p>Ställ upp den logistiska lösningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{6\\,000}{100}-1=59\\]</div><div class=\"facit-matte\">\\[y=\\frac{6\\,000}{1+59e^{-0{,}012t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 52 veckor</p><div class=\"facit-matte\">\\[y(52)=\\frac{6\\,000}{1+59e^{-0{,}012\\cdot52}}\\approx184\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 184 fiskar.</p></div>",
+        "ledtrad": "<p>Vilken lösning har den logistiska ekvationen?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Den logistiska lösningen är \\(y=\\frac{K}{1+Ce^{-kt}}\\), där C bestäms av startvärdet. Den största tillväxthastigheten fås vid halva bärförmågan.</p>",
+    "ledtrad": "<p>Vid vilket antal är tillväxten störst? Vilken lösning har den logistiska ekvationen?</p>",
     "traningsniva": 3
   },
   {
@@ -49398,7 +49399,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>20 ormar släpps ut på en ö som kan försörja högst 1 000 ormar. Antalet växer logistiskt med \\(k=0{,}45\\ \\text{år}^{-1}\\).</p><p>Hur lång tid tar det innan antalet ormar har fördubblats?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=\\dfrac{1\\,000}{1+49e^{-0{,}45t}}\\].</div></li><li><div class=\"facit-matte\">\\[y=40\\iff1+49e^{-0{,}45t}=25\\iff e^{-0{,}45t}=\\dfrac{24}{49}\\iff t=\\dfrac{\\ln(49/24)}{0{,}45}\\approx1{,}6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,6 år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{20}-1=49\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+49e^{-0{,}45t}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt antalet lika med det dubbla, 40 ormar</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+49e^{-0{,}45t}}=40\\]</div><div class=\"facit-matte\">\\[1+49e^{-0{,}45t}=25\\]</div><div class=\"facit-matte\">\\[e^{-0{,}45t}=\\frac{24}{49}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=-\\frac{\\ln\\frac{24}{49}}{0{,}45}\\approx1{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,6 år.</p></div>",
     "id": "4.530",
     "miniräknare": true,
     "geogebra": false,
@@ -49411,7 +49412,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ställ upp den logistiska lösningen och lös \\(y(t)=40\\).</p>",
+    "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Vilket antal ska den sättas lika med?</p>",
     "traningsniva": 3,
     "svarEnhet": "år"
   },
@@ -49423,7 +49424,7 @@ window.BANKMATF1 = [
     "poang": "0/3/1",
     "t": "<p>Antalet sjuka efter ett matförgiftningsutbrott följer \\[y^{\\prime}=ky\\left(1-\\frac{y}{200}\\right),\\quad y(0)=1,\\] där \\(t\\) är tiden i dygn. Efter 5 dygn är 68 personer sjuka.</p><ol type=\"a\"><li>Bestäm \\(k\\).</li><li>Efter hur många dygn är fler än 199 personer sjuka?</li></ol>",
     "kgInstruktion": "a) Avrunda till tre decimaler. b) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=\\dfrac{200}{1+199e^{-kt}}\\].</div></li><li><div class=\"facit-matte\">\\[y(5)=68\\iff199e^{-5k}=\\dfrac{200}{68}-1\\iff k=\\dfrac15\\ln\\dfrac{199}{200/68-1}\\approx0{,}926\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}926\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(k=\\dfrac15\\ln\\dfrac{199}{200/68-1}\\approx0{,}926\\): \\(\\dfrac{200}{1+199e^{-kt}}\\gt199\\iff199e^{-kt}\\lt\\dfrac{1}{199}\\iff t\\gt\\dfrac{\\ln(199^2)}{k}\\approx11{,}4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 11,4 dygn</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{200}{1}-1=199\\]</div><div class=\"facit-matte\">\\[y=\\frac{200}{1+199e^{-kt}}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y(5)=68\\)</p><div class=\"facit-matte\">\\[\\frac{200}{1+199e^{-5k}}=68\\]</div><div class=\"facit-matte\">\\[199e^{-5k}=\\frac{200}{68}-1\\approx1{,}9412\\]</div><div class=\"facit-matte\">\\[e^{-5k}\\approx\\frac{1{,}9412}{199}\\approx0{,}009755\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[k\\approx-\\frac{\\ln0{,}009755}{5}\\approx0{,}926\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}926\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur \\(y(5)=68\\)</p><div class=\"facit-matte\">\\[199e^{-5k}=\\frac{200}{68}-1\\]</div><div class=\"facit-matte\">\\[k\\approx0{,}926\\]</div></li><li><p class=\"facit-rubrik\">Sätt antalet lika med 199</p><div class=\"facit-matte\">\\[\\frac{200}{1+199e^{-0{,}926t}}=199\\]</div><div class=\"facit-matte\">\\[199e^{-0{,}926t}=\\frac{200}{199}-1=\\frac{1}{199}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}926t}=\\frac{1}{199^2}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln(199^2)}{0{,}926}\\approx11{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 11,4 dygn.</p></div></div></div>",
     "id": "4.531",
     "miniräknare": true,
     "geogebra": false,
@@ -49458,8 +49459,8 @@ window.BANKMATF1 = [
         "fraga": "Bestäm \\(k\\).",
         "t": "<p>Antalet sjuka efter ett matförgiftningsutbrott följer \\[y^{\\prime}=ky\\left(1-\\frac{y}{200}\\right),\\quad y(0)=1,\\] där \\(t\\) är tiden i dygn. Efter 5 dygn är 68 personer sjuka.</p><p>Bestäm \\(k\\).</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=\\dfrac{200}{1+199e^{-kt}}\\].</div></li><li><div class=\"facit-matte\">\\[y(5)=68\\iff199e^{-5k}=\\dfrac{200}{68}-1\\iff k=\\dfrac15\\ln\\dfrac{199}{200/68-1}\\approx0{,}926\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}926\\)</p></div>",
-        "ledtrad": "<p>Skriv den logistiska lösningen och sätt in \\(t=5\\), \\(y=68\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{200}{1}-1=199\\]</div><div class=\"facit-matte\">\\[y=\\frac{200}{1+199e^{-kt}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y(5)=68\\)</p><div class=\"facit-matte\">\\[\\frac{200}{1+199e^{-5k}}=68\\]</div><div class=\"facit-matte\">\\[199e^{-5k}=\\frac{200}{68}-1\\approx1{,}9412\\]</div><div class=\"facit-matte\">\\[e^{-5k}\\approx\\frac{1{,}9412}{199}\\approx0{,}009755\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[k\\approx-\\frac{\\ln0{,}009755}{5}\\approx0{,}926\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}926\\).</p></div>",
+        "ledtrad": "<p>Vilken lösning har ekvationen? Vad är \\(y(5)\\)?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -49469,13 +49470,13 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många dygn är fler än 199 personer sjuka?",
         "t": "<p>Antalet sjuka efter ett matförgiftningsutbrott följer \\[y^{\\prime}=ky\\left(1-\\frac{y}{200}\\right),\\quad y(0)=1,\\] där \\(t\\) är tiden i dygn. Efter 5 dygn är 68 personer sjuka.</p><p>Det gäller att \\(k\\approx0{,}926\\).</p><p>Efter hur många dygn är fler än 199 personer sjuka?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(k=\\dfrac15\\ln\\dfrac{199}{200/68-1}\\approx0{,}926\\): \\(\\dfrac{200}{1+199e^{-kt}}\\gt199\\iff199e^{-kt}\\lt\\dfrac{1}{199}\\iff t\\gt\\dfrac{\\ln(199^2)}{k}\\approx11{,}4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 11,4 dygn</p></div>",
-        "ledtrad": "<p>Ställ upp olikheten \\(y(t)\\gt199\\) och lös den med logaritmer.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{200}{1}-1=199\\]</div><div class=\"facit-matte\">\\[y=\\frac{200}{1+199e^{-kt}}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) ur \\(y(5)=68\\)</p><div class=\"facit-matte\">\\[199e^{-5k}=\\frac{200}{68}-1\\]</div><div class=\"facit-matte\">\\[k\\approx0{,}926\\]</div></li><li><p class=\"facit-rubrik\">Sätt antalet lika med 199</p><div class=\"facit-matte\">\\[\\frac{200}{1+199e^{-0{,}926t}}=199\\]</div><div class=\"facit-matte\">\\[199e^{-0{,}926t}=\\frac{200}{199}-1=\\frac{1}{199}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}926t}=\\frac{1}{199^2}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln(199^2)}{0{,}926}\\approx11{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 11,4 dygn.</p></div>",
+        "ledtrad": "<p>Vilken olikhet ska lösas?</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }],
-    "ledtrad": "<p>Den logistiska lösningen är \\(y=\\frac{K}{1+Ce^{-kt}}\\), där C bestäms av startvärdet. Bestäm k med hjälp av värdet efter 5 dygn.</p>",
+    "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Vad säger värdet efter 5 dygn?</p>",
     "traningsniva": 4
   },
   {
@@ -49486,7 +49487,7 @@ window.BANKMATF1 = [
     "poang": "0/4/0",
     "t": "<p>En uppfödare kan hålla högst 1 000 kaniner. Antalet följer \\(y^{\\prime}=ky(1-0{,}001y)\\) med \\(y(0)=8\\), där \\(t\\) är tiden i månader. Genom miljön kan uppfödaren påverka \\(k\\).</p><ol type=\"a\"><li>Vilket värde på \\(k\\) ger 150 kaniner efter 6 månader?</li><li>Vilket värde på \\(k\\) gör att antalet når 999 kaniner efter 18 månader?</li></ol>",
     "kgInstruktion": "a) Avrunda till tre decimaler. b) Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=\\dfrac{1\\,000}{1+124e^{-kt}}\\].</div></li><li><div class=\"facit-matte\">\\[y(6)=150\\iff124e^{-6k}=\\dfrac{1\\,000}{150}-1\\iff k=\\dfrac16\\ln\\dfrac{124}{17/3}\\approx0{,}514\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}514\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{1\\,000}{1+124e^{-18k}}=999\\iff124e^{-18k}=\\dfrac{1}{999}\\iff k=\\dfrac{\\ln(124\\cdot999)}{18}\\approx0{,}652\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}652\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{8}-1=124\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+124e^{-kt}}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y(6)=150\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+124e^{-6k}}=150\\]</div><div class=\"facit-matte\">\\[124e^{-6k}=\\frac{1\\,000}{150}-1=\\frac{17}{3}\\]</div><div class=\"facit-matte\">\\[e^{-6k}=\\frac{17}{372}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[k=-\\frac{\\ln\\frac{17}{372}}{6}\\approx0{,}514\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}514\\) per månad.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y(18)=999\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+124e^{-18k}}=999\\]</div><div class=\"facit-matte\">\\[124e^{-18k}=\\frac{1\\,000}{999}-1=\\frac{1}{999}\\]</div><div class=\"facit-matte\">\\[e^{-18k}=\\frac{1}{123\\,876}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[k=\\frac{\\ln123\\,876}{18}\\approx0{,}652\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}652\\) per månad.</p></div></div></div>",
     "id": "4.532",
     "miniräknare": true,
     "geogebra": false,
@@ -49520,8 +49521,8 @@ window.BANKMATF1 = [
         "fraga": "Vilket värde på \\(k\\) ger 150 kaniner efter 6 månader?",
         "t": "<p>En uppfödare kan hålla högst 1 000 kaniner. Antalet följer \\(y^{\\prime}=ky(1-0{,}001y)\\) med \\(y(0)=8\\), där \\(t\\) är tiden i månader. Genom miljön kan uppfödaren påverka \\(k\\).</p><p>Vilket värde på \\(k\\) ger 150 kaniner efter 6 månader?</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=\\dfrac{1\\,000}{1+124e^{-kt}}\\].</div></li><li><div class=\"facit-matte\">\\[y(6)=150\\iff124e^{-6k}=\\dfrac{1\\,000}{150}-1\\iff k=\\dfrac16\\ln\\dfrac{124}{17/3}\\approx0{,}514\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}514\\)</p></div>",
-        "ledtrad": "<p>Ställ upp den logistiska lösningen och sätt in \\(y(6)=150\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{8}-1=124\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+124e^{-kt}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y(6)=150\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+124e^{-6k}}=150\\]</div><div class=\"facit-matte\">\\[124e^{-6k}=\\frac{1\\,000}{150}-1=\\frac{17}{3}\\]</div><div class=\"facit-matte\">\\[e^{-6k}=\\frac{17}{372}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[k=-\\frac{\\ln\\frac{17}{372}}{6}\\approx0{,}514\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}514\\) per månad.</p></div>",
+        "ledtrad": "<p>Vilket värde har \\(y(6)\\)?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -49531,13 +49532,13 @@ window.BANKMATF1 = [
         "fraga": "Vilket värde på \\(k\\) gör att antalet når 999 kaniner efter 18 månader?",
         "t": "<p>En uppfödare kan hålla högst 1 000 kaniner. Antalet följer \\(y^{\\prime}=ky(1-0{,}001y)\\) med \\(y(0)=8\\), där \\(t\\) är tiden i månader. Genom miljön kan uppfödaren påverka \\(k\\).</p><p>Vilket värde på \\(k\\) gör att antalet når 999 kaniner efter 18 månader?</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{1\\,000}{1+124e^{-18k}}=999\\iff124e^{-18k}=\\dfrac{1}{999}\\iff k=\\dfrac{\\ln(124\\cdot999)}{18}\\approx0{,}652\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}652\\)</p></div>",
-        "ledtrad": "<p>Sätt in \\(t=18\\) och \\(y=999\\) och lös ut \\(k\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{8}-1=124\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+124e^{-kt}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y(18)=999\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+124e^{-18k}}=999\\]</div><div class=\"facit-matte\">\\[124e^{-18k}=\\frac{1\\,000}{999}-1=\\frac{1}{999}\\]</div><div class=\"facit-matte\">\\[e^{-18k}=\\frac{1}{123\\,876}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[k=\\frac{\\ln123\\,876}{18}\\approx0{,}652\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}652\\) per månad.</p></div>",
+        "ledtrad": "<p>Vilket värde har \\(y(18)\\)?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Den logistiska lösningen är \\(y=\\frac{K}{1+Ce^{-kt}}\\), där C bestäms av startvärdet.</p>",
+    "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Vad är \\(M\\) när \\(\\frac1M=0{,}001\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -49548,7 +49549,7 @@ window.BANKMATF1 = [
     "poang": "2/4/0",
     "t": "<p>61 älgar flyttas till ett nytt område. Älgstammen följer \\(y^{\\prime}=0{,}3y(1-0{,}001y)\\) med \\(y(0)=61\\), där \\(t\\) är tiden i år.</p><ol type=\"a\"><li>Hur stor är tillväxthastigheten som störst?</li><li>Efter hur många år växer stammen som snabbast?</li><li>Hur många älgar finns efter 25 år?</li></ol>",
     "kgInstruktion": "b) Avrunda till en decimal. c) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=1\\,000\\].</div></li><li><p>Störst vid \\(y=500\\): \\(y^{\\prime}=0{,}3\\cdot500\\cdot0{,}5=75\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 älgar per år</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=\\dfrac{1\\,000}{1+\\left(\\frac{1\\,000}{61}-1\\right)e^{-0{,}3t}}\\].</div></li><li><div class=\"facit-matte\">\\[y=500\\iff\\left(\\frac{1\\,000}{61}-1\\right)e^{-0{,}3t}=1\\iff t=\\dfrac{\\ln(1\\,000/61-1)}{0{,}3}\\approx9{,}1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 9,1 år</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(25)=\\dfrac{1\\,000}{1+15{,}39e^{-7{,}5}}\\approx992\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 992 älgar</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{2}=500\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=500\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=0{,}3\\cdot500\\cdot(1-0{,}001\\cdot500)=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 älgar per år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{61}-1\\approx15{,}39\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+15{,}39e^{-0{,}3t}}\\]</div></li><li><p class=\"facit-rubrik\">Tillväxten är snabbast när \\(y=\\frac M2=500\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+15{,}39e^{-0{,}3t}}=500\\]</div><div class=\"facit-matte\">\\[1+15{,}39e^{-0{,}3t}=2\\]</div><div class=\"facit-matte\">\\[e^{-0{,}3t}=\\frac{1}{15{,}39}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln15{,}39}{0{,}3}\\approx9{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 9,1 år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{61}-1\\approx15{,}39\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+15{,}39e^{-0{,}3t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 25 år</p><div class=\"facit-matte\">\\[y(25)=\\frac{1\\,000}{1+15{,}39e^{-0{,}3\\cdot25}}\\approx992\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 992 älgar.</p></div></div></div>",
     "id": "4.533",
     "miniräknare": true,
     "geogebra": false,
@@ -49585,8 +49586,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur stor är tillväxthastigheten som störst?",
         "t": "<p>61 älgar flyttas till ett nytt område. Älgstammen följer \\(y^{\\prime}=0{,}3y(1-0{,}001y)\\) med \\(y(0)=61\\), där \\(t\\) är tiden i år.</p><p>Hur stor är tillväxthastigheten som störst?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=1\\,000\\].</div></li><li><p>Störst vid \\(y=500\\): \\(y^{\\prime}=0{,}3\\cdot500\\cdot0{,}5=75\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 älgar per år</p></div>",
-        "ledtrad": "<p>Vilket är bärförmågan \\(M\\)? Tillväxten är störst vid halva bärförmågan.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{2}=500\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=500\\) i differentialekvationen</p><div class=\"facit-matte\">\\[y'=0{,}3\\cdot500\\cdot(1-0{,}001\\cdot500)=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 älgar per år.</p></div>",
+        "ledtrad": "<p>Vad är \\(M\\) när \\(\\frac1M=0{,}001\\)? Vid vilket antal är tillväxten störst?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -49596,8 +49597,8 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många år växer stammen som snabbast?",
         "t": "<p>61 älgar flyttas till ett nytt område. Älgstammen följer \\(y^{\\prime}=0{,}3y(1-0{,}001y)\\) med \\(y(0)=61\\), där \\(t\\) är tiden i år.</p><p>Efter hur många år växer stammen som snabbast?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=\\dfrac{1\\,000}{1+\\left(\\frac{1\\,000}{61}-1\\right)e^{-0{,}3t}}\\].</div></li><li><div class=\"facit-matte\">\\[y=500\\iff\\left(\\frac{1\\,000}{61}-1\\right)e^{-0{,}3t}=1\\iff t=\\dfrac{\\ln(1\\,000/61-1)}{0{,}3}\\approx9{,}1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 9,1 år</p></div>",
-        "ledtrad": "<p>Lös \\(y(t)=500\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{61}-1\\approx15{,}39\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+15{,}39e^{-0{,}3t}}\\]</div></li><li><p class=\"facit-rubrik\">Tillväxten är snabbast när \\(y=\\frac M2=500\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+15{,}39e^{-0{,}3t}}=500\\]</div><div class=\"facit-matte\">\\[1+15{,}39e^{-0{,}3t}=2\\]</div><div class=\"facit-matte\">\\[e^{-0{,}3t}=\\frac{1}{15{,}39}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln15{,}39}{0{,}3}\\approx9{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 9,1 år.</p></div>",
+        "ledtrad": "<p>Vilket antal ska lösningen \\(y(t)\\) sättas lika med?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -49607,13 +49608,13 @@ window.BANKMATF1 = [
         "fraga": "Hur många älgar finns efter 25 år?",
         "t": "<p>61 älgar flyttas till ett nytt område. Älgstammen följer \\(y^{\\prime}=0{,}3y(1-0{,}001y)\\) med \\(y(0)=61\\), där \\(t\\) är tiden i år.</p><p>Hur många älgar finns efter 25 år?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(25)=\\dfrac{1\\,000}{1+15{,}39e^{-7{,}5}}\\approx992\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 992 älgar</p></div>",
-        "ledtrad": "<p>Ställ upp den logistiska lösningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{61}-1\\approx15{,}39\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+15{,}39e^{-0{,}3t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 25 år</p><div class=\"facit-matte\">\\[y(25)=\\frac{1\\,000}{1+15{,}39e^{-0{,}3\\cdot25}}\\approx992\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 992 älgar.</p></div>",
+        "ledtrad": "<p>Vilken lösning har den logistiska ekvationen?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Den logistiska lösningen är \\(y=\\frac{K}{1+Ce^{-kt}}\\), där C bestäms av startvärdet.</p>",
+    "ledtrad": "<p>Vid vilket antal är tillväxten störst? Vilken lösning har den logistiska ekvationen?</p>",
     "traningsniva": 3
   },
   {
@@ -49624,7 +49625,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>En fisktank rymmer högst 150 fiskar. Antalet fiskar \\(y\\) efter \\(t\\) veckor följer \\(y^{\\prime}=0{,}225y\\left(1-\\dfrac{y}{150}\\right)\\). Från början finns 6 fiskar.</p><ol type=\"a\"><li>Bestäm lösningen \\(y(t)\\).</li><li>Hur många fiskar finns efter 10 veckor?</li><li>Efter hur lång tid finns det fler än 100 fiskar?</li></ol>",
     "kgInstruktion": "b) Avrunda till heltal. c) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{150}{6}-1=24\\), så \\(y=\\dfrac{150}{1+24e^{-0{,}225t}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\dfrac{150}{1+24e^{-0{,}225t}}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(10)=\\dfrac{150}{1+24e^{-2{,}25}}\\approx42\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 42 fiskar</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{150}{1+24e^{-0{,}225t}}\\gt100\\iff24e^{-0{,}225t}\\lt0{,}5\\iff t\\gt\\dfrac{\\ln48}{0{,}225}\\approx17{,}2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 17,2 veckor</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{150}{6}-1=24\\]</div><div class=\"facit-matte\">\\[y=\\frac{150}{1+24e^{-0{,}225t}}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac{150}{1+24e^{-0{,}225t}}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna antalet efter 10 veckor</p><div class=\"facit-matte\">\\[y(10)=\\frac{150}{1+24e^{-0{,}225\\cdot10}}\\approx42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 42 fiskar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt antalet lika med 100</p><div class=\"facit-matte\">\\[\\frac{150}{1+24e^{-0{,}225t}}=100\\]</div><div class=\"facit-matte\">\\[1+24e^{-0{,}225t}=1{,}5\\]</div><div class=\"facit-matte\">\\[e^{-0{,}225t}=\\frac{0{,}5}{24}=\\frac{1}{48}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln48}{0{,}225}\\approx17{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 17,2 veckor.</p></div></div></div>",
     "id": "4.534",
     "miniräknare": true,
     "geogebra": false,
@@ -49661,8 +49662,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm lösningen \\(y(t)\\).",
         "t": "<p>En fisktank rymmer högst 150 fiskar. Antalet fiskar \\(y\\) efter \\(t\\) veckor följer \\(y^{\\prime}=0{,}225y\\left(1-\\dfrac{y}{150}\\right)\\). Från början finns 6 fiskar.</p><p>Bestäm lösningen \\(y(t)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{150}{6}-1=24\\), så \\(y=\\dfrac{150}{1+24e^{-0{,}225t}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\dfrac{150}{1+24e^{-0{,}225t}}\\)</p></div>",
-        "ledtrad": "<p>Använd den allmänna logistiska lösningen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{150}{6}-1=24\\]</div><div class=\"facit-matte\">\\[y=\\frac{150}{1+24e^{-0{,}225t}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac{150}{1+24e^{-0{,}225t}}\\).</p></div>",
+        "ledtrad": "<p>Vilka värden har \\(k\\), \\(M\\) och \\(y(0)\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -49672,8 +49673,8 @@ window.BANKMATF1 = [
         "fraga": "Hur många fiskar finns efter 10 veckor?",
         "t": "<p>En fisktank rymmer högst 150 fiskar. Antalet fiskar \\(y\\) efter \\(t\\) veckor följer \\(y^{\\prime}=0{,}225y\\left(1-\\dfrac{y}{150}\\right)\\). Från början finns 6 fiskar.</p><p>Hur många fiskar finns efter 10 veckor?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(10)=\\dfrac{150}{1+24e^{-2{,}25}}\\approx42\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 42 fiskar</p></div>",
-        "ledtrad": "<p>Ställ upp den logistiska lösningen och sätt in \\(t=10\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{150}{6}-1=24\\]</div><div class=\"facit-matte\">\\[y=\\frac{150}{1+24e^{-0{,}225t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 10 veckor</p><div class=\"facit-matte\">\\[y(10)=\\frac{150}{1+24e^{-0{,}225\\cdot10}}\\approx42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 42 fiskar.</p></div>",
+        "ledtrad": "<p>Vilken lösning har den logistiska ekvationen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -49683,13 +49684,13 @@ window.BANKMATF1 = [
         "fraga": "Efter hur lång tid finns det fler än 100 fiskar?",
         "t": "<p>En fisktank rymmer högst 150 fiskar. Antalet fiskar \\(y\\) efter \\(t\\) veckor följer \\(y^{\\prime}=0{,}225y\\left(1-\\dfrac{y}{150}\\right)\\). Från början finns 6 fiskar.</p><p>Efter hur lång tid finns det fler än 100 fiskar?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{150}{1+24e^{-0{,}225t}}\\gt100\\iff24e^{-0{,}225t}\\lt0{,}5\\iff t\\gt\\dfrac{\\ln48}{0{,}225}\\approx17{,}2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 17,2 veckor</p></div>",
-        "ledtrad": "<p>Ställ upp olikheten \\(y(t)\\gt100\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{150}{6}-1=24\\]</div><div class=\"facit-matte\">\\[y=\\frac{150}{1+24e^{-0{,}225t}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt antalet lika med 100</p><div class=\"facit-matte\">\\[\\frac{150}{1+24e^{-0{,}225t}}=100\\]</div><div class=\"facit-matte\">\\[1+24e^{-0{,}225t}=1{,}5\\]</div><div class=\"facit-matte\">\\[e^{-0{,}225t}=\\frac{0{,}5}{24}=\\frac{1}{48}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln48}{0{,}225}\\approx17{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 17,2 veckor.</p></div>",
+        "ledtrad": "<p>Vilket antal ska lösningen sättas lika med?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Den logistiska lösningen är \\(y=\\frac{K}{1+Ce^{-kt}}\\), där C bestäms av startvärdet.</p>",
+    "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Hur bestämmer startvärdet konstanten?</p>",
     "traningsniva": 3
   },
   {
@@ -49700,7 +49701,7 @@ window.BANKMATF1 = [
     "poang": "1/3/0",
     "t": "<p>Ett reservat för låglandsgorillor kan försörja 250 individer. År 1970 fanns 28 gorillor. Antalet \\(y\\) efter \\(t\\) år följer \\(y^{\\prime}=0{,}1y\\left(1-\\dfrac{y}{250}\\right)\\).</p><ol type=\"a\"><li>Hur många gorillor fanns år 1978 enligt modellen?</li><li>Hur många år efter 1970 passerade antalet 100 gorillor?</li></ol>",
     "kgInstruktion": "a) Avrunda till heltal. b) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y=\\dfrac{250}{1+\\left(\\frac{250}{28}-1\\right)e^{-0{,}1t}}\\) och \\(y(8)\\approx55\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 55 gorillor</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\left(\\dfrac{250}{28}-1\\right)e^{-0{,}1t}=\\dfrac{250}{100}-1=1{,}5\\iff t=10\\ln\\dfrac{250/28-1}{1{,}5}\\approx16{,}7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 16,7 år, alltså under 1986–1987</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{250}{28}-1\\approx7{,}929\\]</div><div class=\"facit-matte\">\\[y=\\frac{250}{1+7{,}929e^{-0{,}1t}}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna antalet efter 8 år</p><div class=\"facit-matte\">\\[y(8)=\\frac{250}{1+7{,}929e^{-0{,}1\\cdot8}}\\approx55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 55 gorillor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt antalet lika med 100</p><div class=\"facit-matte\">\\[\\frac{250}{1+7{,}929e^{-0{,}1t}}=100\\]</div><div class=\"facit-matte\">\\[1+7{,}929e^{-0{,}1t}=2{,}5\\]</div><div class=\"facit-matte\">\\[e^{-0{,}1t}=\\frac{1{,}5}{7{,}929}\\approx0{,}1892\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t\\approx-\\frac{\\ln0{,}1892}{0{,}1}\\approx16{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 16,7 år, alltså under 1986.</p></div></div></div>",
     "id": "4.535",
     "miniräknare": true,
     "geogebra": false,
@@ -49734,8 +49735,8 @@ window.BANKMATF1 = [
         "fraga": "Hur många gorillor fanns år 1978 enligt modellen?",
         "t": "<p>Ett reservat för låglandsgorillor kan försörja 250 individer. År 1970 fanns 28 gorillor. Antalet \\(y\\) efter \\(t\\) år följer \\(y^{\\prime}=0{,}1y\\left(1-\\dfrac{y}{250}\\right)\\).</p><p>Hur många gorillor fanns år 1978 enligt modellen?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y=\\dfrac{250}{1+\\left(\\frac{250}{28}-1\\right)e^{-0{,}1t}}\\) och \\(y(8)\\approx55\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 55 gorillor</p></div>",
-        "ledtrad": "<p>Vilket \\(t\\) motsvarar år 1978?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{250}{28}-1\\approx7{,}929\\]</div><div class=\"facit-matte\">\\[y=\\frac{250}{1+7{,}929e^{-0{,}1t}}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet efter 8 år</p><div class=\"facit-matte\">\\[y(8)=\\frac{250}{1+7{,}929e^{-0{,}1\\cdot8}}\\approx55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 55 gorillor.</p></div>",
+        "ledtrad": "<p>Hur många år efter 1970 är 1978?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -49745,13 +49746,13 @@ window.BANKMATF1 = [
         "fraga": "Hur många år efter 1970 passerade antalet 100 gorillor?",
         "t": "<p>Ett reservat för låglandsgorillor kan försörja 250 individer. År 1970 fanns 28 gorillor. Antalet \\(y\\) efter \\(t\\) år följer \\(y^{\\prime}=0{,}1y\\left(1-\\dfrac{y}{250}\\right)\\).</p><p>Hur många år efter 1970 passerade antalet 100 gorillor?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\left(\\dfrac{250}{28}-1\\right)e^{-0{,}1t}=\\dfrac{250}{100}-1=1{,}5\\iff t=10\\ln\\dfrac{250/28-1}{1{,}5}\\approx16{,}7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 16,7 år, alltså under 1986–1987</p></div>",
-        "ledtrad": "<p>Sätt lösningen lika med 100 och lös ut \\(t\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[C=\\frac{250}{28}-1\\approx7{,}929\\]</div><div class=\"facit-matte\">\\[y=\\frac{250}{1+7{,}929e^{-0{,}1t}}\\]</div></li><li><p class=\"facit-rubrik\">Sätt antalet lika med 100</p><div class=\"facit-matte\">\\[\\frac{250}{1+7{,}929e^{-0{,}1t}}=100\\]</div><div class=\"facit-matte\">\\[1+7{,}929e^{-0{,}1t}=2{,}5\\]</div><div class=\"facit-matte\">\\[e^{-0{,}1t}=\\frac{1{,}5}{7{,}929}\\approx0{,}1892\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t\\approx-\\frac{\\ln0{,}1892}{0{,}1}\\approx16{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 16,7 år, alltså under 1986.</p></div>",
+        "ledtrad": "<p>Vilket antal ska lösningen sättas lika med?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Den logistiska lösningen är \\(y=\\frac{K}{1+Ce^{-kt}}\\), där C bestäms av startvärdet.</p>",
+    "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Vilket värde har \\(t\\) år 1978?</p>",
     "traningsniva": 3
   },
   {
@@ -49762,7 +49763,7 @@ window.BANKMATF1 = [
     "poang": "2/3/0",
     "t": "<p>Andelen smittade \\(y\\) i ett samhälle efter \\(t\\) dygn ges av \\[y=\\frac{0{,}90}{1+45e^{-0{,}15t}}.\\]</p><ol type=\"a\"><li>Hur stor andel är smittade från början?</li><li>Hur stor andel är smittade efter 10 dygn?</li><li>Efter hur många dygn är 80 % smittade?</li><li>Vilken andel smittade närmar sig modellen på lång sikt?</li></ol>",
     "kgInstruktion": "a) Avrunda till tre decimaler. b) Avrunda till tre decimaler. c) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y(0)=\\dfrac{0{,}90}{46}\\approx0{,}020\\), alltså cirka 2,0 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,020</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(10)=\\dfrac{0{,}90}{1+45e^{-1{,}5}}\\approx0{,}082\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,082 (8,2 %)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{0{,}90}{1+45e^{-0{,}15t}}=0{,}80\\iff45e^{-0{,}15t}=0{,}125\\iff t=\\dfrac{\\ln360}{0{,}15}\\approx39\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 39 dygn</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(t\\to\\infty\\) går \\(e^{-0{,}15t}\\to0\\), så \\(y\\to0{,}90\\).</p></li><li><p>Andelen kan alltså aldrig nå 100 % i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,90 (90 %)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=\\frac{0{,}90}{1+45e^0}=\\frac{0{,}90}{46}\\approx0{,}0196\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,020, alltså cirka 2,0 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[y(10)=\\frac{0{,}90}{1+45e^{-0{,}15\\cdot10}}\\approx0{,}082\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,082, alltså cirka 8,2 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt andelen lika med 0,80</p><div class=\"facit-matte\">\\[\\frac{0{,}90}{1+45e^{-0{,}15t}}=0{,}80\\]</div><div class=\"facit-matte\">\\[1+45e^{-0{,}15t}=1{,}125\\]</div><div class=\"facit-matte\">\\[e^{-0{,}15t}=\\frac{0{,}125}{45}=\\frac{1}{360}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln360}{0{,}15}\\approx39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 39 dygn.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök vad som händer när \\(t\\to\\infty\\)</p><p>\\(e^{-0{,}15t}\\) går mot 0. Nämnaren går då mot 1.</p><div class=\"facit-matte\">\\[y\\to\\frac{0{,}90}{1}=0{,}90\\]</div><p>Andelen smittade når alltså aldrig 100 % i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,90, alltså 90 %.</p></div></div></div>",
     "id": "4.536",
     "miniräknare": true,
     "geogebra": false,
@@ -49805,8 +49806,8 @@ window.BANKMATF1 = [
         "fraga": "Hur stor andel är smittade från början?",
         "t": "<p>Andelen smittade \\(y\\) i ett samhälle efter \\(t\\) dygn ges av \\[y=\\frac{0{,}90}{1+45e^{-0{,}15t}}.\\]</p><p>Hur stor andel är smittade från början?</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y(0)=\\dfrac{0{,}90}{46}\\approx0{,}020\\), alltså cirka 2,0 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,020</p></div>",
-        "ledtrad": "<p>Sätt in \\(t=0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=\\frac{0{,}90}{1+45e^0}=\\frac{0{,}90}{46}\\approx0{,}0196\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,020, alltså cirka 2,0 %.</p></div>",
+        "ledtrad": "<p>Vilket värde har \\(t\\) från början?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -49816,8 +49817,8 @@ window.BANKMATF1 = [
         "fraga": "Hur stor andel är smittade efter 10 dygn?",
         "t": "<p>Andelen smittade \\(y\\) i ett samhälle efter \\(t\\) dygn ges av \\[y=\\frac{0{,}90}{1+45e^{-0{,}15t}}.\\]</p><p>Hur stor andel är smittade efter 10 dygn?</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(10)=\\dfrac{0{,}90}{1+45e^{-1{,}5}}\\approx0{,}082\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,082 (8,2 %)</p></div>",
-        "ledtrad": "<p>Sätt in \\(t=10\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[y(10)=\\frac{0{,}90}{1+45e^{-0{,}15\\cdot10}}\\approx0{,}082\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,082, alltså cirka 8,2 %.</p></div>",
+        "ledtrad": "<p>Vilket värde ska sättas in i modellen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -49827,8 +49828,8 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många dygn är 80 % smittade?",
         "t": "<p>Andelen smittade \\(y\\) i ett samhälle efter \\(t\\) dygn ges av \\[y=\\frac{0{,}90}{1+45e^{-0{,}15t}}.\\]</p><p>Efter hur många dygn är 80 % smittade?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{0{,}90}{1+45e^{-0{,}15t}}=0{,}80\\iff45e^{-0{,}15t}=0{,}125\\iff t=\\dfrac{\\ln360}{0{,}15}\\approx39\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 39 dygn</p></div>",
-        "ledtrad": "<p>Sätt \\(y=0{,}80\\) och lös ut \\(t\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt andelen lika med 0,80</p><div class=\"facit-matte\">\\[\\frac{0{,}90}{1+45e^{-0{,}15t}}=0{,}80\\]</div><div class=\"facit-matte\">\\[1+45e^{-0{,}15t}=1{,}125\\]</div><div class=\"facit-matte\">\\[e^{-0{,}15t}=\\frac{0{,}125}{45}=\\frac{1}{360}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln360}{0{,}15}\\approx39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 39 dygn.</p></div>",
+        "ledtrad": "<p>Hur skrivs 80 % i decimalform?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -49837,13 +49838,13 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Vilken andel smittade närmar sig modellen på lång sikt?",
         "t": "<p>Andelen smittade \\(y\\) i ett samhälle efter \\(t\\) dygn ges av \\[y=\\frac{0{,}90}{1+45e^{-0{,}15t}}.\\]</p><p>Vilken andel smittade närmar sig modellen på lång sikt?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(t\\to\\infty\\) går \\(e^{-0{,}15t}\\to0\\), så \\(y\\to0{,}90\\).</p></li><li><p>Andelen kan alltså aldrig nå 100 % i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,90 (90 %)</p></div>",
-        "ledtrad": "<p>Vad händer med \\(e^{-0{,}15t}\\) när \\(t\\) blir mycket stort?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök vad som händer när \\(t\\to\\infty\\)</p><p>\\(e^{-0{,}15t}\\) går mot 0. Nämnaren går då mot 1.</p><div class=\"facit-matte\">\\[y\\to\\frac{0{,}90}{1}=0{,}90\\]</div><p>Andelen smittade når alltså aldrig 100 % i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,90, alltså 90 %.</p></div>",
+        "ledtrad": "<p>Vad händer med \\(e^{-0{,}15t}\\) när \\(t\\) växer?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Lösningen har formen \\(y=\\dfrac{M}{1+Ce^{-kt}}\\).</p>",
+    "ledtrad": "<p>Vilket värde har \\(t\\) från början? Vad händer med exponentialtermen när \\(t\\) växer?</p>",
     "traningsniva": 3
   },
   {
@@ -49854,7 +49855,7 @@ window.BANKMATF1 = [
     "poang": "1/4/0",
     "t": "<p>Antalet smittade \\(y\\) efter \\(t\\) dygn i ett samhälle ges av \\[y=\\frac{600}{1+59e^{-0{,}1t}}.\\]</p><ol type=\"a\"><li>Hur många var smittade när sjukdomen upptäcktes (\\(t=0\\))?</li><li>Hur stor är den största tillväxthastigheten?</li><li>Efter hur många dygn ökar antalet smittade som snabbast?</li></ol>",
     "kgInstruktion": "c) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(0)=\\dfrac{600}{60}=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lösningen hör till</p><div class=\"facit-matte\">\\[y^{\\prime}=0{,}1y\\left(1-\\dfrac{y}{600}\\right)\\].</div></div></li><li><p>Störst vid \\(y=300\\): \\(y^{\\prime}=0{,}1\\cdot300\\cdot0{,}5=15\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 nya smittade per dygn</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Snabbast vid \\(y=300\\): \\(59e^{-0{,}1t}=1\\iff t=10\\ln59\\approx41\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 41 dygn</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=\\frac{600}{1+59e^0}=\\frac{600}{60}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 personer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm differentialekvationen</p><p>Lösningen har formen \\(y=\\frac{M}{1+Ce^{-kt}}\\) med \\(M=600\\) och \\(k=0{,}1\\).</p><div class=\"facit-matte\">\\[y'=0{,}1y\\left(1-\\frac{y}{600}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{600}{2}=300\\]</div><div class=\"facit-matte\">\\[y'=0{,}1\\cdot300\\cdot\\left(1-\\frac{300}{600}\\right)=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 nya smittade per dygn.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{600}{2}=300\\]</div></li><li><p class=\"facit-rubrik\">Sätt antalet lika med 300</p><div class=\"facit-matte\">\\[\\frac{600}{1+59e^{-0{,}1t}}=300\\]</div><div class=\"facit-matte\">\\[1+59e^{-0{,}1t}=2\\]</div><div class=\"facit-matte\">\\[e^{-0{,}1t}=\\frac{1}{59}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln59}{0{,}1}\\approx41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 41 dygn.</p></div></div></div>",
     "id": "4.537",
     "miniräknare": true,
     "geogebra": false,
@@ -49892,8 +49893,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många var smittade när sjukdomen upptäcktes (\\(t=0\\))?",
         "t": "<p>Antalet smittade \\(y\\) efter \\(t\\) dygn i ett samhälle ges av \\[y=\\frac{600}{1+59e^{-0{,}1t}}.\\]</p><p>Hur många var smittade när sjukdomen upptäcktes (\\(t=0\\))?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y(0)=\\dfrac{600}{60}=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
-        "ledtrad": "<p>Sätt in \\(t=0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=\\frac{600}{1+59e^0}=\\frac{600}{60}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 personer.</p></div>",
+        "ledtrad": "<p>Vilket värde har \\(e^{-0{,}1t}\\) när \\(t=0\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -49902,8 +49903,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur stor är den största tillväxthastigheten?",
         "t": "<p>Antalet smittade \\(y\\) efter \\(t\\) dygn i ett samhälle ges av \\[y=\\frac{600}{1+59e^{-0{,}1t}}.\\]</p><p>Hur stor är den största tillväxthastigheten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lösningen hör till</p><div class=\"facit-matte\">\\[y^{\\prime}=0{,}1y\\left(1-\\dfrac{y}{600}\\right)\\].</div></div></li><li><p>Störst vid \\(y=300\\): \\(y^{\\prime}=0{,}1\\cdot300\\cdot0{,}5=15\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 nya smittade per dygn</p></div>",
-        "ledtrad": "<p>Läs av \\(M\\) och \\(k\\) ur lösningen och teckna differentialekvationen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm differentialekvationen</p><p>Lösningen har formen \\(y=\\frac{M}{1+Ce^{-kt}}\\) med \\(M=600\\) och \\(k=0{,}1\\).</p><div class=\"facit-matte\">\\[y'=0{,}1y\\left(1-\\frac{y}{600}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{600}{2}=300\\]</div><div class=\"facit-matte\">\\[y'=0{,}1\\cdot300\\cdot\\left(1-\\frac{300}{600}\\right)=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 nya smittade per dygn.</p></div>",
+        "ledtrad": "<p>Vilka värden på \\(k\\) och \\(M\\) kan avläsas i lösningen?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -49913,13 +49914,13 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många dygn ökar antalet smittade som snabbast?",
         "t": "<p>Antalet smittade \\(y\\) efter \\(t\\) dygn i ett samhälle ges av \\[y=\\frac{600}{1+59e^{-0{,}1t}}.\\]</p><p>Efter hur många dygn ökar antalet smittade som snabbast?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Snabbast vid \\(y=300\\): \\(59e^{-0{,}1t}=1\\iff t=10\\ln59\\approx41\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 41 dygn</p></div>",
-        "ledtrad": "<p>Vid vilket antal smittade är tillväxten störst?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillväxthastigheten är störst vid halva den största populationen</p><div class=\"facit-matte\">\\[y=\\frac{600}{2}=300\\]</div></li><li><p class=\"facit-rubrik\">Sätt antalet lika med 300</p><div class=\"facit-matte\">\\[\\frac{600}{1+59e^{-0{,}1t}}=300\\]</div><div class=\"facit-matte\">\\[1+59e^{-0{,}1t}=2\\]</div><div class=\"facit-matte\">\\[e^{-0{,}1t}=\\frac{1}{59}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln59}{0{,}1}\\approx41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 41 dygn.</p></div>",
+        "ledtrad": "<p>Vid vilket antal ökar antalet smittade snabbast?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Lösningen har formen \\(y=\\dfrac{M}{1+Ce^{-kt}}\\).</p>",
+    "ledtrad": "<p>Vilka värden på \\(k\\) och \\(M\\) kan avläsas i lösningen?</p>",
     "traningsniva": 3
   },
   {

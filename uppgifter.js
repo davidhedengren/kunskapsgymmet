@@ -208260,7 +208260,7 @@ window.BANK = [
   "niva": "E",
   "typ": "enheten för arean",
   "poang": "(1/0/0)",
-  "t": "<p>Vilken enhet får arean under en graf i ett a-t-diagram, där a är i m/s² och t i s?</p>",
+  "t": "<p>I ett a–t-diagram anges accelerationen i m/s² och tiden i s. Vilken enhet har arean under grafen?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areans enhet är produkten av axlarnas enheter: \\(a\\cdot t\\)</p><div class=\"facit-matte\">\\[\\frac{\\mathrm m}{\\mathrm s^2}\\cdot\\mathrm s=\\frac{\\mathrm m}{\\mathrm s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> m/s.</p></div>",
   "familj": "Tolka a-t-diagram",
   "formaga": [

@@ -80,5 +80,5 @@ test('Delkort upprepar inte inledningens instruktion (Ma2 och Ma4)', () => {
   const q = M4('4.53');
   assert.match(text(q.t), /^\\\(z_1=3.*a\) \\\(z_1z_2\\\)/);
   assert.match(text(q.spelIntro), /z_1=3.*z_2=2/);
-  assert.equal(JSON.stringify(q.spelDelar.map(d => text(d.fraga))), JSON.stringify(['z_1z_2', 'z_1/z_2', 'z_2^2', '1/z_1'].map(u => `Bestäm absolutbelopp och argument för \\(${u}\\).`)));
+  assert.equal(JSON.stringify(q.spelDelar.map(d => text(d.fraga).replace(/\\dfrac\{([^{}]+)\}\{([^{}]+)\}/g, '$1/$2'))), JSON.stringify(['z_1z_2', 'z_1/z_2', 'z_2^2', '1/z_1'].map(u => `Bestäm absolutbelopp och argument för \\(${u}\\).`)));
 });

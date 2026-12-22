@@ -2284,7 +2284,7 @@ window.BANKMATF1 = [
     "typ": "inklusion-exklusion med delbarhet",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"400\" height=\"250\" viewBox=\"0 0 430 275\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två överlappande mängder för tal delbara med 3 respektive 5 i intervallet 1 till 300\">\n<rect x=\"18\" y=\"18\" width=\"394\" height=\"216\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"172\" cy=\"140\" r=\"80\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2.2\"/>\n<circle cx=\"252\" cy=\"140\" r=\"80\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2.2\"/>\n<text x=\"118\" y=\"82\" font-size=\"15\" fill=\"#2C62A8\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.3\" stroke-linejoin=\"round\" paint-order=\"stroke\">delbara</text>\n<text x=\"118\" y=\"99\" font-size=\"15\" fill=\"#2C62A8\" text-anchor=\"middle\">med 3</text>\n<text x=\"308\" y=\"82\" font-size=\"15\" fill=\"#2E7D52\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.3\" stroke-linejoin=\"round\" paint-order=\"stroke\">delbara</text>\n<text x=\"308\" y=\"99\" font-size=\"15\" fill=\"#2E7D52\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.3\" stroke-linejoin=\"round\" paint-order=\"stroke\">med 5</text>\n<text x=\"130\" y=\"152\" font-size=\"20\" text-anchor=\"middle\">?</text>\n<text x=\"212\" y=\"152\" font-size=\"20\" text-anchor=\"middle\">?</text>\n<text x=\"294\" y=\"152\" font-size=\"20\" text-anchor=\"middle\">?</text>\n<text x=\"34\" y=\"42\" font-size=\"15\">talen 1–300</text>\n<text x=\"215\" y=\"262\" font-size=\"14\" text-anchor=\"middle\" fill=\"#777\">Snittet: delbara med både 3 och 5, alltså med 15.</text>\n</svg></span><p>Bland talen \\(1,2,\\ldots,300\\), hur många är delbara med 3 eller 5?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Metod:</strong> Låt \\(T_3\\) vara de tal som är delbara med 3 och \\(T_5\\) de som är delbara med 5. Vi söker \\(|T_3\\cup T_5|\\). Antalet multiplar av \\(d\\) upp till 300 är \\(\\lfloor 300/d\\rfloor\\):</p><div class=\"facit-matte\">\\[|T_3|=\\frac{300}{3}=100,\\qquad |T_5|=\\frac{300}{5}=60\\]</div><p>Snittet består av talen som är delbara med både 3 och 5, alltså med 15:</p><div class=\"facit-matte\">\\[|T_3\\cap T_5|=\\frac{300}{15}=20\\]</div><p>Om vi bara adderar 100 och 60 räknas de 20 gemensamma talen två gånger. Additionsprincipen ger därför</p><div class=\"facit-matte\">\\[|T_3\\cup T_5|=100+60-20=\\mathbf{140}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 140 tal.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna multiplarna av 3 och av 5</p><div class=\"facit-matte\">\\[\\text{3:}\\quad\\frac{300}{3}=100\\]</div><div class=\"facit-matte\">\\[\\text{5:}\\quad\\frac{300}{5}=60\\]</div></li><li><p class=\"facit-rubrik\">Räkna talen som är delbara med både 3 och 5</p><p>De talen är delbara med 15.</p><div class=\"facit-matte\">\\[\\frac{300}{15}=20\\]</div></li><li><p class=\"facit-rubrik\">Dra bort talen som har räknats två gånger</p><div class=\"facit-matte\">\\[100+60-20=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 tal.</p></div>",
     "id": "1.171",
     "miniräknare": true,
     "geogebra": false,
@@ -2299,7 +2299,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna talen delbara med 3 och med 5 och dra bort dem som är delbara med båda, alltså med 15.</p>",
+    "ledtrad": "<p>Hur många av talen är delbara med 3 och hur många är delbara med 5? Vilka tal räknas då två gånger?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "additionsprincipen_mangder"
@@ -2315,7 +2315,7 @@ window.BANKMATF1 = [
     "typ": "inklusion-exklusion för tre mängder med delbarhet",
     "poang": "0/3/0",
     "t": "<span class=\"fig smal\"><svg width=\"400\" height=\"285\" viewBox=\"0 0 430 305\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre mängder för tal delbara med 2, 3 respektive 5\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"112\" y=\"52\" font-size=\"16\" fill=\"#2C62A8\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">T&#8322;</text>\n<text x=\"308\" y=\"52\" font-size=\"16\" fill=\"#2E7D52\">T&#8323;</text>\n<text x=\"208\" y=\"258\" font-size=\"16\" fill=\"#B48A18\">T&#8325;</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">1–1000</text>\n<text x=\"30\" y=\"288\" font-size=\"14\" fill=\"#777\">T&#8322;, T&#8323; och T&#8325; = talen delbara med 2, 3 respektive 5.</text>\n</svg></span><p>Låt \\(T_2\\), \\(T_3\\) och \\(T_5\\) vara mängderna av de tal bland \\(1,2,\\ldots,1000\\) som är delbara med 2, 3 respektive 5.</p><ol type=\"a\"><li>Hur många av talen är delbara med minst ett av talen 2, 3 och 5?</li><li>Hur många är inte delbara med något av dem?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Antalen multiplar blir</p><div class=\"facit-matte\">\\[|T_2|=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\]</div><div class=\"facit-matte\">\\[|T_5|=200\\]</div><p>Parvisa snitt motsvarar delbarhet med 6, 10 och 15: 166, 100 och 66. Trippelsnittet motsvarar delbarhet med 30: 33. Inklusion–exklusion ger</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 734.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Antalen multiplar blir</p><div class=\"facit-matte\">\\[|T_2|=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\]</div><div class=\"facit-matte\">\\[|T_5|=200\\]</div><p>Parvisa snitt motsvarar delbarhet med 6, 10 och 15: 166, 100 och 66. Trippelsnittet motsvarar delbarhet med 30: 33. Först fås 734 tal som är delbara med minst ett av 2, 3 och 5. Komplementet är därför</p><div class=\"facit-matte\">\\[1000-734=266\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 266.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna multiplarna av 2, 3 och 5</p><p>Avrunda nedåt till heltal.</p><div class=\"facit-matte\">\\[|T_2|=\\frac{1\\,000}{2}=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\quad\\text{eftersom}\\quad\\frac{1\\,000}{3}\\approx333{,}3\\]</div><div class=\"facit-matte\">\\[|T_5|=\\frac{1\\,000}{5}=200\\]</div></li><li><p class=\"facit-rubrik\">Räkna multiplarna av 6, 10, 15 och 30</p><table><tbody><tr><th>Delbara med</th><th>Samma som delbara med</th><th>Antal</th></tr><tr><td>2 och 3</td><td>6</td><td>166</td></tr><tr><td>2 och 5</td><td>10</td><td>100</td></tr><tr><td>3 och 5</td><td>15</td><td>66</td></tr><tr><td>2, 3 och 5</td><td>30</td><td>33</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Dra bort det som har räknats två gånger och lägg tillbaka det gemensamma</p><p>De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>Summan är antalet tal som är delbara med minst ett av talen 2, 3 och 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 734.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten av talen är inte delbara med något av dem</p><div class=\"facit-matte\">\\[1\\,000-734=266\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 266.</p></div></div></div>",
     "id": "1.172",
     "miniräknare": true,
     "geogebra": false,
@@ -2341,9 +2341,9 @@ window.BANKMATF1 = [
       "a",
       "b"
     ],
-    "ledtrad": "<p>Använd inklusion och exklusion för tre mängder: addera de enskilda, dra bort parvisa snitt och lägg tillbaka trippelsnittet.</p>",
+    "ledtrad": "<p>Vilka tal räknas två gånger när du adderar antalen? Vad händer med de tal som är delbara med alla tre?</p>",
     "traningsniva": 4,
-    "spelIntro": "<span class=\"fig smal\"><svg width=\"400\" height=\"285\" viewBox=\"0 0 430 305\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre mängder för tal delbara med 2, 3 respektive 5\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"112\" y=\"52\" font-size=\"16\" fill=\"#2C62A8\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">T&#8322;</text>\n<text x=\"308\" y=\"52\" font-size=\"16\" fill=\"#2E7D52\">T&#8323;</text>\n<text x=\"208\" y=\"258\" font-size=\"16\" fill=\"#B48A18\">T&#8325;</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">1–1000</text>\n<text x=\"30\" y=\"288\" font-size=\"14\" fill=\"#777\">T&#8322;, T&#8323; och T&#8325; = talen delbara med 2, 3 respektive 5.</text>\n</svg></span><p>Låt \\(T_2\\), \\(T_3\\) och \\(T_5\\) vara mängderna av de tal bland \\(1{,}2,\\ldots,1000\\) som är delbara med 2, 3 respektive 5.</p>",
+    "spelIntro": "<span class=\"fig smal\"><svg width=\"400\" height=\"285\" viewBox=\"0 0 430 305\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tre mängder för tal delbara med 2, 3 respektive 5\">\n<rect x=\"15\" y=\"15\" width=\"400\" height=\"250\" fill=\"white\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<circle cx=\"165\" cy=\"118\" r=\"82\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/>\n<circle cx=\"265\" cy=\"118\" r=\"82\" fill=\"#2E7D52\" fill-opacity=\".08\" stroke=\"#2E7D52\" stroke-width=\"2\"/>\n<circle cx=\"215\" cy=\"184\" r=\"72\" fill=\"#E3B52B\" fill-opacity=\".10\" stroke=\"#B48A18\" stroke-width=\"2\"/>\n<text x=\"112\" y=\"52\" font-size=\"16\" fill=\"#2C62A8\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">T&#8322;</text>\n<text x=\"308\" y=\"52\" font-size=\"16\" fill=\"#2E7D52\">T&#8323;</text>\n<text x=\"208\" y=\"258\" font-size=\"16\" fill=\"#B48A18\">T&#8325;</text>\n<text x=\"28\" y=\"35\" font-size=\"15\">1–1000</text>\n<text x=\"30\" y=\"288\" font-size=\"14\" fill=\"#777\">T&#8322;, T&#8323; och T&#8325; = talen delbara med 2, 3 respektive 5.</text>\n</svg></span><p>Låt \\(T_2\\), \\(T_3\\) och \\(T_5\\) vara mängderna av de tal bland \\(1,2,\\ldots,1000\\) som är delbara med 2, 3 respektive 5.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -2352,7 +2352,7 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 4,
         "poang": "0/2/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Antalen multiplar blir</p><div class=\"facit-matte\">\\[|T_2|=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\]</div><div class=\"facit-matte\">\\[|T_5|=200\\]</div><p>Parvisa snitt motsvarar delbarhet med 6, 10 och 15: 166, 100 och 66. Trippelsnittet motsvarar delbarhet med 30: 33. Inklusion–exklusion ger</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 734.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna multiplarna av 2, 3 och 5</p><p>Avrunda nedåt till heltal.</p><div class=\"facit-matte\">\\[|T_2|=\\frac{1\\,000}{2}=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\quad\\text{eftersom}\\quad\\frac{1\\,000}{3}\\approx333{,}3\\]</div><div class=\"facit-matte\">\\[|T_5|=\\frac{1\\,000}{5}=200\\]</div></li><li><p class=\"facit-rubrik\">Räkna multiplarna av 6, 10, 15 och 30</p><table><tbody><tr><th>Delbara med</th><th>Samma som delbara med</th><th>Antal</th></tr><tr><td>2 och 3</td><td>6</td><td>166</td></tr><tr><td>2 och 5</td><td>10</td><td>100</td></tr><tr><td>3 och 5</td><td>15</td><td>66</td></tr><tr><td>2, 3 och 5</td><td>30</td><td>33</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Dra bort det som har räknats två gånger och lägg tillbaka det gemensamma</p><p>De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div></li><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>Summan är antalet tal som är delbara med minst ett av talen 2, 3 och 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 734.</p></div>"
       },
       {
         "etikett": "b",
@@ -2360,7 +2360,7 @@ window.BANKMATF1 = [
         "niva": "C",
         "traningsniva": 4,
         "poang": "0/1/0",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Antalen multiplar blir</p><div class=\"facit-matte\">\\[|T_2|=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\]</div><div class=\"facit-matte\">\\[|T_5|=200\\]</div><p>Parvisa snitt motsvarar delbarhet med 6, 10 och 15: 166, 100 och 66. Trippelsnittet motsvarar delbarhet med 30: 33. Först fås 734 tal som är delbara med minst ett av 2, 3 och 5. Komplementet är därför</p><div class=\"facit-matte\">\\[1000-734=266\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 266.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna multiplarna av 2, 3 och 5</p><p>Avrunda nedåt till heltal.</p><div class=\"facit-matte\">\\[|T_2|=\\frac{1\\,000}{2}=500\\]</div><div class=\"facit-matte\">\\[|T_3|=333\\quad\\text{eftersom}\\quad\\frac{1\\,000}{3}\\approx333{,}3\\]</div><div class=\"facit-matte\">\\[|T_5|=\\frac{1\\,000}{5}=200\\]</div></li><li><p class=\"facit-rubrik\">Räkna multiplarna av 6, 10, 15 och 30</p><table><tbody><tr><th>Delbara med</th><th>Samma som delbara med</th><th>Antal</th></tr><tr><td>2 och 3</td><td>6</td><td>166</td></tr><tr><td>2 och 5</td><td>10</td><td>100</td></tr><tr><td>3 och 5</td><td>15</td><td>66</td></tr><tr><td>2, 3 och 5</td><td>30</td><td>33</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Dra bort det som har räknats två gånger och lägg tillbaka det gemensamma</p><p>De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.</p><div class=\"facit-matte\">\\[500+333+200-166-100-66+33=734\\]</div></li><li><p class=\"facit-rubrik\">Resten av talen är inte delbara med något av dem</p><div class=\"facit-matte\">\\[1\\,000-734=266\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 266.</p></div>"
       }
     ],
     "omrTidigare": [
@@ -2858,7 +2858,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen",
     "poang": "1/0/0",
     "t": "<p>Till en nordisk skolkonferens kommer 31 elever från fem länder. Förklara varför minst ett land måste representeras av minst 7 elever.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Lådprincipen:</strong> Tänk de fem länderna som fem lådor och de 31 eleverna som föremål som placeras i lådorna. Om varje land hade högst 6 elever skulle det totalt kunna finnas högst</p><div class=\"facit-matte\">\\[5\\cdot6=30\\]</div><p>elever. Men det finns 31 elever. Antagandet är alltså omöjligt. Därför måste minst ett land representeras av <strong>minst 7 elever</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> Med högst 6 elever per land ryms bara \\(5\\cdot6=30\\) elever. Med 31 elever har minst ett land minst 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 5 länderna är lådorna och de 31 eleverna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 6 elever från varje land</p><div class=\"facit-matte\">\\[5\\cdot6=30\\]</div></li><li><p class=\"facit-rubrik\">Det finns en elev till</p><p>Den 31:a eleven gör att minst ett land har minst 7 elever.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med högst 6 elever per land ryms bara 30 elever. Med 31 elever har minst ett land minst 7.</p></div>",
     "id": "1.19",
     "miniräknare": true,
     "geogebra": false,
@@ -2871,7 +2871,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Hur många elever ryms om inget land får ha 7?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -2884,7 +2884,7 @@ window.BANKMATF1 = [
     "typ": "produktprincipen med kortlek",
     "poang": "1/0/0",
     "t": "<p>På hur många sätt kan man välja ett hjärterkort och ett ruterkort ur en vanlig kortlek? Det finns 13 kort av varje färg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Valet görs i två steg: först ett hjärterkort och sedan ett ruterkort. Varje val i det första steget kan kombineras med varje val i det andra.</p><div class=\"facit-matte\">\\[13\\cdot13=\\mathbf{169}\\]</div><p>Det finns alltså <strong>169 olika par</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 169 sätt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje hjärterkort kan kombineras med varje ruterkort.</p><div class=\"facit-matte\">\\[13\\cdot13=169\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 169 sätt.</p></div>",
     "id": "1.23",
     "miniräknare": true,
     "geogebra": false,
@@ -2898,7 +2898,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p>",
+    "ledtrad": "<p>Hur många val finns för hjärterkortet? Hur många ruterkort kan det kombineras med?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -2914,7 +2914,7 @@ window.BANKMATF1 = [
     "typ": "pinkod med återläggning",
     "poang": "2/0/0",
     "t": "<p>Hur många olika fyrsiffriga pinkoder finns om varje position kan vara någon av siffrorna 0–9 och siffror får upprepas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> En pinkod har fyra positioner och varje position har 10 möjliga siffror. Eftersom siffror får upprepas påverkar ett val inte nästa. Multiplikationsprincipen ger</p><div class=\"facit-matte\">\\[10\\cdot10\\cdot10\\cdot10=10^4=\\mathbf{10\\,000}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 10 000 pinkoder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Siffrorna får upprepas, så det finns 10 val på varje plats.</p><div class=\"facit-matte\">\\[10\\cdot10\\cdot10\\cdot10=10^4=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 000 pinkoder.</p></div>",
     "id": "1.24",
     "miniräknare": true,
     "geogebra": false,
@@ -2928,7 +2928,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "antal_satt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Varje position har 10 möjligheter.</p>",
+    "ledtrad": "<p>Hur många siffror går att välja på den första platsen? Ändras antalet på nästa plats?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -2944,7 +2944,7 @@ window.BANKMATF1 = [
     "typ": "produktprincipen i klädval",
     "poang": "2/0/0",
     "t": "<p>En person har 5 par byxor, 10 par strumpor, 6 skjortor och 7 par skor. På hur många sätt kan en outfit med ett val ur varje kategori sättas ihop?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> En outfit byggs genom ett val ur varje kategori. Varje val i en kategori kan kombineras med alla val i de andra.</p><div class=\"facit-matte\">\\[5\\cdot10\\cdot6\\cdot7=\\mathbf{2100}\\]</div><p>Det finns alltså <strong>2100 olika outfits</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 2100 outfits.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Välj byxor, strumpor, skjorta och skor.</p><div class=\"facit-matte\">\\[5\\cdot10\\cdot6\\cdot7=2\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 100 outfits.</p></div>",
     "id": "1.25",
     "miniräknare": false,
     "geogebra": false,
@@ -2958,7 +2958,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "antal_satt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p>",
+    "ledtrad": "<p>Hur många val finns i varje kategori? Kan alla val kombineras med varandra?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3003,7 +3003,7 @@ window.BANKMATF1 = [
     "typ": "räkna nya registreringskombinationer",
     "poang": "1/2/0",
     "t": "<p>Ett registreringsnummer har tre bokstäver följda av tre siffror. Bokstäverna väljs bland 23 bokstäver och siffrorna bland 0–9. Samma bokstav eller siffra får användas flera gånger. En ny regel tillåter även en av de 23 bokstäverna på den sista platsen.</p><p>Hur många ytterligare registreringsnummer blir möjliga genom den nya regeln?</p>",
-    "s": "<div class=\"facit-v2\"><p>De nya numren har en bokstav på sista platsen. Det finns 23 val på var och en av de tre första platserna, 10 på var och en av de två nästa och 23 på den sista.</p><div class=\"facit-matte\">\\[23^3\\cdot10^2\\cdot23=27984100\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 27 984 100 ytterligare nummer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De nya numren har en bokstav på den sista platsen</p><p>Platserna är bokstav, bokstav, bokstav, siffra, siffra, bokstav.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[23\\cdot23\\cdot23\\cdot10\\cdot10\\cdot23=27\\,984\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 984 100 nummer.</p></div>",
     "id": "1.37",
     "miniräknare": true,
     "geogebra": false,
@@ -3017,7 +3017,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna bara numren som har en bokstav på sista platsen.</p>",
+    "ledtrad": "<p>Vilka nummer är nya? Hur många val finns på varje plats i dem?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3033,7 +3033,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen månader",
     "poang": "1/0/0",
     "t": "<p>Hur många personer behövs minst i ett rum för att man med säkerhet ska kunna säga att minst tre fyller år i samma månad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Lådprincipen:</strong> De 12 månaderna är lådorna. För att undvika att tre personer fyller år i samma månad kan vi ha högst två personer i varje månad. Då ryms högst</p><div class=\"facit-matte\">\\[12\\cdot2=24\\]</div><p>personer. När person nummer 25 kommer in måste någon månad innehålla minst tre personer. Minsta antal är därför <strong>25</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 25 personer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 12 månaderna är lådorna och personerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 personer i varje månad</p><div class=\"facit-matte\">\\[12\\cdot2=24\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[24+1=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 personer.</p></div>",
     "id": "1.38",
     "miniräknare": true,
     "geogebra": false,
@@ -3047,7 +3047,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på det värsta fallet: hur många kan du ta utan att få tillräckligt många av samma sort? Ett föremål till räcker då.</p>",
+    "ledtrad": "<p>Hur många personer kan det finnas utan att tre fyller år i samma månad?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3060,7 +3060,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen med parindelning",
     "poang": "0/1/1",
     "t": "<p>Man väljer 73 olika heltal ur mängden \\(\\{1,2,3,\\ldots,144\\}\\).</p><p>Visa att det bland de valda talen alltid finns två på varandra följande heltal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dela in talen i 72 par:</p><div class=\"facit-matte\">\\[(1,2),(3,4),\\ldots,(143,144)\\]</div><p>Om man väljer 73 tal men bara har 72 par måste minst ett par innehålla två valda tal, enligt lådprincipen. Talen i detta par är på varandra följande. Alltså finns det alltid <strong>två valda heltal som skiljer 1</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 73 tal fördelas på de 72 paren \\((1,2),\\ldots,(143,144)\\), så något par innehåller två valda tal. De är på varandra följande.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Dela in talen i par med på varandra följande tal.</p><div class=\"facit-matte\">\\[(1, 2),\\ (3, 4),\\ \\ldots,\\ (143, 144)\\]</div><p>De \\(\\frac{144}{2}=72\\) paren är lådorna och de 73 valda talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 73 tal men bara 72 par. Minst ett par innehåller därför två valda tal, och de är på varandra följande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De 73 talen fördelas på 72 par, \\((1, 2), \\ldots, (143, 144)\\). Något par innehåller därför två valda tal, och de är på varandra följande.</p></div>",
     "id": "1.51",
     "miniräknare": true,
     "geogebra": false,
@@ -3073,7 +3073,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Dela in talen i par som hör ihop. Hur många par finns det, och hur många tal väljs? Par: \\(\\{1,2\\},\\{3,4\\},\\ldots\\).</p>",
+    "ledtrad": "<p>Dela in talen i par så att talen i varje par är på varandra följande. Hur många par blir det?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3115,7 +3115,7 @@ window.BANKMATF1 = [
     "typ": "samma begynnelsebokstav",
     "poang": "1/0/0",
     "t": "<p>En lista innehåller 30 svenska ord. Visa att minst två av orden måste börja på samma bokstav.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Lådprincipen:</strong> Det svenska alfabetets 29 bokstäver är lådorna och de 30 orden placeras efter sin första bokstav. Om varje bokstav var begynnelsebokstav för högst ett ord skulle listan kunna innehålla högst 29 ord. Eftersom listan innehåller 30 ord måste minst två ord börja på samma bokstav.</p><p class=\"facit-svar\"><strong>Svar:</strong> 30 ord fördelas på alfabetets 29 bokstäver, så minst två ord börjar på samma bokstav.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Alfabetets 29 bokstäver är lådorna och de 30 orden är föremålen. Varje ord hör till sin första bokstav.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 30 ord men bara 29 bokstäver. Minst två ord börjar därför på samma bokstav.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De 30 orden fördelas på alfabetets 29 bokstäver, så minst två ord börjar på samma bokstav.</p></div>",
     "id": "1.58",
     "miniräknare": true,
     "geogebra": false,
@@ -3128,7 +3128,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Tänk på de 29 bokstäverna som lådor och orden som föremål. Hur många ord kan det finnas om varje låda får högst ett ord?</p>",
+    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Hur många ord ryms om varje bokstav bara får användas en gång?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3141,7 +3141,7 @@ window.BANKMATF1 = [
     "typ": "strumpor och färger",
     "poang": "1/0/0",
     "t": "<span class=\"fig\"><svg width=\"460\" height=\"230\" viewBox=\"0 0 470 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Åtta färger av strumpor där högst två av varje färg kan tas utan att få tre lika\">\n<rect width=\"470\" height=\"235\" fill=\"white\"/>\n<text x=\"235\" y=\"38\" font-size=\"15\" text-anchor=\"middle\">8 färger i lådan</text>\n<rect x=\"34\" y=\"62\" width=\"40\" height=\"66\" rx=\"7\" fill=\"#2C62A8\" fill-opacity=\".18\" stroke=\"#2C62A8\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"152\" r=\"7\" fill=\"#2C62A8\" fill-opacity=\".45\"/><circle cx=\"54\" cy=\"172\" r=\"7\" fill=\"#2C62A8\" fill-opacity=\".45\"/><rect x=\"86\" y=\"62\" width=\"40\" height=\"66\" rx=\"7\" fill=\"#2E7D52\" fill-opacity=\".18\" stroke=\"#2E7D52\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"152\" r=\"7\" fill=\"#2E7D52\" fill-opacity=\".45\"/><circle cx=\"106\" cy=\"172\" r=\"7\" fill=\"#2E7D52\" fill-opacity=\".45\"/><rect x=\"138\" y=\"62\" width=\"40\" height=\"66\" rx=\"7\" fill=\"#B48A18\" fill-opacity=\".18\" stroke=\"#B48A18\" stroke-width=\"2\"/><circle cx=\"158\" cy=\"152\" r=\"7\" fill=\"#B48A18\" fill-opacity=\".45\"/><circle cx=\"158\" cy=\"172\" r=\"7\" fill=\"#B48A18\" fill-opacity=\".45\"/><rect x=\"190\" y=\"62\" width=\"40\" height=\"66\" rx=\"7\" fill=\"#B23A2E\" fill-opacity=\".18\" stroke=\"#B23A2E\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"152\" r=\"7\" fill=\"#B23A2E\" fill-opacity=\".45\"/><circle cx=\"210\" cy=\"172\" r=\"7\" fill=\"#B23A2E\" fill-opacity=\".45\"/><rect x=\"242\" y=\"62\" width=\"40\" height=\"66\" rx=\"7\" fill=\"#6A4E9C\" fill-opacity=\".18\" stroke=\"#6A4E9C\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"152\" r=\"7\" fill=\"#6A4E9C\" fill-opacity=\".45\"/><circle cx=\"262\" cy=\"172\" r=\"7\" fill=\"#6A4E9C\" fill-opacity=\".45\"/><rect x=\"294\" y=\"62\" width=\"40\" height=\"66\" rx=\"7\" fill=\"#1F8A8A\" fill-opacity=\".18\" stroke=\"#1F8A8A\" stroke-width=\"2\"/><circle cx=\"314\" cy=\"152\" r=\"7\" fill=\"#1F8A8A\" fill-opacity=\".45\"/><circle cx=\"314\" cy=\"172\" r=\"7\" fill=\"#1F8A8A\" fill-opacity=\".45\"/><rect x=\"346\" y=\"62\" width=\"40\" height=\"66\" rx=\"7\" fill=\"#8A5A2B\" fill-opacity=\".18\" stroke=\"#8A5A2B\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"152\" r=\"7\" fill=\"#8A5A2B\" fill-opacity=\".45\"/><circle cx=\"366\" cy=\"172\" r=\"7\" fill=\"#8A5A2B\" fill-opacity=\".45\"/><rect x=\"398\" y=\"62\" width=\"40\" height=\"66\" rx=\"7\" fill=\"#555\" fill-opacity=\".18\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"418\" cy=\"152\" r=\"7\" fill=\"#555\" fill-opacity=\".45\"/><circle cx=\"418\" cy=\"172\" r=\"7\" fill=\"#555\" fill-opacity=\".45\"/>\n<text x=\"235\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#777\">Värsta fallet: två av varje färg utan att få tre lika.</text>\n</svg></span><p>En låda innehåller strumpor i 8 olika färger. Hur många strumpor måste man minst ta upp för att vara säker på att få minst 3 strumpor av samma färg? Det finns minst tre av varje färg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Lådprincipen:</strong> Färgerna är de 8 lådorna. För att undvika tre av samma färg kan man ta högst 2 av varje färg, alltså \\(8\\cdot2=16\\) strumpor. Nästa strumpa tvingar fram en tredje av någon färg. Minsta antal är <strong>17</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 17 strumpor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 8 färgerna är lådorna och strumporna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 strumpor av varje färg</p><div class=\"facit-matte\">\\[8\\cdot2=16\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[16+1=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 strumpor.</p></div>",
     "id": "1.59",
     "miniräknare": true,
     "geogebra": false,
@@ -3155,7 +3155,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på det värsta fallet: hur många kan du ta utan att få tillräckligt många av samma sort? Ett föremål till räcker då.</p>",
+    "ledtrad": "<p>Hur många strumpor kan du ta upp utan att få tre av samma färg?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3168,7 +3168,7 @@ window.BANKMATF1 = [
     "typ": "födelsemånader",
     "poang": "1/0/0",
     "t": "<p>I en grupp finns 37 personer.</p><p>Visa att minst fyra av dem fyller år i samma månad.</p>",
-    "s": "<div class=\"facit-v2\"><p>Om högst tre personer fyllde år i varje månad skulle det finnas högst 36 personer. Men det finns 37, så minst en månad måste ha minst fyra.</p><div class=\"facit-matte\">\\[12\\cdot3=36<37\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst fyra fyller år i samma månad.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 12 månaderna är lådorna och de 37 personerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 3 personer i varje månad</p><div class=\"facit-matte\">\\[12\\cdot3=36\\]</div></li><li><p class=\"facit-rubrik\">Det finns en person till</p><p>Den 37:e personen gör att minst fyra fyller år i samma månad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med högst tre personer per månad ryms bara 36 personer. Med 37 personer fyller minst fyra år i samma månad.</p></div>",
     "id": "1.60",
     "miniräknare": true,
     "geogebra": false,
@@ -3181,7 +3181,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Hur många personer ryms om ingen månad får ha fyra?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3194,7 +3194,7 @@ window.BANKMATF1 = [
     "typ": "samma rest modulo",
     "poang": "0/2/0",
     "t": "<p>Visa att bland vilka 10 heltal som helst finns två som ger samma rest vid division med 9.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Lådprincipen:</strong> Vid division med 9 kan resten bara vara \\(0,1,2,\\ldots,8\\), alltså 9 olika rester. Restklasserna är lådorna. Om 10 heltal fördelas på 9 restklasser måste minst två hamna i samma klass. De två talen har därför <strong>samma rest modulo 9</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> Det finns bara 9 möjliga rester. Bland 10 tal har därför två samma rest.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Vid division med 9 kan resten vara 0, 1, 2, …, 8. De 9 resterna är lådorna och de 10 talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 10 tal men bara 9 rester. Minst två av talen ger därför samma rest.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns bara 9 möjliga rester. Bland 10 tal ger därför två samma rest.</p></div>",
     "id": "1.61",
     "miniräknare": true,
     "geogebra": false,
@@ -3207,7 +3207,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Lådorna är de möjliga resterna. Hur många olika rester finns vid division med det talet?</p>",
+    "ledtrad": "<p>Hur många olika rester kan ett tal ge vid division med 9?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3220,7 +3220,7 @@ window.BANKMATF1 = [
     "typ": "avrundade mätvärden",
     "poang": "0/2/0",
     "t": "<p>51 mätvärden avrundas till heltal mellan 150 och 159, med båda ändpunkterna inräknade.</p><p>Visa att minst sex får samma avrundade värde.</p>",
-    "s": "<div class=\"facit-v2\"><p>Det finns tio möjliga avrundade värden. Om varje värde förekom högst fem gånger skulle det bara finnas 50 mätvärden. Därför måste minst ett värde förekomma sex gånger.</p><div class=\"facit-matte\">\\[10\\cdot5=50<51\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst sex får samma avrundade värde.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Det finns \\(159-150+1=10\\) möjliga avrundade värden. De är lådorna och de 51 mätvärdena är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 5 mätvärden för varje heltal</p><div class=\"facit-matte\">\\[10\\cdot5=50\\]</div></li><li><p class=\"facit-rubrik\">Det finns ett mätvärde till</p><p>Det 51:a mätvärdet gör att minst sex får samma avrundade värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med högst fem mätvärden per heltal ryms bara 50. Med 51 mätvärden får minst sex samma avrundade värde.</p></div>",
     "id": "1.62",
     "miniräknare": true,
     "geogebra": false,
@@ -3233,7 +3233,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda. Hur många heltal finns från 150 till 159?</p>",
+    "ledtrad": "<p>Hur många olika heltal finns från 150 till 159? Hur många mätvärden ryms om inget heltal får förekomma sex gånger?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3246,7 +3246,7 @@ window.BANKMATF1 = [
     "typ": "komplementära talpar",
     "poang": "0/1/1",
     "t": "<p>Man väljer 7 olika heltal ur mängden \\(\\{1,2,\\ldots,12\\}\\). Visa att det alltid finns två valda tal vars summa är 13.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Nyckelidé:</strong> Para ihop talen efter vilka som summerar till 13:</p><div class=\"facit-matte\">\\[(1,12),(2,11),(3,10),(4,9),(5,8),(6,7)\\]</div><span class=\"fig\"><svg width=\"460\" height=\"200\" viewBox=\"0 0 470 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Talen 1 till 12 parade så att varje par summerar till 13\">\n<rect width=\"470\" height=\"205\" fill=\"white\"/>\n<text x=\"235\" y=\"36\" font-size=\"15\" text-anchor=\"middle\">6 par – lådorna</text>\n<rect x=\"30\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"61\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">1</text><text x=\"61\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">12</text><text x=\"61\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"102\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"133\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">2</text><text x=\"133\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">11</text><text x=\"133\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"174\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"205\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">3</text><text x=\"205\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">10</text><text x=\"205\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"246\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"277\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">4</text><text x=\"277\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">9</text><text x=\"277\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"318\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"349\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">5</text><text x=\"349\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">8</text><text x=\"349\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"390\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"421\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">6</text><text x=\"421\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">7</text><text x=\"421\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text>\n<text x=\"235\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#777\">7 valda tal i 6 par ger minst ett par med båda talen valda.</text>\n</svg></span><p>Det finns 6 par. Om 7 olika tal väljs måste två av dem komma från samma par. De två talen i det paret har summan <strong>13</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 7 tal fördelas på de 6 paren med summan 13, så två valda tal hör till samma par.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Dela in talen i par med summan 13.</p><p><svg width=\"460\" height=\"200\" viewBox=\"0 0 470 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Talen 1 till 12 parade så att varje par summerar till 13\">\n<rect width=\"470\" height=\"205\" fill=\"white\"/>\n<text x=\"235\" y=\"36\" font-size=\"15\" text-anchor=\"middle\">6 par – lådorna</text>\n<rect x=\"30\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"61\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">1</text><text x=\"61\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">12</text><text x=\"61\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"102\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"133\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">2</text><text x=\"133\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">11</text><text x=\"133\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"174\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"205\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">3</text><text x=\"205\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">10</text><text x=\"205\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"246\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"277\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">4</text><text x=\"277\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">9</text><text x=\"277\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"318\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"349\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">5</text><text x=\"349\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">8</text><text x=\"349\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text><rect x=\"390\" y=\"58\" width=\"62\" height=\"76\" rx=\"8\" fill=\"#2C62A8\" fill-opacity=\".08\" stroke=\"#2C62A8\" stroke-width=\"2\"/><text x=\"421\" y=\"88\" font-size=\"18\" text-anchor=\"middle\">6</text><text x=\"421\" y=\"123\" font-size=\"18\" text-anchor=\"middle\">7</text><text x=\"421\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#B23A2E\">= 13</text>\n<text x=\"235\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#777\">7 valda tal i 6 par ger minst ett par med båda talen valda.</text>\n</svg></p><p>De 6 paren är lådorna och de 7 valda talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 7 tal men bara 6 par. Minst ett par innehåller därför två valda tal, och deras summa är 13.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De 7 talen fördelas på 6 par med summan 13, så två valda tal hör till samma par.</p></div>",
     "id": "1.63",
     "miniräknare": true,
     "geogebra": false,
@@ -3259,7 +3259,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Dela in talen i par som hör ihop. Hur många par finns det, och hur många tal väljs? Par: \\(\\{1,12\\},\\{2,11\\},\\ldots\\).</p>",
+    "ledtrad": "<p>Dela in talen i par där summan är 13. Hur många par blir det?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3272,7 +3272,7 @@ window.BANKMATF1 = [
     "typ": "två på varandra följande tal",
     "poang": "0/1/1",
     "t": "<p>Man väljer 6 olika heltal ur mängden \\(\\{1,2,\\ldots,10\\}\\). Visa att två av de valda talen måste vara på varandra följande.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dela mängden i fem par: \\[(1,2),(3,4),(5,6),(7,8),(9,10).\\] Paren är lådorna. Om 6 olika tal väljs och bara 5 par finns måste två valda tal hamna i samma par. Talen i varje par är på varandra följande.</p><p class=\"facit-svar\"><strong>Svar:</strong> 6 tal fördelas på de 5 paren \\((1,2),\\ldots,(9,10)\\), så två valda tal är på varandra följande.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Dela in talen i par med på varandra följande tal.</p><div class=\"facit-matte\">\\[(1, 2),\\ (3, 4),\\ (5, 6),\\ (7, 8),\\ (9, 10)\\]</div><p>De 5 paren är lådorna och de 6 valda talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 6 tal men bara 5 par. Minst ett par innehåller därför två valda tal, och de är på varandra följande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De 6 talen fördelas på 5 par, \\((1, 2), \\ldots, (9, 10)\\), så två valda tal är på varandra följande.</p></div>",
     "id": "1.64",
     "miniräknare": true,
     "geogebra": false,
@@ -3285,7 +3285,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Dela in talen i par som hör ihop. Hur många par finns det, och hur många tal väljs? Par: \\(\\{1,2\\},\\{3,4\\},\\ldots\\).</p>",
+    "ledtrad": "<p>Dela in talen i par så att talen i varje par är på varandra följande. Hur många par blir det?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3298,7 +3298,7 @@ window.BANKMATF1 = [
     "typ": "workshopfördelning",
     "poang": "0/2/0",
     "t": "<p>13 elever väljer var sin av fyra aktiviteter.</p><p>Visa att minst fyra elever måste ha valt samma aktivitet.</p>",
-    "s": "<div class=\"facit-v2\"><p>Om varje aktivitet valdes av högst tre elever skulle det sammanlagt finnas högst tolv elever. Den trettonde eleven gör att minst en aktivitet får fyra elever.</p><div class=\"facit-matte\">\\[4\\cdot3=12<13\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst fyra väljer samma aktivitet.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 4 aktiviteterna är lådorna och de 13 eleverna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 3 elever på varje aktivitet</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li><li><p class=\"facit-rubrik\">Det finns en elev till</p><p>Den 13:e eleven gör att minst en aktivitet har minst fyra elever.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med högst tre elever per aktivitet ryms bara 12 elever. Med 13 elever har minst fyra valt samma aktivitet.</p></div>",
     "id": "1.65",
     "miniräknare": true,
     "geogebra": false,
@@ -3311,7 +3311,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Hur många elever ryms om ingen aktivitet får ha fyra?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3324,7 +3324,7 @@ window.BANKMATF1 = [
     "typ": "geometrisk lådprincip",
     "poang": "0/1/2",
     "t": "<span class=\"fig\"><svg width=\"330\" height=\"290\" viewBox=\"0 0 340 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kvadrat med sidan 1 och fem utplacerade punkter\">\n<rect width=\"340\" height=\"300\" fill=\"white\"/>\n<rect x=\"70\" y=\"45\" width=\"200\" height=\"200\" fill=\"none\" stroke=\"#333\" stroke-width=\"2.5\"/>\n<circle cx=\"120\" cy=\"90\" r=\"5.5\" fill=\"#2C62A8\"/><circle cx=\"230\" cy=\"72\" r=\"5.5\" fill=\"#2C62A8\"/><circle cx=\"168\" cy=\"160\" r=\"5.5\" fill=\"#2C62A8\"/><circle cx=\"258\" cy=\"205\" r=\"5.5\" fill=\"#2C62A8\"/><circle cx=\"105\" cy=\"215\" r=\"5.5\" fill=\"#2C62A8\"/>\n<line x1=\"70\" y1=\"268\" x2=\"270\" y2=\"268\" stroke=\"#777\" stroke-width=\"1.2\"/>\n<line x1=\"70\" y1=\"263\" x2=\"70\" y2=\"273\" stroke=\"#777\" stroke-width=\"1.2\"/><line x1=\"270\" y1=\"263\" x2=\"270\" y2=\"273\" stroke=\"#777\" stroke-width=\"1.2\"/>\n<text x=\"165\" y=\"288\" font-size=\"15\">1</text>\n<line x1=\"47\" y1=\"45\" x2=\"47\" y2=\"245\" stroke=\"#777\" stroke-width=\"1.2\"/>\n<line x1=\"42\" y1=\"45\" x2=\"52\" y2=\"45\" stroke=\"#777\" stroke-width=\"1.2\"/><line x1=\"42\" y1=\"245\" x2=\"52\" y2=\"245\" stroke=\"#777\" stroke-width=\"1.2\"/>\n<text x=\"30\" y=\"150\" font-size=\"15\">1</text>\n</svg></span><p>Fem punkter placeras godtyckligt i eller på en kvadrat med sidan 1.</p><p>Visa att det alltid finns två av punkterna vars avstånd är högst \\(\\frac{\\sqrt2}{2}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Dela den stora kvadraten i fyra lika stora kvadrater med sidan \\(1/2\\). De fyra delarna är lådorna. Punkter som ligger på en delningslinje kan tilldelas någon av de angränsande delarna; varje punkt tillhör då exakt en låda.</p><span class=\"fig\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 370 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kvadraten indelad i fyra delkvadrater med sidan en halv, där två av punkterna hamnar i samma delkvadrat\">\n<rect width=\"370\" height=\"330\" fill=\"white\"/>\n<rect x=\"85\" y=\"145\" width=\"100\" height=\"100\" fill=\"#E3B52B\" fill-opacity=\".16\"/>\n<rect x=\"85\" y=\"45\" width=\"200\" height=\"200\" fill=\"none\" stroke=\"#333\" stroke-width=\"2.5\"/>\n<line x1=\"185\" y1=\"45\" x2=\"185\" y2=\"245\" stroke=\"#777\" stroke-width=\"1.8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"85\" y1=\"145\" x2=\"285\" y2=\"145\" stroke=\"#777\" stroke-width=\"1.8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"85\" y1=\"245\" x2=\"185\" y2=\"145\" stroke=\"#B23A2E\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n<line x1=\"183\" y1=\"160\" x2=\"120\" y2=\"215\" stroke=\"#B23A2E\" stroke-width=\"2.4\"/>\n<circle cx=\"135\" cy=\"90\" r=\"5.5\" fill=\"#2C62A8\"/><circle cx=\"245\" cy=\"72\" r=\"5.5\" fill=\"#2C62A8\"/>\n<circle cx=\"183\" cy=\"160\" r=\"5.5\" fill=\"#2C62A8\"/><circle cx=\"273\" cy=\"205\" r=\"5.5\" fill=\"#2C62A8\"/>\n<circle cx=\"120\" cy=\"215\" r=\"5.5\" fill=\"#2C62A8\"/>\n<text x=\"127\" y=\"266\" font-size=\"14\" text-anchor=\"middle\">1/2</text><text x=\"227\" y=\"266\" font-size=\"14\" text-anchor=\"middle\">1/2</text>\n<line x1=\"85\" y1=\"255\" x2=\"285\" y2=\"255\" stroke=\"#777\" stroke-width=\"1.2\"/>\n<line x1=\"85\" y1=\"250\" x2=\"85\" y2=\"260\" stroke=\"#777\" stroke-width=\"1.2\"/><line x1=\"185\" y1=\"250\" x2=\"185\" y2=\"260\" stroke=\"#777\" stroke-width=\"1.2\"/><line x1=\"285\" y1=\"250\" x2=\"285\" y2=\"260\" stroke=\"#777\" stroke-width=\"1.2\"/>\n<text x=\"30\" y=\"292\" font-size=\"14\">Två punkter hamnar i samma delkvadrat. Deras</text>\n<text x=\"30\" y=\"311\" font-size=\"14\">avstånd är högst delkvadratens diagonal.</text>\n</svg></span><p>Fem punkter placeras i fyra lådor, så enligt lådprincipen ligger minst två punkter i samma lilla kvadrat. Det största möjliga avståndet mellan två punkter i en sådan kvadrat är dess diagonal:</p><div class=\"facit-matte\">\\[\\sqrt{(1/2)^2+(1/2)^2}=\\frac{\\sqrt2}{2}\\]</div><p>Alltså finns alltid två punkter vars avstånd är högst <strong>\\(\\frac{\\sqrt2}{2}\\)</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> Två av punkterna hamnar i samma kvadrat med sidan \\(\\tfrac12\\), och avståndet mellan dem är högst diagonalen \\(\\tfrac{\\sqrt2}{2}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Dela in kvadraten i fyra kvadrater med sidan \\(\\frac12\\). De är lådorna och de 5 punkterna är föremålen. En punkt på en delningslinje räknas till en av kvadraterna bredvid.</p><p><svg width=\"360\" height=\"320\" viewBox=\"0 0 370 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kvadraten indelad i fyra delkvadrater med sidan en halv, där två av punkterna hamnar i samma delkvadrat\">\n<rect width=\"370\" height=\"330\" fill=\"white\"/>\n<rect x=\"85\" y=\"145\" width=\"100\" height=\"100\" fill=\"#E3B52B\" fill-opacity=\".16\"/>\n<rect x=\"85\" y=\"45\" width=\"200\" height=\"200\" fill=\"none\" stroke=\"#333\" stroke-width=\"2.5\"/>\n<line x1=\"185\" y1=\"45\" x2=\"185\" y2=\"245\" stroke=\"#777\" stroke-width=\"1.8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"85\" y1=\"145\" x2=\"285\" y2=\"145\" stroke=\"#777\" stroke-width=\"1.8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"85\" y1=\"245\" x2=\"185\" y2=\"145\" stroke=\"#B23A2E\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n<line x1=\"183\" y1=\"160\" x2=\"120\" y2=\"215\" stroke=\"#B23A2E\" stroke-width=\"2.4\"/>\n<circle cx=\"135\" cy=\"90\" r=\"5.5\" fill=\"#2C62A8\"/><circle cx=\"245\" cy=\"72\" r=\"5.5\" fill=\"#2C62A8\"/>\n<circle cx=\"183\" cy=\"160\" r=\"5.5\" fill=\"#2C62A8\"/><circle cx=\"273\" cy=\"205\" r=\"5.5\" fill=\"#2C62A8\"/>\n<circle cx=\"120\" cy=\"215\" r=\"5.5\" fill=\"#2C62A8\"/>\n<text x=\"127\" y=\"266\" font-size=\"14\" text-anchor=\"middle\">1/2</text><text x=\"227\" y=\"266\" font-size=\"14\" text-anchor=\"middle\">1/2</text>\n<line x1=\"85\" y1=\"255\" x2=\"285\" y2=\"255\" stroke=\"#777\" stroke-width=\"1.2\"/>\n<line x1=\"85\" y1=\"250\" x2=\"85\" y2=\"260\" stroke=\"#777\" stroke-width=\"1.2\"/><line x1=\"185\" y1=\"250\" x2=\"185\" y2=\"260\" stroke=\"#777\" stroke-width=\"1.2\"/><line x1=\"285\" y1=\"250\" x2=\"285\" y2=\"260\" stroke=\"#777\" stroke-width=\"1.2\"/>\n<text x=\"30\" y=\"292\" font-size=\"14\">Två punkter hamnar i samma delkvadrat. Deras</text>\n<text x=\"30\" y=\"311\" font-size=\"14\">avstånd är högst delkvadratens diagonal.</text>\n</svg></p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 5 punkter men bara 4 små kvadrater. Minst två punkter ligger därför i samma lilla kvadrat.</p></li><li><p class=\"facit-rubrik\">Det längsta avståndet i en kvadrat är diagonalen</p><p>Använd Pythagoras sats.</p><div class=\"facit-matte\">\\[\\sqrt{\\left(\\frac12\\right)^2+\\left(\\frac12\\right)^2}=\\sqrt{\\frac12}=\\frac{\\sqrt2}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två av punkterna ligger i samma kvadrat med sidan \\(\\frac12\\). Avståndet mellan dem är högst diagonalen, som är \\(\\frac{\\sqrt2}{2}\\).</p></div>",
     "id": "1.66",
     "miniräknare": true,
     "geogebra": false,
@@ -3337,7 +3337,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Dela kvadraten i fyra lika stora kvadrater. Två punkter hamnar i samma lilla kvadrat. Hur lång är dess diagonal?</p>",
+    "ledtrad": "<p>Dela in kvadraten i fyra lika stora kvadrater. Hur långt ifrån varandra kan två punkter i samma lilla kvadrat ligga?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3350,7 +3350,7 @@ window.BANKMATF1 = [
     "typ": "generellt bevis med restklasser",
     "poang": "0/1/2",
     "t": "<p>Visa att bland vilka \\(n+1\\) heltal som helst finns två tal vars differens är delbar med \\(n\\), där \\(n\\ge1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Använd restklasser modulo \\(n\\) som lådor. Varje heltal ger exakt en av resterna \\(0,1,\\ldots,n-1\\), så det finns \\(n\\) lådor. Vi har \\(n+1\\) heltal, alltså måste två av dem, säg \\(a\\) och \\(b\\), ge samma rest. Då gäller \\(a\\equiv b\\pmod n\\), vilket betyder \\(n\\mid(a-b)\\). Alltså är differensen delbar med \\(n\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Det finns bara \\(n\\) möjliga rester vid division med \\(n\\). Bland \\(n+1\\) tal har två samma rest, och deras differens är delbar med \\(n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Vid division med \\(n\\) kan resten vara \\(0, 1, \\ldots, n-1\\). De \\(n\\) resterna är lådorna och de \\(n+1\\) talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Minst två av talen, \\(a\\) och \\(b\\), ger alltså samma rest \\(r\\).</p></li><li><p class=\"facit-rubrik\">Skriv talen med resten \\(r\\)</p><div class=\"facit-matte\">\\[a=pn+r\\qquad b=qn+r\\]</div></li><li><p class=\"facit-rubrik\">Beräkna differensen</p><div class=\"facit-matte\">\\[a-b=pn+r-(qn+r)=(p-q)n\\]</div><p>Differensen innehåller faktorn \\(n\\) och är därför delbar med \\(n\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns bara \\(n\\) möjliga rester vid division med \\(n\\). Bland \\(n+1\\) tal ger därför två tal samma rest, och deras differens är delbar med \\(n\\).</p></div>",
     "id": "1.67",
     "miniräknare": true,
     "geogebra": false,
@@ -3363,7 +3363,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Det finns bara n möjliga rester vid division med n. Vad säger lådprincipen om \\(n+1\\) tal?</p>",
+    "ledtrad": "<p>Hur många olika rester kan ett tal ge vid division med \\(n\\)? Vad säger lådprincipen om \\(n+1\\) tal?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3379,7 +3379,7 @@ window.BANKMATF1 = [
     "typ": "filer i mappar",
     "poang": "0/2/0",
     "t": "<p>En dator sorterar 73 filer i 12 mappar.</p><p>Visa att minst en mapp innehåller minst sju filer.</p>",
-    "s": "<div class=\"facit-v2\"><p>Om alla mappar hade högst sex filer skulle de tillsammans ha högst 72 filer. Eftersom det finns 73 måste någon mapp ha minst sju.</p><div class=\"facit-matte\">\\[12\\cdot6=72<73\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst en mapp har minst sju filer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 12 mapparna är lådorna och de 73 filerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 6 filer i varje mapp</p><div class=\"facit-matte\">\\[12\\cdot6=72\\]</div></li><li><p class=\"facit-rubrik\">Det finns en fil till</p><p>Den 73:e filen gör att minst en mapp innehåller minst sju filer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med högst sex filer per mapp ryms bara 72 filer. Med 73 filer har minst en mapp minst sju.</p></div>",
     "id": "1.68",
     "miniräknare": true,
     "geogebra": false,
@@ -3392,7 +3392,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Hur många filer ryms om ingen mapp får ha sju?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3404,8 +3404,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "multiplikationsprincipen med lokala restriktioner",
     "poang": "2/0/0",
-    "t": "<p>Ett 6-siffrigt identitetsnummer ska börja med en av 8 tillåtna första siffror. På varje återstående plats är 3 av de tio siffrorna förbjudna, oberoende av de andra platserna.</p><p>Hur många nummer är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd multiplikationsprincipen för steg som kombineras och additionsprincipen för ömsesidigt uteslutande fall. Första platsen har 8 möjligheter och varje av de återstående 5 platserna har 7 möjligheter.</p><div class=\"facit-matte\">\\[8\\cdot 7^5=134456\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 134456.</p></div>",
+    "t": "<p>Ett passernummer har sex siffror. Den första siffran får inte vara 0 eller 1. På de andra platserna får siffrorna 0, 1 och 8 inte användas.</p><p>Hur många nummer är möjliga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Den första siffran har \\(10-2=8\\) val. De fem andra platserna har \\(10-3=7\\) val var.</p><div class=\"facit-matte\">\\[8\\cdot7^5=134\\,456\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 134 456 nummer.</p></div>",
     "id": "1.387",
     "miniräknare": true,
     "geogebra": false,
@@ -3419,7 +3419,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Första siffran har 8 val och varje övrig plats 7.</p>",
+    "ledtrad": "<p>Hur många siffror är tillåtna på den första platsen? Hur många är tillåtna på de andra?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3436,7 +3436,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.119",
     "t": "<p>I en grupp finns 13 personer.</p><p>Visa med lådprincipen att minst två av dem måste vara födda samma månad.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Här är månaderna lådorna, alltså 12 lådor. Personerna är objekten som placeras i lådorna. Om 13 personer fördelas på 12 månader måste någon månad innehålla minst två personer enligt <strong>lådprincipen</strong>. Alltså måste minst två personer vara födda samma månad.</p><p class=\"facit-svar\"><strong>Svar:</strong> 13 personer fördelas på 12 månader, så minst två är födda samma månad.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 12 månaderna är lådorna och de 13 personerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 13 personer men bara 12 månader. Minst två personer är därför födda i samma månad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De 13 personerna fördelas på 12 månader, så minst två är födda i samma månad.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Använda lådprincipen",
@@ -3448,7 +3448,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3462,7 +3462,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.120",
     "t": "<p>I en korg ligger många svarta, vita och blå strumpor. Hur många strumpor måste man minst ta upp i mörker för att vara säker på att få två strumpor av samma färg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>I lådprincipen är strumporna föremålen och färgerna lådorna. Det finns 3 färger, alltså 3 lådor. Med 3 strumpor kan man i värsta fall få en av varje färg och alltså inget par. Med 4 strumpor går det inte längre: 4 föremål ryms inte i 3 lådor med högst ett föremål i varje, så minst två strumpor har samma färg.</p><p class=\"facit-svar\"><strong>Svar: 4 strumpor.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 3 färgerna är lådorna och strumporna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 1 strumpa av varje färg</p><div class=\"facit-matte\">\\[3\\cdot1=3\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[3+1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 strumpor.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Använda lådprincipen",
@@ -3475,7 +3475,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Strumporna är föremålen och färgerna är lådorna. Hur många strumpor kan man som mest ta upp utan att få två av samma färg?</p>",
+    "ledtrad": "<p>Hur många strumpor kan man ta upp utan att få två av samma färg?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3488,7 +3488,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen med veckodagar",
     "poang": "2/0/0",
     "t": "<p>Hur många personer behövs minst för att man säkert ska ha två personer som är födda på samma veckodag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Veckodagarna är 7 lådor. Med 7 personer kan en person ligga i varje låda. Person nummer 8 måste hamna i en redan använd låda. <strong>8 personer</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 8 personer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 7 veckodagarna är lådorna och personerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 1 person på varje veckodag</p><div class=\"facit-matte\">\\[7\\cdot1=7\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[7+1=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 personer.</p></div>",
     "id": "1.133",
     "miniräknare": true,
     "geogebra": false,
@@ -3502,7 +3502,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på det värsta fallet: hur många kan du ta utan att få tillräckligt många av samma sort? Ett föremål till räcker då.</p>",
+    "ledtrad": "<p>Hur många personer kan det finnas utan att två är födda på samma veckodag?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3515,7 +3515,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen med rester",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg width=\"410\" height=\"205\" viewBox=\"0 0 420 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sex heltal ska fördelas på de fem restklasserna modulo 5\">\n<rect width=\"420\" height=\"210\" fill=\"white\"/>\n<circle cx=\"70\" cy=\"52\" r=\"14\" fill=\"#2C62A8\" fill-opacity=\".12\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><circle cx=\"122\" cy=\"52\" r=\"14\" fill=\"#2C62A8\" fill-opacity=\".12\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><circle cx=\"174\" cy=\"52\" r=\"14\" fill=\"#2C62A8\" fill-opacity=\".12\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><circle cx=\"226\" cy=\"52\" r=\"14\" fill=\"#2C62A8\" fill-opacity=\".12\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><circle cx=\"278\" cy=\"52\" r=\"14\" fill=\"#2C62A8\" fill-opacity=\".12\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/><circle cx=\"330\" cy=\"52\" r=\"14\" fill=\"#2C62A8\" fill-opacity=\".12\" stroke=\"#2C62A8\" stroke-width=\"1.6\"/>\n<text x=\"382\" y=\"57\" font-size=\"14\">6 tal</text>\n<rect x=\"35\" y=\"95\" width=\"64\" height=\"72\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"67\" y=\"137\" font-size=\"14\" text-anchor=\"middle\">rest 0</text><rect x=\"109\" y=\"95\" width=\"64\" height=\"72\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"141\" y=\"137\" font-size=\"14\" text-anchor=\"middle\">rest 1</text><rect x=\"183\" y=\"95\" width=\"64\" height=\"72\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"215\" y=\"137\" font-size=\"14\" text-anchor=\"middle\">rest 2</text><rect x=\"257\" y=\"95\" width=\"64\" height=\"72\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"289\" y=\"137\" font-size=\"14\" text-anchor=\"middle\">rest 3</text><rect x=\"331\" y=\"95\" width=\"64\" height=\"72\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><text x=\"363\" y=\"137\" font-size=\"14\" text-anchor=\"middle\">rest 4</text>\n<text x=\"35\" y=\"190\" font-size=\"14\">5 möjliga rester vid division med 5</text>\n</svg></span><p>Sex heltal väljs. Visa att minst två av dem ger samma rest vid division med 5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>De möjliga resterna är 0, 1, 2, 3 och 4, alltså fem lådor. Sex heltal fördelas på fem restklasser. Enligt lådprincipen måste minst två heltal hamna i samma restklass.</p><p class=\"facit-svar\"><strong>Svar:</strong> Sex tal fördelas på fem möjliga rester, så minst två har samma rest.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Vid division med 5 kan resten vara 0, 1, 2, 3 eller 4. De 5 resterna är lådorna och de 6 talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 6 tal men bara 5 rester. Minst två av talen ger därför samma rest.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De 6 talen fördelas på 5 möjliga rester, så minst två ger samma rest.</p></div>",
     "id": "1.134",
     "miniräknare": true,
     "geogebra": false,
@@ -3528,7 +3528,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Lådorna är de möjliga resterna. Hur många olika rester finns vid division med det talet?</p>",
+    "ledtrad": "<p>Hur många olika rester kan ett tal ge vid division med 5?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3540,8 +3540,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "multiplikationsprincipen med lokala restriktioner",
     "poang": "2/0/0",
-    "t": "<p>Ett 5-siffrigt identitetsnummer ska börja med en av 8 tillåtna första siffror. På varje återstående plats är 2 av de tio siffrorna förbjudna, oberoende av de andra platserna.</p><p>Hur många nummer är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd multiplikationsprincipen för steg som kombineras och additionsprincipen för ömsesidigt uteslutande fall. Första platsen har 8 möjligheter och varje av de återstående 4 platserna har 8 möjligheter.</p><div class=\"facit-matte\">\\[8\\cdot 8^4=32768\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 32768.</p></div>",
+    "t": "<p>Ett bokningsnummer har fem siffror. Siffrorna 0 och 1 används inte, eftersom de liknar bokstäverna O och l.</p><p>Hur många bokningsnummer är möjliga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Det finns \\(10-2=8\\) val på varje plats.</p><div class=\"facit-matte\">\\[8\\cdot8\\cdot8\\cdot8\\cdot8=8^5=32\\,768\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 768 bokningsnummer.</p></div>",
     "id": "1.389",
     "miniräknare": true,
     "geogebra": false,
@@ -3555,7 +3555,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Första siffran har 8 val och varje övrig plats 8.</p>",
+    "ledtrad": "<p>Hur många siffror finns kvar att välja mellan?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3571,7 +3571,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen med minsta garanterade antal",
     "poang": "0/2/0",
     "t": "<p>En skola har 10 klasser. Hur många elever måste skolan ha för att man med säkerhet ska veta att någon klass har minst 31 elever?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>För att undvika 31 elever i någon klass kan varje klass ha högst 30 elever. Då ryms</p><div class=\"facit-matte\">\\[10\\cdot30=300\\]</div><p>elever. Nästa elev tvingar fram minst 31 i någon klass. <strong>301 elever</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 301 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 10 klasserna är lådorna och eleverna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 30 elever i varje klass</p><div class=\"facit-matte\">\\[10\\cdot30=300\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[300+1=301\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 301 elever.</p></div>",
     "id": "1.135",
     "miniräknare": true,
     "geogebra": false,
@@ -3585,7 +3585,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på det värsta fallet: hur många kan du ta utan att få tillräckligt många av samma sort? Ett föremål till räcker då.</p>",
+    "ledtrad": "<p>Hur många elever kan skolan ha utan att någon klass har 31?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3598,7 +3598,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen färger",
     "poang": "2/0/0",
     "t": "<p>En påse innehåller pennor i fyra färger. Hur många pennor måste man ta för att säkert få minst tre av samma färg? Det finns minst tre av varje färg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Med högst två av varje färg kan man ta \\(4\\cdot2=8\\) pennor utan att få tre lika. Nästa penna tvingar fram en tredje av någon färg. <strong>9 pennor</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 9 pennor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 4 färgerna är lådorna och pennorna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 pennor av varje färg</p><div class=\"facit-matte\">\\[4\\cdot2=8\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[8+1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 pennor.</p></div>",
     "id": "1.150",
     "miniräknare": true,
     "geogebra": false,
@@ -3612,7 +3612,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på det värsta fallet: hur många kan du ta utan att få tillräckligt många av samma sort? Ett föremål till räcker då.</p>",
+    "ledtrad": "<p>Hur många pennor kan du ta utan att få tre av samma färg?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3624,8 +3624,8 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "lådprincipen heltal inom intervall",
     "poang": "0/1/1",
-    "t": "<p>Elva olika heltal väljs ur mängden \\(\\{1,2,\\ldots,20\\}\\). Visa att två av de valda talen är på varandra följande.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dela talen i 10 lådor:</p><div class=\"facit-matte\">\\[(1,2),(3,4),\\ldots,(19,20)\\]</div><p>Elva valda tal fördelas på tio par. Lådprincipen ger att något par innehåller två valda tal. Talen i det paret skiljer 1.</p><p class=\"facit-svar\"><strong>Svar:</strong> 11 tal fördelas på de 10 paren \\((1,2),\\ldots,(19,20)\\), så två valda tal är på varandra följande.</p></div>",
+    "t": "<p>Elva olika heltal väljs ur mängden \\(\\{1,2,\\ldots,20\\}\\). Visa att två av de valda talen har skillnaden 10.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Dela in talen i par med skillnaden 10.</p><div class=\"facit-matte\">\\[(1, 11),\\ (2, 12),\\ \\ldots,\\ (10, 20)\\]</div><p>De 10 paren är lådorna och de 11 valda talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 11 tal men bara 10 par. Minst ett par innehåller därför två valda tal, och deras skillnad är 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De 11 talen fördelas på 10 par, \\((1, 11), \\ldots, (10, 20)\\), så två valda tal har skillnaden 10.</p></div>",
     "id": "1.151",
     "miniräknare": true,
     "geogebra": false,
@@ -3638,7 +3638,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Dela in talen i par som hör ihop. Hur många par finns det, och hur många tal väljs? Par: \\(\\{1,2\\},\\{3,4\\},\\ldots,\\{19,20\\}\\).</p>",
+    "ledtrad": "<p>Dela in talen i par så att talen i varje par har skillnaden 10. Hur många par blir det?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3651,7 +3651,7 @@ window.BANKMATF1 = [
     "typ": "koder med villkor",
     "poang": "2/0/0",
     "t": "<p>En kod har två bokstäver följda av tre siffror. Bokstäverna väljs bland A–Z (26 bokstäver) och siffrorna bland 0–9. Samma bokstav eller siffra får användas flera gånger. Den första siffran får inte vara 0.</p><p>Hur många koder finns?</p>",
-    "s": "<div class=\"facit-v2\"><p>Bokstäverna har 26 val var. Den första siffran har 9 val och de två sista 10 val var. Multiplicera antalen eftersom varje val kan kombineras med nästa.</p><div class=\"facit-matte\">\\[26^2\\cdot9\\cdot10^2=608400\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 608 400 koder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje bokstav har 26 val. Den första siffran har 9 val och de två sista har 10 val var.</p><div class=\"facit-matte\">\\[26\\cdot26\\cdot9\\cdot10\\cdot10=608\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 608 400 koder.</p></div>",
     "id": "1.39",
     "miniräknare": true,
     "geogebra": false,
@@ -3665,7 +3665,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Läs villkoret för den första bokstaven noga.</p>",
+    "ledtrad": "<p>Vilken plats har färre val än de andra av samma sort?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3681,7 +3681,7 @@ window.BANKMATF1 = [
     "typ": "kod med flera val",
     "poang": "2/0/0",
     "t": "<p>Ett konferensmärke får en kod med två <em>olika</em> bokstäver följda av två siffror. Bokstäverna väljs bland 24 möjliga bokstäver. Siffrorna 0–9 får upprepas.</p><p>Hur många olika koder kan bildas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Räkna antalet val position för position. Eftersom bokstäverna måste vara olika minskar antalet bokstavsval efter första positionen. Första bokstaven: 24 val.<br/>Andra bokstaven: 23 val.<br/>Första siffran: 10 val.<br/>Andra siffran: 10 val.</p><div class=\"facit-matte\">\\[24\\cdot23\\cdot10\\cdot10=\\mathbf{55\\,200}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 55 200 koder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstäverna är olika, så den andra bokstaven har ett val mindre. Siffrorna får upprepas.</p><div class=\"facit-matte\">\\[24\\cdot23\\cdot10\\cdot10=55\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 200 koder.</p></div>",
     "id": "1.52",
     "miniräknare": true,
     "geogebra": false,
@@ -3695,7 +3695,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Bokstäverna ska vara olika, så andra bokstaven har ett val mindre.</p>",
+    "ledtrad": "<p>Hur många bokstäver återstår när den första är vald? Gäller samma sak för siffrorna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3711,7 +3711,7 @@ window.BANKMATF1 = [
     "typ": "produktprincip i spelkontext",
     "poang": "2/0/0",
     "t": "<p>I ett spel väljer en spelare 6 frisyrer, 4 jackor, 5 par skor och 3 bakgrunder till sin avatar. Ett val görs ur varje kategori.</p><p>Hur många olika avatarer kan skapas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Varje frisyr kan kombineras med varje jacka, varje par skor och varje bakgrund.</p><div class=\"facit-matte\">\\[6\\cdot4\\cdot5\\cdot3=\\mathbf{360}\\]</div><p>Det finns alltså <strong>360 olika avatarer</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 360 avatarer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Välj frisyr, jacka, skor och bakgrund.</p><div class=\"facit-matte\">\\[6\\cdot4\\cdot5\\cdot3=360\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 avatarer.</p></div>",
     "id": "1.53",
     "miniräknare": false,
     "geogebra": false,
@@ -3725,7 +3725,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p>",
+    "ledtrad": "<p>Hur många val finns i varje kategori? Kan alla val kombineras med varandra?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3741,7 +3741,7 @@ window.BANKMATF1 = [
     "typ": "produktprincip med förbjudna kombinationer",
     "poang": "0/2/0",
     "t": "<p>En dessert byggs av en botten, en topping och en sås. Det finns 4 bottnar, 6 toppings och 3 såser. En av bottnarna är choklad. Chokladbotten får inte kombineras med två av frukttoppingarna.</p><p>Hur många tillåtna desserter finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Räkna först alla kombinationer och ta sedan bort de förbjudna. Utan begränsningen finns \\(4\\cdot6\\cdot3=72\\) desserter. De förbjudna har chokladbotten, en av 2 frukttoppings och valfri sås:</p><div class=\"facit-matte\">\\[1\\cdot2\\cdot3=6\\]</div><p>Alltså finns <strong>\\(72-6=66\\)</strong> tillåtna desserter.</p><p class=\"facit-svar\"><strong>Svar:</strong> 66 desserter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla kombinationer</p><p>Välj botten, topping och sås.</p><div class=\"facit-matte\">\\[4\\cdot6\\cdot3=72\\]</div></li><li><p class=\"facit-rubrik\">Räkna de förbjudna kombinationerna</p><p>De har chokladbotten, en av de två frukttoppingarna och valfri sås.</p><div class=\"facit-matte\">\\[1\\cdot2\\cdot3=6\\]</div></li><li><p class=\"facit-rubrik\">Dra bort de förbjudna</p><div class=\"facit-matte\">\\[72-6=66\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66 desserter.</p></div>",
     "id": "1.54",
     "miniräknare": true,
     "geogebra": false,
@@ -3756,7 +3756,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla kombinationer och dra bort de förbjudna med chokladbotten.</p>",
+    "ledtrad": "<p>Hur många desserter skulle det finnas utan begränsningen? Hur många av dem är förbjudna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3772,7 +3772,7 @@ window.BANKMATF1 = [
     "typ": "använda lådprincipen för garanterad upprepning",
     "poang": "0/2/0",
     "t": "<p>31 heltal väljs.</p><p>Visa att minst fyra ger samma rest vid division med 10.</p>",
-    "s": "<div class=\"facit-v2\"><p>De möjliga resterna är 0–9, alltså tio olika rester. Om varje rest förekom högst tre gånger skulle det bara finnas 30 tal. Därför måste minst fyra ha samma rest.</p><div class=\"facit-matte\">\\[10\\cdot3=30<31\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst fyra har samma rest.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Vid division med 10 kan resten vara 0, 1, 2, …, 9. De 10 resterna är lådorna och de 31 talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 3 tal för varje rest</p><div class=\"facit-matte\">\\[10\\cdot3=30\\]</div></li><li><p class=\"facit-rubrik\">Det finns ett tal till</p><p>Det 31:a talet gör att minst fyra ger samma rest.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med högst tre tal per rest ryms bara 30 tal. Med 31 tal ger minst fyra samma rest.</p></div>",
     "id": "1.393",
     "miniräknare": true,
     "geogebra": false,
@@ -3786,7 +3786,7 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Lådorna är de möjliga resterna. Hur många olika rester finns vid division med det talet?</p>",
+    "ledtrad": "<p>Hur många olika rester kan ett tal ge vid division med 10? Hur många tal ryms om ingen rest får förekomma fyra gånger?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3799,7 +3799,7 @@ window.BANKMATF1 = [
     "typ": "färgning med närliggande villkor",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg height=\"250\" width=\"420\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Flagga med fyra lodräta fält\"><rect width=\"420\" height=\"250\" fill=\"white\"/><rect x=\"80\" y=\"45\" width=\"260\" height=\"160\" fill=\"none\" stroke=\"#333\" stroke-width=\"2.5\"/><line x1=\"145\" y1=\"45\" x2=\"145\" y2=\"205\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"210\" y1=\"45\" x2=\"210\" y2=\"205\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"275\" y1=\"45\" x2=\"275\" y2=\"205\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"105\" y=\"130\" font-size=\"24\">1</text><text x=\"170\" y=\"130\" font-size=\"24\">2</text><text x=\"235\" y=\"130\" font-size=\"24\">3</text><text x=\"300\" y=\"130\" font-size=\"24\">4</text></svg></span><p>En flagga består av fyra lodräta fält. Varje fält ska färgas med en av 5 färger. Två fält som ligger bredvid varandra får inte ha samma färg.</p><p>Hur många olika flaggor kan skapas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Idé:</strong> Första fältet är fritt, men varje följande fält får inte använda färgen direkt till vänster. Fält 1: 5 val.<br/>Fält 2: 4 val.<br/>Fält 3: 4 val.<br/>Fält 4: 4 val.</p><div class=\"facit-matte\">\\[5\\cdot4^3=\\mathbf{320}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 320 flaggor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Det första fältet har 5 val. Varje fält därefter får ha alla färger utom färgen till vänster.</p><div class=\"facit-matte\">\\[5\\cdot4\\cdot4\\cdot4=320\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 flaggor.</p></div>",
     "id": "1.55",
     "miniräknare": true,
     "geogebra": false,
@@ -3814,7 +3814,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Första fältet har 5 val. Varje följande fält får inte ha samma färg som fältet bredvid.</p>",
+    "ledtrad": "<p>Hur många val har det första fältet? Hur många färger är tillåtna i fältet bredvid?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3831,7 +3831,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.117",
     "t": "<p>I en glasskiosk väljer man 1 bägare bland 3 sorter, 1 glassmak bland 6 sorter och 1 topping bland 4 sorter.</p><p>På hur många olika sätt kan man välja sin glass?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Först görs ett val av bägare, sedan ett oberoende val av smak och till sist ett oberoende val av topping. Då används multiplikationsprincipen:</p><div class=\"facit-matte\">\\[3\\cdot 6\\cdot 4=72\\]</div><p class=\"facit-svar\"><strong>Det finns 72 olika val.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Välj bägare, glassmak och topping.</p><div class=\"facit-matte\">\\[3\\cdot6\\cdot4=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 sätt.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Multiplikations- och additionsprincipen",
@@ -3844,7 +3844,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p>",
+    "ledtrad": "<p>Hur många val gör du? Kan alla val kombineras med varandra?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3861,7 +3861,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "1.118",
     "t": "<p>En kod består av två bokstäver följda av tre siffror. Bokstäverna får väljas bland de 26 vanliga versalerna och siffrorna bland 0–9. Bokstäver och siffror får upprepas.</p><p>Hur många olika koder finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>För första bokstaven finns 26 val och för andra bokstaven också 26 val. För varje sifferplats finns 10 val.</p><div class=\"facit-matte\">\\[26\\cdot 26\\cdot 10\\cdot 10\\cdot 10=676\\,000\\]</div><p class=\"facit-svar\"><strong>Antalet koder är 676 000.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje bokstav har 26 val och varje siffra har 10 val.</p><div class=\"facit-matte\">\\[26\\cdot26\\cdot10\\cdot10\\cdot10=676\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 676 000 koder.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Multiplikations- och additionsprincipen",
@@ -3874,7 +3874,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p>",
+    "ledtrad": "<p>Hur många val finns för varje bokstav och för varje siffra?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3890,7 +3890,7 @@ window.BANKMATF1 = [
     "typ": "val i flera steg",
     "poang": "2/0/0",
     "t": "<p>En lunch består av en av 4 huvudrätter och en av 3 drycker. Hur många olika luncher kan väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Valet av huvudrätt och dryck görs oberoende. Multiplikationsprincipen ger</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div><p><strong>12 luncher</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 12 luncher.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje huvudrätt kan kombineras med varje dryck.</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 luncher.</p></div>",
     "id": "1.130",
     "miniräknare": false,
     "geogebra": false,
@@ -3904,7 +3904,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p>",
+    "ledtrad": "<p>Hur många drycker kan varje huvudrätt kombineras med?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3920,7 +3920,7 @@ window.BANKMATF1 = [
     "typ": "registreringskod med begränsad första position",
     "poang": "2/0/0",
     "t": "<p>En kod har en bokstav följd av fyra siffror. Bokstaven väljs bland 20 bokstäver. Siffrorna väljs bland 0–9 och får användas flera gånger. Den första siffran får inte vara 0.</p><p>Hur många koder finns?</p>",
-    "s": "<div class=\"facit-v2\"><p>Välj bokstaven på 20 sätt och den första siffran på 9 sätt. De tre sista siffrorna har 10 val var.</p><div class=\"facit-matte\">\\[20\\cdot9\\cdot10^3=180000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 180 000 koder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstaven har 20 val. Den första siffran har 9 val och de tre sista har 10 val var.</p><div class=\"facit-matte\">\\[20\\cdot9\\cdot10\\cdot10\\cdot10=180\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180 000 koder.</p></div>",
     "id": "1.131",
     "miniräknare": true,
     "geogebra": false,
@@ -3934,7 +3934,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Första siffran har 9 val.</p>",
+    "ledtrad": "<p>Vilken plats har färre val än de andra siffrorna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3950,7 +3950,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen med restklasser",
     "poang": "0/2/0",
     "t": "<p>25 heltal väljs.</p><p>Visa att minst fem ger samma rest vid division med 6.</p>",
-    "s": "<div class=\"facit-v2\"><p>De sex möjliga resterna är 0–5. Med högst fyra tal för varje rest skulle det bara finnas 24 tal. Alltså måste minst fem ha samma rest.</p><div class=\"facit-matte\">\\[6\\cdot4=24<25\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst fem har samma rest.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Vid division med 6 kan resten vara 0, 1, 2, 3, 4 eller 5. De 6 resterna är lådorna och de 25 talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 4 tal för varje rest</p><div class=\"facit-matte\">\\[6\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Det finns ett tal till</p><p>Det 25:e talet gör att minst fem ger samma rest.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med högst fyra tal per rest ryms bara 24 tal. Med 25 tal ger minst fem samma rest.</p></div>",
     "id": "1.396",
     "miniräknare": true,
     "geogebra": false,
@@ -3964,7 +3964,7 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Lådorna är de möjliga resterna. Hur många olika rester finns vid division med det talet?</p>",
+    "ledtrad": "<p>Hur många olika rester kan ett tal ge vid division med 6? Hur många tal ryms om ingen rest får förekomma fem gånger?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -3977,7 +3977,7 @@ window.BANKMATF1 = [
     "typ": "kombinera additions- och multiplikationsprincipen",
     "poang": "0/2/0",
     "t": "<p>En biograf säljer paket med antingen <em>popcorn + dryck</em> eller <em>godis + dryck</em>. Det finns 5 sorters popcorn, 7 sorters godis och 4 sorters dryck. Hur många olika paket finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Popcornpaket: \\(5\\cdot4=20\\) val. Godispaket: \\(7\\cdot4=28\\) val. Pakettyperna är olika fall, så additionsprincipen ger</p><div class=\"facit-matte\">\\[20+28=48\\]</div><p><strong>48 paket</strong>.</p><p class=\"facit-svar\"><strong>Svar:</strong> 48 paket.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[\\text{Popcorn och dryck:}\\quad5\\cdot4=20\\]</div><div class=\"facit-matte\">\\[\\text{Godis och dryck:}\\quad7\\cdot4=28\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[20+28=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 paket.</p></div>",
     "id": "1.132",
     "miniräknare": true,
     "geogebra": false,
@@ -3991,7 +3991,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Paketen är av två olika slag. Räkna varje slag med multiplikationsprincipen och addera.</p>",
+    "ledtrad": "<p>Paketen är av två olika slag. Hur många finns det av varje slag?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -4037,7 +4037,7 @@ window.BANKMATF1 = [
     "typ": "koder utan upprepning",
     "poang": "0/2/0",
     "t": "<p>En säkerhetskod består av 3 olika bokstäver följda av 2 olika siffror. Bokstäver väljs bland 8 bokstäver och siffror bland 0–9. Hur många koder finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Bokstäver: \\(8\\cdot7\\cdot6\\). Siffror: \\(10\\cdot9\\). Multiplikationsprincipen ger</p><div class=\"facit-matte\">\\[8\\cdot7\\cdot6\\cdot10\\cdot9=30\\,240\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 30 240 koder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Tecknen är olika, så antalet val minskar med 1 för varje bokstav och för varje siffra.</p><div class=\"facit-matte\">\\[8\\cdot7\\cdot6\\cdot10\\cdot9=30\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 240 koder.</p></div>",
     "id": "1.149",
     "miniräknare": true,
     "geogebra": false,
@@ -4051,7 +4051,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Bokstäverna och siffrorna ska vara olika, så antalet val minskar för varje steg.</p>",
+    "ledtrad": "<p>Hur många bokstäver återstår efter varje val? Och hur många siffror?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -4068,7 +4068,7 @@ window.BANKMATF1 = [
     "typ": "fördela olika uppgifter så att alla får minst en",
     "poang": "0/1/2",
     "t": "<p>Sex olika laboratorieuppgifter ska fördelas mellan tre elever. Varje uppgift tilldelas exakt en elev och varje elev måste få minst en uppgift.</p><p>På hur många sätt kan uppgifterna fördelas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utan kravet kan varje av de 6 uppgifterna tilldelas någon av 3 elever:</p><div class=\"facit-matte\">\\[3^6=729\\]</div><p>Vi tar bort fördelningar där minst en elev inte får någon uppgift. Om en bestämd elev saknas kan varje uppgift gå till någon av de två andra:</p><div class=\"facit-matte\">\\[2^6=64\\]</div><p>Det finns 3 val av den elev som saknas, så vi drar bort \\(3\\cdot64\\). Fördelningar där två bestämda elever saknas har då dragits bort två gånger. Det finns 3 sådana fall, ett för varje elev som får alla uppgifter, så de läggs tillbaka:</p><div class=\"facit-matte\">\\[729-3\\cdot64+3=540\\]</div><p class=\"facit-svar\"><strong>Svar: 540 fördelningar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla fördelningar</p><p>Var och en av de 6 uppgifterna kan gå till 3 elever.</p><div class=\"facit-matte\">\\[3^6=729\\]</div></li><li><p class=\"facit-rubrik\">Dra bort fördelningar där en bestämd elev blir utan</p><p>Då kan varje uppgift gå till 2 elever. Det finns 3 val av den elev som blir utan.</p><div class=\"facit-matte\">\\[3\\cdot2^6=192\\]</div></li><li><p class=\"facit-rubrik\">Lägg tillbaka det som har dragits bort två gånger</p><p>När en elev får alla uppgifter blir två elever utan. De 3 fördelningarna har dragits bort två gånger.</p><div class=\"facit-matte\">\\[729-192+3=540\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 540 sätt.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Multiplikations- och additionsprincipen",
@@ -4082,7 +4082,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla sätt att fördela uppgifterna och dra bort dem där någon elev blir utan, med inklusion och exklusion.</p>",
+    "ledtrad": "<p>Räkna först utan kravet att alla ska få en uppgift. Vilka fördelningar ska sedan räknas bort?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "kombinatoriska_principer"
@@ -11695,7 +11695,7 @@ window.BANKMATF1 = [
     "typ": "beräkna aritmetisk summa skriven med sigma",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\sum_{k=1}^{6}(2+2(k-1))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt in</p><div class=\"facit-matte\">\\[k=1,\\ldots,6\\].</div></div></li><li><p>Termerna är \\(2,4,6,8,10,12\\).</p></li><li><p>Det är en aritmetisk summa:</p></li><li><p>\\[S=\\frac{6(2+12)}2=42.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[2+4+6+8+10+12\\]</div><p>Termerna bildar en aritmetisk talföljd med 6 termer.</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{6(2+12)}{2}=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42.</p></div>",
     "id": "2.405",
     "miniräknare": false,
     "geogebra": false,
@@ -11708,7 +11708,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen.</p>",
+    "ledtrad": "<p>Sätt in \\(k=1\\), \\(k=2\\) och så vidare. Vilken sorts talföljd bildar termerna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -11747,7 +11747,7 @@ window.BANKMATF1 = [
     "typ": "teleskoperande summa",
     "poang": "0/2/0",
     "t": "<p>Beräkna exakt</p><p>\\[\\sum_{k=1}^{8}\\frac1{k(k+1)}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Börja med partialbråksuppdelningen</p><div class=\"facit-matte\">\\[\\frac1{k(k+1)}=\\frac1k-\\frac1{k+1}\\].</div></div></li><li><p>Sätt in detta term för term:</p></li><li><p>\\[(1-\\tfrac12)+(\\tfrac12-\\tfrac13)+(\\tfrac13-\\tfrac14)+\\cdots+(\\tfrac1{8}-\\tfrac1{9}).\\]</p></li><li><p>Alla mellanliggande termer tar ut varandra.</p></li><li><p>Kvar blir</p></li><li><p>\\[1-\\frac1{9}=\\frac{8}{9}.\\]</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Kontroll:</strong> Varje term i ursprungssumman är positiv och summan är mindre än 1; svaret har båda egenskaperna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{8}{9}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partialbråk: \\(\\frac{1}{k(k+1)}=\\frac1k-\\frac{1}{k+1}\\)</p><p>Kontrollera med gemensam nämnare.</p><div class=\"facit-matte\">\\[\\frac1k-\\frac{1}{k+1}=\\frac{k+1-k}{k(k+1)}=\\frac{1}{k(k+1)}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac18-\\frac19\\right)\\]</div></li><li><p class=\"facit-rubrik\">Termerna mellan den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[1-\\frac19=\\frac89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac89\\).</p></div>",
     "id": "2.407",
     "miniräknare": false,
     "geogebra": false,
@@ -11760,7 +11760,7 @@ window.BANKMATF1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Försök skriva \\(1/[k(k+1)]\\) som \\(1/k-1/(k+1)\\). Skriv sedan ut några termer och se vad som försvinner.</p>",
+    "ledtrad": "<p>Kan \\(\\frac{1}{k(k+1)}\\) skrivas som en differens av två enkla bråk? Skriv sedan ut de första termerna.</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -11773,7 +11773,7 @@ window.BANKMATF1 = [
     "typ": "bestämma term i talföljd från mönster",
     "poang": "2/0/0",
     "t": "<p>En aritmetisk talföljd börjar med 6, 11, 16 och 21. Vilken är den femtonde termen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden är aritmetisk med första term 6 och differens 5.</p></li><li><p>\\[a_n=6+5(n-1).\\]</p></li><li><p>\\[a_{15}=6+5\\cdot14=76.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 76.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Differensen är \\(d=11-6=5\\).</p><div class=\"facit-matte\">\\[a_{15}=6+(15-1)\\cdot5=76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 76.</p></div>",
     "id": "2.408",
     "miniräknare": false,
     "geogebra": false,
@@ -11787,7 +11787,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skillnaden mellan termerna är konstant. Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Hur mycket ökar termerna i varje steg? Hur många steg är det till den femtonde termen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -11852,7 +11852,7 @@ window.BANKMATF1 = [
     "typ": "hitta explicit formel ur differensmönster",
     "poang": "0/2/0",
     "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><ol type=\"a\"><li>Bestäm en explicit formel för \\(a_n\\).</li><li>Bestäm \\(a_{20}\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differenserna är \\(3,5,7,9,\\ldots\\), alltså de udda talen från 3 och framåt.</p></li><li><p>Det stämmer med följden \\(n^2+1\\):</p></li><li><p>\\[1^2+1=2,\\quad 2^2+1=5,\\quad 3^2+1=10.\\]</p></li><li><p>Alltså <strong>\\(a_n=n^2+1\\)</strong> och <strong>\\(a_{20}=401\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(a_n=n^2+1\\). b) \\(a_{20}=401\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför termerna med kvadrattalen</p><table><tbody><tr><th>\\(n\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\\(n^2\\)</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td></tr><tr><th>\\(a_n\\)</th><td>2</td><td>5</td><td>10</td><td>17</td><td>26</td></tr></tbody></table><p>Varje term är 1 större än kvadrattalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=20\\) i formeln</p><div class=\"facit-matte\">\\[a_{20}=20^2+1=401\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{20}=401\\).</p></div></div></div>",
     "id": "2.55",
     "miniräknare": true,
     "geogebra": false,
@@ -11875,7 +11875,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför termerna med kvadrattalen 1, 4, 9, 16, 25.</p>",
+    "ledtrad": "<p>Jämför termerna med kvadrattalen 1, 4, 9, 16 och 25.</p>",
     "traningsniva": 3,
     "svarFormat": [
       "uttryck",
@@ -11891,7 +11891,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><p>Bestäm en explicit formel för \\(a_n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differenserna är 3, 5, 7, 9, ... vilket passar \\(n^2+1\\).</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[1^2+1=2\\],</div></div></li><li><div class=\"facit-matte\">\\[2^2+1=5\\],</div></li><li><div class=\"facit-matte\">\\[3^2+1=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+1\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför termerna med kvadrattalen</p><table><tbody><tr><th>\\(n\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\\(n^2\\)</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td></tr><tr><th>\\(a_n\\)</th><td>2</td><td>5</td><td>10</td><td>17</td><td>26</td></tr></tbody></table><p>Varje term är 1 större än kvadrattalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+1\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -11900,7 +11900,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Talföljden ges av ett andragradspolynom i \\(n\\). De första termerna är \\(2,5,10,17,26,\\ldots\\), med \\(a_1=2\\).</p><p>Talföljden har den explicita formeln \\(a_n=n^2+1\\). Bestäm \\(a_{20}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_{20}=20^2+1=401.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 401.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=20\\) i formeln</p><div class=\"facit-matte\">\\[a_{20}=20^2+1=401\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{20}=401\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2,
@@ -11920,7 +11920,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.67",
     "t": "<p>Talföljden börjar \\(7,11,15,19,\\ldots\\).</p><ol type=\"a\"><li>Skriv de tre nästa termerna.</li><li>Ange vilken typ av talföljd det är.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En explicit formel ger termen direkt från indexet.</p></li><li><p>Sätt in de efterfrågade indexvärdena ett i taget och behåll skillnaden mellan termnumret \\(n\\) och själva termvärdet \\(a_n\\).</p></li><li><p>Varje gång ökar talföljden med 4.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De tre nästa termerna är \\(23,27,31\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom differensen är konstant är det en <strong>aritmetisk talföljd</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm differensen</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li><li><p class=\"facit-rubrik\">Addera 4 i varje steg</p><div class=\"facit-matte\">\\[19+4=23,\\qquad 23+4=27,\\qquad 27+4=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en aritmetisk talföljd är differensen mellan termerna konstant</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div></div></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
@@ -11949,7 +11949,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Skillnaden mellan termerna är densamma hela tiden.</p>",
+    "ledtrad": "<p>Vad är skillnaden mellan två termer som följer på varandra?</p>",
     "traningsniva": 1,
     "svarFormat": [
       [
@@ -11969,7 +11969,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Talföljden börjar \\(7,11,15,19,\\ldots\\).</p><div class=\"spel-en-del\">Skriv de tre nästa termerna.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differensen är 4.</p></li><li><p>Fortsätt därför med 4 i taget: <strong>23, 27, 31</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm differensen</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li><li><p class=\"facit-rubrik\">Addera 4 i varje steg</p><div class=\"facit-matte\">\\[19+4=23,\\qquad 23+4=27,\\qquad 27+4=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23, 27 och 31.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -11979,7 +11979,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Talföljden börjar \\(7,11,15,19,\\ldots\\).</p><div class=\"spel-en-del\">Ange vilken typ av talföljd det är.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differensen mellan två efterföljande termer är alltid 4.</p></li><li><p>Följden är därför <strong>aritmetisk</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en aritmetisk talföljd är differensen mellan termerna konstant</p><div class=\"facit-matte\">\\[11-7=15-11=19-15=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En aritmetisk talföljd.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -12021,7 +12021,7 @@ window.BANKMATF1 = [
     "typ": "bestäm följande termer från mönster",
     "poang": "2/0/0",
     "t": "<p>Talföljden är \\(1,4,9,16,25,\\ldots\\). Skriv de tre nästa termerna och beskriv mönstret.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En explicit formel ger termen direkt från indexet.</p></li><li><p>Sätt in de efterfrågade indexvärdena ett i taget och behåll skillnaden mellan termnumret \\(n\\) och själva termvärdet \\(a_n\\).</p></li><li><p>Termerna är kvadraterna \\(1^2,2^2,3^2,\\ldots\\).</p></li><li><p>Nästa termer är</p></li><li><p><strong>\\(36,49,64\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36, 49 och 64. Termerna är kvadraterna \\(n^2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv termerna som kvadrater</p><div class=\"facit-matte\">\\[1=1^2,\\quad4=2^2,\\quad9=3^2,\\quad16=4^2,\\quad25=5^2\\]</div><p>Mönstret är \\(a_n=n^2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna de tre nästa termerna</p><div class=\"facit-matte\">\\[6^2=36,\\qquad7^2=49,\\qquad8^2=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36, 49 och 64. Termerna är kvadraterna \\(n^2\\).</p></div>",
     "id": "2.97",
     "miniräknare": true,
     "geogebra": false,
@@ -12035,7 +12035,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför termerna med \\(1^2,2^2,3^2,\\ldots\\).</p>",
+    "ledtrad": "<p>Kan varje term skrivas som ett tal multiplicerat med sig självt?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12048,7 +12048,7 @@ window.BANKMATF1 = [
     "typ": "beräkna aritmetisk summa skriven med sigma",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\sum_{k=1}^{9}(2+4(k-1))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Termerna bildar en aritmetisk följd med</p><div class=\"facit-matte\">\\[a_1=2\\],</div></div></li><li><p>\\(d=4\\) och \\(n=9\\).</p></li><li><div class=\"facit-berakning\"><p>Sista termen är</p><div class=\"facit-matte\">\\[a_9=2+8\\cdot4=34\\].</div></div></li><li><p>Därför</p></li><li><p>\\[S_9=\\frac{9(2+34)}2=162.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 162.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[k=1:\\quad2+4\\cdot0=2\\]</div><div class=\"facit-matte\">\\[k=9:\\quad2+4\\cdot8=34\\]</div><p>Termerna ökar med 4 i varje steg. Det är en aritmetisk talföljd med 9 termer.</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_9=\\frac{9(2+34)}{2}=162\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 162.</p></div>",
     "id": "2.415",
     "miniräknare": false,
     "geogebra": false,
@@ -12061,7 +12061,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen.</p>",
+    "ledtrad": "<p>Vilken är den första termen och vilken är den sista? Hur många termer är det?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12074,7 +12074,7 @@ window.BANKMATF1 = [
     "typ": "explicit formel från andradifferenser",
     "poang": "0/2/0",
     "t": "<p>Talföljden är \\(3,8,15,24,35,\\ldots\\). Bestäm en explicit formel för \\(a_n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Differenserna är \\(5,7,9,11,\\ldots\\), alltså udda tal som ökar med 2.</p></li><li><p>Det tyder på en kvadratisk formel.</p></li><li><p>Testa \\(n^2+2n\\):</p></li><li><p>\\[1^2+2=3,\\quad2^2+4=8,\\quad3^2+6=15.\\]</p></li><li><p>Alltså <strong>\\(a_n=n^2+2n\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+2n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför termerna med kvadrattalen</p><table><tbody><tr><th>\\(n\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\\(a_n\\)</th><td>3</td><td>8</td><td>15</td><td>24</td><td>35</td></tr><tr><th>\\(n^2\\)</th><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td></tr><tr><th>Skillnad</th><td>2</td><td>4</td><td>6</td><td>8</td><td>10</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Skillnaden är \\(2n\\)</p><div class=\"facit-matte\">\\[a_n=n^2+2n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=n^2+2n\\).</p></div>",
     "id": "2.98",
     "miniräknare": true,
     "geogebra": false,
@@ -12102,7 +12102,7 @@ window.BANKMATF1 = [
     "typ": "använda summaformel för kvadrater",
     "poang": "0/2/0",
     "t": "<p>Beräkna \\(\\sum_{k=1}^{10}k^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Använd kvadratsumman</p></li><li><p>\\[\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}6.\\]</p></li><li><div class=\"facit-berakning\"><p>För</p><div class=\"facit-matte\">\\[n=10\\]:</div></div></li><li><p>\\[\\frac{10\\cdot11\\cdot21}{6}=385.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 385.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av kvadrater: \\(\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}{6}\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{10}k^2=\\frac{10\\cdot11\\cdot21}{6}=385\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 385.</p></div>",
     "id": "2.416",
     "miniräknare": false,
     "geogebra": false,
@@ -12116,7 +12116,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd formeln \\(\\sum_{k=1}^nk^2=\\frac{n(n+1)(2n+1)}{6}\\).</p>",
+    "ledtrad": "<p>Du kan addera kvadraterna en i taget. Finns det också en formel för summan?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12129,7 +12129,7 @@ window.BANKMATF1 = [
     "typ": "explicit formel enkel",
     "poang": "2/0/0",
     "t": "<p>Bestäm en explicit formel för talföljden \\(4,7,10,13,\\ldots\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En explicit formel ger termen direkt från indexet.</p></li><li><p>Sätt in de efterfrågade indexvärdena ett i taget och behåll skillnaden mellan termnumret \\(n\\) och själva termvärdet \\(a_n\\).</p></li><li><div class=\"facit-berakning\"><p>Det är en aritmetisk följd med</p><div class=\"facit-matte\">\\[a_1=4\\],</div></div></li><li><div class=\"facit-matte\">\\[d=3\\]:</div></li><li><p>\\[a_n=4+3(n-1)=3n+1.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3n+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Den första termen är 4 och differensen är 3.</p><div class=\"facit-matte\">\\[a_n=4+(n-1)\\cdot3=3n+1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med \\(n=4\\)</p><div class=\"facit-matte\">\\[3\\cdot4+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=3n+1\\).</p></div>",
     "id": "2.123",
     "miniräknare": true,
     "geogebra": false,
@@ -12143,7 +12143,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skillnaden mellan termerna är konstant. Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Vad är skillnaden mellan två termer som följer på varandra?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12185,7 +12185,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.72",
     "t": "<p>Skriv ut termerna i summan och beräkna värdet:</p><p>\\[\\sum_{k=1}^{5}(2k+1).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vi sätter in</p><div class=\"facit-matte\">\\[k=1,2,3,4,5\\]:</div></div></li><li><p>\\[(2\\cdot1+1)+(2\\cdot2+1)+(2\\cdot3+1)+(2\\cdot4+1)+(2\\cdot5+1)\\]</p></li><li><p>\\[=3+5+7+9+11=35.\\]</p></li></ol><p class=\"facit-svar\"><strong>Summan är 35.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(k=1\\) till och med \\(k=5\\)</p><div class=\"facit-matte\">\\[(2\\cdot1+1)+(2\\cdot2+1)+(2\\cdot3+1)+(2\\cdot4+1)+(2\\cdot5+1)\\]</div></li><li><p class=\"facit-rubrik\">Addera termerna</p><div class=\"facit-matte\">\\[3+5+7+9+11=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+5+7+9+11=35\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
@@ -12197,7 +12197,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Sätt in k = 1, 2, 3, … i uttrycket och addera termerna.</p>",
+    "ledtrad": "<p>Vilka värden ska \\(k\\) ha? Sätt in dem ett i taget.</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12211,7 +12211,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.73",
     "t": "<p>Skriv summan \\(4+8+12+16+20\\) med sigma-notation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Termerna är multiplar av 4: \\(4\\cdot1{,}4\\cdot2,\\ldots,4\\cdot5\\).</p></li><li><p>Därför kan summan skrivas</p></li><li><p><strong>\\(\\displaystyle \\sum_{k=1}^{5}4k\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\sum_{k=1}^{5}4k\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna term nummer \\(k\\)</p><div class=\"facit-matte\">\\[4=4\\cdot1,\\quad8=4\\cdot2,\\quad\\ldots,\\quad20=4\\cdot5\\]</div><p>Term nummer \\(k\\) är \\(4k\\).</p></li><li><p class=\"facit-rubrik\">Ange det första och det sista värdet på \\(k\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{5}4k\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sum_{k=1}^{5}4k\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
@@ -12223,7 +12223,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Hitta ett uttryck för term nummer k och skriv summan som \\(\\sum\\) med rätt start- och slutindex.</p>",
+    "ledtrad": "<p>Vad har alla termer gemensamt? Skriv term nummer \\(k\\) med hjälp av \\(k\\).</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12235,14 +12235,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "använda summaformel för kvadrater",
     "poang": "0/2/0",
-    "t": "<p>Beräkna \\(\\sum_{k=1}^{9}k^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[\\displaystyle\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}6\\].</div></div></li><li><p>\\[\\sum_{k=1}^{9}k^2=\\frac{9\\cdot10\\cdot19}{6}=285.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 285.</p></div>",
+    "t": "<p>Beräkna \\(\\sum_{k=4}^{9}k^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av kvadrater: \\(\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}{6}\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{9}k^2=\\frac{9\\cdot10\\cdot19}{6}=285\\]</div></li><li><p class=\"facit-rubrik\">Räkna bort termerna för \\(k=1\\), \\(k=2\\) och \\(k=3\\)</p><div class=\"facit-matte\">\\[1^2+2^2+3^2=14\\]</div><div class=\"facit-matte\">\\[285-14=271\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 271.</p></div>",
     "id": "2.421",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
     "svarstyp": "numeriskt",
-    "rättSvar": 285,
+    "rättSvar": 271,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -12250,7 +12250,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd formeln \\(\\sum_{k=1}^nk^2=\\frac{n(n+1)(2n+1)}{6}\\).</p>",
+    "ledtrad": "<p>Hur kan du använda summan från \\(k=1\\)? Vilka termer ska då räknas bort?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12289,7 +12289,7 @@ window.BANKMATF1 = [
     "typ": "bestämma term i talföljd från mönster",
     "poang": "2/0/0",
     "t": "<p>Den första termen i en aritmetisk talföljd är 6. Den andra är 10. Beräkna den sextonde termen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden är aritmetisk med differensen 4.</p></li><li><p>\\[a_n=6+4(n-1),\\qquad a_{16}=6+4\\cdot15=66.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Differensen är \\(d=10-6=4\\).</p><div class=\"facit-matte\">\\[a_{16}=6+(16-1)\\cdot4=66\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66.</p></div>",
     "id": "2.423",
     "miniräknare": false,
     "geogebra": false,
@@ -12303,7 +12303,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skillnaden mellan termerna är konstant. Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Vad är skillnaden mellan de två termerna? Hur många steg är det till den sextonde termen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12316,7 +12316,7 @@ window.BANKMATF1 = [
     "typ": "skriva med sigma",
     "poang": "2/0/0",
     "t": "<p>Skriv summan \\(2+5+8+11+14\\) med sigma-notation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Term nummer \\(k\\) kan skrivas \\(3k-1\\) för \\(k=1,\\ldots,5\\).</p></li><li><p>Alltså</p></li><li><p><strong>\\(\\displaystyle\\sum_{k=1}^{5}(3k-1)\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\sum_{k=1}^{5}(3k-1)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna term nummer \\(k\\) med \\(a_n=a_1+(n-1)d\\)</p><p>Den första termen är 2 och differensen är 3.</p><div class=\"facit-matte\">\\[a_k=2+(k-1)\\cdot3=3k-1\\]</div></li><li><p class=\"facit-rubrik\">Ange det första och det sista värdet på \\(k\\)</p><p>Summan har 5 termer.</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{5}(3k-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sum_{k=1}^{5}(3k-1)\\).</p></div>",
     "id": "2.106",
     "miniräknare": true,
     "geogebra": false,
@@ -12329,7 +12329,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Hitta ett uttryck för term nummer k och skriv summan som \\(\\sum\\) med rätt start- och slutindex.</p>",
+    "ledtrad": "<p>Hur mycket ökar termerna i varje steg? Skriv term nummer \\(k\\) med hjälp av \\(k\\).</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12342,7 +12342,7 @@ window.BANKMATF1 = [
     "typ": "dela upp och beräkna sigma",
     "poang": "2/0/0",
     "t": "<p>Beräkna</p><p>\\[\\sum_{k=1}^{20}(4k-3).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp summan:</p></li><li><p>\\[4\\sum_{k=1}^{20}k-3\\sum_{k=1}^{20}1=4\\cdot\\frac{20\\cdot21}{2}-3\\cdot20.\\]</p></li><li><p>\\[=840-60=780.\\]</p></li><li><p><strong>780</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 780.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[k=1:\\quad4\\cdot1-3=1\\]</div><div class=\"facit-matte\">\\[k=20:\\quad4\\cdot20-3=77\\]</div><p>Termerna ökar med 4 i varje steg. Det är en aritmetisk talföljd med 20 termer.</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{20}=\\frac{20(1+77)}{2}=780\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 780.</p></div>",
     "id": "2.107",
     "miniräknare": false,
     "geogebra": false,
@@ -12356,7 +12356,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen.</p>",
+    "ledtrad": "<p>Vilken är den första termen och vilken är den sista? Vilken sorts talföljd bildar termerna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12369,7 +12369,7 @@ window.BANKMATF1 = [
     "typ": "ändra index",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\sum_{k=3}^{7}k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sigma-notationen betyder att heltalen från 3 till och med 7 ska adderas:</p></li><li><p>\\[3+4+5+6+7=25.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><p>Summan går från \\(k=3\\) till och med \\(k=7\\).</p><div class=\"facit-matte\">\\[3+4+5+6+7=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25.</p></div>",
     "id": "2.128",
     "miniräknare": false,
     "geogebra": false,
@@ -12382,7 +12382,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv ut termerna från \\(k=3\\) till \\(k=7\\) och addera dem.</p>",
+    "ledtrad": "<p>Vilket är det första och vilket är det sista värdet på \\(k\\)?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12396,7 +12396,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\sum_{k=0}^{8}5\\cdot0{,}8^k\\).</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är en geometrisk summa med första term 5, kvot 0,8 och 9 termer.</p></li><li><p>\\[S_9=5\\frac{1-0{,}8^9}{1-0{,}8}\\approx21{,}64.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21,64.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första termen, kvoten och antalet termer</p><p>Den första termen är \\(5\\cdot0{,}8^0=5\\) och kvoten är 0,8. Från \\(k=0\\) till \\(k=8\\) är det 9 termer.</p></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom kvoten är mindre än 1.</p><div class=\"facit-matte\">\\[S_9=\\frac{5(1-0{,}8^9)}{1-0{,}8}\\approx21{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,64.</p></div>",
     "id": "2.129",
     "miniräknare": true,
     "geogebra": false,
@@ -12409,7 +12409,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan innehåller nio termer, från \\(k=0\\) till \\(k=8\\), med kvoten 0,8.</p>",
+    "ledtrad": "<p>Hur många termer har summan när \\(k\\) börjar på 0? Vad multipliceras varje term med?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12422,7 +12422,7 @@ window.BANKMATF1 = [
     "typ": "teleskopsumma",
     "poang": "0/3/0",
     "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><ol type=\"a\"><li>Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens.</li><li>Bestäm \\(S_{99}\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Om varje term kan skrivas som en differens mellan två närliggande uttryck tar termerna ut varandra parvis.</p></li><li><p>En sådan summa kallas teleskopsumma.</p></li><li><p>Vi söker en uppdelning av formen</p></li><li><p>\\[\\frac{1}{k(k+1)}=\\frac1k-\\frac1{k+1}.\\]</p></li><li><p>Kontrollera genom att sätta på gemensam nämnare:</p></li><li><p>\\[\\frac1k-\\frac1{k+1}=\\frac{(k+1)-k}{k(k+1)}=\\frac{1}{k(k+1)}.\\]</p></li><li><p>Uppdelningen stämmer.</p></li><li><p>Summan blir därför</p></li><li><p>\\[\\sum_{k=1}^{n}\\left(\\frac1k-\\frac1{k+1}\\right)=\\left(\\frac11-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\cdots+\\left(\\frac1n-\\frac1{n+1}\\right).\\]</p></li><li><p>Varje negativ term möter en lika stor positiv term i nästa parentes.</p></li><li><p>Kvar blir bara den första och den sista:</p></li><li><p>\\[1-\\frac{1}{n+1}=\\frac{n+1-1}{n+1}=\\frac{n}{n+1}.\\]</p></li><li><p>För \\(n=99\\) fås</p></li><li><p>\\[\\frac{99}{100}=\\mathbf{0{,}99}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(S_n=1-\\dfrac{1}{n+1}=\\dfrac{n}{n+1}\\). b) \\(S_{99}=\\dfrac{99}{100}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partialbråk: \\(\\frac{1}{k(k+1)}=\\frac1k-\\frac{1}{k+1}\\)</p><p>Kontrollera med gemensam nämnare.</p><div class=\"facit-matte\">\\[\\frac1k-\\frac{1}{k+1}=\\frac{k+1-k}{k(k+1)}=\\frac{1}{k(k+1)}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[S_n=\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac1n-\\frac{1}{n+1}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Termerna mellan den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[S_n=1-\\frac{1}{n+1}=\\frac{n+1-1}{n+1}=\\frac{n}{n+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_n=1-\\frac{1}{n+1}=\\frac{n}{n+1}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=99\\) i formeln</p><div class=\"facit-matte\">\\[S_{99}=\\frac{99}{99+1}=\\frac{99}{100}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_{99}=\\frac{99}{100}\\).</p></div></div></div>",
     "id": "2.153",
     "miniräknare": true,
     "geogebra": false,
@@ -12445,7 +12445,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Försök skriva \\(1/[k(k+1)]\\) som \\(1/k-1/(k+1)\\). Skriv sedan ut några termer och se vad som försvinner.</p>",
+    "ledtrad": "<p>Kan \\(\\frac{1}{k(k+1)}\\) skrivas som en differens av två enkla bråk? Skriv sedan ut de första termerna.</p>",
     "traningsniva": 4,
     "svarFormat": [
       null,
@@ -12461,7 +12461,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><p>Visa att \\(S_n=\\dfrac{n}{n+1}\\) genom att skriva varje term som en differens.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv</p><div class=\"facit-matte\">\\[\\frac1{k(k+1)}=\\frac1k-\\frac1{k+1}\\].</div></div></li><li><div class=\"facit-berakning\"><p>I summan tar alla mellanliggande termer ut varandra och kvar blir</p><div class=\"facit-matte\">\\[1-\\frac1{n+1}=\\frac n{n+1}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_n=1-\\dfrac{1}{n+1}=\\dfrac{n}{n+1}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partialbråk: \\(\\frac{1}{k(k+1)}=\\frac1k-\\frac{1}{k+1}\\)</p><p>Kontrollera med gemensam nämnare.</p><div class=\"facit-matte\">\\[\\frac1k-\\frac{1}{k+1}=\\frac{k+1-k}{k(k+1)}=\\frac{1}{k(k+1)}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[S_n=\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac1n-\\frac{1}{n+1}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Termerna mellan den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[S_n=1-\\frac{1}{n+1}=\\frac{n+1-1}{n+1}=\\frac{n}{n+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_n=1-\\frac{1}{n+1}=\\frac{n}{n+1}\\).</p></div>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4,
@@ -12470,7 +12470,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>För positiva heltal \\(n\\) betecknar \\(S_n\\) summan \\(\\displaystyle\\sum_{k=1}^{n}\\frac{1}{k(k+1)}\\).</p><p>Använd formeln \\(S_n=\\dfrac{n}{n+1}\\) för att bestämma \\(S_{99}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{99}{99+1}=\\frac{99}{100}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_{99}=\\dfrac{99}{100}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=99\\) i formeln</p><div class=\"facit-matte\">\\[S_{99}=\\frac{99}{99+1}=\\frac{99}{100}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_{99}=\\frac{99}{100}\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -12489,7 +12489,7 @@ window.BANKMATF1 = [
     "typ": "summa med förskjutet startindex",
     "poang": "0/2/0",
     "t": "<p>Beräkna</p><p>\\[\\sum_{k=3}^{12}(2k-1).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Dela upp summan i två enklare delar och använd formeln</p><div class=\"facit-matte\">\\[1+2+\\cdots+n=\\frac{n(n+1)}2\\].</div></div></li><li><p>Tänk på att summationen startar vid \\(k=3\\), inte vid \\(k=1\\).</p></li><li><p>\\[\\sum_{k=3}^{12}(2k-1)=2\\sum_{k=3}^{12}k-\\sum_{k=3}^{12}1.\\]</p></li><li><p>Den andra summan består av 10 ettor, alltså 10.</p></li><li><p>Den första får vi genom att ta hela summan från 1 och dra bort de termer som inte ska vara med:</p></li><li><p>\\[\\sum_{k=3}^{12}k=\\frac{12\\cdot13}{2}-(1+2)=78-3=75.\\]</p></li><li><p>Alltså</p></li><li><p>\\[\\sum_{k=3}^{12}(2k-1)=2\\cdot75-10=\\mathbf{140}.\\]</p></li><li><p><strong>Kontroll:</strong> termerna är \\(5,7,9,\\ldots,23\\), alltså 10 termer i en aritmetisk följd.</p></li><li><div class=\"facit-berakning\"><p>Summan blir</p><div class=\"facit-matte\">\\[\\frac{10(5+23)}2=140\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[k=3:\\quad2\\cdot3-1=5\\]</div><div class=\"facit-matte\">\\[k=12:\\quad2\\cdot12-1=23\\]</div><p>Termerna ökar med 2 i varje steg. Det är en aritmetisk talföljd.</p></li><li><p class=\"facit-rubrik\">Räkna termerna</p><div class=\"facit-matte\">\\[12-3+1=10\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(5+23)}{2}=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140.</p></div>",
     "id": "2.154",
     "miniräknare": true,
     "geogebra": false,
@@ -12503,7 +12503,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen. Räkna antalet termer från \\(k=3\\) till \\(k=12\\).</p>",
+    "ledtrad": "<p>Vilken är den första termen och vilken är den sista? Hur många termer är det från \\(k=3\\) till \\(k=12\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12513,23 +12513,23 @@ window.BANKMATF1 = [
     "kap": 2,
     "omr": "inledning_talfoljder",
     "niva": "E",
-    "typ": "beräkna aritmetisk summa skriven med sigma",
+    "typ": "beräkna geometrisk summa skriven med sigma",
     "poang": "2/0/0",
-    "t": "<p>Beräkna \\(\\sum_{k=1}^{10}(2+3(k-1))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Termerna är \\(2,5,8,\\ldots,29\\), alltså en aritmetisk följd med 10 termer.</p></li><li><p>\\[S=\\frac{10(2+29)}2=155.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 155.</p></div>",
+    "t": "<p>Beräkna \\(\\sum_{k=1}^{6}3\\cdot2^{k-1}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[3+6+12+\\ldots+3\\cdot2^5\\]</div><p>Termerna bildar en geometrisk talföljd med \\(a_1=3\\), kvoten 2 och 6 termer.</p></li><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><div class=\"facit-matte\">\\[S_6=\\frac{3(2^6-1)}{2-1}=3\\cdot63=189\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 189.</p></div>",
     "id": "2.430",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
     "svarstyp": "numeriskt",
-    "rättSvar": 155,
+    "rättSvar": 189,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Summan av en aritmetisk talföljd är antalet termer gånger medelvärdet av första och sista termen.</p>",
+    "ledtrad": "<p>Skriv ut de första termerna. Vilken sorts talföljd bildar de?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12569,7 +12569,7 @@ window.BANKMATF1 = [
     "typ": "skriva aritmetisk summa med sigma",
     "poang": "2/0/0",
     "t": "<p>Skriv summan</p><p>\\[4+7+10+\\cdots+31\\]</p><p>med sigma-notation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Termen kan skrivas \\(3k+1\\).</p></li><li><p>När \\(k=1\\) fås 4 och när \\(k=10\\) fås 31.</p></li></ol><p class=\"facit-svar\"><strong>\\[\\sum_{k=1}^{10}(3k+1).\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna term nummer \\(k\\) med \\(a_n=a_1+(n-1)d\\)</p><p>Den första termen är 4 och differensen är 3.</p><div class=\"facit-matte\">\\[a_k=4+(k-1)\\cdot3=3k+1\\]</div></li><li><p class=\"facit-rubrik\">Bestäm antalet termer</p><div class=\"facit-matte\">\\[3k+1=31\\]</div><div class=\"facit-matte\">\\[k=10\\]</div></li><li><p class=\"facit-rubrik\">Ange det första och det sista värdet på \\(k\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{10}(3k+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sum_{k=1}^{10}(3k+1)\\).</p></div>",
     "id": "2.190",
     "miniräknare": true,
     "geogebra": false,
@@ -12582,7 +12582,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Hitta ett uttryck för term nummer k och skriv summan som \\(\\sum\\) med rätt start- och slutindex. Hur många termer finns det?</p>",
+    "ledtrad": "<p>Hur mycket ökar termerna i varje steg? Hur många termer finns det?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12595,7 +12595,7 @@ window.BANKMATF1 = [
     "typ": "bestäm termer från explicit formel",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_n=3n^2-1\\). Bestäm \\(a_1,a_2,a_3\\) och \\(a_4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En explicit formel ger termen direkt från indexet.</p></li><li><p>Sätt in de efterfrågade indexvärdena ett i taget och behåll skillnaden mellan termnumret \\(n\\) och själva termvärdet \\(a_n\\).</p></li><li><p>\\[a_1=2,\\quad a_2=11,\\quad a_3=26,\\quad a_4=47.\\]</p></li></ol><p class=\"facit-svar\"><strong>Följden börjar \\(2,11,26,47,\\ldots\\)</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in termens nummer i formeln</p><div class=\"facit-matte\">\\[a_1=3\\cdot1^2-1=2\\]</div><div class=\"facit-matte\">\\[a_2=3\\cdot2^2-1=11\\]</div><div class=\"facit-matte\">\\[a_3=3\\cdot3^2-1=26\\]</div><div class=\"facit-matte\">\\[a_4=3\\cdot4^2-1=47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\), \\(a_2=11\\), \\(a_3=26\\) och \\(a_4=47\\).</p></div>",
     "id": "2.191",
     "miniräknare": false,
     "geogebra": false,
@@ -12623,7 +12623,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Sätt in n = 1, 2, 3 och 4 i formeln.</p>",
+    "ledtrad": "<p>Vad betyder \\(n\\) i formeln? Vilka värden ska du sätta in?</p>",
     "traningsniva": 2,
     "svarFormat": [
       "numeriskt",
@@ -12649,7 +12649,7 @@ window.BANKMATF1 = [
     "typ": "bestäm parameter i sigma-summa",
     "poang": "0/2/0",
     "t": "<p>Bestäm \\(a\\) om</p><p>\\[\\sum_{k=1}^{10}(ak+1)=230.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp summan:</p></li><li><p>\\[a\\sum_{k=1}^{10}k+\\sum_{k=1}^{10}1=230.\\]</p></li><li><p>\\[55a+10=230\\Rightarrow55a=220\\Rightarrow a=4.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a=4\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista termen</p><div class=\"facit-matte\">\\[k=1:\\quad a+1\\]</div><div class=\"facit-matte\">\\[k=10:\\quad10a+1\\]</div><p>Termerna ökar med \\(a\\) i varje steg. Det är en aritmetisk talföljd med 10 termer.</p></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{10(a+1+10a+1)}{2}=230\\]</div><div class=\"facit-matte\">\\[5(11a+2)=230\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[11a+2=46\\]</div><div class=\"facit-matte\">\\[a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\).</p></div>",
     "id": "2.192",
     "miniräknare": true,
     "geogebra": false,
@@ -12664,7 +12664,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp summan så att \\(a\\) kan brytas ut. Använd sedan en känd summaformel och lös den återstående ekvationen.</p>",
+    "ledtrad": "<p>Uttryck den första och den sista termen med \\(a\\). Vilken sorts talföljd bildar termerna?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12677,7 +12677,7 @@ window.BANKMATF1 = [
     "typ": "summa av udda tal med summaformel",
     "poang": "0/2/0",
     "t": "<p>Visa med summaformler att</p><p>\\[\\sum_{k=1}^{n}(2k-1)=n^2.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Separera summan:</p></li><li><p>\\[\\sum_{k=1}^{n}(2k-1)=2\\sum_{k=1}^{n}k-\\sum_{k=1}^{n}1.\\]</p></li><li><p>\\[=2\\cdot\\frac{n(n+1)}2-n=n(n+1)-n=n^2.\\]</p></li></ol><p class=\"facit-svar\"><strong>Alltså är summan av de \\(n\\) första udda talen \\(n^2\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp summan</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{n}(2k-1)=2\\sum_{k=1}^{n}k-\\sum_{k=1}^{n}1\\]</div></li><li><p class=\"facit-rubrik\">Summan av de \\(n\\) första heltalen: \\(\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}\\)</p><p>Den andra summan består av \\(n\\) ettor.</p><div class=\"facit-matte\">\\[2\\cdot\\frac{n(n+1)}{2}-n\\]</div></li><li><p class=\"facit-rubrik\">Förenkla</p><div class=\"facit-matte\">\\[n(n+1)-n=n^2+n-n=n^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sum_{k=1}^{n}(2k-1)=n(n+1)-n=n^2\\).</p></div>",
     "id": "2.193",
     "miniräknare": true,
     "geogebra": false,
@@ -12689,7 +12689,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Dela upp summan i \\(2\\sum k-\\sum1\\) och använd att \\(\\sum_{k=1}^nk=\\frac{n(n+1)}{2}\\).</p>",
+    "ledtrad": "<p>Hur kan summan delas upp i två enklare summor? Vad är summan av \\(n\\) ettor?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12702,7 +12702,7 @@ window.BANKMATF1 = [
     "typ": "summa av de första heltalen",
     "poang": "2/0/0",
     "t": "<p>Beräkna</p><p>\\[\\sum_{k=1}^{20}k.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd formeln</p><div class=\"facit-matte\">\\[1+2+\\cdots+n=\\frac{n(n+1)}2\\].</div></div></li><li><p>\\[\\sum_{k=1}^{20}k=\\frac{20\\cdot21}{2}=210.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av de \\(n\\) första heltalen: \\(\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}\\)</p><div class=\"facit-matte\">\\[\\sum_{k=1}^{20}k=\\frac{20\\cdot21}{2}=210\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210.</p></div>",
     "id": "2.194",
     "miniräknare": false,
     "geogebra": false,
@@ -12716,7 +12716,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd att \\(\\sum_{k=1}^nk=\\frac{n(n+1)}{2}\\).</p>",
+    "ledtrad": "<p>Para ihop det första talet med det sista, det andra med det näst sista och så vidare. Vad blir varje par?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12728,14 +12728,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bestämma term i talföljd från mönster",
     "poang": "2/0/0",
-    "t": "<p>En talföljd börjar på 6 och ökar med 3 för varje steg. Vilket tal står på plats 17?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden är aritmetisk med differensen 3.</p></li><li><p>\\[a_n=6+3(n-1),\\qquad a_{17}=6+3\\cdot16=54.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54.</p></div>",
+    "t": "<p>En talföljd börjar på 6 och ökar med 3 för varje steg. På vilken plats står talet 54?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_n=6+(n-1)\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen \\(a_n=54\\)</p><div class=\"facit-matte\">\\[6+(n-1)\\cdot3=54\\]</div><div class=\"facit-matte\">\\[n-1=\\frac{48}{3}=16\\]</div><div class=\"facit-matte\">\\[n=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plats 17.</p></div>",
     "id": "2.438",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Talföljder och sigmanotation",
     "svarstyp": "numeriskt",
-    "rättSvar": 54,
+    "rättSvar": 17,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -12743,7 +12743,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skillnaden mellan termerna är konstant. Använd \\(a_n=a_1+(n-1)d\\).</p>",
+    "ledtrad": "<p>Teckna talet på plats \\(n\\). Vilken ekvation får du?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "talfoljder_sigma"
@@ -12756,7 +12756,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Bestäm det minsta heltal \\(N\\) som gör att</p><p>\\[\\sum_{n=1}^{N}\\frac{1}{n(n+1)}\\ge0{,}95.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Partialbråksuppdelning:</p><div class=\"facit-matte\">\\[\\frac{1}{n(n+1)}=\\frac1n-\\frac1{n+1}\\].</div></div></li><li><p>Summan teleskoperar:</p></li><li><p>\\[\\sum_{n=1}^{N}\\left(\\frac1n-\\frac1{n+1}\\right)=1-\\frac{1}{N+1}.\\]</p></li><li><div class=\"facit-matte\">\\[1-\\frac1{N+1}\\ge0{,}95\\Leftrightarrow\\frac1{N+1}\\le0{,}05\\Leftrightarrow N+1\\ge20\\Leftrightarrow N\\ge19\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=19\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Partialbråk: \\(\\frac{1}{n(n+1)}=\\frac1n-\\frac{1}{n+1}\\)</p><div class=\"facit-matte\">\\[\\frac1n-\\frac{1}{n+1}=\\frac{n+1-n}{n(n+1)}=\\frac{1}{n(n+1)}\\]</div></li><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\ldots+\\left(\\frac1N-\\frac{1}{N+1}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Termerna mellan den första och den sista tar ut varandra</p><div class=\"facit-matte\">\\[\\sum_{n=1}^{N}\\frac{1}{n(n+1)}=1-\\frac{1}{N+1}\\]</div></li><li><p class=\"facit-rubrik\">Lös olikheten</p><div class=\"facit-matte\">\\[1-\\frac{1}{N+1}\\ge0{,}95\\]</div><div class=\"facit-matte\">\\[\\frac{1}{N+1}\\le0{,}05\\]</div><div class=\"facit-matte\">\\[N+1\\ge20\\]</div><div class=\"facit-matte\">\\[N\\ge19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=19\\).</p></div>",
     "familj": "Talföljder och sigmanotation",
     "formaga": [
       "problemlösning",
@@ -12765,7 +12765,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Skriv termen som en skillnad av två bråk. Vad händer när termerna summeras?</p>",
+    "ledtrad": "<p>Kan \\(\\frac{1}{n(n+1)}\\) skrivas som en differens av två enkla bråk? Vad händer när termerna summeras?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "numeriskt",
@@ -12780,7 +12780,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En talföljd ges rekursivt av \\(a_1=2\\) och \\(a_{n+1}=2a_n-1\\).</p><p>Bestäm \\(a_{10}\\) och en sluten formel för \\(a_n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De första termerna: 2, 3, 5, 9, 17, 33, … Varje term är en tvåpotens plus 1.</p></li><li><div class=\"facit-berakning\"><p>Gissning:</p><div class=\"facit-matte\">\\[a_n=2^{n-1}+1\\].</div></div></li><li><p>Kontroll: \\(a_1=2^0+1=2\\), och \\(2a_n-1=2(2^{n-1}+1)-1=2^n+1=a_{n+1}\\).</p></li><li><p>Formeln stämmer för alla \\(n\\) (induktion).</p></li><li><div class=\"facit-matte\">\\[a_{10}=2^9+1=513\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{10}=513\\) och \\(a_n=2^{n-1}+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut de första termerna</p><div class=\"facit-matte\">\\[2,\\quad3,\\quad5,\\quad9,\\quad17,\\quad33,\\quad\\ldots\\]</div></li><li><p class=\"facit-rubrik\">Jämför med potenserna 1, 2, 4, 8, 16 och 32</p><p>Varje term är 1 större än en potens av 2.</p><div class=\"facit-matte\">\\[a_n=2^{n-1}+1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att formeln uppfyller villkoren</p><div class=\"facit-matte\">\\[a_1=2^0+1=2\\]</div><div class=\"facit-matte\">\\[2a_n-1=2(2^{n-1}+1)-1=2^n+1=a_{n+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(n=10\\)</p><div class=\"facit-matte\">\\[a_{10}=2^9+1=513\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{10}=513\\) och \\(a_n=2^{n-1}+1\\).</p></div>",
     "familj": "Talföljder och sigmanotation",
     "formaga": [
       "problemlösning",
@@ -12789,7 +12789,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Räkna ut de första termerna och jämför med tvåpotenser.</p>",
+    "ledtrad": "<p>Räkna ut de första termerna och jämför dem med potenser av 2.</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "flera_delar",
@@ -12816,7 +12816,7 @@ window.BANKMATF1 = [
     "typ": "beräkna summor",
     "poang": "4/1/0",
     "t": "<p>Beräkna summan.</p><ol type=\"a\"><li>\\(\\displaystyle\\sum_{j=1}^{5}j^2\\)</li><li>\\(\\displaystyle\\sum_{k=1}^{6}(2k+3)\\)</li><li>\\(\\displaystyle\\sum_{i=1}^{7}(-3i)\\)</li><li>\\(\\displaystyle\\sum_{k=1}^{4}12\\)</li><li>\\(\\displaystyle\\sum_{k=0}^{4}\\frac{1}{k!}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+4+9+16+25=55\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5+7+9+11+13+15=60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-3(1+2+\\dots+7)=-3\\cdot28=-84\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −84</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan har fyra termer som alla är 12:</p><div class=\"facit-matte\">\\[4\\cdot12=48\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+1+\\dfrac12+\\dfrac16+\\dfrac1{24}=\\dfrac{65}{24}\\approx2{,}708\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{65}{24}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[1^2+2^2+3^2+4^2+5^2=55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[5+7+9+11+13+15=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut konstanten \\(-3\\)</p><div class=\"facit-matte\">\\[-3(1+2+3+4+5+6+7)=-3\\cdot28=-84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-84\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term är 12</p><p>Summan har 4 termer.</p><div class=\"facit-matte\">\\[4\\cdot12=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fakultet: \\(k!=k(k-1)\\cdot\\ldots\\cdot1\\) och \\(0!=1\\)</p><div class=\"facit-matte\">\\[\\frac{1}{0!}+\\frac{1}{1!}+\\frac{1}{2!}+\\frac{1}{3!}+\\frac{1}{4!}\\]</div></li><li><p class=\"facit-rubrik\">Addera bråken</p><div class=\"facit-matte\">\\[1+1+\\frac12+\\frac16+\\frac{1}{24}=\\frac{65}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{65}{24}\\).</p></div></div></div>",
     "id": "2.697",
     "miniräknare": false,
     "geogebra": false,
@@ -12863,7 +12863,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(\\displaystyle\\sum_{j=1}^{5}j^2\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{j=1}^{5}j^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+4+9+16+25=55\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[1^2+2^2+3^2+4^2+5^2=55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55.</p></div>",
         "ledtrad": "<p>Skriv ut alla termer.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -12873,8 +12873,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(\\displaystyle\\sum_{k=1}^{6}(2k+3)\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{k=1}^{6}(2k+3)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5+7+9+11+13+15=60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div>",
-        "ledtrad": "<p>Sätt in \\(k=1{,}2,\\dots,6\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv ut termerna i summan</p><div class=\"facit-matte\">\\[5+7+9+11+13+15=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div>",
+        "ledtrad": "<p>Vilka värden ska \\(k\\) ha? Sätt in dem ett i taget.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -12883,7 +12883,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(\\displaystyle\\sum_{i=1}^{7}(-3i)\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{i=1}^{7}(-3i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-3(1+2+\\dots+7)=-3\\cdot28=-84\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −84</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut konstanten \\(-3\\)</p><div class=\"facit-matte\">\\[-3(1+2+3+4+5+6+7)=-3\\cdot28=-84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-84\\).</p></div>",
         "ledtrad": "<p>Bryt ut konstanten −3.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -12893,7 +12893,7 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "\\(\\displaystyle\\sum_{k=1}^{4}12\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{k=1}^{4}12\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan har fyra termer som alla är 12:</p><div class=\"facit-matte\">\\[4\\cdot12=48\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term är 12</p><p>Summan har 4 termer.</p><div class=\"facit-matte\">\\[4\\cdot12=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48.</p></div>",
         "ledtrad": "<p>Hur många termer finns det, och vad är varje term?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -12903,14 +12903,14 @@ window.BANKMATF1 = [
         "etikett": "e",
         "fraga": "\\(\\displaystyle\\sum_{k=0}^{4}\\frac{1}{k!}\\)",
         "t": "<p>Beräkna summan.</p><p>\\(\\displaystyle\\sum_{k=0}^{4}\\frac{1}{k!}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+1+\\dfrac12+\\dfrac16+\\dfrac1{24}=\\dfrac{65}{24}\\approx2{,}708\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{65}{24}\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fakultet: \\(k!=k(k-1)\\cdot\\ldots\\cdot1\\) och \\(0!=1\\)</p><div class=\"facit-matte\">\\[\\frac{1}{0!}+\\frac{1}{1!}+\\frac{1}{2!}+\\frac{1}{3!}+\\frac{1}{4!}\\]</div></li><li><p class=\"facit-rubrik\">Addera bråken</p><div class=\"facit-matte\">\\[1+1+\\frac12+\\frac16+\\frac{1}{24}=\\frac{65}{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{65}{24}\\).</p></div>",
         "ledtrad": "<p>Kom ihåg att \\(0!=1\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Skriv ut termerna eller använd räkneregler för summor.</p>",
+    "ledtrad": "<p>Vilka värden ska variabeln under summatecknet ha? Skriv ut termerna.</p>",
     "traningsniva": 3
   },
   {
@@ -12920,7 +12920,7 @@ window.BANKMATF1 = [
     "typ": "summa i modell",
     "poang": "0/2/0",
     "t": "<p>Ett företags årliga intäkter \\(a_n\\) miljoner kronor åren 2005–2009 beskrivs av \\(a_n=22{,}9+3{,}63n+2{,}657n^2\\), där \\(n=0\\) motsvarar 2005.</p><p>Beräkna de totala intäkterna 2005–2009, alltså \\(\\displaystyle\\sum_{n=0}^{4}a_n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\displaystyle\\sum_{n=0}^4a_n=5\\cdot22{,}9+3{,}63\\sum_{n=0}^4n+2{,}657\\sum_{n=0}^4n^2=114{,}5+3{,}63\\cdot10+2{,}657\\cdot30\\].</div></li><li><div class=\"facit-matte\">\\[=114{,}5+36{,}3+79{,}71=230{,}51\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 231 miljoner kronor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna intäkterna för varje år</p><table><tbody><tr><th>År</th><th>\\(n\\)</th><th>Intäkter (miljoner kronor)</th></tr><tr><td>2005</td><td>0</td><td>22,9</td></tr><tr><td>2006</td><td>1</td><td>29,187</td></tr><tr><td>2007</td><td>2</td><td>40,788</td></tr><tr><td>2008</td><td>3</td><td>57,703</td></tr><tr><td>2009</td><td>4</td><td>79,932</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Addera intäkterna</p><div class=\"facit-matte\">\\[22{,}9+29{,}187+40{,}788+57{,}703+79{,}932=230{,}51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 230,5 miljoner kronor.</p></div>",
     "id": "2.698",
     "miniräknare": true,
     "geogebra": false,
@@ -12933,7 +12933,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp summan i tre summor och använd att \\(\\sum n=10\\) och \\(\\sum n^2=30\\) för \\(n=0,\\dots,4\\).</p>",
+    "ledtrad": "<p>Beräkna intäkterna ett år i taget. Vilka värden har \\(n\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -12942,8 +12942,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "serieapproximation av exponentialfunktionen",
     "poang": "1/3/0",
-    "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><ol type=\"a\"><li>Approximera \\(e^{1{,}3}\\) med \\(n=4\\). Avrunda till fyra decimaler.</li><li>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde. Avrunda till två värdesiffror.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+1{,}3+\\dfrac{1{,}69}{2}+\\dfrac{2{,}197}{6}+\\dfrac{2{,}8561}{24}\\approx3{,}6302\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx3{,}6302\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(n=7\\) blir summan \\(\\approx3{,}66906\\).</p></li><li><p>Räknaren ger \\(e^{1{,}3}\\approx3{,}66930\\).</p></li><li><div class=\"facit-berakning\"><p>Relativt fel:</p><div class=\"facit-matte\">\\[\\dfrac{3{,}66930-3{,}66906}{3{,}66930}\\approx6{,}4\\cdot10^{-5}=0{,}0064\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,0064 %</p></li></ol></div>",
+    "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><ol type=\"a\"><li>Approximera \\(e^{1{,}3}\\) med \\(n=4\\).</li><li>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}3\\) och \\(k=0\\) till och med \\(k=4\\)</p><div class=\"facit-matte\">\\[1+1{,}3+\\frac{1{,}3^2}{2!}+\\frac{1{,}3^3}{3!}+\\frac{1{,}3^4}{4!}\\]</div><p>Fakulteterna är \\(2!=2\\), \\(3!=6\\) och \\(4!=24\\).</p><div class=\"facit-matte\">\\[1+1{,}3+\\frac{1{,}3^2}{2}+\\frac{1{,}3^3}{6}+\\frac{1{,}3^4}{24}\\approx3{,}6302\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{1{,}3}\\approx3{,}6302\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}3\\) och \\(k=0\\) till och med \\(k=7\\)</p><div class=\"facit-matte\">\\[\\sum_{k=0}^{7}\\frac{1{,}3^k}{k!}\\approx3{,}669061\\]</div></li><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{exakt värde}}\\)</p><p>Räknaren ger \\(e^{1{,}3}\\approx3{,}669297\\).</p><div class=\"facit-matte\">\\[\\frac{3{,}669297-3{,}669061}{3{,}669297}\\approx0{,}000064\\]</div><p>I procent är det 0,0064 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,0064 %.</p></div></div></div>",
+    "kgInstruktion": "a) Avrunda till fyra decimaler. b) Svara i procent. Avrunda till två värdesiffror.",
     "id": "2.699",
     "miniräknare": true,
     "geogebra": false,
@@ -12979,9 +12980,9 @@ window.BANKMATF1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=4\\). Avrunda till fyra decimaler.",
-        "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=4\\). Avrunda till fyra decimaler.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1+1{,}3+\\dfrac{1{,}69}{2}+\\dfrac{2{,}197}{6}+\\dfrac{2{,}8561}{24}\\approx3{,}6302\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx3{,}6302\\)</p></div>",
+        "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=4\\).",
+        "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=4\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}3\\) och \\(k=0\\) till och med \\(k=4\\)</p><div class=\"facit-matte\">\\[1+1{,}3+\\frac{1{,}3^2}{2!}+\\frac{1{,}3^3}{3!}+\\frac{1{,}3^4}{4!}\\]</div><p>Fakulteterna är \\(2!=2\\), \\(3!=6\\) och \\(4!=24\\).</p><div class=\"facit-matte\">\\[1+1{,}3+\\frac{1{,}3^2}{2}+\\frac{1{,}3^3}{6}+\\frac{1{,}3^4}{24}\\approx3{,}6302\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{1{,}3}\\approx3{,}6302\\).</p></div>",
         "ledtrad": "<p>Beräkna termerna för \\(k=0,1,2,3,4\\) och summera.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -12989,16 +12990,16 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde. Avrunda till två värdesiffror.",
-        "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde. Avrunda till två värdesiffror.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(n=7\\) blir summan \\(\\approx3{,}66906\\).</p></li><li><p>Räknaren ger \\(e^{1{,}3}\\approx3{,}66930\\).</p></li><li><div class=\"facit-berakning\"><p>Relativt fel:</p><div class=\"facit-matte\">\\[\\dfrac{3{,}66930-3{,}66906}{3{,}66930}\\approx6{,}4\\cdot10^{-5}=0{,}0064\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,0064 %</p></div>",
+        "fraga": "Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde.",
+        "t": "<p>Det gäller att \\(e^x=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{x^k}{k!}\\). Genom att ta med de första termerna får man en approximation \\(e^x\\approx\\displaystyle\\sum_{k=0}^{n}\\frac{x^k}{k!}\\).</p><p>Approximera \\(e^{1{,}3}\\) med \\(n=7\\) och bestäm det relativa felet jämfört med räknarens värde.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1{,}3\\) och \\(k=0\\) till och med \\(k=7\\)</p><div class=\"facit-matte\">\\[\\sum_{k=0}^{7}\\frac{1{,}3^k}{k!}\\approx3{,}669061\\]</div></li><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{exakt värde}}\\)</p><p>Räknaren ger \\(e^{1{,}3}\\approx3{,}669297\\).</p><div class=\"facit-matte\">\\[\\frac{3{,}669297-3{,}669061}{3{,}669297}\\approx0{,}000064\\]</div><p>I procent är det 0,0064 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,0064 %.</p></div>",
         "ledtrad": "<p>Lägg till termerna för \\(k=5,6,7\\).</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Varje term är \\(\\dfrac{x^k}{k!}\\).</p>",
+    "ledtrad": "<p>Vilka värden ska \\(k\\) ha? Vad ska du sätta in i stället för \\(x\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -17258,7 +17259,7 @@ window.BANKMATF1 = [
     "typ": "beräkna term från rekursiv definition",
     "poang": "2/0/0",
     "t": "<p>Följden definieras av \\(a_0=3\\) och \\(a_{n+1}=2a_n+2\\).</p><p>Bestäm \\(a_{5}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beräkna en term i taget:</p></li><li><p>\\[a_1=2\\cdot3+2=8,\\quad a_2=18,\\quad a_3=38,\\quad a_4=78,\\quad a_5=158.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5=158\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=2\\cdot3+2=8\\]</div><div class=\"facit-matte\">\\[a_2=2\\cdot8+2=18\\]</div><div class=\"facit-matte\">\\[a_3=2\\cdot18+2=38\\]</div><div class=\"facit-matte\">\\[a_4=2\\cdot38+2=78\\]</div><div class=\"facit-matte\">\\[a_5=2\\cdot78+2=158\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5=158\\).</p></div>",
     "id": "2.466",
     "miniräknare": true,
     "geogebra": false,
@@ -17271,7 +17272,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Starta med \\(a_0=3\\) och använd rekursionen fem gånger. Skriv gärna upp varje mellanliggande term.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_0\\) i formeln?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17284,7 +17285,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursiv formel",
     "poang": "3/0/0",
     "t": "<p>Skriv en rekursiv formel för talföljden \\(2,4,8,16,32,\\ldots\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p><strong>Metod:</strong> En rekursiv formel behöver både startvärde och en regel för hur nästa term fås.</p></li><li><p>Varje term är dubbelt så stor som föregående: <strong>\\(a_1=2,\\ a_{n+1}=2a_n\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2,\\ a_{n+1}=2a_n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Varje term är dubbelt så stor som den föregående.</p><div class=\"facit-matte\">\\[a_1=2,\\qquad a_{n+1}=2a_n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\) och \\(a_{n+1}=2a_n\\).</p></div>",
     "id": "2.08",
     "miniräknare": true,
     "geogebra": false,
@@ -17297,7 +17298,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>En rekursiv formel behöver både ett startvärde och en regel för nästa term. Här fördubblas varje term.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17311,7 +17312,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Följden ges av \\(a_0=55\\) och</p><p>\\[a_{n+1}=\\frac34a_n+\\frac{25}{4}.\\]</p><p>Bestäm \\(a_5\\).</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämviktsvärdet \\(L\\) uppfyller</p></li><li><p>\\[L=\\frac34L+\\frac{25}{4},\\]</p></li><li><div class=\"facit-berakning\"><p>så</p><div class=\"facit-matte\">\\[L=25\\].</div></div></li><li><p>Avvikelsen från 25 multipliceras därför med \\(\\frac34\\) i varje steg:</p></li><li><p>\\[a_n=25+(55-25)\\left(\\frac34\\right)^n.\\]</p></li><li><p>\\[a_5=25+30\\left(\\frac34\\right)^5\\approx32{,}12.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32,12.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=\\frac34\\cdot55+\\frac{25}{4}=47{,}5\\]</div><div class=\"facit-matte\">\\[a_2=\\frac34\\cdot47{,}5+\\frac{25}{4}=41{,}875\\]</div><div class=\"facit-matte\">\\[a_3=\\frac34\\cdot41{,}875+\\frac{25}{4}\\approx37{,}656\\]</div><div class=\"facit-matte\">\\[a_4=\\frac34\\cdot37{,}656+\\frac{25}{4}\\approx34{,}492\\]</div><div class=\"facit-matte\">\\[a_5=\\frac34\\cdot34{,}492+\\frac{25}{4}\\approx32{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5\\approx32{,}12\\).</p></div>",
     "id": "2.467",
     "miniräknare": true,
     "geogebra": false,
@@ -17325,7 +17326,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du kan räkna fem steg direkt, eller först hitta jämviktsvärdet och studera avvikelsen från det.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_0\\) i formeln?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17366,7 +17367,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursion från växande differenser",
     "poang": "0/2/0",
     "t": "<p>Talföljden \\(0,2,5,9,14,20,\\ldots\\) har successiva differenser \\(2,3,4,5,6,\\ldots\\). Skriv en rekursiv formel för följden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> En rekursiv formel behöver både startvärde och en regel för hur nästa term fås.</p></li><li><p>Om \\(a_1=0\\), så ökar steget från 2 med 1 varje gång.</p></li><li><p>Från \\(a_n\\) till \\(a_{n+1}\\) adderas \\(n+1\\).</p></li><li><p>Alltså <strong>\\(a_1=0,\\ a_{n+1}=a_n+n+1\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=0,\\ a_{n+1}=a_n+n+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför differensen med termens nummer</p><table><tbody><tr><th>\\(n\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>\\(a_n\\)</th><td>0</td><td>2</td><td>5</td><td>9</td><td>14</td></tr><tr><th>\\(a_{n+1}-a_n\\)</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr></tbody></table><p>Differensen är \\(n+1\\).</p></li><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><div class=\"facit-matte\">\\[a_1=0,\\qquad a_{n+1}=a_n+n+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=0\\) och \\(a_{n+1}=a_n+n+1\\).</p></div>",
     "id": "2.14",
     "miniräknare": true,
     "geogebra": false,
@@ -17380,7 +17381,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Från \\(a_n\\) till \\(a_{n+1}\\) ökar tillägget med 1 för varje steg. Koppla tillägget till index \\(n\\).</p>",
+    "ledtrad": "<p>Vad adderas till \\(a_1\\), till \\(a_2\\) och till \\(a_3\\)? Hur hänger det ihop med termens nummer?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17393,7 +17394,7 @@ window.BANKMATF1 = [
     "typ": "beräkna term i rekursion av Fibonacci-typ",
     "poang": "2/0/0",
     "t": "<p>Följden definieras av \\(a_0=4\\), \\(a_1=5\\) och \\(a_{n+2}=a_{n+1}+a_n\\).</p><p>Bestäm \\(a_{10}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bygg följden från startvärdena:</p></li><li><p>\\[4,5,9,14,23,37,60,97,157,254,411.\\]</p></li><li><p>Eftersom startvärdena är \\(a_0\\) och \\(a_1\\) är den sista visade termen \\(a_{10}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{10}=411\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny term är summan av de två föregående</p><div class=\"facit-matte\">\\[a_2=5+4=9\\]</div><div class=\"facit-matte\">\\[a_3=9+5=14\\]</div><div class=\"facit-matte\">\\[a_4=14+9=23\\]</div><div class=\"facit-matte\">\\[a_5=23+14=37\\]</div><div class=\"facit-matte\">\\[a_6=37+23=60\\]</div><div class=\"facit-matte\">\\[a_7=60+37=97\\]</div><div class=\"facit-matte\">\\[a_8=97+60=157\\]</div><div class=\"facit-matte\">\\[a_9=157+97=254\\]</div><div class=\"facit-matte\">\\[a_{10}=254+157=411\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{10}=411\\).</p></div>",
     "id": "2.469",
     "miniräknare": true,
     "geogebra": false,
@@ -17406,7 +17407,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Varje ny term är summan av de två föregående. Fortsätt tabellen fram till index 10.</p>",
+    "ledtrad": "<p>Vilka två termer behöver du för att beräkna \\(a_2\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17446,7 +17447,7 @@ window.BANKMATF1 = [
     "typ": "analysera konvergens i linjär rekursion",
     "poang": "0/1/2",
     "t": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p><ol type=\"a\"><li>Bestäm följdens gränsvärde.</li><li>Visa att följden konvergerar mot detta värde och förklara varför startvärdet inte påverkar gränsvärdet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett möjligt gränsvärde \\(L\\) måste uppfylla</p></li><li><p>\\[L=0{,}75L+25\\Rightarrow0{,}25L=25\\Rightarrow L=100.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[Q_n=P_n-100\\].</div></div></li><li><p>Då</p></li><li><p>\\[Q_{n+1}=P_{n+1}-100=0{,}75P_n+25-100=0{,}75(P_n-100)=0{,}75Q_n.\\]</p></li><li><p>Alltså</p></li><li><p>\\[Q_n=Q_0\\cdot0{,}75^n.\\]</p></li><li><p>Eftersom \\(|0{,}75|&lt;1\\) gäller \\(0{,}75^n\\to0\\), och därmed \\(Q_n\\to0\\).</p></li><li><p>Följaktligen \\(P_n\\to100\\).</p></li><li><div class=\"facit-berakning\"><p>Startvärdet påverkar bara faktorn</p><div class=\"facit-matte\">\\[Q_0=P_0-100\\].</div></div></li><li><p>Den multipliceras med \\(0{,}75^n\\), som går mot 0, så gränsvärdet blir 100 för varje ändligt startvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P_n-100=-80\\cdot0{,}75^n\\to0\\), så \\(P_n\\to100\\) oavsett startvärde.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(L\\).</p><div class=\"facit-matte\">\\[L=0{,}75L+25\\]</div><div class=\"facit-matte\">\\[0{,}25L=25\\]</div><div class=\"facit-matte\">\\[L=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna avvikelsen från 100</p><p>Sätt \\(Q_n=P_n-100\\).</p><div class=\"facit-matte\">\\[Q_{n+1}=P_{n+1}-100=0{,}75P_n+25-100=0{,}75(P_n-100)=0{,}75Q_n\\]</div></li><li><p class=\"facit-rubrik\">Avvikelsen är en geometrisk talföljd med kvoten 0,75</p><div class=\"facit-matte\">\\[Q_n=Q_0\\cdot0{,}75^n\\]</div></li><li><p class=\"facit-rubrik\">När \\(n\\) växer går \\(0{,}75^n\\) mot 0</p><div class=\"facit-matte\">\\[Q_n\\to0\\quad\\text{och därför}\\quad P_n\\to100\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet finns bara i \\(Q_0\\)</p><p>\\(Q_0=P_0-100\\) multipliceras med \\(0{,}75^n\\), som går mot 0. Gränsvärdet blir därför 100 för alla startvärden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avvikelsen från 100 är \\(Q_0\\cdot0{,}75^n\\). Den går mot 0 för alla startvärden, så \\(P_n\\to100\\).</p></div></div></div>",
     "id": "2.470",
     "miniräknare": true,
     "geogebra": false,
@@ -17470,7 +17471,7 @@ window.BANKMATF1 = [
       "numeriskt",
       null
     ],
-    "ledtrad": "<p>Hitta först jämviktsvärdet. Subtrahera sedan detta från rekursionen så att du får en geometrisk följd för avvikelsen.</p>",
+    "ledtrad": "<p>Vad gäller för \\(P_n\\) och \\(P_{n+1}\\) när talföljden har kommit fram till sitt gränsvärde?</p>",
     "traningsniva": 5,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -17482,7 +17483,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p><p>Bestäm följdens gränsvärde.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt \\(P_{n+1}=P_n=L\\): \\(L=0{,}75L+25\\), vilket ger \\(L=100\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(L\\).</p><div class=\"facit-matte\">\\[L=0{,}75L+25\\]</div><div class=\"facit-matte\">\\[0{,}25L=25\\]</div><div class=\"facit-matte\">\\[L=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -17491,7 +17492,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>En diskret modell ges av \\(P_0=20\\) och \\(P_{n+1}=0{,}75P_n+25\\).</p><p>Visa att följden konvergerar mot 100 och förklara varför startvärdet inte påverkar gränsvärdet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[Q_n=P_n-100\\].</div></div></li><li><p>Då blir \\(Q_{n+1}=0{,}75Q_n\\), alltså \\(Q_n=Q_0\\cdot0{,}75^n\\to0\\).</p></li><li><p>Därför \\(P_n\\to100\\), oberoende av det ändliga startvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P_n-100=(P_0-100)\\cdot0{,}75^n\\to0\\), så \\(P_n\\to100\\) oavsett startvärde.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna avvikelsen från 100</p><p>Sätt \\(Q_n=P_n-100\\).</p><div class=\"facit-matte\">\\[Q_{n+1}=P_{n+1}-100=0{,}75P_n+25-100=0{,}75(P_n-100)=0{,}75Q_n\\]</div></li><li><p class=\"facit-rubrik\">Avvikelsen är en geometrisk talföljd med kvoten 0,75</p><div class=\"facit-matte\">\\[Q_n=Q_0\\cdot0{,}75^n\\]</div></li><li><p class=\"facit-rubrik\">När \\(n\\) växer går \\(0{,}75^n\\) mot 0</p><div class=\"facit-matte\">\\[Q_n\\to0\\quad\\text{och därför}\\quad P_n\\to100\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet finns bara i \\(Q_0\\)</p><p>\\(Q_0=P_0-100\\) multipliceras med \\(0{,}75^n\\), som går mot 0. Gränsvärdet blir därför 100 för alla startvärden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avvikelsen från 100 är \\(Q_0\\cdot0{,}75^n\\). Den går mot 0 för alla startvärden, så \\(P_n\\to100\\).</p></div>",
         "niva": "A",
         "poang": "0/0/2",
         "traningsniva": 5,
@@ -17538,7 +17539,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.74",
     "t": "<p>En talföljd definieras av \\(a_1=2\\) och \\(a_{n+1}=a_n+5\\).</p><p>Bestäm \\(a_2\\), \\(a_3\\) och \\(a_4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Vi använder rekursionsformeln steg för steg:</p></li><li><p>\\[a_2=a_1+5=2+5=7,\\]</p></li><li><p>\\[a_3=a_2+5=7+5=12,\\]</p></li><li><p>\\[a_4=a_3+5=12+5=17.\\]</p></li></ol><p class=\"facit-svar\"><strong>Alltså är \\(a_2=7\\), \\(a_3=12\\) och \\(a_4=17\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=2+5=7\\]</div><div class=\"facit-matte\">\\[a_3=7+5=12\\]</div><div class=\"facit-matte\">\\[a_4=12+5=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=7\\), \\(a_3=12\\) och \\(a_4=17\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Rekursiva talföljder och modeller",
@@ -17565,7 +17566,7 @@ window.BANKMATF1 = [
       "a₃",
       "a₄"
     ],
-    "ledtrad": "<p>Använd den givna rekursionen en gång i taget och låt varje nytt värde bli start för nästa steg.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_1\\) i formeln?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17578,7 +17579,7 @@ window.BANKMATF1 = [
     "typ": "beräkna rekursivt",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_1=5\\) och \\(a_{n+1}=2a_n-1\\). Bestäm \\(a_2,a_3,a_4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Rekursionen anger hur nästa term byggs av den föregående.</p></li><li><p>Vi måste därför räkna termerna i ordning.</p></li><li><p>Från \\(a_1=5\\) fås</p></li><li><p>\\[a_2=2\\cdot5-1=9.\\]</p></li><li><p>Fortsätt med det nya värdet:</p></li><li><p>\\[a_3=2\\cdot9-1=17,\\qquad a_4=2\\cdot17-1=33.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=9,\\ a_3=17,\\ a_4=33\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=2\\cdot5-1=9\\]</div><div class=\"facit-matte\">\\[a_3=2\\cdot9-1=17\\]</div><div class=\"facit-matte\">\\[a_4=2\\cdot17-1=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=9\\), \\(a_3=17\\) och \\(a_4=33\\).</p></div>",
     "id": "2.108",
     "miniräknare": true,
     "geogebra": false,
@@ -17606,7 +17607,7 @@ window.BANKMATF1 = [
       "a₃",
       "a₄"
     ],
-    "ledtrad": "<p>Beräkna termerna i indexordning. Hoppa inte direkt till den sökta termen.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_1\\) i formeln?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17619,7 +17620,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursion för aritmetisk följd",
     "poang": "2/0/0",
     "t": "<p>Skriv en rekursionsformel för talföljden \\(11,15,19,23,\\ldots\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Första termen är 11 och varje ny term fås genom att addera 4:</p></li><li><p><strong>\\(a_1=11,\\quad a_{n+1}=a_n+4\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=11,\\ a_{n+1}=a_n+4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Varje term är 4 större än den föregående.</p><div class=\"facit-matte\">\\[a_1=11,\\qquad a_{n+1}=a_n+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=11\\) och \\(a_{n+1}=a_n+4\\).</p></div>",
     "id": "2.109",
     "miniräknare": true,
     "geogebra": false,
@@ -17632,7 +17633,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm först differensen mellan två efterföljande termer. En rekursion behöver också ett startvärde.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17645,7 +17646,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv modell med procent och tillskott",
     "poang": "0/2/0",
     "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><ol type=\"a\"><li>Skriv en rekursionsformel för saldot \\(a_n\\).</li><li>Bestäm \\(a_3\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Startvärdet är</p><div class=\"facit-matte\">\\[a_0=10000\\].</div></div></li><li><p>Varje år multipliceras saldot först med 1,03 och därefter sätts 2000 kr in:</p></li><li><p>\\[a_{n+1}=1{,}03a_n+2000.\\]</p></li><li><p>Sedan</p></li><li><p>\\[a_1=12300,\\quad a_2=14669,\\quad a_3=17109{,}07.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{n+1}=1{,}03a_n+2000\\), \\(a_0=10000\\), och \\(a_3=17109{,}07\\) kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Räntan 3 % ger förändringsfaktorn 1,03. Därefter sätts 2 000 kr in.</p><div class=\"facit-matte\">\\[a_0=10\\,000,\\qquad a_{n+1}=1{,}03a_n+2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_0=10\\,000\\) och \\(a_{n+1}=1{,}03a_n+2\\,000\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}03\\cdot10\\,000+2\\,000=12\\,300\\]</div><div class=\"facit-matte\">\\[a_2=1{,}03\\cdot12\\,300+2\\,000=14\\,669\\]</div><div class=\"facit-matte\">\\[a_3=1{,}03\\cdot14\\,669+2\\,000=17\\,109{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=17\\,109{,}07\\) kr.</p></div></div></div>",
     "id": "2.110",
     "miniräknare": true,
     "geogebra": false,
@@ -17669,7 +17670,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Räntan ger faktorn 1,03. Därefter läggs 2000 kr till. Ordningen ska synas i rekursionen.</p>",
+    "ledtrad": "<p>Vad händer med saldot under ett år? I vilken ordning händer det?</p>",
     "traningsniva": 3,
     "svarFormat": [
       null,
@@ -17685,7 +17686,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><p>Skriv en rekursionsformel för saldot \\(a_n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_0=10000,\\qquad a_{n+1}=1{,}03a_n+2000.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_0=10000,\\ a_{n+1}=1{,}03a_n+2000\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Räntan 3 % ger förändringsfaktorn 1,03. Därefter sätts 2 000 kr in.</p><div class=\"facit-matte\">\\[a_0=10\\,000,\\qquad a_{n+1}=1{,}03a_n+2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_0=10\\,000\\) och \\(a_{n+1}=1{,}03a_n+2\\,000\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -17694,7 +17695,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p><p>Ett konto följer rekursionen \\(a_0=10000\\), \\(a_{n+1}=1{,}03a_n+2000\\). Bestäm \\(a_3\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_1=12300\\],</div></li><li><div class=\"facit-matte\">\\[a_2=14669\\],</div></li><li><div class=\"facit-matte\">\\[a_3=17109{,}07\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=17\\,109{,}07\\) kr.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}03\\cdot10\\,000+2\\,000=12\\,300\\]</div><div class=\"facit-matte\">\\[a_2=1{,}03\\cdot12\\,300+2\\,000=14\\,669\\]</div><div class=\"facit-matte\">\\[a_3=1{,}03\\cdot14\\,669+2\\,000=17\\,109{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=17\\,109{,}07\\) kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -17713,7 +17714,7 @@ window.BANKMATF1 = [
     "typ": "Fibonacci-liknande rekursion",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_1=2\\), \\(a_2=3\\) och \\(a_{n+2}=a_{n+1}+a_n\\). Bestäm \\(a_3,a_4,a_5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>\\[a_3=3+2=5,\\quad a_4=5+3=8,\\quad a_5=8+5=13.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=5\\), \\(a_4=8\\) och \\(a_5=13\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny term är summan av de två föregående</p><div class=\"facit-matte\">\\[a_3=3+2=5\\]</div><div class=\"facit-matte\">\\[a_4=5+3=8\\]</div><div class=\"facit-matte\">\\[a_5=8+5=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=5\\), \\(a_4=8\\) och \\(a_5=13\\).</p></div>",
     "id": "2.130",
     "miniräknare": true,
     "geogebra": false,
@@ -17726,7 +17727,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Varje ny term är summan av de två föregående. Skriv upp termerna i en rad.</p>",
+    "ledtrad": "<p>Vilka två termer behöver du för att beräkna \\(a_3\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17739,7 +17740,7 @@ window.BANKMATF1 = [
     "typ": "explicit formel från linjär rekursion",
     "poang": "0/2/0",
     "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><ol type=\"a\"><li>Skriv en explicit formel för \\(a_n\\).</li><li>Bestäm \\(a_7\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Varje term fås genom multiplikation med 3.</p></li><li><p>Följden är geometrisk:</p></li><li><p>\\[a_n=4\\cdot3^{n-1}.\\]</p></li><li><p>\\[a_7=4\\cdot3^6=2916.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(a_n=4\\cdot3^{n-1}\\). b) \\(a_7=2916\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 3 gånger så stor som den föregående, så \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=4\\cdot3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=4\\cdot3^{n-1}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=7\\) i formeln</p><div class=\"facit-matte\">\\[a_7=4\\cdot3^{7-1}=4\\cdot729=2\\,916\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_7=2\\,916\\).</p></div></div></div>",
     "id": "2.131",
     "miniräknare": true,
     "geogebra": false,
@@ -17759,7 +17760,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Rekursionen visar att följden är geometrisk med kvoten 3. Använd det för att skriva \\(a_n\\).</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vilken sorts talföljd är det?</p>",
     "traningsniva": 3,
     "svarFormat": [
       "uttryck",
@@ -17775,7 +17776,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><p>Skriv en explicit formel för \\(a_n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Följden är geometrisk med första term 4 och kvot 3, alltså</p><div class=\"facit-matte\">\\[a_n=4\\cdot3^{n-1}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=4\\cdot3^{n-1}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 3 gånger så stor som den föregående, så \\(k=3\\).</p><div class=\"facit-matte\">\\[a_n=4\\cdot3^{n-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_n=4\\cdot3^{n-1}\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -17784,7 +17785,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>En talföljd uppfyller \\(a_1=4\\) och \\(a_{n+1}=3a_n\\).</p><p>Följden har formeln \\(a_n=4\\cdot3^{n-1}\\). Bestäm \\(a_7\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a_7=4\\cdot3^6=2916.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_7=2916\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(n=7\\) i formeln</p><div class=\"facit-matte\">\\[a_7=4\\cdot3^{7-1}=4\\cdot729=2\\,916\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_7=2\\,916\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -17803,7 +17804,7 @@ window.BANKMATF1 = [
     "typ": "sluten formel för rekursion och induktionsbevis",
     "poang": "0/1/3",
     "t": "<p>En talföljd definieras av</p><p>\\[a_1=2,\\qquad a_{n+1}=3a_n+4\\quad\\text{för }n\\ge1.\\]</p><ol type=\"a\"><li>Beräkna \\(a_2\\), \\(a_3\\) och \\(a_4\\).</li><li>Visa med induktion att \\(a_n=4\\cdot3^{\\,n-1}-2\\) för alla \\(n\\ge1\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rekursionen ger</p></li><li><p>\\[a_2=3\\cdot2+4=10,\\qquad a_3=3\\cdot10+4=34,\\qquad a_4=3\\cdot34+4=106.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=10\\), \\(a_3=34\\) och \\(a_4=106\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Basfall.</strong> För \\(n=1\\) ger formeln \\(4\\cdot3^{0}-2=4-2=2\\), vilket stämmer med \\(a_1=2\\).</p></li><li><p><strong>Induktionsantagande.</strong> Anta att formeln gäller för något \\(n=k\\ge1\\), alltså att</p></li><li><p>\\[a_k=4\\cdot3^{\\,k-1}-2.\\]</p></li><li><p><strong>Induktionssteg.</strong> Använd rekursionen och sätt in antagandet:</p></li><li><p>\\[a_{k+1}=3a_k+4=3\\left(4\\cdot3^{\\,k-1}-2\\right)+4.\\]</p></li><li><p>Multiplicera in trean och förenkla:</p></li><li><p>\\[=4\\cdot3^{\\,k}-6+4=4\\cdot3^{\\,k}-2.\\]</p></li><li><p>Detta är precis formeln med \\(n=k+1\\), eftersom \\(4\\cdot3^{\\,(k+1)-1}-2=4\\cdot3^{\\,k}-2\\).</p></li><li><p>Basfallet gäller och steget för antagandet vidare från \\(k\\) till \\(k+1\\).</p></li><li><p>Enligt induktionsprincipen gäller formeln därför för alla \\(n\\ge1\\).</p></li><li><p><strong>Kontroll:</strong> \\(a_4=4\\cdot27-2=106\\), som i a).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=3\\cdot2+4=10\\]</div><div class=\"facit-matte\">\\[a_3=3\\cdot10+4=34\\]</div><div class=\"facit-matte\">\\[a_4=3\\cdot34+4=106\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=10\\), \\(a_3=34\\) och \\(a_4=106\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visa att formeln gäller för \\(n=1\\)</p><div class=\"facit-matte\">\\[4\\cdot3^{1-1}-2=4-2=2=a_1\\]</div></li><li><p class=\"facit-rubrik\">Anta att formeln gäller för \\(n=p\\)</p><div class=\"facit-matte\">\\[a_p=4\\cdot3^{p-1}-2\\]</div></li><li><p class=\"facit-rubrik\">Visa att formeln då gäller för \\(n=p+1\\)</p><div class=\"facit-matte\">\\[a_{p+1}=3a_p+4=3\\left(4\\cdot3^{p-1}-2\\right)+4\\]</div><div class=\"facit-matte\">\\[a_{p+1}=4\\cdot3^p-6+4=4\\cdot3^p-2\\]</div><p>Det är formeln med \\(n=p+1\\).</p></li><li><p class=\"facit-rubrik\">Dra slutsatsen med induktionsprincipen</p><p>Formeln gäller för \\(n=1\\). Om den gäller för ett tal gäller den också för nästa. Därför gäller den för alla \\(n\\ge1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln gäller för \\(n=1\\), och om den gäller för \\(n=p\\) gäller den för \\(n=p+1\\). Enligt induktionsprincipen är \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div></div></div>",
     "id": "2.156",
     "miniräknare": true,
     "geogebra": false,
@@ -17827,7 +17828,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>I induktionssteget antar du formeln för \\(a_k\\) och sätter in den i \\(a_{k+1}=3a_k+4\\).</p>",
+    "ledtrad": "<p>Vad ska du visa för \\(n=1\\)? Vad får du anta när du visar formeln för nästa tal?</p>",
     "traningsniva": 5,
     "svarFormat": [
       [
@@ -17847,7 +17848,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>En talföljd definieras av \\(a_1=2\\), \\(a_{n+1}=3a_n+4\\).</p><div class=\"spel-en-del\">Bestäm \\(a_2,a_3,a_4\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_2=10\\],</div></li><li><div class=\"facit-matte\">\\[a_3=34\\],</div></li><li><div class=\"facit-matte\">\\[a_4=106\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=10\\), \\(a_3=34\\) och \\(a_4=106\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=3\\cdot2+4=10\\]</div><div class=\"facit-matte\">\\[a_3=3\\cdot10+4=34\\]</div><div class=\"facit-matte\">\\[a_4=3\\cdot34+4=106\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_2=10\\), \\(a_3=34\\) och \\(a_4=106\\).</p></div>",
         "niva": "E",
         "poang": "2/0/0",
         "traningsniva": 2,
@@ -17857,7 +17858,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>En talföljd definieras av \\(a_1=2\\), \\(a_{n+1}=3a_n+4\\).</p><div class=\"spel-en-del\">Visa med induktion att \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Basfall: formeln ger 2 när</p><div class=\"facit-matte\">\\[n=1\\].</div></div></li><li><div class=\"facit-berakning\"><p>Antag</p><div class=\"facit-matte\">\\[a_k=4\\cdot3^{k-1}-2\\].</div></div></li><li><p>Då \\(a_{k+1}=3a_k+4=4\\cdot3^k-2\\), vilket är formeln för \\(k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Visa att formeln gäller för \\(n=1\\)</p><div class=\"facit-matte\">\\[4\\cdot3^{1-1}-2=4-2=2=a_1\\]</div></li><li><p class=\"facit-rubrik\">Anta att formeln gäller för \\(n=p\\)</p><div class=\"facit-matte\">\\[a_p=4\\cdot3^{p-1}-2\\]</div></li><li><p class=\"facit-rubrik\">Visa att formeln då gäller för \\(n=p+1\\)</p><div class=\"facit-matte\">\\[a_{p+1}=3a_p+4=3\\left(4\\cdot3^{p-1}-2\\right)+4\\]</div><div class=\"facit-matte\">\\[a_{p+1}=4\\cdot3^p-6+4=4\\cdot3^p-2\\]</div><p>Det är formeln med \\(n=p+1\\).</p></li><li><p class=\"facit-rubrik\">Dra slutsatsen med induktionsprincipen</p><p>Formeln gäller för \\(n=1\\). Om den gäller för ett tal gäller den också för nästa. Därför gäller den för alla \\(n\\ge1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln gäller för \\(n=1\\), och om den gäller för \\(n=p\\) gäller den för \\(n=p+1\\). Enligt induktionsprincipen är \\(a_n=4\\cdot3^{n-1}-2\\) för alla \\(n\\ge1\\).</p></div>",
         "niva": "A",
         "poang": "0/1/3",
         "traningsniva": 5
@@ -17874,7 +17875,7 @@ window.BANKMATF1 = [
     "typ": "beräkna term ur rekursion",
     "poang": "2/0/0",
     "t": "<p>En talföljd definieras av \\(a_1=11\\) och \\(a_{n+1}=a_n-4\\).</p><p>Bestäm \\(a_6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Beräkna termerna steg för steg:</p></li><li><p>\\[a_2=7,\\quad a_3=3,\\quad a_4=-1,\\quad a_5=-5,\\quad a_6=-9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a_6=-9\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=11-4=7\\]</div><div class=\"facit-matte\">\\[a_3=7-4=3\\]</div><div class=\"facit-matte\">\\[a_4=3-4=-1\\]</div><div class=\"facit-matte\">\\[a_5=-1-4=-5\\]</div><div class=\"facit-matte\">\\[a_6=-5-4=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_6=-9\\).</p></div>",
     "id": "2.173",
     "miniräknare": true,
     "geogebra": false,
@@ -17888,7 +17889,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Subtrahera 4 för varje nytt index.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_1\\) i formeln?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17901,7 +17902,7 @@ window.BANKMATF1 = [
     "typ": "geometrisk rekursion",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_1=4\\) och \\(a_{n+1}=4a_n\\).</p><p>Skriv de fem första termerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Varje term är fyra gånger den föregående:</p></li></ol><p class=\"facit-svar\"><strong>\\[4,\\ 16,\\ 64,\\ 256,\\ 1024.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=4\\cdot4=16\\]</div><div class=\"facit-matte\">\\[a_3=4\\cdot16=64\\]</div><div class=\"facit-matte\">\\[a_4=4\\cdot64=256\\]</div><div class=\"facit-matte\">\\[a_5=4\\cdot256=1\\,024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4, 16, 64, 256 och 1 024.</p></div>",
     "id": "2.174",
     "miniräknare": true,
     "geogebra": false,
@@ -17935,7 +17936,7 @@ window.BANKMATF1 = [
       "term 4",
       "term 5"
     ],
-    "ledtrad": "<p>Multiplicera föregående term med 4 fyra gånger efter starttermen.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_1\\) i formeln?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17948,7 +17949,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursion för aritmetisk följd",
     "poang": "2/0/0",
     "t": "<p>Skriv en rekursiv formel för talföljden</p><p>\\[12,\\ 9,\\ 6,\\ 3,\\ 0,\\ldots\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Skillnaden mellan två efterföljande termer är alltid \\(-3\\).</p></li><li><p>En rekursiv beskrivning är därför</p></li></ol><p class=\"facit-svar\"><strong>\\[a_1=12,\\qquad a_{n+1}=a_n-3.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Varje term är 3 mindre än den föregående.</p><div class=\"facit-matte\">\\[a_1=12,\\qquad a_{n+1}=a_n-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=12\\) och \\(a_{n+1}=a_n-3\\).</p></div>",
     "id": "2.175",
     "miniräknare": true,
     "geogebra": false,
@@ -17961,7 +17962,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Skillnaden är \\(-3\\). Ange både första termen och regeln för nästa term.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -17974,7 +17975,7 @@ window.BANKMATF1 = [
     "typ": "skriva rekursion för geometrisk följd",
     "poang": "2/0/0",
     "t": "<p>Skriv en rekursiv formel för talföljden</p><p>\\[2,\\ 6,\\ 18,\\ 54,\\ldots\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>Varje term fås genom att multiplicera föregående term med 3.</p></li><li><p>Alltså</p></li></ol><p class=\"facit-svar\"><strong>\\[a_1=2,\\qquad a_{n+1}=3a_n.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Varje term är 3 gånger så stor som den föregående.</p><div class=\"facit-matte\">\\[a_1=2,\\qquad a_{n+1}=3a_n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_1=2\\) och \\(a_{n+1}=3a_n\\).</p></div>",
     "id": "2.176",
     "miniräknare": true,
     "geogebra": false,
@@ -17987,7 +17988,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Kvoten är 3. Ange både första termen och regeln för nästa term.</p>",
+    "ledtrad": "<p>Hur kommer man från en term till nästa? Vad behövs mer för att talföljden ska vara bestämd?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -18000,7 +18001,7 @@ window.BANKMATF1 = [
     "typ": "rekursion av andra ordningen",
     "poang": "2/0/0",
     "t": "<p>En talföljd ges av \\(a_1=1\\), \\(a_2=2\\) och \\(a_{n+2}=2a_{n+1}+a_n\\).</p><p>Bestäm \\(a_6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>\\[a_3=2\\cdot2+1=5\\]</p></li><li><p>\\[a_4=2\\cdot5+2=12\\]</p></li><li><p>\\[a_5=2\\cdot12+5=29\\]</p></li><li><p>\\[a_6=2\\cdot29+12=70.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a_6=70\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje ny term fås av de två föregående</p><div class=\"facit-matte\">\\[a_3=2\\cdot2+1=5\\]</div><div class=\"facit-matte\">\\[a_4=2\\cdot5+2=12\\]</div><div class=\"facit-matte\">\\[a_5=2\\cdot12+5=29\\]</div><div class=\"facit-matte\">\\[a_6=2\\cdot29+12=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_6=70\\).</p></div>",
     "id": "2.177",
     "miniräknare": true,
     "geogebra": false,
@@ -18015,7 +18016,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Den nya termen beror på de två föregående, så räkna fram \\(a_3,a_4,a_5\\) innan \\(a_6\\).</p>",
+    "ledtrad": "<p>Vilka två termer behöver du för att beräkna \\(a_3\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -18028,7 +18029,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv ekonomisk modell",
     "poang": "0/2/0",
     "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><ol type=\"a\"><li>Skriv en rekursionsformel för saldot \\(S_n\\).</li><li>Bestäm \\(S_3\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först multipliceras saldot med \\(1{,}04\\), sedan läggs 1200 kr till:</p></li><li><p>\\[S_0=5000,\\qquad S_{n+1}=1{,}04S_n+1200.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_0=5000,\\ S_{n+1}=1{,}04S_n+1200\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[S_1=6400\\]</p></li><li><p>\\[S_2=1{,}04\\cdot6400+1200=7856\\]</p></li><li><p>\\[S_3=1{,}04\\cdot7856+1200=9370{,}24.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_3=9370{,}24\\) kr.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Räntan 4 % ger förändringsfaktorn 1,04. Därefter sätts 1 200 kr in.</p><div class=\"facit-matte\">\\[S_0=5\\,000,\\qquad S_{n+1}=1{,}04S_n+1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_0=5\\,000\\) och \\(S_{n+1}=1{,}04S_n+1\\,200\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[S_1=1{,}04\\cdot5\\,000+1\\,200=6\\,400\\]</div><div class=\"facit-matte\">\\[S_2=1{,}04\\cdot6\\,400+1\\,200=7\\,856\\]</div><div class=\"facit-matte\">\\[S_3=1{,}04\\cdot7\\,856+1\\,200=9\\,370{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_3=9\\,370{,}24\\) kr.</p></div></div></div>",
     "id": "2.178",
     "miniräknare": true,
     "geogebra": false,
@@ -18061,14 +18062,14 @@ window.BANKMATF1 = [
       "rekursionsformel",
       "S₃"
     ],
-    "ledtrad": "<p>Varje år multipliceras det gamla saldot först med 1,04 och sedan adderas 1200 kr.</p>",
+    "ledtrad": "<p>Vad händer med saldot under ett år? I vilken ordning händer det?</p>",
     "traningsniva": 3,
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><p>Skriv en rekursionsformel för saldot \\(S_n\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[S_0=5000,\\qquad S_{n+1}=1{,}04S_n+1200.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_0=5000,\\ S_{n+1}=1{,}04S_n+1200\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En rekursiv formel har ett startvärde och en regel för nästa term</p><p>Räntan 4 % ger förändringsfaktorn 1,04. Därefter sätts 1 200 kr in.</p><div class=\"facit-matte\">\\[S_0=5\\,000,\\qquad S_{n+1}=1{,}04S_n+1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_0=5\\,000\\) och \\(S_{n+1}=1{,}04S_n+1\\,200\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -18077,7 +18078,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p><p>Saldot följer \\(S_0=5000\\), \\(S_{n+1}=1{,}04S_n+1200\\). Bestäm \\(S_3\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[S_1=6400\\],</div></li><li><div class=\"facit-matte\">\\[S_2=7856\\],</div></li><li><div class=\"facit-matte\">\\[S_3=9370{,}24\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_3=9370{,}24\\) kr.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[S_1=1{,}04\\cdot5\\,000+1\\,200=6\\,400\\]</div><div class=\"facit-matte\">\\[S_2=1{,}04\\cdot6\\,400+1\\,200=7\\,856\\]</div><div class=\"facit-matte\">\\[S_3=1{,}04\\cdot7\\,856+1\\,200=9\\,370{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S_3=9\\,370{,}24\\) kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -18151,7 +18152,7 @@ window.BANKMATF1 = [
     "typ": "procentuell minskning rekursivt",
     "poang": "2/0/0",
     "t": "<p>En mängd beskrivs av \\(a_0=100\\) och \\(a_{n+1}=0{,}9a_n\\). Bestäm \\(a_3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>\\[a_1=90,\\qquad a_2=81,\\qquad a_3=72{,}9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a_3=72{,}9\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=0{,}9\\cdot100=90\\]</div><div class=\"facit-matte\">\\[a_2=0{,}9\\cdot90=81\\]</div><div class=\"facit-matte\">\\[a_3=0{,}9\\cdot81=72{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_3=72{,}9\\).</p></div>",
     "id": "2.201",
     "miniräknare": true,
     "geogebra": false,
@@ -18165,7 +18166,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En minskning med samma procent varje steg ger en konstant förändringsfaktor.</p>",
+    "ledtrad": "<p>Vilken term får du när du sätter in \\(a_0\\) i formeln?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -18178,7 +18179,7 @@ window.BANKMATF1 = [
     "typ": "rekursion med n beroende tillskott",
     "poang": "2/0/0",
     "t": "<p>En talföljd definieras av \\(a_1=2\\) och</p><p>\\[a_{n+1}=a_n+2n.\\]</p><p>Bestäm \\(a_5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En rekursiv formel bygger nästa term på tidigare termer.</p></li><li><p>Beräkna därför i rätt ordning: använd startvärdet för nästa term och använd sedan det nya värdet i följande steg.</p></li><li><p>\\[a_2=2+2\\cdot1=4\\]</p></li><li><p>\\[a_3=4+2\\cdot2=8\\]</p></li><li><p>\\[a_4=8+2\\cdot3=14\\]</p></li><li><p>\\[a_5=14+2\\cdot4=22.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 22.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in den föregående termen och dess nummer</p><div class=\"facit-matte\">\\[a_2=2+2\\cdot1=4\\]</div><div class=\"facit-matte\">\\[a_3=4+2\\cdot2=8\\]</div><div class=\"facit-matte\">\\[a_4=8+2\\cdot3=14\\]</div><div class=\"facit-matte\">\\[a_5=14+2\\cdot4=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_5=22\\).</p></div>",
     "id": "2.202",
     "miniräknare": true,
     "geogebra": false,
@@ -18192,7 +18193,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Här beror tillägget på index \\(n\\). Sätt in ett index i taget i den givna rekursionen.</p>",
+    "ledtrad": "<p>Vilket värde har \\(n\\) när du beräknar \\(a_2\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "rekursiva_talfoljder"
@@ -18292,7 +18293,7 @@ window.BANKMATF1 = [
     "typ": "term långt fram via sluten formel",
     "poang": "1/0/0",
     "t": "<p>En talföljd ges av \\(a_{n+1}=a_n+6\\) och \\(a_1=4\\).</p><p>Bestäm \\(a_{1000}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följden är aritmetisk med \\(d=6\\): \\(a_n=4+6(n-1)\\).</p></li><li><div class=\"facit-matte\">\\[a_{1000}=4+6\\cdot999=5\\,998\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 998</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aritmetisk talföljd: \\(a_n=a_1+(n-1)d\\)</p><p>Varje term är 6 större än den föregående, så \\(d=6\\).</p><div class=\"facit-matte\">\\[a_{1000}=4+(1\\,000-1)\\cdot6=5\\,998\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{1000}=5\\,998\\).</p></div>",
     "id": "2.641",
     "miniräknare": true,
     "geogebra": false,
@@ -18306,7 +18307,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv om till en sluten formel först.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd är det? Kan du komma fram till \\(a_{1000}\\) utan att räkna ut alla termer?</p>",
     "traningsniva": 2
   },
   {
@@ -18317,7 +18318,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>En talföljd ges av \\(a_n=1{,}01\\cdot a_{n-1}\\) och \\(a_1=0{,}01\\).</p><p>Bestäm \\(a_{873}\\).</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Följden är geometrisk med kvoten 1,01:</p><div class=\"facit-matte\">\\[a_n=0{,}01\\cdot1{,}01^{n-1}\\].</div></div></li><li><div class=\"facit-matte\">\\[a_{873}=0{,}01\\cdot1{,}01^{872}\\approx58{,}6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 58,6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>Varje term är 1,01 gånger så stor som den föregående, så \\(k=1{,}01\\).</p><div class=\"facit-matte\">\\[a_{873}=0{,}01\\cdot1{,}01^{873-1}\\approx58{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a_{873}\\approx58{,}6\\).</p></div>",
     "id": "2.642",
     "miniräknare": true,
     "geogebra": false,
@@ -18331,7 +18332,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken sorts talföljd är det? Skriv en sluten formel.</p>",
+    "ledtrad": "<p>Vilken sorts talföljd är det? Kan du komma fram till \\(a_{873}\\) utan att räkna ut alla termer?</p>",
     "traningsniva": 2
   },
   {
@@ -18341,7 +18342,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv medlemsmodell med jämvikt",
     "poang": "1/3/0",
     "t": "<p>En musiktjänst har 50 000 medlemmar efter första året. Varje år därefter slutar 20 % av medlemmarna samtidigt som 5 000 nya tillkommer. Låt \\(a_n\\) vara antalet medlemmar efter \\(n\\) år, så att \\(a_1=50\\,000\\).</p><ol type=\"a\"><li>Hur många medlemmar har tjänsten efter 5 år?</li><li>Vilket antal medlemmar närmar sig tjänsten efter lång tid?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}80a_n+5\\,000\\].</div></li><li><div class=\"facit-matte\">\\[a_2=45\\,000\\],</div></li><li><div class=\"facit-matte\">\\[a_3=41\\,000\\],</div></li><li><div class=\"facit-matte\">\\[a_4=37\\,800\\],</div></li><li><div class=\"facit-matte\">\\[a_5=35\\,240\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 240 medlemmar</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}80a_n+5\\,000\\].</div></li><li><p>Ett gränsvärde \\(N\\) uppfyller \\(N=0{,}80N+5\\,000\\iff0{,}20N=5\\,000\\iff N=25\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 medlemmar</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje år finns 80 % kvar och 5 000 tillkommer.</p><div class=\"facit-matte\">\\[a_1=50\\,000,\\qquad a_{n+1}=0{,}80a_n+5\\,000\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=0{,}80\\cdot50\\,000+5\\,000=45\\,000\\]</div><div class=\"facit-matte\">\\[a_3=0{,}80\\cdot45\\,000+5\\,000=41\\,000\\]</div><div class=\"facit-matte\">\\[a_4=0{,}80\\cdot41\\,000+5\\,000=37\\,800\\]</div><div class=\"facit-matte\">\\[a_5=0{,}80\\cdot37\\,800+5\\,000=35\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 240 medlemmar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}80N+5\\,000\\]</div><div class=\"facit-matte\">\\[0{,}20N=5\\,000\\]</div><div class=\"facit-matte\">\\[N=25\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 medlemmar.</p></div></div></div>",
     "id": "2.643",
     "miniräknare": true,
     "geogebra": false,
@@ -18376,7 +18377,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många medlemmar har tjänsten efter 5 år?",
         "t": "<p>En musiktjänst har 50 000 medlemmar efter första året. Varje år därefter slutar 20 % av medlemmarna samtidigt som 5 000 nya tillkommer. Låt \\(a_n\\) vara antalet medlemmar efter \\(n\\) år, så att \\(a_1=50\\,000\\).</p><p>Hur många medlemmar har tjänsten efter 5 år?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}80a_n+5\\,000\\].</div></li><li><div class=\"facit-matte\">\\[a_2=45\\,000\\],</div></li><li><div class=\"facit-matte\">\\[a_3=41\\,000\\],</div></li><li><div class=\"facit-matte\">\\[a_4=37\\,800\\],</div></li><li><div class=\"facit-matte\">\\[a_5=35\\,240\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 240 medlemmar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje år finns 80 % kvar och 5 000 tillkommer.</p><div class=\"facit-matte\">\\[a_1=50\\,000,\\qquad a_{n+1}=0{,}80a_n+5\\,000\\]</div></li><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=0{,}80\\cdot50\\,000+5\\,000=45\\,000\\]</div><div class=\"facit-matte\">\\[a_3=0{,}80\\cdot45\\,000+5\\,000=41\\,000\\]</div><div class=\"facit-matte\">\\[a_4=0{,}80\\cdot41\\,000+5\\,000=37\\,800\\]</div><div class=\"facit-matte\">\\[a_5=0{,}80\\cdot37\\,800+5\\,000=35\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 240 medlemmar.</p></div>",
         "ledtrad": "<p>Skriv en rekursiv formel: vad händer med medlemmarna från ett år till nästa?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18386,14 +18387,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Vilket antal medlemmar närmar sig tjänsten efter lång tid?",
         "t": "<p>En musiktjänst har 50 000 medlemmar efter första året. Varje år därefter slutar 20 % av medlemmarna samtidigt som 5 000 nya tillkommer. Låt \\(a_n\\) vara antalet medlemmar efter \\(n\\) år, så att \\(a_1=50\\,000\\).</p><p>Vilket antal medlemmar närmar sig tjänsten efter lång tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}80a_n+5\\,000\\].</div></li><li><p>Ett gränsvärde \\(N\\) uppfyller \\(N=0{,}80N+5\\,000\\iff0{,}20N=5\\,000\\iff N=25\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 medlemmar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje år finns 80 % kvar och 5 000 tillkommer.</p><div class=\"facit-matte\">\\[a_1=50\\,000,\\qquad a_{n+1}=0{,}80a_n+5\\,000\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}80N+5\\,000\\]</div><div class=\"facit-matte\">\\[0{,}20N=5\\,000\\]</div><div class=\"facit-matte\">\\[N=25\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 000 medlemmar.</p></div>",
         "ledtrad": "<p>Om antalet stabiliseras är \\(a_{n+1}\\approx a_n\\). Sätt in det i den rekursiva formeln.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Från ett år till nästa finns 80 % kvar och 5 000 tillkommer.</p>",
+    "ledtrad": "<p>Hur stor andel av medlemmarna finns kvar efter ett år? Hur många tillkommer?</p>",
     "traningsniva": 3
   },
   {
@@ -18403,7 +18404,7 @@ window.BANKMATF1 = [
     "typ": "rekursiv doseringsmodell",
     "poang": "1/3/0",
     "t": "<p>Stina sköter en pool. Efter första veckan finns 900 g klor i vattnet. Varje vecka försvinner 40 % av kloret, och samtidigt tillsätter hon 300 g. Låt \\(a_n\\) vara mängden klor i gram efter \\(n\\) veckor, så att \\(a_1=900\\).</p><ol type=\"a\"><li>Hur mycket klor finns i poolen efter 3 veckor?</li><li>Vilken mängd klor närmar sig poolen efter lång tid?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}60a_n+300\\].</div></li><li><div class=\"facit-matte\">\\[a_2=0{,}60\\cdot900+300=840\\],</div></li><li><div class=\"facit-matte\">\\[a_3=0{,}60\\cdot840+300=804\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 804 g</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=0{,}60N+300\\iff0{,}40N=300\\iff N=750\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje vecka finns 60 % kvar och 300 g tillsätts.</p><div class=\"facit-matte\">\\[a_1=900,\\qquad a_{n+1}=0{,}60a_n+300\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=0{,}60\\cdot900+300=840\\]</div><div class=\"facit-matte\">\\[a_3=0{,}60\\cdot840+300=804\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 804 g.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}60N+300\\]</div><div class=\"facit-matte\">\\[0{,}40N=300\\]</div><div class=\"facit-matte\">\\[N=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g.</p></div></div></div>",
     "id": "2.644",
     "miniräknare": true,
     "geogebra": false,
@@ -18442,7 +18443,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket klor finns i poolen efter 3 veckor?",
         "t": "<p>Stina sköter en pool. Efter första veckan finns 900 g klor i vattnet. Varje vecka försvinner 40 % av kloret, och samtidigt tillsätter hon 300 g. Låt \\(a_n\\) vara mängden klor i gram efter \\(n\\) veckor, så att \\(a_1=900\\).</p><p>Hur mycket klor finns i poolen efter 3 veckor?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}60a_n+300\\].</div></li><li><div class=\"facit-matte\">\\[a_2=0{,}60\\cdot900+300=840\\],</div></li><li><div class=\"facit-matte\">\\[a_3=0{,}60\\cdot840+300=804\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 804 g</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje vecka finns 60 % kvar och 300 g tillsätts.</p><div class=\"facit-matte\">\\[a_1=900,\\qquad a_{n+1}=0{,}60a_n+300\\]</div></li><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_2=0{,}60\\cdot900+300=840\\]</div><div class=\"facit-matte\">\\[a_3=0{,}60\\cdot840+300=804\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 804 g.</p></div>",
         "ledtrad": "<p>Hur stor andel av kloret finns kvar efter en vecka, och vad läggs till?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18452,14 +18453,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Vilken mängd klor närmar sig poolen efter lång tid?",
         "t": "<p>Stina sköter en pool. Efter första veckan finns 900 g klor i vattnet. Varje vecka försvinner 40 % av kloret, och samtidigt tillsätter hon 300 g. Låt \\(a_n\\) vara mängden klor i gram efter \\(n\\) veckor, så att \\(a_1=900\\).</p><p>Vilken mängd klor närmar sig poolen efter lång tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=0{,}60N+300\\iff0{,}40N=300\\iff N=750\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje vecka finns 60 % kvar och 300 g tillsätts.</p><div class=\"facit-matte\">\\[a_1=900,\\qquad a_{n+1}=0{,}60a_n+300\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}60N+300\\]</div><div class=\"facit-matte\">\\[0{,}40N=300\\]</div><div class=\"facit-matte\">\\[N=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g.</p></div>",
         "ledtrad": "<p>Leta efter en mängd som inte ändras från vecka till vecka.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Mängden följer en rekursiv formel av typen \\(a_{n+1}=ka_n+c\\).</p>",
+    "ledtrad": "<p>Hur stor andel av kloret finns kvar efter en vecka? Hur mycket tillsätts?</p>",
     "traningsniva": 3
   },
   {
@@ -18469,7 +18470,7 @@ window.BANKMATF1 = [
     "typ": "jämviktsvärde i rekursiv modell",
     "poang": "0/2/0",
     "t": "<p>I ett skogsprojekt i öknen finns 9 000 träd efter första året. Varje år dör 10 % av träden, samtidigt som 800 nya planteras.</p><p>Vilket antal träd närmar sig planteringen efter lång tid?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=0{,}90a_n+800\\].</div></li><li><div class=\"facit-berakning\"><p>Jämvikt:</p><div class=\"facit-matte\">\\[N=0{,}90N+800\\iff N=8\\,000\\].</div></div></li><li><p>Antalet minskar alltså mot 8 000 träd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000 träd</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Varje år finns 90 % av träden kvar och 800 planteras.</p><div class=\"facit-matte\">\\[a_1=9\\,000,\\qquad a_{n+1}=0{,}90a_n+800\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet ändras inte från ett steg till nästa</p><p>Kalla gränsvärdet \\(N\\).</p><div class=\"facit-matte\">\\[N=0{,}90N+800\\]</div><div class=\"facit-matte\">\\[0{,}10N=800\\]</div><div class=\"facit-matte\">\\[N=8\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000 träd.</p></div>",
     "id": "2.645",
     "miniräknare": true,
     "geogebra": false,
@@ -18483,7 +18484,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv den rekursiva formeln och sök ett värde som inte ändras från år till år.</p>",
+    "ledtrad": "<p>Skriv en rekursiv formel. Vilket antal ändras inte från ett år till nästa?</p>",
     "traningsniva": 3
   },
   {
@@ -18494,7 +18495,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Harald lånar 150 000 kr till 4,0 % årsränta. I slutet av varje år läggs räntan till och han betalar sedan 8 675 kr. Låt \\(a_n\\) vara skulden efter \\(n\\) år, med \\(a_0=150\\,000\\).</p><p>Hur stor är skulden efter 3 år?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{n+1}=1{,}04a_n-8\\,675\\].</div></li><li><div class=\"facit-matte\">\\[a_1=147\\,325\\],</div></li><li><div class=\"facit-matte\">\\[a_2=144\\,543\\],</div></li><li><div class=\"facit-matte\">\\[a_3\\approx141\\,650\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 141 650 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Räntan 4,0 % ger förändringsfaktorn 1,04. Därefter betalar Harald 8 675 kr.</p><div class=\"facit-matte\">\\[a_0=150\\,000,\\qquad a_{n+1}=1{,}04a_n-8\\,675\\]</div></li><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}04\\cdot150\\,000-8\\,675=147\\,325\\]</div><div class=\"facit-matte\">\\[a_2=1{,}04\\cdot147\\,325-8\\,675=144\\,543\\]</div><div class=\"facit-matte\">\\[a_3=1{,}04\\cdot144\\,543-8\\,675\\approx141\\,650\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 141 650 kr.</p></div>",
     "id": "2.646",
     "miniräknare": true,
     "geogebra": false,
@@ -18508,7 +18509,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv en rekursiv formel: först växer skulden med räntan, sedan dras betalningen av.</p>",
+    "ledtrad": "<p>Vad händer med skulden under ett år? I vilken ordning händer det?</p>",
     "traningsniva": 2,
     "svarEnhet": "kr"
   },
@@ -18520,7 +18521,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Ett lån på 2 000 kr har månadsräntan 0,75 %. I slutet av varje månad läggs räntan till och sedan betalas 91,37 kr.</p><p>Hur mycket återstår av lånet efter den andra betalningen?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a_{n+1}=1{,}0075a_n-91{,}37\\) med \\(a_0=2\\,000\\).</p></li><li><div class=\"facit-matte\">\\[a_1=2\\,015-91{,}37=1\\,923{,}63\\].</div></li><li><div class=\"facit-matte\">\\[a_2=1{,}0075\\cdot1\\,923{,}63-91{,}37\\approx1\\,846{,}69\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 846,69 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en rekursiv formel</p><p>Räntan 0,75 % ger förändringsfaktorn 1,0075. Därefter betalas 91,37 kr.</p><div class=\"facit-matte\">\\[a_0=2\\,000,\\qquad a_{n+1}=1{,}0075a_n-91{,}37\\]</div></li><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[a_1=1{,}0075\\cdot2\\,000-91{,}37=1\\,923{,}63\\]</div><div class=\"facit-matte\">\\[a_2=1{,}0075\\cdot1\\,923{,}63-91{,}37\\approx1\\,846{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 846,69 kr.</p></div>",
     "id": "2.647",
     "miniräknare": true,
     "geogebra": false,
@@ -18534,7 +18535,7 @@ window.BANKMATF1 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Varje månad: först ränta, sedan betalning.</p>",
+    "ledtrad": "<p>Vad händer med skulden under en månad? I vilken ordning händer det?</p>",
     "traningsniva": 2,
     "svarEnhet": "kr"
   },
@@ -18545,7 +18546,7 @@ window.BANKMATF1 = [
     "typ": "rak amortering med ränta",
     "poang": "2/3/0",
     "t": "<p>Stina lånar 80 000 kr till 3,0 % årsränta. Lånet betalas av på 10 år med lika stora amorteringar på 8 000 kr i slutet av varje år, plus ränta på den skuld som fanns under året.</p><ol type=\"a\"><li>Hur mycket betalar Stina i slutet av år 3?</li><li>Hur stor är den sista betalningen?</li><li>Betalningarna bildar en aritmetisk talföljd. Hur mycket betalar Stina totalt under de 10 åren?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Under år 3 är skulden \\(80\\,000-2\\cdot8\\,000=64\\,000\\) kr.</p></li><li><div class=\"facit-matte\">\\[8\\,000+0{,}03\\cdot64\\,000=9\\,920\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 920 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Under år 10 återstår 8 000 kr:</p><div class=\"facit-matte\">\\[8\\,000+0{,}03\\cdot8\\,000=8\\,240\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 240 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Första betalningen: \\(8\\,000+0{,}03\\cdot80\\,000=10\\,400\\) kr.</p></li><li><p>Sista: 8 240 kr.</p></li><li><p>Betalningen minskar med \\(0{,}03\\cdot8\\,000=240\\) kr per år.</p></li><li><div class=\"facit-matte\">\\[S_{10}=\\dfrac{10(10\\,400+8\\,240)}{2}=93\\,200\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 93 200 kr</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skulden under år 3</p><p>Då har Stina amorterat två gånger.</p><div class=\"facit-matte\">\\[80\\,000-2\\cdot8\\,000=64\\,000\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot64\\,000=9\\,920\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 920 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skulden under år 10</p><p>Bara den sista amorteringen på 8 000 kr återstår.</p></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot8\\,000=8\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 240 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista betalningen</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot80\\,000=10\\,400\\]</div><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot8\\,000=8\\,240\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(10\\,400+8\\,240)}{2}=93\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 93 200 kr.</p></div></div></div>",
     "id": "2.648",
     "miniräknare": true,
     "geogebra": false,
@@ -18588,7 +18589,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur mycket betalar Stina i slutet av år 3?",
         "t": "<p>Stina lånar 80 000 kr till 3,0 % årsränta. Lånet betalas av på 10 år med lika stora amorteringar på 8 000 kr i slutet av varje år, plus ränta på den skuld som fanns under året.</p><p>Hur mycket betalar Stina i slutet av år 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Under år 3 är skulden \\(80\\,000-2\\cdot8\\,000=64\\,000\\) kr.</p></li><li><div class=\"facit-matte\">\\[8\\,000+0{,}03\\cdot64\\,000=9\\,920\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 920 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skulden under år 3</p><p>Då har Stina amorterat två gånger.</p><div class=\"facit-matte\">\\[80\\,000-2\\cdot8\\,000=64\\,000\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot64\\,000=9\\,920\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 920 kr.</p></div>",
         "ledtrad": "<p>Hur stor är skulden under år 3?</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18598,7 +18599,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur stor är den sista betalningen?",
         "t": "<p>Stina lånar 80 000 kr till 3,0 % årsränta. Lånet betalas av på 10 år med lika stora amorteringar på 8 000 kr i slutet av varje år, plus ränta på den skuld som fanns under året.</p><p>Hur stor är den sista betalningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Under år 10 återstår 8 000 kr:</p><div class=\"facit-matte\">\\[8\\,000+0{,}03\\cdot8\\,000=8\\,240\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 240 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skulden under år 10</p><p>Bara den sista amorteringen på 8 000 kr återstår.</p></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot8\\,000=8\\,240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 240 kr.</p></div>",
         "ledtrad": "<p>Hur mycket återstår av lånet under det sista året?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -18608,14 +18609,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Betalningarna bildar en aritmetisk talföljd. Hur mycket betalar Stina totalt under de 10 åren?",
         "t": "<p>Stina lånar 80 000 kr till 3,0 % årsränta. Lånet betalas av på 10 år med lika stora amorteringar på 8 000 kr i slutet av varje år, plus ränta på den skuld som fanns under året.</p><p>Betalningarna bildar en aritmetisk talföljd. Hur mycket betalar Stina totalt under de 10 åren?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första betalningen: \\(8\\,000+0{,}03\\cdot80\\,000=10\\,400\\) kr.</p></li><li><p>Sista: 8 240 kr.</p></li><li><p>Betalningen minskar med \\(0{,}03\\cdot8\\,000=240\\) kr per år.</p></li><li><div class=\"facit-matte\">\\[S_{10}=\\dfrac{10(10\\,400+8\\,240)}{2}=93\\,200\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 93 200 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den första och den sista betalningen</p><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot80\\,000=10\\,400\\]</div><div class=\"facit-matte\">\\[8\\,000+0{,}030\\cdot8\\,000=8\\,240\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_{10}=\\frac{10(10\\,400+8\\,240)}{2}=93\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 93 200 kr.</p></div>",
         "ledtrad": "<p>Bestäm första och sista betalningen och använd summaformeln.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Räntan beräknas på den skuld som återstår.</p>",
+    "ledtrad": "<p>Hur stor är skulden under det år då räntan beräknas?</p>",
     "traningsniva": 3
   },
   {
@@ -18626,7 +18627,7 @@ window.BANKMATF1 = [
     "poang": "2/1/0",
     "t": "<p>Beräkna med den rekursiva formeln.</p><ol type=\"a\"><li>Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).</li><li>En damm har 2 000 öringar. Varje månad ökar beståndet med 3,0 %, och dessutom planteras 20 nya. \\(p_n=1{,}03p_{n-1}+20\\), \\(p_0=2\\,000\\). Hur många öringar finns efter 4 månader?</li></ol>",
     "kgInstruktion": "a) Avrunda till hela kronor. b) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[B_1=3\\,250\\],</div></li><li><div class=\"facit-matte\">\\[B_2=3\\,537{,}50\\],</div></li><li><div class=\"facit-matte\">\\[B_3\\approx3\\,868\\].</div></li><li><p>Skulden växer, eftersom räntan (450 kr första månaden) är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3 868 kr</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p_1=2\\,080\\],</div></li><li><div class=\"facit-matte\">\\[p_2=2\\,162{,}4\\],</div></li><li><div class=\"facit-matte\">\\[p_3\\approx2\\,247{,}3\\],</div></li><li><div class=\"facit-matte\">\\[p_4\\approx2\\,334{,}7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2 335 öringar</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[B_1=1{,}15\\cdot3\\,000-200=3\\,250\\]</div><div class=\"facit-matte\">\\[B_2=1{,}15\\cdot3\\,250-200=3\\,537{,}50\\]</div><div class=\"facit-matte\">\\[B_3=1{,}15\\cdot3\\,537{,}50-200\\approx3\\,868\\]</div><p>Skulden växer eftersom räntan är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 868 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[p_1=1{,}03\\cdot2\\,000+20=2\\,080\\]</div><div class=\"facit-matte\">\\[p_2=1{,}03\\cdot2\\,080+20=2\\,162{,}4\\]</div><div class=\"facit-matte\">\\[p_3=1{,}03\\cdot2\\,162{,}4+20\\approx2\\,247{,}3\\]</div><div class=\"facit-matte\">\\[p_4=1{,}03\\cdot2\\,247{,}3+20\\approx2\\,335\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 335 öringar.</p></div></div></div>",
     "id": "2.700",
     "miniräknare": true,
     "geogebra": false,
@@ -18664,7 +18665,7 @@ window.BANKMATF1 = [
         "fraga": "Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).",
         "t": "<p>Beräkna med den rekursiva formeln.</p><p>Mårten har ett lån på 3 000 kr med 15 % ränta per månad. Varje månad betalar han 200 kr. Skulden efter \\(n\\) månader är \\(B_n=1{,}15B_{n-1}-200\\), \\(B_0=3\\,000\\). Bestäm \\(B_3\\).</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[B_1=3\\,250\\],</div></li><li><div class=\"facit-matte\">\\[B_2=3\\,537{,}50\\],</div></li><li><div class=\"facit-matte\">\\[B_3\\approx3\\,868\\].</div></li><li><p>Skulden växer, eftersom räntan (450 kr första månaden) är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3 868 kr</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[B_1=1{,}15\\cdot3\\,000-200=3\\,250\\]</div><div class=\"facit-matte\">\\[B_2=1{,}15\\cdot3\\,250-200=3\\,537{,}50\\]</div><div class=\"facit-matte\">\\[B_3=1{,}15\\cdot3\\,537{,}50-200\\approx3\\,868\\]</div><p>Skulden växer eftersom räntan är större än betalningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 868 kr.</p></div>",
         "ledtrad": "<p>Räkna ett steg i taget.</p>",
         "niva": "E",
         "poang": "1/1/0",
@@ -18675,13 +18676,13 @@ window.BANKMATF1 = [
         "fraga": "En damm har 2 000 öringar. Varje månad ökar beståndet med 3,0 %, och dessutom planteras 20 nya. \\(p_n=1{,}03p_{n-1}+20\\), \\(p_0=2\\,000\\). Hur många öringar finns efter 4 månader?",
         "t": "<p>Beräkna med den rekursiva formeln.</p><p>En damm har 2 000 öringar. Varje månad ökar beståndet med 3,0 %, och dessutom planteras 20 nya. \\(p_n=1{,}03p_{n-1}+20\\), \\(p_0=2\\,000\\). Hur många öringar finns efter 4 månader?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p_1=2\\,080\\],</div></li><li><div class=\"facit-matte\">\\[p_2=2\\,162{,}4\\],</div></li><li><div class=\"facit-matte\">\\[p_3\\approx2\\,247{,}3\\],</div></li><li><div class=\"facit-matte\">\\[p_4\\approx2\\,334{,}7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2 335 öringar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den rekursiva formeln ger nästa term ur den föregående</p><div class=\"facit-matte\">\\[p_1=1{,}03\\cdot2\\,000+20=2\\,080\\]</div><div class=\"facit-matte\">\\[p_2=1{,}03\\cdot2\\,080+20=2\\,162{,}4\\]</div><div class=\"facit-matte\">\\[p_3=1{,}03\\cdot2\\,162{,}4+20\\approx2\\,247{,}3\\]</div><div class=\"facit-matte\">\\[p_4=1{,}03\\cdot2\\,247{,}3+20\\approx2\\,335\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 335 öringar.</p></div>",
         "ledtrad": "<p>Räkna ett steg i taget.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Använd den rekursiva formeln steg för steg.</p>",
+    "ledtrad": "<p>Vad får du när du sätter in startvärdet i formeln?</p>",
     "traningsniva": 2
   },
   {
@@ -31237,7 +31238,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen – grundfall",
     "poang": "1/0/0",
     "t": "<p>11 positiva heltal väljs.</p><p>Minst hur många måste ha samma entalssiffra?</p>",
-    "s": "<div class=\"facit-v2\"><p>Det finns tio entalssiffror, 0–9. Elva tal innebär att minst två har samma sista siffra. Fler än två kan inte garanteras: talen 1–11 har högst två av varje entalssiffra.</p><div class=\"facit-matte\">\\[10\\cdot1=10<11\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst två.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 10 entalssiffrorna 0–9 är lådorna och de 11 talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 11 tal men bara 10 entalssiffror. Minst två av talen har därför samma entalssiffra.</p></li><li><p class=\"facit-rubrik\">Kontrollera att det inte måste vara fler</p><p>Bland talen 1, 2, …, 11 är det bara 1 och 11 som har samma entalssiffra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst två.</p></div>",
     "id": "1.504",
     "miniräknare": true,
     "geogebra": false,
@@ -31252,7 +31253,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Det finns 10 möjliga entalssiffror. Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Hur många olika entalssiffror finns det?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -31264,7 +31265,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen – grundfall",
     "poang": "1/0/0",
     "t": "<p>En klass har 32 elever. Förnamnen börjar på någon av alfabetets 29 bokstäver.</p><p>Minst hur många måste ha förnamn som börjar på samma bokstav?</p>",
-    "s": "<div class=\"facit-v2\"><p>Om varje bokstav användes en gång skulle det bara finnas 29 elever. Minst två namn börjar därför på samma bokstav. Fler kan inte garanteras: tre bokstäver kan användas två gånger och de andra en gång.</p><div class=\"facit-matte\">\\[\\begin{gathered}29<32\\\\3\\cdot2+26=32\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst två.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Alfabetets 29 bokstäver är lådorna och de 32 eleverna är föremålen.</p></li><li><p class=\"facit-rubrik\">Lådprincipen: fler föremål än lådor ger minst två föremål i någon låda</p><p>Det finns 32 elever men bara 29 bokstäver. Minst två elever har därför förnamn som börjar på samma bokstav.</p></li><li><p class=\"facit-rubrik\">Kontrollera att det inte måste vara fler</p><p>Tre bokstäver kan användas två gånger och de andra 26 en gång.</p><div class=\"facit-matte\">\\[3\\cdot2+26\\cdot1=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst två.</p></div>",
     "id": "1.505",
     "miniräknare": true,
     "geogebra": false,
@@ -31279,7 +31280,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -31290,14 +31291,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "lådprincipen – grundfall",
     "poang": "1/0/0",
-    "t": "<p>Kulor finns i 6 färger. Hur många kulor måste man dra för att garantera minst 3 kulor av samma färg? Det finns minst tre av varje färg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>Lådprincipen:</strong> Med högst 2 av varje färg kan man dra 12 kulor. Nästa kula ger 3 i någon färg.</p><p class=\"facit-svar\"><strong>Svar:</strong> 13.</p></div>",
+    "t": "<p>Kulor finns i 6 färger. Hur många kulor måste man dra för att garantera minst 5 kulor av samma färg? Det finns minst fem av varje färg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 6 färgerna är lådorna och kulorna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 4 kulor av varje färg</p><div class=\"facit-matte\">\\[6\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[24+1=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 kulor.</p></div>",
     "id": "1.506",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Använda lådprincipen",
     "svarstyp": "numeriskt",
-    "rättSvar": 13,
+    "rättSvar": 25,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -31306,7 +31307,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på det värsta fallet: hur många kan du ta utan att få tillräckligt många av samma sort? Ett föremål till räcker då.</p>",
+    "ledtrad": "<p>Hur många kulor kan man dra utan att få fem av samma färg?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -31318,7 +31319,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen – grundfall",
     "poang": "1/0/0",
     "t": "<p>26 personer åker i sju bilar.</p><p>Minst hur många personer måste det finnas i någon bil?</p>",
-    "s": "<div class=\"facit-v2\"><p>Med högst tre i varje bil skulle bara 21 personer få plats. Någon bil måste därför ha minst fyra. Fyra är också möjligt som högsta antal: fem bilar kan ha fyra personer och två bilar tre.</p><div class=\"facit-matte\">\\[\\begin{gathered}7\\cdot3=21<26\\\\5\\cdot4+2\\cdot3=26\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst fyra.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 7 bilarna är lådorna och de 26 personerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 3 personer i varje bil</p><div class=\"facit-matte\">\\[7\\cdot3=21\\]</div><p>Det räcker inte till 26 personer. Någon bil har därför minst fyra.</p></li><li><p class=\"facit-rubrik\">Kontrollera att det inte måste vara fler</p><p>Fem bilar kan ha fyra personer och två bilar tre.</p><div class=\"facit-matte\">\\[5\\cdot4+2\\cdot3=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst fyra.</p></div>",
     "id": "1.507",
     "miniräknare": true,
     "geogebra": false,
@@ -31333,7 +31334,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Hur många personer ryms om alla bilar har högst tre?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -31345,7 +31346,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen – grundfall",
     "poang": "1/0/0",
     "t": "<p>15 personer jämför vilken veckodag de föddes på.</p><p>Minst hur många måste vara födda på samma veckodag?</p>",
-    "s": "<div class=\"facit-v2\"><p>Med högst två på varje veckodag skulle det bara finnas 14 personer. Därför är minst tre födda på samma veckodag. Fler kan inte garanteras: en dag kan ha tre och de andra sex två.</p><div class=\"facit-matte\">\\[\\begin{gathered}7\\cdot2=14<15\\\\3+6\\cdot2=15\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst tre.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 7 veckodagarna är lådorna och de 15 personerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 personer på varje veckodag</p><div class=\"facit-matte\">\\[7\\cdot2=14\\]</div><p>Den 15:e personen gör att minst tre är födda på samma veckodag.</p></li><li><p class=\"facit-rubrik\">Kontrollera att det inte måste vara fler</p><p>En veckodag kan ha tre personer och de andra sex kan ha två.</p><div class=\"facit-matte\">\\[1\\cdot3+6\\cdot2=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst tre.</p></div>",
     "id": "1.508",
     "miniräknare": true,
     "geogebra": false,
@@ -31360,7 +31361,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka är lådorna och vilka är föremålen? Om n föremål läggs i k lådor hamnar minst \\(\\lceil n/k\\rceil\\) i någon låda.</p>",
+    "ledtrad": "<p>Hur många personer ryms om varje veckodag har högst två?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -38911,14 +38912,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "multiplikations- och additionsprincipen",
     "poang": "1/0/0",
-    "t": "<p>Hur många femsiffriga tal kan bildas med siffrorna 2, 4, 6, 8 och 9 om varje siffra ska användas exakt en gång?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Fem olika siffror ska ordnas på fem positioner.</p><div class=\"facit-arbete\"><p>Första positionen har 5 val, sedan 4, 3, 2 och 1.</p><div class=\"facit-matte\">\\[5\\cdot4\\cdot3\\cdot2\\cdot1=120\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 120</p></div></div>",
+    "t": "<p>Hur många fyrsiffriga tal kan bildas med siffrorna 3, 5, 7 och 8 om varje siffra ska användas exakt en gång?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje siffra används en gång, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot1=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 tal.</p></div>",
     "id": "1.575",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Multiplikations- och additionsprincipen",
     "svarstyp": "numeriskt",
-    "rättSvar": 120,
+    "rättSvar": 24,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -38927,7 +38928,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Alla fem siffror ska användas en gång, så antalet är \\(5!\\).</p>",
+    "ledtrad": "<p>Hur många siffror finns kvar att välja på till varje ny plats?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ],
@@ -38971,14 +38972,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "multiplikations- och additionsprincipen",
     "poang": "1/0/0",
-    "t": "<p>Hur många udda tresiffriga tal kan bildas av siffrorna 1, 2, 4 och 6 om varje siffra får användas högst en gång?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Ett udda tal måste sluta på en udda siffra.</p><div class=\"facit-arbete\"><p>Enda möjliga entalssiffran är 1. Hundratalet kan då väljas på 3 sätt och tiotalet på 2 sätt.</p><div class=\"facit-matte\">\\[1\\cdot3\\cdot2=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div></div>",
+    "t": "<p>Hur många jämna tresiffriga tal kan bildas av siffrorna 1, 2, 4 och 5 om varje siffra får användas högst en gång?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>Talet är jämnt när det slutar på 2 eller 4. Den sista siffran har alltså 2 val.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Sedan återstår 3 val till den första platsen och 2 val till den andra.</p><div class=\"facit-matte\">\\[2\\cdot3\\cdot2=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 tal.</p></div>",
     "id": "1.577",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Multiplikations- och additionsprincipen",
     "svarstyp": "numeriskt",
-    "rättSvar": 6,
+    "rättSvar": 12,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -38987,7 +38988,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ett udda tal måste sluta på en udda siffra. Hur många sådana finns? Fyll sedan de andra platserna.</p>",
+    "ledtrad": "<p>Vilken siffra avgör om ett tal är jämnt? Börja med den platsen.</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ],
@@ -39032,7 +39033,7 @@ window.BANKMATF1 = [
     "typ": "multiplikations- och additionsprincipen",
     "poang": "1/0/0",
     "t": "<p>Hur många koder med tre bokstäver kan bildas av alfabetets 29 bokstäver om ingen bokstav får upprepas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Antalet val minskar efter varje vald bokstav.</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[29\\cdot28\\cdot27=21\\,924\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 21924</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Ingen bokstav får upprepas, så antalet val minskar med 1 för varje bokstav.</p><div class=\"facit-matte\">\\[29\\cdot28\\cdot27=21\\,924\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 924 koder.</p></div>",
     "id": "1.579",
     "miniräknare": true,
     "geogebra": false,
@@ -39047,7 +39048,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Antalet val minskar med en för varje bokstav.</p>",
+    "ledtrad": "<p>Hur många bokstäver återstår när den första är vald?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ],
@@ -39062,7 +39063,7 @@ window.BANKMATF1 = [
     "typ": "multiplikations- och additionsprincipen",
     "poang": "1/0/0",
     "t": "<p>Ett anställningsnummer består av en av 26 bokstäver följd av tre siffror. Varje siffra väljs bland 0–9 och siffror får upprepas.</p><p>Hur många nummer är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Välj först bokstaven och därefter tre oberoende siffror.</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[26\\cdot10\\cdot10\\cdot10=26\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 26000</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstaven har 26 val och varje siffra har 10 val.</p><div class=\"facit-matte\">\\[26\\cdot10\\cdot10\\cdot10=26\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 000 nummer.</p></div>",
     "id": "1.580",
     "miniräknare": true,
     "geogebra": false,
@@ -39077,7 +39078,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p>",
+    "ledtrad": "<p>Hur många val finns för bokstaven och för varje siffra?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ],
@@ -39091,15 +39092,15 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "multiplikations- och additionsprincipen",
     "poang": "1/0/0",
-    "t": "<p>Ett företag vill märka 2844 skåp med en bokstav från A–Z följd av två siffror 00–99. Räcker märkningarna för att alla skåp ska få en unik kod?</p>",
+    "t": "<p>Ett bibliotek vill märka 1 500 hyllor med en bokstav från A–Z följd av två siffror 0–9. Räcker märkningarna för att alla hyllor ska få en egen kod?</p>",
     "kgInstruktion": "Svara ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Räkna först hur många olika märkningar som faktiskt finns.</p><div class=\"facit-arbete\"><p>Det finns \\(26\\cdot100=2600\\) märkningar. Eftersom \\(2600&lt;2844\\) räcker de inte.</p><p class=\"facit-svar\"><strong>Svar:</strong> nej</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstaven har 26 val och varje siffra har 10 val.</p><div class=\"facit-matte\">\\[26\\cdot10\\cdot10=2\\,600\\]</div></li><li><p class=\"facit-rubrik\">Jämför med antalet hyllor</p><div class=\"facit-matte\">\\[2\\,600\\gt1\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det finns 2 600 märkningar.</p></div>",
     "id": "1.581",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Multiplikations- och additionsprincipen",
     "svarstyp": "kort_text",
-    "rättSvar": "nej",
+    "rättSvar": "ja",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -39108,7 +39109,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Jämför antalet koder med antalet skåp.</p>",
+    "ledtrad": "<p>Hur många olika märkningar går det att göra? Jämför med antalet hyllor.</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ],
@@ -39153,7 +39154,7 @@ window.BANKMATF1 = [
     "typ": "multiplikations- och additionsprincipen",
     "poang": "1/0/0",
     "t": "<p>Ett sjusiffrigt telefonnummer får inte börja med 0 eller 1. Övriga sex siffror får vara 0–9. Siffrorna väljs bland 0–9 och får användas flera gånger. Hur många telefonnummer är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Första positionen har färre val än de övriga.</p><div class=\"facit-arbete\"><p>Första siffran har 8 val (2–9). Var och en av de sex återstående har 10 val.</p><div class=\"facit-matte\">\\[8\\cdot10^6=8\\,000\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8000000</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Den första siffran har 8 val. De sex andra platserna har 10 val var.</p><div class=\"facit-matte\">\\[8\\cdot10^6=8\\,000\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000 000 telefonnummer.</p></div>",
     "id": "1.583",
     "miniräknare": false,
     "geogebra": false,
@@ -39168,7 +39169,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Första siffran har 8 val.</p>",
+    "ledtrad": "<p>Hur många siffror är tillåtna på den första platsen?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ],
@@ -39183,7 +39184,7 @@ window.BANKMATF1 = [
     "typ": "multiplikations- och additionsprincipen",
     "poang": "1/0/0",
     "t": "<p>En kod består av 4 siffror. Första siffran får inte vara 0, men övriga får vara vilka siffror som helst. Siffrorna väljs bland 0–9 och får användas flera gånger. Hur många koder finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Första positionen och de tre övriga har olika antal val.</p><div class=\"facit-arbete\"><p>Första siffran: 9 val. Övriga tre: 10 val vardera.</p><div class=\"facit-matte\">\\[9\\cdot10^3=9000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 9000</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Den första siffran har 9 val. De tre andra platserna har 10 val var.</p><div class=\"facit-matte\">\\[9\\cdot10\\cdot10\\cdot10=9\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 000 koder.</p></div>",
     "id": "1.584",
     "miniräknare": false,
     "geogebra": false,
@@ -39198,7 +39199,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Första siffran har 9 val.</p>",
+    "ledtrad": "<p>Hur många siffror är tillåtna på den första platsen?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ],
@@ -39243,7 +39244,7 @@ window.BANKMATF1 = [
     "typ": "multiplikations- och additionsprincipen",
     "poang": "1/0/0",
     "t": "<p>En meny har 3 förrätter och 5 huvudrätter. Man väljer antingen en förrätt eller en huvudrätt, inte båda. Hur många val finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Här väljer man mellan två disjunkta kategorier, så additionsprincipen används.</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[3+5=8\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><p>Man väljer en förrätt eller en huvudrätt, inte båda.</p><div class=\"facit-matte\">\\[3+5=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 val.</p></div>",
     "id": "1.586",
     "miniräknare": false,
     "geogebra": false,
@@ -39258,7 +39259,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Man väljer antingen det ena eller det andra, så antalen ska adderas.</p>",
+    "ledtrad": "<p>Väljer man en rätt ur varje grupp eller bara en enda rätt?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ],
@@ -39273,7 +39274,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Hur många fyrsiffriga tal (1000–9999) innehåller minst en siffra 7?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna komplementet: fyrsiffriga tal utan någon sjua. Första siffran: 1–9 utom 7, alltså 8 val. Övriga tre siffror: 0–9 utom 7, alltså 9 val var. Utan sjua:</p><div class=\"facit-matte\">\\[8\\cdot9\\cdot9\\cdot9=5\\,832\\]</div><p>Totalt finns \\(9\\,000\\) fyrsiffriga tal. Med minst en sjua:</p><div class=\"facit-matte\">\\[9\\,000-5\\,832=3\\,168\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 3 168</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla fyrsiffriga tal</p><p>Den första siffran har 9 val och de andra har 10 val var.</p><div class=\"facit-matte\">\\[9\\cdot10\\cdot10\\cdot10=9\\,000\\]</div></li><li><p class=\"facit-rubrik\">Räkna talen utan siffran 7</p><p>Den första siffran har 8 val, eftersom 0 och 7 inte är tillåtna. De andra har 9 val var.</p><div class=\"facit-matte\">\\[8\\cdot9\\cdot9\\cdot9=5\\,832\\]</div></li><li><p class=\"facit-rubrik\">Resten innehåller minst en sjua</p><div class=\"facit-matte\">\\[9\\,000-5\\,832=3\\,168\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 168 tal.</p></div>",
     "familj": "Multiplikations- och additionsprincipen",
     "formaga": [
       "problemlösning",
@@ -39282,7 +39283,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>”Minst en” är ofta lättare att räkna via komplementet: hur många tal saknar sjua helt?</p>",
+    "ledtrad": "<p>Är det lättare att räkna talen som saknar siffran 7?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "numeriskt",
@@ -39320,7 +39321,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En dörrkod består av fyra bokstäver som väljs bland A, B, C, D, E och F. Samma bokstav får användas flera gånger.</p><p>Hur många av koderna börjar med BA?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>De två första bokstäverna är bestämda. De två sista kan väljas på 6 sätt var:</p><div class=\"facit-matte\">\\[6\\cdot6=36\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 36 koder</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>De två första bokstäverna är B och A. De två sista har 6 val var.</p><div class=\"facit-matte\">\\[1\\cdot1\\cdot6\\cdot6=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 koder.</p></div>",
     "familj": "Multiplikations- och additionsprincipen",
     "formaga": [
       "procedur",
@@ -39329,7 +39330,7 @@ window.BANKMATF1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Vilka positioner är redan bestämda, och hur många val finns för de övriga?</p>",
+    "ledtrad": "<p>Vilka platser är redan bestämda? Hur många val finns på de andra?</p>",
     "spel": true,
     "traningsniva": 1,
     "svarstyp": "numeriskt",
@@ -39344,7 +39345,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett café erbjuder antingen smörgås och dryck eller bulle och dryck. Det finns 4 smörgåsar, 3 bullar och 5 drycker.</p><p>Hur många olika erbjudanden kan man välja?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Smörgås och dryck:</p><div class=\"facit-matte\">\\[4\\cdot5=20\\]</div><p>Bulle och dryck:</p><div class=\"facit-matte\">\\[3\\cdot5=15\\]</div><p>Man väljer det ena eller det andra, så antalen adderas:</p><div class=\"facit-matte\">\\[20+15=35\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 35 erbjudanden</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[\\text{Smörgås och dryck:}\\quad4\\cdot5=20\\]</div><div class=\"facit-matte\">\\[\\text{Bulle och dryck:}\\quad3\\cdot5=15\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[20+15=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 erbjudanden.</p></div>",
     "familj": "Multiplikations- och additionsprincipen",
     "formaga": [
       "procedur",
@@ -39353,7 +39354,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Räkna varje sorts erbjudande för sig. Ska antalen sedan multipliceras eller adderas?</p>",
+    "ledtrad": "<p>Erbjudandena är av två olika slag. Hur många finns det av varje slag?</p>",
     "spel": true,
     "traningsniva": 2,
     "svarstyp": "numeriskt",
@@ -39460,7 +39461,7 @@ window.BANKMATF1 = [
     "typ": "två val per position",
     "poang": "2/0/0",
     "t": "<p>Ett försök har två möjliga utfall vid varje steg.</p><ol type=\"a\"><li>En familj har fyra barn. Hur många olika ordningar av pojkar och flickor finns det? (FFFP och FFPF räknas som olika.)</li><li>Ett formulär har 10 frågor som ska besvaras med JA eller NEJ. På hur många sätt kan formuläret fyllas i?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Varje barns position har två möjliga utfall. Fyra sådana val ska göras.</p><div class=\"facit-matte\">\\[2^4=16\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>För varje av de tio frågorna finns två alternativ. Alla kombinationer av svar är möjliga.</p><div class=\"facit-matte\">\\[2^{10}=1\\,024\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 024 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje barn är en pojke eller en flicka. Det ger 2 möjligheter för vart och ett av de fyra barnen.</p><div class=\"facit-matte\">\\[2\\cdot2\\cdot2\\cdot2=2^4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 ordningar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje fråga har 2 svar.</p><div class=\"facit-matte\">\\[2^{10}=1\\,024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 024 sätt.</p></div></div></div>",
     "id": "1.732",
     "miniräknare": true,
     "geogebra": false,
@@ -39494,7 +39495,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "En familj har fyra barn. Hur många olika ordningar av pojkar och flickor finns det? (FFFP och FFPF räknas som olika.)",
         "t": "<p>Ett försök har två möjliga utfall vid varje steg.</p><p>En familj har fyra barn. Hur många olika ordningar av pojkar och flickor finns det? (FFFP och FFPF räknas som olika.)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje barns position har två möjliga utfall. Fyra sådana val ska göras.</p><div class=\"facit-matte\">\\[2^4=16\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje barn är en pojke eller en flicka. Det ger 2 möjligheter för vart och ett av de fyra barnen.</p><div class=\"facit-matte\">\\[2\\cdot2\\cdot2\\cdot2=2^4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 ordningar.</p></div>",
         "ledtrad": "<p>Hur många möjligheter finns för varje barn?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -39504,14 +39505,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Ett formulär har 10 frågor som ska besvaras med JA eller NEJ. På hur många sätt kan formuläret fyllas i?",
         "t": "<p>Ett försök har två möjliga utfall vid varje steg.</p><p>Ett formulär har 10 frågor som ska besvaras med JA eller NEJ. På hur många sätt kan formuläret fyllas i?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>För varje av de tio frågorna finns två alternativ. Alla kombinationer av svar är möjliga.</p><div class=\"facit-matte\">\\[2^{10}=1\\,024\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1 024 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje fråga har 2 svar.</p><div class=\"facit-matte\">\\[2^{10}=1\\,024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 024 sätt.</p></div>",
         "ledtrad": "<p>Hur många svar finns för varje fråga?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Multiplicera antalet val i varje steg.</p>",
+    "ledtrad": "<p>Hur många möjligheter finns i varje steg? Hur många steg är det?</p>",
     "traningsniva": 1
   },
   {
@@ -39521,7 +39522,7 @@ window.BANKMATF1 = [
     "typ": "tal med och utan upprepning",
     "poang": "2/0/0",
     "t": "<p>Man bildar femsiffriga tal med siffrorna 2, 4, 6, 8 och 9.</p><ol type=\"a\"><li>Hur många tal kan bildas om varje siffra bara får användas en gång?</li><li>Hur många tal kan bildas om samma siffra får användas flera gånger?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>När en siffra har använts försvinner den från de återstående valen. Det finns 5, 4, 3, 2 och 1 val i följd.</p><div class=\"facit-matte\">\\[5!=120\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 120 tal</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Upprepning är tillåten, så varje av de fem positionerna har 5 val.</p><div class=\"facit-matte\">\\[5^5=3\\,125\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 3 125 tal</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje siffra används en gång, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[5\\cdot4\\cdot3\\cdot2\\cdot1=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 tal.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Siffrorna får upprepas, så det finns 5 val på varje plats.</p><div class=\"facit-matte\">\\[5\\cdot5\\cdot5\\cdot5\\cdot5=5^5=3\\,125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 125 tal.</p></div></div></div>",
     "id": "1.733",
     "miniräknare": true,
     "geogebra": false,
@@ -39555,7 +39556,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många tal kan bildas om varje siffra bara får användas en gång?",
         "t": "<p>Man bildar femsiffriga tal med siffrorna 2, 4, 6, 8 och 9.</p><p>Hur många tal kan bildas om varje siffra bara får användas en gång?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>När en siffra har använts försvinner den från de återstående valen. Det finns 5, 4, 3, 2 och 1 val i följd.</p><div class=\"facit-matte\">\\[5!=120\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 120 tal</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje siffra används en gång, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[5\\cdot4\\cdot3\\cdot2\\cdot1=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 tal.</p></div>",
         "ledtrad": "<p>Hur många siffror finns kvar till varje ny position?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -39565,14 +39566,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många tal kan bildas om samma siffra får användas flera gånger?",
         "t": "<p>Man bildar femsiffriga tal med siffrorna 2, 4, 6, 8 och 9.</p><p>Hur många tal kan bildas om samma siffra får användas flera gånger?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Upprepning är tillåten, så varje av de fem positionerna har 5 val.</p><div class=\"facit-matte\">\\[5^5=3\\,125\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 3 125 tal</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Siffrorna får upprepas, så det finns 5 val på varje plats.</p><div class=\"facit-matte\">\\[5\\cdot5\\cdot5\\cdot5\\cdot5=5^5=3\\,125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 125 tal.</p></div>",
         "ledtrad": "<p>Hur många val finns för varje position?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Utan upprepning minskar antalet val för varje siffra. Med upprepning har varje position 5 möjligheter.</p>",
+    "ledtrad": "<p>Hur många val finns på varje plats? Minskar antalet när en siffra har använts?</p>",
     "traningsniva": 1
   },
   {
@@ -39582,7 +39583,7 @@ window.BANKMATF1 = [
     "typ": "villkor på sista siffran",
     "poang": "1/0/0",
     "t": "<p>Hur många udda tresiffriga tal kan bildas av siffrorna 1, 2, 4 och 6 om varje siffra bara får användas en gång?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Talet är udda bara om sista siffran är 1: 1 val. Därefter 3 val för första och 2 för andra siffran:</p><div class=\"facit-matte\">\\[3\\cdot2\\cdot1=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 tal</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>Talet är udda när det slutar på 1. Den sista siffran har alltså 1 val.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Sedan återstår 3 val till den första platsen och 2 val till den andra.</p><div class=\"facit-matte\">\\[1\\cdot3\\cdot2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 tal.</p></div>",
     "id": "1.734",
     "miniräknare": true,
     "geogebra": false,
@@ -39596,7 +39597,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med den position som har ett villkor.</p>",
+    "ledtrad": "<p>Vilken siffra avgör om ett tal är udda? Börja med den platsen.</p>",
     "traningsniva": 2
   },
   {
@@ -39606,7 +39607,7 @@ window.BANKMATF1 = [
     "typ": "räcker koderna?",
     "poang": "1/0/0",
     "t": "<p>Ett företag ska märka 2 844 skåp. Varje skåp ska få en bokstav (A–Z, alltså 26 bokstäver) följd av två siffror.</p><p>Siffrorna väljs bland 0–9 och får användas flera gånger. Hur många olika märkningar finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-matte\">\\[26\\cdot10\\cdot10=2\\,600\\]</div><p>Det räcker alltså inte till 2 844 skåp.</p><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 märkningar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Bokstaven har 26 val och varje siffra har 10 val.</p><div class=\"facit-matte\">\\[26\\cdot10\\cdot10=2\\,600\\]</div><p>Märkningarna räcker alltså inte till 2 844 skåp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 märkningar.</p></div>",
     "id": "1.735",
     "miniräknare": true,
     "geogebra": false,
@@ -39620,7 +39621,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många val finns för bokstaven respektive varje siffra?</p>",
+    "ledtrad": "<p>Hur många val finns för bokstaven och för varje siffra?</p>",
     "traningsniva": 2
   },
   {
@@ -39653,7 +39654,7 @@ window.BANKMATF1 = [
     "typ": "koder med siffror och bokstäver",
     "poang": "2/0/0",
     "t": "<p>En kod består av tre tecken. Varje tecken är en siffra 0–9 eller en av alfabetets 29 bokstäver. Bokstäver och siffror får upprepas.</p><ol type=\"a\"><li>Hur många koder finns det om det första tecknet måste vara en bokstav?</li><li>Hur många koder finns det om det första tecknet inte får vara 0?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Första positionen har 29 bokstavsval. Varje övrig position har 29 + 10 = 39 val.</p><div class=\"facit-matte\">\\[29\\cdot39\\cdot39=44\\,109\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 44 109 koder</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla 39 tecken utom nollan är tillåtna först. På övriga positioner är alla 39 tillåtna.</p><div class=\"facit-matte\">\\[38\\cdot39\\cdot39=57\\,798\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 57 798 koder</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna antalet tecken</p><div class=\"facit-matte\">\\[10+29=39\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Det första tecknet är en av 29 bokstäver. De två andra har 39 val var.</p><div class=\"facit-matte\">\\[29\\cdot39\\cdot39=44\\,109\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44 109 koder.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Det första tecknet får vara alla tecken utom 0, alltså 38 val. De två andra har 39 val var.</p><div class=\"facit-matte\">\\[38\\cdot39\\cdot39=57\\,798\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 57 798 koder.</p></div></div></div>",
     "id": "1.737",
     "miniräknare": true,
     "geogebra": false,
@@ -39687,7 +39688,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många koder finns det om det första tecknet måste vara en bokstav?",
         "t": "<p>En kod består av tre tecken. Varje tecken är en siffra 0–9 eller en av alfabetets 29 bokstäver. Bokstäver och siffror får upprepas.</p><p>Hur många koder finns det om det första tecknet måste vara en bokstav?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Första positionen har 29 bokstavsval. Varje övrig position har 29 + 10 = 39 val.</p><div class=\"facit-matte\">\\[29\\cdot39\\cdot39=44\\,109\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 44 109 koder</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna antalet tecken</p><div class=\"facit-matte\">\\[10+29=39\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Det första tecknet är en av 29 bokstäver. De två andra har 39 val var.</p><div class=\"facit-matte\">\\[29\\cdot39\\cdot39=44\\,109\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44 109 koder.</p></div>",
         "ledtrad": "<p>Hur många tecken finns det totalt att välja bland?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -39697,14 +39698,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många koder finns det om det första tecknet inte får vara 0?",
         "t": "<p>En kod består av tre tecken. Varje tecken är en siffra 0–9 eller en av alfabetets 29 bokstäver. Bokstäver och siffror får upprepas.</p><p>Hur många koder finns det om det första tecknet inte får vara 0?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla 39 tecken utom nollan är tillåtna först. På övriga positioner är alla 39 tillåtna.</p><div class=\"facit-matte\">\\[38\\cdot39\\cdot39=57\\,798\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 57 798 koder</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna antalet tecken</p><div class=\"facit-matte\">\\[10+29=39\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Det första tecknet får vara alla tecken utom 0, alltså 38 val. De två andra har 39 val var.</p><div class=\"facit-matte\">\\[38\\cdot39\\cdot39=57\\,798\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 57 798 koder.</p></div>",
         "ledtrad": "<p>Hur många tecken är tillåtna först?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Det finns \\(10+29=39\\) tecken.</p>",
+    "ledtrad": "<p>Hur många olika tecken finns det sammanlagt?</p>",
     "traningsniva": 2
   },
   {
@@ -39714,7 +39715,7 @@ window.BANKMATF1 = [
     "typ": "registreringsskyltar",
     "poang": "2/0/0",
     "t": "<p>En registreringsskylt har tre bokstäver följda av tre siffror. Bortse från att vissa kombinationer inte används. Bokstäver och siffror får upprepas.</p><ol type=\"a\"><li>Hur många skyltar finns det om man använder 21 bokstäver?</li><li>Med 21 bokstäver vill man öka antalet skyltar genom att utöka skylten till fyra bokstäver följda av tre siffror. Hur många skyltar blir det?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Varje bokstavsposition har 21 val och varje sifferposition 10. Upprepning är tillåten.</p><div class=\"facit-matte\">\\[21^3\\cdot10^3=9\\,261\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 9 261 000 skyltar</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Den nya skylten har fyra bokstavspositioner och tre sifferpositioner. Multiplicera valen för de sju positionerna.</p><div class=\"facit-matte\">\\[21^4\\cdot10^3=194\\,481\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 194 481 000 skyltar</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje bokstav har 21 val och varje siffra har 10 val.</p><div class=\"facit-matte\">\\[21^3\\cdot10^3=9\\,261\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 261 000 skyltar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Nu är det fyra bokstäver och tre siffror.</p><div class=\"facit-matte\">\\[21^4\\cdot10^3=194\\,481\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 194 481 000 skyltar.</p></div></div></div>",
     "id": "1.738",
     "miniräknare": true,
     "geogebra": false,
@@ -39748,7 +39749,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många skyltar finns det om man använder 21 bokstäver?",
         "t": "<p>En registreringsskylt har tre bokstäver följda av tre siffror. Bortse från att vissa kombinationer inte används. Bokstäver och siffror får upprepas.</p><p>Hur många skyltar finns det om man använder 21 bokstäver?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje bokstavsposition har 21 val och varje sifferposition 10. Upprepning är tillåten.</p><div class=\"facit-matte\">\\[21^3\\cdot10^3=9\\,261\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 9 261 000 skyltar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje bokstav har 21 val och varje siffra har 10 val.</p><div class=\"facit-matte\">\\[21^3\\cdot10^3=9\\,261\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 261 000 skyltar.</p></div>",
         "ledtrad": "<p>Multiplicera antalet val för varje tecken.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -39758,14 +39759,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Med 21 bokstäver vill man öka antalet skyltar genom att utöka skylten till fyra bokstäver följda av tre siffror. Hur många skyltar blir det?",
         "t": "<p>En registreringsskylt har tre bokstäver följda av tre siffror. Bortse från att vissa kombinationer inte används. Bokstäver och siffror får upprepas.</p><p>Med 21 bokstäver vill man öka antalet skyltar genom att utöka skylten till fyra bokstäver följda av tre siffror. Hur många skyltar blir det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den nya skylten har fyra bokstavspositioner och tre sifferpositioner. Multiplicera valen för de sju positionerna.</p><div class=\"facit-matte\">\\[21^4\\cdot10^3=194\\,481\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 194 481 000 skyltar</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Nu är det fyra bokstäver och tre siffror.</p><div class=\"facit-matte\">\\[21^4\\cdot10^3=194\\,481\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 194 481 000 skyltar.</p></div>",
         "ledtrad": "<p>Nu finns fyra bokstäver och tre siffror.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Multiplikationsprincipen: multiplicera antalet val i varje steg. Jämför antalet bokstäver i de två fallen.</p>",
+    "ledtrad": "<p>Hur många val finns för varje bokstav och för varje siffra?</p>",
     "traningsniva": 2
   },
   {
@@ -39775,7 +39776,7 @@ window.BANKMATF1 = [
     "typ": "palindromer",
     "poang": "0/2/0",
     "t": "<p>En palindrom läses likadant framifrån och bakifrån, till exempel RATAR eller FFAFF.</p><p>Hur många palindromer med 5 bokstäver kan bildas med det svenska alfabetets 29 bokstäver?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>De tre första bokstäverna bestämmer hela ordet, eftersom bokstav 4 och 5 måste vara samma som bokstav 2 och 1.</p><div class=\"facit-matte\">\\[29^3=24\\,389\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 24 389 palindromer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De tre första bokstäverna bestämmer hela ordet</p><p>Den fjärde bokstaven är samma som den andra, och den femte är samma som den första.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[29\\cdot29\\cdot29\\cdot1\\cdot1=24\\,389\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 389 palindromer.</p></div>",
     "id": "1.741",
     "miniräknare": true,
     "geogebra": false,
@@ -39799,7 +39800,7 @@ window.BANKMATF1 = [
     "typ": "mynt i rad med två sidor",
     "poang": "2/1/0",
     "t": "<p>En enkrona, en tvåkrona, en femkrona och en tiokrona läggs i rad.</p><ol type=\"a\"><li>På hur många sätt kan mynten ordnas?</li><li>På hur många sätt kan mynten läggas om man även tar hänsyn till om de visar krona eller klave?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>De fyra mynten är olika. Välj vilket som ska ligga på första platsen, sedan nästa och så vidare.</p><div class=\"facit-matte\">\\[4!=24\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 24 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>För varje ordning av mynten kan varje mynt dessutom vändas på två sätt. Ordningen och vändningarna bestämmer tillsammans resultatet. Ordningen:</p><div class=\"facit-matte\">\\[4!=24\\]</div><p>Varje mynt kan ligga på 2 sätt:</p><div class=\"facit-matte\">\\[2^4=16\\]</div><div class=\"facit-matte\">\\[24\\cdot16=384\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 384 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Mynten är olika, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot1=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna sätten att ordna mynten</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot1=24\\]</div></li><li><p class=\"facit-rubrik\">Räkna sätten att vända mynten</p><p>Varje mynt visar krona eller klave.</p><div class=\"facit-matte\">\\[2\\cdot2\\cdot2\\cdot2=16\\]</div></li><li><p class=\"facit-rubrik\">Varje ordning kan kombineras med varje sätt att vända mynten</p><div class=\"facit-matte\">\\[24\\cdot16=384\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 384 sätt.</p></div></div></div>",
     "id": "1.743",
     "miniräknare": true,
     "geogebra": false,
@@ -39833,7 +39834,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan mynten ordnas?",
         "t": "<p>En enkrona, en tvåkrona, en femkrona och en tiokrona läggs i rad.</p><p>På hur många sätt kan mynten ordnas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>De fyra mynten är olika. Välj vilket som ska ligga på första platsen, sedan nästa och så vidare.</p><div class=\"facit-matte\">\\[4!=24\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 24 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Mynten är olika, så antalet val minskar med 1 för varje plats.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot1=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 sätt.</p></div>",
         "ledtrad": "<p>Mynten är olika.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -39843,14 +39844,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan mynten läggas om man även tar hänsyn till om de visar krona eller klave?",
         "t": "<p>En enkrona, en tvåkrona, en femkrona och en tiokrona läggs i rad.</p><p>På hur många sätt kan mynten läggas om man även tar hänsyn till om de visar krona eller klave?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>För varje ordning av mynten kan varje mynt dessutom vändas på två sätt. Ordningen och vändningarna bestämmer tillsammans resultatet. Ordningen:</p><div class=\"facit-matte\">\\[4!=24\\]</div><p>Varje mynt kan ligga på 2 sätt:</p><div class=\"facit-matte\">\\[2^4=16\\]</div><div class=\"facit-matte\">\\[24\\cdot16=384\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 384 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna sätten att ordna mynten</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot1=24\\]</div></li><li><p class=\"facit-rubrik\">Räkna sätten att vända mynten</p><p>Varje mynt visar krona eller klave.</p><div class=\"facit-matte\">\\[2\\cdot2\\cdot2\\cdot2=16\\]</div></li><li><p class=\"facit-rubrik\">Varje ordning kan kombineras med varje sätt att vända mynten</p><div class=\"facit-matte\">\\[24\\cdot16=384\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 384 sätt.</p></div>",
         "ledtrad": "<p>Varje mynt har två sidor.</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Mynten kan ordnas på \\(4!\\) sätt. Varje mynt kan dessutom ligga på 2 sätt.</p>",
+    "ledtrad": "<p>Hur många mynt finns kvar att välja på till varje ny plats?</p>",
     "traningsniva": 2
   },
   {
@@ -39860,7 +39861,7 @@ window.BANKMATF1 = [
     "typ": "resvägar fram och tillbaka",
     "poang": "2/1/0",
     "t": "<p>Mellan städerna A och B går fyra busslinjer och mellan B och C tre busslinjer.</p><ol type=\"a\"><li>På hur många sätt kan man resa från A till C via B?</li><li>På hur många sätt kan man resa från A till C via B och sedan tillbaka till A via B?</li><li>På hur många sätt kan man göra samma tur och retur om man inte får åka med samma busslinje två gånger?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Välj en av de fyra linjerna A–B och en av de tre linjerna B–C.</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 12 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Både utresa och hemresa kräver två linjeval. Alla val är fortfarande tillåtna på hemresan.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot3\\cdot4=144\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 144 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>På hemresan är utresans linje förbrukad på varje delsträcka. Därför återstår två linjer C–B och tre linjer B–A. A–B: 4, B–C: 3, C–B: 2 kvar, B–A: 3 kvar.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot3=72\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 72 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Välj en av 4 linjer från A till B och en av 3 linjer från B till C.</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Resan har fyra delsträckor: A–B, B–C, C–B och B–A.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot3\\cdot4=144\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 144 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>På hemresan är en linje redan använd på varje delsträcka. Då återstår 2 linjer från C till B och 3 linjer från B till A.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot3=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 sätt.</p></div></div></div>",
     "id": "1.744",
     "miniräknare": true,
     "geogebra": false,
@@ -39898,7 +39899,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan man resa från A till C via B?",
         "t": "<p>Mellan städerna A och B går fyra busslinjer och mellan B och C tre busslinjer.</p><p>På hur många sätt kan man resa från A till C via B?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Välj en av de fyra linjerna A–B och en av de tre linjerna B–C.</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 12 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Välj en av 4 linjer från A till B och en av 3 linjer från B till C.</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 sätt.</p></div>",
         "ledtrad": "<p>Välj linje för varje delsträcka.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -39908,7 +39909,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan man resa från A till C via B och sedan tillbaka till A via B?",
         "t": "<p>Mellan städerna A och B går fyra busslinjer och mellan B och C tre busslinjer.</p><p>På hur många sätt kan man resa från A till C via B och sedan tillbaka till A via B?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Både utresa och hemresa kräver två linjeval. Alla val är fortfarande tillåtna på hemresan.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot3\\cdot4=144\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 144 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Resan har fyra delsträckor: A–B, B–C, C–B och B–A.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot3\\cdot4=144\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 144 sätt.</p></div>",
         "ledtrad": "<p>Resan har fyra delsträckor.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -39918,14 +39919,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "På hur många sätt kan man göra samma tur och retur om man inte får åka med samma busslinje två gånger?",
         "t": "<p>Mellan städerna A och B går fyra busslinjer och mellan B och C tre busslinjer.</p><p>På hur många sätt kan man göra samma tur och retur om man inte får åka med samma busslinje två gånger?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>På hemresan är utresans linje förbrukad på varje delsträcka. Därför återstår två linjer C–B och tre linjer B–A. A–B: 4, B–C: 3, C–B: 2 kvar, B–A: 3 kvar.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot3=72\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 72 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>På hemresan är en linje redan använd på varje delsträcka. Då återstår 2 linjer från C till B och 3 linjer från B till A.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot3=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 sätt.</p></div>",
         "ledtrad": "<p>Hur många linjer återstår på varje sträcka på hemvägen?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Använd multiplikationsprincipen för varje delsträcka.</p>",
+    "ledtrad": "<p>Hur många linjer finns att välja på för varje delsträcka?</p>",
     "traningsniva": 3
   },
   {
@@ -39935,7 +39936,7 @@ window.BANKMATF1 = [
     "typ": "subtrahera förbjudna fall",
     "poang": "0/2/0",
     "t": "<p>Telefonnummer har sju siffror. De får inte börja på 0, och inte heller på 11, 90 eller 95.</p><p>Siffrorna väljs bland 0–9 och får användas flera gånger. Hur många telefonnummer finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Utan 0 först: \\(9\\cdot10^6\\). Nummer som börjar på 11, 90 eller 95: \\(3\\cdot10^5\\).</p><div class=\"facit-matte\">\\[9\\,000\\,000-300\\,000=8\\,700\\,000\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8 700 000 nummer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna alla nummer som inte börjar på 0</p><p>Den första siffran har 9 val. De sex andra har 10 val var.</p><div class=\"facit-matte\">\\[9\\cdot10^6=9\\,000\\,000\\]</div></li><li><p class=\"facit-rubrik\">Räkna de förbjudna numren</p><p>De två första siffrorna är 11, 90 eller 95. De fem andra har 10 val var.</p><div class=\"facit-matte\">\\[3\\cdot10^5=300\\,000\\]</div></li><li><p class=\"facit-rubrik\">Dra bort de förbjudna</p><div class=\"facit-matte\">\\[9\\,000\\,000-300\\,000=8\\,700\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 700 000 nummer.</p></div>",
     "id": "1.745",
     "miniräknare": true,
     "geogebra": false,
@@ -39949,7 +39950,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna alla nummer som inte börjar på 0 och dra bort de förbjudna början.</p>",
+    "ledtrad": "<p>Hur många nummer börjar inte på 0? Vilka av dem är också förbjudna?</p>",
     "traningsniva": 3
   },
   {
@@ -39959,7 +39960,7 @@ window.BANKMATF1 = [
     "typ": "additionsprincipen med två fall",
     "poang": "2/1/0",
     "t": "<p>En klass har 12 tjejer och 20 killar. En ordförande och en sekreterare ska väljas, och ingen får ha båda posterna.</p><ol type=\"a\"><li>På hur många sätt kan posterna tillsättas med en kille och en tjej?</li><li>På hur många sätt kan posterna tillsättas med två killar?</li><li>På hur många sätt kan posterna tillsättas utan villkor?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Skilj på vem som blir ordförande: en kille eller en tjej. Räkna de två disjunkta fallen och addera. Kille ordförande och tjej sekreterare:</p><div class=\"facit-matte\">\\[20\\cdot12=240\\]</div><p>Tvärtom:</p><div class=\"facit-matte\">\\[12\\cdot20=240\\]</div><div class=\"facit-matte\">\\[240+240=480\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 480 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Först väljs en av 20 killar. Därefter väljs sekreteraren bland de 19 som återstår.</p><div class=\"facit-matte\">\\[20\\cdot19=380\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 380 sätt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Först finns 32 kandidater, sedan 31. Posterna är olika och ingen får ha båda.</p><div class=\"facit-matte\">\\[32\\cdot31=992\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[480+380+132=992\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 992 sätt</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de två fallen med multiplikationsprincipen</p><div class=\"facit-matte\">\\[\\text{Kille ordförande, tjej sekreterare:}\\quad20\\cdot12=240\\]</div><div class=\"facit-matte\">\\[\\text{Tjej ordförande, kille sekreterare:}\\quad12\\cdot20=240\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[240+240=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Ordföranden är en av 20 killar. Sedan återstår 19 killar till posten som sekreterare.</p><div class=\"facit-matte\">\\[20\\cdot19=380\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 380 sätt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Klassen har \\(12+20=32\\) elever. När ordföranden är vald återstår 31.</p><div class=\"facit-matte\">\\[32\\cdot31=992\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 992 sätt.</p></div></div></div>",
     "id": "1.746",
     "miniräknare": true,
     "geogebra": false,
@@ -39998,7 +39999,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "På hur många sätt kan posterna tillsättas med en kille och en tjej?",
         "t": "<p>En klass har 12 tjejer och 20 killar. En ordförande och en sekreterare ska väljas, och ingen får ha båda posterna.</p><p>På hur många sätt kan posterna tillsättas med en kille och en tjej?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skilj på vem som blir ordförande: en kille eller en tjej. Räkna de två disjunkta fallen och addera. Kille ordförande och tjej sekreterare:</p><div class=\"facit-matte\">\\[20\\cdot12=240\\]</div><p>Tvärtom:</p><div class=\"facit-matte\">\\[12\\cdot20=240\\]</div><div class=\"facit-matte\">\\[240+240=480\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 480 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de två fallen med multiplikationsprincipen</p><div class=\"facit-matte\">\\[\\text{Kille ordförande, tjej sekreterare:}\\quad20\\cdot12=240\\]</div><div class=\"facit-matte\">\\[\\text{Tjej ordförande, kille sekreterare:}\\quad12\\cdot20=240\\]</div></li><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><div class=\"facit-matte\">\\[240+240=480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 sätt.</p></div>",
         "ledtrad": "<p>Vem är ordförande? Det finns två fall.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -40008,7 +40009,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "På hur många sätt kan posterna tillsättas med två killar?",
         "t": "<p>En klass har 12 tjejer och 20 killar. En ordförande och en sekreterare ska väljas, och ingen får ha båda posterna.</p><p>På hur många sätt kan posterna tillsättas med två killar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Först väljs en av 20 killar. Därefter väljs sekreteraren bland de 19 som återstår.</p><div class=\"facit-matte\">\\[20\\cdot19=380\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 380 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Ordföranden är en av 20 killar. Sedan återstår 19 killar till posten som sekreterare.</p><div class=\"facit-matte\">\\[20\\cdot19=380\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 380 sätt.</p></div>",
         "ledtrad": "<p>Posterna är olika, så ordningen spelar roll.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40018,14 +40019,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "På hur många sätt kan posterna tillsättas utan villkor?",
         "t": "<p>En klass har 12 tjejer och 20 killar. En ordförande och en sekreterare ska väljas, och ingen får ha båda posterna.</p><p>På hur många sätt kan posterna tillsättas utan villkor?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Först finns 32 kandidater, sedan 31. Posterna är olika och ingen får ha båda.</p><div class=\"facit-matte\">\\[32\\cdot31=992\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[480+380+132=992\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 992 sätt</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Klassen har \\(12+20=32\\) elever. När ordföranden är vald återstår 31.</p><div class=\"facit-matte\">\\[32\\cdot31=992\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 992 sätt.</p></div>",
         "ledtrad": "<p>Hur många elever finns det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Posterna är olika, så ordningen spelar roll.</p>",
+    "ledtrad": "<p>Posterna är olika. Hur många kan väljas till den första posten och hur många återstår till den andra?</p>",
     "traningsniva": 3
   },
   {
@@ -40059,7 +40060,7 @@ window.BANKMATF1 = [
     "typ": "poster med villkor",
     "poang": "1/1/0",
     "t": "<p>En klubb har 30 män och 20 kvinnor. Klubben ska välja ordförande, sekreterare och kassör. Sekreteraren ska vara en man och kassören en kvinna. Ingen person får ha flera poster.</p><p>På hur många sätt kan posterna tillsättas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sekreterare: 30. Kassör: 20. Ordförande: någon av de 48 andra.</p><div class=\"facit-matte\">\\[30\\cdot20\\cdot48=28\\,800\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 28 800 sätt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med posterna som har villkor</p><p>Sekreteraren är en av 30 män och kassören en av 20 kvinnor. Till posten som ordförande återstår \\(50-2=48\\) personer.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[30\\cdot20\\cdot48=28\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 800 sätt.</p></div>",
     "id": "1.748",
     "miniräknare": true,
     "geogebra": false,
@@ -40073,7 +40074,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tillsätt posterna med villkor först.</p>",
+    "ledtrad": "<p>Vilka poster har villkor? Börja med dem.</p>",
     "traningsniva": 3
   },
   {
@@ -40083,7 +40084,7 @@ window.BANKMATF1 = [
     "typ": "tresiffriga tal med villkor",
     "poang": "2/1/1",
     "t": "<p>Man bildar tresiffriga tal av siffrorna 2, 4, 5 och 7. Samma siffra får användas flera gånger.</p><ol type=\"a\"><li>Hur många av talen är mindre än 700?</li><li>Hur många av talen är jämna?</li><li>Hur många av talen är primtal?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Första siffran 2, 4 eller 5:</p><div class=\"facit-matte\">\\[3\\cdot4\\cdot4=48\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 48 tal</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Sista siffran 2 eller 4:</p><div class=\"facit-matte\">\\[4\\cdot4\\cdot2=32\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 32 tal</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Ett primtal kan inte sluta på 2, 4 eller 5, så sista siffran är 7. Det ger 16 kandidater. Prövning visar att 227, 257, 277, 457, 547, 557, 577, 727 och 757 är primtal (247 = 13·19, 427 = 7·61, 447 = 3·149, 477 = 9·53, 527 = 17·31, 747 = 9·83 och 777 = 7·111 är det inte).</p><p class=\"facit-svar\"><strong>Svar:</strong> 9 tal</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>Talet är mindre än 700 när den första siffran är 2, 4 eller 5.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[3\\cdot4\\cdot4=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 tal.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>Talet är jämnt när den sista siffran är 2 eller 4.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[4\\cdot4\\cdot2=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 tal.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den sista siffran</p><p>Tal som slutar på 2 eller 4 är delbara med 2, och tal som slutar på 5 är delbara med 5. Primtalen slutar därför på 7.</p><div class=\"facit-matte\">\\[4\\cdot4\\cdot1=16\\]</div></li><li><p class=\"facit-rubrik\">Pröva de 16 talen</p><table><tbody><tr><th>Inte primtal</th><th>Primtal</th></tr><tr><td>\\(247=13\\cdot19\\)</td><td>227, 257, 277</td></tr><tr><td>\\(427=7\\cdot61\\), \\(447=3\\cdot149\\), \\(477=9\\cdot53\\)</td><td>457</td></tr><tr><td>\\(527=17\\cdot31\\)</td><td>547, 557, 577</td></tr><tr><td>\\(747=9\\cdot83\\), \\(777=7\\cdot111\\)</td><td>727, 757</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 tal.</p></div></div></div>",
     "id": "1.751",
     "miniräknare": true,
     "geogebra": false,
@@ -40122,7 +40123,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många av talen är mindre än 700?",
         "t": "<p>Man bildar tresiffriga tal av siffrorna 2, 4, 5 och 7. Samma siffra får användas flera gånger.</p><p>Hur många av talen är mindre än 700?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Första siffran 2, 4 eller 5:</p><div class=\"facit-matte\">\\[3\\cdot4\\cdot4=48\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 48 tal</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>Talet är mindre än 700 när den första siffran är 2, 4 eller 5.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[3\\cdot4\\cdot4=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 tal.</p></div>",
         "ledtrad": "<p>Vilka siffror kan stå först?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40132,7 +40133,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många av talen är jämna?",
         "t": "<p>Man bildar tresiffriga tal av siffrorna 2, 4, 5 och 7. Samma siffra får användas flera gånger.</p><p>Hur många av talen är jämna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Sista siffran 2 eller 4:</p><div class=\"facit-matte\">\\[4\\cdot4\\cdot2=32\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 32 tal</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med platsen som har ett villkor</p><p>Talet är jämnt när den sista siffran är 2 eller 4.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[4\\cdot4\\cdot2=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 tal.</p></div>",
         "ledtrad": "<p>Vilken siffra avgör om ett tal är jämnt?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -40142,14 +40143,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur många av talen är primtal?",
         "t": "<p>Man bildar tresiffriga tal av siffrorna 2, 4, 5 och 7. Samma siffra får användas flera gånger.</p><p>Hur många av talen är primtal?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Ett primtal kan inte sluta på 2, 4 eller 5, så sista siffran är 7. Det ger 16 kandidater. Prövning visar att 227, 257, 277, 457, 547, 557, 577, 727 och 757 är primtal (247 = 13·19, 427 = 7·61, 447 = 3·149, 477 = 9·53, 527 = 17·31, 747 = 9·83 och 777 = 7·111 är det inte).</p><p class=\"facit-svar\"><strong>Svar:</strong> 9 tal</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den sista siffran</p><p>Tal som slutar på 2 eller 4 är delbara med 2, och tal som slutar på 5 är delbara med 5. Primtalen slutar därför på 7.</p><div class=\"facit-matte\">\\[4\\cdot4\\cdot1=16\\]</div></li><li><p class=\"facit-rubrik\">Pröva de 16 talen</p><table><tbody><tr><th>Inte primtal</th><th>Primtal</th></tr><tr><td>\\(247=13\\cdot19\\)</td><td>227, 257, 277</td></tr><tr><td>\\(427=7\\cdot61\\), \\(447=3\\cdot149\\), \\(477=9\\cdot53\\)</td><td>457</td></tr><tr><td>\\(527=17\\cdot31\\)</td><td>547, 557, 577</td></tr><tr><td>\\(747=9\\cdot83\\), \\(777=7\\cdot111\\)</td><td>727, 757</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 tal.</p></div>",
         "ledtrad": "<p>Vilken sista siffra är möjlig? Pröva sedan de kandidater som återstår.</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Börja med den position som har ett villkor.</p>",
+    "ledtrad": "<p>Vilken plats har ett villkor? Börja med den.</p>",
     "traningsniva": 4
   },
   {
@@ -46046,14 +46047,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "lådprincipen – garanterat antal",
     "poang": "1/0/0",
-    "t": "<p>Hur många kort måste minst dras ur en vanlig kortlek för att garantera minst 3 kort i samma färg (hjärter, ruter, spader eller klöver)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Fyra färger är lådorna.</p><p class=\"facit-metod\">Man kan dra högst 2 kort av varje färg utan att få tre i samma färg.</p><div class=\"facit-arbete\"><p>\\(4\\cdot2=8\\) kort kan dras utan tre lika färger. Nästa kort, nummer 9, tvingar fram tre i någon färg.</p><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div></div>",
+    "t": "<p>Hur många kort måste minst dras ur en vanlig kortlek för att garantera minst 5 kort i samma färg (hjärter, ruter, spader eller klöver)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 4 färgerna är lådorna och korten är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 4 kort i varje färg</p><div class=\"facit-matte\">\\[4\\cdot4=16\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[16+1=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 kort.</p></div>",
     "id": "1.610",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Använda lådprincipen",
     "svarstyp": "numeriskt",
-    "rättSvar": 9,
+    "rättSvar": 17,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -46062,7 +46063,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Identifiera lådorna. Beräkna det största antalet föremål som kan fördelas utan att den efterfrågade situationen uppstår, och lägg sedan till 1.</p>",
+    "ledtrad": "<p>Hur många kort kan du dra utan att få fem i samma färg?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -46073,14 +46074,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "lådprincipen – garanterat antal",
     "poang": "1/0/0",
-    "t": "<p>Hur många kort måste minst dras ur en vanlig kortlek för att garantera minst 3 kort av samma valör?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Det finns 13 valörer.</p><p class=\"facit-metod\">Man kan ha högst 2 kort av varje valör utan att få tre lika.</p><div class=\"facit-arbete\"><div class=\"facit-matte\">\\[13\\cdot2=26\\]</div><p>Kort nummer 27 ger minst tre av någon valör.</p><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div></div>",
+    "t": "<p>Hur många kort måste minst dras ur en vanlig kortlek för att garantera 4 kort av samma valör?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 13 valörerna är lådorna och korten är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 3 kort av varje valör</p><div class=\"facit-matte\">\\[13\\cdot3=39\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[39+1=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 kort.</p></div>",
     "id": "1.611",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Använda lådprincipen",
     "svarstyp": "numeriskt",
-    "rättSvar": 27,
+    "rättSvar": 40,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -46089,7 +46090,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Identifiera lådorna. Beräkna det största antalet föremål som kan fördelas utan att den efterfrågade situationen uppstår, och lägg sedan till 1.</p>",
+    "ledtrad": "<p>Hur många kort kan du dra utan att få fyra av samma valör?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -46101,7 +46102,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen – garanterat antal",
     "poang": "1/0/0",
     "t": "<p>Ett prov kan ge heltalspoäng från 0 till 30. Hur många elever behövs för att garantera att minst två får samma poäng?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Poängresultaten 0–30 ger 31 möjliga lådor.</p><div class=\"facit-arbete\"><p>Med 31 elever kan alla i princip få olika resultat. Elev nummer 32 tvingar fram en upprepning.</p><p class=\"facit-svar\"><strong>Svar:</strong> 32</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Det finns \\(30-0+1=31\\) möjliga resultat. De är lådorna och eleverna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 1 elev för varje resultat</p><div class=\"facit-matte\">\\[31\\cdot1=31\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[31+1=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 elever.</p></div>",
     "id": "1.612",
     "miniräknare": true,
     "geogebra": false,
@@ -46116,7 +46117,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Identifiera lådorna. Beräkna det största antalet föremål som kan fördelas utan att den efterfrågade situationen uppstår, och lägg sedan till 1.</p>",
+    "ledtrad": "<p>Hur många olika poängresultat finns det från 0 till 30?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -46127,14 +46128,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "lådprincipen – garanterat antal",
     "poang": "1/0/0",
-    "t": "<p>En enkät har 5 frågor med 3 svarsalternativ per fråga. Hur många elever behövs för att garantera att två elever har exakt samma svarsrad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Först räknar vi antalet möjliga svarsrader.</p><div class=\"facit-arbete\"><p>Det finns \\(3^5=243\\) möjliga svarsrader. Med 244 elever måste minst två ha samma rad.</p><p class=\"facit-svar\"><strong>Svar:</strong> 244</p></div></div>",
+    "t": "<p>På en pizzeria väljer varje kund en av 3 bottnar, en av 4 ostar och en av 6 toppingar. Hur många kunder behövs för att garantera att två kunder beställer exakt likadana pizzor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna lådorna med multiplikationsprincipen</p><p>De olika pizzorna är lådorna och kunderna är föremålen.</p><div class=\"facit-matte\">\\[3\\cdot4\\cdot6=72\\]</div></li><li><p class=\"facit-rubrik\">Räkna med högst 1 kund för varje pizza</p><div class=\"facit-matte\">\\[72\\cdot1=72\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[72+1=73\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 73 kunder.</p></div>",
     "id": "1.613",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Använda lådprincipen",
     "svarstyp": "numeriskt",
-    "rättSvar": 244,
+    "rättSvar": 73,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -46143,7 +46144,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Identifiera lådorna. Beräkna det största antalet föremål som kan fördelas utan att den efterfrågade situationen uppstår, och lägg sedan till 1.</p>",
+    "ledtrad": "<p>Hur många olika pizzor går det att beställa?</p>",
     "omrTidigare": [
       "kombinatoriska_principer"
     ]
@@ -46155,7 +46156,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Man väljer olika tal ur mängden \\(\\{1,2,3,\\dots,20\\}\\).</p><p>Hur många tal måste man minst välja för att vara säker på att två av de valda talen har summan 21?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dela upp talen i tio par med summan 21: \\(\\{1,20\\}, \\{2,19\\}, \\dots, \\{10,11\\}\\). Paren är lådorna. Man kan välja 10 tal utan att få summan 21, nämligen ett tal ur varje par, till exempel 1, 2, …, 10. Med 11 tal måste två hamna i samma par enligt lådprincipen. Deras summa är 21.</p><p class=\"facit-svar\"><strong>Svar:</strong> 11 tal</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Dela in talen i par med summan 21.</p><div class=\"facit-matte\">\\[(1, 20),\\ (2, 19),\\ \\ldots,\\ (10, 11)\\]</div><p>De 10 paren är lådorna och de valda talen är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 1 tal ur varje par</p><div class=\"facit-matte\">\\[10\\cdot1=10\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[10+1=11\\]</div><p>Då kommer två tal från samma par, och deras summa är 21.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 tal.</p></div>",
     "familj": "Använda lådprincipen",
     "formaga": [
       "problemlösning",
@@ -46164,7 +46165,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Vilka par av tal har summan 21? Låt varje par vara en låda.</p>",
+    "ledtrad": "<p>Vilka par av tal har summan 21? Hur många tal kan du välja utan att få med ett helt par?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "numeriskt",
@@ -46179,7 +46180,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många elever måste minst gå på en skola för att man säkert ska veta att minst fem av dem fyller år samma månad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Månaderna är 12 lådor. Med 4 elever per månad får \\(4\\cdot12=48\\) elever plats utan att någon månad har fem. Elev nummer 49 måste hamna i en månad som redan har fyra.</p><p class=\"facit-svar\"><strong>Svar:</strong> 49 elever</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 12 månaderna är lådorna och eleverna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 4 elever i varje månad</p><div class=\"facit-matte\">\\[12\\cdot4=48\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[48+1=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49 elever.</p></div>",
     "familj": "Använda lådprincipen",
     "formaga": [
       "procedur",
@@ -46188,7 +46189,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Hur många elever kan det som mest finnas om ingen månad har fem? Lägg sedan till en.</p>",
+    "ledtrad": "<p>Hur många elever kan det finnas utan att fem fyller år i samma månad?</p>",
     "spel": true,
     "traningsniva": 1,
     "svarstyp": "numeriskt",
@@ -46203,7 +46204,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en godisskål ligger 6 gröna och 9 gula karameller. Du tar karameller utan att titta.</p><p>Hur många karameller måste du minst ta för att säkert få två av samma färg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Färgerna är 2 lådor. Med 2 karameller kan du ha en av varje färg. Den tredje måste ha samma färg som någon av dem.</p><p class=\"facit-svar\"><strong>Svar:</strong> 3 karameller</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 2 färgerna är lådorna och karamellerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 1 karamell av varje färg</p><div class=\"facit-matte\">\\[2\\cdot1=2\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[2+1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 karameller.</p></div>",
     "familj": "Använda lådprincipen",
     "formaga": [
       "begrepp"
@@ -46211,7 +46212,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Vilket är det sämsta som kan hända med två karameller?</p>",
+    "ledtrad": "<p>Vad är det sämsta som kan hända med de första karamellerna?</p>",
     "spel": true,
     "traningsniva": 1,
     "svarstyp": "numeriskt",
@@ -46226,7 +46227,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en godisskål ligger 6 gröna och 9 gula karameller. Du tar karameller utan att titta.</p><p>Hur många karameller måste du minst ta för att säkert få två gula?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>I värsta fall tar du först alla 6 gröna. Därefter är alla som är kvar gula, så två till ger två gula.</p><div class=\"facit-matte\">\\[6+2=8\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 8 karameller</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>I värsta fall tar du först alla 6 gröna karameller.</p></li><li><p class=\"facit-rubrik\">Sedan är alla karameller gula</p><p>Du behöver ta två till.</p><div class=\"facit-matte\">\\[6+2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 karameller.</p></div>",
     "familj": "Använda lådprincipen",
     "formaga": [
       "begrepp",
@@ -46235,7 +46236,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Tänk på det sämsta fallet: vad händer om du får alla gröna först?</p>",
+    "ledtrad": "<p>Vad är det sämsta som kan hända innan du får någon gul karamell?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "numeriskt",
@@ -46250,7 +46251,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett cykellås har en kod med fyra siffror, men hjulen har bara siffrorna 1–6.</p><p>Hur många personer måste minst välja en kod för att man säkert ska veta att två har valt samma kod?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Antalet möjliga koder är</p><div class=\"facit-matte\">\\[6^4=1\\,296\\]</div><p>Det är lådorna. 1 296 personer kan välja olika koder. Med en person till måste två ha samma kod.</p><p class=\"facit-svar\"><strong>Svar:</strong> 1 297 personer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna lådorna med multiplikationsprincipen</p><p>Koderna är lådorna och personerna är föremålen. Varje hjul har 6 val.</p><div class=\"facit-matte\">\\[6\\cdot6\\cdot6\\cdot6=6^4=1\\,296\\]</div></li><li><p class=\"facit-rubrik\">Räkna med högst 1 person för varje kod</p><div class=\"facit-matte\">\\[1\\,296\\cdot1=1\\,296\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[1\\,296+1=1\\,297\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 297 personer.</p></div>",
     "familj": "Använda lådprincipen",
     "formaga": [
       "procedur",
@@ -46259,7 +46260,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Räkna först hur många olika koder som finns.</p>",
+    "ledtrad": "<p>Hur många olika koder går det att välja?</p>",
     "spel": true,
     "traningsniva": 2,
     "svarstyp": "numeriskt",
@@ -46274,7 +46275,7 @@ window.BANKMATF1 = [
     "typ": "värsta fallet med färger",
     "poang": "3/2/0",
     "t": "<p>En kartong innehåller 5 röda, 10 svarta och 7 vita t-tröjor. Du tar tröjor utan att se färgen.</p><ol type=\"a\"><li>Hur många tröjor måste du minst ta för att säkert få två av samma färg?</li><li>Hur många tröjor måste du minst ta för att säkert få två vita?</li><li>Hur många tröjor måste du minst ta för att säkert få sju vita?</li><li>Hur många tröjor måste du minst ta för att säkert få sex av samma färg?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Med tre färger kan du få en av varje. Den fjärde tröjan ger ett par.</p><p class=\"facit-svar\"><strong>Svar:</strong> 4 tröjor</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>I värsta fall tar du först alla 15 röda och svarta. Sedan behövs två till:</p><div class=\"facit-matte\">\\[15+2=17\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 17 tröjor</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Alla 15 röda och svarta först, sedan alla 7 vita:</p><div class=\"facit-matte\">\\[15+7=22\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 22 tröjor</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Röda finns bara 5, så i värsta fall tar du alla röda plus 5 svarta och 5 vita utan att ha sex av någon färg:</p><div class=\"facit-matte\">\\[5+5+5=15\\]</div><p>Nästa tröja är svart eller vit och ger sex av samma färg.</p><p class=\"facit-svar\"><strong>Svar:</strong> 16 tröjor</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>Du kan ta en röd, en svart och en vit utan att få två av samma färg.</p><div class=\"facit-matte\">\\[1+1+1=3\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[3+1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 tröjor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>I värsta fall tar du först alla röda och svarta tröjor.</p><div class=\"facit-matte\">\\[5+10=15\\]</div></li><li><p class=\"facit-rubrik\">Sedan är alla tröjor vita</p><p>Du behöver ta två till.</p><div class=\"facit-matte\">\\[15+2=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 tröjor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>I värsta fall tar du först alla röda och svarta tröjor.</p><div class=\"facit-matte\">\\[5+10=15\\]</div></li><li><p class=\"facit-rubrik\">Sedan är alla tröjor vita</p><p>Du behöver ta sju till.</p><div class=\"facit-matte\">\\[15+7=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 tröjor.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>Det finns bara 5 röda tröjor. I värsta fall tar du dem och 5 av varje annan färg.</p><div class=\"facit-matte\">\\[5+5+5=15\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><p>Nästa tröja är svart eller vit och blir den sjätte av sin färg.</p><div class=\"facit-matte\">\\[15+1=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 tröjor.</p></div></div></div>",
     "id": "1.776",
     "miniräknare": true,
     "geogebra": false,
@@ -46317,7 +46318,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många tröjor måste du minst ta för att säkert få två av samma färg?",
         "t": "<p>En kartong innehåller 5 röda, 10 svarta och 7 vita t-tröjor. Du tar tröjor utan att se färgen.</p><p>Hur många tröjor måste du minst ta för att säkert få två av samma färg?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Med tre färger kan du få en av varje. Den fjärde tröjan ger ett par.</p><p class=\"facit-svar\"><strong>Svar:</strong> 4 tröjor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>Du kan ta en röd, en svart och en vit utan att få två av samma färg.</p><div class=\"facit-matte\">\\[1+1+1=3\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[3+1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 tröjor.</p></div>",
         "ledtrad": "<p>Hur många tröjor kan du ta utan att få två av samma färg?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46327,7 +46328,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många tröjor måste du minst ta för att säkert få två vita?",
         "t": "<p>En kartong innehåller 5 röda, 10 svarta och 7 vita t-tröjor. Du tar tröjor utan att se färgen.</p><p>Hur många tröjor måste du minst ta för att säkert få två vita?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>I värsta fall tar du först alla 15 röda och svarta. Sedan behövs två till:</p><div class=\"facit-matte\">\\[15+2=17\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 17 tröjor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>I värsta fall tar du först alla röda och svarta tröjor.</p><div class=\"facit-matte\">\\[5+10=15\\]</div></li><li><p class=\"facit-rubrik\">Sedan är alla tröjor vita</p><p>Du behöver ta två till.</p><div class=\"facit-matte\">\\[15+2=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 tröjor.</p></div>",
         "ledtrad": "<p>Tänk på det värsta som kan hända innan du får någon vit tröja.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46337,7 +46338,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Hur många tröjor måste du minst ta för att säkert få sju vita?",
         "t": "<p>En kartong innehåller 5 röda, 10 svarta och 7 vita t-tröjor. Du tar tröjor utan att se färgen.</p><p>Hur många tröjor måste du minst ta för att säkert få sju vita?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Alla 15 röda och svarta först, sedan alla 7 vita:</p><div class=\"facit-matte\">\\[15+7=22\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 22 tröjor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>I värsta fall tar du först alla röda och svarta tröjor.</p><div class=\"facit-matte\">\\[5+10=15\\]</div></li><li><p class=\"facit-rubrik\">Sedan är alla tröjor vita</p><p>Du behöver ta sju till.</p><div class=\"facit-matte\">\\[15+7=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 tröjor.</p></div>",
         "ledtrad": "<p>Vilka tröjor kan du råka ta innan de vita?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46347,14 +46348,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Hur många tröjor måste du minst ta för att säkert få sex av samma färg?",
         "t": "<p>En kartong innehåller 5 röda, 10 svarta och 7 vita t-tröjor. Du tar tröjor utan att se färgen.</p><p>Hur många tröjor måste du minst ta för att säkert få sex av samma färg?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Röda finns bara 5, så i värsta fall tar du alla röda plus 5 svarta och 5 vita utan att ha sex av någon färg:</p><div class=\"facit-matte\">\\[5+5+5=15\\]</div><p>Nästa tröja är svart eller vit och ger sex av samma färg.</p><p class=\"facit-svar\"><strong>Svar:</strong> 16 tröjor</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna på det värsta fallet</p><p>Det finns bara 5 röda tröjor. I värsta fall tar du dem och 5 av varje annan färg.</p><div class=\"facit-matte\">\\[5+5+5=15\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><p>Nästa tröja är svart eller vit och blir den sjätte av sin färg.</p><div class=\"facit-matte\">\\[15+1=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 tröjor.</p></div>",
         "ledtrad": "<p>Hur många av varje färg kan du ha utan att ha sex av någon? Tänk på att det bara finns fem röda.</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Leta efter det värsta fallet.</p>",
+    "ledtrad": "<p>Vad är det sämsta som kan hända innan du får de tröjor du vill ha?</p>",
     "traningsniva": 4
   },
   {
@@ -46364,7 +46365,7 @@ window.BANKMATF1 = [
     "typ": "generaliserade lådprincipen med födelsedagar",
     "poang": "1/0/0",
     "t": "<p>Hur många människor måste minst finnas i en sal för att man säkert ska veta att minst tre av dem fyller år samma dag? Antag att det finns 366 möjliga födelsedagar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lådor: 366 dagar. Med två personer per dag ryms \\(2\\cdot366=732\\) utan att någon dag har tre. Person nummer 733 ger tre på någon dag.</p><p class=\"facit-svar\"><strong>Svar:</strong> 733 personer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 366 dagarna är lådorna och personerna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 personer på varje dag</p><div class=\"facit-matte\">\\[366\\cdot2=732\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[732+1=733\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 733 personer.</p></div>",
     "id": "1.777",
     "miniräknare": true,
     "geogebra": false,
@@ -46378,7 +46379,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många personer kan det finnas utan att någon dag har tre födelsedagar?</p>",
+    "ledtrad": "<p>Hur många personer kan det finnas utan att tre fyller år samma dag?</p>",
     "traningsniva": 2
   },
   {
@@ -46388,7 +46389,7 @@ window.BANKMATF1 = [
     "typ": "lådprincipen med kortlek",
     "poang": "2/0/0",
     "t": "<p>Du drar kort ur en vanlig kortlek med 52 kort: fyra färger med 13 valörer i varje.</p><ol type=\"a\"><li>Hur många kort måste du minst dra för att säkert få tre kort i samma färg?</li><li>Hur många kort måste du minst dra för att säkert få tre kort i samma valör?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Lådor: 4 färger. Med två kort i varje färg har du 8 kort utan tre i samma färg. Det nionde ger tre.</p><p class=\"facit-svar\"><strong>Svar:</strong> 9 kort</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Lådor: 13 valörer. \\(2\\cdot13=26\\) kort kan dras utan tre i samma valör. Det 27:e ger tre.</p><p class=\"facit-svar\"><strong>Svar:</strong> 27 kort</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 4 färgerna är lådorna och korten är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 kort i varje färg</p><div class=\"facit-matte\">\\[4\\cdot2=8\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[8+1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 kort.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 13 valörerna är lådorna och korten är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 kort av varje valör</p><div class=\"facit-matte\">\\[13\\cdot2=26\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[26+1=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 kort.</p></div></div></div>",
     "id": "1.778",
     "miniräknare": true,
     "geogebra": false,
@@ -46423,7 +46424,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Hur många kort måste du minst dra för att säkert få tre kort i samma färg?",
         "t": "<p>Du drar kort ur en vanlig kortlek med 52 kort: fyra färger med 13 valörer i varje.</p><p>Hur många kort måste du minst dra för att säkert få tre kort i samma färg?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lådor: 4 färger. Med två kort i varje färg har du 8 kort utan tre i samma färg. Det nionde ger tre.</p><p class=\"facit-svar\"><strong>Svar:</strong> 9 kort</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 4 färgerna är lådorna och korten är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 kort i varje färg</p><div class=\"facit-matte\">\\[4\\cdot2=8\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[8+1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 kort.</p></div>",
         "ledtrad": "<p>Vilka är lådorna? Hur många kort kan du ha utan tre i samma låda?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46433,14 +46434,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många kort måste du minst dra för att säkert få tre kort i samma valör?",
         "t": "<p>Du drar kort ur en vanlig kortlek med 52 kort: fyra färger med 13 valörer i varje.</p><p>Hur många kort måste du minst dra för att säkert få tre kort i samma valör?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lådor: 13 valörer. \\(2\\cdot13=26\\) kort kan dras utan tre i samma valör. Det 27:e ger tre.</p><p class=\"facit-svar\"><strong>Svar:</strong> 27 kort</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>De 13 valörerna är lådorna och korten är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 2 kort av varje valör</p><div class=\"facit-matte\">\\[13\\cdot2=26\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[26+1=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 kort.</p></div>",
         "ledtrad": "<p>Nu är valörerna lådorna.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Bestäm vad som är lådor och vad som är föremål.</p>",
+    "ledtrad": "<p>Vilka är lådorna när det gäller färger? Och när det gäller valörer?</p>",
     "traningsniva": 2
   },
   {
@@ -46450,7 +46451,7 @@ window.BANKMATF1 = [
     "typ": "lådor som antal svarsmönster",
     "poang": "0/2/0",
     "t": "<p>En enkät har 5 flervalsfrågor med 3 svarsalternativ vardera. Alla svarar på alla frågor med exakt ett alternativ.</p><p>Hur många personer måste minst svara för att man säkert ska veta att två har svarat exakt likadant?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Antalet möjliga svarsmönster är</p><div class=\"facit-matte\">\\[3^5=243\\]</div><p>Det är lådorna. 243 personer kan svara olika, så det krävs 244.</p><p class=\"facit-svar\"><strong>Svar:</strong> 244 personer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna lådorna med multiplikationsprincipen</p><p>Svarsmönstren är lådorna och personerna är föremålen. Varje fråga har 3 val.</p><div class=\"facit-matte\">\\[3\\cdot3\\cdot3\\cdot3\\cdot3=3^5=243\\]</div></li><li><p class=\"facit-rubrik\">Räkna med högst 1 person för varje svarsmönster</p><div class=\"facit-matte\">\\[243\\cdot1=243\\]</div></li><li><p class=\"facit-rubrik\">Lägg till ett föremål</p><div class=\"facit-matte\">\\[243+1=244\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 244 personer.</p></div>",
     "id": "1.779",
     "miniräknare": true,
     "geogebra": false,
@@ -46474,7 +46475,7 @@ window.BANKMATF1 = [
     "typ": "lådor som heltalsvikter",
     "poang": "0/2/0",
     "t": "<p>250 tomater väger var och en ett helt antal gram mellan 75 g och 110 g, med båda ändpunkterna inräknade.</p><p>Hur många tomater kan du säkert säga har samma vikt? Ange det största antal som alltid är garanterat.</p>",
-    "s": "<div class=\"facit-v2\"><p>Det finns 110 − 75 + 1 = 36 möjliga vikter. Om varje vikt förekom högst sex gånger skulle det bara finnas 216 tomater. Minst sju har alltså samma vikt. Fler kan inte garanteras: 34 vikter kan förekomma sju gånger och två vikter sex gånger.</p><div class=\"facit-matte\">\\[\\begin{gathered}36\\cdot6=216<250\\\\34\\cdot7+2\\cdot6=250\\end{gathered}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Minst sju tomater.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lådorna och föremålen</p><p>Det finns \\(110-75+1=36\\) möjliga vikter. De är lådorna och de 250 tomaterna är föremålen.</p></li><li><p class=\"facit-rubrik\">Räkna med högst 6 tomater för varje vikt</p><div class=\"facit-matte\">\\[36\\cdot6=216\\]</div><p>Det räcker inte till 250 tomater. Minst sju tomater har därför samma vikt.</p></li><li><p class=\"facit-rubrik\">Kontrollera att det inte måste vara fler</p><p>Med sju tomater för varje vikt ryms alla 250.</p><div class=\"facit-matte\">\\[36\\cdot7=252\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst sju tomater.</p></div>",
     "id": "1.780",
     "miniräknare": true,
     "geogebra": false,
@@ -46488,7 +46489,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många olika vikter är möjliga? Dela 250 med det antalet.</p>",
+    "ledtrad": "<p>Hur många olika vikter är möjliga? Hur många tomater ryms om varje vikt förekommer högst sex gånger?</p>",
     "traningsniva": 3
   },
   {
@@ -51532,8 +51533,8 @@ window.BANKMATF1 = [
     "typ": "välja metod när kodtecken får upprepas",
     "t": "<p>En kod har två platser. På varje plats får siffran vara 1, 2 eller 3. Samma siffra får användas på båda platserna. Vilket uttryck räknar antalet koder?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2\"><p>Det finns tre val på varje plats. Det första valet tar inte bort något val på den andra platsen.</p><div class=\"facit-matte\">\\[3\\cdot3=9\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket \\(3^2\\).</p></div>",
-    "ledtrad": "<p>Hur många val finns kvar på den andra platsen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Siffrorna får upprepas, så det finns 3 val på båda platserna.</p><div class=\"facit-matte\">\\[3\\cdot3=3^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket \\(3^2\\).</p></div>",
+    "ledtrad": "<p>Hur många val finns kvar på den andra platsen när den första siffran är vald?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "formaga": [
@@ -51578,7 +51579,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "typ": "koder utan upprepade siffror",
     "t": "<p>En kod har två platser och använder siffrorna 1, 2 och 3. De två siffrorna måste vara olika. Hur många koder finns? Koderna 12 och 21 räknas som olika.</p>",
-    "s": "<div class=\"facit-v2\"><p>Det finns tre val på första platsen. Den siffran får inte användas igen, så det finns två val på den andra platsen.</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 koder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Siffrorna är olika, så den andra platsen har ett val mindre.</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 koder.</p></div>",
     "ledtrad": "<p>Hur många siffror återstår efter det första valet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -51605,7 +51606,7 @@ window.BANKMATF1 = [
     "typ": "välja additionsprincipen för ett enda val",
     "t": "<p>En kiosk säljer tre sorters juice och två sorters vatten. Du ska välja en enda dryck. Vilket uttryck räknar dina olika val?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2\"><p>Du väljer antingen en juice eller ett vatten, inte båda. De två grupperna av val ska därför läggas ihop.</p><div class=\"facit-matte\">\\[3+2=5\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket \\(3+2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsprincipen: addera antalen när bara ett av fallen väljs</p><p>Du väljer en juice eller ett vatten, inte båda.</p><div class=\"facit-matte\">\\[3+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uttrycket \\(3+2\\).</p></div>",
     "ledtrad": "<p>Gör du ett enda val eller ett val ur varje grupp?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -51651,8 +51652,8 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "typ": "hitta felaktig addition i valtabell",
     "t": "<p>Du väljer ett av tre bröd A, B och C och ett av två pålägg X och Y. Alla kombinationer går att välja. Ella räknar 3 + 2 = 5 smörgåsar. Hur många olika smörgåsar finns egentligen?</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"290\" viewBox=\"0 0 460 290\" role=\"img\" aria-label=\"En valtabell med tre brödsorter A, B, C och två pålägg X, Y.\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"288\" fill=\"white\"/><g font-family=\"Arial, sans-serif\"><text x=\"230\" y=\"22\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">Pålägg</text><text x=\"40\" y=\"22\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">Bröd</text><text x=\"160\" y=\"48\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">X</text><text x=\"300\" y=\"48\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">Y</text><rect x=\"90\" y=\"65\" width=\"280\" height=\"150\" fill=\"none\" stroke=\"#172033\" stroke-width=\"2\"/><line x1=\"230\" y1=\"65\" x2=\"230\" y2=\"215\" stroke=\"#172033\" stroke-width=\"2\"/><line x1=\"90\" y1=\"115\" x2=\"370\" y2=\"115\" stroke=\"#172033\" stroke-width=\"2\"/><line x1=\"90\" y1=\"165\" x2=\"370\" y2=\"165\" stroke=\"#172033\" stroke-width=\"2\"/><text x=\"50\" y=\"96\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">A</text><text x=\"160\" y=\"96\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">AX</text><text x=\"300\" y=\"96\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">AY</text><text x=\"50\" y=\"146\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">B</text><text x=\"160\" y=\"146\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">BX</text><text x=\"300\" y=\"146\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">BY</text><text x=\"50\" y=\"196\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">C</text><text x=\"160\" y=\"196\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">CX</text><text x=\"300\" y=\"196\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172033\">CY</text></g></svg></div>",
-    "s": "<div class=\"facit-v2\"><p>Varje bröd kan kombineras med båda påläggen. Tabellen visar två val för var och en av de tre brödsorterna.</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 6 smörgåsar.</p></div>",
-    "ledtrad": "<p>Räkna ett påläggsval för varje brödsort.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Varje bröd kan kombineras med båda påläggen.</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div><p>Ella adderade antalen. Då räknar man val av ett bröd eller ett pålägg, inte båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 smörgåsar.</p></div>",
+    "ledtrad": "<p>Hur många smörgåsar kan du göra med bröd A?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "formaga": [
@@ -51704,8 +51705,8 @@ window.BANKMATF1 = [
     "typ": "förklara skillnaden mellan kod och grupp",
     "t": "<p>En tvåbokstavskod byggs med A och B. Bokstäver får upprepas. Oscar räknar AA, AB och BB, men säger att BA redan räknats som AB. Vilken förklaring visar felet?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2\"><p>I en kod spelar platsen roll. AB och BA är därför olika koder. Alla fyra koder är AA, AB, BA och BB.</p><p class=\"facit-svar\"><strong>Svar:</strong> AB och BA är olika eftersom bokstäverna står på olika platser.</p></div>",
-    "ledtrad": "<p>Jämför första bokstaven i AB med första bokstaven i BA.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en kod har varje plats sin betydelse</p><p>AB och BA har olika bokstav på den första platsen. De är därför olika koder.</p></li><li><p class=\"facit-rubrik\">Kontrollera med multiplikationsprincipen</p><div class=\"facit-matte\">\\[2\\cdot2=4\\]</div><p>De fyra koderna är AA, AB, BA och BB.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> AB och BA är olika eftersom bokstäverna står på olika platser.</p></div>",
+    "ledtrad": "<p>Jämför den första bokstaven i AB med den första bokstaven i BA.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "formaga": [

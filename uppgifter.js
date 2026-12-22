@@ -267690,7 +267690,7 @@ window.BANK = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "varför strålningen avtar med avståndet",
-    "t": "<p>En liten gammakälla sänder ut strålning åt alla håll. En detektor registrerar mycket mindre strålning på 2 m avstånd än på 1 m, fast luften nästan inte stoppar gammastrålning.</p><p>Varför?</p>",
+    "t": "<p>En gammakälla strålar åt alla håll. När du flyttar en detektor från 1 m till 2 m från källan registrerar den mycket mindre strålning.</p><p>Varför blir det så trots att luften knappt stoppar någon gammastrålning?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningen går ut åt alla håll</p><p>Den strålning som lämnar källan varje sekund fördelas på en sfär runt källan.</p></li><li><p class=\"facit-rubrik\">Större avstånd, större sfär</p><p>Sfärens area är \\(4\\pi r^2\\). Med dubbelt så stort avstånd blir arean fyra gånger så stor, och detektorn träffas av en fjärdedel så mycket strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålningen sprids ut över en större yta, så mindre av den träffar detektorn längre bort.</p></div>",
     "familj": "Skärmning och halveringstjocklek",
     "formaga": [

@@ -52620,7 +52620,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "strålningsförlust från varmvattenrör",
     "poang": "(1/1/0)",
-    "t": "<p>Ett tunt kopparrör med diametern 2,0 cm har en yttemperatur som är 40 °C högre än luften runt omkring, som har temperaturen 22 °C. Emissionstalet är 0,12. Hur stor är strålningsförlusten per meter rör?</p>",
+    "t": "<p>Luften runt ett tunt kopparrör är 22 °C. Rörets yta är 40 °C varmare än luften. Diametern är 2,0 cm och emissionstalet är 0,12. Hur stor effekt förlorar röret genom strålning per meter?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Sökt: förlusten per meter rör. Mantelarean för 1 m rör är \\(\\pi d\\cdot1\\).</p><div class=\"facit-matte\">\\[d=0{,}020\\ \\mathrm m,\\quad T=62+273{,}15=335{,}15\\ \\mathrm K,\\quad T_{\\text{omg}}=295{,}15\\ \\mathrm K,\\quad e=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Nettoutstrålning: \\(P=e\\sigma A\\left(T^4-T_{\\text{omg}}^4\\right)\\)</p><div class=\"facit-matte\">\\[\\frac Pl=0{,}12\\cdot5{,}67\\cdot10^{-8}\\cdot\\pi\\cdot0{,}020\\cdot\\left(335{,}15^4-295{,}15^4\\right)\\approx2{,}1\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,1 W per meter</p></div>",
     "id": "4.455",
     "miniräknare": true,

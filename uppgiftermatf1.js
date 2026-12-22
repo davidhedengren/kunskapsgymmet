@@ -24959,8 +24959,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "tillämpa Newtons avsvalningslag och lösa tid",
     "poang": "0/2/0",
-    "t": "<p>En temperatur följer Newtons avsvalningslag \\(T'=-0{,}09(T-20)\\) och \\(T(0)=80\\).</p><p>Efter hur lång tid når temperaturen 45 grader?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Temperaturskillnaden mot omgivningen avtar exponentiellt.</p></li><li><p>\\[T(t)=20+60e^{-0{,}09t}.\\]</p></li><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[T=45\\]:</div></div></li><li><p>\\[25=60e^{-0{,}09t}\\Rightarrow t=\\frac{-\\ln(25/60)}{0{,}09}\\approx9{,}73.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär \\(9{,}7\\) tidsenheter.</p></div>",
+    "t": "<p>Temperaturen \\(T\\) °C hos en kopp te följer \\(T'=-0{,}09(T-20)\\), där \\(t\\) är tiden i minuter och \\(T(0)=80\\).</p><p>Efter hur lång tid är temperaturen 45 °C?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Omgivningen är 20 °C, så skillnaden i starten är \\(80-20=60\\).</p><div class=\"facit-matte\">\\[T(t)=20+60e^{-0{,}09t}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut exponentialuttrycket</p><div class=\"facit-matte\">\\[45=20+60e^{-0{,}09t}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}09t}=\\frac{25}{60}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{60}{25}}{0{,}09}\\approx9{,}73\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 9,7 min.</p></div>",
+    "svarEnhet": "min",
     "id": "4.360",
     "miniräknare": true,
     "geogebra": false,
@@ -24974,7 +24975,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv först lösningen som omgivningstemperaturen plus en exponentiellt avtagande temperaturskillnad.</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot omgivningen i starten? Hur ändras skillnaden med tiden?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "forsta_ordningen"
@@ -25076,22 +25077,22 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "halveringstid från k",
     "poang": "2/0/0",
-    "t": "<p>En mängd följer \\(y'=-0{,}2y\\). Hur stor andel återstår efter 5 tidsenheter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När förändringshastigheten är proportionell mot den aktuella mängden gäller \\(y'=ky\\) och därmed \\(y=y_0e^{kt}\\).</p></li><li><p>Tecknet på \\(k\\) avgör tillväxt eller sönderfall, och givna värden används för att bestämma \\(k\\) eller tiden.</p></li><li><div class=\"facit-matte\">\\[y=y_0e^{-0{,}2t}\\].</div></li><li><p>Efter 5 enheter är andelen</p></li><li><p>\\[e^{-1}\\approx0{,}368.\\]</p></li></ol><p class=\"facit-svar\"><strong>Cirka 36,8 % återstår.</strong></p></div>",
+    "t": "<p>Mängden läkemedel i en patients blod följer \\(y'=-0{,}2y\\), där \\(t\\) är tiden i timmar.</p><p>Hur stor andel av läkemedlet finns kvar efter 5 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[y=y(0)e^{-0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Dela med startmängden</p><div class=\"facit-matte\">\\[\\frac{y(5)}{y(0)}=e^{-0{,}2\\cdot5}=e^{-1}\\approx0{,}368\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen 0,368, alltså cirka 36,8 %.</p></div>",
     "id": "4.92",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
     "svarstyp": "numeriskt",
     "rättSvar": 0.368,
-    "tolerans": null,
+    "tolerans": 0.003,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Andelen som återstår är \\(y(t)/y_0=e^{-0{,}2t}\\). Sätt in \\(t=5\\).</p>",
+    "ledtrad": "<p>Vilken funktion är sin egen derivata så när som på en konstant? Vad betyder andel här?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "forsta_ordningen"
@@ -25103,8 +25104,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "bestäm halveringstid",
     "poang": "0/2/0",
-    "t": "<p>En radioaktiv mängd följer \\(N'=-0{,}035N\\). Bestäm halveringstiden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När förändringshastigheten är proportionell mot den aktuella mängden gäller \\(y'=ky\\) och därmed \\(y=y_0e^{kt}\\).</p></li><li><p>Tecknet på \\(k\\) avgör tillväxt eller sönderfall, och givna värden används för att bestämma \\(k\\) eller tiden.</p></li><li><div class=\"facit-matte\">\\[N=N_0e^{-0{,}035t}\\].</div></li><li><p>Vid halvering:</p></li><li><p>\\[\\frac12=e^{-0{,}035t}\\Rightarrow t=\\frac{\\ln2}{0{,}035}\\approx19{,}8.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halveringstiden är \\(\\dfrac{\\ln2}{0{,}035}\\approx19{,}8\\) tidsenheter.</p></div>",
+    "t": "<p>Mängden av ett radioaktivt ämne följer \\(N'=-0{,}035N\\), där \\(t\\) är tiden i år. Bestäm halveringstiden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N=N(0)e^{-0{,}035t}\\]</div></li><li><p class=\"facit-rubrik\">Vid halvering är \\(N=\\frac{N(0)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac12=e^{-0{,}035t}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{0{,}035}\\approx19{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halveringstiden är cirka 19,8 år.</p></div>",
+    "svarEnhet": "år",
     "id": "4.93",
     "miniräknare": true,
     "geogebra": false,
@@ -25118,7 +25120,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vid halvering gäller \\(N(t)=N_0/2\\). Sätt därför \\(e^{-0{,}035t}=1/2\\).</p>",
+    "ledtrad": "<p>Hur stor del av startmängden finns kvar efter en halveringstid?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "forsta_ordningen"
@@ -25248,7 +25250,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "id": "4.52",
     "t": "<span class=\"fig\"><svg height=\"260\" width=\"470\" viewBox=\"0 0 470 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kopp kaffe som svalnar i ett rum\">\n<rect width=\"470\" height=\"260\" fill=\"white\"/>\n<ellipse cx=\"190\" cy=\"95\" rx=\"75\" ry=\"18\" fill=\"#ddd\" stroke=\"#444\" stroke-width=\"2\"/>\n<path d=\"M115 95 L125 190 Q130 220 190 220 Q250 220 255 190 L265 95\" fill=\"#f8f8f8\" stroke=\"#444\" stroke-width=\"2\"/>\n<path d=\"M265 110 Q320 105 320 145 Q320 185 270 175\" fill=\"none\" stroke=\"#444\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<path d=\"M160 60 Q152 40 165 25 M190 55 Q182 35 196 20 M220 60 Q214 43 228 27\" fill=\"none\" stroke=\"#888\" stroke-width=\"3\"/>\n<text x=\"332\" y=\"95\" font-size=\"16\">Rum: 20 °C</text>\n<text x=\"330\" y=\"125\" font-size=\"16\">Kaffe: T(t)</text>\n<text x=\"330\" y=\"155\" font-size=\"16\">T(0) = 80 °C</text>\n</svg></span><p>En kopp kaffe har temperaturen 80 °C när den ställs i ett rum som håller 20 °C. Temperaturen \\(T(t)\\) i kaffet följer modellen</p><p>\\[T'(t)=k(20-T(t)),\\qquad k=0{,}10.\\]</p><ol type=\"a\"><li>Bestäm \\(T(t)\\).</li><li>När har kaffet svalnat till 50 °C?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv om modellen som</p><div class=\"facit-matte\">\\[T'+0{,}10T=2\\].</div></div></li><li><p>Den homogena lösningen är \\(Ce^{-0{,}10t}\\) och jämviktsvärdet är 20.</p></li><li><p>Med \\(T(0)=80\\) fås</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T(t)=20+60e^{-0{,}10t}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[T=50\\]:</div></div></li><li><p>\\[30=60e^{-0{,}10t}\\Rightarrow e^{-0{,}10t}=\\frac12.\\]</p></li><li><p>\\[t=\\frac{\\ln2}{0{,}10}=10\\ln2\\approx6{,}93.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter ungefär 6,9 min.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Rummet är 20 °C, så skillnaden i starten är \\(80-20=60\\).</p><div class=\"facit-matte\">\\[T-20=60e^{-0{,}10t}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T(t)=20+60e^{-0{,}10t}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i lösningen</p><p>Skillnaden mot rummet är 60 °C i starten, så \\(T(t)=20+60e^{-0{,}10t}\\).</p><div class=\"facit-matte\">\\[50=20+60e^{-0{,}10t}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}10t}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{0{,}10}\\approx6{,}93\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 6,9 min.</p></div></div></div>",
     "miniräknare": true,
     "geogebra": true,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
@@ -25270,7 +25272,7 @@ window.BANKMATF1 = [
       "begrepp",
       "problemlösning"
     ],
-    "ledtrad": "<p>Hitta först modellens jämviktstemperatur. I b-delen löser du sedan en exponentialekvation.</p>",
+    "ledtrad": "<p>Vilken temperatur närmar sig kaffet? Hur stor är temperaturskillnaden i starten?</p>",
     "traningsniva": 4,
     "svarFormat": [
       "uttryck",
@@ -25281,7 +25283,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<span class=\"fig\"><svg height=\"260\" width=\"470\" viewBox=\"0 0 470 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kopp kaffe som svalnar i ett rum\"><rect width=\"470\" height=\"260\" fill=\"white\"/><ellipse cx=\"190\" cy=\"95\" rx=\"75\" ry=\"18\" fill=\"#ddd\" stroke=\"#444\" stroke-width=\"2\"/><path d=\"M115 95 L125 190 Q130 220 190 220 Q250 220 255 190 L265 95\" fill=\"#f8f8f8\" stroke=\"#444\" stroke-width=\"2\"/><path d=\"M265 110 Q320 105 320 145 Q320 185 270 175\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><ellipse cx=\"190\" cy=\"95\" rx=\"68\" ry=\"13\" fill=\"#7b4a2f\"/><path d=\"M155 65 Q145 45 155 25\" fill=\"none\" stroke=\"#999\" stroke-width=\"2\"/><path d=\"M190 63 Q180 40 190 18\" fill=\"none\" stroke=\"#999\" stroke-width=\"2\"/><path d=\"M225 65 Q215 45 225 25\" fill=\"none\" stroke=\"#999\" stroke-width=\"2\"/><text x=\"335\" y=\"75\" font-size=\"16\" fill=\"#333\">20 °C</text></svg></span><p>En kopp kaffe har temperaturen 80 °C när den ställs i ett rum som håller 20 °C. Temperaturen \\(T\\) °C efter \\(t\\) minuter modelleras av</p><p>\\[T'=-0{,}10(T-20),\\qquad T(0)=80.\\]</p><div class=\"spel-en-del\">Bestäm \\(T(t)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv om ekvationen som</p><div class=\"facit-matte\">\\[T'+0{,}10T=2\\].</div></div></li><li><p>Jämviktsvärdet är 20 och den homogena delen ger \\(Ce^{-0{,}10t}\\).</p></li><li><p>Med \\(T(0)=80\\) fås</p></li></ol><p class=\"facit-svar\"><strong>\\[T(t)=20+60e^{-0{,}10t}.\\]</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Rummet är 20 °C, så skillnaden i starten är \\(80-20=60\\).</p><div class=\"facit-matte\">\\[T-20=60e^{-0{,}10t}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T(t)=20+60e^{-0{,}10t}\\).</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "poang": "1/1/0"
@@ -25289,7 +25291,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<span class=\"fig\"><svg height=\"260\" width=\"470\" viewBox=\"0 0 470 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kopp kaffe som svalnar i ett rum\"><rect width=\"470\" height=\"260\" fill=\"white\"/><ellipse cx=\"190\" cy=\"95\" rx=\"75\" ry=\"18\" fill=\"#ddd\" stroke=\"#444\" stroke-width=\"2\"/><path d=\"M115 95 L125 190 Q130 220 190 220 Q250 220 255 190 L265 95\" fill=\"#f8f8f8\" stroke=\"#444\" stroke-width=\"2\"/><path d=\"M265 110 Q320 105 320 145 Q320 185 270 175\" fill=\"none\" stroke=\"#444\" stroke-width=\"2\"/><ellipse cx=\"190\" cy=\"95\" rx=\"68\" ry=\"13\" fill=\"#7b4a2f\"/><path d=\"M155 65 Q145 45 155 25\" fill=\"none\" stroke=\"#999\" stroke-width=\"2\"/><path d=\"M190 63 Q180 40 190 18\" fill=\"none\" stroke=\"#999\" stroke-width=\"2\"/><path d=\"M225 65 Q215 45 225 25\" fill=\"none\" stroke=\"#999\" stroke-width=\"2\"/><text x=\"335\" y=\"75\" font-size=\"16\" fill=\"#333\">20 °C</text></svg></span><p>En kopp kaffe har temperaturen 80 °C när den ställs i ett rum som håller 20 °C. Temperaturen \\(T\\) °C efter \\(t\\) minuter modelleras av</p><p>\\[T'=-0{,}10(T-20),\\qquad T(0)=80.\\]</p><div class=\"spel-en-del\">Efter hur många minuter har kaffet temperaturen 50 °C?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från modellen \\(T(t)=20+60e^{-0{,}10t}\\) sätts \\(T=50\\):</p></li><li><p>\\[30=60e^{-0{,}10t}\\Rightarrow e^{-0{,}10t}=\\frac12.\\]</p></li><li><p>\\[t=\\frac{\\ln2}{0{,}10}=10\\ln2\\approx6{,}93.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 6,9 min.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i lösningen</p><p>Skillnaden mot rummet är 60 °C i starten, så \\(T(t)=20+60e^{-0{,}10t}\\).</p><div class=\"facit-matte\">\\[50=20+60e^{-0{,}10t}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}10t}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{0{,}10}\\approx6{,}93\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 6,9 min.</p></div>",
         "niva": "C",
         "traningsniva": 4,
         "poang": "0/1/0"
@@ -25422,22 +25424,23 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bestäm tid till nivå",
     "poang": "2/0/0",
-    "t": "<p>En temperaturmodell är \\(T(t)=20+60e^{-0{,}15t}\\). När är temperaturen 35 °C?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först den allmänna lösningen.</p></li><li><p>Sätt därefter in begynnelsevillkoren i både \\(y\\) och, när det behövs, \\(y'\\) för att få ekvationer som bestämmer de fria konstanterna.</p></li><li><p>\\[35=20+60e^{-0{,}15t}\\Rightarrow e^{-0{,}15t}=\\frac14.\\]</p></li><li><p>\\[t=\\frac{\\ln4}{0{,}15}\\approx9{,}24.\\]</p></li></ol><p class=\"facit-svar\"><strong>Efter cirka 9,2 tidsenheter.</strong></p></div>",
+    "t": "<p>En kastrull med soppa ställs ut på balkongen. Efter \\(t\\) minuter är soppans temperatur \\(T(t)=5+75e^{-0{,}15t}\\) °C.</p><p>Efter hur lång tid är temperaturen 20 °C?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(T=20\\) och lös ut exponentialuttrycket</p><div class=\"facit-matte\">\\[20=5+75e^{-0{,}15t}\\]</div><div class=\"facit-matte\">\\[15=75e^{-0{,}15t}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}15t}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{-\\ln0{,}2}{0{,}15}\\approx10{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 10,7 min.</p></div>",
+    "svarEnhet": "min",
     "id": "4.96",
     "miniräknare": true,
     "geogebra": true,
     "familj": "Modellering med differentialekvationer",
-    "svarstyp": "text",
-    "rättSvar": 9.24,
-    "tolerans": null,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.73,
+    "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt \\(T=35\\) i den givna modellen och lös exponentialekvationen för \\(t\\).</p>",
+    "ledtrad": "<p>Vilket värde ska sättas in i modellen? Vad behöver stå ensamt innan du logaritmerar?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "forsta_ordningen"
@@ -25568,7 +25571,7 @@ window.BANKMATF1 = [
     "typ": "Newtons avsvalningsform utan begynnelsevillkor",
     "poang": "0/2/0",
     "t": "<p>En temperatur \\(T(t)\\) uppfyller</p><p>\\[T'=-0{,}3(T-20).\\]</p><p>Bestäm den allmänna lösningen och tolka talet 20.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[u=T-20\\].</div></div></li><li><p>Då är \\(u'=T'\\) och</p></li><li><p>\\[u'=-0{,}3u.\\]</p></li><li><p>Alltså \\(u=Ce^{-0{,}3t}\\), så</p></li></ol><p><strong>\\[T(t)=20+Ce^{-0{,}3t}.\\]</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Talet 20 är modellens <strong>jämviktstemperatur</strong>: när \\(T=20\\) är förändringshastigheten noll, och lösningarna närmar sig 20 över tid.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(T(t)=20+Ce^{-0{,}3t}\\). Talet 20 är jämviktstemperaturen, alltså omgivningens temperatur.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inför skillnaden \\(u=T-20\\)</p><p>Talet 20 är konstant, så \\(u'=T'\\).</p><div class=\"facit-matte\">\\[u'=-0{,}3u\\]</div><div class=\"facit-matte\">\\[u=Ce^{-0{,}3t}\\]</div><div class=\"facit-matte\">\\[T=20+Ce^{-0{,}3t}\\]</div></li><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><p>När \\(T=20\\) är högerledet 0. När \\(t\\) blir stort går \\(Ce^{-0{,}3t}\\) mot 0, så alla lösningar närmar sig 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T(t)=20+Ce^{-0{,}3t}\\). Talet 20 är jämviktstemperaturen, alltså omgivningens temperatur.</p></div>",
     "id": "4.147",
     "miniräknare": true,
     "geogebra": false,
@@ -25582,7 +25585,7 @@ window.BANKMATF1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Sätt \\(u=T-20\\). Vad säger tecknet och exponentialfaktorn om värdet 20 på lång sikt?</p>",
+    "ledtrad": "<p>Vilken enkel ekvation uppfyller skillnaden \\(T-20\\)?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [
@@ -25597,7 +25600,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>En population beskrivs av \\(P'=0{,}08P\\) och \\(P(0)=250\\).</p><p>Bestäm \\(P(10)\\).</p>",
     "kgInstruktion": "Avrunda till närmaste heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När förändringshastigheten är proportionell mot den aktuella mängden gäller \\(y'=ky\\) och därmed \\(y=y_0e^{kt}\\).</p></li><li><p>Tecknet på \\(k\\) avgör tillväxt eller sönderfall, och givna värden används för att bestämma \\(k\\) eller tiden.</p></li><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Differentialekvationen ger exponentiallösningen</p><div class=\"facit-matte\">\\[P(t)=250e^{0{,}08t}\\].</div></div></li><li><p>\\[P(10)=250e^{0{,}8}\\approx556\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 556.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[P(t)=250e^{0{,}08t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[P(10)=250e^{0{,}8}\\approx556\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 556.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
@@ -25609,7 +25612,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "heltal",
-    "ledtrad": "<p>Lösningen till \\(P'=0{,}08P\\) med \\(P(0)=250\\) är \\(P(t)=250e^{0{,}08t}\\). Sätt in \\(t=10\\).</p>",
+    "ledtrad": "<p>Vilken sorts funktion har en derivata som är proportionell mot funktionen själv?</p>",
     "traningsniva": 2,
     "typ": "beräkna population från exponentiell differentialekvation",
     "omrTidigare": [
@@ -25623,7 +25626,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Temperaturen \\(T\\) i °C hos ett föremål följer \\(T'=-0{,}25(T-20)\\) och \\(T(0)=80\\).</p><p>Bestäm temperaturen efter 4 minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid Newtons avsvalningslag är det temperaturskillnaden mot omgivningen som avtar exponentiellt.</p></li><li><p>Skriv därför \\(T-T_{omg}\\) som en exponentialfunktion och använd mätvärdena för att bestämma konstanten.</p></li><li><p><strong>Metod:</strong> Skillnaden mot omgivningstemperaturen 20 °C avtar exponentiellt.</p></li><li><p>\\[T(t)=20+60e^{-0{,}25t}\\]</p></li><li><p>\\[T(4)=20+60e^{-1}\\approx42{,}1\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(42{,}1^\\circ\\mathrm C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Omgivningen är 20 °C, så skillnaden i starten är \\(80-20=60\\).</p><div class=\"facit-matte\">\\[T(t)=20+60e^{-0{,}25t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\)</p><div class=\"facit-matte\">\\[T(4)=20+60e^{-1}\\approx42{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 42,1 °C.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
@@ -25635,7 +25638,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Temperaturskillnaden mot 20 °C avtar exponentiellt. Skriv först \\(T(t)=20+60e^{-0{,}25t}\\).</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot omgivningen i starten? Hur stor är den efter 4 minuter?</p>",
     "traningsniva": 2,
     "typ": "beräkna temperatur från Newtonmodell",
     "omrTidigare": [
@@ -25655,7 +25658,7 @@ window.BANKMATF1 = [
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
     "t": "<p>I en bakterieodling finns 200 bakterier. Efter 8,0 h finns 500 bakterier. Antag att tillväxthastigheten i varje ögonblick är proportionell mot antalet bakterier.</p><ol type=\"a\"><li>Bestäm proportionalitetskonstanten \\(k\\) i modellen \\(N'=kN\\).</li><li>Bestäm en modell för \\(N(t)\\).</li><li>Hur många bakterier finns enligt modellen efter 1,0 dygn?</li></ol>",
     "kgInstruktion": "c) Avrunda till hundratal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lösningen har formen</p><div class=\"facit-matte\">\\[N(t)=200e^{kt}\\].</div></div></li><li><p>Villkoret \\(N(8)=500\\) ger</p></li><li><p>\\[500=200e^{8k}\\Rightarrow k=\\frac{\\ln(2{,}5)}8\\approx0{,}115\\ \\text{h}^{-1}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{\\ln2{,}5}{8}\\approx0{,}115\\ \\text{h}^{-1}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En modell är därför</p></li><li><p>\\[N(t)=200e^{(\\ln(2{,}5)/8)t}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=200e^{(\\ln(2{,}5)/8)t}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter 24 h:</p></li><li><p>\\[N(24)=200e^{3\\ln(2{,}5)}=200\\cdot2{,}5^3=3125.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 3 100 bakterier.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=200e^{kt}\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(N(8)=500\\)</p><div class=\"facit-matte\">\\[500=200e^{8k}\\]</div><div class=\"facit-matte\">\\[e^{8k}=2{,}5\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln2{,}5}{8}\\approx0{,}115\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{\\ln2{,}5}{8}\\approx0{,}115\\) per timme.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Startvärdet är 200, så \\(N(t)=200e^{kt}\\).</p></li><li><p class=\"facit-rubrik\">Använd att \\(N(8)=500\\)</p><div class=\"facit-matte\">\\[e^{8k}=\\frac{500}{200}=2{,}5\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln2{,}5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=200e^{\\frac{\\ln2{,}5}{8}t}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ändras med samma faktor under lika långa tider</p><p>På 8 timmar multipliceras antalet med 2,5. Ett dygn är tre sådana perioder.</p><div class=\"facit-matte\">\\[N(24)=200\\cdot2{,}5^3=3\\,125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 100 bakterier.</p></div></div></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       0.11453634148426939,
@@ -25681,13 +25684,13 @@ window.BANKMATF1 = [
       "procedur",
       "modellering"
     ],
-    "ledtrad": "<p>Utgå från \\(N(t)=N_0e^{kt}\\). Mätvärdet efter 8 timmar bestämmer \\(k\\).</p>",
+    "ledtrad": "<p>Vilken funktionstyp följer av att tillväxthastigheten är proportionell mot antalet? Vad bestämmer mätvärdet efter 8 timmar?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>I en bakterieodling finns 200 bakterier. Efter 8,0 h finns 500 bakterier. Antag att tillväxthastigheten i varje ögonblick är proportionell mot antalet bakterier.</p><div class=\"spel-en-del\">Bestäm proportionalitetskonstanten \\(k\\) i modellen \\(N'=kN\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lösningen har formen</p><div class=\"facit-matte\">\\[N(t)=200e^{kt}\\].</div></div></li><li><p>Villkoret \\(N(8)=500\\) ger</p></li><li><p>\\[500=200e^{8k}\\Rightarrow k=\\frac{\\ln(2,5)}8\\approx0{,}115\\ \\text{h}^{-1}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\dfrac{\\ln2{,}5}{8}\\approx0{,}115\\ \\text{h}^{-1}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=200e^{kt}\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(N(8)=500\\)</p><div class=\"facit-matte\">\\[500=200e^{8k}\\]</div><div class=\"facit-matte\">\\[e^{8k}=2{,}5\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln2{,}5}{8}\\approx0{,}115\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{\\ln2{,}5}{8}\\approx0{,}115\\) per timme.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0"
@@ -25695,7 +25698,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>I en bakterieodling finns 200 bakterier. Efter 8,0 h finns 500 bakterier. Antag att tillväxthastigheten i varje ögonblick är proportionell mot antalet bakterier.</p><div class=\"spel-en-del\">Bestäm en modell för \\(N(t)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Utgå från</p><div class=\"facit-matte\">\\[N(t)=200e^{kt}\\].</div></div></li><li><p>Av \\(N(8)=500\\) fås \\(k=\\ln(2,5)/8\\).</p></li><li><p>Alltså</p></li></ol><p class=\"facit-svar\"><strong>\\[N(t)=200e^{(\\ln(2,5)/8)t}.\\]</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Startvärdet är 200, så \\(N(t)=200e^{kt}\\).</p></li><li><p class=\"facit-rubrik\">Använd att \\(N(8)=500\\)</p><div class=\"facit-matte\">\\[e^{8k}=\\frac{500}{200}=2{,}5\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln2{,}5}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=200e^{\\frac{\\ln2{,}5}{8}t}\\).</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0"
@@ -25704,7 +25707,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "t": "<p>I en bakterieodling finns 200 bakterier. Efter 8,0 h finns 500 bakterier. Antag att tillväxthastigheten i varje ögonblick är proportionell mot antalet bakterier.</p><div class=\"spel-en-del\">Hur många bakterier finns enligt modellen efter 1,0 dygn?</div>",
         "kgInstruktion": "Avrunda till hundratal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En dag är 24 h, alltså tre perioder om 8 h.</p></li><li><p>Antalet multipliceras därför med \\(2{,}5^3\\):</p></li><li><p>\\[N(24)=200\\cdot2{,}5^3=3125.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3 100 bakterier.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ändras med samma faktor under lika långa tider</p><p>På 8 timmar multipliceras antalet med 2,5. Ett dygn är tre sådana perioder.</p><div class=\"facit-matte\">\\[N(24)=200\\cdot2{,}5^3=3\\,125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3 100 bakterier.</p></div>",
         "niva": "C",
         "traningsniva": 3,
         "poang": "1/0/0"
@@ -25726,7 +25729,7 @@ window.BANKMATF1 = [
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
     "t": "<p>En population följer differentialekvationen \\(N'=kN\\), där \\(k>0\\).</p><p>Härled ett uttryck för populationens fördubblingstid.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lösningen kan skrivas</p><div class=\"facit-matte\">\\[N(t)=N_0e^{kt}\\].</div></div></li><li><p>Vid fördubbling gäller</p></li><li><p>\\[2N_0=N_0e^{kt}.\\]</p></li><li><p>Dividera med \\(N_0\\):</p></li><li><p>\\[2=e^{kt}\\Rightarrow \\ln2=kt.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\[t=\\frac{\\ln2}{k}.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=N(0)e^{kt}\\]</div></li><li><p class=\"facit-rubrik\">Vid fördubbling är \\(N=2N(0)\\)</p><div class=\"facit-matte\">\\[2N(0)=N(0)e^{kt}\\]</div><div class=\"facit-matte\">\\[2=e^{kt}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[\\ln2=kt\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fördubblingstiden är \\(t=\\frac{\\ln2}{k}\\).</p></div>",
     "svarstyp": "text",
     "rättSvar": "ln(2)/k",
     "tolerans": null,
@@ -25736,7 +25739,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Sätt \\(N(t)=2N_0\\) i exponentiallösningen och lös för \\(t\\).</p>",
+    "ledtrad": "<p>Vad är \\(N(t)\\) efter en fördubblingstid, uttryckt i startvärdet?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ]
@@ -25752,13 +25755,13 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "familj": "Modellering med differentialekvationer",
-    "t": "<p>Antalet mördarsniglar \\(M(t)\\) i en trädgård modelleras först av</p><p>\\[M'=0{,}03M,\\qquad M(0)=175.\\]</p><ol type=\"a\"><li>Bestäm \\(M(t)\\).</li><li>Bestäm antalet sniglar efter 5 dygn.</li></ol><p>Anta i stället att ägaren tar bort 24 sniglar per dygn från början. Modellen blir då</p><p>\\[M'=0{,}03M-24,\\qquad M(0)=175.\\]</p><ol type=\"a\" start=\"3\"><li>Bestäm antalet sniglar efter 5 dygn enligt den nya modellen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första modellen ger direkt</p></li><li><p>\\[M(t)=175e^{0{,}03t}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M(t)=175e^{0{,}03t}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M(5)=175e^{0{,}15}\\approx203\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 203 sniglar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I den nya modellen är jämviktsvärdet</p><div class=\"facit-matte\">\\[M=800\\].</div></div></li><li><p>Därför</p></li><li><p>\\[M(t)=800+Ce^{0{,}03t}.\\]</p></li><li><p>Villkoret \\(M(0)=175\\) ger \\(C=-625\\), så</p></li><li><p>\\[M(5)=800-625e^{0{,}15}\\approx73{,}9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 74 sniglar.</p></div></div></div>",
+    "t": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p><p>Utan skörd gäller</p><p>\\[A'=0{,}05A.\\]</p><ol type=\"a\"><li>Bestäm \\(A(t)\\).</li><li>Hur många kilogram alger finns efter 5 dygn?</li></ol><p>Anta i stället att 5 kg alger skördas per dygn från början. Modellen blir då</p><p>\\[A'=0{,}05A-5.\\]</p><ol type=\"a\" start=\"3\"><li>Hur många kilogram alger finns efter 5 dygn enligt den nya modellen?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A(t)=60e^{0{,}05t}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Startvärdet är 60, så \\(A(t)=60e^{0{,}05t}\\).</p><div class=\"facit-matte\">\\[A(5)=60e^{0{,}25}\\approx77{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 77 kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[0{,}05A-5=0\\]</div><div class=\"facit-matte\">\\[A=100\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten växer exponentiellt</p><div class=\"facit-matte\">\\[A(t)=100+Ce^{0{,}05t}\\]</div><p>Startvärdet \\(A(0)=60\\) ger \\(C=-40\\).</p><div class=\"facit-matte\">\\[A(5)=100-40e^{0{,}25}\\approx48{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 48,6 kg.</p></div></div></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "175*e^(0.03*t)",
-      203.3,
-      73.9
+      "60*e^(0.05*t)",
+      77.04,
+      48.64
     ],
     "tolerans": [
       null,
@@ -25778,41 +25781,41 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>I c-delen har modellen ett jämviktsvärde. Bestäm först vilket \\(M\\) som gör \\(M'=0\\).</p>",
+    "ledtrad": "<p>Vilken mängd alger skulle vara oförändrad trots skörden?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Antalet sniglar i en trädgård betecknas med \\(M(t)\\), där \\(t\\) är tiden i dygn. Från början finns det 175 sniglar.</p><p>Utan bekämpning gäller \\(M'=0{,}03M\\). Bestäm \\(M(t)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(M'=0{,}03M\\) med \\(M(0)=175\\) fås direkt</p></li></ol><p class=\"facit-svar\"><strong>\\[M(t)=175e^{0{,}03t}.\\]</strong></p></div>",
+        "t": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p><p>Utan skörd gäller \\(A'=0{,}05A\\). Bestäm \\(A(t)\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A(t)=60e^{0{,}05t}\\).</p></div>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "fraga": "Utan bekämpning gäller \\(M'=0{,}03M\\). Bestäm \\(M(t)\\)."
+        "fraga": "Utan skörd gäller \\(A'=0{,}05A\\). Bestäm \\(A(t)\\)."
       },
       {
         "etikett": "b",
-        "t": "<p>Antalet sniglar i en trädgård betecknas med \\(M(t)\\), där \\(t\\) är tiden i dygn. Från början finns det 175 sniglar.</p><p>Utan bekämpning gäller \\(M'=0{,}03M\\). Hur många sniglar finns det efter fem dygn enligt modellen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modellen är</p><div class=\"facit-matte\">\\[M(t)=175e^{0{,}03t}\\].</div></div></li><li><p>Därför</p></li><li><p>\\[M(5)=175e^{0{,}15}\\approx203.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 203 sniglar.</p></div>",
+        "t": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p><p>Utan skörd gäller \\(A'=0{,}05A\\). Hur många kilogram alger finns efter 5 dygn enligt modellen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Startvärdet är 60, så \\(A(t)=60e^{0{,}05t}\\).</p><div class=\"facit-matte\">\\[A(5)=60e^{0{,}25}\\approx77{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 77 kg.</p></div>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0",
-        "fraga": "Utan bekämpning gäller \\(M'=0{,}03M\\). Hur många sniglar finns det efter fem dygn enligt modellen?"
+        "fraga": "Utan skörd gäller \\(A'=0{,}05A\\). Hur många kilogram alger finns efter 5 dygn enligt modellen?"
       },
       {
         "etikett": "c",
-        "t": "<p>Antalet sniglar i en trädgård betecknas med \\(M(t)\\), där \\(t\\) är tiden i dygn. Från början finns det 175 sniglar.</p><p>Om 24 sniglar tas bort per dygn blir modellen \\(M'=0{,}03M-24\\). Hur många sniglar finns det då efter fem dygn om det fortfarande finns 175 från början?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämviktsvärdet fås ur \\(0=0{,}03M-24\\), alltså \\(M=800\\).</p></li><li><p>Därför är</p></li><li><p>\\[M(t)=800+Ce^{0{,}03t}.\\]</p></li><li><p>Villkoret \\(M(0)=175\\) ger \\(C=-625\\), så</p></li><li><p>\\[M(5)=800-625e^{0{,}15}\\approx73{,}9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 74 sniglar.</p></div>",
+        "t": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p><p>När 5 kg alger skördas per dygn från början blir modellen \\(A'=0{,}05A-5\\). Hur många kilogram alger finns efter 5 dygn?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[0{,}05A-5=0\\]</div><div class=\"facit-matte\">\\[A=100\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten växer exponentiellt</p><div class=\"facit-matte\">\\[A(t)=100+Ce^{0{,}05t}\\]</div><p>Startvärdet \\(A(0)=60\\) ger \\(C=-40\\).</p><div class=\"facit-matte\">\\[A(5)=100-40e^{0{,}25}\\approx48{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 48,6 kg.</p></div>",
         "niva": "C",
         "traningsniva": 4,
         "poang": "0/2/0",
-        "fraga": "Om 24 sniglar tas bort per dygn blir modellen \\(M'=0{,}03M-24\\). Hur många sniglar finns det då efter fem dygn om det fortfarande finns 175 från början?"
+        "fraga": "När 5 kg alger skördas per dygn från början blir modellen \\(A'=0{,}05A-5\\). Hur många kilogram alger finns efter 5 dygn?"
       }
     ],
     "omrTidigare": [
       "forsta_ordningen"
     ],
-    "spelIntro": "<p>Antalet sniglar i en trädgård betecknas med \\(M(t)\\), där \\(t\\) är tiden i dygn. Från början finns det 175 sniglar.</p>"
+    "spelIntro": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p>"
   },
   {
     "id": "4.488",
@@ -25826,8 +25829,8 @@ window.BANKMATF1 = [
     "geogebra": false,
     "spel": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
-    "t": "<p>I 1,00 g kol i levande materia finns i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. Efter organismens död antas antalet avta proportionellt mot det antal som finns kvar. Halveringstiden är 5700 år.</p><p>I ett ben mäts \\(1{,}80\\cdot10^{10}\\) kol-14-atomer per gram kol.</p><ol type=\"a\"><li>Bestäm benets ålder enligt modellen.</li><li>Mätvärdet har felmarginalen \\(\\pm10\\%\\). Bestäm ett intervall för benets möjliga ålder och förklara varför man inte kan ta \\(\\pm10\\%\\) av åldern i a).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Halveringstiden ger</p></li><li><p>\\[N(t)=6{,}50\\cdot10^{10}e^{-kt},\\qquad k=\\frac{\\ln2}{5700}.\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[N=1{,}80\\cdot10^{10}\\]:</div></div></li><li><p>\\[t=\\frac{\\ln(6{,}50/1{,}80)}{k}\\approx10559\\text{ år}.\\]</p></li><li><p>Alltså ungefär <strong>10 600 år</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 10 600 år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mätintervallet är \\(1{,}62\\cdot10^{10}\\le N\\le 1{,}98\\cdot10^{10}\\).</p></li><li><p>Eftersom mindre mängd kol-14 betyder högre ålder fås</p></li><li><p>\\[t_{\\min}=\\frac{\\ln(6{,}50/1{,}98)}k\\approx9775,\\qquad t_{\\max}=\\frac{\\ln(6{,}50/1{,}62)}k\\approx11425.\\]</p></li><li><p>Alltså ungefär <strong>9 800–11 400 år</strong>.</p></li><li><p>Sambandet mellan antal atomer och tid är exponentiellt, inte linjärt, så en relativ mätosäkerhet i antalet ger inte samma relativa osäkerhet i tiden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 9 800–11 400 år. Sambandet är exponentiellt, så ±10 % i antalet ger inte ±10 % i åldern.</p></div></div></div>",
+    "t": "<p>I 1,00 g kol i levande materia finns i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. När organismen har dött avtar antalet med en hastighet som är proportionell mot antalet atomer som finns kvar. Halveringstiden är 5 700 år.</p><p>I ett träföremål mäts \\(3{,}90\\cdot10^{10}\\) kol-14-atomer per gram kol.</p><ol type=\"a\"><li>Bestäm föremålets ålder enligt modellen.</li><li>Mätvärdet har felmarginalen \\(\\pm5\\,\\%\\). Bestäm ett intervall för föremålets möjliga ålder och förklara varför man inte kan ta \\(\\pm5\\,\\%\\) av åldern i a).</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med halveringstiden</p><div class=\"facit-matte\">\\[N(t)=6{,}50\\cdot10^{10}\\cdot e^{-kt}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln2}{5\\,700}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut åldern</p><div class=\"facit-matte\">\\[\\frac{3{,}90}{6{,}50}=e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{6{,}50}{3{,}90}}{k}=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{3{,}90}}{\\ln2}\\approx4\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4 200 år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm mätvärdets ändpunkter</p><div class=\"facit-matte\">\\[0{,}95\\cdot3{,}90=3{,}705\\]</div><div class=\"facit-matte\">\\[1{,}05\\cdot3{,}90=4{,}095\\]</div><p>Antalet ligger mellan \\(3{,}705\\cdot10^{10}\\) och \\(4{,}095\\cdot10^{10}\\).</p></li><li><p class=\"facit-rubrik\">Färre atomer betyder högre ålder</p><div class=\"facit-matte\">\\[t_{\\min}=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{4{,}095}}{\\ln2}\\approx3\\,800\\]</div><div class=\"facit-matte\">\\[t_{\\max}=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{3{,}705}}{\\ln2}\\approx4\\,620\\]</div></li><li><p class=\"facit-rubrik\">Jämför med 5 % av åldern</p><p>Fem procent av 4 200 år är 210 år, men åldern kan avvika cirka 400 år. Åldern beror på logaritmen av antalet och är inte proportionell mot det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan cirka 3 800 och 4 600 år. Sambandet mellan antal och ålder är inte proportionellt, så \\(\\pm5\\,\\%\\) i antalet ger inte \\(\\pm5\\,\\%\\) i åldern.</p></div></div></div>",
     "svarstyp": "resonemang",
     "rättSvar": null,
     "tolerans": null,
@@ -25837,7 +25840,7 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Översätt först halveringstiden till \\(k=\\ln2/5700\\). I b-delen ska du beräkna en ålder för vardera ändpunkten i mätintervallet.</p>",
+    "ledtrad": "<p>Hur hänger halveringstiden ihop med konstanten i exponenten? Vilken ålder ger mätintervallets ändpunkter?</p>",
     "omrTidigare": [
       "forsta_ordningen"
     ]
@@ -27932,7 +27935,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "avtagande lufttryck",
     "poang": "1/1/0",
-    "t": "<p>Lufttrycket \\(p\\) avtar med höjden \\(x\\) km så att \\(\\dfrac{\\mathrm{d}p}{\\mathrm{d}x}=-kp\\). På höjden 5,50 km är trycket hälften så stort som vid havsytan.</p><p>Bestäm \\(k\\).</p>",
+    "t": "<p>Lufttrycket \\(p\\) avtar med höjden \\(x\\) km så att \\(\\dfrac{dp}{dx}=-kp\\). På höjden 5,50 km är trycket hälften så stort som vid havsytan.</p><p>Bestäm \\(k\\).</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv trycket som funktion av höjden</p>\\[p=p_0e^{-kx}\\]</li><li><p class=\"facit-rubrik\">Använd att trycket halveras på 5,50 km</p>\\[p_0/2=p_0e^{-5{,}50k}\\]\\[1/2=e^{-5{,}50k}\\]</li><li><p class=\"facit-rubrik\">Logaritmera och lös ut k</p>\\[-\\ln2=-5{,}50k\\]\\[k=\\frac{\\ln2}{5{,}50}\\approx0{,}1260268\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}126\\ \\text{km}^{-1}\\).</p></div>",
     "id": "4.560",
@@ -29124,8 +29127,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "radioaktivt sönderfall som differentialekvation",
     "poang": "1/2/0",
-    "t": "<p>I ett arkeologiskt prov sönderfaller kol-14 med en hastighet som är 0,012 % av den mängd som finns kvar per år. I provet återstår 52 % av mängden i levande material.</p><ol type=\"a\"><li>Ställ upp en differentialekvation för mängden \\(C(t)\\).</li><li>Beräkna ungefär hur gammalt provet är.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> ”0,012 % av mängden per år” betyder att förändringshastigheten är proportionell mot den mängd som finns kvar.</p></li><li><p>Eftersom mängden minskar ska proportionalitetskonstanten vara negativ.</p></li></ol><ol type=\"a\"><li>\\[C'=-0{,}00012C.\\]</li><li>Denna differentialekvation har lösningen \\(C(t)=C_0e^{-0{,}00012t}\\). Att 52 % återstår betyder \\[0{,}52C_0=C_0e^{-0{,}00012t}.\\]Förkorta med \\(C_0\\) och logaritmera: \\[t=\\frac{-\\ln(0{,}52)}{0{,}00012}\\approx5\\,450\\text{ år}.\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen är \\(C'=-0{,}00012C\\) och provet är ungefär 5 450 år gammalt.</p></div>",
+    "t": "<p>I ett arkeologiskt prov sönderfaller kol-14 med en hastighet som är 0,012 % av den mängd som finns kvar per år. I provet återstår 52 % av mängden i levande material.</p><ol type=\"a\"><li>Ställ upp en differentialekvation för mängden \\(C(t)\\).</li><li>Hur gammalt är provet?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten är proportionell mot mängden</p><p>Talet 0,012 % är 0,00012 i decimalform. Mängden minskar, så derivatan är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C'=-0{,}00012C\\), där \\(t\\) är tiden i år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[C(t)=C(0)e^{-0{,}00012t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt mängden till 52 % av startmängden</p><div class=\"facit-matte\">\\[0{,}52=e^{-0{,}00012t}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{-\\ln0{,}52}{0{,}00012}\\approx5\\,450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5 450 år.</p></div></div></div>",
     "id": "4.11",
     "miniräknare": true,
     "geogebra": false,
@@ -29140,7 +29143,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>\\(P'=kP\\) ger \\(P=P_0e^{kt}\\). Sätt \\(e^{-0{,}00012t}=0{,}52\\) och lös ut t.</p>",
+    "ledtrad": "<p>Vad är derivatan proportionell mot? Ska konstanten vara positiv eller negativ?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [
@@ -29154,14 +29157,14 @@ window.BANKMATF1 = [
     "typ": "Newtons avsvalningslag från mätdata",
     "poang": "0/2/0",
     "t": "<p>Kaffe har temperaturen 82 °C när det ställs i ett rum som håller 21 °C. Efter 6 minuter är temperaturen 67 °C. Anta Newtons avsvalningslag.</p><p>Bestäm kaffets temperatur efter 20 minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modellen är</p><div class=\"facit-matte\">\\[T=21+61e^{-kt}\\].</div></div></li><li><p>Villkoret \\(T(6)=67\\) ger \\(46=61e^{-6k}\\), alltså \\(k=-\\ln(46/61)/6\\approx0{,}0470\\).</p></li><li><p>Då</p></li><li><p>\\[T(20)=21+61e^{-0{,}0470\\cdot20}\\approx\\mathbf{44{,}8\\,{}^{\\circ}C}.\\]</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 44,8 °C.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>I starten är skillnaden \\(82-21=61\\).</p><div class=\"facit-matte\">\\[T(t)=21+61e^{-kt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med mätvärdet \\(T(6)=67\\)</p><div class=\"facit-matte\">\\[46=61e^{-6k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{61}{46}}{6}\\approx0{,}0470\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=20\\)</p><div class=\"facit-matte\">\\[T(20)=21+61e^{-0{,}0470\\cdot20}\\approx44{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 44,8 °C.</p></div>",
     "id": "4.17",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
     "svarstyp": "numeriskt",
     "rättSvar": 44.8,
-    "tolerans": 0.01,
+    "tolerans": 0.25,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -29169,7 +29172,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Newtons avsvalningslag ger \\(T=T_{\\text{rum}}+Ce^{-kt}\\). Startvärdet bestämmer C och ett mätvärde bestämmer k.</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot rummet i starten och efter 6 minuter?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
@@ -29210,8 +29213,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "blandningsproblem med differentialekvation",
     "poang": "1/2/0",
-    "t": "<p>En tank innehåller 200 liter saltlösning med 1000 g salt. Lösning med salthalten 2,0 g/liter rinner in med 6,0 l/min, och väl blandad lösning rinner ut med samma flöde.</p><ol type=\"a\"><li>Ställ upp en differentialekvation för saltmängden \\(y(t)\\) i gram.</li><li>Bestäm saltmängden efter 15 minuter.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol type=\"a\"><li>Inflödet salt är \\(2{,}0\\cdot6{,}0=12\\) g/min. Utflödet är \\((y/200)\\cdot6=0{,}03y\\). Alltså <strong>\\(y'=12-0{,}03y,\\ y(0)=1000\\)</strong>.</li><li>Jämviktsvärdet är 400 g, så \\(y=400+600e^{-0{,}03t}\\). Därför \\(y(15)=400+600e^{-0{,}45}\\approx\\mathbf{783\\text{ g}}\\).</li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y'=12-0{,}03y,\\ y(0)=1000\\). b) Ungefär 783 g.</p></div>",
+    "t": "<p>En damm innehåller 200 m³ vatten med 1 000 g näringssalter. Vatten med halten 2,0 g/m³ rinner in med 6,0 m³ per dygn. Väl blandat vatten rinner ut med samma flöde.</p><ol type=\"a\"><li>Ställ upp en differentialekvation för mängden näringssalter \\(y(t)\\) i gram.</li><li>Bestäm mängden näringssalter efter 15 dygn.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(2{,}0\\cdot6{,}0=12\\) gram per dygn.</p><p>Halten i dammen är \\(\\frac{y}{200}\\) g/m³. Utflödet är \\(6{,}0\\cdot\\frac{y}{200}=0{,}03y\\) gram per dygn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'=12-0{,}03y\\) med \\(y(0)=1\\,000\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[12-0{,}03y=0\\]</div><div class=\"facit-matte\">\\[y=400\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten avtar exponentiellt</p><div class=\"facit-matte\">\\[y(t)=400+Ce^{-0{,}03t}\\]</div><p>Startvärdet \\(y(0)=1\\,000\\) ger \\(C=600\\).</p><div class=\"facit-matte\">\\[y(15)=400+600e^{-0{,}45}\\approx783\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 783 g.</p></div></div></div>",
     "id": "4.18",
     "miniräknare": true,
     "geogebra": false,
@@ -29226,7 +29229,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Mängden ändras som inflöde minus utflöde: \\(M'=\\) (koncentration in)·(flöde in) − \\(\\frac{M}{V}\\)·(flöde ut).</p>",
+    "ledtrad": "<p>Hur många gram rinner in per dygn? Hur stor del av dammens vatten rinner ut per dygn?</p>",
     "traningsniva": 4,
     "spel": false,
     "omrTidigare": [
@@ -29240,7 +29243,7 @@ window.BANKMATF1 = [
     "typ": "terminalhastighet med linjär luftmotståndsmodell",
     "poang": "0/3/0",
     "t": "<p>Ett fallande föremål modelleras av \\(v'=9{,}82-0{,}40v\\), där \\(v\\) mäts i m/s och \\(t\\) i s. Föremålet släpps.</p><ol type=\"a\"><li>Bestäm \\(v(t)\\).</li><li>Bestäm sträckan föremålet fallit efter 2,0 s.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Jämviktsfarten är</p><div class=\"facit-matte\">\\[9{,}82/0{,}40=24{,}55\\].</div></div></li><li><p>Med \\(v(0)=0\\): <strong>\\(v(t)=24{,}55(1-e^{-0{,}40t})\\)</strong>.</p></li><li><p>Sträckan är integralen av hastigheten:</p></li><li><p>\\[s(t)=24{,}55t-\\frac{24{,}55}{0{,}40}(1-e^{-0{,}40t}).\\]</p></li><li><p>Vid \\(t=2\\): <strong>\\(s(2)\\approx15{,}3\\text{ m}\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(v(t)=24{,}55\\left(1-e^{-0{,}40t}\\right)\\). b) Ungefär 15,3 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[9{,}82-0{,}40v=0\\]</div><div class=\"facit-matte\">\\[v=\\frac{9{,}82}{0{,}40}=24{,}55\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot gränshastigheten avtar exponentiellt</p><div class=\"facit-matte\">\\[v(t)=24{,}55+Ce^{-0{,}40t}\\]</div><p>Föremålet släpps, så \\(v(0)=0\\) och \\(C=-24{,}55\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(v(t)=24{,}55\\left(1-e^{-0{,}40t}\\right)\\) m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är integralen av hastigheten</p><div class=\"facit-matte\">\\[s=\\int_0^{2{,}0}24{,}55\\left(1-e^{-0{,}40t}\\right)dt\\]</div><div class=\"facit-matte\">\\[s=24{,}55\\left[t+\\frac{e^{-0{,}40t}}{0{,}40}\\right]_0^{2{,}0}\\]</div><div class=\"facit-matte\">\\[s=24{,}55\\left(2{,}0+\\frac{e^{-0{,}80}-1}{0{,}40}\\right)\\approx15{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,3 m.</p></div></div></div>",
     "id": "4.24",
     "miniräknare": true,
     "geogebra": false,
@@ -29254,7 +29257,7 @@ window.BANKMATF1 = [
       "begrepp",
       "problemlösning"
     ],
-    "ledtrad": "<p>Lös \\(v'=9{,}82-0{,}40v\\) med \\(v(0)=0\\). Sträckan är integralen av hastigheten.</p>",
+    "ledtrad": "<p>Vilken hastighet gör att accelerationen är 0? Hur får du sträckan ur hastigheten?</p>",
     "traningsniva": 4,
     "spel": false,
     "omrTidigare": [
@@ -29295,7 +29298,7 @@ window.BANKMATF1 = [
     "typ": "blandningsproblem med figur",
     "poang": "0/3/0",
     "t": "<span class=\"fig\"><svg width=\"460\" height=\"300\" viewBox=\"0 0 470 305\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blandningstank med inflöde och utflöde av saltlösning\">\n<rect width=\"470\" height=\"305\" fill=\"white\"/>\n<path d=\"M130 140 L345 140 L345 245 Q345 260 330 260 L145 260 Q130 260 130 245 Z\" fill=\"#2C62A8\" fill-opacity=\".14\"/>\n<path d=\"M130 80 L130 245 Q130 262 147 262 L328 262 Q345 262 345 245 L345 80\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n<line x1=\"45\" y1=\"76\" x2=\"122\" y2=\"76\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M112 68 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<path d=\"M126 80 v24\" stroke=\"#222\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/>\n<text x=\"45\" y=\"36\" font-size=\"14\">in: 3,0 L/min</text>\n<text x=\"45\" y=\"56\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">med 0,40 g/L</text>\n<line x1=\"349\" y1=\"262\" x2=\"432\" y2=\"262\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M422 254 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<text x=\"352\" y=\"248\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">ut: 3,0 L/min</text>\n<text x=\"237\" y=\"192\" font-size=\"17\" text-anchor=\"middle\">120 L</text>\n<text x=\"237\" y=\"217\" font-size=\"14\" text-anchor=\"middle\">väl blandad lösning</text>\n<text x=\"237\" y=\"294\" font-size=\"13\" fill=\"#777\" text-anchor=\"middle\">Lika stort in- och utflöde ger konstant volym.</text>\n</svg></span><p>En tank innehåller 120 L lösning och från början 20 g av ett löst ämne. Lösning med koncentrationen 0,40 g/L rinner in med 3,0 L/min. Samma mängd väl blandad lösning rinner ut per minut.</p><ol type=\"a\"><li>Ställ upp en differentialekvation för mängden \\(S(t)\\) gram.</li><li>Bestäm mängden efter 30 minuter.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Inflödet av ämnet är \\(3{,}0\\cdot0{,}40=1{,}20\\) g/min.</p></li><li><p>Eftersom volymen är konstant 120 L är koncentrationen i tanken \\(S/120\\) g/L, så utflödet av ämnet är \\(3S/120=0{,}025S\\) g/min.</p></li><li><p>Alltså</p></li><li><p>\\[\\boxed{S'=1{,}20-0{,}025S},\\qquad S(0)=20.\\]</p></li><li><p>Jämviktsvärdet är \\(1{,}20/0{,}025=48\\), så</p></li><li><p>\\[S(t)=48+Ce^{-0{,}025t}.\\]</p></li><li><p>Av \\(S(0)=20\\) fås \\(C=-28\\).</p></li><li><p>Därför</p></li><li><p>\\[S(30)=48-28e^{-0{,}75}\\approx\\mathbf{34{,}8\\text{ g}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(S'=1{,}20-0{,}025S,\\ S(0)=20\\). b) Ungefär 34,8 g.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(0{,}40\\cdot3{,}0=1{,}2\\) g/min.</p><p>Volymen är hela tiden 120 L, så koncentrationen i tanken är \\(\\frac{S}{120}\\) g/L. Utflödet är \\(3{,}0\\cdot\\frac{S}{120}=0{,}025S\\) g/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S'=1{,}2-0{,}025S\\) med \\(S(0)=20\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[1{,}2-0{,}025S=0\\]</div><div class=\"facit-matte\">\\[S=48\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten avtar exponentiellt</p><div class=\"facit-matte\">\\[S(t)=48+Ce^{-0{,}025t}\\]</div><p>Startvärdet \\(S(0)=20\\) ger \\(C=-28\\).</p><div class=\"facit-matte\">\\[S(30)=48-28e^{-0{,}75}\\approx34{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,8 g.</p></div></div></div>",
     "id": "4.40",
     "miniräknare": true,
     "geogebra": false,
@@ -29310,7 +29313,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Mängden ändras som inflöde minus utflöde: \\(M'=\\) (koncentration in)·(flöde in) − \\(\\frac{M}{V}\\)·(flöde ut).</p>",
+    "ledtrad": "<p>Hur mycket av ämnet rinner in per minut? Vilken koncentration har det som rinner ut?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
@@ -29418,7 +29421,7 @@ window.BANKMATF1 = [
     "poang": "0/1/3",
     "id": "4.59",
     "t": "<p>I en tank finns från början 47,5 liter vatten och 2,5 kg salt väl blandat. En saltlösning tillförs med hastigheten 2,5 liter/minut. Den inkommande lösningen har koncentrationen 0,20 kg/L. Samtidigt rinner 5,0 liter/minut ut ur tanken.</p><p>Bestäm hur mycket salt tanken innehåller som mest och när detta sker.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(S(t)\\) vara mängden salt i kg och \\(V(t)\\) volymen i liter.</p></li><li><p>Eftersom 2,5 L/min rinner in och 5,0 L/min rinner ut får vi</p></li><li><p>\\[V(t)=47{,}5-2{,}5t,\\qquad 0\\le t\\lt 19.\\]</p></li><li><p>Inflödet av salt är \\(2{,}5\\cdot 0{,}20=0{,}5\\) kg/min.</p></li><li><p>Utflödet av salt är koncentrationen i tanken gånger utflödet:</p></li><li><p>\\[5{,}0\\cdot\\frac{S}{47{,}5-2{,}5t}.\\]</p></li><li><p>Därför gäller</p></li><li><p>\\[S'=0{,}5-\\frac{5S}{47{,}5-2{,}5t}=0{,}5-\\frac{2S}{19-t}.\\]</p></li><li><div class=\"facit-berakning\"><p>För att hitta när mängden är som störst sätter vi</p><div class=\"facit-matte\">\\[S'=0\\]:</div></div></li><li><p>\\[0{,}5=\\frac{2S}{19-t}\\Rightarrow S=\\frac{19-t}{4}.\\]</p></li><li><p>Vi bestämmer nu \\(S(t)\\).</p></li><li><p>Ekvationen är linjär:</p></li><li><p>\\[S'+\\frac{2}{19-t}S=0{,}5.\\]</p></li><li><p>En integrerande faktor är \\((19-t)^{-2}\\).</p></li><li><p>Lösning ger</p></li><li><p>\\[S(t)=\\frac{19-t}{2}+C(19-t)^2.\\]</p></li><li><p>Begynnelsevillkoret \\(S(0)=2{,}5\\) ger</p></li><li><p>\\[2{,}5=9{,}5+361C\\Rightarrow C=-\\frac{7}{361}.\\]</p></li><li><p>Alltså</p></li><li><p>\\[S(t)=\\frac{19-t}{2}-\\frac{7}{361}(19-t)^2.\\]</p></li><li><p>Sätt detta lika med \\((19-t)/4\\):</p></li><li><p>\\[\\frac{19-t}{2}-\\frac{7}{361}(19-t)^2=\\frac{19-t}{4}.\\]</p></li><li><p>För \\(19-t\\gt 0\\) fås</p></li><li><p>\\[\\frac14=\\frac{7}{361}(19-t)\\Rightarrow 19-t=\\frac{361}{28}.\\]</p></li><li><p>Alltså</p></li><li><p>\\[t=19-\\frac{361}{28}=\\frac{171}{28}\\approx 6{,}11\\ \\text{min}.\\]</p></li><li><p>Då blir</p></li><li><p>\\[S_{\\max}=\\frac{19-t}{4}=\\frac{361}{112}\\approx 3{,}22\\ \\text{kg}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Tankens maximala saltmängd är ungefär 3,22 kg och detta sker efter cirka 6,1 minuter.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen ändras med tiden</p><p>Det rinner in 2,5 L/min och ut 5,0 L/min.</p><div class=\"facit-matte\">\\[V(t)=47{,}5-2{,}5t\\]</div><p>Tanken är tom efter 19 minuter.</p></li><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(2{,}5\\cdot0{,}20=0{,}5\\) kg/min. Koncentrationen i tanken är \\(\\frac SV\\) kg/L.</p><div class=\"facit-matte\">\\[S'=0{,}5-5{,}0\\cdot\\frac{S}{47{,}5-2{,}5t}=0{,}5-\\frac{2S}{19-t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(u=19-t\\) och pröva \\(S=au+Cu^2\\)</p><p>Eftersom \\(u'=-1\\) är \\(S'=-a-2Cu\\).</p><div class=\"facit-matte\">\\[-a-2Cu=0{,}5-2a-2Cu\\]</div><div class=\"facit-matte\">\\[a=0{,}5\\]</div><div class=\"facit-matte\">\\[S=0{,}5u+Cu^2\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanten med startvärdet</p><p>När \\(t=0\\) är \\(u=19\\) och \\(S=2{,}5\\).</p><div class=\"facit-matte\">\\[2{,}5=9{,}5+361C\\]</div><div class=\"facit-matte\">\\[C=-\\frac{7}{361}\\]</div></li><li><p class=\"facit-rubrik\">Sök andragradsfunktionens största värde</p><div class=\"facit-matte\">\\[0{,}5-\\frac{14u}{361}=0\\]</div><div class=\"facit-matte\">\\[u=\\frac{361}{28}\\approx12{,}89\\]</div><div class=\"facit-matte\">\\[t=19-12{,}89=6{,}11\\]</div><div class=\"facit-matte\">\\[S=0{,}5u-\\frac{7u^2}{361}=\\frac{361}{112}\\approx3{,}22\\]</div><p>Koefficienten framför \\(u^2\\) är negativ, så värdet är störst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tanken innehåller som mest cirka 3,22 kg salt. Det sker efter cirka 6,1 min.</p></div>",
     "miniräknare": true,
     "geogebra": true,
     "familj": "Modellering med differentialekvationer",
@@ -29432,7 +29435,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Mängden ändras som inflöde minus utflöde: \\(M'=\\) (koncentration in)·(flöde in) − \\(\\frac{M}{V}\\)·(flöde ut). Läs noga om volymen är konstant.</p>",
+    "ledtrad": "<p>Hur ändras volymen i tanken? Vilken koncentration har lösningen som rinner ut?</p>",
     "traningsniva": 5,
     "spel": false,
     "omrTidigare": [
@@ -29474,7 +29477,7 @@ window.BANKMATF1 = [
     "typ": "Newtonsk avsvalning enkel modell",
     "poang": "2/0/0",
     "t": "<p>Ett föremål med temperaturen 90 °C placeras i ett rum med 20 °C. Avsvalningshastigheten antas vara proportionell mot temperaturskillnaden. Ställ upp en differentialekvation med begynnelsevillkor för temperaturen \\(T(t)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid Newtons avsvalningslag är det temperaturskillnaden mot omgivningen som avtar exponentiellt.</p></li><li><p>Skriv därför \\(T-T_{omg}\\) som en exponentialfunktion och använd mätvärdena för att bestämma konstanten.</p></li><li><p>Temperaturskillnaden mot omgivningen är \\(T-20\\).</p></li><li><p>När föremålet är varmare ska temperaturen minska, därför sätts ett minustecken:</p></li><li><p><strong>\\(T'=-k(T-20),\\quad T(0)=90,\\quad k\\gt0\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-k(T-20),\\ T(0)=90\\), där \\(k\\gt0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: \\(T'\\) är proportionell mot skillnaden mot omgivningen</p><p>Skillnaden mot rummet är \\(T-20\\).</p><p>Föremålet är varmare än rummet, så temperaturen minskar. Derivatan ska därför vara negativ.</p><div class=\"facit-matte\">\\[T'=-k(T-20)\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet</p><div class=\"facit-matte\">\\[T(0)=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-k(T-20)\\) med \\(T(0)=90\\), där \\(k\\gt0\\).</p></div>",
     "id": "4.86",
     "miniräknare": true,
     "geogebra": false,
@@ -29487,7 +29490,7 @@ window.BANKMATF1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Avsvalningen är proportionell mot temperaturskillnaden: \\(T'=-k(T-20)\\).</p>",
+    "ledtrad": "<p>Vad är temperaturskillnaden mot rummet? Ska derivatan vara positiv eller negativ när föremålet svalnar?</p>",
     "traningsniva": 2,
     "spel": false,
     "omrTidigare": [
@@ -29501,7 +29504,7 @@ window.BANKMATF1 = [
     "typ": "formulera enkel tillväxtmodell",
     "poang": "2/0/0",
     "t": "<p>En bakteriepopulation växer med en hastighet som är proportionell mot populationens storlek. Skriv en differentialekvation för populationen \\(P(t)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När förändringshastigheten är proportionell mot den aktuella mängden gäller \\(y'=ky\\) och därmed \\(y=y_0e^{kt}\\).</p></li><li><p>Tecknet på \\(k\\) avgör tillväxt eller sönderfall, och givna värden används för att bestämma \\(k\\) eller tiden.</p></li><li><p>\"Proportionell mot populationens storlek\" betyder</p></li><li><p><strong>\\(P'=kP\\)</strong>, där \\(k\\gt0\\) är proportionalitetskonstanten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P'=kP\\), där \\(k\\gt0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Proportionell mot \\(P\\) betyder en konstant gånger \\(P\\)</p><p>Tillväxthastigheten är derivatan \\(P'\\). Populationen växer, så konstanten är positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P'=kP\\), där \\(k\\gt0\\).</p></div>",
     "id": "4.113",
     "miniräknare": true,
     "geogebra": false,
@@ -29514,7 +29517,7 @@ window.BANKMATF1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Proportionell mot storleken betyder \\(P'=kP\\).</p>",
+    "ledtrad": "<p>Vilken storhet beskriver hur snabbt populationen växer?</p>",
     "traningsniva": 1,
     "spel": false,
     "omrTidigare": [
@@ -29528,7 +29531,7 @@ window.BANKMATF1 = [
     "typ": "medicin kontinuerlig elimination",
     "poang": "0/2/0",
     "t": "<p>En medicinmängd \\(M(t)\\) bryts ned med en hastighet som är proportionell mot mängden. Samtidigt tillförs 20 mg per timme kontinuerligt. Skriv en differentialekvation och bestäm jämviktsmängden om nedbrytningskonstanten är 0,08 h\\(^{-1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nedbrytningen är \\(-0{,}08M\\) och tillförseln +20:</p></li><li><p>\\[M'=20-0{,}08M.\\]</p></li><li><div class=\"facit-berakning\"><p>Jämvikt när</p><div class=\"facit-matte\">\\[M'=0\\]:</div></div></li><li><p>\\[20-0{,}08M=0\\Rightarrow M=250.\\]</p></li></ol><p class=\"facit-svar\"><strong>Jämviktsmängden är 250 mg.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är tillförseln minus nedbrytningen</p><p>Tillförseln är 20 mg/h. Nedbrytningen är \\(0{,}08M\\) mg/h.</p><div class=\"facit-matte\">\\[M'=20-0{,}08M\\]</div></li><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[20-0{,}08M=0\\]</div><div class=\"facit-matte\">\\[M=\\frac{20}{0{,}08}=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M'=20-0{,}08M\\). Jämviktsmängden är 250 mg.</p></div>",
     "id": "4.114",
     "miniräknare": true,
     "geogebra": false,
@@ -29543,7 +29546,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Nedbrytningen ger termen \\(-kM\\) och tillförseln \\(+20\\). Skriv \\(M'=20-kM\\).</p>",
+    "ledtrad": "<p>Vilken term beskriver tillförseln och vilken beskriver nedbrytningen? Vad gäller för derivatan vid jämvikt?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [
@@ -29557,7 +29560,7 @@ window.BANKMATF1 = [
     "typ": "blandning med konstant volym",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"440\" height=\"270\" viewBox=\"0 0 450 275\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tank med inflöde och utflöde där volymen betecknas V\">\n<rect width=\"450\" height=\"275\" fill=\"white\"/>\n<path d=\"M125 130 L330 130 L330 225 Q330 240 315 240 L140 240 Q125 240 125 225 Z\" fill=\"#2C62A8\" fill-opacity=\".14\"/>\n<path d=\"M125 70 L125 225 Q125 242 142 242 L313 242 Q330 242 330 225 L330 70\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n<line x1=\"42\" y1=\"66\" x2=\"117\" y2=\"66\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M107 58 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<path d=\"M121 70 v22\" stroke=\"#222\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/>\n<text x=\"42\" y=\"44\" font-size=\"15\">inflöde</text>\n<line x1=\"334\" y1=\"242\" x2=\"412\" y2=\"242\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M402 234 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<text x=\"337\" y=\"228\" font-size=\"15\">utflöde</text>\n<text x=\"227\" y=\"190\" font-size=\"17\" text-anchor=\"middle\">V liter</text>\n</svg></span><p>En tank innehåller 100 L lösning med 5 kg salt. Saltlösning med koncentration 0,08 kg/L rinner in med 4 L/min och lika mycket blandning rinner ut. Ställ upp differentialekvationen för saltmängden \\(S(t)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Inflöde av salt:</p></li><li><p>\\[4\\cdot0{,}08=0{,}32\\text{ kg/min}.\\]</p></li><li><p>Koncentrationen i tanken är \\(S/100\\) kg/L, så utflödet av salt är</p></li><li><p>\\[4\\cdot\\frac{S}{100}=0{,}04S.\\]</p></li><li><p>Alltså</p></li><li><p><strong>\\(S'=0{,}32-0{,}04S,\\quad S(0)=5\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(S'=0{,}32-0{,}04S,\\ S(0)=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(0{,}08\\cdot4=0{,}32\\) kg/min.</p><p>Volymen är hela tiden 100 L, så koncentrationen i tanken är \\(\\frac{S}{100}\\) kg/L. Utflödet är \\(4\\cdot\\frac{S}{100}=0{,}04S\\) kg/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S'=0{,}32-0{,}04S\\) med \\(S(0)=5\\).</p></div>",
     "id": "4.115",
     "miniräknare": true,
     "geogebra": false,
@@ -29571,7 +29574,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Mängden ändras som inflöde minus utflöde: \\(M'=\\) (koncentration in)·(flöde in) − \\(\\frac{M}{V}\\)·(flöde ut).</p>",
+    "ledtrad": "<p>Hur många kilogram salt rinner in per minut? Hur många rinner ut?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [
@@ -29584,8 +29587,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "temperatur från två mätningar",
     "poang": "0/2/0",
-    "t": "<p>Ett föremål svalnar enligt \\(T(t)=20+Ce^{-kt}\\). Vid \\(t=0\\) är temperaturen 80 °C och efter 10 min är den 50 °C. Bestäm \\(C\\) och \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid Newtons avsvalningslag är det temperaturskillnaden mot omgivningen som avtar exponentiellt.</p></li><li><p>Skriv därför \\(T-T_{omg}\\) som en exponentialfunktion och använd mätvärdena för att bestämma konstanten.</p></li><li><p>Från \\(T(0)=80\\): \\(80=20+C\\Rightarrow C=60\\).</p></li><li><p>Vid 10 min:</p></li><li><p>\\[50=20+60e^{-10k}\\Rightarrow e^{-10k}=\\frac12.\\]</p></li><li><p>\\[k=\\frac{\\ln2}{10}\\approx0{,}0693.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=60\\) och \\(k=\\dfrac{\\ln2}{10}\\approx0{,}0693\\).</p></div>",
+    "t": "<p>En gryta med soppa svalnar enligt \\(T(t)=22+Ce^{-kt}\\), där \\(T\\) är temperaturen i °C efter \\(t\\) minuter. När \\(t=0\\) är temperaturen 70 °C och efter 10 minuter är den 40 °C.</p><p>Bestäm \\(C\\) och \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(C\\) med startvärdet</p><div class=\"facit-matte\">\\[70=22+C\\]</div><div class=\"facit-matte\">\\[C=48\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med mätvärdet \\(T(10)=40\\)</p><div class=\"facit-matte\">\\[40=22+48e^{-10k}\\]</div><div class=\"facit-matte\">\\[e^{-10k}=\\frac{18}{48}=0{,}375\\]</div><div class=\"facit-matte\">\\[k=\\frac{-\\ln0{,}375}{10}\\approx0{,}0981\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=48\\) och \\(k\\approx0{,}0981\\).</p></div>",
     "id": "4.116",
     "miniräknare": true,
     "geogebra": false,
@@ -29598,7 +29601,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>\\(T(0)=80\\) ger C. Sätt sedan \\(T(10)=50\\) och lös ut k.</p>",
+    "ledtrad": "<p>Vad blir exponentialfaktorn när \\(t=0\\)? Vilket mätvärde bestämmer sedan \\(k\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
@@ -29828,8 +29831,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "formulera blandningsmodell",
     "poang": "2/0/0",
-    "t": "<p>En tank innehåller 200 L vätska. Saltlösning med koncentrationen 0,05 kg/L rinner in med 4 L/min och lika mycket väl blandad vätska rinner ut.</p><p>Låt \\(M(t)\\) vara mängden salt i kg. Skriv differentialekvationen för \\(M\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Inflödet av salt är</p></li><li><p>\\[0{,}05\\cdot4=0{,}20\\text{ kg/min}.\\]</p></li><li><p>Koncentrationen i tanken är \\(M/200\\) kg/L.</p></li><li><p>Utflödet av salt blir därför</p></li><li><p>\\[4\\cdot\\frac{M}{200}=0{,}02M.\\]</p></li><li><p>Alltså</p></li></ol><p class=\"facit-svar\"><strong>\\[M'=0{,}20-0{,}02M.\\]</strong></p></div></div>",
+    "t": "<p>Ett klassrum har volymen 200 m³. Utomhusluft med 0,80 g koldioxid per m³ strömmar in med 10 m³/min och lika mycket väl blandad luft strömmar ut.</p><p>Låt \\(M(t)\\) vara mängden koldioxid i rummet i gram. Skriv en differentialekvation för \\(M\\) när rummet är tomt på människor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(0{,}80\\cdot10=8\\) g/min.</p><p>Volymen är hela tiden 200 m³, så halten i rummet är \\(\\frac{M}{200}\\) g/m³. Utflödet är \\(10\\cdot\\frac{M}{200}=0{,}05M\\) g/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M'=8-0{,}05M\\).</p></div>",
     "id": "4.162",
     "miniräknare": true,
     "geogebra": false,
@@ -29843,7 +29846,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Mängden ändras som inflöde minus utflöde: \\(M'=\\) (koncentration in)·(flöde in) − \\(\\frac{M}{V}\\)·(flöde ut).</p>",
+    "ledtrad": "<p>Hur många gram koldioxid strömmar in per minut? Hur stor del av rummets luft byts varje minut?</p>",
     "traningsniva": 2,
     "spel": false,
     "omrTidigare": [
@@ -29883,8 +29886,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "jämviktsvärde i medicinmodell",
     "poang": "2/0/0",
-    "t": "<p>En medicinmängd modelleras av</p><p>\\[M'=12-0{,}15M.\\]</p><p>Bestäm den jämviktsmängden medicin.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid jämvikt förändras inte mängden, så</p><div class=\"facit-matte\">\\[M'=0\\]:</div></div></li><li><p>\\[0=12-0{,}15M\\Rightarrow M=\\frac{12}{0{,}15}=80.\\]</p></li></ol><p class=\"facit-svar\"><strong>Jämviktsmängden är 80 mg.</strong></p></div>",
+    "t": "<p>Mängden medicin \\(M\\) mg i kroppen modelleras av</p><p>\\[M'=12-0{,}15M.\\]</p><p>Bestäm jämviktsmängden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[12-0{,}15M=0\\]</div><div class=\"facit-matte\">\\[M=\\frac{12}{0{,}15}=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jämviktsmängden är 80 mg.</p></div>",
     "id": "4.164",
     "miniräknare": false,
     "geogebra": false,
@@ -29898,7 +29901,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vid jämvikt är förändringshastigheten noll. Sätt högerledet lika med 0.</p>",
+    "ledtrad": "<p>Vad gäller för \\(M'\\) när mängden inte förändras?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "modellering_digitalt"
@@ -29911,21 +29914,21 @@ window.BANKMATF1 = [
     "typ": "bestäm tillväxtkonstant från fördubblingstid",
     "poang": "0/2/0",
     "t": "<p>En population följer modellen \\(P'=kP\\). Populationen fördubblas på 10 år.</p><p>Bestäm \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När förändringshastigheten är proportionell mot den aktuella mängden gäller \\(y'=ky\\) och därmed \\(y=y_0e^{kt}\\).</p></li><li><p>Tecknet på \\(k\\) avgör tillväxt eller sönderfall, och givna värden används för att bestämma \\(k\\) eller tiden.</p></li><li><div class=\"facit-berakning\"><p>Lösningen är</p><div class=\"facit-matte\">\\[P(t)=P_0e^{kt}\\].</div></div></li><li><p>Fördubbling efter 10 år betyder</p></li><li><p>\\[2P_0=P_0e^{10k}.\\]</p></li><li><p>\\[2=e^{10k}\\Rightarrow\\ln2=10k.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\[k=\\frac{\\ln2}{10}\\approx0{,}0693\\text{ per år}.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[P(t)=P(0)e^{kt}\\]</div></li><li><p class=\"facit-rubrik\">Efter 10 år är \\(P=2P(0)\\)</p><div class=\"facit-matte\">\\[2=e^{10k}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[k=\\frac{\\ln2}{10}\\approx0{,}0693\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{\\ln2}{10}\\approx0{,}0693\\) per år.</p></div>",
     "id": "4.165",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.0693,
-    "tolerans": null,
+    "rättSvar": 0.06931471805599453,
+    "tolerans": 0.0008,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(P'=kP\\) ger \\(P=P_0e^{kt}\\). Fördubbling betyder \\(e^{10k}=2\\).</p>",
+    "ledtrad": "<p>Vad är \\(P(10)\\) uttryckt i startvärdet?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
@@ -29938,7 +29941,7 @@ window.BANKMATF1 = [
     "typ": "Newtons avsvalningslag från en mätning",
     "poang": "0/3/0",
     "t": "<p>Ett föremål håller 70 °C när det placeras i ett rum som håller 20 °C. Efter 5 minuter är temperaturen 50 °C. Modellen är</p><p>\\[T(t)=20+50e^{-kt}.\\]</p><p>Bestäm \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt in mätvärdet</p><div class=\"facit-matte\">\\[T(5)=50\\]:</div></div></li><li><p>\\[50=20+50e^{-5k}.\\]</p></li><li><p>\\[30=50e^{-5k}\\Rightarrow e^{-5k}=0{,}6.\\]</p></li><li><p>Logaritmera:</p></li><li><p>\\[-5k=\\ln0{,}6\\Rightarrow k=-\\frac{\\ln0{,}6}{5}.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\[k\\approx0{,}1022\\text{ min}^{-1}.\\]</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in mätvärdet \\(T(5)=50\\)</p><div class=\"facit-matte\">\\[50=20+50e^{-5k}\\]</div><div class=\"facit-matte\">\\[e^{-5k}=\\frac{30}{50}=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[k=\\frac{-\\ln0{,}6}{5}\\approx0{,}102\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}102\\) per minut.</p></div>",
     "id": "4.166",
     "miniräknare": true,
     "geogebra": false,
@@ -29952,7 +29955,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt \\(T(5)=50\\) och lös ut k med logaritmer.</p>",
+    "ledtrad": "<p>Vilka värden på \\(t\\) och \\(T\\) ger mätningen?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
@@ -30020,7 +30023,7 @@ window.BANKMATF1 = [
     "typ": "exponentiell tillväxt från differentialekvation",
     "poang": "2/0/0",
     "t": "<p>En bakteriepopulation modelleras av \\(P'=0{,}06P\\) med \\(P(0)=800\\). Bestäm populationen efter 8 timmar enligt modellen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När förändringshastigheten är proportionell mot den aktuella mängden gäller \\(y'=ky\\) och därmed \\(y=y_0e^{kt}\\).</p></li><li><p>Tecknet på \\(k\\) avgör tillväxt eller sönderfall, och givna värden används för att bestämma \\(k\\) eller tiden.</p></li><li><p>Lösningen till \\(P'=0{,}06P\\) är \\(P(t)=Ce^{0{,}06t}\\).</p></li><li><div class=\"facit-berakning\"><p>Begynnelsevillkoret ger</p><div class=\"facit-matte\">\\[C=800\\].</div></div></li><li><p>\\[P(8)=800e^{0{,}48}\\approx1292{,}9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Modellen ger ungefär 1293 bakterier efter 8 timmar.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[P(t)=800e^{0{,}06t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=8\\)</p><div class=\"facit-matte\">\\[P(8)=800e^{0{,}48}\\approx1\\,293\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 293 bakterier.</p></div>",
     "id": "4.175",
     "miniräknare": true,
     "geogebra": false,
@@ -30034,7 +30037,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(P'=kP\\) ger \\(P=P_0e^{kt}\\).</p>",
+    "ledtrad": "<p>Vilken sorts funktion har en derivata som är proportionell mot funktionen själv?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "modellering_digitalt"
@@ -30076,8 +30079,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "medicinmodell med tid till nivå",
     "poang": "0/3/0",
-    "t": "<p>En medicinmängd \\(M(t)\\) i mg modelleras av</p><p>\\[M'=18-0{,}3M,\\qquad M(0)=0.\\]</p><ol type=\"a\"><li>Bestäm \\(M(t)\\).</li><li>När når mängden 45 mg?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Jämviktsvärdet är</p><div class=\"facit-matte\">\\[18/0{,}3=60\\].</div></div></li><li><div class=\"facit-berakning\"><p>Lösningen kan därför skrivas</p><div class=\"facit-matte\">\\[M=60+Ce^{-0{,}3t}\\].</div></div></li><li><p>Av \\(M(0)=0\\) följer \\(C=-60\\):</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M(t)=60\\left(1-e^{-0{,}3t}\\right)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[M=45\\]:</div></div></li><li><p>\\[45=60(1-e^{-0{,}3t})\\Rightarrow e^{-0{,}3t}=0{,}25.\\]</p></li><li><p>\\[-0{,}3t=\\ln0{,}25=-\\ln4\\]</p></li><li><p>\\[t=\\frac{\\ln4}{0{,}3}\\approx4{,}62.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter ungefär 4,6 timmar.</p></div></div></div></div>",
+    "t": "<p>Mängden medicin \\(M(t)\\) mg i kroppen modelleras av</p><p>\\[M'=18-0{,}3M,\\qquad M(0)=0,\\]</p><p>där \\(t\\) är tiden i timmar.</p><ol type=\"a\"><li>Bestäm \\(M(t)\\).</li><li>När når mängden 45 mg?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[18-0{,}3M=0\\]</div><div class=\"facit-matte\">\\[M=60\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten avtar exponentiellt</p><div class=\"facit-matte\">\\[M(t)=60+Ce^{-0{,}3t}\\]</div><p>Startvärdet \\(M(0)=0\\) ger \\(C=-60\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M(t)=60\\left(1-e^{-0{,}3t}\\right)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut exponentialuttrycket</p><div class=\"facit-matte\">\\[45=60\\left(1-e^{-0{,}3t}\\right)\\]</div><div class=\"facit-matte\">\\[e^{-0{,}3t}=1-0{,}75=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{-\\ln0{,}25}{0{,}3}\\approx4{,}62\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 4,6 timmar.</p></div></div></div>",
     "id": "4.176",
     "miniräknare": true,
     "geogebra": true,
@@ -30103,7 +30106,7 @@ window.BANKMATF1 = [
       "M(t)",
       "tid"
     ],
-    "ledtrad": "<p>Jämviktsvärdet är 60 mg, så \\(M=60+Ce^{-0{,}3t}\\). \\(M(0)=0\\) ger C.</p>",
+    "ledtrad": "<p>Vilken mängd närmar sig medicinen på lång sikt? Vad säger startvärdet om konstanten?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "modellering_digitalt"
@@ -30143,7 +30146,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett föremål med temperaturen \\(T(t)\\) kyls i ett rum som håller 20 °C. Enligt Newtons avsvalningslag är förändringshastigheten proportionell mot temperaturskillnaden mot rummet. Vilken differentialekvation beskriver modellen bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När föremålet är varmare än rummet ska temperaturen minska, alltså måste derivatan vara negativ.</p></li><li><div class=\"facit-berakning\"><p>Därför används</p><div class=\"facit-matte\">\\[T'=-k(T-20)\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-k(T-20)\\) med \\(k&gt;0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: \\(T'\\) är proportionell mot skillnaden mot omgivningen</p><p>Skillnaden mot rummet är \\(T-20\\).</p></li><li><p class=\"facit-rubrik\">Derivatan ska vara negativ när föremålet svalnar</p><p>När föremålet är varmare än rummet är \\(T-20\\) positiv. Då behövs ett minustecken för att temperaturen ska minska.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-k(T-20)\\) med \\(k\\gt0\\).</p></div>",
     "familj": "Modellering med differentialekvationer",
     "miniräknare": true,
     "geogebra": false,
@@ -30155,7 +30158,7 @@ window.BANKMATF1 = [
       "modellering",
       "begrepp"
     ],
-    "ledtrad": "<p>Avsvalningen är proportionell mot temperaturskillnaden, och temperaturen minskar när föremålet är varmare än rummet.</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot rummet? Ökar eller minskar temperaturen när föremålet är varmare än rummet?</p>",
     "traningsniva": 1,
     "typ": "välja differentialekvation för Newtons avsvalningslag",
     "omrTidigare": [
@@ -30168,23 +30171,23 @@ window.BANKMATF1 = [
     "omr": "forandringsmodeller",
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En population modelleras av \\(P'=kP\\) och fördubblas på 6 år.</p><p>Bestäm konstanten \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Lösningen är</p><div class=\"facit-matte\">\\[P=P_0e^{kt}\\].</div></div></li><li><p>Fördubbling ger \\(2=e^{6k}\\), alltså \\(k=\\ln2/6=0{,}1155\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\dfrac{\\ln2}{6}\\approx0{,}116\\).</p></div>",
+    "t": "<p>Antalet lodjur i ett område följer \\(P'=kP\\) och tredubblas på 9 år.</p><p>Bestäm konstanten \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[P(t)=P(0)e^{kt}\\]</div></li><li><p class=\"facit-rubrik\">Efter 9 år är \\(P=3P(0)\\)</p><div class=\"facit-matte\">\\[3=e^{9k}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[k=\\frac{\\ln3}{9}\\approx0{,}122\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{\\ln3}{9}\\approx0{,}122\\) per år.</p></div>",
     "id": "4.308",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Modellering med differentialekvationer",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.11552453009332421,
+    "rättSvar": 0.12206802763190105,
     "tolerans": 0.001,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(P'=kP\\) ger \\(P=P_0e^{kt}\\). Fördubbling betyder \\(e^{6k}=2\\).</p>",
+    "ledtrad": "<p>Vad är \\(P(9)\\) uttryckt i startvärdet?</p>",
     "traningsniva": 3,
-    "typ": "bestämma tillväxtkonstant från fördubblingstid",
+    "typ": "bestämma tillväxtkonstant från tredubblingstid",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -30224,14 +30227,14 @@ window.BANKMATF1 = [
     "omr": "forandringsmodeller",
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En kropp svalnar enligt \\(T'=-k(T-20)\\). Temperaturen är 80 °C vid start och 50 °C efter 10 min.</p><p>Bestäm \\(k\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Det är temperaturskillnaden mot rummet som avtar exponentiellt.</p></li><li><p>\\[T-20=60e^{-kt}.\\]</p></li><li><p>Efter 10 minuter är temperaturskillnaden \\(50-20=30\\), alltså hälften av startskillnaden:</p></li><li><p>\\[30=60e^{-10k}\\Rightarrow e^{-10k}=\\frac12.\\]</p></li><li><p>Logaritmering ger \\[-10k=-\\ln2\\Rightarrow \\boxed{k=\\frac{\\ln2}{10}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\dfrac{\\ln2}{10}\\).</p></div>",
+    "t": "<p>En kopp te svalnar enligt \\(T'=-k(T-18)\\). Temperaturen är 90 °C från början och 42 °C efter 15 minuter.</p><p>Bestäm \\(k\\) exakt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(90-18=72\\) i starten och \\(42-18=24\\) efter 15 minuter.</p><div class=\"facit-matte\">\\[24=72e^{-15k}\\]</div><div class=\"facit-matte\">\\[e^{-15k}=\\frac13\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[-15k=-\\ln3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac{\\ln3}{15}\\).</p></div>",
     "id": "4.310",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Modellering med differentialekvationer",
     "svarstyp": "uttryck",
-    "rättSvar": "ln(2)/10",
+    "rättSvar": "ln(3)/15",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -30239,9 +30242,9 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Arbeta med temperaturskillnaden \\(T-20\\). Efter 10 minuter har den gått från 60 °C till 30 °C.</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot rummet i starten och efter 15 minuter?</p>",
     "traningsniva": 3,
-    "typ": "bestämma avsvalningskonstant från halverad temperaturskillnad",
+    "typ": "bestämma avsvalningskonstant från två temperaturer",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -30332,6 +30335,7 @@ window.BANKMATF1 = [
     ]
   },
   {
+    "svarEnhet": "mg/l",
     "id": "4.491",
     "kap": 4,
     "omr": "forandringsmodeller",
@@ -30339,14 +30343,14 @@ window.BANKMATF1 = [
     "traningsniva": 4,
     "typ": "bestämma sönderfallskonstant och extrapolera bakåt",
     "poang": "0/3/0",
-    "t": "<p>Efter en arbetsplatsolycka tas ett blodprov 20 timmar senare. Koncentrationen av ett ämne är då 0,00372 mg/ml. Efter ytterligare 8,0 timmar är koncentrationen 0,00219 mg/ml.</p><p>Antag att koncentrationens förändringshastighet är proportionell mot den aktuella koncentrationen. Bestäm enligt modellen koncentrationen vid olyckstillfället och avgör om den översteg 0,017 mg/ml.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Sätt \\(C(t)=C_0e^{kt}\\), där \\(t=0\\) är tiden för det första blodprovet.</p></li><li><p>Av de två mätningarna fås</p></li><li><p>\\[0{,}00219=0{,}00372e^{8k}\\Rightarrow k=\\frac1{8}\\ln\\!\\left(\\frac{0{,}00219}{0{,}00372}\\right)\\approx-0{,}06623.\\]</p></li><li><div class=\"facit-berakning\"><p>Olyckan inträffade 20 timmar före det första provet, alltså vid</p><div class=\"facit-matte\">\\[t=-20\\]:</div></div></li><li><p>\\[C(-20)=0{,}00372e^{-20k}\\approx0{,}01399\\text{ mg/ml}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koncentrationen var cirka \\(0{,}0140\\) mg/ml och låg därmed under 0,017 mg/ml enligt modellen.</p></div>",
+    "t": "<p>En patient får en dos av ett läkemedel. Efter 3,0 timmar är koncentrationen i blodet 4,8 mg/l. Efter ytterligare 5,0 timmar är den 2,9 mg/l.</p><p>Antag att koncentrationen avtar med en hastighet som är proportionell mot koncentrationen. Vilken koncentration hade läkemedlet direkt efter dosen enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Låt \\(t=0\\) vara tiden för den första mätningen. Koncentrationen är då 4,8 mg/l.</p><div class=\"facit-matte\">\\[C(t)=4{,}8e^{-kt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med den andra mätningen</p><div class=\"facit-matte\">\\[2{,}9=4{,}8e^{-5{,}0k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{4{,}8}{2{,}9}}{5{,}0}\\approx0{,}1008\\]</div></li><li><p class=\"facit-rubrik\">Räkna 3,0 timmar bakåt</p><div class=\"facit-matte\">\\[C(-3{,}0)=4{,}8e^{3{,}0\\cdot0{,}1008}\\approx6{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,5 mg/l.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.01399,
-    "tolerans": 0.0001,
+    "rättSvar": 6.4945,
+    "tolerans": 0.05,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "formaga": [
@@ -30354,7 +30358,7 @@ window.BANKMATF1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Använd kvoten mellan de två mätningarna för att bestämma \\(k\\). När du sedan går 20 timmar bakåt i tiden använder du \\(t=-20\\).</p>",
+    "ledtrad": "<p>Vad berättar de två mätningarna om hur snabbt koncentrationen minskar? Hur långt bakåt ska du räkna?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -49955,7 +49959,7 @@ window.BANKMATF1 = [
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
     "t": "<p>Ett föremål står i ett rum med temperaturen 20 °C. Newtons avsvalningslag skrivs \\(T'=-0{,}10(T-20)\\). Hur stor är \\(T'\\) när \\(T=50\\) °C?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Sätt in den aktuella temperaturen i differentialekvationens högerled.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[T'=-0{,}10(50-20)=-0{,}10\\cdot30=-3.\\]</p></li><li><p>Temperaturen minskar alltså med 3 °C/min i detta ögonblick.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Tecknet på \\(T'\\) ska stämma med om föremålet värms eller kyls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> -3</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i högerledet</p><div class=\"facit-matte\">\\[T'=-0{,}10\\cdot(50-20)=-3\\]</div><p>Derivatan är negativ, så föremålet svalnar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=-3\\).</p></div>",
     "id": "4.500",
     "miniräknare": false,
     "geogebra": false,
@@ -49970,7 +49974,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in \\(T=50\\) i högerledet.</p>",
+    "ledtrad": "<p>Vad betyder \\(T'\\)? Vilken temperatur ska du använda?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -49982,7 +49986,7 @@ window.BANKMATF1 = [
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
     "t": "<p>Ett föremål står i ett rum med temperaturen 22 °C och modellen är \\(T'=0{,}20(22-T)\\). Hur stor är \\(T'\\) när \\(T=10\\) °C?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> När föremålet är kallare än rummet ska derivatan bli positiv.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[T'=0{,}20(22-10)=0{,}20\\cdot12=2{,}4.\\]</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Tecknet på \\(T'\\) ska stämma med om föremålet värms eller kyls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in temperaturen i högerledet</p><div class=\"facit-matte\">\\[T'=0{,}20\\cdot(22-10)=2{,}4\\]</div><p>Derivatan är positiv, så föremålet värms upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T'=2{,}4\\).</p></div>",
     "id": "4.501",
     "miniräknare": false,
     "geogebra": false,
@@ -49997,7 +50001,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in \\(T=10\\) i högerledet.</p>",
+    "ledtrad": "<p>Är föremålet varmare eller kallare än rummet? Vad betyder det för derivatan?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50008,8 +50012,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>I modellen \\(T'=-0{,}08(T-18)\\), vilken temperatur är jämviktstemperaturen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Jämvikt råder när</p><div class=\"facit-matte\">\\[T'=0\\].</div></div></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-0{,}08(T-18)=0\\Rightarrow T=18\\].</div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Tecknet på \\(T'\\) ska stämma med om föremålet värms eller kyls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div></div>",
+    "t": "<p>Bestäm jämviktstemperaturen i modellen \\(T'=-0{,}08(T-18)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[-0{,}08(T-18)=0\\]</div><div class=\"facit-matte\">\\[T=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 °C.</p></div>",
+    "svarEnhet": "°C",
     "id": "4.502",
     "miniräknare": false,
     "geogebra": false,
@@ -50024,7 +50029,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vid jämvikt är förändringshastigheten noll. Sätt högerledet lika med 0.</p>",
+    "ledtrad": "<p>Vad gäller för temperaturens derivata vid jämvikt?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50036,7 +50041,7 @@ window.BANKMATF1 = [
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
     "t": "<p>Ett föremål har \\(T(0)=80\\) °C i ett rum med 20 °C och följer \\(T'=-0{,}10(T-20)\\). Vilken konstant \\(C\\) fås i lösningen \\(T=20+Ce^{-0{,}10t}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Använd begynnelsevillkoret vid \\(t=0\\), där exponentialfaktorn är 1.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(80=20+C\\), alltså \\(C=60\\).</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Tecknet på \\(T'\\) ska stämma med om föremålet värms eller kyls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm konstanten med startvärdet</p><div class=\"facit-matte\">\\[80=20+Ce^0\\]</div><div class=\"facit-matte\">\\[C=80-20=60\\]</div><p>Konstanten är temperaturskillnaden mot rummet i starten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=60\\).</p></div>",
     "id": "4.503",
     "miniräknare": false,
     "geogebra": false,
@@ -50051,7 +50056,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in \\(t=0\\): \\(80=20+C\\).</p>",
+    "ledtrad": "<p>Vad blir exponentialfaktorn när \\(t=0\\)?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50063,15 +50068,16 @@ window.BANKMATF1 = [
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
     "t": "<p>Kaffe följer modellen \\(T=20+70e^{-0{,}05t}\\). Bestäm temperaturen efter 10 min.</p>",
-    "kgInstruktion": "Svara i °C. Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Sätt in tiden direkt i den givna lösningen.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[T(10)=20+70e^{-0{,}5}\\approx20+42{,}46=62{,}46.\\]</p></li><li><p>Med en decimal blir det 62,5 °C.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Tecknet på \\(T'\\) ska stämma med om föremålet värms eller kyls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62,5</p></div></div>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\) i modellen</p><div class=\"facit-matte\">\\[T(10)=20+70e^{-0{,}05\\cdot10}=20+70e^{-0{,}5}\\approx62{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 62,5 °C.</p></div>",
+    "svarEnhet": "°C",
     "id": "4.504",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
     "svarstyp": "numeriskt",
     "rättSvar": 62.5,
-    "tolerans": 0.02,
+    "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
       "begrepp",
@@ -50079,7 +50085,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in \\(t=10\\) i modellen.</p>",
+    "ledtrad": "<p>Vilken storhet är känd, tiden eller temperaturen?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50090,16 +50096,17 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>Ett föremål följer \\(T=20+60e^{-0{,}10t}\\). Efter hur lång tid är temperaturen 50 °C?</p>",
-    "kgInstruktion": "Svara i minuter. Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Isolera exponentialuttrycket innan du tar logaritmen.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[50=20+60e^{-0{,}10t}\\Rightarrow30=60e^{-0{,}10t}\\Rightarrow e^{-0{,}10t}=0{,}5.\\]</p></li><li><p>\\[-0{,}10t=\\ln0{,}5=-\\ln2\\Rightarrow t=10\\ln2\\approx6{,}93.\\]</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Tecknet på \\(T'\\) ska stämma med om föremålet värms eller kyls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,93</p></div></div>",
+    "t": "<p>En limpa tas ut ur ugnen. Efter \\(t\\) minuter är dess temperatur \\(T=22+150e^{-0{,}05t}\\) °C.</p><p>Efter hur lång tid är temperaturen 40 °C?</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut exponentialuttrycket</p><div class=\"facit-matte\">\\[40=22+150e^{-0{,}05t}\\]</div><div class=\"facit-matte\">\\[18=150e^{-0{,}05t}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}05t}=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{-\\ln0{,}12}{0{,}05}\\approx42{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 42,4 min.</p></div>",
+    "svarEnhet": "min",
     "id": "4.505",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Tillväxt, sönderfall och avsvalning med differentialekvationer",
     "svarstyp": "numeriskt",
-    "rättSvar": 6.93,
-    "tolerans": 0.02,
+    "rättSvar": 42.4,
+    "tolerans": 0.06,
     "självrättning": true,
     "formaga": [
       "begrepp",
@@ -50107,7 +50114,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt \\(20+60e^{-0{,}10t}=50\\) och lös ut t med logaritmer.</p>",
+    "ledtrad": "<p>Vilken storhet är känd, tiden eller temperaturen? Vad behöver stå ensamt innan du logaritmerar?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50120,7 +50127,7 @@ window.BANKMATF1 = [
     "poang": "1/0/0",
     "t": "<p>I ett rum med 20 °C kyls ett varmt föremål enligt Newtons avsvalningslag. Kan modellen ge en temperatur under 20 °C om föremålet startar över 20 °C? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Lösningen närmar sig omgivningstemperaturen exponentiellt.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(T(0)&gt;20\\) har lösningen formen \\(T=20+Ce^{-kt}\\) med \\(C&gt;0\\).</p></li><li><p>Exponentialtermen är alltid positiv, så \\(T&gt;20\\) för alla ändliga tider.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Tecknet på \\(T'\\) ska stämma med om föremålet värms eller kyls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> nej</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><div class=\"facit-matte\">\\[T=20+Ce^{-kt}\\]</div><p>Föremålet är varmare än rummet i starten, så \\(C\\gt0\\).</p></li><li><p class=\"facit-rubrik\">Exponentialfunktionen är alltid positiv</p><p>Termen \\(Ce^{-kt}\\) är större än 0 vid varje tidpunkt. Därför är \\(T\\) hela tiden större än 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Temperaturen närmar sig 20 °C men blir aldrig lägre.</p></div>",
     "id": "4.506",
     "miniräknare": false,
     "geogebra": false,
@@ -50136,7 +50143,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Kan \\(Ce^{-kt}\\) bli negativ om C är positiv?</p>",
+    "ledtrad": "<p>Kan en positiv konstant gånger en exponentialfunktion bli negativ?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50147,8 +50154,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Newtons avsvalningslag – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>En termometer har temperaturen 80 °C i ett rum med 20 °C. Efter lång tid, vilket värde närmar sig temperaturen enligt Newtons avsvalningslag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Omgivningens temperatur är modellens jämviktsvärde.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I lösningen \\(T=20+Ce^{-kt}\\) går exponentialtermen mot 0 när \\(t\\to\\infty\\).</p></li><li><p>Alltså går \\(T\\) mot 20 °C.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Tecknet på \\(T'\\) ska stämma med om föremålet värms eller kyls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div></div>",
+    "t": "<p>En termometer som visar 80 °C läggs i ett rum som är 20 °C. Vilket värde närmar sig temperaturen efter lång tid enligt Newtons avsvalningslag?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen går mot 0</p><div class=\"facit-matte\">\\[T=20+60e^{-kt}\\]</div><p>När \\(t\\to\\infty\\) går \\(e^{-kt}\\) mot 0. Då närmar sig \\(T\\) rummets temperatur.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 °C.</p></div>",
+    "svarEnhet": "°C",
     "id": "4.507",
     "miniräknare": false,
     "geogebra": false,
@@ -50163,7 +50171,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad händer med \\(Ce^{-kt}\\) när t blir mycket stort?</p>",
+    "ledtrad": "<p>Vad händer med temperaturskillnaden mot rummet när tiden går?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50175,7 +50183,8 @@ window.BANKMATF1 = [
     "typ": "luftmotstånd – grundmodell",
     "poang": "1/0/0",
     "t": "<p>En sten faller utan luftmotstånd. Hastigheten räknas positiv nedåt och \\(v(0)=0\\). Modellen är \\(v'=9{,}82\\). Bestäm hastigheten efter 1,0 s.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Integrera den konstanta accelerationen.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v(t)=9{,}82t+C\\].</div></li><li><p>Av \\(v(0)=0\\) fås \\(C=0\\).</p></li><li><p>\\(v(1)=9{,}82\\) m/s.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Utan luftmotstånd ska hastigheten växa linjärt med lutningen g=9,82 m/s².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,82</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är integralen av accelerationen</p><div class=\"facit-matte\">\\[v=9{,}82t+C\\]</div><p>Startvärdet \\(v(0)=0\\) ger \\(C=0\\).</p><div class=\"facit-matte\">\\[v(1{,}0)=9{,}82\\cdot1{,}0=9{,}82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,82 m/s.</p></div>",
+    "svarEnhet": "m/s",
     "id": "4.508",
     "miniräknare": false,
     "geogebra": false,
@@ -50190,7 +50199,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Integrera accelerationen. Starthastigheten är 0.</p>",
+    "ledtrad": "<p>Vilken funktion har den konstanta derivatan 9,82?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50202,7 +50211,8 @@ window.BANKMATF1 = [
     "typ": "luftmotstånd – grundmodell",
     "poang": "1/0/0",
     "t": "<p>En sten faller utan luftmotstånd från stillastående. Hur långt har den fallit efter 1,0 s? Använd \\(g=9{,}82\\) m/s².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Integrera hastigheten en gång till.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(v=9{,}82t\\) fås \\(s(t)=4{,}91t^2\\) om \\(s(0)=0\\).</p></li><li><p>\\(s(1)=4{,}91\\) m.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Från vila och konstant acceleration ska sträckan vara (1/2)gt².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,91</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är integralen av hastigheten</p><p>Stenen startar från vila, så \\(v=9{,}82t\\).</p><div class=\"facit-matte\">\\[s=\\int_0^{1{,}0}9{,}82t\\,dt=\\left[4{,}91t^2\\right]_0^{1{,}0}=4{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,91 m.</p></div>",
+    "svarEnhet": "m",
     "id": "4.509",
     "miniräknare": true,
     "geogebra": false,
@@ -50217,7 +50227,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sträckan är integralen av hastigheten \\(v=9{,}82t\\).</p>",
+    "ledtrad": "<p>Hur beror hastigheten på tiden? Hur får du sträckan ur hastigheten?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50228,15 +50238,16 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "luftmotstånd – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>En fallmodell är \\(v'=9{,}82-0{,}50v\\). Bestäm terminalhastigheten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Terminalhastigheten nås när accelerationen är 0.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt \\(v'=0\\): \\(0=9{,}82-0{,}50v\\).</p></li><li><p>\\(v=9{,}82/0{,}50=19{,}64\\) m/s.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Terminalhastighet ska göra accelerationen noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19,64</p></div></div>",
+    "t": "<p>En fallmodell är \\(v'=9{,}82-0{,}50v\\), där hastigheten mäts i m/s. Bestäm gränshastigheten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränshastigheten är accelerationen 0</p><div class=\"facit-matte\">\\[9{,}82-0{,}50v=0\\]</div><div class=\"facit-matte\">\\[v=\\frac{9{,}82}{0{,}50}=19{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 19,6 m/s.</p></div>",
+    "svarEnhet": "m/s",
     "id": "4.510",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Modellering med differentialekvationer",
     "svarstyp": "numeriskt",
     "rättSvar": 19.64,
-    "tolerans": 0.01,
+    "tolerans": 0.05,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -50244,7 +50255,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gränshastigheten nås när accelerationen är noll. Sätt \\(v'=0\\) och lös ut v.</p>",
+    "ledtrad": "<p>Vad är accelerationen när hastigheten inte längre ändras?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50255,15 +50266,15 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "luftmotstånd – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>En fallmodell är \\(v'=9{,}82-0{,}20v\\). Bestäm terminalhastigheten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Vid terminalhastighet är</p><div class=\"facit-matte\">\\[v'=0\\].</div></div></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(0=9{,}82-0{,}20v\\Rightarrow v=49{,}1\\) m/s.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Terminalhastighet ska göra accelerationen noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,1</p></div></div>",
+    "t": "<p>En fallskärmshoppare faller enligt modellen \\(v'=9{,}82-cv\\), där hastigheten mäts i m/s. Gränshastigheten är 40 m/s. Bestäm \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränshastigheten är accelerationen 0</p><div class=\"facit-matte\">\\[9{,}82-c\\cdot40=0\\]</div><div class=\"facit-matte\">\\[c=\\frac{9{,}82}{40}\\approx0{,}246\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c\\approx0{,}246\\) per sekund.</p></div>",
     "id": "4.511",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Modellering med differentialekvationer",
     "svarstyp": "numeriskt",
-    "rättSvar": 49.1,
-    "tolerans": 0.01,
+    "rättSvar": 0.2455,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -50271,7 +50282,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gränshastigheten nås när accelerationen är noll. Sätt \\(v'=0\\) och lös ut v.</p>",
+    "ledtrad": "<p>Vad är \\(v'\\) när hoppet har nått gränshastigheten?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50282,14 +50293,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "luftmotstånd – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>En sten med massan 0,060 kg faller nedåt. Luftmotståndet modelleras som \\(0{,}030v\\) N uppåt. Vilken koefficient framför \\(v\\) får differentialekvationen \\(v'=9{,}82-cv\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Använd Newtons andra lag och dividera kraftbalansen med massan.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m v'=mg-kv\\Rightarrow v'=g-(k/m)v\\].</div></li><li><div class=\"facit-matte\">\\[c=0{,}030/0{,}060=0{,}50\\].</div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Koefficienten c ska ha enheten 1/s och vara kvoten mellan luftmotståndskonstanten och massan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5</p></div></div>",
+    "t": "<p>En boll med massan 0,40 kg faller nedåt. Luftmotståndet modelleras som \\(0{,}10v\\) N uppåt. Vilken koefficient \\(c\\) får differentialekvationen \\(v'=9{,}82-cv\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[mg-0{,}10v=mv'\\]</div></li><li><p class=\"facit-rubrik\">Dividera med massan</p><div class=\"facit-matte\">\\[v'=g-\\frac{0{,}10}{0{,}40}v=9{,}82-0{,}25v\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=0{,}25\\) per sekund.</p></div>",
     "id": "4.512",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Modellering med differentialekvationer",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.5,
+    "rättSvar": 0.25,
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
@@ -50299,7 +50310,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Newtons andra lag: \\(mv'=mg-0{,}030v\\). Dela med massan.</p>",
+    "ledtrad": "<p>Vilka två krafter verkar på bollen? Vad behöver du dividera med för att få accelerationen?</p>",
     "omrTidigare": [
       "modellering_digitalt"
     ]
@@ -50360,7 +50371,7 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>En kopp kaffe som är 90 °C ställs i ett rum som är 20 °C. Kaffets temperatur \\(T\\) följer \\(T^{\\prime}=-k(T-20)\\). När kaffet är 70 °C sjunker temperaturen med 4,0 °C per minut.</p><ol type=\"a\"><li>Bestäm \\(k\\).</li><li>Efter hur många minuter är kaffet 32 °C?</li></ol>",
     "kgInstruktion": "b) Avrunda till hela minuter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-4{,}0=-k(70-20)\\iff k=\\dfrac{4{,}0}{50}=0{,}08\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}08\\ \\text{min}^{-1}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{4{,}0}{70-20}=0{,}08\\].</div></li><li><div class=\"facit-berakning\"><p>Lösningen är</p><div class=\"facit-matte\">\\[T=20+70e^{-0{,}08t}\\].</div></div></li><li><div class=\"facit-matte\">\\[20+70e^{-0{,}08t}=32\\iff e^{-0{,}08t}=\\dfrac{12}{70}\\iff t=\\dfrac{\\ln(70/12)}{0{,}08}\\approx22\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 22 minuter</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i differentialekvationen</p><p>Temperaturen sjunker, så \\(T'=-4{,}0\\) när \\(T=70\\).</p><div class=\"facit-matte\">\\[-4{,}0=-k(70-20)\\]</div><div class=\"facit-matte\">\\[k=\\frac{4{,}0}{50}=0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}08\\) per minut.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\)</p><div class=\"facit-matte\">\\[4{,}0=k\\cdot(70-20)\\]</div><div class=\"facit-matte\">\\[k=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>I starten är skillnaden \\(90-20=70\\).</p><div class=\"facit-matte\">\\[T(t)=20+70e^{-0{,}08t}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut exponentialuttrycket</p><div class=\"facit-matte\">\\[32=20+70e^{-0{,}08t}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}08t}=\\frac{12}{70}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{70}{12}}{0{,}08}\\approx22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 22 minuter.</p></div></div></div>",
     "id": "4.538",
     "miniräknare": true,
     "geogebra": false,
@@ -50393,8 +50404,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(k\\).",
         "t": "<p>En kopp kaffe som är 90 °C ställs i ett rum som är 20 °C. Kaffets temperatur \\(T\\) följer \\(T^{\\prime}=-k(T-20)\\). När kaffet är 70 °C sjunker temperaturen med 4,0 °C per minut.</p><p>Bestäm \\(k\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-4{,}0=-k(70-20)\\iff k=\\dfrac{4{,}0}{50}=0{,}08\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}08\\ \\text{min}^{-1}\\)</p></div>",
-        "ledtrad": "<p>Sätt in \\(T=70\\) och \\(T^{\\prime}=-4{,}0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i differentialekvationen</p><p>Temperaturen sjunker, så \\(T'=-4{,}0\\) när \\(T=70\\).</p><div class=\"facit-matte\">\\[-4{,}0=-k(70-20)\\]</div><div class=\"facit-matte\">\\[k=\\frac{4{,}0}{50}=0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}08\\) per minut.</p></div>",
+        "ledtrad": "<p>Vilka värden har \\(T\\) och \\(T'\\) i ögonblicket som beskrivs?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -50404,13 +50415,13 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många minuter är kaffet 32 °C?",
         "t": "<p>En kopp kaffe som är 90 °C ställs i ett rum som är 20 °C. Kaffets temperatur \\(T\\) följer \\(T^{\\prime}=-k(T-20)\\). När kaffet är 70 °C sjunker temperaturen med 4,0 °C per minut.</p><p>Efter hur många minuter är kaffet 32 °C?</p>",
         "kgInstruktion": "Avrunda till hela minuter.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{4{,}0}{70-20}=0{,}08\\].</div></li><li><div class=\"facit-berakning\"><p>Lösningen är</p><div class=\"facit-matte\">\\[T=20+70e^{-0{,}08t}\\].</div></div></li><li><div class=\"facit-matte\">\\[20+70e^{-0{,}08t}=32\\iff e^{-0{,}08t}=\\dfrac{12}{70}\\iff t=\\dfrac{\\ln(70/12)}{0{,}08}\\approx22\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 22 minuter</p></div>",
-        "ledtrad": "<p>Lösningen till \\(T^{\\prime}=-k(T-T_{\\text{omg}})\\) är \\(T=T_{\\text{omg}}+(T_0-T_{\\text{omg}})e^{-kt}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(k\\)</p><div class=\"facit-matte\">\\[4{,}0=k\\cdot(70-20)\\]</div><div class=\"facit-matte\">\\[k=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>I starten är skillnaden \\(90-20=70\\).</p><div class=\"facit-matte\">\\[T(t)=20+70e^{-0{,}08t}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut exponentialuttrycket</p><div class=\"facit-matte\">\\[32=20+70e^{-0{,}08t}\\]</div><div class=\"facit-matte\">\\[e^{-0{,}08t}=\\frac{12}{70}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{70}{12}}{0{,}08}\\approx22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 22 minuter.</p></div>",
+        "ledtrad": "<p>Hur stor är temperaturskillnaden mot rummet i starten, och hur stor ska den bli?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Använd Newtons avsvalningslag.</p>",
+    "ledtrad": "<p>Vad är temperaturskillnaden mot rummet när kaffet är 70 °C? Hur avtar skillnaden med tiden?</p>",
     "traningsniva": 3
   },
   {
@@ -50421,7 +50432,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Kalle ställer ut soppa som är 100 °C där det är 10 °C. Efter 1,0 minut har soppan svalnat 20 °C. Antag att Newtons avsvalningslag gäller.</p><p>Hur många minuter efter att soppan ställdes ut är den 45 °C?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=10+90e^{-kt}\\].</div></li><li><div class=\"facit-berakning\"><p>Efter 1 minut:</p><div class=\"facit-matte\">\\[80=10+90e^{-k}\\iff e^{-k}=\\dfrac79\\iff k=\\ln\\dfrac97\\].</div></div></li><li><div class=\"facit-matte\">\\[45=10+90e^{-kt}\\iff e^{-kt}=\\dfrac{35}{90}\\iff t=\\dfrac{\\ln(90/35)}{\\ln(9/7)}\\approx3{,}8\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3,8 minuter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(100-10=90\\) i starten och \\(80-10=70\\) efter 1,0 minut.</p><div class=\"facit-matte\">\\[70=90e^{-k}\\]</div><div class=\"facit-matte\">\\[k=\\ln\\frac{90}{70}\\approx0{,}2513\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(45-10=35\\)</p><div class=\"facit-matte\">\\[35=90e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{90}{35}}{0{,}2513}\\approx3{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 3,8 minuter.</p></div>",
     "id": "4.539",
     "miniräknare": true,
     "geogebra": false,
@@ -50434,7 +50445,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv lösningen \\(T=T_{\\text{omg}}+(T_0-T_{\\text{omg}})e^{-kt}\\) och bestäm \\(k\\) ur mätningen.</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot omgivningen i starten och efter en minut?</p>",
     "traningsniva": 3,
     "svarEnhet": "min"
   },
@@ -50446,7 +50457,7 @@ window.BANKMATF1 = [
     "poang": "1/3/0",
     "t": "<p>En termometer som visar 100 °C tas upp ur kokande vatten och läggs i ett rum som är 22 °C. Efter 2,0 minuter visar den 50 °C. Antag att Newtons avsvalningslag gäller.</p><ol type=\"a\"><li>Vad visar termometern efter 4,0 minuter?</li><li>Efter hur många minuter visar termometern 23 °C?</li></ol>",
     "kgInstruktion": "a) Avrunda till heltal. b) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=22+78e^{-kt}\\].</div></li><li><div class=\"facit-berakning\"><p>Efter 2 min:</p><div class=\"facit-matte\">\\[e^{-2k}=\\dfrac{28}{78}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Efter 4 min:</p><div class=\"facit-matte\">\\[T=22+78\\left(\\dfrac{28}{78}\\right)^2\\approx32\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 32 °C</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T=22+78e^{-kt}\\) med \\(e^{-2k}=\\dfrac{28}{78}\\), alltså \\(k=\\dfrac12\\ln\\dfrac{78}{28}\\).</p></li><li><div class=\"facit-matte\">\\[1=78e^{-kt}\\iff t=\\dfrac{\\ln78}{k}=\\dfrac{2\\ln78}{\\ln(78/28)}\\approx8{,}5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 8,5 minuter</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Skillnaden mot rummet är 78 °C i starten och 28 °C efter 2,0 minuter. Faktorn är \\(\\frac{28}{78}\\).</p><p>Fyra minuter är två sådana perioder.</p><div class=\"facit-matte\">\\[T=22+78\\cdot\\left(\\frac{28}{78}\\right)^2\\approx32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32 °C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot rummet är 78 °C i starten och 28 °C efter 2,0 minuter.</p><div class=\"facit-matte\">\\[28=78e^{-2{,}0k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{78}{28}}{2{,}0}\\approx0{,}5123\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(23-22=1\\)</p><div class=\"facit-matte\">\\[1=78e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln78}{0{,}5123}\\approx8{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 8,5 minuter.</p></div></div></div>",
     "id": "4.540",
     "miniräknare": true,
     "geogebra": false,
@@ -50484,8 +50495,8 @@ window.BANKMATF1 = [
         "fraga": "Vad visar termometern efter 4,0 minuter?",
         "t": "<p>En termometer som visar 100 °C tas upp ur kokande vatten och läggs i ett rum som är 22 °C. Efter 2,0 minuter visar den 50 °C. Antag att Newtons avsvalningslag gäller.</p><p>Vad visar termometern efter 4,0 minuter?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=22+78e^{-kt}\\].</div></li><li><div class=\"facit-berakning\"><p>Efter 2 min:</p><div class=\"facit-matte\">\\[e^{-2k}=\\dfrac{28}{78}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Efter 4 min:</p><div class=\"facit-matte\">\\[T=22+78\\left(\\dfrac{28}{78}\\right)^2\\approx32\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 32 °C</p></div>",
-        "ledtrad": "<p>4 minuter är två perioder om 2 minuter. Vad händer med temperaturskillnaden under varje period?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Skillnaden mot rummet är 78 °C i starten och 28 °C efter 2,0 minuter. Faktorn är \\(\\frac{28}{78}\\).</p><p>Fyra minuter är två sådana perioder.</p><div class=\"facit-matte\">\\[T=22+78\\cdot\\left(\\frac{28}{78}\\right)^2\\approx32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32 °C.</p></div>",
+        "ledtrad": "<p>Hur många tvåminutersperioder är 4 minuter?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -50495,13 +50506,13 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många minuter visar termometern 23 °C?",
         "t": "<p>En termometer som visar 100 °C tas upp ur kokande vatten och läggs i ett rum som är 22 °C. Efter 2,0 minuter visar den 50 °C. Antag att Newtons avsvalningslag gäller.</p><p>Efter hur många minuter visar termometern 23 °C?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T=22+78e^{-kt}\\) med \\(e^{-2k}=\\dfrac{28}{78}\\), alltså \\(k=\\dfrac12\\ln\\dfrac{78}{28}\\).</p></li><li><div class=\"facit-matte\">\\[1=78e^{-kt}\\iff t=\\dfrac{\\ln78}{k}=\\dfrac{2\\ln78}{\\ln(78/28)}\\approx8{,}5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 8,5 minuter</p></div>",
-        "ledtrad": "<p>Bestäm \\(k\\) och lös \\(T(t)=23\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot rummet är 78 °C i starten och 28 °C efter 2,0 minuter.</p><div class=\"facit-matte\">\\[28=78e^{-2{,}0k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{78}{28}}{2{,}0}\\approx0{,}5123\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(23-22=1\\)</p><div class=\"facit-matte\">\\[1=78e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln78}{0{,}5123}\\approx8{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 8,5 minuter.</p></div>",
+        "ledtrad": "<p>Hur stor är temperaturskillnaden mot rummet när termometern visar 23 °C?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Lösningen är \\(T=T_{\\text{omg}}+(T_0-T_{\\text{omg}})e^{-kt}\\).</p>",
+    "ledtrad": "<p>Med vilken faktor ändras temperaturskillnaden mot rummet på 2 minuter?</p>",
     "traningsniva": 3
   },
   {
@@ -50512,7 +50523,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En termometer som visar 22 °C flyttas in i ett frysrum som är −12 °C. Efter 30 s visar den 4,0 °C. Antag att Newtons avsvalningslag gäller.</p><p>Vad visar termometern efter 2,0 minuter?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=-12+34e^{-kt}\\].</div></li><li><p>Efter 30 s: \\(16=34e^{-30k}\\), alltså multipliceras skillnaden mot omgivningen med \\(\\dfrac{16}{34}\\) var 30:e sekund.</p></li><li><div class=\"facit-berakning\"><p>2,0 min är fyra sådana perioder:</p><div class=\"facit-matte\">\\[T=-12+34\\left(\\dfrac{16}{34}\\right)^4\\approx-10{,}3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka −10,3 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Skillnaden mot frysrummet är \\(22-(-12)=34\\) i starten och \\(4{,}0-(-12)=16\\) efter 30 s. Faktorn är \\(\\frac{16}{34}\\).</p><p>Två minuter är fyra sådana perioder.</p><div class=\"facit-matte\">\\[T=-12+34\\cdot\\left(\\frac{16}{34}\\right)^4\\approx-10{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(-10{,}3\\) °C.</p></div>",
     "id": "4.541",
     "miniräknare": true,
     "geogebra": false,
@@ -50525,7 +50536,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många gånger 30 s är 2 minuter?</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot frysrummet i starten? Hur många gånger ryms 30 sekunder i 2 minuter?</p>",
     "traningsniva": 3,
     "svarEnhet": "°C"
   },
@@ -50537,7 +50548,7 @@ window.BANKMATF1 = [
     "poang": "0/4/0",
     "t": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Antag att Newtons avsvalningslag gäller.</p><ol type=\"a\"><li>Hur många minuter före klockan 12.15 ställdes föremålet ut?</li><li>Hur många minuter efter klockan 12.15 är föremålet 40 °C?</li></ol>",
     "kgInstruktion": "a) Avrunda till en decimal. b) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden mot omgivningen är 85 °C kl.</p></li><li><p>12.15 och 55 °C kl.</p></li><li><div class=\"facit-berakning\"><p>12.20:</p><div class=\"facit-matte\">\\[e^{-5k}=\\dfrac{55}{85}\\],</div></div></li><li><div class=\"facit-matte\">\\[k=\\dfrac15\\ln\\dfrac{85}{55}\\approx0{,}0871\\].</div></li><li><p>Från start, skillnaden 115 °C, till 85 °C: \\(t=\\dfrac{\\ln(115/85)}{k}\\approx3{,}5\\) min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3,5 minuter (kl. 12.11–12.12)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac15\\ln\\dfrac{85}{55}\\].</div></li><li><p>Från 85 °C skillnad kl.</p></li><li><div class=\"facit-berakning\"><p>12.15 till 5 °C skillnad:</p><div class=\"facit-matte\">\\[t=\\dfrac{\\ln(85/5)}{k}=\\dfrac{5\\ln17}{\\ln(85/55)}\\approx32{,}5\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 32,5 minuter (kl. 12.47–12.48)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden var \\(150-35=115\\) i starten</p><div class=\"facit-matte\">\\[85=115e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{115}{85}}{0{,}08706}\\approx3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,5 minuter före klockan 12.15.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(40-35=5\\)</p><div class=\"facit-matte\">\\[5=85e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{85}{5}}{0{,}08706}\\approx32{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32,5 minuter efter klockan 12.15.</p></div></div></div>",
     "id": "4.542",
     "miniräknare": true,
     "geogebra": false,
@@ -50576,8 +50587,8 @@ window.BANKMATF1 = [
         "fraga": "Hur många minuter före klockan 12.15 ställdes föremålet ut?",
         "t": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Antag att Newtons avsvalningslag gäller.</p><p>Hur många minuter före klockan 12.15 ställdes föremålet ut?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden mot omgivningen är 85 °C kl.</p></li><li><p>12.15 och 55 °C kl.</p></li><li><div class=\"facit-berakning\"><p>12.20:</p><div class=\"facit-matte\">\\[e^{-5k}=\\dfrac{55}{85}\\],</div></div></li><li><div class=\"facit-matte\">\\[k=\\dfrac15\\ln\\dfrac{85}{55}\\approx0{,}0871\\].</div></li><li><p>Från start, skillnaden 115 °C, till 85 °C: \\(t=\\dfrac{\\ln(115/85)}{k}\\approx3{,}5\\) min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3,5 minuter (kl. 12.11–12.12)</p></div>",
-        "ledtrad": "<p>Räkna med skillnaden mot omgivningens temperatur. Hur förändras den under de fem minuterna?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden var \\(150-35=115\\) i starten</p><div class=\"facit-matte\">\\[85=115e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{115}{85}}{0{,}08706}\\approx3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,5 minuter före klockan 12.15.</p></div>",
+        "ledtrad": "<p>Hur stor var temperaturskillnaden mot omgivningen när föremålet ställdes ut?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
@@ -50587,13 +50598,13 @@ window.BANKMATF1 = [
         "fraga": "Hur många minuter efter klockan 12.15 är föremålet 40 °C?",
         "t": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Antag att Newtons avsvalningslag gäller.</p><p>Hur många minuter efter klockan 12.15 är föremålet 40 °C?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac15\\ln\\dfrac{85}{55}\\].</div></li><li><p>Från 85 °C skillnad kl.</p></li><li><div class=\"facit-berakning\"><p>12.15 till 5 °C skillnad:</p><div class=\"facit-matte\">\\[t=\\dfrac{\\ln(85/5)}{k}=\\dfrac{5\\ln17}{\\ln(85/55)}\\approx32{,}5\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 32,5 minuter (kl. 12.47–12.48)</p></div>",
-        "ledtrad": "<p>Bestäm \\(k\\) ur de två mätningarna. Räkna sedan från klockan 12.15.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(40-35=5\\)</p><div class=\"facit-matte\">\\[5=85e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{85}{5}}{0{,}08706}\\approx32{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32,5 minuter efter klockan 12.15.</p></div>",
+        "ledtrad": "<p>Hur stor är temperaturskillnaden mot omgivningen när föremålet är 40 °C?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
       }],
-    "ledtrad": "<p>Temperaturskillnaden mot omgivningen avtar exponentiellt.</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot omgivningen vid de två klockslagen?</p>",
     "traningsniva": 4
   },
   {
@@ -50604,7 +50615,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>En nyckel tappas ute där det är −15 °C. Efter 1,0 minut är nyckeln 13 °C och efter 5,0 minuter −1,0 °C. Antag att Newtons avsvalningslag gäller.</p><p>Hur varm var nyckeln när den tappades?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden mot omgivningen: 28 °C efter 1 min och 14 °C efter 5 min.</p></li><li><div class=\"facit-berakning\"><p>Den halveras alltså på 4 minuter:</p><div class=\"facit-matte\">\\[e^{-4k}=\\dfrac12\\].</div></div></li><li><p>Från \\(t=0\\) till \\(t=1\\): \\(28=D_0e^{-k}=D_0\\cdot\\left(\\tfrac12\\right)^{1/4}\\iff D_0=28\\cdot2^{1/4}\\approx33{,}3\\).</p></li><li><div class=\"facit-matte\">\\[T_0=-15+33{,}3\\approx18{,}3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 18,3 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(13-(-15)=28\\) efter 1,0 minut och \\(-1{,}0-(-15)=14\\) efter 5,0 minuter. Den halveras alltså på 4,0 minuter.</p><div class=\"facit-matte\">\\[e^{-4k}=\\frac12\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln2}{4}\\approx0{,}1733\\]</div></li><li><p class=\"facit-rubrik\">Räkna en minut bakåt</p><div class=\"facit-matte\">\\[28e^{1{,}0\\cdot0{,}1733}\\approx33{,}3\\]</div><div class=\"facit-matte\">\\[T(0)=-15+33{,}3=18{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 18,3 °C.</p></div>",
     "id": "4.543",
     "miniräknare": true,
     "geogebra": false,
@@ -50618,7 +50629,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna med skillnaden mot omgivningen. Hur mycket minskar den mellan minut 1 och minut 5?</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot luften vid de två mätningarna? Hur lång tid tar det för skillnaden att halveras?</p>",
     "traningsniva": 4,
     "svarEnhet": "°C"
   },
@@ -50630,7 +50641,7 @@ window.BANKMATF1 = [
     "poang": "0/2/1",
     "t": "<p>Klockan 02.45 hittas en kropp i ett rum som är 21,0 °C. Kroppen är då 29,1 °C, och en timme senare är den 26,4 °C. Antag att Newtons avsvalningslag gäller och att kroppstemperaturen var 37,5 °C vid dödsfallet.</p><p>Hur många timmar före klockan 02.45 inträffade dödsfallet?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden mot rummet: 8,1 °C kl.</p></li><li><div class=\"facit-berakning\"><p>02.45 och 5,4 °C en timme senare, så</p><div class=\"facit-matte\">\\[e^{-k}=\\dfrac{5{,}4}{8{,}1}=\\dfrac23\\].</div></div></li><li><p>Från 16,5 °C skillnad till 8,1 °C: \\(t=\\dfrac{\\ln(16{,}5/8{,}1)}{\\ln1{,}5}\\approx1{,}75\\) h.</p></li><li><p>Det motsvarar cirka 1 h 45 min, alltså runt klockan 01.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,75 timmar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot rummet är \\(29{,}1-21{,}0=8{,}1\\) klockan 02.45 och \\(26{,}4-21{,}0=5{,}4\\) en timme senare.</p><div class=\"facit-matte\">\\[e^{-k}=\\frac{5{,}4}{8{,}1}=\\frac23\\]</div><div class=\"facit-matte\">\\[k=\\ln1{,}5\\approx0{,}4055\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden var \\(37{,}5-21{,}0=16{,}5\\) vid dödsfallet</p><div class=\"facit-matte\">\\[8{,}1=16{,}5e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{16{,}5}{8{,}1}}{0{,}4055}\\approx1{,}75\\]</div><p>Det är 1 timme och 45 minuter, så dödsfallet inträffade runt klockan 01.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,75 timmar före klockan 02.45.</p></div>",
     "id": "4.544",
     "miniräknare": true,
     "geogebra": false,
@@ -50644,7 +50655,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm \\(k\\) ur de två mätningarna. Hur lång tid tar det för skillnaden att sjunka från 16,5 °C till 8,1 °C?</p>",
+    "ledtrad": "<p>Hur stor är kroppens temperaturskillnad mot rummet vid de två mätningarna och vid dödsfallet?</p>",
     "traningsniva": 4,
     "svarEnhet": "h"
   },
@@ -50656,7 +50667,7 @@ window.BANKMATF1 = [
     "poang": "0/0/2",
     "t": "<p>En kopp kokande vatten (100 °C) ställs i ett rum klockan 13.00. Klockan 13.01 är vattnet 67 °C och klockan 13.02 är det 44 °C. Antag att Newtons avsvalningslag gäller.</p><p>Vilken temperatur har rummet enligt modellen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt rummets temperatur vara \\(R\\).</p></li><li><p>Skillnaden mot rummet multipliceras med samma faktor \\(q=e^{-k}\\) varje minut:</p></li><li><p>\\[\\frac{67-R}{100-R}=\\frac{44-R}{67-R}\\iff(67-R)^2=(100-R)(44-R).\\]</p></li><li><div class=\"facit-matte\">\\[4\\,489-134R+R^2=4\\,400-144R+R^2\\iff10R=-89\\iff R=-8{,}9\\].</div></li><li><p>Modellen ger en orimlig rumstemperatur, så mätvärdena passar inte Newtons lag särskilt bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −8,9 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Kalla rummets temperatur \\(R\\). Faktorn för en minut är densamma båda gångerna.</p><div class=\"facit-matte\">\\[\\frac{67-R}{100-R}=\\frac{44-R}{67-R}\\]</div><div class=\"facit-matte\">\\[(67-R)^2=(100-R)(44-R)\\]</div><div class=\"facit-matte\">\\[4\\,489-134R+R^2=4\\,400-144R+R^2\\]</div><div class=\"facit-matte\">\\[10R=-89\\]</div><div class=\"facit-matte\">\\[R=-8{,}9\\]</div></li><li><p class=\"facit-rubrik\">Bedöm svaret</p><p>Så kallt är det inte i ett vanligt rum. Mätvärdena passar alltså inte Newtons avsvalningslag särskilt bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-8{,}9\\) °C.</p></div>",
     "id": "4.545",
     "miniräknare": true,
     "geogebra": false,
@@ -50670,7 +50681,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Temperaturskillnaden mot rummet ändras med samma faktor varje minut. Ställ upp en ekvation med den faktorn.</p>",
+    "ledtrad": "<p>Med vilken faktor ändras temperaturskillnaden mot rummet varje minut? Hur kan du skriva faktorn på två sätt?</p>",
     "traningsniva": 5,
     "svarEnhet": "°C"
   },
@@ -50682,7 +50693,7 @@ window.BANKMATF1 = [
     "poang": "0/0/2",
     "t": "<p>Ett föremål ställs i ett rum som är 20 °C. Efter 4,0 minuter har dess temperatur sjunkit 5,0 °C och efter 8,0 minuter har den sjunkit 7,0 °C jämfört med starten. Antag att Newtons avsvalningslag gäller.</p><p>Vilken temperatur hade föremålet från början?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt startskillnaden mot rummet vara \\(D\\).</p></li><li><p>Efter 4 min är skillnaden \\(D-5\\) och efter 8 min \\(D-7\\).</p></li><li><p>Varje 4-minutersperiod ger samma faktor:</p></li><li><p>\\[\\frac{D-5}{D}=\\frac{D-7}{D-5}\\iff(D-5)^2=D(D-7)\\iff-10D+25=-7D\\iff D=\\frac{25}{3}.\\]</p></li><li><p>Starttemperatur: \\(20+\\dfrac{25}{3}\\approx28{,}3\\) °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 28,3 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Skillnaden mot rummet är \\(D\\) i starten, \\(D-5\\) efter 4,0 minuter och \\(D-7\\) efter 8,0 minuter.</p><div class=\"facit-matte\">\\[\\frac{D-5}{D}=\\frac{D-7}{D-5}\\]</div><div class=\"facit-matte\">\\[(D-5)^2=D(D-7)\\]</div><div class=\"facit-matte\">\\[D^2-10D+25=D^2-7D\\]</div><div class=\"facit-matte\">\\[D=\\frac{25}{3}\\approx8{,}3\\]</div></li><li><p class=\"facit-rubrik\">Lägg till rummets temperatur</p><div class=\"facit-matte\">\\[20+8{,}3=28{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 28,3 °C.</p></div>",
     "id": "4.546",
     "miniräknare": true,
     "geogebra": false,
@@ -50695,7 +50706,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kalla startskillnaden mot rummet för \\(D\\). Skillnaden multipliceras med samma faktor under varje 4-minutersperiod.</p>",
+    "ledtrad": "<p>Kalla temperaturskillnaden i starten för \\(D\\). Hur stor är den efter 4 och efter 8 minuter?</p>",
     "traningsniva": 5,
     "svarEnhet": "°C"
   },
@@ -50707,7 +50718,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>En paj som är 5,0 °C ställs in i en ugn som är 200 °C. Pajens temperatur följer \\(T^{\\prime}=k(200-T)\\) med \\(k=0{,}01\\ \\text{min}^{-1}\\).</p><p>Efter hur många minuter är pajen 25 °C?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=200-195e^{-0{,}01t}\\].</div></li><li><div class=\"facit-matte\">\\[25=200-195e^{-0{,}01t}\\iff e^{-0{,}01t}=\\dfrac{175}{195}\\iff t=100\\ln\\dfrac{195}{175}\\approx10{,}8\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 10,8 minuter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>I starten är skillnaden mot ugnen \\(200-5{,}0=195\\).</p><div class=\"facit-matte\">\\[200-T=195e^{-0{,}01t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(T=25\\)</p><div class=\"facit-matte\">\\[175=195e^{-0{,}01t}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{195}{175}}{0{,}01}\\approx10{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 10,8 minuter.</p></div>",
     "id": "4.547",
     "miniräknare": true,
     "geogebra": false,
@@ -50720,7 +50731,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lösningen är \\(T=T_{\\text{omg}}-(T_{\\text{omg}}-T_0)e^{-kt}\\).</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot ugnen i starten? Hur stor är den när pajen är 25 °C?</p>",
     "traningsniva": 2,
     "svarEnhet": "min"
   },
@@ -50732,7 +50743,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Ett glas saft som är 4,0 °C ställs på ett bord i ett rum som är 22 °C. Saftens temperatur följer \\(T^{\\prime}=k(22-T)\\) med \\(k=0{,}041\\ \\text{min}^{-1}\\).</p><p>Hur varm är saften efter 8,0 minuter?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T=22-18e^{-0{,}041t}\\) och \\(T(8{,}0)=22-18e^{-0{,}328}\\approx9{,}0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 9,0 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>I starten är skillnaden mot rummet \\(22-4{,}0=18\\).</p><div class=\"facit-matte\">\\[T(t)=22-18e^{-0{,}041t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=8{,}0\\)</p><div class=\"facit-matte\">\\[T(8{,}0)=22-18e^{-0{,}328}\\approx9{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,0 °C.</p></div>",
     "id": "4.548",
     "miniräknare": true,
     "geogebra": false,
@@ -50745,7 +50756,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv lösningen med rumstemperaturen och starttemperaturen.</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot rummet i starten? Blir den större eller mindre?</p>",
     "traningsniva": 2,
     "svarEnhet": "°C"
   },
@@ -50757,7 +50768,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>En metallbit som är 20 °C läggs i kokande vatten (100 °C). Efter 1,0 s har den blivit 2,0 °C varmare. Antag att Newtons lag för uppvärmning gäller.</p><ol type=\"a\"><li>Efter hur många sekunder är metallbiten 90 °C?</li><li>Efter hur många sekunder är metallbiten 98 °C?</li></ol>",
     "kgInstruktion": "a) Avrunda till heltal. b) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=100-80e^{-kt}\\].</div></li><li><div class=\"facit-matte\">\\[22=100-80e^{-k}\\iff e^{-k}=\\dfrac{78}{80}\\iff k=\\ln\\dfrac{80}{78}\\].</div></li><li><div class=\"facit-matte\">\\[90=100-80e^{-kt}\\iff t=\\dfrac{\\ln8}{\\ln(80/78)}\\approx82\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 82 s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\ln\\dfrac{80}{78}\\].</div></li><li><div class=\"facit-matte\">\\[98=100-80e^{-kt}\\iff t=\\dfrac{\\ln40}{\\ln(80/78)}\\approx146\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 146 s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot vattnet är \\(100-20=80\\) i starten och \\(100-22=78\\) efter 1,0 s.</p><div class=\"facit-matte\">\\[78=80e^{-k}\\]</div><div class=\"facit-matte\">\\[k=\\ln\\frac{80}{78}\\approx0{,}02532\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(100-90=10\\)</p><div class=\"facit-matte\">\\[10=80e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln8}{0{,}02532}\\approx82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 82 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot vattnet är \\(100-20=80\\) i starten och \\(100-22=78\\) efter 1,0 s.</p><div class=\"facit-matte\">\\[78=80e^{-k}\\]</div><div class=\"facit-matte\">\\[k=\\ln\\frac{80}{78}\\approx0{,}02532\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(100-98=2\\)</p><div class=\"facit-matte\">\\[2=80e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln40}{0{,}02532}\\approx146\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 146 s.</p></div></div></div>",
     "id": "4.549",
     "miniräknare": true,
     "geogebra": false,
@@ -50795,8 +50806,8 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många sekunder är metallbiten 90 °C?",
         "t": "<p>En metallbit som är 20 °C läggs i kokande vatten (100 °C). Efter 1,0 s har den blivit 2,0 °C varmare. Antag att Newtons lag för uppvärmning gäller.</p><p>Efter hur många sekunder är metallbiten 90 °C?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=100-80e^{-kt}\\].</div></li><li><div class=\"facit-matte\">\\[22=100-80e^{-k}\\iff e^{-k}=\\dfrac{78}{80}\\iff k=\\ln\\dfrac{80}{78}\\].</div></li><li><div class=\"facit-matte\">\\[90=100-80e^{-kt}\\iff t=\\dfrac{\\ln8}{\\ln(80/78)}\\approx82\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 82 s</p></div>",
-        "ledtrad": "<p>Bestäm \\(k\\) ur temperaturen efter 1 s.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot vattnet är \\(100-20=80\\) i starten och \\(100-22=78\\) efter 1,0 s.</p><div class=\"facit-matte\">\\[78=80e^{-k}\\]</div><div class=\"facit-matte\">\\[k=\\ln\\frac{80}{78}\\approx0{,}02532\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(100-90=10\\)</p><div class=\"facit-matte\">\\[10=80e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln8}{0{,}02532}\\approx82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 82 s.</p></div>",
+        "ledtrad": "<p>Hur stor är temperaturskillnaden mot vattnet när metallbiten är 90 °C?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
@@ -50806,13 +50817,13 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många sekunder är metallbiten 98 °C?",
         "t": "<p>En metallbit som är 20 °C läggs i kokande vatten (100 °C). Efter 1,0 s har den blivit 2,0 °C varmare. Antag att Newtons lag för uppvärmning gäller.</p><p>Efter hur många sekunder är metallbiten 98 °C?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\ln\\dfrac{80}{78}\\].</div></li><li><div class=\"facit-matte\">\\[98=100-80e^{-kt}\\iff t=\\dfrac{\\ln40}{\\ln(80/78)}\\approx146\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 146 s</p></div>",
-        "ledtrad": "<p>Bestäm \\(k\\) ur temperaturen efter 1 s och lös \\(T(t)=98\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot vattnet är \\(100-20=80\\) i starten och \\(100-22=78\\) efter 1,0 s.</p><div class=\"facit-matte\">\\[78=80e^{-k}\\]</div><div class=\"facit-matte\">\\[k=\\ln\\frac{80}{78}\\approx0{,}02532\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(100-98=2\\)</p><div class=\"facit-matte\">\\[2=80e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln40}{0{,}02532}\\approx146\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 146 s.</p></div>",
+        "ledtrad": "<p>Hur stor är temperaturskillnaden mot vattnet när metallbiten är 98 °C?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Lösningen är \\(T=T_{\\text{omg}}-(T_{\\text{omg}}-T_0)e^{-kt}\\).</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot vattnet i starten och efter en sekund?</p>",
     "traningsniva": 3
   },
   {
@@ -50823,7 +50834,7 @@ window.BANKMATF1 = [
     "poang": "0/4/0",
     "t": "<p>En termometer som visar 7,0 °C tas in i ett växthus som är 38 °C. Efter 4,0 minuter visar den 16 °C. Antag att Newtons lag för uppvärmning gäller.</p><ol type=\"a\"><li>Vad visar termometern efter 6,0 minuter?</li><li>Efter hur många minuter visar termometern 30 °C?</li></ol>",
     "kgInstruktion": "a) Avrunda till en decimal. b) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=38-31e^{-kt}\\].</div></li><li><div class=\"facit-berakning\"><p>Efter 4 min:</p><div class=\"facit-matte\">\\[e^{-4k}=\\dfrac{22}{31}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Efter 6 min:</p><div class=\"facit-matte\">\\[T=38-31\\left(\\dfrac{22}{31}\\right)^{6/4}\\approx19{,}5\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 19,5 °C</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[e^{-4k}=\\dfrac{22}{31}\\iff k=\\dfrac14\\ln\\dfrac{31}{22}\\].</div></li><li><div class=\"facit-matte\">\\[30=38-31e^{-kt}\\iff t=\\dfrac{4\\ln(31/8)}{\\ln(31/22)}\\approx16\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 16 minuter</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Skillnaden mot växthuset är \\(38-7{,}0=31\\) i starten och \\(38-16=22\\) efter 4,0 minuter. Faktorn är \\(\\frac{22}{31}\\).</p><p>Sex minuter är 1,5 sådana perioder.</p><div class=\"facit-matte\">\\[T=38-31\\cdot\\left(\\frac{22}{31}\\right)^{1{,}5}\\approx19{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 19,5 °C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot växthuset är \\(38-7{,}0=31\\) i starten och \\(38-16=22\\) efter 4,0 minuter.</p><div class=\"facit-matte\">\\[22=31e^{-4k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{31}{22}}{4}\\approx0{,}08574\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(38-30=8\\)</p><div class=\"facit-matte\">\\[8=31e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{31}{8}}{0{,}08574}\\approx16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 16 minuter.</p></div></div></div>",
     "id": "4.550",
     "miniräknare": true,
     "geogebra": false,
@@ -50861,8 +50872,8 @@ window.BANKMATF1 = [
         "fraga": "Vad visar termometern efter 6,0 minuter?",
         "t": "<p>En termometer som visar 7,0 °C tas in i ett växthus som är 38 °C. Efter 4,0 minuter visar den 16 °C. Antag att Newtons lag för uppvärmning gäller.</p><p>Vad visar termometern efter 6,0 minuter?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=38-31e^{-kt}\\].</div></li><li><div class=\"facit-berakning\"><p>Efter 4 min:</p><div class=\"facit-matte\">\\[e^{-4k}=\\dfrac{22}{31}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Efter 6 min:</p><div class=\"facit-matte\">\\[T=38-31\\left(\\dfrac{22}{31}\\right)^{6/4}\\approx19{,}5\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 19,5 °C</p></div>",
-        "ledtrad": "<p>Bestäm \\(e^{-4k}\\) först. Hur kan du skriva \\(e^{-6k}\\) med hjälp av det?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Skillnaden mot växthuset är \\(38-7{,}0=31\\) i starten och \\(38-16=22\\) efter 4,0 minuter. Faktorn är \\(\\frac{22}{31}\\).</p><p>Sex minuter är 1,5 sådana perioder.</p><div class=\"facit-matte\">\\[T=38-31\\cdot\\left(\\frac{22}{31}\\right)^{1{,}5}\\approx19{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 19,5 °C.</p></div>",
+        "ledtrad": "<p>Hur många perioder på 4 minuter är 6 minuter?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
@@ -50872,13 +50883,13 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många minuter visar termometern 30 °C?",
         "t": "<p>En termometer som visar 7,0 °C tas in i ett växthus som är 38 °C. Efter 4,0 minuter visar den 16 °C. Antag att Newtons lag för uppvärmning gäller.</p><p>Efter hur många minuter visar termometern 30 °C?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[e^{-4k}=\\dfrac{22}{31}\\iff k=\\dfrac14\\ln\\dfrac{31}{22}\\].</div></li><li><div class=\"facit-matte\">\\[30=38-31e^{-kt}\\iff t=\\dfrac{4\\ln(31/8)}{\\ln(31/22)}\\approx16\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 16 minuter</p></div>",
-        "ledtrad": "<p>Bestäm \\(k\\) och lös \\(T(t)=30\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot växthuset är \\(38-7{,}0=31\\) i starten och \\(38-16=22\\) efter 4,0 minuter.</p><div class=\"facit-matte\">\\[22=31e^{-4k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{31}{22}}{4}\\approx0{,}08574\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(38-30=8\\)</p><div class=\"facit-matte\">\\[8=31e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{31}{8}}{0{,}08574}\\approx16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 16 minuter.</p></div>",
+        "ledtrad": "<p>Hur stor är temperaturskillnaden mot växthuset när termometern visar 30 °C?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Lösningen är \\(T=T_{\\text{omg}}-(T_{\\text{omg}}-T_0)e^{-kt}\\).</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot växthuset i starten och efter 4 minuter?</p>",
     "traningsniva": 3
   },
   {
@@ -50889,7 +50900,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En stek som är 20 °C ställs in i en ugn som är 200 °C. Efter 30 minuter är steken 120 °C. Antag att Newtons lag för uppvärmning gäller.</p><p>Hur varm är steken efter 1 timme?</p>",
     "kgInstruktion": "Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden mot ugnen är 180 °C från början och 80 °C efter 30 min, så den multipliceras med \\(\\dfrac{80}{180}=\\dfrac49\\) var 30:e minut.</p></li><li><p>Efter 60 min: skillnaden \\(180\\cdot\\left(\\dfrac49\\right)^2\\approx35{,}6\\), så \\(T\\approx200-35{,}6\\approx164\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 164 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Skillnaden mot ugnen är \\(200-20=180\\) i starten och \\(200-120=80\\) efter 30 minuter. Faktorn är \\(\\frac{80}{180}=\\frac49\\).</p><p>En timme är två sådana perioder.</p><div class=\"facit-matte\">\\[T=200-180\\cdot\\left(\\frac49\\right)^2\\approx164\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 164 °C.</p></div>",
     "id": "4.551",
     "miniräknare": true,
     "geogebra": false,
@@ -50902,7 +50913,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna med skillnaden mot ugnens temperatur.</p>",
+    "ledtrad": "<p>Hur stor är temperaturskillnaden mot ugnen i starten och efter 30 minuter? Hur många sådana perioder är en timme?</p>",
     "traningsniva": 3,
     "svarEnhet": "°C"
   },
@@ -50913,7 +50924,7 @@ window.BANKMATF1 = [
     "typ": "okänd omgivningstemperatur vid uppvärmning",
     "poang": "0/0/2",
     "t": "<p>Stina vill kontrollera sin ugn. När ugnen är varm lägger hon in en ugnstermometer som visar 22 °C. Efter 30 s visar den 43 °C och efter 1,0 min visar den 63 °C. Antag att Newtons lag för uppvärmning gäller.</p><p>Vilken ugnstemperatur ger dessa mätvärden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt ugnens temperatur vara \\(U\\).</p></li><li><p>Skillnaden mot ugnen multipliceras med samma faktor varje halvminut:</p></li><li><p>\\[\\frac{U-43}{U-22}=\\frac{U-63}{U-43}\\iff(U-43)^2=(U-22)(U-63).\\]</p></li><li><div class=\"facit-matte\">\\[U^2-86U+1\\,849=U^2-85U+1\\,386\\iff U=463\\].</div></li><li><p>Det är en orimligt hög ugnstemperatur.</p></li><li><p>Antingen är termometern trög på ett annat sätt än modellen antar, eller så är mätningarna osäkra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 463 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Kalla ugnens temperatur \\(U\\). Faktorn för en halv minut är densamma båda gångerna.</p><div class=\"facit-matte\">\\[\\frac{U-43}{U-22}=\\frac{U-63}{U-43}\\]</div><div class=\"facit-matte\">\\[(U-43)^2=(U-22)(U-63)\\]</div><div class=\"facit-matte\">\\[U^2-86U+1\\,849=U^2-85U+1\\,386\\]</div><div class=\"facit-matte\">\\[U=463\\]</div></li><li><p class=\"facit-rubrik\">Bedöm svaret</p><p>En vanlig ugn blir inte så varm. Antingen är mätvärdena osäkra eller så följer termometern inte modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 463 °C.</p></div>",
     "id": "4.552",
     "miniräknare": true,
     "geogebra": false,
@@ -50927,7 +50938,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kalla ugnens temperatur \\(U\\). Temperaturskillnaden mot ugnen ändras med samma faktor varje halvminut.</p>",
+    "ledtrad": "<p>Med vilken faktor ändras temperaturskillnaden mot ugnen varje halvminut? Hur kan du skriva faktorn på två sätt?</p>",
     "traningsniva": 5,
     "svarEnhet": "°C"
   },
@@ -50939,7 +50950,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>Klockan 12.00 läggs en termometer som visar −10 °C i ett rum som är 21 °C. Klockan 12.03 visar den 13 °C, och då flyttas den ut där det är −15 °C. Antag att Newtons lag gäller med samma \\(k\\) hela tiden.</p><p>Vad visar termometern klockan 12.05?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Inne: skillnaden mot rummet går från 31 °C till 8 °C på 3 min, så \\(e^{-3k}=\\dfrac{8}{31}\\) och \\(e^{-k}=\\left(\\dfrac{8}{31}\\right)^{1/3}\\).</p></li><li><p>Ute: skillnaden mot utetemperaturen är 28 °C kl.</p></li><li><p>12.03.</p></li><li><div class=\"facit-berakning\"><p>Efter 2 min:</p><div class=\"facit-matte\">\\[28e^{-2k}=28\\left(\\dfrac{8}{31}\\right)^{2/3}\\approx11{,}3\\].</div></div></li><li><div class=\"facit-matte\">\\[T\\approx-15+11{,}3=-3{,}7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka −3,7 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mot omgivningen ändras med samma faktor under lika långa tider</p><p>Inomhus går skillnaden mot rummet från \\(21-(-10)=31\\) till \\(21-13=8\\) på 3 minuter.</p><div class=\"facit-matte\">\\[e^{-3k}=\\frac{8}{31}\\]</div><div class=\"facit-matte\">\\[e^{-k}=\\left(\\frac{8}{31}\\right)^{\\frac13}\\approx0{,}6367\\]</div></li><li><p class=\"facit-rubrik\">Börja om med den nya omgivningen</p><p>Utomhus är skillnaden \\(13-(-15)=28\\) klockan 12.03. Klockan 12.05 har det gått 2 minuter.</p><div class=\"facit-matte\">\\[T=-15+28\\cdot0{,}6367^2\\approx-3{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(-3{,}7\\) °C.</p></div>",
     "id": "4.553",
     "miniräknare": true,
     "geogebra": false,
@@ -50953,7 +50964,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm \\(e^{-k}\\) ur uppvärmningen inne. Börja sedan om med en ny omgivningstemperatur.</p>",
+    "ledtrad": "<p>Vad säger tiden inomhus om \\(k\\)? Vilken temperaturskillnad börjar du med utomhus?</p>",
     "traningsniva": 5,
     "svarEnhet": "°C"
   },
@@ -50963,9 +50974,9 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "tillväxt med konstant uttag",
     "poang": "1/2/0",
-    "t": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{\\mathrm{d}M}{\\mathrm{d}t}=0{,}03M\\), med \\(M(0)=175\\).</p><ol type=\"a\"><li>Hur många sniglar finns efter 5 dygn?</li><li>Trädgårdsägaren tar bort 24 sniglar per dygn, så att \\(\\dfrac{\\mathrm{d}M}{\\mathrm{d}t}=0{,}03M-24\\) med \\(M(0)=175\\). Hur många sniglar finns efter 5 dygn?</li></ol>",
+    "t": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{dM}{dt}=0{,}03M\\), med \\(M(0)=175\\).</p><ol type=\"a\"><li>Hur många sniglar finns efter 5 dygn?</li><li>Trädgårdsägaren tar bort 24 sniglar per dygn, så att \\(\\dfrac{dM}{dt}=0{,}03M-24\\) med \\(M(0)=175\\). Hur många sniglar finns efter 5 dygn?</li></ol>",
     "kgInstruktion": "a) Avrunda till heltal. b) Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(M=175e^{0{,}03t}\\) och \\(M(5)=175e^{0{,}15}\\approx203\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 203 sniglar</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Partikulärlösning:</p><div class=\"facit-matte\">\\[M_p=\\dfrac{24}{0{,}03}=800\\].</div></div></li><li><div class=\"facit-berakning\"><p>Allmän lösning:</p><div class=\"facit-matte\">\\[M=800+Ce^{0{,}03t}\\].</div></div></li><li><p>\\(M(0)=175\\Rightarrow C=-625\\), så \\(M=800-625e^{0{,}03t}\\).</p></li><li><div class=\"facit-matte\">\\[M(5)=800-625e^{0{,}15}\\approx74\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 74 sniglar</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[M(t)=175e^{0{,}03t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[M(5)=175e^{0{,}15}\\approx203\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 203 sniglar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[0{,}03M-24=0\\]</div><div class=\"facit-matte\">\\[M=\\frac{24}{0{,}03}=800\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten växer exponentiellt</p><div class=\"facit-matte\">\\[M(t)=800+Ce^{0{,}03t}\\]</div><p>Startvärdet \\(M(0)=175\\) ger \\(C=-625\\).</p><div class=\"facit-matte\">\\[M(5)=800-625e^{0{,}15}\\approx74\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 74 sniglar.</p></div></div></div>",
     "id": "4.555",
     "miniräknare": true,
     "geogebra": false,
@@ -50993,30 +51004,30 @@ window.BANKMATF1 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{\\mathrm{d}M}{\\mathrm{d}t}=0{,}03M\\), med \\(M(0)=175\\).</p>",
+    "spelIntro": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{dM}{dt}=0{,}03M\\), med \\(M(0)=175\\).</p>",
     "spelDelar": [{
         "etikett": "a",
         "fraga": "Hur många sniglar finns efter 5 dygn?",
-        "t": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{\\mathrm{d}M}{\\mathrm{d}t}=0{,}03M\\), med \\(M(0)=175\\).</p><p>Hur många sniglar finns efter 5 dygn?</p>",
+        "t": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{dM}{dt}=0{,}03M\\), med \\(M(0)=175\\).</p><p>Hur många sniglar finns efter 5 dygn?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(M=175e^{0{,}03t}\\) och \\(M(5)=175e^{0{,}15}\\approx203\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 203 sniglar</p></div>",
-        "ledtrad": "<p>Lösningen till \\(y^{\\prime}=ky\\) är \\(y=Ce^{kt}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[M(t)=175e^{0{,}03t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[M(5)=175e^{0{,}15}\\approx203\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 203 sniglar.</p></div>",
+        "ledtrad": "<p>Vilken sorts funktion har en derivata som är proportionell mot funktionen själv?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
       },
       {
         "etikett": "b",
-        "fraga": "Trädgårdsägaren tar bort 24 sniglar per dygn, så att \\(\\dfrac{\\mathrm{d}M}{\\mathrm{d}t}=0{,}03M-24\\) med \\(M(0)=175\\). Hur många sniglar finns efter 5 dygn?",
-        "t": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{\\mathrm{d}M}{\\mathrm{d}t}=0{,}03M\\), med \\(M(0)=175\\).</p><p>Trädgårdsägaren tar bort 24 sniglar per dygn, så att \\(\\dfrac{\\mathrm{d}M}{\\mathrm{d}t}=0{,}03M-24\\) med \\(M(0)=175\\). Hur många sniglar finns efter 5 dygn?</p>",
+        "fraga": "Trädgårdsägaren tar bort 24 sniglar per dygn, så att \\(\\dfrac{dM}{dt}=0{,}03M-24\\) med \\(M(0)=175\\). Hur många sniglar finns efter 5 dygn?",
+        "t": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{dM}{dt}=0{,}03M\\), med \\(M(0)=175\\).</p><p>Trädgårdsägaren tar bort 24 sniglar per dygn, så att \\(\\dfrac{dM}{dt}=0{,}03M-24\\) med \\(M(0)=175\\). Hur många sniglar finns efter 5 dygn?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Partikulärlösning:</p><div class=\"facit-matte\">\\[M_p=\\dfrac{24}{0{,}03}=800\\].</div></div></li><li><div class=\"facit-berakning\"><p>Allmän lösning:</p><div class=\"facit-matte\">\\[M=800+Ce^{0{,}03t}\\].</div></div></li><li><p>\\(M(0)=175\\Rightarrow C=-625\\), så \\(M=800-625e^{0{,}03t}\\).</p></li><li><div class=\"facit-matte\">\\[M(5)=800-625e^{0{,}15}\\approx74\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 74 sniglar</p></div>",
-        "ledtrad": "<p>Lös den inhomogena ekvationen: en konstant partikulärlösning plus lösningen till den homogena.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[0{,}03M-24=0\\]</div><div class=\"facit-matte\">\\[M=\\frac{24}{0{,}03}=800\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten växer exponentiellt</p><div class=\"facit-matte\">\\[M(t)=800+Ce^{0{,}03t}\\]</div><p>Startvärdet \\(M(0)=175\\) ger \\(C=-625\\).</p><div class=\"facit-matte\">\\[M(5)=800-625e^{0{,}15}\\approx74\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 74 sniglar.</p></div>",
+        "ledtrad": "<p>Vid vilket antal sniglar är tillväxten precis lika stor som uttaget?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Utan uttag är tillväxten proportionell mot antalet.</p>",
+    "ledtrad": "<p>Vad är tillväxten proportionell mot utan uttag? Vilket antal skulle vara oförändrat med uttag?</p>",
     "traningsniva": 3
   },
   {
@@ -51027,7 +51038,7 @@ window.BANKMATF1 = [
     "poang": "1/3/0",
     "t": "<p>1,00 g kol i levande materia innehåller i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. När organismen dör avtar antalet med en hastighet som är proportionell mot antalet atomer. Halveringstiden är 5 700 år. I ett ben innehåller 1,00 g kol \\(1{,}80\\cdot10^{10}\\) kol-14-atomer.</p><ol type=\"a\"><li>Hur gammalt är benet?</li><li>Antalet atomer i benet är mätt med en felmarginal på ±10 %. Hur gammalt kan benet som mest vara?</li></ol>",
     "kgInstruktion": "a) Avrunda till hundratal år. b) Avrunda till hundratal år.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(N=N_0e^{-kt}\\) med \\(k=\\dfrac{\\ln2}{5\\,700}\\).</p></li><li><p>\\(t=\\dfrac{\\ln(6{,}50/1{,}80)}{k}\\approx10\\,600\\) år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 10 600 år</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Äldst om antalet är som minst:</p><div class=\"facit-matte\">\\[1{,}80\\cdot0{,}9=1{,}62\\cdot10^{10}\\].</div></div></li><li><p>\\(t=\\dfrac{5\\,700\\ln(6{,}50/1{,}62)}{\\ln2}\\approx11\\,400\\) år. (Det minsta värdet ger 9 780 år.</p></li><li><p>Intervallet är inte symmetriskt kring 10 600 eftersom sambandet inte är linjärt.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 11 400 år</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=6{,}50\\cdot10^{10}\\cdot e^{-kt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med halveringstiden</p><div class=\"facit-matte\">\\[k=\\frac{\\ln2}{5\\,700}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut åldern</p><div class=\"facit-matte\">\\[e^{-kt}=\\frac{1{,}80}{6{,}50}\\]</div><div class=\"facit-matte\">\\[t=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{1{,}80}}{\\ln2}\\approx10\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10 600 år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Benet är äldst om antalet atomer är som lägst</p><div class=\"facit-matte\">\\[0{,}90\\cdot1{,}80=1{,}62\\]</div><p>Det lägsta möjliga antalet är \\(1{,}62\\cdot10^{10}\\).</p></li><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=6{,}50\\cdot10^{10}\\cdot e^{-kt}\\]</div><p>Halveringstiden ger \\(k=\\frac{\\ln2}{5\\,700}\\).</p><div class=\"facit-matte\">\\[t=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{1{,}62}}{\\ln2}\\approx11\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11 400 år.</p></div></div></div>",
     "id": "4.561",
     "miniräknare": true,
     "geogebra": false,
@@ -51067,8 +51078,8 @@ window.BANKMATF1 = [
         "fraga": "Hur gammalt är benet?",
         "t": "<p>1,00 g kol i levande materia innehåller i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. När organismen dör avtar antalet med en hastighet som är proportionell mot antalet atomer. Halveringstiden är 5 700 år. I ett ben innehåller 1,00 g kol \\(1{,}80\\cdot10^{10}\\) kol-14-atomer.</p><p>Hur gammalt är benet?</p>",
         "kgInstruktion": "Avrunda till hundratal år.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(N=N_0e^{-kt}\\) med \\(k=\\dfrac{\\ln2}{5\\,700}\\).</p></li><li><p>\\(t=\\dfrac{\\ln(6{,}50/1{,}80)}{k}\\approx10\\,600\\) år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 10 600 år</p></div>",
-        "ledtrad": "<p>Bestäm \\(k\\) ur halveringstiden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=6{,}50\\cdot10^{10}\\cdot e^{-kt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med halveringstiden</p><div class=\"facit-matte\">\\[k=\\frac{\\ln2}{5\\,700}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut åldern</p><div class=\"facit-matte\">\\[e^{-kt}=\\frac{1{,}80}{6{,}50}\\]</div><div class=\"facit-matte\">\\[t=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{1{,}80}}{\\ln2}\\approx10\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10 600 år.</p></div>",
+        "ledtrad": "<p>Hur stor andel av kol-14-atomerna finns kvar i benet?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -51078,13 +51089,13 @@ window.BANKMATF1 = [
         "fraga": "Antalet atomer i benet är mätt med en felmarginal på ±10 %. Hur gammalt kan benet som mest vara?",
         "t": "<p>1,00 g kol i levande materia innehåller i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. När organismen dör avtar antalet med en hastighet som är proportionell mot antalet atomer. Halveringstiden är 5 700 år. I ett ben innehåller 1,00 g kol \\(1{,}80\\cdot10^{10}\\) kol-14-atomer.</p><p>Antalet atomer i benet är mätt med en felmarginal på ±10 %. Hur gammalt kan benet som mest vara?</p>",
         "kgInstruktion": "Avrunda till hundratal år.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Äldst om antalet är som minst:</p><div class=\"facit-matte\">\\[1{,}80\\cdot0{,}9=1{,}62\\cdot10^{10}\\].</div></div></li><li><p>\\(t=\\dfrac{5\\,700\\ln(6{,}50/1{,}62)}{\\ln2}\\approx11\\,400\\) år. (Det minsta värdet ger 9 780 år.</p></li><li><p>Intervallet är inte symmetriskt kring 10 600 eftersom sambandet inte är linjärt.)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 11 400 år</p></div>",
-        "ledtrad": "<p>Ger ett större eller mindre antal atomer en högre ålder?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Benet är äldst om antalet atomer är som lägst</p><div class=\"facit-matte\">\\[0{,}90\\cdot1{,}80=1{,}62\\]</div><p>Det lägsta möjliga antalet är \\(1{,}62\\cdot10^{10}\\).</p></li><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=6{,}50\\cdot10^{10}\\cdot e^{-kt}\\]</div><p>Halveringstiden ger \\(k=\\frac{\\ln2}{5\\,700}\\).</p><div class=\"facit-matte\">\\[t=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{1{,}62}}{\\ln2}\\approx11\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11 400 år.</p></div>",
+        "ledtrad": "<p>Betyder hög ålder många eller få kol-14-atomer?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Sönderfallet följer \\(N^{\\prime}=-kN\\).</p>",
+    "ledtrad": "<p>Hur hänger halveringstiden ihop med konstanten i exponenten?</p>",
     "traningsniva": 3
   },
   {
@@ -51093,9 +51104,9 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "halveringstid och sönderfall",
     "poang": "2/2/0",
-    "t": "<p>Cesium-137 sönderfaller enligt \\(\\dfrac{\\mathrm{d}y}{\\mathrm{d}t}=-0{,}023y\\), där \\(y\\) är antalet atomkärnor och \\(t\\) är tiden i år.</p><ol type=\"a\"><li>Bestäm halveringstiden.</li><li>Efter hur många år har 95 % av ämnet sönderfallit?</li></ol>",
+    "t": "<p>Cesium-137 sönderfaller enligt \\(\\dfrac{dy}{dt}=-0{,}023y\\), där \\(y\\) är antalet atomkärnor och \\(t\\) är tiden i år.</p><ol type=\"a\"><li>Bestäm halveringstiden.</li><li>Efter hur många år har 95 % av ämnet sönderfallit?</li></ol>",
     "kgInstruktion": "a) Avrunda till hela år. b) Avrunda till tiotal år.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=y_0e^{-0{,}023t}\\].</div></li><li><div class=\"facit-matte\">\\[\\dfrac12=e^{-0{,}023T}\\iff T=\\dfrac{\\ln2}{0{,}023}\\approx30\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 30 år</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>5 % återstår:</p><div class=\"facit-matte\">\\[0{,}05=e^{-0{,}023t}\\iff t=\\dfrac{\\ln20}{0{,}023}\\approx130\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 130 år</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[y=y(0)e^{-0{,}023t}\\]</div></li><li><p class=\"facit-rubrik\">Vid halvering är \\(y=\\frac{y(0)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac12=e^{-0{,}023t}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{0{,}023}\\approx30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30 år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[y=y(0)e^{-0{,}023t}\\]</div></li><li><p class=\"facit-rubrik\">När 95 % har sönderfallit finns 5 % kvar</p><div class=\"facit-matte\">\\[0{,}05=e^{-0{,}023t}\\]</div><div class=\"facit-matte\">\\[t=\\frac{-\\ln0{,}05}{0{,}023}\\approx130\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 130 år.</p></div></div></div>",
     "id": "4.562",
     "miniräknare": true,
     "geogebra": false,
@@ -51127,14 +51138,14 @@ window.BANKMATF1 = [
       "år"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Cesium-137 sönderfaller enligt \\(\\dfrac{\\mathrm{d}y}{\\mathrm{d}t}=-0{,}023y\\), där \\(y\\) är antalet atomkärnor och \\(t\\) är tiden i år.</p>",
+    "spelIntro": "<p>Cesium-137 sönderfaller enligt \\(\\dfrac{dy}{dt}=-0{,}023y\\), där \\(y\\) är antalet atomkärnor och \\(t\\) är tiden i år.</p>",
     "spelDelar": [{
         "etikett": "a",
         "fraga": "Bestäm halveringstiden.",
-        "t": "<p>Cesium-137 sönderfaller enligt \\(\\dfrac{\\mathrm{d}y}{\\mathrm{d}t}=-0{,}023y\\), där \\(y\\) är antalet atomkärnor och \\(t\\) är tiden i år.</p><p>Bestäm halveringstiden.</p>",
+        "t": "<p>Cesium-137 sönderfaller enligt \\(\\dfrac{dy}{dt}=-0{,}023y\\), där \\(y\\) är antalet atomkärnor och \\(t\\) är tiden i år.</p><p>Bestäm halveringstiden.</p>",
         "kgInstruktion": "Avrunda till hela år.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=y_0e^{-0{,}023t}\\].</div></li><li><div class=\"facit-matte\">\\[\\dfrac12=e^{-0{,}023T}\\iff T=\\dfrac{\\ln2}{0{,}023}\\approx30\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 30 år</p></div>",
-        "ledtrad": "<p>När är \\(y=\\dfrac{y_0}{2}\\)?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[y=y(0)e^{-0{,}023t}\\]</div></li><li><p class=\"facit-rubrik\">Vid halvering är \\(y=\\frac{y(0)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac12=e^{-0{,}023t}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{0{,}023}\\approx30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30 år.</p></div>",
+        "ledtrad": "<p>Hur stor andel finns kvar efter en halveringstid?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -51142,15 +51153,15 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "Efter hur många år har 95 % av ämnet sönderfallit?",
-        "t": "<p>Cesium-137 sönderfaller enligt \\(\\dfrac{\\mathrm{d}y}{\\mathrm{d}t}=-0{,}023y\\), där \\(y\\) är antalet atomkärnor och \\(t\\) är tiden i år.</p><p>Efter hur många år har 95 % av ämnet sönderfallit?</p>",
+        "t": "<p>Cesium-137 sönderfaller enligt \\(\\dfrac{dy}{dt}=-0{,}023y\\), där \\(y\\) är antalet atomkärnor och \\(t\\) är tiden i år.</p><p>Efter hur många år har 95 % av ämnet sönderfallit?</p>",
         "kgInstruktion": "Avrunda till tiotal år.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>5 % återstår:</p><div class=\"facit-matte\">\\[0{,}05=e^{-0{,}023t}\\iff t=\\dfrac{\\ln20}{0{,}023}\\approx130\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 130 år</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[y=y(0)e^{-0{,}023t}\\]</div></li><li><p class=\"facit-rubrik\">När 95 % har sönderfallit finns 5 % kvar</p><div class=\"facit-matte\">\\[0{,}05=e^{-0{,}023t}\\]</div><div class=\"facit-matte\">\\[t=\\frac{-\\ln0{,}05}{0{,}023}\\approx130\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 130 år.</p></div>",
         "ledtrad": "<p>Hur stor andel finns kvar när 95 % har sönderfallit?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Lösningen till \\(y^{\\prime}=ky\\) är \\(y=y_0e^{kt}\\).</p>",
+    "ledtrad": "<p>Hur stor andel finns kvar i varje deluppgift?</p>",
     "traningsniva": 2
   },
   {
@@ -51161,7 +51172,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Efter en olycka med giftiga ångor tas ett blodprov 20 timmar senare. Det visar 0,00372 mg/ml gift. Ytterligare 8,0 timmar senare är halten 0,00219 mg/ml. Antag att halten avtar med en hastighet som är proportionell mot halten.</p><p>Vilken halt hade giftet vid olyckan enligt modellen?</p>",
     "kgInstruktion": "Avrunda till tre värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\dfrac{\\ln(0{,}00372/0{,}00219)}{8{,}0}\\approx0{,}0662\\ \\text{h}^{-1}\\].</div></li><li><p>20 h bakåt från första provet: \\(0{,}00372\\cdot e^{20k}\\approx0{,}0140\\) mg/ml.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,0140 mg/ml</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Låt \\(t=0\\) vara tiden för det första provet.</p><div class=\"facit-matte\">\\[y(t)=0{,}00372e^{-kt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med det andra provet</p><div class=\"facit-matte\">\\[0{,}00219=0{,}00372e^{-8{,}0k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{0{,}00372}{0{,}00219}}{8{,}0}\\approx0{,}06623\\]</div></li><li><p class=\"facit-rubrik\">Räkna 20 timmar bakåt</p><div class=\"facit-matte\">\\[y(-20)=0{,}00372e^{20\\cdot0{,}06623}\\approx0{,}0140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,0140 mg/ml.</p></div>",
     "id": "4.563",
     "miniräknare": true,
     "geogebra": false,
@@ -51175,7 +51186,7 @@ window.BANKMATF1 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm \\(k\\) ur de två proven och räkna sedan bakåt 20 timmar.</p>",
+    "ledtrad": "<p>Vad berättar de två proven om hur snabbt halten minskar? Hur många timmar bakåt ska du räkna?</p>",
     "traningsniva": 3,
     "svarEnhet": "mg/ml"
   },
@@ -51187,7 +51198,7 @@ window.BANKMATF1 = [
     "poang": "1/1/0",
     "t": "<p>Trycket i ett däck är 2,9 bar när motorcykeln ställs in för vintern och 2,7 bar fyra veckor senare. Antag att trycket avtar med en hastighet som är proportionell mot trycket.</p><p>Vilket tryck har däcket efter totalt 24 veckor?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Var fjärde vecka multipliceras trycket med \\(\\dfrac{2{,}7}{2{,}9}\\).</p></li><li><p>24 veckor är sex sådana perioder:</p><div class=\"facit-matte\">\\[p=2{,}9\\left(\\dfrac{2{,}7}{2{,}9}\\right)^6\\approx1{,}9\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,9 bar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trycket ändras med samma faktor under lika långa tider</p><p>På fyra veckor multipliceras trycket med \\(\\frac{2{,}7}{2{,}9}\\).</p><p>24 veckor är sex sådana perioder.</p><div class=\"facit-matte\">\\[p=2{,}9\\cdot\\left(\\frac{2{,}7}{2{,}9}\\right)^6\\approx1{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,9 bar.</p></div>",
     "id": "4.564",
     "miniräknare": true,
     "geogebra": false,
@@ -51201,7 +51212,7 @@ window.BANKMATF1 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lösningen är \\(p=p_0e^{-kt}\\). Hur många perioder om fyra veckor är 24 veckor?</p>",
+    "ledtrad": "<p>Med vilken faktor ändras trycket på fyra veckor? Hur många sådana perioder är 24 veckor?</p>",
     "traningsniva": 2,
     "svarEnhet": "bar"
   },
@@ -51213,7 +51224,7 @@ window.BANKMATF1 = [
     "poang": "2/1/0",
     "t": "<p>Kol-14 sönderfaller med 0,121 ‰ per år av det aktuella antalet atomer. Ett prov innehåller från början \\(5{,}41\\cdot10^{16}\\) kol-14-atomer.</p><ol type=\"a\"><li>Hur många kol-14-atomer finns kvar efter 2 000 år?</li><li>Bestäm halveringstiden.</li></ol>",
     "kgInstruktion": "a) Svara i grundpotensform med två värdesiffror. b) Avrunda till tiotal år.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y^{\\prime}=-0{,}000121y\\), så \\(y=5{,}41\\cdot10^{16}e^{-0{,}000121t}\\).</p></li><li><div class=\"facit-matte\">\\[y(2\\,000)=5{,}41\\cdot10^{16}e^{-0{,}242}\\approx4{,}2\\cdot10^{16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(4{,}2\\cdot10^{16}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{\\ln2}{0{,}000121}\\approx5\\,730\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 5 730 år</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Talet 0,121 ‰ är 0,000121 i decimalform, så \\(y'=-0{,}000121y\\).</p><div class=\"facit-matte\">\\[y=5{,}41\\cdot10^{16}\\cdot e^{-0{,}000121t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\,000\\)</p><div class=\"facit-matte\">\\[y(2\\,000)=5{,}41\\cdot10^{16}\\cdot e^{-0{,}242}\\approx4{,}2\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(4{,}2\\cdot10^{16}\\) atomer.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Talet 0,121 ‰ är 0,000121 i decimalform.</p><div class=\"facit-matte\">\\[y=y(0)e^{-0{,}000121t}\\]</div></li><li><p class=\"facit-rubrik\">Vid halvering är \\(y=\\frac{y(0)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac12=e^{-0{,}000121t}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{0{,}000121}\\approx5\\,730\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5 730 år.</p></div></div></div>",
     "id": "4.565",
     "miniräknare": true,
     "geogebra": false,
@@ -51251,8 +51262,8 @@ window.BANKMATF1 = [
         "fraga": "Hur många kol-14-atomer finns kvar efter 2 000 år?",
         "t": "<p>Kol-14 sönderfaller med 0,121 ‰ per år av det aktuella antalet atomer. Ett prov innehåller från början \\(5{,}41\\cdot10^{16}\\) kol-14-atomer.</p><p>Hur många kol-14-atomer finns kvar efter 2 000 år?</p>",
         "kgInstruktion": "Svara i grundpotensform med två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(y^{\\prime}=-0{,}000121y\\), så \\(y=5{,}41\\cdot10^{16}e^{-0{,}000121t}\\).</p></li><li><div class=\"facit-matte\">\\[y(2\\,000)=5{,}41\\cdot10^{16}e^{-0{,}242}\\approx4{,}2\\cdot10^{16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(4{,}2\\cdot10^{16}\\)</p></div>",
-        "ledtrad": "<p>0,121 ‰ är 0,000121. Ställ upp \\(y^{\\prime}=-ky\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Talet 0,121 ‰ är 0,000121 i decimalform, så \\(y'=-0{,}000121y\\).</p><div class=\"facit-matte\">\\[y=5{,}41\\cdot10^{16}\\cdot e^{-0{,}000121t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=2\\,000\\)</p><div class=\"facit-matte\">\\[y(2\\,000)=5{,}41\\cdot10^{16}\\cdot e^{-0{,}242}\\approx4{,}2\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(4{,}2\\cdot10^{16}\\) atomer.</p></div>",
+        "ledtrad": "<p>Vilken differentialekvation beskriver sönderfallet?</p>",
         "niva": "E",
         "poang": "1/1/0",
         "traningsniva": 2
@@ -51262,13 +51273,13 @@ window.BANKMATF1 = [
         "fraga": "Bestäm halveringstiden.",
         "t": "<p>Kol-14 sönderfaller med 0,121 ‰ per år av det aktuella antalet atomer. Ett prov innehåller från början \\(5{,}41\\cdot10^{16}\\) kol-14-atomer.</p><p>Bestäm halveringstiden.</p>",
         "kgInstruktion": "Avrunda till tiotal år.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\dfrac{\\ln2}{0{,}000121}\\approx5\\,730\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 5 730 år</p></div>",
-        "ledtrad": "<p>När har hälften av atomerna sönderfallit?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><p>Talet 0,121 ‰ är 0,000121 i decimalform.</p><div class=\"facit-matte\">\\[y=y(0)e^{-0{,}000121t}\\]</div></li><li><p class=\"facit-rubrik\">Vid halvering är \\(y=\\frac{y(0)}{2}\\)</p><div class=\"facit-matte\">\\[\\frac12=e^{-0{,}000121t}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{0{,}000121}\\approx5\\,730\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5 730 år.</p></div>",
+        "ledtrad": "<p>Hur stor andel finns kvar efter en halveringstid?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Sönderfallshastigheten är proportionell mot antalet atomer.</p>",
+    "ledtrad": "<p>Hur skrivs promille i decimalform? Vad är antalet atomer efter en halveringstid?</p>",
     "traningsniva": 2
   },
   {
@@ -51279,7 +51290,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>En sten med massan 0,060 kg släpps. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,030 kg/s, så att \\(mv^{\\prime}=mg-0{,}030v\\). Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Vilken hastighet har stenen efter 1,0 s?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v^{\\prime}=9{,}82-0{,}5v\\],</div></li><li><div class=\"facit-matte\">\\[v(0)=0\\].</div></li><li><p>Gränshastigheten är \\(\\dfrac{9{,}82}{0{,}5}=19{,}64\\) m/s.</p></li><li><p>\\(v=19{,}64\\left(1-e^{-0{,}5t}\\right)\\) och \\(v(1{,}0)\\approx7{,}7\\) m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 7,7 m/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera med massan</p><div class=\"facit-matte\">\\[v'=9{,}82-\\frac{0{,}030}{0{,}060}v=9{,}82-0{,}50v\\]</div></li><li><p class=\"facit-rubrik\">Vid gränshastigheten är accelerationen 0</p><div class=\"facit-matte\">\\[v=\\frac{9{,}82}{0{,}50}=19{,}64\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot gränshastigheten avtar exponentiellt</p><div class=\"facit-matte\">\\[v(t)=19{,}64+Ce^{-0{,}50t}\\]</div><p>Stenen släpps, så \\(v(0)=0\\) och \\(C=-19{,}64\\).</p><div class=\"facit-matte\">\\[v(1{,}0)=19{,}64\\left(1-e^{-0{,}50}\\right)\\approx7{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,7 m/s.</p></div>",
     "id": "4.566",
     "miniräknare": true,
     "geogebra": false,
@@ -51292,7 +51303,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela med massan. Lös den inhomogena ekvationen: konstant partikulärlösning plus homogen lösning.</p>",
+    "ledtrad": "<p>Vilken hastighet gör att accelerationen är 0? Vad är hastigheten i starten?</p>",
     "traningsniva": 3,
     "svarEnhet": "m/s"
   },
@@ -51304,7 +51315,7 @@ window.BANKMATF1 = [
     "poang": "1/2/1",
     "t": "<p>En fallskärmshoppare väger 75 kg med utrustning och börjar falla från stillastående. Luftmotståndet är proportionellt mot hastigheten, med konstanten 15 kg/s i fritt fall och 120 kg/s med utfälld fallskärm. Fallskärmen fälls ut efter 15,0 s. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><ol type=\"a\"><li>Vilken hastighet har hopparen efter 15 s?</li><li>Hopparen har hastigheten 46,7 m/s när fallskärmen fälls ut efter 15 s. Vilken hastighet har hen 5,0 s senare?</li></ol>",
     "kgInstruktion": "a) Avrunda till heltal. b) Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[75v^{\\prime}=75g-15v\\iff v^{\\prime}=g-0{,}2v\\].</div></li><li><p>\\(v=\\dfrac{g}{0{,}2}\\left(1-e^{-0{,}2t}\\right)=49{,}1\\left(1-e^{-0{,}2t}\\right)\\) och \\(v(15)=49{,}1(1-e^{-3})\\approx47\\) m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 47 m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med fallskärm:</p><div class=\"facit-matte\">\\[v^{\\prime}=g-1{,}6v\\].</div></div></li><li><p>Gränshastigheten är \\(\\dfrac{9{,}82}{1{,}6}\\approx6{,}14\\) m/s.</p></li><li><p>\\(v=6{,}14+(46{,}7-6{,}14)e^{-1{,}6T}\\), där \\(T\\) är tiden efter utfällningen.</p></li><li><p>\\(v(5)\\approx6{,}14+40{,}6e^{-8}\\approx6{,}2\\) m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 6,2 m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[75\\cdot9{,}82-15v=75v'\\]</div><div class=\"facit-matte\">\\[v'=9{,}82-0{,}20v\\]</div></li><li><p class=\"facit-rubrik\">Vid gränshastigheten är accelerationen 0</p><div class=\"facit-matte\">\\[v=\\frac{9{,}82}{0{,}20}=49{,}1\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot gränshastigheten avtar exponentiellt</p><p>Starthastigheten är 0.</p><div class=\"facit-matte\">\\[v(t)=49{,}1\\left(1-e^{-0{,}20t}\\right)\\]</div><div class=\"facit-matte\">\\[v(15)=49{,}1\\left(1-e^{-3{,}0}\\right)\\approx47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 47 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[75\\cdot9{,}82-120v=75v'\\]</div><div class=\"facit-matte\">\\[v'=9{,}82-1{,}6v\\]</div></li><li><p class=\"facit-rubrik\">Vid gränshastigheten är accelerationen 0</p><div class=\"facit-matte\">\\[v=\\frac{9{,}82}{1{,}6}\\approx6{,}14\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot gränshastigheten avtar exponentiellt</p><p>Låt \\(t\\) vara tiden efter att fallskärmen fälldes ut. Skillnaden är då \\(46{,}7-6{,}14=40{,}56\\).</p><div class=\"facit-matte\">\\[v(t)=6{,}14+40{,}56e^{-1{,}6t}\\]</div><div class=\"facit-matte\">\\[v(5{,}0)=6{,}14+40{,}56e^{-8{,}0}\\approx6{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,2 m/s.</p></div></div></div>",
     "id": "4.567",
     "miniräknare": true,
     "geogebra": false,
@@ -51343,8 +51354,8 @@ window.BANKMATF1 = [
         "fraga": "Vilken hastighet har hopparen efter 15 s?",
         "t": "<p>En fallskärmshoppare väger 75 kg med utrustning och börjar falla från stillastående. Luftmotståndet är proportionellt mot hastigheten, med konstanten 15 kg/s i fritt fall och 120 kg/s med utfälld fallskärm. Fallskärmen fälls ut efter 15,0 s. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Vilken hastighet har hopparen efter 15 s?</p>",
         "kgInstruktion": "Avrunda till heltal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[75v^{\\prime}=75g-15v\\iff v^{\\prime}=g-0{,}2v\\].</div></li><li><p>\\(v=\\dfrac{g}{0{,}2}\\left(1-e^{-0{,}2t}\\right)=49{,}1\\left(1-e^{-0{,}2t}\\right)\\) och \\(v(15)=49{,}1(1-e^{-3})\\approx47\\) m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 47 m/s</p></div>",
-        "ledtrad": "<p>Ställ upp Newtons andra lag och dela med massan.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[75\\cdot9{,}82-15v=75v'\\]</div><div class=\"facit-matte\">\\[v'=9{,}82-0{,}20v\\]</div></li><li><p class=\"facit-rubrik\">Vid gränshastigheten är accelerationen 0</p><div class=\"facit-matte\">\\[v=\\frac{9{,}82}{0{,}20}=49{,}1\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot gränshastigheten avtar exponentiellt</p><p>Starthastigheten är 0.</p><div class=\"facit-matte\">\\[v(t)=49{,}1\\left(1-e^{-0{,}20t}\\right)\\]</div><div class=\"facit-matte\">\\[v(15)=49{,}1\\left(1-e^{-3{,}0}\\right)\\approx47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 47 m/s.</p></div>",
+        "ledtrad": "<p>Vilken hastighet har hopparen i början av fallet, och vilken gränshastighet närmar hen sig?</p>",
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
@@ -51354,13 +51365,13 @@ window.BANKMATF1 = [
         "fraga": "Hopparen har hastigheten 46,7 m/s när fallskärmen fälls ut efter 15 s. Vilken hastighet har hen 5,0 s senare?",
         "t": "<p>En fallskärmshoppare väger 75 kg med utrustning och börjar falla från stillastående. Luftmotståndet är proportionellt mot hastigheten, med konstanten 15 kg/s i fritt fall och 120 kg/s med utfälld fallskärm. Fallskärmen fälls ut efter 15,0 s. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Hopparen har hastigheten 46,7 m/s när fallskärmen fälls ut efter 15 s. Vilken hastighet har hen 5,0 s senare?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med fallskärm:</p><div class=\"facit-matte\">\\[v^{\\prime}=g-1{,}6v\\].</div></div></li><li><p>Gränshastigheten är \\(\\dfrac{9{,}82}{1{,}6}\\approx6{,}14\\) m/s.</p></li><li><p>\\(v=6{,}14+(46{,}7-6{,}14)e^{-1{,}6T}\\), där \\(T\\) är tiden efter utfällningen.</p></li><li><p>\\(v(5)\\approx6{,}14+40{,}6e^{-8}\\approx6{,}2\\) m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 6,2 m/s</p></div>",
-        "ledtrad": "<p>Ställ upp en ny differentialekvation med det nya luftmotståndet och starthastigheten 46,7 m/s.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[75\\cdot9{,}82-120v=75v'\\]</div><div class=\"facit-matte\">\\[v'=9{,}82-1{,}6v\\]</div></li><li><p class=\"facit-rubrik\">Vid gränshastigheten är accelerationen 0</p><div class=\"facit-matte\">\\[v=\\frac{9{,}82}{1{,}6}\\approx6{,}14\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot gränshastigheten avtar exponentiellt</p><p>Låt \\(t\\) vara tiden efter att fallskärmen fälldes ut. Skillnaden är då \\(46{,}7-6{,}14=40{,}56\\).</p><div class=\"facit-matte\">\\[v(t)=6{,}14+40{,}56e^{-1{,}6t}\\]</div><div class=\"facit-matte\">\\[v(5{,}0)=6{,}14+40{,}56e^{-8{,}0}\\approx6{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,2 m/s.</p></div>",
+        "ledtrad": "<p>Vilken blir den nya gränshastigheten med utfälld fallskärm?</p>",
         "niva": "A",
         "poang": "0/1/1",
         "traningsniva": 4
       }],
-    "ledtrad": "<p>Använd \\(mv^{\\prime}=mg-kv\\).</p>",
+    "ledtrad": "<p>Vilka krafter verkar på hopparen? Vilken gränshastighet gäller i varje fas?</p>",
     "traningsniva": 4
   },
   {
@@ -51371,7 +51382,7 @@ window.BANKMATF1 = [
     "poang": "0/3/2",
     "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><ol type=\"a\"><li>Efter hur många sekunder vänder pilen?</li><li>Hur högt kommer pilen?</li></ol>",
     "kgInstruktion": "a) Avrunda till två decimaler. b) Avrunda till hela meter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}060v^{\\prime}=-0{,}060g-0{,}0024v\\iff v^{\\prime}=-g-0{,}04v\\].</div></li><li><p>\\(v=-245{,}5+294{,}5e^{-0{,}04t}\\), eftersom \\(\\dfrac{g}{0{,}04}=245{,}5\\) och \\(v(0)=49\\).</p></li><li><div class=\"facit-matte\">\\[v=0\\iff t=\\dfrac{\\ln(294{,}5/245{,}5)}{0{,}04}\\approx4{,}55\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 4,55 s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=-245{,}5+294{,}5e^{-0{,}04t}\\) och pilen vänder vid \\(t\\approx4{,}55\\) s.</p></li><li><p>\\(h=\\displaystyle\\int_0^{4{,}55}v\\,\\mathrm{d}t=-245{,}5\\cdot4{,}55+\\frac{294{,}5}{0{,}04}\\left(1-e^{-0{,}04\\cdot4{,}55}\\right)\\approx108\\) m.</p></li><li><p>Utan luftmotstånd hade den nått cirka 122 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 108 m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><p>Båda krafterna är riktade nedåt när pilen är på väg upp.</p><div class=\"facit-matte\">\\[-0{,}060\\cdot9{,}82-0{,}0024v=0{,}060v'\\]</div><div class=\"facit-matte\">\\[v'=-9{,}82-0{,}040v\\]</div></li><li><p class=\"facit-rubrik\">Lös differentialekvationen</p><p>Högerledet är 0 när \\(v=-\\frac{9{,}82}{0{,}040}=-245{,}5\\).</p><div class=\"facit-matte\">\\[v(t)=-245{,}5+Ce^{-0{,}040t}\\]</div><p>Starthastigheten 49 m/s ger \\(C=294{,}5\\).</p></li><li><p class=\"facit-rubrik\">I vändpunkten är hastigheten 0</p><div class=\"facit-matte\">\\[e^{-0{,}040t}=\\frac{245{,}5}{294{,}5}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{294{,}5}{245{,}5}}{0{,}040}\\approx4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 4,55 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[-0{,}060\\cdot9{,}82-0{,}0024v=0{,}060v'\\]</div><div class=\"facit-matte\">\\[v'=-9{,}82-0{,}040v\\]</div><p>Starthastigheten är 49 m/s, vilket ger lösningen \\(v(t)=-245{,}5+294{,}5e^{-0{,}040t}\\).</p></li><li><p class=\"facit-rubrik\">I vändpunkten är hastigheten 0</p><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{294{,}5}{245{,}5}}{0{,}040}\\approx4{,}55\\]</div></li><li><p class=\"facit-rubrik\">Höjden är integralen av hastigheten</p><div class=\"facit-matte\">\\[h=\\int_0^{4{,}55}\\left(-245{,}5+294{,}5e^{-0{,}040t}\\right)dt\\]</div><div class=\"facit-matte\">\\[h=-245{,}5\\cdot4{,}55+\\frac{294{,}5}{0{,}040}\\left(1-e^{-0{,}040\\cdot4{,}55}\\right)\\approx108\\]</div><p>Utan luftmotstånd hade pilen nått cirka 122 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 108 m.</p></div></div></div>",
     "id": "4.568",
     "miniräknare": true,
     "geogebra": false,
@@ -51410,8 +51421,8 @@ window.BANKMATF1 = [
         "fraga": "Efter hur många sekunder vänder pilen?",
         "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Efter hur många sekunder vänder pilen?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}060v^{\\prime}=-0{,}060g-0{,}0024v\\iff v^{\\prime}=-g-0{,}04v\\].</div></li><li><p>\\(v=-245{,}5+294{,}5e^{-0{,}04t}\\), eftersom \\(\\dfrac{g}{0{,}04}=245{,}5\\) och \\(v(0)=49\\).</p></li><li><div class=\"facit-matte\">\\[v=0\\iff t=\\dfrac{\\ln(294{,}5/245{,}5)}{0{,}04}\\approx4{,}55\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 4,55 s</p></div>",
-        "ledtrad": "<p>Både tyngdkraften och luftmotståndet bromsar pilen på vägen upp.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><p>Båda krafterna är riktade nedåt när pilen är på väg upp.</p><div class=\"facit-matte\">\\[-0{,}060\\cdot9{,}82-0{,}0024v=0{,}060v'\\]</div><div class=\"facit-matte\">\\[v'=-9{,}82-0{,}040v\\]</div></li><li><p class=\"facit-rubrik\">Lös differentialekvationen</p><p>Högerledet är 0 när \\(v=-\\frac{9{,}82}{0{,}040}=-245{,}5\\).</p><div class=\"facit-matte\">\\[v(t)=-245{,}5+Ce^{-0{,}040t}\\]</div><p>Starthastigheten 49 m/s ger \\(C=294{,}5\\).</p></li><li><p class=\"facit-rubrik\">I vändpunkten är hastigheten 0</p><div class=\"facit-matte\">\\[e^{-0{,}040t}=\\frac{245{,}5}{294{,}5}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{294{,}5}{245{,}5}}{0{,}040}\\approx4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 4,55 s.</p></div>",
+        "ledtrad": "<p>Vad är hastigheten i vändpunkten?</p>",
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
@@ -51421,13 +51432,13 @@ window.BANKMATF1 = [
         "fraga": "Hur högt kommer pilen?",
         "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Hur högt kommer pilen?</p>",
         "kgInstruktion": "Avrunda till hela meter.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=-245{,}5+294{,}5e^{-0{,}04t}\\) och pilen vänder vid \\(t\\approx4{,}55\\) s.</p></li><li><p>\\(h=\\displaystyle\\int_0^{4{,}55}v\\,\\mathrm{d}t=-245{,}5\\cdot4{,}55+\\frac{294{,}5}{0{,}04}\\left(1-e^{-0{,}04\\cdot4{,}55}\\right)\\approx108\\) m.</p></li><li><p>Utan luftmotstånd hade den nått cirka 122 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 108 m</p></div>",
-        "ledtrad": "<p>Höjden är integralen av hastigheten från start till vändpunkten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[-0{,}060\\cdot9{,}82-0{,}0024v=0{,}060v'\\]</div><div class=\"facit-matte\">\\[v'=-9{,}82-0{,}040v\\]</div><p>Starthastigheten är 49 m/s, vilket ger lösningen \\(v(t)=-245{,}5+294{,}5e^{-0{,}040t}\\).</p></li><li><p class=\"facit-rubrik\">I vändpunkten är hastigheten 0</p><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{294{,}5}{245{,}5}}{0{,}040}\\approx4{,}55\\]</div></li><li><p class=\"facit-rubrik\">Höjden är integralen av hastigheten</p><div class=\"facit-matte\">\\[h=\\int_0^{4{,}55}\\left(-245{,}5+294{,}5e^{-0{,}040t}\\right)dt\\]</div><div class=\"facit-matte\">\\[h=-245{,}5\\cdot4{,}55+\\frac{294{,}5}{0{,}040}\\left(1-e^{-0{,}040\\cdot4{,}55}\\right)\\approx108\\]</div><p>Utan luftmotstånd hade pilen nått cirka 122 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 108 m.</p></div>",
+        "ledtrad": "<p>Hur får du höjden ur hastigheten? Vilka tidpunkter är gränser?</p>",
         "niva": "A",
         "poang": "0/1/2",
         "traningsniva": 5
       }],
-    "ledtrad": "<p>Använd \\(mv^{\\prime}=-mg-kv\\) på vägen upp.</p>",
+    "ledtrad": "<p>Åt vilket håll är tyngdkraften och luftmotståndet riktade när pilen är på väg upp?</p>",
     "traningsniva": 5
   },
   {

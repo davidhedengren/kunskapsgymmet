@@ -73183,7 +73183,7 @@ window.BANK = [
     "niva": "C",
     "typ": "absoluttryck och nettokraft",
     "poang": "(0/1/0)",
-    "t": "<p>En rund kolv med diametern 3,2 cm utsätts för trycket 270 kPa från vätskan på ena sidan och 101 kPa från luften på den andra. Hur stor är den resulterande kraften från trycken på båda sidor?</p>",
+    "t": "<p>En rund kolv har diametern 3,2 cm. På ena sidan trycker en vätska med 270 kPa och på den andra trycker luft med 101 kPa. Hur stor blir den resulterande kraften på kolven?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Radien är 1,6 cm = 0,016 m.</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}016^2\\approx8{,}04\\cdot10^{-4}\\ \\mathrm{m^2}\\]</div></li><li><p class=\"facit-rubrik\">Kraften från en tryckskillnad: \\(F=\\Delta p\\cdot A\\)</p><p>Tryckskillnaden är 270 − 101 = 169 kPa = 169 000 Pa.</p><div class=\"facit-matte\">\\[F=169\\,000\\cdot8{,}04\\cdot10^{-4}\\approx136\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 136 N.</p></div>",
     "familj": "Övertryck och sugkoppar",
     "formaga": [

@@ -58463,7 +58463,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett tryckeri säljer \\(x\\) tröjor per dag. Vinsten är \\(V(x)=-0{,}5x^2+40x-200\\) kronor.</p><p>Hur många tröjor per dag ger störst vinst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leta upp två \\(x\\) med samma vinst: \\(V(x)=-200\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-0{,}5x^2+40x=0\\\\&x(-0{,}5x+40)=0\\\\&x=0\\quad\\text{eller}\\quad x=80\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan: \\(x=\\frac{0+80}{2}\\)</p><div class=\"facit-matte\">\\[x=40\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av vinsten</p><div class=\"facit-matte\">\\[V(40)=-0{,}5\\cdot1600+1600-200=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 tröjor (vinsten blir då 600 kr).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två antal med samma vinst: \\(V(x)=-200\\)</p><div class=\"facit-matte\">\\[-0{,}5x^2+40x-200=-200\\]</div><div class=\"facit-matte\">\\[-0{,}5x^2+40x=0\\]</div><div class=\"facit-matte\">\\[x(-0{,}5x+40)=0\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ x=80\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan: \\(x=\\frac{0+80}{2}=40\\)</p><p>Parabeln är nedåtvänd, så vinsten är störst där.</p></li><li><p class=\"facit-rubrik\">Vinsten när \\(x=40\\)</p><div class=\"facit-matte\">\\[V(40)=-0{,}5\\cdot1600+1600-200\\]</div><div class=\"facit-matte\">\\[=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 tröjor (vinsten blir då 600 kr).</p></div>",
     "familj": "Optimering",
     "formaga": [
       "procedur",
@@ -58480,8 +58480,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vinsten är lika stor för två antal där −0,5x² + 40x = 0. Toppen ligger mitt emellan dem.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Vinsten är lika stor för två antal där \\(-0{,}5x^2+40x=0\\). Toppen ligger mitt emellan dem.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1279",
@@ -58495,7 +58496,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En kaninhage ska byggas mot en husvägg. Till de tre andra sidorna finns 16 m nät. Arean är \\(A(x)=x(16-2x)\\) m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"320\" height=\"190\" role=\"img\" aria-label=\"Rektangulär hage mot en husvägg med sidorna x, 16 minus 2x och x\" style=\"max-width:100%;height:auto\"><title>Rektangulär hage mot en husvägg med sidorna x, 16 minus 2x och x</title><rect width=\"320\" height=\"190\" fill=\"#fff\"/><rect x=\"20.0\" y=\"20.0\" width=\"280.0\" height=\"14.0\" rx=\"0\" fill=\"#d9d4cc\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"31.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\">husvägg</text><line x1=\"70.0\" y1=\"34.0\" x2=\"70.0\" y2=\"150.0\" stroke=\"#b25c17\" stroke-width=\"3\"/><line x1=\"70.0\" y1=\"150.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#b25c17\" stroke-width=\"3\"/><line x1=\"250.0\" y1=\"150.0\" x2=\"250.0\" y2=\"34.0\" stroke=\"#b25c17\" stroke-width=\"3\"/><text x=\"58.0\" y=\"97.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"262.0\" y=\"97.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"160.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">16 − 2x</text></svg></span><p>Hur stor kan hagen bli som mest?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(16-2x)=0\\\\&x_1=0,\\quad x_2=8\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+8}{2}=4\\]</div></li><li><p class=\"facit-rubrik\">Största arean</p><div class=\"facit-matte\">\\[A(4)=4\\cdot(16-8)=4\\cdot8=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 m² (med sidorna 4 m, 8 m och 4 m).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är noll när \\(x(16-2x)=0\\)</p><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ 16-2x=0\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ x=8\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+8}{2}=4\\]</div></li><li><p class=\"facit-rubrik\">Hagens största area \\(A(4)\\)</p><div class=\"facit-matte\">\\[A(4)=4\\cdot(16-8)\\]</div><div class=\"facit-matte\">\\[=4\\cdot8=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 m² (med sidorna 4 m, 8 m och 4 m).</p></div>",
     "familj": "Optimering",
     "formaga": [
       "procedur",
@@ -58513,7 +58514,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>När blir arean noll? Det största värdet ligger mitt emellan.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1280",
@@ -58527,7 +58529,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Summan av två tal är 14. Hur stor kan produkten av talen bli som mest?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla ena talet \\(x\\). Då är det andra \\(14-x\\)</p><div class=\"facit-matte\">\\[P(x)=x(14-x)\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1=0,\\quad x_2=14\\\\&x=\\frac{0+14}{2}=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Största produkten</p><div class=\"facit-matte\">\\[P(7)=7\\cdot7=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla ena talet \\(x\\). Då är det andra \\(14-x\\)</p><div class=\"facit-matte\">\\[P(x)=x(14-x)\\]</div></li><li><p class=\"facit-rubrik\">Nollställena 0 och 14 ger symmetrilinjen \\(x=7\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+14}{2}=7\\]</div><p>Parabeln är nedåtvänd, så produkten är störst där.</p></li><li><p class=\"facit-rubrik\">Största produkten \\(P(7)\\)</p><div class=\"facit-matte\">\\[P(7)=7\\cdot7=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49.</p></div>",
     "familj": "Optimering",
     "formaga": [
       "modellering",
@@ -58543,8 +58545,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Kalla ena talet x. Skriv produkten som en funktion av x.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Kalla ena talet \\(x\\). Skriv produkten som en funktion av \\(x\\).</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1281",
@@ -58558,7 +58561,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>En kaffebar säljer 200 koppar per dag när en kopp kostar 30 kr. För varje krona som priset höjs säljs 5 koppar färre. Intäkten blir då \\(I(x)=(30+x)(200-5x)\\) kronor, där \\(x\\) är prishöjningen i kronor.</p><p>Vilket pris ger störst intäkt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: en faktor i taget</p><div class=\"facit-matte\">\\[\\begin{aligned}&30+x=0\\quad\\Rightarrow\\quad x=-30\\\\&200-5x=0\\quad\\Rightarrow\\quad x=40\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{-30+40}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Priset och intäkten</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{pris}=30+5=35\\text{ kr}\\\\&I(5)=35\\cdot175=6\\,125\\text{ kr}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 kr (intäkten blir då 6 125 kr).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena: en faktor i taget</p><div class=\"facit-matte\">\\[30+x=0\\ \\text{ger}\\ x=-30\\]</div><div class=\"facit-matte\">\\[200-5x=0\\ \\text{ger}\\ x=40\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{-30+40}{2}=5\\]</div><p>Intäkten är störst vid en prishöjning på 5 kr.</p></li><li><p class=\"facit-rubrik\">Priset och intäkten när \\(x=5\\)</p><div class=\"facit-matte\">\\[30+5=35\\]</div><div class=\"facit-matte\">\\[I(5)=35\\cdot175=6\\,125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 kr (intäkten blir då 6 125 kr).</p></div>",
     "familj": "Optimering",
     "formaga": [
       "modellering",
@@ -58576,7 +58579,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Funktionen är redan faktoriserad. Läs av nollställena. Glöm inte att frågan gäller priset, inte höjningen.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1282",
@@ -58590,7 +58594,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>En 40 cm bred plåt bockas till en ränna. Kanterna blir x cm höga och botten blir (40 − 2x) cm bred.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 170\" width=\"330\" height=\"170\" role=\"img\" aria-label=\"Tvärsnitt av en ränna: botten 40 minus 2x och två kanter x, alla i centimeter\" style=\"max-width:100%;height:auto\"><title>Tvärsnitt av en ränna: botten 40 minus 2x och två kanter x, alla i centimeter</title><rect width=\"330\" height=\"170\" fill=\"#fff\"/><line x1=\"70.0\" y1=\"25.0\" x2=\"70.0\" y2=\"125.0\" stroke=\"#0b6fa4\" stroke-width=\"4\"/><line x1=\"70.0\" y1=\"125.0\" x2=\"260.0\" y2=\"125.0\" stroke=\"#0b6fa4\" stroke-width=\"4\"/><line x1=\"260.0\" y1=\"125.0\" x2=\"260.0\" y2=\"25.0\" stroke=\"#0b6fa4\" stroke-width=\"4\"/><text x=\"58.0\" y=\"80.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"272.0\" y=\"80.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\">x</text><text x=\"165.0\" y=\"150.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">40 − 2x</text></svg></span><p>Hur höga ska kanterna vara för att rännans tvärsnitt ska få så stor area som möjligt? Hur stor blir arean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean av tvärsnittet: \\(A=\\text{höjd}\\cdot\\text{bredd}\\)</p><div class=\"facit-matte\">\\[A(x)=x(40-2x)\\]</div></li><li><p class=\"facit-rubrik\">Nollställen</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(40-2x)=0\\\\&x_1=0,\\quad x_2=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+20}{2}=10\\]</div></li><li><p class=\"facit-rubrik\">Största arean</p><div class=\"facit-matte\">\\[A(10)=10\\cdot20=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kanterna ska vara 10 cm höga. Arean blir 200 cm².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tvärsnittets area: \\(A=\\text{höjd}\\cdot\\text{bredd}\\)</p><div class=\"facit-matte\">\\[A(x)=x(40-2x)\\]</div></li><li><p class=\"facit-rubrik\">Arean är noll när \\(x=0\\) eller \\(40-2x=0\\)</p><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ x=20\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+20}{2}=10\\]</div></li><li><p class=\"facit-rubrik\">Största arean \\(A(10)\\)</p><div class=\"facit-matte\">\\[A(10)=10\\cdot(40-20)\\]</div><div class=\"facit-matte\">\\[=10\\cdot20=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kanterna ska vara 10 cm höga. Arean blir 200 cm².</p></div>",
     "familj": "Optimering",
     "formaga": [
       "modellering",
@@ -58618,7 +58622,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Teckna arean av rektangeln som en funktion av x.</p>",
+    "ledtrad": "<p>Teckna arean av rektangeln som en funktion av \\(x\\).</p>",
     "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -58628,7 +58632,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "cm",
       "cm²"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1283",
@@ -58642,7 +58647,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>Ett bageri bakar \\(x\\) bullar i timmen. Kostnaden per bulle är \\(K(x)=0{,}02x^2-4x+250\\) öre.</p><p>Hur många bullar i timmen ger lägst kostnad per bulle?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leta upp två \\(x\\) med samma kostnad: \\(K(x)=250\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}02x^2-4x=0\\\\&x(0{,}02x-4)=0\\\\&x=0\\quad\\text{eller}\\quad x=200\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan: \\(x=\\frac{0+200}{2}\\)</p><div class=\"facit-matte\">\\[x=100\\]</div></li><li><p class=\"facit-rubrik\">Lägsta kostnaden</p><div class=\"facit-matte\">\\[K(100)=0{,}02\\cdot10\\,000-400+250=50\\text{ öre}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 bullar i timmen (50 öre per bulle).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två antal med samma kostnad: \\(K(x)=250\\)</p><div class=\"facit-matte\">\\[0{,}02x^2-4x+250=250\\]</div><div class=\"facit-matte\">\\[0{,}02x^2-4x=0\\]</div><div class=\"facit-matte\">\\[x(0{,}02x-4)=0\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ x=200\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan: \\(x=\\frac{0+200}{2}=100\\)</p><p>Parabeln är uppåtvänd, så kostnaden per bulle är lägst där.</p></li><li><p class=\"facit-rubrik\">Kostnaden när \\(x=100\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot100^2=200\\]</div><div class=\"facit-matte\">\\[4\\cdot100=400\\]</div><div class=\"facit-matte\">\\[K(100)=200-400+250=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 bullar i timmen (50 öre per bulle).</p></div>",
     "familj": "Optimering",
     "formaga": [
       "problemlösning",
@@ -58659,8 +58664,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Funktionen saknar heltalsnollställen. Vilka x ger samma värde som när x = 0?</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Funktionen saknar heltalsnollställen. Vilka \\(x\\) ger samma värde som när \\(x=0\\)?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1284",
@@ -58807,7 +58813,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Temperaturen i ett växthus en solig dag är \\(T(t)=-0{,}5t^2+8t+4\\) °C, där \\(t\\) är antalet timmar efter klockan 06.00. När det är minst 28 °C måste fönstren öppnas.</p><p>Under vilka tider ska fönstren vara öppna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(T(t)=28\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-0{,}5t^2+8t+4=28\\\\&-0{,}5t^2+8t-24=0\\\\&t^2-16t+48=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=8\\pm\\sqrt{64-48}=8\\pm4\\\\&t_1=4,\\quad t_2=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Temperaturen är högre mellan lösningarna (grafen vänder nedåt)</p><p>\\(4\\le t\\le12\\), det vill säga mellan klockan 10.00 och 18.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\le t\\le12\\), mellan klockan 10.00 och 18.00.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(T(t)=28\\)</p><div class=\"facit-matte\">\\[-0{,}5t^2+8t+4=28\\]</div><div class=\"facit-matte\">\\[-0{,}5t^2+8t-24=0\\]</div><p>Multiplicera med \\(-2\\).</p><div class=\"facit-matte\">\\[t^2-16t+48=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(t=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-16\\) och \\(q=48\\).</p><div class=\"facit-matte\">\\[t=8\\pm\\sqrt{64-48}\\]</div><div class=\"facit-matte\">\\[t=8\\pm4\\]</div><div class=\"facit-matte\">\\[t=4\\ \\text{eller}\\ t=12\\]</div></li><li><p class=\"facit-rubrik\">Parabeln är nedåtvänd: det är minst 28 °C mellan gränserna</p><p>\\(4\\le t\\le12\\) betyder mellan klockan 10.00 och 18.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\le t\\le12\\), mellan klockan 10.00 och 18.00.</p></div>",
     "familj": "Olikheter och intervall",
     "formaga": [
       "modellering",
@@ -58835,7 +58841,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Lös först T(t) = 28. Grafen är en parabel som vänder nedåt.</p>",
+    "ledtrad": "<p>Lös först \\(T(t)=28\\). Grafen är en parabel som vänder nedåt.</p>",
     "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -58846,7 +58852,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "h",
       "h"
     ],
-    "kgInstruktion": "Svara med värden på t (timmar efter 06.00)."
+    "kgInstruktion": "Svara med värden på t (timmar efter 06.00).",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1288",
@@ -58860,7 +58867,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En kiosk säljer \\(x\\) glassar per dag. Vinsten är \\(V(x)=-x^2+50x-400\\) kronor.</p><p>För vilka antal glassar går kiosken med vinst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(V(x)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-x^2+50x-400=0\\\\&x^2-50x+400=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=25\\pm\\sqrt{625-400}=25\\pm15\\\\&x_1=10,\\quad x_2=40\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vinsten är positiv mellan nollställena (parabeln vänder nedåt)</p><div class=\"facit-matte\">\\[10\\lt x\\lt40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När kiosken säljer mellan 10 och 40 glassar (fler än 10 och färre än 40).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(V(x)=0\\)</p><div class=\"facit-matte\">\\[-x^2+50x-400=0\\]</div><p>Multiplicera med \\(-1\\).</p><div class=\"facit-matte\">\\[x^2-50x+400=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-50\\) och \\(q=400\\).</p><div class=\"facit-matte\">\\[x=25\\pm\\sqrt{625-400}\\]</div><div class=\"facit-matte\">\\[x=25\\pm15\\]</div><div class=\"facit-matte\">\\[x=10\\ \\text{eller}\\ x=40\\]</div></li><li><p class=\"facit-rubrik\">Parabeln är nedåtvänd: vinsten är positiv mellan nollställena</p><div class=\"facit-matte\">\\[10\\lt x\\lt40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När kiosken säljer mellan 10 och 40 glassar (fler än 10 och färre än 40).</p></div>",
     "familj": "Olikheter och intervall",
     "formaga": [
       "procedur",
@@ -58888,13 +58895,14 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Lös V(x) = 0. Är vinsten positiv mellan nollställena eller utanför dem?</p>",
+    "ledtrad": "<p>Lös \\(V(x)=0\\). Är vinsten positiv mellan nollställena eller utanför dem?</p>",
     "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "fler än",
       "färre än"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1289",
@@ -58908,7 +58916,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett rektangulärt odlingsland har omkretsen 20 m. Om ena sidan är \\(x\\) m blir arean \\(A(x)=x(10-x)\\) m².</p><p>Arean ska vara minst 21 m². Vilka värden kan x ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(A(x)=21\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(10-x)=21\\\\&10x-x^2=21\\\\&x^2-10x+21=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=5\\pm\\sqrt{25-21}=5\\pm2\\\\&x_1=3,\\quad x_2=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Arean är större mellan lösningarna</p><div class=\"facit-matte\">\\[3\\le x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\le x\\le7\\) (meter).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(A(x)=21\\)</p><div class=\"facit-matte\">\\[x(10-x)=21\\]</div><div class=\"facit-matte\">\\[10x-x^2=21\\]</div><div class=\"facit-matte\">\\[x^2-10x+21=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-10\\) och \\(q=21\\).</p><div class=\"facit-matte\">\\[x=5\\pm\\sqrt{25-21}\\]</div><div class=\"facit-matte\">\\[x=5\\pm2\\]</div><div class=\"facit-matte\">\\[x=3\\ \\text{eller}\\ x=7\\]</div></li><li><p class=\"facit-rubrik\">\\(A(x)\\) är nedåtvänd: arean är minst 21 m² mellan gränserna</p><div class=\"facit-matte\">\\[3\\le x\\le7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\le x\\le7\\) (meter).</p></div>",
     "familj": "Olikheter och intervall",
     "formaga": [
       "procedur",
@@ -58936,7 +58944,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Lös A(x) = 21. Arean är som störst när x = 5, så svaret är ett intervall runt 5.</p>",
+    "ledtrad": "<p>Lös \\(A(x)=21\\). Arean är som störst när \\(x=5\\), så svaret är ett intervall runt 5.</p>",
     "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -58946,7 +58954,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "m",
       "m"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1290",
@@ -58960,7 +58969,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>En golfboll slås från marken och följer \\(h(x)=-0{,}02x^2+1{,}2x\\), där \\(h\\) är höjden och \\(x\\) avståndet från utslaget, båda i meter.</p><p>Hur lång sträcka, räknat längs marken, är bollen högre än 8 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(h(x)=8\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-0{,}02x^2+1{,}2x=8\\\\&-0{,}02x^2+1{,}2x-8=0\\\\&x^2-60x+400=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=30\\pm\\sqrt{900-400}=30\\pm\\sqrt{500}\\\\&x_1\\approx7{,}64,\\quad x_2\\approx52{,}36\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan mellan gränserna</p><div class=\"facit-matte\">\\[52{,}36-7{,}64\\approx44{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx45\\) m (44,7 m).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen: lös \\(h(x)=8\\)</p><div class=\"facit-matte\">\\[-0{,}02x^2+1{,}2x=8\\]</div><div class=\"facit-matte\">\\[-0{,}02x^2+1{,}2x-8=0\\]</div><p>Dela med \\(-0{,}02\\).</p><div class=\"facit-matte\">\\[x^2-60x+400=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-60\\) och \\(q=400\\).</p><div class=\"facit-matte\">\\[x=30\\pm\\sqrt{900-400}\\]</div><div class=\"facit-matte\">\\[x=30\\pm\\sqrt{500}\\]</div><div class=\"facit-matte\">\\[x\\approx7{,}64\\ \\text{eller}\\ x\\approx52{,}36\\]</div></li><li><p class=\"facit-rubrik\">Bollen är högre än 8 m mellan gränserna</p><div class=\"facit-matte\">\\[52{,}36-7{,}64\\approx44{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx45\\) m (44,7 m).</p></div>",
     "familj": "Olikheter och intervall",
     "formaga": [
       "problemlösning",
@@ -58977,8 +58986,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Lös h(x) = 8 och dela med −0,02. Sträckan är skillnaden mellan lösningarna.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Lös \\(h(x)=8\\) och dela med \\(-0{,}02\\). Sträckan är skillnaden mellan lösningarna.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1291",

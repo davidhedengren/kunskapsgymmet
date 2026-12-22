@@ -33260,7 +33260,7 @@ window.BANK = [
     "niva": "E",
     "typ": "hissproblem med skenbar tyngd",
     "poang": "(1/0/0)",
-    "t": "<p>En person med massan 70 kg står på en våg i en hiss som accelererar uppåt med 1,4 m/s². Vågen mäter kraft i newton. Vad visar vågen?</p>",
+    "t": "<p>En person som väger 70 kg står på en våg i en hiss. Hissen accelererar uppåt med 1,4 m/s². Vilken kraft visar vågen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag, uppåt positiv: \\(F-mg=ma\\)</p><div class=\"facit-matte\">\\[N=70(9{,}82+1{,}4)\\approx785\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 785 N.</p></div>",
     "familj": "Blandat – rörelse och kraft",
     "formaga": [

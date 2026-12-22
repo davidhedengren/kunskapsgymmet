@@ -133824,7 +133824,7 @@ window.BANK = [
     "niva": "E",
     "typ": "bestämma acceleration hastighet eller tid vid konstant acceleration, ur text eller tabell",
     "poang": "(2/0/0)",
-    "t": "<p>En gepard ökar farten från stillastående till 30,0 m/s på 7,00 s längs en rak bana.</p><p>Bestäm medelaccelerationen.</p>",
+    "t": "<p>En gepard springer längs en rak bana. På 7,00 s ökar farten från noll till 30,0 m/s.</p><p>Hur stor är gepardens medelacceleration?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=30{,}0\\ \\mathrm{m/s}\\\\&t=7{,}00\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Medelacceleration: \\(a_m=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a_m=\\frac{30{,}0-0}{7{,}00}\\approx4{,}29\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,29 m/s².</p></div>",
     "familj": "Medelacceleration",
     "formaga": [

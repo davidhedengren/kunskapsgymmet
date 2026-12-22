@@ -263863,7 +263863,7 @@ window.BANK = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "blyförklädet hos tandläkaren",
-    "t": "<p>När tandläkaren ska ta en röntgenbild av dina tänder lägger hen ett tungt förkläde över din bröstkorg och mage. Förklädet innehåller bly. Varför?</p>",
+    "t": "<p>Vid en tandröntgen får du ibland ett tungt förkläde över bröstet och magen. Varför innehåller förklädet bly?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skydda det som inte ska avbildas</p><p>Bara tänderna behöver strålning. Resten av kroppen ska få så liten dos som möjligt.</p></li><li><p class=\"facit-rubrik\">Bly är ett bra strålskydd</p><p>Röntgenstrålning absorberas bäst av material med tunga atomer och hög densitet. Ett tunt lager bly stoppar största delen av den strålning som sprids mot kroppen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bly absorberar röntgenstrålning, så kroppen under förklädet får mindre strålning.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [

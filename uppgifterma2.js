@@ -32870,7 +32870,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "när landar föremålet",
     "t": "<p>Ett föremål skjuts upp från marken. Höjden är \\(h(t)=-5t^2+15t\\) meter efter \\(t\\) sekunder. Efter hur lång tid landar det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-5t^2+15t=0\\]</div></li><li><div class=\"facit-matte\">\\[5t(3-t)=0\\]</div></li><li><div class=\"facit-matte\">\\[t=0\\quad\\text{eller}\\quad t=3\\]</div></li><li><p>\\(t=0\\) är när föremålet skjuts upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På marken: \\(h(t)=0\\)</p><div class=\"facit-matte\">\\[-5t^2+15t=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(5t\\)</p><div class=\"facit-matte\">\\[5t(3-t)=0\\]</div><div class=\"facit-matte\">\\[t=0\\ \\text{eller}\\ t=3\\]</div></li><li><p class=\"facit-rubrik\">\\(t=0\\) är uppskjutningen</p><p>Föremålet landar vid den andra lösningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 s</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur"
@@ -32881,12 +32881,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Föremålet är på marken när h(t) = 0. Bryt ut 5t.</p>",
+    "ledtrad": "<p>Föremålet är på marken när \\(h(t)=0\\). Bryt ut \\(5t\\).</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3,
     "tolerans": 0,
-    "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1089",
@@ -32901,7 +32902,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "största area med fast staket",
     "t": "<p>Med 20 m staket ska en rektangulär rastgård byggas. Om ena sidan är \\(x\\) m blir arean \\(A(x)=x(10-x)\\) m². Bestäm den största möjliga arean.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nollställena är \\(x=0\\) och \\(x=10\\), så maximum ligger vid \\(x=5\\).</p></li><li><div class=\"facit-matte\">\\[A(5)=5\\cdot5=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena 0 och 10 ger symmetrilinjen \\(x=5\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+10}{2}=5\\]</div><p>Parabeln är nedåtvänd, så arean är störst där.</p></li><li><p class=\"facit-rubrik\">Största arean \\(A(5)\\)</p><div class=\"facit-matte\">\\[A(5)=5\\cdot(10-5)=25\\]</div><p>Rastgården är då en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 m²</p></div>",
     "familj": "Optimering",
     "formaga": [
       "procedur"
@@ -32917,7 +32918,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 25,
     "tolerans": 0,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1090",
@@ -32932,7 +32934,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "antal enheter för störst vinst",
     "t": "<p>Vinsten för ett litet företag är \\(V(x)=-x^2+40x-300\\) kronor när de säljer \\(x\\) enheter. Hur många enheter ger störst vinst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Symmetrilinjen för \\(-x^2+40x-300\\) är \\(x=\\dfrac{40}{2}=20\\).</p></li><li><p>Kontroll: \\(V(20)=-400+800-300=100\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 enheter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(-1\\): symmetrilinjen för \\(x^2-40x\\) är \\(x=20\\)</p><div class=\"facit-matte\">\\[V(x)=-(x^2-40x)-300\\]</div><div class=\"facit-matte\">\\[x=-\\frac{p}{2}=\\frac{40}{2}=20\\]</div><p>Parabeln är nedåtvänd, så vinsten är störst där.</p></li><li><p class=\"facit-rubrik\">Den största vinsten \\(V(20)\\)</p><div class=\"facit-matte\">\\[V(20)=-400+800-300=100\\]</div><p>Vinsten är då 100 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 enheter</p></div>",
     "familj": "Optimering",
     "formaga": [
       "procedur"
@@ -32947,7 +32949,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 20,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1091",
@@ -32963,7 +32966,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "när är höjden positiv",
     "t": "<p>En båge följer \\(h(x)=-x^2+4x\\), där \\(x\\) och \\(h\\) mäts i meter. Bestäm för vilka \\(x\\) bågen ligger ovanför marken, det vill säga där \\(h(x)>0\\).</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-x^2+4x=-x(x-4)\\]</div></li><li><p>Nollställena är 0 och 4. Parabeln är nedåtvänd, så den är positiv mellan nollställena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0&lt;x&lt;4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(-x\\) för att hitta nollställena</p><div class=\"facit-matte\">\\[-x^2+4x=-x(x-4)\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ x=4\\]</div></li><li><p class=\"facit-rubrik\">Parabeln är nedåtvänd: \\(h(x)\\gt0\\) mellan nollställena</p><p>Vid \\(x=0\\) och \\(x=4\\) är höjden 0, så de ingår inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\lt x\\lt4\\)</p></div>",
     "familj": "Olikheter och intervall",
     "formaga": [
       "begrepp"
@@ -32998,7 +33001,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Där är h(x) negativ."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1092",
@@ -33064,7 +33068,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "största area med given omkrets",
     "t": "<p>En rektangel har omkretsen 24 cm. Bestäm den största möjliga arean.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sidorna är \\(x\\) och \\(12-x\\).</p></li><li><div class=\"facit-matte\">\\[A(x)=x(12-x)\\]</div></li><li><p>Störst area vid \\(x=6\\), mitt emellan nollställena 0 och 12.</p></li><li><div class=\"facit-matte\">\\[A(6)=6\\cdot6=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva omkretsen är 12 cm: \\(A(x)=x(12-x)\\)</p><p>Sidorna är \\(x\\) och \\(12-x\\).</p></li><li><p class=\"facit-rubrik\">Nollställena 0 och 12 ger symmetrilinjen \\(x=6\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+12}{2}=6\\]</div></li><li><p class=\"facit-rubrik\">Största arean \\(A(6)\\)</p><div class=\"facit-matte\">\\[A(6)=6\\cdot6=36\\]</div><p>Rektangeln är då en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 cm²</p></div>",
     "familj": "Optimering",
     "formaga": [
       "procedur"
@@ -33075,12 +33079,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Teckna arean med sidorna x och 12 − x.</p>",
+    "ledtrad": "<p>Teckna arean med sidorna \\(x\\) och \\(12-x\\).</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 36,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1094",
@@ -33095,7 +33100,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "bredden på en båge",
     "t": "<p>En båge över en cykelväg följer \\(h(x)=-0{,}5x^2+4x\\), där \\(x\\) och \\(h\\) mäts i meter.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"300\" viewBox=\"0 0 480 300\" role=\"img\" aria-label=\"En nedåtvänd båge som börjar i x = 0, når 8 m vid x = 4 och möter marken igen vid x = 8.\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"30\" x2=\"60.0\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"103.3\" y1=\"30\" x2=\"103.3\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"146.7\" y1=\"30\" x2=\"146.7\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"190.0\" y1=\"30\" x2=\"190.0\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"233.3\" y1=\"30\" x2=\"233.3\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.7\" y1=\"30\" x2=\"276.7\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"320.0\" y1=\"30\" x2=\"320.0\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"363.3\" y1=\"30\" x2=\"363.3\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"406.7\" y1=\"30\" x2=\"406.7\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"450.0\" y1=\"30\" x2=\"450.0\" y2=\"255\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"255.0\" x2=\"450\" y2=\"255.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"210.0\" x2=\"450\" y2=\"210.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"165.0\" x2=\"450\" y2=\"165.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"120.0\" x2=\"450\" y2=\"120.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"75.0\" x2=\"450\" y2=\"75.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"30.0\" x2=\"450\" y2=\"30.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"255.0\" x2=\"458\" y2=\"255.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60.0\" y1=\"255\" x2=\"60.0\" y2=\"22\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"18.17\" x=\"68.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\">h (m)</text><line x1=\"103.3\" y1=\"251.0\" x2=\"103.3\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"103.3\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><line x1=\"146.7\" y1=\"251.0\" x2=\"146.7\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"146.7\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><line x1=\"190.0\" y1=\"251.0\" x2=\"190.0\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"190.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><line x1=\"233.3\" y1=\"251.0\" x2=\"233.3\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"233.3\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><line x1=\"276.7\" y1=\"251.0\" x2=\"276.7\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"276.7\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">5</text><line x1=\"320.0\" y1=\"251.0\" x2=\"320.0\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"320.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">6</text><line x1=\"363.3\" y1=\"251.0\" x2=\"363.3\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"363.3\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">7</text><line x1=\"406.7\" y1=\"251.0\" x2=\"406.7\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"406.7\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">8</text><line x1=\"450.0\" y1=\"251.0\" x2=\"450.0\" y2=\"259.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"450.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">9</text><line x1=\"56.0\" y1=\"210.0\" x2=\"64.0\" y2=\"210.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"215.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">2</text><line x1=\"56.0\" y1=\"165.0\" x2=\"64.0\" y2=\"165.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">4</text><line x1=\"56.0\" y1=\"120.0\" x2=\"64.0\" y2=\"120.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">6</text><line x1=\"56.0\" y1=\"75.0\" x2=\"64.0\" y2=\"75.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">8</text><line x1=\"56.0\" y1=\"30.0\" x2=\"64.0\" y2=\"30.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text font-size=\"14.38\" x=\"51.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\">10</text><polyline points=\"60.0,255.0 61.0,253.0 62.0,251.0 62.9,249.0 63.9,247.0 64.9,245.0 65.8,243.1 66.8,241.1 67.8,239.2 68.8,237.2 69.8,235.3 70.7,233.4 71.7,231.5 72.7,229.6 73.7,227.8 74.6,225.9 75.6,224.1 76.6,222.2 77.5,220.4 78.5,218.6 79.5,216.8 80.5,215.0 81.5,213.2 82.4,211.4 83.4,209.7 84.4,207.9 85.3,206.2 86.3,204.5 87.3,202.8 88.3,201.1 89.2,199.4 90.2,197.7 91.2,196.0 92.2,194.4 93.2,192.7 94.1,191.1 95.1,189.5 96.1,187.9 97.0,186.3 98.0,184.7 99.0,183.1 100.0,181.5 100.9,180.0 101.9,178.5 102.9,176.9 103.9,175.4 104.8,173.9 105.8,172.4 106.8,170.9 107.8,169.4 108.8,168.0 109.7,166.5 110.7,165.1 111.7,163.7 112.7,162.3 113.6,160.9 114.6,159.5 115.6,158.1 116.5,156.7 117.5,155.4 118.5,154.0 119.5,152.7 120.5,151.3 121.4,150.0 122.4,148.7 123.4,147.4 124.4,146.2 125.3,144.9 126.3,143.6 127.3,142.4 128.2,141.2 129.2,139.9 130.2,138.7 131.2,137.5 132.2,136.3 133.1,135.2 134.1,134.0 135.1,132.8 136.1,131.7 137.0,130.6 138.0,129.4 139.0,128.3 139.9,127.2 140.9,126.2 141.9,125.1 142.9,124.0 143.8,123.0 144.8,121.9 145.8,120.9 146.8,119.9 147.8,118.9 148.7,117.9 149.7,116.9 150.7,115.9 151.7,115.0 152.6,114.0 153.6,113.1 154.6,112.2 155.6,111.2 156.5,110.3 157.5,109.5 158.5,108.6 159.4,107.7 160.4,106.8 161.4,106.0 162.4,105.2 163.3,104.3 164.3,103.5 165.3,102.7 166.3,101.9 167.2,101.2 168.2,100.4 169.2,99.6 170.2,98.9 171.1,98.2 172.1,97.4 173.1,96.7 174.1,96.0 175.1,95.4 176.0,94.7 177.0,94.0 178.0,93.4 178.9,92.7 179.9,92.1 180.9,91.5 181.9,90.9 182.8,90.3 183.8,89.7 184.8,89.1 185.8,88.6 186.8,88.0 187.7,87.5 188.7,86.9 189.7,86.4 190.7,85.9 191.6,85.4 192.6,84.9 193.6,84.5 194.5,84.0 195.5,83.6 196.5,83.1 197.5,82.7 198.4,82.3 199.4,81.9 200.4,81.5 201.4,81.1 202.3,80.8 203.3,80.4 204.3,80.1 205.3,79.7 206.2,79.4 207.2,79.1 208.2,78.8 209.2,78.5 210.2,78.2 211.1,78.0 212.1,77.7 213.1,77.5 214.1,77.2 215.0,77.0 216.0,76.8 217.0,76.6 218.0,76.4 218.9,76.2 219.9,76.1 220.9,75.9 221.8,75.8 222.8,75.7 223.8,75.5 224.8,75.4 225.8,75.3 226.7,75.3 227.7,75.2 228.7,75.1 229.7,75.1 230.6,75.0 231.6,75.0 232.6,75.0 233.6,75.0 234.5,75.0 235.5,75.0 236.5,75.1 237.4,75.1 238.4,75.2 239.4,75.2 240.4,75.3 241.3,75.4 242.3,75.5 243.3,75.6 244.3,75.7 245.2,75.9 246.2,76.0 247.2,76.2 248.2,76.3 249.2,76.5 250.1,76.7 251.1,76.9 252.1,77.1 253.1,77.3 254.0,77.6 255.0,77.8 256.0,78.1 256.9,78.3 257.9,78.6 258.9,78.9 259.9,79.2 260.9,79.5 261.8,79.9 262.8,80.2 263.8,80.6 264.8,80.9 265.7,81.3 266.7,81.7 267.7,82.1 268.6,82.5 269.6,82.9 270.6,83.3 271.6,83.8 272.6,84.2 273.5,84.7 274.5,85.2 275.5,85.6 276.5,86.1 277.4,86.6 278.4,87.2 279.4,87.7 280.3,88.2 281.3,88.8 282.3,89.4 283.3,89.9 284.2,90.5 285.2,91.1 286.2,91.7 287.2,92.4 288.1,93.0 289.1,93.6 290.1,94.3 291.1,95.0 292.1,95.7 293.0,96.3 294.0,97.1 295.0,97.8 295.9,98.5 296.9,99.2 297.9,100.0 298.9,100.7 299.9,101.5 300.8,102.3 301.8,103.1 302.8,103.9 303.8,104.7 304.7,105.5 305.7,106.4 306.7,107.2 307.6,108.1 308.6,109.0 309.6,109.8 310.6,110.7 311.6,111.7 312.5,112.6 313.5,113.5 314.5,114.4 315.4,115.4 316.4,116.4 317.4,117.3 318.4,118.3 319.4,119.3 320.3,120.3 321.3,121.4 322.3,122.4 323.2,123.4 324.2,124.5 325.2,125.6 326.2,126.6 327.2,127.7 328.1,128.8 329.1,129.9 330.1,131.1 331.0,132.2 332.0,133.4 333.0,134.5 334.0,135.7 334.9,136.9 335.9,138.1 336.9,139.3 337.9,140.5 338.8,141.7 339.8,142.9 340.8,144.2 341.8,145.5 342.8,146.7 343.7,148.0 344.7,149.3 345.7,150.6 346.6,151.9 347.6,153.3 348.6,154.6 349.6,156.0 350.6,157.3 351.5,158.7 352.5,160.1 353.5,161.5 354.4,162.9 355.4,164.3 356.4,165.7 357.4,167.2 358.4,168.6 359.3,170.1 360.3,171.6 361.3,173.1 362.2,174.6 363.2,176.1 364.2,177.6 365.2,179.1 366.2,180.7 367.1,182.2 368.1,183.8 369.1,185.4 370.1,187.0 371.0,188.6 372.0,190.2 373.0,191.8 374.0,193.5 374.9,195.1 375.9,196.8 376.9,198.4 377.8,200.1 378.8,201.8 379.8,203.5 380.8,205.2 381.8,207.0 382.7,208.7 383.7,210.5 384.7,212.2 385.6,214.0 386.6,215.8 387.6,217.6 388.6,219.4 389.6,221.2 390.5,223.0 391.5,224.9 392.5,226.7 393.4,228.6 394.4,230.5 395.4,232.4 396.4,234.3 397.4,236.2 398.3,238.1 399.3,240.0 400.3,242.0 401.2,243.9 402.2,245.9 403.2,247.9 404.2,249.9 405.1,251.9 406.1,253.9\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><text font-size=\"15.48\" x=\"450.0\" y=\"293.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">x (m)</text></svg></div><p>Hur bred är bågen vid marken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bågen når marken där \\(h(x)=0\\)</p><div class=\"facit-matte\">\\[-0{,}5x^2+4x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn</p><div class=\"facit-matte\">\\[x(-0{,}5x+4)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon av faktorerna är 0</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad-0{,}5x+4=0\\ \\Rightarrow\\ x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bågen når marken där \\(h(x)=0\\)</p><div class=\"facit-matte\">\\[-0{,}5x^2+4x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(-0{,}5x+4)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är 0 när någon faktor är 0</p><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ -0{,}5x+4=0\\]</div><div class=\"facit-matte\">\\[x=8\\]</div><p>Bågen står på marken vid 0 m och 8 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur"
@@ -33106,12 +33111,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bågen möter marken där h(x) = 0.</p>",
+    "ledtrad": "<p>Bågen möter marken där \\(h(x)=0\\).</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 8,
     "tolerans": 0,
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1095",
@@ -33126,7 +33132,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tidsintervall över en viss höjd",
     "t": "<p>En boll har höjden \\(h(t)=-5t^2+20t\\) meter efter \\(t\\) sekunder. Bestäm mellan vilka tidpunkter bollen är högre än 15 m.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-5t^2+20t=15\\]</div></li><li><div class=\"facit-matte\">\\[t^2-4t+3=0\\]</div></li><li><div class=\"facit-matte\">\\[t=2\\pm1\\]</div></li><li><p>Bollen är högre än 15 m mellan \\(t=1\\) och \\(t=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 1 s och 3 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränserna uppfyller \\(h(t)=15\\)</p><div class=\"facit-matte\">\\[-5t^2+20t=15\\]</div><div class=\"facit-matte\">\\[-5t^2+20t-15=0\\]</div><p>Dela med \\(-5\\).</p><div class=\"facit-matte\">\\[t^2-4t+3=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(t=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-4\\) och \\(q=3\\).</p><div class=\"facit-matte\">\\[t=2\\pm\\sqrt{4-3}\\]</div><div class=\"facit-matte\">\\[t=2\\pm1\\]</div><div class=\"facit-matte\">\\[t=1\\ \\text{eller}\\ t=3\\]</div></li><li><p class=\"facit-rubrik\">Parabeln är nedåtvänd: bollen är högre än 15 m mellan gränserna</p><p>Vid \\(t=1\\) passerar bollen 15 m på väg upp och vid \\(t=3\\) på väg ner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 1 s och 3 s.</p></div>",
     "familj": "Olikheter och intervall",
     "formaga": [
       "procedur"
@@ -33140,7 +33146,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös först h(t) = 15.</p>",
+    "ledtrad": "<p>Lös först \\(h(t)=15\\).</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       1,
@@ -33162,7 +33168,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "s",
       "s"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1096",
@@ -33177,7 +33184,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "fallande föremål",
     "t": "<p>En vante tappas från en hög linbana. Höjden är \\(h(t)=180-5t^2\\) meter efter \\(t\\) sekunder. När når vanten marken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vanten når marken där \\(h(t)=0\\)</p><div class=\"facit-matte\">\\[180-5t^2=0\\quad\\Rightarrow\\quad t^2=36\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><p>Tiden är positiv.</p><div class=\"facit-matte\">\\[t=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vanten når marken där \\(h(t)=0\\)</p><div class=\"facit-matte\">\\[180-5t^2=0\\]</div><div class=\"facit-matte\">\\[5t^2=180\\]</div><div class=\"facit-matte\">\\[t^2=36\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(t^2=a\\) ger \\(t=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[t=\\pm6\\]</div><p>Tiden efter att vanten tappades är positiv, så \\(t=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 s</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur"
@@ -33188,12 +33195,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lös h(t) = 0. Bara positiv tid är rimlig.</p>",
+    "ledtrad": "<p>Lös \\(h(t)=0\\). Bara positiv tid är rimlig.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 6,
     "tolerans": 0,
-    "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1090",
@@ -57920,7 +57928,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En delfin hoppar upp ur vattnet. Delfinens höjd över vattenytan är \\(h(t)=-5t^2+10t\\) meter, där \\(t\\) är tiden i sekunder efter att den lämnade vattnet.</p><p>Hur högt över vattnet är delfinen efter 0,5 s?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0{,}5\\) i \\(h(t)=-5t^2+10t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h(0{,}5)=-5\\cdot0{,}5^2+10\\cdot0{,}5\\\\&=-5\\cdot0{,}25+5\\\\&=-1{,}25+5=3{,}75\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 m över vattnet.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0{,}5\\) i \\(h(t)=-5t^2+10t\\)</p><div class=\"facit-matte\">\\[h(0{,}5)=-5\\cdot0{,}5^2+10\\cdot0{,}5\\]</div><div class=\"facit-matte\">\\[=-5\\cdot0{,}25+5\\]</div><div class=\"facit-matte\">\\[=-1{,}25+5=3{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 m över vattnet.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur"
@@ -57936,8 +57944,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Sätt in 0,5 i stället för t. Räkna ut \\(0{,}5^2\\) först.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Sätt in 0,5 i stället för \\(t\\). Räkna ut \\(0{,}5^2\\) först.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1263",
@@ -57982,7 +57991,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En basketboll kastas snett uppåt. Bollens höjd är \\(h(t)=-5t^2+8t+2\\) meter efter \\(t\\) sekunder.</p><p>Vad betyder \\(h(1)=5\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(h(t)\\) är höjden i meter vid tiden \\(t\\) sekunder</p><p>I \\(h(1)=5\\) är \\(t=1\\) och höjden \\(5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[h(1)=-5+8+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 s efter kastet är bollen 5 m över marken.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(h(t)\\) är höjden i meter vid tiden \\(t\\) sekunder</p><p>I \\(h(1)=5\\) är \\(t=1\\) och höjden 5 m.</p></li><li><p class=\"facit-rubrik\">Räkna ut \\(h(1)\\) med modellen</p><div class=\"facit-matte\">\\[h(1)=-5+8+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 s efter kastet är bollen 5 m över marken.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "begrepp"
@@ -58019,7 +58028,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilken storhet står inom parentesen och vilken är funktionsvärdet?</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1265",
@@ -58064,7 +58074,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En kula rullar uppför en ramp och sedan tillbaka. Sträckan uppför rampen är \\(s(t)=6t-t^2\\) meter efter \\(t\\) sekunder.</p><p>Hur långt upp på rampen kommer kulan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: bryt ut \\(t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6t-t^2=0\\\\&t(6-t)=0\\\\&t_1=0,\\quad t_2=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0+6}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i modellen</p><div class=\"facit-matte\">\\[s(3)=6\\cdot3-3^2=18-9=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m upp på rampen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kulan är vid starten när \\(s(t)=0\\)</p><div class=\"facit-matte\">\\[6t-t^2=0\\]</div><div class=\"facit-matte\">\\[t(6-t)=0\\]</div><div class=\"facit-matte\">\\[t=0\\ \\text{eller}\\ t=6\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0+6}{2}=3\\]</div><p>Där vänder kulan.</p></li><li><p class=\"facit-rubrik\">Längst upp: \\(s(3)\\)</p><div class=\"facit-matte\">\\[s(3)=6\\cdot3-3^2\\]</div><div class=\"facit-matte\">\\[=18-9=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m upp på rampen.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur",
@@ -58082,7 +58092,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>När är kulan tillbaka vid start? Den vänder mitt emellan start och återkomst.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1267",
@@ -58096,7 +58107,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En groda hoppar. Hoppets höjd är \\(h(x)=x-0{,}25x^2\\) decimeter, där \\(x\\) är avståndet i decimeter från där grodan hoppade.</p><p>Hur högt hoppar grodan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-0{,}25x^2=0\\\\&x(1-0{,}25x)=0\\\\&x_1=0,\\quad x_2=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+4}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Högsta höjden</p><div class=\"facit-matte\">\\[h(2)=2-0{,}25\\cdot4=2-1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 dm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstamp och landning: \\(h(x)=0\\)</p><div class=\"facit-matte\">\\[x-0{,}25x^2=0\\]</div><div class=\"facit-matte\">\\[x(1-0{,}25x)=0\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ x=4\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+4}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Högsta höjden \\(h(2)\\)</p><div class=\"facit-matte\">\\[h(2)=2-0{,}25\\cdot4\\]</div><div class=\"facit-matte\">\\[=2-1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 dm.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur",
@@ -58114,7 +58125,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Var landar grodan? Den är som högst mitt emellan avstampet och landningen.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1268",
@@ -58128,7 +58140,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Elias kastar upp en nyckel till sin kompis på balkongen. Nyckelns höjd är \\(h(t)=-5t^2+10t+1{,}2\\) meter efter \\(t\\) sekunder.</p><p>Efter hur lång tid är nyckeln på samma höjd igen som när den kastades?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden när den kastas: \\(h(0)\\)</p><div class=\"facit-matte\">\\[h(0)=1{,}2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(h(t)=1{,}2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5t^2+10t+1{,}2=1{,}2\\\\&-5t^2+10t=0\\\\&t(-5t+10)=0\\\\&t=0\\quad\\text{eller}\\quad t=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka lösningarna</p><p>\\(t=0\\) är när nyckeln kastas. Den andra lösningen är svaret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden när nyckeln kastas: \\(h(0)=1{,}2\\)</p><p>Vi söker när höjden är 1,2 m igen.</p></li><li><p class=\"facit-rubrik\">Lös \\(h(t)=1{,}2\\)</p><div class=\"facit-matte\">\\[-5t^2+10t+1{,}2=1{,}2\\]</div><div class=\"facit-matte\">\\[-5t^2+10t=0\\]</div><div class=\"facit-matte\">\\[t(-5t+10)=0\\]</div><div class=\"facit-matte\">\\[t=0\\ \\text{eller}\\ t=2\\]</div></li><li><p class=\"facit-rubrik\">\\(t=0\\) är kastet</p><p>Nyckeln är på samma höjd igen vid den andra lösningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "modellering",
@@ -58145,8 +58157,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Räkna först ut höjden när t = 0. När har nyckeln samma höjd igen?</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Räkna först ut höjden när \\(t=0\\). När har nyckeln samma höjd igen?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1269",
@@ -58160,7 +58173,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En modellraket skjuts upp från marken. Höjden är \\(h(t)=-4{,}9t^2+34{,}3t\\) meter efter \\(t\\) sekunder.</p><p>Hur länge är raketen i luften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Raketen landar när \\(h(t)=0\\): bryt ut \\(t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-4{,}9t^2+34{,}3t=0\\\\&t(-4{,}9t+34{,}3)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=0\\quad\\text{eller}\\quad -4{,}9t+34{,}3=0\\\\&t=\\frac{34{,}3}{4{,}9}=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>\\(t=0\\) är uppskjutningen, så raketen landar efter 7 s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Raketen landar när \\(h(t)=0\\): bryt ut \\(t\\)</p><div class=\"facit-matte\">\\[-4{,}9t^2+34{,}3t=0\\]</div><div class=\"facit-matte\">\\[t(-4{,}9t+34{,}3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[t=0\\ \\text{eller}\\ -4{,}9t+34{,}3=0\\]</div><div class=\"facit-matte\">\\[t=\\frac{34{,}3}{4{,}9}=7\\]</div></li><li><p class=\"facit-rubrik\">\\(t=0\\) är uppskjutningen</p><p>Raketen landar efter 7 s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 s.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur",
@@ -58177,8 +58190,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vilken höjd har raketen när den landar? Bryt ut t ur uttrycket.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Vilken höjd har raketen när den landar? Bryt ut \\(t\\) ur uttrycket.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1270",
@@ -58192,7 +58206,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En vattenraket skjuts upp på skolgården. Höjden är \\(h(t)=-5t^2+30t\\) meter efter \\(t\\) sekunder.</p><p>Hur högt kommer raketen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: \\(h(t)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5t^2+30t=0\\\\&-5t(t-6)=0\\\\&t_1=0,\\quad t_2=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0+6}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">Högsta höjden</p><div class=\"facit-matte\">\\[h(3)=-5\\cdot9+30\\cdot3=-45+90=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uppskjutning och landning: \\(h(t)=0\\)</p><div class=\"facit-matte\">\\[-5t^2+30t=0\\]</div><div class=\"facit-matte\">\\[-5t(t-6)=0\\]</div><div class=\"facit-matte\">\\[t=0\\ \\text{eller}\\ t=6\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0+6}{2}=3\\]</div></li><li><p class=\"facit-rubrik\">Högsta höjden \\(h(3)\\)</p><div class=\"facit-matte\">\\[h(3)=-5\\cdot9+30\\cdot3\\]</div><div class=\"facit-matte\">\\[=-45+90=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 m.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur",
@@ -58210,7 +58224,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Raketen är som högst mitt emellan uppskjutning och landning. När landar den?</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1271",
@@ -58224,7 +58239,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Mira hoppar från en tiometersvikt. Hennes höjd över vattnet är \\(h(t)=-5t^2+5t+10\\) meter efter \\(t\\) sekunder.</p><p>Efter hur lång tid når hon vattnet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hon når vattnet när \\(h(t)=0\\). Dela med \\(-5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5t^2+5t+10=0\\\\&t^2-t-2=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=\\frac12\\pm\\sqrt{\\frac14+2}=\\frac12\\pm\\sqrt{\\frac94}=\\frac12\\pm\\frac32\\\\&t_1=-1,\\quad t_2=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka lösningarna</p><p>Tiden räknas från hoppet, så \\(t=-1\\) passar inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mira når vattnet när \\(h(t)=0\\)</p><div class=\"facit-matte\">\\[-5t^2+5t+10=0\\]</div><p>Dela med \\(-5\\).</p><div class=\"facit-matte\">\\[t^2-t-2=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(t=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-1\\) och \\(q=-2\\).</p><div class=\"facit-matte\">\\[t=\\frac{1}{2}\\pm\\sqrt{\\frac{1}{4}+2}\\]</div><div class=\"facit-matte\">\\[t=\\frac{1}{2}\\pm\\frac{3}{2}\\]</div><div class=\"facit-matte\">\\[t=-1\\ \\text{eller}\\ t=2\\]</div></li><li><p class=\"facit-rubrik\">Tiden räknas från hoppet, så \\(t=-1\\) passar inte</p><p>Mira når vattnet efter 2 s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "procedur",
@@ -58241,8 +58256,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Sätt h(t) = 0 och dela med −5 så att du kan använda pq-formeln.</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Sätt \\(h(t)=0\\) och dela med \\(-5\\) så att du kan använda pq-formeln.</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1272",
@@ -58256,7 +58272,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>Ali kastar en boll från marken. Samtidigt kastar Sara en boll från en balkong. Efter \\(t\\) sekunder är Alis boll \\(a(t)=-5t^2+20t\\) meter över marken och Saras boll \\(b(t)=-5t^2+15t+10\\) meter över marken.</p><p>Efter hur lång tid är bollarna på samma höjd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma höjd: \\(a(t)=b(t)\\)</p><div class=\"facit-matte\">\\[-5t^2+20t=-5t^2+15t+10\\]</div></li><li><p class=\"facit-rubrik\">Termen \\(-5t^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&20t=15t+10\\\\&5t=10\\\\&t=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\begin{aligned}&a(2)=-20+40=20\\\\&b(2)=-20+30+10=20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s (båda är då 20 m upp).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma höjd: \\(a(t)=b(t)\\)</p><div class=\"facit-matte\">\\[-5t^2+20t=-5t^2+15t+10\\]</div></li><li><p class=\"facit-rubrik\">Termen \\(-5t^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[20t=15t+10\\]</div><div class=\"facit-matte\">\\[5t=10\\]</div><div class=\"facit-matte\">\\[t=2\\]</div></li><li><p class=\"facit-rubrik\">Båda bollarnas höjd när \\(t=2\\)</p><div class=\"facit-matte\">\\[a(2)=-20+40=20\\]</div><div class=\"facit-matte\">\\[b(2)=-20+30+10=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 2 s (båda är då 20 m upp).</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "problemlösning",
@@ -58273,8 +58289,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Sätt uttrycken lika. Vad händer med t²-termerna?</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Sätt uttrycken lika. Vad händer med \\(t^2\\)-termerna?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1273",
@@ -58288,7 +58305,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>En boll sparkas rakt upp från marken. Höjden kan beskrivas med \\(h(t)=-5t^2+bt\\), där \\(h\\) är höjden i meter och \\(t\\) tiden i sekunder. Bollen är som högst efter 1,4 s.</p><p>Bestäm konstanten \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: bryt ut \\(t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5t^2+bt=t(-5t+b)=0\\\\&t_1=0,\\quad t_2=\\frac{b}{5}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt emellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{0+\\frac{b}{5}}{2}=\\frac{b}{10}\\]</div></li><li><p class=\"facit-rubrik\">Toppen ska ligga vid 1,4 s</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{b}{10}=1{,}4\\\\&b=14\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(h(t)=-5t^2+14t\\) har nollställena 0 och 2,8, och mitt emellan ligger \\(t=1{,}4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=14\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena uttryckta med \\(b\\): bryt ut \\(t\\)</p><div class=\"facit-matte\">\\[t(-5t+b)=0\\]</div><div class=\"facit-matte\">\\[t=0\\ \\text{eller}\\ t=\\frac{b}{5}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(t=\\frac{t_1+t_2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\frac{0+\\frac{b}{5}}{2}=\\frac{b}{10}\\]</div></li><li><p class=\"facit-rubrik\">Toppen ska ligga vid 1,4 s</p><div class=\"facit-matte\">\\[\\frac{b}{10}=1{,}4\\]</div><div class=\"facit-matte\">\\[b=14\\]</div><p>\\(h(t)=-5t^2+14t\\) har nollställena 0 och 2,8, och mitt emellan ligger 1,4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=14\\)</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "problemlösning",
@@ -58304,8 +58321,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Uttryck nollställena med b. Var ligger toppen i förhållande till nollställena?</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Uttryck nollställena med \\(b\\). Var ligger toppen i förhållande till nollställena?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1274",
@@ -58319,7 +58337,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "1/1/0",
     "t": "<p>Ett basketskott följer \\(h(x)=-0{,}1x^2+0{,}9x+2\\), där \\(h\\) är höjden i meter och \\(x\\) är avståndet i meter från spelaren. Korgen sitter 3,05 m över golvet, och bollen går ner i korgen på väg nedåt.</p><p>Hur långt från korgen står spelaren?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollen är i korgens höjd när \\(h(x)=3{,}05\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-0{,}1x^2+0{,}9x+2=3{,}05\\\\&-0{,}1x^2+0{,}9x-1{,}05=0\\\\&x^2-9x+10{,}5=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=4{,}5\\pm\\sqrt{20{,}25-10{,}5}=4{,}5\\pm\\sqrt{9{,}75}\\\\&x_1\\approx1{,}38,\\quad x_2\\approx7{,}62\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Välj rätt lösning</p><p>Bollen är på väg uppåt vid \\(x\\approx1{,}38\\) m och på väg nedåt vid \\(x\\approx7{,}62\\) m. Toppen ligger vid x = 4,5 m, mitt emellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx7{,}6\\) m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bollen är i korgens höjd när \\(h(x)=3{,}05\\)</p><div class=\"facit-matte\">\\[-0{,}1x^2+0{,}9x+2=3{,}05\\]</div><div class=\"facit-matte\">\\[-0{,}1x^2+0{,}9x-1{,}05=0\\]</div><p>Multiplicera med \\(-10\\).</p><div class=\"facit-matte\">\\[x^2-9x+10{,}5=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-9\\) och \\(q=10{,}5\\).</p><div class=\"facit-matte\">\\[x=4{,}5\\pm\\sqrt{20{,}25-10{,}5}\\]</div><div class=\"facit-matte\">\\[x=4{,}5\\pm\\sqrt{9{,}75}\\]</div><div class=\"facit-matte\">\\[x\\approx1{,}38\\ \\text{eller}\\ x\\approx7{,}62\\]</div></li><li><p class=\"facit-rubrik\">Toppen ligger vid \\(x=4{,}5\\): bollen är på väg nedåt efter toppen</p><p>Vid \\(x\\approx1{,}38\\) är bollen på väg uppåt. Den går ner i korgen vid \\(x\\approx7{,}62\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx7{,}6\\) m.</p></div>",
     "familj": "Rörelse- och höjdmodeller",
     "formaga": [
       "modellering",
@@ -58336,8 +58354,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Lös h(x) = 3,05. Du får två lösningar. Vilken av dem är bollen på väg nedåt?</p>",
-    "tillagd": "ma2 andragrad tillämpningar 2026-12-07"
+    "ledtrad": "<p>Lös \\(h(x)=3{,}05\\). Du får två lösningar. Vilken av dem är bollen på väg nedåt?</p>",
+    "tillagd": "ma2 andragrad tillämpningar 2026-12-07",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1275",

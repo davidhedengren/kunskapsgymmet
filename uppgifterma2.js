@@ -77215,7 +77215,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadratisk tomt har arean 625 m². Hur lång är tomtens sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla sidan \\(x\\) m: arean är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2=625\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur. En sida är positiv, så \\(x=-25\\) förkastas</p><div class=\"facit-matte\">\\[x=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tomtens sida är 25 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tomtens area: \\(x^2=625\\)</p><p>Kalla sidan \\(x\\) m.</p></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x=\\pm\\sqrt{625}=\\pm25\\)</p><p>En sida kan inte vara \\(-25\\) m. Kontroll: \\(25\\cdot25=625\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tomtens sida är 25 m.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77232,7 +77232,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Kalla sidan \\(x\\) och ställ upp en ekvation för arean. Vilken lösning kan vara en längd?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1743",
@@ -77246,7 +77247,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tal multipliceras med ett tal som är 4 större. Produkten blir 45. Det första talet kallas \\(x\\). Vilken ekvation beskriver situationen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det andra talet är \\(x+4\\)</p><p>Det är 4 större än det första talet.</p></li><li><p class=\"facit-rubrik\">Produkten är \\(x\\cdot(x+4)\\)</p><div class=\"facit-matte\">\\[x(x+4)=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+4)=45\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet som är 4 större: \\(x+4\\)</p><p>Det första talet är \\(x\\), och det andra är 4 större.</p></li><li><p class=\"facit-rubrik\">Produkten är \\(x\\cdot(x+4)\\)</p><div class=\"facit-matte\">\\[x(x+4)=45\\]</div><p>Ekvationen har lösningen \\(x=5\\), som ger \\(5\\cdot9=45\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+4)=45\\)</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "modellering"
@@ -77283,7 +77284,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Skriv först det tal som är 4 större med hjälp av \\(x\\). Ska talen adderas eller multipliceras?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1744",
@@ -77297,7 +77299,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rund rabatt har arean \\(121\\pi\\) m². Bestäm rabattens radie.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi r^2=121\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(\\pi\\) och dra roten ur. Radien är positiv</p><div class=\"facit-matte\">\\[r^2=121\\quad\\Rightarrow\\quad r=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 11 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi r^2=121\\pi\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(\\pi\\)</p><div class=\"facit-matte\">\\[r^2=121\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(r=\\pm11\\)</p><p>En radie är positiv, så \\(r=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 11 m.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77314,7 +77316,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Använd \\(A=\\pi r^2\\). Vad händer om du delar båda leden med \\(\\pi\\)?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1745",
@@ -77328,7 +77331,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Kvadraten av ett tal är lika med fem gånger talet. Vilka värden kan talet ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp och samla allt i ett led</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2=5x\\\\&x^2-5x=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(x-5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en produkt är noll om en faktor är noll</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 0 eller 5.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadraten lika med fem gånger talet: \\(x^2=5x\\)</p><div class=\"facit-matte\">\\[x^2-5x=0\\]</div><p>Att dela med \\(x\\) tar bort lösningen \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(x-5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x=0\\) eller \\(x-5=0\\)</p><div class=\"facit-matte\">\\[x=0\\]</div><div class=\"facit-matte\">\\[x=5\\]</div><p>Kontroll: \\(0^2=5\\cdot0\\) och \\(5^2=25=5\\cdot5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 0 eller 5.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur",
@@ -77360,7 +77363,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Dela inte båda leden med \\(x\\), för då försvinner en lösning. Samla allt i ett led och bryt ut \\(x\\).</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1746",
@@ -77374,7 +77378,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangel är tre gånger så lång som den är bred. Arean är 108 cm². Hur lång är rektangeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden \\(x\\) cm och längden \\(3x\\) cm: \\(A=x\\cdot3x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^2=108\\\\&x^2=36\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bredden är positiv</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Längden: \\(3x\\)</p><div class=\"facit-matte\">\\[3\\cdot6=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rektangeln är 18 cm lång.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden \\(x\\) cm och längden \\(3x\\) cm</p><div class=\"facit-matte\">\\[x\\cdot3x=108\\]</div><div class=\"facit-matte\">\\[3x^2=108\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3: \\(x^2=36\\)</p><p>Bredden är positiv, så \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Längden är tre gånger bredden: \\(3\\cdot6=18\\)</p><p>Kontroll: \\(6\\cdot18=108\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rektangeln är 18 cm lång.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77391,7 +77395,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Kalla bredden \\(x\\). Hur skrivs längden, och vad blir arean?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1747",
@@ -77405,7 +77410,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Om man kvadrerar ett tal och adderar 7 får man 32. Vilka värden kan talet ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+7=32\\\\&x^2=25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Både \\(5^2\\) och \\((-5)^2\\) är 25</p><div class=\"facit-matte\">\\[x=\\pm5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 5 eller \\(-5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadraten plus 7: \\(x^2+7=32\\)</p><div class=\"facit-matte\">\\[x^2=25\\]</div></li><li><p class=\"facit-rubrik\">Både \\(5^2\\) och \\((-5)^2\\) är 25</p><div class=\"facit-matte\">\\[x=\\pm5\\]</div><p>Kontroll: \\((-5)^2+7=25+7=32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 5 eller \\(-5\\).</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur"
@@ -77436,7 +77441,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Ställ upp ekvationen och få \\(x^2\\) ensamt. Vilka tal har kvadraten 25?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1748",
@@ -77450,7 +77456,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadrat har diagonalen 10 cm. Hur lång är kvadratens sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><p>Diagonalen delar kvadraten i två rätvinkliga trianglar med kateterna \\(x\\) och \\(x\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x^2=10^2\\\\&2x^2=100\\\\&x^2=50\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sidan är positiv</p><div class=\"facit-matte\">\\[x=\\sqrt{50}\\approx7{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är \\(\\sqrt{50}\\approx7{,}07\\) cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(x^2+x^2=10^2\\)</p><p>Diagonalen delar kvadraten i två rätvinkliga trianglar med kateterna \\(x\\) och \\(x\\).</p><div class=\"facit-matte\">\\[2x^2=100\\]</div><div class=\"facit-matte\">\\[x^2=50\\]</div></li><li><p class=\"facit-rubrik\">Sidan är den positiva roten: \\(x=\\sqrt{50}\\)</p><div class=\"facit-matte\">\\[x\\approx7{,}07\\]</div><p>Kontroll: \\(7{,}07^2+7{,}07^2\\approx100\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är \\(\\sqrt{50}\\approx7{,}07\\) cm.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77467,7 +77473,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Diagonalen och två sidor bildar en rätvinklig triangel. Vilken sats gäller då?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1749",
@@ -77481,7 +77488,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lisa löser ekvationen \\(x^2=36\\) och svarar \\(x=6\\). Vad har hon missat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadraten av ett negativt tal är positiv: \\((-6)^2=(-6)(-6)\\)</p><div class=\"facit-matte\">\\[(-6)^2=36\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen har två lösningar</p><div class=\"facit-matte\">\\[x=6\\quad\\text{eller}\\quad x=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen \\(x=-6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadraten av ett negativt tal är positiv: \\((-6)^2=(-6)\\cdot(-6)\\)</p><div class=\"facit-matte\">\\[(-6)^2=36\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2=36\\) har två lösningar</p><div class=\"facit-matte\">\\[x=6\\]</div><div class=\"facit-matte\">\\[x=-6\\]</div><p>Lisa har missat den negativa lösningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen \\(x=-6\\).</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "begrepp"
@@ -77518,7 +77525,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Pröva att kvadrera \\(-6\\). Blir det också 36?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1750",
@@ -77532,7 +77540,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En triangel har basen \\(2x\\) cm och höjden \\(x\\) cm. Arean är 121 cm². Hur lång är basen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{2x\\cdot x}{2}=x^2=121\\]</div></li><li><p class=\"facit-rubrik\">Höjden är positiv</p><div class=\"facit-matte\">\\[x=11\\]</div></li><li><p class=\"facit-rubrik\">Basen: \\(2x\\)</p><div class=\"facit-matte\">\\[2\\cdot11=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basen är 22 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{2x\\cdot x}{2}=121\\]</div><div class=\"facit-matte\">\\[x^2=121\\]</div></li><li><p class=\"facit-rubrik\">Höjden är den positiva roten: \\(x=11\\)</p><p>\\(x=-11\\) kan inte vara en höjd.</p></li><li><p class=\"facit-rubrik\">Basen är \\(2x=2\\cdot11=22\\)</p><p>Kontroll: \\(\\frac{22\\cdot11}{2}=121\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basen är 22 cm.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77549,7 +77557,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Sätt in basen och höjden i \\(A=\\frac{b\\cdot h}{2}\\). Vad blir kvar när du förenklar?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1751",
@@ -77563,7 +77572,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Produkten av \\((x-3)\\) och \\((x+7)\\) är noll. Vilka värden kan \\(x\\) ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[(x-3)(x+7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x-3=0\\) eller \\(x+7=0\\)</p><div class=\"facit-matte\">\\[x-3=0\\Rightarrow x=3,\\qquad x+7=0\\Rightarrow x=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=-7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkten är noll: \\((x-3)(x+7)=0\\)</p><p>Parenteserna behöver inte multipliceras ihop.</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x-3=0\\) eller \\(x+7=0\\)</p><div class=\"facit-matte\">\\[x=3\\]</div><div class=\"facit-matte\">\\[x=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=-7\\)</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur",
@@ -77595,7 +77604,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>En produkt är noll när någon av faktorerna är noll. Behöver du multiplicera ihop parenteserna?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1752",
@@ -77609,7 +77619,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett kvadratiskt bord har arean 12,25 dm². Hur lång är bordets sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla sidan \\(x\\) dm: \\(x^2=12{,}25\\)</p><p>Sidan är positiv, så bara den positiva roten gäller.</p></li><li><p class=\"facit-rubrik\">Dra roten ur: \\(x=\\sqrt{12{,}25}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{12{,}25}=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är 3,5 dm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bordets area: \\(x^2=12{,}25\\)</p><p>Kalla sidan \\(x\\) dm.</p></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x=\\pm\\sqrt{12{,}25}=\\pm3{,}5\\)</p><p>En sida är positiv, så \\(x=3{,}5\\). Kontroll: \\(3{,}5\\cdot3{,}5=12{,}25\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är 3,5 dm.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77626,7 +77636,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Ställ upp en ekvation för arean. Vilket positivt tal har kvadraten \\(12{,}25\\)?</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1753",
@@ -77640,7 +77651,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadrat har sidan \\((x-1)\\) cm och arean 144 cm². Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean: \\((x-1)^2=144\\)</p><div class=\"facit-matte\">\\[x-1=12\\quad\\text{eller}\\quad x-1=-12\\]</div></li><li><p class=\"facit-rubrik\">Sidan \\(x-1\\) måste vara positiv</p><div class=\"facit-matte\">\\[x-1=12\\quad\\Rightarrow\\quad x=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\((x-1)^2=144\\)</p><div class=\"facit-matte\">\\[x-1=12\\]</div><div class=\"facit-matte\">\\[x-1=-12\\]</div><p>Både 12 och \\(-12\\) har kvadraten 144.</p></li><li><p class=\"facit-rubrik\">Sidan \\(x-1\\) måste vara positiv</p><div class=\"facit-matte\">\\[x-1=12\\]</div><div class=\"facit-matte\">\\[x=13\\]</div><p>Kontroll: sidan är \\(13-1=12\\) cm och \\(12^2=144\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77656,7 +77667,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vad måste sidan \\(x-1\\) vara för att arean ska bli 144? Glöm inte att sidan är positiv.</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1754",
@@ -77670,7 +77682,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Summan av ett tal och talets kvadrat är 12. Vilka värden kan talet ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp och skriv i normalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x=12\\\\&x^2+x-12=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-0{,}5\\pm\\sqrt{0{,}25+12}\\\\&x=-0{,}5\\pm3{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lösningarna: \\(x=-0{,}5\\pm3{,}5\\)</p><div class=\"facit-matte\">\\[x_1=3,\\qquad x_2=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 3 eller \\(-4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet plus dess kvadrat: \\(x+x^2=12\\)</p><div class=\"facit-matte\">\\[x^2+x-12=0\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera: två tal med summan \\(1\\) och produkten \\(-12\\)</p><p>Talen 4 och \\(-3\\) fungerar.</p><div class=\"facit-matte\">\\[(x+4)(x-3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x=-4\\) eller \\(x=3\\)</p><div class=\"facit-matte\">\\[3+3^2=12\\]</div><div class=\"facit-matte\">\\[-4+(-4)^2=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet kan vara 3 eller \\(-4\\).</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur"
@@ -77700,8 +77712,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Kalla talet \\(x\\) och ställ upp ekvationen. Skriv den i normalform innan du använder pq-formeln.</p>",
-    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09"
+    "ledtrad": "<p>Kalla talet \\(x\\) och skriv ekvationen som \\(x^2+x-12=0\\). Vilka två tal har summan 1 och produkten \\(-12\\)?</p>",
+    "tillagd": "ma2 andragradsekvationer tillampningar 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1755",
@@ -77715,7 +77728,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rektangulär altan är 5 m längre än den är bred. Arean är 104 m². Bestäm altanens mått.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden \\(x\\) m och längden \\((x+5)\\) m</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(x+5)=104\\\\&x^2+5x-104=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-2{,}5\\pm\\sqrt{6{,}25+104}\\\\&x=-2{,}5\\pm10{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bredden är positiv, så \\(x=-13\\) förkastas</p><div class=\"facit-matte\">\\[x=8,\\qquad x+5=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Altanen är 8 m bred och 13 m lång.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden \\(x\\) m och längden \\(x+5\\) m</p><div class=\"facit-matte\">\\[x(x+5)=104\\]</div><div class=\"facit-matte\">\\[x^2+5x-104=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=5\\) och \\(q=-104\\).</p><div class=\"facit-matte\">\\[x=-2{,}5\\pm\\sqrt{6{,}25+104}\\]</div><div class=\"facit-matte\">\\[x=-2{,}5\\pm\\sqrt{110{,}25}\\]</div><div class=\"facit-matte\">\\[x=-2{,}5\\pm10{,}5\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=8\\) och \\(x=-13\\)</p><p>En bredd kan inte vara negativ. Bredden är 8 m och längden \\(8+5=13\\) m.</p><div class=\"facit-matte\">\\[8\\cdot13=104\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Altanen är 8 m bred och 13 m lång.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77750,7 +77763,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "m",
       "m"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1756",
@@ -77764,7 +77778,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Två udda positiva heltal som följer direkt efter varandra har produkten 143. Vilka är talen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda tal i följd skiljer sig med 2: \\(x\\) och \\(x+2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x(x+2)=143\\\\&x^2+2x-143=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-1\\pm\\sqrt{1+143}\\\\&x=-1\\pm12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Talen är positiva, så \\(x=-13\\) förkastas</p><div class=\"facit-matte\">\\[x=11,\\qquad x+2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 11 och 13.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda tal i följd skiljer sig med 2: \\(x\\) och \\(x+2\\)</p><div class=\"facit-matte\">\\[x(x+2)=143\\]</div><div class=\"facit-matte\">\\[x^2+2x=143\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettering: lägg till \\(1\\) i båda leden</p><div class=\"facit-matte\">\\[x^2+2x+1=144\\]</div><div class=\"facit-matte\">\\[(x+1)^2=144\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x+1=12\\) eller \\(x+1=-12\\)</p><div class=\"facit-matte\">\\[x=11\\]</div><div class=\"facit-matte\">\\[x=-13\\]</div><p>Talen ska vara positiva, så \\(x=11\\). Talen är 11 och 13, och \\(11\\cdot13=143\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 11 och 13.</p></div>",
     "familj": "Talproblem och villkor",
     "formaga": [
       "procedur"
@@ -77795,7 +77809,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "det mindre talet",
       "det större talet"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1757",
@@ -77809,7 +77824,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>I en rätvinklig triangel är den ena kateten 14 cm längre än den andra. Hypotenusan är 26 cm. Bestäm kateternas längder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+(x+14)^2=26^2\\\\&2x^2+28x+196=676\\\\&x^2+14x-240=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-7\\pm\\sqrt{49+240}\\\\&x=-7\\pm17\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">En längd är positiv, så \\(x=-24\\) förkastas</p><div class=\"facit-matte\">\\[x=10,\\qquad x+14=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kateterna är 10 cm och 24 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(x^2+(x+14)^2=26^2\\)</p><div class=\"facit-matte\">\\[x^2+x^2+28x+196=676\\]</div><div class=\"facit-matte\">\\[2x^2+28x-480=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2 så att \\(x^2\\) får koefficienten 1</p><div class=\"facit-matte\">\\[x^2+14x-240=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=14\\) och \\(q=-240\\).</p><div class=\"facit-matte\">\\[x=-7\\pm\\sqrt{49+240}\\]</div><div class=\"facit-matte\">\\[x=-7\\pm17\\]</div></li><li><p class=\"facit-rubrik\">Två fall: \\(x=10\\) och \\(x=-24\\)</p><p>En katet kan inte vara negativ. Kateterna är 10 cm och \\(10+14=24\\) cm.</p><div class=\"facit-matte\">\\[10^2+24^2=676=26^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kateterna är 10 cm och 24 cm.</p></div>",
     "familj": "Andragradsekvationer i geometri",
     "formaga": [
       "procedur"
@@ -77844,7 +77859,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "cm",
       "cm"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1758",

@@ -16713,7 +16713,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Kordorna \\(AB\\) och \\(CD\\) skär varandra i punkten \\(P\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"345\" viewBox=\"0 0 360 345\" role=\"img\" aria-label=\"Cirkel där kordorna AB och CD skär varandra i P, PA är 2, PB är 6, PC är 3 och PD är x\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"343\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180\" cy=\"172\" r=\"130\" fill=\"#d9ecf2\" fill-opacity=\".25\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"57.8\" y1=\"216.5\" x2=\"302.2\" y2=\"127.5\" stroke=\"#216d87\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"115.0\" y1=\"59.4\" x2=\"224.5\" y2=\"294.2\" stroke=\"#c2410c\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"169.3\" cy=\"175.9\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"177.0\" y=\"163.4\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"57.8\" cy=\"216.5\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"37.2\" y=\"230.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"302.2\" cy=\"127.5\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"322.8\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"115.0\" cy=\"59.4\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"104.0\" y=\"46.4\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"224.5\" cy=\"294.2\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"232.0\" y=\"320.8\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"108.4\" y=\"187.1\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"230.6\" y=\"142.6\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"155.8\" y=\"116.3\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">3</text><text x=\"210.5\" y=\"233.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">x</text></svg></div><p>Bestäm \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kordasatsen: \\(PA\\cdot PB=PC\\cdot PD\\).</p></li><li><div class=\"facit-matte\">\\[2\\cdot6=3x\\ \\Rightarrow\\ x=\\frac{12}{3}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen: \\(PA\\cdot PB=PC\\cdot PD\\)</p><div class=\"facit-matte\">\\[2\\cdot6=3x\\]</div><div class=\"facit-matte\">\\[12=3x\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(3\\)</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div>",
   "familj": "Kordasatsen med givna längder",
   "formaga": [
     "procedur"
@@ -16721,14 +16721,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Multiplicera de två delarna av den ena kordan.</p>",
+  "ledtrad": "<p>Multiplicera de två delarna på varje korda. Produkterna är lika.</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.613",
@@ -16741,7 +16742,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>I cirkeln skär kordorna \\(AB\\) och \\(CD\\) varandra i \\(P\\). Det gäller att \\(PA=4\\) och \\(PB=5\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"345\" viewBox=\"0 0 360 345\" role=\"img\" aria-label=\"Cirkel där kordorna AB och CD skär varandra i P, PA är 4 och PB är 5\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"343\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180\" cy=\"172\" r=\"130\" fill=\"#d9ecf2\" fill-opacity=\".25\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"67.4\" y1=\"237.0\" x2=\"305.6\" y2=\"138.4\" stroke=\"#216d87\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"135.5\" y1=\"49.8\" x2=\"245.0\" y2=\"284.6\" stroke=\"#c2410c\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"197.7\" cy=\"183.1\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"204.9\" y=\"170.4\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"67.4\" cy=\"237.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"48.4\" y=\"254.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"305.6\" cy=\"138.4\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"326.8\" y=\"138.7\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"135.5\" cy=\"49.8\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"128.0\" y=\"35.2\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"245.0\" cy=\"284.6\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"256.0\" y=\"309.6\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"126.8\" y=\"201.2\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"245.9\" y=\"151.8\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">5</text></svg></div><p>Bestäm produkten \\(PC\\cdot PD\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Enligt kordasatsen är produkten av delarna lika för båda kordorna.</p></li><li><div class=\"facit-matte\">\\[PC\\cdot PD=PA\\cdot PB=4\\cdot5=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen: \\(PC\\cdot PD=PA\\cdot PB\\)</p><p>Produkten av delarna är densamma för båda kordorna.</p><div class=\"facit-matte\">\\[PC\\cdot PD=4\\cdot5\\]</div><div class=\"facit-matte\">\\[PC\\cdot PD=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20.</p></div>",
   "familj": "Kordasatsen med givna längder",
   "formaga": [
     "begrepp",
@@ -16757,7 +16758,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 20,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.614",
@@ -16770,7 +16772,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Kordorna \\(AB\\) och \\(CD\\) skär varandra i \\(P\\). Delarna betecknas \\(a\\), \\(b\\), \\(c\\) och \\(d\\) i figuren.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"345\" viewBox=\"0 0 360 345\" role=\"img\" aria-label=\"Cirkel där kordorna skär varandra i P med delarna a, b, c och d\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"343\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180\" cy=\"172\" r=\"130\" fill=\"#d9ecf2\" fill-opacity=\".25\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"52.0\" y1=\"194.6\" x2=\"292.6\" y2=\"107.0\" stroke=\"#216d87\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.4\" x2=\"202.6\" y2=\"300.0\" stroke=\"#c2410c\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"138.7\" cy=\"163.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"146.3\" y=\"150.5\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"52.0\" cy=\"194.6\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"30.3\" y=\"204.4\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"292.6\" cy=\"107.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"311.6\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"96.4\" cy=\"72.4\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"82.3\" y=\"61.6\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"202.6\" cy=\"300.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"206.4\" y=\"327.7\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"90.2\" y=\"169.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">a</text><text x=\"210.5\" y=\"125.9\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">b</text><text x=\"131.2\" y=\"116.4\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">c</text><text x=\"184.2\" y=\"230.2\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">d</text></svg></div><p>Teckna den likhet som gäller enligt kordasatsen.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Delarna av den ena kordan är \\(a\\) och \\(b\\), och delarna av den andra är \\(c\\) och \\(d\\). Produkterna är lika:</p></li><li><div class=\"facit-matte\">\\[a\\cdot b=c\\cdot d\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\cdot b=c\\cdot d\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen: delarna av samma korda multipliceras</p><p>Den ena kordan har delarna \\(a\\) och \\(b\\), den andra \\(c\\) och \\(d\\).</p></li><li><p class=\"facit-rubrik\">Produkterna är lika: \\(a\\cdot b=c\\cdot d\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(ab=cd\\)</p></div>",
   "familj": "Kordasatsen med givna längder",
   "formaga": [
     "begrepp"
@@ -16805,7 +16807,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Kordasatsen handlar om produkter, inte kvoter."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.615",
@@ -16875,7 +16878,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>En rund pizza delas med två raka snitt som korsar varandra. Det ena snittet delas av korsningen i 8 cm och 18 cm. Det andra snittet delas i 12 cm och \\(x\\) cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"345\" viewBox=\"0 0 360 345\" role=\"img\" aria-label=\"Rund pizza med två raka snitt som korsar varandra, delarna är 8 och 18 respektive 12 och x\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"343\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180\" cy=\"172\" r=\"130\" fill=\"#d9ecf2\" fill-opacity=\".25\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"57.8\" y1=\"127.5\" x2=\"302.2\" y2=\"216.5\" stroke=\"#216d87\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"224.5\" y1=\"49.8\" x2=\"105.4\" y2=\"278.5\" stroke=\"#c2410c\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"163.9\" cy=\"166.1\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"171.2\" y=\"190.8\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"57.8\" cy=\"127.5\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"37.2\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"302.2\" cy=\"216.5\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"322.8\" y=\"230.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"224.5\" cy=\"49.8\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"232.0\" y=\"35.2\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"105.4\" cy=\"278.5\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"92.8\" y=\"302.5\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"116.0\" y=\"137.7\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">8</text><text x=\"238.2\" y=\"182.2\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">18</text><text x=\"209.2\" y=\"120.8\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">12</text><text x=\"148.0\" y=\"234.2\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">x</text></svg></div><p>Bestäm \\(x\\).</p>",
   "kgInstruktion": "Svara i cm.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Snitten är kordor i cirkeln, så kordasatsen gäller.</p></li><li><div class=\"facit-matte\">\\[8\\cdot18=12x\\ \\Rightarrow\\ x=\\frac{144}{12}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snitten är kordor: \\(8\\cdot18=12x\\)</p><p>Pizzan är en cirkel och snitten går från kant till kant, så kordasatsen gäller.</p><div class=\"facit-matte\">\\[144=12x\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(12\\)</p><div class=\"facit-matte\">\\[x=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm.</p></div>",
   "familj": "Kordasatsen i tillämpningar",
   "formaga": [
     "procedur"
@@ -16890,7 +16893,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 12,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.618",
@@ -16932,7 +16936,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Figuren visar kordasatsen \\(PA\\cdot PB=PC\\cdot PD\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"345\" viewBox=\"0 0 360 345\" role=\"img\" aria-label=\"Cirkel med två kordor som skär varandra i punkten P\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"343\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180\" cy=\"172\" r=\"130\" fill=\"#d9ecf2\" fill-opacity=\".25\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"73.5\" y1=\"246.6\" x2=\"286.5\" y2=\"97.4\" stroke=\"#216d87\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.4\" x2=\"245.0\" y2=\"284.6\" stroke=\"#c2410c\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"170.7\" cy=\"178.5\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"190.4\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"73.5\" cy=\"246.6\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"55.5\" y=\"265.2\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"286.5\" cy=\"97.4\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"304.5\" y=\"90.8\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"96.4\" cy=\"72.4\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"82.3\" y=\"61.6\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"245.0\" cy=\"284.6\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"256.0\" y=\"309.6\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text></svg></div><p>Beskriv när kordasatsen gäller.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kordasatsen gäller för två kordor som skär varandra i en punkt inne i cirkeln. Kordorna behöver inte gå genom medelpunkten och behöver inte vara vinkelräta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När två kordor skär varandra i en punkt inne i cirkeln.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret: två kordor \\(AB\\) och \\(CD\\) skär varandra i \\(P\\)</p><p>Kordasatsen \\(PA\\cdot PB=PC\\cdot PD\\) gäller när två kordor skär varandra i en punkt inne i cirkeln.</p></li><li><p class=\"facit-rubrik\">Kordornas läge spelar ingen roll</p><p>Kordorna behöver inte gå genom medelpunkten och behöver inte vara vinkelräta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När två kordor skär varandra i en punkt inne i cirkeln</p></div>",
   "familj": "Kordasatsen med givna längder",
   "formaga": [
     "begrepp"
@@ -16967,7 +16971,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Parallella kordor skär inte varandra."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.620",
@@ -16980,7 +16985,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>I triangeln \\(ABC\\) delar \\(AD\\) vinkeln \\(A\\) mitt itu, så \\(AD\\) är en bisektris.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"270\" viewBox=\"0 0 420 270\" role=\"img\" aria-label=\"Triangel ABC med bisektrisen AD, AB är 6, AC är 9, BD är 4 och DC är x\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"150.0,40.0 40.0,230.0 380.0,230.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"184.1\" y2=\"230.0\" stroke=\"#c2410c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><path d=\"M135.0 66.0 A30 30 0 0 0 155.3 69.5\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><path d=\"M156.4 75.4 A36 36 0 0 0 177.8 62.9\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"40.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"150.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"40.0\" cy=\"230.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"26.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"380.0\" cy=\"230.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"394.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"184.1\" cy=\"230.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"184.1\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"76.0\" y=\"129.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"279.0\" y=\"123.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">9</text><text x=\"112.1\" y=\"213.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"282.1\" y=\"213.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">x</text></svg></div><p>Bestäm \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bisektrissatsen: \\(\\dfrac{BD}{DC}=\\dfrac{AB}{AC}\\).</p></li><li><div class=\"facit-matte\">\\[\\frac4x=\\frac69\\ \\Rightarrow\\ x=\\frac{4\\cdot9}{6}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen: \\(\\dfrac{BD}{DC}=\\dfrac{AB}{AC}\\)</p><div class=\"facit-matte\">\\[\\dfrac{4}{x}=\\dfrac{6}{9}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera korsvis</p><div class=\"facit-matte\">\\[6x=4\\cdot9\\]</div><div class=\"facit-matte\">\\[6x=36\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div>",
   "familj": "Bisektrissatsen",
   "formaga": [
     "procedur"
@@ -16995,7 +17000,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 6,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.621",
@@ -17008,7 +17014,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Triangeln \\(ABC\\) är likbent med \\(AB=AC\\). Bisektrisen till vinkeln \\(A\\) träffar \\(BC\\) i \\(D\\), och \\(BC=10\\) cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"300\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Likbent triangel ABC med bisektrisen AD och basen BC som är 10 cm\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"210.0,40.0 40.0,230.0 380.0,230.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><line x1=\"210.0\" y1=\"40.0\" x2=\"210.0\" y2=\"230.0\" stroke=\"#c2410c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><path d=\"M190.0 62.4 A30 30 0 0 0 210.0 70.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><path d=\"M210.0 76.0 A36 36 0 0 0 234.0 66.8\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"210.0\" cy=\"40.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"210.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"40.0\" cy=\"230.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"26.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"380.0\" cy=\"230.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"394.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"210.0\" cy=\"230.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"210.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"210.0\" y=\"279.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">10 cm</text></svg></div><p>Bestäm \\(BD\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bisektrissatsen ger \\(\\dfrac{BD}{DC}=\\dfrac{AB}{AC}=1\\), eftersom \\(AB=AC\\). Alltså är \\(BD=DC\\).</p></li><li><div class=\"facit-matte\">\\[BD=\\frac{10}{2}=5\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen: \\(\\dfrac{BD}{DC}=\\dfrac{AB}{AC}\\)</p><div class=\"facit-matte\">\\[\\dfrac{BD}{DC}=\\dfrac{AB}{AC}=1\\]</div><p>Kvoten är \\(1\\) eftersom \\(AB=AC\\).</p></li><li><p class=\"facit-rubrik\">\\(BD=DC\\): \\(D\\) är mittpunkt på \\(BC\\)</p><div class=\"facit-matte\">\\[BD=\\dfrac{10}{2}=5\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 cm.</p></div>",
   "familj": "Bisektrissatsen",
   "formaga": [
     "begrepp",
@@ -17024,7 +17030,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 5,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.622",
@@ -41242,7 +41249,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kordasatsen med givna delar",
     "t": "<p>Kordorna \\(AB\\) och \\(CD\\) skär varandra i punkten \\(E\\). Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"En cirkel med två kordor som skär varandra i E. AE = 7, EB = 9, CE = 6 och ED = x.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"200.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"274.8\" y1=\"193.5\" x2=\"165.9\" y2=\"54.5\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"275.5\" y1=\"87.5\" x2=\"142.5\" y2=\"211.8\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"264.1\" y=\"157.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">7</text><text x=\"209.6\" y=\"88.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">9</text><text x=\"262.9\" y=\"127.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6</text><text x=\"196.4\" y=\"189.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"285.5\" y=\"209.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"157.9\" y=\"46.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"287.1\" y=\"82.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"132.0\" y=\"227.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"241.4\" y=\"133.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text></svg></span>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen</p><div class=\"facit-matte\">\\[AE\\cdot EB=CE\\cdot ED\\ \\Rightarrow\\ 7\\cdot9=6x\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[x=\\frac{63}{6}=10{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen: \\(AE\\cdot EB=CE\\cdot ED\\)</p><div class=\"facit-matte\">\\[7\\cdot9=6x\\]</div><div class=\"facit-matte\">\\[63=6x\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(6\\)</p><div class=\"facit-matte\">\\[x=\\frac{63}{6}=10{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10{,}5\\).</p></div>",
     "familj": "Kordasatsen med givna längder",
     "formaga": [
       "procedur",
@@ -41258,7 +41265,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 10.5,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2024",
@@ -41272,7 +41280,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "radien i ett brovalv",
     "t": "<p>Ett brovalv har formen av en cirkelbåge. Valvet är 16 m brett vid foten och 2,0 m högt på mitten. Bestäm cirkelns radie.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" role=\"img\" aria-label=\"Ett brovalv som en cirkelbåge. Bredden vid foten är 16 m och höjden på mitten 2,0 m.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polyline points=\"372.0,135.2 369.5,133.9 367.0,132.6 364.5,131.4 362.0,130.1 359.5,128.9 356.9,127.7 354.4,126.5 351.8,125.3 349.2,124.2 346.7,123.0 344.1,121.9 341.5,120.9 338.9,119.8 336.3,118.7 333.7,117.7 331.0,116.7 328.4,115.8 325.8,114.8 323.1,113.9 320.4,112.9 317.8,112.1 315.1,111.2 312.4,110.3 309.7,109.5 307.0,108.7 304.3,107.9 301.6,107.2 298.9,106.4 296.2,105.7 293.5,105.0 290.8,104.4 288.0,103.7 285.3,103.1 282.5,102.5 279.8,101.9 277.0,101.3 274.3,100.8 271.5,100.3 268.7,99.8 266.0,99.3 263.2,98.9 260.4,98.5 257.6,98.1 254.8,97.7 252.1,97.3 249.3,97.0 246.5,96.7 243.7,96.4 240.9,96.1 238.1,95.9 235.3,95.7 232.5,95.5 229.7,95.3 226.9,95.2 224.1,95.0 221.2,94.9 218.4,94.9 215.6,94.8 212.8,94.8 210.0,94.8 207.2,94.8 204.4,94.8 201.6,94.9 198.8,94.9 195.9,95.0 193.1,95.2 190.3,95.3 187.5,95.5 184.7,95.7 181.9,95.9 179.1,96.1 176.3,96.4 173.5,96.7 170.7,97.0 167.9,97.3 165.2,97.7 162.4,98.1 159.6,98.5 156.8,98.9 154.0,99.3 151.3,99.8 148.5,100.3 145.7,100.8 143.0,101.3 140.2,101.9 137.5,102.5 134.7,103.1 132.0,103.7 129.2,104.4 126.5,105.0 123.8,105.7 121.1,106.4 118.4,107.2 115.7,107.9 113.0,108.7 110.3,109.5 107.6,110.3 104.9,111.2 102.2,112.1 99.6,112.9 96.9,113.9 94.2,114.8 91.6,115.8 89.0,116.7 86.3,117.7 83.7,118.7 81.1,119.8 78.5,120.9 75.9,121.9 73.3,123.0 70.8,124.2 68.2,125.3 65.6,126.5 63.1,127.7 60.5,128.9 58.0,130.1 55.5,131.4 53.0,132.6 50.5,133.9 48.0,135.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"4\"/><line x1=\"48.0\" y1=\"135.3\" x2=\"372.0\" y2=\"135.3\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"135.3\" x2=\"210.0\" y2=\"94.8\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"210.0\" y=\"156.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">16 m</text><text x=\"238.5\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2,0 m</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen med diametern genom valvets mitt</p><p>Den lodräta diametern delar kordan i två delar om 8 m. Diametern delas i 2,0 m och \\(2r-2{,}0\\) m.</p><div class=\"facit-matte\">\\[8\\cdot8=2{,}0\\cdot(2r-2{,}0)\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[64=4r-4\\ \\Rightarrow\\ r=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den lodräta diametern genom valvets topp</p><p>Diametern står vinkelrätt på foten och delar den mitt itu i \\(8\\) m och \\(8\\) m. Diametern delas i \\(2{,}0\\) m och \\(2r-2{,}0\\) m.</p></li><li><p class=\"facit-rubrik\">Kordasatsen: \\(8\\cdot8=2{,}0\\cdot(2r-2{,}0)\\)</p><div class=\"facit-matte\">\\[64=4r-4{,}0\\]</div><div class=\"facit-matte\">\\[68=4r\\]</div><div class=\"facit-matte\">\\[r=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 m</p></div>",
     "familj": "Kordasatsen i tillämpningar",
     "formaga": [
       "problemlösning",
@@ -41289,8 +41297,14 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 17,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
-  ,"svarTabell":[[20]]},
+    "svarEnhet": "m",
+    "svarTabell": [
+      [
+        20
+      ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.2025",
     "kap": 3,
@@ -41303,7 +41317,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "radie ur korda och diameter",
     "t": "<p>Diametern \\(PQ\\) skär kordan \\(AB\\) vinkelrätt i punkten \\(E\\). Kordan är 24 cm lång och \\(PE=6\\) cm. Bestäm cirkelns radie.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"En cirkel med en lodrät diameter PQ som skär en vågrät korda AB vinkelrätt i E. PE = 6 cm.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"200.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"126.4\" y1=\"84.8\" x2=\"273.6\" y2=\"84.8\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"48.0\" x2=\"200.0\" y2=\"232.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"213.0,84.8 213.0,97.8 200.0,97.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"213.7\" y=\"71.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6</text><text x=\"112.0\" y=\"85.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"288.0\" y=\"85.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"188.0\" y=\"104.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text><text x=\"200.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">P</text><text x=\"200.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">Q</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diametern halverar kordan</p><div class=\"facit-matte\">\\[AE=EB=12\\]</div></li><li><p class=\"facit-rubrik\">Kordasatsen</p><div class=\"facit-matte\">\\[12\\cdot12=6\\cdot EQ\\ \\Rightarrow\\ EQ=24\\]</div></li><li><p class=\"facit-rubrik\">Radien</p><div class=\"facit-matte\">\\[PQ=6+24=30\\ \\Rightarrow\\ r=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diametern är vinkelrät mot kordan och halverar den: \\(AE=EB=12\\)</p></li><li><p class=\"facit-rubrik\">Kordasatsen: \\(AE\\cdot EB=PE\\cdot EQ\\)</p><div class=\"facit-matte\">\\[12\\cdot12=6\\cdot EQ\\]</div><div class=\"facit-matte\">\\[144=6\\cdot EQ\\]</div><div class=\"facit-matte\">\\[EQ=24\\]</div></li><li><p class=\"facit-rubrik\">Diametern \\(PQ=PE+EQ\\)</p><div class=\"facit-matte\">\\[PQ=6+24=30\\]</div><div class=\"facit-matte\">\\[r=\\frac{30}{2}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
     "familj": "Kordasatsen med givna längder",
     "formaga": [
       "procedur",
@@ -41320,7 +41334,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 15,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2026",
@@ -41333,8 +41348,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "typ": "andragradsekvation ur kordasatsen",
-    "t": "<p>I en cirkelformad trädgård korsar två raka gångar varandra. Gångarna är kordor i cirkeln. Korsningen delar den ena gången i 8 m och 22 m. Den andra gången delas i en del som är \\(x\\) m och en del som är 5 m längre. Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen: produkterna av delsträckorna är lika</p><p>Multiplicera delsträckorna på samma korda med varandra.</p><div class=\"facit-matte\">\\[x(x+5)=8\\cdot22\\]</div></li><li><p class=\"facit-rubrik\">Utveckla och samla termer</p><div class=\"facit-matte\">\\[x^2+5x-176=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{(\\frac p2)^2-q}\\)</p><p>Jämför med \\(x^2+px+q=0\\). Här är \\(p=5\\) och \\(q=-176\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q</p><div class=\"facit-matte\">\\[\\begin{aligned}x&=-\\frac{5}2\\pm\\sqrt{\\left(\\frac{5}2\\right)^2-(-176)}\\\\&=-2{,}5\\pm\\sqrt{6{,}25+176}\\\\&=-2{,}5\\pm\\sqrt{182{,}25}\\\\&=-2{,}5\\pm 13{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna båda rötterna</p><div class=\"facit-matte\">\\[x_1=11,\\qquad x_2=-16\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera längdvillkoret</p><p>Alla delsträckor måste vara positiva, vilket kräver \\(x\\gt 0\\). Den negativa roten fungerar inte; använd \\(x=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\) m.</p></div>",
+    "t": "<p>I en cirkelformad trädgård korsar två raka gångar varandra. Gångarna är kordor i cirkeln. Korsningen delar den ena gången i 8 m och 22 m. Den andra gången delas i en del som är \\(x\\) m och en del som är 5 m längre.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 266\" width=\"350\" height=\"266\" role=\"img\" aria-label=\"Två gångar som korsar varandra i en cirkelformad trädgård. Den ena delas i 8 m och 22 m, den andra i x och x + 5.\" style=\"width:100%;max-width:350px;height:auto\"><title>Två gångar som korsar varandra i en cirkelformad trädgård. Den ena delas i 8 m och 22 m, den andra i x och x + 5.</title><rect width=\"350\" height=\"266\" fill=\"#fff\"/><circle cx=\"175\" cy=\"132\" r=\"98\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"80.9\" y1=\"159.3\" x2=\"272.1\" y2=\"118.7\" stroke=\"#0b6fa4\" stroke-width=\"2.6\"/><line x1=\"187.4\" y1=\"229.2\" x2=\"116.4\" y2=\"53.4\" stroke=\"#b25c17\" stroke-width=\"2.6\"/><text x=\"114.5\" y=\"145.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"209.9\" y=\"123.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">22</text><text x=\"159.7\" y=\"195.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"160.3\" y=\"93.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x + 5</text><circle cx=\"80.9\" cy=\"159.3\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"272.1\" cy=\"118.7\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"187.4\" cy=\"229.2\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"116.4\" cy=\"53.4\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"153.0\" cy=\"144.0\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/></svg></span><p>Bestäm \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen: produkterna av delarna är lika, \\(a\\cdot b=c\\cdot d\\)</p><div class=\"facit-matte\">\\[x(x+5)=8\\cdot22\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ut och samla termerna i normalform</p><div class=\"facit-matte\">\\[x^2+5x=176\\]</div><div class=\"facit-matte\">\\[x^2+5x-176=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><p>Ekvationen har formen \\(x^2+px+q=0\\). Här är \\(p=5\\) och \\(q=-176\\).</p></li><li><p class=\"facit-rubrik\">Sätt in p och q: \\(-\\frac p2=-2{,}5\\)</p><div class=\"facit-matte\">\\[x=-2{,}5\\pm\\sqrt{6{,}25+176}\\]</div><div class=\"facit-matte\">\\[x=-2{,}5\\pm\\sqrt{182{,}25}\\]</div><div class=\"facit-matte\">\\[x=-2{,}5\\pm13{,}5\\]</div><div class=\"facit-matte\">\\[x_1=11\\]</div><div class=\"facit-matte\">\\[x_2=-16\\]</div></li><li><p class=\"facit-rubrik\">Delarna måste vara positiva: \\(x\\gt0\\)</p><p>Kvar blir \\(x=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\) m.</p></div>",
     "familj": "Kordasatsen med algebra och bevis",
     "formaga": [
       "problemlösning",
@@ -41351,8 +41366,14 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 11,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
-  ,"svarTabell":[[10]]},
+    "svarEnhet": "m",
+    "svarTabell": [
+      [
+        10
+      ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.2027",
     "kap": 3,
@@ -41366,7 +41387,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "bisektrissatsen",
     "t": "<p>I triangeln \\(ABC\\) är \\(AB=12\\), \\(AC=8\\) och \\(BC=12{,}5\\). Bisektrisen till vinkeln \\(A\\) skär \\(BC\\) i punkten \\(D\\). Bestäm längden av \\(BD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC med AB = 12 och AC = 8. Bisektrisen från A delar BC, som är 12,5 lång, i punkten D. BD = x.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"277.8,50.1 48.0,229.9 352.0,229.9\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"277.8\" y1=\"50.1\" x2=\"230.4\" y2=\"229.9\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><text x=\"151.0\" y=\"129.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">12</text><text x=\"329.4\" y=\"139.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">8</text><text x=\"139.2\" y=\"218.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"283.1\" y=\"41.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"33.5\" y=\"238.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"366.1\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"231.5\" y=\"249.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen</p><div class=\"facit-matte\">\\[\\frac{BD}{DC}=\\frac{AB}{AC}=\\frac{12}{8}=\\frac32\\]</div></li><li><p class=\"facit-rubrik\">Dela 12,5 i förhållandet 3 : 2</p><div class=\"facit-matte\">\\[BD=\\frac35\\cdot12{,}5=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(BD=7{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen: \\(\\dfrac{BD}{DC}=\\dfrac{AB}{AC}\\)</p><div class=\"facit-matte\">\\[\\dfrac{BD}{DC}=\\dfrac{12}{8}=\\dfrac32\\]</div></li><li><p class=\"facit-rubrik\">\\(BC=12{,}5\\) delas i \\(3+2=5\\) lika delar</p><div class=\"facit-matte\">\\[BD=\\dfrac35\\cdot12{,}5\\]</div><div class=\"facit-matte\">\\[BD=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(BD=7{,}5\\).</p></div>",
     "familj": "Bisektrissatsen",
     "formaga": [
       "procedur",
@@ -41382,7 +41403,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 7.5,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2028",
@@ -41397,7 +41419,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kordasatsen med decimaltal",
     "t": "<p>Kordorna \\(AB\\) och \\(CD\\) skär varandra i punkten \\(E\\). Bestäm \\(ED\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"En cirkel med två kordor som skär varandra i E. AE = 4,0, EB = 4,5, CE = 4,8 och ED = x.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"200.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"131.5\" y1=\"78.6\" x2=\"242.0\" y2=\"221.9\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"217.6\" y1=\"49.7\" x2=\"156.8\" y2=\"221.2\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"139.7\" y=\"131.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4,0</text><text x=\"195.0\" y=\"202.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4,5</text><text x=\"179.4\" y=\"95.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4,8</text><text x=\"155.6\" y=\"183.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"121.8\" y=\"72.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"250.7\" y=\"239.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"222.4\" y=\"40.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"151.5\" y=\"240.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"172.4\" y=\"161.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text></svg></span>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen</p><div class=\"facit-matte\">\\[4{,}0\\cdot4{,}5=4{,}8\\cdot x\\ \\Rightarrow\\ 18=4{,}8x\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[x=\\frac{18}{4{,}8}=3{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(ED=3{,}75\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen: \\(AE\\cdot EB=CE\\cdot ED\\)</p><div class=\"facit-matte\">\\[4{,}0\\cdot4{,}5=4{,}8\\cdot x\\]</div><div class=\"facit-matte\">\\[18=4{,}8x\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(4{,}8\\)</p><div class=\"facit-matte\">\\[x=\\frac{18}{4{,}8}=3{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(ED=3{,}75\\).</p></div>",
     "familj": "Kordasatsen med givna längder",
     "formaga": [
       "procedur",
@@ -41413,7 +41435,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 3.75,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2029",
@@ -51429,7 +51452,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tomt som delas längs en bisektris",
     "t": "<p>En triangulär tomt \\(ABC\\) har sidorna \\(AB=40\\) m, \\(AC=30\\) m och \\(BC=49\\) m. Ett staket ska gå från hörnet \\(A\\) så att det delar vinkeln \\(A\\) mitt itu. Staketet träffar \\(BC\\) i \\(D\\). Bestäm \\(BD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangulär tomt ABC med AB = 40 m, AC = 30 m och BC = 49 m. Ett staket från A delar vinkeln A mitt itu och träffar BC i D.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"77.2,232.0 322.8,232.0 84.8,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"77.2\" y1=\"232.0\" x2=\"186.8\" y2=\"126.9\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><text x=\"200.0\" y=\"221.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">40 m</text><text x=\"56.0\" y=\"144.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">30 m</text><text x=\"218.4\" y=\"126.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">49 m</text><text x=\"65.5\" y=\"246.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"336.4\" y=\"243.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"75.9\" y=\"41.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"170.8\" y=\"128.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen</p><div class=\"facit-matte\">\\[\\frac{BD}{DC}=\\frac{AB}{AC}=\\frac{40}{30}=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Dela 49 m i förhållandet 4 : 3</p><div class=\"facit-matte\">\\[BD=\\frac47\\cdot49=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Staketet är bisektris: \\(\\dfrac{BD}{DC}=\\dfrac{AB}{AC}\\)</p><div class=\"facit-matte\">\\[\\dfrac{BD}{DC}=\\dfrac{40}{30}=\\dfrac43\\]</div></li><li><p class=\"facit-rubrik\">\\(BC=49\\) m delas i \\(4+3=7\\) lika delar</p><div class=\"facit-matte\">\\[BD=\\dfrac47\\cdot49\\]</div><div class=\"facit-matte\">\\[BD=28\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 m</p></div>",
     "familj": "Bisektrissatsen",
     "formaga": [
       "procedur"
@@ -51440,13 +51463,19 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bisektrisen delar BC i samma förhållande som AB : AC.</p>",
+    "ledtrad": "<p>Bisektrisen delar \\(BC\\) i samma förhållande som \\(AB:AC\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 28,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
-  ,"svarTabell":[[30]]},
+    "svarEnhet": "m",
+    "svarTabell": [
+      [
+        30
+      ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.2116",
     "kap": 3,
@@ -51460,7 +51489,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "vad bisektrissatsen säger",
     "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" role=\"img\" aria-label=\"Triangel ABC med D på BC och AD som delar vinkeln vid A i två lika stora vinklar.\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"238\" rx=\"10\" fill=\"white\" stroke=\"#dce4ed\"/><path d=\"M145 35 L40 195 L320 195 Z M145 35 L165 195\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M133 53 Q140 59 147 58 M147 58 Q154 58 160 51\" fill=\"none\" stroke=\"#2468b2\" stroke-width=\"2\"/><text x=\"136\" y=\"26\" font-family=\"Arial\" font-size=\"16\">A</text><text x=\"23\" y=\"211\" font-family=\"Arial\" font-size=\"16\">B</text><text x=\"324\" y=\"211\" font-family=\"Arial\" font-size=\"16\">C</text><text x=\"160\" y=\"216\" font-family=\"Arial\" font-size=\"16\">D</text></svg></span><p>I triangeln \\(ABC\\) delar \\(AD\\) vinkeln \\(A\\) mitt itu, och \\(D\\) ligger på \\(BC\\). Avgör vilken likhet som bisektrissatsen ger.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Satsen</p><p>Bisektrisen delar den motstående sidan i samma förhållande som de två sidor som bildar vinkeln.</p><div class=\"facit-matte\">\\[\\frac{BD}{DC}=\\frac{AB}{AC}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{BD}{DC}=\\frac{AB}{AC}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen: \\(\\dfrac{BD}{DC}=\\dfrac{AB}{AC}\\)</p><p>Bisektrisen delar den motstående sidan \\(BC\\) i samma förhållande som de två sidor som bildar vinkeln \\(A\\).</p></li><li><p class=\"facit-rubrik\">Delen vid \\(B\\) hör ihop med sidan \\(AB\\)</p><p>\\(BD\\) ligger intill \\(AB\\), och \\(DC\\) ligger intill \\(AC\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BD/DC = AB/AC</p></div>",
     "familj": "Bisektrissatsen",
     "formaga": [
       "begrepp"
@@ -51471,7 +51500,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Delen närmast B hör ihop med sidan som går till B.</p>",
+    "ledtrad": "<p>Delen närmast \\(B\\) hör ihop med sidan som går till \\(B\\).</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -51496,7 +51525,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Bisektrisen själv ingår inte i satsen."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2117",
@@ -51510,7 +51540,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "sida ur bisektrissatsen",
     "t": "<p>I triangeln \\(ABC\\) är \\(AD\\) bisektris till vinkeln \\(A\\). \\(AC=10\\) cm, \\(BD=9\\) cm och \\(DC=5\\) cm. Bestäm \\(AB\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC med bisektrisen AD. AC = 10 cm, BD = 9 cm, DC = 5 cm och AB = x.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,205.3 352.0,205.3 155.0,74.7\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"48.0\" y1=\"205.3\" x2=\"225.3\" y2=\"121.3\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><text x=\"79.7\" y=\"127.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">10 cm</text><text x=\"301.5\" y=\"149.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">9 cm</text><text x=\"203.0\" y=\"83.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">5 cm</text><text x=\"200.0\" y=\"194.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"33.9\" y=\"215.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"366.2\" y=\"215.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"148.0\" y=\"66.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"235.9\" y=\"115.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen</p><div class=\"facit-matte\">\\[\\frac{AB}{10}=\\frac{9}{5}\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[AB=10\\cdot\\frac{9}{5}=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bisektrissatsen: \\(\\dfrac{AB}{AC}=\\dfrac{BD}{DC}\\)</p><p>Kalla \\(AB=x\\).</p><div class=\"facit-matte\">\\[\\dfrac{x}{10}=\\dfrac95\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(10\\)</p><div class=\"facit-matte\">\\[x=10\\cdot\\dfrac95\\]</div><div class=\"facit-matte\">\\[x=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 cm</p></div>",
     "familj": "Bisektrissatsen",
     "formaga": [
       "procedur",
@@ -51522,12 +51552,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>BD hör ihop med AB och DC med AC.</p>",
+    "ledtrad": "<p>\\(BD\\) hör ihop med \\(AB\\) och \\(DC\\) med \\(AC\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 18,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2118",
@@ -51541,7 +51572,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "radien ur en avsågad bit av en rund skiva",
     "t": "<p>En rund bordsskiva har fått en bit avsågad längs en rak linje. Den raka kanten är 30 cm lång. Mitt på kanten är det 5 cm ut till den rundade kanten (vinkelrätt mot snittet). Bestäm bordsskivans radie.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 340\" role=\"img\" aria-label=\"En cirkel där en bit ovanför en korda är avsågad och grå. Kordan är 30 cm lång och avståndet från kordans mitt till cirkeln är 5 cm. Diametern genom kordans mitt är streckad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"338\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"116.0,58.0 116.0,58.0 119.6,55.4 123.4,52.8 127.2,50.4 131.1,48.1 135.0,46.0 139.0,44.0 143.1,42.1 147.3,40.3 151.5,38.7 155.7,37.2 160.0,35.8 164.4,34.6 168.7,33.5 173.1,32.6 177.6,31.8 182.0,31.2 186.5,30.7 191.0,30.3 195.5,30.1 200.0,30.0 204.5,30.1 209.0,30.3 213.5,30.7 218.0,31.2 222.4,31.8 226.9,32.6 231.3,33.5 235.6,34.6 240.0,35.8 244.3,37.2 248.5,38.7 252.7,40.3 256.9,42.1 261.0,44.0 265.0,46.0 268.9,48.1 272.8,50.4 276.6,52.8 280.4,55.4 284.0,58.0 284.0,58.0\" fill=\"#7a8794\" fill-opacity=\"0.3\"/><circle cx=\"200.0\" cy=\"170.0\" r=\"140.0\" fill=\"none\" stroke=\"#7a8794\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"116.0\" y1=\"58.0\" x2=\"284.0\" y2=\"58.0\" stroke=\"#172b3a\" stroke-width=\"3\"/><line x1=\"200.0\" y1=\"58.0\" x2=\"200.0\" y2=\"30.0\" stroke=\"#d9622b\" stroke-width=\"2.5\"/><line x1=\"200.0\" y1=\"30.0\" x2=\"200.0\" y2=\"310.0\" stroke=\"#7a8794\" stroke-width=\"2\" stroke-dasharray=\"3 5\"/><circle cx=\"200.0\" cy=\"170.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"212.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">O</text><text x=\"158.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">30 cm</text><text x=\"230.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">5 cm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diametern genom kordans mitt</p><p>Diametern vinkelrätt mot kordan delar den i två delar på 15 cm. Diametern delas i 5 cm och \\(2r-5\\) cm.</p></li><li><p class=\"facit-rubrik\">Kordasatsen</p><div class=\"facit-matte\">\\[15\\cdot15=5\\cdot(2r-5)\\ \\Rightarrow\\ 225=10r-25\\ \\Rightarrow\\ r=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diametern genom snittets mittpunkt</p><p>Tänk dig hela cirkeln. Diametern vinkelrätt mot snittet delar det i \\(15\\) cm och \\(15\\) cm, och diametern delas i \\(5\\) cm och \\(2r-5\\) cm.</p></li><li><p class=\"facit-rubrik\">Kordasatsen: \\(15\\cdot15=5(2r-5)\\)</p><div class=\"facit-matte\">\\[225=10r-25\\]</div><div class=\"facit-matte\">\\[250=10r\\]</div><div class=\"facit-matte\">\\[r=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm</p></div>",
     "familj": "Kordasatsen i tillämpningar",
     "formaga": [
       "problemlösning",
@@ -51558,7 +51589,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 25,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2119",
@@ -51572,7 +51604,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kordans längd ur delar med algebra",
     "t": "<p>Kordorna \\(AB\\) och \\(CD\\) skär varandra i \\(E\\). Delarna av \\(AB\\) är \\(x\\) och \\(3x\\). Delarna av \\(CD\\) är 6 och 8. Bestäm längden av kordan \\(AB\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"En cirkel med kordorna AB och CD som skär varandra i E. AE = x, EB = 3x, CE = 6 och ED = 8.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"200.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"290.7\" y1=\"124.6\" x2=\"110.2\" y2=\"119.8\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"237.9\" y1=\"56.2\" x2=\"255.9\" y2=\"213.1\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"268.6\" y=\"112.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"178.3\" y=\"110.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">3x</text><text x=\"256.0\" y=\"93.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6</text><text x=\"265.0\" y=\"171.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">8</text><text x=\"305.7\" y=\"128.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"95.3\" y=\"123.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"239.9\" y=\"46.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"260.5\" y=\"232.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"259.6\" y=\"143.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen</p><div class=\"facit-matte\">\\[x\\cdot3x=6\\cdot8\\ \\Rightarrow\\ 3x^2=48\\ \\Rightarrow\\ x^2=16\\]</div></li><li><p class=\"facit-rubrik\">Positiv lösning</p><p>En längd är positiv, så \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Hela kordan</p><div class=\"facit-matte\">\\[AB=x+3x=4x=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kordasatsen: \\(AE\\cdot EB=CE\\cdot ED\\)</p><div class=\"facit-matte\">\\[x\\cdot3x=6\\cdot8\\]</div><div class=\"facit-matte\">\\[3x^2=48\\]</div><div class=\"facit-matte\">\\[x^2=16\\]</div></li><li><p class=\"facit-rubrik\">En längd är positiv: \\(x=4\\)</p></li><li><p class=\"facit-rubrik\">Hela kordan: \\(AB=x+3x\\)</p><div class=\"facit-matte\">\\[AB=4x=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AB=16\\).</p></div>",
     "familj": "Kordasatsen med algebra och bevis",
     "formaga": [
       "procedur"
@@ -51587,7 +51619,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 16,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2120",
@@ -51600,8 +51633,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "typ": "bisektris ur omkrets och sidförhållande",
-    "t": "<p>Triangeln \\(ABC\\) har omkretsen 45 cm. \\(AB=16\\) cm och \\(AC=8\\) cm. Bisektrisen till vinkeln \\(A\\) träffar \\(BC\\) i \\(D\\). Bestäm \\(BD\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan BC</p><div class=\"facit-matte\">\\[BC=45-16-8=21\\]</div></li><li><p class=\"facit-rubrik\">Bisektrissatsen</p><div class=\"facit-matte\">\\[\\frac{BD}{DC}=\\frac{16}{8}=2\\]</div></li><li><p class=\"facit-rubrik\">Dela 21 cm i förhållandet 2 : 1</p><div class=\"facit-matte\">\\[BD=\\frac23\\cdot21=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
+    "t": "<p>Triangeln \\(ABC\\) har omkretsen 45 cm. \\(AB=16\\) cm och \\(AC=8\\) cm. Bisektrisen till vinkeln \\(A\\) träffar \\(BC\\) i \\(D\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 170\" width=\"380\" height=\"170\" role=\"img\" aria-label=\"Triangeln ABC med AB = 16 cm och AC = 8 cm. Bisektrisen från A träffar BC i D.\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med AB = 16 cm och AC = 8 cm. Bisektrisen från A träffar BC i D.</title><rect width=\"380\" height=\"170\" fill=\"#fff\"/><polygon points=\"251.0,56.8 40.0,132.0 334.0,132.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"251.0\" y1=\"56.8\" x2=\"236.0\" y2=\"132.0\" stroke=\"#0b6fa4\" stroke-width=\"2.4\"/><path d=\"M228.4,64.9 A24,24 0 0 0 246.3,80.3\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.4\"/><path d=\"M246.3,80.3 A24,24 0 0 0 268.8,72.9\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.4\"/><circle cx=\"251.0\" cy=\"56.8\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"40.0\" cy=\"132.0\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"334.0\" cy=\"132.0\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"236.0\" cy=\"132.0\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"251.0\" y=\"44.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">A</text><text x=\"26.0\" y=\"138.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">B</text><text x=\"348.0\" y=\"138.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">C</text><text x=\"236.0\" y=\"154.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">D</text><text x=\"135.5\" y=\"84.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">16 cm</text><text x=\"318.5\" y=\"88.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8 cm</text></svg></span><p>Bestäm \\(BD\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan \\(BC\\) från omkretsen</p><div class=\"facit-matte\">\\[BC=45-16-8\\]</div><div class=\"facit-matte\">\\[BC=21\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Bisektrissatsen: \\(\\dfrac{BD}{DC}=\\dfrac{AB}{AC}\\)</p><div class=\"facit-matte\">\\[\\dfrac{BD}{DC}=\\dfrac{16}{8}=2\\]</div></li><li><p class=\"facit-rubrik\">\\(BC\\) delas i \\(2+1=3\\) lika delar</p><div class=\"facit-matte\">\\[BD=\\dfrac23\\cdot21\\]</div><div class=\"facit-matte\">\\[BD=14\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
     "familj": "Bisektrissatsen",
     "formaga": [
       "procedur"
@@ -51612,12 +51645,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Räkna först ut BC med hjälp av omkretsen.</p>",
+    "ledtrad": "<p>Räkna först ut \\(BC\\) med hjälp av omkretsen.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 14,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2121",
@@ -51630,9 +51664,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "typ": "kordasatsen med diameter och avstånd",
-    "t": "<p>I en cirkel med radien 13 cm går en korda vinkelrätt mot en diameter. Kordan skär diametern 8 cm från medelpunkten. Bestäm kordans längd.</p>",
+    "t": "<p>I en cirkel med radien 13 cm går en korda vinkelrätt mot en diameter. Kordan skär diametern 8 cm från medelpunkten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 266\" width=\"350\" height=\"266\" role=\"img\" aria-label=\"Cirkel med medelpunkten O. En diameter och en korda är vinkelräta. Skärningspunkten ligger 8 cm från O och delar kordan i två delar y.\" style=\"max-width:100%;height:auto\"><title>Cirkel med medelpunkten O. En diameter och en korda är vinkelräta. Skärningspunkten ligger 8 cm från O och delar kordan i två delar y.</title><rect width=\"350\" height=\"266\" fill=\"#fff\"/><circle cx=\"175\" cy=\"132\" r=\"98\" fill=\"#f6f9fb\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"77.0\" y1=\"132.0\" x2=\"273.0\" y2=\"132.0\" stroke=\"#0b6fa4\" stroke-width=\"2.6\"/><line x1=\"133.0\" y1=\"220.5\" x2=\"133.0\" y2=\"43.5\" stroke=\"#b25c17\" stroke-width=\"2.6\"/><text x=\"142.4\" y=\"181.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><text x=\"142.4\" y=\"92.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><circle cx=\"77.0\" cy=\"132.0\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"273.0\" cy=\"132.0\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"133.0\" cy=\"220.5\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"133.0\" cy=\"43.5\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"133.0\" cy=\"132.0\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"175.0\" cy=\"132.0\" r=\"3.8\" fill=\"#203746\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"179.0\" y=\"154.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text><text x=\"154.0\" y=\"122.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8 cm</text></svg></span><p>Bestäm kordans längd.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diameterns delar</p><p>Skärningspunkten delar diametern i \\(13+8=21\\) cm och \\(13-8=5\\) cm. Diametern delar kordan i två lika delar, \\(y\\) och \\(y\\).</p></li><li><p class=\"facit-rubrik\">Kordasatsen</p><div class=\"facit-matte\">\\[y\\cdot y=21\\cdot5=105\\ \\Rightarrow\\ y=\\sqrt{105}\\]</div></li><li><p class=\"facit-rubrik\">Hela kordan</p><div class=\"facit-matte\">\\[2\\sqrt{105}\\approx20{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\sqrt{105}\\approx20{,}5\\) cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diameterns delar i skärningspunkten</p><p>Skärningspunkten ligger 8 cm från medelpunkten, så diametern delas i två delar:</p><div class=\"facit-matte\">\\[13+8=21\\text{ cm}\\]</div><div class=\"facit-matte\">\\[13-8=5\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Diametern är vinkelrät mot kordan och delar den i två lika delar \\(y\\)</p></li><li><p class=\"facit-rubrik\">Kordasatsen: \\(y\\cdot y=21\\cdot5\\)</p><div class=\"facit-matte\">\\[y^2=105\\]</div><div class=\"facit-matte\">\\[y=\\sqrt{105}\\]</div></li><li><p class=\"facit-rubrik\">Hela kordan: \\(2y\\)</p><div class=\"facit-matte\">\\[2\\sqrt{105}\\approx20{,}5\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\sqrt{105}\\approx20{,}5\\) cm</p></div>",
     "familj": "Kordasatsen i tillämpningar",
     "formaga": [
       "procedur",
@@ -51649,7 +51683,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 20.5,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2112",

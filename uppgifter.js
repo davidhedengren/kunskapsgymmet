@@ -266203,7 +266203,7 @@ window.BANK = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "enhetskontroll av en sträckformel",
-    "t": "<p>Tim har glömt formeln för sträckan som ett föremål rör sig från stillastående med konstant acceleration \\(a\\) under tiden \\(t\\).</p><p>Vilken av formlerna kan vara rätt, om man bara ser på enheterna?</p>",
+    "t": "<p>Ett föremål startar från stillastående och har konstant acceleration \\(a\\) under tiden \\(t\\). Tim vill räkna ut sträckan men har glömt formeln.</p><p>Vilken formel kan stämma om du bara tittar på enheterna?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enheterna för \\(a\\) och \\(t\\)</p><p>Accelerationen har enheten \\(\\text{m/s}^2\\) och tiden \\(\\text{s}\\). Sträckan ska få enheten \\(\\text{m}\\). Talet 2 har ingen enhet.</p></li><li><p class=\"facit-rubrik\">Pröva \\(s=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[\\dfrac{\\text{m}}{\\text{s}^2}\\cdot\\text{s}^2=\\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Pröva de andra</p><p>\\(\\dfrac{at}{2}\\) ger \\(\\text{m/s}\\), \\(\\dfrac{a}{2t}\\) ger \\(\\text{m/s}^3\\) och \\(\\dfrac{2a}{t^2}\\) ger \\(\\text{m/s}^4\\). Bara den första formeln ger en sträcka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln \\(s=\\dfrac{at^2}{2}\\) har rätt enhet.</p></div>",
     "familj": "Rimlighet och enhetskontroll",
     "formaga": [

@@ -43345,7 +43345,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Höjden hos en boll modelleras av \\(h(t)=-2t^2+24t+50\\), där \\(h\\) mäts i meter och \\(t\\) i sekunder. När är bollen som högst och vilken är den största höjden?</p>",
+    "t": "<p>Höjden hos en drönare modelleras av \\(h(t)=-2t^2+24t+50\\), där \\(h\\) mäts i meter och \\(t\\) i sekunder. När är drönaren som högst och vilken är den största höjden?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(h'(t)=0\\)</p><div class=\"facit-matte\">\\[h'(t)=-4t+24=0\\quad\\Rightarrow\\quad t=6\\]</div></li><li><p class=\"facit-rubrik\">Största höjden vid \\(t=6\\)</p><div class=\"facit-matte\">\\[h(6)=-72+144+50=122\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter 6 s, höjden 122 m</p></div>",
     "familj": "Optimering i givna modeller",
     "geogebra": false,
@@ -45093,7 +45093,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En öppen cylindrisk behållare ska rymma 500 cm³. Bestäm radie och höjd så att materialåtgången blir så liten som möjligt.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"260\" viewBox=\"0 0 300 260\" role=\"img\" aria-label=\"Cylinder med radie r och höjd h\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><ellipse cx=\"150\" cy=\"55\" rx=\"62\" ry=\"20\" fill=\"none\" stroke=\"#2D70B3\" stroke-width=\"2\" /><line x1=\"88\" y1=\"55\" x2=\"88\" y2=\"195\" stroke=\"#2D70B3\" stroke-width=\"2\" /><line x1=\"212\" y1=\"55\" x2=\"212\" y2=\"195\" stroke=\"#2D70B3\" stroke-width=\"2\" /><ellipse cx=\"150\" cy=\"195\" rx=\"62\" ry=\"20\" fill=\"#E8F0FB\" stroke=\"#2D70B3\" stroke-width=\"2\" /><line x1=\"150\" y1=\"195\" x2=\"210\" y2=\"195\" stroke=\"#333\" /><text x=\"181\" y=\"188\" font-size=\"14\">r</text><text x=\"226\" y=\"129\" font-size=\"14\">h</text><path d=\"M90 55 Q150 75 210 55\" fill=\"none\" stroke=\"#999\" stroke-dasharray=\"5 4\" /></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppen burk: bara en bottenyta</p><div class=\"facit-matte\">\\[h=\\frac{500}{\\pi r^2},\\qquad A(r)=\\pi r^2+\\frac{1000}{r}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A'(r)=0\\)</p><div class=\"facit-matte\">\\[2\\pi r-\\frac{1000}{r^2}=0\\quad\\Rightarrow\\quad r=\\sqrt[3]{\\frac{500}{\\pi}}\\approx5{,}42\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Höjden blir lika med radien</p><div class=\"facit-matte\">\\[h=\\frac{500}{\\pi r^2}\\approx5{,}42\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> radie 5,42 cm, höjd 5,42 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppen behållare: bara en bottenyta</p><div class=\"facit-matte\">\\[h=\\frac{500}{\\pi r^2},\\qquad A(r)=\\pi r^2+\\frac{1000}{r}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A'(r)=0\\)</p><div class=\"facit-matte\">\\[2\\pi r-\\frac{1000}{r^2}=0\\quad\\Rightarrow\\quad r=\\sqrt[3]{\\frac{500}{\\pi}}\\approx5{,}42\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Höjden blir lika med radien</p><div class=\"facit-matte\">\\[h=\\frac{500}{\\pi r^2}\\approx5{,}42\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> radie 5,42 cm, höjd 5,42 cm</p></div>",
     "familj": "Lådor, burkar och volymer",
     "geogebra": false,
     "miniräknare": true,
@@ -88355,7 +88355,7 @@ window.BANKMATO1 = [
     "rättSvar": 4,
     "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "liter"
+    "svarEnhet": "min"
   },
   {
     "id": "3.1037",
@@ -179944,7 +179944,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Temperaturen i ett kylrum är \\(T(t)=t^2-8t+6\\) °C, där \\(t\\) är tiden i timmar efter att kylaggregatet startade och \\(0\\le t\\le6\\).</p><p>Vilken är den lägsta temperaturen?</p>",
+    "t": "<p>Temperaturen i ett frysrum är \\(T(t)=t^2-8t+6\\) °C, där \\(t\\) är tiden i timmar efter att frysaggregatet startade och \\(0\\le t\\le6\\).</p><p>Vilken är den lägsta temperaturen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera: \\(T\\,'(t)=2t-8\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&T\\,'(t)=0\\\\&t=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\)</p><div class=\"facit-matte\">\\[T(4)=16-32+6=-10\\]</div></li><li><p class=\"facit-rubrik\">Jämför med ändpunkterna: \\(T(0)=6\\) och \\(T(6)=36-48+6=-6\\)</p><p>Båda är högre än \\(-10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lägsta temperaturen är \\(-10\\) °C.</p></div>",
     "familj": "Största och minsta värde på ett intervall",
     "formaga": [

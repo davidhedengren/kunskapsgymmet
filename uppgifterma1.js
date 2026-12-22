@@ -7072,7 +7072,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>En behållare är \\(\\frac23\\) full. Efter att 12 liter fyllts på är den \\(\\frac56\\) full.</p><p>Hur många liter rymmer behållaren?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påfyllningen är skillnaden mellan fyllnadsgraderna</p><div class=\"facit-matte\">\\[\\frac56-\\frac23=\\frac56-\\frac46=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">En sjättedel av behållaren är 12 liter</p><div class=\"facit-matte\">\\[6\\cdot12=72\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 liter.</p></div>",
-    "ledtrad": "<p>Vilken andel av tankens totala volym motsvarar påfyllningen?</p>",
+    "ledtrad": "<p>Vilken andel av behållarens totala volym motsvarar påfyllningen?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Bråk i problemlösning",

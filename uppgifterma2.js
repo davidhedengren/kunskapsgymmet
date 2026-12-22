@@ -60320,7 +60320,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\((10-2x)(x+3)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10-2x=0\\\\&10=2x\\\\&x=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den andra faktorn: \\(x+3=0\\)</p><div class=\"facit-matte\">\\[x=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\((10-10)(5+3)=0\\) och \\((10+6)(-3+3)=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(x=-3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>Vänsterledet är redan en produkt av två faktorer.</p></li><li><p class=\"facit-rubrik\">Faktorn \\(10-2x=0\\): addera \\(2x\\) till båda leden</p><div class=\"facit-matte\">\\[10=2x\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\(x+3=0\\)</p><div class=\"facit-matte\">\\[x=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=5\\) och \\(x=-3\\)</p><div class=\"facit-matte\">\\[(10-10)(5+3)=0\\]</div><div class=\"facit-matte\">\\[(10+6)(-3+3)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) eller \\(x=-3\\).</p></div>",
     "familj": "Nollproduktmetoden i faktoriserad form",
     "formaga": [
       "procedur"
@@ -60351,7 +60351,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Sätt varje parentes lika med 0. I \\(10-2x=0\\) kan du först flytta över \\(2x\\).</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1337",
@@ -60365,7 +60366,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2-49=0\\) genom att faktorisera vänsterledet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-49=x^2-7^2=(x+7)(x-7)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+7)(x-7)=0\\\\&x=-7\\quad\\text{eller}\\quad x=7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-7\\) och \\(x=7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 49 som en kvadrat: \\(49=7^2\\)</p><div class=\"facit-matte\">\\[x^2-49=x^2-7^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[(x-7)(x+7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x-7=0\\) ger \\(x=7\\).</p><p>\\(x+7=0\\) ger \\(x=-7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-7\\) eller \\(x=7\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur"
@@ -60396,7 +60397,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>\\(49=7^2\\). Vänsterledet är en skillnad mellan två kvadrater, och då passar konjugatregeln.</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1338",
@@ -60410,7 +60412,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(4x^2=20x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet (dela inte med \\(x\\), då försvinner lösningen \\(x=0\\))</p><div class=\"facit-matte\">\\[4x^2-20x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(4x\\)</p><div class=\"facit-matte\">\\[4x(x-5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x=0\\quad\\Rightarrow\\quad x=0\\\\&x-5=0\\quad\\Rightarrow\\quad x=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet: subtrahera \\(20x\\)</p><div class=\"facit-matte\">\\[4x^2-20x=0\\]</div><p>Dela inte med \\(x\\), för då försvinner lösningen \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn \\(4x\\)</p><div class=\"facit-matte\">\\[4x(x-5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(4x=0\\) ger \\(x=0\\).</p><p>\\(x-5=0\\) ger \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=5\\)</p><div class=\"facit-matte\">\\[4\\cdot25=100\\]</div><div class=\"facit-matte\">\\[20\\cdot5=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=5\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur"
@@ -60441,7 +60443,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Flytta \\(20x\\) till vänsterledet. Vilken är den största gemensamma faktorn i \\(4x^2\\) och \\(20x\\)?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1339",
@@ -60455,7 +60458,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(x(2x-1)=3x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och samla allt i vänsterledet</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x^2-x=3x\\\\&2x^2-4x=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(2x\\)</p><div class=\"facit-matte\">\\[2x(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=0\\) eller \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x=2\\): vänsterledet \\(2\\cdot(4-1)=6\\) och högerledet \\(3\\cdot2=6\\). \\(x=0\\): \\(0=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(x\\) och samla allt i vänsterledet</p><div class=\"facit-matte\">\\[2x^2-x=3x\\]</div><div class=\"facit-matte\">\\[2x^2-4x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(2x\\), som finns i båda termerna</p><div class=\"facit-matte\">\\[2x(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(2x=0\\) ger \\(x=0\\).</p><p>\\(x-2=0\\) ger \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=2\\)</p><p>Vänsterledet: \\(2\\cdot(4-1)=6\\). Högerledet: \\(3\\cdot2=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=2\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur"
@@ -60486,7 +60489,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Det är lockande att dela med \\(x\\), men då försvinner en lösning. Samla allt i vänsterledet i stället.</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1340",
@@ -60500,7 +60504,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\((x+4)(x-1)=6(x+4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över utan att multiplicera ut. Båda termerna har faktorn \\(x+4\\)</p><div class=\"facit-matte\">\\[(x+4)(x-1)-6(x+4)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x+4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+4)\\bigl((x-1)-6\\bigr)=0\\\\&(x+4)(x-7)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=-4\\) eller \\(x=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) och \\(x=7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet utan att multiplicera ut</p><div class=\"facit-matte\">\\[(x+4)(x-1)-6(x+4)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(x+4\\)</p><div class=\"facit-matte\">\\[(x+4)\\big((x-1)-6\\big)=0\\]</div><div class=\"facit-matte\">\\[(x+4)(x-7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x+4=0\\) ger \\(x=-4\\).</p><p>\\(x-7=0\\) ger \\(x=7\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=7\\)</p><div class=\"facit-matte\">\\[11\\cdot6=66\\]</div><div class=\"facit-matte\">\\[6\\cdot11=66\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) eller \\(x=7\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur"
@@ -60531,7 +60535,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Dela inte med \\(x+4\\). Flytta \\(6(x+4)\\) till vänsterledet och bryt ut \\(x+4\\).</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1341",
@@ -60545,7 +60550,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Figuren visar grafen till en andragradsfunktion.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Grafen till en andragradsfunktion som skär x-axeln där x = −1 och x = 3 och y-axeln där y = −3\" style=\"max-width:100%;height:auto\"><title>Grafen till en andragradsfunktion som skär x-axeln där x = −1 och x = 3 och y-axeln där y = −3</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"72.3\" y1=\"250.0\" x2=\"72.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"116.2\" y1=\"250.0\" x2=\"116.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"160.1\" y1=\"250.0\" x2=\"160.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"250.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"247.9\" y1=\"250.0\" x2=\"247.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"291.8\" y1=\"250.0\" x2=\"291.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"335.7\" y1=\"250.0\" x2=\"335.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"228.9\" x2=\"362.0\" y2=\"228.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"186.7\" x2=\"362.0\" y2=\"186.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"144.5\" x2=\"362.0\" y2=\"144.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"102.4\" x2=\"362.0\" y2=\"102.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"60.2\" x2=\"362.0\" y2=\"60.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"144.5\" x2=\"363.0\" y2=\"144.5\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,144.5 363.0,148.6 363.0,140.5\" fill=\"#203746\"/><line x1=\"160.1\" y1=\"250.0\" x2=\"160.1\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"160.1,8.0 164.2,17.0 156.1,17.0\" fill=\"#203746\"/><line x1=\"72.3\" y1=\"140.5\" x2=\"72.3\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"72.3\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"116.2\" y1=\"140.5\" x2=\"116.2\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"116.2\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"160.1\" y1=\"140.5\" x2=\"160.1\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"140.5\" x2=\"204.0\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"247.9\" y1=\"140.5\" x2=\"247.9\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"247.9\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"291.8\" y1=\"140.5\" x2=\"291.8\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"291.8\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"335.7\" y1=\"140.5\" x2=\"335.7\" y2=\"148.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"335.7\" y=\"162.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"156.1\" y1=\"228.9\" x2=\"164.1\" y2=\"228.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"152.1\" y=\"233.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"156.1\" y1=\"186.7\" x2=\"164.1\" y2=\"186.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"152.1\" y=\"191.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"156.1\" y1=\"144.5\" x2=\"164.1\" y2=\"144.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"156.1\" y1=\"102.4\" x2=\"164.1\" y2=\"102.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"152.1\" y=\"106.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"156.1\" y1=\"60.2\" x2=\"164.1\" y2=\"60.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"152.1\" y=\"64.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"156.1\" y1=\"18.0\" x2=\"164.1\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"152.1\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"370.0\" y=\"135.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"169.1\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"66.1,20.7 67.2,24.1 68.4,27.5 69.5,30.9 70.7,34.3 71.8,37.7 73.0,41.0 74.1,44.2 75.3,47.5 76.4,50.7 77.6,53.9 78.7,57.1 79.9,60.2 81.0,63.3 82.2,66.4 83.3,69.5 84.5,72.5 85.6,75.5 86.8,78.4 87.9,81.4 89.1,84.3 90.2,87.2 91.4,90.0 92.5,92.8 93.7,95.6 94.8,98.4 96.0,101.1 97.1,103.8 98.3,106.5 99.4,109.2 100.6,111.8 101.7,114.4 102.9,116.9 104.0,119.4 105.2,121.9 106.3,124.4 107.5,126.9 108.6,129.3 109.8,131.7 110.9,134.0 112.1,136.4 113.2,138.7 114.4,140.9 115.5,143.2 116.7,145.4 117.8,147.6 119.0,149.7 120.1,151.8 121.3,153.9 122.4,156.0 123.6,158.0 124.7,160.1 125.9,162.0 127.0,164.0 128.1,165.9 129.3,167.8 130.4,169.7 131.6,171.5 132.7,173.3 133.9,175.1 135.0,176.8 136.2,178.6 137.3,180.3 138.5,181.9 139.6,183.6 140.8,185.2 141.9,186.7 143.1,188.3 144.2,189.8 145.4,191.3 146.5,192.8 147.7,194.2 148.8,195.6 150.0,197.0 151.1,198.3 152.3,199.6 153.4,200.9 154.6,202.2 155.7,203.4 156.9,204.6 158.0,205.8 159.2,206.9 160.3,208.0 161.5,209.1 162.6,210.2 163.8,211.2 164.9,212.2 166.1,213.2 167.2,214.1 168.4,215.0 169.5,215.9 170.7,216.7 171.8,217.6 173.0,218.4 174.1,219.1 175.3,219.9 176.4,220.6 177.6,221.3 178.7,221.9 179.9,222.5 181.0,223.1 182.2,223.7 183.3,224.2 184.5,224.7 185.6,225.2 186.8,225.7 187.9,226.1 189.1,226.5 190.2,226.8 191.4,227.2 192.5,227.5 193.7,227.7 194.8,228.0 196.0,228.2 197.1,228.4 198.3,228.5 199.4,228.7 200.6,228.8 201.7,228.9 202.9,228.9 204.0,228.9 205.1,228.9 206.3,228.9 207.4,228.8 208.6,228.7 209.7,228.5 210.9,228.4 212.0,228.2 213.2,228.0 214.3,227.7 215.5,227.5 216.6,227.2 217.8,226.8 218.9,226.5 220.1,226.1 221.2,225.7 222.4,225.2 223.5,224.7 224.7,224.2 225.8,223.7 227.0,223.1 228.1,222.5 229.3,221.9 230.4,221.3 231.6,220.6 232.7,219.9 233.9,219.1 235.0,218.4 236.2,217.6 237.3,216.7 238.5,215.9 239.6,215.0 240.8,214.1 241.9,213.2 243.1,212.2 244.2,211.2 245.4,210.2 246.5,209.1 247.7,208.0 248.8,206.9 250.0,205.8 251.1,204.6 252.3,203.4 253.4,202.2 254.6,200.9 255.7,199.6 256.9,198.3 258.0,197.0 259.2,195.6 260.3,194.2 261.5,192.8 262.6,191.3 263.8,189.8 264.9,188.3 266.1,186.7 267.2,185.2 268.4,183.6 269.5,181.9 270.7,180.3 271.8,178.6 273.0,176.8 274.1,175.1 275.3,173.3 276.4,171.5 277.6,169.7 278.7,167.8 279.9,165.9 281.0,164.0 282.1,162.0 283.3,160.1 284.4,158.0 285.6,156.0 286.7,153.9 287.9,151.8 289.0,149.7 290.2,147.6 291.3,145.4 292.5,143.2 293.6,140.9 294.8,138.7 295.9,136.4 297.1,134.0 298.2,131.7 299.4,129.3 300.5,126.9 301.7,124.4 302.8,121.9 304.0,119.4 305.1,116.9 306.3,114.4 307.4,111.8 308.6,109.2 309.7,106.5 310.9,103.8 312.0,101.1 313.2,98.4 314.3,95.6 315.5,92.8 316.6,90.0 317.8,87.2 318.9,84.3 320.1,81.4 321.2,78.4 322.4,75.5 323.5,72.5 324.7,69.5 325.8,66.4 327.0,63.3 328.1,60.2 329.3,57.1 330.4,53.9 331.6,50.7 332.7,47.5 333.9,44.2 335.0,41.0 336.2,37.7 337.3,34.3 338.5,30.9 339.6,27.5 340.8,24.1 341.9,20.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Vilken funktion har grafen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av nollställena</p><p>Grafen skär \\(x\\)-axeln där \\(x=-1\\) och \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\), baklänges</p><p>\\(x=-1\\) ger faktorn \\(x+1\\) och \\(x=3\\) ger faktorn \\(x-3\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera skärningen med \\(y\\)-axeln</p><div class=\"facit-matte\">\\[y(0)=(0+1)(0-3)=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(x+1)(x-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär \\(x\\)-axeln där \\(x=-1\\) och \\(x=3\\)</p><p>Det är funktionens nollställen.</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden baklänges: nollstället \\(x=r\\) ger faktorn \\(x-r\\)</p><p>\\(x=-1\\) ger faktorn \\(x+1\\), och \\(x=3\\) ger faktorn \\(x-3\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med skärningen med \\(y\\)-axeln</p><div class=\"facit-matte\">\\[y(0)=(0+1)(0-3)=-3\\]</div><p>Grafen skär \\(y\\)-axeln i \\(-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(x+1)(x-3)\\)</p></div>",
     "familj": "Nollproduktmetoden i faktoriserad form",
     "formaga": [
       "begrepp"
@@ -60582,7 +60587,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Var skär grafen \\(x\\)-axeln? Vilka faktorer blir 0 just där?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1342",
@@ -60596,7 +60602,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(x^3+5x^2=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2=0\\quad\\Rightarrow\\quad x=0\\\\&x+5=0\\quad\\Rightarrow\\quad x=-5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=-5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x^2=0\\) ger \\(x=0\\).</p><p>\\(x+5=0\\) ger \\(x=-5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-5\\)</p><div class=\"facit-matte\">\\[(-125)+5\\cdot25=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=-5\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur"
@@ -60627,7 +60633,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Båda termerna innehåller \\(x^2\\). Bryt ut den största gemensamma faktorn.</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1343",
@@ -60641,7 +60648,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vattnet från en trädgårdsslang följer kurvan \\(y=0{,}5x-0{,}05x^2\\), där \\(x\\) är avståndet längs marken och \\(y\\) är höjden över marken, båda i meter. Slangen hålls vid marken.</p><p>Hur långt bort landar vattnet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet är vid marken när \\(y=0\\)</p><div class=\"facit-matte\">\\[0{,}5x-0{,}05x^2=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(0{,}5-0{,}05x)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\quad\\text{(vid slangen)}\\\\&0{,}5-0{,}05x=0\\\\&x=\\frac{0{,}5}{0{,}05}=10\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet landar 10 m bort.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet är vid marken när \\(y=0\\)</p><div class=\"facit-matte\">\\[0{,}5x-0{,}05x^2=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\), som finns i båda termerna</p><div class=\"facit-matte\">\\[x(0{,}5-0{,}05x)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x=0\\) är där slangen hålls.</p><div class=\"facit-matte\">\\[0{,}5-0{,}05x=0\\]</div><div class=\"facit-matte\">\\[x=\\frac{0{,}5}{0{,}05}=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=10\\)</p><div class=\"facit-matte\">\\[0{,}5\\cdot10-0{,}05\\cdot100=5-5=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet landar 10 m bort.</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "modellering",
@@ -60659,7 +60666,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vattnet är vid marken när \\(y=0\\). Bryt ut \\(x\\). Vilken lösning hör till slangen?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1344",
@@ -60673,7 +60681,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Två rektangulära rabatter A och B är lika långa. Rabatterna har lika stor area.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"340\" height=\"240\" role=\"img\" aria-label=\"Två rektangulära rabatter A och B med samma längd x m. A är 3 m bred och B är x − 4 m bred\" style=\"max-width:100%;height:auto\"><title>Två rektangulära rabatter A och B med samma längd x m. A är 3 m bred och B är x − 4 m bred</title><rect width=\"340\" height=\"240\" fill=\"#fff\"/><polygon points=\"30.0,40.0 250.0,40.0 250.0,100.0 30.0,100.0\" fill=\"#e8f4ea\" stroke=\"#22764a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"30.0,130.0 250.0,130.0 250.0,220.0 30.0,220.0\" fill=\"#fdeedd\" stroke=\"#b25c17\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"140.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x m</text><text x=\"258.0\" y=\"75.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3 m</text><text x=\"140.0\" y=\"122.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x m</text><text x=\"258.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(x − 4) m</text><text x=\"140.0\" y=\"76.0\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"140.0\" y=\"181.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">B</text></svg></span><p>Hur långa är rabatterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area är längden gånger bredden: \\(\\text{area}=lb\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{A: }3x\\\\&\\text{B: }x(x-4)\\\\&x(x-4)=3x\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samla allt i vänsterledet och bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-4x-3x=0\\\\&x^2-7x=0\\\\&x(x-7)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=0\\) eller \\(x=7\\). En rabatt kan inte ha längden 0, så \\(x=7\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>A: \\(3\\cdot7=21\\) m². B: \\(7\\cdot3=21\\) m².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rabatterna är 7 m långa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=\\text{längd}\\cdot\\text{bredd}\\)</p><p>A: \\(3x\\). B: \\(x(x-4)\\).</p><div class=\"facit-matte\">\\[x(x-4)=3x\\]</div></li><li><p class=\"facit-rubrik\">Samla allt i vänsterledet och bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x^2-4x-3x=0\\]</div><div class=\"facit-matte\">\\[x^2-7x=0\\]</div><div class=\"facit-matte\">\\[x(x-7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x=0\\) ger \\(x=0\\).</p><p>\\(x-7=0\\) ger \\(x=7\\).</p><p>En rabatt kan inte ha längden 0.</p></li><li><p class=\"facit-rubrik\">Kontroll: båda rabatterna får arean 21 m²</p><div class=\"facit-matte\">\\[3\\cdot7=21\\]</div><div class=\"facit-matte\">\\[7\\cdot(7-4)=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rabatterna är 7 m långa.</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "modellering",
@@ -60691,7 +60699,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv areorna med \\(x\\) och sätt dem lika. Dela inte med \\(x\\), utan bryt ut det.</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1345",
@@ -60705,7 +60714,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\((x+2)^2=x+2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över. Båda termerna innehåller faktorn \\(x+2\\)</p><div class=\"facit-matte\">\\[(x+2)^2-(x+2)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x+2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+2)\\bigl((x+2)-1\\bigr)=0\\\\&(x+2)(x+1)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=-2\\) eller \\(x=-1\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x=-1\\): \\((-1+2)^2=1\\) och \\(-1+2=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) och \\(x=-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet: båda termerna har faktorn \\(x+2\\)</p><div class=\"facit-matte\">\\[(x+2)^2-(x+2)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x+2\\)</p><div class=\"facit-matte\">\\[(x+2)\\big((x+2)-1\\big)=0\\]</div><div class=\"facit-matte\">\\[(x+2)(x+1)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x+2=0\\) ger \\(x=-2\\).</p><p>\\(x+1=0\\) ger \\(x=-1\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-1\\)</p><div class=\"facit-matte\">\\[(-1+2)^2=1\\]</div><div class=\"facit-matte\">\\[-1+2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) eller \\(x=-1\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur"
@@ -60736,7 +60745,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Tänk på \\(x+2\\) som en enda faktor. Flytta över allt och bryt ut \\(x+2\\).</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1346",
@@ -60750,7 +60760,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ekvationen \\((2x-a)(x+1)=0\\), där \\(a\\) är en konstant, har lösningen \\(x=3\\).</p><p>Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i den andra faktorn: \\(3+1=4\\ne0\\)</p><p>Då måste den första faktorn vara 0 när \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(2\\cdot3-a=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6-a=0\\\\&a=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[(2\\cdot3-6)(3+1)=0\\cdot4=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\(x+1\\) är inte noll när \\(x=3\\)</p><div class=\"facit-matte\">\\[3+1=4\\]</div><p>Då måste faktorn \\(2x-a\\) vara noll när \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(2x-a=0\\)</p><div class=\"facit-matte\">\\[2\\cdot3-a=0\\]</div><div class=\"facit-matte\">\\[6-a=0\\]</div><div class=\"facit-matte\">\\[a=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=6\\) och \\(x=3\\)</p><div class=\"facit-matte\">\\[(2\\cdot3-6)(3+1)=0\\cdot4=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\).</p></div>",
     "familj": "Nollproduktmetoden i faktoriserad form",
     "formaga": [
       "begrepp",
@@ -60767,7 +60777,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Sätt in \\(x=3\\). Vilken av faktorerna måste då vara 0?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1347",
@@ -60781,7 +60792,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ola löser ekvationen \\(x^2=6x\\) genom att dela båda leden med \\(x\\). Han får \\(x=6\\).</p><p>Vilken lösning har han missat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rätt metod: samla allt och bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-6x=0\\\\&x(x-6)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=0\\) eller \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Varför försvinner \\(x=0\\)?</p><p>Man får inte dela med 0. När Ola delar med \\(x\\) antar han att \\(x\\ne0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet och bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x^2-6x=0\\]</div><div class=\"facit-matte\">\\[x(x-6)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x=0\\) ger \\(x=0\\).</p><p>\\(x-6=0\\) ger \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Division med \\(x\\) kräver att \\(x\\ne0\\)</p><p>Man får inte dela med 0. När Ola delar med \\(x\\) antar han att \\(x\\) inte är 0, och då försvinner \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\)</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "begrepp",
@@ -60819,7 +60830,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Pröva att sätta in \\(x=0\\) i \\(x^2=6x\\). Varför får man inte dela med \\(x\\)?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1348",
@@ -60833,7 +60845,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\(x^4-16x^2=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x^2-16)=0\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-16=(x+4)(x-4)\\)</p><div class=\"facit-matte\">\\[x^2(x+4)(x-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2=0\\quad\\Rightarrow\\quad x=0\\\\&x+4=0\\quad\\Rightarrow\\quad x=-4\\\\&x-4=0\\quad\\Rightarrow\\quad x=4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\), \\(x=-4\\) och \\(x=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x^2-16)=0\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[x^2(x-4)(x+4)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x^2=0\\) ger \\(x=0\\).</p><p>\\(x-4=0\\) ger \\(x=4\\).</p><p>\\(x+4=0\\) ger \\(x=-4\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=4\\)</p><div class=\"facit-matte\">\\[4^4-16\\cdot4^2=256-256=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\), \\(x=-4\\) eller \\(x=4\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur"
@@ -60868,7 +60880,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Bryt först ut \\(x^2\\). Kan den andra faktorn faktoriseras vidare?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1349",
@@ -60882,7 +60895,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Figuren visar graferna till \\(f(x)=(x-3)(x+1)\\) och \\(g(x)=x-3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 300\" width=\"390\" height=\"300\" role=\"img\" aria-label=\"Graferna till f(x) = (x − 3)(x + 1), en parabel, och g(x) = x − 3, en rät linje, som skär varandra i två punkter\" style=\"max-width:100%;height:auto\"><title>Graferna till f(x) = (x − 3)(x + 1), en parabel, och g(x) = x − 3, en rät linje, som skär varandra i två punkter</title><rect width=\"390\" height=\"300\" fill=\"#fff\"/><line x1=\"70.5\" y1=\"260.0\" x2=\"70.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"111.2\" y1=\"260.0\" x2=\"111.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.9\" y1=\"260.0\" x2=\"151.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"192.7\" y1=\"260.0\" x2=\"192.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"233.4\" y1=\"260.0\" x2=\"233.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"274.2\" y1=\"260.0\" x2=\"274.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"314.9\" y1=\"260.0\" x2=\"314.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"355.7\" y1=\"260.0\" x2=\"355.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"238.0\" x2=\"372.0\" y2=\"238.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"194.0\" x2=\"372.0\" y2=\"194.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"150.0\" x2=\"372.0\" y2=\"150.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"106.0\" x2=\"372.0\" y2=\"106.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"62.0\" x2=\"372.0\" y2=\"62.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"372.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"150.0\" x2=\"373.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"382.0,150.0 373.0,154.1 373.0,145.9\" fill=\"#203746\"/><line x1=\"151.9\" y1=\"260.0\" x2=\"151.9\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"151.9,8.0 156.0,17.0 147.9,17.0\" fill=\"#203746\"/><line x1=\"70.5\" y1=\"146.0\" x2=\"70.5\" y2=\"154.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"70.5\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"111.2\" y1=\"146.0\" x2=\"111.2\" y2=\"154.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"111.2\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"151.9\" y1=\"146.0\" x2=\"151.9\" y2=\"154.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"192.7\" y1=\"146.0\" x2=\"192.7\" y2=\"154.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"192.7\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"233.4\" y1=\"146.0\" x2=\"233.4\" y2=\"154.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"233.4\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"274.2\" y1=\"146.0\" x2=\"274.2\" y2=\"154.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"274.2\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"314.9\" y1=\"146.0\" x2=\"314.9\" y2=\"154.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"314.9\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"355.7\" y1=\"146.0\" x2=\"355.7\" y2=\"154.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"355.7\" y=\"168.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"147.9\" y1=\"238.0\" x2=\"155.9\" y2=\"238.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.9\" y=\"242.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"147.9\" y1=\"194.0\" x2=\"155.9\" y2=\"194.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.9\" y=\"198.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"147.9\" y1=\"150.0\" x2=\"155.9\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.9\" y1=\"106.0\" x2=\"155.9\" y2=\"106.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.9\" y=\"110.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"147.9\" y1=\"62.0\" x2=\"155.9\" y2=\"62.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.9\" y=\"66.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"147.9\" y1=\"18.0\" x2=\"155.9\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"143.9\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"380.0\" y=\"141.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"160.9\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"64.7,20.8 65.7,24.4 66.8,28.0 67.9,31.5 68.9,35.0 70.0,38.5 71.1,42.0 72.1,45.4 73.2,48.8 74.3,52.1 75.3,55.5 76.4,58.8 77.5,62.0 78.5,65.3 79.6,68.5 80.7,71.7 81.7,74.8 82.8,78.0 83.9,81.1 84.9,84.1 86.0,87.1 87.1,90.2 88.1,93.1 89.2,96.1 90.3,99.0 91.3,101.9 92.4,104.7 93.5,107.5 94.5,110.3 95.6,113.1 96.7,115.8 97.7,118.5 98.8,121.2 99.9,123.8 100.9,126.4 102.0,129.0 103.1,131.6 104.1,134.1 105.2,136.6 106.3,139.0 107.3,141.5 108.4,143.9 109.5,146.2 110.5,148.6 111.6,150.9 112.7,153.1 113.7,155.4 114.8,157.6 115.9,159.8 116.9,162.0 118.0,164.1 119.1,166.2 120.1,168.2 121.2,170.3 122.3,172.3 123.3,174.3 124.4,176.2 125.5,178.1 126.5,180.0 127.6,181.9 128.7,183.7 129.7,185.5 130.8,187.3 131.9,189.0 132.9,190.7 134.0,192.4 135.1,194.0 136.1,195.6 137.2,197.2 138.3,198.8 139.3,200.3 140.4,201.8 141.5,203.2 142.5,204.7 143.6,206.1 144.7,207.5 145.7,208.8 146.8,210.1 147.9,211.4 149.0,212.6 150.0,213.9 151.1,215.1 152.2,216.2 153.2,217.3 154.3,218.4 155.4,219.5 156.4,220.6 157.5,221.6 158.6,222.6 159.6,223.5 160.7,224.4 161.8,225.3 162.8,226.2 163.9,227.0 165.0,227.8 166.0,228.6 167.1,229.3 168.2,230.0 169.2,230.7 170.3,231.3 171.4,232.0 172.4,232.6 173.5,233.1 174.6,233.6 175.6,234.1 176.7,234.6 177.8,235.0 178.8,235.5 179.9,235.8 181.0,236.2 182.0,236.5 183.1,236.8 184.2,237.0 185.2,237.3 186.3,237.5 187.4,237.6 188.4,237.8 189.5,237.9 190.6,237.9 191.6,238.0 192.7,238.0 193.8,238.0 194.8,237.9 195.9,237.9 197.0,237.8 198.0,237.6 199.1,237.5 200.2,237.3 201.2,237.0 202.3,236.8 203.4,236.5 204.4,236.2 205.5,235.8 206.6,235.5 207.6,235.0 208.7,234.6 209.8,234.1 210.8,233.6 211.9,233.1 213.0,232.6 214.0,232.0 215.1,231.3 216.2,230.7 217.2,230.0 218.3,229.3 219.4,228.6 220.4,227.8 221.5,227.0 222.6,226.2 223.6,225.3 224.7,224.4 225.8,223.5 226.8,222.6 227.9,221.6 229.0,220.6 230.0,219.5 231.1,218.4 232.2,217.3 233.2,216.2 234.3,215.1 235.4,213.9 236.4,212.6 237.5,211.4 238.6,210.1 239.7,208.8 240.7,207.5 241.8,206.1 242.9,204.7 243.9,203.2 245.0,201.8 246.1,200.3 247.1,198.8 248.2,197.2 249.3,195.6 250.3,194.0 251.4,192.4 252.5,190.7 253.5,189.0 254.6,187.3 255.7,185.5 256.7,183.7 257.8,181.9 258.9,180.0 259.9,178.1 261.0,176.2 262.1,174.3 263.1,172.3 264.2,170.3 265.3,168.2 266.3,166.2 267.4,164.1 268.5,162.0 269.5,159.8 270.6,157.6 271.7,155.4 272.7,153.1 273.8,150.9 274.9,148.6 275.9,146.2 277.0,143.9 278.1,141.5 279.1,139.0 280.2,136.6 281.3,134.1 282.3,131.6 283.4,129.0 284.5,126.4 285.5,123.8 286.6,121.2 287.7,118.5 288.7,115.8 289.8,113.1 290.9,110.3 291.9,107.5 293.0,104.7 294.1,101.9 295.1,99.0 296.2,96.1 297.3,93.1 298.3,90.2 299.4,87.1 300.5,84.1 301.5,81.1 302.6,78.0 303.7,74.8 304.7,71.7 305.8,68.5 306.9,65.3 307.9,62.0 309.0,58.8 310.1,55.5 311.1,52.1 312.2,48.8 313.3,45.4 314.3,42.0 315.4,38.5 316.5,35.0 317.5,31.5 318.6,28.0 319.7,24.4 320.7,20.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"70.5,260.0 71.7,259.3 73.0,258.6 74.2,258.0 75.5,257.3 76.7,256.6 78.0,255.9 79.2,255.3 80.5,254.6 81.8,253.9 83.0,253.2 84.3,252.5 85.5,251.9 86.8,251.2 88.0,250.5 89.3,249.8 90.6,249.1 91.8,248.5 93.1,247.8 94.3,247.1 95.6,246.4 96.8,245.8 98.1,245.1 99.3,244.4 100.6,243.7 101.9,243.0 103.1,242.4 104.4,241.7 105.6,241.0 106.9,240.3 108.1,239.7 109.4,239.0 110.7,238.3 111.9,237.6 113.2,236.9 114.4,236.3 115.7,235.6 116.9,234.9 118.2,234.2 119.5,233.5 120.7,232.9 122.0,232.2 123.2,231.5 124.5,230.8 125.7,230.2 127.0,229.5 128.2,228.8 129.5,228.1 130.8,227.4 132.0,226.8 133.3,226.1 134.5,225.4 135.8,224.7 137.0,224.0 138.3,223.4 139.6,222.7 140.8,222.0 142.1,221.3 143.3,220.7 144.6,220.0 145.8,219.3 147.1,218.6 148.4,217.9 149.6,217.3 150.9,216.6 152.1,215.9 153.4,215.2 154.6,214.6 155.9,213.9 157.1,213.2 158.4,212.5 159.7,211.8 160.9,211.2 162.2,210.5 163.4,209.8 164.7,209.1 165.9,208.4 167.2,207.8 168.5,207.1 169.7,206.4 171.0,205.7 172.2,205.1 173.5,204.4 174.7,203.7 176.0,203.0 177.2,202.3 178.5,201.7 179.8,201.0 181.0,200.3 182.3,199.6 183.5,198.9 184.8,198.3 186.0,197.6 187.3,196.9 188.6,196.2 189.8,195.6 191.1,194.9 192.3,194.2 193.6,193.5 194.8,192.8 196.1,192.2 197.4,191.5 198.6,190.8 199.9,190.1 201.1,189.5 202.4,188.8 203.6,188.1 204.9,187.4 206.1,186.7 207.4,186.1 208.7,185.4 209.9,184.7 211.2,184.0 212.4,183.3 213.7,182.7 214.9,182.0 216.2,181.3 217.5,180.6 218.7,180.0 220.0,179.3 221.2,178.6 222.5,177.9 223.7,177.2 225.0,176.6 226.3,175.9 227.5,175.2 228.8,174.5 230.0,173.9 231.3,173.2 232.5,172.5 233.8,171.8 235.0,171.1 236.3,170.5 237.6,169.8 238.8,169.1 240.1,168.4 241.3,167.7 242.6,167.1 243.8,166.4 245.1,165.7 246.4,165.0 247.6,164.4 248.9,163.7 250.1,163.0 251.4,162.3 252.6,161.6 253.9,161.0 255.1,160.3 256.4,159.6 257.7,158.9 258.9,158.2 260.2,157.6 261.4,156.9 262.7,156.2 263.9,155.5 265.2,154.9 266.5,154.2 267.7,153.5 269.0,152.8 270.2,152.1 271.5,151.5 272.7,150.8 274.0,150.1 275.3,149.4 276.5,148.8 277.8,148.1 279.0,147.4 280.3,146.7 281.5,146.0 282.8,145.4 284.0,144.7 285.3,144.0 286.6,143.3 287.8,142.6 289.1,142.0 290.3,141.3 291.6,140.6 292.8,139.9 294.1,139.3 295.4,138.6 296.6,137.9 297.9,137.2 299.1,136.5 300.4,135.9 301.6,135.2 302.9,134.5 304.2,133.8 305.4,133.2 306.7,132.5 307.9,131.8 309.2,131.1 310.4,130.4 311.7,129.8 312.9,129.1 314.2,128.4 315.5,127.7 316.7,127.0 318.0,126.4 319.2,125.7 320.5,125.0 321.7,124.3 323.0,123.7 324.3,123.0 325.5,122.3 326.8,121.6 328.0,120.9 329.3,120.3 330.5,119.6 331.8,118.9 333.0,118.2 334.3,117.5 335.6,116.9 336.8,116.2 338.1,115.5 339.3,114.8 340.6,114.2 341.8,113.5 343.1,112.8 344.4,112.1 345.6,111.4 346.9,110.8 348.1,110.1 349.4,109.4 350.6,108.7 351.9,108.1 353.2,107.4 354.4,106.7 355.7,106.0 356.9,105.3 358.2,104.7 359.4,104.0 360.7,103.3 361.9,102.6 363.2,101.9 364.5,101.3 365.7,100.6 367.0,99.9 368.2,99.2 369.5,98.6 370.7,97.9 372.0,97.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"115.3\" y=\"35.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text><text x=\"335.3\" y=\"187.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = g(x)</text></svg></span><p>Bestäm algebraiskt \\(x\\)-koordinaterna för grafernas skärningspunkter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graferna skär varandra där \\(f(x)=g(x)\\)</p><div class=\"facit-matte\">\\[(x-3)(x+1)=x-3\\]</div></li><li><p class=\"facit-rubrik\">Flytta över och bryt ut \\(x-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-3)(x+1)-(x-3)=0\\\\&(x-3)\\bigl((x+1)-1\\bigr)=0\\\\&(x-3)\\cdot x=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=0\\) eller \\(x=3\\). Det stämmer med figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Graferna skär varandra där \\(f(x)=g(x)\\)</p><div class=\"facit-matte\">\\[(x-3)(x+1)=x-3\\]</div></li><li><p class=\"facit-rubrik\">Samla allt i vänsterledet och bryt ut \\(x-3\\)</p><div class=\"facit-matte\">\\[(x-3)(x+1)-(x-3)=0\\]</div><div class=\"facit-matte\">\\[(x-3)\\big((x+1)-1\\big)=0\\]</div><div class=\"facit-matte\">\\[(x-3)\\cdot x=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x-3=0\\) ger \\(x=3\\).</p><p>\\(x=0\\) ger \\(x=0\\).</p><p>Det stämmer med skärningspunkterna i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=3\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur",
@@ -60914,7 +60927,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Sätt \\(f(x)=g(x)\\). Båda leden innehåller faktorn \\(x-3\\), så dela inte med den.</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1350",
@@ -60928,7 +60942,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ekvationen \\((x-2)(x+k)=0\\), där \\(k\\) är en konstant, har bara en lösning.</p><p>Bestäm \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>Lösningarna är \\(x=2\\) och \\(x=-k\\).</p></li><li><p class=\"facit-rubrik\">Bara en lösning betyder att de två lösningarna är samma tal</p><div class=\"facit-matte\">\\[\\begin{aligned}&-k=2\\\\&k=-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\((x-2)(x-2)=(x-2)^2=0\\) har bara lösningen \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x-2=0\\) ger \\(x=2\\).</p><p>\\(x+k=0\\) ger \\(x=-k\\).</p></li><li><p class=\"facit-rubrik\">Bara en lösning: de två lösningarna är samma tal</p><div class=\"facit-matte\">\\[-k=2\\]</div><div class=\"facit-matte\">\\[k=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(k=-2\\)</p><div class=\"facit-matte\">\\[(x-2)(x-2)=(x-2)^2=0\\]</div><p>Ekvationen har bara lösningen \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\).</p></div>",
     "familj": "Nollproduktmetoden i faktoriserad form",
     "formaga": [
       "begrepp",
@@ -60945,7 +60959,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilka två lösningar får man med nollproduktmetoden? När blir de lika?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1351",
@@ -60959,7 +60974,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ekvationen \\(x^2+kx=0\\), där \\(k\\) är en konstant, har lösningen \\(x=-6\\).</p><p>Bestäm \\(k\\) och ekvationens andra lösning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-6\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(-6)^2+k\\cdot(-6)=0\\\\&36-6k=0\\\\&k=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) i \\(x^2+6x=0\\)</p><div class=\"facit-matte\">\\[x(x+6)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=0\\) eller \\(x=-6\\). Den andra lösningen är \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=6\\), och den andra lösningen är \\(x=0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-6\\) och lös ut \\(k\\)</p><div class=\"facit-matte\">\\[(-6)^2+k\\cdot(-6)=0\\]</div><div class=\"facit-matte\">\\[36-6k=0\\]</div><div class=\"facit-matte\">\\[k=6\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) i \\(x^2+6x=0\\)</p><div class=\"facit-matte\">\\[x(x+6)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x=0\\) ger \\(x=0\\).</p><p>\\(x+6=0\\) ger \\(x=-6\\).</p><p>Varje ekvation av formen \\(x^2+kx=0\\) har lösningen \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=6\\), och den andra lösningen är \\(x=0\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur",
@@ -60991,7 +61006,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "k =",
       "andra lösningen x ="
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1352",
@@ -61005,7 +61021,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\((2x-1)^2=(2x-1)(x+3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över utan att multiplicera ut</p><div class=\"facit-matte\">\\[(2x-1)^2-(2x-1)(x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(2x-1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(2x-1)\\bigl((2x-1)-(x+3)\\bigr)=0\\\\&(2x-1)(x-4)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x-1=0\\quad\\Rightarrow\\quad x=0{,}5\\\\&x-4=0\\quad\\Rightarrow\\quad x=4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\) och \\(x=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet utan att multiplicera ut</p><div class=\"facit-matte\">\\[(2x-1)^2-(2x-1)(x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(2x-1\\) och se upp med minustecknet</p><div class=\"facit-matte\">\\[(2x-1)\\big((2x-1)-(x+3)\\big)=0\\]</div><div class=\"facit-matte\">\\[(2x-1)(x-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><div class=\"facit-matte\">\\[2x-1=0\\]</div><div class=\"facit-matte\">\\[x=0{,}5\\]</div><p>\\(x-4=0\\) ger \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=4\\)</p><div class=\"facit-matte\">\\[7^2=49\\]</div><div class=\"facit-matte\">\\[7\\cdot7=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\) eller \\(x=4\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur"
@@ -61036,7 +61052,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Båda leden innehåller faktorn \\(2x-1\\). Flytta över allt och bryt ut den. Se upp med tecknen.</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1353",
@@ -61050,7 +61067,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen</p><p>\\[(x-1)(x+2)=(x-1)(x+2)(x-4).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över. Båda termerna har faktorn \\((x-1)(x+2)\\)</p><div class=\"facit-matte\">\\[(x-1)(x+2)-(x-1)(x+2)(x-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\((x-1)(x+2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-1)(x+2)\\bigl(1-(x-4)\\bigr)=0\\\\&(x-1)(x+2)(5-x)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\), tre faktorer</p><p>\\(x=1\\), \\(x=-2\\) eller \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x=5\\): vänsterledet \\(4\\cdot7=28\\) och högerledet \\(4\\cdot7\\cdot1=28\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\), \\(x=-2\\) och \\(x=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet: båda termerna har faktorn \\((x-1)(x+2)\\)</p><div class=\"facit-matte\">\\[(x-1)(x+2)\\]</div><div class=\"facit-matte\">\\[-(x-1)(x+2)(x-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\((x-1)(x+2)\\)</p><div class=\"facit-matte\">\\[(x-1)(x+2)\\big(1-(x-4)\\big)=0\\]</div><div class=\"facit-matte\">\\[(x-1)(x+2)(5-x)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll, här tre faktorer</p><p>\\(x-1=0\\) ger \\(x=1\\).</p><p>\\(x+2=0\\) ger \\(x=-2\\).</p><p>\\(5-x=0\\) ger \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=5\\)</p><div class=\"facit-matte\">\\[4\\cdot7=28\\]</div><div class=\"facit-matte\">\\[4\\cdot7\\cdot1=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\), \\(x=-2\\) eller \\(x=5\\).</p></div>",
     "familj": "Nollproduktmetoden i faktoriserad form",
     "formaga": [
       "procedur",
@@ -61086,7 +61103,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Om du delar med \\((x-1)(x+2)\\) försvinner två lösningar. Flytta över allt och bryt ut den gemensamma produkten.</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1354",
@@ -61100,7 +61118,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ekvationen \\(x^3-ax=0\\), där \\(a\\) är en konstant, har lösningen \\(x=5\\).</p><p>Lös ekvationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) och bestäm \\(a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5^3-a\\cdot5=0\\\\&125=5a\\\\&a=25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) och använd konjugatregeln: \\(x^2-25=(x+5)(x-5)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^3-25x=0\\\\&x(x^2-25)=0\\\\&x(x+5)(x-5)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=0\\), \\(x=-5\\) eller \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\), \\(x=-5\\) och \\(x=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) och bestäm \\(a\\)</p><div class=\"facit-matte\">\\[5^3-a\\cdot5=0\\]</div><div class=\"facit-matte\">\\[125=5a\\]</div><div class=\"facit-matte\">\\[a=25\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) i \\(x^3-25x=0\\)</p><div class=\"facit-matte\">\\[x(x^2-25)=0\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[x(x-5)(x+5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x=0\\) ger \\(x=0\\).</p><p>\\(x-5=0\\) ger \\(x=5\\).</p><p>\\(x+5=0\\) ger \\(x=-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\), \\(x=-5\\) eller \\(x=5\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur",
@@ -61136,7 +61154,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Bestäm först \\(a\\) genom att sätta in \\(x=5\\). Bryt sedan ut \\(x\\).</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1355",
@@ -61150,7 +61169,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen \\(x^2(x-3)=4(x-3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över och bryt ut \\(x-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2(x-3)-4(x-3)=0\\\\&(x-3)(x^2-4)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-4=(x+2)(x-2)\\)</p><div class=\"facit-matte\">\\[(x-3)(x+2)(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>\\(x=3\\), \\(x=-2\\) eller \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(x=-2\\) och \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet och bryt ut \\(x-3\\)</p><div class=\"facit-matte\">\\[x^2(x-3)-4(x-3)=0\\]</div><div class=\"facit-matte\">\\[(x-3)(x^2-4)=0\\]</div><p>Den som delar med \\(x-3\\) tappar lösningen \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[(x-3)(x-2)(x+2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x-3=0\\) ger \\(x=3\\).</p><p>\\(x-2=0\\) ger \\(x=2\\).</p><p>\\(x+2=0\\) ger \\(x=-2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\), \\(x=-2\\) eller \\(x=2\\).</p></div>",
     "familj": "Faktorisera och lösa med nollproduktmetoden",
     "formaga": [
       "procedur",
@@ -61186,7 +61205,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Om du delar med \\(x-3\\) tappar du en lösning. Bryt ut \\(x-3\\) och se om den andra faktorn går att faktorisera.</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1356",
@@ -61200,7 +61220,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ekvationen \\((x^2-a)(x-3)=0\\), där \\(a\\) är en konstant, ska ha exakt tre olika lösningar.</p><p>För vilka värden på \\(a\\) gäller det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>Faktorn \\(x-3\\) ger alltid lösningen \\(x=3\\). Faktorn \\(x^2-a\\) ger lösningarna till \\(x^2=a\\).</p></li><li><p class=\"facit-rubrik\">Antal lösningar till \\(x^2=a\\)</p><p>Om \\(a\\gt0\\) finns två lösningar, \\(x=\\pm\\sqrt a\\). Om \\(a=0\\) finns bara \\(x=0\\). Om \\(a\\lt0\\) finns inga lösningar.</p></li><li><p class=\"facit-rubrik\">Ingen av \\(\\pm\\sqrt a\\) får vara 3</p><p>Om \\(a=9\\) blir lösningarna \\(\\pm3\\), och \\(x=3\\) finns redan. Då finns bara två olika lösningar.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Tre olika lösningar när \\(a\\gt0\\) och \\(a\\ne9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\gt 0\\) och \\(a\\ne 9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>Faktorn \\(x-3\\) ger alltid lösningen \\(x=3\\). Faktorn \\(x^2-a\\) ger lösningarna till \\(x^2=a\\).</p></li><li><p class=\"facit-rubrik\">Antalet lösningar till \\(x^2=a\\) beror på tecknet på \\(a\\)</p><p>\\(a\\gt0\\): två lösningar, \\(x=\\pm\\sqrt a\\).</p><p>\\(a=0\\): bara \\(x=0\\).</p><p>\\(a\\lt0\\): inga lösningar.</p></li><li><p class=\"facit-rubrik\">Ingen av \\(\\pm\\sqrt a\\) får vara 3</p><p>Om \\(a=9\\) blir lösningarna \\(\\pm3\\), och \\(x=3\\) finns redan. Då finns bara två olika lösningar.</p></li><li><p class=\"facit-rubrik\">Tre olika lösningar kräver \\(a\\gt0\\) och \\(a\\ne9\\)</p><p>Till exempel ger \\(a=4\\) lösningarna \\(-2\\), 2 och 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\gt 0\\) och \\(a\\ne 9\\)</p></div>",
     "familj": "Nollproduktmetoden i faktoriserad form",
     "formaga": [
       "resonemang",
@@ -61238,7 +61258,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Hur många lösningar har \\(x^2=a\\) för olika \\(a\\)? Kan någon av dem sammanfalla med \\(x=3\\)?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1357",
@@ -61252,7 +61273,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ekvationen \\((x-a)(x-3)=(x-a)(2x-5)\\), där \\(a\\) är en konstant, har bara en lösning.</p><p>Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta över och bryt ut \\(x-a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-a)\\bigl((x-3)-(2x-5)\\bigr)=0\\\\&(x-a)(2-x)=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) ger \\(A=0\\) eller \\(B=0\\)</p><p>Lösningarna är \\(x=a\\) och \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Bara en lösning: de två lösningarna sammanfaller</p><p>\\(a=2\\). Då blir ekvationen \\((x-2)(2-x)=0\\) med bara lösningen \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Jämför med ett annat \\(a\\), till exempel \\(a=1\\)</p><p>Då finns två lösningar, \\(x=1\\) och \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet och bryt ut \\(x-a\\)</p><div class=\"facit-matte\">\\[(x-a)\\big((x-3)-(2x-5)\\big)=0\\]</div><div class=\"facit-matte\">\\[(x-a)(2-x)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x-a=0\\) ger \\(x=a\\).</p><p>\\(2-x=0\\) ger \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Bara en lösning: de två lösningarna sammanfaller</p><div class=\"facit-matte\">\\[a=2\\]</div><p>Då blir ekvationen \\((x-2)(2-x)=0\\), med bara lösningen \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Jämför med ett annat \\(a\\), till exempel \\(a=1\\)</p><p>Då finns två lösningar, \\(x=1\\) och \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\).</p></div>",
     "familj": "Nollproduktmetoden i faktoriserad form",
     "formaga": [
       "resonemang",
@@ -61269,7 +61290,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Flytta över allt och bryt ut \\(x-a\\). Vilka två lösningar får du, och när är de samma tal?</p>",
-    "tillagd": "ma2 nollproduktmetoden 2026-12-08"
+    "tillagd": "ma2 nollproduktmetoden 2026-12-08",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1358",

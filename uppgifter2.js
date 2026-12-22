@@ -40108,7 +40108,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "stående våg med fyra bukar",
     "poang": "(2/1/0)",
-    "t": "<p>En 1,6 m lång sträng sätts i svängning med en vibrator med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p><ol type=\"a\"><li>Ange våglängden.</li><li>Med vilken hastighet utbreder sig vågen i strängen?</li><li>Frekvensen ändras så att vågen får fem bukar. Vilken är den nya frekvensen?</li></ol>",
+    "t": "<p>En vibrator får en 1,6 m lång sträng att svänga med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p><ol type=\"a\"><li>Ange våglängden.</li><li>Hur snabbt rör sig vågorna längs strängen?</li><li>Frekvensen ändras så att vågen får fem bukar. Vilken är den nya frekvensen?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje buk är en halv våglängd: \\(L=4\\cdot\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2\\cdot1{,}6}{4}=0{,}80\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 0,80 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje buk är en halv våglängd: \\(L=4\\cdot\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2\\cdot1{,}6}{4}=0{,}80\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=120\\cdot0{,}80=96\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vågens hastighet är 96 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är en multipel av grundtonen: \\(f_n=n\\cdot f_1\\)</p><p>Fyra bukar har frekvensen 120 Hz.</p><div class=\"facit-matte\">\\[f_1=\\frac{120}{4}=30\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Fem bukar</p><div class=\"facit-matte\">\\[f_5=5\\cdot30=150\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya frekvensen är 150 Hz.</p></div></div></div>",
     "id": "2.388",
     "miniräknare": true,
@@ -40146,12 +40146,12 @@ window.BANK2 = [
       "Hz"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En 1,6 m lång sträng sätts i svängning med en vibrator med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p>",
+    "spelIntro": "<p>En vibrator får en 1,6 m lång sträng att svänga med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Ange våglängden.",
-        "t": "<p>En 1,6 m lång sträng sätts i svängning med en vibrator med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p><p>Ange våglängden.</p>",
+        "t": "<p>En vibrator får en 1,6 m lång sträng att svänga med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p><p>Ange våglängden.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje buk är en halv våglängd: \\(L=4\\cdot\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2\\cdot1{,}6}{4}=0{,}80\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 0,80 m.</p></div>",
         "ledtrad": "<p>Hur många halva våglängder ryms på strängen?</p>",
         "niva": "E",
@@ -40160,8 +40160,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "Med vilken hastighet utbreder sig vågen i strängen?",
-        "t": "<p>En 1,6 m lång sträng sätts i svängning med en vibrator med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p>Våglängden är 0,80 m.<p>Med vilken hastighet utbreder sig vågen i strängen?</p>",
+        "fraga": "Hur snabbt rör sig vågorna längs strängen?",
+        "t": "<p>En vibrator får en 1,6 m lång sträng att svänga med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p>Våglängden är 0,80 m.<p>Hur snabbt rör sig vågorna längs strängen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje buk är en halv våglängd: \\(L=4\\cdot\\dfrac{\\lambda}{2}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{2\\cdot1{,}6}{4}=0{,}80\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=120\\cdot0{,}80=96\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vågens hastighet är 96 m/s.</p></div>",
         "ledtrad": "<p>Vilken våglängd har vågen? Hur hör den ihop med hastigheten?</p>",
         "niva": "E",
@@ -40171,7 +40171,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Frekvensen ändras så att vågen får fem bukar. Vilken är den nya frekvensen?",
-        "t": "<p>En 1,6 m lång sträng sätts i svängning med en vibrator med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p>Våghastigheten är 96 m/s.<p>Frekvensen ändras så att vågen får fem bukar. Vilken är den nya frekvensen?</p>",
+        "t": "<p>En vibrator får en 1,6 m lång sträng att svänga med frekvensen 120 Hz. Den stående vågen har fyra bukar.</p>Våghastigheten är 96 m/s.<p>Frekvensen ändras så att vågen får fem bukar. Vilken är den nya frekvensen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är en multipel av grundtonen: \\(f_n=n\\cdot f_1\\)</p><p>Fyra bukar har frekvensen 120 Hz.</p><div class=\"facit-matte\">\\[f_1=\\frac{120}{4}=30\\ \\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Fem bukar</p><div class=\"facit-matte\">\\[f_5=5\\cdot30=150\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya frekvensen är 150 Hz.</p></div>",
         "ledtrad": "<p>Vilken våglängd ger fem bukar? Ändras våghastigheten?</p>",
         "niva": "C",
@@ -40787,7 +40787,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "grundton ur två resonanser",
     "poang": "(0/1/0)",
-    "t": "<p>En 1,60 m lång tråd fäst i båda ändar har två på varandra följande resonansfrekvenser, 780 Hz och 1 040 Hz. Bestäm grundtonens frekvens.</p>",
+    "t": "<p>En 1,60 m lång tråd är fast i båda ändarna. Två resonansfrekvenser är 780 Hz och 1 040 Hz. Det finns ingen resonansfrekvens mellan dem. Vilken frekvens har grundtonen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är en multipel av grundtonen: \\(f_n=n\\cdot f_1\\)</p><p>Två resonanser som följer på varandra skiljer sig därför med grundtonens frekvens.</p><div class=\"facit-matte\">\\[f_1=1\\,040-780=260\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grundtonens frekvens är 260 Hz.</p></div>",
     "id": "2.400",
     "miniräknare": true,

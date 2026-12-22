@@ -90786,7 +90786,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(6x+18\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn i \\(6x\\) och \\(18\\) är 6</p><div class=\"facit-matte\">\\[6x+18=6\\cdot x+6\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[6\\cdot x+6\\cdot3=6(x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 är det största tal som delar både 6 och 18</p><div class=\"facit-matte\">\\[6x+18=6\\cdot x+6\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 6: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[=6(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in</p><div class=\"facit-matte\">\\[6(x+3)=6x+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(x+3)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -90802,7 +90802,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilket är det största tal som både 6 och 18 är delbara med?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1434",
@@ -90816,7 +90817,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(x^2-5x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna innehåller faktorn \\(x\\)</p><div class=\"facit-matte\">\\[x^2-5x=x\\cdot x-5\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x\\cdot x-5\\cdot x=x(x-5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x-5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna har faktorn \\(x\\)</p><div class=\"facit-matte\">\\[x^2-5x=x\\cdot x-5\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[=x(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in</p><div class=\"facit-matte\">\\[x(x-5)=x^2-5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x-5)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -90832,7 +90833,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilken faktor finns i båda termerna?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1435",
@@ -90846,7 +90848,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bryt ut den största gemensamma faktorn ur \\(9a^2+6a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största gemensamma faktorn är \\(3a\\)</p><p>3 är det största tal som delar både 9 och 6, och båda termerna innehåller \\(a\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[9a^2+6a=3a\\cdot3a+3a\\cdot2=3a(3a+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll genom att multiplicera</p><div class=\"facit-matte\">\\[3a(3a+2)=9a^2+6a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a(3a+2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 är det största tal som delar 9 och 6, och båda termerna har \\(a\\)</p><p>Den största gemensamma faktorn är \\(3a\\).</p><div class=\"facit-matte\">\\[9a^2+6a=3a\\cdot3a+3a\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3a\\)</p><div class=\"facit-matte\">\\[=3a(3a+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in</p><div class=\"facit-matte\">\\[3a(3a+2)=9a^2+6a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a(3a+2)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -90862,7 +90864,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Leta efter både det största talet och den variabel som finns i båda termerna.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1436",
@@ -90876,7 +90879,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(x^2-49\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som en skillnad mellan två kvadrater: \\(49=7^2\\)</p><div class=\"facit-matte\">\\[x^2-49=x^2-7^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-7^2=(x+7)(x-7)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+7)(x-7)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna är kvadrater: \\(49=7^2\\)</p><div class=\"facit-matte\">\\[x^2-49=x^2-7^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x\\) och \\(b=7\\)</p><div class=\"facit-matte\">\\[=(x-7)(x+7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med konjugatregeln</p><div class=\"facit-matte\">\\[(x-7)(x+7)=x^2-49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-7)(x+7)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -90892,7 +90895,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilket tal har kvadraten 49?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1437",
@@ -90906,7 +90910,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(25-y^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som en skillnad mellan två kvadrater: \\(25=5^2\\)</p><div class=\"facit-matte\">\\[25-y^2=5^2-y^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[5^2-y^2=(5+y)(5-y)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5+y)(5-y)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna är kvadrater, och talet står först: \\(25=5^2\\)</p><div class=\"facit-matte\">\\[25-y^2=5^2-y^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=5\\) och \\(b=y\\)</p><div class=\"facit-matte\">\\[=(5-y)(5+y)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med konjugatregeln</p><div class=\"facit-matte\">\\[(5-y)(5+y)=25-y^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5-y)(5+y)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -90922,7 +90926,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Här står kvadraten av ett tal först. Vilket tal har kvadraten 25?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1438",
@@ -90936,7 +90941,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(x^2+12x+36\\) med en kvadreringsregel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första och sista termen är kvadrater: \\(x^2\\) och \\(36=6^2\\)</p><p>Mittentermen är \\(2\\cdot x\\cdot6=12x\\).</p></li><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2+2ab+b^2=(a+b)^2\\)</p><div class=\"facit-matte\">\\[x^2+12x+36=(x+6)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+6)^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första och sista termen är kvadrater: \\(x^2\\) och \\(36=6^2\\)</p><p>Mittentermen stämmer: \\(2\\cdot x\\cdot6=12x\\).</p></li><li><p class=\"facit-rubrik\">Första kvadreringsregeln baklänges: \\(a^2+2ab+b^2=(a+b)^2\\) med \\(a=x\\) och \\(b=6\\)</p><div class=\"facit-matte\">\\[x^2+12x+36=(x+6)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+6)^2\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -90951,8 +90956,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Vilket tal har kvadraten 36? Stämmer mittentermen med 2 gånger x gånger det talet?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Vilket tal har kvadraten 36? Stämmer mittentermen med \\(2\\cdot x\\cdot\\) det talet?</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1439",
@@ -90966,7 +90972,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x(x+4)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x+4=0\\]</div></li><li><p class=\"facit-rubrik\">Lös den andra ekvationen</p><div class=\"facit-matte\">\\[x=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet är redan en produkt av \\(x\\) och \\(x+4\\)</p><p>Produkten är noll när någon faktor är noll.</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x=0\\) ger \\(x=0\\).</p><p>\\(x+4=0\\) ger \\(x=-4\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-4\\)</p><div class=\"facit-matte\">\\[-4\\cdot(-4+4)=-4\\cdot0=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=-4\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur",
@@ -90998,7 +91004,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>En produkt är noll när någon av faktorerna är noll.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1440",
@@ -91012,7 +91019,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2+9x=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^2+9x=x(x+9)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x+9=0\\quad\\Rightarrow\\quad x=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=-9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\), som finns i båda termerna</p><div class=\"facit-matte\">\\[x^2+9x=x(x+9)\\]</div><div class=\"facit-matte\">\\[x(x+9)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x=0\\) ger \\(x=0\\).</p><p>\\(x+9=0\\) ger \\(x=-9\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-9\\)</p><div class=\"facit-matte\">\\[(-9)^2+9\\cdot(-9)=81-81=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=-9\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur"
@@ -91042,8 +91049,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Bryt ut x. När blir produkten noll?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Bryt ut \\(x\\). När blir produkten noll?</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1441",
@@ -91057,7 +91065,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2-100=0\\) genom att faktorisera vänsterledet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-100=x^2-10^2=(x+10)(x-10)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x+10=0\\quad\\text{eller}\\quad x-10=0\\quad\\Rightarrow\\quad x=-10\\ \\text{eller}\\ x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-10\\) eller \\(x=10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x\\) och \\(b=10\\)</p><div class=\"facit-matte\">\\[x^2-100=x^2-10^2\\]</div><div class=\"facit-matte\">\\[=(x-10)(x+10)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x-10=0\\) ger \\(x=10\\).</p><p>\\(x+10=0\\) ger \\(x=-10\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=\\pm10\\)</p><div class=\"facit-matte\">\\[(\\pm10)^2-100=100-100=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-10\\) eller \\(x=10\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur"
@@ -91088,7 +91096,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Skriv 100 som en kvadrat och använd konjugatregeln.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1442",
@@ -91102,7 +91111,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket uttryck är \\(x^2-16\\) faktoriserat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-16=x^2-4^2=(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll genom att multiplicera</p><div class=\"facit-matte\">\\[(x-4)(x+4)=x^2+4x-4x-16=x^2-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-4)(x+4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna är kvadrater: \\(16=4^2\\)</p><div class=\"facit-matte\">\\[x^2-16=x^2-4^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[=(x-4)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera ut</p><div class=\"facit-matte\">\\[(x-4)(x+4)\\]</div><div class=\"facit-matte\">\\[=x^2+4x-4x-16\\]</div><div class=\"facit-matte\">\\[=x^2-16\\]</div><p>\\((x-4)^2\\) har en \\(x\\)-term, och \\((x-8)(x+8)\\) ger \\(x^2-64\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-4)(x+4)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur",
@@ -91140,7 +91149,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Skriv 16 som en kvadrat. Vilken regel ger en skillnad mellan två kvadrater?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1443",
@@ -91154,7 +91164,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangel har höjden \\(x\\) och arean \\(x^2+3x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 190\" width=\"370\" height=\"190\" role=\"img\" aria-label=\"En rektangel med höjden x och arean x² + 3x. Längden är okänd.\" style=\"max-width:100%;height:auto\"><title>En rektangel med höjden x och arean x² + 3x. Längden är okänd.</title><rect width=\"370\" height=\"190\" fill=\"#fff\"/><rect x=\"60\" y=\"40\" width=\"250\" height=\"110\" fill=\"#dbe9f4\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><text x=\"185.0\" y=\"101.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Arean är x² + 3x</text><text x=\"46.0\" y=\"101.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"185.0\" y=\"172.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">?</text></svg></span><p>Bestäm ett uttryck för rektangelns längd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=\\text{längd}\\cdot\\text{höjd}\\)</p><p>Arean ska skrivas som \\(x\\) gånger något.</p></li><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^2+3x=x(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Höjden är \\(x\\), så längden är den andra faktorn</p><div class=\"facit-matte\">\\[x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden är \\(x+3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=\\text{längd}\\cdot\\text{höjd}\\)</p><p>Arean ska skrivas som \\(x\\) gånger längden.</p></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\), som finns i båda termerna</p><div class=\"facit-matte\">\\[x^2+3x=x(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Höjden är \\(x\\), så längden är den andra faktorn</p><div class=\"facit-matte\">\\[\\text{längd}=x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden är \\(x+3\\).</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "begrepp",
@@ -91170,8 +91180,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Skriv arean som en produkt där en av faktorerna är x.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Skriv arean som en produkt där den ena faktorn är \\(x\\).</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1444",
@@ -91185,7 +91196,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(102^2-98^2\\) utan räknare med hjälp av konjugatregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[102^2-98^2=(102+98)(102-98)\\]</div></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[200\\cdot4=800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(102^2-98^2=800\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=102\\) och \\(b=98\\)</p><div class=\"facit-matte\">\\[102^2-98^2=(102-98)(102+98)\\]</div></li><li><p class=\"facit-rubrik\">Parenteserna blir \\(4\\) och \\(200\\)</p><div class=\"facit-matte\">\\[=4\\cdot200=800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(102^2-98^2=800\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -91201,7 +91212,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Skriv skillnaden mellan kvadraterna som en produkt. Summan och skillnaden av talen blir jämna tal.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1445",
@@ -91215,7 +91227,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Faktorisera \\(4x^2-20x+25\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första och sista termen är kvadrater: \\(4x^2=(2x)^2\\) och \\(25=5^2\\)</p><p>Mittentermen är \\(2\\cdot2x\\cdot5=20x\\), med minustecken.</p></li><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[4x^2-20x+25=(2x-5)^2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll genom att utveckla</p><div class=\"facit-matte\">\\[(2x-5)^2=4x^2-20x+25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2x-5)^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första och sista termen är kvadrater: \\(4x^2=(2x)^2\\) och \\(25=5^2\\)</p><p>Mittentermen stämmer: \\(2\\cdot2x\\cdot5=20x\\), med minustecken.</p></li><li><p class=\"facit-rubrik\">Andra kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\) med \\(a=2x\\) och \\(b=5\\)</p><div class=\"facit-matte\">\\[4x^2-20x+25=(2x-5)^2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2x-5)^2=4x^2-20x+25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2x-5)^2\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -91231,7 +91243,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilket uttryck har kvadraten \\(4x^2\\)? Kontrollera mittentermen.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1446",
@@ -91245,7 +91258,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Faktorisera \\(5x^2-45\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[5x^2-45=5(x^2-9)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[5(x^2-9)=5(x+3)(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x+3)(x-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 5, som delar både 5 och 45</p><div class=\"facit-matte\">\\[5x^2-45=5(x^2-9)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[5x^2-45=5(x-3)(x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x-3)(x+3)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -91261,7 +91274,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Bryt först ut ett tal. Kan det som står kvar i parentesen faktoriseras?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1447",
@@ -91275,7 +91289,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Faktorisera \\(x^3-10x^2+25x\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x^3-10x^2+25x=x(x^2-10x+25)\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[x^2-10x+25=(x-5)^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[x(x-5)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x-5)^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\), som finns i alla tre termerna</p><div class=\"facit-matte\">\\[x^3-10x^2+25x\\]</div><div class=\"facit-matte\">\\[=x(x^2-10x+25)\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\) med \\(a=x\\) och \\(b=5\\)</p><p>\\(25=5^2\\) och \\(2\\cdot x\\cdot5=10x\\).</p><div class=\"facit-matte\">\\[x^2-10x+25=(x-5)^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[x^3-10x^2+25x=x(x-5)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x-5)^2\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -91290,8 +91304,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Bryt ut x först. Känner du igen uttrycket i parentesen?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Bryt ut \\(x\\) först. Känner du igen uttrycket i parentesen?</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1448",
@@ -91305,7 +91320,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(x^2-6x+9=0\\) genom att faktorisera vänsterledet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><p>\\((x-3)(x-3)=0\\) när \\(x-3=0\\).</p><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen har en dubbelrot</p><p>Båda faktorerna ger samma lösning, \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div><div class=\"facit-matte\">\\[(x-3)^2=0\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är noll bara om det som kvadreras är noll</p><div class=\"facit-matte\">\\[x-3=0\\]</div><div class=\"facit-matte\">\\[x=3\\]</div><p>Båda faktorerna i \\((x-3)(x-3)\\) ger samma lösning. Ekvationen har en dubbelrot.</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=3\\)</p><div class=\"facit-matte\">\\[9-18+9=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur"
@@ -91321,7 +91336,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv vänsterledet som en kvadrat. När blir den noll?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1449",
@@ -91335,7 +91351,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(6x^2=30x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla alla termer i vänsterledet. Dela inte med \\(x\\), då försvinner lösningen \\(x=0\\)</p><div class=\"facit-matte\">\\[6x^2-30x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[6x(x-5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[6x=0\\quad\\text{eller}\\quad x-5=0\\quad\\Rightarrow\\quad x=0\\ \\text{eller}\\ x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet i stället för att dela med \\(x\\)</p><div class=\"facit-matte\">\\[6x^2-30x=0\\]</div><p>Delar du med \\(x\\) försvinner lösningen \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut \\(6x\\): 6 delar 6 och 30, och båda termerna har \\(x\\)</p><div class=\"facit-matte\">\\[6x(x-5)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(6x=0\\) ger \\(x=0\\).</p><p>\\(x-5=0\\) ger \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=5\\)</p><div class=\"facit-matte\">\\[6\\cdot25=150\\]</div><div class=\"facit-matte\">\\[30\\cdot5=150\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=5\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur",
@@ -91367,7 +91383,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Flytta över allt till vänster led så att högerledet blir 0. Bryt sedan ut den gemensamma faktorn.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1450",
@@ -91381,7 +91398,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(9x^2-4=0\\) genom att faktorisera vänsterledet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[9x^2-4=(3x)^2-2^2=(3x+2)(3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[3x+2=0\\quad\\text{eller}\\quad 3x-2=0\\]</div></li><li><p class=\"facit-rubrik\">Lös varje ekvation</p><div class=\"facit-matte\">\\[x=-\\frac23\\quad\\text{eller}\\quad x=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\dfrac23\\) eller \\(x=\\dfrac23\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=3x\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[9x^2-4=(3x)^2-2^2\\]</div><div class=\"facit-matte\">\\[=(3x-2)(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><div class=\"facit-matte\">\\[3x-2=0\\]</div><div class=\"facit-matte\">\\[x=\\frac{2}{3}\\]</div><div class=\"facit-matte\">\\[3x+2=0\\]</div><div class=\"facit-matte\">\\[x=-\\frac{2}{3}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=\\frac{2}{3}\\)</p><div class=\"facit-matte\">\\[9\\cdot\\frac{4}{9}-4=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\dfrac23\\) eller \\(x=\\dfrac23\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur"
@@ -91412,7 +91429,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilket uttryck har kvadraten \\(9x^2\\)? Vilket tal har kvadraten 4?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1451",
@@ -91426,7 +91444,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Polynomet \\(x^2-2x-15\\) har nollställena \\(x=5\\) och \\(x=-3\\). Skriv polynomet som en produkt av två faktorer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisering med nollställen: \\(x^2+px+q=(x-x_1)(x-x_2)\\)</p><p>Här är \\(x_1=5\\) och \\(x_2=-3\\).</p><div class=\"facit-matte\">\\[x^2-2x-15=(x-5)(x-(-3))=(x-5)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll genom att multiplicera</p><div class=\"facit-matte\">\\[(x-5)(x+3)=x^2+3x-5x-15=x^2-2x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-5)(x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisering med nollställen: \\(x^2+px+q=(x-x_1)(x-x_2)\\)</p><p>Här är \\(x_1=5\\) och \\(x_2=-3\\).</p><div class=\"facit-matte\">\\[x^2-2x-15=(x-5)\\big(x-(-3)\\big)\\]</div><div class=\"facit-matte\">\\[=(x-5)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera ut</p><div class=\"facit-matte\">\\[(x-5)(x+3)\\]</div><div class=\"facit-matte\">\\[=x^2+3x-5x-15\\]</div><div class=\"facit-matte\">\\[=x^2-2x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-5)(x+3)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -91441,8 +91459,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Varje nollställe a ger en faktor (x − a). Var noga med tecknet för det negativa nollstället.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Varje nollställe \\(x_1\\) ger en faktor \\(x-x_1\\). Var noga med tecknet för det negativa nollstället.</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1452",
@@ -91456,7 +91475,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\((2x-1)(x+5)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[2x-1=0\\quad\\text{eller}\\quad x+5=0\\]</div></li><li><p class=\"facit-rubrik\">Lös varje ekvation</p><div class=\"facit-matte\">\\[x=\\frac12=0{,}5\\quad\\text{eller}\\quad x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\) eller \\(x=-5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänsterledet är redan en produkt av \\(2x-1\\) och \\(x+5\\)</p><p>Produkten är noll när någon faktor är noll.</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><div class=\"facit-matte\">\\[2x-1=0\\]</div><div class=\"facit-matte\">\\[x=\\frac{1}{2}=0{,}5\\]</div><p>\\(x+5=0\\) ger \\(x=-5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=0{,}5\\)</p><div class=\"facit-matte\">\\[(2\\cdot0{,}5-1)(0{,}5+5)=0\\cdot5{,}5=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\) eller \\(x=-5\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur"
@@ -91487,7 +91506,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Sätt varje faktor lika med noll. Den första faktorn ger inte ett heltal.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1453",
@@ -91501,7 +91521,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\dfrac{88^2-12^2}{100}\\) utan räknare.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[88^2-12^2=(88+12)(88-12)=100\\cdot76\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 100</p><div class=\"facit-matte\">\\[\\frac{100\\cdot76}{100}=76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(76\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=88\\) och \\(b=12\\)</p><div class=\"facit-matte\">\\[88^2-12^2=(88-12)(88+12)\\]</div><div class=\"facit-matte\">\\[=76\\cdot100\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 100</p><div class=\"facit-matte\">\\[\\frac{76\\cdot100}{100}=76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(76\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -91517,7 +91537,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Faktorisera täljaren med konjugatregeln. Vad blir summan av 88 och 12?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1454",
@@ -91531,7 +91552,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vilket av uttrycken är faktoriserat så långt som möjligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett uttryck är fullständigt faktoriserat när ingen faktor kan faktoriseras mer</p><p>Pröva varje faktor med att bryta ut och med konjugat- och kvadreringsreglerna.</p></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><p>\\(x^2-9\\) och \\(x^2-1\\) kan faktoriseras med konjugatregeln, och \\(x^2+2x+1=(x+1)^2\\). I \\(4x(x+5)\\) går ingen faktor att dela upp mer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(x+5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett uttryck är fullständigt faktoriserat när ingen faktor kan delas upp mer</p><p>Pröva varje faktor: går det att bryta ut något, eller passar konjugat- eller kvadreringsreglerna?</p></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) och Första kvadreringsregeln baklänges: \\(a^2+2ab+b^2=(a+b)^2\\)</p><p>\\(x^2-9\\) och \\(x^2-1\\) kan faktoriseras med konjugatregeln, och \\(x^2+2x+1=(x+1)^2\\).</p></li><li><p class=\"facit-rubrik\">I \\(4x(x+5)\\) går ingen faktor att dela upp mer</p><p>\\(x+5\\) har ingen gemensam faktor och är ingen differens av kvadrater.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(x+5)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "begrepp"
@@ -91568,7 +91589,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Kan någon av parenteserna faktoriseras igen?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1455",
@@ -91582,7 +91604,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Faktorisera \\(x^2+7x+12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm nollställena. pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-3{,}5\\pm\\sqrt{12{,}25-12}=-3{,}5\\pm0{,}5\\]</div><p>\\(x_1=-3\\) och \\(x_2=-4\\).</p></li><li><p class=\"facit-rubrik\">Faktorisering med nollställen: \\(x^2+px+q=(x-x_1)(x-x_2)\\)</p><div class=\"facit-matte\">\\[x^2+7x+12=(x+3)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll genom att multiplicera</p><div class=\"facit-matte\">\\[(x+3)(x+4)=x^2+7x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+3)(x+4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm nollställena med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=7\\) och \\(q=12\\):</p><div class=\"facit-matte\">\\[x=-3{,}5\\pm\\sqrt{12{,}25-12}\\]</div><div class=\"facit-matte\">\\[x=-3{,}5\\pm0{,}5\\]</div><p>\\(x_1=-3\\) och \\(x_2=-4\\).</p></li><li><p class=\"facit-rubrik\">Faktorisering med nollställen: \\(x^2+px+q=(x-x_1)(x-x_2)\\)</p><div class=\"facit-matte\">\\[x^2+7x+12=(x+3)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera ut</p><div class=\"facit-matte\">\\[(x+3)(x+4)=x^2+4x+3x+12\\]</div><div class=\"facit-matte\">\\[=x^2+7x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+3)(x+4)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur",
@@ -91598,8 +91620,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Lös ekvationen x² + 7x + 12 = 0 först. Varje nollställe ger en faktor.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Lös först ekvationen \\(x^2+7x+12=0\\). Varje nollställe ger en faktor.</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1456",
@@ -91613,7 +91636,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Faktorisera \\(x^4-16\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv som en skillnad mellan två kvadrater: \\(x^4=(x^2)^2\\) och \\(16=4^2\\)</p><div class=\"facit-matte\">\\[x^4-16=(x^2+4)(x^2-4)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\), en gång till</p><div class=\"facit-matte\">\\[x^2-4=(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2+4\\) kan inte faktoriseras</p><p>\\(x^2+4\\) är en summa av två kvadrater och har inga nollställen.</p><div class=\"facit-matte\">\\[x^4-16=(x^2+4)(x+2)(x-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x^2+4)(x+2)(x-2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x^2\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[x^4-16=(x^2)^2-4^2\\]</div><div class=\"facit-matte\">\\[=(x^2-4)(x^2+4)\\]</div></li><li><p class=\"facit-rubrik\">Samma regel en gång till, med \\(a=x\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2+4\\) kan inte faktoriseras</p><p>\\(x^2+4\\) är alltid positivt och har inga nollställen.</p></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[x^4-16=(x^2+4)(x+2)(x-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x^2+4)(x+2)(x-2)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur"
@@ -91629,7 +91652,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Använd konjugatregeln en gång. Kan någon av faktorerna faktoriseras igen?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1457",
@@ -91643,7 +91667,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\(x^3-6x^2+9x=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[x(x^2-6x+9)=0\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\)</p><div class=\"facit-matte\">\\[x(x-3)^2=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x-3=0\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\), som finns i alla tre termerna</p><div class=\"facit-matte\">\\[x(x^2-6x+9)=0\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadreringsregeln baklänges: \\(a^2-2ab+b^2=(a-b)^2\\) med \\(a=x\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[x(x-3)^2=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x=0\\) ger \\(x=0\\).</p><p>\\(x-3=0\\) ger \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=3\\)</p><div class=\"facit-matte\">\\[27-54+27=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=3\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur",
@@ -91674,8 +91698,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Bryt ut x. Känner du igen uttrycket som står kvar?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Bryt ut \\(x\\). Känner du igen uttrycket som står kvar?</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1458",
@@ -91689,7 +91714,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\((x+1)^2=4(x+1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet. Dela inte med \\(x+1\\), då försvinner en lösning</p><div class=\"facit-matte\">\\[(x+1)^2-4(x+1)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(x+1\\)</p><div class=\"facit-matte\">\\[(x+1)\\bigl((x+1)-4\\bigr)=(x+1)(x-3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x+1=0\\quad\\text{eller}\\quad x-3=0\\quad\\Rightarrow\\quad x=-1\\ \\text{eller}\\ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet i stället för att dela med \\(x+1\\)</p><div class=\"facit-matte\">\\[(x+1)^2-4(x+1)=0\\]</div><p>Delar du med \\(x+1\\) försvinner lösningen \\(x=-1\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(x+1\\)</p><div class=\"facit-matte\">\\[(x+1)\\big((x+1)-4\\big)=0\\]</div><div class=\"facit-matte\">\\[(x+1)(x-3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x+1=0\\) ger \\(x=-1\\).</p><p>\\(x-3=0\\) ger \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=3\\)</p><div class=\"facit-matte\">\\[(3+1)^2=16\\]</div><div class=\"facit-matte\">\\[4\\cdot(3+1)=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=3\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur",
@@ -91720,8 +91745,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Se (x + 1) som en enda faktor. Vad har båda termerna gemensamt?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Se \\((x+1)\\) som en enda faktor. Vad har båda leden gemensamt?</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1459",
@@ -91735,7 +91761,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ur en kvadratisk platta med sidan \\(x\\) cm skärs en kvadrat med sidan 2 cm bort.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"330\" height=\"250\" role=\"img\" aria-label=\"En kvadratisk platta med sidan x. I ena hörnet är en kvadrat med sidan 2 bortskuren.\" style=\"max-width:100%;height:auto\"><title>En kvadratisk platta med sidan x. I ena hörnet är en kvadrat med sidan 2 bortskuren.</title><rect width=\"330\" height=\"250\" fill=\"#fff\"/><rect x=\"70\" y=\"25\" width=\"190\" height=\"190\" fill=\"#dbe9f4\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><rect x=\"200\" y=\"25\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#0b6fa4\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"165.0\" y=\"237.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"56.0\" y=\"125.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"230.0\" y=\"104.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"276.0\" y=\"60.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"140.0\" y=\"140.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">platta</text></svg></span><p>Skriv plattans area som en produkt av två faktorer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[A=x^2-2^2=x^2-4\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[x^2-4=(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Plattan har samma area som en rektangel med sidorna \\(x+2\\) och \\(x-2\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\((x+2)(x-2)\\) cm².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\). Stor kvadrat minus liten kvadrat</p><div class=\"facit-matte\">\\[A=x^2-2^2=x^2-4\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Produkten är arean av en rektangel med sidorna \\(x-2\\) och \\(x+2\\) cm</p><p>Plattan har samma area som en sådan rektangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är \\((x-2)(x+2)\\) cm².</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "modellering",
@@ -91752,7 +91778,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv först arean som stor kvadrat minus liten kvadrat.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1460",
@@ -91766,7 +91793,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen \\(x^3-x^2-4x+4=0\\) genom att faktorisera vänsterledet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gruppera termerna två och två och bryt ut</p><div class=\"facit-matte\">\\[x^2(x-1)-4(x-1)=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(x-1\\)</p><div class=\"facit-matte\">\\[(x-1)(x^2-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[(x-1)(x+2)(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x=1\\quad\\text{eller}\\quad x=-2\\quad\\text{eller}\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=1\\) eller \\(x=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gruppera termerna parvis och bryt ut ur varje par</p><div class=\"facit-matte\">\\[x^3-x^2=x^2(x-1)\\]</div><div class=\"facit-matte\">\\[-4x+4=-4(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Båda paren har faktorn \\(x-1\\)</p><div class=\"facit-matte\">\\[x^2(x-1)-4(x-1)=0\\]</div><div class=\"facit-matte\">\\[(x-1)(x^2-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x\\) och \\(b=2\\)</p><div class=\"facit-matte\">\\[(x-1)(x-2)(x+2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: produkten är noll bara om någon faktor är noll</p><p>\\(x-1=0\\) ger \\(x=1\\).</p><p>\\(x-2=0\\) ger \\(x=2\\).</p><p>\\(x+2=0\\) ger \\(x=-2\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-2\\)</p><div class=\"facit-matte\">\\[-8-4+8+4=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=1\\) eller \\(x=2\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "procedur",
@@ -91801,8 +91828,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Bryt ut x² ur de två första termerna och −4 ur de två sista.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Bryt ut \\(x^2\\) ur de två första termerna och \\(-4\\) ur de två sista.</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1461",
@@ -91816,7 +91844,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Uttrycket \\(x^2+kx-28\\) har faktorn \\(x-7\\). Bestäm \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\(x-7\\) betyder att \\(x=7\\) är ett nollställe</p><div class=\"facit-matte\">\\[7^2+7k-28=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[49+7k-28=0\\quad\\Rightarrow\\quad 7k=-21\\quad\\Rightarrow\\quad k=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med faktorisering</p><div class=\"facit-matte\">\\[x^2-3x-28=(x-7)(x+4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn \\(x-7\\) betyder att \\(x=7\\) är ett nollställe</p><div class=\"facit-matte\">\\[7^2+7k-28=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[49+7k-28=0\\]</div><div class=\"facit-matte\">\\[7k=-21\\]</div><div class=\"facit-matte\">\\[k=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(x^2-3x-28\\) har faktorn \\(x-7\\)</p><div class=\"facit-matte\">\\[(x-7)(x+4)\\]</div><div class=\"facit-matte\">\\[=x^2+4x-7x-28\\]</div><div class=\"facit-matte\">\\[=x^2-3x-28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-3\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "problemlösning",
@@ -91832,8 +91860,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Om x − 7 är en faktor blir uttrycket 0 när x = 7.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Om \\(x-7\\) är en faktor blir uttrycket 0 när \\(x=7\\).</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1462",
@@ -91847,7 +91876,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Faktorisera \\(3x^3-12x^2-15x\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den största gemensamma faktorn: \\(ab+ac=a(b+c)\\)</p><div class=\"facit-matte\">\\[3x^3-12x^2-15x=3x(x^2-4x-5)\\]</div></li><li><p class=\"facit-rubrik\">Nollställen till \\(x^2-4x-5\\). pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+5}=2\\pm3\\]</div><p>\\(x_1=5\\) och \\(x_2=-1\\).</p></li><li><p class=\"facit-rubrik\">Faktorisering med nollställen: \\(x^2+px+q=(x-x_1)(x-x_2)\\)</p><div class=\"facit-matte\">\\[x^2-4x-5=(x-5)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[3x^3-12x^2-15x=3x(x-5)(x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(x-5)(x+1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(3x\\): 3 delar 3, 12 och 15, och alla termer har \\(x\\)</p><div class=\"facit-matte\">\\[3x^3-12x^2-15x\\]</div><div class=\"facit-matte\">\\[=3x(x^2-4x-5)\\]</div></li><li><p class=\"facit-rubrik\">Nollställen till \\(x^2-4x-5\\) med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-4\\) och \\(q=-5\\):</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+5}\\]</div><div class=\"facit-matte\">\\[x=2\\pm3\\]</div><p>\\(x_1=5\\) och \\(x_2=-1\\).</p></li><li><p class=\"facit-rubrik\">Faktorisering med nollställen: \\(x^2+px+q=(x-x_1)(x-x_2)\\)</p><div class=\"facit-matte\">\\[x^2-4x-5=(x-5)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[3x^3-12x^2-15x\\]</div><div class=\"facit-matte\">\\[=3x(x-5)(x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(x-5)(x+1)\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "procedur",
@@ -91864,7 +91893,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Bryt ut den största gemensamma faktorn först. Faktorisera sedan andragradsuttrycket med hjälp av dess nollställen.</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1463",
@@ -91878,7 +91908,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>För vilka heltal \\(n\\) är \\(n^2+2n-8\\) ett primtal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisering med nollställen: \\(x^2+px+q=(x-x_1)(x-x_2)\\). Nollställena är \\(n=-4\\) och \\(n=2\\)</p><div class=\"facit-matte\">\\[n^2+2n-8=(n+4)(n-2)\\]</div></li><li><p class=\"facit-rubrik\">Ett primtal har bara faktorerna 1 och talet självt</p><p>En produkt av två heltal är ett primtal bara om en faktor är \\(1\\) eller \\(-1\\). Primtal är positiva, så båda faktorerna har samma tecken.</p></li><li><p class=\"facit-rubrik\">Pröva de fyra fallen</p><p>\\(n-2=1\\): \\(n=3\\) ger \\(7\\cdot1=7\\), ett primtal.</p><p>\\(n+4=1\\): \\(n=-3\\) ger \\(1\\cdot(-5)=-5\\), inget primtal.</p><p>\\(n-2=-1\\): \\(n=1\\) ger \\(5\\cdot(-1)=-5\\), inget primtal.</p><p>\\(n+4=-1\\): \\(n=-5\\) ger \\((-1)\\cdot(-7)=7\\), ett primtal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=-5\\) eller \\(n=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera: sök två tal med produkten \\(-8\\) och summan 2</p><p>\\(4\\cdot(-2)=-8\\) och \\(4+(-2)=2\\).</p><div class=\"facit-matte\">\\[n^2+2n-8=(n+4)(n-2)\\]</div></li><li><p class=\"facit-rubrik\">Ett primtal är bara delbart med 1 och sig självt</p><p>En produkt av två heltal är ett primtal bara om en faktor är \\(1\\) eller \\(-1\\).</p></li><li><p class=\"facit-rubrik\">Pröva de fyra fallen</p><p>\\(n-2=1\\): \\(n=3\\) ger \\(7\\cdot1=7\\), ett primtal.</p><p>\\(n+4=1\\): \\(n=-3\\) ger \\(1\\cdot(-5)=-5\\), inget primtal.</p><p>\\(n-2=-1\\): \\(n=1\\) ger \\(5\\cdot(-1)=-5\\), inget primtal.</p><p>\\(n+4=-1\\): \\(n=-5\\) ger \\((-1)\\cdot(-7)=7\\), ett primtal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=-5\\) eller \\(n=3\\)</p></div>",
     "familj": "Faktorisera i flera steg",
     "formaga": [
       "problemlösning",
@@ -91910,7 +91940,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Faktorisera uttrycket. När kan en produkt av två heltal vara ett primtal?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1464",
@@ -91924,7 +91955,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Lös ekvationen \\((x^2-4)^2-(x+2)^2=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\), med \\(a=x^2-4\\) och \\(b=x+2\\)</p><div class=\"facit-matte\">\\[\\bigl(x^2-4+x+2\\bigr)\\bigl(x^2-4-x-2\\bigr)=(x^2+x-2)(x^2-x-6)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollställen till \\(x^2+x-2\\). pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+2}=-0{,}5\\pm1{,}5\\]</div><p>\\(x=1\\) eller \\(x=-2\\).</p></li><li><p class=\"facit-rubrik\">Nollställen till \\(x^2-x-6\\)</p><div class=\"facit-matte\">\\[x=0{,}5\\pm\\sqrt{0{,}25+6}=0{,}5\\pm2{,}5\\]</div><p>\\(x=3\\) eller \\(x=-2\\).</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><p>Lösningarna är \\(x=-2\\), \\(x=1\\) och \\(x=3\\). Talet \\(-2\\) är en lösning till båda faktorerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=1\\) eller \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x^2-4\\) och \\(b=x+2\\)</p><div class=\"facit-matte\">\\[\\big((x^2-4)-(x+2)\\big)\\cdot\\]</div><div class=\"facit-matte\">\\[\\big((x^2-4)+(x+2)\\big)=0\\]</div><div class=\"facit-matte\">\\[(x^2-x-6)(x^2+x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollställen till \\(x^2-x-6\\) med pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=0{,}5\\pm\\sqrt{0{,}25+6}\\]</div><div class=\"facit-matte\">\\[x=0{,}5\\pm2{,}5\\]</div><p>\\(x=3\\) eller \\(x=-2\\).</p></li><li><p class=\"facit-rubrik\">Nollställen till \\(x^2+x-2\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=-0{,}5\\pm\\sqrt{0{,}25+2}\\]</div><div class=\"facit-matte\">\\[x=-0{,}5\\pm1{,}5\\]</div><p>\\(x=1\\) eller \\(x=-2\\).</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(-2\\) är en lösning till båda faktorerna</p><p>Lösningarna är \\(x=-2\\), \\(x=1\\) och \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=3\\)</p><div class=\"facit-matte\">\\[(9-4)^2-(3+2)^2=25-25=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\), \\(x=1\\) eller \\(x=3\\)</p></div>",
     "familj": "Faktorisering för ekvationslösning",
     "formaga": [
       "problemlösning",
@@ -91959,8 +91990,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Se uttrycket som a² − b². Vad är a och vad är b?</p>",
-    "tillagd": "ma2 faktorisering 2026-12-10"
+    "ledtrad": "<p>Se uttrycket som \\(a^2-b^2\\). Vad är \\(a\\) och vad är \\(b\\)?</p>",
+    "tillagd": "ma2 faktorisering 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1465",

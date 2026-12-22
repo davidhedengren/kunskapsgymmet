@@ -12069,7 +12069,10 @@ function formatRatt(anv,facit,meta){
     case "temperaturandring": {
       // En ändring på 1 °C är 1 K. Absoluta temperaturer berörs inte.
       if(!["K","°C"].includes(String(meta.enhet||""))) return false;
-      const raw=stadaSvar(hogerled(a)).replace(/\s+/g,"");
+      /* Små ändringar skrivs ofta i grundpotensform: 4,78·10^-4 K och 4,78·10⁻⁴ K. */
+      const raw=stadaSvar(hogerled(a)).replace(/\s+/g,"")
+        .replace(/10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)/,(_,x)=>"10^"+[...x].map(c=>c==="⁻"?"-":"⁰¹²³⁴⁵⁶⁷⁸⁹".indexOf(c)).join(""))
+        .replace(/(\d)[⋅∙·×*x]10\^(?:\(([+-]?\d+)\)|([+-]?\d+))/i,(_,d,x,y)=>d+"e"+(x||y));
       const match=raw.match(/^([+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+)(?:e[+-]?\d+)?)(K|°C|℃)?$/i);
       return !!match && rentNumerisktSvar(match[1],f,{...meta,format:"numeriskt",enhet:null});
     }
@@ -12360,6 +12363,7 @@ function enhetMedOrd(s){
     .replace(/\/\s*(?:timme|timmen|timmar|tim)\b/gi,"/h")
     .replace(/\/\s*(?:sekund|sekunden|sek)\b/gi,"/s")
     .replace(/\/\s*(?:minut|minuten|minuter)\b/gi,"/min")
+    .replace(/\/\s*(?:styck|stycket)\b/gi,"/st")
     .replace(/\/\s*(?:året)\b/gi,"/år")
     .replace(/\/\s*(?:dygnet)\b/gi,"/dygn")
     /* Enheter skrivna med ord eller med fel versal: "5000 pascal", "5000pa", "5 kpa", "20 n".
@@ -12373,6 +12377,46 @@ function utanEnhet(anv,enhet){
              .replace(/²/g,"(?:²|\\^2)").replace(/³/g,"(?:³|\\^3)").replace(/\s+/g,"\\s*")).join("[·⋅* ]?");
   const m=String(anv).match(new RegExp("^(.*?\\S)\\s*"+p+"\\s*$"));
   return m && m[1].trim() ? m[1] : null;
+}
+/* Svarsraden i facit ("Svar: …") som ren text. */
+function facitSvarsrad(t){
+  return [...String(t?.s||"").matchAll(/<strong>\s*Svar:?\s*<\/strong>([\s\S]*?)<\/p>/g)]
+    .map(r=>r[1].replace(/<[^>]+>/g," ").replace(/\\(?:mathrm|text)\s*\{([^{}]*)\}/g," $1 ")
+      .replace(/\{,\}/g,",").replace(/\\[(),;]|&nbsp;|[\u00a0\u2009\u202f]/g," ").replace(/[−–]/g,"-")).join(" ");
+}
+/* Riktning eller minskning skriven med ord i stället för med tecken: "3,6 m/s åt vänster" när facit är −3,6 m/s
+   och "8 % minskning" när facit är −8 %. Svarsraden måste själv skriva samma ord vid samma belopp.
+   Ger svaret med tecken, annars null. */
+function svarMedRiktning(anv,facit,t){
+  const f=Number(String(facit).replace(",","."));
+  if(!Number.isFinite(f) || f===0) return null;
+  const a=String(anv).trim().replace(/[.!]$/,"").replace(/\s+/g," ");
+  const lika=x=>x.toLowerCase().replace(/\btill (?=vänster|höger)/g,"åt ").replace(/\b(neråt|nedåt)\b/g,"nedåt").replace(/\bnerför\b/g,"nedför");
+  const led=lika(facitSvarsrad(t)).split(/[;()]|[.,](?!\d)/).filter(l=>
+    [...l.matchAll(/(^|[^\d,-])(\d[\d ]*(?:,\d+)?)/g)].some(m=>Math.abs(Number(m[2].replace(/ /g,"").replace(",","."))-Math.abs(f))<=0.06*Math.abs(f)));
+  if(!led.length) return null;
+  const r=a.match(/^\+?(\d.*?) ((?:åt|till) (?:vänster|höger)|uppåt|nedåt|neråt|framåt|bakåt|(?:uppför|nedför|nerför) backen|(?:under|över) jämviktsläget)$/i);
+  if(r) return led.some(l=>l.includes(lika(r[2]))) ? (f<0?"-":"")+r[1] : null;
+  if(f>0 || !led.some(l=>/minsk|sjunk|lägre|förlust/.test(l))) return null;
+  const s=a.match(/^(?:en )?(?:minsk(?:ning|ar|at)|sjunk(?:er|it)|förlust)(?: med| på)? (?:ca |cirka )?(\d.*)$/i)
+    || a.match(/^(\d.*?) (?:minskning|lägre|förlust)$/i);
+  return s ? "-"+s[1] : null;
+}
+/* Svaret utan "per …" när svarets enhet saknar nämnare men facits svarsrad skriver ut den,
+   t.ex. "5,45 % per år" mot enheten %. En annan nämnare än facits ger null. */
+function utanPerLed(anv,enhet,t){
+  if(/\/|\bper\b/i.test(String(enhet||""))) return null;
+  const m=String(anv).trim().replace(/[.!]$/,"").match(/^(.*?\d.*?\S)\s*(?:\/|\bper\s)\s*([a-zåäö]+(?: [a-zåäö]+)*)$/i);
+  if(!m) return null;
+  const KORT={h:"timme",tim:"timme",min:"minut",s:"sekund",sek:"sekund",st:"styck"};
+  const led=x=>String(x).toLowerCase().split(/\s+/).filter(Boolean).map(w=>KORT[w]||w);
+  const rad=facitSvarsrad(t);
+  const elev=led(m[2]);
+  for(const r of rad.matchAll(/(?:\/|\bper\s)\s*([a-zåäö]+(?: [a-zåäö]+)*)/gi)){
+    const f=led(r[1]);
+    if(elev.every((w,k)=>w===f[k])) return m[1];
+  }
+  return null;
 }
 /* Alternativen i en flervalsuppgift som {A:"12", B:"12 000", …}, lästa ur uppgiftstexten.
    Bara rader som börjar med en bokstav följd av punkt, kolon eller parentes räknas. */
@@ -12753,6 +12797,11 @@ function delSvarRatt(anv,facit,enhet,tol,t,idx,format){
       || delSvarRattBas(anv,-Math.abs(facit),enhet,tol,t,idx,"numeriskt");
   }
   if(delSvarRattBas(anv,facit,enhet,tol,t,idx,format)) return true;
+  /* "90 kr per timme" när rutans enhet är kr: godtas bara om samma "per timme" står på facits svarsrad. */
+  const utanPer=typeof utanPerLed==="function" && (typeof facit==="number" || numerisktSvar(facit)) ? utanPerLed(anv,enhet,t) : null;
+  if(utanPer!==null && delSvarRattBas(utanPer,facit,enhet,tol,t,idx,format)) return true;
+  const medRiktning=typeof svarMedRiktning==="function" && (typeof facit==="number" || numerisktSvar(facit)) ? svarMedRiktning(anv,facit,t) : null;
+  if(medRiktning!==null && delSvarRattBas(medRiktning,facit,enhet,tol,t,idx,format)) return true;
   /* Avgränsade, fysikaliskt beräknade svar med andra vanliga tabellvärden.
      Samma format, enhet och avrundning krävs; ingen generell tolerans vidgas. */
   if(typeof facit==="number" && Array.isArray(t?.svarTabell?.[idx??0])){

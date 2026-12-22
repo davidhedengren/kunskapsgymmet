@@ -88652,7 +88652,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vinklarna i figuren är sidovinklar. Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\" role=\"img\" aria-label=\"Två sidovinklar vid en rät linje: (2x + 16) grader till höger och (4x − 4) grader till vänster.\" style=\"max-width:100%;height:auto\"><title>Två sidovinklar vid en rät linje: (2x + 16) grader till höger och (4x − 4) grader till vänster.</title><rect width=\"380\" height=\"210\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"350.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"170.0\" x2=\"236.4\" y2=\"27.3\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 234.0 170.0 A 44 44 0 0 0 203.6 128.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"251.5\" y=\"130.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2x + 16)°</text><path d=\"M 200.5 137.7 A 34 34 0 0 0 156.0 170.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"150.0\" y=\"120.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(4x − 4)°</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidovinklar: \\(u+v=180^\\circ\\)</p><div class=\"facit-matte\">\\[(2x+16)+(4x-4)=180\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x+12=180\\\\&6x=168\\\\&x=28\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2\\cdot28+16=72^\\circ,\\quad 4\\cdot28-4=108^\\circ,\\quad 72^\\circ+108^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=28\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidovinklar: \\(u+v=180^\\circ\\)</p><div class=\"facit-matte\">\\[(2x+16)+(4x-4)=180\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[6x+12=180\\]</div><div class=\"facit-matte\">\\[6x=168\\]</div><div class=\"facit-matte\">\\[x=28\\]</div></li><li><p class=\"facit-rubrik\">Pröva: vinklarna blir \\(72^\\circ\\) och \\(108^\\circ\\)</p><div class=\"facit-matte\">\\[2\\cdot28+16=72^\\circ\\]</div><div class=\"facit-matte\">\\[4\\cdot28-4=108^\\circ\\]</div><div class=\"facit-matte\">\\[72^\\circ+108^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=28\\)</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "procedur"
@@ -88668,7 +88668,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Sidovinklar bildar tillsammans en rak vinkel. Ställ upp en ekvation.</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2192",
@@ -88681,7 +88682,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>I en likbent triangel är toppvinkeln dubbelt så stor som en av basvinklarna. Hur stor är en basvinkel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basvinklarna i en likbent triangel är lika stora. Kalla en basvinkel \\(v\\)</p><p>Toppvinkeln är \\(2v\\).</p></li><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v+v+2v=180^\\circ\\\\&4v=180^\\circ\\\\&v=45^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En basvinkel är \\(45^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basvinklarna i en likbent triangel är lika stora. Kalla en basvinkel \\(v\\)</p><p>Toppvinkeln är \\(2v\\).</p></li><li><p class=\"facit-rubrik\">Vinkelsumman: \\(v+v+2v=180^\\circ\\)</p><div class=\"facit-matte\">\\[v+v+2v=180^\\circ\\]</div><div class=\"facit-matte\">\\[4v=180^\\circ\\]</div><div class=\"facit-matte\">\\[v=45^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En basvinkel är \\(45^\\circ\\).</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "procedur",
@@ -88698,8 +88699,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Kalla en basvinkel v. Hur stora är de tre vinklarna uttryckta i v?</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "ledtrad": "<p>Kalla en basvinkel \\(v\\). Hur stora är de tre vinklarna uttryckta i \\(v\\)?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2193",
@@ -88803,7 +88805,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En vinkels supplementvinkel är \\(40^\\circ\\) större än vinkeln. Bestäm vinkeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Supplementvinklar: \\(u+v=180^\\circ\\). Kalla vinkeln \\(v\\)</p><div class=\"facit-matte\">\\[v+(v+40^\\circ)=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2v=140^\\circ\\\\&v=70^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[70^\\circ+110^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är \\(70^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla vinkeln \\(v\\): supplementvinkeln är \\(v+40^\\circ\\)</p><div class=\"facit-matte\">\\[v+(v+40^\\circ)=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(v\\)</p><div class=\"facit-matte\">\\[2v=140^\\circ\\]</div><div class=\"facit-matte\">\\[v=70^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Pröva: supplementvinkeln är \\(110^\\circ\\)</p><div class=\"facit-matte\">\\[70^\\circ+110^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är \\(70^\\circ\\).</p></div>",
     "familj": "Geometriska grundbegrepp",
     "formaga": [
       "procedur"
@@ -88819,8 +88821,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Kalla vinkeln v. Hur skriver du supplementvinkeln med v?</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "ledtrad": "<p>Kalla vinkeln \\(v\\). Hur skriver du supplementvinkeln med \\(v\\)?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2197",
@@ -88833,7 +88836,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vinklarna i en triangel är \\(x\\), \\(2x\\) och \\(3x\\). Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[x+2x+3x=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x=180^\\circ\\\\&x=30^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[30^\\circ+60^\\circ+90^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman: \\(x+2x+3x=180^\\circ\\)</p><div class=\"facit-matte\">\\[x+2x+3x=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[6x=180^\\circ\\]</div><div class=\"facit-matte\">\\[x=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Pröva: vinklarna är \\(30^\\circ\\), \\(60^\\circ\\) och \\(90^\\circ\\)</p><div class=\"facit-matte\">\\[30^\\circ+60^\\circ+90^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\)</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "procedur"
@@ -88850,7 +88853,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Summan av vinklarna är känd. Lägg ihop uttrycken och ställ upp en ekvation.</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2198",
@@ -88945,7 +88949,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en regelbunden månghörning är varje vinkel \\(156^\\circ\\). Hur många hörn har månghörningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en månghörning med \\(n\\) hörn: \\((n-2)\\cdot180^\\circ\\). Alla \\(n\\) vinklar är lika stora</p><div class=\"facit-matte\">\\[(n-2)\\cdot180=156n\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&180n-360=156n\\\\&24n=360\\\\&n=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{13\\cdot180^\\circ}{15}=156^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 15 hörn.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en månghörning med \\(n\\) hörn: \\((n-2)\\cdot180^\\circ\\). Alla \\(n\\) vinklar är lika stora</p><div class=\"facit-matte\">\\[(n-2)\\cdot180=156n\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(n\\)</p><div class=\"facit-matte\">\\[180n-360=156n\\]</div><div class=\"facit-matte\">\\[24n=360\\]</div><div class=\"facit-matte\">\\[n=15\\]</div></li><li><p class=\"facit-rubrik\">Pröva: en 15-hörning har vinkelsumman \\(13\\cdot180^\\circ\\)</p><div class=\"facit-matte\">\\[\\frac{13\\cdot180^\\circ}{15}=156^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 15 hörn.</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "procedur",
@@ -88962,7 +88966,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv vinkelsumman på två sätt: med formeln och som antalet hörn gånger 156°.</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2201",
@@ -89006,7 +89011,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Summan av en vinkels komplementvinkel och supplementvinkel är \\(200^\\circ\\). Bestäm vinkeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementvinklar: \\(u+v=90^\\circ\\) och supplementvinklar: \\(u+v=180^\\circ\\)</p><p>Med vinkeln \\(v\\) är komplementvinkeln \\(90^\\circ-v\\) och supplementvinkeln \\(180^\\circ-v\\).</p></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(90-v)+(180-v)=200\\\\&270-2v=200\\\\&v=35\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[55^\\circ+145^\\circ=200^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är \\(35^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementvinkeln och supplementvinkeln uttryckta med \\(v\\)</p><p>Med vinkeln \\(v\\) är komplementvinkeln \\(90^\\circ-v\\) och supplementvinkeln \\(180^\\circ-v\\).</p></li><li><p class=\"facit-rubrik\">Summan av dem är \\(200^\\circ\\)</p><div class=\"facit-matte\">\\[(90-v)+(180-v)=200\\]</div><div class=\"facit-matte\">\\[270-2v=200\\]</div><div class=\"facit-matte\">\\[v=35\\]</div></li><li><p class=\"facit-rubrik\">Pröva: komplementvinkeln \\(55^\\circ\\) och supplementvinkeln \\(145^\\circ\\)</p><div class=\"facit-matte\">\\[55^\\circ+145^\\circ=200^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är \\(35^\\circ\\).</p></div>",
     "familj": "Geometriska grundbegrepp",
     "formaga": [
       "procedur",
@@ -89023,8 +89028,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Kalla vinkeln v och skriv både komplementvinkeln och supplementvinkeln med v.</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "ledtrad": "<p>Kalla vinkeln \\(v\\) och skriv både komplementvinkeln och supplementvinkeln med \\(v\\).</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2203",
@@ -89037,7 +89043,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Vinklarna i en fyrhörning förhåller sig som \\(2:3:4:6\\). Bestäm den största vinkeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en fyrhörning: \\((4-2)\\cdot180^\\circ=360^\\circ\\)</p><p>Kalla vinklarna \\(2k\\), \\(3k\\), \\(4k\\) och \\(6k\\).</p></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2k+3k+4k+6k=360^\\circ\\\\&15k=360^\\circ\\\\&k=24^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den största vinkeln</p><div class=\"facit-matte\">\\[6k=6\\cdot24^\\circ=144^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(144^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en fyrhörning: \\((4-2)\\cdot180^\\circ=360^\\circ\\)</p><p>Kalla vinklarna \\(2k\\), \\(3k\\), \\(4k\\) och \\(6k\\).</p></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[2k+3k+4k+6k=360^\\circ\\]</div><div class=\"facit-matte\">\\[15k=360^\\circ\\]</div><div class=\"facit-matte\">\\[k=24^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den största vinkeln är \\(6k\\)</p><div class=\"facit-matte\">\\[6k=6\\cdot24^\\circ=144^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(144^\\circ\\).</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "procedur",
@@ -89054,8 +89060,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Kalla vinklarna 2k, 3k, 4k och 6k. Vad är vinkelsumman i en fyrhörning?</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "ledtrad": "<p>Kalla vinklarna \\(2k\\), \\(3k\\), \\(4k\\) och \\(6k\\). Vad är vinkelsumman i en fyrhörning?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2204",
@@ -89099,7 +89106,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vinklarna i triangeln \\(ABC\\) är \\((2x+8)^\\circ\\), \\((3x-4)^\\circ\\) och \\((5x-4)^\\circ\\). Bestäm den största vinkeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" role=\"img\" aria-label=\"Triangeln ABC med vinklarna (2x + 8) grader vid A, (3x − 4) grader vid B och (5x − 4) grader vid C.\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med vinklarna (2x + 8) grader vid A, (3x − 4) grader vid B och (5x − 4) grader vid C.</title><rect width=\"380\" height=\"230\" fill=\"#fff\"/><polygon points=\"50.0,205.0 330.0,205.0 204.7,55.6\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 84.0 205.0 A 34 34 0 0 0 74.5 181.4\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"128.0\" y=\"184.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2x + 8)°</text><path d=\"M 308.1 179.0 A 34 34 0 0 0 296.0 205.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"252.9\" y=\"182.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(3x − 4)°</text><path d=\"M 186.0 73.7 A 26 26 0 0 0 221.4 75.6\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"201.7\" y=\"116.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(5x − 4)°</text><text x=\"40.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"340.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"204.7\" y=\"45.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[(2x+8)+(3x-4)+(5x-4)=180\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10x=180\\\\&x=18\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm vinklarna</p><div class=\"facit-matte\">\\[2\\cdot18+8=44^\\circ,\\quad 3\\cdot18-4=50^\\circ,\\quad 5\\cdot18-4=86^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[44^\\circ+50^\\circ+86^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(86^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[(2x+8)+(3x-4)\\]</div><div class=\"facit-matte\">\\[{}+(5x-4)=180\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[10x=180\\]</div><div class=\"facit-matte\">\\[x=18\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=18\\) i uttrycken</p><div class=\"facit-matte\">\\[2\\cdot18+8=44^\\circ\\]</div><div class=\"facit-matte\">\\[3\\cdot18-4=50^\\circ\\]</div><div class=\"facit-matte\">\\[5\\cdot18-4=86^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Pröva vinkelsumman</p><div class=\"facit-matte\">\\[44^\\circ+50^\\circ+86^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(86^\\circ\\).</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "procedur"
@@ -89115,8 +89122,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Ställ upp vinkelsumman som en ekvation. Glöm inte att sätta in x för att få vinklarna.</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "ledtrad": "<p>Ställ upp vinkelsumman som en ekvation. Glöm inte att sätta in \\(x\\) för att få vinklarna.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2206",
@@ -89129,7 +89137,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två vinklar i en parallellogram skiljer sig med \\(46^\\circ\\). Bestäm den största vinkeln i parallellogrammen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en parallellogram är två intilliggande vinklar supplementvinklar, \\(u+v=180^\\circ\\), och motstående vinklar är lika stora</p><p>Två vinklar som skiljer sig måste vara intilliggande. Kalla den minsta \\(v\\).</p></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&v+(v+46^\\circ)=180^\\circ\\\\&2v=134^\\circ\\\\&v=67^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den största vinkeln</p><div class=\"facit-matte\">\\[67^\\circ+46^\\circ=113^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(113^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en parallellogram är två intilliggande vinklar supplementvinklar, \\(u+v=180^\\circ\\), och motstående vinklar är lika stora</p><p>Två vinklar som skiljer sig måste vara intilliggande. Kalla den minsta \\(v\\).</p></li><li><p class=\"facit-rubrik\">Vinklarna \\(v\\) och \\(v+46^\\circ\\) har summan \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[v+(v+46^\\circ)=180^\\circ\\]</div><div class=\"facit-matte\">\\[2v=134^\\circ\\]</div><div class=\"facit-matte\">\\[v=67^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den största vinkeln: \\(v+46^\\circ\\)</p><div class=\"facit-matte\">\\[67^\\circ+46^\\circ=113^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(113^\\circ\\).</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "resonemang",
@@ -89147,7 +89155,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Vilka vinklar i en parallellogram är lika stora, och vilka har summan 180°?</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2207",
@@ -89160,7 +89169,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vinkelsumman i en månghörning är \\(3240^\\circ\\). Hur många hörn har den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en månghörning med \\(n\\) hörn: \\((n-2)\\cdot180^\\circ\\)</p><div class=\"facit-matte\">\\[(n-2)\\cdot180^\\circ=3240^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&n-2=\\frac{3240}{180}=18\\\\&n=20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 20 hörn.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en månghörning med \\(n\\) hörn: \\((n-2)\\cdot180^\\circ\\)</p><div class=\"facit-matte\">\\[(n-2)\\cdot180^\\circ=3240^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(n\\)</p><div class=\"facit-matte\">\\[n-2=\\frac{3240}{180}=18\\]</div><div class=\"facit-matte\">\\[n=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 20 hörn.</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "procedur"
@@ -89175,8 +89184,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Använd formeln för vinkelsumman och lös ut n.</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "ledtrad": "<p>Använd formeln för vinkelsumman och lös ut \\(n\\).</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2208",
@@ -89189,7 +89199,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I triangeln \\(ABC\\) är \\(AB=AC\\). Punkten \\(D\\) ligger på \\(AC\\) så att \\(AD=BD=BC\\). Bestäm vinkeln \\(A\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 245\" width=\"380\" height=\"245\" role=\"img\" aria-label=\"Den likbenta triangeln ABC med AB = AC. Punkten D ligger på AC och sträckorna AD, BD och BC är lika långa.\" style=\"max-width:100%;height:auto\"><title>Den likbenta triangeln ABC med AB = AC. Punkten D ligger på AC och sträckorna AD, BD och BC är lika långa.</title><rect width=\"380\" height=\"245\" fill=\"#fff\"/><polygon points=\"190.0,28.0 128.2,218.2 251.8,218.2\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"128.2\" y1=\"218.2\" x2=\"228.2\" y2=\"145.6\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"202.4\" y1=\"88.9\" x2=\"215.8\" y2=\"84.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"182.3\" y1=\"187.5\" x2=\"174.1\" y2=\"176.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"190.0\" y1=\"225.2\" x2=\"190.0\" y2=\"211.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"153.2\" y1=\"118.6\" x2=\"166.5\" y2=\"122.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"151.7\" y1=\"123.3\" x2=\"165.0\" y2=\"127.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"190.0\" y=\"20.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"116.2\" y=\"228.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"263.8\" y=\"228.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"242.2\" y=\"147.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla vinkeln \\(A\\) för \\(v\\). Triangeln \\(ABD\\) är likbent eftersom \\(AD=BD\\). Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\angle ABD=v\\\\&\\angle ADB=180^\\circ-2v\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sidovinklar: \\(u+v=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\angle BDC=180^\\circ-(180^\\circ-2v)=2v\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(BCD\\) är likbent eftersom \\(BD=BC\\)</p><div class=\"facit-matte\">\\[\\angle C=\\angle BDC=2v\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(ABC\\) är likbent eftersom \\(AB=AC\\)</p><div class=\"facit-matte\">\\[\\angle B=\\angle C=2v\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i triangeln ABC</p><div class=\"facit-matte\">\\[\\begin{aligned}&v+2v+2v=180^\\circ\\\\&v=36^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln \\(A\\) är \\(36^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla vinkeln \\(A\\) för \\(v\\). Triangeln \\(ABD\\) är likbent eftersom \\(AD=BD\\)</p><div class=\"facit-matte\">\\[\\angle ABD=v\\]</div><div class=\"facit-matte\">\\[\\angle ADB=180^\\circ-2v\\]</div></li><li><p class=\"facit-rubrik\">Sidovinklar vid \\(D\\)</p><div class=\"facit-matte\">\\[\\angle BDC=180^\\circ-(180^\\circ-2v)\\]</div><div class=\"facit-matte\">\\[\\angle BDC=2v\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(BCD\\) är likbent eftersom \\(BD=BC\\)</p><div class=\"facit-matte\">\\[\\angle C=\\angle BDC=2v\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(ABC\\) är likbent eftersom \\(AB=AC\\)</p><div class=\"facit-matte\">\\[\\angle B=\\angle C=2v\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i triangeln \\(ABC\\)</p><div class=\"facit-matte\">\\[v+2v+2v=180^\\circ\\]</div><div class=\"facit-matte\">\\[5v=180^\\circ\\]</div><div class=\"facit-matte\">\\[v=36^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln \\(A\\) är \\(36^\\circ\\).</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "problemlösning",
@@ -89206,8 +89216,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Kalla vinkeln A för v. Använd de likbenta trianglarna en i taget och uttryck vinklarna med v.</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "ledtrad": "<p>Kalla vinkeln \\(A\\) för \\(v\\). Använd de likbenta trianglarna en i taget och uttryck vinklarna med \\(v\\).</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2209",
@@ -89220,7 +89231,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I triangeln \\(ABC\\) skär bisektriserna (streckade) till vinklarna \\(B\\) och \\(C\\) varandra i punkten \\(I\\). Vinkeln \\(BIC\\) är \\(130^\\circ\\). Bestäm vinkeln \\(A\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Triangeln ABC där de streckade bisektriserna från B och C möts i I. Vinkeln BIC är 130 grader.\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC där de streckade bisektriserna från B och C möts i I. Vinkeln BIC är 130 grader.</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><polygon points=\"146.4,51.7 55.0,210.0 335.0,210.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"55.0\" y1=\"210.0\" x2=\"163.3\" y2=\"147.5\" stroke=\"#0b6fa4\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"335.0\" y1=\"210.0\" x2=\"163.3\" y2=\"147.5\" stroke=\"#0b6fa4\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><path d=\"M 95.0 210.0 A 40 40 0 0 0 89.6 190.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 94.8 187.0 A 46 46 0 0 0 78.0 170.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 298.2 179.1 A 48 48 0 0 0 289.9 193.6\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 284.3 191.5 A 54 54 0 0 0 281.0 210.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 142.5 159.5 A 24 24 0 0 0 185.8 155.7\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"166.8\" y=\"192.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">130°</text><text x=\"146.4\" y=\"41.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"45.0\" y=\"226.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"345.0\" y=\"226.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"163.3\" y=\"135.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">I</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla vinklarna \\(B=2b\\) och \\(C=2c\\). Bisektriserna delar dem i \\(b\\) och \\(c\\). Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\) för triangeln \\(BIC\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&b+c+130^\\circ=180^\\circ\\\\&b+c=50^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vinklarna \\(B\\) och \\(C\\) tillsammans</p><div class=\"facit-matte\">\\[2b+2c=100^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i triangeln ABC</p><div class=\"facit-matte\">\\[A=180^\\circ-100^\\circ=80^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln \\(A\\) är \\(80^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla \\(B=2b\\) och \\(C=2c\\). Vinkelsumman i triangeln \\(BIC\\)</p><div class=\"facit-matte\">\\[b+c+130^\\circ=180^\\circ\\]</div><div class=\"facit-matte\">\\[b+c=50^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinklarna \\(B\\) och \\(C\\) tillsammans</p><div class=\"facit-matte\">\\[2b+2c=100^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i triangeln \\(ABC\\)</p><div class=\"facit-matte\">\\[A=180^\\circ-100^\\circ=80^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln \\(A\\) är \\(80^\\circ\\).</p></div>",
     "familj": "Vinkelregler och cirklar",
     "formaga": [
       "problemlösning",
@@ -89237,8 +89248,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Använd vinkelsumman i triangeln BIC först. Hur hänger de halva vinklarna ihop med B och C?</p>",
-    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+    "ledtrad": "<p>Använd vinkelsumman i triangeln \\(BIC\\) först. Hur hänger de halva vinklarna ihop med \\(B\\) och \\(C\\)?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1369",

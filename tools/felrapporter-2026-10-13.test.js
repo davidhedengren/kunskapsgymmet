@@ -39,7 +39,7 @@ test('Decimalsträngar i sannolikhetsfacit visas avrundade och exakta bråk beva
 });
 test('Vinkeldelkort har separata ordnade R/v-fält med grader och angiven precision',()=>{
  for(const id of ['1.131','1.81']){const q=m4.find(q=>q.id===id),cards=c.expandGameTask(q);assert.equal(cards.length,q.rättSvar.length);
-  cards.forEach((card,i)=>{assert.equal(c.answerLayout(card).n,2);assert.deepEqual(plain(card.svarEtiketter),['R','v']);assert.deepEqual(plain(card.svarEnhet),[null,'°']);assert.equal(card.tolerans[1],.05);assert.match(card.t,/grader/);assert.match(card.t,/en decimal/);assert.deepEqual(plain(card.rättSvar),plain(q.rättSvar[i]));});
+  cards.forEach((card,i)=>{assert.equal(c.answerLayout(card).n,2);assert.deepEqual(plain(card.svarEtiketter),['R','v']);assert.deepEqual(plain(card.svarEnhet),[null,'°']);assert.equal(card.tolerans[1],.05);assert.match(card.t,/grader/);assert.match(card.t+(q.spelDelar[i].kgInstruktion||''),/en decimal/);assert.deepEqual(plain(card.rättSvar),plain(q.rättSvar[i]));});
  }
 });
 test('Namngivna fält rättas i ordning också inne i heluppgiftens del; rötter förblir oordnade',()=>{

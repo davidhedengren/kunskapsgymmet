@@ -243366,7 +243366,7 @@ window.BANK = [
     "niva": "C",
     "typ": "bil uppför en backe",
     "poang": "(0/1/0)",
-    "t": "<p>En bil med massan 1 300 kg kör uppför en backe som lutar 5,0° med den konstanta farten 20 m/s. Motståndskrafterna är tillsammans 500 N. Hur stor effekt utvecklar motorn?</p>",
+    "t": "<p>En bil som väger 1 300 kg kör uppför en backe med jämn fart, 20 m/s. Backen lutar 5,0° och motståndskrafterna är totalt 500 N. Hur stor effekt utvecklar motorn?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Drivkraften: \\(F=mg\\sin\\alpha+F_m\\)</p><div class=\"facit-matte\">\\[F=1\\,300\\cdot9{,}82\\cdot\\sin5{,}0^\\circ+500\\approx1\\,613\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Effekt vid konstant fart: \\(P=Fv\\)</p><div class=\"facit-matte\">\\[P=1\\,613\\cdot20\\approx3{,}23\\cdot10^{4}\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 300 W, alltså 32 kW.</p></div>",
     "familj": "Effekt och fart (P = F·v)",
     "familjNyckel": "effekt__effekt_och_fart_p_fv",

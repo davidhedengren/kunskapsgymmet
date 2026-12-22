@@ -44080,7 +44080,7 @@ window.BANK2 = [
     "omr": "spolar",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>En lång solenoid är 0,30 m lång, har 600 varv och leder strömmen 2,5 A.</p><p>Bestäm magnetfältet inuti spolen i mT.</p>",
+    "t": "<p>En lång, smal solenoid är 0,30 m lång och har 600 varv. Strömmen genom spolen är 2,5 A.</p><p>Hur stor är den magnetiska flödestätheten mitt i spolen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot600\\cdot2{,}5}{0{,}30}\\approx6{,}3\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnetfältet inuti spolen är 6,3 mT.</p></div>",
     "familj": "Magnetfält i en spole",
     "formaga": [
@@ -46958,7 +46958,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "elektromagnet: permeabilitet och lindning",
     "poang": "(2/2/0)",
-    "t": "<p>Jasmine lindar 30 varv tätt i ett lager koppartråd med diametern 1,0 mm runt en 75 mm lång järnspik, så att spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><ol type=\"a\"><li>Hur stor flödestäthet bör hon mäta mitt i spolen om spiken tas bort?</li><li>Hur stor relativ permeabilitet har spiken?</li><li>Hon drar isär de 30 varven så att de täcker hela spiken. Hur stor blir flödestätheten nu?</li><li>Hon lindar i stället tråden tätt i ett lager längs hela spiken. Strömmen är fortfarande 2,8 A. Hur stor blir flödestätheten?</li></ol>",
+    "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><ol type=\"a\"><li>Hur stor flödestäthet bör hon mäta mitt i spolen om spiken tas bort?</li><li>Hur stor relativ permeabilitet har spiken?</li><li>Hon drar isär de 30 varven så att de täcker hela spiken. Hur stor blir flödestätheten nu?</li><li>Hon lindar i stället tråden tätt i ett lager längs hela spiken. Strömmen är fortfarande 2,8 A. Hur stor blir flödestätheten?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}5\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten är 3,5·10⁻³ T.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utan spik: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}52\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Den relativa permeabiliteten anger hur många gånger starkare fältet blir</p><div class=\"facit-matte\">\\[\\mu_r=\\frac{28\\cdot10^{-3}}{3{,}52\\cdot10^{-3}}\\approx8{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spikens relativa permeabilitet är 8,0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet är omvänt proportionellt mot spolens längd: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Antalet varv, strömmen och spiken är desamma. Längden ökar från 30 mm till 75 mm.</p><div class=\"facit-matte\">\\[B=28\\cdot\\frac{30}{75}\\approx11\\ \\mathrm{mT}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,011 T.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet varv per meter är detsamma som från början</p><p>Tråden är 1,0 mm tjock, så 75 varv får plats på 75 mm. I början låg 30 varv på 30 mm.</p></li><li><p class=\"facit-rubrik\">Fältet i en lång spole med järnkärna: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Kvoten \\(\\dfrac{N}{l}\\), strömmen och spiken är desamma. Fältet är då lika starkt som i den första mätningen med spik, 28 mT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,028 T.</p></div></div></div>",
     "id": "3.387",
     "miniräknare": true,
@@ -47002,12 +47002,12 @@ window.BANK2 = [
       "T"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Jasmine lindar 30 varv tätt i ett lager koppartråd med diametern 1,0 mm runt en 75 mm lång järnspik, så att spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p>",
+    "spelIntro": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur stor flödestäthet bör hon mäta mitt i spolen om spiken tas bort?",
-        "t": "<p>Jasmine lindar 30 varv tätt i ett lager koppartråd med diametern 1,0 mm runt en 75 mm lång järnspik, så att spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hur stor flödestäthet bör hon mäta mitt i spolen om spiken tas bort?</p>",
+        "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hur stor flödestäthet bör hon mäta mitt i spolen om spiken tas bort?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet i en lång spole: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}5\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten är 3,5·10⁻³ T.</p></div>",
         "ledtrad": "<p>Vilka storheter bestämmer fältet i en lång spole utan järnkärna?</p>",
         "niva": "E",
@@ -47017,7 +47017,7 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Hur stor relativ permeabilitet har spiken?",
-        "t": "<p>Jasmine lindar 30 varv tätt i ett lager koppartråd med diametern 1,0 mm runt en 75 mm lång järnspik, så att spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hur stor relativ permeabilitet har spiken?</p>",
+        "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hur stor relativ permeabilitet har spiken?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet utan spik: \\(B=\\dfrac{\\mu_0NI}{l}\\)</p><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot30\\cdot2{,}8}{0{,}030}\\approx3{,}52\\cdot10^{-3}\\ \\mathrm{T}\\]</div></li><li><p class=\"facit-rubrik\">Den relativa permeabiliteten anger hur många gånger starkare fältet blir</p><div class=\"facit-matte\">\\[\\mu_r=\\frac{28\\cdot10^{-3}}{3{,}52\\cdot10^{-3}}\\approx8{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spikens relativa permeabilitet är 8,0.</p></div>",
         "ledtrad": "<p>Hur stort är fältet utan spik? Hur många gånger starkare är det med spik?</p>",
         "niva": "E",
@@ -47027,7 +47027,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Hon drar isär de 30 varven så att de täcker hela spiken. Hur stor blir flödestätheten nu?",
-        "t": "<p>Jasmine lindar 30 varv tätt i ett lager koppartråd med diametern 1,0 mm runt en 75 mm lång järnspik, så att spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hon drar isär de 30 varven så att de täcker hela spiken. Hur stor blir flödestätheten nu?</p>",
+        "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hon drar isär de 30 varven så att de täcker hela spiken. Hur stor blir flödestätheten nu?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet är omvänt proportionellt mot spolens längd: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Antalet varv, strömmen och spiken är desamma. Längden ökar från 30 mm till 75 mm.</p><div class=\"facit-matte\">\\[B=28\\cdot\\frac{30}{75}\\approx11\\ \\mathrm{mT}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,011 T.</p></div>",
         "ledtrad": "<p>Hur ändras fältet när samma antal varv fördelas på en längre sträcka?</p>",
         "niva": "C",
@@ -47037,7 +47037,7 @@ window.BANK2 = [
       {
         "etikett": "d",
         "fraga": "Hon lindar i stället tråden tätt i ett lager längs hela spiken. Strömmen är fortfarande 2,8 A. Hur stor blir flödestätheten?",
-        "t": "<p>Jasmine lindar 30 varv tätt i ett lager koppartråd med diametern 1,0 mm runt en 75 mm lång järnspik, så att spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hon lindar i stället tråden tätt i ett lager längs hela spiken. Strömmen är fortfarande 2,8 A. Hur stor blir flödestätheten?</p>",
+        "t": "<p>Jasmine lindar en koppartråd 30 varv runt en 75 mm lång järnspik. Tråden har diametern 1,0 mm. Varven ligger tätt i ett enda lager, så spolen blir 30 mm lång. Strömmen är 2,8 A. Med spiken i spolen mäter hon flödestätheten 28 mT.</p><p>Hon lindar i stället tråden tätt i ett lager längs hela spiken. Strömmen är fortfarande 2,8 A. Hur stor blir flödestätheten?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet varv per meter är detsamma som från början</p><p>Tråden är 1,0 mm tjock, så 75 varv får plats på 75 mm. I början låg 30 varv på 30 mm.</p></li><li><p class=\"facit-rubrik\">Fältet i en lång spole med järnkärna: \\(B=\\mu_r\\cdot\\dfrac{\\mu_0NI}{l}\\)</p><p>Kvoten \\(\\dfrac{N}{l}\\), strömmen och spiken är desamma. Fältet är då lika starkt som i den första mätningen med spik, 28 mT.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödestätheten blir 0,028 T.</p></div>",
         "ledtrad": "<p>Hur många varv får plats längs hela spiken? Hur många varv per meter blir det jämfört med från början?</p>",
         "niva": "C",

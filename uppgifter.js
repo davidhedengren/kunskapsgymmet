@@ -68452,7 +68452,7 @@ window.BANK = [
     "id": "6.303",
     "kap": 6,
     "omr": "vatsketryck",
-    "t": "<p>Det totala trycket vid botten av en vätskepelare är 125 kPa och vid ytan 101 kPa.</p><p>Bestäm tryckökningen från ytan till botten.</p>",
+    "t": "<p>Trycket är 101 kPa vid vätskans yta och 125 kPa vid botten.</p><p>Hur mycket ökar trycket från ytan till botten?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\Delta p\\), lös ut \\(\\Delta p\\)</p><div class=\"facit-matte\">\\[\\Delta p=p-p_0=125-101=24\\ \\mathrm{kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24\\,\\mathrm{kPa}\\).</p></div>",
     "niva": "E",
     "traningsniva": 1,

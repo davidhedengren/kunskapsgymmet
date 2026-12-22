@@ -12187,6 +12187,13 @@ function formatRatt(anv,facit,meta){
       /* I facits mängd är kommat alltid en avgränsare, aldrig ett decimalkomma. */
       return rotListaRatt(utanGrad(mangdSvar),utanGrad(f).replace(/^\s*\{|\}\s*$/g,"").replace(/,\s*/g,", "),tol)===true;
     }
+    case "intervall_monotoni": {
+      /* Var en funktion växer eller avtar: ändpunkterna får vara med eller inte, x≤-2 och x<-2 är båda rätt. */
+      const utanLikhet=x=>String(x).replace(/[≤⩽]|<=|=</g,"<").replace(/[≥⩾]|>=|=>/g,">")
+        .replace(/\\leq?(?:slant)?(?![a-z])/g,"<").replace(/\\geq?(?:slant)?(?![a-z])/g,">")
+        .replace(/\[/g,"(").replace(/\]/g,")");
+      return formatRatt(utanLikhet(a),utanLikhet(f),{...meta,format:"intervall"});
+    }
     case "intervall": case "intervall_tal": {
       const ia=intervallAv(a), ifa=intervallAv(f);
       if(ifa) return ia!==null && sammaIntervall(ia,ifa,tol);

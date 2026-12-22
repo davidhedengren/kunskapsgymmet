@@ -29466,7 +29466,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "talet som fyller ut kvadraten",
     "t": "<p>Vilket tal ska stå i rutan för att likheten ska gälla? \\[x^2+8x+\\square=(x+4)^2\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+4)^2=x^2+8x+4^2=x^2+8x+16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x+4)^2=x^2+2\\cdot4\\cdot x+4^2\\]</div><div class=\"facit-matte\">\\[=x^2+8x+16\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(x^2+8x+\\square\\)</p><p>Rutan ska vara \\(4^2=16\\), halva \\(x\\)-koefficienten i kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "begrepp"
@@ -29481,7 +29481,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 16,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1001",
@@ -29494,7 +29495,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "saknat hörn i en areafigur",
     "t": "<p>Figuren visar \\(x^2+6x\\) som en kvadrat \\(x^2\\) och två rektanglar \\(3x\\). Ett hörn saknas för att figuren ska bli en hel kvadrat med sidan \\(x+3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"330\" height=\"320\" viewBox=\"0 0 330 320\" role=\"img\" aria-label=\"En kvadrat x² och två rektanglar 3x. Hörnet nere till höger, 3 gånger 3, saknas och är streckat.\"><title>En kvadrat x² och två rektanglar 3x. Hörnet nere till höger, 3 gånger 3, saknas och är streckat.</title><rect x=\"1\" y=\"1\" width=\"328\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"50\" width=\"160\" height=\"160\" fill=\"#d9ecf2\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">x²</text><text x=\"150.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">x</text><rect x=\"230\" y=\"50\" width=\"70\" height=\"160\" fill=\"#fbe3d6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"265.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">3x</text><text x=\"265.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">3</text><text x=\"56.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">x</text><rect x=\"70\" y=\"210\" width=\"160\" height=\"70\" fill=\"#fbe3d6\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"251.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">3x</text><rect x=\"230\" y=\"210\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><text x=\"265.0\" y=\"251.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\">?</text><text x=\"56.0\" y=\"251.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">3</text></svg></span><p>Hur stor area har hörnet som saknas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hörnet som saknas är en kvadrat med sidan 3</p><p>Då blir \\(x^2+6x+9=(x+3)^2\\).</p><div class=\"facit-matte\">\\[3\\cdot3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektanglarna har sidorna \\(x\\) och 3</p><p>Hörnet som saknas har därför sidan 3 åt båda hållen.</p></li><li><p class=\"facit-rubrik\">Hörnet är en kvadrat med arean \\(3\\cdot3=9\\)</p><p>Med hörnet blir figuren en hel kvadrat:</p><div class=\"facit-matte\">\\[x^2+6x+9=(x+3)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "begrepp"
@@ -29509,7 +29510,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 9,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1002",
@@ -29522,7 +29524,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "tal som läggs till för jämn kvadrat",
     "t": "<p>Vilket tal måste du lägga till \\(x^2-10x\\) för att få en jämn kvadrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg till halva x-koefficienten i kvadrat</p><div class=\"facit-matte\">\\[\\left(\\frac{-10}{2}\\right)^2=25\\quad\\Rightarrow\\quad x^2-10x+25=(x-5)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-5\\)</p><div class=\"facit-matte\">\\[\\frac{-10}{2}=-5\\]</div></li><li><p class=\"facit-rubrik\">Lägg till \\((-5)^2=25\\): \\((x-5)^2=x^2-10x+25\\)</p><div class=\"facit-matte\">\\[x^2-10x+25=(x-5)^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "begrepp"
@@ -29537,7 +29539,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 25,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1003",
@@ -29550,7 +29553,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadratkomplettera med liten koefficient",
     "t": "<p>Skriv \\(x^2+2x+5\\) som en jämn kvadrat plus ett tal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx+c=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2+c\\)</p><div class=\"facit-matte\">\\[x^2+2x+5=(x+1)^2-1+5=(x+1)^2+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+1)^2+4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är 1: \\((x+1)^2=x^2+2x+1\\)</p><p>Kvadraten ger konstanten 1, men uttrycket har 5.</p></li><li><p class=\"facit-rubrik\">Lägg till det som fattas: \\(5-1=4\\)</p><div class=\"facit-matte\">\\[x^2+2x+5=(x+1)^2+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+1)^2+4\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -29565,7 +29568,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "kvadratkompletterat",
     "rättSvar": "(x+1)^2+4",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1004",
@@ -29578,7 +29582,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvadratkomplettera med minus",
     "t": "<p>Skriv \\(x^2-4x+7\\) på kvadratkompletterad form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx+c=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2+c\\)</p><div class=\"facit-matte\">\\[x^2-4x+7=(x-2)^2-4+7=(x-2)^2+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-2)^2+3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-2\\): \\((x-2)^2=x^2-4x+4\\)</p><div class=\"facit-matte\">\\[x^2-4x=(x-2)^2-4\\]</div></li><li><p class=\"facit-rubrik\">Lägg till konstanten 7</p><div class=\"facit-matte\">\\[x^2-4x+7=(x-2)^2-4+7\\]</div><div class=\"facit-matte\">\\[=(x-2)^2+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-2)^2+3\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -29593,7 +29597,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "kvadratkompletterat",
     "rättSvar": "(x-2)^2+3",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1005",
@@ -29606,7 +29611,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "utan konstantterm",
     "t": "<p>Uttrycket \\(x^2+6x\\) saknar konstantterm. Skriv det ändå som \\((x+a)^2+b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx+c=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2+c\\)</p><div class=\"facit-matte\">\\[x^2+6x=(x+3)^2-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+3)^2-9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är 3: \\((x+3)^2=x^2+6x+9\\)</p><p>Kvadraten ger 9 som uttrycket inte har.</p></li><li><p class=\"facit-rubrik\">Dra bort 9 igen så att uttrycket inte ändras</p><div class=\"facit-matte\">\\[x^2+6x=(x+3)^2-9\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=1\\)</p><div class=\"facit-matte\">\\[1+6=7\\]</div><div class=\"facit-matte\">\\[4^2-9=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+3)^2-9\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -29621,7 +29626,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "kvadratkompletterat",
     "rättSvar": "(x+3)^2-9",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1006",
@@ -29634,7 +29640,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "större koefficient",
     "t": "<p>Skriv om \\(x^2-12x+30\\) så att \\(x\\) bara finns på ett ställe, i en kvadrat.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx+c=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2+c\\)</p><div class=\"facit-matte\">\\[x^2-12x+30=(x-6)^2-36+30=(x-6)^2-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-6)^2-6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-6\\): \\((x-6)^2=x^2-12x+36\\)</p><p>Kvadraten ger konstanten 36, men uttrycket har 30.</p></li><li><p class=\"facit-rubrik\">Dra bort det som är för mycket: \\(36-30=6\\)</p><div class=\"facit-matte\">\\[x^2-12x+30=(x-6)^2-6\\]</div><p>Nu finns \\(x\\) bara i kvadraten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-6)^2-6\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "procedur"
@@ -29649,7 +29655,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "kvadratkompletterat",
     "rättSvar": "(x-6)^2-6",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1007",
@@ -29662,7 +29669,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "extrempunkt ur kvadratkompletterad form",
     "t": "<p>Funktionen är \\(f(x)=(x+1)^2-6\\). Bestäm koordinaterna för funktionens minimipunkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så uttrycket är minst när kvadraten är 0</p><div class=\"facit-matte\">\\[(x+1)^2=0\\ \\text{när}\\ x=-1,\\qquad f(-1)=0-6=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-1,-6)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x+1)^2\\ge0\\)</p><p>Kvadraten är 0 när \\(x=-1\\).</p></li><li><p class=\"facit-rubrik\">Minimipunktens \\(y\\)-koordinat är \\(f(-1)\\)</p><div class=\"facit-matte\">\\[f(-1)=0-6=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-1,-6)\\)</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "begrepp"
@@ -29694,7 +29701,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "x",
       "y"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1008",
@@ -29707,7 +29715,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "lös efter kvadratkomplettering",
     "t": "<p>Ekvationen \\(x^2-6x-7=0\\) kan skrivas \\((x-3)^2=16\\). Lös ekvationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[(x-3)^2=16\\quad\\Rightarrow\\quad x-3=\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Lös de två ekvationerna</p><div class=\"facit-matte\">\\[x=3+4=7\\quad\\text{eller}\\quad x=3-4=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\) eller \\(x=-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\((x-3)^2=16\\) ger \\(x-3=\\pm4\\)</p><div class=\"facit-matte\">\\[x-3=\\pm\\sqrt{16}=\\pm4\\]</div></li><li><p class=\"facit-rubrik\">Plusfallet och minusfallet</p><div class=\"facit-matte\">\\[x=3+4=7\\]</div><div class=\"facit-matte\">\\[x=3-4=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-1\\) i \\(x^2-6x-7=0\\)</p><div class=\"facit-matte\">\\[1+6-7=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\) eller \\(x=-1\\)</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -29736,7 +29744,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1009",
@@ -29749,7 +29758,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "välj rätt kvadratkomplettering",
     "t": "<p>Vilket uttryck är lika med \\(x^2+10x+18\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx+c=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2+c\\)</p><div class=\"facit-matte\">\\[x^2+10x+18=(x+5)^2-25+18=(x+5)^2-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+5)^2-7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är 5: \\((x+5)^2=x^2+10x+25\\)</p><p>Kvadraten ger konstanten 25, men uttrycket har 18.</p></li><li><p class=\"facit-rubrik\">Dra bort det som är för mycket: \\(25-18=7\\)</p><div class=\"facit-matte\">\\[x^2+10x+18=(x+5)^2-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+5)^2-7\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "begrepp"
@@ -29784,7 +29793,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Då försvinner talet 18."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1010",
@@ -29797,7 +29807,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "lös med kvadratkomplettering",
     "t": "<p>Lös \\(x^2+4x-5=0\\) med kvadratkomplettering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x^2+4x-5=(x+2)^2-4-5=(x+2)^2-9\\]</div></li><li><div class=\"facit-matte\">\\[(x+2)^2=9\\]</div></li><li><div class=\"facit-matte\">\\[x+2=\\pm3\\]</div></li><li><div class=\"facit-matte\">\\[x=1\\quad\\text{eller}\\quad x=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=-5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är 2: \\((x+2)^2=x^2+4x+4\\)</p><div class=\"facit-matte\">\\[x^2+4x-5=(x+2)^2-4-5\\]</div><div class=\"facit-matte\">\\[=(x+2)^2-9\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen blir \\((x+2)^2=9\\)</p><div class=\"facit-matte\">\\[(x+2)^2-9=0\\]</div><div class=\"facit-matte\">\\[(x+2)^2=9\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x+2=\\pm3\\)</p><div class=\"facit-matte\">\\[x=-2+3=1\\]</div><div class=\"facit-matte\">\\[x=-2-3=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=-5\\)</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -29826,7 +29836,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1011",
@@ -29839,7 +29850,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "minsta värde via kvadratkomplettering",
     "t": "<p>Kvadratkomplettera \\(f(x)=x^2-2x+8\\) och använd resultatet för att ange funktionens minsta värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratkomplettering: \\(x^2+bx+c=\\left(x+\\frac b2\\right)^2-\\left(\\frac b2\\right)^2+c\\)</p><div class=\"facit-matte\">\\[f(x)=(x-1)^2-1+8=(x-1)^2+7\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ, så uttrycket är minst när kvadraten är 0</p><div class=\"facit-matte\">\\[f_{\\min}=0+7=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-1\\): \\((x-1)^2=x^2-2x+1\\)</p><div class=\"facit-matte\">\\[f(x)=(x-1)^2-1+8\\]</div><div class=\"facit-matte\">\\[f(x)=(x-1)^2+7\\]</div></li><li><p class=\"facit-rubrik\">En kvadrat är aldrig negativ: \\((x-1)^2\\ge0\\)</p><p>Kvadraten är 0 när \\(x=1\\). Då är \\(f(1)=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -29854,7 +29865,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 7,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1012",
@@ -55572,7 +55584,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "kvadratkomplettering med en ytmodell",
     "t": "<p>Figuren visar \\(x^2+10x\\) som en kvadrat och två rektanglar. I hörnet saknas en bit för att det ska bli en hel kvadrat.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"250\" viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"En kvadrat med sidan x och arean x i kvadrat. Till höger och under den ligger två rektanglar med sidorna 5 och x, var och en med arean 5x. I hörnet saknas en streckad kvadrat med sidan 5.\"><title>En kvadrat med sidan x och arean x i kvadrat. Till höger och under den ligger två rektanglar med sidorna 5 och x, var och en med arean 5x. I hörnet saknas en streckad kvadrat med sidan 5.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"70\" y=\"40\" width=\"120\" height=\"120\" fill=\"#e7f1f7\" stroke=\"#216d87\" stroke-width=\"2\"/><rect x=\"190\" y=\"40\" width=\"60\" height=\"120\" fill=\"#fdf0e8\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"70\" y=\"160\" width=\"120\" height=\"60\" fill=\"#fdf0e8\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"190\" y=\"160\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"130.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\" font-weight=\"bold\">x²</text><text x=\"220.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">5x</text><text x=\"130.0\" y=\"196.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">5x</text><text x=\"220.0\" y=\"197.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">?</text><text x=\"130.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">x</text><text x=\"220.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">5</text><text x=\"60.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">x</text><text x=\"60.0\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#243447\">5</text></svg></span><p>Använd figuren och skriv \\(x^2+10x+18\\) på formen \\((x+a)^2+b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två rektanglarna är tillsammans 10x</p><p>Varje rektangel har sidorna 5 och x, så \\(x^2+10x\\) är kvadraten och två rektanglar \\(5x\\).</p></li><li><p class=\"facit-rubrik\">Biten som saknas är en kvadrat med sidan 5</p><p>Med den biten blir figuren en hel kvadrat med sidan \\(x+5\\).</p><div class=\"facit-matte\">\\[x^2+10x+25=(x+5)^2\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 25 och dra bort 25 igen</p><div class=\"facit-matte\">\\[\\begin{gathered}x^2+10x+18 =(x+5)^2-25+18\\\\=(x+5)^2-7\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+5)^2-7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektanglarna är tillsammans \\(10x\\)</p><p>Varje rektangel har sidorna \\(x\\) och 5, så \\(x^2+10x\\) är kvadraten och två rektanglar \\(5x\\).</p></li><li><p class=\"facit-rubrik\">Biten som saknas är en kvadrat med sidan 5: \\((x+5)^2=x^2+10x+25\\)</p><p>Med biten blir figuren en hel kvadrat med sidan \\(x+5\\).</p></li><li><p class=\"facit-rubrik\">Lägg till 25 och dra bort 25 igen</p><div class=\"facit-matte\">\\[x^2+10x+18\\]</div><div class=\"facit-matte\">\\[=(x+5)^2-25+18\\]</div><div class=\"facit-matte\">\\[=(x+5)^2-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x+5)^2-7\\)</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "begrepp",
@@ -55588,7 +55600,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "kvadratkompletterat",
     "rättSvar": "(x+5)^2-7",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1230",
@@ -55601,7 +55614,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "största värde när x²-termen är negativ",
     "t": "<p>Funktionen är \\(f(x)=-x^2+4x+1\\). Bestäm funktionens största värde och för vilket \\(x\\) det antas. Använd kvadratkomplettering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut −1 ur de två första termerna</p><div class=\"facit-matte\">\\[f(x)=-(x^2-4x)+1\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettera inuti parentesen</p><div class=\"facit-matte\">\\[x^2-4x=(x-2)^2-4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och förenkla. Minustecknet framför parentesen gäller båda termerna</p><div class=\"facit-matte\">\\[\\begin{gathered}f(x) =-\\big((x-2)^2-4\\big)+1\\\\=-(x-2)^2+5\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten är aldrig negativ, så \\(-(x-2)^2\\) är högst 0</p><p>Det största värdet är 5, och det antas när \\(x-2=0\\), alltså \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största värdet är 5, och det antas när \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(-1\\) ur de två första termerna</p><div class=\"facit-matte\">\\[f(x)=-(x^2-4x)+1\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettera parentesen: \\((x-2)^2=x^2-4x+4\\)</p><div class=\"facit-matte\">\\[x^2-4x=(x-2)^2-4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in; minustecknet gäller båda termerna</p><div class=\"facit-matte\">\\[f(x)=-\\big((x-2)^2-4\\big)+1\\]</div><div class=\"facit-matte\">\\[f(x)=-(x-2)^2+5\\]</div></li><li><p class=\"facit-rubrik\">\\(-(x-2)^2\\) är aldrig större än 0</p><p>Det största värdet är 5, när \\(x-2=0\\), det vill säga \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största värdet är 5, och det antas när \\(x=2\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur",
@@ -55634,7 +55647,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1231",
@@ -55647,7 +55661,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "största area för en rektangel med given omkrets",
     "t": "<p>En rektangel har omkretsen 24 m. Om ena sidan är \\(x\\) m blir arean \\(A(x)=x(12-x)\\) m². Använd kvadratkomplettering för att bestämma den största möjliga arean.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut och ordna termerna</p><div class=\"facit-matte\">\\[A(x)=12x-x^2=-(x^2-12x)\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettera \\(x^2-12x\\)</p><div class=\"facit-matte\">\\[x^2-12x=(x-6)^2-36\\]</div></li><li><p class=\"facit-rubrik\">Arean på kvadratkompletterad form</p><div class=\"facit-matte\">\\[\\begin{gathered}A(x) =-\\big((x-6)^2-36\\big)\\\\=-(x-6)^2+36\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Arean är som störst när kvadraten är 0</p><p>När \\(x=6\\) är arean 36 m². Då är båda sidorna 6 m, så rektangeln är en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 36 m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut och ordna termerna</p><div class=\"facit-matte\">\\[A(x)=12x-x^2\\]</div><div class=\"facit-matte\">\\[=-(x^2-12x)\\]</div></li><li><p class=\"facit-rubrik\">Kvadratkomplettera: \\((x-6)^2=x^2-12x+36\\)</p><div class=\"facit-matte\">\\[x^2-12x=(x-6)^2-36\\]</div></li><li><p class=\"facit-rubrik\">Sätt in; minustecknet gäller båda termerna</p><div class=\"facit-matte\">\\[A(x)=-\\big((x-6)^2-36\\big)\\]</div><div class=\"facit-matte\">\\[A(x)=-(x-6)^2+36\\]</div></li><li><p class=\"facit-rubrik\">Arean är som störst när kvadraten är 0</p><p>När \\(x=6\\) är arean 36 m². Båda sidorna är då 6 m, så rektangeln är en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största arean är 36 m².</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -55663,7 +55677,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": "numeriskt",
     "rättSvar": 36,
     "tolerans": 0,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1232",
@@ -55677,7 +55692,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "fel i en kvadratkomplettering",
     "t": "<p>Alice skriver \\[x^2-10x+7=(x-5)^2+7.\\] Vad är felet?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla elevens kvadrat</p><div class=\"facit-matte\">\\[(x-5)^2=x^2-10x+25\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten ger 25 för mycket</p><p>Därför måste 25 dras bort igen. Eleven har glömt det.</p></li><li><p class=\"facit-rubrik\">Rätt kvadratkomplettering</p><div class=\"facit-matte\">\\[\\begin{gathered}x^2-10x+7 =(x-5)^2-25+7\\\\=(x-5)^2-18\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven har inte dragit bort 25. Rätt är \\((x-5)^2-18\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla Alices kvadrat: \\((x-5)^2=x^2-10x+25\\)</p><p>Kvadraten ger konstanten 25 som inte fanns i uttrycket.</p></li><li><p class=\"facit-rubrik\">25 måste dras bort igen</p><p>Alice har glömt det, så hennes uttryck är 25 för stort.</p></li><li><p class=\"facit-rubrik\">Rätt kvadratkomplettering</p><div class=\"facit-matte\">\\[x^2-10x+7\\]</div><div class=\"facit-matte\">\\[=(x-5)^2-25+7\\]</div><div class=\"facit-matte\">\\[=(x-5)^2-18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven har inte dragit bort 25. Rätt är \\((x-5)^2-18\\).</p></div>",
     "familj": "Skriva på kvadratkompletterad form",
     "formaga": [
       "begrepp",
@@ -55713,7 +55728,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "(x − 5)² + 7 = x² − 10x + 32, inte x² − 10x + 7."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1233",
@@ -55726,7 +55742,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "b och c ur parabelns minimipunkt",
     "t": "<p>Figuren visar grafen till funktionen \\(f(x)=x^2+bx+c\\), med minimipunkten utsatt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"340\" viewBox=\"0 0 400 340\" role=\"img\" aria-label=\"Parabeln y = x² + bx + c med minimipunkten (3, 2) markerad. Kurvan går genom (0, 11) och (6, 11).\"><title>Parabeln y = x² + bx + c med minimipunkten (3, 2) markerad. Kurvan går genom (0, 11) och (6, 11).</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"338\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"56.0\" y1=\"26\" x2=\"56.0\" y2=\"308\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"107.7\" y1=\"26\" x2=\"107.7\" y2=\"308\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"159.3\" y1=\"26\" x2=\"159.3\" y2=\"308\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"211.0\" y1=\"26\" x2=\"211.0\" y2=\"308\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"262.7\" y1=\"26\" x2=\"262.7\" y2=\"308\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"314.3\" y1=\"26\" x2=\"314.3\" y2=\"308\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"366.0\" y1=\"26\" x2=\"366.0\" y2=\"308\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"308.0\" x2=\"366\" y2=\"308.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"284.5\" x2=\"366\" y2=\"284.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"261.0\" x2=\"366\" y2=\"261.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"237.5\" x2=\"366\" y2=\"237.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"214.0\" x2=\"366\" y2=\"214.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"190.5\" x2=\"366\" y2=\"190.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"167.0\" x2=\"366\" y2=\"167.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"143.5\" x2=\"366\" y2=\"143.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"120.0\" x2=\"366\" y2=\"120.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"96.5\" x2=\"366\" y2=\"96.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"73.0\" x2=\"366\" y2=\"73.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"49.5\" x2=\"366\" y2=\"49.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"26.0\" x2=\"366\" y2=\"26.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"56\" y1=\"308\" x2=\"374\" y2=\"308\" stroke=\"#34495e\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"308\" x2=\"56\" y2=\"18\" stroke=\"#34495e\" stroke-width=\"1.6\"/><polyline points=\"56.0,49.5 57.0,52.3 58.1,55.1 59.1,57.9 60.1,60.6 61.2,63.4 62.2,66.1 63.2,68.8 64.3,71.5 65.3,74.1 66.3,76.8 67.4,79.4 68.4,82.0 69.4,84.6 70.5,87.1 71.5,89.7 72.5,92.2 73.6,94.7 74.6,97.2 75.6,99.7 76.7,102.1 77.7,104.6 78.7,107.0 79.8,109.4 80.8,111.8 81.8,114.1 82.9,116.5 83.9,118.8 84.9,121.1 86.0,123.4 87.0,125.6 88.0,127.9 89.1,130.1 90.1,132.3 91.1,134.5 92.2,136.7 93.2,138.8 94.2,141.0 95.3,143.1 96.3,145.2 97.3,147.3 98.4,149.3 99.4,151.4 100.4,153.4 101.5,155.4 102.5,157.4 103.5,159.3 104.6,161.3 105.6,163.2 106.6,165.1 107.7,167.0 108.7,168.9 109.7,170.7 110.8,172.6 111.8,174.4 112.8,176.2 113.9,177.9 114.9,179.7 115.9,181.4 117.0,183.2 118.0,184.9 119.0,186.5 120.1,188.2 121.1,189.9 122.1,191.5 123.2,193.1 124.2,194.7 125.2,196.2 126.3,197.8 127.3,199.3 128.3,200.8 129.4,202.3 130.4,203.8 131.4,205.3 132.5,206.7 133.5,208.1 134.5,209.5 135.6,210.9 136.6,212.3 137.6,213.6 138.7,214.9 139.7,216.2 140.7,217.5 141.8,218.8 142.8,220.1 143.8,221.3 144.9,222.5 145.9,223.7 146.9,224.9 148.0,226.0 149.0,227.2 150.0,228.3 151.1,229.4 152.1,230.5 153.1,231.5 154.2,232.6 155.2,233.6 156.2,234.6 157.3,235.6 158.3,236.6 159.3,237.5 160.4,238.4 161.4,239.3 162.4,240.2 163.5,241.1 164.5,242.0 165.5,242.8 166.6,243.6 167.6,244.4 168.6,245.2 169.7,246.0 170.7,246.7 171.7,247.4 172.8,248.1 173.8,248.8 174.8,249.5 175.9,250.1 176.9,250.8 177.9,251.4 179.0,252.0 180.0,252.5 181.0,253.1 182.1,253.6 183.1,254.1 184.1,254.6 185.2,255.1 186.2,255.6 187.2,256.0 188.3,256.5 189.3,256.9 190.3,257.2 191.4,257.6 192.4,258.0 193.4,258.3 194.5,258.6 195.5,258.9 196.5,259.2 197.6,259.4 198.6,259.6 199.6,259.9 200.7,260.1 201.7,260.2 202.7,260.4 203.8,260.5 204.8,260.7 205.8,260.8 206.9,260.8 207.9,260.9 208.9,261.0 210.0,261.0 211.0,261.0 212.0,261.0 213.1,261.0 214.1,260.9 215.1,260.8 216.2,260.8 217.2,260.7 218.2,260.5 219.3,260.4 220.3,260.2 221.3,260.1 222.4,259.9 223.4,259.6 224.4,259.4 225.5,259.2 226.5,258.9 227.5,258.6 228.6,258.3 229.6,258.0 230.6,257.6 231.7,257.2 232.7,256.9 233.7,256.5 234.8,256.0 235.8,255.6 236.8,255.1 237.9,254.6 238.9,254.1 239.9,253.6 241.0,253.1 242.0,252.5 243.0,252.0 244.1,251.4 245.1,250.8 246.1,250.1 247.2,249.5 248.2,248.8 249.2,248.1 250.3,247.4 251.3,246.7 252.3,246.0 253.4,245.2 254.4,244.4 255.4,243.6 256.5,242.8 257.5,242.0 258.5,241.1 259.6,240.2 260.6,239.3 261.6,238.4 262.7,237.5 263.7,236.6 264.7,235.6 265.8,234.6 266.8,233.6 267.8,232.6 268.9,231.5 269.9,230.5 270.9,229.4 272.0,228.3 273.0,227.2 274.0,226.0 275.1,224.9 276.1,223.7 277.1,222.5 278.2,221.3 279.2,220.1 280.2,218.8 281.3,217.5 282.3,216.2 283.3,214.9 284.4,213.6 285.4,212.3 286.4,210.9 287.5,209.5 288.5,208.1 289.5,206.7 290.6,205.3 291.6,203.8 292.6,202.3 293.7,200.8 294.7,199.3 295.7,197.8 296.8,196.2 297.8,194.7 298.8,193.1 299.9,191.5 300.9,189.9 301.9,188.2 303.0,186.5 304.0,184.9 305.0,183.2 306.1,181.4 307.1,179.7 308.1,177.9 309.2,176.2 310.2,174.4 311.2,172.6 312.3,170.7 313.3,168.9 314.3,167.0 315.4,165.1 316.4,163.2 317.4,161.3 318.5,159.3 319.5,157.4 320.5,155.4 321.6,153.4 322.6,151.4 323.6,149.3 324.7,147.3 325.7,145.2 326.7,143.1 327.8,141.0 328.8,138.8 329.8,136.7 330.9,134.5 331.9,132.3 332.9,130.1 334.0,127.9 335.0,125.6 336.0,123.4 337.1,121.1 338.1,118.8 339.1,116.5 340.2,114.1 341.2,111.8 342.2,109.4 343.3,107.0 344.3,104.6 345.3,102.1 346.4,99.7 347.4,97.2 348.4,94.7 349.5,92.2 350.5,89.7 351.5,87.1 352.6,84.6 353.6,82.0 354.6,79.4 355.7,76.8 356.7,74.1 357.7,71.5 358.8,68.8 359.8,66.1 360.8,63.4 361.9,60.6 362.9,57.9 363.9,55.1 365.0,52.3 366.0,49.5\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><circle cx=\"211.0\" cy=\"261.0\" r=\"5\" fill=\"#c2410c\"/><text x=\"107.7\" y=\"325.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><text x=\"159.3\" y=\"325.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><text x=\"211.0\" y=\"325.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><text x=\"262.7\" y=\"325.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><text x=\"314.3\" y=\"325.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><text x=\"366.0\" y=\"325.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><text x=\"49.0\" y=\"288.5\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">1</text><text x=\"49.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">2</text><text x=\"49.0\" y=\"241.5\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">3</text><text x=\"49.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">4</text><text x=\"49.0\" y=\"194.5\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">5</text><text x=\"49.0\" y=\"171.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">6</text><text x=\"49.0\" y=\"147.5\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">7</text><text x=\"49.0\" y=\"124.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">8</text><text x=\"49.0\" y=\"100.5\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">9</text><text x=\"49.0\" y=\"77.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">10</text><text x=\"49.0\" y=\"53.5\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">11</text><text x=\"49.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">12</text><text x=\"49.0\" y=\"323.0\" font-family=\"Arial,sans-serif\" font-size=\"13.13\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text x=\"378.0\" y=\"313.0\" font-family=\"Arial,sans-serif\" font-size=\"15.51\" text-anchor=\"start\" fill=\"#5b6773\">x</text><text x=\"63.0\" y=\"16.0\" font-family=\"Arial,sans-serif\" font-size=\"15.51\" text-anchor=\"start\" fill=\"#5b6773\">y</text></svg></span><p>Bestäm \\(b\\) och \\(c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av minimipunkten</p><p>Minimipunkten är \\((3,\\ 2)\\).</p></li><li><p class=\"facit-rubrik\">Skriv funktionen på kvadratkompletterad form</p><p>En parabel med koefficienten 1 framför \\(x^2\\) och minimipunkten \\((3,\\ 2)\\) är</p><div class=\"facit-matte\">\\[f(x)=(x-3)^2+2\\]</div></li><li><p class=\"facit-rubrik\">Utveckla och jämför med \\(x^2+bx+c\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}(x-3)^2+2 =x^2-6x+9+2\\\\=x^2-6x+11\\end{gathered}\\]</div><p>Kontroll: \\(f(0)=11\\), som i grafen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-6\\) och \\(c=11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av minimipunkten: \\((3,\\ 2)\\)</p><p>Koefficienten framför \\(x^2\\) är 1.</p></li><li><p class=\"facit-rubrik\">Minimipunkten \\((p,\\ q)\\) ger formen \\((x-p)^2+q\\)</p><div class=\"facit-matte\">\\[f(x)=(x-3)^2+2\\]</div></li><li><p class=\"facit-rubrik\">Utveckla och jämför med \\(x^2+bx+c\\)</p><div class=\"facit-matte\">\\[(x-3)^2+2=x^2-6x+9+2\\]</div><div class=\"facit-matte\">\\[=x^2-6x+11\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med skärningen med \\(y\\)-axeln</p><p>\\(f(0)=11\\), som i grafen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-6\\) och \\(c=11\\)</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "begrepp",
@@ -55759,7 +55775,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1234",
@@ -55772,7 +55789,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "minsta värdet av en produkt",
     "t": "<p>Bestäm det minsta värde som uttrycket \\((x-1)(x-5)\\) kan anta.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna (x − 1)(x − 5)</p><div class=\"facit-matte\">\\[(x-1)(x-5)=x^2-6x+5\\]</div></li><li><p class=\"facit-rubrik\">Halvera −6 och kvadratkomplettera</p><div class=\"facit-matte\">\\[\\begin{gathered}x^2-6x+5 =(x-3)^2-9+5\\\\=(x-3)^2-4\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten är som minst 0, när x = 3</p><p>Det minsta värdet är därför −4. Kontroll: \\((3-1)(3-5)=2\\cdot(-2)=-4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är −4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna \\((x-1)(x-5)\\)</p><div class=\"facit-matte\">\\[x^2-5x-x+5\\]</div><div class=\"facit-matte\">\\[=x^2-6x+5\\]</div></li><li><p class=\"facit-rubrik\">Halva \\(x\\)-koefficienten är \\(-3\\): \\((x-3)^2=x^2-6x+9\\)</p><div class=\"facit-matte\">\\[x^2-6x+5=(x-3)^2-9+5\\]</div><div class=\"facit-matte\">\\[=(x-3)^2-4\\]</div></li><li><p class=\"facit-rubrik\">Kvadraten är som minst 0, när \\(x=3\\)</p><p>Det minsta värdet är \\(-4\\).</p><div class=\"facit-matte\">\\[(3-1)(3-5)=2\\cdot(-2)=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är \\(-4\\).</p></div>",
     "familj": "Extrempunkt och ekvationer via kvadratkomplettering",
     "formaga": [
       "procedur"
@@ -55787,7 +55804,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   }
 ,
   {

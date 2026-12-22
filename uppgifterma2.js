@@ -18428,7 +18428,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Sju elever räknade hur många sms de skickade under en dag. Värdena är sorterade:</p><p>4, 7, 8, 11, 13, 15, 20</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"90\" viewBox=\"0 0 420 90\" role=\"img\" aria-label=\"Sju sorterade värden: 4, 7, 8, 11, 13, 15 och 20\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"88\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"43.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">4</text><rect x=\"76\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"99.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">7</text><rect x=\"132\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"155.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">8</text><rect x=\"188\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"211.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">11</text><rect x=\"244\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"267.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">13</text><rect x=\"300\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"323.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">15</text><rect x=\"356\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"379.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">20</text></svg></div><p>Bestäm medianen.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sju värden: det fjärde står i mitten</p><p>Tre värden ligger före och tre efter det fjärde: 4, 7, 8, <strong>11</strong>, 13, 15, 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medianen är 11 sms.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sju värden: medianen är värde nummer \\(\\dfrac{7+1}{2}=4\\)</p><p>Tre värden ligger före och tre efter det fjärde: 4, 7, 8, <strong>11</strong>, 13, 15, 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medianen är 11 sms.</p></div>",
   "familj": "Median, kvartiler och kvartilavstånd",
   "formaga": [
     "procedur"
@@ -18443,7 +18443,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 11,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.513",
@@ -18458,7 +18459,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>Sex löpare sprang 1 km. Deras tider i minuter, sorterade, var:</p><p>12, 15, 18, 22, 25, 30</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"90\" viewBox=\"0 0 380 90\" role=\"img\" aria-label=\"Sex sorterade tider: 12, 15, 18, 22, 25 och 30 minuter\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"88\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"20\" width=\"48\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"44.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">12</text><rect x=\"78\" y=\"20\" width=\"48\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"102.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">15</text><rect x=\"136\" y=\"20\" width=\"48\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">18</text><rect x=\"194\" y=\"20\" width=\"48\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"218.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">22</text><rect x=\"252\" y=\"20\" width=\"48\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"276.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">25</text><rect x=\"310\" y=\"20\" width=\"48\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">30</text></svg></div><p>Bestäm medianen.</p>",
   "kgInstruktion": "Svara i minuter.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sex tider: medianen ligger mellan den tredje och fjärde</p><div class=\"facit-matte\">\\[12,\\ 15,\\ \\mathbf{18},\\ \\mathbf{22},\\ 25,\\ 30\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet av 18 och 22 minuter</p><div class=\"facit-matte\">\\[\\frac{18+22}{2}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 minuter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sex tider: medianen ligger mellan den tredje och fjärde</p><div class=\"facit-matte\">\\[12,\\ 15,\\ \\mathbf{18},\\ \\mathbf{22},\\ 25,\\ 30\\]</div></li><li><p class=\"facit-rubrik\">Medianen är medelvärdet av 18 och 22 minuter: \\(\\dfrac{18+22}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{18+22}{2}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 minuter.</p></div>",
   "familj": "Median, kvartiler och kvartilavstånd",
   "formaga": [
     "procedur"
@@ -18473,38 +18474,40 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 20,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
-    "id": "4.514",
-    "kap": 4,
-    "omr": "kvartiler_percentiler",
-    "kurs": [
-      "2a",
-      "2b",
-      "2c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Lådagrammet visar hur långa (i cm) eleverna i en klass är.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"160\" viewBox=\"0 0 440 160\" role=\"img\" aria-label=\"Lådagram: minsta värde 152, nedre kvartil 160, median 166, övre kvartil 171, största värde 184\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"51.7\" y1=\"60.0\" x2=\"138.6\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"258.0\" y1=\"60.0\" x2=\"399.1\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"51.7\" y1=\"48.0\" x2=\"51.7\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"399.1\" y1=\"48.0\" x2=\"399.1\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"138.6\" y=\"38\" width=\"119.4\" height=\"44\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><line x1=\"203.7\" y1=\"38.0\" x2=\"203.7\" y2=\"82.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><line x1=\"203.7\" y1=\"82\" x2=\"203.7\" y2=\"110\" stroke=\"#c2410c\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/><line x1=\"40.9\" y1=\"110\" x2=\"40.9\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"51.7\" y1=\"110\" x2=\"51.7\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"62.6\" y1=\"110\" x2=\"62.6\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"73.4\" y1=\"110\" x2=\"73.4\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"95.1\" y1=\"110\" x2=\"95.1\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"106.0\" y1=\"110\" x2=\"106.0\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"116.9\" y1=\"110\" x2=\"116.9\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"127.7\" y1=\"110\" x2=\"127.7\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"149.4\" y1=\"110\" x2=\"149.4\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"160.3\" y1=\"110\" x2=\"160.3\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"171.1\" y1=\"110\" x2=\"171.1\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"110\" x2=\"182.0\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"203.7\" y1=\"110\" x2=\"203.7\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"214.6\" y1=\"110\" x2=\"214.6\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"225.4\" y1=\"110\" x2=\"225.4\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"236.3\" y1=\"110\" x2=\"236.3\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"258.0\" y1=\"110\" x2=\"258.0\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"268.9\" y1=\"110\" x2=\"268.9\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"279.7\" y1=\"110\" x2=\"279.7\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"290.6\" y1=\"110\" x2=\"290.6\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"312.3\" y1=\"110\" x2=\"312.3\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"323.1\" y1=\"110\" x2=\"323.1\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"334.0\" y1=\"110\" x2=\"334.0\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"344.9\" y1=\"110\" x2=\"344.9\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"366.6\" y1=\"110\" x2=\"366.6\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"377.4\" y1=\"110\" x2=\"377.4\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"388.3\" y1=\"110\" x2=\"388.3\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"399.1\" y1=\"110\" x2=\"399.1\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"410.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"30.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"30.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">150</text><line x1=\"84.3\" y1=\"110.0\" x2=\"84.3\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"84.3\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">155</text><line x1=\"138.6\" y1=\"110.0\" x2=\"138.6\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"138.6\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">160</text><line x1=\"192.9\" y1=\"110.0\" x2=\"192.9\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"192.9\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">165</text><line x1=\"247.1\" y1=\"110.0\" x2=\"247.1\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"247.1\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">170</text><line x1=\"301.4\" y1=\"110.0\" x2=\"301.4\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"301.4\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">175</text><line x1=\"355.7\" y1=\"110.0\" x2=\"355.7\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"355.7\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">180</text><line x1=\"410.0\" y1=\"110.0\" x2=\"410.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"410.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">185</text><text x=\"436.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">cm</text></svg></div><p>Bestäm medianlängden.</p>",
-    "kgInstruktion": "Svara i cm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medianen är strecket inne i lådan</p><p>Strecket står vid 166 på längdaxeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 166 cm.</p></div>",
-    "familj": "Median, kvartiler och kvartilavstånd",
-    "formaga": [
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "självrättning": true,
-    "ledtrad": "<p>Vilken del av lådagrammet visar medianen?</p>",
-    "spel": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "svarstyp": "numeriskt",
-    "svarFormat": "numeriskt",
-    "rättSvar": 166,
-    "tolerans": 1e-09
-  },
+  "id": "4.514",
+  "kap": 4,
+  "omr": "kvartiler_percentiler",
+  "kurs": [
+    "2a",
+    "2b",
+    "2c"
+  ],
+  "niva": "E",
+  "poang": "1/0/0",
+  "t": "<p>Lådagrammet visar hur långa (i cm) eleverna i en klass är.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"160\" viewBox=\"0 0 440 160\" role=\"img\" aria-label=\"Lådagram: minsta värde 152, nedre kvartil 160, median 166, övre kvartil 171, största värde 184\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"51.7\" y1=\"60.0\" x2=\"138.6\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"258.0\" y1=\"60.0\" x2=\"399.1\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"51.7\" y1=\"48.0\" x2=\"51.7\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"399.1\" y1=\"48.0\" x2=\"399.1\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"138.6\" y=\"38\" width=\"119.4\" height=\"44\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><line x1=\"203.7\" y1=\"38.0\" x2=\"203.7\" y2=\"82.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><line x1=\"203.7\" y1=\"82\" x2=\"203.7\" y2=\"110\" stroke=\"#c2410c\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/><line x1=\"40.9\" y1=\"110\" x2=\"40.9\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"51.7\" y1=\"110\" x2=\"51.7\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"62.6\" y1=\"110\" x2=\"62.6\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"73.4\" y1=\"110\" x2=\"73.4\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"95.1\" y1=\"110\" x2=\"95.1\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"106.0\" y1=\"110\" x2=\"106.0\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"116.9\" y1=\"110\" x2=\"116.9\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"127.7\" y1=\"110\" x2=\"127.7\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"149.4\" y1=\"110\" x2=\"149.4\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"160.3\" y1=\"110\" x2=\"160.3\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"171.1\" y1=\"110\" x2=\"171.1\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"110\" x2=\"182.0\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"203.7\" y1=\"110\" x2=\"203.7\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"214.6\" y1=\"110\" x2=\"214.6\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"225.4\" y1=\"110\" x2=\"225.4\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"236.3\" y1=\"110\" x2=\"236.3\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"258.0\" y1=\"110\" x2=\"258.0\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"268.9\" y1=\"110\" x2=\"268.9\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"279.7\" y1=\"110\" x2=\"279.7\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"290.6\" y1=\"110\" x2=\"290.6\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"312.3\" y1=\"110\" x2=\"312.3\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"323.1\" y1=\"110\" x2=\"323.1\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"334.0\" y1=\"110\" x2=\"334.0\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"344.9\" y1=\"110\" x2=\"344.9\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"366.6\" y1=\"110\" x2=\"366.6\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"377.4\" y1=\"110\" x2=\"377.4\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"388.3\" y1=\"110\" x2=\"388.3\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"399.1\" y1=\"110\" x2=\"399.1\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"410.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"30.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"30.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">150</text><line x1=\"84.3\" y1=\"110.0\" x2=\"84.3\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"84.3\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">155</text><line x1=\"138.6\" y1=\"110.0\" x2=\"138.6\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"138.6\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">160</text><line x1=\"192.9\" y1=\"110.0\" x2=\"192.9\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"192.9\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">165</text><line x1=\"247.1\" y1=\"110.0\" x2=\"247.1\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"247.1\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">170</text><line x1=\"301.4\" y1=\"110.0\" x2=\"301.4\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"301.4\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">175</text><line x1=\"355.7\" y1=\"110.0\" x2=\"355.7\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"355.7\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">180</text><line x1=\"410.0\" y1=\"110.0\" x2=\"410.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"410.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#172b3a\">185</text><text x=\"436.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">cm</text></svg></div><p>Bestäm medianlängden.</p>",
+  "kgInstruktion": "Svara i cm.",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medianen, \\(P_{50}\\), är strecket inne i lådan</p><p>Strecket står vid 166 på längdaxeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 166 cm.</p></div>",
+  "familj": "Median, kvartiler och kvartilavstånd",
+  "formaga": [
+    "procedur"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "självrättning": true,
+  "ledtrad": "<p>Vilken del av lådagrammet visar medianen?</p>",
+  "spel": true,
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "svarstyp": "numeriskt",
+  "svarFormat": "numeriskt",
+  "rättSvar": 166,
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+},
 {
   "id": "4.515",
   "kap": 4,
@@ -18518,7 +18521,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>Lådagrammet visar hur många minuter det tog för eleverna i en klass att ta sig till skolan.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"160\" viewBox=\"0 0 440 160\" role=\"img\" aria-label=\"Lådagram: minsta värde 5, nedre kvartil 12, median 18, övre kvartil 30, största värde 45\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"68.0\" y1=\"60.0\" x2=\"121.2\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"258.0\" y1=\"60.0\" x2=\"372.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"68.0\" y1=\"48.0\" x2=\"68.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"372.0\" y1=\"48.0\" x2=\"372.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"121.2\" y=\"38\" width=\"136.8\" height=\"44\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><line x1=\"166.8\" y1=\"38.0\" x2=\"166.8\" y2=\"82.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"410.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"30.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"30.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">0</text><line x1=\"68.0\" y1=\"110.0\" x2=\"68.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"68.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">5</text><line x1=\"106.0\" y1=\"110.0\" x2=\"106.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"106.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><line x1=\"144.0\" y1=\"110.0\" x2=\"144.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"144.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">15</text><line x1=\"182.0\" y1=\"110.0\" x2=\"182.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"182.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">20</text><line x1=\"220.0\" y1=\"110.0\" x2=\"220.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">25</text><line x1=\"258.0\" y1=\"110.0\" x2=\"258.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"258.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">30</text><line x1=\"296.0\" y1=\"110.0\" x2=\"296.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"296.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">35</text><line x1=\"334.0\" y1=\"110.0\" x2=\"334.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">40</text><line x1=\"372.0\" y1=\"110.0\" x2=\"372.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"372.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">45</text><line x1=\"410.0\" y1=\"110.0\" x2=\"410.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"410.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">50</text><text x=\"436.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">minuter</text></svg></div><p>Bestäm kvartilavståndet.</p>",
   "kgInstruktion": "Svara i minuter.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lådans kanter är kvartilerna</p><p>Lådan börjar vid \\(Q_1=12\\) och slutar vid \\(Q_3=30\\).</p></li><li><p class=\"facit-rubrik\">Kvartilavståndet är lådans bredd</p><div class=\"facit-matte\">\\[30-12=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 minuter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lådans kanter är kvartilerna</p><p>Lådan börjar vid \\(Q_1=12\\) och slutar vid \\(Q_3=30\\).</p></li><li><p class=\"facit-rubrik\">Kvartilavståndet \\(Q_3-Q_1\\) är lådans bredd</p><div class=\"facit-matte\">\\[30-12=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 minuter.</p></div>",
   "familj": "Median, kvartiler och kvartilavstånd",
   "formaga": [
     "procedur",
@@ -18534,7 +18537,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 18,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.516",
@@ -18548,7 +18552,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Ett lådagram har en låda som går från den nedre kvartilen \\(Q_1\\) till den övre kvartilen \\(Q_3\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"160\" viewBox=\"0 0 440 160\" role=\"img\" aria-label=\"Lådagram med lådan mellan nedre och övre kvartilen\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"60.0\" x2=\"125.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"258.0\" y1=\"60.0\" x2=\"410.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"30.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"410.0\" y1=\"48.0\" x2=\"410.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"125.0\" y=\"38\" width=\"133.0\" height=\"44\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><line x1=\"182.0\" y1=\"38.0\" x2=\"182.0\" y2=\"82.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"410.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"30.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"30.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><line x1=\"77.5\" y1=\"110.0\" x2=\"77.5\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"77.5\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">15</text><line x1=\"125.0\" y1=\"110.0\" x2=\"125.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"125.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">20</text><line x1=\"172.5\" y1=\"110.0\" x2=\"172.5\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"172.5\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">25</text><line x1=\"220.0\" y1=\"110.0\" x2=\"220.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">30</text><line x1=\"267.5\" y1=\"110.0\" x2=\"267.5\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"267.5\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">35</text><line x1=\"315.0\" y1=\"110.0\" x2=\"315.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"315.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">40</text><line x1=\"362.5\" y1=\"110.0\" x2=\"362.5\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"362.5\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">45</text><line x1=\"410.0\" y1=\"110.0\" x2=\"410.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"410.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">50</text></svg></div><p>Ungefär hur stor andel av värdena ligger inne i lådan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utanför lådan ligger två fjärdedelar</p><p>Ungefär 25 % ligger under \\(Q_1\\) och 25 % över \\(Q_3\\).</p></li><li><p class=\"facit-rubrik\">Kvar i lådan</p><div class=\"facit-matte\">\\[100\\,\\%-25\\,\\%-25\\,\\%=50\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 50 %.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utanför lådan ligger två fjärdedelar: under \\(Q_1\\) och över \\(Q_3\\)</p><p>Cirka 25 % ligger under \\(Q_1\\) och 25 % över \\(Q_3\\).</p></li><li><p class=\"facit-rubrik\">Kvar i lådan</p><div class=\"facit-matte\">\\[100\\,\\%-25\\,\\%-25\\,\\%=50\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 50 %.</p></div>",
   "familj": "Median, kvartiler och kvartilavstånd",
   "formaga": [
     "begrepp"
@@ -18565,17 +18569,17 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Ungefär 50 %",
+      "txt": "Cirka 50 %",
       "ratt": true,
       "kommentar": "Mellan Q1 och Q3 ligger två av fyra fjärdedelar."
     },
     {
-      "txt": "Ungefär 25 %",
+      "txt": "Cirka 25 %",
       "ratt": false,
       "kommentar": "25 % är en fjärdedel, till exempel andelen under Q1."
     },
     {
-      "txt": "Ungefär 75 %",
+      "txt": "Cirka 75 %",
       "ratt": false,
       "kommentar": "75 % ligger under Q3, inte mellan Q1 och Q3."
     },
@@ -18584,7 +18588,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Morrhåren visar värden utanför lådan."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.517",
@@ -18598,7 +18603,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Ett datamaterial har sju sorterade värden:</p><p>1, 3, 4, 6, 8, 9, 12</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"100\" viewBox=\"0 0 420 100\" role=\"img\" aria-label=\"Sju sorterade värden: 1, 3, 4, 6, 8, 9 och 12\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"98\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"43.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1</text><rect x=\"76\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"99.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">3</text><rect x=\"132\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"155.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">4</text><rect x=\"188\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"211.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">6</text><rect x=\"244\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"267.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">8</text><rect x=\"300\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"323.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">9</text><rect x=\"356\" y=\"20\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"1.5\"/><text x=\"379.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">12</text></svg></div><p>Bestäm den nedre kvartilen \\(Q_1\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medianen 6 delar materialet</p><p>Med sju värden är det fjärde, 6, medianen. Den nedre halvan är 1, 3, 4.</p></li><li><p class=\"facit-rubrik\">Q1 är medianen av 1, 3, 4</p><div class=\"facit-matte\">\\[Q_1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Q_1=3\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medianen 6 delar materialet</p><p>Med sju värden är det fjärde, 6, medianen. Den nedre halvan är 1, 3, 4.</p></li><li><p class=\"facit-rubrik\">\\(Q_1\\) är medianen av 1, 3, 4</p><div class=\"facit-matte\">\\[Q_1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(Q_1=3\\)</p></div>",
   "familj": "Median, kvartiler och kvartilavstånd",
   "formaga": [
     "procedur"
@@ -18613,7 +18618,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 3,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.518",
@@ -18627,7 +18633,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>200 elever skrev samma prov. Ali hamnade på den 90:e percentilen.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"80\" viewBox=\"0 0 420 80\" role=\"img\" aria-label=\"En stapel där 90 procent är skuggade fram till Alis resultat\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"78\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"25\" width=\"380\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"25\" width=\"342\" height=\"30\" fill=\"#d9ecf2\"/><line x1=\"362.0\" y1=\"20.0\" x2=\"362.0\" y2=\"65.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><text x=\"362.0\" y=\"12.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">Ali</text><text x=\"190.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">90 %</text></svg></div><p>Ungefär hur många elever fick ett resultat som är lika med eller lägre än Alis?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">90:e percentilen: 90 % på eller under Alis resultat</p><div class=\"facit-matte\">\\[0{,}90\\cdot200=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 180 elever.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den 90:e percentilen, \\(P_{90}\\): 90 % på eller under Alis resultat</p><div class=\"facit-matte\">\\[0{,}90\\cdot200=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 180 elever.</p></div>",
   "familj": "Percentiler",
   "formaga": [
     "begrepp",
@@ -18643,7 +18649,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 180,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.519",
@@ -18657,7 +18664,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Medianen är ett av de vanligaste lägesmåtten. Den kan också uttryckas som en percentil.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"160\" viewBox=\"0 0 440 160\" role=\"img\" aria-label=\"Lådagram där medianen är markerad\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"68.0\" y1=\"60.0\" x2=\"125.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"258.0\" y1=\"60.0\" x2=\"410.0\" y2=\"60.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"68.0\" y1=\"48.0\" x2=\"68.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"410.0\" y1=\"48.0\" x2=\"410.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"125.0\" y=\"38\" width=\"133.0\" height=\"44\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><line x1=\"182.0\" y1=\"38.0\" x2=\"182.0\" y2=\"82.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"410.0\" y2=\"110.0\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><line x1=\"30.0\" y1=\"110.0\" x2=\"30.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"30.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">0</text><line x1=\"68.0\" y1=\"110.0\" x2=\"68.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"68.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><line x1=\"106.0\" y1=\"110.0\" x2=\"106.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"106.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><line x1=\"144.0\" y1=\"110.0\" x2=\"144.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"144.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">6</text><line x1=\"182.0\" y1=\"110.0\" x2=\"182.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"182.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">8</text><line x1=\"220.0\" y1=\"110.0\" x2=\"220.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><line x1=\"258.0\" y1=\"110.0\" x2=\"258.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"258.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">12</text><line x1=\"296.0\" y1=\"110.0\" x2=\"296.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"296.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">14</text><line x1=\"334.0\" y1=\"110.0\" x2=\"334.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">16</text><line x1=\"372.0\" y1=\"110.0\" x2=\"372.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"372.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">18</text><line x1=\"410.0\" y1=\"110.0\" x2=\"410.0\" y2=\"116.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"410.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">20</text></svg></div><p>Ange vilken percentil medianen motsvarar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medianen har hälften av värdena under sig</p><p>Hälften är 50 %, så medianen är den 50:e percentilen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den 50:e percentilen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medianen har hälften av värdena under sig: \\(P_{50}\\)</p><p>Hälften är 50 %, så medianen är den 50:e percentilen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den 50:e percentilen.</p></div>",
   "familj": "Percentiler",
   "formaga": [
     "begrepp"
@@ -18672,7 +18679,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 50,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.520",
@@ -18686,7 +18694,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>På barnavårdscentralen jämförs barns längd med en tillväxtkurva. En pojke ligger på den 25:e percentilen för längd.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"80\" viewBox=\"0 0 420 80\" role=\"img\" aria-label=\"En stapel där 25 procent är skuggade fram till pojkens längd\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"78\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"25\" width=\"380\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"25\" width=\"95\" height=\"30\" fill=\"#d9ecf2\"/><line x1=\"115.0\" y1=\"20.0\" x2=\"115.0\" y2=\"65.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><text x=\"115.0\" y=\"12.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">pojken</text><text x=\"68.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">25 %</text></svg></div><p>Förklara vad det betyder.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Percentilen jämför med andra barn i samma ålder</p><p>Ungefär 25 % av barnen är lika långa eller kortare, och ungefär 75 % är längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 25 % av barnen i samma ålder är lika långa eller kortare.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den 25:e percentilen, \\(P_{25}\\), jämför med andra barn i samma ålder</p><p>Cirka 25 % av barnen är lika långa eller kortare, och cirka 75 % är längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 25 % av barnen i samma ålder är lika långa eller kortare.</p></div>",
   "familj": "Percentiler",
   "formaga": [
     "begrepp"
@@ -18703,7 +18711,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Ungefär 25 % av barnen i samma ålder är lika långa eller kortare",
+      "txt": "Cirka 25 % av barnen i samma ålder är lika långa eller kortare",
       "ratt": true,
       "kommentar": "Det är vad den 25:e percentilen betyder."
     },
@@ -18715,14 +18723,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     {
       "txt": "Pojken är längre än 75 % av barnen",
       "ratt": false,
-      "kommentar": "Det är tvärtom: ungefär 75 % är längre än han."
+      "kommentar": "Det är tvärtom: cirka 75 % är längre än han."
     },
     {
       "txt": "Pojken växer 25 % långsammare än andra barn",
       "ratt": false,
       "kommentar": "Percentilen säger inget om hur snabbt han växer."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.521",
@@ -18751,7 +18760,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 47,
-  "tolerans": 1e-9
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.522",
@@ -38998,7 +39008,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "nedre kvartil med jämnt antal",
     "t": "<p>Tio elever räknade hur många sms de skickade under en dag: 3, 5, 6, 8, 9, 12, 14, 15, 20, 26. Bestäm den nedre kvartilen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De fem minsta sms-antalen</p><p>Den nedre halvan är 3, 5, 6, 8, 9.</p></li><li><p class=\"facit-rubrik\">Mittenvärdet bland de fem minsta</p><p>Det mittersta värdet är 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De fem minsta sms-antalen</p><p>Den nedre halvan är 3, 5, 6, 8, 9.</p></li><li><p class=\"facit-rubrik\">\\(Q_1\\) är mittenvärdet bland de fem minsta</p><p>Det mittersta värdet är 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "begrepp",
@@ -39014,7 +39024,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 6,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2024",
@@ -39029,7 +39040,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "kvartilavstånd när värdena skalas",
     "t": "<p>I ett datamaterial är kvartilavståndet 8. Alla värden multipliceras med 3,5. Bestäm det nya kvartilavståndet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvartilerna multipliceras också med 3,5</p><div class=\"facit-matte\">\\[3{,}5Q_3-3{,}5Q_1=3{,}5(Q_3-Q_1)=3{,}5\\cdot8=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvartilerna multipliceras också med \\(3{,}5\\)</p><div class=\"facit-matte\">\\[3{,}5Q_3-3{,}5Q_1=3{,}5(Q_3-Q_1)\\]</div><div class=\"facit-matte\">\\[3{,}5\\cdot8=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "begrepp",
@@ -39045,7 +39056,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 28,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2025",
@@ -39060,7 +39072,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "antal under en percentil",
     "t": "<p>250 elever skrev samma test. Saras resultat låg på den 90:e percentilen. Ungefär hur många elever fick ett lägre resultat än Sara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">90 % av 250 elever ligger under Sara</p><p>Ungefär 90 % av resultaten ligger under den.</p><div class=\"facit-matte\">\\[0{,}90\\cdot250=225\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 225 elever</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den 90:e percentilen, \\(P_{90}\\): 90 % av 250 elever ligger under Sara</p><p>Cirka 90 % av resultaten ligger under den.</p><div class=\"facit-matte\">\\[0{,}90\\cdot250=225\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 225 elever</p></div>",
     "familj": "Percentiler",
     "formaga": [
       "begrepp",
@@ -39076,7 +39088,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 225,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2026",
@@ -39092,7 +39105,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "namnet på den 50:e percentilen",
     "t": "<p>Ange vad den 50:e percentilen kallas.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften under, hälften över</p><p>Den 50:e percentilen delar materialet i två lika stora delar, precis som medianen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medianen</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften under, hälften över: \\(P_{50}\\)</p><p>Den 50:e percentilen delar materialet i två lika stora delar, precis som medianen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medianen</p></div>",
     "familj": "Percentiler",
     "formaga": [
       "begrepp"
@@ -39128,7 +39141,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": true,
         "kommentar": "Hälften av värdena ligger under den."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2027",
@@ -39144,7 +39158,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "ordningsnummer för övre kvartilen",
     "t": "<p>En klass med 32 elever sorterar sina resultat i storleksordning. Den övre kvartilen är medelvärdet av två resultat. Bestäm vilka ordningsnummer de två resultaten har.</p>",
     "kgInstruktion": "Svara med det lägre numret först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den övre halvan är nummer 17–32</p><p>Medianen ligger mellan nummer 16 och 17, så den övre halvan är nummer 17–32. Det är 16 värden.</p></li><li><p class=\"facit-rubrik\">Den övre halvans två mittersta platser</p><p>Mitt i 17–32 ligger nummer 24 och 25.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nummer 24 och 25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den övre halvan är nummer 17–32</p><p>Medianen ligger mellan nummer 16 och 17, så den övre halvan är nummer 17–32. Det är 16 värden.</p></li><li><p class=\"facit-rubrik\">\\(Q_3\\) ligger mitt i den övre halvan</p><p>Mitt i 17–32 ligger nummer 24 och 25.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nummer 24 och 25</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "begrepp",
@@ -39177,7 +39191,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lägre nummer",
       "högre nummer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2028",
@@ -39192,7 +39207,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "kvartilavstånd för pulsvärden",
     "t": "<p>Tio personers vilopuls var 62, 64, 68, 70, 71, 75, 78, 80, 84 och 90 slag per minut. Bestäm kvartilavståndet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medianerna i halvorna med fem pulsvärden</p><p>Nedre halvan: 62, 64, 68, 70, 71, så \\(Q_1=68\\). Övre halvan: 75, 78, 80, 84, 90, så \\(Q_3=80\\).</p></li><li><p class=\"facit-rubrik\">Q3 − Q1 för vilopulsen</p><div class=\"facit-matte\">\\[80-68=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 slag per minut</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medianerna i halvorna med fem pulsvärden</p><p>Nedre halvan: 62, 64, 68, 70, 71, så \\(Q_1=68\\). Övre halvan: 75, 78, 80, 84, 90, så \\(Q_3=80\\).</p></li><li><p class=\"facit-rubrik\">Kvartilavståndet \\(Q_3-Q_1\\) för vilopulsen</p><div class=\"facit-matte\">\\[80-68=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 slag per minut</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "begrepp",
@@ -39208,7 +39223,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 12,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2029",
@@ -39224,7 +39240,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kvartilavstånd vid ändrat största värde",
     "t": "<p>I ett datamaterial med 20 värden ändras det största värdet från 90 till 150. Avgör vad som händer med kvartilavståndet.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvartilerna beror på värdena i mitten</p><p>Det största värdet påverkar inte \\(Q_1\\) eller \\(Q_3\\), så kvartilavståndet är oförändrat. Variationsbredden ökar däremot med 60.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är oförändrat.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(Q_1\\) och \\(Q_3\\) beror på värdena i mitten</p><p>Det största värdet påverkar inte \\(Q_1\\) eller \\(Q_3\\), så kvartilavståndet är oförändrat. Variationsbredden ökar däremot med 60.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är oförändrat.</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "begrepp"
@@ -39260,7 +39276,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Kvartilerna ändras inte."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2030",
@@ -39275,7 +39292,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "andel under övre kvartilen",
     "t": "<p>Ett datamaterial har 160 värden. Ungefär hur många av värdena är mindre än den övre kvartilen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvartilerna delar materialet i fyra delar</p><p>Under \\(Q_3\\) ligger tre av fyra delar.</p><div class=\"facit-matte\">\\[\\frac34\\cdot160=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 120 värden</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvartilerna delar materialet i fyra delar: \\(\\dfrac34\\) ligger under \\(Q_3\\)</p><p>Under \\(Q_3\\) ligger tre av fyra delar.</p><div class=\"facit-matte\">\\[\\frac34\\cdot160=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 120 värden</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "begrepp"
@@ -39290,7 +39307,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 120,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2031",
@@ -39305,7 +39323,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "percentil ur placering",
     "t": "<p>I ett lopp med 400 löpare hade 320 löpare en sämre tid än Adam. Bestäm på vilken percentil Adams tid hamnade.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som Adam slog</p><div class=\"facit-matte\">\\[\\frac{320}{400}=0{,}80=80\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den 80:e percentilen</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som Adam slog: \\(\\dfrac{320}{400}\\)</p><div class=\"facit-matte\">\\[\\frac{320}{400}=0{,}80=80\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den 80:e percentilen</p></div>",
     "familj": "Percentiler",
     "formaga": [
       "begrepp",
@@ -39321,7 +39339,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 80,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2032",
@@ -42887,7 +42906,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "nedre kvartil i en ordnad lista",
     "t": "<p>Åtta elever mätte hur många minuter det tar att gå till skolan:</p><p style=\"text-align:center\">6, 9, 11, 14, 15, 18, 22, 27</p><p>Bestäm den nedre kvartilen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De fyra kortaste gångtiderna</p><p>Värdena är redan sorterade. Den nedre halvan är 6, 9, 11 och 14.</p></li><li><p class=\"facit-rubrik\">Mitt emellan 9 och 11 minuter</p><div class=\"facit-matte\">\\[\\frac{9+11}{2}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De fyra kortaste gångtiderna</p><p>Värdena är redan sorterade. Den nedre halvan är 6, 9, 11 och 14.</p></li><li><p class=\"facit-rubrik\">\\(Q_1\\) ligger mitt emellan 9 och 11 minuter</p><div class=\"facit-matte\">\\[\\frac{9+11}{2}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 min</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "begrepp",
@@ -42904,7 +42923,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 10,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2075",
@@ -42920,7 +42940,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "tolka en percentil",
     "t": "<p>Lisas resultat i längdhopp ligger på den 80:e percentilen för hennes årskurs. Avgör vilken tolkning som är riktig.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">80 % hoppade lika långt eller kortare</p><p>Den 80:e percentilen är det värde som ungefär 80 % av resultaten ligger under eller är lika med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 80 % av eleverna hoppade lika långt eller kortare än Lisa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den 80:e percentilen, \\(P_{80}\\): 80 % hoppade lika långt eller kortare</p><p>Den 80:e percentilen är det värde som cirka 80 % av resultaten ligger under eller är lika med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 80 % av eleverna hoppade lika långt eller kortare än Lisa.</p></div>",
     "familj": "Percentiler",
     "formaga": [
       "begrepp"
@@ -42947,16 +42967,17 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "kommentar": "Percentilen är inget resultat i sig."
       },
       {
-        "txt": "Ungefär 80 % av eleverna hoppade lika långt eller kortare än Lisa.",
+        "txt": "Cirka 80 % av eleverna hoppade lika långt eller kortare än Lisa.",
         "ratt": true,
         "kommentar": "Så tolkas den 80:e percentilen."
       },
       {
-        "txt": "Ungefär 80 % av eleverna hoppade längre än Lisa.",
+        "txt": "Cirka 80 % av eleverna hoppade längre än Lisa.",
         "ratt": false,
         "kommentar": "Det är tvärtom: Lisa hör till de 20 % som hoppade längst."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2076",
@@ -42971,7 +42992,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "antal över en percentil",
     "t": "<p>Den 90:e percentilen för längden hos tioåringar är 150 cm. Ungefär hur många av 600 tioåringar är längre än 150 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen över den 90:e percentilen</p><p>Ungefär 90 % är högst 150 cm, så ungefär 10 % är längre.</p></li><li><p class=\"facit-rubrik\">10 % av 600 tioåringar</p><div class=\"facit-matte\">\\[0{,}10\\cdot600=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 60 tioåringar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen över den 90:e percentilen, \\(P_{90}\\)</p><p>Cirka 90 % är högst 150 cm, så cirka 10 % är längre.</p></li><li><p class=\"facit-rubrik\">10 % av 600 tioåringar</p><div class=\"facit-matte\">\\[0{,}10\\cdot600=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 60 tioåringar</p></div>",
     "familj": "Percentiler",
     "formaga": [
       "begrepp",
@@ -42987,7 +43008,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 60,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2077",
@@ -43003,7 +43025,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "övre kvartil ur frekvenstabell",
     "t": "<p>24 elever svarade på hur många syskon de har.</p><table class=\"data\" style=\"width:100%;max-width:420px;text-align:center\"><thead><tr><th scope=\"col\">Antal syskon</th><th scope=\"col\">0</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th></tr></thead><tbody><tr><td>Antal elever</td><td>3</td><td>8</td><td>7</td><td>4</td><td>2</td></tr></tbody></table><p>Bestäm den övre kvartilen.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Var syskonantalen hamnar i ordningen</p><p>Värde nummer 1–3 är 0, nummer 4–11 är 1, nummer 12–18 är 2, nummer 19–22 är 3 och nummer 23–24 är 4.</p></li><li><p class=\"facit-rubrik\">Den övre halvan är värde 13–24</p><p>Den övre halvan är värde nummer 13–24. Dess median är medelvärdet av värde nummer 18 och 19.</p></li><li><p class=\"facit-rubrik\">Medelvärdet av värde 18 och 19</p><div class=\"facit-matte\">\\[\\frac{2+3}{2}=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Var syskonantalen hamnar i ordningen</p><p>Värde nummer 1–3 är 0, nummer 4–11 är 1, nummer 12–18 är 2, nummer 19–22 är 3 och nummer 23–24 är 4.</p></li><li><p class=\"facit-rubrik\">Den övre halvan är värde 13–24</p><p>Den övre halvan är värde nummer 13–24. Dess median är medelvärdet av värde nummer 18 och 19.</p></li><li><p class=\"facit-rubrik\">\\(Q_3\\) är medelvärdet av värde 18 och 19</p><div class=\"facit-matte\">\\[\\frac{2+3}{2}=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "procedur",
@@ -43019,7 +43041,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 2.5,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2078",
@@ -43034,7 +43057,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "jämföra kvartilavstånd för två lag",
     "t": "<p>Två lag i orientering sprang samma bana. Tiderna i minuter var:</p><table class=\"data\" style=\"width:100%;max-width:420px;text-align:center\"><thead><tr><th scope=\"col\">Lag</th><th scope=\"col\">Tider (min)</th></tr></thead><tbody><tr><td>A</td><td>52, 55, 57, 58, 60, 61, 63, 66</td></tr><tr><td>B</td><td>48, 50, 54, 58, 59, 63, 67, 70</td></tr></tbody></table><p>Hur många minuter större är kvartilavståndet för lag B än för lag A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvartiler och kvartilavstånd för lag A</p><div class=\"facit-matte\">\\[Q_1=\\frac{55+57}{2}=56,\\quad Q_3=\\frac{61+63}{2}=62,\\quad Q_3-Q_1=6\\]</div></li><li><p class=\"facit-rubrik\">Kvartiler och kvartilavstånd för lag B</p><div class=\"facit-matte\">\\[Q_1=\\frac{50+54}{2}=52,\\quad Q_3=\\frac{63+67}{2}=65,\\quad Q_3-Q_1=13\\]</div></li><li><p class=\"facit-rubrik\">B:s kvartilavstånd minus A:s</p><div class=\"facit-matte\">\\[13-6=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvartiler och kvartilavstånd \\(Q_3-Q_1\\) för lag A</p><div class=\"facit-matte\">\\[Q_1=\\frac{55+57}{2}=56\\]</div><div class=\"facit-matte\">\\[Q_3=\\frac{61+63}{2}=62\\]</div><div class=\"facit-matte\">\\[Q_3-Q_1=6\\]</div></li><li><p class=\"facit-rubrik\">Kvartiler och kvartilavstånd för lag B</p><div class=\"facit-matte\">\\[Q_1=\\frac{50+54}{2}=52\\]</div><div class=\"facit-matte\">\\[Q_3=\\frac{63+67}{2}=65\\]</div><div class=\"facit-matte\">\\[Q_3-Q_1=13\\]</div></li><li><p class=\"facit-rubrik\">B:s kvartilavstånd minus A:s</p><div class=\"facit-matte\">\\[13-6=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 min</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "procedur",
@@ -43051,7 +43074,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 7,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2079",
@@ -43066,7 +43090,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "okänt värde ur kvartilavstånd",
     "t": "<p>Åtta värden är ordnade i storleksordning:</p><p style=\"text-align:center\">2, 4, 5, 7, 9, \\(x\\), 14, 16</p><p>Kvartilavståndet är 9. Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Q1 från de fyra minsta värdena</p><div class=\"facit-matte\">\\[Q_1=\\frac{4+5}{2}=4{,}5\\]</div></li><li><p class=\"facit-rubrik\">Q3 innehåller x</p><div class=\"facit-matte\">\\[Q_3=\\frac{x+14}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kvartilavståndet 9 ger en ekvation för x</p><div class=\"facit-matte\">\\[\\frac{x+14}{2}-4{,}5=9\\ \\Rightarrow\\ x+14=27\\ \\Rightarrow\\ x=13\\]</div></li><li><p class=\"facit-rubrik\">x = 13 passar i ordningen</p><p>13 ligger mellan 9 och 14, så ordningen stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(Q_1\\) från de fyra minsta värdena</p><div class=\"facit-matte\">\\[Q_1=\\frac{4+5}{2}=4{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(Q_3\\) innehåller \\(x\\)</p><div class=\"facit-matte\">\\[Q_3=\\frac{x+14}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kvartilavståndet 9 ger en ekvation för \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x+14}{2}-4{,}5=9\\]</div><div class=\"facit-matte\">\\[x+14=27\\]</div><div class=\"facit-matte\">\\[x=13\\]</div></li><li><p class=\"facit-rubrik\">\\(x=13\\) passar i ordningen</p><p>13 ligger mellan 9 och 14, så ordningen stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=13\\)</p></div>",
     "familj": "Median, kvartiler och kvartilavstånd",
     "formaga": [
       "problemlösning",
@@ -43078,11 +43102,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Vilka två värden bestämmer den övre kvartilen? Uttryck den med x.</p>",
+    "ledtrad": "<p>Vilka två värden bestämmer den övre kvartilen? Uttryck den med \\(x\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 13,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2080",
@@ -56708,7 +56733,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "t": "<p>En klubb har mätt hopplängder vid två träningspass. Vid första passet var den undre kvartilen 4,2 m och kvartilavståndet 0,8 m. Vid andra passet var den övre kvartilen 5,3 m och kvartilavståndet 0,6 m. Hur mycket högre låg den undre kvartilen vid det andra passet? Svara i centimeter.</p>",
   "ledtrad": "<p>Skilj mellan ett kvartilvärde och avståndet mellan kvartilerna.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm den undre kvartilen vid pass två</p><p>Övre kvartilen minus kvartilavståndet ger 5,3 − 0,6 = 4,7 m.</p></li><li><p class=\"facit-rubrik\">Jämför med pass ett</p><p>Skillnaden är 4,7 − 4,2 = 0,5 m, alltså 50 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undre kvartilen vid pass två: \\(Q_1=Q_3-(Q_3-Q_1)\\)</p><p>Övre kvartilen minus kvartilavståndet ger</p><div class=\"facit-matte\">\\[5{,}3-0{,}6=4{,}7\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med pass ett</p><div class=\"facit-matte\">\\[4{,}7-4{,}2=0{,}5\\ \\text{m}\\]</div><div class=\"facit-matte\">\\[0{,}5\\ \\text{m}=50\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 cm.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 50,
@@ -56718,7 +56743,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "2b",
     "2c"
   ],
-  "svarEnhet": "cm"
+  "svarEnhet": "cm",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.2157",
@@ -56738,7 +56764,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "t": "<p>Ett fraktföretag vill att den 90:e percentilen för leveranstiden ska vara högst två dygn. Det betyder här att minst 90 % av paketen ska komma fram inom två dygn. Tabellen visar hur lång tid leveranserna tog. Hur många av de försenade paketen skulle i stället ha behövt komma fram inom två dagar för att företaget precis skulle nå målet?</p><table class=\"data\"><thead><tr><th scope=\"col\">Leveranstid (dygn)</th><th scope=\"col\">Antal paket</th></tr></thead><tbody><tr><td>1</td><td>30</td></tr><tr><td>2</td><td>38</td></tr><tr><td>3</td><td>9</td></tr><tr><td>4</td><td>3</td></tr></tbody></table>",
   "ledtrad": "<p>Jämför antalet paket på högst två dagar med det antal som krävs för att den 90:e percentilen ska vara högst två dagar.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm gränsen</p><p>Totalt levererades 80 paket. Minst 0,90 · 80 = 72 måste ha kommit fram på högst två dagar.</p></li><li><p class=\"facit-rubrik\">Räkna alla leveranser som klarar gränsen</p><p>På en eller två dagar kom 30 + 38 = 68 paket. Det fattas 72 − 68 = 4 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 paket.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst 90 % av 80 paket: \\(0{,}90\\cdot80\\)</p><p>Totalt levererades 80 paket. Minst 0,90 · 80 = 72 måste ha kommit fram på högst två dagar.</p></li><li><p class=\"facit-rubrik\">Räkna alla leveranser som klarar gränsen</p><p>På en eller två dagar kom 30 + 38 = 68 paket. Det fattas 72 − 68 = 4 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 paket.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
@@ -56747,7 +56773,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "2a",
     "2b",
     "2c"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.2158",
@@ -56767,7 +56794,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "t": "<p>Nio körtider i minuter är sorterade i tabellen. Tiden 21 minuter är felskriven och ska vara 35 minuter. Hur många minuter ökar kvartilavståndet när felet rättas? Beräkna kvartilerna som medianerna i de två halvorna när det mittersta värdet har tagits bort.</p><table class=\"data\"><thead><tr><th scope=\"col\">Körtider (min)</th></tr></thead><tbody><tr><td>10, 12, 14, 16, 18, 20, 21, 25, 30</td></tr></tbody></table>",
   "ledtrad": "<p>Sortera tiderna på nytt innan du beräknar de nya kvartilerna.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före rättningen</p><p>Den undre halvan är 10, 12, 14, 16 och den övre är 20, 21, 25, 30. Kvartilerna är 13 och 23 minuter.</p></li><li><p class=\"facit-rubrik\">Sortera om efter rättningen</p><p>Övre halvan blir 20, 25, 30, 35. Övre kvartilen blir 27,5 minuter. Undre kvartilen ligger kvar på 13, så kvartilavståndet ökar med 27,5 − 23 = 4,5 minuter.</p></li><li><p class=\"facit-rubrik\">Kontroll i GeoGebra</p><p>Skriv de nio sorterade tiderna i cell A1 till A9 i kalkylbladet. Beräkna Median(A1:A4) och Median(A6:A9). Gör likadant med den nya sorterade listan i kolumn B och jämför kvartilavstånden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 minuter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före rättningen: \\(Q_1=13\\) och \\(Q_3=23\\)</p><p>Den undre halvan är 10, 12, 14, 16 och den övre är 20, 21, 25, 30. Kvartilerna är 13 och 23 minuter.</p></li><li><p class=\"facit-rubrik\">Sortera om efter rättningen</p><p>Övre halvan blir 20, 25, 30, 35. Övre kvartilen blir 27,5 minuter. Undre kvartilen ligger kvar på 13, så kvartilavståndet ökar med 27,5 − 23 = 4,5 minuter.</p></li><li><p class=\"facit-rubrik\">Kontroll i GeoGebra</p><p>Skriv de nio sorterade tiderna i cell A1 till A9 i kalkylbladet. Beräkna Median(A1:A4) och Median(A6:A9). Gör likadant med den nya sorterade listan i kolumn B och jämför kvartilavstånden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 minuter.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4.5,
@@ -56777,7 +56804,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "2b",
     "2c"
   ],
-  "svarEnhet": "min"
+  "svarEnhet": "min",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.2159",
@@ -56797,7 +56825,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "t": "<p>En skola har 20 elever i grupp A och 80 i grupp B. I A fick 18 elever högst 12 poäng. I B fick 60 elever högst 12 poäng. Den 80:e percentilen definieras här som det minsta resultat som minst 80 % av eleverna ligger på eller under. Vad kan man säga om den 80:e percentilen när grupperna slås ihop?</p>",
   "ledtrad": "<p>Räkna elever i båda grupperna innan du jämför med procentgränsen.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop antalen</p><p>Av 100 elever fick 18 + 60 = 78 högst 12 poäng.</p></li><li><p class=\"facit-rubrik\">Jämför med definitionen</p><p>Vid 12 poäng har man ännu inte nått 80 %. Därför måste den 80:e percentilen ligga över 12 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den är högre än 12 poäng.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop antalen: \\(18+60\\) av 100</p><p>Av 100 elever fick 18 + 60 = 78 högst 12 poäng.</p></li><li><p class=\"facit-rubrik\">Jämför med definitionen av \\(P_{80}\\)</p><p>Vid 12 poäng har man ännu inte nått 80 %. Därför måste den 80:e percentilen ligga över 12 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den är högre än 12 poäng.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -56828,7 +56856,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "kommentar": "En lägre gräns kan bara ge lika många eller färre elever än de 78 som fick högst 12 poäng."
     }
   ],
-  "visaAlternativ": true
+  "visaAlternativ": true,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "5.183",
@@ -57506,7 +57535,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "självrättning": true,
     "t": "<p>Lådagrammet beskriver hur många mål sju spelare i ett fotbollslag gjorde under en säsong. Medelvärdet var 10 mål.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 456 196\" width=\"456\" height=\"196\" role=\"img\" aria-label=\"Lådagram på en tallinje från 0 till 22. Minsta värdet är 3, nedre kvartilen 5, medianen 9, övre kvartilen 12 och största värdet 20.\" style=\"max-width:100%;height:auto\"><title>Lådagram på en tallinje från 0 till 22. Minsta värdet är 3, nedre kvartilen 5, medianen 9, övre kvartilen 12 och största värdet 20.</title><rect width=\"456\" height=\"196\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"40.0\" x2=\"30.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"48.0\" y1=\"40.0\" x2=\"48.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"66.0\" y1=\"40.0\" x2=\"66.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"84.0\" y1=\"40.0\" x2=\"84.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"102.0\" y1=\"40.0\" x2=\"102.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"120.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"138.0\" y1=\"40.0\" x2=\"138.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"156.0\" y1=\"40.0\" x2=\"156.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"174.0\" y1=\"40.0\" x2=\"174.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"192.0\" y1=\"40.0\" x2=\"192.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"210.0\" y1=\"40.0\" x2=\"210.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.0\" y1=\"40.0\" x2=\"228.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"246.0\" y1=\"40.0\" x2=\"246.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"264.0\" y1=\"40.0\" x2=\"264.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"282.0\" y1=\"40.0\" x2=\"282.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"300.0\" y1=\"40.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"318.0\" y1=\"40.0\" x2=\"318.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"336.0\" y1=\"40.0\" x2=\"336.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"354.0\" y1=\"40.0\" x2=\"354.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"372.0\" y1=\"40.0\" x2=\"372.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"390.0\" y1=\"40.0\" x2=\"390.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"408.0\" y1=\"40.0\" x2=\"408.0\" y2=\"140.0\" stroke=\"#BDB9C2\" stroke-width=\"1.2\"/><line x1=\"426.0\" y1=\"40.0\" x2=\"426.0\" y2=\"140.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"30.0\" y1=\"140.0\" x2=\"434.0\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"30.0\" y1=\"136.0\" x2=\"30.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"30.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">0</text><line x1=\"48.0\" y1=\"136.0\" x2=\"48.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"66.0\" y1=\"136.0\" x2=\"66.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"66.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2</text><line x1=\"84.0\" y1=\"136.0\" x2=\"84.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"102.0\" y1=\"136.0\" x2=\"102.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"102.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">4</text><line x1=\"120.0\" y1=\"136.0\" x2=\"120.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"138.0\" y1=\"136.0\" x2=\"138.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"138.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">6</text><line x1=\"156.0\" y1=\"136.0\" x2=\"156.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"174.0\" y1=\"136.0\" x2=\"174.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"174.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">8</text><line x1=\"192.0\" y1=\"136.0\" x2=\"192.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"210.0\" y1=\"136.0\" x2=\"210.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"210.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">10</text><line x1=\"228.0\" y1=\"136.0\" x2=\"228.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"246.0\" y1=\"136.0\" x2=\"246.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"246.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">12</text><line x1=\"264.0\" y1=\"136.0\" x2=\"264.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"282.0\" y1=\"136.0\" x2=\"282.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"282.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">14</text><line x1=\"300.0\" y1=\"136.0\" x2=\"300.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"318.0\" y1=\"136.0\" x2=\"318.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"318.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">16</text><line x1=\"336.0\" y1=\"136.0\" x2=\"336.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"354.0\" y1=\"136.0\" x2=\"354.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"354.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">18</text><line x1=\"372.0\" y1=\"136.0\" x2=\"372.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"390.0\" y1=\"136.0\" x2=\"390.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"390.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">20</text><line x1=\"408.0\" y1=\"136.0\" x2=\"408.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"426.0\" y1=\"136.0\" x2=\"426.0\" y2=\"144.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"426.0\" y=\"162.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">22</text><line x1=\"84.0\" y1=\"87.0\" x2=\"120.0\" y2=\"87.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"246.0\" y1=\"87.0\" x2=\"390.0\" y2=\"87.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"84.0\" y1=\"75.0\" x2=\"84.0\" y2=\"99.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"390.0\" y1=\"75.0\" x2=\"390.0\" y2=\"99.0\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"120.0\" y=\"62.0\" width=\"126.0\" height=\"50.0\" rx=\"0\" fill=\"#c9ecfb\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"192.0\" y1=\"62.0\" x2=\"192.0\" y2=\"112.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><text x=\"228.0\" y=\"184.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">antal mål</text></svg></span><p>Hur många mål gjorde var och en av de sju spelarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med sju värden i storleksordning är medianen det fjärde värdet</p><p>Den nedre halvan är de tre första värdena, och nedre kvartilen är medianen av dem, alltså det andra värdet. På samma sätt är övre kvartilen det sjätte värdet.</p></li><li><p class=\"facit-rubrik\">Avläs lådagrammet</p><div class=\"facit-matte\">\\[3,\\ \\ 5,\\ \\ a,\\ \\ 9,\\ \\ b,\\ \\ 12,\\ \\ 20\\]</div><p>Det tredje och det femte värdet, \\(a\\) och \\(b\\), syns inte i diagrammet.</p></li><li><p class=\"facit-rubrik\">Summan av alla mål: \\(\\text{summa}=\\bar x\\cdot n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10\\cdot7=70\\\\&3+5+a+9+b+12+20=70\\\\&a+b=21\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Storleksordningen begränsar a och b</p><p>Värdet \\(a\\) ligger mellan 5 och 9, och \\(b\\) ligger mellan 9 och 12.</p><div class=\"facit-matte\">\\[a+b\\le9+12=21\\]</div></li><li><p class=\"facit-rubrik\">Summan blir 21 bara om båda är så stora som möjligt</p><div class=\"facit-matte\">\\[a=9,\\quad b=12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>3, 5, 9, 9, 12, 12, 20 har medianen 9, kvartilerna 5 och 12 och summan 70.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3, 5, 9, 9, 12, 12 och 20 mål</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med sju värden i storleksordning är medianen det fjärde värdet</p><p>Den nedre halvan är de tre första värdena, och nedre kvartilen är medianen av dem, det vill säga det andra värdet. På samma sätt är övre kvartilen det sjätte värdet.</p></li><li><p class=\"facit-rubrik\">Avläs lådagrammet</p><div class=\"facit-matte\">\\[3,\\ \\ 5,\\ \\ a,\\ \\ 9,\\ \\ b,\\ \\ 12,\\ \\ 20\\]</div><p>Det tredje och det femte värdet, \\(a\\) och \\(b\\), syns inte i diagrammet.</p></li><li><p class=\"facit-rubrik\">Summan av alla mål: \\(\\text{summa}=\\bar x\\cdot n\\)</p><div class=\"facit-matte\">\\[10\\cdot7=70\\]</div><div class=\"facit-matte\">\\[3+5+a+9+b+12+20=70\\]</div><div class=\"facit-matte\">\\[a+b=21\\]</div></li><li><p class=\"facit-rubrik\">Storleksordningen begränsar \\(a\\) och \\(b\\)</p><p>Värdet \\(a\\) ligger mellan 5 och 9, och \\(b\\) ligger mellan 9 och 12.</p><div class=\"facit-matte\">\\[a+b\\le9+12=21\\]</div></li><li><p class=\"facit-rubrik\">Summan blir 21 bara om båda är så stora som möjligt</p><div class=\"facit-matte\">\\[a=9\\]</div><div class=\"facit-matte\">\\[b=12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: median, kvartiler och summa</p><p>3, 5, 9, 9, 12, 12, 20 har medianen 9, kvartilerna 5 och 12 och summan 70.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3, 5, 9, 9, 12, 12 och 20 mål</p></div>",
     "ledtrad": "<p>Vilka av de sju värdena kan du läsa av i lådagrammet? Hur stor är summan av alla mål?</p>",
     "rättSvar": [
       9,
@@ -57526,7 +57555,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "tredje värdet",
       "femte värdet"
     ],
-    "kgInstruktion": "Skriv det tredje och det femte värdet, räknat från det minsta."
+    "kgInstruktion": "Skriv det tredje och det femte värdet, räknat från det minsta.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1237",

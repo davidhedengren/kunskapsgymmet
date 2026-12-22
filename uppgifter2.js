@@ -21093,7 +21093,7 @@ window.BANK2 = [
     "typ": "beräkna brytningsvinkel med Snells lag, ur figur, sökt vinkel",
     "poang": "(2/0/0)",
     "t": "<p>En ljusstråle går från luft in i glas med brytningsindex 1,50. Infallsvinkeln är 30°. Bestäm brytningsvinkeln. Bryts strålen mot eller från normalen?</p><span class=\"fig smal\"><svg viewBox=\"0 0 270 188.14\" width=\"380\" height=\"265\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusstråle som bryts från luft in i glas.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Ljusstråle som bryts från luft in i glas.</title><g transform=\"translate(-31,-4.31)\"><rect x=\"44\" y=\"46\" width=\"244\" height=\"54\" fill=\"#F2F5F9\"/><rect x=\"44\" y=\"100\" width=\"244\" height=\"54\" fill=\"#DCE4EE\"/><line x1=\"44\" y1=\"100\" x2=\"288\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"49\" y=\"59\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">luft</text><text x=\"49\" y=\"149\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">glas</text><line x1=\"166\" y1=\"50\" x2=\"166\" y2=\"150\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"172\" y=\"46\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">normal</text><line x1=\"120\" y1=\"20.33\" x2=\"157.95\" y2=\"86.06\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"163,94.8 154.44,88.78 162.06,84.38\" fill=\"#B43123\"/><text x=\"116\" y=\"24.33\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">infallande</text><line x1=\"168\" y1=\"105.66\" x2=\"190.63\" y2=\"169.67\" stroke=\"#2A5D9E\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"194,179.2 186.68,171.71 194.98,168.77\" fill=\"#2A5D9E\"/><text x=\"200\" y=\"177.2\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">bruten</text><path d=\"M 146 65.36 A 40 40 0 0 1 166 60\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.3\"/><text x=\"152.02\" y=\"51.84\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">30°</text><path d=\"M 166 140 A 40 40 0 0 0 179.33 137.71\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.3\"/><text x=\"175.13\" y=\"157.22\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">?</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd Snells brytningslag med \\(n_1\\approx1{,}00\\) för luft.</p></li><li><div class=\"facit-matte\">\\[n_1\\sin i=n_2\\sin r\\]\\[\\sin r=\\frac{1{,}00\\sin30^\\circ}{1{,}50}=0{,}3333\\]\\[r=19{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är \\(19{,}5^\\circ\\). Strålen bryts mot normalen när den går in i glaset.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Ljus som går till större brytningsindex böjs mot normalen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><p>Luft har brytningsindex 1,00.</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30^\\circ}{1{,}50}\\approx0{,}3333\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx19{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 19,5°. Strålen bryts mot normalen.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "begrepp",
@@ -21107,7 +21107,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
     "manuellKomplettering": true,
-    "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
+    "ledtrad": "<p>Var går normalen, och vilken vinkel har den infallande strålen mot den? Vilket samband ger brytningsvinkeln?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -21123,7 +21123,7 @@ window.BANK2 = [
     "typ": "beräkna gränsvinkel för totalreflektion, ur figur, sökt vinkel",
     "poang": "(1/2/0)",
     "t": "<p>Ljus går från glas med brytningsindex 1,52 mot luft.</p><ol type=\"a\"><li>Bestäm gränsvinkeln för totalreflektion.</li><li>Vad händer om infallsvinkeln i glaset är 50°?</li></ol><span class=\"fig bred\"><svg viewBox=\"0.000 7.546 278.000 150.355\" width=\"620\" height=\"335\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljus från glas mot luft: brytning och totalreflektion.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Ljus från glas mot luft: brytning och totalreflektion.</title><g transform=\"translate(-27,-29.98)\"><rect x=\"40\" y=\"50\" width=\"252\" height=\"58\" fill=\"#F2F5F9\"/><rect x=\"40\" y=\"108\" width=\"252\" height=\"58\" fill=\"#DCE4EE\"/><line x1=\"40\" y1=\"108\" x2=\"292\" y2=\"108\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"45\" y=\"63\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">luft</text><text x=\"45\" y=\"161\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">glas</text><line x1=\"160\" y1=\"54\" x2=\"160\" y2=\"162\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"166\" y=\"50\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">normal</text><line x1=\"99.47\" y1=\"177.29\" x2=\"149.41\" y2=\"120.13\" stroke=\"#2A5D9E\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"156.05,112.52 153.12,122.57 146.49,116.78\" fill=\"#2A5D9E\"/><line x1=\"166\" y1=\"105\" x2=\"245.9\" y2=\"105\" stroke=\"#2A5D9E\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"256,105 246.5,109.4 246.5,100.6\" fill=\"#2A5D9E\"/><text x=\"212\" y=\"96\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">går längs ytan</text><path d=\"M 160 150 A 42 42 0 0 1 132.37 139.63\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.3\"/><text x=\"122.32\" y=\"180.43\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">gränsvinkel</text><line x1=\"86.46\" y1=\"169.71\" x2=\"146.13\" y2=\"119.63\" stroke=\"#B43123\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"153.87,113.14 149.42,122.62 143.77,115.88\" fill=\"#B43123\"/><line x1=\"166.13\" y1=\"113.14\" x2=\"225.8\" y2=\"163.22\" stroke=\"#B43123\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"233.54,169.71 223.43,166.97 229.09,160.23\" fill=\"#B43123\"/><text x=\"237.54\" y=\"169.71\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">50°</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid gränsvinkeln är brytningsvinkeln i luften \\(90^\\circ\\).</p></li><li><div class=\"facit-matte\">\\[n_{\\mathrm g}\\sin\\theta_c=n_{\\mathrm l}\\sin90^\\circ\\]\\[\\theta_c=\\arcsin\\left(\\frac{1{,}00}{1{,}52}\\right)=41{,}1^\\circ\\]</div></li><li><p class=\"facit-metod\">Totalreflektion sker för infallsvinklar större än gränsvinkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är \\(41{,}1^\\circ\\). Vid \\(50^\\circ\\) totalreflekteras ljuset.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Ljus som går till större brytningsindex böjs mot normalen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}52}\\approx0{,}6579\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx41{,}1^\\circ\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är 41,1°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför infallsvinkeln med gränsvinkeln</p><p>Infallsvinkeln 50° är större än 41,1°. Då kan ljuset inte brytas ut i luften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Allt ljus reflekteras tillbaka in i glaset. Det sker totalreflektion.</p></div></div></div>",
     "familj": "Totalreflektion och optisk fiber",
     "formaga": [
       "begrepp",
@@ -21134,14 +21134,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln i luften \\(90^\\circ\\).</p>",
+    "ledtrad": "<p>Vad händer med brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Ljus går från glas med brytningsindex 1,52 mot luft.</p><span class=\"fig bred\"><svg aria-label=\"Ljus från glas mot luft: brytning och totalreflektion.\" height=\"335\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"0.000 7.546 278.000 150.355\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Ljus från glas mot luft: brytning och totalreflektion.</title><g transform=\"translate(-27,-29.98)\"><rect fill=\"#F2F5F9\" height=\"58\" width=\"252\" x=\"40\" y=\"50\"></rect><rect fill=\"#DCE4EE\" height=\"58\" width=\"252\" x=\"40\" y=\"108\"></rect><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.4\" x1=\"40\" x2=\"292\" y1=\"108\" y2=\"108\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"45\" y=\"63\">luft</text><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"45\" y=\"161\">glas</text><line stroke=\"#9A959C\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\" stroke-width=\"1.3\" x1=\"160\" x2=\"160\" y1=\"54\" y2=\"162\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"166\" y=\"50\">normal</text><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"99.47\" x2=\"149.41\" y1=\"177.29\" y2=\"120.13\"></line><polygon fill=\"#2A5D9E\" points=\"156.05,112.52 153.12,122.57 146.49,116.78\"></polygon><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"166\" x2=\"245.9\" y1=\"105\" y2=\"105\"></line><polygon fill=\"#2A5D9E\" points=\"256,105 246.5,109.4 246.5,100.6\"></polygon><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"212\" y=\"96\">går längs ytan</text><path d=\"M 160 150 A 42 42 0 0 1 132.37 139.63\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.3\"></path><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"122.32\" y=\"180.43\">gränsvinkel</text><line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"86.46\" x2=\"146.13\" y1=\"169.71\" y2=\"119.63\"></line><polygon fill=\"#B43123\" points=\"153.87,113.14 149.42,122.62 143.77,115.88\"></polygon><line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"166.13\" x2=\"225.8\" y1=\"113.14\" y2=\"163.22\"></line><polygon fill=\"#B43123\" points=\"233.54,169.71 223.43,166.97 229.09,160.23\"></polygon><text fill=\"#B43123\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"237.54\" y=\"169.71\">50°</text></g></svg></span><div class=\"spel-en-del\"><p>Bestäm gränsvinkeln för totalreflektion.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n_{\\mathrm g}\\sin\\theta_c=n_{\\mathrm l}\\sin90^\\circ\\]</div></li><li><div class=\"facit-matte\">\\[\\theta_c=\\arcsin\\left(\\frac{1{,}00}{1{,}52}\\right)=41{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är \\(41{,}1^\\circ\\).</p></div></div>",
-        "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln i luften \\(90^\\circ\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}52}\\approx0{,}6579\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx41{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är 41,1°.</p></div>",
+        "ledtrad": "<p>Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -21149,8 +21149,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Ljus går från glas med brytningsindex 1,52 mot luft.</p><span class=\"fig bred\"><svg aria-label=\"Ljus från glas mot luft: brytning och totalreflektion.\" height=\"335\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"0.000 7.546 278.000 150.355\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Ljus från glas mot luft: brytning och totalreflektion.</title><g transform=\"translate(-27,-29.98)\"><rect fill=\"#F2F5F9\" height=\"58\" width=\"252\" x=\"40\" y=\"50\"></rect><rect fill=\"#DCE4EE\" height=\"58\" width=\"252\" x=\"40\" y=\"108\"></rect><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.4\" x1=\"40\" x2=\"292\" y1=\"108\" y2=\"108\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"45\" y=\"63\">luft</text><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"45\" y=\"161\">glas</text><line stroke=\"#9A959C\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\" stroke-width=\"1.3\" x1=\"160\" x2=\"160\" y1=\"54\" y2=\"162\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"166\" y=\"50\">normal</text><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"99.47\" x2=\"149.41\" y1=\"177.29\" y2=\"120.13\"></line><polygon fill=\"#2A5D9E\" points=\"156.05,112.52 153.12,122.57 146.49,116.78\"></polygon><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"166\" x2=\"245.9\" y1=\"105\" y2=\"105\"></line><polygon fill=\"#2A5D9E\" points=\"256,105 246.5,109.4 246.5,100.6\"></polygon><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"212\" y=\"96\">går längs ytan</text><path d=\"M 160 150 A 42 42 0 0 1 132.37 139.63\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.3\"></path><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"122.32\" y=\"180.43\">gränsvinkel</text><line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"86.46\" x2=\"146.13\" y1=\"169.71\" y2=\"119.63\"></line><polygon fill=\"#B43123\" points=\"153.87,113.14 149.42,122.62 143.77,115.88\"></polygon><line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.3\" x1=\"166.13\" x2=\"225.8\" y1=\"113.14\" y2=\"163.22\"></line><polygon fill=\"#B43123\" points=\"233.54,169.71 223.43,166.97 229.09,160.23\"></polygon><text fill=\"#B43123\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"237.54\" y=\"169.71\">50°</text></g></svg></span><div class=\"spel-en-del\"><p>Vad händer om infallsvinkeln i glaset är 50°?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Eftersom \\(50^\\circ\\\\gt 41{,}1^\\circ\\) uppstår totalreflektion.</p></div></div>",
-        "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln i luften \\(90^\\circ\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}52}\\approx0{,}6579\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx41{,}1^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför infallsvinkeln med gränsvinkeln</p><p>Infallsvinkeln 50° är större än 41,1°. Då kan ljuset inte brytas ut i luften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Allt ljus reflekteras tillbaka in i glaset. Det sker totalreflektion.</p></div>",
+        "ledtrad": "<p>Hur stor är gränsvinkeln? Är infallsvinkeln större eller mindre?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -21172,7 +21172,7 @@ window.BANK2 = [
     "poang": "(0/2/2)",
     "t": "<p>En dykare under vattnet tittar upp mot den plana vattenytan. Allt ljus från himlen samlas till en cirkulär fläck som brukar kallas Snells fönster. Bestäm hur bred fläcken är i vinkel sett från dykaren. Förklara varför dykaren ser speglingar av bottnen utanför fläcken.</p><span class=\"fig bred\"><svg viewBox=\"0.000 7.575 284.000 164.996\" width=\"620\" height=\"360\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Snells fönster sett av en dykare under vattenytan.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Snells fönster sett av en dykare under vattenytan.</title><g transform=\"translate(-25,-16.98)\"><rect x=\"38\" y=\"36\" width=\"258\" height=\"26\" fill=\"#F2F5F9\"/><rect x=\"38\" y=\"62\" width=\"258\" height=\"112\" fill=\"#CFE0EF\"/><line x1=\"38\" y1=\"62\" x2=\"296\" y2=\"62\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"43\" y=\"50\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">luft</text><text x=\"291\" y=\"78\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">vatten</text><circle cx=\"166\" cy=\"158\" r=\"9\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"166\" y=\"182\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">dykare</text><line x1=\"166\" y1=\"158\" x2=\"56.52\" y2=\"62\" stroke=\"#2A5D9E\" stroke-width=\"2.2\"/><line x1=\"166\" y1=\"158\" x2=\"275.48\" y2=\"62\" stroke=\"#2A5D9E\" stroke-width=\"2.2\"/><line x1=\"166\" y1=\"158\" x2=\"166\" y2=\"40\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"56.52\" y1=\"46\" x2=\"275.48\" y2=\"46\" stroke=\"#9A959C\" stroke-width=\"1.2\"/><line x1=\"56.52\" y1=\"41\" x2=\"56.52\" y2=\"51\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"275.48\" y1=\"41\" x2=\"275.48\" y2=\"51\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166\" y=\"37\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">Snells fönster</text><path d=\"M 131.41 127.67 A 46 46 0 0 1 200.59 127.67\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.3\"/><text x=\"166\" y=\"102\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\"></text></g></svg></span>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Fönstrets ytterkant motsvarar ljus som kommer längs horisonten, alltså med infallsvinkeln \\(90^\\circ\\) i luften.</p></li><li><div class=\"facit-matte\">\\[1{,}00\\sin90^\\circ=1{,}33\\sin r_{\\max}\\]\\[r_{\\max}=\\arcsin\\left(\\frac1{1{,}33}\\right)=48{,}8^\\circ\\]\\[\\text{vinkelbredd}=2r_{\\max}=97{,}5^\\circ\\]</div></li><li><p class=\"facit-metod\">Utanför denna kon träffar strålar från vattnet ytan över gränsvinkeln och totalreflekteras.</p></li><li><p class=\"facit-metod\">Dykaren ser därför bottnens spegelbild.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Snells fönster är cirka \\(97{,}5^\\circ\\) brett. Utanför fönstret totalreflekteras ljus från bottnen.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Alla vinklar i Snells lag mäts mot normalen.</p></li><li><p class=\"facit-not\">Fönstrets fulla vinkel är dubbla den största brytningsvinkeln eftersom samma gräns finns symmetriskt åt båda håll från lodlinjen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><p>Ljuset vid fläckens kant kommer längs horisonten och har infallsvinkeln 90° i luften.</p><div class=\"facit-matte\">\\[1{,}00\\cdot\\sin90^\\circ=1{,}33\\cdot\\sin\\alpha_2\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00}{1{,}33}\\approx0{,}7519\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx48{,}75^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Fläckens bredd</p><p>Fläcken når lika långt åt alla håll från lodlinjen.</p><div class=\"facit-matte\">\\[2\\cdot48{,}75^\\circ=97{,}5^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Utanför fläcken sker totalreflektion</p><p>Där har ljuset från bottnen större infallsvinkel än 48,75° mot ytan. Allt ljus reflekteras ned till dykaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fläcken är 97,5° bred. Utanför den totalreflekteras ljus från bottnen, så dykaren ser bottnens spegelbild.</p></div>",
     "familj": "Totalreflektion och optisk fiber",
     "formaga": [
       "begrepp",
@@ -21186,7 +21186,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
     "manuellKomplettering": true,
-    "ledtrad": "<p>Fönstrets ytterkant motsvarar ljus som kommer längs horisonten, alltså med infallsvinkeln \\(90^\\circ\\) i luften.</p>",
+    "ledtrad": "<p>Vilken infallsvinkel i luften har ljuset som kommer längs horisonten? Hur stor blir brytningsvinkeln i vattnet?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -21202,7 +21202,7 @@ window.BANK2 = [
     "typ": "beräkna fotonenergi ur våglängd, ur text, sökt energi",
     "poang": "(2/0/0)",
     "t": "<p>Bestäm energin hos en foton med våglängden 500 nm. Ange svaret både i joule och i elektronvolt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En fotons energi är</p><div class=\"facit-matte\">\\[E=hf=hc/\\lambda\\].</div></div></li><li><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{500\\cdot10^{-9}}=3{,}97\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-metod\">Omvandla joule till elektronvolt.</p></li><li><div class=\"facit-matte\">\\[E=\\frac{3{,}97\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}=2{,}48\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är \\(3{,}97\\cdot10^{-19}\\ \\mathrm J\\), eller \\(2{,}48\\ \\mathrm{eV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{500\\cdot10^{-9}}\\approx3{,}97\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}97\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}48\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 3,97·10⁻¹⁹ J, alltså 2,48 eV.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
@@ -21212,7 +21212,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>En fotons energi är \\(E=hf=hc/\\lambda\\). Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\).</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -21228,7 +21228,7 @@ window.BANK2 = [
     "typ": "beräkna fotonenergi och elektronernas rörelseenergi vid fotoelektrisk effekt, ur figur, sökt energi",
     "poang": "(1/2/0)",
     "t": "<p>En metall har utträdesarbetet 2,20 eV och belyses med 400 nm ljus.</p><ol type=\"a\"><li>Bestäm fotonenergin i eV.</li><li>Bestäm fotoelektronernas största kinetiska energi.</li></ol><span class=\"fig smal\"><svg viewBox=\"8.891 7.563 295.962 142.288\" width=\"380\" height=\"183\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fotoelektrisk effekt: 400 nm ljus mot en metall.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fotoelektrisk effekt: 400 nm ljus mot en metall.</title><g transform=\"translate(-32.8,-31)\"><rect x=\"178\" y=\"46\" width=\"26\" height=\"110\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2.2\"/><text x=\"191\" y=\"174\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">metall</text><path d=\"M 52 74 L 53.22 75.44 L 54.44 76.7 L 55.67 77.64 L 56.89 78.14 L 58.11 78.14 L 59.33 77.64 L 60.56 76.7 L 61.78 75.44 L 63 74 L 64.22 72.56 L 65.44 71.3 L 66.67 70.36 L 67.89 69.86 L 69.11 69.86 L 70.33 70.36 L 71.56 71.3 L 72.78 72.56 L 74 74 L 75.22 75.44 L 76.44 76.7 L 77.67 77.64 L 78.89 78.14 L 80.11 78.14 L 81.33 77.64 L 82.56 76.7 L 83.78 75.44 L 85 74 L 86.22 72.56 L 87.44 71.3 L 88.67 70.36 L 89.89 69.86 L 91.11 69.86 L 92.33 70.36 L 93.56 71.3 L 94.78 72.56 L 96 74 L 97.22 75.44 L 98.44 76.7 L 99.67 77.64 L 100.89 78.14 L 102.11 78.14 L 103.33 77.64 L 104.56 76.7 L 105.78 75.44 L 107 74 L 108.22 72.56 L 109.44 71.3 L 110.67 70.36 L 111.89 69.86 L 113.11 69.86 L 114.33 70.36 L 115.56 71.3 L 116.78 72.56 L 118 74 L 119.22 75.44 L 120.44 76.7 L 121.67 77.64 L 122.89 78.14 L 124.11 78.14 L 125.33 77.64 L 126.56 76.7 L 127.78 75.44 L 129 74 L 130.22 72.56 L 131.44 71.3 L 132.67 70.36 L 133.89 69.86 L 135.11 69.86 L 136.33 70.36 L 137.56 71.3 L 138.78 72.56 L 140 74 L 141.22 75.44 L 142.44 76.7 L 143.67 77.64 L 144.89 78.14 L 146.11 78.14 L 147.33 77.64 L 148.56 76.7 L 149.78 75.44 L 151 74 L 152.22 72.56 L 153.44 71.3 L 154.67 70.36 L 155.89 69.86 L 157.11 69.86 L 158.33 70.36 L 159.56 71.3 L 160.78 72.56 L 162 74\" fill=\"none\" stroke=\"#6E5B9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"162\" y1=\"74\" x2=\"161.9\" y2=\"74\" stroke=\"#6E5B9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"172,74 162.5,78.4 162.5,69.6\" fill=\"#6E5B9E\"/><path d=\"M 52 104 L 53.22 105.44 L 54.44 106.7 L 55.67 107.64 L 56.89 108.14 L 58.11 108.14 L 59.33 107.64 L 60.56 106.7 L 61.78 105.44 L 63 104 L 64.22 102.56 L 65.44 101.3 L 66.67 100.36 L 67.89 99.86 L 69.11 99.86 L 70.33 100.36 L 71.56 101.3 L 72.78 102.56 L 74 104 L 75.22 105.44 L 76.44 106.7 L 77.67 107.64 L 78.89 108.14 L 80.11 108.14 L 81.33 107.64 L 82.56 106.7 L 83.78 105.44 L 85 104 L 86.22 102.56 L 87.44 101.3 L 88.67 100.36 L 89.89 99.86 L 91.11 99.86 L 92.33 100.36 L 93.56 101.3 L 94.78 102.56 L 96 104 L 97.22 105.44 L 98.44 106.7 L 99.67 107.64 L 100.89 108.14 L 102.11 108.14 L 103.33 107.64 L 104.56 106.7 L 105.78 105.44 L 107 104 L 108.22 102.56 L 109.44 101.3 L 110.67 100.36 L 111.89 99.86 L 113.11 99.86 L 114.33 100.36 L 115.56 101.3 L 116.78 102.56 L 118 104 L 119.22 105.44 L 120.44 106.7 L 121.67 107.64 L 122.89 108.14 L 124.11 108.14 L 125.33 107.64 L 126.56 106.7 L 127.78 105.44 L 129 104 L 130.22 102.56 L 131.44 101.3 L 132.67 100.36 L 133.89 99.86 L 135.11 99.86 L 136.33 100.36 L 137.56 101.3 L 138.78 102.56 L 140 104 L 141.22 105.44 L 142.44 106.7 L 143.67 107.64 L 144.89 108.14 L 146.11 108.14 L 147.33 107.64 L 148.56 106.7 L 149.78 105.44 L 151 104 L 152.22 102.56 L 153.44 101.3 L 154.67 100.36 L 155.89 99.86 L 157.11 99.86 L 158.33 100.36 L 159.56 101.3 L 160.78 102.56 L 162 104\" fill=\"none\" stroke=\"#6E5B9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"162\" y1=\"104\" x2=\"161.9\" y2=\"104\" stroke=\"#6E5B9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"172,104 162.5,108.4 162.5,99.6\" fill=\"#6E5B9E\"/><path d=\"M 52 134 L 53.22 135.44 L 54.44 136.7 L 55.67 137.64 L 56.89 138.14 L 58.11 138.14 L 59.33 137.64 L 60.56 136.7 L 61.78 135.44 L 63 134 L 64.22 132.56 L 65.44 131.3 L 66.67 130.36 L 67.89 129.86 L 69.11 129.86 L 70.33 130.36 L 71.56 131.3 L 72.78 132.56 L 74 134 L 75.22 135.44 L 76.44 136.7 L 77.67 137.64 L 78.89 138.14 L 80.11 138.14 L 81.33 137.64 L 82.56 136.7 L 83.78 135.44 L 85 134 L 86.22 132.56 L 87.44 131.3 L 88.67 130.36 L 89.89 129.86 L 91.11 129.86 L 92.33 130.36 L 93.56 131.3 L 94.78 132.56 L 96 134 L 97.22 135.44 L 98.44 136.7 L 99.67 137.64 L 100.89 138.14 L 102.11 138.14 L 103.33 137.64 L 104.56 136.7 L 105.78 135.44 L 107 134 L 108.22 132.56 L 109.44 131.3 L 110.67 130.36 L 111.89 129.86 L 113.11 129.86 L 114.33 130.36 L 115.56 131.3 L 116.78 132.56 L 118 134 L 119.22 135.44 L 120.44 136.7 L 121.67 137.64 L 122.89 138.14 L 124.11 138.14 L 125.33 137.64 L 126.56 136.7 L 127.78 135.44 L 129 134 L 130.22 132.56 L 131.44 131.3 L 132.67 130.36 L 133.89 129.86 L 135.11 129.86 L 136.33 130.36 L 137.56 131.3 L 138.78 132.56 L 140 134 L 141.22 135.44 L 142.44 136.7 L 143.67 137.64 L 144.89 138.14 L 146.11 138.14 L 147.33 137.64 L 148.56 136.7 L 149.78 135.44 L 151 134 L 152.22 132.56 L 153.44 131.3 L 154.67 130.36 L 155.89 129.86 L 157.11 129.86 L 158.33 130.36 L 159.56 131.3 L 160.78 132.56 L 162 134\" fill=\"none\" stroke=\"#6E5B9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"162\" y1=\"134\" x2=\"161.9\" y2=\"134\" stroke=\"#6E5B9E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"172,134 162.5,138.4 162.5,129.6\" fill=\"#6E5B9E\"/><text x=\"52\" y=\"60\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#6E5B9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">ljus</text><line x1=\"208\" y1=\"86\" x2=\"252.14\" y2=\"76.19\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"262,74 253.68,80.36 251.77,71.77\" fill=\"#2A5D9E\"/><circle cx=\"214\" cy=\"86\" r=\"7\" fill=\"#7FA4C9\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"214\" y=\"90.4\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\">−</text><line x1=\"208\" y1=\"120\" x2=\"252.14\" y2=\"110.19\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"262,108 253.68,114.36 251.77,105.77\" fill=\"#2A5D9E\"/><circle cx=\"214\" cy=\"120\" r=\"7\" fill=\"#7FA4C9\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"214\" y=\"124.4\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\">−</text><text x=\"274\" y=\"74\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">elektroner</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Beräkna först fotonenergin och använd sedan Einsteins fotoelektriska ekvation.</p></li><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{400\\ \\mathrm{nm}}=3{,}10\\ \\mathrm{eV}\\]\\[K_{\\max}=E_\\gamma-W=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är \\(3{,}10\\ \\mathrm{eV}\\) och elektronernas största rörelseenergi \\(0{,}90\\ \\mathrm{eV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är 3,10 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas största kinetiska energi är 0,90 eV.</p></div></div></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "procedur"
@@ -21257,14 +21257,14 @@ window.BANK2 = [
       "a",
       "b"
     ],
-    "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Vart tar energin vägen när en elektron slås loss?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En metall har utträdesarbetet 2,20 eV och belyses med 400 nm ljus.</p><span class=\"fig smal\"><svg aria-label=\"Fotoelektrisk effekt: 400 nm ljus mot en metall.\" height=\"183\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"8.891 7.563 295.962 142.288\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fotoelektrisk effekt: 400 nm ljus mot en metall.</title><g transform=\"translate(-32.8,-31)\"><rect fill=\"#EDEEF1\" height=\"110\" stroke=\"#2B2527\" stroke-width=\"2.2\" width=\"26\" x=\"178\" y=\"46\"></rect><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"191\" y=\"174\">metall</text><path d=\"M 52 74 L 53.22 75.44 L 54.44 76.7 L 55.67 77.64 L 56.89 78.14 L 58.11 78.14 L 59.33 77.64 L 60.56 76.7 L 61.78 75.44 L 63 74 L 64.22 72.56 L 65.44 71.3 L 66.67 70.36 L 67.89 69.86 L 69.11 69.86 L 70.33 70.36 L 71.56 71.3 L 72.78 72.56 L 74 74 L 75.22 75.44 L 76.44 76.7 L 77.67 77.64 L 78.89 78.14 L 80.11 78.14 L 81.33 77.64 L 82.56 76.7 L 83.78 75.44 L 85 74 L 86.22 72.56 L 87.44 71.3 L 88.67 70.36 L 89.89 69.86 L 91.11 69.86 L 92.33 70.36 L 93.56 71.3 L 94.78 72.56 L 96 74 L 97.22 75.44 L 98.44 76.7 L 99.67 77.64 L 100.89 78.14 L 102.11 78.14 L 103.33 77.64 L 104.56 76.7 L 105.78 75.44 L 107 74 L 108.22 72.56 L 109.44 71.3 L 110.67 70.36 L 111.89 69.86 L 113.11 69.86 L 114.33 70.36 L 115.56 71.3 L 116.78 72.56 L 118 74 L 119.22 75.44 L 120.44 76.7 L 121.67 77.64 L 122.89 78.14 L 124.11 78.14 L 125.33 77.64 L 126.56 76.7 L 127.78 75.44 L 129 74 L 130.22 72.56 L 131.44 71.3 L 132.67 70.36 L 133.89 69.86 L 135.11 69.86 L 136.33 70.36 L 137.56 71.3 L 138.78 72.56 L 140 74 L 141.22 75.44 L 142.44 76.7 L 143.67 77.64 L 144.89 78.14 L 146.11 78.14 L 147.33 77.64 L 148.56 76.7 L 149.78 75.44 L 151 74 L 152.22 72.56 L 153.44 71.3 L 154.67 70.36 L 155.89 69.86 L 157.11 69.86 L 158.33 70.36 L 159.56 71.3 L 160.78 72.56 L 162 74\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\" x1=\"162\" x2=\"161.9\" y1=\"74\" y2=\"74\"></line><polygon fill=\"#6E5B9E\" points=\"172,74 162.5,78.4 162.5,69.6\"></polygon><path d=\"M 52 104 L 53.22 105.44 L 54.44 106.7 L 55.67 107.64 L 56.89 108.14 L 58.11 108.14 L 59.33 107.64 L 60.56 106.7 L 61.78 105.44 L 63 104 L 64.22 102.56 L 65.44 101.3 L 66.67 100.36 L 67.89 99.86 L 69.11 99.86 L 70.33 100.36 L 71.56 101.3 L 72.78 102.56 L 74 104 L 75.22 105.44 L 76.44 106.7 L 77.67 107.64 L 78.89 108.14 L 80.11 108.14 L 81.33 107.64 L 82.56 106.7 L 83.78 105.44 L 85 104 L 86.22 102.56 L 87.44 101.3 L 88.67 100.36 L 89.89 99.86 L 91.11 99.86 L 92.33 100.36 L 93.56 101.3 L 94.78 102.56 L 96 104 L 97.22 105.44 L 98.44 106.7 L 99.67 107.64 L 100.89 108.14 L 102.11 108.14 L 103.33 107.64 L 104.56 106.7 L 105.78 105.44 L 107 104 L 108.22 102.56 L 109.44 101.3 L 110.67 100.36 L 111.89 99.86 L 113.11 99.86 L 114.33 100.36 L 115.56 101.3 L 116.78 102.56 L 118 104 L 119.22 105.44 L 120.44 106.7 L 121.67 107.64 L 122.89 108.14 L 124.11 108.14 L 125.33 107.64 L 126.56 106.7 L 127.78 105.44 L 129 104 L 130.22 102.56 L 131.44 101.3 L 132.67 100.36 L 133.89 99.86 L 135.11 99.86 L 136.33 100.36 L 137.56 101.3 L 138.78 102.56 L 140 104 L 141.22 105.44 L 142.44 106.7 L 143.67 107.64 L 144.89 108.14 L 146.11 108.14 L 147.33 107.64 L 148.56 106.7 L 149.78 105.44 L 151 104 L 152.22 102.56 L 153.44 101.3 L 154.67 100.36 L 155.89 99.86 L 157.11 99.86 L 158.33 100.36 L 159.56 101.3 L 160.78 102.56 L 162 104\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\" x1=\"162\" x2=\"161.9\" y1=\"104\" y2=\"104\"></line><polygon fill=\"#6E5B9E\" points=\"172,104 162.5,108.4 162.5,99.6\"></polygon><path d=\"M 52 134 L 53.22 135.44 L 54.44 136.7 L 55.67 137.64 L 56.89 138.14 L 58.11 138.14 L 59.33 137.64 L 60.56 136.7 L 61.78 135.44 L 63 134 L 64.22 132.56 L 65.44 131.3 L 66.67 130.36 L 67.89 129.86 L 69.11 129.86 L 70.33 130.36 L 71.56 131.3 L 72.78 132.56 L 74 134 L 75.22 135.44 L 76.44 136.7 L 77.67 137.64 L 78.89 138.14 L 80.11 138.14 L 81.33 137.64 L 82.56 136.7 L 83.78 135.44 L 85 134 L 86.22 132.56 L 87.44 131.3 L 88.67 130.36 L 89.89 129.86 L 91.11 129.86 L 92.33 130.36 L 93.56 131.3 L 94.78 132.56 L 96 134 L 97.22 135.44 L 98.44 136.7 L 99.67 137.64 L 100.89 138.14 L 102.11 138.14 L 103.33 137.64 L 104.56 136.7 L 105.78 135.44 L 107 134 L 108.22 132.56 L 109.44 131.3 L 110.67 130.36 L 111.89 129.86 L 113.11 129.86 L 114.33 130.36 L 115.56 131.3 L 116.78 132.56 L 118 134 L 119.22 135.44 L 120.44 136.7 L 121.67 137.64 L 122.89 138.14 L 124.11 138.14 L 125.33 137.64 L 126.56 136.7 L 127.78 135.44 L 129 134 L 130.22 132.56 L 131.44 131.3 L 132.67 130.36 L 133.89 129.86 L 135.11 129.86 L 136.33 130.36 L 137.56 131.3 L 138.78 132.56 L 140 134 L 141.22 135.44 L 142.44 136.7 L 143.67 137.64 L 144.89 138.14 L 146.11 138.14 L 147.33 137.64 L 148.56 136.7 L 149.78 135.44 L 151 134 L 152.22 132.56 L 153.44 131.3 L 154.67 130.36 L 155.89 129.86 L 157.11 129.86 L 158.33 130.36 L 159.56 131.3 L 160.78 132.56 L 162 134\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\" x1=\"162\" x2=\"161.9\" y1=\"134\" y2=\"134\"></line><polygon fill=\"#6E5B9E\" points=\"172,134 162.5,138.4 162.5,129.6\"></polygon><text fill=\"#6E5B9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"52\" y=\"60\">ljus</text><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"208\" x2=\"252.14\" y1=\"86\" y2=\"76.19\"></line><polygon fill=\"#2A5D9E\" points=\"262,74 253.68,80.36 251.77,71.77\"></polygon><circle cx=\"214\" cy=\"86\" fill=\"#7FA4C9\" r=\"7\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><text fill=\"#FFFFFF\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" x=\"214\" y=\"90.4\">−</text><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"208\" x2=\"252.14\" y1=\"120\" y2=\"110.19\"></line><polygon fill=\"#2A5D9E\" points=\"262,108 253.68,114.36 251.77,105.77\"></polygon><circle cx=\"214\" cy=\"120\" fill=\"#7FA4C9\" r=\"7\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><text fill=\"#FFFFFF\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" x=\"214\" y=\"124.4\">−</text><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"274\" y=\"74\">elektroner</text></g></svg></span><div class=\"spel-en-del\"><p>Bestäm fotonenergin i eV.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{400\\ \\mathrm{nm}}=3{,}10\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är \\(3{,}10\\ \\mathrm{eV}\\).</p></div></div>",
-        "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är 3,10 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -21272,8 +21272,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En metall har utträdesarbetet 2,20 eV och belyses med 400 nm ljus.</p><span class=\"fig smal\"><svg aria-label=\"Fotoelektrisk effekt: 400 nm ljus mot en metall.\" height=\"183\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"8.891 7.563 295.962 142.288\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fotoelektrisk effekt: 400 nm ljus mot en metall.</title><g transform=\"translate(-32.8,-31)\"><rect fill=\"#EDEEF1\" height=\"110\" stroke=\"#2B2527\" stroke-width=\"2.2\" width=\"26\" x=\"178\" y=\"46\"></rect><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"191\" y=\"174\">metall</text><path d=\"M 52 74 L 53.22 75.44 L 54.44 76.7 L 55.67 77.64 L 56.89 78.14 L 58.11 78.14 L 59.33 77.64 L 60.56 76.7 L 61.78 75.44 L 63 74 L 64.22 72.56 L 65.44 71.3 L 66.67 70.36 L 67.89 69.86 L 69.11 69.86 L 70.33 70.36 L 71.56 71.3 L 72.78 72.56 L 74 74 L 75.22 75.44 L 76.44 76.7 L 77.67 77.64 L 78.89 78.14 L 80.11 78.14 L 81.33 77.64 L 82.56 76.7 L 83.78 75.44 L 85 74 L 86.22 72.56 L 87.44 71.3 L 88.67 70.36 L 89.89 69.86 L 91.11 69.86 L 92.33 70.36 L 93.56 71.3 L 94.78 72.56 L 96 74 L 97.22 75.44 L 98.44 76.7 L 99.67 77.64 L 100.89 78.14 L 102.11 78.14 L 103.33 77.64 L 104.56 76.7 L 105.78 75.44 L 107 74 L 108.22 72.56 L 109.44 71.3 L 110.67 70.36 L 111.89 69.86 L 113.11 69.86 L 114.33 70.36 L 115.56 71.3 L 116.78 72.56 L 118 74 L 119.22 75.44 L 120.44 76.7 L 121.67 77.64 L 122.89 78.14 L 124.11 78.14 L 125.33 77.64 L 126.56 76.7 L 127.78 75.44 L 129 74 L 130.22 72.56 L 131.44 71.3 L 132.67 70.36 L 133.89 69.86 L 135.11 69.86 L 136.33 70.36 L 137.56 71.3 L 138.78 72.56 L 140 74 L 141.22 75.44 L 142.44 76.7 L 143.67 77.64 L 144.89 78.14 L 146.11 78.14 L 147.33 77.64 L 148.56 76.7 L 149.78 75.44 L 151 74 L 152.22 72.56 L 153.44 71.3 L 154.67 70.36 L 155.89 69.86 L 157.11 69.86 L 158.33 70.36 L 159.56 71.3 L 160.78 72.56 L 162 74\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\" x1=\"162\" x2=\"161.9\" y1=\"74\" y2=\"74\"></line><polygon fill=\"#6E5B9E\" points=\"172,74 162.5,78.4 162.5,69.6\"></polygon><path d=\"M 52 104 L 53.22 105.44 L 54.44 106.7 L 55.67 107.64 L 56.89 108.14 L 58.11 108.14 L 59.33 107.64 L 60.56 106.7 L 61.78 105.44 L 63 104 L 64.22 102.56 L 65.44 101.3 L 66.67 100.36 L 67.89 99.86 L 69.11 99.86 L 70.33 100.36 L 71.56 101.3 L 72.78 102.56 L 74 104 L 75.22 105.44 L 76.44 106.7 L 77.67 107.64 L 78.89 108.14 L 80.11 108.14 L 81.33 107.64 L 82.56 106.7 L 83.78 105.44 L 85 104 L 86.22 102.56 L 87.44 101.3 L 88.67 100.36 L 89.89 99.86 L 91.11 99.86 L 92.33 100.36 L 93.56 101.3 L 94.78 102.56 L 96 104 L 97.22 105.44 L 98.44 106.7 L 99.67 107.64 L 100.89 108.14 L 102.11 108.14 L 103.33 107.64 L 104.56 106.7 L 105.78 105.44 L 107 104 L 108.22 102.56 L 109.44 101.3 L 110.67 100.36 L 111.89 99.86 L 113.11 99.86 L 114.33 100.36 L 115.56 101.3 L 116.78 102.56 L 118 104 L 119.22 105.44 L 120.44 106.7 L 121.67 107.64 L 122.89 108.14 L 124.11 108.14 L 125.33 107.64 L 126.56 106.7 L 127.78 105.44 L 129 104 L 130.22 102.56 L 131.44 101.3 L 132.67 100.36 L 133.89 99.86 L 135.11 99.86 L 136.33 100.36 L 137.56 101.3 L 138.78 102.56 L 140 104 L 141.22 105.44 L 142.44 106.7 L 143.67 107.64 L 144.89 108.14 L 146.11 108.14 L 147.33 107.64 L 148.56 106.7 L 149.78 105.44 L 151 104 L 152.22 102.56 L 153.44 101.3 L 154.67 100.36 L 155.89 99.86 L 157.11 99.86 L 158.33 100.36 L 159.56 101.3 L 160.78 102.56 L 162 104\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\" x1=\"162\" x2=\"161.9\" y1=\"104\" y2=\"104\"></line><polygon fill=\"#6E5B9E\" points=\"172,104 162.5,108.4 162.5,99.6\"></polygon><path d=\"M 52 134 L 53.22 135.44 L 54.44 136.7 L 55.67 137.64 L 56.89 138.14 L 58.11 138.14 L 59.33 137.64 L 60.56 136.7 L 61.78 135.44 L 63 134 L 64.22 132.56 L 65.44 131.3 L 66.67 130.36 L 67.89 129.86 L 69.11 129.86 L 70.33 130.36 L 71.56 131.3 L 72.78 132.56 L 74 134 L 75.22 135.44 L 76.44 136.7 L 77.67 137.64 L 78.89 138.14 L 80.11 138.14 L 81.33 137.64 L 82.56 136.7 L 83.78 135.44 L 85 134 L 86.22 132.56 L 87.44 131.3 L 88.67 130.36 L 89.89 129.86 L 91.11 129.86 L 92.33 130.36 L 93.56 131.3 L 94.78 132.56 L 96 134 L 97.22 135.44 L 98.44 136.7 L 99.67 137.64 L 100.89 138.14 L 102.11 138.14 L 103.33 137.64 L 104.56 136.7 L 105.78 135.44 L 107 134 L 108.22 132.56 L 109.44 131.3 L 110.67 130.36 L 111.89 129.86 L 113.11 129.86 L 114.33 130.36 L 115.56 131.3 L 116.78 132.56 L 118 134 L 119.22 135.44 L 120.44 136.7 L 121.67 137.64 L 122.89 138.14 L 124.11 138.14 L 125.33 137.64 L 126.56 136.7 L 127.78 135.44 L 129 134 L 130.22 132.56 L 131.44 131.3 L 132.67 130.36 L 133.89 129.86 L 135.11 129.86 L 136.33 130.36 L 137.56 131.3 L 138.78 132.56 L 140 134 L 141.22 135.44 L 142.44 136.7 L 143.67 137.64 L 144.89 138.14 L 146.11 138.14 L 147.33 137.64 L 148.56 136.7 L 149.78 135.44 L 151 134 L 152.22 132.56 L 153.44 131.3 L 154.67 130.36 L 155.89 129.86 L 157.11 129.86 L 158.33 130.36 L 159.56 131.3 L 160.78 132.56 L 162 134\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"2\" x1=\"162\" x2=\"161.9\" y1=\"134\" y2=\"134\"></line><polygon fill=\"#6E5B9E\" points=\"172,134 162.5,138.4 162.5,129.6\"></polygon><text fill=\"#6E5B9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"52\" y=\"60\">ljus</text><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"208\" x2=\"252.14\" y1=\"86\" y2=\"76.19\"></line><polygon fill=\"#2A5D9E\" points=\"262,74 253.68,80.36 251.77,71.77\"></polygon><circle cx=\"214\" cy=\"86\" fill=\"#7FA4C9\" r=\"7\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><text fill=\"#FFFFFF\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" x=\"214\" y=\"90.4\">−</text><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"208\" x2=\"252.14\" y1=\"120\" y2=\"110.19\"></line><polygon fill=\"#2A5D9E\" points=\"262,108 253.68,114.36 251.77,105.77\"></polygon><circle cx=\"214\" cy=\"120\" fill=\"#7FA4C9\" r=\"7\" stroke=\"#2B2527\" stroke-width=\"2\"></circle><text fill=\"#FFFFFF\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" x=\"214\" y=\"124.4\">−</text><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"274\" y=\"74\">elektroner</text></g></svg></span><div class=\"spel-en-del\"><p>Bestäm fotoelektronernas största kinetiska energi.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[K_{\\max}=E_\\gamma-W=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas största kinetiska energi är \\(0{,}90\\ \\mathrm{eV}\\).</p></div></div>",
-        "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas största kinetiska energi är 0,90 eV.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton? Hur mycket av den går åt för att slå loss elektronen?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -21294,7 +21294,7 @@ window.BANK2 = [
     "typ": "bestämma utträdesarbete och gränsvåglängd ur stoppotential, ur figur, sökt arbete och våglängd",
     "poang": "(1/2/0)",
     "t": "<p>I ett fotoelektriskt experiment stoppas de snabbaste elektronerna av stoppotentialen 1,35 V när metallen belyses med 365 nm ljus.</p><ol type=\"a\"><li>Bestäm metallens utträdesarbete i eV.</li><li>Bestäm metallens gränsvåglängd.</li></ol><span class=\"fig bred\"><svg viewBox=\"8.636 8.343 226.947 113.343\" width=\"620\" height=\"310\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Fotoelektriskt försök med stoppotentialen 1,35 V.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fotoelektriskt försök med stoppotentialen 1,35 V.</title><g transform=\"translate(-15,-41.98)\"><rect x=\"76\" y=\"68\" width=\"14\" height=\"60\" rx=\"2\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"83\" y=\"62\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">katod</text><rect x=\"226\" y=\"68\" width=\"14\" height=\"60\" rx=\"2\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"233\" y=\"62\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">anod</text><path d=\"M 34 84 L 34.3 85.1 L 34.6 86.12 L 34.9 86.97 L 35.2 87.6 L 35.5 87.94 L 35.8 87.98 L 36.1 87.71 L 36.4 87.15 L 36.7 86.35 L 37 85.37 L 37.3 84.28 L 37.6 83.17 L 37.9 82.12 L 38.2 81.22 L 38.5 80.54 L 38.8 80.12 L 39.1 80 L 39.4 80.2 L 39.7 80.68 L 40 81.43 L 40.3 82.37 L 40.6 83.44 L 40.9 84.56 L 41.2 85.63 L 41.5 86.57 L 41.8 87.32 L 42.1 87.8 L 42.4 88 L 42.7 87.88 L 43 87.46 L 43.3 86.78 L 43.6 85.88 L 43.9 84.83 L 44.2 83.72 L 44.5 82.63 L 44.8 81.65 L 45.1 80.85 L 45.4 80.29 L 45.7 80.02 L 46 80.06 L 46.3 80.4 L 46.6 81.03 L 46.9 81.88 L 47.2 82.9 L 47.5 84 L 47.8 85.1 L 48.1 86.12 L 48.4 86.97 L 48.7 87.6 L 49 87.94 L 49.3 87.98 L 49.6 87.71 L 49.9 87.15 L 50.2 86.35 L 50.5 85.37 L 50.8 84.28 L 51.1 83.17 L 51.4 82.12 L 51.7 81.22 L 52 80.54 L 52.3 80.12 L 52.6 80 L 52.9 80.2 L 53.2 80.68 L 53.5 81.43 L 53.8 82.37 L 54.1 83.44 L 54.4 84.56 L 54.7 85.63 L 55 86.57 L 55.3 87.32 L 55.6 87.8 L 55.9 88 L 56.2 87.88 L 56.5 87.46 L 56.8 86.78 L 57.1 85.88 L 57.4 84.83 L 57.7 83.72 L 58 82.63 L 58.3 81.65 L 58.6 80.85 L 58.9 80.29 L 59.2 80.02 L 59.5 80.06 L 59.8 80.4 L 60.1 81.03 L 60.4 81.88 L 60.7 82.9 L 61 84\" fill=\"none\" stroke=\"#6E5B9E\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"61\" y1=\"84\" x2=\"60.9\" y2=\"84\" stroke=\"#6E5B9E\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><polygon points=\"71,84 61.5,88.4 61.5,79.6\" fill=\"#6E5B9E\"/><path d=\"M 34 112 L 34.3 113.1 L 34.6 114.12 L 34.9 114.97 L 35.2 115.6 L 35.5 115.94 L 35.8 115.98 L 36.1 115.71 L 36.4 115.15 L 36.7 114.35 L 37 113.37 L 37.3 112.28 L 37.6 111.17 L 37.9 110.12 L 38.2 109.22 L 38.5 108.54 L 38.8 108.12 L 39.1 108 L 39.4 108.2 L 39.7 108.68 L 40 109.43 L 40.3 110.37 L 40.6 111.44 L 40.9 112.56 L 41.2 113.63 L 41.5 114.57 L 41.8 115.32 L 42.1 115.8 L 42.4 116 L 42.7 115.88 L 43 115.46 L 43.3 114.78 L 43.6 113.88 L 43.9 112.83 L 44.2 111.72 L 44.5 110.63 L 44.8 109.65 L 45.1 108.85 L 45.4 108.29 L 45.7 108.02 L 46 108.06 L 46.3 108.4 L 46.6 109.03 L 46.9 109.88 L 47.2 110.9 L 47.5 112 L 47.8 113.1 L 48.1 114.12 L 48.4 114.97 L 48.7 115.6 L 49 115.94 L 49.3 115.98 L 49.6 115.71 L 49.9 115.15 L 50.2 114.35 L 50.5 113.37 L 50.8 112.28 L 51.1 111.17 L 51.4 110.12 L 51.7 109.22 L 52 108.54 L 52.3 108.12 L 52.6 108 L 52.9 108.2 L 53.2 108.68 L 53.5 109.43 L 53.8 110.37 L 54.1 111.44 L 54.4 112.56 L 54.7 113.63 L 55 114.57 L 55.3 115.32 L 55.6 115.8 L 55.9 116 L 56.2 115.88 L 56.5 115.46 L 56.8 114.78 L 57.1 113.88 L 57.4 112.83 L 57.7 111.72 L 58 110.63 L 58.3 109.65 L 58.6 108.85 L 58.9 108.29 L 59.2 108.02 L 59.5 108.06 L 59.8 108.4 L 60.1 109.03 L 60.4 109.88 L 60.7 110.9 L 61 112\" fill=\"none\" stroke=\"#6E5B9E\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"61\" y1=\"112\" x2=\"60.9\" y2=\"112\" stroke=\"#6E5B9E\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><polygon points=\"71,112 61.5,116.4 61.5,107.6\" fill=\"#6E5B9E\"/><line x1=\"98\" y1=\"88\" x2=\"207.9\" y2=\"88\" stroke=\"#2A5D9E\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><polygon points=\"218,88 208.5,92.4 208.5,83.6\" fill=\"#2A5D9E\"/><line x1=\"98\" y1=\"114\" x2=\"207.9\" y2=\"114\" stroke=\"#2A5D9E\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><polygon points=\"218,114 208.5,118.4 208.5,109.6\" fill=\"#2A5D9E\"/><text x=\"158\" y=\"116\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">elektroner</text><path d=\"M 83 130 L 83 146 L 142 146\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 174 146 L 233 146 L 233 130\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"153\" y1=\"135\" x2=\"153\" y2=\"157\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"163\" y1=\"140\" x2=\"163\" y2=\"152\" stroke=\"#2B2527\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"153\" y=\"131\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">+</text><text x=\"164\" y=\"131\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" fill=\"#2B2527\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">−</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Stoppotentialen anger de snabbaste elektronernas rörelseenergi direkt i elektronvolt.</p></li><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{1240}{365}=3{,}40\\ \\mathrm{eV}\\]\\[K_{\\max}=eU_s=1{,}35\\ \\mathrm{eV}\\]\\[W=E_\\gamma-K_{\\max}=3{,}40-1{,}35=2{,}05\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-metod\">Vid gränsvåglängden går hela fotonenergin åt till utträdesarbetet.</p></li><li><div class=\"facit-matte\">\\[\\lambda_0=\\frac{1240\\ \\mathrm{eV\\,nm}}{2{,}05\\ \\mathrm{eV}}=605\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(2{,}05\\ \\mathrm{eV}\\) och gränsvåglängden cirka \\(605\\ \\mathrm{nm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{365\\cdot10^{-9}}\\approx5{,}442\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{5{,}442\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}40\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Stoppspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Stoppotentialen 1,35 V ger rörelseenergin 1,35 eV.</p></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}40-1{,}35=2{,}05\\ \\mathrm{eV}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Metallens utträdesarbete är 2,05 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}05\\cdot1{,}602\\cdot10^{-19}}\\approx605\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metallens gränsvåglängd är 605 nm.</p></div></div></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "procedur"
@@ -21323,14 +21323,14 @@ window.BANK2 = [
       "a",
       "b"
     ],
-    "ledtrad": "<p>Stoppotentialen anger de snabbaste elektronernas rörelseenergi direkt i elektronvolt.</p>",
+    "ledtrad": "<p>Vad säger stoppotentialen om elektronernas energi? Vart tar resten av fotonens energi vägen?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>I ett fotoelektriskt experiment stoppas de snabbaste elektronerna av stoppotentialen 1,35 V när metallen belyses med 365 nm ljus.</p><span class=\"fig bred\"><svg aria-label=\"Fotoelektriskt försök med stoppotentialen 1,35 V.\" height=\"310\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"8.636 8.343 226.947 113.343\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fotoelektriskt försök med stoppotentialen 1,35 V.</title><g transform=\"translate(-15,-41.98)\"><rect fill=\"#EDEEF1\" height=\"60\" rx=\"2\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"14\" x=\"76\" y=\"68\"></rect><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"83\" y=\"62\">katod</text><rect fill=\"#EDEEF1\" height=\"60\" rx=\"2\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"14\" x=\"226\" y=\"68\"></rect><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"233\" y=\"62\">anod</text><path d=\"M 34 84 L 34.3 85.1 L 34.6 86.12 L 34.9 86.97 L 35.2 87.6 L 35.5 87.94 L 35.8 87.98 L 36.1 87.71 L 36.4 87.15 L 36.7 86.35 L 37 85.37 L 37.3 84.28 L 37.6 83.17 L 37.9 82.12 L 38.2 81.22 L 38.5 80.54 L 38.8 80.12 L 39.1 80 L 39.4 80.2 L 39.7 80.68 L 40 81.43 L 40.3 82.37 L 40.6 83.44 L 40.9 84.56 L 41.2 85.63 L 41.5 86.57 L 41.8 87.32 L 42.1 87.8 L 42.4 88 L 42.7 87.88 L 43 87.46 L 43.3 86.78 L 43.6 85.88 L 43.9 84.83 L 44.2 83.72 L 44.5 82.63 L 44.8 81.65 L 45.1 80.85 L 45.4 80.29 L 45.7 80.02 L 46 80.06 L 46.3 80.4 L 46.6 81.03 L 46.9 81.88 L 47.2 82.9 L 47.5 84 L 47.8 85.1 L 48.1 86.12 L 48.4 86.97 L 48.7 87.6 L 49 87.94 L 49.3 87.98 L 49.6 87.71 L 49.9 87.15 L 50.2 86.35 L 50.5 85.37 L 50.8 84.28 L 51.1 83.17 L 51.4 82.12 L 51.7 81.22 L 52 80.54 L 52.3 80.12 L 52.6 80 L 52.9 80.2 L 53.2 80.68 L 53.5 81.43 L 53.8 82.37 L 54.1 83.44 L 54.4 84.56 L 54.7 85.63 L 55 86.57 L 55.3 87.32 L 55.6 87.8 L 55.9 88 L 56.2 87.88 L 56.5 87.46 L 56.8 86.78 L 57.1 85.88 L 57.4 84.83 L 57.7 83.72 L 58 82.63 L 58.3 81.65 L 58.6 80.85 L 58.9 80.29 L 59.2 80.02 L 59.5 80.06 L 59.8 80.4 L 60.1 81.03 L 60.4 81.88 L 60.7 82.9 L 61 84\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"1.9\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"1.9\" x1=\"61\" x2=\"60.9\" y1=\"84\" y2=\"84\"></line><polygon fill=\"#6E5B9E\" points=\"71,84 61.5,88.4 61.5,79.6\"></polygon><path d=\"M 34 112 L 34.3 113.1 L 34.6 114.12 L 34.9 114.97 L 35.2 115.6 L 35.5 115.94 L 35.8 115.98 L 36.1 115.71 L 36.4 115.15 L 36.7 114.35 L 37 113.37 L 37.3 112.28 L 37.6 111.17 L 37.9 110.12 L 38.2 109.22 L 38.5 108.54 L 38.8 108.12 L 39.1 108 L 39.4 108.2 L 39.7 108.68 L 40 109.43 L 40.3 110.37 L 40.6 111.44 L 40.9 112.56 L 41.2 113.63 L 41.5 114.57 L 41.8 115.32 L 42.1 115.8 L 42.4 116 L 42.7 115.88 L 43 115.46 L 43.3 114.78 L 43.6 113.88 L 43.9 112.83 L 44.2 111.72 L 44.5 110.63 L 44.8 109.65 L 45.1 108.85 L 45.4 108.29 L 45.7 108.02 L 46 108.06 L 46.3 108.4 L 46.6 109.03 L 46.9 109.88 L 47.2 110.9 L 47.5 112 L 47.8 113.1 L 48.1 114.12 L 48.4 114.97 L 48.7 115.6 L 49 115.94 L 49.3 115.98 L 49.6 115.71 L 49.9 115.15 L 50.2 114.35 L 50.5 113.37 L 50.8 112.28 L 51.1 111.17 L 51.4 110.12 L 51.7 109.22 L 52 108.54 L 52.3 108.12 L 52.6 108 L 52.9 108.2 L 53.2 108.68 L 53.5 109.43 L 53.8 110.37 L 54.1 111.44 L 54.4 112.56 L 54.7 113.63 L 55 114.57 L 55.3 115.32 L 55.6 115.8 L 55.9 116 L 56.2 115.88 L 56.5 115.46 L 56.8 114.78 L 57.1 113.88 L 57.4 112.83 L 57.7 111.72 L 58 110.63 L 58.3 109.65 L 58.6 108.85 L 58.9 108.29 L 59.2 108.02 L 59.5 108.06 L 59.8 108.4 L 60.1 109.03 L 60.4 109.88 L 60.7 110.9 L 61 112\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"1.9\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"1.9\" x1=\"61\" x2=\"60.9\" y1=\"112\" y2=\"112\"></line><polygon fill=\"#6E5B9E\" points=\"71,112 61.5,116.4 61.5,107.6\"></polygon><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"1.9\" x1=\"98\" x2=\"207.9\" y1=\"88\" y2=\"88\"></line><polygon fill=\"#2A5D9E\" points=\"218,88 208.5,92.4 208.5,83.6\"></polygon><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"1.9\" x1=\"98\" x2=\"207.9\" y1=\"114\" y2=\"114\"></line><polygon fill=\"#2A5D9E\" points=\"218,114 208.5,118.4 208.5,109.6\"></polygon><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"158\" y=\"116\">elektroner</text><path d=\"M 83 130 L 83 146 L 142 146\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><path d=\"M 174 146 L 233 146 L 233 130\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"153\" x2=\"153\" y1=\"135\" y2=\"157\"></line><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"3.4\" x1=\"163\" x2=\"163\" y1=\"140\" y2=\"152\"></line><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"153\" y=\"131\">+</text><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"164\" y=\"131\">−</text></g></svg></span><div class=\"spel-en-del\"><p>Bestäm metallens utträdesarbete i eV.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{1240}{365}=3{,}40\\ \\mathrm{eV}\\]</div></li><li><div class=\"facit-matte\">\\[K_{\\max}=eU_s=1{,}35\\ \\mathrm{eV}\\]</div></li><li><div class=\"facit-matte\">\\[W=E_\\gamma-K_{\\max}=3{,}40-1{,}35=2{,}05\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(2{,}05\\ \\mathrm{eV}\\).</p></div></div>",
-        "ledtrad": "<p>Stoppotentialen anger de snabbaste elektronernas rörelseenergi direkt i elektronvolt.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{365\\cdot10^{-9}}\\approx5{,}442\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{5{,}442\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}40\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Stoppspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Stoppotentialen 1,35 V ger rörelseenergin 1,35 eV.</p></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}40-1{,}35=2{,}05\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metallens utträdesarbete är 2,05 eV.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton? Vad säger stoppotentialen om elektronernas rörelseenergi?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -21338,8 +21338,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>I ett fotoelektriskt experiment stoppas de snabbaste elektronerna av stoppotentialen 1,35 V när metallen belyses med 365 nm ljus.</p><span class=\"fig bred\"><svg aria-label=\"Fotoelektriskt försök med stoppotentialen 1,35 V.\" height=\"310\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"8.636 8.343 226.947 113.343\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Fotoelektriskt försök med stoppotentialen 1,35 V.</title><g transform=\"translate(-15,-41.98)\"><rect fill=\"#EDEEF1\" height=\"60\" rx=\"2\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"14\" x=\"76\" y=\"68\"></rect><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"83\" y=\"62\">katod</text><rect fill=\"#EDEEF1\" height=\"60\" rx=\"2\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"14\" x=\"226\" y=\"68\"></rect><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"233\" y=\"62\">anod</text><path d=\"M 34 84 L 34.3 85.1 L 34.6 86.12 L 34.9 86.97 L 35.2 87.6 L 35.5 87.94 L 35.8 87.98 L 36.1 87.71 L 36.4 87.15 L 36.7 86.35 L 37 85.37 L 37.3 84.28 L 37.6 83.17 L 37.9 82.12 L 38.2 81.22 L 38.5 80.54 L 38.8 80.12 L 39.1 80 L 39.4 80.2 L 39.7 80.68 L 40 81.43 L 40.3 82.37 L 40.6 83.44 L 40.9 84.56 L 41.2 85.63 L 41.5 86.57 L 41.8 87.32 L 42.1 87.8 L 42.4 88 L 42.7 87.88 L 43 87.46 L 43.3 86.78 L 43.6 85.88 L 43.9 84.83 L 44.2 83.72 L 44.5 82.63 L 44.8 81.65 L 45.1 80.85 L 45.4 80.29 L 45.7 80.02 L 46 80.06 L 46.3 80.4 L 46.6 81.03 L 46.9 81.88 L 47.2 82.9 L 47.5 84 L 47.8 85.1 L 48.1 86.12 L 48.4 86.97 L 48.7 87.6 L 49 87.94 L 49.3 87.98 L 49.6 87.71 L 49.9 87.15 L 50.2 86.35 L 50.5 85.37 L 50.8 84.28 L 51.1 83.17 L 51.4 82.12 L 51.7 81.22 L 52 80.54 L 52.3 80.12 L 52.6 80 L 52.9 80.2 L 53.2 80.68 L 53.5 81.43 L 53.8 82.37 L 54.1 83.44 L 54.4 84.56 L 54.7 85.63 L 55 86.57 L 55.3 87.32 L 55.6 87.8 L 55.9 88 L 56.2 87.88 L 56.5 87.46 L 56.8 86.78 L 57.1 85.88 L 57.4 84.83 L 57.7 83.72 L 58 82.63 L 58.3 81.65 L 58.6 80.85 L 58.9 80.29 L 59.2 80.02 L 59.5 80.06 L 59.8 80.4 L 60.1 81.03 L 60.4 81.88 L 60.7 82.9 L 61 84\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"1.9\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"1.9\" x1=\"61\" x2=\"60.9\" y1=\"84\" y2=\"84\"></line><polygon fill=\"#6E5B9E\" points=\"71,84 61.5,88.4 61.5,79.6\"></polygon><path d=\"M 34 112 L 34.3 113.1 L 34.6 114.12 L 34.9 114.97 L 35.2 115.6 L 35.5 115.94 L 35.8 115.98 L 36.1 115.71 L 36.4 115.15 L 36.7 114.35 L 37 113.37 L 37.3 112.28 L 37.6 111.17 L 37.9 110.12 L 38.2 109.22 L 38.5 108.54 L 38.8 108.12 L 39.1 108 L 39.4 108.2 L 39.7 108.68 L 40 109.43 L 40.3 110.37 L 40.6 111.44 L 40.9 112.56 L 41.2 113.63 L 41.5 114.57 L 41.8 115.32 L 42.1 115.8 L 42.4 116 L 42.7 115.88 L 43 115.46 L 43.3 114.78 L 43.6 113.88 L 43.9 112.83 L 44.2 111.72 L 44.5 110.63 L 44.8 109.65 L 45.1 108.85 L 45.4 108.29 L 45.7 108.02 L 46 108.06 L 46.3 108.4 L 46.6 109.03 L 46.9 109.88 L 47.2 110.9 L 47.5 112 L 47.8 113.1 L 48.1 114.12 L 48.4 114.97 L 48.7 115.6 L 49 115.94 L 49.3 115.98 L 49.6 115.71 L 49.9 115.15 L 50.2 114.35 L 50.5 113.37 L 50.8 112.28 L 51.1 111.17 L 51.4 110.12 L 51.7 109.22 L 52 108.54 L 52.3 108.12 L 52.6 108 L 52.9 108.2 L 53.2 108.68 L 53.5 109.43 L 53.8 110.37 L 54.1 111.44 L 54.4 112.56 L 54.7 113.63 L 55 114.57 L 55.3 115.32 L 55.6 115.8 L 55.9 116 L 56.2 115.88 L 56.5 115.46 L 56.8 114.78 L 57.1 113.88 L 57.4 112.83 L 57.7 111.72 L 58 110.63 L 58.3 109.65 L 58.6 108.85 L 58.9 108.29 L 59.2 108.02 L 59.5 108.06 L 59.8 108.4 L 60.1 109.03 L 60.4 109.88 L 60.7 110.9 L 61 112\" fill=\"none\" stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"1.9\"></path><line stroke=\"#6E5B9E\" stroke-linecap=\"round\" stroke-width=\"1.9\" x1=\"61\" x2=\"60.9\" y1=\"112\" y2=\"112\"></line><polygon fill=\"#6E5B9E\" points=\"71,112 61.5,116.4 61.5,107.6\"></polygon><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"1.9\" x1=\"98\" x2=\"207.9\" y1=\"88\" y2=\"88\"></line><polygon fill=\"#2A5D9E\" points=\"218,88 208.5,92.4 208.5,83.6\"></polygon><line stroke=\"#2A5D9E\" stroke-linecap=\"round\" stroke-width=\"1.9\" x1=\"98\" x2=\"207.9\" y1=\"114\" y2=\"114\"></line><polygon fill=\"#2A5D9E\" points=\"218,114 208.5,118.4 208.5,109.6\"></polygon><text fill=\"#2A5D9E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"158\" y=\"116\">elektroner</text><path d=\"M 83 130 L 83 146 L 142 146\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><path d=\"M 174 146 L 233 146 L 233 130\" fill=\"none\" stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.6\" x1=\"153\" x2=\"153\" y1=\"135\" y2=\"157\"></line><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"3.4\" x1=\"163\" x2=\"163\" y1=\"140\" y2=\"152\"></line><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"153\" y=\"131\">+</text><text fill=\"#2B2527\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"middle\" x=\"164\" y=\"131\">−</text></g></svg></span><div class=\"spel-en-del\"><p>Bestäm metallens gränsvåglängd.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_0=\\frac{1240\\ \\mathrm{eV\\,nm}}{2{,}05\\ \\mathrm{eV}}=605\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är cirka \\(605\\ \\mathrm{nm}\\).</p></div></div>",
-        "ledtrad": "<p>Stoppotentialen anger de snabbaste elektronernas rörelseenergi direkt i elektronvolt.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{365\\cdot10^{-9}}\\approx5{,}442\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{5{,}442\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}40\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Stoppspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Stoppotentialen 1,35 V ger rörelseenergin 1,35 eV.</p></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}40-1{,}35=2{,}05\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}05\\cdot1{,}602\\cdot10^{-19}}\\approx605\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metallens gränsvåglängd är 605 nm.</p></div>",
+        "ledtrad": "<p>Hur stort är utträdesarbetet? Hur stor energi har en foton som precis räcker till?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -21743,7 +21743,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "beräkna gränsvinkel i optisk fiber, ur figur, sökt vinkel",
     "t": "<p>En optisk fiber har en kärna med brytningsindex 1,48 och runt den en mantel med brytningsindex 1,46. Ljuset måste totalreflekteras mot gränsytan för att stanna kvar i kärnan. Hur stor måste infallsvinkeln, mätt mot normalen till gränsytan minst vara? Förklara varför manteln måste ha lägre brytningsindex än kärnan.</p><span class=\"fig bred\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Optisk fiber med infallsvinkel över gränsvinkeln\" style=\"max-width:100%;height:auto\"><title>Optisk fiber med infallsvinkel över gränsvinkeln</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"120\" width=\"430\" height=\"20\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"#7b8797\" stroke-width=\"2\"/><polyline points=\"30.000,135.000 150.000,120.000 310.000,140.000 450.000,122.500\" fill=\"none\" stroke=\"#b54b42\" stroke-width=\"2.5\"/><line x1=\"30.000\" y1=\"135.000\" x2=\"93.749\" y2=\"127.031\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"100,126.25 90.57336017122016,123.3972011044482 91.56563804793383,131.33542411815753\" fill=\"#b54b42\"/><line x1=\"150.000\" y1=\"70.000\" x2=\"150.000\" y2=\"188.000\" stroke=\"#7b8797\" stroke-width=\"1\" stroke-dasharray=\"5 5\"/><polyline points=\"150.000,162.000 148.102,161.957 146.208,161.828 144.322,161.614 142.447,161.315 140.588,160.932 138.748,160.465 136.931,159.915 135.141,159.284 133.381,158.572 131.655,157.782 129.967,156.914 128.319,155.971 126.716,154.955 125.160,153.867 123.655,152.710 122.204,151.486 120.810,150.198 119.475,148.849 118.203,147.440 116.995,145.975 115.855,144.457 114.785,142.889 113.787,141.275 112.863,139.617 112.014,137.918 111.243,136.184 110.552,134.416 109.940,132.619 109.411,130.796 108.965,128.951 108.602,127.087 108.324,125.209\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"118.00\" y=\"183.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">i</text><text x=\"300.00\" y=\"103.00\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#223047\" text-anchor=\"middle\">Kärna: n = 1,48</text><text x=\"240.00\" y=\"225.00\" font-family=\"Arial, sans-serif\" font-size=\"15\" fill=\"#223047\" text-anchor=\"middle\">Mantel: n = 1,46</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid gränsvinkeln bryts ljuset längs gränsytan.</p></li><li><div class=\"facit-matte\">\\[n_{\\mathrm{kärna}}\\sin\\theta_c=n_{\\mathrm{mantel}}\\sin90^\\circ\\]\\[\\theta_c=\\arcsin\\left(\\frac{1{,}46}{1{,}48}\\right)=80{,}6^\\circ\\]</div></li><li><p class=\"facit-metod\">Totalreflektion kräver att ljuset går från högre till lägre brytningsindex och att infallsvinkeln är större än gränsvinkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln måste vara större än cirka \\(80{,}6^\\circ\\) mot normalen. Manteln måste ha lägre brytningsindex för att totalreflektion ska kunna ske.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Ljus som går till större brytningsindex böjs mot normalen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}46}{1{,}48}\\approx0{,}98649\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx80{,}6^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Totalreflektion kräver lägre brytningsindex på andra sidan</p><p>Då bryts ljuset från normalen, och brytningsvinkeln når 90° före infallsvinkeln. Om manteln hade högre brytningsindex skulle ljuset alltid brytas ut i den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln måste vara minst 80,6°. Manteln måste ha lägre brytningsindex, för annars kan ljuset inte totalreflekteras.</p></div>",
     "familj": "Totalreflektion och optisk fiber",
     "formaga": [
       "begrepp",
@@ -21757,7 +21757,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
     "manuellKomplettering": true,
-    "ledtrad": "<p>Vid gränsvinkeln bryts ljuset längs gränsytan. Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -21773,7 +21773,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "beräkna antal fotoner per sekund ur effekt och fotonenergi, ur text, sökt antal",
     "t": "<p>En laserpekare har effekten 5,0 mW och sänder rött ljus med våglängden 650 nm. Bestäm energin hos en foton. Hur många fotoner lämnar lasern varje sekund?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Beräkna först energin per foton.</p></li><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{650\\cdot10^{-9}}=3{,}06\\cdot10^{-19}\\ \\mathrm J\\]</div></li><li><p class=\"facit-metod\">Effekt är energi per tid.</p></li><li><p class=\"facit-metod\">Antalet fotoner per sekund blir därför \\(P/E_\\gamma\\).</p></li><li><div class=\"facit-matte\">\\[\\dot N=\\frac{5{,}0\\cdot10^{-3}}{3{,}06\\cdot10^{-19}}=1{,}64\\cdot10^{16}\\ \\mathrm{s^{-1}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje foton har energin \\(3{,}06\\cdot10^{-19}\\ \\mathrm J\\), och cirka \\(1{,}6\\cdot10^{16}\\) fotoner lämnar lasern varje sekund.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{650\\cdot10^{-9}}\\approx3{,}06\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Lasern sänder ut 5,0 mJ per sekund: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[\\frac{5{,}0\\cdot10^{-3}}{3{,}06\\cdot10^{-19}}\\approx1{,}6\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton har energin 3,06·10⁻¹⁹ J. Lasern sänder ut 1,6·10¹⁶ fotoner varje sekund.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
@@ -21783,7 +21783,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur mycket energi sänder lasern ut på en sekund?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -21857,7 +21857,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "beräkna fotonens rörelsemängd och strålningstryck, ur text, sökt rörelsemängd",
     "t": "<p>En foton har våglängden 550 nm. Bestäm fotonens rörelsemängd. En laser med effekten 2,0 W sänder sådana fotoner mot en yta som absorberar allt ljus. Hur stor kraft trycker ljuset på ytan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En fotons rörelsemängd är</p><div class=\"facit-matte\">\\[p=h/\\lambda\\].</div></div></li><li><div class=\"facit-matte\">\\[p=\\frac{6{,}626\\cdot10^{-34}}{550\\cdot10^{-9}}=1{,}20\\cdot10^{-27}\\ \\mathrm{kg\\,m/s}\\]</div></li><li><p class=\"facit-metod\">Vid fullständig absorption överförs ljusets rörelsemängd till ytan.</p></li><li><div class=\"facit-berakning\"><p>Strålningstryckets kraft är</p><div class=\"facit-matte\">\\[F=P/c\\].</div></div></li><li><div class=\"facit-matte\">\\[F=\\frac{2{,}0}{2{,}998\\cdot10^8}=6{,}67\\cdot10^{-9}\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens rörelsemängd är \\(1{,}2\\cdot10^{-27}\\ \\mathrm{kg\\,m/s}\\), och ljusets kraft på ytan är \\(6{,}7\\ \\mathrm{nN}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens rörelsemängd: \\(p=\\dfrac{h}{\\lambda}\\)</p><div class=\"facit-matte\">\\[p=\\frac{6{,}626\\cdot10^{-34}}{550\\cdot10^{-9}}\\approx1{,}205\\cdot10^{-27}\\ \\mathrm{kg}\\cdot m/s\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{550\\cdot10^{-9}}\\approx3{,}612\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner som träffar ytan varje sekund</p><div class=\"facit-matte\">\\[\\frac{2{,}0}{3{,}612\\cdot10^{-19}}\\approx5{,}537\\cdot10^{18}\\]</div></li><li><p class=\"facit-rubrik\">Kraften är rörelsemängden som ytan tar emot varje sekund: \\(F=\\dfrac{\\Delta p}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[F=5{,}537\\cdot10^{18}\\cdot1{,}205\\cdot10^{-27}\\approx6{,}7\\cdot10^{-9}\\ \\mathrm{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens rörelsemängd är 1,20·10⁻²⁷ kg·m/s. Ljuset trycker på ytan med kraften 6,7 nN.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
@@ -21867,7 +21867,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>En fotons rörelsemängd är \\(p=h/\\lambda\\). Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\).</p>",
+    "ledtrad": "<p>Hur hör en fotons rörelsemängd ihop med våglängden? Hur många fotoner träffar ytan varje sekund?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -21883,7 +21883,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "beräkna kortaste våglängd i ett röntgenrör, ur text, sökt våglängd",
     "t": "<p>I ett röntgenrör accelereras elektroner genom spänningen 60 kV och bromsas sedan tvärt i en metallanod. Vilken är den kortaste våglängd som röret kan sända ut? Förklara varför det finns en sådan gräns.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Elektronen får energin \\(eU\\).</p></li><li><p class=\"facit-metod\">Den kortaste möjliga våglängden uppstår om hela energin övergår till en enda foton.</p></li><li><div class=\"facit-matte\">\\[E_{\\max}=eU=60\\ \\mathrm{keV}\\]\\[\\lambda_{\\min}=\\frac{hc}{E_{\\max}}=\\frac{1240\\ \\mathrm{eV\\,nm}}{60\\cdot10^3\\ \\mathrm{eV}}=0{,}0207\\ \\mathrm{nm}\\]</div></li><li><p class=\"facit-metod\">En kortare våglängd skulle kräva en foton med större energi än den infallande elektronen har, vilket strider mot energiprincipen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kortaste våglängden är \\(0{,}0207\\ \\mathrm{nm}=2{,}07\\cdot10^{-11}\\ \\mathrm m\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronens energi: \\(E=eU\\)</p><div class=\"facit-matte\">\\[E=1{,}602\\cdot10^{-19}\\cdot60\\cdot10^3\\approx9{,}612\\cdot10^{-15}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Kortast våglängd när en enda foton får hela energin: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{9{,}612\\cdot10^{-15}}\\approx2{,}07\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">En kortare våglängd kräver mer energi</p><p>En sådan foton skulle ha större energi än elektronen har. Det strider mot energiprincipen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kortaste våglängden är 2,07·10⁻¹¹ m. En foton kan inte få mer energi än elektronen har.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur",
@@ -21895,7 +21895,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "partikelstralar__styrning_av_partikelstrale",
-    "ledtrad": "<p>Elektronen får energin \\(eU\\). Den kortaste möjliga våglängden uppstår om hela energin övergår till en enda foton.</p>",
+    "ledtrad": "<p>Hur stor energi har elektronen när den når anoden? Hur stor energi kan en foton få som mest?</p>",
     "omrTidigare": [
       "partikelstralar"
     ],
@@ -28574,7 +28574,7 @@ window.BANK2 = [
     "typ": "bestämma utträdesarbete och gränsvåglängd ur fotonenergi och elektronernas rörelseenergi, ur text, sökt utträdesarbete och gränsvåglängd",
     "poang": "(1/2/0)",
     "t": "<p>En metallyta belyses med ljus av våglängden 400 nm. De utsända elektronernas maximala rörelseenergi mäts till 0,80 eV.</p><ol type=\"a\"><li>Bestäm metallens utträdesarbete.</li><li>Bestäm gränsvåglängden för metallen.</li><li>Man byter till ljus med våglängden 600 nm och ökar samtidigt intensiteten kraftigt. Vad händer med elektronerna?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p></li><li><div class=\"facit-matte\">\\[E=\\frac{hc}{\\lambda}=\\frac{1240}{400}=3{,}10\\ \\mathrm{eV}\\]\\[W=E-E_k=3{,}10-0{,}80=2{,}30\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(2{,}30\\ \\mathrm{eV}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid gränsvåglängden räcker fotonenergin precis till utträdesarbetet.</p></li><li><div class=\"facit-matte\">\\[\\lambda_0=\\frac{hc}{W}=\\frac{1240}{2{,}30}=539\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är \\(539\\ \\mathrm{nm}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\frac{1240}{600}=2{,}07\\ \\mathrm{eV}&lt;2{,}30\\ \\mathrm{eV}\\]</div></li><li><p>Varje foton har för lite energi för att lösgöra en elektron.</p></li><li><p>Att öka intensiteten ger fler fotoner men inte mer energi per foton, så inga elektroner sänds ut alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inga elektroner sänds ut, hur stark belysningen än är.</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Det här är det avgörande argumentet för att ljus uppträder som partiklar.</p></li><li><p class=\"facit-not\">En vågmodell skulle förutsäga att tillräckligt starkt ljus alltid till slut river loss elektroner.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}10-0{,}80=2{,}30\\ \\mathrm{eV}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är 2,30 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}30\\cdot1{,}602\\cdot10^{-19}}\\approx539\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är 539 nm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi vid 600 nm: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{600\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}07\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med utträdesarbetet</p><p>Energin 2,07 eV är mindre än 2,30 eV. Högre intensitet ger fler fotoner, men varje foton har fortfarande för liten energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inga elektroner sänds ut, hur stark belysningen än är.</p></div></div></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "procedur",
@@ -28585,14 +28585,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Vart tar energin vägen när en elektron slås loss?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En metallyta belyses med ljus av våglängden 400 nm. De utsända elektronernas maximala rörelseenergi mäts till 0,80 eV.</p><div class=\"spel-en-del\"><p>Bestäm metallens utträdesarbete.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p></li><li><div class=\"facit-matte\">\\[E=\\frac{hc}{\\lambda}=\\frac{1240}{400}=3{,}10\\ \\mathrm{eV}\\]\\[W=E-E_k=3{,}10-0{,}80=2{,}30\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(2{,}30\\ \\mathrm{eV}\\).</p></div></div>",
-        "ledtrad": "<p>Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}10-0{,}80=2{,}30\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är 2,30 eV.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton? Hur mycket av den blir rörelseenergi?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -28600,8 +28600,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En metallyta belyses med ljus av våglängden 400 nm. De utsända elektronernas maximala rörelseenergi mäts till 0,80 eV.</p><div class=\"spel-en-del\"><p>Bestäm gränsvåglängden för metallen.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid gränsvåglängden räcker fotonenergin precis till utträdesarbetet.</p></li><li><div class=\"facit-matte\">\\[\\lambda_0=\\frac{hc}{W}=\\frac{1240}{2{,}30}=539\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är \\(539\\ \\mathrm{nm}\\).</p></div></div>",
-        "ledtrad": "<p>Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}10-0{,}80=2{,}30\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}30\\cdot1{,}602\\cdot10^{-19}}\\approx539\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är 539 nm.</p></div>",
+        "ledtrad": "<p>Hur stort är utträdesarbetet? Hur stor energi har en foton som precis räcker till?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -28609,8 +28609,8 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>En metallyta belyses med ljus av våglängden 400 nm. De utsända elektronernas maximala rörelseenergi mäts till 0,80 eV.</p><div class=\"spel-en-del\"><p>Man byter till ljus med våglängden 600 nm och ökar samtidigt intensiteten kraftigt. Vad händer med elektronerna?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\frac{1240}{600}=2{,}07\\ \\mathrm{eV}&lt;2{,}30\\ \\mathrm{eV}\\]</div></li><li><p>Varje foton har för lite energi för att lösgöra en elektron.</p></li><li><p>Att öka intensiteten ger fler fotoner men inte mer energi per foton, så inga elektroner sänds ut alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inga elektroner sänds ut, hur stark belysningen än är.</p></div></div>",
-        "ledtrad": "<p>Fotonens energi går dels till att lösgöra elektronen, dels till dess rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}10-0{,}80=2{,}30\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi vid 600 nm: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{600\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}07\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med utträdesarbetet</p><p>Energin 2,07 eV är mindre än 2,30 eV. Högre intensitet ger fler fotoner, men varje foton har fortfarande för liten energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Inga elektroner sänds ut, hur stark belysningen än är.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton med den nya våglängden? Räcker den?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -28999,7 +28999,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "t": "<p>En ljusstråle går från vatten ut i luft. Infallsvinkeln i vattnet är 25°.</p><p>Bestäm brytningsvinkeln i luften. Bryts strålen mot eller från normalen?</p><span class=\"fig bred\"><svg viewBox=\"0.000 11.936 250.000 138.064\" width=\"620\" height=\"342\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusstråle som går från vatten upp genom vattenytan ut i luft.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Ljusstråle som går från vatten upp genom vattenytan ut i luft.</title><rect x=\"10\" y=\"80\" width=\"230\" height=\"66\" fill=\"#D6E2F0\" opacity=\"0.65\"/><line x1=\"10\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"125\" y1=\"26\" x2=\"125\" y2=\"134\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><text x=\"133\" y=\"24\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#9A959C\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">normal</text><line x1=\"101.7\" y1=\"130\" x2=\"119.4\" y2=\"92\" stroke=\"#B43123\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"125,80 116.7,89.6 122.9,94.2\" fill=\"#B43123\"/><line x1=\"125\" y1=\"80\" x2=\"152\" y2=\"40\" stroke=\"#2A5D9E\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"159,30 149.7,38.2 155.9,42.4\" fill=\"#2A5D9E\"/><text x=\"30\" y=\"46\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">luft</text><text x=\"30\" y=\"122\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">vatten</text><text x=\"113\" y=\"104\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">25°</text><text x=\"147\" y=\"56\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"11\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">?</text></svg></span>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd brytningslagen med vattnet som medium 1 och luften som medium 2.</p></li><li><div class=\"facit-matte\">\\[n_1\\sin\\theta_1=n_2\\sin\\theta_2\\]\\[\\sin\\theta_2=\\frac{1{,}33\\cdot\\sin25^\\circ}{1{,}00}=0{,}562\\]\\[\\theta_2=34^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är \\(34^\\circ\\). Strålen bryts från normalen, eftersom ljuset går till ett medium med lägre brytningsindex och därmed högre hastighet.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Går ljuset åt andra hållet, från luft in i vatten, bryts det i stället mot normalen.</p></li><li><p class=\"facit-not\">Vid snett infall bryts ljuset mot normalen när hastigheten minskar, och från normalen när hastigheten ökar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}33\\cdot\\sin25^\\circ}{1{,}00}\\approx0{,}5621\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx34^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 34°. Strålen bryts från normalen.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "procedur"
@@ -29012,7 +29012,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
     "manuellKomplettering": true,
-    "ledtrad": "<p>Använd brytningslagen med vattnet som medium 1 och luften som medium 2.</p>",
+    "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel? Vilket samband ger brytningsvinkeln?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -37436,7 +37436,7 @@ window.BANK2 = [
     "typ": "bestämma Plancks konstant och utträdesarbetet ur stoppotentialer vid två våglängder, ur text, sökt konstant och utträdesarbete",
     "poang": "(0/1/3)",
     "t": "<p>I ett fotoelektriskt försök mäts den spänning som precis stoppar de snabbaste elektronerna. Vid våglängden 400 nm är stoppotentialen 1,20 V och vid 500 nm är den 0,58 V.</p><ol type=\"a\"><li>Bestäm produkten <em>hc</em> ur mätningarna, och därmed Plancks konstant.</li><li>Bestäm metallens utträdesarbete.</li><li>Förklara varför man behöver två mätningar och inte klarar sig med en.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sambandet är</p><div class=\"facit-matte\">\\[eU=hc/\\lambda-W\\].</div></div></li><li><p class=\"facit-metod\">Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p></li><li><div class=\"facit-matte\">\\[eU_1=\\frac{hc}{\\lambda_1}-W,\\qquad eU_2=\\frac{hc}{\\lambda_2}-W\\]\\[U_1-U_2=\\frac{hc}{e}\\left(\\frac1{\\lambda_1}-\\frac1{\\lambda_2}\\right)\\]\\[1{,}20-0{,}58=0{,}62\\ \\mathrm V\\]\\[\\frac1{400}-\\frac1{500}=5{,}0\\cdot10^{-4}\\ \\mathrm{nm^{-1}}\\]\\[hc=\\frac{0{,}62}{5{,}0\\cdot10^{-4}}=1240\\ \\mathrm{eV\\cdot nm}\\]\\[h=\\frac{1240\\cdot1{,}602\\cdot10^{-19}\\cdot10^{-9}}{2{,}998\\cdot10^8}=6{,}63\\cdot10^{-34}\\ \\mathrm{J\\cdot s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(hc=1240\\ \\mathrm{eV\\cdot nm}\\), vilket ger \\(h=6{,}63\\cdot10^{-34}\\ \\mathrm{J\\cdot s}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[W=\\frac{hc}{\\lambda_1}-eU_1=\\frac{1240}{400}-1{,}20=3{,}10-1{,}20=1{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(1{,}90\\ \\mathrm{eV}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En enda mätning ger en ekvation med två okända, \\(h\\) och \\(W\\), och kan därför inte lösas.</p></li><li><p>Med två våglängder får man två ekvationer.</p></li><li><p>Subtraktionen tar bort \\(W\\), som är samma för båda mätningarna eftersom metallen är densamma, och kvar blir bara \\(h\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två okända kräver två ekvationer. Utträdesarbetet elimineras genom att mätningarna görs på samma metall.</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Det är så Plancks konstant faktiskt bestäms i skollaboratoriet.</p></li><li><p class=\"facit-not\">Lutningen på en graf över stoppotentialen mot frekvensen är \\(h/e\\), och den lutningen är densamma oavsett vilken metall man använder.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\) och \\(E_k=eU\\)</p><p>Rörelseenergin är 1,20 eV vid 400 nm och 0,58 eV vid 500 nm.</p><div class=\"facit-matte\">\\[\\frac{hc}{400\\cdot10^{-9}}=W+1{,}20\\cdot1{,}602\\cdot10^{-19}\\]</div><div class=\"facit-matte\">\\[\\frac{hc}{500\\cdot10^{-9}}=W+0{,}58\\cdot1{,}602\\cdot10^{-19}\\]</div></li><li><p class=\"facit-rubrik\">Dra den andra ekvationen från den första</p><p>Då försvinner \\(W\\).</p><div class=\"facit-matte\">\\[hc\\left(\\frac{1}{400\\cdot10^{-9}}-\\frac{1}{500\\cdot10^{-9}}\\right)=0{,}62\\cdot1{,}602\\cdot10^{-19}\\]</div><div class=\"facit-matte\">\\[hc\\cdot5{,}0\\cdot10^5=9{,}932\\cdot10^{-20}\\]</div><div class=\"facit-matte\">\\[hc=\\frac{9{,}932\\cdot10^{-20}}{5{,}0\\cdot10^5}\\approx1{,}986\\cdot10^{-25}\\ \\mathrm{J}\\cdot m\\]</div></li><li><p class=\"facit-rubrik\">Plancks konstant</p><div class=\"facit-matte\">\\[h=\\frac{1{,}986\\cdot10^{-25}}{2{,}998\\cdot10^8}\\approx6{,}63\\cdot10^{-34}\\ \\mathrm{J}\\cdot s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten \\(hc\\) är 1,99·10⁻²⁵ J·m, och Plancks konstant är 6,63·10⁻³⁴ J·s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi vid 400 nm: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}986\\cdot10^{-25}}{400\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}10-1{,}20=1{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är 1,90 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sambandet har två okända storheter: \\(\\dfrac{hc}{\\lambda}=W+eU\\)</p><p>Både \\(h\\) och \\(W\\) är okända. En mätning ger bara en ekvation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två okända storheter kräver två ekvationer, och varje mätning ger en ekvation. Utträdesarbetet är detsamma i båda, eftersom metallen är densamma.</p></div></div></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "modellering",
@@ -37447,14 +37447,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Sambandet är \\(eU=hc/\\lambda-W\\). Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p>",
+    "ledtrad": "<p>Teckna sambandet mellan fotonens energi, utträdesarbetet och stoppotentialen för båda våglängderna. Vad är lika?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>I ett fotoelektriskt försök mäts den spänning som precis stoppar de snabbaste elektronerna. Vid våglängden 400 nm är stoppotentialen 1,20 V och vid 500 nm är den 0,58 V.</p><div class=\"spel-en-del\"><p>Bestäm produkten <em>hc</em> ur mätningarna, och därmed Plancks konstant.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sambandet är</p><div class=\"facit-matte\">\\[eU=hc/\\lambda-W\\].</div></div></li><li><p class=\"facit-metod\">Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p></li><li><div class=\"facit-matte\">\\[eU_1=\\frac{hc}{\\lambda_1}-W,\\qquad eU_2=\\frac{hc}{\\lambda_2}-W\\]\\[U_1-U_2=\\frac{hc}{e}\\left(\\frac1{\\lambda_1}-\\frac1{\\lambda_2}\\right)\\]\\[1{,}20-0{,}58=0{,}62\\ \\mathrm V\\]\\[\\frac1{400}-\\frac1{500}=5{,}0\\cdot10^{-4}\\ \\mathrm{nm^{-1}}\\]\\[hc=\\frac{0{,}62}{5{,}0\\cdot10^{-4}}=1240\\ \\mathrm{eV\\cdot nm}\\]\\[h=\\frac{1240\\cdot1{,}602\\cdot10^{-19}\\cdot10^{-9}}{2{,}998\\cdot10^8}=6{,}63\\cdot10^{-34}\\ \\mathrm{J\\cdot s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(hc=1240\\ \\mathrm{eV\\cdot nm}\\), vilket ger \\(h=6{,}63\\cdot10^{-34}\\ \\mathrm{J\\cdot s}\\).</p></div></div>",
-        "ledtrad": "<p>Sambandet är \\(eU=hc/\\lambda-W\\). Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\) och \\(E_k=eU\\)</p><p>Rörelseenergin är 1,20 eV vid 400 nm och 0,58 eV vid 500 nm.</p><div class=\"facit-matte\">\\[\\frac{hc}{400\\cdot10^{-9}}=W+1{,}20\\cdot1{,}602\\cdot10^{-19}\\]</div><div class=\"facit-matte\">\\[\\frac{hc}{500\\cdot10^{-9}}=W+0{,}58\\cdot1{,}602\\cdot10^{-19}\\]</div></li><li><p class=\"facit-rubrik\">Dra den andra ekvationen från den första</p><p>Då försvinner \\(W\\).</p><div class=\"facit-matte\">\\[hc\\left(\\frac{1}{400\\cdot10^{-9}}-\\frac{1}{500\\cdot10^{-9}}\\right)=0{,}62\\cdot1{,}602\\cdot10^{-19}\\]</div><div class=\"facit-matte\">\\[hc\\cdot5{,}0\\cdot10^5=9{,}932\\cdot10^{-20}\\]</div><div class=\"facit-matte\">\\[hc=\\frac{9{,}932\\cdot10^{-20}}{5{,}0\\cdot10^5}\\approx1{,}986\\cdot10^{-25}\\ \\mathrm{J}\\cdot m\\]</div></li><li><p class=\"facit-rubrik\">Plancks konstant</p><div class=\"facit-matte\">\\[h=\\frac{1{,}986\\cdot10^{-25}}{2{,}998\\cdot10^8}\\approx6{,}63\\cdot10^{-34}\\ \\mathrm{J}\\cdot s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten \\(hc\\) är 1,99·10⁻²⁵ J·m, och Plancks konstant är 6,63·10⁻³⁴ J·s.</p></div>",
+        "ledtrad": "<p>Vad är lika i de två mätningarna? Hur kan du få bort den storheten?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5
@@ -37462,8 +37462,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>I ett fotoelektriskt försök mäts den spänning som precis stoppar de snabbaste elektronerna. Vid våglängden 400 nm är stoppotentialen 1,20 V och vid 500 nm är den 0,58 V.</p><div class=\"spel-en-del\"><p>Bestäm metallens utträdesarbete.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[W=\\frac{hc}{\\lambda_1}-eU_1=\\frac{1240}{400}-1{,}20=3{,}10-1{,}20=1{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är \\(1{,}90\\ \\mathrm{eV}\\).</p></div></div>",
-        "ledtrad": "<p>Sambandet är \\(eU=hc/\\lambda-W\\). Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi vid 400 nm: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}986\\cdot10^{-25}}{400\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=3{,}10-1{,}20=1{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är 1,90 eV.</p></div>",
+        "ledtrad": "<p>Hur stor energi har fotonerna i en av mätningarna? Hur mycket av den blir rörelseenergi?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -37471,8 +37471,8 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>I ett fotoelektriskt försök mäts den spänning som precis stoppar de snabbaste elektronerna. Vid våglängden 400 nm är stoppotentialen 1,20 V och vid 500 nm är den 0,58 V.</p><div class=\"spel-en-del\"><p>Förklara varför man behöver två mätningar och inte klarar sig med en.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En enda mätning ger en ekvation med två okända, \\(h\\) och \\(W\\), och kan därför inte lösas.</p></li><li><p>Med två våglängder får man två ekvationer.</p></li><li><p>Subtraktionen tar bort \\(W\\), som är samma för båda mätningarna eftersom metallen är densamma, och kvar blir bara \\(h\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två okända kräver två ekvationer. Utträdesarbetet elimineras genom att mätningarna görs på samma metall.</p></div></div>",
-        "ledtrad": "<p>Sambandet är \\(eU=hc/\\lambda-W\\). Med två mätningar kan \\(W\\) elimineras genom subtraktion.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sambandet har två okända storheter: \\(\\dfrac{hc}{\\lambda}=W+eU\\)</p><p>Både \\(h\\) och \\(W\\) är okända. En mätning ger bara en ekvation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två okända storheter kräver två ekvationer, och varje mätning ger en ekvation. Utträdesarbetet är detsamma i båda, eftersom metallen är densamma.</p></div>",
+        "ledtrad": "<p>Hur många okända storheter finns det i sambandet?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -37493,7 +37493,7 @@ window.BANK2 = [
     "typ": "beräkna fotonenergi från våglängd",
     "poang": "(2/0/0)",
     "t": "<p>En foton har våglängden 450 nm.</p><p>Bestäm fotonens energi i eV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd \\(E=hc/\\lambda\\) och omvandla joule till eV.</p></li><li><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{450\\cdot10^{-9}}=4{,}42\\cdot10^{-19}\\ \\mathrm J\\]\\[E=2{,}757\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är cirka \\(2{,}757\\ \\mathrm{eV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{450\\cdot10^{-9}}\\approx4{,}414\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}414\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}76\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 2,76 eV.</p></div>",
     "familj": "Fotonens energi",
     "familjNyckel": "ljus_partikelstrom__fotonenergi",
     "formaga": [
@@ -37505,7 +37505,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Använd \\(E=hc/\\lambda\\) och omvandla joule till eV. Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\).</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -37521,7 +37521,7 @@ window.BANK2 = [
     "typ": "beräkna fotonenergi från våglängd",
     "poang": "(2/0/0)",
     "t": "<p>En foton har våglängden 650 nm.</p><p>Bestäm fotonens energi i eV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd \\(E=hc/\\lambda\\) och omvandla joule till eV.</p></li><li><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot3{,}00\\cdot10^8}{650\\cdot10^{-9}}=3{,}06\\cdot10^{-19}\\ \\mathrm J\\]\\[E=1{,}909\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är cirka \\(1{,}909\\ \\mathrm{eV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{650\\cdot10^{-9}}\\approx3{,}056\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}056\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}91\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,91 eV.</p></div>",
     "familj": "Fotonens energi",
     "familjNyckel": "ljus_partikelstrom__fotonenergi",
     "formaga": [
@@ -37533,7 +37533,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Använd \\(E=hc/\\lambda\\) och omvandla joule till eV. Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\).</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -37549,7 +37549,7 @@ window.BANK2 = [
     "typ": "fotoelektrisk effekt – maximal kinetisk energi",
     "poang": "(1/2/0)",
     "t": "<p>En metall har utträdesarbetet \\(4{,}50\\,\\mathrm{eV}\\). Metallen belyses med fotoner med våglängden \\(250\\,\\mathrm{nm}\\).</p><p>Bestäm den största kinetiska energin hos de fotoelektroner som kan frigöras.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först fotonens energi:</p><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}\\approx\\frac{1240\\,\\mathrm{eV\\,nm}}{250\\,\\mathrm{nm}}=4{,}96\\,\\mathrm{eV}.\\]</div></li><li><p>Den del som överstiger metallens utträdesarbete kan bli elektronens kinetiska energi:</p><div class=\"facit-matte\">\\[E_k=E_\\gamma-W\\approx4{,}96-4{,}50=0{,}46\\,\\mathrm{eV}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(0{,}46\\,\\mathrm{eV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{250\\cdot10^{-9}}\\approx7{,}946\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{7{,}946\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx4{,}96\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=4{,}96-4{,}50=0{,}46\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största kinetiska energin är 0,46 eV.</p></div>",
     "familj": "Fotoelektrisk effekt",
     "familjNyckel": "ljus_partikelstrom__fotonenergi",
     "formaga": [
@@ -37561,7 +37561,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur mycket av den går åt för att slå loss elektronen?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -37576,20 +37576,20 @@ window.BANK2 = [
     "niva": "C",
     "typ": "bestäm fotonvåglängd från energi",
     "poang": "(1/2/0)",
-    "t": "<p>En foton har energin 3,1 eV.</p><p>Bestäm våglängden i nm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Omvandla först eV till joule och använd sedan</p><div class=\"facit-matte\">\\[\\lambda=hc/E\\].</div></div></li><li><div class=\"facit-matte\">\\[\\lambda=\\frac{hc}{E}=4\\cdot10^{-7}\\ \\mathrm m=400{,}3\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är cirka \\(400{,}3\\ \\mathrm{nm}\\).</p></div>",
+    "t": "<p>En foton har energin 2,6 eV.</p><p>Bestäm våglängden i nm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=2{,}6\\cdot1{,}602\\cdot10^{-19}\\approx4{,}165\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}165\\cdot10^{-19}}\\approx477\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 477 nm.</p></div>",
     "familj": "Fotonens energi",
     "familjNyckel": "ljus_partikelstrom__fotonenergi",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 400.26579678627525,
-    "tolerans": 2,
+    "rättSvar": 476.922,
+    "tolerans": 7.15383,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
-    "ledtrad": "<p>Omvandla först eV till joule och använd sedan \\(\\lambda=hc/E\\).</p>",
+    "ledtrad": "<p>Hur många joule är fotonens energi? Hur hör den ihop med våglängden?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -43368,7 +43368,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "t": "<p>Ljus går från luft till vatten. Infallsvinkeln är 40°.</p><p>Bestäm brytningsvinkeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusbrytning med vinklar mätta mot normalen\" style=\"max-width:100%;height:auto\"><title>Ljusbrytning med vinklar mätta mot normalen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"135\" width=\"430\" height=\"125\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"25.000\" y1=\"135.000\" x2=\"455.000\" y2=\"135.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><line x1=\"240.000\" y1=\"25.000\" x2=\"240.000\" y2=\"245.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"169.293\" y1=\"50.735\" x2=\"235.950\" y2=\"130.174\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"240,135 237.27908928529706,125.53444957318304 231.15073374034523,130.67675045067534\" fill=\"#b54b42\"/><line x1=\"240.000\" y1=\"135.000\" x2=\"292.535\" y2=\"230.162\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><polygon points=\"295.57937978492635,235.67736857269824 294.73151070863463,225.86507434405488 287.72786767749045,229.73146598126712\" fill=\"#2867a8\"/><polyline points=\"209.789,98.996 210.582,98.345 211.388,97.712 212.208,97.097 213.042,96.500 213.888,95.921 214.747,95.361 215.618,94.819 216.500,94.297 217.394,93.794 218.298,93.310 219.212,92.847 220.137,92.404 221.071,91.980 222.014,91.578 222.965,91.196 223.925,90.834 224.892,90.494 225.867,90.175 226.848,89.878 227.836,89.601 228.829,89.347 229.827,89.114 230.831,88.903 231.839,88.714 232.850,88.547 233.865,88.402 234.883,88.279 235.904,88.179 236.926,88.101 237.950,88.045 238.975,88.011 240.000,88.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"200.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">40°</text><text x=\"285.00\" y=\"197.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#2867a8\" text-anchor=\"middle\">β = ?</text><text x=\"77.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">n₁ = 1</text><text x=\"77.00\" y=\"242.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">n₂ = 1,33</text><text x=\"282.00\" y=\"26.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#7b8797\" text-anchor=\"middle\">normal</text></svg></span>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Snells lag ger</p><div class=\"facit-matte\">\\[n_1\\sin i=n_2\\sin r\\].</div></div></li><li><p>\\[\\sin r=\\frac{\\sin40^\\circ}{1{,}33}\\Rightarrow r\\approx28{,}9^\\circ\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 29°.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin40^\\circ}{1{,}33}\\approx0{,}4833\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx28{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 28,9°.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "procedur"
@@ -43381,7 +43381,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
     "miniräknare": true,
-    "ledtrad": "<p>Snells lag ger \\(n_1\\sin i=n_2\\sin r\\). Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
+    "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -43395,7 +43395,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Ljus går från vatten, \\(n=1{,}33\\), till luft. Infallsvinkeln i vattnet är 30°.</p><p>Bestäm brytningsvinkeln i luften.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusbrytning med vinklar mätta mot normalen\" style=\"max-width:100%;height:auto\"><title>Ljusbrytning med vinklar mätta mot normalen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"135\" width=\"430\" height=\"125\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"25.000\" y1=\"135.000\" x2=\"455.000\" y2=\"135.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><line x1=\"240.000\" y1=\"25.000\" x2=\"240.000\" y2=\"245.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"185.000\" y1=\"39.737\" x2=\"236.850\" y2=\"129.544\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"240,135 238.96410161513776,125.20577136594005 232.03589838486224,129.20577136594005\" fill=\"#b54b42\"/><line x1=\"240.000\" y1=\"135.000\" x2=\"312.286\" y2=\"216.182\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><polygon points=\"316.475,220.88698606308176 313.4773734282811,211.5053958494493 307.5026265717189,216.82539584944928\" fill=\"#2867a8\"/><polyline points=\"216.500,94.297 217.169,93.918 217.844,93.550 218.526,93.193 219.212,92.847 219.905,92.513 220.603,92.189 221.306,91.878 222.014,91.578 222.727,91.289 223.444,91.012 224.166,90.747 224.892,90.494 225.623,90.253 226.357,90.024 227.094,89.807 227.836,89.601 228.580,89.409 229.327,89.228 230.078,89.059 230.831,88.903 231.586,88.759 232.344,88.628 233.104,88.509 233.865,88.402 234.629,88.308 235.393,88.226 236.159,88.157 236.926,88.101 237.694,88.057 238.462,88.025 239.231,88.006 240.000,88.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"200.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">30°</text><text x=\"285.00\" y=\"197.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#2867a8\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">β = ?</text><text x=\"77.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₁ = 1,33</text><text x=\"77.00\" y=\"242.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₂ = 1</text><text x=\"282.00\" y=\"26.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">normal</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li><li><p>\\[1{,}33\\sin30^\\circ=1{,}00\\sin r\\Rightarrow r\\approx41{,}7^\\circ\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 42°.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}33\\cdot\\sin30^\\circ}{1{,}00}=0{,}665\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx41{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 41,7°.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "procedur"
@@ -43408,7 +43408,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
     "miniräknare": true,
-    "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
+    "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -43422,7 +43422,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Glas har brytningsindex 1,50. Bestäm gränsvinkeln för totalreflektion när ljus går från glas till luft.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li><li><p><strong>Metod:</strong> Vid gränsvinkeln är brytningsvinkeln 90°.</p></li><li><p>\\[\\sin i_g=\\frac{1{,}00}{1{,}50}\\Rightarrow i_g\\approx41{,}8^\\circ\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 42°.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}50}\\approx0{,}6667\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx41{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är 41,8°.</p></div>",
     "familj": "Totalreflektion och optisk fiber",
     "formaga": [
       "procedur",
@@ -43436,7 +43436,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
     "miniräknare": true,
-    "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln 90°. Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -43450,7 +43450,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Ljus går från luft in i ett genomskinligt material. Infallsvinkeln är 45° och brytningsvinkeln 28°.</p><p>Bestäm materialets brytningsindex.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li><li><p>\\[n=\\frac{\\sin45^\\circ}{\\sin28^\\circ}\\approx1{,}51\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n\\approx1{,}51\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}00\\cdot\\sin45^\\circ}{\\sin28^\\circ}\\approx1{,}51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Materialets brytningsindex är 1,51.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "procedur"
@@ -43462,7 +43462,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "miniräknare": true,
-    "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
+    "ledtrad": "<p>Vilket brytningsindex har luft? Vilken storhet är okänd?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -43524,7 +43524,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Ljus går från glas med \\(n=1{,}50\\) till vatten med \\(n=1{,}33\\). Infallsvinkeln i glaset är 35°.</p><p>Bestäm brytningsvinkeln i vattnet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusbrytning med vinklar mätta mot normalen\" style=\"max-width:100%;height:auto\"><title>Ljusbrytning med vinklar mätta mot normalen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"135\" width=\"430\" height=\"125\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"25.000\" y1=\"135.000\" x2=\"455.000\" y2=\"135.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><line x1=\"240.000\" y1=\"25.000\" x2=\"240.000\" y2=\"245.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"176.907\" y1=\"44.893\" x2=\"236.386\" y2=\"129.839\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"240,135 238.11442024999656,125.33332585599489 231.56120389568463,129.92193734680325\" fill=\"#b54b42\"/><line x1=\"240.000\" y1=\"135.000\" x2=\"310.317\" y2=\"217.893\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><polygon points=\"314.39243253425224,222.69701238717732 311.6207469406908,213.2462050687286 305.52008520940893,218.42133081024178\" fill=\"#2867a8\"/><polyline points=\"213.042,96.500 213.782,95.992 214.531,95.499 215.290,95.020 216.057,94.556 216.834,94.106 217.619,93.671 218.412,93.251 219.212,92.847 220.021,92.458 220.837,92.084 221.659,91.726 222.489,91.384 223.324,91.058 224.166,90.747 225.014,90.453 225.867,90.175 226.725,89.914 227.588,89.669 228.456,89.440 229.327,89.228 230.203,89.032 231.082,88.854 231.965,88.692 232.850,88.547 233.738,88.419 234.629,88.308 235.521,88.214 236.415,88.137 237.310,88.077 238.206,88.034 239.103,88.009 240.000,88.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"200.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">35°</text><text x=\"285.00\" y=\"197.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#2867a8\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">β = ?</text><text x=\"77.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₁ = 1,5</text><text x=\"77.00\" y=\"242.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₂ = 1,33</text><text x=\"282.00\" y=\"26.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">normal</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li><li><p>\\[1{,}50\\sin35^\\circ=1{,}33\\sin r\\Rightarrow r\\approx40{,}3^\\circ\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 40°.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}50\\cdot\\sin35^\\circ}{1{,}33}\\approx0{,}6469\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx40{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln i vattnet är 40,3°.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "procedur"
@@ -43537,7 +43537,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
     "miniräknare": true,
-    "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
+    "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -43552,7 +43552,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>En stråle går från glas mot luft med en infallsvinkel som är större än gränsvinkeln.</p><p>Vad händer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li><li><p>När ljus går från större till mindre brytningsindex och infallsvinkeln överstiger gränsvinkeln sker <strong>totalreflektion</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Totalreflektion sker.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°</p><p>Om infallsvinkeln är ännu större kan strålen inte brytas ut i luften. Allt ljus reflekteras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Totalreflektion sker.</p></div>",
     "familj": "Totalreflektion och optisk fiber",
     "formaga": [
       "begrepp"
@@ -43562,7 +43562,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Rita normalen i gränsytan och mät vinklarna mot normalen. Använd sedan \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln vid gränsvinkeln? Vad händer om infallsvinkeln blir ännu större?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -44020,7 +44020,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Bestäm energin i elektronvolt för en foton med våglängden 620 nm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Använd \\(E=hc/\\lambda\\), eller den praktiska relationen \\(E(\\mathrm{eV})\\approx1240/\\lambda(\\mathrm{nm})\\).</p></li><li><p>\\[E\\approx1240/620=2{,}00\\ \\mathrm{eV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,00 eV.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{620\\cdot10^{-9}}\\approx3{,}204\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}204\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}=2{,}00\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 2,00 eV.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
@@ -44033,7 +44033,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
     "miniräknare": true,
-    "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -49953,9 +49953,10 @@ window.BANK2 = [
         "traningsniva": 2
       },
       {
+        "kgInstruktion": "Vattnets brytningsindex är 1,33.",
         "etikett": "b",
-        "fraga": "Hela uppställningen sänks ned i vatten (brytningsindex 1,33). Bestäm samma avstånd nu.",
-        "t": "<p>Ljus med våglängden 410 nm (i luft) riktas vinkelrätt mot ett gitter med \\(d=1{,}2\\cdot10^{-5}\\) m. En skärm står 15 cm bakom gittret.</p><p>Hela uppställningen sänks ned i vatten (brytningsindex 1,33). Bestäm samma avstånd nu.</p>",
+        "fraga": "Hela uppställningen sänks ned i vatten. Bestäm samma avstånd nu.",
+        "t": "<p>Ljus med våglängden 410 nm (i luft) riktas vinkelrätt mot ett gitter med \\(d=1{,}2\\cdot10^{-5}\\) m. En skärm står 15 cm bakom gittret.</p><p>Hela uppställningen sänks ned i vatten. Bestäm samma avstånd nu.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden i vatten: \\(\\lambda_{\\text{vatten}}=\\dfrac{\\lambda}{n}\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\text{vatten}}=\\frac{410}{1{,}33}\\approx308{,}3\\ \\mathrm{nm}\\]</div></li><li><p class=\"facit-rubrik\">Gitterekvationen för andra ordningen: \\(d\\sin\\alpha=2\\lambda\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{2\\cdot308{,}3\\cdot10^{-9}}{1{,}2\\cdot10^{-5}}\\approx0{,}05138\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx2{,}945^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Avståndet från mitten: \\(\\tan\\alpha=\\dfrac{y}{L}\\), lös ut \\(y\\)</p><div class=\"facit-matte\">\\[y=15\\cdot\\tan2{,}945^\\circ\\approx0{,}77\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet i vatten är 0,77 cm.</p></div>",
         "ledtrad": "<p>Hur lång är ljusets våglängd i vattnet?</p>",
         "niva": "A",
@@ -50500,20 +50501,20 @@ window.BANK2 = [
     "omr": "ljus_partikelstrom",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>En foton har våglängden 500 nm.</p><p>Bestäm fotonens energi i eV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd \\(E=hc/\\lambda\\) och omvandla joule till eV, eller direkt \\(hc\\approx1240\\,\\mathrm{eV\\,nm}\\).</p></li><li><div class=\"facit-matte\">\\[E=\\frac{1240}{500}=2{,}480\\,\\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}48\\,\\mathrm{eV}\\).</p></div>",
+    "t": "<p>En foton har våglängden 470 nm.</p><p>Bestäm fotonens energi i eV.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{470\\cdot10^{-9}}\\approx4{,}227\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}227\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}64\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 2,64 eV.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "ljus_partikelstrom__fotonenergi",
     "svarstyp": "numeriskt",
-    "rättSvar": 2.479993508114856,
-    "tolerans": 0.03719990262172284,
+    "rättSvar": 2.63829,
+    "tolerans": 0.0395744,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Skriv vilka energiformer som finns i början och slutet. Finns arbete, friktion eller verkningsgrad som måste tas med?</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -50527,21 +50528,21 @@ window.BANK2 = [
     "omr": "ljus_partikelstrom",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En foton har energin \\(3{,}10\\,\\mathrm{eV}\\).</p><p>Bestäm fotonens våglängd i nm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[E=hc/\\lambda\\].</div></div></li><li><p>Med \\(hc\\approx1240\\,\\mathrm{eV\\,nm}\\) kan sambandet lösas direkt för våglängden:</p><div class=\"facit-matte\">\\[\\lambda=\\frac{1240}{3{,}10}=400\\ \\mathrm{nm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400\\,\\mathrm{nm}\\).</p></div>",
+    "t": "<p>En foton har energin \\(1{,}80\\,\\mathrm{eV}\\).</p><p>Bestäm fotonens våglängd i nm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=1{,}80\\cdot1{,}602\\cdot10^{-19}\\approx2{,}884\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}884\\cdot10^{-19}}\\approx689\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 689 nm.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "ljus_partikelstrom__fotonenergi",
     "svarstyp": "numeriskt",
-    "rättSvar": 400,
-    "tolerans": 4,
+    "rättSvar": 688.887,
+    "tolerans": 10.3333,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
     "typ": "bestäm våglängd från fotonenergi",
-    "ledtrad": "<p>Koppla fotonens energi till frekvens eller våglängd med \\(E=hf=hc/\\lambda\\). Om en elektron frigörs kan resterande energi bli rörelseenergi.</p>",
+    "ledtrad": "<p>Hur många joule är fotonens energi? Hur hör den ihop med våglängden?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -50556,7 +50557,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>En foton har våglängden 850 nm.</p><p>Bestäm fotonens energi i eV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd \\(E=hc/\\lambda\\) och omvandla joule till eV, eller direkt \\(hc\\approx1240\\,\\mathrm{eV\\,nm}\\).</p></li><li><div class=\"facit-matte\">\\[E=\\frac{1240}{850}=1{,}459\\,\\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}46\\,\\mathrm{eV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{850\\cdot10^{-9}}\\approx2{,}337\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{2{,}337\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}46\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,46 eV.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
@@ -50568,7 +50569,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Skriv vilka energiformer som finns i början och slutet. Finns arbete, friktion eller verkningsgrad som måste tas med?</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Hur räknar man om från joule till elektronvolt?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -50583,7 +50584,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En laser med effekten 2,0 mW sänder ljus med våglängden 650 nm.</p><p>Hur många fotoner sänder lasern ut per sekund?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Bestäm först energin per foton.</p></li><li><div class=\"facit-berakning\"><p>Antalet fotoner per sekund fås sedan av</p><div class=\"facit-matte\">\\[N=P/E_f\\].</div></div></li><li><div class=\"facit-matte\">\\[E_f=\\frac{hc}{\\lambda}=3{,}056\\cdot10^{-19}\\,\\mathrm J\\]\\[N=\\frac{2{,}0\\cdot10^{-3}}{E_f}=6{,}544\\cdot10^{15}\\,\\mathrm{s^{-1}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(6{,}54\\cdot10^{15}\\) fotoner/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{650\\cdot10^{-9}}\\approx3{,}056\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Lasern sänder ut 2,0 mJ per sekund: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[\\frac{2{,}0\\cdot10^{-3}}{3{,}056\\cdot10^{-19}}\\approx6{,}54\\cdot10^{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lasern sänder ut 6,5·10¹⁵ fotoner per sekund.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
@@ -50595,7 +50596,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "fotoner/s",
-    "ledtrad": "<p>Bestäm först energin per foton. Antalet fotoner per sekund fås sedan av \\(N=P/E_f\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur mycket energi sänder lasern ut på en sekund?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -50610,7 +50611,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(0/3/0)",
     "t": "<p>En laser med effekten 5,0 mW sänder ljus med våglängden 405 nm.</p><p>Hur många fotoner sänder lasern ut per sekund?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Bestäm först energin per foton.</p></li><li><div class=\"facit-berakning\"><p>Antalet fotoner per sekund fås sedan av</p><div class=\"facit-matte\">\\[N=P/E_f\\].</div></div></li><li><div class=\"facit-matte\">\\[E_f=\\frac{hc}{\\lambda}=4{,}905\\cdot10^{-19}\\,\\mathrm J\\]\\[N=\\frac{5{,}0\\cdot10^{-3}}{E_f}=1{,}019\\cdot10^{16}\\,\\mathrm{s^{-1}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(1{,}02\\cdot10^{16}\\) fotoner/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{405\\cdot10^{-9}}\\approx4{,}905\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Lasern sänder ut 5,0 mJ per sekund: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[\\frac{5{,}0\\cdot10^{-3}}{4{,}905\\cdot10^{-19}}\\approx1{,}02\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lasern sänder ut 1,0·10¹⁶ fotoner per sekund.</p></div>",
     "familj": "Fotonens energi",
     "formaga": [
       "procedur"
@@ -50622,7 +50623,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "fotoner/s",
-    "ledtrad": "<p>Bestäm först energin per foton. Antalet fotoner per sekund fås sedan av \\(N=P/E_f\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur mycket energi sänder lasern ut på en sekund?</p>",
     "familjTidigare": [
       "Fotonenergi"
     ],
@@ -50773,20 +50774,20 @@ window.BANK2 = [
     "omr": "straloptik",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Ljus går från ett medium med brytningsindex 1,0 till ett medium med brytningsindex 1,5. Infallsvinkeln är 30°.</p><p>Bestäm brytningsvinkeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusbrytning med vinklar mätta mot normalen\" style=\"max-width:100%;height:auto\"><title>Ljusbrytning med vinklar mätta mot normalen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"135\" width=\"430\" height=\"125\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"25.000\" y1=\"135.000\" x2=\"455.000\" y2=\"135.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><line x1=\"240.000\" y1=\"25.000\" x2=\"240.000\" y2=\"245.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"185.000\" y1=\"39.737\" x2=\"236.850\" y2=\"129.544\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"240,135 238.96410161513776,125.20577136594005 232.03589838486224,129.20577136594005\" fill=\"#b54b42\"/><line x1=\"240.000\" y1=\"135.000\" x2=\"276.233\" y2=\"237.483\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><polygon points=\"278.3333333333333,243.4230397819373 279.1045694996616,233.60442507436537 271.56209716700505,236.27109174103205\" fill=\"#2867a8\"/><polyline points=\"216.500,94.297 217.169,93.918 217.844,93.550 218.526,93.193 219.212,92.847 219.905,92.513 220.603,92.189 221.306,91.878 222.014,91.578 222.727,91.289 223.444,91.012 224.166,90.747 224.892,90.494 225.623,90.253 226.357,90.024 227.094,89.807 227.836,89.601 228.580,89.409 229.327,89.228 230.078,89.059 230.831,88.903 231.586,88.759 232.344,88.628 233.104,88.509 233.865,88.402 234.629,88.308 235.393,88.226 236.159,88.157 236.926,88.101 237.694,88.057 238.462,88.025 239.231,88.006 240.000,88.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"200.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">30°</text><text x=\"285.00\" y=\"197.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#2867a8\" text-anchor=\"middle\">β = ?</text><text x=\"77.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₁ = 1</text><text x=\"77.00\" y=\"242.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₂ = 1,5</text><text x=\"282.00\" y=\"26.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">normal</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd Snells lag</p><div class=\"facit-matte\">\\[n_1\\sin\\theta_1=n_2\\sin\\theta_2\\].</div></div></li><li><div class=\"facit-matte\">\\[\\sin\\theta_2=\\frac{1{,}0\\sin 30^\\circ}{1{,}5}\\Rightarrow\\theta_2=19{,}47^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(19{,}5^\\circ\\).</p></div></div>",
+    "t": "<p>Ljus går från ett medium med brytningsindex 1,0 till ett medium med brytningsindex 1,7. Infallsvinkeln är 30°.</p><p>Bestäm brytningsvinkeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusbrytning med vinklar mätta mot normalen\" style=\"max-width:100%;height:auto\"><title>Ljusbrytning med vinklar mätta mot normalen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"135\" width=\"430\" height=\"125\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"25.000\" y1=\"135.000\" x2=\"455.000\" y2=\"135.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><line x1=\"240.000\" y1=\"25.000\" x2=\"240.000\" y2=\"245.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"185.000\" y1=\"39.737\" x2=\"236.850\" y2=\"129.544\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"240,135 238.96410161513776,125.20577136594005 232.03589838486224,129.20577136594005\" fill=\"#b54b42\"/><line x1=\"240.000\" y1=\"135.000\" x2=\"276.233\" y2=\"237.483\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><polygon points=\"278.3333333333333,243.4230397819373 279.1045694996616,233.60442507436537 271.56209716700505,236.27109174103205\" fill=\"#2867a8\"/><polyline points=\"216.500,94.297 217.169,93.918 217.844,93.550 218.526,93.193 219.212,92.847 219.905,92.513 220.603,92.189 221.306,91.878 222.014,91.578 222.727,91.289 223.444,91.012 224.166,90.747 224.892,90.494 225.623,90.253 226.357,90.024 227.094,89.807 227.836,89.601 228.580,89.409 229.327,89.228 230.078,89.059 230.831,88.903 231.586,88.759 232.344,88.628 233.104,88.509 233.865,88.402 234.629,88.308 235.393,88.226 236.159,88.157 236.926,88.101 237.694,88.057 238.462,88.025 239.231,88.006 240.000,88.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"200.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">30°</text><text x=\"285.00\" y=\"197.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#2867a8\" text-anchor=\"middle\">β = ?</text><text x=\"77.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₁ = 1</text><text x=\"77.00\" y=\"242.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₂ = 1,7</text><text x=\"282.00\" y=\"26.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">normal</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}0\\cdot\\sin30^\\circ}{1{,}7}\\approx0{,}2941\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx17{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 17,1°.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "straloptik__snells_lag_och_brytning",
     "svarstyp": "numeriskt",
-    "rättSvar": 19.47122063449069,
-    "tolerans": 0.29206830951736035,
+    "rättSvar": 17.1046,
+    "tolerans": 0.25657,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
-    "ledtrad": "<p>Använd Snells lag \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\). Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
+    "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -50801,7 +50802,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Ljus går från ett medium med brytningsindex 1,33 till ett medium med brytningsindex 1,0. Infallsvinkeln är 35°.</p><p>Bestäm brytningsvinkeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusbrytning med vinklar mätta mot normalen\" style=\"max-width:100%;height:auto\"><title>Ljusbrytning med vinklar mätta mot normalen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"135\" width=\"430\" height=\"125\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"25.000\" y1=\"135.000\" x2=\"455.000\" y2=\"135.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><line x1=\"240.000\" y1=\"25.000\" x2=\"240.000\" y2=\"245.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"176.907\" y1=\"44.893\" x2=\"236.386\" y2=\"129.839\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"240,135 238.11442024999656,125.33332585599489 231.56120389568463,129.92193734680325\" fill=\"#b54b42\"/><line x1=\"240.000\" y1=\"135.000\" x2=\"322.923\" y2=\"205.282\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><polygon points=\"327.7285159398925,209.35527883737663 323.44907656502704,200.48474341741175 318.2765354285139,206.58759670018688\" fill=\"#2867a8\"/><polyline points=\"213.042,96.500 213.782,95.992 214.531,95.499 215.290,95.020 216.057,94.556 216.834,94.106 217.619,93.671 218.412,93.251 219.212,92.847 220.021,92.458 220.837,92.084 221.659,91.726 222.489,91.384 223.324,91.058 224.166,90.747 225.014,90.453 225.867,90.175 226.725,89.914 227.588,89.669 228.456,89.440 229.327,89.228 230.203,89.032 231.082,88.854 231.965,88.692 232.850,88.547 233.738,88.419 234.629,88.308 235.521,88.214 236.415,88.137 237.310,88.077 238.206,88.034 239.103,88.009 240.000,88.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"200.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">35°</text><text x=\"285.00\" y=\"197.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#2867a8\" text-anchor=\"middle\">β = ?</text><text x=\"77.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₁ = 1,33</text><text x=\"77.00\" y=\"242.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₂ = 1</text><text x=\"282.00\" y=\"26.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">normal</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd Snells lag</p><div class=\"facit-matte\">\\[n_1\\sin\\theta_1=n_2\\sin\\theta_2\\].</div></div></li><li><div class=\"facit-matte\">\\[\\sin\\theta_2=\\frac{1{,}33\\sin 35^\\circ}{1{,}0}\\Rightarrow\\theta_2=49{,}72^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(49{,}7^\\circ\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}33\\cdot\\sin35^\\circ}{1{,}0}\\approx0{,}7629\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx49{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 49,7°.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "procedur"
@@ -50813,7 +50814,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
-    "ledtrad": "<p>Använd Snells lag \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\). Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
+    "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -50828,7 +50829,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Ljus går från ett medium med brytningsindex 1,0 till ett medium med brytningsindex 1,33. Infallsvinkeln är 50°.</p><p>Bestäm brytningsvinkeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Ljusbrytning med vinklar mätta mot normalen\" style=\"max-width:100%;height:auto\"><title>Ljusbrytning med vinklar mätta mot normalen</title><rect width=\"480\" height=\"280\" fill=\"white\"/><rect x=\"25\" y=\"135\" width=\"430\" height=\"125\" rx=\"3\" fill=\"#eaf2f8\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"25.000\" y1=\"135.000\" x2=\"455.000\" y2=\"135.000\" stroke=\"#7b8797\" stroke-width=\"2\"/><line x1=\"240.000\" y1=\"25.000\" x2=\"240.000\" y2=\"245.000\" stroke=\"#7b8797\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><line x1=\"155.735\" y1=\"64.293\" x2=\"235.174\" y2=\"130.950\" stroke=\"#b54b42\" stroke-width=\"2.4\"/><polygon points=\"240,135 235.67675045067534,126.15073374034523 230.53444957318305,132.27908928529706\" fill=\"#b54b42\"/><line x1=\"240.000\" y1=\"135.000\" x2=\"302.608\" y2=\"223.859\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><polygon points=\"306.236925532844,229.00888094194337 304.32304026303683,219.34777111056195 297.7832920235973,223.95555723458585\" fill=\"#2867a8\"/><polyline points=\"203.996,104.789 204.833,103.818 205.696,102.871 206.585,101.948 207.499,101.049 208.437,100.175 209.398,99.328 210.382,98.506 211.388,97.712 212.416,96.946 213.463,96.208 214.531,95.499 215.618,94.819 216.722,94.169 217.844,93.550 218.983,92.961 220.137,92.404 221.306,91.878 222.489,91.384 223.684,90.923 224.892,90.494 226.112,90.099 227.341,89.737 228.580,89.409 229.827,89.114 231.082,88.854 232.344,88.628 233.611,88.436 234.883,88.279 236.159,88.157 237.438,88.070 238.718,88.017 240.000,88.000\" fill=\"none\" stroke=\"#7b8797\" stroke-width=\"1.6\"/><text x=\"200.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">50°</text><text x=\"285.00\" y=\"197.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#2867a8\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" paint-order=\"stroke\">β = ?</text><text x=\"77.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₁ = 1</text><text x=\"77.00\" y=\"242.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n₂ = 1,33</text><text x=\"282.00\" y=\"26.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#7b8797\" text-anchor=\"middle\">normal</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd Snells lag</p><div class=\"facit-matte\">\\[n_1\\sin\\theta_1=n_2\\sin\\theta_2\\].</div></div></li><li><div class=\"facit-matte\">\\[\\sin\\theta_2=\\frac{1{,}0\\sin 50^\\circ}{1{,}33}\\Rightarrow\\theta_2=35{,}17^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(35{,}2^\\circ\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}0\\cdot\\sin50^\\circ}{1{,}33}\\approx0{,}5760\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx35{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 35,2°.</p></div>",
     "familj": "Snells brytningslag",
     "formaga": [
       "procedur"
@@ -50840,7 +50841,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
-    "ledtrad": "<p>Använd Snells lag \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\). Rita normalen i gränsytan och mät vinklarna mot normalen.</p>",
+    "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel? Åt vilket håll bryts strålen?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -50854,20 +50855,20 @@ window.BANK2 = [
     "omr": "straloptik",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>Ljus går från ett material med brytningsindex 1,50 till luft.</p><p>Bestäm gränsvinkeln för totalreflektion.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid gränsvinkeln är brytningsvinkeln 90°.</p></li><li><div class=\"facit-berakning\"><p>Snells lag ger därför</p><div class=\"facit-matte\">\\[n\\sin\\theta_c=1\\].</div></div></li><li><div class=\"facit-matte\">\\[\\theta_c=\\arcsin\\left(\\frac1{1{,}50}\\right)=41{,}81^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(41{,}8^\\circ\\).</p></div></div>",
+    "t": "<p>Ljus går från ett material med brytningsindex 1,70 till luft.</p><p>Bestäm gränsvinkeln för totalreflektion.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}70}\\approx0{,}5882\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx36{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är 36,0°.</p></div>",
     "familj": "Totalreflektion och optisk fiber",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "straloptik__snells_lag_och_brytning",
     "svarstyp": "numeriskt",
-    "rättSvar": 41.810314895778596,
-    "tolerans": 0.6271547234366789,
+    "rättSvar": 36.0319,
+    "tolerans": 0.540478,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
-    "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln 90°. Snells lag ger därför \\(n\\sin\\theta_c=1\\).</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -50882,7 +50883,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(0/3/0)",
     "t": "<p>Ljus går från ett material med brytningsindex 1,33 till luft.</p><p>Bestäm gränsvinkeln för totalreflektion.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Rimlighetskontroll:</strong> Vinklarna i Snells lag mäts från normalen.</p></li><li><p>Till större brytningsindex ska vinkeln minska; till mindre brytningsindex ska den öka.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Vid gränsvinkeln är brytningsvinkeln 90°.</p></li><li><div class=\"facit-berakning\"><p>Snells lag ger därför</p><div class=\"facit-matte\">\\[n\\sin\\theta_c=1\\].</div></div></li><li><div class=\"facit-matte\">\\[\\theta_c=\\arcsin\\left(\\frac1{1{,}33}\\right)=48{,}75^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48{,}8^\\circ\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}33}\\approx0{,}7519\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx48{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är 48,8°.</p></div>",
     "familj": "Totalreflektion och optisk fiber",
     "formaga": [
       "procedur"
@@ -50894,7 +50895,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "°",
-    "ledtrad": "<p>Vid gränsvinkeln är brytningsvinkeln 90°. Snells lag ger därför \\(n\\sin\\theta_c=1\\).</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
     "familjTidigare": [
       "Snells lag och brytning"
     ],
@@ -51815,7 +51816,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad händer med fotoelektronernas maximala rörelseenergi om ljusets frekvens ökas men intensiteten hålls oförändrad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Einsteins fotoelektriska ekvation är</p><div class=\"facit-matte\">\\[E_{k,max}=hf-W\\].</div></div></li><li><p>När frekvensen \\(f\\) ökar får varje foton större energi.</p></li><li><p>Utträdesarbetet \\(W\\) är oförändrat för samma metall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas maximala rörelseenergi ökar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\)</p><p>Högre frekvens ger större energi \\(hf\\) hos varje foton. Utträdesarbetet \\(W\\) är detsamma för samma metall, så mer energi blir kvar till rörelseenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronernas maximala rörelseenergi ökar.</p></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "begrepp",
@@ -51827,7 +51828,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Använd \\(E_{k,max}=hf-W\\) och avgör vilken term som förändras.</p>",
+    "ledtrad": "<p>Vad händer med varje fotons energi när frekvensen ökar? Ändras utträdesarbetet?</p>",
     "familjTidigare": [
       "Fotoelektrisk effekt och våg–partikeldualism"
     ],
@@ -51840,7 +51841,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En metall har utträdesarbetet \\(2{,}2\\ \\mathrm{eV}\\) och belyses med fotoner med energin \\(3{,}5\\ \\mathrm{eV}\\). Bestäm fotoelektronernas maximala rörelseenergi och stoppspänningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Energin som återstår efter utträdesarbetet blir rörelseenergi:</p></li><li><p>\\[E_{k,max}=3{,}5-2{,}2=1{,}3\\ \\mathrm{eV}.\\]</p></li><li><p>En elektronvolt motsvarar energin \\(eU\\).</p></li><li><p>Därför ger \\(1{,}3\\ \\mathrm{eV}\\) stoppspänningen \\(1{,}3\\ \\mathrm V\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E_{k,max}=1{,}3\\ \\mathrm{eV}\\) och \\(U_s=1{,}3\\ \\mathrm V\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}5-2{,}2=1{,}3\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Stoppspänningen ger den största rörelseenergin: \\(E_k=eU\\), lös ut \\(U\\)</p><p>Energin 1,3 eV motsvarar spänningen 1,3 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den maximala rörelseenergin är 1,3 eV och stoppspänningen är 1,3 V.</p></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "procedur",
@@ -51852,7 +51853,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Subtrahera först utträdesarbetet. Använd sedan \\(eU_s=E_{k,max}\\).</p>",
+    "ledtrad": "<p>Hur mycket av fotonens energi blir kvar när elektronen har slagits loss?</p>",
     "familjTidigare": [
       "Fotoelektrisk effekt och våg–partikeldualism"
     ],
@@ -51865,7 +51866,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I ett fotoelektriskt försök ger dubblerad ljusintensitet fler elektroner men samma stoppspänning. Dubblerad frekvens ger däremot större stoppspänning. Förklara båda resultaten med fotonmodellen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Högre intensitet vid oförändrad frekvens betyder fler fotoner per sekund.</p></li><li><p>Fler fotoner kan frigöra fler elektroner, men varje foton har fortfarande energin \\(hf\\).</p></li><li><p>Därför ändras inte den största energin per elektron eller stoppspänningen.</p></li><li><p>När frekvensen ökar får varje foton större energi.</p></li><li><p>Efter att utträdesarbetet betalats återstår mer rörelseenergi, så \\(E_{k,max}=hf-W\\) och stoppspänningen ökar.</p></li><li><p>Resultatet visar varför ljusets energiöverföring måste beskrivas som kvantiserad.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbelt så hög intensitet ger dubbelt så många fotoner</p><p>Fler fotoner slår loss fler elektroner. Varje foton har fortfarande energin \\(hf\\), så varje elektron får lika mycket energi som förut. Stoppspänningen är därför oförändrad.</p></li><li><p class=\"facit-rubrik\">Dubbelt så hög frekvens ger varje foton dubbelt så stor energi: \\(hf=W+E_k\\)</p><p>Utträdesarbetet är detsamma. Mer energi blir kvar till rörelseenergi, och då krävs högre spänning för att stoppa elektronerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten bestämmer antalet fotoner och därmed antalet elektroner. Frekvensen bestämmer energin hos varje foton och därmed stoppspänningen.</p></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "begrepp",
@@ -51877,7 +51878,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Skilj på antalet fotoner per sekund och energin hos varje enskild foton.</p>",
+    "ledtrad": "<p>Vad ändras när intensiteten ökar, och vad ändras när frekvensen ökar?</p>",
     "familjTidigare": [
       "Fotoelektrisk effekt och våg–partikeldualism"
     ],
@@ -53805,7 +53806,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ett fiberoptiskt system får stora förluster i en skarp böj. Förklara orsaken med totalreflektion och ange två sätt att minska problemet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en rak fiber träffar ljuset gränsytan mellan kärna och mantel med en vinkel som ger totalreflektion.</p></li><li><p>I en skarp böj förändras geometrin så att vissa strålar träffar gränsytan med för liten infallsvinkel.</p></li><li><p>Då bryts en del av ljuset ut ur kärnan.</p></li><li><p>Förlusten kan minskas genom större böjradie och genom lämpligare skillnad i brytningsindex mellan kärna och mantel.</p></li><li><p>Man kan också använda en fiber och våglängd som är avsedd för den aktuella installationen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en rak fiber sker totalreflektion</p><p>Ljuset träffar gränsen mellan kärna och mantel med en infallsvinkel som är större än gränsvinkeln. Allt ljus stannar i kärnan.</p></li><li><p class=\"facit-rubrik\">I en skarp böj blir infallsvinkeln mindre</p><p>Gränsytan svänger, och en del strålar träffar den med mindre infallsvinkel än gränsvinkeln. Då bryts en del av ljuset ut i manteln.</p></li><li><p class=\"facit-rubrik\">Två sätt att minska förlusten</p><p>Med en större böjradie ändras infallsvinkeln mindre. Med större skillnad i brytningsindex mellan kärna och mantel blir gränsvinkeln mindre, så att fler strålar totalreflekteras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I böjen blir infallsvinkeln för liten för totalreflektion, och ljus läcker ut. Det hjälper att böja fibern mindre skarpt eller välja en fiber med större skillnad i brytningsindex.</p></div>",
     "familj": "Totalreflektion och optisk fiber",
     "formaga": [
       "begrepp",
@@ -53817,7 +53818,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Rita normalen lokalt i böjen och fundera på vad som händer med infallsvinkeln.</p>",
+    "ledtrad": "<p>Rita normalen där ljuset träffar kärnans kant i böjen. Vad händer med infallsvinkeln?</p>",
     "familjTidigare": [
       "Fysik i kommunikations- och medicinteknik"
     ],
@@ -53831,7 +53832,7 @@ window.BANK2 = [
     "poang": "(1/1/0)",
     "t": "<p>En glasskiva är 3,0 mm tjock och har brytningsindex 1,47.</p><ol type=\"a\"><li>Hur lång tid tar ljuset på sig att gå genom glasskivan?</li><li>Hur långt skulle ljuset gå i vatten på samma tid?</li></ol>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=\\dfrac cn\\), så \\(t=\\dfrac{nd}{c}=\\dfrac{1{,}47\\cdot0{,}0030}{3{,}00\\cdot10^8}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\) ps</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(s=\\dfrac{c}{1{,}33}\\cdot t=\\dfrac{1{,}47}{1{,}33}\\cdot3{,}0\\) mm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}3\\) mm</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i glaset: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}47}\\approx2{,}041\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden genom glaset: \\(s=vt\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{3{,}0\\cdot10^{-3}}{2{,}041\\cdot10^8}\\approx1{,}47\\cdot10^{-11}\\ \\mathrm{s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset behöver 14,7 ps.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}33}\\approx2{,}256\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan i vatten: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=2{,}256\\cdot10^8\\cdot1{,}47\\cdot10^{-11}\\approx3{,}3\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset skulle gå 3,3 mm.</p></div></div></div>",
     "id": "4.368",
     "miniräknare": true,
     "geogebra": false,
@@ -53863,28 +53864,29 @@ window.BANK2 = [
       "mm"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Vatten har brytningsindex 1,33.</p><p>En glasskiva är 3,0 mm tjock och har brytningsindex 1,47.</p>",
+    "spelIntro": "<p>En glasskiva är 3,0 mm tjock och har brytningsindex 1,47.</p>",
     "spelDelar": [{
         "etikett": "a",
         "fraga": "Hur lång tid tar ljuset på sig att gå genom glasskivan?",
-        "t": "<p>Vatten har brytningsindex 1,33.</p><p>En glasskiva är 3,0 mm tjock och har brytningsindex 1,47.</p><p>Hur lång tid tar ljuset på sig att gå genom glasskivan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=\\dfrac cn\\), så \\(t=\\dfrac{nd}{c}=\\dfrac{1{,}47\\cdot0{,}0030}{3{,}00\\cdot10^8}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\) ps</p></div>",
-        "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+        "t": "<p>En glasskiva är 3,0 mm tjock och har brytningsindex 1,47.</p><p>Hur lång tid tar ljuset på sig att gå genom glasskivan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i glaset: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}47}\\approx2{,}041\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden genom glaset: \\(s=vt\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{3{,}0\\cdot10^{-3}}{2{,}041\\cdot10^8}\\approx1{,}47\\cdot10^{-11}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset behöver 14,7 ps.</p></div>",
+        "ledtrad": "<p>Vad säger brytningsindexet om ljusets fart i glaset?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
+        "kgInstruktion": "Vattnets brytningsindex är 1,33.",
         "etikett": "b",
         "fraga": "Hur långt skulle ljuset gå i vatten på samma tid?",
-        "t": "<p>Vatten har brytningsindex 1,33.</p><p>En glasskiva är 3,0 mm tjock och har brytningsindex 1,47.</p>Ljuset går genom glasskivan på 14,7 ps.<p>Hur långt skulle ljuset gå i vatten på samma tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(s=\\dfrac{c}{1{,}33}\\cdot t=\\dfrac{1{,}47}{1{,}33}\\cdot3{,}0\\) mm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}3\\) mm</p></div>",
-        "ledtrad": "<p>Jämför ljushastigheterna.</p>",
+        "t": "<p>En glasskiva är 3,0 mm tjock och har brytningsindex 1,47.</p>Ljuset går genom glasskivan på 14,7 ps.<p>Hur långt skulle ljuset gå i vatten på samma tid?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i glaset: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}47}\\approx2{,}041\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden genom glaset: \\(s=vt\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{3{,}0\\cdot10^{-3}}{2{,}041\\cdot10^8}\\approx1{,}47\\cdot10^{-11}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}33}\\approx2{,}256\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan i vatten: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=2{,}256\\cdot10^8\\cdot1{,}47\\cdot10^{-11}\\approx3{,}3\\cdot10^{-3}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset skulle gå 3,3 mm.</p></div>",
+        "ledtrad": "<p>Hur lång tid har ljuset på sig? Hur fort går det i vatten?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }],
-    "ledtrad": "<p>Ljusets hastighet i ett material är \\(v=\\dfrac cn\\).</p>",
+    "ledtrad": "<p>Hur fort går ljuset i glaset? Hur fort går det i vatten?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -53896,7 +53898,7 @@ window.BANK2 = [
     "poang": "(3/0/0)",
     "t": "<p>Vakuum har brytningsindex exakt 1.</p><ol type=\"a\"><li>Hur lång tid tar det för ljuset att gå 1,00 m i vakuum?</li><li>Hur lång sträcka hinner ljuset i vatten på samma tid?</li><li>Hur lång sträcka hinner ljuset i diamant (brytningsindex 2,42) på samma tid?</li></ol>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\dfrac{1{,}00}{3{,}00\\cdot10^8}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}33\\) ns</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s=\\dfrac{1{,}00}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}752\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s=\\dfrac{1{,}00}{2{,}42}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}413\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(s=ct\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{1{,}00}{3{,}00\\cdot10^8}\\approx3{,}33\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden är 3,33 ns.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är 1,33 gånger mindre än i vakuum. Då blir även sträckan 1,33 gånger kortare.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{1{,}33}\\approx0{,}752\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,752 m i vatten.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i diamant: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är 2,42 gånger mindre än i vakuum. Då blir även sträckan 2,42 gånger kortare.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{2{,}42}\\approx0{,}413\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,413 m i diamant.</p></div></div></div>",
     "id": "4.369",
     "miniräknare": true,
     "geogebra": false,
@@ -53939,18 +53941,19 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur lång tid tar det för ljuset att gå 1,00 m i vakuum?",
         "t": "<p>Vakuum har brytningsindex exakt 1.</p><p>Hur lång tid tar det för ljuset att gå 1,00 m i vakuum?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\dfrac{1{,}00}{3{,}00\\cdot10^8}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}33\\) ns</p></div>",
-        "ledtrad": "<p>\\(t=\\dfrac sc\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden: \\(s=ct\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{1{,}00}{3{,}00\\cdot10^8}\\approx3{,}33\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden är 3,33 ns.</p></div>",
+        "ledtrad": "<p>Vilken fart har ljuset i vakuum?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       },
       {
+        "kgInstruktion": "Vattnets brytningsindex är 1,33.",
         "etikett": "b",
-        "fraga": "Hur lång sträcka hinner ljuset i vatten (brytningsindex 1,33) på samma tid?",
-        "t": "<p>Vakuum har brytningsindex exakt 1.</p><p>Ljuset går 1,00 m i vakuum på 3,34 ns.</p><p>Hur lång sträcka hinner ljuset i vatten (brytningsindex 1,33) på samma tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s=\\dfrac{1{,}00}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}752\\) m</p></div>",
-        "ledtrad": "<p>Ljuset går \\(n\\) gånger långsammare.</p>",
+        "fraga": "Hur lång sträcka hinner ljuset i vatten på samma tid?",
+        "t": "<p>Vakuum har brytningsindex exakt 1.</p><p>Ljuset går 1,00 m i vakuum på 3,33 ns.</p><p>Hur lång sträcka hinner ljuset i vatten på samma tid?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vatten: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är 1,33 gånger mindre än i vakuum. Då blir även sträckan 1,33 gånger kortare.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{1{,}33}\\approx0{,}752\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,752 m i vatten.</p></div>",
+        "ledtrad": "<p>Hur många gånger långsammare går ljuset i vatten än i vakuum?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -53958,14 +53961,14 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Hur lång sträcka hinner ljuset i diamant (brytningsindex 2,42) på samma tid?",
-        "t": "<p>Vakuum har brytningsindex exakt 1.</p><p>Ljuset går 1,00 m i vakuum på 3,34 ns.</p><p>Hur lång sträcka hinner ljuset i diamant (brytningsindex 2,42) på samma tid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s=\\dfrac{1{,}00}{2{,}42}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}413\\) m</p></div>",
-        "ledtrad": "<p>Ljuset går \\(n\\) gånger långsammare.</p>",
+        "t": "<p>Vakuum har brytningsindex exakt 1.</p><p>Ljuset går 1,00 m i vakuum på 3,33 ns.</p><p>Hur lång sträcka hinner ljuset i diamant (brytningsindex 2,42) på samma tid?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i diamant: \\(n=\\dfrac{c}{v}\\)</p><p>Farten är 2,42 gånger mindre än i vakuum. Då blir även sträckan 2,42 gånger kortare.</p><div class=\"facit-matte\">\\[s=\\frac{1{,}00}{2{,}42}\\approx0{,}413\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset hinner 0,413 m i diamant.</p></div>",
+        "ledtrad": "<p>Hur många gånger långsammare går ljuset i diamant än i vakuum?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }],
-    "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+    "ledtrad": "<p>Vad säger brytningsindexet om hur långt ljuset hinner på en viss tid?</p>",
     "traningsniva": 1,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -53976,7 +53979,7 @@ window.BANK2 = [
     "typ": "tid genom flera skikt",
     "poang": "(2/0/0)",
     "t": "<p>Ljus går vinkelrätt genom tre skikt: 1,0 cm glas (brytningsindex 1,50), 5,0 cm olja (1,46) och 2,0 cm plast (1,59). Hur lång tid tar det att passera alla tre skikten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t=\\dfrac{1}{c}\\left(1{,}50\\cdot0{,}010+1{,}46\\cdot0{,}050+1{,}59\\cdot0{,}020\\right)=\\dfrac{0{,}1198}{3{,}00\\cdot10^8}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}40\\) ns</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden genom ett skikt: \\(t=\\dfrac{s}{v}=\\dfrac{ns}{c}\\)</p><div class=\"facit-matte\">\\[t_{\\text{glas}}=\\frac{1{,}50\\cdot0{,}010}{3{,}00\\cdot10^8}=5{,}00\\cdot10^{-11}\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[t_{\\text{olja}}=\\frac{1{,}46\\cdot0{,}050}{3{,}00\\cdot10^8}\\approx2{,}433\\cdot10^{-10}\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[t_{\\text{plast}}=\\frac{1{,}59\\cdot0{,}020}{3{,}00\\cdot10^8}=1{,}06\\cdot10^{-10}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Den totala tiden</p><div class=\"facit-matte\">\\[5{,}00\\cdot10^{-11}+2{,}433\\cdot10^{-10}+1{,}06\\cdot10^{-10}\\approx3{,}99\\cdot10^{-10}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 0,40 ns att passera skikten.</p></div>",
     "id": "4.370",
     "miniräknare": true,
     "geogebra": false,
@@ -53990,7 +53993,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna tiden för varje skikt och addera.</p>",
+    "ledtrad": "<p>Hur lång tid tar ljuset på sig genom varje skikt?</p>",
     "traningsniva": 2,
     "svarEnhet": "ns",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -54002,7 +54005,7 @@ window.BANK2 = [
     "typ": "våglängd i material",
     "poang": "(3/0/0)",
     "t": "<p>Ljus med våglängden 670 nm i luft har våglängden 420 nm i ett genomskinligt material.</p><ol type=\"a\"><li>Vilken är ljushastigheten i materialet?</li><li>Vilken frekvens har ljuset i materialet?</li><li>Vilket brytningsindex har materialet?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Frekvensen är densamma, så</p><div class=\"facit-matte\">\\[v=c\\cdot\\dfrac{420}{670}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}88\\cdot10^{8}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f=\\dfrac{c}{\\lambda_0}=\\dfrac{3{,}00\\cdot10^8}{670\\cdot10^{-9}}\\), samma som i luft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(448\\) THz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{670}{420}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}60\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är densamma i båda materialen: \\(v=f\\lambda\\)</p><p>Farten är då proportionell mot våglängden.</p><div class=\"facit-matte\">\\[v=3{,}00\\cdot10^8\\cdot\\frac{420}{670}\\approx1{,}88\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljushastigheten i materialet är 1,88·10⁸ m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är densamma som i luften: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{3{,}00\\cdot10^8}{670\\cdot10^{-9}}\\approx4{,}48\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 448 THz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden i materialet: \\(\\lambda_{\\text{material}}=\\dfrac{\\lambda}{n}\\), lös ut \\(n\\)</p><div class=\"facit-matte\">\\[n=\\frac{670}{420}\\approx1{,}60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Materialets brytningsindex är 1,60.</p></div></div></div>",
     "id": "4.371",
     "miniräknare": true,
     "geogebra": false,
@@ -54046,8 +54049,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken är ljushastigheten i materialet?",
         "t": "<p>Ljus med våglängden 670 nm i luft har våglängden 420 nm i ett genomskinligt material.</p><p>Vilken är ljushastigheten i materialet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Frekvensen är densamma, så</p><div class=\"facit-matte\">\\[v=c\\cdot\\dfrac{420}{670}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}88\\cdot10^{8}\\) m/s</p></div>",
-        "ledtrad": "<p>Frekvensen ändras inte när ljuset byter material.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är densamma i båda materialen: \\(v=f\\lambda\\)</p><p>Farten är då proportionell mot våglängden.</p><div class=\"facit-matte\">\\[v=3{,}00\\cdot10^8\\cdot\\frac{420}{670}\\approx1{,}88\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljushastigheten i materialet är 1,88·10⁸ m/s.</p></div>",
+        "ledtrad": "<p>Vilken storhet är densamma i materialet som i luften? Hur ändras då farten när våglängden blir kortare?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -54056,8 +54059,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken frekvens har ljuset i materialet?",
         "t": "<p>Ljus med våglängden 670 nm i luft har våglängden 420 nm i ett genomskinligt material.</p><p>Vilken frekvens har ljuset i materialet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f=\\dfrac{c}{\\lambda_0}=\\dfrac{3{,}00\\cdot10^8}{670\\cdot10^{-9}}\\), samma som i luft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(448\\) THz</p></div>",
-        "ledtrad": "<p>\\(f=\\dfrac{c}{\\lambda}\\) i luft.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är densamma som i luften: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{3{,}00\\cdot10^8}{670\\cdot10^{-9}}\\approx4{,}48\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 448 THz.</p></div>",
+        "ledtrad": "<p>Vilken fart och våglängd har ljuset i luften? Ändras frekvensen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -54066,14 +54069,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Vilket brytningsindex har materialet?",
         "t": "<p>Ljus med våglängden 670 nm i luft har våglängden 420 nm i ett genomskinligt material.</p><p>Vilket brytningsindex har materialet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{670}{420}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}60\\)</p></div>",
-        "ledtrad": "<p>\\(n=\\dfrac{\\lambda_0}{\\lambda}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden i materialet: \\(\\lambda_{\\text{material}}=\\dfrac{\\lambda}{n}\\), lös ut \\(n\\)</p><div class=\"facit-matte\">\\[n=\\frac{670}{420}\\approx1{,}60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Materialets brytningsindex är 1,60.</p></div>",
+        "ledtrad": "<p>Hur många gånger kortare är våglängden i materialet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Frekvensen är densamma i båda materialen.</p>",
+    "ledtrad": "<p>Vilken av storheterna fart, frekvens och våglängd är densamma i materialet som i luften?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54111,7 +54114,7 @@ window.BANK2 = [
     "typ": "brytningsindex ur gångtid",
     "poang": "(2/0/0)",
     "t": "<p>En helium-neonlaser har våglängden 633 nm i luft. Ljuset tar 1,89 ns på sig att gå genom 40,0 cm av en okänd vätska.</p><ol type=\"a\"><li>Vilket brytningsindex har vätskan?</li><li>Vilken våglängd har ljuset i vätskan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=\\dfrac{0{,}400}{1{,}89\\cdot10^{-9}}\\), så \\(n=\\dfrac cv=\\dfrac{3{,}00\\cdot10^8\\cdot1{,}89\\cdot10^{-9}}{0{,}400}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}42\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{633}{1{,}42}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(447\\) nm</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vätskan: \\(v=\\dfrac{s}{t}\\)</p><div class=\"facit-matte\">\\[v=\\frac{0{,}400}{1{,}89\\cdot10^{-9}}\\approx2{,}116\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}00\\cdot10^8}{2{,}116\\cdot10^8}\\approx1{,}418\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Vätskans brytningsindex är 1,42.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden i vätskan: \\(\\lambda_{\\text{vätska}}=\\dfrac{\\lambda}{n}\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\text{vätska}}=\\frac{633}{1{,}418}\\approx446\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i vätskan är 446 nm.</p></div></div></div>",
     "id": "4.373",
     "miniräknare": true,
     "geogebra": false,
@@ -54149,8 +54152,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilket brytningsindex har vätskan?",
         "t": "<p>En helium-neonlaser har våglängden 633 nm i luft. Ljuset tar 1,89 ns på sig att gå genom 40,0 cm av en okänd vätska.</p><p>Vilket brytningsindex har vätskan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=\\dfrac{0{,}400}{1{,}89\\cdot10^{-9}}\\), så \\(n=\\dfrac cv=\\dfrac{3{,}00\\cdot10^8\\cdot1{,}89\\cdot10^{-9}}{0{,}400}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}42\\)</p></div>",
-        "ledtrad": "<p>Bestäm ljusets hastighet i vätskan.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vätskan: \\(v=\\dfrac{s}{t}\\)</p><div class=\"facit-matte\">\\[v=\\frac{0{,}400}{1{,}89\\cdot10^{-9}}\\approx2{,}116\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}00\\cdot10^8}{2{,}116\\cdot10^8}\\approx1{,}418\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskans brytningsindex är 1,42.</p></div>",
+        "ledtrad": "<p>Hur fort går ljuset i vätskan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -54159,14 +54162,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken våglängd har ljuset i vätskan?",
         "t": "<p>En helium-neonlaser har våglängden 633 nm i luft. Ljuset tar 1,89 ns på sig att gå genom 40,0 cm av en okänd vätska.</p>Vätskan har brytningsindex 1,42.<p>Vilken våglängd har ljuset i vätskan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{633}{1{,}42}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(447\\) nm</p></div>",
-        "ledtrad": "<p>\\(\\lambda=\\dfrac{\\lambda_0}{n}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i vätskan: \\(v=\\dfrac{s}{t}\\)</p><div class=\"facit-matte\">\\[v=\\frac{0{,}400}{1{,}89\\cdot10^{-9}}\\approx2{,}116\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}00\\cdot10^8}{2{,}116\\cdot10^8}\\approx1{,}418\\]</div></li><li><p class=\"facit-rubrik\">Våglängden i vätskan: \\(\\lambda_{\\text{vätska}}=\\dfrac{\\lambda}{n}\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\text{vätska}}=\\frac{633}{1{,}418}\\approx446\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i vätskan är 446 nm.</p></div>",
+        "ledtrad": "<p>Hur många gånger kortare blir våglängden i vätskan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(n=\\dfrac cv\\).</p>",
+    "ledtrad": "<p>Hur fort går ljuset i vätskan? Hur påverkas våglängden?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54177,7 +54180,7 @@ window.BANK2 = [
     "typ": "våglängd från glas till vatten",
     "poang": "(1/0/0)",
     "t": "<p>Glas har brytningsindex 1,50 och vatten 1,33. Ljus har våglängden 285 nm i glaset. Vilken våglängd har ljuset i vattnet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n_1\\lambda_1=n_2\\lambda_2\\iff\\lambda_2=\\dfrac{1{,}50\\cdot285}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(321\\) nm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är densamma, så \\(n_1\\lambda_1=n_2\\lambda_2\\), lös ut \\(\\lambda_2\\)</p><div class=\"facit-matte\">\\[\\lambda_2=\\frac{1{,}50\\cdot285}{1{,}33}\\approx321\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i vattnet är 321 nm.</p></div>",
     "id": "4.374",
     "miniräknare": true,
     "geogebra": false,
@@ -54191,7 +54194,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Frekvensen är densamma, så \\(n\\lambda\\) är konstant.</p>",
+    "ledtrad": "<p>Vilken storhet ändras inte när ljuset går från glas till vatten?</p>",
     "traningsniva": 2,
     "svarEnhet": "nm",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -54229,7 +54232,7 @@ window.BANK2 = [
     "typ": "brytningsindex ur tidsskillnad i fiber",
     "poang": "(0/2/0)",
     "t": "<p>Två signaler sänds samtidigt mellan två städer 400,0 km från varandra, den ena genom luft och den andra genom en optisk fiber. Signalen genom luften kommer fram 0,77 ms före den genom fibern. Vilket brytningsindex har fibern?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\Delta t=\\dfrac{L(n-1)}{c}\\iff n=1+\\dfrac{c\\,\\Delta t}{L}=1+\\dfrac{3{,}00\\cdot10^8\\cdot0{,}77\\cdot10^{-3}}{400{,}0\\cdot10^3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}6\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden genom luften: \\(s=ct\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t_{\\text{luft}}=\\frac{400{,}0\\cdot10^3}{3{,}00\\cdot10^8}\\approx1{,}333\\cdot10^{-3}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden genom fibern är 0,77 ms längre</p><div class=\"facit-matte\">\\[t_{\\text{fiber}}=1{,}333\\cdot10^{-3}+0{,}77\\cdot10^{-3}=2{,}103\\cdot10^{-3}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är densamma, så brytningsindex är kvoten mellan tiderna: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{2{,}103\\cdot10^{-3}}{1{,}333\\cdot10^{-3}}\\approx1{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fibern har brytningsindex 1,6.</p></div>",
     "id": "4.376",
     "miniräknare": true,
     "geogebra": false,
@@ -54243,7 +54246,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Teckna tiden för varje väg.</p>",
+    "ledtrad": "<p>Hur lång tid tar det genom luften? Hur lång tid tar det då genom fibern?</p>",
     "traningsniva": 3,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54254,7 +54257,7 @@ window.BANK2 = [
     "typ": "utsmetning av ljuspuls",
     "poang": "(0/1/1)",
     "t": "<p>I en glasfiber är brytningsindex 1,515 för rött ljus och 1,533 för violett ljus. En kort puls vitt ljus går 1,0 km genom fibern. Hur lång blir pulsen, alltså avståndet mellan det röda och det violetta ljuset, när den kommer ut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tidsskillnad: \\(\\Delta t=\\dfrac{1\\,000\\,(1{,}533-1{,}515)}{3{,}00\\cdot10^8}=6{,}0\\cdot10^{-8}\\) s.</p></li><li><p>Under den tiden går ljuset i fibern \\(\\dfrac{c}{1{,}52}\\cdot\\Delta t\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden genom fibern: \\(t=\\dfrac{s}{v}=\\dfrac{ns}{c}\\)</p><div class=\"facit-matte\">\\[t_{\\text{röd}}=\\frac{1{,}515\\cdot1000}{3{,}00\\cdot10^8}=5{,}05\\cdot10^{-6}\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[t_{\\text{violett}}=\\frac{1{,}533\\cdot1000}{3{,}00\\cdot10^8}=5{,}11\\cdot10^{-6}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i tid</p><div class=\"facit-matte\">\\[5{,}11\\cdot10^{-6}-5{,}05\\cdot10^{-6}=6{,}0\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan som det röda ljuset hinner under den tiden: \\(v=\\dfrac{c}{n}\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}515}\\approx1{,}98\\cdot10^8\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[s=1{,}98\\cdot10^8\\cdot6{,}0\\cdot10^{-8}\\approx12\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pulsen blir 12 m lång.</p></div>",
     "id": "4.377",
     "miniräknare": true,
     "geogebra": false,
@@ -54268,7 +54271,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm tidsskillnaden och omvandla till en sträcka.</p>",
+    "ledtrad": "<p>Hur lång tid tar varje färg genom fibern? Hur långt hinner ljuset under skillnaden i tid?</p>",
     "traningsniva": 4,
     "svarEnhet": "m",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -54280,7 +54283,7 @@ window.BANK2 = [
     "typ": "ljushastighet i material",
     "poang": "(3/0/0)",
     "t": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p><ol type=\"a\"><li>Beräkna ljusets hastighet i vatten (brytningsindex 1,33).</li><li>Beräkna ljusets hastighet i diamant (brytningsindex 2,42).</li><li>Beräkna ljusets hastighet i plexiglas (brytningsindex 1,60).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}26\\cdot10^{8}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{2{,}42}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}24\\cdot10^{8}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}60}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}88\\cdot10^{8}\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}33}\\approx2{,}26\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i vatten är 2,26·10⁸ m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{2{,}42}\\approx1{,}24\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i diamant är 1,24·10⁸ m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}60}\\approx1{,}88\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i plexiglas är 1,88·10⁸ m/s.</p></div></div></div>",
     "id": "4.378",
     "miniräknare": true,
     "geogebra": false,
@@ -54323,8 +54326,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna ljusets hastighet i vatten (brytningsindex 1,33).",
         "t": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p><p>Beräkna ljusets hastighet i vatten (brytningsindex 1,33).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}26\\cdot10^{8}\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}33}\\approx2{,}26\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i vatten är 2,26·10⁸ m/s.</p></div>",
+        "ledtrad": "<p>Vad säger brytningsindexet om ljusets fart i materialet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -54333,8 +54336,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna ljusets hastighet i diamant (brytningsindex 2,42).",
         "t": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p><p>Beräkna ljusets hastighet i diamant (brytningsindex 2,42).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{2{,}42}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}24\\cdot10^{8}\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{2{,}42}\\approx1{,}24\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i diamant är 1,24·10⁸ m/s.</p></div>",
+        "ledtrad": "<p>Vad säger brytningsindexet om ljusets fart i materialet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -54343,14 +54346,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Beräkna ljusets hastighet i plexiglas (brytningsindex 1,60).",
         "t": "<p>När ljus går genom ett material beror hastigheten på materialets brytningsindex.</p><p>Beräkna ljusets hastighet i plexiglas (brytningsindex 1,60).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}60}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}88\\cdot10^{8}\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}60}\\approx1{,}88\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i plexiglas är 1,88·10⁸ m/s.</p></div>",
+        "ledtrad": "<p>Vad säger brytningsindexet om ljusets fart i materialet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+    "ledtrad": "<p>Vad säger brytningsindexet om ljusets fart i materialet?</p>",
     "traningsniva": 1,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54362,7 +54365,7 @@ window.BANK2 = [
     "poang": "(1/1/0)",
     "t": "<p>En ljusstråle går från vatten till en okänd vätska. Infallsvinkeln är 37,0° och brytningsvinkeln 25,0°. Beräkna ljusets hastighet i vätskan.</p>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{\\sin\\alpha_1}{\\sin\\alpha_2}=\\dfrac{v_1}{v_2}\\iff v_2=\\dfrac{3{,}00\\cdot10^8}{1{,}33}\\cdot\\dfrac{\\sin25{,}0^\\circ}{\\sin37{,}0^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}58\\cdot10^{8}\\) m/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}33\\cdot\\sin37{,}0^\\circ}{\\sin25{,}0^\\circ}\\approx1{,}894\\]</div></li><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}894}\\approx1{,}58\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i vätskan är 1,58·10⁸ m/s.</p></div>",
     "id": "4.379",
     "miniräknare": true,
     "geogebra": false,
@@ -54376,7 +54379,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Brytningslagen kan skrivas med hastigheter.</p>",
+    "ledtrad": "<p>Vilket brytningsindex har vätskan? Vad säger det om ljusets fart?</p>",
     "traningsniva": 3,
     "svarEnhet": "m/s",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -54388,7 +54391,7 @@ window.BANK2 = [
     "typ": "ljus in i vätska",
     "poang": "(4/0/0)",
     "t": "<p>Ljus med våglängden 650 nm i vakuum träffar en vätska med brytningsindex 1,47. Infallsvinkeln är 25,0°.</p><ol type=\"a\"><li>Hur stor är ljushastigheten i vätskan?</li><li>Hur stor är ljusets våglängd i vätskan?</li><li>Vilken frekvens har ljuset i vätskan?</li><li>Hur stor blir brytningsvinkeln?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}04\\cdot10^{8}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{650}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(442\\) nm</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{3{,}00\\cdot10^8}{650\\cdot10^{-9}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(462\\) THz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin25{,}0^\\circ}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16{,}7\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}47}\\approx2{,}04\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljushastigheten i vätskan är 2,04·10⁸ m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden i vätskan: \\(\\lambda_{\\text{vätska}}=\\dfrac{\\lambda}{n}\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\text{vätska}}=\\frac{650}{1{,}47}\\approx442\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i vätskan är 442 nm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är densamma som i vakuum: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{3{,}00\\cdot10^8}{650\\cdot10^{-9}}\\approx4{,}62\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 462 THz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin25{,}0^\\circ}{1{,}47}\\approx0{,}2875\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx16{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 16,7°.</p></div></div></div>",
     "id": "4.380",
     "miniräknare": true,
     "geogebra": false,
@@ -54436,8 +54439,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stor är ljushastigheten i vätskan?",
         "t": "<p>Ljus med våglängden 650 nm i vakuum träffar en vätska med brytningsindex 1,47. Infallsvinkeln är 25,0°.</p><p>Hur stor är ljushastigheten i vätskan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}04\\cdot10^{8}\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}47}\\approx2{,}04\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljushastigheten i vätskan är 2,04·10⁸ m/s.</p></div>",
+        "ledtrad": "<p>Vad säger brytningsindexet om ljusets fart i vätskan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -54446,8 +54449,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor är ljusets våglängd i vätskan?",
         "t": "<p>Ljus med våglängden 650 nm i vakuum träffar en vätska med brytningsindex 1,47. Infallsvinkeln är 25,0°.</p><p>Hur stor är ljusets våglängd i vätskan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{650}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(442\\) nm</p></div>",
-        "ledtrad": "<p>\\(\\lambda=\\dfrac{\\lambda_0}{n}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden i vätskan: \\(\\lambda_{\\text{vätska}}=\\dfrac{\\lambda}{n}\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\text{vätska}}=\\frac{650}{1{,}47}\\approx442\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i vätskan är 442 nm.</p></div>",
+        "ledtrad": "<p>Hur många gånger kortare blir våglängden i vätskan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -54456,8 +54459,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Vilken frekvens har ljuset i vätskan?",
         "t": "<p>Ljus med våglängden 650 nm i vakuum träffar en vätska med brytningsindex 1,47. Infallsvinkeln är 25,0°.</p><p>Vilken frekvens har ljuset i vätskan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{3{,}00\\cdot10^8}{650\\cdot10^{-9}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(462\\) THz</p></div>",
-        "ledtrad": "<p>Frekvensen är densamma som i vakuum.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frekvensen är densamma som i vakuum: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{3{,}00\\cdot10^8}{650\\cdot10^{-9}}\\approx4{,}62\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 462 THz.</p></div>",
+        "ledtrad": "<p>Ändras frekvensen när ljuset går in i vätskan?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -54466,14 +54469,14 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Hur stor blir brytningsvinkeln?",
         "t": "<p>Ljus med våglängden 650 nm i vakuum träffar en vätska med brytningsindex 1,47. Infallsvinkeln är 25,0°.</p><p>Hur stor blir brytningsvinkeln?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin25{,}0^\\circ}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16{,}7\\) °</p></div>",
-        "ledtrad": "<p>\\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin25{,}0^\\circ}{1{,}47}\\approx0{,}2875\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx16{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 16,7°.</p></div>",
+        "ledtrad": "<p>Vilket brytningsindex har ljuset innan det träffar vätskan? Vilket samband ger brytningsvinkeln?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Frekvensen ändras inte när ljuset byter material.</p>",
+    "ledtrad": "<p>Vilken av storheterna fart, våglängd och frekvens ändras inte när ljuset går in i vätskan?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54484,7 +54487,7 @@ window.BANK2 = [
     "typ": "ljus från glas till luft",
     "poang": "(3/0/0)",
     "t": "<p>Ljus med frekvensen \\(5{,}80\\cdot10^{14}\\) Hz går från glas med brytningsindex 1,52 till luft. Infallsvinkeln är 30,0°.</p><ol type=\"a\"><li>Hur stor är ljusets våglängd i glaset?</li><li>Hur stor är ljusets våglängd i luft?</li><li>Hur stor blir brytningsvinkeln?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{v}{f}=\\dfrac{3{,}00\\cdot10^8}{1{,}52\\cdot5{,}80\\cdot10^{14}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(340\\) nm</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{3{,}00\\cdot10^8}{5{,}80\\cdot10^{14}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(517\\) nm</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=1{,}52\\sin30{,}0^\\circ=0{,}760\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(49{,}5\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i glaset: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}52}\\approx1{,}974\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Vågsambandet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{1{,}974\\cdot10^8}{5{,}80\\cdot10^{14}}\\approx340\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i glaset är 340 nm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågsambandet: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{3{,}00\\cdot10^8}{5{,}80\\cdot10^{14}}\\approx517\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i luft är 517 nm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}52\\cdot\\sin30{,}0^\\circ}{1{,}00}=0{,}760\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx49{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 49,5°.</p></div></div></div>",
     "id": "4.381",
     "miniräknare": true,
     "geogebra": false,
@@ -54527,8 +54530,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stor är ljusets våglängd i glaset?",
         "t": "<p>Ljus med frekvensen \\(5{,}80\\cdot10^{14}\\) Hz går från glas med brytningsindex 1,52 till luft. Infallsvinkeln är 30,0°.</p><p>Hur stor är ljusets våglängd i glaset?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{v}{f}=\\dfrac{3{,}00\\cdot10^8}{1{,}52\\cdot5{,}80\\cdot10^{14}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(340\\) nm</p></div>",
-        "ledtrad": "<p>\\(v=f\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i glaset: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}52}\\approx1{,}974\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Vågsambandet: \\(v=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{1{,}974\\cdot10^8}{5{,}80\\cdot10^{14}}\\approx340\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i glaset är 340 nm.</p></div>",
+        "ledtrad": "<p>Hur fort går ljuset i glaset? Vilket samband ger våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -54537,8 +54540,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor är ljusets våglängd i luft?",
         "t": "<p>Ljus med frekvensen \\(5{,}80\\cdot10^{14}\\) Hz går från glas med brytningsindex 1,52 till luft. Infallsvinkeln är 30,0°.</p><p>Hur stor är ljusets våglängd i luft?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{3{,}00\\cdot10^8}{5{,}80\\cdot10^{14}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(517\\) nm</p></div>",
-        "ledtrad": "<p>\\(c=f\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågsambandet: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{3{,}00\\cdot10^8}{5{,}80\\cdot10^{14}}\\approx517\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i luft är 517 nm.</p></div>",
+        "ledtrad": "<p>Hur fort går ljuset i luften? Ändras frekvensen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -54547,14 +54550,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur stor blir brytningsvinkeln?",
         "t": "<p>Ljus med frekvensen \\(5{,}80\\cdot10^{14}\\) Hz går från glas med brytningsindex 1,52 till luft. Infallsvinkeln är 30,0°.</p><p>Hur stor blir brytningsvinkeln?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=1{,}52\\sin30{,}0^\\circ=0{,}760\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(49{,}5\\) °</p></div>",
-        "ledtrad": "<p>\\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}52\\cdot\\sin30{,}0^\\circ}{1{,}00}=0{,}760\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx49{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln är 49,5°.</p></div>",
+        "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(v=f\\lambda\\).</p>",
+    "ledtrad": "<p>Vilken fart har ljuset i glaset och i luften? Vilket samband ger våglängden?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54565,7 +54568,7 @@ window.BANK2 = [
     "typ": "ljus ut ur kvartskristall",
     "poang": "(3/0/0)",
     "t": "<p>Ljus har hastigheten \\(1{,}94\\cdot10^8\\) m/s och våglängden 355 nm i en kvartskristall. Ljuset går från kristallen ut i luft, och brytningsvinkeln är 50,0°.</p><ol type=\"a\"><li>Beräkna kvartskristallens brytningsindex.</li><li>Beräkna ljusets våglängd i luft.</li><li>Beräkna infallsvinkeln i kristallen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{3{,}00\\cdot10^8}{1{,}94\\cdot10^8}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}55\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\lambda_0=n\\lambda=1{,}546\\cdot355\\) nm.</p></li><li><p>Det är synligt (grönt) ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(549\\) nm</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\dfrac{\\sin50{,}0^\\circ}{1{,}546}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29{,}7\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}00\\cdot10^8}{1{,}94\\cdot10^8}\\approx1{,}546\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Kristallens brytningsindex är 1,55.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden i kristallen är \\(\\dfrac{\\lambda}{n}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=1{,}546\\cdot355\\approx549\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i luft är 549 nm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}00\\cdot\\sin50{,}0^\\circ}{1{,}546}\\approx0{,}4955\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx29{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln i kristallen är 29,7°.</p></div></div></div>",
     "id": "4.382",
     "miniräknare": true,
     "geogebra": false,
@@ -54608,8 +54611,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna kvartskristallens brytningsindex.",
         "t": "<p>Ljus har hastigheten \\(1{,}94\\cdot10^8\\) m/s och våglängden 355 nm i en kvartskristall. Ljuset går från kristallen ut i luft, och brytningsvinkeln är 50,0°.</p><p>Beräkna kvartskristallens brytningsindex.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{3{,}00\\cdot10^8}{1{,}94\\cdot10^8}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}55\\)</p></div>",
-        "ledtrad": "<p>\\(n=\\dfrac cv\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}00\\cdot10^8}{1{,}94\\cdot10^8}\\approx1{,}546\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kristallens brytningsindex är 1,55.</p></div>",
+        "ledtrad": "<p>Hur hör brytningsindex ihop med ljusets hastighet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -54618,8 +54621,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna ljusets våglängd i luft.",
         "t": "<p>Ljus har hastigheten \\(1{,}94\\cdot10^8\\) m/s och våglängden 355 nm i en kvartskristall. Ljuset går från kristallen ut i luft, och brytningsvinkeln är 50,0°.</p>Kristallens brytningsindex är 1,546.<p>Beräkna ljusets våglängd i luft.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\lambda_0=n\\lambda=1{,}546\\cdot355\\) nm.</p></li><li><p>Det är synligt (grönt) ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(549\\) nm</p></div>",
-        "ledtrad": "<p>\\(\\lambda_0=n\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}00\\cdot10^8}{1{,}94\\cdot10^8}\\approx1{,}546\\]</div></li><li><p class=\"facit-rubrik\">Våglängden i kristallen är \\(\\dfrac{\\lambda}{n}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=1{,}546\\cdot355\\approx549\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden i luft är 549 nm.</p></div>",
+        "ledtrad": "<p>Hur många gånger längre blir våglängden i luften?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -54628,14 +54631,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Beräkna infallsvinkeln i kristallen.",
         "t": "<p>Ljus har hastigheten \\(1{,}94\\cdot10^8\\) m/s och våglängden 355 nm i en kvartskristall. Ljuset går från kristallen ut i luft, och brytningsvinkeln är 50,0°.</p>Kristallens brytningsindex är 1,546.<p>Beräkna infallsvinkeln i kristallen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\dfrac{\\sin50{,}0^\\circ}{1{,}546}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(29{,}7\\) °</p></div>",
-        "ledtrad": "<p>\\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{3{,}00\\cdot10^8}{1{,}94\\cdot10^8}\\approx1{,}546\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}00\\cdot\\sin50{,}0^\\circ}{1{,}546}\\approx0{,}4955\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx29{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln i kristallen är 29,7°.</p></div>",
+        "ledtrad": "<p>Vilken av vinklarna är okänd? Vilket brytningsindex hör till den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(n=\\dfrac cv\\).</p>",
+    "ledtrad": "<p>Hur hör brytningsindex ihop med ljusets hastighet? Vad händer med våglängden i luften?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54646,7 +54649,7 @@ window.BANK2 = [
     "typ": "vinklar mot ytan",
     "poang": "(2/0/0)",
     "t": "<p>En ljusstråle i luft träffar en plan glasyta med infallsvinkeln 47,5°. Glaset har brytningsindex 1,66.</p><ol type=\"a\"><li>Bestäm vinkeln mellan glasytan och den reflekterade strålen.</li><li>Bestäm vinkeln mellan glasytan och den brutna strålen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Reflektionsvinkeln är 47,5° mot normalen, alltså \\(90^\\circ-47{,}5^\\circ\\) mot ytan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42{,}5\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin47{,}5^\\circ}{1{,}66}\\iff\\alpha_2\\approx26{,}4^\\circ\\].</div></li><li><p>Mot ytan: \\(90^\\circ-26{,}4^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(63{,}6\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reflektionsvinkeln är lika stor som infallsvinkeln</p><p>Den är 47,5° mot normalen. Normalen är vinkelrät mot glasytan.</p><div class=\"facit-matte\">\\[90^\\circ-47{,}5^\\circ=42{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln mellan glasytan och den reflekterade strålen är 42,5°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin47{,}5^\\circ}{1{,}66}\\approx0{,}4441\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx26{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln mot glasytan</p><div class=\"facit-matte\">\\[90^\\circ-26{,}4^\\circ=63{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln mellan glasytan och den brutna strålen är 63,6°.</p></div></div></div>",
     "id": "4.383",
     "miniräknare": true,
     "geogebra": false,
@@ -54685,8 +54688,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm vinkeln mellan glasytan och den reflekterade strålen.",
         "t": "<p>En ljusstråle i luft träffar en plan glasyta med infallsvinkeln 47,5°. Glaset har brytningsindex 1,66.</p><p>Bestäm vinkeln mellan glasytan och den reflekterade strålen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reflektionsvinkeln är 47,5° mot normalen, alltså \\(90^\\circ-47{,}5^\\circ\\) mot ytan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42{,}5\\) °</p></div>",
-        "ledtrad": "<p>Normalen är vinkelrät mot ytan.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Reflektionsvinkeln är lika stor som infallsvinkeln</p><p>Den är 47,5° mot normalen. Normalen är vinkelrät mot glasytan.</p><div class=\"facit-matte\">\\[90^\\circ-47{,}5^\\circ=42{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln mellan glasytan och den reflekterade strålen är 42,5°.</p></div>",
+        "ledtrad": "<p>Hur stor är reflektionsvinkeln? Vilken linje mäts den från?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -54695,14 +54698,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm vinkeln mellan glasytan och den brutna strålen.",
         "t": "<p>En ljusstråle i luft träffar en plan glasyta med infallsvinkeln 47,5°. Glaset har brytningsindex 1,66.</p><p>Bestäm vinkeln mellan glasytan och den brutna strålen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin47{,}5^\\circ}{1{,}66}\\iff\\alpha_2\\approx26{,}4^\\circ\\].</div></li><li><p>Mot ytan: \\(90^\\circ-26{,}4^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(63{,}6\\) °</p></div>",
-        "ledtrad": "<p>Bestäm brytningsvinkeln och räkna om till vinkel mot ytan.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin47{,}5^\\circ}{1{,}66}\\approx0{,}4441\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx26{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln mot glasytan</p><div class=\"facit-matte\">\\[90^\\circ-26{,}4^\\circ=63{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln mellan glasytan och den brutna strålen är 63,6°.</p></div>",
+        "ledtrad": "<p>Hur stor är brytningsvinkeln? Vilken linje mäts den från?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Vinklar i brytningslagen mäts mot normalen.</p>",
+    "ledtrad": "<p>Vilken linje mäts vinklarna från i reflektionslagen och brytningslagen?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54713,7 +54716,7 @@ window.BANK2 = [
     "typ": "brytningsindex ur tidsskillnad",
     "poang": "(0/2/0)",
     "t": "<p>En laserstråle delas i två strålar som går lika långt till en detektor. Den ena går 2,50 m genom en glasstav, den andra bara genom luft. Tidsskillnaden är 6,25 ns. Vilket brytningsindex har glaset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\Delta t=\\dfrac{L(n-1)}{c}\\iff n=1+\\dfrac{3{,}00\\cdot10^8\\cdot6{,}25\\cdot10^{-9}}{2{,}50}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}75\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden genom luften: \\(s=ct\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t_{\\text{luft}}=\\frac{2{,}50}{3{,}00\\cdot10^8}\\approx8{,}333\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden genom glaset är 6,25 ns längre</p><div class=\"facit-matte\">\\[t_{\\text{glas}}=8{,}333\\cdot10^{-9}+6{,}25\\cdot10^{-9}=14{,}583\\cdot10^{-9}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är densamma, så brytningsindex är kvoten mellan tiderna: \\(n=\\dfrac{c}{v}\\)</p><div class=\"facit-matte\">\\[n=\\frac{14{,}583\\cdot10^{-9}}{8{,}333\\cdot10^{-9}}\\approx1{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Glaset har brytningsindex 1,75.</p></div>",
     "id": "4.384",
     "miniräknare": true,
     "geogebra": false,
@@ -54727,7 +54730,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Teckna tiderna i glas och i luft.</p>",
+    "ledtrad": "<p>Hur lång tid tar det genom luften? Hur lång tid tar det då genom glaset?</p>",
     "traningsniva": 3,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54738,7 +54741,7 @@ window.BANK2 = [
     "typ": "ljushastighet i plast",
     "poang": "(1/0/0)",
     "t": "<p>En stråle går från luft in i plast. Infallsvinkeln är 62,7° och brytningsvinkeln 48,1°. Beräkna ljusets hastighet i plasten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{\\sin62{,}7^\\circ}{\\sin48{,}1^\\circ}\\approx1{,}194\\],</div></li><li><div class=\"facit-matte\">\\[v=\\dfrac cn\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}51\\cdot10^{8}\\) m/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}00\\cdot\\sin62{,}7^\\circ}{\\sin48{,}1^\\circ}\\approx1{,}194\\]</div></li><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}194}\\approx2{,}51\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i plasten är 2,51·10⁸ m/s.</p></div>",
     "id": "4.385",
     "miniräknare": true,
     "geogebra": false,
@@ -54752,7 +54755,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först brytningsindex.</p>",
+    "ledtrad": "<p>Vilket brytningsindex har plasten? Vad säger det om ljusets fart?</p>",
     "traningsniva": 2,
     "svarEnhet": "m/s",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -54765,7 +54768,7 @@ window.BANK2 = [
     "poang": "(0/2/0)",
     "t": "<p>En cylindrisk tank med radien 1,50 m är fylld till kanten med vatten. När solen står 28,0° över horisonten når solljuset precis ned till tankens botten, i hörnet längst bort från solen. Hur djup är tanken?</p>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Infallsvinkel:</p><div class=\"facit-matte\">\\[90^\\circ-28{,}0^\\circ=62{,}0^\\circ\\].</div></div></li><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin62{,}0^\\circ}{1{,}33}\\iff\\alpha_2\\approx41{,}6^\\circ\\].</div></li><li><div class=\"facit-berakning\"><p>Strålen som går in vid tankens närmaste kant ska nå bortre hörnet, 3,00 m bort i sidled:</p><div class=\"facit-matte\">\\[h=\\dfrac{3{,}00}{\\tan41{,}6^\\circ}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}38\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Infallsvinkeln mäts från normalen</p><p>Normalen till vattenytan är lodrät.</p><div class=\"facit-matte\">\\[\\alpha_1=90^\\circ-28{,}0^\\circ=62{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin62{,}0^\\circ}{1{,}33}\\approx0{,}6639\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx41{,}60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen går från ena kanten till hörnet på andra sidan: \\(\\tan\\alpha_2=\\dfrac{2r}{h}\\), lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{2\\cdot1{,}50}{\\tan41{,}60^\\circ}\\approx3{,}38\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tanken är 3,38 m djup.</p></div>",
     "id": "4.386",
     "miniräknare": true,
     "geogebra": false,
@@ -54779,7 +54782,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Rita strålen som går in vid kanten närmast solen.</p>",
+    "ledtrad": "<p>Rita strålen som går in vid kanten närmast solen. Hur stor är infallsvinkeln, och hur långt i sidled ska strålen hinna?</p>",
     "traningsniva": 4,
     "svarEnhet": "m",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -54817,7 +54820,7 @@ window.BANK2 = [
     "poang": "(1/1/0)",
     "t": "<p>En ljusstråle träffar ett isblock (brytningsindex 1,309) med infallsvinkeln 60,0°. Isen smälter till vatten och infallsvinkeln är densamma. Hur mycket mindre blir brytningsvinkeln i vattnet än i isen?</p>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Is:</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\dfrac{\\sin60{,}0^\\circ}{1{,}309}\\iff\\alpha\\approx41{,}42^\\circ\\].</div></div></li><li><div class=\"facit-berakning\"><p>Vatten:</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\dfrac{\\sin60{,}0^\\circ}{1{,}33}\\iff\\alpha\\approx40{,}63^\\circ\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}79\\) °</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\) för isen</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin60{,}0^\\circ}{1{,}309}\\approx0{,}66159\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx41{,}42^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen för vattnet</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin60{,}0^\\circ}{1{,}33}\\approx0{,}65115\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx40{,}63^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan vinklarna</p><div class=\"facit-matte\">\\[41{,}42^\\circ-40{,}63^\\circ=0{,}79^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln blir 0,79° mindre.</p></div>",
     "id": "4.388",
     "miniräknare": true,
     "geogebra": false,
@@ -54831,7 +54834,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna ut båda brytningsvinklarna med flera decimaler.</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln i isen? Hur stor är den i vattnet?</p>",
     "traningsniva": 3,
     "svarEnhet": "°",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -54844,7 +54847,7 @@ window.BANK2 = [
     "poang": "(2/1/0)",
     "t": "<p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p><ol type=\"a\"><li>Hur långt från B skulle strålen träffa om den inte bröts?</li><li>Hur långt från B träffar strålen när brytningen tas med?</li></ol>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3{,}0\\tan55^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}3\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin55^\\circ}{1{,}33}\\iff\\alpha_2\\approx38{,}0^\\circ\\].</div></li><li><p>Avstånd: \\(3{,}0\\tan38{,}0^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}3\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålen, normalen och bottnen bildar en rätvinklig triangel: \\(\\tan\\alpha=\\dfrac{x}{h}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=3{,}0\\cdot\\tan55^\\circ\\approx4{,}3\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen skulle träffa 4,3 m från B.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin55^\\circ}{1{,}33}\\approx0{,}6159\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx38{,}02^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen, normalen och bottnen bildar en rätvinklig triangel: \\(\\tan\\alpha_2=\\dfrac{x}{h}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=3{,}0\\cdot\\tan38{,}02^\\circ\\approx2{,}3\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen träffar 2,3 m från B.</p></div></div></div>",
     "id": "4.389",
     "miniräknare": true,
     "geogebra": false,
@@ -54877,28 +54880,29 @@ window.BANK2 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Vatten har brytningsindex 1,33.</p><p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p>",
+    "spelIntro": "<p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p>",
     "spelDelar": [{
         "etikett": "a",
         "fraga": "Hur långt från B skulle strålen träffa om den inte bröts?",
-        "t": "<p>Vatten har brytningsindex 1,33.</p><p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p><p>Hur långt från B skulle strålen träffa om den inte bröts?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3{,}0\\tan55^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}3\\) m</p></div>",
-        "ledtrad": "<p>Strålen fortsätter rakt fram.</p>",
+        "t": "<p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p><p>Hur långt från B skulle strålen träffa om den inte bröts?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålen, normalen och bottnen bildar en rätvinklig triangel: \\(\\tan\\alpha=\\dfrac{x}{h}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=3{,}0\\cdot\\tan55^\\circ\\approx4{,}3\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen skulle träffa 4,3 m från B.</p></div>",
+        "ledtrad": "<p>Vilken vinkel har den obrutna strålen mot normalen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
+        "kgInstruktion": "Vattnets brytningsindex är 1,33.",
         "etikett": "b",
         "fraga": "Hur långt från B träffar strålen när brytningen tas med?",
-        "t": "<p>Vatten har brytningsindex 1,33.</p><p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p><p>Hur långt från B träffar strålen när brytningen tas med?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin55^\\circ}{1{,}33}\\iff\\alpha_2\\approx38{,}0^\\circ\\].</div></li><li><p>Avstånd: \\(3{,}0\\tan38{,}0^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}3\\) m</p></div>",
-        "ledtrad": "<p>Bestäm brytningsvinkeln först.</p>",
+        "t": "<p>En laser riktas mot en sjö med infallsvinkeln 55° mot punkten A på ytan. Sjön är 3,0 m djup. Punkten B ligger på botten rakt under A.</p><p>Hur långt från B träffar strålen när brytningen tas med?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin55^\\circ}{1{,}33}\\approx0{,}6159\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx38{,}02^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen, normalen och bottnen bildar en rätvinklig triangel: \\(\\tan\\alpha_2=\\dfrac{x}{h}\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=3{,}0\\cdot\\tan38{,}02^\\circ\\approx2{,}3\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen träffar 2,3 m från B.</p></div>",
+        "ledtrad": "<p>Vilken vinkel har den brutna strålen mot normalen?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Rita en figur med normalen genom A.</p>",
+    "ledtrad": "<p>Rita normalen genom A. Vilken vinkel har strålen mot den över och under ytan?</p>",
     "traningsniva": 3,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -54909,7 +54913,7 @@ window.BANK2 = [
     "typ": "planparallell glasskiva",
     "poang": "(0/2/1)",
     "t": "<p>En 2,00 cm tjock plan glasskiva med brytningsindex 1,50 träffas av en ljusstråle med infallsvinkeln 30,0°. Efter skivan är strålen parallellförskjuten sträckan \\(d\\) i förhållande till den infallande strålen.</p><ol type=\"a\"><li>Beräkna \\(d\\), mätt vinkelrätt mot strålen.</li><li>Hur lång tid tar det för ljuset att passera glasskivan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\beta=\\dfrac{\\sin30{,}0^\\circ}{1{,}50}\\iff\\beta\\approx19{,}47^\\circ\\].</div></li><li><p>Vägen i glaset: \\(\\dfrac{2{,}00}{\\cos\\beta}\\).</p></li><li><div class=\"facit-matte\">\\[d=\\dfrac{2{,}00}{\\cos\\beta}\\sin(30{,}0^\\circ-\\beta)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}388\\) cm</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Vägen: \\(\\dfrac{0{,}0200}{\\cos19{,}47^\\circ}\\approx0{,}0212\\) m.</p></li><li><div class=\"facit-matte\">\\[t=\\dfrac{1{,}50\\cdot0{,}0212}{3{,}00\\cdot10^8}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(106\\) ps</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}50}\\approx0{,}3333\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx19{,}47^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålens väg i glaset: \\(\\cos\\alpha_2=\\dfrac{2{,}00}{s}\\), lös ut \\(s\\)</p><div class=\"facit-matte\">\\[s=\\frac{2{,}00}{\\cos19{,}47^\\circ}\\approx2{,}121\\ \\mathrm{cm}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln mellan strålen i glaset och den infallande strålens förlängning</p><div class=\"facit-matte\">\\[30{,}0^\\circ-19{,}47^\\circ=10{,}53^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Förskjutningen är den motstående kateten i en rätvinklig triangel</p><div class=\"facit-matte\">\\[d=2{,}121\\cdot\\sin10{,}53^\\circ\\approx0{,}388\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen förskjuts 0,388 cm.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljusets fart i glaset: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}50}=2{,}00\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(s=vt\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{2{,}121\\cdot10^{-2}}{2{,}00\\cdot10^8}\\approx1{,}06\\cdot10^{-10}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 106 ps.</p></div></div></div>",
     "id": "4.390",
     "miniräknare": true,
     "geogebra": false,
@@ -54948,8 +54952,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna \\(d\\), mätt vinkelrätt mot strålen.",
         "t": "<p>En 2,00 cm tjock plan glasskiva med brytningsindex 1,50 träffas av en ljusstråle med infallsvinkeln 30,0°. Efter skivan är strålen parallellförskjuten sträckan \\(d\\) i förhållande till den infallande strålen.</p><p>Beräkna \\(d\\), mätt vinkelrätt mot strålen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\beta=\\dfrac{\\sin30{,}0^\\circ}{1{,}50}\\iff\\beta\\approx19{,}47^\\circ\\].</div></li><li><p>Vägen i glaset: \\(\\dfrac{2{,}00}{\\cos\\beta}\\).</p></li><li><div class=\"facit-matte\">\\[d=\\dfrac{2{,}00}{\\cos\\beta}\\sin(30{,}0^\\circ-\\beta)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}388\\) cm</p></div>",
-        "ledtrad": "<p>Rita triangeln med strålens väg i glaset som hypotenusa.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}50}\\approx0{,}3333\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx19{,}47^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålens väg i glaset: \\(\\cos\\alpha_2=\\dfrac{2{,}00}{s}\\), lös ut \\(s\\)</p><div class=\"facit-matte\">\\[s=\\frac{2{,}00}{\\cos19{,}47^\\circ}\\approx2{,}121\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln mellan strålen i glaset och den infallande strålens förlängning</p><div class=\"facit-matte\">\\[30{,}0^\\circ-19{,}47^\\circ=10{,}53^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Förskjutningen är den motstående kateten i en rätvinklig triangel</p><div class=\"facit-matte\">\\[d=2{,}121\\cdot\\sin10{,}53^\\circ\\approx0{,}388\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strålen förskjuts 0,388 cm.</p></div>",
+        "ledtrad": "<p>Hur lång är strålens väg i glaset? Vilken vinkel bildar den med den infallande strålens förlängning?</p>",
         "niva": "A",
         "poang": "(0/1/1)",
         "traningsniva": 4
@@ -54958,14 +54962,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur lång tid tar det för ljuset att passera glasskivan?",
         "t": "<p>En 2,00 cm tjock plan glasskiva med brytningsindex 1,50 träffas av en ljusstråle med infallsvinkeln 30,0°. Efter skivan är strålen parallellförskjuten sträckan \\(d\\) i förhållande till den infallande strålen.</p><p>Hur lång tid tar det för ljuset att passera glasskivan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vägen: \\(\\dfrac{0{,}0200}{\\cos19{,}47^\\circ}\\approx0{,}0212\\) m.</p></li><li><div class=\"facit-matte\">\\[t=\\dfrac{1{,}50\\cdot0{,}0212}{3{,}00\\cdot10^8}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(106\\) ps</p></div>",
-        "ledtrad": "<p>Strålen går snett genom skivan.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}50}\\approx0{,}3333\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx19{,}47^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålens väg i glaset: \\(\\cos\\alpha_2=\\dfrac{2{,}00}{s}\\), lös ut \\(s\\)</p><div class=\"facit-matte\">\\[s=\\frac{2{,}00}{\\cos19{,}47^\\circ}\\approx2{,}121\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Ljusets fart i glaset: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}50}=2{,}00\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(s=vt\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{2{,}121\\cdot10^{-2}}{2{,}00\\cdot10^8}\\approx1{,}06\\cdot10^{-10}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 106 ps.</p></div>",
+        "ledtrad": "<p>Hur lång är strålens väg i glaset? Hur fort går ljuset där?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Bestäm brytningsvinkeln först.</p>",
+    "ledtrad": "<p>Vilken vinkel har strålen i glaset? Hur lång är dess väg genom skivan?</p>",
     "traningsniva": 4,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -55001,7 +55005,7 @@ window.BANK2 = [
     "typ": "olja som ger totalreflektion",
     "poang": "(0/1/0)",
     "t": "<p>En ljusstråle i glas (brytningsindex 1,52) träffar glasets yta med infallsvinkeln 57,2°. Man lägger ett tunt lager olja på glaset. Vilket är det största brytningsindex oljan kan ha om strålen ska totalreflekteras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalreflektion kräver att \\(1{,}52\\sin57{,}2^\\circ\\ge n\\), alltså \\(n\\le1{,}52\\sin57{,}2^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}28\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><p>Oljan har sitt största möjliga brytningsindex när 57,2° är precis gränsvinkeln.</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}52\\cdot\\sin57{,}2^\\circ}{\\sin90^\\circ}\\approx1{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oljan kan ha brytningsindex högst 1,28.</p></div>",
     "id": "4.392",
     "miniräknare": true,
     "geogebra": false,
@@ -55015,7 +55019,7 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vid gränsvinkeln blir brytningsvinkeln 90°.</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln vid gränsen för totalreflektion?</p>",
     "traningsniva": 3,
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
   },
@@ -55026,7 +55030,7 @@ window.BANK2 = [
     "typ": "mynt i fyllt glas",
     "poang": "(0/1/1)",
     "t": "<p>Du tittar över kanten på ett tomt cylindriskt glas så att du precis ser bortre kanten av bottnen. Glaset är 16,0 cm högt och 8,0 cm i diameter. En kompis fyller glaset med en genomskinlig vätska utan att du flyttar ögonen. När glaset är fullt ser du precis ett mynt mitt på bottnen. Beräkna vätskans brytningsindex.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Siktlinjen:</p><div class=\"facit-matte\">\\[\\tan\\alpha_1=\\dfrac{8{,}0}{16{,}0}\\iff\\alpha_1\\approx26{,}6^\\circ\\].</div></div></li><li><div class=\"facit-berakning\"><p>I vätskan:</p><div class=\"facit-matte\">\\[\\tan\\alpha_2=\\dfrac{4{,}0}{16{,}0}\\iff\\alpha_2\\approx14{,}0^\\circ\\].</div></div></li><li><div class=\"facit-matte\">\\[n=\\dfrac{\\sin26{,}6^\\circ}{\\sin14{,}0^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}8\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålens riktning i luften: \\(\\tan\\alpha_1=\\dfrac{8{,}0}{16{,}0}\\)</p><p>Siktlinjen går från glasets kant till bottnens bortre kant, 8,0 cm i sidled.</p><div class=\"facit-matte\">\\[\\tan\\alpha_1=\\frac{8{,}0}{16{,}0}=0{,}50\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx26{,}57^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålens riktning i vätskan: \\(\\tan\\alpha_2=\\dfrac{4{,}0}{16{,}0}\\)</p><p>Myntet ligger mitt på bottnen, 4,0 cm i sidled från kanten.</p><div class=\"facit-matte\">\\[\\tan\\alpha_2=\\frac{4{,}0}{16{,}0}=0{,}25\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx14{,}04^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}00\\cdot\\sin26{,}57^\\circ}{\\sin14{,}04^\\circ}\\approx1{,}84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskans brytningsindex är 1,8.</p></div>",
     "id": "4.393",
     "miniräknare": true,
     "geogebra": false,
@@ -55040,7 +55044,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Strålen bryts vid glasets kant. Rita båda strålgångarna.</p>",
+    "ledtrad": "<p>Rita strålen från bottnens kant och strålen från myntet. Vilken vinkel har de mot normalen vid glasets kant?</p>",
     "traningsniva": 4,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -55052,7 +55056,7 @@ window.BANK2 = [
     "poang": "(2/1/0)",
     "t": "<p>Ett tunt lager is har bildats på vattnet i en hink. Ljus inifrån hinken går uppåt mot isen.</p><ol type=\"a\"><li>Hur stor är den största infallsvinkel ljuset kan ha i vattnet och ändå gå in i isen?</li><li>Isen smälter. Hur stor är nu gränsvinkeln när ljuset går från vattnet mot luften?</li></ol>",
     "kgInstruktion": "Isens brytningsindex är 1,309. Vattnets brytningsindex är 1,333.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\dfrac{1{,}309}{1{,}333}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(79{,}1\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\dfrac{1}{1{,}333}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48{,}6\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}309}{1{,}333}\\approx0{,}98200\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx79{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största infallsvinkeln är 79,1°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}333}\\approx0{,}7502\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx48{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln mot luften är 48,6°.</p></div></div></div>",
     "id": "4.394",
     "miniräknare": true,
     "geogebra": false,
@@ -55085,28 +55089,30 @@ window.BANK2 = [
       "°"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ett tunt lager is (brytningsindex 1,309) har bildats på vattnet (1,333) i en hink. Ljus inifrån hinken går uppåt mot isen.</p>",
+    "spelIntro": "<p>Ett tunt lager is har bildats på vattnet i en hink. Ljus inifrån hinken går uppåt mot isen.</p>",
     "spelDelar": [{
+        "kgInstruktion": "Isens brytningsindex är 1,309. Vattnets brytningsindex är 1,333.",
         "etikett": "a",
         "fraga": "Hur stor är den största infallsvinkel ljuset kan ha i vattnet och ändå gå in i isen?",
-        "t": "<p>Ett tunt lager is (brytningsindex 1,309) har bildats på vattnet (1,333) i en hink. Ljus inifrån hinken går uppåt mot isen.</p><p>Hur stor är den största infallsvinkel ljuset kan ha i vattnet och ändå gå in i isen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\dfrac{1{,}309}{1{,}333}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(79{,}1\\) °</p></div>",
-        "ledtrad": "<p>Det är gränsvinkeln för totalreflektion.</p>",
+        "t": "<p>Ett tunt lager is har bildats på vattnet i en hink. Ljus inifrån hinken går uppåt mot isen.</p><p>Hur stor är den största infallsvinkel ljuset kan ha i vattnet och ändå gå in i isen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}309}{1{,}333}\\approx0{,}98200\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx79{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största infallsvinkeln är 79,1°.</p></div>",
+        "ledtrad": "<p>Hur stor är brytningsvinkeln i isen när infallsvinkeln är precis gränsvinkeln?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       },
       {
+        "kgInstruktion": "Isens brytningsindex är 1,309. Vattnets brytningsindex är 1,333.",
         "etikett": "b",
         "fraga": "Isen smälter. Hur stor är nu gränsvinkeln när ljuset går från vattnet mot luften?",
-        "t": "<p>Ett tunt lager is (brytningsindex 1,309) har bildats på vattnet (1,333) i en hink. Ljus inifrån hinken går uppåt mot isen.</p><p>Isen smälter. Hur stor är nu gränsvinkeln när ljuset går från vattnet mot luften?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\dfrac{1}{1{,}333}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48{,}6\\) °</p></div>",
-        "ledtrad": "<p>\\(\\sin\\alpha_g=\\dfrac{n_2}{n_1}\\).</p>",
+        "t": "<p>Ett tunt lager is har bildats på vattnet i en hink. Ljus inifrån hinken går uppåt mot isen.</p><p>Isen smälter. Hur stor är nu gränsvinkeln när ljuset går från vattnet mot luften?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}333}\\approx0{,}7502\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx48{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln mot luften är 48,6°.</p></div>",
+        "ledtrad": "<p>Hur stor är brytningsvinkeln i luften när infallsvinkeln är precis gränsvinkeln?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }],
-    "ledtrad": "<p>\\(\\sin\\alpha_g=\\dfrac{n_2}{n_1}\\).</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
   },
@@ -55117,7 +55123,7 @@ window.BANK2 = [
     "typ": "vätska på prismats hypotenusa",
     "poang": "(0/2/0)",
     "t": "<p>Ett prisma med vinklarna 30°, 60° och 90° har brytningsindex 1,62. Ljus faller in vinkelrätt mot den kortaste kateten och träffar sedan hypotenusan. Ett tunt lager vätska ligger på hypotenusan. Vilket är det största brytningsindex vätskan kan ha om ljuset ska totalreflekteras mot hypotenusan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Strålen går parallellt med den långa kateten och träffar hypotenusan med infallsvinkeln 60°.</p></li><li><div class=\"facit-matte\">\\[n\\le1{,}62\\sin60^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}40\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Infallsvinkeln mot hypotenusan</p><p>Strålen går vinkelrätt in genom den kortaste kateten och fortsätter parallellt med den långa kateten. Den bildar därför vinkeln 30° med hypotenusan.</p><div class=\"facit-matte\">\\[90^\\circ-30^\\circ=60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><p>Vätskan har sitt största möjliga brytningsindex när 60° är precis gränsvinkeln.</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}62\\cdot\\sin60^\\circ}{\\sin90^\\circ}\\approx1{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskan kan ha brytningsindex högst 1,40.</p></div>",
     "id": "4.395",
     "miniräknare": true,
     "geogebra": false,
@@ -55131,7 +55137,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm infallsvinkeln mot hypotenusan med geometri.</p>",
+    "ledtrad": "<p>Rita strålen inne i prismat. Hur stor är infallsvinkeln mot hypotenusan?</p>",
     "traningsniva": 4,
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
   },
@@ -55143,7 +55149,7 @@ window.BANK2 = [
     "poang": "(0/1/1)",
     "t": "<span class=\"fig\"><svg width=\"300\" height=\"215\" viewBox=\"0 0 300 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tvärsnitt av en liggande cylindrisk tank. Nedre halvan är fylld med vatten och övre halvan med gas. En laser på tankens vägg, sträckan S från lägsta punkten räknat längs väggen, riktas mot tankens mittpunkt på vattenytan.\"><path d=\"M65,110 A85,85 0 0,0 235,110 Z\" fill=\"#5aa0e6\" fill-opacity=\"0.45\"/><circle cx=\"150\" cy=\"110\" r=\"85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"110\" x2=\"235\" y2=\"110\" stroke=\"#2f78c4\" stroke-width=\"1.2\"/><line x1=\"78.9\" y1=\"156.6\" x2=\"150\" y2=\"110\" stroke=\"#d9480f\" stroke-width=\"2\"/><circle cx=\"78.9\" cy=\"156.6\" r=\"4\" fill=\"#d9480f\"/><path d=\"M150,204 A94,94 0 0,1 71.4,161.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"97.2\" y=\"207.7\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">S</text><circle cx=\"150\" cy=\"110\" r=\"2.5\" fill=\"currentColor\"/><text x=\"190\" y=\"80\" font-size=\"12\" fill=\"currentColor\">gas</text><text x=\"180\" y=\"150\" font-size=\"12\" fill=\"currentColor\">vatten</text></svg></span><p>En liggande cylindrisk tank med diametern 2,20 m är halvfull med vatten. Ovanför vattnet finns en gas. En laser på tankens vägg skickar en stråle genom vattnet mot tankens mittpunkt, mitt på vattenytan. Lasern flyttas längs väggen från tankens lägsta punkt. När den har flyttats sträckan \\(S=1{,}09\\) m (längs cirkelbågen) börjar strålen totalreflekteras. Bestäm gasens brytningsindex.</p>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Strålen går längs en radie, så den bryts inte vid väggen.</p></li><li><p>Infallsvinkeln mot vattenytan är medelpunktsvinkeln \\(\\dfrac{S}{r}=\\dfrac{1{,}09}{1{,}10}\\approx0{,}991\\) rad \\(\\approx56{,}8^\\circ\\).</p></li><li><div class=\"facit-berakning\"><p>Gränsvinkeln:</p><div class=\"facit-matte\">\\[n_{gas}=1{,}33\\sin56{,}8^\\circ\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}11\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelpunktsvinkeln i radianer: \\(\\alpha=\\dfrac{S}{r}\\)</p><p>Strålen går längs en radie, och normalen till vattenytan är lodrät. Medelpunktsvinkeln är därför infallsvinkeln.</p><div class=\"facit-matte\">\\[\\alpha=\\frac{1{,}09}{1{,}10}\\approx0{,}9909\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till grader</p><div class=\"facit-matte\">\\[0{,}9909\\cdot\\frac{180}{\\pi}\\approx56{,}77\\]</div></li><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}33\\cdot\\sin56{,}77^\\circ}{\\sin90^\\circ}\\approx1{,}11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gasens brytningsindex är 1,11.</p></div>",
     "id": "4.396",
     "miniräknare": true,
     "geogebra": false,
@@ -55157,7 +55163,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken vinkel bildar strålen med vattenytans normal?</p>",
+    "ledtrad": "<p>Hur stor är medelpunktsvinkeln som hör till cirkelbågen \\(S\\)? Vilken vinkel har strålen mot vattenytans normal?</p>",
     "traningsniva": 4,
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
   },
@@ -55169,7 +55175,7 @@ window.BANK2 = [
     "poang": "(1/1/0)",
     "t": "<p>En ljusstråle går från glas (brytningsindex 1,52) till vatten. Den både bryts och reflekteras. Brytningsvinkeln i vattnet är 19,6°. Bestäm reflektionsvinkeln.</p>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1{,}52\\sin\\alpha_1=1{,}33\\sin19{,}6^\\circ\\].</div></li><li><p>Reflektionsvinkeln är lika stor som infallsvinkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17{,}1\\) °</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}33\\cdot\\sin19{,}6^\\circ}{1{,}52}\\approx0{,}2935\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx17{,}1^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Reflektionsvinkeln är lika stor som infallsvinkeln</p><p>Den strålen stannar i glaset.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reflektionsvinkeln är 17,1°.</p></div>",
     "id": "4.397",
     "miniräknare": true,
     "geogebra": false,
@@ -55183,7 +55189,7 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm infallsvinkeln.</p>",
+    "ledtrad": "<p>Hur hör reflektionsvinkeln ihop med infallsvinkeln? Vilket samband ger infallsvinkeln?</p>",
     "traningsniva": 2,
     "svarEnhet": "°",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55195,7 +55201,7 @@ window.BANK2 = [
     "typ": "brytningsindex för sirap",
     "poang": "(5/0/0)",
     "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p><ol type=\"a\"><li>Bestäm sirapens brytningsindex.</li><li>Hur stor blir brytningsvinkeln om infallsvinkeln är 42,0°?</li><li>Hur stor är infallsvinkeln om brytningsvinkeln är 9,80°?</li><li>Bestäm ljusets frekvens.</li><li>Bestäm ljusets hastighet i sirapen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{\\sin30{,}0^\\circ}{\\sin19{,}24^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}52\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin42{,}0^\\circ}{1{,}517}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(26{,}2\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_1=1{,}517\\sin9{,}80^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15{,}0\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{3{,}00\\cdot10^8}{632{,}8\\cdot10^{-9}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(474\\) THz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}517}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}98\\cdot10^{8}\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{\\sin19{,}24^\\circ}\\approx1{,}517\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sirapens brytningsindex är 1,52.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin42{,}0^\\circ}{1{,}517}\\approx0{,}4411\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx26{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln blir 26,2°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}517\\cdot\\sin9{,}80^\\circ}{1{,}00}\\approx0{,}2582\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx15{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln är 15,0°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågsambandet: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{3{,}00\\cdot10^8}{632{,}8\\cdot10^{-9}}\\approx4{,}74\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 474 THz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}517}\\approx1{,}98\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i sirapen är 1,98·10⁸ m/s.</p></div></div></div>",
     "id": "4.398",
     "miniräknare": true,
     "geogebra": false,
@@ -55248,8 +55254,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm sirapens brytningsindex.",
         "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p><p>Bestäm sirapens brytningsindex.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{\\sin30{,}0^\\circ}{\\sin19{,}24^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}52\\)</p></div>",
-        "ledtrad": "<p>Brytningslagen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(n_2\\)</p><div class=\"facit-matte\">\\[n_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{\\sin19{,}24^\\circ}\\approx1{,}517\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sirapens brytningsindex är 1,52.</p></div>",
+        "ledtrad": "<p>Vilket brytningsindex har luft? Vilken storhet är okänd?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -55258,8 +55264,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur stor blir brytningsvinkeln om infallsvinkeln är 42,0°?",
         "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p>Sirapen har brytningsindex 1,517.<p>Hur stor blir brytningsvinkeln om infallsvinkeln är 42,0°?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin42{,}0^\\circ}{1{,}517}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(26{,}2\\) °</p></div>",
-        "ledtrad": "<p>Använd brytningsindex från a.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin42{,}0^\\circ}{1{,}517}\\approx0{,}4411\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx26{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln blir 26,2°.</p></div>",
+        "ledtrad": "<p>Vilken storhet är okänd i brytningslagen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -55268,8 +55274,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur stor är infallsvinkeln om brytningsvinkeln är 9,80°?",
         "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p>Sirapen har brytningsindex 1,517.<p>Hur stor är infallsvinkeln om brytningsvinkeln är 9,80°?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_1=1{,}517\\sin9{,}80^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15{,}0\\) °</p></div>",
-        "ledtrad": "<p>Lös ut infallsvinkeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}517\\cdot\\sin9{,}80^\\circ}{1{,}00}\\approx0{,}2582\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx15{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln är 15,0°.</p></div>",
+        "ledtrad": "<p>Vilken storhet är okänd i brytningslagen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -55278,8 +55284,8 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Bestäm ljusets frekvens.",
         "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p><p>Bestäm ljusets frekvens.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{3{,}00\\cdot10^8}{632{,}8\\cdot10^{-9}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(474\\) THz</p></div>",
-        "ledtrad": "<p>\\(c=f\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågsambandet: \\(c=f\\lambda\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{3{,}00\\cdot10^8}{632{,}8\\cdot10^{-9}}\\approx4{,}74\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frekvensen är 474 THz.</p></div>",
+        "ledtrad": "<p>Ändras frekvensen när ljuset går ned i sirapen? Vilket samband ger den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -55288,14 +55294,14 @@ window.BANK2 = [
         "etikett": "e",
         "fraga": "Bestäm ljusets hastighet i sirapen.",
         "t": "<p>En laserstråle med våglängden 632,8 nm går från luft ned i sirap. Med infallsvinkeln 30,0° blir brytningsvinkeln 19,24°.</p>Sirapen har brytningsindex 1,517.<p>Bestäm ljusets hastighet i sirapen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{3{,}00\\cdot10^8}{1{,}517}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}98\\cdot10^{8}\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsindex: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{1{,}517}\\approx1{,}98\\cdot10^8\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets hastighet i sirapen är 1,98·10⁸ m/s.</p></div>",
+        "ledtrad": "<p>Vad säger brytningsindexet om ljusets fart?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Börja med brytningsindex.</p>",
+    "ledtrad": "<p>Vilket brytningsindex har sirapen? Vad säger det om ljusets fart?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -55307,7 +55313,7 @@ window.BANK2 = [
     "poang": "(0/1/2)",
     "t": "<span class=\"fig\"><svg width=\"320\" height=\"190\" viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En låg skål sedd från sidan, bredd 4,0 cm och okänd höjd h. Ett öga tittar snett över skålens närmaste kant. Den streckade siktlinjen går över kanten till bortre hörnet av botten.\"><rect x=\"120\" y=\"70\" width=\"160\" height=\"94\" fill=\"#5aa0e6\" fill-opacity=\"0.25\" stroke=\"none\"/><polyline points=\"120,70 120,164 280,164 280,70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"32.0\" y1=\"18.3\" x2=\"280\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"32.0\" cy=\"18.3\" rx=\"9\" ry=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"32.0\" cy=\"18.3\" r=\"2.3\" fill=\"currentColor\"/><circle cx=\"200.0\" cy=\"164\" r=\"3\" fill=\"#d9480f\"/><text x=\"200.0\" y=\"182\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">4,0 cm</text><text x=\"288\" y=\"121.0\" font-size=\"13\" fill=\"currentColor\">h</text></svg></span><p>En låg cylindrisk skål har diametern 4,0 cm. En betraktare tittar snett över skålens närmaste kant och ser precis bortre kanten av den tomma skålens botten. När skålen fylls med vatten till kanten ser betraktaren i stället precis mitten av bottnen, utan att flytta ögonen. Hur hög är skålen?</p>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med höjden \\(h\\) (cm): \\(\\sin\\alpha_1=\\dfrac{4{,}0}{\\sqrt{4{,}0^2+h^2}}\\) och \\(\\sin\\alpha_2=\\dfrac{2{,}0}{\\sqrt{2{,}0^2+h^2}}\\).</p></li><li><div class=\"facit-matte\">\\[\\sin\\alpha_1=1{,}33\\sin\\alpha_2\\].</div></li><li><p>Kvadrera och lös ut \\(h\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}3\\) cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna mot normalen: \\(\\sin\\alpha=\\dfrac{\\text{motstående katet}}{\\text{hypotenusa}}\\)</p><p>Siktlinjen i luften går mot bottnens bortre kant, 4,0 cm i sidled. Strålen i vattnet kommer från mitten, 2,0 cm i sidled.</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{4{,}0}{\\sqrt{4{,}0^2+h^2}}\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{2{,}0}{\\sqrt{2{,}0^2+h^2}}\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\frac{4{,}0}{\\sqrt{16+h^2}}=\\frac{1{,}33\\cdot2{,}0}{\\sqrt{4{,}0+h^2}}\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden och lös ut \\(h\\)</p><div class=\"facit-matte\">\\[16(4{,}0+h^2)=7{,}0756(16+h^2)\\]</div><div class=\"facit-matte\">\\[8{,}9244h^2=49{,}21\\]</div><div class=\"facit-matte\">\\[h=\\sqrt{\\frac{49{,}21}{8{,}9244}}\\approx2{,}35\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skålen är 2,3 cm hög.</p></div>",
     "id": "4.399",
     "miniräknare": true,
     "geogebra": false,
@@ -55321,7 +55327,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Uttryck sinus för vinklarna med höjden \\(h\\).</p>",
+    "ledtrad": "<p>Hur kan sinus för vinklarna uttryckas med höjden \\(h\\)? Vilket samband finns mellan vinklarna?</p>",
     "traningsniva": 5,
     "svarEnhet": "cm",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55334,7 +55340,7 @@ window.BANK2 = [
     "poang": "(0/2/0)",
     "t": "<p>En dykare under vattnet tycker att solen står 45,0° över horisonten. Hur högt över horisonten står solen egentligen?</p>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I vattnet bildar strålen 45,0° med normalen.</p></li><li><p>\\(\\sin\\alpha_1=1{,}33\\sin45{,}0^\\circ\\iff\\alpha_1\\approx70{,}1^\\circ\\) mot normalen.</p></li><li><p>Över horisonten: \\(90^\\circ-70{,}1^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(19{,}9\\) °</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln i vattnet mäts från normalen</p><div class=\"facit-matte\">\\[\\alpha_1=90^\\circ-45{,}0^\\circ=45{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}33\\cdot\\sin45{,}0^\\circ}{1{,}00}\\approx0{,}9405\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx70{,}1^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Solens höjd över horisonten</p><div class=\"facit-matte\">\\[90^\\circ-70{,}1^\\circ=19{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen står 19,9° över horisonten.</p></div>",
     "id": "4.400",
     "miniräknare": true,
     "geogebra": false,
@@ -55348,7 +55354,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ögat placerar solen längs strålen i vattnet.</p>",
+    "ledtrad": "<p>Vilken vinkel har strålen i vattnet mot normalen? Åt vilket håll bryts den vid ytan?</p>",
     "traningsniva": 3,
     "svarEnhet": "°",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55361,7 +55367,7 @@ window.BANK2 = [
     "poang": "(0/1/1)",
     "t": "<p>Nycklar ligger på botten av en 2,0 m djup bassäng. Du tittar nästan rakt ned på dem. Hur djupt ser de ut att ligga?</p>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För små vinklar är \\(\\sin\\alpha\\approx\\tan\\alpha\\), så det skenbara djupet blir \\(\\dfrac{2{,}0}{1{,}33}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}50\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\) för små vinklar</p><p>För små vinklar är sinus och tangens nästan lika stora. Strålen når ytan sträckan \\(x\\) i sidled från nycklarna.</p><div class=\"facit-matte\">\\[1{,}33\\cdot\\frac{x}{2{,}0}=1{,}00\\cdot\\frac{x}{h}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut det skenbara djupet \\(h\\)</p><div class=\"facit-matte\">\\[h=\\frac{2{,}0}{1{,}33}\\approx1{,}50\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nycklarna ser ut att ligga 1,50 m djupt.</p></div>",
     "id": "4.401",
     "miniräknare": true,
     "geogebra": false,
@@ -55375,7 +55381,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd att \\(\\sin\\alpha\\approx\\tan\\alpha\\) för små vinklar.</p>",
+    "ledtrad": "<p>Rita två strålar från nycklarna. Varifrån ser de ut att komma när de har brutits vid ytan?</p>",
     "traningsniva": 4,
     "svarEnhet": "m",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55388,7 +55394,7 @@ window.BANK2 = [
     "poang": "(0/2/0)",
     "t": "<p>En sjö har 25 cm tjock is och därunder 1,10 m vatten. En laser träffar punkten A på isen med infallsvinkeln 30°. Den ger en ljuspunkt B på botten. Hur långt är det i sidled mellan A och B?</p>",
     "kgInstruktion": "Isens brytningsindex är 1,309. Vattnets brytningsindex är 1,333.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I isen:</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\dfrac{\\sin30^\\circ}{1{,}309}\\iff\\alpha\\approx22{,}5^\\circ\\].</div></div></li><li><div class=\"facit-berakning\"><p>I vattnet:</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\dfrac{\\sin30^\\circ}{1{,}333}\\iff\\alpha\\approx22{,}0^\\circ\\].</div></div></li><li><div class=\"facit-matte\">\\[0{,}25\\tan22{,}5^\\circ+1{,}10\\tan22{,}0^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}55\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\) från luft till is</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1{,}00\\cdot\\sin30^\\circ}{1{,}309}\\approx0{,}3820\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx22{,}46^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen från is till vatten</p><div class=\"facit-matte\">\\[\\sin\\beta=\\frac{1{,}309\\cdot\\sin22{,}46^\\circ}{1{,}333}\\approx0{,}3751\\]</div><div class=\"facit-matte\">\\[\\beta\\approx22{,}03^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sträckan i sidled i varje skikt: \\(\\tan\\alpha=\\dfrac{x}{h}\\)</p><div class=\"facit-matte\">\\[x_{\\text{is}}=0{,}25\\cdot\\tan22{,}46^\\circ\\approx0{,}103\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[x_{\\text{vatten}}=1{,}10\\cdot\\tan22{,}03^\\circ\\approx0{,}445\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Den totala sträckan i sidled</p><div class=\"facit-matte\">\\[0{,}103+0{,}445=0{,}548\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet i sidled är 0,55 m.</p></div>",
     "id": "4.402",
     "miniräknare": true,
     "geogebra": false,
@@ -55402,7 +55408,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna isen och vattnet för sig.</p>",
+    "ledtrad": "<p>Hur stor är vinkeln i isen och i vattnet? Hur långt i sidled går strålen i varje skikt?</p>",
     "traningsniva": 3,
     "svarEnhet": "m",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55441,7 +55447,7 @@ window.BANK2 = [
     "poang": "(0/1/1)",
     "t": "<p>En stråle går från luft ned i vatten. Vinkeln mellan den brutna strålen och den infallande strålens förlängning (deviationen) är 10,0°. Hur stor är infallsvinkeln?</p>",
     "kgInstruktion": "Vatten har brytningsindex 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin i=1{,}33\\sin(i-10{,}0^\\circ)\\].</div></li><li><p>Lös ekvationen grafiskt eller numeriskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}7\\) °</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningsvinkeln</p><p>Vatten har större brytningsindex än luft, så strålen bryts mot normalen. Brytningsvinkeln är \\(\\alpha-10{,}0^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[1{,}00\\cdot\\sin\\alpha=1{,}33\\cdot\\sin(\\alpha-10{,}0^\\circ)\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt med räknaren</p><div class=\"facit-matte\">\\[\\alpha\\approx36{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln är 36,7°.</p></div>",
     "id": "4.404",
     "miniräknare": true,
     "geogebra": true,
@@ -55454,7 +55460,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Brytningsvinkeln är \\(i-10{,}0^\\circ\\).</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln om infallsvinkeln är \\(\\alpha\\)?</p>",
     "traningsniva": 4,
     "svarEnhet": "°",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55466,7 +55472,7 @@ window.BANK2 = [
     "typ": "stråle genom liksidigt prisma",
     "poang": "(2/1/1)",
     "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><ol type=\"a\"><li>Beräkna brytningsvinkeln vid första ytan.</li><li>Beräkna infallsvinkeln vid andra ytan.</li><li>Beräkna brytningsvinkeln vid andra ytan.</li><li>Beräkna deviationen, alltså vinkeln mellan den infallande och den utgående strålen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\beta_1=\\dfrac{\\sin30{,}0^\\circ}{1{,}45}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20{,}2\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett prisma är \\(\\beta_1+i_2=60^\\circ\\), så \\(i_2=60^\\circ-20{,}2^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(39{,}8\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\beta_2=1{,}45\\sin39{,}8^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(68{,}2\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\delta=i_1+\\beta_2-60^\\circ=30{,}0^\\circ+68{,}2^\\circ-60^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(38{,}2\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln vid första ytan är 20,2°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln</p><p>Brytningsvinkeln vid första ytan är 20,2°.</p><div class=\"facit-matte\">\\[60^\\circ-20{,}2^\\circ=39{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln vid andra ytan är 39,8°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen vid andra ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><p>Infallsvinkeln är 39,8°.</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}45\\cdot\\sin39{,}8^\\circ}{1{,}00}\\approx0{,}9282\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx68{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln vid andra ytan är 68,2°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningsändringen vid första ytan</p><div class=\"facit-matte\">\\[30{,}0^\\circ-20{,}2^\\circ=9{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringen vid andra ytan</p><div class=\"facit-matte\">\\[68{,}2^\\circ-39{,}8^\\circ=28{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen svänger åt samma håll vid båda ytorna</p><div class=\"facit-matte\">\\[9{,}8^\\circ+28{,}4^\\circ=38{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deviationen är 38,2°.</p></div></div></div>",
     "id": "4.405",
     "miniräknare": true,
     "geogebra": false,
@@ -55515,8 +55521,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna brytningsvinkeln vid första ytan.",
         "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p><p>Beräkna brytningsvinkeln vid första ytan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\beta_1=\\dfrac{\\sin30{,}0^\\circ}{1{,}45}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20{,}2\\) °</p></div>",
-        "ledtrad": "<p>Brytningslagen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin30{,}0^\\circ}{1{,}45}\\approx0{,}3448\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx20{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln vid första ytan är 20,2°.</p></div>",
+        "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -55525,8 +55531,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna infallsvinkeln vid andra ytan.",
         "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p>Brytningsvinkeln vid första ytan är 20,2°.<p>Beräkna infallsvinkeln vid andra ytan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett prisma är \\(\\beta_1+i_2=60^\\circ\\), så \\(i_2=60^\\circ-20{,}2^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(39{,}8\\) °</p></div>",
-        "ledtrad": "<p>Normalerna och prismats sidor bildar en fyrhörning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln</p><p>Brytningsvinkeln vid första ytan är 20,2°.</p><div class=\"facit-matte\">\\[60^\\circ-20{,}2^\\circ=39{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln vid andra ytan är 39,8°.</p></div>",
+        "ledtrad": "<p>Rita normalerna vid båda ytorna. Vad är summan av vinklarna inne i prismat?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -55535,8 +55541,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Beräkna brytningsvinkeln vid andra ytan.",
         "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p>Infallsvinkeln vid andra ytan är 39,8°.<p>Beräkna brytningsvinkeln vid andra ytan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\beta_2=1{,}45\\sin39{,}8^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(68{,}2\\) °</p></div>",
-        "ledtrad": "<p>Nu går ljuset från prismat till luft.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen vid andra ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><p>Infallsvinkeln är 39,8°.</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}45\\cdot\\sin39{,}8^\\circ}{1{,}00}\\approx0{,}9282\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx68{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln vid andra ytan är 68,2°.</p></div>",
+        "ledtrad": "<p>Vilket brytningsindex har prismat, och vilket har luften utanför?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -55545,14 +55551,14 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Beräkna deviationen, alltså vinkeln mellan den infallande och den utgående strålen.",
         "t": "<span class=\"fig\"><svg width=\"360\" height=\"215\" viewBox=\"0 0 360 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett liksidigt prisma med toppvinkeln 60°. En ljusstråle i luft träffar den vänstra ytan med infallsvinkeln 30,0° mot normalen, bryts in i prismat och går ut genom den högra ytan.\"><polygon points=\"60.0,190.0 260.0,190.0 160.0,16.8\" fill=\"#5aa0e6\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"62.4\" y1=\"75.9\" x2=\"149.0\" y2=\"125.9\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"15.0\" y1=\"103.4\" x2=\"110.0\" y2=\"103.4\" stroke=\"#d9480f\" stroke-width=\"2\"/><polygon points=\"70.0,99.4 80.0,103.4 70.0,107.4\" fill=\"#d9480f\"/><line x1=\"110.0\" y1=\"103.4\" x2=\"221.1\" y2=\"122.6\" stroke=\"#d9480f\" stroke-width=\"2\"/><line x1=\"221.1\" y1=\"122.6\" x2=\"284.0\" y2=\"172.2\" stroke=\"#d9480f\" stroke-width=\"2\"/><path d=\"M82.3,87.4 A32,32 0 0,0 78.0,103.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"48.0\" y=\"93.4\" font-size=\"12\" fill=\"currentColor\">30,0°</text><text x=\"160.0\" y=\"46.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">60°</text><text x=\"160.0\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">n = 1,45</text></svg></span><p>En ljusstråle i luft träffar ett liksidigt prisma (toppvinkel 60°) med infallsvinkeln 30,0°. Prismat har brytningsindex 1,45.</p>Brytningsvinkeln vid andra ytan är 68,2°.<p>Beräkna deviationen, alltså vinkeln mellan den infallande och den utgående strålen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\delta=i_1+\\beta_2-60^\\circ=30{,}0^\\circ+68{,}2^\\circ-60^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(38{,}2\\) °</p></div>",
-        "ledtrad": "<p>Strålen vrids vid båda ytorna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningsändringen vid första ytan</p><div class=\"facit-matte\">\\[30{,}0^\\circ-20{,}2^\\circ=9{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringen vid andra ytan</p><div class=\"facit-matte\">\\[68{,}2^\\circ-39{,}8^\\circ=28{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Strålen svänger åt samma håll vid båda ytorna</p><div class=\"facit-matte\">\\[9{,}8^\\circ+28{,}4^\\circ=38{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deviationen är 38,2°.</p></div>",
+        "ledtrad": "<p>Hur mycket ändrar strålen riktning vid varje yta?</p>",
         "niva": "A",
         "poang": "(0/0/1)",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Rita normalerna vid båda ytorna.</p>",
+    "ledtrad": "<p>Rita normalerna vid båda ytorna. Hur hör vinklarna inne i prismat ihop?</p>",
     "traningsniva": 4,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -55563,7 +55569,7 @@ window.BANK2 = [
     "typ": "totalreflektion i prisma",
     "poang": "(0/1/1)",
     "t": "<p>Ett liksidigt prisma (toppvinkel 60°) har brytningsindex 1,45. Vid vilken infallsvinkel mot första ytan träffar strålen andra ytan precis med gränsvinkeln för totalreflektion?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Gränsvinkel:</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\dfrac1{1{,}45}\\iff\\alpha_g\\approx43{,}6^\\circ\\].</div></div></li><li><div class=\"facit-berakning\"><p>Då är</p><div class=\"facit-matte\">\\[\\beta_1=60^\\circ-43{,}6^\\circ\\approx16{,}4^\\circ\\].</div></div></li><li><div class=\"facit-matte\">\\[\\sin i_1=1{,}45\\sin16{,}4^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24{,}2\\) °</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}00}{1{,}45}\\approx0{,}6897\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx43{,}60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln</p><div class=\"facit-matte\">\\[60^\\circ-43{,}60^\\circ=16{,}40^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}45\\cdot\\sin16{,}40^\\circ}{1{,}00}\\approx0{,}4094\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx24{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln mot första ytan är 24,2°.</p></div>",
     "id": "4.406",
     "miniräknare": true,
     "geogebra": false,
@@ -55576,7 +55582,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arbeta baklänges från andra ytan.</p>",
+    "ledtrad": "<p>Hur stor är gränsvinkeln vid andra ytan? Vilken vinkel måste strålen då ha vid första ytan?</p>",
     "traningsniva": 4,
     "svarEnhet": "°",
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
@@ -55588,7 +55594,7 @@ window.BANK2 = [
     "typ": "prisma med känd gränsvinkel",
     "poang": "(1/1/1)",
     "t": "<p>En ljusstråle i luft träffar ett liksidigt prisma av plast (toppvinkel 60°). Den bryts vid första ytan och träffar sedan andra ytan precis med gränsvinkeln för totalreflektion, 42,0°.</p><ol type=\"a\"><li>Vilket brytningsindex har plasten?</li><li>Beräkna infallsvinkeln vid första ytan.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{1}{\\sin42{,}0^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}49\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\beta_1=60^\\circ-42{,}0^\\circ=18{,}0^\\circ\\].</div></li><li><div class=\"facit-matte\">\\[\\sin i_1=1{,}494\\sin18{,}0^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(27{,}5\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\), lös ut \\(n_1\\)</p><div class=\"facit-matte\">\\[n_1=\\frac{1{,}00}{\\sin42{,}0^\\circ}\\approx1{,}494\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Plasten har brytningsindex 1,49.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln</p><div class=\"facit-matte\">\\[60^\\circ-42{,}0^\\circ=18{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}494\\cdot\\sin18{,}0^\\circ}{1{,}00}\\approx0{,}4617\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx27{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln vid första ytan är 27,5°.</p></div></div></div>",
     "id": "4.407",
     "miniräknare": true,
     "geogebra": false,
@@ -55627,8 +55633,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilket brytningsindex har plasten?",
         "t": "<p>En ljusstråle i luft träffar ett liksidigt prisma av plast (toppvinkel 60°). Den bryts vid första ytan och träffar sedan andra ytan precis med gränsvinkeln för totalreflektion, 42,0°.</p><p>Vilket brytningsindex har plasten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n=\\dfrac{1}{\\sin42{,}0^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}49\\)</p></div>",
-        "ledtrad": "<p>\\(\\sin\\alpha_g=\\dfrac1n\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\), lös ut \\(n_1\\)</p><div class=\"facit-matte\">\\[n_1=\\frac{1{,}00}{\\sin42{,}0^\\circ}\\approx1{,}494\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plasten har brytningsindex 1,49.</p></div>",
+        "ledtrad": "<p>Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -55637,14 +55643,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna infallsvinkeln vid första ytan.",
         "t": "<p>En ljusstråle i luft träffar ett liksidigt prisma av plast (toppvinkel 60°). Den bryts vid första ytan och träffar sedan andra ytan precis med gränsvinkeln för totalreflektion, 42,0°.</p>Plasten har brytningsindex 1,494.<p>Beräkna infallsvinkeln vid första ytan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\beta_1=60^\\circ-42{,}0^\\circ=18{,}0^\\circ\\].</div></li><li><div class=\"facit-matte\">\\[\\sin i_1=1{,}494\\sin18{,}0^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(27{,}5\\) °</p></div>",
-        "ledtrad": "<p>\\(\\beta_1+i_2=60^\\circ\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\), lös ut \\(n_1\\)</p><div class=\"facit-matte\">\\[n_1=\\frac{1{,}00}{\\sin42{,}0^\\circ}\\approx1{,}494\\]</div></li><li><p class=\"facit-rubrik\">Vinklarna mot normalerna inne i prismat är tillsammans lika stora som toppvinkeln</p><div class=\"facit-matte\">\\[60^\\circ-42{,}0^\\circ=18{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_1\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_1=\\frac{1{,}494\\cdot\\sin18{,}0^\\circ}{1{,}00}\\approx0{,}4617\\]</div><div class=\"facit-matte\">\\[\\alpha_1\\approx27{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Infallsvinkeln vid första ytan är 27,5°.</p></div>",
+        "ledtrad": "<p>Vilken vinkel har strålen mot normalen inne i prismat vid första ytan?</p>",
         "niva": "C",
         "poang": "(0/1/1)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Börja vid andra ytan.</p>",
+    "ledtrad": "<p>Vad säger gränsvinkeln om brytningsindexet? Vilken vinkel har strålen vid första ytan?</p>",
     "traningsniva": 3,
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
   },
@@ -55655,7 +55661,7 @@ window.BANK2 = [
     "typ": "dispersion i prisma",
     "poang": "(0/1/1)",
     "t": "<p>Vitt ljus i luft träffar ett liksidigt glasprisma (toppvinkel 60°) med infallsvinkeln 78,0°. Brytningsindex är 1,62 för rött ljus och 1,65 för violett ljus. Hur stor är vinkelskillnaden mellan det röda och det violetta ljuset när det lämnar prismat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rött: \\(\\beta_1\\approx37{,}1^\\circ\\),</p></li><li><p>\\(i_2\\approx22{,}9^\\circ\\), utgående vinkel \\(\\approx39{,}0^\\circ\\).</p></li><li><p>Violett: \\(\\beta_1\\approx36{,}4^\\circ\\),</p></li><li><p>\\(i_2\\approx23{,}6^\\circ\\), utgående vinkel \\(\\approx41{,}4^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}43\\) °</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rött ljus vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin78{,}0^\\circ}{1{,}62}\\approx0{,}60380\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx37{,}14^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rött ljus vid andra ytan</p><p>Vinklarna mot normalerna inne i prismat är tillsammans 60°.</p><div class=\"facit-matte\">\\[60^\\circ-37{,}14^\\circ=22{,}86^\\circ\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1{,}62\\cdot\\sin22{,}86^\\circ}{1{,}00}\\approx0{,}6293\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx39{,}00^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Violett ljus vid första ytan</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin78{,}0^\\circ}{1{,}65}\\approx0{,}59282\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx36{,}36^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Violett ljus vid andra ytan</p><div class=\"facit-matte\">\\[60^\\circ-36{,}36^\\circ=23{,}64^\\circ\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1{,}65\\cdot\\sin23{,}64^\\circ}{1{,}00}\\approx0{,}6616\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx41{,}42^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan vinklarna</p><div class=\"facit-matte\">\\[41{,}42^\\circ-39{,}00^\\circ=2{,}42^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelskillnaden är 2,4°.</p></div>",
     "id": "4.408",
     "miniräknare": true,
     "geogebra": false,
@@ -55669,7 +55675,7 @@ window.BANK2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Följ varje färg genom prismat för sig.</p>",
+    "ledtrad": "<p>Hur går varje färg genom prismat? Hur hör vinklarna inne i prismat ihop?</p>",
     "traningsniva": 4,
     "svarEnhet": "°",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55681,7 +55687,7 @@ window.BANK2 = [
     "typ": "deviation för två färger",
     "poang": "(0/2/2)",
     "t": "<p>Vitt ljus i luft träffar ett liksidigt prisma av flintglas (toppvinkel 60°) med infallsvinkeln 50,0°. Brytningsindex är 1,66 för violett ljus och 1,62 för rött ljus.</p><ol type=\"a\"><li>Bestäm deviationen för det violetta ljuset.</li><li>Bestäm deviationen för det röda ljuset.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\beta_1\\approx27{,}5^\\circ\\],</div></li><li><div class=\"facit-matte\">\\[i_2\\approx32{,}5^\\circ\\],</div></li><li><div class=\"facit-matte\">\\[\\beta_2\\approx63{,}2^\\circ\\].</div></li><li><div class=\"facit-matte\">\\[\\delta=50{,}0^\\circ+63{,}2^\\circ-60^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(53{,}2\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\beta_1\\approx28{,}2^\\circ\\],</div></li><li><div class=\"facit-matte\">\\[i_2\\approx31{,}8^\\circ\\],</div></li><li><div class=\"facit-matte\">\\[\\beta_2\\approx58{,}6^\\circ\\].</div></li><li><div class=\"facit-matte\">\\[\\delta=50{,}0^\\circ+58{,}6^\\circ-60^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48{,}6\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin50{,}0^\\circ}{1{,}66}\\approx0{,}4615\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx27{,}48^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid andra ytan</p><p>Vinklarna mot normalerna inne i prismat är tillsammans 60°.</p><div class=\"facit-matte\">\\[60^\\circ-27{,}48^\\circ=32{,}52^\\circ\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1{,}66\\cdot\\sin32{,}52^\\circ}{1{,}00}\\approx0{,}8924\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx63{,}17^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringarna vid de två ytorna läggs ihop</p><div class=\"facit-matte\">\\[(50{,}0^\\circ-27{,}48^\\circ)+(63{,}17^\\circ-32{,}52^\\circ)=53{,}17^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deviationen för det violetta ljuset är 53,2°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin50{,}0^\\circ}{1{,}62}\\approx0{,}4729\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx28{,}22^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid andra ytan</p><p>Vinklarna mot normalerna inne i prismat är tillsammans 60°.</p><div class=\"facit-matte\">\\[60^\\circ-28{,}22^\\circ=31{,}78^\\circ\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1{,}62\\cdot\\sin31{,}78^\\circ}{1{,}00}\\approx0{,}8532\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx58{,}56^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringarna vid de två ytorna läggs ihop</p><div class=\"facit-matte\">\\[(50{,}0^\\circ-28{,}22^\\circ)+(58{,}56^\\circ-31{,}78^\\circ)=48{,}56^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deviationen för det röda ljuset är 48,6°.</p></div></div></div>",
     "id": "4.409",
     "miniräknare": true,
     "geogebra": false,
@@ -55720,8 +55726,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm deviationen för det violetta ljuset.",
         "t": "<p>Vitt ljus i luft träffar ett liksidigt prisma av flintglas (toppvinkel 60°) med infallsvinkeln 50,0°. Brytningsindex är 1,66 för violett ljus och 1,62 för rött ljus.</p><p>Bestäm deviationen för det violetta ljuset.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\beta_1\\approx27{,}5^\\circ\\],</div></li><li><div class=\"facit-matte\">\\[i_2\\approx32{,}5^\\circ\\],</div></li><li><div class=\"facit-matte\">\\[\\beta_2\\approx63{,}2^\\circ\\].</div></li><li><div class=\"facit-matte\">\\[\\delta=50{,}0^\\circ+63{,}2^\\circ-60^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(53{,}2\\) °</p></div>",
-        "ledtrad": "<p>\\(\\delta=i_1+\\beta_2-60^\\circ\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin50{,}0^\\circ}{1{,}66}\\approx0{,}4615\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx27{,}48^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid andra ytan</p><p>Vinklarna mot normalerna inne i prismat är tillsammans 60°.</p><div class=\"facit-matte\">\\[60^\\circ-27{,}48^\\circ=32{,}52^\\circ\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1{,}66\\cdot\\sin32{,}52^\\circ}{1{,}00}\\approx0{,}8924\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx63{,}17^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringarna vid de två ytorna läggs ihop</p><div class=\"facit-matte\">\\[(50{,}0^\\circ-27{,}48^\\circ)+(63{,}17^\\circ-32{,}52^\\circ)=53{,}17^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deviationen för det violetta ljuset är 53,2°.</p></div>",
+        "ledtrad": "<p>Vilka vinklar har den violetta strålen vid första och andra ytan?</p>",
         "niva": "C",
         "poang": "(0/1/1)",
         "traningsniva": 4
@@ -55730,14 +55736,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm deviationen för det röda ljuset.",
         "t": "<p>Vitt ljus i luft träffar ett liksidigt prisma av flintglas (toppvinkel 60°) med infallsvinkeln 50,0°. Brytningsindex är 1,66 för violett ljus och 1,62 för rött ljus.</p><p>Bestäm deviationen för det röda ljuset.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\beta_1\\approx28{,}2^\\circ\\],</div></li><li><div class=\"facit-matte\">\\[i_2\\approx31{,}8^\\circ\\],</div></li><li><div class=\"facit-matte\">\\[\\beta_2\\approx58{,}6^\\circ\\].</div></li><li><div class=\"facit-matte\">\\[\\delta=50{,}0^\\circ+58{,}6^\\circ-60^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48{,}6\\) °</p></div>",
-        "ledtrad": "<p>\\(\\delta=i_1+\\beta_2-60^\\circ\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen vid första ytan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin50{,}0^\\circ}{1{,}62}\\approx0{,}4729\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx28{,}22^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen vid andra ytan</p><p>Vinklarna mot normalerna inne i prismat är tillsammans 60°.</p><div class=\"facit-matte\">\\[60^\\circ-28{,}22^\\circ=31{,}78^\\circ\\]</div><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{1{,}62\\cdot\\sin31{,}78^\\circ}{1{,}00}\\approx0{,}8532\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx58{,}56^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningsändringarna vid de två ytorna läggs ihop</p><div class=\"facit-matte\">\\[(50{,}0^\\circ-28{,}22^\\circ)+(58{,}56^\\circ-31{,}78^\\circ)=48{,}56^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deviationen för det röda ljuset är 48,6°.</p></div>",
+        "ledtrad": "<p>Vilka vinklar har den röda strålen vid första och andra ytan?</p>",
         "niva": "C",
         "poang": "(0/1/1)",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p>Följ strålen genom båda ytorna.</p>",
+    "ledtrad": "<p>Hur går varje färg genom prismat? Hur mycket ändrar strålen riktning vid varje yta?</p>",
     "traningsniva": 4,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -55747,9 +55753,9 @@ window.BANK2 = [
     "niva": "C",
     "typ": "laser genom olja ned i vatten",
     "poang": "(2/1/0)",
-    "t": "<p>I ett glas med vatten flyter ett lager matolja (1,47). En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p><ol type=\"a\"><li>Vad blir brytningsvinkeln i oljan?</li><li>Bestäm gränsvinkeln för totalreflektion när ljuset går från oljan mot vattnet.</li><li>Strålen fortsätter ned i vattnet. Hur stor är brytningsvinkeln i vattnet?</li></ol>",
+    "t": "<p>I ett glas med vatten flyter ett lager matolja med brytningsindex 1,47. En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p><ol type=\"a\"><li>Vad blir brytningsvinkeln i oljan?</li><li>Bestäm gränsvinkeln för totalreflektion när ljuset går från oljan mot vattnet.</li><li>Strålen fortsätter ned i vattnet. Hur stor är brytningsvinkeln i vattnet?</li></ol>",
     "kgInstruktion": "Vattnets brytningsindex är 1,33.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin71{,}4^\\circ}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40{,}1\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\dfrac{1{,}33}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(64{,}8\\) °</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>Infallsvinkeln i oljan mot vattnet är lika med brytningsvinkeln 40,1°.</p></li><li><div class=\"facit-matte\">\\[\\sin\\alpha=\\dfrac{1{,}47\\sin40{,}1^\\circ}{1{,}33}=\\dfrac{\\sin71{,}4^\\circ}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45{,}4\\) °</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen från luft till olja: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin71{,}4^\\circ}{1{,}47}\\approx0{,}6447\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx40{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln i oljan är 40,1°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}33}{1{,}47}\\approx0{,}9048\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx64{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är 64,8°.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen från olja till vatten: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><p>Oljans ytor är parallella. Infallsvinkeln mot vattnet är därför 40,1°.</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}47\\cdot\\sin40{,}1^\\circ}{1{,}33}\\approx0{,}7119\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx45{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln i vattnet är 45,4°.</p></div></div></div>",
     "id": "4.410",
     "miniräknare": true,
     "geogebra": false,
@@ -55787,38 +55793,40 @@ window.BANK2 = [
       "°"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>I ett glas med vatten (brytningsindex 1,33) flyter ett lager matolja (1,47). En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p>",
+    "spelIntro": "<p>I ett glas med vatten flyter ett lager matolja med brytningsindex 1,47. En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p>",
     "spelDelar": [{
         "etikett": "a",
         "fraga": "Vad blir brytningsvinkeln i oljan?",
-        "t": "<p>I ett glas med vatten (brytningsindex 1,33) flyter ett lager matolja (1,47). En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p><p>Vad blir brytningsvinkeln i oljan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\dfrac{\\sin71{,}4^\\circ}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40{,}1\\) °</p></div>",
-        "ledtrad": "<p>Brytningslagen.</p>",
+        "t": "<p>I ett glas med vatten flyter ett lager matolja med brytningsindex 1,47. En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p><p>Vad blir brytningsvinkeln i oljan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen från luft till olja: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}00\\cdot\\sin71{,}4^\\circ}{1{,}47}\\approx0{,}6447\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx40{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln i oljan är 40,1°.</p></div>",
+        "ledtrad": "<p>Vilket brytningsindex hör till varje vinkel?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
+        "kgInstruktion": "Vattnets brytningsindex är 1,33.",
         "etikett": "b",
         "fraga": "Bestäm gränsvinkeln för totalreflektion när ljuset går från oljan mot vattnet.",
-        "t": "<p>I ett glas med vatten (brytningsindex 1,33) flyter ett lager matolja (1,47). En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p><p>Bestäm gränsvinkeln för totalreflektion när ljuset går från oljan mot vattnet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\dfrac{1{,}33}{1{,}47}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(64{,}8\\) °</p></div>",
-        "ledtrad": "<p>\\(\\sin\\alpha_g=\\dfrac{n_2}{n_1}\\).</p>",
+        "t": "<p>I ett glas med vatten flyter ett lager matolja med brytningsindex 1,47. En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p><p>Bestäm gränsvinkeln för totalreflektion när ljuset går från oljan mot vattnet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_g=\\frac{1{,}33}{1{,}47}\\approx0{,}9048\\]</div><div class=\"facit-matte\">\\[\\alpha_g\\approx64{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvinkeln är 64,8°.</p></div>",
+        "ledtrad": "<p>Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
+        "kgInstruktion": "Vattnets brytningsindex är 1,33.",
         "etikett": "c",
         "fraga": "Strålen fortsätter ned i vattnet. Hur stor är brytningsvinkeln i vattnet?",
-        "t": "<p>I ett glas med vatten (brytningsindex 1,33) flyter ett lager matolja (1,47). En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p>Brytningsvinkeln i oljan är 40,1°.<p>Strålen fortsätter ned i vattnet. Hur stor är brytningsvinkeln i vattnet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Infallsvinkeln i oljan mot vattnet är lika med brytningsvinkeln 40,1°.</p></li><li><div class=\"facit-matte\">\\[\\sin\\alpha=\\dfrac{1{,}47\\sin40{,}1^\\circ}{1{,}33}=\\dfrac{\\sin71{,}4^\\circ}{1{,}33}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45{,}4\\) °</p></div>",
-        "ledtrad": "<p>Ytorna är parallella.</p>",
+        "t": "<p>I ett glas med vatten flyter ett lager matolja med brytningsindex 1,47. En laserstråle i luft träffar oljan med infallsvinkeln 71,4°.</p>Brytningsvinkeln i oljan är 40,1°.<p>Strålen fortsätter ned i vattnet. Hur stor är brytningsvinkeln i vattnet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen från olja till vatten: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><p>Oljans ytor är parallella. Infallsvinkeln mot vattnet är därför 40,1°.</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{1{,}47\\cdot\\sin40{,}1^\\circ}{1{,}33}\\approx0{,}7119\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx45{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsvinkeln i vattnet är 45,4°.</p></div>",
+        "ledtrad": "<p>Vilken infallsvinkel har strålen mot vattnet?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }],
-    "ledtrad": "<p>Oljeskiktets ytor är parallella.</p>",
+    "ledtrad": "<p>Oljeskiktets ytor är parallella. Hur hör vinklarna vid de två ytorna ihop?</p>",
     "traningsniva": 3,
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
   },
@@ -55854,7 +55862,7 @@ window.BANK2 = [
     "typ": "största brytningsindex för omgivande vätska",
     "poang": "(0/1/2)",
     "t": "<p>En rektangulär glasbit (brytningsindex 1,55) är helt omgiven av en vätska. En stråle i vätskan träffar glasbitens kortsida med infallsvinkeln 34,0°, bryts och träffar sedan långsidan i punkten P. Vilket är det största brytningsindex vätskan kan ha om totalreflektion ska ske i P?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid kortsidan:</p><div class=\"facit-matte\">\\[n\\sin34{,}0^\\circ=1{,}55\\sin\\theta_2\\].</div></div></li><li><p>I P är infallsvinkeln \\(90^\\circ-\\theta_2\\), och precis totalreflektion ger \\(1{,}55\\cos\\theta_2=n\\).</p></li><li><p>Division ger \\(\\tan\\theta_2=\\sin34{,}0^\\circ\\iff\\theta_2\\approx29{,}2^\\circ\\), så \\(n=1{,}55\\cos29{,}2^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}35\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen vid kortsidan: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><p>Vätskan har brytningsindex \\(n\\).</p><div class=\"facit-matte\">\\[n\\sin34{,}0^\\circ=1{,}55\\sin\\alpha_2\\]</div></li><li><p class=\"facit-rubrik\">Vid P är infallsvinkeln precis gränsvinkeln</p><p>Långsidan är vinkelrät mot kortsidan, så infallsvinkeln i P är \\(90^\\circ-\\alpha_2\\).</p><div class=\"facit-matte\">\\[1{,}55\\sin(90^\\circ-\\alpha_2)=n\\sin90^\\circ\\]</div><div class=\"facit-matte\">\\[1{,}55\\cos\\alpha_2=n\\]</div></li><li><p class=\"facit-rubrik\">Dela den första ekvationen med den andra</p><div class=\"facit-matte\">\\[\\tan\\alpha_2=\\sin34{,}0^\\circ\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx29{,}21^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vätskans brytningsindex</p><div class=\"facit-matte\">\\[n=1{,}55\\cdot\\cos29{,}21^\\circ\\approx1{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vätskan kan ha brytningsindex högst 1,35.</p></div>",
     "id": "4.412",
     "miniräknare": true,
     "geogebra": false,
@@ -55867,7 +55875,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Teckna brytningslagen vid båda ytorna. Vinklarna vid kortsidan och långsidan hänger ihop.</p>",
+    "ledtrad": "<p>Teckna brytningslagen vid båda ytorna. Hur hör vinklarna inne i glaset ihop?</p>",
     "traningsniva": 5,
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
   },
@@ -55878,7 +55886,7 @@ window.BANK2 = [
     "typ": "tid ur gränsvinkel",
     "poang": "(1/1/0)",
     "t": "<p>En stråle går 4,60 m genom en vätska från A till B. I B träffar den ett annat medium (brytningsindex 1,63) precis med gränsvinkeln 48,1°. Hur lång tid tar det för ljuset att gå från A till B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin48{,}1^\\circ=\\dfrac{1{,}63}{n}\\iff n\\approx2{,}19\\].</div></li><li><div class=\"facit-matte\">\\[t=\\dfrac{nL}{c}=\\dfrac{2{,}19\\cdot4{,}60}{3{,}00\\cdot10^8}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(33{,}6\\) ns</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\), lös ut \\(n_1\\)</p><div class=\"facit-matte\">\\[n_1=\\frac{1{,}63}{\\sin48{,}1^\\circ}\\approx2{,}190\\]</div></li><li><p class=\"facit-rubrik\">Ljusets fart i vätskan: \\(n=\\dfrac{c}{v}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{3{,}00\\cdot10^8}{2{,}190}\\approx1{,}370\\cdot10^8\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Tiden: \\(s=vt\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{4{,}60}{1{,}370\\cdot10^8}\\approx3{,}36\\cdot10^{-8}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset behöver 33,6 ns.</p></div>",
     "id": "4.413",
     "miniräknare": true,
     "geogebra": false,
@@ -55892,7 +55900,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm vätskans brytningsindex ur gränsvinkeln.</p>",
+    "ledtrad": "<p>Vad säger gränsvinkeln om vätskans brytningsindex? Hur fort går ljuset i vätskan?</p>",
     "traningsniva": 3,
     "svarEnhet": "ns",
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
@@ -55904,7 +55912,7 @@ window.BANK2 = [
     "typ": "kvot mellan brytningsindex",
     "poang": "(0/2/0)",
     "t": "<p>Vätska B flyter på vätska A. En stråle från A totalreflekteras mot B om infallsvinkeln överstiger 36,5°. B byts mot vätska C, och då totalreflekteras strålen om infallsvinkeln överstiger 47,0°. Bestäm kvoten \\(\\dfrac{n_B}{n_C}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sin36{,}5^\\circ=\\dfrac{n_B}{n_A}\\) och \\(\\sin47{,}0^\\circ=\\dfrac{n_C}{n_A}\\).</p></li><li><p>Kvoten: \\(\\dfrac{\\sin36{,}5^\\circ}{\\sin47{,}0^\\circ}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}813\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvinkeln är brytningsvinkeln 90°: \\(n_1\\sin\\alpha_g=n_2\\sin90^\\circ\\)</p><div class=\"facit-matte\">\\[n_B=n_A\\sin36{,}5^\\circ\\]</div><div class=\"facit-matte\">\\[n_C=n_A\\sin47{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Dela ekvationerna med varandra</p><div class=\"facit-matte\">\\[\\frac{n_B}{n_C}=\\frac{\\sin36{,}5^\\circ}{\\sin47{,}0^\\circ}\\approx0{,}813\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är 0,813.</p></div>",
     "id": "4.414",
     "miniräknare": true,
     "geogebra": false,
@@ -55918,7 +55926,7 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Teckna gränsvinkeln i båda fallen.</p>",
+    "ledtrad": "<p>Vilket samband ger gränsvinkeln i varje fall? Vilken storhet är gemensam?</p>",
     "traningsniva": 3,
     "familjNyckel": "straloptik__totalreflektion_och_optisk_fiber"
   },
@@ -55928,8 +55936,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "dispersion från diamant till glas",
     "poang": "(1/1/0)",
-    "t": "<p>Solljus går från diamant till glas med infallsvinkeln 35,00° i diamanten. Brytningsindex är för rött ljus 2,444 i diamant och 1,531 i glas, och för blått ljus 2,410 i diamant och 1,520 i glas. Beräkna vinkeln mellan det röda och det blå ljuset i glaset.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Rött:</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\dfrac{2{,}444\\sin35{,}00^\\circ}{1{,}531}\\iff\\alpha\\approx66{,}29^\\circ\\].</div></div></li><li><div class=\"facit-berakning\"><p>Blått:</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\dfrac{2{,}410\\sin35{,}00^\\circ}{1{,}520}\\iff\\alpha\\approx65{,}42^\\circ\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}869\\) °</p></div>",
+    "t": "<p>Solljus går från diamant till glas med infallsvinkeln 35,00° i diamanten. Brytningsindex är för rött ljus 2,410 i diamant och 1,520 i glas, och för blått ljus 2,444 i diamant och 1,531 i glas. Beräkna vinkeln mellan det röda och det blå ljuset i glaset.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen för rött ljus: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\), lös ut \\(\\sin\\alpha_2\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{2{,}410\\cdot\\sin35{,}00^\\circ}{1{,}520}\\approx0{,}90942\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx65{,}42^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Brytningslagen för blått ljus</p><div class=\"facit-matte\">\\[\\sin\\alpha_2=\\frac{2{,}444\\cdot\\sin35{,}00^\\circ}{1{,}531}\\approx0{,}91562\\]</div><div class=\"facit-matte\">\\[\\alpha_2\\approx66{,}29^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan vinklarna</p><div class=\"facit-matte\">\\[66{,}29^\\circ-65{,}42^\\circ=0{,}87^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln mellan det röda och det blå ljuset är 0,87°.</p></div>",
     "id": "4.415",
     "miniräknare": true,
     "geogebra": false,
@@ -55943,7 +55951,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna brytningsvinkeln för varje färg.</p>",
+    "ledtrad": "<p>Hur stor är brytningsvinkeln för varje färg?</p>",
     "traningsniva": 3,
     "svarEnhet": "°",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -55955,7 +55963,7 @@ window.BANK2 = [
     "typ": "brytningsindex ur två färger",
     "poang": "(0/1/1)",
     "t": "<p>Violett och rött ljus går från luft in i en plastplatta med samma infallsvinkel. Brytningsvinkeln är 30,400° för violett ljus och 31,200° för rött ljus. Brytningsindex för violett ljus är 0,0400 större än för rött ljus. Bestäm brytningsindex för det violetta ljuset.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(n\\sin31{,}200^\\circ=(n+0{,}0400)\\sin30{,}400^\\circ\\) där \\(n\\) är rött ljus.</p></li><li><p>\\(n=\\dfrac{0{,}0400\\sin30{,}400^\\circ}{\\sin31{,}200^\\circ-\\sin30{,}400^\\circ}\\approx1{,}688\\), och violett: \\(n+0{,}0400\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}73\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brytningslagen: \\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\)</p><p>Infallsvinkeln är densamma. Då är produkten \\(n_2\\sin\\alpha_2\\) lika stor för båda färgerna. Violett ljus har brytningsindex \\(n\\).</p><div class=\"facit-matte\">\\[n\\sin30{,}400^\\circ=(n-0{,}0400)\\sin31{,}200^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(n\\)</p><div class=\"facit-matte\">\\[n(\\sin31{,}200^\\circ-\\sin30{,}400^\\circ)=0{,}0400\\sin31{,}200^\\circ\\]</div><div class=\"facit-matte\">\\[n=\\frac{0{,}0400\\cdot\\sin31{,}200^\\circ}{\\sin31{,}200^\\circ-\\sin30{,}400^\\circ}\\approx1{,}73\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brytningsindex för violett ljus är 1,73.</p></div>",
     "id": "4.416",
     "miniräknare": true,
     "geogebra": false,
@@ -55968,7 +55976,7 @@ window.BANK2 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Infallsvinkeln är densamma, så \\(n\\sin\\beta\\) är lika för båda färgerna.</p>",
+    "ledtrad": "<p>Vad är lika för de två färgerna? Vad betyder det för \\(n\\sin\\alpha\\) i plasten?</p>",
     "traningsniva": 4,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -56852,7 +56860,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I ett försök med fotoelektrisk effekt mäter man stoppspänningen \\(U_s\\) för ljus med olika frekvens \\(f\\) och ritar \\(U_s\\) som funktion av \\(f\\) i ett diagram. Vilken sorts kurva bör anpassas till mätpunkterna? Förklara hur Plancks konstant kan bestämmas ur diagrammet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fotoelektriska ekvationen kan skrivas</p></li><li><p>\\[eU_s=hf-W\\Rightarrow U_s=\\frac{h}{e}f-\\frac{W}{e}.\\]</p></li><li><p>En rät linje ska därför anpassas till mätpunkterna.</p></li><li><p>Riktningskoefficienten är \\(k=h/e\\), så</p></li><li><p>\\[h=ek.\\]</p></li><li><p>Skärningen med \\(U_s\\)-axeln är \\(-W/e\\).</p></li><li><p>Spridningen kring linjen och osäkerheten i lutningen bör redovisas; att bara använda två godtyckliga mätpunkter gör resultatet känsligare för mätfel.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\) och \\(E_k=eU_s\\)</p><div class=\"facit-matte\">\\[hf=W+eU_s\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(U_s\\)</p><div class=\"facit-matte\">\\[U_s=\\frac{h}{e}\\cdot f-\\frac{W}{e}\\]</div><p>Det är en rät linje med lutningen \\(k=\\dfrac{h}{e}\\).</p></li><li><p class=\"facit-rubrik\">Plancks konstant ur lutningen</p><div class=\"facit-matte\">\\[h=e\\cdot k\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En rät linje ska anpassas till mätpunkterna. Plancks konstant är linjens lutning gånger elementarladdningen.</p></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "begrepp",
@@ -56864,7 +56872,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Skriv om fotoelektriska ekvationen på formen \\(y=kx+m\\).</p>",
+    "ledtrad": "<p>Hur hör stoppspänningen ihop med frekvensen? Skriv sambandet på formen \\(y=kx+m\\).</p>",
     "familjTidigare": [
       "Experiment, felberäkning och modellprövning"
     ],
@@ -56877,7 +56885,7 @@ window.BANK2 = [
     "typ": "utträdesarbete ur frekvens och energi",
     "poang": "(1/0/0)",
     "t": "<p>Ultraviolett ljus med frekvensen \\(3{,}00\\cdot10^{15}\\) Hz slår loss elektroner ur en metall. Elektronernas största rörelseenergi är 6,1 eV. Hur stort är utträdesarbetet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(hf=\\dfrac{6{,}626\\cdot10^{-34}\\cdot3{,}00\\cdot10^{15}}{1{,}602\\cdot10^{-19}}\\approx12{,}4\\) eV.</p></li><li><div class=\"facit-matte\">\\[E_0=hf-E_{k,max}=12{,}4-6{,}1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}3\\) eV</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[E=6{,}626\\cdot10^{-34}\\cdot3{,}00\\cdot10^{15}\\approx1{,}988\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}988\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx12{,}4\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=12{,}4-6{,}1=6{,}3\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är 6,3 eV.</p></div>",
     "id": "4.355",
     "miniräknare": true,
     "geogebra": false,
@@ -56891,7 +56899,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(hf=E_0+E_{k,max}\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur mycket av den blir rörelseenergi?</p>",
     "traningsniva": 2,
     "svarEnhet": "eV",
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
@@ -56903,7 +56911,7 @@ window.BANK2 = [
     "typ": "utträdesarbete ur gränsvåglängd",
     "poang": "(1/0/0)",
     "t": "<p>Fotoelektrisk effekt upphör när våglängden når 485 nm. Beräkna metallens utträdesarbete i eV.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid gränsvåglängden är</p><div class=\"facit-matte\">\\[E_0=\\dfrac{hc}{\\lambda_0}=\\dfrac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{485\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}56\\) eV</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[W=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{485\\cdot10^{-9}}\\approx4{,}096\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[W=\\frac{4{,}096\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}56\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metallens utträdesarbete är 2,56 eV.</p></div>",
     "id": "4.356",
     "miniräknare": true,
     "geogebra": false,
@@ -56917,7 +56925,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vid gränsvåglängden får elektronerna ingen rörelseenergi.</p>",
+    "ledtrad": "<p>Hur mycket rörelseenergi får elektronerna vid gränsvåglängden?</p>",
     "traningsniva": 2,
     "svarEnhet": "eV",
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
@@ -56929,7 +56937,7 @@ window.BANK2 = [
     "typ": "samma ljus mot två metaller",
     "poang": "(1/0/0)",
     "t": "<p>Strålning mot en metall med utträdesarbetet 2,75 eV ger elektroner med största rörelseenergin 0,68 eV. Samma strålning riktas mot en metall med utträdesarbetet 2,17 eV. Hur stor blir elektronernas största rörelseenergi där?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fotonenergin: \\(2{,}75+0{,}68=3{,}43\\) eV.</p></li><li><p>I den andra metallen: \\(3{,}43-2{,}17\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}26\\) eV</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\)</p><div class=\"facit-matte\">\\[hf=2{,}75+0{,}68=3{,}43\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Samma fotoner träffar den andra metallen, lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}43-2{,}17=1{,}26\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronernas största rörelseenergi blir 1,26 eV.</p></div>",
     "id": "4.357",
     "miniräknare": true,
     "geogebra": false,
@@ -56943,7 +56951,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först fotonernas energi.</p>",
+    "ledtrad": "<p>Hur stor energi har fotonerna? Vad är lika för de två metallerna?</p>",
     "traningsniva": 2,
     "svarEnhet": "eV",
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
@@ -56955,7 +56963,7 @@ window.BANK2 = [
     "typ": "fotoelektroner ur känd våglängd",
     "poang": "(1/2/0)",
     "t": "<p>Elektroner som frigörs ur en metallyta som belyses med ljus med våglängden 625 nm får farter upp till \\(4{,}60\\cdot10^5\\) m/s.</p><ol type=\"a\"><li>Beräkna fotonens energi i eV.</li><li>Beräkna metallens utträdesarbete i eV.</li><li>Beräkna gränsfrekvensen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E=\\dfrac{hc}{\\lambda}\\), omräknat till eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}98\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E_{k,max}=\\dfrac{m_ev^2}{2}\\approx0{,}602\\) eV.</p></li><li><div class=\"facit-matte\">\\[E_0=1{,}98-0{,}602\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}38\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\dfrac{E_0}{h}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}34\\cdot10^{14}\\) Hz</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{625\\cdot10^{-9}}\\approx3{,}178\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}178\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}98\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,98 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronernas rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}109\\cdot10^{-31}\\cdot(4{,}60\\cdot10^5)^2}{2}\\approx9{,}637\\cdot10^{-20}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}637\\cdot10^{-20}}{1{,}602\\cdot10^{-19}}\\approx0{,}602\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=1{,}98-0{,}602\\approx1{,}38\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metallens utträdesarbete är 1,38 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{1{,}38\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx3{,}34\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 3,34·10¹⁴ Hz.</p></div></div></div>",
     "id": "4.358",
     "miniräknare": true,
     "geogebra": false,
@@ -56999,8 +57007,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna fotonens energi i eV.",
         "t": "<p>Elektroner som frigörs ur en metallyta som belyses med ljus med våglängden 625 nm får farter upp till \\(4{,}60\\cdot10^5\\) m/s.</p><p>Beräkna fotonens energi i eV.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E=\\dfrac{hc}{\\lambda}\\), omräknat till eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}98\\) eV</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{hc}{\\lambda}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{625\\cdot10^{-9}}\\approx3{,}178\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}178\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}98\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,98 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57009,8 +57017,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna metallens utträdesarbete i eV.",
         "t": "<p>Elektroner som frigörs ur en metallyta som belyses med ljus med våglängden 625 nm får farter upp till \\(4{,}60\\cdot10^5\\) m/s.</p><p>Fotonens energi är 1,98 eV.</p><p>Beräkna metallens utträdesarbete i eV.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E_{k,max}=\\dfrac{m_ev^2}{2}\\approx0{,}602\\) eV.</p></li><li><div class=\"facit-matte\">\\[E_0=1{,}98-0{,}602\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}38\\) eV</p></div>",
-        "ledtrad": "<p>Räkna ut elektronernas rörelseenergi i eV.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronernas rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}109\\cdot10^{-31}\\cdot(4{,}60\\cdot10^5)^2}{2}\\approx9{,}637\\cdot10^{-20}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}637\\cdot10^{-20}}{1{,}602\\cdot10^{-19}}\\approx0{,}602\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=1{,}98-0{,}602\\approx1{,}38\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metallens utträdesarbete är 1,38 eV.</p></div>",
+        "ledtrad": "<p>Hur stor rörelseenergi har de snabbaste elektronerna?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -57019,14 +57027,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Beräkna gränsfrekvensen.",
         "t": "<p>Elektroner som frigörs ur en metallyta som belyses med ljus med våglängden 625 nm får farter upp till \\(4{,}60\\cdot10^5\\) m/s.</p><p>Utträdesarbetet är 1,38 eV.</p><p>Beräkna gränsfrekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\dfrac{E_0}{h}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}34\\cdot10^{14}\\) Hz</p></div>",
-        "ledtrad": "<p>Räkna om utträdesarbetet till joule.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{1{,}38\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx3{,}34\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 3,34·10¹⁴ Hz.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton som precis kan slå loss en elektron?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Einsteins fotoelektriska ekvation: \\(hf=E_0+E_{k,max}\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur stor rörelseenergi har de snabbaste elektronerna?</p>",
     "traningsniva": 3,
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
   },
@@ -57037,7 +57045,7 @@ window.BANK2 = [
     "typ": "molybden",
     "poang": "(2/2/0)",
     "t": "<p>Molybden har utträdesarbetet 4,20 eV.</p><ol type=\"a\"><li>Beräkna gränsfrekvensen.</li><li>Beräkna gränsvåglängden.</li><li>En fotocell med molybdenkatod belyses med ljus med våglängden 180 nm. Vilken motspänning gör strömmen noll?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\dfrac{E_0}{h}=\\dfrac{4{,}20\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}02\\cdot10^{15}\\) Hz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_0=\\dfrac{c}{f_0}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}95\\cdot10^{-7}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(eU=\\dfrac{hc}{\\lambda}-E_0=6{,}89-4{,}20\\) eV, så \\(U\\approx2{,}69\\) V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}69\\) V</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}20\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx1{,}02\\cdot10^{15}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 1,02·10¹⁵ Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}20\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}95\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är 2,95·10⁻⁷ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{180\\cdot10^{-9}}\\approx1{,}1036\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}1036\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx6{,}89\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=6{,}89-4{,}20=2{,}69\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Motspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Elektroner med energin 2,69 eV stoppas av 2,69 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motspänningen är 2,69 V.</p></div></div></div>",
     "id": "4.359",
     "miniräknare": true,
     "geogebra": false,
@@ -57081,8 +57089,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna gränsfrekvensen.",
         "t": "<p>Molybden har utträdesarbetet 4,20 eV.</p><p>Beräkna gränsfrekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\dfrac{E_0}{h}=\\dfrac{4{,}20\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}02\\cdot10^{15}\\) Hz</p></div>",
-        "ledtrad": "<p>\\(E_0=hf_0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}20\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx1{,}02\\cdot10^{15}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 1,02·10¹⁵ Hz.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton som precis kan slå loss en elektron?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57091,8 +57099,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna gränsvåglängden.",
         "t": "<p>Molybden har utträdesarbetet 4,20 eV.</p><p>Beräkna gränsvåglängden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_0=\\dfrac{c}{f_0}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}95\\cdot10^{-7}\\) m</p></div>",
-        "ledtrad": "<p>\\(c=f\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsvåglängden räcker fotonens energi precis till utträdesarbetet: \\(W=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}20\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}95\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvåglängden är 2,95·10⁻⁷ m.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton som precis kan slå loss en elektron? Vilken våglängd har den?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -57101,14 +57109,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "En fotocell med molybdenkatod belyses med ljus med våglängden 180 nm. Vilken motspänning gör strömmen noll?",
         "t": "<p>Molybden har utträdesarbetet 4,20 eV.</p><p>En fotocell med molybdenkatod belyses med ljus med våglängden 180 nm. Vilken motspänning gör strömmen noll?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(eU=\\dfrac{hc}{\\lambda}-E_0=6{,}89-4{,}20\\) eV, så \\(U\\approx2{,}69\\) V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}69\\) V</p></div>",
-        "ledtrad": "<p>Motspänningen stoppar de snabbaste elektronerna: \\(eU=E_{k,max}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{180\\cdot10^{-9}}\\approx1{,}1036\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{1{,}1036\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx6{,}89\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=6{,}89-4{,}20=2{,}69\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Motspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Elektroner med energin 2,69 eV stoppas av 2,69 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motspänningen är 2,69 V.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton? Hur stor rörelseenergi ska motspänningen stoppa?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>\\(hf=E_0+E_{k,max}\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton som precis kan slå loss en elektron?</p>",
     "traningsniva": 3,
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
   },
@@ -57119,7 +57127,7 @@ window.BANK2 = [
     "typ": "fotocell med två ljuskällor",
     "poang": "(0/3/0)",
     "t": "<p>När grönt ljus med våglängden 546,1 nm lyser på en fotocell krävs motspänningen 0,376 V för att strömmen ska bli noll.</p><ol type=\"a\"><li>Hur stort är katodens utträdesarbete i eV?</li><li>Vilken motspänning krävs med gult ljus med våglängden 587,5 nm?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E_0=\\dfrac{hc}{\\lambda}-eU=2{,}270-0{,}376\\) eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}89\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(eU=\\dfrac{hc}{\\lambda}-E_0=2{,}110-1{,}894\\) eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}216\\) V</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{546{,}1\\cdot10^{-9}}\\approx3{,}6376\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}6376\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}271\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Motspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Motspänningen 0,376 V ger rörelseenergin 0,376 eV.</p></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=2{,}271-0{,}376\\approx1{,}895\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Katodens utträdesarbete är 1,89 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{587{,}5\\cdot10^{-9}}\\approx3{,}3812\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}3812\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}111\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><p>Utträdesarbetet är 1,895 eV.</p><div class=\"facit-matte\">\\[E_k=2{,}111-1{,}895=0{,}216\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Motspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Elektroner med energin 0,216 eV stoppas av 0,216 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motspänningen är 0,216 V.</p></div></div></div>",
     "id": "4.360",
     "miniräknare": true,
     "geogebra": false,
@@ -57158,8 +57166,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur stort är katodens utträdesarbete i eV?",
         "t": "<p>När grönt ljus med våglängden 546,1 nm lyser på en fotocell krävs motspänningen 0,376 V för att strömmen ska bli noll.</p><p>Hur stort är katodens utträdesarbete i eV?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E_0=\\dfrac{hc}{\\lambda}-eU=2{,}270-0{,}376\\) eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}89\\) eV</p></div>",
-        "ledtrad": "<p>Motspänningen ger elektronernas största rörelseenergi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{546{,}1\\cdot10^{-9}}\\approx3{,}6376\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}6376\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}271\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Motspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Motspänningen 0,376 V ger rörelseenergin 0,376 eV.</p></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><div class=\"facit-matte\">\\[W=2{,}271-0{,}376\\approx1{,}895\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Katodens utträdesarbete är 1,89 eV.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton av det gröna ljuset? Vad säger motspänningen om elektronernas energi?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -57167,15 +57175,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Vilken motspänning krävs med gult ljus med våglängden 587,5 nm?",
-        "t": "<p>När grönt ljus med våglängden 546,1 nm lyser på en fotocell krävs motspänningen 0,376 V för att strömmen ska bli noll.</p><p>Utträdesarbetet är 1,89 eV.</p><p>Vilken motspänning krävs med gult ljus med våglängden 587,5 nm?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(eU=\\dfrac{hc}{\\lambda}-E_0=2{,}110-1{,}894\\) eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}216\\) V</p></div>",
-        "ledtrad": "<p>Använd utträdesarbetet från det gröna ljuset.</p>",
+        "t": "<p>När grönt ljus med våglängden 546,1 nm lyser på en fotocell krävs motspänningen 0,376 V för att strömmen ska bli noll.</p><p>Utträdesarbetet är 1,895 eV.</p><p>Vilken motspänning krävs med gult ljus med våglängden 587,5 nm?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{587{,}5\\cdot10^{-9}}\\approx3{,}3812\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}3812\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}111\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><p>Utträdesarbetet är 1,895 eV.</p><div class=\"facit-matte\">\\[E_k=2{,}111-1{,}895=0{,}216\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Motspänningen ger den största rörelseenergin: \\(E_k=eU\\)</p><p>Elektroner med energin 0,216 eV stoppas av 0,216 V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Motspänningen är 0,216 V.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton av det gula ljuset? Hur mycket av den blir rörelseenergi?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Motspänningen stoppar de snabbaste elektronerna.</p>",
+    "ledtrad": "<p>Vad säger motspänningen om elektronernas energi? Vart tar resten av fotonens energi vägen?</p>",
     "traningsniva": 3,
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
   },
@@ -57212,7 +57220,7 @@ window.BANK2 = [
     "typ": "natrium",
     "poang": "(3/0/0)",
     "t": "<p>Ljus med våglängden 0,300 µm faller in mot natrium, som har utträdesarbetet 2,46 eV.</p><ol type=\"a\"><li>Beräkna fotonernas energi i eV.</li><li>Beräkna elektronernas största rörelseenergi i eV.</li><li>Bestäm gränsfrekvensen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_{k,max}=4{,}13-2{,}46\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}7\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\dfrac{E_0}{h}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}9\\cdot10^{14}\\) Hz</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{0{,}300\\cdot10^{-6}}\\approx6{,}622\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}622\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx4{,}13\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonernas energi är 4,13 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><p>Fotonenergin är 4,13 eV.</p><div class=\"facit-matte\">\\[E_k=4{,}13-2{,}46=1{,}67\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronernas största rörelseenergi är 1,67 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{2{,}46\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx5{,}95\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 5,95·10¹⁴ Hz.</p></div></div></div>",
     "id": "4.362",
     "miniräknare": true,
     "geogebra": false,
@@ -57255,8 +57263,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna fotonernas energi i eV.",
         "t": "<p>Ljus med våglängden 0,300 µm faller in mot natrium, som har utträdesarbetet 2,46 eV.</p><p>Beräkna fotonernas energi i eV.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\) eV</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{hc}{\\lambda}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{0{,}300\\cdot10^{-6}}\\approx6{,}622\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}622\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx4{,}13\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonernas energi är 4,13 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57265,8 +57273,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna elektronernas största rörelseenergi i eV.",
         "t": "<p>Ljus med våglängden 0,300 µm faller in mot natrium, som har utträdesarbetet 2,46 eV.</p><p>Fotonenergin är 4,13 eV.</p><p>Beräkna elektronernas största rörelseenergi i eV.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_{k,max}=4{,}13-2{,}46\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}7\\) eV</p></div>",
-        "ledtrad": "<p>\\(E_{k,max}=hf-E_0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><p>Fotonenergin är 4,13 eV.</p><div class=\"facit-matte\">\\[E_k=4{,}13-2{,}46=1{,}67\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronernas största rörelseenergi är 1,67 eV.</p></div>",
+        "ledtrad": "<p>Hur mycket av fotonens energi går åt för att slå loss elektronen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -57275,14 +57283,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm gränsfrekvensen.",
         "t": "<p>Ljus med våglängden 0,300 µm faller in mot natrium, som har utträdesarbetet 2,46 eV.</p><p>Bestäm gränsfrekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\dfrac{E_0}{h}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}9\\cdot10^{14}\\) Hz</p></div>",
-        "ledtrad": "<p>Räkna om utträdesarbetet till joule.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{2{,}46\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx5{,}95\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 5,95·10¹⁴ Hz.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton som precis kan slå loss en elektron?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(hf=E_0+E_{k,max}\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Vart tar energin vägen när en elektron slås loss?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
   },
@@ -57293,7 +57301,7 @@ window.BANK2 = [
     "typ": "zink",
     "poang": "(1/2/0)",
     "t": "<p>Zink har utträdesarbetet 4,31 eV.</p><ol type=\"a\"><li>Bestäm gränsfrekvensen.</li><li>Fotoner med energin 5,50 eV träffar zink. Vilken är de frigjorda elektronernas största fart?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\dfrac{E_0}{h}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}0\\cdot10^{15}\\) Hz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E_{k,max}=5{,}50-4{,}31=1{,}19\\) eV.</p></li><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2E_k}{m_e}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}5\\cdot10^{5}\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}31\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx1{,}04\\cdot10^{15}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 1,04·10¹⁵ Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=5{,}50-4{,}31=1{,}19\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E_k=1{,}19\\cdot1{,}602\\cdot10^{-19}\\approx1{,}906\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}906\\cdot10^{-19}}{9{,}109\\cdot10^{-31}}}\\approx6{,}47\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronernas största fart är 6,47·10⁵ m/s.</p></div></div></div>",
     "id": "4.363",
     "miniräknare": true,
     "geogebra": false,
@@ -57331,8 +57339,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm gränsfrekvensen.",
         "t": "<p>Zink har utträdesarbetet 4,31 eV.</p><p>Bestäm gränsfrekvensen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f_0=\\dfrac{E_0}{h}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}0\\cdot10^{15}\\) Hz</p></div>",
-        "ledtrad": "<p>\\(E_0=hf_0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid gränsfrekvensen räcker fotonens energi precis till utträdesarbetet: \\(W=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}31\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx1{,}04\\cdot10^{15}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsfrekvensen är 1,04·10¹⁵ Hz.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton som precis kan slå loss en elektron?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57341,14 +57349,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Fotoner med energin 5,50 eV träffar zink. Vilken är de frigjorda elektronernas största fart?",
         "t": "<p>Zink har utträdesarbetet 4,31 eV.</p><p>Fotoner med energin 5,50 eV träffar zink. Vilken är de frigjorda elektronernas största fart?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E_{k,max}=5{,}50-4{,}31=1{,}19\\) eV.</p></li><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2E_k}{m_e}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}5\\cdot10^{5}\\) m/s</p></div>",
-        "ledtrad": "<p>Räkna om rörelseenergin till joule.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=5{,}50-4{,}31=1{,}19\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E_k=1{,}19\\cdot1{,}602\\cdot10^{-19}\\approx1{,}906\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}906\\cdot10^{-19}}{9{,}109\\cdot10^{-31}}}\\approx6{,}47\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronernas största fart är 6,47·10⁵ m/s.</p></div>",
+        "ledtrad": "<p>Hur mycket av fotonens energi blir rörelseenergi? Hur hör den ihop med farten?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>\\(hf=E_0+E_{k,max}\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton som precis kan slå loss en elektron? Vad händer med överskottet hos de andra?</p>",
     "traningsniva": 3,
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
   },
@@ -57359,7 +57367,7 @@ window.BANK2 = [
     "typ": "vilken metall ger fotoelektroner",
     "poang": "(1/1/0)",
     "t": "<p>Litium, beryllium och kvicksilver har utträdesarbetena 2,30 eV, 3,90 eV och 4,50 eV. Ljus med våglängden 400 nm faller in mot metallerna. Bara en av dem sänder ut elektroner. Hur stor är elektronernas största rörelseenergi?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fotonenergin är \\(\\dfrac{hc}{\\lambda}\\approx3{,}10\\) eV.</p></li><li><div class=\"facit-berakning\"><p>Bara litium har lägre utträdesarbete:</p><div class=\"facit-matte\">\\[E_{k,max}=3{,}10-2{,}30\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}800\\) eV</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div><p>Energin räcker bara i litium, där utträdesarbetet är 2,30 eV.</p></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}10-2{,}30=0{,}80\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronernas största rörelseenergi är 0,80 eV.</p></div>",
     "id": "4.364",
     "miniräknare": true,
     "geogebra": false,
@@ -57373,7 +57381,7 @@ window.BANK2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför fotonenergin med utträdesarbetena.</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? I vilken metall räcker den för att slå loss en elektron?</p>",
     "traningsniva": 3,
     "svarEnhet": "eV",
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
@@ -57385,7 +57393,7 @@ window.BANK2 = [
     "typ": "utträdesarbete ur två mätningar",
     "poang": "(0/2/0)",
     "t": "<p>I en fotocell med cesiumkatod krävs bromsspänningen 3,00 V vid våglängden 254 nm och 0,900 V vid 436 nm. Beräkna utträdesarbetet som medelvärdet av de två mätningarna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E_0=\\dfrac{hc}{\\lambda}-eU\\): \\(4{,}88-3{,}00=1{,}88\\) eV och \\(2{,}84-0{,}900=1{,}94\\) eV.</p></li><li><p>Medelvärde \\(\\approx1{,}91\\) eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}91\\) eV</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi vid 254 nm: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{254\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\approx4{,}882\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(W\\)</p><p>Bromsspänningen 3,00 V ger rörelseenergin 3,00 eV.</p><div class=\"facit-matte\">\\[W=4{,}882-3{,}00=1{,}882\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Samma beräkning vid 436 nm</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{436\\cdot10^{-9}\\cdot1{,}602\\cdot10^{-19}}\\approx2{,}844\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[W=2{,}844-0{,}900=1{,}944\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet av mätningarna</p><div class=\"facit-matte\">\\[\\frac{1{,}882+1{,}944}{2}\\approx1{,}91\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utträdesarbetet är 1,91 eV.</p></div>",
     "id": "4.365",
     "miniräknare": true,
     "geogebra": false,
@@ -57399,7 +57407,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna utträdesarbetet för varje mätning.</p>",
+    "ledtrad": "<p>Hur stor energi har en foton i varje mätning? Vad säger bromsspänningen om elektronernas energi?</p>",
     "traningsniva": 3,
     "svarEnhet": "eV",
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
@@ -57437,7 +57445,7 @@ window.BANK2 = [
     "typ": "foton med energin 3,1 eV",
     "poang": "(2/0/0)",
     "t": "<p>En foton har energin 3,1 eV.</p><ol type=\"a\"><li>Bestäm fotonens frekvens.</li><li>Bestäm fotonens våglängd.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{3{,}1\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5\\cdot10^{14}\\) Hz</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac cf\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}0\\cdot10^{-7}\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=3{,}1\\cdot1{,}602\\cdot10^{-19}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}966\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx7{,}5\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens frekvens är 7,5·10¹⁴ Hz.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}966\\cdot10^{-19}}\\approx4{,}0\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 4,0·10⁻⁷ m.</p></div></div></div>",
     "id": "4.479",
     "miniräknare": true,
     "geogebra": false,
@@ -57475,8 +57483,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm fotonens frekvens.",
         "t": "<p>En foton har energin 3,1 eV.</p><p>Bestäm fotonens frekvens.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac{3{,}1\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5\\cdot10^{14}\\) Hz</p></div>",
-        "ledtrad": "<p>Omvandla till joule.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=3{,}1\\cdot1{,}602\\cdot10^{-19}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{4{,}966\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx7{,}5\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens frekvens är 7,5·10¹⁴ Hz.</p></div>",
+        "ledtrad": "<p>Hur många joule är fotonens energi? Hur hör den ihop med frekvensen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57485,14 +57493,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm fotonens våglängd.",
         "t": "<p>En foton har energin 3,1 eV.</p><p>Bestäm fotonens våglängd.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac cf\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}0\\cdot10^{-7}\\) m</p></div>",
-        "ledtrad": "<p>\\(c=f\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=3{,}1\\cdot1{,}602\\cdot10^{-19}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}966\\cdot10^{-19}}\\approx4{,}0\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 4,0·10⁻⁷ m.</p></div>",
+        "ledtrad": "<p>Hur många joule är fotonens energi? Hur hör den ihop med våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(E=hf\\).</p>",
+    "ledtrad": "<p>Hur många joule är fotonens energi? Hur hör den ihop med frekvensen och våglängden?</p>",
     "traningsniva": 1,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -57528,7 +57536,7 @@ window.BANK2 = [
     "typ": "fotoner från FM-sändare",
     "poang": "(1/0/0)",
     "t": "<p>En FM-sändare har effekten 150 kW och sänder på 99,7 MHz. Hur många fotoner sänds ut per sekund?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{150\\cdot10^3}{6{,}626\\cdot10^{-34}\\cdot99{,}7\\cdot10^6}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}27\\cdot10^{30}\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[E=6{,}626\\cdot10^{-34}\\cdot99{,}7\\cdot10^6\\approx6{,}606\\cdot10^{-26}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Sändaren sänder ut 150 kJ per sekund: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[\\frac{150\\cdot10^3}{6{,}606\\cdot10^{-26}}\\approx2{,}27\\cdot10^{30}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sändaren sänder ut 2,27·10³⁰ fotoner per sekund.</p></div>",
     "id": "4.481",
     "miniräknare": true,
     "geogebra": false,
@@ -57542,7 +57550,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(E=hf\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur mycket energi sänder sändaren ut på en sekund?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -57553,7 +57561,7 @@ window.BANK2 = [
     "typ": "fotoner in i ögat i mörker",
     "poang": "(1/1/0)",
     "t": "<p>För mörkerseende krävs intensiteten \\(4{,}00\\cdot10^{-11}\\) W/m² mot ögat. Pupillen har diametern 8,50 mm. Ljuset har våglängden 500 nm. Hur många fotoner kommer in i ögat per sekund?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P=IA=4{,}00\\cdot10^{-11}\\cdot\\pi\\cdot0{,}00425^2\\].</div></li><li><div class=\"facit-matte\">\\[N=\\dfrac{P\\lambda}{hc}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\,709\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekten genom pupillen: \\(I=\\dfrac{P}{A}\\), lös ut \\(P\\)</p><p>Pupillens radie är 4,25 mm.</p><div class=\"facit-matte\">\\[P=4{,}00\\cdot10^{-11}\\cdot\\pi\\cdot(4{,}25\\cdot10^{-3})^2\\approx2{,}270\\cdot10^{-15}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{500\\cdot10^{-9}}\\approx3{,}973\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner per sekund</p><div class=\"facit-matte\">\\[\\frac{2{,}270\\cdot10^{-15}}{3{,}973\\cdot10^{-19}}\\approx5710\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det kommer in 5 710 fotoner i ögat per sekund.</p></div>",
     "id": "4.482",
     "miniräknare": true,
     "geogebra": false,
@@ -57567,7 +57575,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm effekten in genom pupillen.</p>",
+    "ledtrad": "<p>Hur stor effekt kommer in genom pupillen? Hur stor energi har en foton?</p>",
     "traningsniva": 3,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -57578,7 +57586,7 @@ window.BANK2 = [
     "typ": "laser och UV-lampa",
     "poang": "(3/0/0)",
     "t": "<p>En infraröd laser med effekten 200 W har våglängden \\(2{,}0\\cdot10^{-6}\\) m. En UV-lampa med effekten 200 W har våglängden \\(7{,}0\\cdot10^{-8}\\) m.</p><ol type=\"a\"><li>Bestäm energin i eV hos en foton från lasern.</li><li>Bestäm energin i eV hos en foton från UV-lampan.</li><li>Hur många fotoner per sekund sänder lasern ut?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}62\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{200}{E}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\cdot10^{21}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}0\\cdot10^{-6}}\\approx9{,}932\\cdot10^{-20}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{9{,}932\\cdot10^{-20}}{1{,}602\\cdot10^{-19}}\\approx0{,}62\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton från lasern har energin 0,62 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{7{,}0\\cdot10^{-8}}\\approx2{,}838\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{2{,}838\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx18\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton från UV-lampan har energin 18 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}0\\cdot10^{-6}}\\approx9{,}932\\cdot10^{-20}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Lasern sänder ut 200 J per sekund: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[\\frac{200}{9{,}932\\cdot10^{-20}}\\approx2{,}0\\cdot10^{21}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lasern sänder ut 2,0·10²¹ fotoner per sekund.</p></div></div></div>",
     "id": "4.483",
     "miniräknare": true,
     "geogebra": false,
@@ -57622,8 +57630,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm energin i eV hos en foton från lasern.",
         "t": "<p>En infraröd laser med effekten 200 W har våglängden \\(2{,}0\\cdot10^{-6}\\) m. En UV-lampa med effekten 200 W har våglängden \\(7{,}0\\cdot10^{-8}\\) m.</p><p>Bestäm energin i eV hos en foton från lasern.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}62\\) eV</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{hc}\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}0\\cdot10^{-6}}\\approx9{,}932\\cdot10^{-20}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{9{,}932\\cdot10^{-20}}{1{,}602\\cdot10^{-19}}\\approx0{,}62\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton från lasern har energin 0,62 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57632,8 +57640,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm energin i eV hos en foton från UV-lampan.",
         "t": "<p>En infraröd laser med effekten 200 W har våglängden \\(2{,}0\\cdot10^{-6}\\) m. En UV-lampa med effekten 200 W har våglängden \\(7{,}0\\cdot10^{-8}\\) m.</p><p>Bestäm energin i eV hos en foton från UV-lampan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\) eV</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{hc}\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{7{,}0\\cdot10^{-8}}\\approx2{,}838\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{2{,}838\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx18\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton från UV-lampan har energin 18 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57642,14 +57650,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Hur många fotoner per sekund sänder lasern ut?",
         "t": "<p>En infraröd laser med effekten 200 W har våglängden \\(2{,}0\\cdot10^{-6}\\) m. En UV-lampa med effekten 200 W har våglängden \\(7{,}0\\cdot10^{-8}\\) m.</p><p>Hur många fotoner per sekund sänder lasern ut?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{200}{E}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\cdot10^{21}\\)</p></div>",
-        "ledtrad": "<p>Dela effekten med fotonenergin.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}0\\cdot10^{-6}}\\approx9{,}932\\cdot10^{-20}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Lasern sänder ut 200 J per sekund: \\(P=\\dfrac{E}{t}\\)</p><div class=\"facit-matte\">\\[\\frac{200}{9{,}932\\cdot10^{-20}}\\approx2{,}0\\cdot10^{21}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lasern sänder ut 2,0·10²¹ fotoner per sekund.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton från lasern? Hur mycket energi sänder den ut på en sekund?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Samma effekt men olika fotonenergi.</p>",
+    "ledtrad": "<p>Hur stor energi har en foton av varje sort? Hur mycket energi sänder lasern ut på en sekund?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -57660,7 +57668,7 @@ window.BANK2 = [
     "typ": "foton som bryter molekyl",
     "poang": "(2/0/0)",
     "t": "<p>Det krävs energin \\(1{,}22\\cdot10^{-18}\\) J för att bryta sönder en viss molekyl. Energin kommer från en enda foton.</p><ol type=\"a\"><li>Beräkna fotonens våglängd.</li><li>Beräkna fotonens frekvens.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{hc}{E}\\].</div></li><li><p>Det är UV-strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}63\\cdot10^{-7}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac Eh\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}84\\cdot10^{15}\\) Hz</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{1{,}22\\cdot10^{-18}}\\approx1{,}63\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 1,63·10⁻⁷ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{1{,}22\\cdot10^{-18}}{6{,}626\\cdot10^{-34}}\\approx1{,}84\\cdot10^{15}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens frekvens är 1,84·10¹⁵ Hz.</p></div></div></div>",
     "id": "4.484",
     "miniräknare": true,
     "geogebra": false,
@@ -57698,8 +57706,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna fotonens våglängd.",
         "t": "<p>Det krävs energin \\(1{,}22\\cdot10^{-18}\\) J för att bryta sönder en viss molekyl. Energin kommer från en enda foton.</p><p>Beräkna fotonens våglängd.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{hc}{E}\\].</div></li><li><p>Det är UV-strålning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}63\\cdot10^{-7}\\) m</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{hc}\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{1{,}22\\cdot10^{-18}}\\approx1{,}63\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 1,63·10⁻⁷ m.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57708,14 +57716,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna fotonens frekvens.",
         "t": "<p>Det krävs energin \\(1{,}22\\cdot10^{-18}\\) J för att bryta sönder en viss molekyl. Energin kommer från en enda foton.</p><p>Beräkna fotonens frekvens.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[f=\\dfrac Eh\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}84\\cdot10^{15}\\) Hz</p></div>",
-        "ledtrad": "<p>\\(E=hf\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{1{,}22\\cdot10^{-18}}{6{,}626\\cdot10^{-34}}\\approx1{,}84\\cdot10^{15}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens frekvens är 1,84·10¹⁵ Hz.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med frekvensen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(E=hf\\).</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden och frekvensen?</p>",
     "traningsniva": 1,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -57751,7 +57759,7 @@ window.BANK2 = [
     "typ": "en foton och en bakterie",
     "poang": "(1/1/0)",
     "t": "<p>Ögat är känsligast för ljus med våglängden 505 nm.</p><ol type=\"a\"><li>Vilken energi i eV har en sådan foton?</li><li>En bakterie med massan 0,5 pg får lika mycket rörelseenergi som fotonen har. Vilken fart får den?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}46\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2E}{m}}=\\sqrt{\\dfrac{2\\cdot3{,}9\\cdot10^{-19}}{0{,}5\\cdot10^{-15}}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}040\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{505\\cdot10^{-9}}\\approx3{,}934\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}934\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}46\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen har energin 2,46 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><p>Fotonens energi är 3,9·10⁻¹⁹ J. Bakteriens massa är 0,5·10⁻¹⁵ kg.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot3{,}9\\cdot10^{-19}}{0{,}5\\cdot10^{-15}}}\\approx0{,}040\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bakterien får farten 0,04 m/s.</p></div></div></div>",
     "id": "4.486",
     "miniräknare": true,
     "geogebra": false,
@@ -57790,8 +57798,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken energi i eV har en sådan foton?",
         "t": "<p>Ögat är känsligast för ljus med våglängden 505 nm.</p><p>Vilken energi i eV har en sådan foton?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}46\\) eV</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{hc}\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{505\\cdot10^{-9}}\\approx3{,}934\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}934\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}46\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen har energin 2,46 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57800,14 +57808,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "En bakterie med massan 0,5 pg får lika mycket rörelseenergi som fotonen har. Vilken fart får den?",
         "t": "<p>Ögat är känsligast för ljus med våglängden 505 nm.</p>Fotonens energi är \\(3{,}9\\cdot10^{-19}\\) J.<p>En bakterie med massan 0,5 pg får lika mycket rörelseenergi som fotonen har. Vilken fart får den?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2E}{m}}=\\sqrt{\\dfrac{2\\cdot3{,}9\\cdot10^{-19}}{0{,}5\\cdot10^{-15}}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}040\\) m/s</p></div>",
-        "ledtrad": "<p>1 pg = \\(10^{-15}\\) kg.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><p>Fotonens energi är 3,9·10⁻¹⁹ J. Bakteriens massa är 0,5·10⁻¹⁵ kg.</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot3{,}9\\cdot10^{-19}}{0{,}5\\cdot10^{-15}}}\\approx0{,}040\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bakterien får farten 0,04 m/s.</p></div>",
+        "ledtrad": "<p>Hur många kilogram är 0,5 pg? Hur hör rörelseenergin ihop med farten?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>\\(E=\\dfrac{hc}\\lambda\\).</p>",
+    "ledtrad": "<p>Hur stor energi har fotonen? Vilken fart ger den energin åt bakterien?</p>",
     "traningsniva": 3,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -57818,7 +57826,7 @@ window.BANK2 = [
     "typ": "laserpuls mot näthinnan",
     "poang": "(2/1/0)",
     "t": "<p>En pulsad laser med våglängden 652 nm används för att fästa näthinnan. En puls varar 20,0 ms och har medeleffekten 0,600 W.</p><ol type=\"a\"><li>Hur mycket energi innehåller en puls?</li><li>Hur många fotoner innehåller en puls?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=Pt=0{,}600\\cdot0{,}0200\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0120\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{0{,}0120}{hc/\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}94\\cdot10^{16}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en puls: \\(P=\\dfrac{E}{t}\\), lös ut \\(E\\)</p><div class=\"facit-matte\">\\[E=0{,}600\\cdot20{,}0\\cdot10^{-3}=0{,}0120\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En puls innehåller 0,0120 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{652\\cdot10^{-9}}\\approx3{,}047\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner i en puls med energin 0,0120 J</p><div class=\"facit-matte\">\\[\\frac{0{,}0120}{3{,}047\\cdot10^{-19}}\\approx3{,}94\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En puls innehåller 3,94·10¹⁶ fotoner.</p></div></div></div>",
     "id": "4.487",
     "miniräknare": true,
     "geogebra": false,
@@ -57856,8 +57864,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur mycket energi innehåller en puls?",
         "t": "<p>En pulsad laser med våglängden 652 nm används för att fästa näthinnan. En puls varar 20,0 ms och har medeleffekten 0,600 W.</p><p>Hur mycket energi innehåller en puls?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=Pt=0{,}600\\cdot0{,}0200\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0120\\) J</p></div>",
-        "ledtrad": "<p>\\(E=Pt\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en puls: \\(P=\\dfrac{E}{t}\\), lös ut \\(E\\)</p><div class=\"facit-matte\">\\[E=0{,}600\\cdot20{,}0\\cdot10^{-3}=0{,}0120\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En puls innehåller 0,0120 J.</p></div>",
+        "ledtrad": "<p>Hur hör energi ihop med effekt och tid?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -57866,14 +57874,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur många fotoner innehåller en puls?",
         "t": "<p>En pulsad laser med våglängden 652 nm används för att fästa näthinnan. En puls varar 20,0 ms och har medeleffekten 0,600 W.</p>En puls innehåller 12,0 mJ.<p>Hur många fotoner innehåller en puls?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{0{,}0120}{hc/\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}94\\cdot10^{16}\\)</p></div>",
-        "ledtrad": "<p>Dela med en fotons energi.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{652\\cdot10^{-9}}\\approx3{,}047\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner i en puls med energin 0,0120 J</p><div class=\"facit-matte\">\\[\\frac{0{,}0120}{3{,}047\\cdot10^{-19}}\\approx3{,}94\\cdot10^{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En puls innehåller 3,94·10¹⁶ fotoner.</p></div>",
+        "ledtrad": "<p>Hur stor energi har en foton? Hur många sådana ryms i pulsens energi?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(E=Pt\\).</p>",
+    "ledtrad": "<p>Hur hör energi ihop med effekt och tid? Hur stor energi har en foton?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -57883,8 +57891,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "fotoner värmer glasplatta",
     "poang": "(1/2/0)",
-    "t": "<p>En glasplatta med massan 0,50 kg och specifika värmekapaciteten 840 J/(kg·K) ska värmas 2,0 °C med ljus som absorberas helt. Hur många fotoner krävs med</p><ol type=\"a\"><li>infrarött ljus med våglängden \\(6{,}0\\cdot10^{-5}\\) m?</li><li>blått ljus med våglängden \\(4{,}70\\cdot10^{-7}\\) m?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(Q=0{,}50\\cdot840\\cdot2{,}0=840\\) J.</p></li><li><div class=\"facit-matte\">\\[N=\\dfrac{Q\\lambda}{hc}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\cdot10^{23}\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{840\\cdot4{,}70\\cdot10^{-7}}{hc}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\cdot10^{21}\\)</p></li></ol></div>",
+    "t": "<p>En glasplatta med massan 0,50 kg och specifika värmekapaciteten 840 J/(kg·K) ska värmas 2,0 °C med ljus som absorberas helt.</p><ol type=\"a\"><li>Hur många fotoner krävs med infrarött ljus med våglängden \\(6{,}0\\cdot10^{-5}\\) m?</li><li>Hur många fotoner krävs med blått ljus med våglängden \\(4{,}70\\cdot10^{-7}\\) m?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin som plattan behöver: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=840\\cdot0{,}50\\cdot2{,}0=840\\ \\mathrm{J}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin hos en infraröd foton: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{6{,}0\\cdot10^{-5}}\\approx3{,}311\\cdot10^{-21}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner</p><div class=\"facit-matte\">\\[\\frac{840}{3{,}311\\cdot10^{-21}}\\approx2{,}5\\cdot10^{23}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 2,5·10²³ infraröda fotoner.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin hos en blå foton: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}70\\cdot10^{-7}}\\approx4{,}227\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner</p><div class=\"facit-matte\">\\[\\frac{840}{4{,}227\\cdot10^{-19}}\\approx2{,}0\\cdot10^{21}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 2,0·10²¹ blå fotoner.</p></div></div></div>",
     "id": "4.488",
     "miniräknare": true,
     "geogebra": false,
@@ -57919,8 +57927,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Hur många fotoner krävs med infrarött ljus med våglängden \\(6{,}0\\cdot10^{-5}\\) m?",
         "t": "<p>En glasplatta med massan 0,50 kg och specifika värmekapaciteten 840 J/(kg·K) ska värmas 2,0 °C med ljus som absorberas helt.</p><p>Hur många fotoner krävs med infrarött ljus med våglängden \\(6{,}0\\cdot10^{-5}\\) m?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(Q=0{,}50\\cdot840\\cdot2{,}0=840\\) J.</p></li><li><div class=\"facit-matte\">\\[N=\\dfrac{Q\\lambda}{hc}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\cdot10^{23}\\)</p></div>",
-        "ledtrad": "<p>Bestäm energin som behövs.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin som plattan behöver: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=840\\cdot0{,}50\\cdot2{,}0=840\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Energin hos en infraröd foton: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{6{,}0\\cdot10^{-5}}\\approx3{,}311\\cdot10^{-21}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner</p><div class=\"facit-matte\">\\[\\frac{840}{3{,}311\\cdot10^{-21}}\\approx2{,}5\\cdot10^{23}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 2,5·10²³ infraröda fotoner.</p></div>",
+        "ledtrad": "<p>Hur mycket energi behöver glasplattan? Hur stor energi har en foton?</p>",
         "niva": "C",
         "poang": "(1/1/0)",
         "traningsniva": 3
@@ -57929,14 +57937,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Hur många fotoner krävs med blått ljus med våglängden \\(4{,}70\\cdot10^{-7}\\) m?",
         "t": "<p>En glasplatta med massan 0,50 kg och specifika värmekapaciteten 840 J/(kg·K) ska värmas 2,0 °C med ljus som absorberas helt.</p><p>Det behövs 840 J.</p><p>Hur många fotoner krävs med blått ljus med våglängden \\(4{,}70\\cdot10^{-7}\\) m?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{840\\cdot4{,}70\\cdot10^{-7}}{hc}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\cdot10^{21}\\)</p></div>",
-        "ledtrad": "<p>Samma energi, kortare våglängd.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin som plattan behöver: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E=840\\cdot0{,}50\\cdot2{,}0=840\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Energin hos en blå foton: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}70\\cdot10^{-7}}\\approx4{,}227\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner</p><div class=\"facit-matte\">\\[\\frac{840}{4{,}227\\cdot10^{-19}}\\approx2{,}0\\cdot10^{21}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 2,0·10²¹ blå fotoner.</p></div>",
+        "ledtrad": "<p>Hur mycket energi behöver glasplattan? Hur stor energi har en foton?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(Q=mc\\Delta T\\).</p>",
+    "ledtrad": "<p>Hur mycket energi behöver glasplattan? Hur stor energi har en foton?</p>",
     "traningsniva": 3,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -57947,7 +57955,7 @@ window.BANK2 = [
     "typ": "foton med känd rörelsemängd",
     "poang": "(2/0/0)",
     "t": "<p>En foton har rörelsemängden \\(8{,}24\\cdot10^{-28}\\) kg·m/s.</p><ol type=\"a\"><li>Vilken energi i eV har fotonen?</li><li>Vilken våglängd har fotonen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E=pc=8{,}24\\cdot10^{-28}\\cdot3{,}00\\cdot10^8\\), dividera med \\(1{,}602\\cdot10^{-19}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}54\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac hp\\].</div></li><li><p>Det är infrarött.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}04\\cdot10^{-7}\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}=pc\\)</p><div class=\"facit-matte\">\\[E=8{,}24\\cdot10^{-28}\\cdot2{,}998\\cdot10^8\\approx2{,}470\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{2{,}470\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}54\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,54 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens rörelsemängd: \\(p=\\dfrac{h}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{8{,}24\\cdot10^{-28}}\\approx8{,}04\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 8,04·10⁻⁷ m.</p></div></div></div>",
     "id": "4.489",
     "miniräknare": true,
     "geogebra": false,
@@ -57985,8 +57993,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken energi i eV har fotonen?",
         "t": "<p>En foton har rörelsemängden \\(8{,}24\\cdot10^{-28}\\) kg·m/s.</p><p>Vilken energi i eV har fotonen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(E=pc=8{,}24\\cdot10^{-28}\\cdot3{,}00\\cdot10^8\\), dividera med \\(1{,}602\\cdot10^{-19}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}54\\) eV</p></div>",
-        "ledtrad": "<p>\\(E=pc\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}=pc\\)</p><div class=\"facit-matte\">\\[E=8{,}24\\cdot10^{-28}\\cdot2{,}998\\cdot10^8\\approx2{,}470\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{2{,}470\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}54\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,54 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med rörelsemängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -57995,14 +58003,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken våglängd har fotonen?",
         "t": "<p>En foton har rörelsemängden \\(8{,}24\\cdot10^{-28}\\) kg·m/s.</p><p>Vilken våglängd har fotonen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac hp\\].</div></li><li><p>Det är infrarött.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}04\\cdot10^{-7}\\) m</p></div>",
-        "ledtrad": "<p>\\(\\lambda=\\dfrac hp\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens rörelsemängd: \\(p=\\dfrac{h}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{8{,}24\\cdot10^{-28}}\\approx8{,}04\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 8,04·10⁻⁷ m.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons våglängd ihop med rörelsemängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(p=\\dfrac h\\lambda\\).</p>",
+    "ledtrad": "<p>Hur hör en fotons rörelsemängd ihop med energin och våglängden?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -58089,7 +58097,7 @@ window.BANK2 = [
     "typ": "minsta effekt för solcell",
     "poang": "(0/2/0)",
     "t": "<p>En solcell ger en elektron per foton. En amperemeter kan mäta strömmar ned till 0,42 µA. Ljuset har våglängden 550 nm. Hur stor effekt måste ljuset minst ha för att strömmen ska märkas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elektroner per sekund: \\(\\dfrac{0{,}42\\cdot10^{-6}}{1{,}602\\cdot10^{-19}}\\).</p></li><li><div class=\"facit-berakning\"><p>Lika många fotoner per sekund:</p><div class=\"facit-matte\">\\[P=N\\dfrac{hc}{\\lambda}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}5\\cdot10^{-7}\\) W</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet elektroner per sekund: \\(I=\\dfrac{Q}{t}\\)</p><p>Varje elektron har laddningen \\(1{,}602\\cdot10^{-19}\\) C.</p><div class=\"facit-matte\">\\[\\frac{0{,}42\\cdot10^{-6}}{1{,}602\\cdot10^{-19}}\\approx2{,}622\\cdot10^{12}\\]</div><p>Lika många fotoner behövs varje sekund.</p></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{550\\cdot10^{-9}}\\approx3{,}612\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Ljusets effekt är energin per sekund</p><div class=\"facit-matte\">\\[P=2{,}622\\cdot10^{12}\\cdot3{,}612\\cdot10^{-19}\\approx9{,}5\\cdot10^{-7}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset måste ha effekten 9,5·10⁻⁷ W.</p></div>",
     "id": "4.493",
     "miniräknare": true,
     "geogebra": false,
@@ -58103,7 +58111,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ström är laddning per sekund.</p>",
+    "ledtrad": "<p>Hur många elektroner per sekund är 0,42 µA? Hur stor energi har en foton?</p>",
     "traningsniva": 3,
     "svarEnhet": "W",
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
@@ -58115,7 +58123,7 @@ window.BANK2 = [
     "typ": "eldflugans ljus",
     "poang": "(2/2/0)",
     "t": "<p>En eldfluga sänder ut ljus med våglängden 550 nm.</p><ol type=\"a\"><li>Vilken energi i eV har en foton?</li><li>Varje ATP-reaktion ger 0,30 eV. Hur många reaktioner behövs minst för en foton?</li><li>Bakdelen lyser 100 ms med effekten 1,2 mW. Hur många fotoner sänds ut?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}26\\) eV</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{2{,}25}{0{,}30}=7{,}5\\), alltså minst 8 reaktioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 st</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{1{,}2\\cdot10^{-3}\\cdot0{,}100}{hc/\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}32\\cdot10^{14}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{550\\cdot10^{-9}}\\approx3{,}612\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}612\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}25\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton har energin 2,25 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet reaktioner som ger fotonens energi, 2,25 eV</p><div class=\"facit-matte\">\\[\\frac{2{,}25}{0{,}30}=7{,}5\\]</div><p>Sju reaktioner räcker inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs minst 8 reaktioner.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin som sänds ut: \\(P=\\dfrac{E}{t}\\), lös ut \\(E\\)</p><div class=\"facit-matte\">\\[E=1{,}2\\cdot10^{-3}\\cdot0{,}100=1{,}2\\cdot10^{-4}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{550\\cdot10^{-9}}\\approx3{,}612\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner</p><div class=\"facit-matte\">\\[\\frac{1{,}2\\cdot10^{-4}}{3{,}612\\cdot10^{-19}}\\approx3{,}32\\cdot10^{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eldflugan sänder ut 3,3·10¹⁴ fotoner.</p></div></div></div>",
     "id": "4.494",
     "miniräknare": true,
     "geogebra": false,
@@ -58159,8 +58167,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Vilken energi i eV har en foton?",
         "t": "<p>En eldfluga sänder ut ljus med våglängden 550 nm.</p><p>Vilken energi i eV har en foton?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E=\\dfrac{hc}{\\lambda e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}26\\) eV</p></div>",
-        "ledtrad": "<p>\\(E=\\dfrac{hc}\\lambda\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{550\\cdot10^{-9}}\\approx3{,}612\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}612\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx2{,}25\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton har energin 2,25 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -58169,8 +58177,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Varje ATP-reaktion ger 0,30 eV. Hur många reaktioner behövs minst för en foton?",
         "t": "<p>En eldfluga sänder ut ljus med våglängden 550 nm.</p>En foton har energin 2,25 eV.<p>Varje ATP-reaktion ger 0,30 eV. Hur många reaktioner behövs minst för en foton?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\dfrac{2{,}25}{0{,}30}=7{,}5\\), alltså minst 8 reaktioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 st</p></div>",
-        "ledtrad": "<p>Avrunda uppåt.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet reaktioner som ger fotonens energi, 2,25 eV</p><div class=\"facit-matte\">\\[\\frac{2{,}25}{0{,}30}=7{,}5\\]</div><p>Sju reaktioner räcker inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs minst 8 reaktioner.</p></div>",
+        "ledtrad": "<p>Hur många gånger ryms 0,30 eV i fotonens energi? Räcker det med en del av en reaktion?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
@@ -58179,14 +58187,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bakdelen lyser 100 ms med effekten 1,2 mW. Hur många fotoner sänds ut?",
         "t": "<p>En eldfluga sänder ut ljus med våglängden 550 nm.</p><p>Bakdelen lyser 100 ms med effekten 1,2 mW. Hur många fotoner sänds ut?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[N=\\dfrac{1{,}2\\cdot10^{-3}\\cdot0{,}100}{hc/\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}32\\cdot10^{14}\\)</p></div>",
-        "ledtrad": "<p>Total energi delat med fotonenergin.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin som sänds ut: \\(P=\\dfrac{E}{t}\\), lös ut \\(E\\)</p><div class=\"facit-matte\">\\[E=1{,}2\\cdot10^{-3}\\cdot0{,}100=1{,}2\\cdot10^{-4}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{550\\cdot10^{-9}}\\approx3{,}612\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner</p><div class=\"facit-matte\">\\[\\frac{1{,}2\\cdot10^{-4}}{3{,}612\\cdot10^{-19}}\\approx3{,}32\\cdot10^{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eldflugan sänder ut 3,3·10¹⁴ fotoner.</p></div>",
+        "ledtrad": "<p>Hur mycket energi sänder eldflugan ut på 100 ms? Hur stor energi har en foton?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(E=\\dfrac{hc}\\lambda\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton? Hur mycket energi sänder eldflugan ut?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },

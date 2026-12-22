@@ -72700,7 +72700,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En radiosändare skickar en kort signal som innehåller 240 hela svängningar. Signalens våglängd i luft är 1,25 m. Hur lång tid tar det från det att signalens början når en mottagare tills dess slut når samma mottagare?</p>",
+  "t": "<p>En radiosignal består av 240 hela svängningar med våglängden 1,25 m i luft. Hur lång tid tar det för hela signalen att passera mottagaren?</p>",
   "ledtrad": "<p>Hur lång är hela signalen när den innehåller 240 våglängder? Hur fort rör den sig?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Signalens längd är antalet svängningar gånger våglängden</p><div class=\"facit-matte\">\\[s=240\\cdot1{,}25=300\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Tiden det tar för hela signalen att passera: \\(t=\\dfrac sc\\)</p><div class=\"facit-matte\">\\[t=\\frac{300}{3{,}00\\cdot10^8}=1{,}00\\cdot10^{-6}\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 1,00 μs.</p></div>",
   "svarstyp": "numeriskt",

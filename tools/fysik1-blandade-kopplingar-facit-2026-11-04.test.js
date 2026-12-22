@@ -61,5 +61,5 @@ test('Fristående begreppskort använder inga osynliga data eller kretsnamn',()=
  for(const d of q('8.126').spelDelar.slice(1))assert.doesNotMatch(d.s,/\b(?:A|B)\b/);
  assert.doesNotMatch(q('8.130').spelDelar[3].s,/180|120|i c\)/);
  assert.equal(q('8.153').spel,false);
- assert.match(q('8.153').s,/I\/n/);assert.match(q('8.153').s,/nI/);
+ assert.match(q('8.153').s,/I\/n|\\d?frac\{I\}\{n\}/);assert.match(q('8.153').s,/nI/);
 });

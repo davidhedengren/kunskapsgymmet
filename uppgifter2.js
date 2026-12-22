@@ -23928,7 +23928,7 @@ window.BANK2 = [
     "typ": "ange slutprodukten för en stjärna med solens massa, ur figur, sökt slutprodukt",
     "poang": "(2/0/0)",
     "t": "<p>Vad blir den ungefärliga slutprodukten för en stjärna med ungefär solens massa efter röd-jättefasen?</p><span class=\"fig bred\"><svg viewBox=\"8.545 9.598 263.029 96.524\" width=\"620\" height=\"228\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Utvecklingen för en stjärna med ungefär solens massa.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Utvecklingen för en stjärna med ungefär solens massa.</title><g transform=\"translate(-16.5,-43)\"><circle cx=\"58\" cy=\"92\" r=\"17\" fill=\"#D7B25E\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"58\" y=\"125\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">huvudserie</text><line x1=\"82\" y1=\"92\" x2=\"105.9\" y2=\"92\" stroke=\"#5C575E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"116,92 106.5,96.4 106.5,87.6\" fill=\"#5C575E\"/><circle cx=\"158\" cy=\"92\" r=\"34\" fill=\"#C4736B\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"158\" y=\"142\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">röd jätte</text><line x1=\"198\" y1=\"92\" x2=\"221.9\" y2=\"92\" stroke=\"#5C575E\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"232,92 222.5,96.4 222.5,87.6\" fill=\"#5C575E\"/><circle cx=\"254\" cy=\"92\" r=\"9\" fill=\"#E4E6EA\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"254\" y=\"118\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">?</text><text x=\"254\" y=\"136\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">slutprodukt</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">En stjärna med ungefär solens massa blir inte tillräckligt varm i centrum för att fortsätta fusionen genom alla tyngre ämnen.</p></li><li><p class=\"facit-metod\">Efter röd-jättefasen stöts de yttre lagren bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kvarvarande kärnan blir en vit dvärg. De bortkastade lagren kan under en tid ses som en planetarisk nebulosa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De yttre lagren stöts bort efter tiden som röd jätte</p><p>En stjärna med solens massa blir inte tillräckligt varm i centrum för att fusionera tyngre ämnen än kol och syre. Kvar blir den lilla heta kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutprodukten är en vit dvärg.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "modellering",
@@ -23940,7 +23940,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "stjarnornas_utveckling__stjarnors_livscykel",
-    "ledtrad": "<p>En stjärna med ungefär solens massa blir inte tillräckligt varm i centrum för att fortsätta fusionen genom alla tyngre ämnen. Efter röd-jättefasen stöts de yttre lagren bort.</p>",
+    "ledtrad": "<p>Kan en så lätt stjärna fusionera tunga ämnen? Vad blir kvar när de yttre lagren har stötts bort?</p>",
     "familjTidigare": [
       "Stjärnors utveckling och HR-diagram"
     ],
@@ -23977,7 +23977,7 @@ window.BANK2 = [
     "typ": "beräkna livslängd ur luminositet och massa, ur text, sökt livslängd",
     "poang": "(1/2/0)",
     "t": "<p>En huvudseriestjärna har ungefär 8 gånger solens luminositet men bara 2 gånger solens massa.</p><p>Om den tillgängliga mängden kärnbränsle antas vara proportionell mot massan, hur många gånger solens livslängd på huvudserien får stjärnan?</p><div class=\"fig\"></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Livslängden kan uppskattas som tillgängligt bränsle delat med energiförbrukning.</p></li><li><div class=\"facit-matte\">\\[t\\propto\\frac ML\\Rightarrow \\frac{t_\\star}{t_\\odot}=\\frac{M_\\star/M_\\odot}{L_\\star/L_\\odot}=\\frac28=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans huvudserielivslängd är ungefär en fjärdedel av solens.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Den förenklade livslängdsmodellen jämför bränslemängd med förbrukningstakt: mer massa ger mer bränsle, men hög luminositet förbrukar bränslet snabbare.</p></li><li><p class=\"facit-not\">Därför är det kvoten \\(M/L\\) som styr.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Livslängden är bränslet delat med förbrukningen: \\(t\\propto\\dfrac{M}{L}\\)</p><p>Massan bestämmer mängden bränsle, och luminositeten bestämmer hur snabbt det förbrukas.</p><div class=\"facit-matte\">\\[\\frac{t}{t_\\odot}=\\frac{2}{8}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan får 0,25 gånger solens livslängd.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "modellering",
@@ -23989,7 +23989,7 @@ window.BANK2 = [
     "tolerans": 0.01,
     "självrättning": true,
     "familjNyckelTidigare": "stjarnornas_utveckling__hr_diagram_och_huvudserien",
-    "ledtrad": "<p>Livslängden kan uppskattas som tillgängligt bränsle delat med energiförbrukning.</p>",
+    "ledtrad": "<p>Hur beror livslängden på mängden bränsle och på hur snabbt det förbrukas?</p>",
     "familjTidigare": [
       "Stjärnors utveckling och HR-diagram"
     ],
@@ -24040,7 +24040,7 @@ window.BANK2 = [
     "typ": "tolka rödförskjutning som rörelse bort från oss, ur figur, sökt tolkning",
     "poang": "(2/0/0)",
     "t": "<p>En galax har spektrallinjer som är rödförskjutna. Vad innebär det i den enklaste tolkningen för galaxens rörelse relativt oss?</p><span class=\"fig bred\"><svg viewBox=\"7.982 7.504 304.428 129.996\" width=\"620\" height=\"265\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Rödförskjutna spektrallinjer från en avlägsen galax.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Rödförskjutna spektrallinjer från en avlägsen galax.</title><g transform=\"translate(42.8,-20.37)\"><rect x=\"68\" y=\"66\" width=\"190\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"102.2\" y1=\"68\" x2=\"102.2\" y2=\"90\" stroke=\"#5C575E\" stroke-width=\"2.6\"/><line x1=\"132.6\" y1=\"68\" x2=\"132.6\" y2=\"90\" stroke=\"#5C575E\" stroke-width=\"2.6\"/><line x1=\"178.2\" y1=\"68\" x2=\"178.2\" y2=\"90\" stroke=\"#5C575E\" stroke-width=\"2.6\"/><text x=\"62\" y=\"83\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">referens i labbet</text><rect x=\"68\" y=\"126\" width=\"190\" height=\"26\" rx=\"3\" fill=\"#EDEEF1\" stroke=\"#2B2527\" stroke-width=\"1.6\"/><line x1=\"132.6\" y1=\"128\" x2=\"132.6\" y2=\"150\" stroke=\"#B43123\" stroke-width=\"2.6\"/><line x1=\"163\" y1=\"128\" x2=\"163\" y2=\"150\" stroke=\"#B43123\" stroke-width=\"2.6\"/><line x1=\"208.6\" y1=\"128\" x2=\"208.6\" y2=\"150\" stroke=\"#B43123\" stroke-width=\"2.6\"/><text x=\"62\" y=\"143\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">galaxens spektrum</text><line x1=\"102.2\" y1=\"100\" x2=\"123.91\" y2=\"112.85\" stroke=\"#B43123\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"132.6,118 122.18,116.95 126.67,109.37\" fill=\"#B43123\"/><line x1=\"132.6\" y1=\"100\" x2=\"154.31\" y2=\"112.85\" stroke=\"#B43123\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"163,118 152.58,116.95 157.07,109.37\" fill=\"#B43123\"/><line x1=\"178.2\" y1=\"100\" x2=\"199.91\" y2=\"112.85\" stroke=\"#B43123\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"208.6,118 198.18,116.95 202.67,109.37\" fill=\"#B43123\"/><text x=\"72\" y=\"40\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">kortare λ</text><text x=\"254\" y=\"40\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">längre λ</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Rödförskjutning innebär att spektrallinjernas observerade våglängder är längre än laboratorievärdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I den enklaste tolkningen avlägsnar sig galaxen från oss. För avlägsna galaxer kopplas detta till universums expansion.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rödförskjutning betyder längre våglängd</p><p>Våglängden blir längre när ljuskällan rör sig bort från oss.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss.</p></div>",
     "familj": "Rödförskjutning och universums ålder",
     "formaga": [
       "modellering",
@@ -24051,7 +24051,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Rödförskjutning innebär att spektrallinjernas observerade våglängder är längre än laboratorievärdena.</p>",
+    "ledtrad": "<p>Har våglängderna blivit längre eller kortare? Vad säger det om galaxens rörelse?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -24088,7 +24088,7 @@ window.BANK2 = [
     "typ": "beräkna avstånd med Hubbles lag, ur text, sökt avstånd",
     "poang": "(1/2/0)",
     "t": "<p>Hubblekonstanten är 70 km/(s·Mpc). En galax rör sig bort från oss med farten 8400 km/s.</p><ol type=\"a\"><li>Uppskatta avståndet till galaxen.</li><li>Hur lång tid skulle ljuset ungefär ta att färdas detta avstånd om man bortser från att universum expanderar under tiden?</li></ol><div class=\"fig\"></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lös ut avståndet ur Hubbles lag.</p></li><li><div class=\"facit-matte\">\\[d=\\frac v{H_0}=\\frac{8400}{70}=120\\ \\mathrm{Mpc}\\]</div></li><li><p class=\"facit-metod\">Omvandla megaparsec till ljusår.</p></li><li><p class=\"facit-metod\">Ett avstånd i ljusår ger samma numeriska värde på den enkla ljusgångtiden i år.</p></li><li><div class=\"facit-matte\">\\[d=120\\cdot3{,}26\\cdot10^6=3{,}91\\cdot10^8\\ \\mathrm{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(120\\ \\mathrm{Mpc}\\), eller 391 miljoner ljusår. Den förenklade ljusgångtiden är cirka 391 miljoner år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{8400}{70}=120\\ \\mathrm{Mpc}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 120 Mpc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=120\\cdot10^6\\cdot3{,}26\\approx3{,}91\\cdot10^8~\\text{ljusår}\\]</div><p>Ljuset går ett ljusår på ett år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset skulle behöva cirka 391 miljoner år.</p></div></div></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "modellering",
@@ -24121,22 +24121,22 @@ window.BANK2 = [
       "a",
       "b"
     ],
-    "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Hur långt går ljuset på ett år?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Hubblekonstanten är 70 km/(s·Mpc). En galax rör sig bort från oss med farten 8400 km/s.</p><div class=\"fig\"></div><div class=\"spel-en-del\"><p>Uppskatta avståndet till galaxen.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\frac v{H_0}=\\frac{8400}{70}=120\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(120\\ \\mathrm{Mpc}\\).</p></div></div>",
-        "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{8400}{70}=120\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 120 Mpc.</p></div>",
+        "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>Hubblekonstanten är 70 km/(s·Mpc). En galax rör sig bort från oss med farten 8400 km/s.</p><div class=\"fig\"></div><div class=\"spel-en-del\"><p>Hubbles lag ger galaxens avstånd till cirka \\(120\\ \\mathrm{Mpc}\\). Hur lång tid skulle ljuset ungefär ta att färdas detta avstånd om man bortser från att universum expanderar under tiden?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=120\\cdot3{,}26\\cdot10^6=3{,}91\\cdot10^8\\ \\mathrm{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det motsvarar cirka \\(391\\) miljoner ljusår, så ljusets färdtid blir ungefär 391 miljoner år i den förenklade modellen.</p></div></div>",
-        "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{8400}{70}=120\\ \\mathrm{Mpc}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=120\\cdot10^6\\cdot3{,}26\\approx3{,}91\\cdot10^8~\\text{ljusår}\\]</div><p>Ljuset går ett ljusår på ett år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset skulle behöva cirka 391 miljoner år.</p></div>",
+        "ledtrad": "<p>Hur många ljusår är avståndet? Hur långt går ljuset på ett år?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -24156,7 +24156,7 @@ window.BANK2 = [
     "typ": "uppskatta universums ålder ur Hubblekonstanten, ur text, sökt ålder",
     "poang": "(1/2/0)",
     "t": "<p>Gör ett överslag genom att anta att avståndet mellan två galaxer har ökat linjärt med tiden, med samma relativa fart som i dag. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Uppskatta universums ålder som 1/H₀.</p><div class=\"fig\"></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Skriv först Hubblekonstanten i enheten \\(\\mathrm{s^{-1}}\\).</p></li><li><div class=\"facit-matte\">\\[H_0=\\frac{70}{3{,}086\\cdot10^{19}}=2{,}268\\cdot10^{-18}\\ \\mathrm{s^{-1}}\\]\\[t_H=\\frac1{H_0}=4{,}409\\cdot10^{17}\\ \\mathrm s\\]\\[t_H=\\frac{4{,}409\\cdot10^{17}}{3{,}156\\cdot10^7}=1{,}40\\cdot10^{10}\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-metod\">Beräkningen antar konstant expansionshastighet.</p></li><li><p class=\"facit-metod\">I verkligheten har materia, strålning och mörk energi förändrat expansionstakten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hubbletiden är ungefär 14 miljarder år, men är bara en grov åldersuppskattning i denna modell.</p></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Antagandet innebär konstant ökning av avståndet per tidsenhet, inte konstant Hubbleparameter genom historien.</p></li><li><p>Konstant H skulle i stället ge exponentiell expansion.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden med konstant fart: \\(t=\\dfrac{d}{v}\\)</p><p>Hubbles lag ger \\(v=H_0d\\), så avståndet förkortas bort.</p><div class=\"facit-matte\">\\[t=\\frac{d}{H_0d}=\\frac{1}{H_0}\\]</div></li><li><p class=\"facit-rubrik\">Hubblekonstanten i enheten \\(\\text{s}^{-1}\\): \\(1~\\text{Mpc}=3{,}086\\cdot10^{19}~\\text{km}\\)</p><div class=\"facit-matte\">\\[H_0=\\frac{70}{3{,}086\\cdot10^{19}}\\approx2{,}268\\cdot10^{-18}~\\text{s}^{-1}\\]</div></li><li><p class=\"facit-rubrik\">Universums ålder</p><div class=\"facit-matte\">\\[t=\\frac{1}{2{,}268\\cdot10^{-18}}\\approx4{,}41\\cdot10^{17}\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{4{,}41\\cdot10^{17}}{3{,}156\\cdot10^7}\\approx1{,}4\\cdot10^{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Universum är cirka 14 miljarder år gammalt enligt uppskattningen.</p></div>",
     "familj": "Rödförskjutning och universums ålder",
     "formaga": [
       "modellering",
@@ -24167,7 +24167,7 @@ window.BANK2 = [
     "rättSvar": 13.96846030972556,
     "tolerans": 0.13968460309725558,
     "självrättning": true,
-    "ledtrad": "<p>Tänk bakåt med dagens avstånd och recessionsfart: tiden blir d/v. Sätt sedan in v = H₀d och omvandla H₀ till s⁻¹.</p>",
+    "ledtrad": "<p>Hur lång tid har det tagit för galaxerna att komma så långt bort med dagens fart?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -24186,7 +24186,7 @@ window.BANK2 = [
     "typ": "ange vilken komponent som driver accelerationen, ur figur, sökt komponent",
     "poang": "(2/0/0)",
     "t": "<p>Observationer visar att universums expansion accelererar. Vilken komponent i den moderna kosmologiska modellen används för att beskriva den drivande effekten?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Accelererande expansion\" style=\"max-width:100%;height:auto\"><title>Accelererande expansion</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"55.000\" y1=\"230.000\" x2=\"428.700\" y2=\"230.000\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"435,230 426.0,226.0 426.0,234.0\" fill=\"#7b8797\"/><line x1=\"55.000\" y1=\"230.000\" x2=\"55.000\" y2=\"36.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,30 51.0,39.0 59.0,39.0\" fill=\"#7b8797\"/><polyline points=\"65.000,225.000 68.500,224.462 72.000,223.914 75.500,223.355 79.000,222.784 82.500,222.202 86.000,221.608 89.500,221.002 93.000,220.383 96.500,219.752 100.000,219.109 103.500,218.452 107.000,217.783 110.500,217.099 114.000,216.402 117.500,215.691 121.000,214.965 124.500,214.225 128.000,213.470 131.500,212.700 135.000,211.914 138.500,211.112 142.000,210.294 145.500,209.459 149.000,208.607 152.500,207.739 156.000,206.853 159.500,205.948 163.000,205.026 166.500,204.085 170.000,203.125 173.500,202.146 177.000,201.146 180.500,200.127 184.000,199.087 187.500,198.026 191.000,196.944 194.500,195.839 198.000,194.713 201.500,193.563 205.000,192.391 208.500,191.195 212.000,189.974 215.500,188.729 219.000,187.459 222.500,186.163 226.000,184.841 229.500,183.492 233.000,182.116 236.500,180.712 240.000,179.280 243.500,177.819 247.000,176.328 250.500,174.807 254.000,173.256 257.500,171.673 261.000,170.058 264.500,168.411 268.000,166.730 271.500,165.016 275.000,163.266 278.500,161.482 282.000,159.661 285.500,157.804 289.000,155.909 292.500,153.975 296.000,152.003 299.500,149.991 303.000,147.938 306.500,145.844 310.000,143.707 313.500,141.528 317.000,139.304 320.500,137.035 324.000,134.721 327.500,132.359 331.000,129.950 334.500,127.493 338.000,124.985 341.500,122.427 345.000,119.818 348.500,117.155 352.000,114.439 355.500,111.668 359.000,108.841 362.500,105.957 366.000,103.015 369.500,100.013 373.000,96.951 376.500,93.826 380.000,90.639 383.500,87.387 387.000,84.070 390.500,80.685 394.000,77.232 397.500,73.710 401.000,70.116 404.500,66.450 408.000,62.709 411.500,58.893 415.000,55.000\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"3\"/><text x=\"300.00\" y=\"80.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#2867a8\" text-anchor=\"middle\">Accelererande modell</text><text x=\"65.00\" y=\"25.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">a(t)</text><text x=\"435.00\" y=\"252.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">tid</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Observationerna kan beskrivas genom en komponent med negativt tryck som gör att expansionen accelererar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Komponenten kallas mörk energi och modelleras ofta som en kosmologisk konstant.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Materia bromsar expansionen</p><p>Både vanlig och mörk materia drar ihop universum genom gravitation. Det som ökar expansionstakten måste vara något annat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Effekten beskrivs med mörk energi.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "modellering",
@@ -24197,7 +24197,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Observationerna kan beskrivas genom en komponent med negativt tryck som gör att expansionen accelererar.</p>",
+    "ledtrad": "<p>Gravitationen från all materia bromsar expansionen. Vad kallas det som verkar åt andra hållet?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -24237,7 +24237,7 @@ window.BANK2 = [
     "typ": "jämföra två framtidsscenarier för expansionen, ur figur, sökt jämförelse",
     "poang": "(1/2/0)",
     "t": "<p>Två möjliga framtidsscenarier diskuteras: fortsatt accelererande expansion och en framtida kontraktion.</p><p>Vilket påstående beskriver bäst vad som avgör vilket scenario som blir verklighet?</p><span class=\"fig smal\"><svg viewBox=\"9.295 7.668 253.354 156.230\" width=\"380\" height=\"234\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Två möjliga framtidsscenarier för universums expansion.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Två möjliga framtidsscenarier för universums expansion.</title><g transform=\"translate(-15,-13)\"><line x1=\"62\" y1=\"152\" x2=\"259.4\" y2=\"152\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"268,152 260,155.6 260,148.4\" fill=\"#2B2527\"/><line x1=\"62\" y1=\"152\" x2=\"62\" y2=\"36.6\" stroke=\"#2B2527\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polygon points=\"62,28 65.6,36 58.4,36\" fill=\"#2B2527\"/><text x=\"266\" y=\"170\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">tid</text><g transform=\"rotate(-90 38 99)\"><text x=\"38\" y=\"99\" text-anchor=\"middle\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">skalfaktor a</text></g><path d=\"M 62 143.52 L 63.9 143.51 L 65.8 143.48 L 67.7 143.43 L 69.6 143.37 L 71.5 143.28 L 73.4 143.18 L 75.3 143.05 L 77.2 142.91 L 79.1 142.75 L 81 142.57 L 82.9 142.37 L 84.8 142.15 L 86.7 141.91 L 88.6 141.65 L 90.5 141.37 L 92.4 141.08 L 94.3 140.76 L 96.2 140.43 L 98.1 140.08 L 100 139.7 L 101.9 139.31 L 103.8 138.9 L 105.7 138.47 L 107.6 138.02 L 109.5 137.56 L 111.4 137.07 L 113.3 136.57 L 115.2 136.04 L 117.1 135.5 L 119 134.93 L 120.9 134.35 L 122.8 133.75 L 124.7 133.13 L 126.6 132.49 L 128.5 131.83 L 130.4 131.16 L 132.3 130.46 L 134.2 129.74 L 136.1 129.01 L 138 128.26 L 139.9 127.48 L 141.8 126.69 L 143.7 125.88 L 145.6 125.05 L 147.5 124.2 L 149.4 123.33 L 151.3 122.45 L 153.2 121.54 L 155.1 120.61 L 157 119.67 L 158.9 118.71 L 160.8 117.72 L 162.7 116.72 L 164.6 115.7 L 166.5 114.66 L 168.4 113.6 L 170.3 112.52 L 172.2 111.43 L 174.1 110.31 L 176 109.18 L 177.9 108.02 L 179.8 106.85 L 181.7 105.66 L 183.6 104.44 L 185.5 103.21 L 187.4 101.96 L 189.3 100.69 L 191.2 99.41 L 193.1 98.1 L 195 96.77 L 196.9 95.43 L 198.8 94.06 L 200.7 92.68 L 202.6 91.28 L 204.5 89.86 L 206.4 88.42 L 208.3 86.96 L 210.2 85.48 L 212.1 83.98 L 214 82.46 L 215.9 80.93 L 217.8 79.37 L 219.7 77.8 L 221.6 76.21 L 223.5 74.59 L 225.4 72.96 L 227.3 71.31 L 229.2 69.64 L 231.1 67.95 L 233 66.25 L 234.9 64.52 L 236.8 62.77 L 238.7 61.01 L 240.6 59.22 L 242.5 57.42 L 244.4 55.6 L 246.3 53.76 L 248.2 51.9 L 250.1 50.02 L 252 48.12\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"157\" y=\"67.2\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">fortsatt acceleration</text><path d=\"M 62 143.52 L 63.9 141.99 L 65.8 140.49 L 67.7 139.02 L 69.6 137.56 L 71.5 136.13 L 73.4 134.73 L 75.3 133.35 L 77.2 131.99 L 79.1 130.66 L 81 129.35 L 82.9 128.06 L 84.8 126.8 L 86.7 125.57 L 88.6 124.35 L 90.5 123.16 L 92.4 122 L 94.3 120.86 L 96.2 119.74 L 98.1 118.64 L 100 117.58 L 101.9 116.53 L 103.8 115.51 L 105.7 114.51 L 107.6 113.54 L 109.5 112.59 L 111.4 111.66 L 113.3 110.76 L 115.2 109.88 L 117.1 109.03 L 119 108.2 L 120.9 107.39 L 122.8 106.61 L 124.7 105.85 L 126.6 105.12 L 128.5 104.41 L 130.4 103.73 L 132.3 103.06 L 134.2 102.43 L 136.1 101.81 L 138 101.22 L 139.9 100.66 L 141.8 100.11 L 143.7 99.6 L 145.6 99.1 L 147.5 98.63 L 149.4 98.19 L 151.3 97.76 L 153.2 97.37 L 155.1 96.99 L 157 96.64 L 158.9 96.32 L 160.8 96.01 L 162.7 95.73 L 164.6 95.48 L 166.5 95.25 L 168.4 95.04 L 170.3 94.86 L 172.2 94.7 L 174.1 94.57 L 176 94.46 L 177.9 94.37 L 179.8 94.31 L 181.7 94.27 L 183.6 94.26 L 185.5 94.27 L 187.4 94.3 L 189.3 94.36 L 191.2 94.44 L 193.1 94.54 L 195 94.67 L 196.9 94.83 L 198.8 95 L 200.7 95.21 L 202.6 95.43 L 204.5 95.68 L 206.4 95.95 L 208.3 96.25 L 210.2 96.57 L 212.1 96.92 L 214 97.29 L 215.9 97.68 L 217.8 98.1 L 219.7 98.54 L 221.6 99 L 223.5 99.49 L 225.4 100.01 L 227.3 100.54 L 229.2 101.1 L 231.1 101.69 L 233 102.3 L 234.9 102.93 L 236.8 103.59 L 238.7 104.27 L 240.6 104.97 L 242.5 105.7 L 244.4 106.45 L 246.3 107.23 L 248.2 108.03 L 250.1 108.86 L 252 109.71\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"157\" y=\"105.36\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"600\" fill=\"#2A5D9E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">framtida kontraktion</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Universums framtida dynamik bestäms av hela energiinnehållet och hur varje komponents täthet och tryck utvecklas när skalfaktorn växer.</p></li><li><p class=\"facit-metod\">Om mörk energi förblir ungefär konstant fortsätter den att dominera och expansionen accelererar.</p></li><li><p class=\"facit-metod\">En framtida kontraktion kräver att denna drivande effekt avtar eller ändrar karaktär så att den samlade gravitationella dynamiken kan vända expansionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fortsatt acceleration är det naturliga utfallet för en kosmologisk konstant. Kontraktion kräver andra egenskaper hos mörk energi och en total dynamik som kan stoppa och vända expansionen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mörk energi driver på expansionen, gravitationen bromsar den</p><p>Om den mörka energin är ungefär konstant fortsätter expansionen att gå allt snabbare. För att expansionen ska vända måste gravitationen ta över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med ungefär konstant mörk energi fortsätter accelerationen. En kontraktion kräver att dess effekt avtar.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "modellering",
@@ -24248,7 +24248,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Universums framtida dynamik bestäms av hela energiinnehållet och hur varje komponents täthet och tryck utvecklas när skalfaktorn växer.</p>",
+    "ledtrad": "<p>Vad driver på expansionen, och vad bromsar den? Vad krävs för att den ska vända?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -24288,7 +24288,7 @@ window.BANK2 = [
     "typ": "beräkna tid för fördubbling vid exponentiell expansion, ur text, sökt tid",
     "poang": "(0/2/2)",
     "t": "<p>Antag att en avlägsen galax följer med i expansionen utan egen rörelse medan universums skalfaktor växer exponentiellt, a(t)=e<sup>Ht</sup>, med H=\\(2{,}3\\cdot10^{-18}\\) s⁻¹.</p><p>Hur lång tid tar det innan avståndet till galaxen har fördubblats?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Det fysiska avståndet är proportionellt mot skalfaktorn.</p></li><li><div class=\"facit-berakning\"><p>En fördubbling kräver därför</p><div class=\"facit-matte\">\\[a(t)=2\\].</div></div></li><li><div class=\"facit-matte\">\\[e^{Ht}=2\\Rightarrow t=\\frac{\\ln2}{H}=\\frac{0{,}693}{2{,}3\\cdot10^{-18}}=3{,}01\\cdot10^{17}\\ \\mathrm s\\]\\[t=9{,}55\\cdot10^9\\ \\mathrm{år}\\]</div></li><li><p class=\"facit-metod\">Hubbletiden är</p></li><li><div class=\"facit-matte\">\\[t_H=\\frac1H=4{,}35\\cdot10^{17}\\ \\mathrm s=13{,}8\\ \\text{miljarder år}\\]\\[t_{2}=\\ln2\\,t_H\\approx0{,}693t_H\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fördubblingstiden är cirka \\(9{,}6\\) miljarder år, eller \\(0{,}693\\) Hubbletider. Att expansionen är exponentiell betyder att universum växer med lika många procent under lika långa tider.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Resultatet bygger på den uttryckligen förenklade modellen med konstant \\(H\\).</p></li><li><p class=\"facit-not\">Då växer avståndet exponentiellt och en fördubbling tar \\(\\ln2/H\\), inte en hel Hubbletid.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet har fördubblats när skalfaktorn är 2</p><div class=\"facit-matte\">\\[e^{Ht}=2\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera och lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{\\ln2}{H}=\\frac{\\ln2}{2{,}3\\cdot10^{-18}}\\approx3{,}01\\cdot10^{17}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till år</p><div class=\"facit-matte\">\\[\\frac{3{,}01\\cdot10^{17}}{3{,}156\\cdot10^7}\\approx9{,}5\\cdot10^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 9,5 miljarder år.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "modellering",
@@ -24300,7 +24300,7 @@ window.BANK2 = [
     "tolerans": 0.09549786402447881,
     "självrättning": true,
     "familjNyckelTidigare": "framtiden__kosmologiska_scenarier",
-    "ledtrad": "<p>Det fysiska avståndet är proportionellt mot skalfaktorn. En fördubbling kräver därför \\(a(t)=2\\).</p>",
+    "ledtrad": "<p>Vilket värde har skalfaktorn när avståndet har fördubblats?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -29200,7 +29200,7 @@ window.BANK2 = [
     "typ": "beräkna en galax flykthastighet med Hubbles lag, ur text, sökt flykthastighet",
     "poang": "(2/0/0)",
     "t": "<p>En galax befinner sig 340 Mpc från jorden. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Beräkna med vilken fart galaxen rör sig bort från oss.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt in avståndet direkt i Hubbles lag.</p></li><li><p class=\"facit-metod\">Enheterna är valda så att avståndet ska anges i megaparsec.</p></li><li><div class=\"facit-matte\">\\[v=H_0d=70\\cdot340=2{,}4\\cdot10^4\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Recessionsfarten är \\(2{,}4\\cdot10^4\\ \\mathrm{km/s}\\), alltså cirka \\(8\\ \\%\\) av ljushastigheten.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Galaxen rör sig inte genom rymden med den farten.</p></li><li><p class=\"facit-not\">Det är rymden mellan oss och galaxen som expanderar, och ju längre bort galaxen är desto mer rymd finns det som kan växa.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot340=23800\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 23 800 km/s.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -29210,7 +29210,7 @@ window.BANK2 = [
     "rättSvar": 23800,
     "tolerans": 238.0,
     "självrättning": true,
-    "ledtrad": "<p>Sätt in avståndet direkt i Hubbles lag. Enheterna är valda så att avståndet ska anges i megaparsec.</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -34271,7 +34271,7 @@ window.BANK2 = [
     "typ": "uppskatta en massiv stjärnas livstid på huvudserien och koppla den till slutprodukten, ur text, sökt livstid",
     "poang": "(1/2/0)",
     "t": "<p>Livstiden på huvudserien kan uppskattas som <em>t</em> ∝ <em>M</em>/<em>L</em>, eftersom bränslemängden är proportionell mot massan och förbrukningstakten mot luminositeten. För huvudseriestjärnor gäller ungefär <em>L</em> ∝ <em>M</em><sup>3,5</sup>. Solen ligger på huvudserien i cirka 10 miljarder år.</p><ol type=\"a\"><li>Uppskatta hur länge en stjärna med 15 solmassor ligger på huvudserien.</li><li>Vad innebär resultatet för vilken slutprodukt stjärnan får?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt in luminositetssambandet i uttrycket för livstiden.</p></li><li><p class=\"facit-metod\">Räkna i solenheter.</p></li><li><div class=\"facit-matte\">\\[t\\propto\\frac{M}{L}\\propto\\frac{M}{M^{3{,}5}}=M^{-2{,}5}\\]\\[\\frac{t}{t_{\\odot}}=15^{-2{,}5}=\\frac1{871}\\]\\[t=\\frac{10\\cdot10^9}{871}=1{,}1\\cdot10^{7}\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger på huvudserien i bara cirka \\(11\\) miljoner år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En stjärna på 15 solmassor förbrukar sitt bränsle nästan tusen gånger snabbare än solen trots att den har femton gånger mer av det.</p></li><li><p>Den hinner därför utveckla tyngre grundämnen ända fram till järn i sin kärna, och avslutar sitt liv som supernova.</p></li><li><p>Kvar blir en neutronstjärna eller ett svart hål, inte en vit dvärg som för solen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan lever mycket kort och slutar som supernova, med en neutronstjärna eller ett svart hål som rest.</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Ju massivare en stjärna är, desto kortare lever den.</p></li><li><p class=\"facit-not\">Det verkar bakvänt, men det höga trycket i en massiv kärna driver fusionen så mycket snabbare att det extra bränslet inte räcker långt.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Livslängden uttryckt i massan: \\(t\\propto\\dfrac{M}{L}\\propto\\dfrac{M}{M^{3{,}5}}=M^{-2{,}5}\\)</p><div class=\"facit-matte\">\\[t=10\\cdot10^9\\cdot15^{-2{,}5}\\approx1{,}15\\cdot10^7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger på huvudserien i cirka 11 miljoner år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tunga stjärnor fusionerar ända fram till järn</p><p>Fusion av järn ger ingen energi. Därför kollapsar kärnan, och stjärnan exploderar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den slutar som supernova och lämnar en neutronstjärna eller ett svart hål.</p></div></div></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "modellering",
@@ -34292,22 +34292,22 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "stjarnornas_utveckling__stjarnors_livscykel",
-    "ledtrad": "<p>Sätt in luminositetssambandet i uttrycket för livstiden. Räkna i solenheter.</p>",
+    "ledtrad": "<p>Hur beror livstiden bara på massan? Vad händer med en stjärna som har så stor massa?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Livstiden på huvudserien kan uppskattas som <em>t</em> ∝ <em>M</em>/<em>L</em>, eftersom bränslemängden är proportionell mot massan och förbrukningstakten mot luminositeten. För huvudseriestjärnor gäller ungefär <em>L</em> ∝ <em>M</em><sup>3,5</sup>. Solen ligger på huvudserien i cirka 10 miljarder år.</p><div class=\"spel-en-del\"><p>Uppskatta hur länge en stjärna med 15 solmassor ligger på huvudserien.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt in luminositetssambandet i uttrycket för livstiden.</p></li><li><p class=\"facit-metod\">Räkna i solenheter.</p></li><li><div class=\"facit-matte\">\\[t\\propto\\frac{M}{L}\\propto\\frac{M}{M^{3{,}5}}=M^{-2{,}5}\\]\\[\\frac{t}{t_{\\odot}}=15^{-2{,}5}=\\frac1{871}\\]\\[t=\\frac{10\\cdot10^9}{871}=1{,}1\\cdot10^{7}\\ \\mathrm{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger på huvudserien i bara cirka \\(11\\) miljoner år.</p></div></div>",
-        "ledtrad": "<p>Sätt in luminositetssambandet i uttrycket för livstiden. Räkna i solenheter.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Livslängden uttryckt i massan: \\(t\\propto\\dfrac{M}{L}\\propto\\dfrac{M}{M^{3{,}5}}=M^{-2{,}5}\\)</p><div class=\"facit-matte\">\\[t=10\\cdot10^9\\cdot15^{-2{,}5}\\approx1{,}15\\cdot10^7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger på huvudserien i cirka 11 miljoner år.</p></div>",
+        "ledtrad": "<p>Hur beror livstiden bara på massan?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>Livstiden på huvudserien kan uppskattas som <em>t</em> ∝ <em>M</em>/<em>L</em>, eftersom bränslemängden är proportionell mot massan och förbrukningstakten mot luminositeten. För huvudseriestjärnor gäller ungefär <em>L</em> ∝ <em>M</em><sup>3,5</sup>. Solen ligger på huvudserien i cirka 10 miljarder år.</p><div class=\"spel-en-del\"><p>En stjärna med massan \\(15M_\\odot\\) har en uppskattad huvudserielivstid på cirka 11 miljoner år. Vad innebär den stora massan och den korta livstiden för stjärnans slutliga utveckling och slutprodukt?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En stjärna på 15 solmassor förbrukar sitt bränsle nästan tusen gånger snabbare än solen trots att den har femton gånger mer av det.</p></li><li><p>Den hinner därför utveckla tyngre grundämnen ända fram till järn i sin kärna, och avslutar sitt liv som supernova.</p></li><li><p>Kvar blir en neutronstjärna eller ett svart hål, inte en vit dvärg som för solen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan lever mycket kort och slutar som supernova, med en neutronstjärna eller ett svart hål som rest.</p></div></div>",
-        "ledtrad": "<p>Sätt in luminositetssambandet i uttrycket för livstiden. Räkna i solenheter.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tunga stjärnor fusionerar ända fram till järn</p><p>Fusion av järn ger ingen energi. Därför kollapsar kärnan, och stjärnan exploderar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan lever mycket kort och slutar som supernova, med en neutronstjärna eller ett svart hål som rest.</p></div>",
+        "ledtrad": "<p>Vilka grundämnen hinner bildas i kärnan hos en så tung stjärna?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "svarstyp": "alternativ",
@@ -37146,7 +37146,7 @@ window.BANK2 = [
     "typ": "beskriva de tänkbara scenarierna för universums framtid, ur text, sökt förklaring",
     "poang": "(2/0/0)",
     "t": "<p>Universums framtid brukar beskrivas med några olika scenarier beroende på hur expansionen utvecklas.</p><p>Vilket påstående om Big Crunch och Big Freeze är rätt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Big Crunch:</strong> gravitationen bromsar expansionen så mycket att den till slut vänder.</p></li><li><p>Universum börjar dra ihop sig och slutar i ett tillstånd med extremt hög täthet och temperatur, ungefär som en omvänd Big Bang.</p></li><li><p><strong>Big Freeze:</strong> expansionen fortsätter för alltid.</p></li><li><p>Galaxerna glider allt längre ifrån varandra, stjärnorna förbrukar sitt bränsle och inga nya bildas.</p></li><li><p>Universum blir till slut mörkt och närmar sig absoluta nollpunkten.</p></li><li><p>Vilket som inträffar avgörs av universums medeltäthet i förhållande till den kritiska tätheten, tillsammans med hur den mörka energin beter sig.</p></li><li><p>Nuvarande observationer, som visar att expansionen accelererar, pekar mot Big Freeze.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Big Crunch är en framtida kollaps, Big Freeze en evig utspädning. Det är universums täthet i förhållande till den kritiska tätheten, tillsammans med den mörka energin, som avgör.</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Innan den mörka energin upptäcktes 1998 trodde man att enbart tätheten avgjorde saken.</p></li><li><p class=\"facit-not\">Att expansionen accelererar var en fullständig överraskning och gjorde Big Freeze till det mest sannolika scenariot.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Big Crunch: expansionen vänder</p><p>Gravitationen bromsar expansionen helt, och universum faller ihop.</p></li><li><p class=\"facit-rubrik\">Big Freeze: expansionen fortsätter för alltid</p><p>Avstånden ökar, stjärnorna slocknar och universum blir allt kallare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Big Crunch är en framtida kollaps och Big Freeze en evig expansion. Tätheten och den mörka energin avgör.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -37157,7 +37157,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "framtiden__kosmologiska_scenarier",
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>Vad betyder crunch, och vad betyder freeze? Vad händer med avstånden i de två scenarierna?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -37737,7 +37737,7 @@ window.BANK2 = [
     "typ": "bestäm galaxavstånd med Hubbles lag",
     "poang": "(2/0/0)",
     "t": "<p>En galax rör sig bort från oss med farten 3500 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet till galaxen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Hubbles lag \\(v=H_0d\\) säger att recessionsfarten är proportionell mot avståndet.</p></li><li><div class=\"facit-berakning\"><p>När farten är given löses därför</p><div class=\"facit-matte\">\\[d=v/H_0\\].</div></div></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Hubbles lag är</p><div class=\"facit-matte\">\\[v=H_0d\\].</div></div></li><li><p class=\"facit-metod\">Lös ut d.</p></li><li><div class=\"facit-matte\">\\[d=\\frac{v}{H_0}=\\frac{3500}{70}=50{,}0\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(50\\ \\mathrm{Mpc}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{3500}{70}=50\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 50 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
     "formaga": [
@@ -37750,7 +37750,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
-    "ledtrad": "<p>Hubbles lag är \\(v=H_0d\\). Lös ut d. Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given.</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -37766,7 +37766,7 @@ window.BANK2 = [
     "typ": "bestäm galaxavstånd med Hubbles lag",
     "poang": "(2/0/0)",
     "t": "<p>En galax rör sig bort från oss med farten 14000 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet till galaxen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Hubbles lag \\(v=H_0d\\) säger att recessionsfarten är proportionell mot avståndet.</p></li><li><div class=\"facit-berakning\"><p>När farten är given löses därför</p><div class=\"facit-matte\">\\[d=v/H_0\\].</div></div></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Hubbles lag är</p><div class=\"facit-matte\">\\[v=H_0d\\].</div></div></li><li><p class=\"facit-metod\">Lös ut d.</p></li><li><div class=\"facit-matte\">\\[d=\\frac{v}{H_0}=\\frac{14000}{70}=200{,}0\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(200\\ \\mathrm{Mpc}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{14000}{70}=200\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 200 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
     "formaga": [
@@ -37779,7 +37779,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
-    "ledtrad": "<p>Hubbles lag är \\(v=H_0d\\). Lös ut d. Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given.</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -37795,7 +37795,7 @@ window.BANK2 = [
     "typ": "bestäm recessionsfart med Hubbles lag",
     "poang": "(1/2/0)",
     "t": "<p>En galax uppskattas ligga 180 Mpc bort. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Med vilken fart rör sig galaxen bort från oss enligt Hubbles lag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Hubbles lag \\(v=H_0d\\) ger recessionsfarten direkt när avståndet är känt.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[v=H_0d\\].</div></div></li><li><div class=\"facit-matte\">\\[v=70\\cdot180=12600\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är cirka \\(12600\\ \\mathrm{km/s}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot180=12600\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 12 600 km/s.</p></div>",
     "familj": "Hubbles lag",
     "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
     "formaga": [
@@ -37808,7 +37808,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "km/s",
-    "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -45911,7 +45911,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vilket scenario stämmer bäst med observationen att universums expansion accelererar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Accelererande expansion innebär i den enklaste moderna modellen att avlägsna galaxer med tiden blir allt mer separerade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Expansionen fortsätter och avlägsna galaxer blir allt mer isolerade.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelererande expansion ökar avstånden allt snabbare</p><p>Till slut är andra galaxgrupper så långt borta att vi inte kan se dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Expansionen fortsätter och avlägsna galaxer blir allt mer isolerade.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -45921,7 +45921,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>Vad händer med avståndet till avlägsna galaxer om expansionen går allt snabbare?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -45940,7 +45940,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vad händer med den genomsnittliga materietätheten när universum expanderar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Samma mängd materia fördelas över en större volym, så den genomsnittliga materietätheten minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den minskar.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><p>Massan är densamma, men volymen ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Materietätheten minskar.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -45950,7 +45950,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>Ändras mängden materia? Vad händer med volymen?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -45969,7 +45969,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vilken term används ofta för ett framtidsscenario där universum fortsätter expandera och blir kallare och glesare?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett fortsatt expanderande, kallare och glesare universum brukar kallas Big Freeze.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Big Freeze.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett universum som blir kallare och glesare</p><p>Stjärnorna slocknar och temperaturen närmar sig absoluta nollpunkten. Det engelska ordet freeze betyder frysa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Scenariot kallas Big Freeze.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -45979,7 +45979,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>Vad betyder de engelska namnen? Vilket av dem passar på ett kallt universum?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -45998,7 +45998,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vad krävs för ett Big Crunch-scenario?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Big Crunch innebär att expansionen upphör och ersätts av en kontraktion.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att expansionen någon gång vänder till kontraktion.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Big Crunch är en kollaps</p><p>Avstånden mellan galaxerna måste börja minska i stället för att öka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Expansionen måste någon gång vända till kontraktion.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -46008,7 +46008,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>Vad betyder crunch? Vad måste hända med avstånden mellan galaxerna?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -46027,7 +46027,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vilket påstående om mörk energi är mest relevant för universums framtida utveckling?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mörk energis egenskaper är centrala för hur den kosmiska expansionen utvecklas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dess egenskaper påverkar hur expansionen förändras med tiden.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mörk energi driver på expansionen</p><p>Universums framtid beror på om den mörka energin är konstant, ökar eller minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dess egenskaper påverkar hur expansionen förändras med tiden.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -46037,7 +46037,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>Vilken roll har mörk energi i universums expansion i dag?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -46056,7 +46056,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>I ett universum som fortsätter expandera mycket länge, vad händer i grova drag med avståndet mellan gravitationellt obundna galaxgrupper?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kosmisk expansion ökar avståndet mellan system som inte är gravitationellt bundna till varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ökar.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara gravitationellt bundna system behåller sin storlek</p><p>Obundna galaxgrupper följer med i expansionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet mellan dem ökar.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -46066,7 +46066,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>Vad kan hålla ihop två galaxgrupper? Gäller det här?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -46085,7 +46085,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vad betyder ”värmedöd” i kosmologiska framtidsscenarier närmast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Värmedöd syftar på att systemen närmar sig termodynamisk jämvikt och att användbara energiskillnader blir allt mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att användbara energiskillnader gradvis försvinner.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi kan bara utnyttjas när det finns skillnader</p><p>Värme går från varmt till kallt. När allt har samma temperatur kan inget arbete längre uträttas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Användbara energiskillnader försvinner gradvis.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -46095,7 +46095,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>När kan energi omvandlas till arbete? Vad händer när allt har samma temperatur?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -46114,7 +46114,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vilket påstående är mest korrekt i modern kosmologi?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med mörk energi i modellen räcker det inte att bara känna till geometrisk krökning; energiinnehållets egenskaper spelar också roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Både materieinnehåll och mörk energis egenskaper spelar roll.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Materia bromsar expansionen, mörk energi driver på den</p><p>Utvecklingen beror på hur stora de två effekterna är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Både materieinnehållet och den mörka energins egenskaper spelar roll.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp"
@@ -46124,7 +46124,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Koppla frågan till hur materie-/energitäthet och expansion påverkar varandra. Var noga med att skilja observationer om dagens acceleration från modeller för universums långsiktiga utveckling.</p>",
+    "ledtrad": "<p>Vad bromsar expansionen, och vad driver på den?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -46143,7 +46143,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vilken slutprodukt får en stjärna med ungefär solens massa efter röd-jättefasen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En solmassestjärna lämnar en vit dvärg efter att de yttre lagren stötts bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vit dvärg.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stjärnor med solens massa stöter bort sina yttre lager</p><p>Massan är för liten för en supernova. Kvar blir den lilla heta kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutprodukten är en vit dvärg.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "begrepp"
@@ -46153,7 +46153,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Läs HR-diagrammet med temperatur åt vänster–höger och luminositet uppåt. Placeringen visar om stjärnan ligger på huvudserien, är jätte eller vit dvärg och ger ledtråd om utvecklingsstadiet.</p>",
+    "ledtrad": "<p>Är stjärnan tillräckligt tung för att explodera som supernova?</p>",
     "familjTidigare": [
       "Stjärnors utveckling och HR-diagram"
     ],
@@ -46311,7 +46311,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Varför har mycket massiva huvudseriestjärnor kortare livslängd än solen trots att de har mer bränsle?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Massiva stjärnor har mycket hög energiproduktion och förbrukar därför sitt bränsle snabbare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De förbrukar bränslet mycket snabbare eftersom luminositeten är mycket större.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Livslängden är bränslet delat med förbrukningen: \\(t\\propto\\dfrac{M}{L}\\)</p><p>Luminositeten ökar mycket mer än massan. En stjärna med dubbla massan förbrukar bränslet ungefär elva gånger snabbare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De förbrukar bränslet mycket snabbare, eftersom luminositeten är mycket större.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "begrepp"
@@ -46321,7 +46321,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Läs HR-diagrammet med temperatur åt vänster–höger och luminositet uppåt. Placeringen visar om stjärnan ligger på huvudserien, är jätte eller vit dvärg och ger ledtråd om utvecklingsstadiet.</p>",
+    "ledtrad": "<p>Vad händer med luminositeten när massan ökar? Vad betyder det för bränslet?</p>",
     "familjTidigare": [
       "Stjärnors utveckling och HR-diagram"
     ],
@@ -46335,7 +46335,7 @@ window.BANK2 = [
     "niva": "A",
     "poang": "(0/1/2)",
     "t": "<p>En stjärnas livslängd på huvudserien är ungefär proportionell mot \\(\\frac{M}{L}\\), alltså tillgängligt bränsle delat med förbrukningstakt. För huvudseriestjärnor gäller ungefär \\(L\\propto M^{3{,}5}\\).</p><p>Solen lever ungefär 10 miljarder år på huvudserien. Hur många miljoner år lever en stjärna med 8 solmassor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t\\propto\\frac{M}{M^{3{,}5}}=M^{-2{,}5}\\].</div></li><li><p>Då är</p></li><li><p>\\[t=10^{10}\\cdot8^{-2{,}5}=\\frac{10^{10}}{181}\\approx5{,}5\\cdot10^7\\text{ år}.\\]</p></li><li><p>Det är ungefär 55 miljoner år.</p></li><li><p>Stjärnan har 8 gånger mer bränsle men lyser cirka 1 450 gånger starkare.</p></li><li><p>En så tung stjärna slutar som en supernova och lämnar efter sig en neutronstjärna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 55 miljoner år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Livslängden uttryckt i massan: \\(t\\propto\\dfrac{M}{L}\\propto\\dfrac{M}{M^{3{,}5}}=M^{-2{,}5}\\)</p><div class=\"facit-matte\">\\[t=10\\cdot10^9\\cdot8^{-2{,}5}\\approx5{,}5\\cdot10^7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan lever i cirka 55 miljoner år.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "modellering",
@@ -46344,7 +46344,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Kombinera de två proportionaliteterna till ett samband mellan livslängd och massa.</p>",
+    "ledtrad": "<p>Hur beror livslängden bara på massan?</p>",
     "spel": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
@@ -46360,21 +46360,21 @@ window.BANK2 = [
     "omr": "kosmologi",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>Hubblekonstanten är \\(70\\) km/(s·Mpc). En galax ligger 50 Mpc bort.</p><p>Med vilken fart rör sig galaxen bort från oss enligt Hubbles lag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Hubbles lag \\(v=H_0d\\) ger recessionsfarten direkt när avståndet är känt.</p></li><li><p>\\[v=H_0d=70\\cdot50=3500\\ \\mathrm{km/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3500 km/s.</p></div></div>",
+    "t": "<p>Hubblekonstanten är \\(70\\) km/(s·Mpc). En galax ligger 90 Mpc bort.</p><p>Med vilken fart rör sig galaxen bort från oss enligt Hubbles lag?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot90=6300\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 6 300 km/s.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
     "svarstyp": "numeriskt",
-    "rättSvar": 3500,
-    "tolerans": 70,
+    "rättSvar": 6300.0,
+    "tolerans": 94.5,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "km/s",
     "miniräknare": true,
-    "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -46388,7 +46388,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>En galax rör sig bort från oss med farten 7000 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Hubbles lag \\(v=H_0d\\) säger att recessionsfarten är proportionell mot avståndet.</p></li><li><div class=\"facit-berakning\"><p>När farten är given löses därför</p><div class=\"facit-matte\">\\[d=v/H_0\\].</div></div></li><li><p>\\[d=\\frac v{H_0}=\\frac{7000}{70}=100\\ \\mathrm{Mpc}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 Mpc.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{7000}{70}=100\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 100 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -46401,7 +46401,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
     "miniräknare": true,
-    "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -46415,7 +46415,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>För små rödförskjutningar kan \\(z\\approx v/c\\). En galax har \\(z=0{,}020\\).</p><p>Uppskatta med vilken fart galaxen rör sig bort från oss.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> För små rödförskjutningar gäller approximationen \\(v\\approx zc\\).</p></li><li><p>Den omvandlar den dimensionslösa rödförskjutningen till recessionsfart.</p></li><li><p>\\[v\\approx zc=0{,}020\\cdot3{,}00\\cdot10^5=6000\\ \\mathrm{km/s}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6000 km/s.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rödförskjutning och fart: \\(z=\\dfrac{v}{c}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=0{,}020\\cdot3{,}00\\cdot10^5=6000\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 6 000 km/s.</p></div>",
     "familj": "Rödförskjutning och universums ålder",
     "formaga": [
       "procedur"
@@ -46428,7 +46428,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "km/s",
     "miniräknare": true,
-    "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+    "ledtrad": "<p>Hur stor del av ljusets hastighet är galaxens fart?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -46443,7 +46443,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>En spektrallinje har laboratorievåglängden 500 nm men observeras från en galax vid 510 nm.</p><p>Bestäm rödförskjutningen \\(z\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Rödförskjutning:</strong> Jämför den observerade våglängden med laboratorievärdet:</p><div class=\"facit-matte\">\\[z=(\\lambda-\\lambda_0)/\\lambda_0\\].</div></div></li><li><p>Ett positivt \\(z\\) betyder förskjutning mot längre våglängd.</p></li><li><p>\\[z=\\frac{510-500}{500}=0{,}020\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=0{,}020\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rödförskjutning: \\(z=\\dfrac{\\lambda-\\lambda_0}{\\lambda_0}\\)</p><div class=\"facit-matte\">\\[z=\\frac{510-500}{500}=0{,}020\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rödförskjutningen är 0,020.</p></div>",
     "familj": "Rödförskjutning och universums ålder",
     "formaga": [
       "procedur"
@@ -46454,7 +46454,7 @@ window.BANK2 = [
     "tolerans": 0.001,
     "självrättning": true,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+    "ledtrad": "<p>Hur mycket längre har våglängden blivit? Jämför med den ursprungliga.</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -48186,7 +48186,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Observationer visar att universums expansion accelererar. Vilken framtidsbild ligger närmast den enklaste modellen där denna acceleration fortsätter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Om den accelererande expansionen fortsätter växer avstånden mellan gravitationellt obundna strukturer allt snabbare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Expansionen fortsätter och avlägsna galaxer blir allt mer separerade.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelererande expansion ökar avstånden allt snabbare</p><p>Inget i modellen bromsar eller vänder expansionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Expansionen fortsätter och avlägsna galaxer blir allt mer separerade.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp",
@@ -48199,7 +48199,7 @@ window.BANK2 = [
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Om den accelererande expansionen fortsätter växer avstånden mellan gravitationellt obundna strukturer allt snabbare.</p>",
+    "ledtrad": "<p>Vad händer med avståndet till avlägsna galaxer om expansionen går allt snabbare?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -48216,7 +48216,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Antag att universum expanderar så att skalfaktorn ökar från 1,0 till 1,5 medan två galaxer följer expansionen utan egen rörelse relativt den kosmiska expansionen.</p><p>Hur många gånger större blir avståndet mellan galaxerna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För galaxer som följer expansionen är det kosmologiska avståndet proportionellt mot skalfaktorn.</p></li><li><div class=\"facit-matte\">\\[\\frac{d_2}{d_1}=\\frac{a_2}{a_1}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet blir 1,5 gånger så stort, alltså ökar det med 50 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet är proportionellt mot skalfaktorn</p><div class=\"facit-matte\">\\[\\frac{1{,}5}{1{,}0}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet blir 1,5 gånger större.</p></div>",
     "familj": "Universums framtid",
     "formaga": [
       "begrepp",
@@ -48230,7 +48230,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>För galaxer som följer expansionen är det kosmologiska avståndet proportionellt mot skalfaktorn.</p>",
+    "ledtrad": "<p>Hur hör avståndet mellan galaxerna ihop med skalfaktorn?</p>",
     "omrTidigare": [
       "framtiden"
     ],
@@ -50713,7 +50713,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Använd Hubblekonstanten \\(H_0=70\\,\\mathrm{km/s/Mpc}\\). En galax ligger 450 Mpc bort.</p><p>Med vilken fart rör sig galaxen bort från oss enligt Hubbles lag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Hubbles lag \\(v=H_0d\\) ger recessionsfarten direkt när avståndet är känt.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Hubbles lag är</p><div class=\"facit-matte\">\\[v=H_0d\\].</div></div></li><li><div class=\"facit-matte\">\\[v=70\\cdot450=31500\\,\\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(31500\\,\\mathrm{km/s}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot450=31500\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 31 500 km/s.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -50725,7 +50725,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "km/s",
-    "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -50739,20 +50739,20 @@ window.BANK2 = [
     "omr": "kosmologi",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En galax rör sig bort från oss med farten 8400 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet till galaxen med Hubbles lag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Hubbles lag \\(v=H_0d\\) ger recessionsfarten direkt när avståndet är känt.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lös ut avståndet ur</p><div class=\"facit-matte\">\\[v=H_0d\\].</div></div></li><li><div class=\"facit-matte\">\\[d=\\frac{8400}{70}=120\\,\\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(120\\,\\mathrm{Mpc}\\).</p></div></div></div>",
+    "t": "<p>En galax rör sig bort från oss med farten 9100 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet till galaxen med Hubbles lag.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{9100}{70}=130\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 130 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
     "svarstyp": "numeriskt",
-    "rättSvar": 120,
-    "tolerans": 1.7999999999999998,
+    "rättSvar": 130.0,
+    "tolerans": 1.95,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
-    "ledtrad": "<p>Bestäm först recessionshastigheten från rödförskjutningen om den inte redan är given. Använd därefter Hubbles lag \\(v=H_0d\\).</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -50767,7 +50767,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Spektrallinjerna från en avlägsen galax visar att den rör sig bort från oss med farten 21 000 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet till galaxen med Hubbles lag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Hubbles lag \\(v=H_0d\\) ger recessionsfarten direkt när avståndet är känt.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lös ut avståndet ur</p><div class=\"facit-matte\">\\[v=H_0d\\].</div></div></li><li><div class=\"facit-matte\">\\[d=\\frac{21000}{70}=300\\,\\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(300\\,\\mathrm{Mpc}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{21000}{70}=300\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 300 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -50779,7 +50779,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "Mpc",
-    "ledtrad": "<p>Fysikalisk idé: Hubbles lag \\(v=H_0d\\) ger recessionsfarten direkt när avståndet är känt.</p>",
+    "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet? Vilken storhet är okänd?</p>",
     "familjTidigare": [
       "Hubbles lag och rödförskjutning"
     ],
@@ -58457,7 +58457,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>Vad är energikällan för en stjärna under tiden på huvudserien?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På huvudserien fusioneras väte till helium i kärnan. Det är den längsta fasen i en stjärnas liv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väte fusioneras till helium i stjärnans kärna.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Huvudserien är tiden då stjärnan fusionerar väte</p><p>Fyra vätekärnor blir en heliumkärna. Heliumkärnan har mindre massa, och skillnaden blir energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energin kommer från väte som fusioneras till helium i stjärnans kärna.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "begrepp"
@@ -58481,7 +58481,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Figuren är ett förenklat HR-diagram med fyra markerade områden.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"330\" viewBox=\"0 0 480 330\" role=\"img\" aria-label=\"HR-diagram. Vågrät axel visar yttemperatur som minskar åt höger, lodrät axel visar luminositet som ökar uppåt. Område A ligger längs en diagonal band från övre vänstra till nedre högra hörnet, område B uppe till höger, område C högst upp och område D nere till vänster.\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"70\" y1=\"280\" x2=\"450\" y2=\"280\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"280\" x2=\"70\" y2=\"30\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text x=\"260.0\" y=\"316.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">Yttemperatur (minskar åt höger)</text><text x=\"78.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Luminositet</text><path d=\"M95 60 C 180 110, 300 190, 430 255\" fill=\"none\" stroke=\"#d6e6ee\" stroke-width=\"34\" stroke-linecap=\"round\"/><text x=\"245.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">A</text><ellipse cx=\"365\" cy=\"95\" rx=\"55\" ry=\"32\" fill=\"#f3dfd3\"/><text x=\"365.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">B</text><ellipse cx=\"270\" cy=\"48\" rx=\"95\" ry=\"16\" fill=\"#efe6c8\"/><text x=\"270.0\" y=\"55.0\" font-family=\"Arial,sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#8a6d1d\" font-weight=\"bold\">C</text><ellipse cx=\"135\" cy=\"245\" rx=\"45\" ry=\"20\" fill=\"#e3e6ea\"/><text x=\"135.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">D</text></svg></div><p>I vilket område finns vita dvärgar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vita dvärgar är heta men mycket små, så luminositeten är låg. De ligger nere till vänster i diagrammet.</p></li><li><p>A är huvudserien, B röda jättar och C superjättar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> D</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vita dvärgar är heta men ljussvaga</p><p>Området ska alltså ligga till vänster och långt ned i diagrammet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vita dvärgar finns i område D.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "begrepp"
@@ -58489,7 +58489,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>En vit dvärg är het men har liten radie. Hur påverkar det luminositeten?</p>",
+    "ledtrad": "<p>En vit dvärg är het men har liten radie. Hur stor blir luminositeten?</p>",
     "spel": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -58505,7 +58505,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>För stjärnor på huvudserien gäller ungefär \\(L\\propto M^{3{,}5}\\), där \\(L\\) är luminositeten och \\(M\\) massan.</p><p>En huvudseriestjärna har massan 3,0 solmassor. Hur många gånger större är dess luminositet än solens?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=\\left(\\frac{M}{M_\\odot}\\right)^{3{,}5}=3{,}0^{3{,}5}\\]</div></li><li><div class=\"facit-matte\">\\[=46{,}8\\approx47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 47 gånger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Luminositeten jämfört med solens: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{M}{M_\\odot}\\right)^{3{,}5}\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=3{,}0^{3{,}5}\\approx47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan har cirka 47 gånger större luminositet än solen.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "procedur"
@@ -58513,7 +58513,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Sätt in kvoten mellan massorna i proportionaliteten.</p>",
+    "ledtrad": "<p>Vad ska sättas in i sambandet när stjärnan jämförs med solen?</p>",
     "spel": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -58530,7 +58530,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En stjärnas tid på huvudserien är ungefär proportionell mot \\(\\frac{M}{L}\\), och för huvudseriestjärnor gäller \\(L\\propto M^{3{,}5}\\). Solen ligger på huvudserien i cirka 10 miljarder år.</p><p>Hur många miljarder år ligger en röd dvärg med 0,50 solmassor på huvudserien?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t\\propto\\frac{M}{M^{3{,}5}}=M^{-2{,}5}\\]</div></li><li><div class=\"facit-matte\">\\[t=10\\cdot0{,}50^{-2{,}5}\\ \\text{miljarder år}=56{,}6\\ \\text{miljarder år}\\]</div></li><li><p>Det är längre än universums nuvarande ålder, cirka 14 miljarder år. Ingen sådan stjärna har därför hunnit lämna huvudserien.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 57 miljarder år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Livslängden uttryckt i massan: \\(t\\propto\\dfrac{M}{L}\\propto\\dfrac{M}{M^{3{,}5}}=M^{-2{,}5}\\)</p><div class=\"facit-matte\">\\[t=10\\cdot0{,}50^{-2{,}5}\\approx57\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den röda dvärgen ligger på huvudserien i cirka 57 miljarder år.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "procedur",
@@ -58539,7 +58539,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Kombinera de två proportionaliteterna till en enda potens av massan.</p>",
+    "ledtrad": "<p>Hur beror tiden på huvudserien bara på massan?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -58556,7 +58556,7 @@ window.BANK2 = [
     "poang": "(1/0/0)",
     "t": "<p>Efter en supernova återstår en kollapsad kärna med massan 2,0 solmassor. Den största massan en vit dvärg kan ha är cirka 1,4 solmassor (Chandrasekhargränsen). Över ungefär 3 solmassor bildas ett svart hål.</p><p>Vad blir kärnan?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2,0 solmassor är mer än 1,4 men mindre än cirka 3 solmassor. Elektronerna kan inte hålla emot trycket, men neutronerna kan. Kärnan blir en neutronstjärna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En neutronstjärna.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför kärnans massa med gränserna</p><p>Massan 2,0 solmassor är större än 1,4 men mindre än 3 solmassor. Kärnan är för tung för en vit dvärg men för lätt för ett svart hål.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kärnan blir en neutronstjärna.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "begrepp"
@@ -58564,7 +58564,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Jämför kärnans massa med de två gränserna.</p>",
+    "ledtrad": "<p>Mellan vilka gränser ligger kärnans massa?</p>",
     "spel": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
@@ -58580,7 +58580,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En neutronstjärna har massan 1,4 solmassor och radien 12 km.</p><p>Hur stor är neutronstjärnans medeldensitet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=1{,}4\\cdot1{,}989\\cdot10^{30}\\ \\text{kg}=2{,}78\\cdot10^{30}\\ \\text{kg}\\]</div></li><li><div class=\"facit-matte\">\\[V=\\frac{4\\pi R^3}{3}=\\frac{4\\pi\\cdot(12\\cdot10^3)^3}{3}\\ \\text{m}^3=7{,}24\\cdot10^{12}\\ \\text{m}^3\\]</div></li><li><div class=\"facit-matte\">\\[\\rho=\\frac{M}{V}\\approx3{,}8\\cdot10^{17}\\ \\text{kg/m}^3\\]</div></li><li><p>En tesked av neutronstjärnans materia skulle väga hundratals miljoner ton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 3,8·10¹⁷ kg/m³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Neutronstjärnans massa</p><div class=\"facit-matte\">\\[m=1{,}4\\cdot1{,}989\\cdot10^{30}\\approx2{,}785\\cdot10^{30}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\dfrac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi\\cdot(12\\cdot10^3)^3}{3}\\approx7{,}238\\cdot10^{12}\\ \\mathrm{m^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(\\rho=\\dfrac{m}{V}\\)</p><div class=\"facit-matte\">\\[\\rho=\\frac{2{,}785\\cdot10^{30}}{7{,}238\\cdot10^{12}}\\approx3{,}8\\cdot10^{17}\\ \\mathrm{kg/m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronstjärnans medeldensitet är 3,8·10¹⁷ kg/m³.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "procedur"
@@ -58588,7 +58588,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Solens massa finns i formelsamlingen. Beräkna klotets volym och dela massan med volymen.</p>",
+    "ledtrad": "<p>Hur stor massa har stjärnan i kilogram? Vilken volym har ett klot?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -58606,7 +58606,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Ett svart hål bildas av en kollapsad kärna med massan 10 solmassor. Händelsehorisontens radie ges av \\(r_s=\\frac{2GM}{c^2}\\).</p><p>Hur stor är radien?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r_s=\\frac{2\\cdot6{,}674\\cdot10^{-11}\\cdot10\\cdot1{,}989\\cdot10^{30}}{(2{,}998\\cdot10^8)^2}\\ \\text{m}\\]</div></li><li><div class=\"facit-matte\">\\[r_s\\approx2{,}95\\cdot10^4\\ \\text{m}\\approx30\\ \\text{km}\\]</div></li><li><p>Hela massan, tio gånger solens, ryms inom en radie på cirka 30 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 30 km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det svarta hålets massa</p><div class=\"facit-matte\">\\[M=10\\cdot1{,}989\\cdot10^{30}=1{,}989\\cdot10^{31}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Händelsehorisontens radie: \\(r_s=\\dfrac{2GM}{c^2}\\)</p><div class=\"facit-matte\">\\[r_s=\\frac{2\\cdot6{,}674\\cdot10^{-11}\\cdot1{,}989\\cdot10^{31}}{(2{,}998\\cdot10^8)^2}\\approx3{,}0\\cdot10^4\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är cirka 30 km.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "procedur"
@@ -58614,7 +58614,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Gravitationskonstanten, ljusfarten och solens massa finns i formelsamlingen.</p>",
+    "ledtrad": "<p>Hur stor massa har det svarta hålet i kilogram?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -58632,7 +58632,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>När solen blir en röd jätte väntas luminositeten bli cirka 2 000 gånger dagens och yttemperaturen cirka 3 500 K.</p><p>Hur många gånger större än idag blir solens radie?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[L=4\\pi R^2\\sigma T^4\\;\\Rightarrow\\;\\frac{R}{R_\\odot}=\\sqrt{\\frac{L}{L_\\odot}}\\cdot\\left(\\frac{T_\\odot}{T}\\right)^2\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{2000}\\cdot\\left(\\frac{5778}{3500}\\right)^2\\approx122\\]</div></li><li><p>Radien blir cirka 120 gånger dagens. Jordbanans radie är cirka 215 solradier, så solen når inte riktigt ut till jorden enligt denna uppskattning. Merkurius och Venus slukas dock.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 120 gånger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{2000}\\cdot\\left(\\frac{5772}{3500}\\right)^2\\approx122\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solens radie blir cirka 120 gånger större än i dag.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "procedur",
@@ -58641,7 +58641,7 @@ window.BANK2 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Ställ upp Stefan–Boltzmanns lag för solen nu och som röd jätte och bilda kvoten.</p>",
+    "ledtrad": "<p>Hur hör luminositeten ihop med radien och temperaturen? Jämför med solen i dag.</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 3,
@@ -59940,7 +59940,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "yttemperatur med Wiens förskjutningslag",
   "t": "<p>En stjärnas strålning är intensivast vid våglängden 500 nm. Bestäm stjärnans yttemperatur.</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(T=\\dfrac{2{,}898\\cdot10^{-3}}{500\\cdot10^{-9}}\\approx5\\,800\\) K. Det är ungefär solens yttemperatur.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{500\\cdot10^{-9}}\\approx5800\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans yttemperatur är 5 800 K.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "procedur"
@@ -59951,7 +59951,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Lös ut T och gör om nm till m.</p>",
+  "ledtrad": "<p>Hur hör våglängden vid maximum ihop med temperaturen?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 5800,
   "tolerans": 50,
@@ -59968,7 +59968,7 @@ window.BANK2 = [
   "typ": "hetast stjärna ur strålningskurvor",
   "t": "<p>Figuren visar strålningskurvor för tre stjärnor. Kurvorna är skalade så att alla toppar är lika höga. Vilken stjärna har högst yttemperatur?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" role=\"img\" aria-label=\"Tre strålningskurvor för stjärnor, skalade till samma topphöjd. Kurva A har sitt maximum vid kortast våglängd, kurva B i mitten och kurva C vid längst våglängd.\" style=\"width:100%;max-width:460px\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"74.0\" y1=\"22\" x2=\"74.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"22\" x2=\"100.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"22\" x2=\"126.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"152.0\" y1=\"22\" x2=\"152.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"178.0\" y1=\"22\" x2=\"178.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"22\" x2=\"204.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"230.0\" y1=\"22\" x2=\"230.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"256.0\" y1=\"22\" x2=\"256.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"282.0\" y1=\"22\" x2=\"282.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"308.0\" y1=\"22\" x2=\"308.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"334.0\" y1=\"22\" x2=\"334.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"360.0\" y1=\"22\" x2=\"360.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"386.0\" y1=\"22\" x2=\"386.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"412.0\" y1=\"22\" x2=\"412.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"438.0\" y1=\"22\" x2=\"438.0\" y2=\"258\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"438\" y2=\"258.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"237.5\" x2=\"438\" y2=\"237.5\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"217.0\" x2=\"438\" y2=\"217.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"196.4\" x2=\"438\" y2=\"196.4\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"175.9\" x2=\"438\" y2=\"175.9\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"155.4\" x2=\"438\" y2=\"155.4\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"134.9\" x2=\"438\" y2=\"134.9\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"114.3\" x2=\"438\" y2=\"114.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"93.8\" x2=\"438\" y2=\"93.8\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"73.3\" x2=\"438\" y2=\"73.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"52.8\" x2=\"438\" y2=\"52.8\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"32.3\" x2=\"438\" y2=\"32.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"11.7\" x2=\"438\" y2=\"11.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"258.0\" x2=\"448\" y2=\"258.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"452,258.0 442,253.0 442,263.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"258\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"450\" y=\"249.0\" font-family=\"Arial,sans-serif\" font-size=\"17.42\" fill=\"#172b3a\" font-style=\"italic\" text-anchor=\"end\">λ (nm)</text><text x=\"56.0\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"17.42\" fill=\"#172b3a\" font-style=\"italic\">intensitet</text><text x=\"126.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">300</text><text x=\"204.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">600</text><text x=\"282.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">900</text><text x=\"360.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">1200</text><text x=\"438.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#172b3a\">1500</text><text x=\"42.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"k6f764037\"><rect x=\"48\" y=\"22\" width=\"390\" height=\"236\"/></clipPath><polyline clip-path=\"url(#k6f764037)\" points=\"48.0,258.0 49.0,258.0 50.0,258.0 50.9,258.0 51.9,258.0 52.9,258.0 53.9,258.0 54.8,258.0 55.8,258.0 56.8,258.0 57.8,258.0 58.7,258.0 59.7,258.0 60.7,258.0 61.7,258.0 62.6,258.0 63.6,258.0 64.6,258.0 65.5,258.0 66.5,258.0 67.5,258.0 68.5,257.9 69.5,257.9 70.4,257.8 71.4,257.7 72.4,257.5 73.3,257.1 74.3,256.7 75.3,256.1 76.3,255.3 77.2,254.2 78.2,252.9 79.2,251.3 80.2,249.4 81.2,247.2 82.1,244.7 83.1,241.8 84.1,238.5 85.0,234.9 86.0,230.9 87.0,226.7 88.0,222.1 88.9,217.2 89.9,212.1 90.9,206.7 91.9,201.2 92.8,195.4 93.8,189.6 94.8,183.6 95.8,177.6 96.8,171.5 97.7,165.4 98.7,159.3 99.7,153.2 100.7,147.2 101.6,141.3 102.6,135.6 103.6,129.9 104.5,124.4 105.5,119.1 106.5,113.9 107.5,109.0 108.5,104.2 109.4,99.6 110.4,95.3 111.4,91.1 112.4,87.2 113.3,83.6 114.3,80.1 115.3,76.9 116.2,73.8 117.2,71.1 118.2,68.5 119.2,66.1 120.2,64.0 121.1,62.1 122.1,60.3 123.1,58.8 124.0,57.4 125.0,56.3 126.0,55.3 127.0,54.5 127.9,53.8 128.9,53.3 129.9,53.0 130.9,52.8 131.8,52.8 132.8,52.9 133.8,53.1 134.8,53.4 135.8,53.9 136.7,54.4 137.7,55.1 138.7,55.8 139.6,56.7 140.6,57.6 141.6,58.6 142.6,59.7 143.6,60.9 144.5,62.1 145.5,63.4 146.5,64.8 147.4,66.2 148.4,67.6 149.4,69.1 150.4,70.6 151.4,72.2 152.3,73.8 153.3,75.4 154.3,77.1 155.2,78.8 156.2,80.5 157.2,82.2 158.2,84.0 159.1,85.7 160.1,87.5 161.1,89.3 162.1,91.1 163.1,92.9 164.0,94.7 165.0,96.5 166.0,98.3 166.9,100.1 167.9,101.9 168.9,103.7 169.9,105.5 170.8,107.3 171.8,109.1 172.8,110.9 173.8,112.7 174.8,114.4 175.7,116.2 176.7,117.9 177.7,119.7 178.7,121.4 179.6,123.1 180.6,124.8 181.6,126.5 182.5,128.1 183.5,129.8 184.5,131.4 185.5,133.0 186.4,134.7 187.4,136.2 188.4,137.8 189.4,139.4 190.3,140.9 191.3,142.4 192.3,144.0 193.3,145.5 194.2,146.9 195.2,148.4 196.2,149.8 197.2,151.3 198.2,152.7 199.1,154.1 200.1,155.4 201.1,156.8 202.1,158.1 203.0,159.5 204.0,160.8 205.0,162.1 206.0,163.3 206.9,164.6 207.9,165.8 208.9,167.0 209.8,168.3 210.8,169.4 211.8,170.6 212.8,171.8 213.8,172.9 214.7,174.1 215.7,175.2 216.7,176.3 217.7,177.3 218.6,178.4 219.6,179.5 220.6,180.5 221.6,181.5 222.5,182.5 223.5,183.5 224.5,184.5 225.5,185.5 226.4,186.4 227.4,187.4 228.4,188.3 229.4,189.2 230.3,190.1 231.3,191.0 232.3,191.9 233.2,192.7 234.2,193.6 235.2,194.4 236.2,195.2 237.2,196.1 238.1,196.9 239.1,197.7 240.1,198.4 241.1,199.2 242.0,200.0 243.0,200.7 244.0,201.4 244.9,202.2 245.9,202.9 246.9,203.6 247.9,204.3 248.8,204.9 249.8,205.6 250.8,206.3 251.8,206.9 252.8,207.6 253.7,208.2 254.7,208.8 255.7,209.5 256.6,210.1 257.6,210.7 258.6,211.3 259.6,211.8 260.6,212.4 261.5,213.0 262.5,213.5 263.5,214.1 264.5,214.6 265.4,215.2 266.4,215.7 267.4,216.2 268.3,216.7 269.3,217.2 270.3,217.7 271.3,218.2 272.2,218.7 273.2,219.2 274.2,219.6 275.2,220.1 276.1,220.5 277.1,221.0 278.1,221.4 279.1,221.9 280.0,222.3 281.0,222.7 282.0,223.1 283.0,223.6 283.9,224.0 284.9,224.4 285.9,224.8 286.9,225.2 287.9,225.5 288.8,225.9 289.8,226.3 290.8,226.7 291.8,227.0 292.7,227.4 293.7,227.7 294.7,228.1 295.6,228.4 296.6,228.8 297.6,229.1 298.6,229.4 299.6,229.8 300.5,230.1 301.5,230.4 302.5,230.7 303.5,231.0 304.4,231.3 305.4,231.6 306.4,231.9 307.4,232.2 308.3,232.5 309.3,232.8 310.3,233.1 311.2,233.3 312.2,233.6 313.2,233.9 314.2,234.2 315.2,234.4 316.1,234.7 317.1,234.9 318.1,235.2 319.0,235.4 320.0,235.7 321.0,235.9 322.0,236.2 322.9,236.4 323.9,236.6 324.9,236.9 325.9,237.1 326.8,237.3 327.8,237.5 328.8,237.7 329.8,238.0 330.8,238.2 331.7,238.4 332.7,238.6 333.7,238.8 334.6,239.0 335.6,239.2 336.6,239.4 337.6,239.6 338.6,239.8 339.5,240.0 340.5,240.2 341.5,240.3 342.4,240.5 343.4,240.7 344.4,240.9 345.4,241.1 346.4,241.2 347.3,241.4 348.3,241.6 349.3,241.7 350.2,241.9 351.2,242.1 352.2,242.2 353.2,242.4 354.2,242.5 355.1,242.7 356.1,242.9 357.1,243.0 358.1,243.2 359.0,243.3 360.0,243.5 361.0,243.6 362.0,243.7 362.9,243.9 363.9,244.0 364.9,244.2 365.8,244.3 366.8,244.4 367.8,244.6 368.8,244.7 369.8,244.8 370.7,244.9 371.7,245.1 372.7,245.2 373.6,245.3 374.6,245.4 375.6,245.6 376.6,245.7 377.6,245.8 378.5,245.9 379.5,246.0 380.5,246.1 381.4,246.3 382.4,246.4 383.4,246.5 384.4,246.6 385.4,246.7 386.3,246.8 387.3,246.9 388.3,247.0 389.2,247.1 390.2,247.2 391.2,247.3 392.2,247.4 393.1,247.5 394.1,247.6 395.1,247.7 396.1,247.8 397.1,247.9 398.0,248.0 399.0,248.1 400.0,248.2 400.9,248.2 401.9,248.3 402.9,248.4 403.9,248.5 404.9,248.6 405.8,248.7 406.8,248.8 407.8,248.8 408.8,248.9 409.7,249.0 410.7,249.1 411.7,249.2 412.7,249.2 413.6,249.3 414.6,249.4 415.6,249.5 416.5,249.6 417.5,249.6 418.5,249.7 419.5,249.8 420.4,249.8 421.4,249.9 422.4,250.0 423.4,250.1 424.3,250.1 425.3,250.2 426.3,250.3 427.3,250.3 428.2,250.4 429.2,250.5 430.2,250.5 431.2,250.6 432.1,250.6 433.1,250.7 434.1,250.8 435.1,250.8 436.1,250.9 437.0,251.0 438.0,251.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"126.0\" y=\"44.6\" font-family=\"Arial,sans-serif\" font-size=\"17.42\" font-weight=\"bold\" fill=\"#2f6fca\">A</text><polyline clip-path=\"url(#k6f764037)\" points=\"48.0,258.0 49.0,258.0 50.0,258.0 50.9,258.0 51.9,258.0 52.9,258.0 53.9,258.0 54.8,258.0 55.8,258.0 56.8,258.0 57.8,258.0 58.7,258.0 59.7,258.0 60.7,258.0 61.7,258.0 62.6,258.0 63.6,258.0 64.6,258.0 65.5,258.0 66.5,258.0 67.5,258.0 68.5,258.0 69.5,258.0 70.4,258.0 71.4,258.0 72.4,258.0 73.3,258.0 74.3,258.0 75.3,258.0 76.3,258.0 77.2,258.0 78.2,258.0 79.2,258.0 80.2,257.9 81.2,257.9 82.1,257.9 83.1,257.8 84.1,257.7 85.0,257.6 86.0,257.4 87.0,257.2 88.0,257.0 88.9,256.6 89.9,256.3 90.9,255.8 91.9,255.3 92.8,254.6 93.8,253.9 94.8,253.0 95.8,252.0 96.8,250.9 97.7,249.7 98.7,248.4 99.7,246.8 100.7,245.2 101.6,243.4 102.6,241.5 103.6,239.4 104.5,237.2 105.5,234.8 106.5,232.3 107.5,229.6 108.5,226.8 109.4,223.9 110.4,220.9 111.4,217.8 112.4,214.5 113.3,211.1 114.3,207.7 115.3,204.2 116.2,200.5 117.2,196.8 118.2,193.1 119.2,189.3 120.2,185.5 121.1,181.6 122.1,177.7 123.1,173.8 124.0,169.8 125.0,165.9 126.0,162.0 127.0,158.1 127.9,154.2 128.9,150.3 129.9,146.4 130.9,142.6 131.8,138.9 132.8,135.2 133.8,131.5 134.8,127.9 135.8,124.4 136.7,121.0 137.7,117.6 138.7,114.3 139.6,111.0 140.6,107.9 141.6,104.8 142.6,101.8 143.6,98.9 144.5,96.1 145.5,93.4 146.5,90.8 147.4,88.3 148.4,85.8 149.4,83.5 150.4,81.2 151.4,79.1 152.3,77.0 153.3,75.0 154.3,73.1 155.2,71.4 156.2,69.7 157.2,68.1 158.2,66.5 159.1,65.1 160.1,63.8 161.1,62.5 162.1,61.3 163.1,60.2 164.0,59.2 165.0,58.3 166.0,57.5 166.9,56.7 167.9,56.0 168.9,55.4 169.9,54.8 170.8,54.3 171.8,53.9 172.8,53.6 173.8,53.3 174.8,53.1 175.7,52.9 176.7,52.8 177.7,52.8 178.7,52.8 179.6,52.9 180.6,53.0 181.6,53.2 182.5,53.4 183.5,53.7 184.5,54.0 185.5,54.3 186.4,54.8 187.4,55.2 188.4,55.7 189.4,56.2 190.3,56.8 191.3,57.4 192.3,58.0 193.3,58.7 194.2,59.4 195.2,60.1 196.2,60.8 197.2,61.6 198.2,62.4 199.1,63.3 200.1,64.1 201.1,65.0 202.1,65.9 203.0,66.8 204.0,67.8 205.0,68.7 206.0,69.7 206.9,70.7 207.9,71.7 208.9,72.7 209.8,73.8 210.8,74.8 211.8,75.9 212.8,76.9 213.8,78.0 214.7,79.1 215.7,80.2 216.7,81.3 217.7,82.5 218.6,83.6 219.6,84.7 220.6,85.9 221.6,87.0 222.5,88.1 223.5,89.3 224.5,90.4 225.5,91.6 226.4,92.8 227.4,93.9 228.4,95.1 229.4,96.3 230.3,97.4 231.3,98.6 232.3,99.8 233.2,100.9 234.2,102.1 235.2,103.2 236.2,104.4 237.2,105.6 238.1,106.7 239.1,107.9 240.1,109.0 241.1,110.2 242.0,111.3 243.0,112.5 244.0,113.6 244.9,114.7 245.9,115.9 246.9,117.0 247.9,118.1 248.8,119.2 249.8,120.3 250.8,121.5 251.8,122.6 252.8,123.7 253.7,124.7 254.7,125.8 255.7,126.9 256.6,128.0 257.6,129.1 258.6,130.1 259.6,131.2 260.6,132.2 261.5,133.3 262.5,134.3 263.5,135.3 264.5,136.3 265.4,137.4 266.4,138.4 267.4,139.4 268.3,140.4 269.3,141.4 270.3,142.3 271.3,143.3 272.2,144.3 273.2,145.3 274.2,146.2 275.2,147.2 276.1,148.1 277.1,149.0 278.1,150.0 279.1,150.9 280.0,151.8 281.0,152.7 282.0,153.6 283.0,154.5 283.9,155.4 284.9,156.2 285.9,157.1 286.9,158.0 287.9,158.8 288.8,159.7 289.8,160.5 290.8,161.4 291.8,162.2 292.7,163.0 293.7,163.8 294.7,164.6 295.6,165.4 296.6,166.2 297.6,167.0 298.6,167.8 299.6,168.6 300.5,169.3 301.5,170.1 302.5,170.9 303.5,171.6 304.4,172.3 305.4,173.1 306.4,173.8 307.4,174.5 308.3,175.2 309.3,175.9 310.3,176.7 311.2,177.3 312.2,178.0 313.2,178.7 314.2,179.4 315.2,180.1 316.1,180.7 317.1,181.4 318.1,182.0 319.0,182.7 320.0,183.3 321.0,184.0 322.0,184.6 322.9,185.2 323.9,185.8 324.9,186.5 325.9,187.1 326.8,187.7 327.8,188.3 328.8,188.8 329.8,189.4 330.8,190.0 331.7,190.6 332.7,191.2 333.7,191.7 334.6,192.3 335.6,192.8 336.6,193.4 337.6,193.9 338.6,194.5 339.5,195.0 340.5,195.5 341.5,196.0 342.4,196.6 343.4,197.1 344.4,197.6 345.4,198.1 346.4,198.6 347.3,199.1 348.3,199.6 349.3,200.1 350.2,200.5 351.2,201.0 352.2,201.5 353.2,201.9 354.2,202.4 355.1,202.9 356.1,203.3 357.1,203.8 358.1,204.2 359.0,204.7 360.0,205.1 361.0,205.5 362.0,206.0 362.9,206.4 363.9,206.8 364.9,207.2 365.8,207.6 366.8,208.0 367.8,208.5 368.8,208.9 369.8,209.3 370.7,209.6 371.7,210.0 372.7,210.4 373.6,210.8 374.6,211.2 375.6,211.6 376.6,211.9 377.6,212.3 378.5,212.7 379.5,213.0 380.5,213.4 381.4,213.8 382.4,214.1 383.4,214.5 384.4,214.8 385.4,215.1 386.3,215.5 387.3,215.8 388.3,216.2 389.2,216.5 390.2,216.8 391.2,217.1 392.2,217.5 393.1,217.8 394.1,218.1 395.1,218.4 396.1,218.7 397.1,219.0 398.0,219.3 399.0,219.6 400.0,219.9 400.9,220.2 401.9,220.5 402.9,220.8 403.9,221.1 404.9,221.4 405.8,221.7 406.8,221.9 407.8,222.2 408.8,222.5 409.7,222.8 410.7,223.0 411.7,223.3 412.7,223.6 413.6,223.8 414.6,224.1 415.6,224.4 416.5,224.6 417.5,224.9 418.5,225.1 419.5,225.4 420.4,225.6 421.4,225.9 422.4,226.1 423.4,226.3 424.3,226.6 425.3,226.8 426.3,227.0 427.3,227.3 428.2,227.5 429.2,227.7 430.2,228.0 431.2,228.2 432.1,228.4 433.1,228.6 434.1,228.8 435.1,229.1 436.1,229.3 437.0,229.5 438.0,229.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><text x=\"172.8\" y=\"44.6\" font-family=\"Arial,sans-serif\" font-size=\"17.42\" font-weight=\"bold\" fill=\"#d9622b\">B</text><polyline clip-path=\"url(#k6f764037)\" points=\"48.0,258.0 49.0,258.0 50.0,258.0 50.9,258.0 51.9,258.0 52.9,258.0 53.9,258.0 54.8,258.0 55.8,258.0 56.8,258.0 57.8,258.0 58.7,258.0 59.7,258.0 60.7,258.0 61.7,258.0 62.6,258.0 63.6,258.0 64.6,258.0 65.5,258.0 66.5,258.0 67.5,258.0 68.5,258.0 69.5,258.0 70.4,258.0 71.4,258.0 72.4,258.0 73.3,258.0 74.3,258.0 75.3,258.0 76.3,258.0 77.2,258.0 78.2,258.0 79.2,258.0 80.2,258.0 81.2,258.0 82.1,258.0 83.1,258.0 84.1,258.0 85.0,258.0 86.0,258.0 87.0,258.0 88.0,258.0 88.9,258.0 89.9,258.0 90.9,258.0 91.9,258.0 92.8,258.0 93.8,258.0 94.8,258.0 95.8,258.0 96.8,258.0 97.7,258.0 98.7,258.0 99.7,258.0 100.7,257.9 101.6,257.9 102.6,257.9 103.6,257.9 104.5,257.9 105.5,257.8 106.5,257.8 107.5,257.7 108.5,257.6 109.4,257.6 110.4,257.5 111.4,257.4 112.4,257.2 113.3,257.1 114.3,256.9 115.3,256.8 116.2,256.6 117.2,256.3 118.2,256.1 119.2,255.8 120.2,255.4 121.1,255.1 122.1,254.7 123.1,254.3 124.0,253.8 125.0,253.3 126.0,252.8 127.0,252.2 127.9,251.5 128.9,250.8 129.9,250.1 130.9,249.3 131.8,248.5 132.8,247.6 133.8,246.7 134.8,245.7 135.8,244.7 136.7,243.6 137.7,242.4 138.7,241.2 139.6,240.0 140.6,238.7 141.6,237.3 142.6,235.9 143.6,234.5 144.5,232.9 145.5,231.4 146.5,229.8 147.4,228.1 148.4,226.4 149.4,224.7 150.4,222.9 151.4,221.0 152.3,219.1 153.3,217.2 154.3,215.2 155.2,213.2 156.2,211.2 157.2,209.1 158.2,207.0 159.1,204.9 160.1,202.7 161.1,200.5 162.1,198.3 163.1,196.1 164.0,193.8 165.0,191.5 166.0,189.2 166.9,186.9 167.9,184.6 168.9,182.3 169.9,179.9 170.8,177.6 171.8,175.2 172.8,172.8 173.8,170.4 174.8,168.1 175.7,165.7 176.7,163.3 177.7,161.0 178.7,158.6 179.6,156.2 180.6,153.9 181.6,151.5 182.5,149.2 183.5,146.9 184.5,144.6 185.5,142.3 186.4,140.1 187.4,137.8 188.4,135.6 189.4,133.4 190.3,131.2 191.3,129.0 192.3,126.8 193.3,124.7 194.2,122.6 195.2,120.6 196.2,118.5 197.2,116.5 198.2,114.5 199.1,112.5 200.1,110.6 201.1,108.7 202.1,106.8 203.0,105.0 204.0,103.2 205.0,101.4 206.0,99.6 206.9,97.9 207.9,96.2 208.9,94.6 209.8,93.0 210.8,91.4 211.8,89.8 212.8,88.3 213.8,86.8 214.7,85.4 215.7,84.0 216.7,82.6 217.7,81.2 218.6,79.9 219.6,78.6 220.6,77.4 221.6,76.2 222.5,75.0 223.5,73.8 224.5,72.7 225.5,71.7 226.4,70.6 227.4,69.6 228.4,68.6 229.4,67.7 230.3,66.8 231.3,65.9 232.3,65.0 233.2,64.2 234.2,63.4 235.2,62.7 236.2,62.0 237.2,61.3 238.1,60.6 239.1,60.0 240.1,59.4 241.1,58.8 242.0,58.2 243.0,57.7 244.0,57.2 244.9,56.8 245.9,56.3 246.9,55.9 247.9,55.5 248.8,55.2 249.8,54.9 250.8,54.6 251.8,54.3 252.8,54.0 253.7,53.8 254.7,53.6 255.7,53.4 256.6,53.3 257.6,53.1 258.6,53.0 259.6,52.9 260.6,52.9 261.5,52.8 262.5,52.8 263.5,52.8 264.5,52.8 265.4,52.8 266.4,52.9 267.4,53.0 268.3,53.1 269.3,53.2 270.3,53.3 271.3,53.4 272.2,53.6 273.2,53.8 274.2,54.0 275.2,54.2 276.1,54.4 277.1,54.7 278.1,54.9 279.1,55.2 280.0,55.5 281.0,55.8 282.0,56.1 283.0,56.4 283.9,56.8 284.9,57.2 285.9,57.5 286.9,57.9 287.9,58.3 288.8,58.7 289.8,59.1 290.8,59.5 291.8,60.0 292.7,60.4 293.7,60.9 294.7,61.4 295.6,61.8 296.6,62.3 297.6,62.8 298.6,63.3 299.6,63.9 300.5,64.4 301.5,64.9 302.5,65.4 303.5,66.0 304.4,66.6 305.4,67.1 306.4,67.7 307.4,68.3 308.3,68.8 309.3,69.4 310.3,70.0 311.2,70.6 312.2,71.2 313.2,71.8 314.2,72.5 315.2,73.1 316.1,73.7 317.1,74.3 318.1,75.0 319.0,75.6 320.0,76.3 321.0,76.9 322.0,77.6 322.9,78.2 323.9,78.9 324.9,79.5 325.9,80.2 326.8,80.9 327.8,81.6 328.8,82.2 329.8,82.9 330.8,83.6 331.7,84.3 332.7,84.9 333.7,85.6 334.6,86.3 335.6,87.0 336.6,87.7 337.6,88.4 338.6,89.1 339.5,89.8 340.5,90.5 341.5,91.2 342.4,91.9 343.4,92.6 344.4,93.3 345.4,94.0 346.4,94.7 347.3,95.4 348.3,96.1 349.3,96.8 350.2,97.5 351.2,98.2 352.2,98.9 353.2,99.6 354.2,100.3 355.1,101.0 356.1,101.7 357.1,102.4 358.1,103.1 359.0,103.8 360.0,104.5 361.0,105.2 362.0,105.9 362.9,106.6 363.9,107.3 364.9,108.0 365.8,108.7 366.8,109.4 367.8,110.1 368.8,110.8 369.8,111.5 370.7,112.2 371.7,112.9 372.7,113.5 373.6,114.2 374.6,114.9 375.6,115.6 376.6,116.3 377.6,117.0 378.5,117.6 379.5,118.3 380.5,119.0 381.4,119.7 382.4,120.3 383.4,121.0 384.4,121.7 385.4,122.3 386.3,123.0 387.3,123.7 388.3,124.3 389.2,125.0 390.2,125.6 391.2,126.3 392.2,126.9 393.1,127.6 394.1,128.2 395.1,128.9 396.1,129.5 397.1,130.1 398.0,130.8 399.0,131.4 400.0,132.1 400.9,132.7 401.9,133.3 402.9,133.9 403.9,134.6 404.9,135.2 405.8,135.8 406.8,136.4 407.8,137.0 408.8,137.6 409.7,138.3 410.7,138.9 411.7,139.5 412.7,140.1 413.6,140.7 414.6,141.3 415.6,141.9 416.5,142.4 417.5,143.0 418.5,143.6 419.5,144.2 420.4,144.8 421.4,145.4 422.4,145.9 423.4,146.5 424.3,147.1 425.3,147.7 426.3,148.2 427.3,148.8 428.2,149.4 429.2,149.9 430.2,150.5 431.2,151.0 432.1,151.6 433.1,152.1 434.1,152.7 435.1,153.2 436.1,153.7 437.0,154.3 438.0,154.8\" fill=\"none\" stroke=\"#2e9b6f\" stroke-width=\"3\"/><text x=\"258.6\" y=\"44.6\" font-family=\"Arial,sans-serif\" font-size=\"17.42\" font-weight=\"bold\" fill=\"#2e9b6f\">C</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Enligt Wiens lag ligger maximum vid kortare våglängd ju högre temperaturen är. Kurva A har sitt maximum längst till vänster, vid ungefär 320 nm. Stjärna A är hetast och ser blåvit ut.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\)</p><p>Högst temperatur ger kortast våglängd vid maximum. Kurva A har sitt maximum längst till vänster.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har högst yttemperatur.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "begrepp"
@@ -59979,7 +59979,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Var ligger kurvornas maximum? Hur hänger det ihop med temperaturen?</p>",
+  "ledtrad": "<p>Var ligger kurvornas maximum? Hur hör våglängden där ihop med temperaturen?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -60009,7 +60009,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "luminositet vid dubbel temperatur",
   "t": "<p>Två stjärnor har samma radie, men den ena har dubbelt så hög yttemperatur. Hur många gånger större är dess luminositet?</p>",
-  "s": "<div class=\"facit-v2\"><p>Med samma radie är \\(L\\propto T^4\\). Dubbel temperatur ger \\(2^4=16\\) gånger så stor luminositet.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(L=4\\pi R^2\\sigma T^4\\)</p><p>Radien är densamma, så luminositeten är proportionell mot \\(T^4\\).</p><div class=\"facit-matte\">\\[2^4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Luminositeten är 16 gånger större.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "begrepp",
@@ -60021,7 +60021,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilka storheter ändras? Med vilken potens ingår T?</p>",
+  "ledtrad": "<p>Vilken storhet ändras? Hur beror luminositeten på den?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 16,
   "tolerans": 0,
@@ -60036,7 +60036,7 @@ window.BANK2 = [
   "typ": "väg i HR-diagrammet mot röd jätte",
   "t": "<p>Stjärnan S i HR-diagrammet har slut på väte i kärnan och blir en röd jätte. Åt vilket håll flyttas den i diagrammet?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 290\" role=\"img\" aria-label=\"Förenklat HR-diagram: luminositet uppåt och temperatur som minskar åt höger. Ett diagonalt band är huvudserien. En stjärna S på huvudserien har fyra pilar A till D: A uppåt till höger, B uppåt till vänster, C nedåt till vänster och D nedåt till höger.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60\" y1=\"250\" x2=\"370\" y2=\"250\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"250\" x2=\"60\" y2=\"20\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"215\" y=\"275\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">yttemperatur (avtar åt höger) →</text><text x=\"30\" y=\"135\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" transform=\"rotate(-90 30 135)\">luminositet →</text><path d=\"M80,45 Q200,140 350,235\" fill=\"none\" stroke=\"#e7d9a8\" stroke-width=\"26\" stroke-linecap=\"round\"/><text x=\"300\" y=\"200\" font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#8a7a3a\">huvudserien</text><circle cx=\"210\" cy=\"150\" r=\"7\" fill=\"#d9622b\"/><text x=\"210\" y=\"172\" font-family=\"Arial,sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#172b3a\">S</text><line x1=\"220\" y1=\"140\" x2=\"270\" y2=\"95\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><circle cx=\"270\" cy=\"95\" r=\"4\" fill=\"#2f6fca\"/><text x=\"282\" y=\"86\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2f6fca\">A</text><line x1=\"200\" y1=\"140\" x2=\"150\" y2=\"95\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"95\" r=\"4\" fill=\"#2f6fca\"/><text x=\"138\" y=\"86\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2f6fca\">B</text><line x1=\"200\" y1=\"160\" x2=\"150\" y2=\"205\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"205\" r=\"4\" fill=\"#2f6fca\"/><text x=\"138\" y=\"224\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2f6fca\">C</text><line x1=\"220\" y1=\"160\" x2=\"270\" y2=\"205\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><circle cx=\"270\" cy=\"205\" r=\"4\" fill=\"#2f6fca\"/><text x=\"282\" y=\"224\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2f6fca\">D</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>En röd jätte är kallare än stjärnan var på huvudserien (rödare yta, åt höger) men mycket större, så luminositeten ökar (uppåt). Den rör sig alltså uppåt till höger, A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En röd jätte är svalare och ljusstarkare</p><p>Lägre temperatur ligger åt höger i diagrammet. Större luminositet ligger uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan flyttas uppåt till höger, längs pil A.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "begrepp"
@@ -60047,7 +60047,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Blir stjärnan varmare eller kallare på ytan? Blir den ljusstarkare eller svagare?</p>",
+  "ledtrad": "<p>Blir stjärnans yta varmare eller svalare? Blir stjärnan ljusstarkare eller svagare?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -60083,7 +60083,7 @@ window.BANK2 = [
   "typ": "en massiv stjärnas livscykel",
   "t": "<p>I vilken ordning går en mycket massiv stjärna (mer än cirka 25 solmassor) igenom stadierna?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Stjärnan bildas ur ett gasmoln, lever på huvudserien, sväller till en röd superjätte, exploderar som supernova, och kärnan kollapsar till ett svart hål.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tunga stjärnor exploderar som supernovor</p><p>Stjärnan bildas ur ett gasmoln och lever på huvudserien. Sedan sväller den till en röd superjätte och exploderar. Kärnan är så tung att den kollapsar till ett svart hål.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ordningen är gasmoln → huvudserie → röd superjätte → supernova → svart hål.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "begrepp"
@@ -60094,7 +60094,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad händer efter huvudserien för en mycket tung stjärna?</p>",
+  "ledtrad": "<p>Vad händer efter huvudserien med en mycket tung stjärna? Vad blir kvar av kärnan?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -60129,7 +60129,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "en vit dvärgs radie",
   "t": "<p>Den vita dvärgen Sirius B har luminositeten 0,056 gånger solens och yttemperaturen 25 000 K. Hur många gånger solens radie är dess radie?</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2=\\sqrt{0{,}056}\\cdot\\left(\\dfrac{5800}{25000}\\right)^2\\approx0{,}013\\).</p><p>Det motsvarar ungefär jordens storlek: hög temperatur men liten yta ger låg luminositet.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{0{,}056}\\cdot\\left(\\frac{5772}{25000}\\right)^2\\approx0{,}0126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sirius B har radien 0,013 gånger solens radie.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "procedur",
@@ -60141,7 +60141,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Lös ut R/R⊙ ur formeln.</p>",
+  "ledtrad": "<p>Hur hör luminositeten ihop med radien och temperaturen? Jämför med solen.</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 0.013,
   "tolerans": 0.0005,
@@ -66695,7 +66695,7 @@ window.BANK2 = [
   "typ": "temperatur ur strålningsmaximum",
   "poang": "(1/0/0)",
   "t": "<p>En stjärnas strålning är intensivast vid våglängden 600 nm. Bestäm stjärnans yttemperatur.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{600\\cdot10^{-9}}\\approx4\\,800\\ \\mathrm K\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4 800 K.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{600\\cdot10^{-9}}=4830\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans yttemperatur är 4 830 K.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "procedur"
@@ -66706,7 +66706,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd Wiens förskjutningslag.</p>",
+  "ledtrad": "<p>Hur hör våglängden vid maximum ihop med temperaturen?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4830,
@@ -66722,7 +66722,7 @@ window.BANK2 = [
   "typ": "stjärnan blir en röd jätte",
   "poang": "(1/0/0)",
   "t": "<p>Pilen i HR-diagrammet visar hur en stjärna flyttar sig när vätet i kärnan tar slut.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"400\" viewBox=\"0 0 470 400\" role=\"img\" aria-label=\"HR-diagram med huvudserien, jättar och vita dvärgar. En pil går från solens läge på huvudserien upp och åt höger mot jättarna. Små prickar visar verkliga stjärnor.\"><title>HR-diagram med huvudserien, jättar och vita dvärgar. En pil går från solens läge på huvudserien upp och åt höger mot jättarna. Små prickar visar verkliga stjärnor.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"398\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"59.3\" x2=\"440\" y2=\"59.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"70.6\" x2=\"440\" y2=\"70.6\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"81.9\" x2=\"440\" y2=\"81.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"93.2\" x2=\"440\" y2=\"93.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"104.5\" x2=\"440\" y2=\"104.5\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"115.8\" x2=\"440\" y2=\"115.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"127.2\" x2=\"440\" y2=\"127.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"138.5\" x2=\"440\" y2=\"138.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"149.8\" x2=\"440\" y2=\"149.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"161.1\" x2=\"440\" y2=\"161.1\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"172.4\" x2=\"440\" y2=\"172.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"183.7\" x2=\"440\" y2=\"183.7\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"195.0\" x2=\"440\" y2=\"195.0\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"206.3\" x2=\"440\" y2=\"206.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"217.6\" x2=\"440\" y2=\"217.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"228.9\" x2=\"440\" y2=\"228.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"240.2\" x2=\"440\" y2=\"240.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"251.5\" x2=\"440\" y2=\"251.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"262.8\" x2=\"440\" y2=\"262.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"274.2\" x2=\"440\" y2=\"274.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"285.5\" x2=\"440\" y2=\"285.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"296.8\" x2=\"440\" y2=\"296.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"308.1\" x2=\"440\" y2=\"308.1\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"319.4\" x2=\"440\" y2=\"319.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"330.7\" x2=\"440\" y2=\"330.7\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"342.0\" x2=\"440\" y2=\"342.0\" stroke=\"#22324a\" stroke-width=\"1\"/><ellipse cx=\"337.1\" cy=\"76.3\" rx=\"75\" ry=\"16\" fill=\"#e9765a\" opacity=\".22\"/><ellipse cx=\"369.2\" cy=\"166.7\" rx=\"50\" ry=\"26\" fill=\"#f4b26b\" opacity=\".25\"/><ellipse cx=\"235.2\" cy=\"302.4\" rx=\"60\" ry=\"18\" fill=\"#c9d9f7\" opacity=\".22\"/><rect x=\"311.2\" y=\"50.0\" width=\"87.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"354.8\" y=\"61.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7a3a22\">superjättar</text><rect x=\"373.6\" y=\"185.7\" width=\"51.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"399.2\" y=\"196.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7a4a12\">jättar</text><rect x=\"188.0\" y=\"295.4\" width=\"94.4\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"235.2\" y=\"306.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2c3e66\">vita dvärgar</text><polyline points=\"78.0,96.6 115.6,115.8 168.5,133.9 206.1,147.5 259.0,167.9 284.9,182.6 301.9,191.6 313.3,200.7 325.7,210.8 330.1,214.2 344.4,227.8 366.2,244.8 385.3,261.7 407.8,300.2 425.2,330.7\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".13\"/><rect x=\"222.4\" y=\"227.6\" width=\"87.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"305.6\" y=\"238.6\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f4f8f\">huvudserien</text><circle cx=\"330.8\" cy=\"215.4\" r=\"1.8\" fill=\"#ffefca\" opacity=\".85\"/><circle cx=\"330.3\" cy=\"210.8\" r=\"1.9\" fill=\"#ffefcb\" opacity=\".85\"/><circle cx=\"342.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe4ae\" opacity=\".85\"/><circle cx=\"340.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe5b2\" opacity=\".85\"/><circle cx=\"347.4\" cy=\"231.2\" r=\"1.6\" fill=\"#ffe0a4\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"245.9\" r=\"1.6\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"377.3\" cy=\"254.9\" r=\"1.6\" fill=\"#ffba7a\" opacity=\".85\"/><circle cx=\"359.5\" cy=\"240.2\" r=\"1.6\" fill=\"#ffd091\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"223.3\" r=\"1.7\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"326.3\" cy=\"213.1\" r=\"1.8\" fill=\"#fff3d4\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"227.8\" r=\"1.6\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"339.5\" cy=\"221.0\" r=\"1.7\" fill=\"#ffe7b6\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"213.1\" r=\"1.8\" fill=\"#ffebc0\" opacity=\".85\"/><circle cx=\"328.6\" cy=\"199.5\" r=\"2.0\" fill=\"#fff1cf\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"208.6\" r=\"1.9\" fill=\"#fff0cb\" opacity=\".85\"/><circle cx=\"314.6\" cy=\"191.6\" r=\"2.1\" fill=\"#faf4e4\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"186.0\" r=\"2.2\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"278.8\" cy=\"180.3\" r=\"2.3\" fill=\"#e1eaff\" opacity=\".85\"/><circle cx=\"259.8\" cy=\"176.9\" r=\"2.4\" fill=\"#cedfff\" opacity=\".85\"/><circle cx=\"264.3\" cy=\"167.9\" r=\"2.5\" fill=\"#d3e2ff\" opacity=\".85\"/><circle cx=\"255.1\" cy=\"167.9\" r=\"2.5\" fill=\"#ccdeff\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"179.2\" r=\"2.3\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"182.6\" r=\"2.3\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"269.9\" cy=\"167.9\" r=\"2.5\" fill=\"#d8e5ff\" opacity=\".85\"/><circle cx=\"305.6\" cy=\"174.6\" r=\"2.4\" fill=\"#f5f4f1\" opacity=\".85\"/><circle cx=\"230.3\" cy=\"154.3\" r=\"2.7\" fill=\"#c7daff\" opacity=\".85\"/><circle cx=\"224.7\" cy=\"159.9\" r=\"2.6\" fill=\"#c6d9ff\" opacity=\".85\"/><circle cx=\"206.1\" cy=\"129.4\" r=\"3.1\" fill=\"#c2d6ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"129.4\" r=\"3.1\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"137.8\" cy=\"121.5\" r=\"3.2\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"124.6\" cy=\"113.6\" r=\"3.3\" fill=\"#a4c1ff\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"117.0\" r=\"3.2\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"114.7\" r=\"3.3\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"103.4\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"100.0\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"120.0\" cy=\"101.1\" r=\"3.5\" fill=\"#a2c0ff\" opacity=\".85\"/><circle cx=\"414.5\" cy=\"336.3\" r=\"1.6\" fill=\"#ff8e5b\" opacity=\".85\"/><circle cx=\"410.7\" cy=\"310.3\" r=\"1.6\" fill=\"#ff925e\" opacity=\".85\"/><circle cx=\"408.2\" cy=\"313.7\" r=\"1.6\" fill=\"#ff9560\" opacity=\".85\"/><circle cx=\"405.7\" cy=\"309.2\" r=\"1.6\" fill=\"#ff9762\" opacity=\".85\"/><circle cx=\"409.8\" cy=\"295.6\" r=\"1.6\" fill=\"#ff935e\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"279.8\" r=\"1.6\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"284.3\" r=\"1.6\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"388.8\" cy=\"277.5\" r=\"1.6\" fill=\"#ffac6f\" opacity=\".85\"/><circle cx=\"389.2\" cy=\"269.6\" r=\"1.6\" fill=\"#ffab6f\" opacity=\".85\"/><circle cx=\"404.9\" cy=\"293.4\" r=\"1.6\" fill=\"#ff9862\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"278.7\" r=\"1.6\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"381.9\" cy=\"259.5\" r=\"1.6\" fill=\"#ffb475\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"287.7\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"284.3\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"369.5\" cy=\"157.7\" r=\"2.7\" fill=\"#ffc484\" opacity=\".85\"/><circle cx=\"381.6\" cy=\"154.3\" r=\"2.7\" fill=\"#ffb575\" opacity=\".85\"/><circle cx=\"350.3\" cy=\"155.4\" r=\"2.7\" fill=\"#ffdd9f\" opacity=\".85\"/><circle cx=\"360.7\" cy=\"173.5\" r=\"2.4\" fill=\"#ffcf90\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"155.4\" r=\"2.7\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"140.7\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"358.7\" cy=\"148.6\" r=\"2.8\" fill=\"#ffd192\" opacity=\".85\"/><circle cx=\"377.7\" cy=\"150.9\" r=\"2.8\" fill=\"#ffba79\" opacity=\".85\"/><circle cx=\"363.8\" cy=\"166.7\" r=\"2.5\" fill=\"#ffcb8b\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"143.0\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"374.8\" cy=\"141.9\" r=\"2.9\" fill=\"#ffbd7d\" opacity=\".85\"/><circle cx=\"396.1\" cy=\"94.4\" r=\"3.6\" fill=\"#ffa269\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"101.1\" r=\"3.5\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"75.1\" r=\"3.9\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"234.1\" cy=\"72.9\" r=\"3.9\" fill=\"#c8dbff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"66.1\" r=\"4.0\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"325.7\" cy=\"120.4\" r=\"3.2\" fill=\"#fff4d6\" opacity=\".85\"/><circle cx=\"298.3\" cy=\"97.8\" r=\"3.5\" fill=\"#f1f4fc\" opacity=\".85\"/><circle cx=\"318.3\" cy=\"110.2\" r=\"3.4\" fill=\"#fcf4e0\" opacity=\".85\"/><circle cx=\"323.5\" cy=\"83.1\" r=\"3.8\" fill=\"#fef4d9\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"113.6\" r=\"3.3\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"88.7\" r=\"3.7\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"134.2\" cy=\"92.1\" r=\"3.6\" fill=\"#a9c4ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"287.7\" r=\"1.6\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"292.4\" cy=\"308.1\" r=\"1.6\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"193.6\" cy=\"285.5\" r=\"1.6\" fill=\"#bed4ff\" opacity=\".85\"/><circle cx=\"321.4\" cy=\"321.6\" r=\"1.6\" fill=\"#fdf4db\" opacity=\".85\"/><circle cx=\"303.7\" cy=\"312.6\" r=\"1.6\" fill=\"#f4f4f4\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"296.8\" r=\"1.6\" fill=\"#e2ebff\" opacity=\".85\"/><line x1=\"330.1\" y1=\"208.6\" x2=\"372.3\" y2=\"167.9\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"372.3,167.9 368.2,178.1 361.9,171.6\" fill=\"#ffd166\"/><circle cx=\"330.1\" cy=\"214.2\" r=\"6.5\" fill=\"#f7e08a\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"342\" x2=\"115.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"115.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"342\" x2=\"168.5\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"168.5\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"342\" x2=\"259.0\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"259.0\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"342\" x2=\"325.7\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"325.7\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"342\" x2=\"378.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"378.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"342\" x2=\"416.2\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"416.2\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.23\" x=\"259.0\" y=\"382.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"13.21\" x=\"71.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−10</text><text font-size=\"13.21\" x=\"71.0\" y=\"108.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−5</text><text font-size=\"13.21\" x=\"71.0\" y=\"165.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text font-size=\"13.21\" x=\"71.0\" y=\"221.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+5</text><text font-size=\"13.21\" x=\"71.0\" y=\"278.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+10</text><text font-size=\"13.21\" x=\"71.0\" y=\"334.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+15</text><text font-size=\"18.23\" x=\"18\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 195.0)\">absolut magnitud</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text></svg></span><p class=\"fig-text\"><small>De små prickarna i diagrammet är verkliga stjärnor.</small></p><p>Vad händer med stjärnans yttemperatur och luminositet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Pilen går åt höger, mot lägre temperatur, och uppåt, mot större luminositet. Stjärnan blir en röd jätte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen sjunker och luminositeten ökar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av axlarna</p><p>Pilen går åt höger, mot lägre temperatur, och uppåt, mot större luminositet. Stjärnan blir en röd jätte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen sjunker och luminositeten ökar.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "begrepp"
@@ -66733,7 +66733,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Höger betyder svalare, uppåt betyder ljusstarkare.</p>",
+  "ledtrad": "<p>Åt vilket håll ökar temperaturen i diagrammet? Åt vilket håll ökar luminositeten?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -66767,7 +66767,7 @@ window.BANK2 = [
   "typ": "solens slutstadium i HR-diagrammet",
   "poang": "(1/0/0)",
   "t": "<p>Figuren är ett HR-diagram med de vanligaste områdena markerade.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"400\" viewBox=\"0 0 470 400\" role=\"img\" aria-label=\"HR-diagram med huvudserien, jättar, superjättar och vita dvärgar markerade, och solen på huvudserien. Små prickar visar verkliga stjärnor.\"><title>HR-diagram med huvudserien, jättar, superjättar och vita dvärgar markerade, och solen på huvudserien. Små prickar visar verkliga stjärnor.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"398\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"59.3\" x2=\"440\" y2=\"59.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"70.6\" x2=\"440\" y2=\"70.6\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"81.9\" x2=\"440\" y2=\"81.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"93.2\" x2=\"440\" y2=\"93.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"104.5\" x2=\"440\" y2=\"104.5\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"115.8\" x2=\"440\" y2=\"115.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"127.2\" x2=\"440\" y2=\"127.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"138.5\" x2=\"440\" y2=\"138.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"149.8\" x2=\"440\" y2=\"149.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"161.1\" x2=\"440\" y2=\"161.1\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"172.4\" x2=\"440\" y2=\"172.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"183.7\" x2=\"440\" y2=\"183.7\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"195.0\" x2=\"440\" y2=\"195.0\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"206.3\" x2=\"440\" y2=\"206.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"217.6\" x2=\"440\" y2=\"217.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"228.9\" x2=\"440\" y2=\"228.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"240.2\" x2=\"440\" y2=\"240.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"251.5\" x2=\"440\" y2=\"251.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"262.8\" x2=\"440\" y2=\"262.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"274.2\" x2=\"440\" y2=\"274.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"285.5\" x2=\"440\" y2=\"285.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"296.8\" x2=\"440\" y2=\"296.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"308.1\" x2=\"440\" y2=\"308.1\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"319.4\" x2=\"440\" y2=\"319.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"330.7\" x2=\"440\" y2=\"330.7\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"342.0\" x2=\"440\" y2=\"342.0\" stroke=\"#22324a\" stroke-width=\"1\"/><ellipse cx=\"337.1\" cy=\"76.3\" rx=\"75\" ry=\"16\" fill=\"#e9765a\" opacity=\".22\"/><ellipse cx=\"369.2\" cy=\"166.7\" rx=\"50\" ry=\"26\" fill=\"#f4b26b\" opacity=\".25\"/><ellipse cx=\"235.2\" cy=\"302.4\" rx=\"60\" ry=\"18\" fill=\"#c9d9f7\" opacity=\".22\"/><rect x=\"311.2\" y=\"50.0\" width=\"87.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"354.8\" y=\"61.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7a3a22\">superjättar</text><rect x=\"373.6\" y=\"185.7\" width=\"51.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"399.2\" y=\"196.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#7a4a12\">jättar</text><rect x=\"188.0\" y=\"295.4\" width=\"94.4\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"235.2\" y=\"306.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2c3e66\">vita dvärgar</text><polyline points=\"78.0,96.6 115.6,115.8 168.5,133.9 206.1,147.5 259.0,167.9 284.9,182.6 301.9,191.6 313.3,200.7 325.7,210.8 330.1,214.2 344.4,227.8 366.2,244.8 385.3,261.7 407.8,300.2 425.2,330.7\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".13\"/><rect x=\"222.4\" y=\"227.6\" width=\"87.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"305.6\" y=\"238.6\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f4f8f\">huvudserien</text><circle cx=\"330.8\" cy=\"215.4\" r=\"1.8\" fill=\"#ffefca\" opacity=\".85\"/><circle cx=\"330.3\" cy=\"210.8\" r=\"1.9\" fill=\"#ffefcb\" opacity=\".85\"/><circle cx=\"342.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe4ae\" opacity=\".85\"/><circle cx=\"340.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe5b2\" opacity=\".85\"/><circle cx=\"347.4\" cy=\"231.2\" r=\"1.6\" fill=\"#ffe0a4\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"245.9\" r=\"1.6\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"377.3\" cy=\"254.9\" r=\"1.6\" fill=\"#ffba7a\" opacity=\".85\"/><circle cx=\"359.5\" cy=\"240.2\" r=\"1.6\" fill=\"#ffd091\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"223.3\" r=\"1.7\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"326.3\" cy=\"213.1\" r=\"1.8\" fill=\"#fff3d4\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"227.8\" r=\"1.6\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"339.5\" cy=\"221.0\" r=\"1.7\" fill=\"#ffe7b6\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"213.1\" r=\"1.8\" fill=\"#ffebc0\" opacity=\".85\"/><circle cx=\"328.6\" cy=\"199.5\" r=\"2.0\" fill=\"#fff1cf\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"208.6\" r=\"1.9\" fill=\"#fff0cb\" opacity=\".85\"/><circle cx=\"314.6\" cy=\"191.6\" r=\"2.1\" fill=\"#faf4e4\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"186.0\" r=\"2.2\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"278.8\" cy=\"180.3\" r=\"2.3\" fill=\"#e1eaff\" opacity=\".85\"/><circle cx=\"259.8\" cy=\"176.9\" r=\"2.4\" fill=\"#cedfff\" opacity=\".85\"/><circle cx=\"264.3\" cy=\"167.9\" r=\"2.5\" fill=\"#d3e2ff\" opacity=\".85\"/><circle cx=\"255.1\" cy=\"167.9\" r=\"2.5\" fill=\"#ccdeff\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"179.2\" r=\"2.3\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"182.6\" r=\"2.3\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"269.9\" cy=\"167.9\" r=\"2.5\" fill=\"#d8e5ff\" opacity=\".85\"/><circle cx=\"305.6\" cy=\"174.6\" r=\"2.4\" fill=\"#f5f4f1\" opacity=\".85\"/><circle cx=\"230.3\" cy=\"154.3\" r=\"2.7\" fill=\"#c7daff\" opacity=\".85\"/><circle cx=\"224.7\" cy=\"159.9\" r=\"2.6\" fill=\"#c6d9ff\" opacity=\".85\"/><circle cx=\"206.1\" cy=\"129.4\" r=\"3.1\" fill=\"#c2d6ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"129.4\" r=\"3.1\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"137.8\" cy=\"121.5\" r=\"3.2\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"124.6\" cy=\"113.6\" r=\"3.3\" fill=\"#a4c1ff\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"117.0\" r=\"3.2\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"114.7\" r=\"3.3\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"103.4\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"100.0\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"120.0\" cy=\"101.1\" r=\"3.5\" fill=\"#a2c0ff\" opacity=\".85\"/><circle cx=\"414.5\" cy=\"336.3\" r=\"1.6\" fill=\"#ff8e5b\" opacity=\".85\"/><circle cx=\"410.7\" cy=\"310.3\" r=\"1.6\" fill=\"#ff925e\" opacity=\".85\"/><circle cx=\"408.2\" cy=\"313.7\" r=\"1.6\" fill=\"#ff9560\" opacity=\".85\"/><circle cx=\"405.7\" cy=\"309.2\" r=\"1.6\" fill=\"#ff9762\" opacity=\".85\"/><circle cx=\"409.8\" cy=\"295.6\" r=\"1.6\" fill=\"#ff935e\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"279.8\" r=\"1.6\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"284.3\" r=\"1.6\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"388.8\" cy=\"277.5\" r=\"1.6\" fill=\"#ffac6f\" opacity=\".85\"/><circle cx=\"389.2\" cy=\"269.6\" r=\"1.6\" fill=\"#ffab6f\" opacity=\".85\"/><circle cx=\"404.9\" cy=\"293.4\" r=\"1.6\" fill=\"#ff9862\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"278.7\" r=\"1.6\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"381.9\" cy=\"259.5\" r=\"1.6\" fill=\"#ffb475\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"287.7\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"284.3\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"369.5\" cy=\"157.7\" r=\"2.7\" fill=\"#ffc484\" opacity=\".85\"/><circle cx=\"381.6\" cy=\"154.3\" r=\"2.7\" fill=\"#ffb575\" opacity=\".85\"/><circle cx=\"350.3\" cy=\"155.4\" r=\"2.7\" fill=\"#ffdd9f\" opacity=\".85\"/><circle cx=\"360.7\" cy=\"173.5\" r=\"2.4\" fill=\"#ffcf90\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"155.4\" r=\"2.7\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"140.7\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"358.7\" cy=\"148.6\" r=\"2.8\" fill=\"#ffd192\" opacity=\".85\"/><circle cx=\"377.7\" cy=\"150.9\" r=\"2.8\" fill=\"#ffba79\" opacity=\".85\"/><circle cx=\"363.8\" cy=\"166.7\" r=\"2.5\" fill=\"#ffcb8b\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"143.0\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"374.8\" cy=\"141.9\" r=\"2.9\" fill=\"#ffbd7d\" opacity=\".85\"/><circle cx=\"396.1\" cy=\"94.4\" r=\"3.6\" fill=\"#ffa269\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"101.1\" r=\"3.5\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"75.1\" r=\"3.9\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"234.1\" cy=\"72.9\" r=\"3.9\" fill=\"#c8dbff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"66.1\" r=\"4.0\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"325.7\" cy=\"120.4\" r=\"3.2\" fill=\"#fff4d6\" opacity=\".85\"/><circle cx=\"298.3\" cy=\"97.8\" r=\"3.5\" fill=\"#f1f4fc\" opacity=\".85\"/><circle cx=\"318.3\" cy=\"110.2\" r=\"3.4\" fill=\"#fcf4e0\" opacity=\".85\"/><circle cx=\"323.5\" cy=\"83.1\" r=\"3.8\" fill=\"#fef4d9\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"113.6\" r=\"3.3\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"88.7\" r=\"3.7\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"134.2\" cy=\"92.1\" r=\"3.6\" fill=\"#a9c4ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"287.7\" r=\"1.6\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"292.4\" cy=\"308.1\" r=\"1.6\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"193.6\" cy=\"285.5\" r=\"1.6\" fill=\"#bed4ff\" opacity=\".85\"/><circle cx=\"321.4\" cy=\"321.6\" r=\"1.6\" fill=\"#fdf4db\" opacity=\".85\"/><circle cx=\"303.7\" cy=\"312.6\" r=\"1.6\" fill=\"#f4f4f4\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"296.8\" r=\"1.6\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"214.7\" r=\"6\" fill=\"#f7e08a\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"336.1\" y=\"221.7\" width=\"44.0\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"340.1\" y=\"232.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">solen</text><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"342\" x2=\"115.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"115.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"342\" x2=\"168.5\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"168.5\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"342\" x2=\"259.0\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"259.0\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"342\" x2=\"325.7\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"325.7\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"342\" x2=\"378.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"378.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"342\" x2=\"416.2\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"416.2\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.23\" x=\"259.0\" y=\"382.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"13.21\" x=\"71.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−10</text><text font-size=\"13.21\" x=\"71.0\" y=\"108.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−5</text><text font-size=\"13.21\" x=\"71.0\" y=\"165.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text font-size=\"13.21\" x=\"71.0\" y=\"221.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+5</text><text font-size=\"13.21\" x=\"71.0\" y=\"278.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+10</text><text font-size=\"13.21\" x=\"71.0\" y=\"334.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+15</text><text font-size=\"18.23\" x=\"18\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 195.0)\">absolut magnitud</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text></svg></span><p class=\"fig-text\"><small>De små prickarna i diagrammet är verkliga stjärnor.</small></p><p>I vilket område hamnar solen till slut, när den har slutat fusionera?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Solen blir först en röd jätte och slutar som en vit dvärg, nere till vänster i diagrammet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bland de vita dvärgarna.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Solen slutar som en vit dvärg</p><p>Först blir solen en röd jätte. När fusionen är slut återstår bara den lilla heta kärnan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen hamnar bland de vita dvärgarna.</p></div>",
   "familj": "Stjärnors livslängd och slutstadier",
   "formaga": [
     "begrepp"
@@ -66812,7 +66812,7 @@ window.BANK2 = [
   "typ": "kortast livslängd",
   "poang": "(1/0/0)",
   "t": "<p>Vilka huvudseriestjärnor har kortast livslängd?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De massiva, heta och ljusstarka stjärnorna uppe till vänster på huvudserien förbrukar bränslet mycket snabbt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De uppe till vänster.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Livslängden är bränslet delat med förbrukningen: \\(t\\propto\\dfrac{M}{L}\\)</p><p>De tyngsta stjärnorna är heta och har mycket stor luminositet. De förbrukar bränslet snabbast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De heta och ljusstarka stjärnorna uppe till vänster har kortast livslängd.</p></div>",
   "familj": "Stjärnors livslängd och slutstadier",
   "formaga": [
     "begrepp"
@@ -66823,7 +66823,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Massiva stjärnor har mer bränsle, men hur snabbt gör de av med det?</p>",
+  "ledtrad": "<p>Tunga stjärnor har mer bränsle. Hur snabbt förbrukar de det?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -66857,7 +66857,7 @@ window.BANK2 = [
   "typ": "radie ur luminositet och temperatur",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna har samma luminositet som solen men bara halva solens yttemperatur. Hur många gånger större radie har den?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[L\\propto R^2T^4\\]</div></li><li><div class=\"facit-matte\">\\[R^2\\cdot\\left(\\tfrac12\\right)^4=1\\Rightarrow R^2=16\\]</div></li><li><div class=\"facit-matte\">\\[R=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger större.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><p>Temperaturen är halva solens och luminositeten är densamma.</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{1}\\cdot2^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan har 4 gånger större radie än solen.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "procedur"
@@ -66868,7 +66868,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Använd Stefan–Boltzmanns lag för hela stjärnan.</p>",
+  "ledtrad": "<p>Hur hör luminositeten ihop med radien och temperaturen? Vad är lika för stjärnan och solen?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 4,
@@ -67688,7 +67688,7 @@ window.BANK2 = [
   "typ": "avstånd ur rödförskjutning",
   "poang": "(1/0/0)",
   "t": "<p>En galax har rödförskjutningen \\(z=0{,}035\\). För små rödförskjutningar gäller \\(v\\approx zc\\). Hubblekonstanten är 70 km/(s·Mpc). Hur långt bort är galaxen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För små rödförskjutningar ger \\(v\\approx zc\\) farten bort från oss, och Hubbles lag \\(v=H_0d\\) ger sedan avståndet.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}v =zc =0{,}035\\cdot3{,}00\\cdot10^5\\ \\mathrm{km/s}\\\\=1{,}05\\cdot10^4\\ \\mathrm{km/s}\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[d=\\frac{v}{H_0}=\\frac{1{,}05\\cdot10^4}{70}=150\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 150 Mpc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rödförskjutning och fart: \\(z=\\dfrac{v}{c}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=0{,}035\\cdot3{,}00\\cdot10^5=1{,}05\\cdot10^4\\ \\mathrm{km/s}\\]</div></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{1{,}05\\cdot10^4}{70}=150\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 150 Mpc.</p></div>",
   "familj": "Rödförskjutning och universums ålder",
   "formaga": [
     "procedur",
@@ -67700,7 +67700,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Bestäm farten med \\(v\\approx zc\\) i km/s och använd sedan Hubbles lag.</p>",
+  "ledtrad": "<p>Vilken fart har galaxen? Hur hör farten ihop med avståndet?</p>",
   "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -67717,7 +67717,7 @@ window.BANK2 = [
   "typ": "rödförskjuten vätelinje ger avstånd",
   "poang": "(0/1/0)",
   "t": "<p>Vätelinjen som i laboratoriet har våglängden 656,3 nm observeras i en galax vid 682,5 nm. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Bestäm rödförskjutningen z, galaxens fart bort från oss och dess avstånd.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[z=\\frac{\\Delta\\lambda}{\\lambda_0}=\\frac{682{,}5-656{,}3}{656{,}3}\\approx0{,}0399\\]</div></li><li><p class=\"facit-metod\">Rödförskjutningen är liten, så \\(v\\approx zc\\) kan användas.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}v =0{,}0399\\cdot3{,}00\\cdot10^5\\\\\\approx1{,}20\\cdot10^4\\ \\mathrm{km/s}\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[d=\\frac{1{,}20\\cdot10^4}{70}\\approx171\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> z ≈ 0,040, v ≈ 1,2·10⁴ km/s och d ≈ 171 Mpc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rödförskjutning: \\(z=\\dfrac{\\lambda-\\lambda_0}{\\lambda_0}\\)</p><div class=\"facit-matte\">\\[z=\\frac{682{,}5-656{,}3}{656{,}3}\\approx0{,}0399\\]</div></li><li><p class=\"facit-rubrik\">Rödförskjutning och fart: \\(z=\\dfrac{v}{c}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=0{,}0399\\cdot3{,}00\\cdot10^5\\approx1{,}20\\cdot10^4\\ \\mathrm{km/s}\\]</div></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{1{,}20\\cdot10^4}{70}\\approx171\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rödförskjutningen är 0,040, farten 1,2·10⁴ km/s och avståndet 171 Mpc.</p></div>",
   "familj": "Rödförskjutning och universums ålder",
   "formaga": [
     "procedur",
@@ -67733,7 +67733,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Rödförskjutningen är den relativa ändringen av våglängden. Använd sedan \\(v\\approx zc\\) och Hubbles lag.</p>",
+  "ledtrad": "<p>Hur mycket längre har våglängden blivit? Vad säger det om galaxens fart?</p>",
   "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -67771,7 +67771,7 @@ window.BANK2 = [
   "typ": "rödförskjutning ur skalfaktor",
   "poang": "(0/1/0)",
   "t": "<p>Ljuset från en galax sändes ut när avstånden i universum var 0,80 gånger så stora som i dag. Under färden har ljusets våglängd sträckts ut i samma proportion som universum.</p><p>Vilken rödförskjutning z observerar vi, och vilken våglängd har en linje som sändes ut vid 500 nm när den når oss?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Våglängden växer lika mycket som avstånden i universum.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}1+z=\\frac{\\lambda}{\\lambda_0}=\\frac{1}{0{,}80}=1{,}25\\\\\\Rightarrow z=0{,}25\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[\\lambda=1{,}25\\cdot500=625\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> z = 0,25 och 625 nm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden växer lika mycket som avstånden</p><div class=\"facit-matte\">\\[\\frac{\\lambda}{\\lambda_0}=\\frac{1}{0{,}80}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Den observerade våglängden</p><div class=\"facit-matte\">\\[\\lambda=1{,}25\\cdot500=625\\ \\mathrm{nm}\\]</div></li><li><p class=\"facit-rubrik\">Rödförskjutning: \\(z=\\dfrac{\\lambda-\\lambda_0}{\\lambda_0}\\)</p><div class=\"facit-matte\">\\[z=\\frac{625-500}{500}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rödförskjutningen är 0,25 och våglängden 625 nm.</p></div>",
   "familj": "Rödförskjutning och universums ålder",
   "formaga": [
     "procedur",
@@ -67786,7 +67786,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Om universum har vuxit med faktorn \\(1/0{,}80\\) har våglängden också gjort det. Rödförskjutningen är \\(z=\\lambda/\\lambda_0-1\\).</p>",
+  "ledtrad": "<p>Hur många gånger större har universum blivit? Vad har då hänt med våglängden?</p>",
   "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -67820,7 +67820,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>Alla avlägsna galaxer ser ut att röra sig bort från oss, och ju längre bort de är, desto snabbare. Betyder det att Vintergatan ligger i universums centrum?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">När universum expanderar likformigt ökar alla avstånd med samma faktor. En observatör i vilken galax som helst ser då alla andra galaxer röra sig bort, snabbare ju längre bort de är.</p></li><li><p class=\"facit-metod\">Hubbles lag pekar därför inte ut någon särskild mittpunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, alla observatörer ser samma sak.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla avstånd växer med samma faktor</p><p>Från vilken galax man än tittar rör sig de andra bort, och de mest avlägsna rör sig snabbast. Ingen plats är universums centrum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, alla observatörer ser att de andra galaxerna rör sig bort.</p></div>",
   "familj": "Hubbles lag",
   "formaga": [
     "begrepp",
@@ -67867,7 +67867,7 @@ window.BANK2 = [
   "typ": "avstånd och fart ur ljusets restid",
   "poang": "(0/1/0)",
   "t": "<p>Ljuset från en galax har färdats i 1,5 miljarder år när det når oss. Antag att avståndet är sträckan som ljuset har färdats. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Hur långt bort är galaxen, och med vilken fart rör den sig bort från oss enligt Hubbles lag?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\begin{gathered}d =1{,}5\\cdot10^9\\ \\mathrm{ljusår} =\\frac{1{,}5\\cdot10^9}{3{,}26}\\ \\mathrm{pc}\\\\\\approx4{,}6\\cdot10^8\\ \\mathrm{pc} =460\\ \\mathrm{Mpc}\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[v=H_0d=70\\cdot460\\approx3{,}2\\cdot10^4\\ \\mathrm{km/s}\\]</div></li><li><p class=\"facit-metod\">Farten är ungefär 11 % av ljusfarten. I verkligheten har avståndet ökat medan ljuset färdades, så modellen är en uppskattning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 460 Mpc och 3,2·10⁴ km/s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet i megaparsec: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><p>Ljuset går ett ljusår på ett år, så avståndet är 1,5 miljarder ljusår.</p><div class=\"facit-matte\">\\[d=\\frac{1{,}5\\cdot10^9}{3{,}26}\\approx4{,}60\\cdot10^8\\ \\mathrm{pc}\\]</div><p>Det är 460 Mpc.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot460\\approx3{,}2\\cdot10^4\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 460 Mpc, och galaxen rör sig bort från oss med farten 3,2·10⁴ km/s.</p></div>",
   "familj": "Hubbles lag",
   "formaga": [
     "procedur",
@@ -67882,7 +67882,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Ett ljusår är sträckan ljuset färdas på ett år. Gör om till parsec (1 pc ≈ 3,26 ljusår).</p>",
+  "ledtrad": "<p>Hur många ljusår är avståndet? Hur många megaparsec är det?</p>",
   "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -68328,7 +68328,7 @@ window.BANK2 = [
   "typ": "radie ur strålningsmaximum och luminositet",
   "poang": "(0/1/0)",
   "t": "<p>En stjärna har sitt strålningsmaximum vid 725 nm och luminositeten 0,15 gånger solens. Hur stor är stjärnans radie, uttryckt i solradier?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Wiens förskjutningslag ger temperaturen.</p></li><li><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{725\\cdot10^{-9}}\\approx4{,}0\\cdot10^3\\ \\mathrm K\\]</div></li><li><p class=\"facit-metod\">Med \\(L=4\\pi R^2\\sigma T^4\\) och jämförelse med solen:</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}\\frac{R}{R_\\odot} =\\sqrt{\\frac{L}{L_\\odot}}\\left(\\frac{T_\\odot}{T}\\right)^2\\\\=\\sqrt{0{,}15}\\left(\\frac{5\\,780}{4\\,000}\\right)^2 \\approx0{,}81\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 0,81 solradier.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{725\\cdot10^{-9}}\\approx3997\\ \\mathrm{K}\\]</div></li><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{0{,}15}\\cdot\\left(\\frac{5772}{3997}\\right)^2\\approx0{,}81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans radie är 0,81 solradier.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "procedur",
@@ -68340,7 +68340,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Bestäm temperaturen med Wiens lag. Jämför sedan med solen i Stefan–Boltzmanns lag, så slipper du räkna med σ.</p>",
+  "ledtrad": "<p>Vad säger våglängden vid maximum om temperaturen? Hur hör luminositeten ihop med radien?</p>",
   "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68355,7 +68355,7 @@ window.BANK2 = [
   "typ": "solens massförlust",
   "poang": "(0/1/0)",
   "t": "<p>Solens energi kommer från fusion, där massa omvandlas till energi enligt \\(E=mc^2\\).</p><p>a) Hur mycket massa omvandlas till energi i solen varje sekund?<br>b) Hur många procent av solens massa omvandlas på 10 miljarder år, om luminositeten är konstant?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">a) Varje sekund strålar solen ut energin \\(L_\\odot\\cdot1\\ \\mathrm s\\).</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}\\Delta m =\\frac{L_\\odot}{c^2} =\\frac{3{,}83\\cdot10^{26}}{(3{,}00\\cdot10^8)^2}\\\\\\approx4{,}3\\cdot10^9\\ \\mathrm{kg}\\end{gathered}\\]</div></li><li><p class=\"facit-metod\">b) Tiden 10 miljarder år är \\(10^{10}\\cdot3{,}16\\cdot10^7\\ \\mathrm s\\).</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}\\frac{4{,}3\\cdot10^9\\cdot3{,}16\\cdot10^{17}}{1{,}99\\cdot10^{30}} \\approx6{,}8\\cdot10^{-4}\\\\=0{,}068\\ \\%\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Ungefär 4,3·10⁹ kg b) ungefär 0,07 %</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin som solen strålar ut på en sekund: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=3{,}83\\cdot10^{26}\\cdot1=3{,}83\\cdot10^{26}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Massan som omvandlas: \\(E=mc^2\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=\\frac{3{,}83\\cdot10^{26}}{(2{,}998\\cdot10^8)^2}\\approx4{,}26\\cdot10^9\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje sekund omvandlas 4,3·10⁹ kg.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet sekunder på 10 miljarder år</p><div class=\"facit-matte\">\\[t=10\\cdot10^9\\cdot3{,}156\\cdot10^7=3{,}156\\cdot10^{17}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Massan som omvandlas under den tiden</p><div class=\"facit-matte\">\\[m=4{,}26\\cdot10^9\\cdot3{,}156\\cdot10^{17}\\approx1{,}344\\cdot10^{27}\\ \\mathrm{kg}\\]</div></li><li><p class=\"facit-rubrik\">Andelen av solens massa</p><div class=\"facit-matte\">\\[\\frac{1{,}344\\cdot10^{27}}{1{,}989\\cdot10^{30}}\\approx0{,}00068\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,07 % av solens massa omvandlas.</p></div></div></div>",
   "familj": "Stjärnors livslängd och slutstadier",
   "formaga": [
     "procedur",
@@ -68370,7 +68370,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Hämta solens luminositet och massa ur formelsamlingen. Energi per sekund delat med c² ger massa per sekund.</p>",
+  "ledtrad": "<p>Hur mycket energi strålar solen ut varje sekund? Hur många sekunder är 10 miljarder år?</p>",
   "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -68403,7 +68403,7 @@ window.BANK2 = [
   "typ": "Betelgeuses radie i AU",
   "poang": "(0/1/0)",
   "t": "<p>Den röda superjätten Betelgeuse har ungefär luminositeten \\(1{,}0\\cdot10^5\\) gånger solens och yttemperaturen 3 600 K.</p><p>Bestäm Betelgeuses radie i solradier och i AU.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\begin{gathered}\\frac{R}{R_\\odot} =\\sqrt{\\frac{L}{L_\\odot}}\\left(\\frac{T_\\odot}{T}\\right)^2\\\\=\\sqrt{1{,}0\\cdot10^5}\\left(\\frac{5\\,780}{3\\,600}\\right)^2 \\approx8{,}2\\cdot10^2\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[\\begin{gathered}R \\approx820\\cdot6{,}96\\cdot10^8\\ \\mathrm m \\approx5{,}7\\cdot10^{11}\\ \\mathrm m\\\\=\\frac{5{,}7\\cdot10^{11}}{1{,}496\\cdot10^{11}}\\ \\mathrm{AU} \\approx3{,}8\\ \\mathrm{AU}\\end{gathered}\\]</div></li><li><p class=\"facit-metod\">Om Betelgeuse låg där solen ligger skulle den nå förbi Mars bana (1,5 AU) och en bra bit ut mot Jupiter (5,2 AU).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 820 solradier, eller 3,8 AU.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{1{,}0\\cdot10^5}\\cdot\\left(\\frac{5772}{3600}\\right)^2\\approx813\\]</div></li><li><p class=\"facit-rubrik\">Radien i meter</p><div class=\"facit-matte\">\\[R=813\\cdot6{,}96\\cdot10^8\\approx5{,}66\\cdot10^{11}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till AU: \\(1~\\text{AU}=1{,}496\\cdot10^{11}~\\text{m}\\)</p><div class=\"facit-matte\">\\[R=\\frac{5{,}66\\cdot10^{11}}{1{,}496\\cdot10^{11}}\\approx3{,}8\\ \\mathrm{AU}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Betelgeuses radie är cirka 810 solradier, vilket är 3,8 AU.</p></div>",
   "familj": "Temperatur, strålning och HR-diagram",
   "formaga": [
     "procedur",
@@ -68418,7 +68418,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Jämför med solen i Stefan–Boltzmanns lag. Solens radie och AU finns i formelsamlingen.</p>",
+  "ledtrad": "<p>Hur hör luminositeten ihop med radien och temperaturen? Jämför med solen.</p>",
   "familjNyckel": "stjarnornas_utveckling__stjarnors_utveckling_och_hr_diagram",
   "svarstyp": "flera_delar",
   "rättSvar": [

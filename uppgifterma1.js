@@ -105675,7 +105675,7 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En app för läxhjälp rapporterar att elever som använder appen minst fyra gånger per vecka höjer sina provresultat med i genomsnitt 12 poäng, medan övriga elever höjer sig med 4 poäng. Företaget skriver: ”Appen ger åtta extra poäng.”</p><p>Bedöm slutsatsen och beskriv hur en bättre undersökning skulle kunna utformas.</p>",
+    "t": "<p>Ett företag säljer en app för läxhjälp. Elever som använder appen minst fyra gånger per vecka har höjt sina provresultat med i genomsnitt 12 poäng. Övriga elever har höjt sina resultat med 4 poäng. Företaget skriver: ”Appen ger åtta extra poäng.”</p><p>Bedöm slutsatsen och beskriv hur en bättre undersökning skulle kunna utformas.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden visar ett samband, inte en effekt</p><p>Eleverna valde själva hur mycket de använde appen.</p></li><li><p class=\"facit-rubrik\">Flitiga användare kan skilja sig från början</p><p>De kan vara mer motiverade, få mer hjälp hemma eller ha andra studievanor. Det kan förklara en del av de åtta poängen.</p></li><li><p class=\"facit-rubrik\">Slumpad indelning gör grupperna lika från början</p><p>Lotta jämförbara elever till en grupp som använder appen och en kontrollgrupp. Mät båda grupperna på samma sätt före och efter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsatsen är för stark. En bättre undersökning lottar eleverna till app och kontrollgrupp.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,

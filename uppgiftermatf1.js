@@ -11171,7 +11171,7 @@ window.BANKMATF1 = [
     "typ": "kongruenser med flera villkor",
     "poang": "0/1/2",
     "id": "2.66",
-    "t": "<p>På ett företag ska de anställda delas in i grupper. Företaget har mellan 500 och 800 anställda, men 10 personer deltar inte i gruppindelningen.</p><p>Antalet deltagare ger resten 1 vid indelning i grupper om 4 eller 8, men saknar 1 person för att gå jämnt upp vid indelning i grupper om 3, 6 eller 9.</p><p>Om deltagarna delas in i grupper om 5 går det jämnt upp. Hur många anställda har företaget?</p>",
+    "t": "<p>På ett företag ska de anställda delas in i grupper. Företaget har mellan 500 och 800 anställda, men 10 personer deltar inte i gruppindelningen.</p><p>Om deltagarna delas in i grupper om 4 eller 8 blir det en person över. Om de delas in i grupper om 3, 6 eller 9 saknas det en person för att det ska gå jämnt upp.</p><p>Om deltagarna delas in i grupper om 5 går det jämnt upp. Hur många anställda har företaget?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt villkoren till delbarhet</p><p>Kalla antalet deltagare \\(N\\). Tio personer deltar inte, så \\(N\\) ligger mellan 490 och 790.</p><div class=\"facit-matte\">\\[N-1\\text{ är delbart med 8}\\]</div><div class=\"facit-matte\">\\[N+1\\text{ är delbart med }\\text{MGM}(3, 6, 9)=18\\]</div><div class=\"facit-matte\">\\[N\\text{ är delbart med 5}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm slutsiffran</p><p>\\(N\\) är delbart med 5 och \\(N-1\\) är jämnt. Därför slutar \\(N\\) på 5, och \\(N+1\\) slutar på 6.</p></li><li><p class=\"facit-rubrik\">Pröva multipler av 18 som slutar på 6</p><p>Mellan 491 och 791 finns 576, 666 och 756.</p><table><tbody><tr><th>\\(N+1\\)</th><th>\\(N\\)</th><th>\\(N-1\\)</th><th>Rest vid division med 8</th></tr><tr><td>\\(576\\)</td><td>\\(575\\)</td><td>\\(574\\)</td><td>\\(6\\)</td></tr><tr><td>\\(666\\)</td><td>\\(665\\)</td><td>\\(664\\)</td><td>\\(0\\)</td></tr><tr><td>\\(756\\)</td><td>\\(755\\)</td><td>\\(754\\)</td><td>\\(2\\)</td></tr></tbody></table><p>Bara \\(N=665\\) uppfyller alla villkor.</p></li><li><p class=\"facit-rubrik\">Lägg till dem som inte deltar</p><div class=\"facit-matte\">\\[665+10=675\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 675 anställda.</p></div>",
     "miniräknare": false,
     "geogebra": false,
@@ -15574,7 +15574,7 @@ window.BANKMATF1 = [
     "typ": "försäljning som geometrisk talföljd",
     "poang": "2/0/0",
     "t": "<p>Frans öppnar en webbutik. Den första månaden säljer han för 22 000 kr. Därefter ökar försäljningen med 5,0 % varje månad.</p><ol type=\"a\"><li>Hur mycket säljer han för den trettionde månaden?</li><li>Hur mycket säljer han för totalt under de 30 första månaderna?</li></ol>",
-    "kgInstruktion": "a) Avrunda till hela kronor. b) Avrunda till hela kronor.",
+    "kgInstruktion": "Avrunda till hela kronor.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5,0 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[a_{30}=22\\,000\\cdot1{,}05^{29}\\approx90\\,555\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 90 555 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 5,0 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[S_{30}=\\frac{22\\,000(1{,}05^{30}-1)}{1{,}05-1}\\approx1\\,461\\,655\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 461 655 kr.</p></div></div></div>",
     "id": "2.617",
     "miniräknare": true,
@@ -15608,7 +15608,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Frans öppnar en webbutik. Den första månaden säljer han för 22 000 kr. Därefter ökar försäljningen med 5,0 % varje månad.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur mycket säljer han för den trettionde månaden?",
         "t": "<p>Frans öppnar en webbutik. Den första månaden säljer han för 22 000 kr. Därefter ökar försäljningen med 5,0 % varje månad.</p><p>Hur mycket säljer han för den trettionde månaden?</p>",
@@ -15629,7 +15630,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar försäljningen?</p>",
     "traningsniva": 2
   },
@@ -15860,7 +15862,7 @@ window.BANKMATF1 = [
     "typ": "ökande förbrukning som geometrisk summa",
     "poang": "2/2/0",
     "t": "<p>En gammal ångbåt förbrukar 5,0 ton kol på första turen över en sjö. På grund av slitage går det åt 2,0 % mer kol för varje ny tur.</p><ol type=\"a\"><li>Hur mycket kol går åt på den tionde turen?</li><li>Hur mycket kol går åt totalt på de tio första turerna?</li><li>Inför säsongen finns 360 ton kol. Hur många hela turer räcker kolet till?</li></ol>",
-    "kgInstruktion": "a) Avrunda till tre decimaler. b) Avrunda till tre decimaler.",
+    "kgInstruktion": "a) och b) Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[a_{10}=5{,}0\\cdot1{,}02^9\\approx5{,}975\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,975 ton.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[S_{10}=\\frac{5{,}0(1{,}02^{10}-1)}{1{,}02-1}\\approx54{,}749\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 54,749 ton.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,0 % ger \\(k=1{,}02\\).</p><div class=\"facit-matte\">\\[\\frac{5{,}0(1{,}02^n-1)}{0{,}02}\\le360\\]</div><div class=\"facit-matte\">\\[1{,}02^n\\le2{,}44\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><div class=\"facit-matte\">\\[n\\le\\frac{\\lg2{,}44}{\\lg1{,}02}\\approx45{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 turer.</p></div></div></div>",
     "id": "2.623",
     "miniräknare": true,
@@ -15899,7 +15901,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En gammal ångbåt förbrukar 5,0 ton kol på första turen över en sjö. På grund av slitage går det åt 2,0 % mer kol för varje ny tur.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur mycket kol går åt på den tionde turen?",
         "t": "<p>En gammal ångbåt förbrukar 5,0 ton kol på första turen över en sjö. På grund av slitage går det åt 2,0 % mer kol för varje ny tur.</p><p>Hur mycket kol går åt på den tionde turen?</p>",
@@ -15930,7 +15933,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar förbrukningen?</p>",
     "traningsniva": 3
   },
@@ -15941,7 +15945,7 @@ window.BANKMATF1 = [
     "typ": "kortare tider som geometrisk talföljd",
     "poang": "2/3/0",
     "t": "<p>Max övar på gamla högskoleprov. Första provet tar honom 200 minuter och det andra 195 minuter. Antag att tiderna bildar en geometrisk talföljd.</p><ol type=\"a\"><li>Hur lång tid tar det sjätte provet?</li><li>Hur lång tid tar de tolv första proven totalt?</li><li>Vilket prov är det första som Max klarar på under 2 timmar?</li></ol>",
-    "kgInstruktion": "a) Avrunda till hela minuter. b) Avrunda till hela minuter.",
+    "kgInstruktion": "a) och b) Avrunda till hela minuter.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är en term dividerad med den föregående</p><div class=\"facit-matte\">\\[k=\\frac{195}{200}=0{,}975\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><div class=\"facit-matte\">\\[a_6=200\\cdot0{,}975^5\\approx176\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 176 minuter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>Byt tecken i täljaren och nämnaren eftersom \\(k\\lt1\\).</p><div class=\"facit-matte\">\\[S_{12}=\\frac{200(1-0{,}975^{12})}{1-0{,}975}\\approx2\\,096\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 096 minuter.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp en olikhet</p><p>2 timmar är 120 minuter.</p><div class=\"facit-matte\">\\[200\\cdot0{,}975^{n-1}\\lt120\\]</div><div class=\"facit-matte\">\\[0{,}975^{n-1}\\lt0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera båda leden</p><p>\\(\\lg0{,}975\\) är negativt. Olikheten byter därför riktning vid divisionen.</p><div class=\"facit-matte\">\\[n-1\\gt\\frac{\\lg0{,}6}{\\lg0{,}975}\\approx20{,}2\\]</div><p>Det minsta heltalet är \\(n-1=21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Prov 22.</p></div></div></div>",
     "id": "2.624",
     "miniräknare": true,
@@ -15980,7 +15984,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Max övar på gamla högskoleprov. Första provet tar honom 200 minuter och det andra 195 minuter. Antag att tiderna bildar en geometrisk talföljd.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur lång tid tar det sjätte provet?",
         "t": "<p>Max övar på gamla högskoleprov. Första provet tar honom 200 minuter och det andra 195 minuter. Antag att tiderna bildar en geometrisk talföljd.</p><p>Hur lång tid tar det sjätte provet?</p>",
@@ -16011,7 +16016,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Hur bestämmer du kvoten när du känner de två första termerna?</p>",
     "traningsniva": 3
   },
@@ -16381,7 +16387,7 @@ window.BANKMATF1 = [
     "typ": "medelvärde av geometrisk följd",
     "poang": "1/1/0",
     "t": "<p>Oskar läser av temperaturen kl. 08.00 varje morgon under en vecka. På måndagen är den 2,4 °C, och varje följande dag är den 5,5 % högre än dagen före.</p><ol type=\"a\"><li>Vilken temperatur läser Oskar av på söndagen?</li><li>Bestäm medeltemperaturen för de sju avläsningarna.</li></ol>",
-    "kgInstruktion": "a) Avrunda till en decimal. b) Avrunda till en decimal.",
+    "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5,5 % ger \\(k=1{,}055\\). Söndagen är dag 7.</p><div class=\"facit-matte\">\\[a_7=2{,}4\\cdot1{,}055^6\\approx3{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,3 °C.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera med \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 5,5 % ger \\(k=1{,}055\\).</p><div class=\"facit-matte\">\\[S_7=\\frac{2{,}4(1{,}055^7-1)}{1{,}055-1}\\approx19{,}84\\]</div></li><li><p class=\"facit-rubrik\">Medelvärdet är summan dividerad med antalet</p><div class=\"facit-matte\">\\[\\frac{19{,}84}{7}\\approx2{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,8 °C.</p></div></div></div>",
     "id": "2.633",
     "miniräknare": true,
@@ -16415,7 +16421,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Oskar läser av temperaturen kl. 08.00 varje morgon under en vecka. På måndagen är den 2,4 °C, och varje följande dag är den 5,5 % högre än dagen före.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Vilken temperatur läser Oskar av på söndagen?",
         "t": "<p>Oskar läser av temperaturen kl. 08.00 varje morgon under en vecka. På måndagen är den 2,4 °C, och varje följande dag är den 5,5 % högre än dagen före.</p><p>Vilken temperatur läser Oskar av på söndagen?</p>",
@@ -16436,7 +16443,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen?</p>",
     "traningsniva": 3
   },
@@ -16447,7 +16455,7 @@ window.BANKMATF1 = [
     "typ": "löneökning och total lön",
     "poang": "2/0/0",
     "t": "<p>En lärare har årslönen 375 000 kr det första året. Därefter höjs lönen med 2,3 % varje år.</p><ol type=\"a\"><li>Hur stor är årslönen det femte året?</li><li>Hur mycket tjänar läraren totalt under de fem första åren?</li></ol>",
-    "kgInstruktion": "a) Avrunda till hela kronor. b) Avrunda till hela kronor.",
+    "kgInstruktion": "Avrunda till hela kronor.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 2,3 % ger \\(k=1{,}023\\).</p><div class=\"facit-matte\">\\[a_5=375\\,000\\cdot1{,}023^4\\approx410\\,709\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 410 709 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 2,3 % ger \\(k=1{,}023\\).</p><div class=\"facit-matte\">\\[S_5=\\frac{375\\,000(1{,}023^5-1)}{1{,}023-1}\\approx1\\,963\\,257\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 963 257 kr.</p></div></div></div>",
     "id": "2.634",
     "miniräknare": true,
@@ -16481,7 +16489,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En lärare har årslönen 375 000 kr det första året. Därefter höjs lönen med 2,3 % varje år.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur stor är årslönen det femte året?",
         "t": "<p>En lärare har årslönen 375 000 kr det första året. Därefter höjs lönen med 2,3 % varje år.</p><p>Hur stor är årslönen det femte året?</p>",
@@ -16502,7 +16511,8 @@ window.BANKMATF1 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen?</p>",
     "traningsniva": 2
   },
@@ -16513,7 +16523,7 @@ window.BANKMATF1 = [
     "typ": "jämföra löneutvecklingar",
     "poang": "2/2/0",
     "t": "<p>Ett sjuårigt kontrakt ger 2 000 000 kr första året. Man väljer en av tre löneutvecklingar:</p><p>A: en bonus på 100 000 kr varje år, utöver 2 000 000 kr.<br>B: lönen höjs med 4,5 % varje år.<br>C: lönen höjs med 95 000 kr varje år.</p><ol type=\"a\"><li>Hur mycket tjänar man totalt under de sju åren med alternativ B?</li><li>Hur mycket tjänar man totalt under de sju åren med alternativ C?</li><li>Hur mycket mer tjänar man totalt med det bästa alternativet än med det sämsta?</li></ol>",
-    "kgInstruktion": "a) Avrunda till hela tusental kronor. c) Avrunda till hela tusental kronor.",
+    "kgInstruktion": "a) och c) Avrunda till hela tusental kronor.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk summa: \\(S_n=\\frac{a_1(k^n-1)}{k-1}\\)</p><p>En ökning med 4,5 % ger \\(k=1{,}045\\).</p><div class=\"facit-matte\">\\[S_7=\\frac{2\\,000\\,000(1{,}045^7-1)}{1{,}045-1}\\approx16\\,038\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 16 038 000 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lönen år 7 med \\(a_n=a_1+(n-1)d\\)</p><div class=\"facit-matte\">\\[a_7=2\\,000\\,000+6\\cdot95\\,000=2\\,570\\,000\\]</div></li><li><p class=\"facit-rubrik\">Aritmetisk summa: \\(S_n=\\frac{n(a_1+a_n)}{2}\\)</p><div class=\"facit-matte\">\\[S_7=\\frac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 995 000 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna summan för A</p><div class=\"facit-matte\">\\[7\\cdot2\\,100\\,000=14\\,700\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna summan för B</p><div class=\"facit-matte\">\\[\\frac{2\\,000\\,000(1{,}045^7-1)}{1{,}045-1}\\approx16\\,038\\,000\\]</div></li><li><p class=\"facit-rubrik\">Beräkna summan för C</p><div class=\"facit-matte\">\\[\\frac{7(2\\,000\\,000+2\\,570\\,000)}{2}=15\\,995\\,000\\]</div></li><li><p class=\"facit-rubrik\">Jämför det bästa med det sämsta</p><p>B är bäst och A är sämst.</p><div class=\"facit-matte\">\\[16\\,038\\,000-14\\,700\\,000=1\\,338\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 338 000 kr mer.</p></div></div></div>",
     "id": "2.635",
     "miniräknare": true,
@@ -16552,7 +16562,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett sjuårigt kontrakt ger 2 000 000 kr första året. Man väljer en av tre löneutvecklingar:</p><p>A: en bonus på 100 000 kr varje år, utöver 2 000 000 kr.<br>B: lönen höjs med 4,5 % varje år.<br>C: lönen höjs med 95 000 kr varje år.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur mycket tjänar man totalt under de sju åren med alternativ B?",
         "t": "<p>Ett sjuårigt kontrakt ger 2 000 000 kr första året. Man väljer en av tre löneutvecklingar:</p><p>A: en bonus på 100 000 kr varje år, utöver 2 000 000 kr.<br>B: lönen höjs med 4,5 % varje år.<br>C: lönen höjs med 95 000 kr varje år.</p><p>Hur mycket tjänar man totalt under de sju åren med alternativ B?</p>",
@@ -16583,7 +16594,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Ett alternativ ger en aritmetisk talföljd och ett annat en geometrisk. Vilka?</p>",
     "traningsniva": 3
   },
@@ -19922,7 +19934,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration två gånger",
     "poang": "0/2/1",
     "t": "<p>Bestäm alla primitiva funktioner till \\(x^2e^{-2x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör den första partiella integrationen</p><p>Välj \\(u=x^2\\) och \\(dv=e^{-2x}\\,dx\\). Då är \\(du=2x\\,dx\\) och \\(v=-\\frac12e^{-2x}\\). Formeln \\(\\int u\\,dv=uv-\\int v\\,du\\) ger</p><div class=\"facit-matte\">\\[\\begin{aligned}\\int x^2e^{-2x}\\,dx\\\\=-\\frac12x^2e^{-2x}+\\int xe^{-2x}\\,dx.\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Integrera den återstående produkten</p><p>Välj nu \\(u=x\\), \\(du=dx\\), \\(dv=e^{-2x}\\,dx\\) och \\(v=-\\frac12e^{-2x}\\):</p><div class=\"facit-matte\">\\[\\begin{aligned}\\int xe^{-2x}\\,dx\\\\=-\\frac12xe^{-2x}+\\frac12\\int e^{-2x}\\,dx.\\end{aligned}\\]</div><div class=\"facit-matte\">\\[=-\\frac12xe^{-2x}-\\frac14e^{-2x}+C.\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop resultaten</p><div class=\"facit-matte\">\\[\\begin{aligned}\\int x^2e^{-2x}\\,dx\\\\=-e^{-2x}\\left(\\frac{x^2}{2}+\\frac{x}{2}+\\frac14\\right)+C.\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom derivering</p><p>Med produktregeln försvinner de extra termerna:</p><div class=\"facit-matte\"><p>Sätt \\(P(x)=x^2/2+x/2+1/4\\). Produktregeln ger</p>\\[\\begin{aligned}(-e^{-2x}P(x))\\prime\\\\=e^{-2x}(2P(x)-P\\prime(x)).\\end{aligned}\\]\\[2P(x)-P\\prime(x)\\]\\[=x^2+x+\\frac12-(x+\\frac12)=x^2.\\]<p>Derivatan är alltså \\(x^2e^{-2x}\\).</p></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-e^{-2x}\\left(\\frac{x^2}{2}+\\frac{x}{2}+\\frac14\\right)+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör den första partiella integrationen</p><p>Välj \\(u=x^2\\) och \\(dv=e^{-2x}\\,dx\\). Då är \\(du=2x\\,dx\\) och \\(v=-\\frac12e^{-2x}\\). Formeln \\(\\int u\\,dv=uv-\\int v\\,du\\) ger</p><div class=\"facit-matte\">\\[\\begin{aligned}\\int x^2e^{-2x}\\,dx\\\\=-\\frac12x^2e^{-2x}+\\int xe^{-2x}\\,dx.\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Integrera den återstående produkten</p><p>Välj nu \\(u=x\\), \\(du=dx\\), \\(dv=e^{-2x}\\,dx\\) och \\(v=-\\frac12e^{-2x}\\):</p><div class=\"facit-matte\">\\[\\begin{aligned}\\int xe^{-2x}\\,dx\\\\=-\\frac12xe^{-2x}+\\frac12\\int e^{-2x}\\,dx.\\end{aligned}\\]</div><div class=\"facit-matte\">\\[=-\\frac12xe^{-2x}-\\frac14e^{-2x}+C.\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop resultaten</p><div class=\"facit-matte\">\\[\\begin{aligned}\\int x^2e^{-2x}\\,dx\\\\=-e^{-2x}\\left(\\frac{x^2}{2}+\\frac{x}{2}+\\frac14\\right)+C.\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom derivering</p><p>Med produktregeln försvinner de extra termerna:</p><div class=\"facit-matte\"><p>Sätt \\(P(x)=x^2/2+x/2+1/4\\). Produktregeln ger</p>\\[\\begin{aligned}(-e^{-2x}P(x))'\\\\=e^{-2x}(2P(x)-P'(x)).\\end{aligned}\\]\\[2P(x)-P'(x)\\]\\[=x^2+x+\\frac12-(x+\\frac12)=x^2.\\]<p>Derivatan är alltså \\(x^2e^{-2x}\\).</p></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-e^{-2x}\\left(\\frac{x^2}{2}+\\frac{x}{2}+\\frac14\\right)+C\\).</p></div>",
     "id": "3.01",
     "miniräknare": true,
     "geogebra": false,
@@ -19946,7 +19958,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration av x e^x",
     "poang": "2/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(xe^x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj faktorer för partiell integration</p><p>Välj \\(u=x\\), så att derivering förenklar faktorn, och \\(dv=e^x\\,dx\\), som är lätt att integrera:</p><div class=\"facit-matte\">\\[du=dx,\\qquad v=e^x.\\]</div></li><li><p class=\"facit-rubrik\">Använd integrationsformeln</p><div class=\"facit-matte\">\\[\\int xe^x\\,dx=xe^x-\\int e^x\\,dx\\]\\[=xe^x-e^x+C.\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och kontrollera</p><div class=\"facit-matte\">\\[xe^x-e^x=e^x(x-1).\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}\\left(e^x(x-1)\\right)\\prime\\\\=e^x(x-1)+e^x=xe^x.\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(x-1)+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj faktorer för partiell integration</p><p>Välj \\(u=x\\), så att derivering förenklar faktorn, och \\(dv=e^x\\,dx\\), som är lätt att integrera:</p><div class=\"facit-matte\">\\[du=dx,\\qquad v=e^x.\\]</div></li><li><p class=\"facit-rubrik\">Använd integrationsformeln</p><div class=\"facit-matte\">\\[\\int xe^x\\,dx=xe^x-\\int e^x\\,dx\\]\\[=xe^x-e^x+C.\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och kontrollera</p><div class=\"facit-matte\">\\[xe^x-e^x=e^x(x-1).\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}\\left(e^x(x-1)\\right)'\\\\=e^x(x-1)+e^x=xe^x.\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(x-1)+C\\).</p></div>",
     "id": "3.02",
     "miniräknare": true,
     "geogebra": false,
@@ -19969,7 +19981,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration logaritm",
     "poang": "0/2/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(\\ln x\\), där \\(x\\gt0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv logaritmen som en produkt med 1</p><p>Välj \\(u=\\ln x\\) och \\(v\\prime=1\\). Då är \\(u\\prime=1/x\\) och \\(v=x\\), för \\(x>0\\).</p></li><li><p class=\"facit-rubrik\">Produkten i den nya integralen blir 1</p>\\[\\int u v\\prime\\,dx=uv-\\int u\\prime v\\,dx\\]\\[\\int\\ln x\\,dx=x\\ln x-\\int\\frac1x\\cdot x\\,dx\\]\\[=x\\ln x-\\int1\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera konstanten och ta med alla primitiva funktioner</p><p>En primitiv funktion till 1 är x. En godtycklig konstant C ger hela familjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x\\ln x-x+C\\), för \\(x>0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv logaritmen som en produkt med 1</p><p>Välj \\(u=\\ln x\\) och \\(v'=1\\). Då är \\(u'=1/x\\) och \\(v=x\\), för \\(x>0\\).</p></li><li><p class=\"facit-rubrik\">Produkten i den nya integralen blir 1</p>\\[\\int u v'\\,dx=uv-\\int u' v\\,dx\\]\\[\\int\\ln x\\,dx=x\\ln x-\\int\\frac1x\\cdot x\\,dx\\]\\[=x\\ln x-\\int1\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera konstanten och ta med alla primitiva funktioner</p><p>En primitiv funktion till 1 är x. En godtycklig konstant C ger hela familjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x\\ln x-x+C\\), för \\(x>0\\).</p></div>",
     "id": "3.03",
     "miniräknare": true,
     "geogebra": false,
@@ -19992,7 +20004,7 @@ window.BANKMATF1 = [
     "typ": "bestämma primitiv funktion med partiell integration",
     "poang": "2/0/0",
     "t": "<p>Bestäm en primitiv funktion till</p><p>\\[f(x)=x\\sin(2x).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera sinusfaktorn</p><p>Välj \\(u=x\\), \\(u\\prime=1\\), \\(v\\prime=\\sin(2x)\\) och \\(v=-\\cos(2x)/2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in faktorerna i partiell integration</p>\\[\\int x\\sin(2x)\\,dx\\]\\[=-\\frac{x\\cos(2x)}2+\\frac12\\int\\cos(2x)\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera cosinus och välj en konstant</p><p>Den sista integralen är \\(\\sin(2x)/2\\). Faktoren 1/2 framför den ger därför 1/4. Eftersom en primitiv funktion efterfrågas kan vi välja C = 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-x\\cos(2x)/2+\\sin(2x)/4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera sinusfaktorn</p><p>Välj \\(u=x\\), \\(u'=1\\), \\(v'=\\sin(2x)\\) och \\(v=-\\cos(2x)/2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in faktorerna i partiell integration</p>\\[\\int x\\sin(2x)\\,dx\\]\\[=-\\frac{x\\cos(2x)}2+\\frac12\\int\\cos(2x)\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera cosinus och välj en konstant</p><p>Den sista integralen är \\(\\sin(2x)/2\\). Faktoren 1/2 framför den ger därför 1/4. Eftersom en primitiv funktion efterfrågas kan vi välja C = 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-x\\cos(2x)/2+\\sin(2x)/4\\).</p></div>",
     "id": "3.125",
     "miniräknare": true,
     "geogebra": false,
@@ -20015,7 +20027,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration trigonometrisk funktion",
     "poang": "2/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(x\\cos x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj faktorer så att x försvinner vid derivering</p><p>Med \\(u=x\\) och \\(v\\prime=\\cos x\\) blir \\(u\\prime=1\\) och \\(v=\\sin x\\).</p></li><li><p class=\"facit-rubrik\">Använd partiell integration på produkten</p>\\[\\begin{aligned}\\int x\\cos x\\,dx\\\\=x\\sin x-\\int\\sin x\\,dx\\end{aligned}\\]</li><li><p class=\"facit-rubrik\">Det sista minustecknet ger plus cosinus</p><p>En primitiv funktion till sin x är −cos x. Därför ger subtraktionen \\(-(-\\cos x)=\\cos x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x\\sin x+\\cos x+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj faktorer så att x försvinner vid derivering</p><p>Med \\(u=x\\) och \\(v'=\\cos x\\) blir \\(u'=1\\) och \\(v=\\sin x\\).</p></li><li><p class=\"facit-rubrik\">Använd partiell integration på produkten</p>\\[\\begin{aligned}\\int x\\cos x\\,dx\\\\=x\\sin x-\\int\\sin x\\,dx\\end{aligned}\\]</li><li><p class=\"facit-rubrik\">Det sista minustecknet ger plus cosinus</p><p>En primitiv funktion till sin x är −cos x. Därför ger subtraktionen \\(-(-\\cos x)=\\cos x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x\\sin x+\\cos x+C\\).</p></div>",
     "id": "3.14",
     "miniräknare": true,
     "geogebra": false,
@@ -20038,7 +20050,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration med logaritm",
     "poang": "0/2/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(x^2\\ln x\\), där \\(x\\gt0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen och integrera x²</p><p>Välj \\(u=\\ln x\\), \\(u\\prime=1/x\\), \\(v\\prime=x^2\\) och \\(v=x^3/3\\).</p></li><li><p class=\"facit-rubrik\">Förkorta produkten i den nya integralen</p>\\[\\int x^2\\ln x\\,dx\\]\\[=\\frac{x^3\\ln x}{3}-\\int\\frac1x\\cdot\\frac{x^3}3\\,dx\\]\\[=\\frac{x^3\\ln x}{3}-\\frac13\\int x^2\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera potensen med faktorn 1/3 kvar</p>\\[\\frac13\\int x^2\\,dx=\\frac13\\cdot\\frac{x^3}3=\\frac{x^3}9\\]<p>En enda partiell integration räcker; därefter används potensregeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3\\ln x/3-x^3/9+C\\), för \\(x>0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen och integrera x²</p><p>Välj \\(u=\\ln x\\), \\(u'=1/x\\), \\(v'=x^2\\) och \\(v=x^3/3\\).</p></li><li><p class=\"facit-rubrik\">Förkorta produkten i den nya integralen</p>\\[\\int x^2\\ln x\\,dx\\]\\[=\\frac{x^3\\ln x}{3}-\\int\\frac1x\\cdot\\frac{x^3}3\\,dx\\]\\[=\\frac{x^3\\ln x}{3}-\\frac13\\int x^2\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera potensen med faktorn 1/3 kvar</p>\\[\\frac13\\int x^2\\,dx=\\frac13\\cdot\\frac{x^3}3=\\frac{x^3}9\\]<p>En enda partiell integration räcker; därefter används potensregeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3\\ln x/3-x^3/9+C\\), för \\(x>0\\).</p></div>",
     "id": "3.15",
     "miniräknare": true,
     "geogebra": false,
@@ -20061,7 +20073,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration x gånger exponential",
     "poang": "2/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(xe^{2x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen med rätt faktor</p><p>Välj \\(u=x\\), \\(u\\prime=1\\), \\(v\\prime=e^{2x}\\) och \\(v=e^{2x}/2\\).</p></li><li><p class=\"facit-rubrik\">Använd partiell integration och integrera en gång till</p>\\[\\int xe^{2x}\\,dx=\\frac{xe^{2x}}2-\\frac12\\int e^{2x}\\,dx\\]\\[=\\frac{xe^{2x}}2-\\frac12\\cdot\\frac{e^{2x}}2+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=xe^{2x}/2-e^{2x}/4+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen med rätt faktor</p><p>Välj \\(u=x\\), \\(u'=1\\), \\(v'=e^{2x}\\) och \\(v=e^{2x}/2\\).</p></li><li><p class=\"facit-rubrik\">Använd partiell integration och integrera en gång till</p>\\[\\int xe^{2x}\\,dx=\\frac{xe^{2x}}2-\\frac12\\int e^{2x}\\,dx\\]\\[=\\frac{xe^{2x}}2-\\frac12\\cdot\\frac{e^{2x}}2+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=xe^{2x}/2-e^{2x}/4+C\\).</p></div>",
     "id": "3.30",
     "miniräknare": true,
     "geogebra": false,
@@ -20084,7 +20096,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration x sin",
     "poang": "2/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(x\\sin x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera sin x</p><p>Välj \\(u=x\\), \\(u\\prime=1\\), \\(v\\prime=\\sin x\\) och \\(v=-\\cos x\\).</p></li><li><p class=\"facit-rubrik\">Subtraktionen av v ger en positiv integral</p>\\[\\begin{aligned}\\int x\\sin x\\,dx\\\\=-x\\cos x+\\int\\cos x\\,dx\\end{aligned}\\]</li><li><p class=\"facit-rubrik\">Integrera cosinus och lägg till konstanten</p><p>En primitiv funktion till cos x är sin x. Konstanten C får vara vilket reellt tal som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-x\\cos x+\\sin x+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera sin x</p><p>Välj \\(u=x\\), \\(u'=1\\), \\(v'=\\sin x\\) och \\(v=-\\cos x\\).</p></li><li><p class=\"facit-rubrik\">Subtraktionen av v ger en positiv integral</p>\\[\\begin{aligned}\\int x\\sin x\\,dx\\\\=-x\\cos x+\\int\\cos x\\,dx\\end{aligned}\\]</li><li><p class=\"facit-rubrik\">Integrera cosinus och lägg till konstanten</p><p>En primitiv funktion till cos x är sin x. Konstanten C får vara vilket reellt tal som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-x\\cos x+\\sin x+C\\).</p></div>",
     "id": "3.31",
     "miniräknare": true,
     "geogebra": false,
@@ -20107,7 +20119,7 @@ window.BANKMATF1 = [
     "typ": "bestämma primitiv funktion med partiell integration",
     "poang": "0/2/0",
     "t": "<p>Bestäm en primitiv funktion till</p><p>\\[f(x)=x^2e^{2x}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minska polynomets grad från 2 till 1</p><p>Välj \\(u=x^2\\), \\(u\\prime=2x\\) och \\(v=e^{2x}/2\\).</p>\\[\\int x^2e^{2x}\\,dx=\\frac{x^2e^{2x}}2-J\\]<p>Här är \\(J=\\int xe^{2x}\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J genom att derivera x</p><p>Välj nu \\(u=x\\), \\(u\\prime=1\\) och \\(v=e^{2x}/2\\).</p>\\[J=\\frac{xe^{2x}}2-\\frac12\\int e^{2x}\\,dx\\]\\[=\\frac{xe^{2x}}2-\\frac{e^{2x}}4\\]</li><li><p class=\"facit-rubrik\">Subtrahera J och samla exponentialfaktorn</p>\\[F(x)=\\frac{x^2e^{2x}}2-\\frac{xe^{2x}}2+\\frac{e^{2x}}4\\]<p>Vi väljer integrationskonstanten noll eftersom en primitiv funktion räcker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^{2x}(2x^2-2x+1)/4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minska polynomets grad från 2 till 1</p><p>Välj \\(u=x^2\\), \\(u'=2x\\) och \\(v=e^{2x}/2\\).</p>\\[\\int x^2e^{2x}\\,dx=\\frac{x^2e^{2x}}2-J\\]<p>Här är \\(J=\\int xe^{2x}\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J genom att derivera x</p><p>Välj nu \\(u=x\\), \\(u'=1\\) och \\(v=e^{2x}/2\\).</p>\\[J=\\frac{xe^{2x}}2-\\frac12\\int e^{2x}\\,dx\\]\\[=\\frac{xe^{2x}}2-\\frac{e^{2x}}4\\]</li><li><p class=\"facit-rubrik\">Subtrahera J och samla exponentialfaktorn</p>\\[F(x)=\\frac{x^2e^{2x}}2-\\frac{xe^{2x}}2+\\frac{e^{2x}}4\\]<p>Vi väljer integrationskonstanten noll eftersom en primitiv funktion räcker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^{2x}(2x^2-2x+1)/4\\).</p></div>",
     "id": "3.132",
     "miniräknare": true,
     "geogebra": false,
@@ -20131,7 +20143,7 @@ window.BANKMATF1 = [
     "typ": "bestämma primitiv funktion med partiell integration",
     "poang": "0/3/0",
     "t": "<p>Bestäm en primitiv funktion till</p><p>\\[f(x)=x^2\\sin(2x).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första omgången lämnar x cos(2x)</p><p>Välj \\(u=x^2\\), \\(u\\prime=2x\\) och \\(v=-\\cos(2x)/2\\).</p>\\[\\begin{aligned}\\int x^2\\sin(2x)\\,dx\\\\=-\\frac{x^2\\cos(2x)}2+J\\end{aligned}\\]<p>Här är \\(J=\\int x\\cos(2x)\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera produkten i J partiellt</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=\\sin(2x)/2\\).</p>\\[J=\\frac{x\\sin(2x)}2-\\frac12\\int\\sin(2x)\\,dx\\]\\[=\\frac{x\\sin(2x)}2+\\frac{\\cos(2x)}4\\]</li><li><p class=\"facit-rubrik\">Sätt in J och välj konstanten noll</p><p>De två termerna i J ska adderas till det första resultatet. Vi söker en primitiv funktion, så C = 0 går bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-x^2\\cos(2x)/2+x\\sin(2x)/2+\\cos(2x)/4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första omgången lämnar x cos(2x)</p><p>Välj \\(u=x^2\\), \\(u'=2x\\) och \\(v=-\\cos(2x)/2\\).</p>\\[\\begin{aligned}\\int x^2\\sin(2x)\\,dx\\\\=-\\frac{x^2\\cos(2x)}2+J\\end{aligned}\\]<p>Här är \\(J=\\int x\\cos(2x)\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera produkten i J partiellt</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=\\sin(2x)/2\\).</p>\\[J=\\frac{x\\sin(2x)}2-\\frac12\\int\\sin(2x)\\,dx\\]\\[=\\frac{x\\sin(2x)}2+\\frac{\\cos(2x)}4\\]</li><li><p class=\"facit-rubrik\">Sätt in J och välj konstanten noll</p><p>De två termerna i J ska adderas till det första resultatet. Vi söker en primitiv funktion, så C = 0 går bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-x^2\\cos(2x)/2+x\\sin(2x)/2+\\cos(2x)/4\\).</p></div>",
     "id": "3.133",
     "miniräknare": true,
     "geogebra": false,
@@ -20155,7 +20167,7 @@ window.BANKMATF1 = [
     "typ": "bestämd integral med partiell integration",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\int_0^1 xe^x\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion till xeˣ</p><p>Med \\(u=x\\), \\(u\\prime=1\\) och \\(v=e^x\\) ger partiell integration</p>\\[\\begin{aligned}F(x)&=xe^x-\\int e^x\\,dx\\\\&=(x-1)e^x.\\end{aligned}\\]</li><li><p class=\"facit-rubrik\">Beräkna värdet vid båda gränserna</p>\\[F(1)=(1-1)e=0\\]\\[F(0)=(0-1)e^0=-1\\]</li><li><p class=\"facit-rubrik\">Subtrahera värdet vid den undre gränsen</p>\\[\\int_0^1xe^x\\,dx=F(1)-F(0)\\]\\[=0-(-1)=1\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen är \\(1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion till xeˣ</p><p>Med \\(u=x\\), \\(u'=1\\) och \\(v=e^x\\) ger partiell integration</p>\\[\\begin{aligned}F(x)&=xe^x-\\int e^x\\,dx\\\\&=(x-1)e^x.\\end{aligned}\\]</li><li><p class=\"facit-rubrik\">Beräkna värdet vid båda gränserna</p>\\[F(1)=(1-1)e=0\\]\\[F(0)=(0-1)e^0=-1\\]</li><li><p class=\"facit-rubrik\">Subtrahera värdet vid den undre gränsen</p>\\[\\int_0^1xe^x\\,dx=F(1)-F(0)\\]\\[=0-(-1)=1\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen är \\(1\\).</p></div>",
     "id": "3.33",
     "miniräknare": true,
     "geogebra": false,
@@ -20178,7 +20190,7 @@ window.BANKMATF1 = [
     "typ": "två steg partiell integration",
     "poang": "0/2/0",
     "t": "<p>Bestäm \\(\\int x^2e^x\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första integrationen ger en produkt med x</p><p>Välj \\(u=x^2\\), \\(u\\prime=2x\\) och \\(v=e^x\\).</p>\\[I=\\int x^2e^x\\,dx=x^2e^x-2J\\]<p>Här är \\(J=\\int xe^x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J med en andra partiell integration</p><p>Med \\(u=x\\), \\(u\\prime=1\\) och \\(v=e^x\\) får vi</p>\\[J=xe^x-\\int e^x\\,dx=xe^x-e^x.\\]</li><li><p class=\"facit-rubrik\">Multiplicera hela J med −2</p>\\[I=x^2e^x-2(xe^x-e^x)+C\\]\\[=e^x(x^2-2x+2)+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(x^2-2x+2)+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första integrationen ger en produkt med x</p><p>Välj \\(u=x^2\\), \\(u'=2x\\) och \\(v=e^x\\).</p>\\[I=\\int x^2e^x\\,dx=x^2e^x-2J\\]<p>Här är \\(J=\\int xe^x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J med en andra partiell integration</p><p>Med \\(u=x\\), \\(u'=1\\) och \\(v=e^x\\) får vi</p>\\[J=xe^x-\\int e^x\\,dx=xe^x-e^x.\\]</li><li><p class=\"facit-rubrik\">Multiplicera hela J med −2</p>\\[I=x^2e^x-2(xe^x-e^x)+C\\]\\[=e^x(x^2-2x+2)+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(x^2-2x+2)+C\\).</p></div>",
     "id": "3.34",
     "miniräknare": true,
     "geogebra": false,
@@ -20201,7 +20213,7 @@ window.BANKMATF1 = [
     "typ": "bestämma primitiv funktion med partiell integration",
     "poang": "0/2/0",
     "t": "<p>Bestäm en primitiv funktion till</p><p>\\[f(x)=x\\ln x.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen i produkten</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u\\prime=1/x\\), \\(v\\prime=x\\) och \\(v=x^2/2\\).</p></li><li><p class=\"facit-rubrik\">Förenkla den återstående integralen</p>\\[\\begin{aligned}\\int x\\ln x\\,dx\\\\=\\frac{x^2\\ln x}2-\\frac12\\int x\\,dx\\end{aligned}\\]\\[=\\frac{x^2\\ln x}2-\\frac{x^2}4+C\\]</li><li><p class=\"facit-rubrik\">Välj en av de primitiva funktionerna</p><p>Frågan efterfrågar en primitiv funktion. Vi väljer C = 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^2\\ln x/2-x^2/4\\), för \\(x>0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen i produkten</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u'=1/x\\), \\(v'=x\\) och \\(v=x^2/2\\).</p></li><li><p class=\"facit-rubrik\">Förenkla den återstående integralen</p>\\[\\begin{aligned}\\int x\\ln x\\,dx\\\\=\\frac{x^2\\ln x}2-\\frac12\\int x\\,dx\\end{aligned}\\]\\[=\\frac{x^2\\ln x}2-\\frac{x^2}4+C\\]</li><li><p class=\"facit-rubrik\">Välj en av de primitiva funktionerna</p><p>Frågan efterfrågar en primitiv funktion. Vi väljer C = 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^2\\ln x/2-x^2/4\\), för \\(x>0\\).</p></div>",
     "id": "3.135",
     "miniräknare": true,
     "geogebra": false,
@@ -20225,7 +20237,7 @@ window.BANKMATF1 = [
     "typ": "x cos 2x",
     "poang": "2/0/0",
     "t": "<p>Bestäm \\(\\int x\\cos(2x)\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera cos(2x)</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=\\sin(2x)/2\\).</p>\\[\\int x\\cos(2x)\\,dx\\]\\[=\\frac{x\\sin(2x)}2-\\frac12\\int\\sin(2x)\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera sinus med rätt tecken och faktor</p><p>En primitiv funktion till \\(\\sin(2x)\\) är \\(-\\cos(2x)/2\\). Multiplikation med −1/2 ger därför \\(+\\cos(2x)/4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\sin(2x)/2+\\cos(2x)/4+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera cos(2x)</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=\\sin(2x)/2\\).</p>\\[\\int x\\cos(2x)\\,dx\\]\\[=\\frac{x\\sin(2x)}2-\\frac12\\int\\sin(2x)\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera sinus med rätt tecken och faktor</p><p>En primitiv funktion till \\(\\sin(2x)\\) är \\(-\\cos(2x)/2\\). Multiplikation med −1/2 ger därför \\(+\\cos(2x)/4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\sin(2x)/2+\\cos(2x)/4+C\\).</p></div>",
     "id": "3.55",
     "miniräknare": true,
     "geogebra": false,
@@ -20248,7 +20260,7 @@ window.BANKMATF1 = [
     "typ": "x e minus x",
     "poang": "2/0/0",
     "t": "<p>Bestäm \\(\\int xe^{-x}\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen med minustecken</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=-e^{-x}\\).</p>\\[\\int xe^{-x}\\,dx=-xe^{-x}+\\int e^{-x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Samla termerna med e⁻ˣ</p>\\[=-xe^{-x}-e^{-x}+C\\]\\[=-(x+1)e^{-x}+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-(x+1)e^{-x}+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen med minustecken</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=-e^{-x}\\).</p>\\[\\int xe^{-x}\\,dx=-xe^{-x}+\\int e^{-x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Samla termerna med e⁻ˣ</p>\\[=-xe^{-x}-e^{-x}+C\\]\\[=-(x+1)e^{-x}+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-(x+1)e^{-x}+C\\).</p></div>",
     "id": "3.56",
     "miniräknare": true,
     "geogebra": false,
@@ -20271,7 +20283,7 @@ window.BANKMATF1 = [
     "typ": "x ln x bestämd",
     "poang": "0/2/0",
     "t": "<p>Beräkna \\(\\int_1^e x\\ln x\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten genom att derivera logaritmen</p><p>Välj \\(u=\\ln x\\), \\(u\\prime=1/x\\) och \\(v=x^2/2\\).</p>\\[F(x)=\\frac{x^2\\ln x}2-\\frac12\\int x\\,dx\\]\\[=\\frac{x^2\\ln x}2-\\frac{x^2}4\\]</li><li><p class=\"facit-rubrik\">Sätt in e och 1 var för sig</p>\\[F(e)=\\frac{e^2}2-\\frac{e^2}4=\\frac{e^2}4\\]\\[F(1)=0-\\frac14=-\\frac14\\]</li><li><p class=\"facit-rubrik\">Subtrahera det negativa värdet vid 1</p>\\[\\int_1^e x\\ln x\\,dx=\\frac{e^2}4-\\left(-\\frac14\\right)\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((e^2+1)/4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten genom att derivera logaritmen</p><p>Välj \\(u=\\ln x\\), \\(u'=1/x\\) och \\(v=x^2/2\\).</p>\\[F(x)=\\frac{x^2\\ln x}2-\\frac12\\int x\\,dx\\]\\[=\\frac{x^2\\ln x}2-\\frac{x^2}4\\]</li><li><p class=\"facit-rubrik\">Sätt in e och 1 var för sig</p>\\[F(e)=\\frac{e^2}2-\\frac{e^2}4=\\frac{e^2}4\\]\\[F(1)=0-\\frac14=-\\frac14\\]</li><li><p class=\"facit-rubrik\">Subtrahera det negativa värdet vid 1</p>\\[\\int_1^e x\\ln x\\,dx=\\frac{e^2}4-\\left(-\\frac14\\right)\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((e^2+1)/4\\).</p></div>",
     "id": "3.57",
     "miniräknare": true,
     "geogebra": false,
@@ -20294,7 +20306,7 @@ window.BANKMATF1 = [
     "typ": "x2 sin x",
     "poang": "0/3/0",
     "t": "<p>Bestäm \\(\\int x^2\\sin x\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första omgången ger x cos x</p><p>Välj \\(u=x^2\\), \\(u\\prime=2x\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}I&=\\int x^2\\sin x\\,dx\\\\&=-x^2\\cos x+2J\\end{aligned}\\]<p>Här är \\(J=\\int x\\cos x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J med en andra partiell integration</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=\\sin x\\).</p>\\[J=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Sätt in hela J och multiplicera med 2</p>\\[\\begin{aligned}I={}&-x^2\\cos x\\\\&+2(x\\sin x+\\cos x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första omgången ger x cos x</p><p>Välj \\(u=x^2\\), \\(u'=2x\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}I&=\\int x^2\\sin x\\,dx\\\\&=-x^2\\cos x+2J\\end{aligned}\\]<p>Här är \\(J=\\int x\\cos x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J med en andra partiell integration</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=\\sin x\\).</p>\\[J=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Sätt in hela J och multiplicera med 2</p>\\[\\begin{aligned}I={}&-x^2\\cos x\\\\&+2(x\\sin x+\\cos x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\).</p></div>",
     "id": "3.58",
     "miniräknare": true,
     "geogebra": false,
@@ -20317,7 +20329,7 @@ window.BANKMATF1 = [
     "typ": "x cos x bestämd",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(\\int_0^{\\pi}x\\cos x\\,dx\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x när produkten integreras</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=\\sin x\\).</p>\\[F(x)=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Beräkna värdet vid båda gränserna</p>\\[F(\\pi)=\\pi\\cdot0+(-1)=-1\\]\\[F(0)=0\\cdot0+1=1\\]</li><li><p class=\"facit-rubrik\">Subtrahera den undre gränsens värde</p>\\[\\int_0^\\pi x\\cos x\\,dx=-1-1=-2\\]<p>Detta är en integral med tecken, inte summan av områdenas areor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen är \\(-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x när produkten integreras</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=\\sin x\\).</p>\\[F(x)=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Beräkna värdet vid båda gränserna</p>\\[F(\\pi)=\\pi\\cdot0+(-1)=-1\\]\\[F(0)=0\\cdot0+1=1\\]</li><li><p class=\"facit-rubrik\">Subtrahera den undre gränsens värde</p>\\[\\int_0^\\pi x\\cos x\\,dx=-1-1=-2\\]<p>Detta är en integral med tecken, inte summan av områdenas areor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Integralen är \\(-2\\).</p></div>",
     "id": "3.76",
     "miniräknare": true,
     "geogebra": false,
@@ -20340,7 +20352,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration med återkommande integral",
     "poang": "0/1/2",
     "t": "<p>Bestäm</p><p>\\[\\int e^{x}\\sin x\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koppla sinusintegralen till en cosinusintegral</p><p>Välj \\(u=\\sin x\\), \\(u\\prime=\\cos x\\) och \\(v=e^x\\). Skriv \\(J=\\int e^x\\cos x\\,dx\\).</p>\\[I=e^x\\sin x-J\\]</li><li><p class=\"facit-rubrik\">Integrera J så att I kommer tillbaka</p><p>Välj \\(u=\\cos x\\), \\(u\\prime=-\\sin x\\) och \\(v=e^x\\).</p>\\[J=e^x\\cos x+I\\]</li><li><p class=\"facit-rubrik\">Sätt in J och lös ekvationen för I</p>\\[I=e^x\\sin x-e^x\\cos x-I\\]\\[2I=e^x(\\sin x-\\cos x)\\]<p>Vi har räknat fram en primitiv funktion. Lägg till en godtycklig konstant för hela familjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\sin x-\\cos x)/2+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koppla sinusintegralen till en cosinusintegral</p><p>Välj \\(u=\\sin x\\), \\(u'=\\cos x\\) och \\(v=e^x\\). Skriv \\(J=\\int e^x\\cos x\\,dx\\).</p>\\[I=e^x\\sin x-J\\]</li><li><p class=\"facit-rubrik\">Integrera J så att I kommer tillbaka</p><p>Välj \\(u=\\cos x\\), \\(u'=-\\sin x\\) och \\(v=e^x\\).</p>\\[J=e^x\\cos x+I\\]</li><li><p class=\"facit-rubrik\">Sätt in J och lös ekvationen för I</p>\\[I=e^x\\sin x-e^x\\cos x-I\\]\\[2I=e^x(\\sin x-\\cos x)\\]<p>Vi har räknat fram en primitiv funktion. Lägg till en godtycklig konstant för hela familjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\sin x-\\cos x)/2+C\\).</p></div>",
     "id": "3.81",
     "miniräknare": true,
     "geogebra": false,
@@ -20364,7 +20376,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration av logaritm i kvadrat",
     "poang": "0/2/1",
     "t": "<p>Bestäm</p><p>\\[\\int(\\ln x)^2\\,dx,\\qquad x\\gt 0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmens kvadrat med kedjeregeln</p><p>Välj \\(u=(\\ln x)^2\\), \\(u\\prime=2\\ln x/x\\) och \\(v=x\\).</p>\\[I=x(\\ln x)^2-2J\\]<p>Här är \\(J=\\int\\ln x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera den återstående logaritmen</p><p>Med \\(u=\\ln x\\), \\(u\\prime=1/x\\) och \\(v=x\\) får vi</p>\\[\\begin{aligned}J&=x\\ln x-\\int1\\,dx\\\\&=x\\ln x-x.\\end{aligned}\\]</li><li><p class=\"facit-rubrik\">Multiplicera båda termerna i J med −2</p>\\[\\begin{aligned}I={}&x(\\ln x)^2\\\\&-2(x\\ln x-x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(\\ln x)^2-2x\\ln x+2x+C\\), för \\(x>0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmens kvadrat med kedjeregeln</p><p>Välj \\(u=(\\ln x)^2\\), \\(u'=2\\ln x/x\\) och \\(v=x\\).</p>\\[I=x(\\ln x)^2-2J\\]<p>Här är \\(J=\\int\\ln x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera den återstående logaritmen</p><p>Med \\(u=\\ln x\\), \\(u'=1/x\\) och \\(v=x\\) får vi</p>\\[\\begin{aligned}J&=x\\ln x-\\int1\\,dx\\\\&=x\\ln x-x.\\end{aligned}\\]</li><li><p class=\"facit-rubrik\">Multiplicera båda termerna i J med −2</p>\\[\\begin{aligned}I={}&x(\\ln x)^2\\\\&-2(x\\ln x-x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(\\ln x)^2-2x\\ln x+2x+C\\), för \\(x>0\\).</p></div>",
     "id": "3.82",
     "miniräknare": true,
     "geogebra": false,
@@ -20387,7 +20399,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration x gånger e upphöjt tre x",
     "poang": "2/0/0",
     "t": "<p>Bestäm</p><p>\\[\\int xe^{3x}\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera e³ˣ</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=e^{3x}/3\\).</p>\\[\\int xe^{3x}\\,dx=\\frac{xe^{3x}}3-\\frac13\\int e^{3x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Behåll båda faktorerna 1/3</p>\\[=\\frac{xe^{3x}}3-\\frac13\\cdot\\frac{e^{3x}}3+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{3x}(x/3-1/9)+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera e³ˣ</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=e^{3x}/3\\).</p>\\[\\int xe^{3x}\\,dx=\\frac{xe^{3x}}3-\\frac13\\int e^{3x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Behåll båda faktorerna 1/3</p>\\[=\\frac{xe^{3x}}3-\\frac13\\cdot\\frac{e^{3x}}3+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{3x}(x/3-1/9)+C\\).</p></div>",
     "id": "3.90",
     "miniräknare": true,
     "geogebra": false,
@@ -20410,7 +20422,7 @@ window.BANKMATF1 = [
     "typ": "bestämma primitiv funktion med partiell integration",
     "poang": "2/0/0",
     "t": "<p>Bestäm \\(\\int x\\cos(3x)\\,dx\\) och kontrollera resultatet genom derivering.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten genom att derivera x</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=\\sin(3x)/3\\).</p>\\[\\begin{aligned}F(x)={}&\\frac{x\\sin(3x)}3\\\\&-\\frac13\\int\\sin(3x)\\,dx\\end{aligned}\\]\\[=\\frac{x\\sin(3x)}3+\\frac{\\cos(3x)}9+C\\]</li><li><p class=\"facit-rubrik\">Derivera och se att sinustermerna tar ut varandra</p>\\[\\begin{aligned}F\\prime(x)={}&\\frac{\\sin(3x)}3+x\\cos(3x)\\\\&-\\frac{\\sin(3x)}3\\end{aligned}\\]\\[=x\\cos(3x)\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x\\sin(3x)/3+\\cos(3x)/9+C\\). Kontrollen ger den ursprungliga integranden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten genom att derivera x</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=\\sin(3x)/3\\).</p>\\[\\begin{aligned}F(x)={}&\\frac{x\\sin(3x)}3\\\\&-\\frac13\\int\\sin(3x)\\,dx\\end{aligned}\\]\\[=\\frac{x\\sin(3x)}3+\\frac{\\cos(3x)}9+C\\]</li><li><p class=\"facit-rubrik\">Derivera och se att sinustermerna tar ut varandra</p>\\[\\begin{aligned}F'(x)={}&\\frac{\\sin(3x)}3+x\\cos(3x)\\\\&-\\frac{\\sin(3x)}3\\end{aligned}\\]\\[=x\\cos(3x)\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x\\sin(3x)/3+\\cos(3x)/9+C\\). Kontrollen ger den ursprungliga integranden.</p></div>",
     "id": "3.145",
     "miniräknare": true,
     "geogebra": false,
@@ -20434,7 +20446,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration trigonometrisk",
     "poang": "2/0/0",
     "t": "<p>Bestäm</p><p>\\[\\int x\\sin(3x)\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera sin(3x)</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=-\\cos(3x)/3\\).</p>\\[\\int x\\sin(3x)\\,dx\\]\\[=-\\frac{x\\cos(3x)}3+\\frac13\\int\\cos(3x)\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera cosinus med ytterligare en faktor 1/3</p>\\[\\begin{aligned}={}&-\\frac{x\\cos(3x)}3\\\\&+\\frac13\\cdot\\frac{\\sin(3x)}3+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x\\cos(3x)/3+\\sin(3x)/9+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera sin(3x)</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=-\\cos(3x)/3\\).</p>\\[\\int x\\sin(3x)\\,dx\\]\\[=-\\frac{x\\cos(3x)}3+\\frac13\\int\\cos(3x)\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera cosinus med ytterligare en faktor 1/3</p>\\[\\begin{aligned}={}&-\\frac{x\\cos(3x)}3\\\\&+\\frac13\\cdot\\frac{\\sin(3x)}3+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x\\cos(3x)/3+\\sin(3x)/9+C\\).</p></div>",
     "id": "3.91",
     "miniräknare": true,
     "geogebra": false,
@@ -20457,7 +20469,7 @@ window.BANKMATF1 = [
     "typ": "integral av logaritm med faktor",
     "poang": "0/2/0",
     "t": "<p>Bestäm \\(\\int\\ln(3x)\\,dx\\) för \\(x>0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen med kedjeregeln</p><p>Välj \\(u=\\ln(3x)\\) och \\(v\\prime=1\\). Då är</p>\\[u\\prime=\\frac{3}{3x}=\\frac1x,\\qquad v=x.\\]</li><li><p class=\"facit-rubrik\">Integranden som återstår är 1</p>\\[\\begin{aligned}\\int\\ln(3x)\\,dx\\\\=x\\ln(3x)-\\int\\frac1x\\cdot x\\,dx\\end{aligned}\\]\\[=x\\ln(3x)-x+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ln(3x)-x+C\\), för \\(x>0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen med kedjeregeln</p><p>Välj \\(u=\\ln(3x)\\) och \\(v'=1\\). Då är</p>\\[u'=\\frac{3}{3x}=\\frac1x,\\qquad v=x.\\]</li><li><p class=\"facit-rubrik\">Integranden som återstår är 1</p>\\[\\begin{aligned}\\int\\ln(3x)\\,dx\\\\=x\\ln(3x)-\\int\\frac1x\\cdot x\\,dx\\end{aligned}\\]\\[=x\\ln(3x)-x+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ln(3x)-x+C\\), för \\(x>0\\).</p></div>",
     "id": "3.92",
     "miniräknare": true,
     "geogebra": false,
@@ -20480,7 +20492,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration x kvadrat cosinus",
     "poang": "0/3/0",
     "t": "<p>Bestäm</p><p>\\[\\int x^2\\cos x\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x² och integrera cosinus</p><p>Välj \\(u=x^2\\), \\(u\\prime=2x\\) och \\(v=\\sin x\\).</p>\\[\\begin{aligned}I&=\\int x^2\\cos x\\,dx\\\\&=x^2\\sin x-2J\\end{aligned}\\]<p>Här är \\(J=\\int x\\sin x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J genom en andra partiell integration</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=-\\cos x\\).</p>\\[J=-x\\cos x+\\int\\cos x\\,dx\\]\\[=-x\\cos x+\\sin x\\]</li><li><p class=\"facit-rubrik\">Låt faktorn −2 påverka båda termerna</p>\\[\\begin{aligned}I={}&x^2\\sin x\\\\&-2(-x\\cos x+\\sin x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\sin x+2x\\cos x-2\\sin x+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x² och integrera cosinus</p><p>Välj \\(u=x^2\\), \\(u'=2x\\) och \\(v=\\sin x\\).</p>\\[\\begin{aligned}I&=\\int x^2\\cos x\\,dx\\\\&=x^2\\sin x-2J\\end{aligned}\\]<p>Här är \\(J=\\int x\\sin x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J genom en andra partiell integration</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=-\\cos x\\).</p>\\[J=-x\\cos x+\\int\\cos x\\,dx\\]\\[=-x\\cos x+\\sin x\\]</li><li><p class=\"facit-rubrik\">Låt faktorn −2 påverka båda termerna</p>\\[\\begin{aligned}I={}&x^2\\sin x\\\\&-2(-x\\cos x+\\sin x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\sin x+2x\\cos x-2\\sin x+C\\).</p></div>",
     "id": "3.95",
     "miniräknare": true,
     "geogebra": false,
@@ -20503,7 +20515,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration polynom gånger logaritm",
     "poang": "0/2/0",
     "t": "<p>Bestäm \\(\\int x\\ln(2x)\\,dx\\) för \\(x>0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen och integrera x</p><p>Välj \\(u=\\ln(2x)\\) och \\(v\\prime=x\\). Då är \\(u\\prime=2/(2x)=1/x\\) och \\(v=x^2/2\\).</p></li><li><p class=\"facit-rubrik\">Förenkla och integrera den återstående potensen</p>\\[\\int x\\ln(2x)\\,dx\\]\\[=\\frac{x^2\\ln(2x)}2-\\frac12\\int x\\,dx\\]\\[=\\frac{x^2\\ln(2x)}2-\\frac{x^2}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\ln(2x)/2-x^2/4+C\\), för \\(x>0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen och integrera x</p><p>Välj \\(u=\\ln(2x)\\) och \\(v'=x\\). Då är \\(u'=2/(2x)=1/x\\) och \\(v=x^2/2\\).</p></li><li><p class=\"facit-rubrik\">Förenkla och integrera den återstående potensen</p>\\[\\int x\\ln(2x)\\,dx\\]\\[=\\frac{x^2\\ln(2x)}2-\\frac12\\int x\\,dx\\]\\[=\\frac{x^2\\ln(2x)}2-\\frac{x^2}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\ln(2x)/2-x^2/4+C\\), för \\(x>0\\).</p></div>",
     "id": "3.96",
     "miniräknare": true,
     "geogebra": false,
@@ -20526,7 +20538,7 @@ window.BANKMATF1 = [
     "typ": "bestämd integral av logaritm i kvadrat",
     "poang": "0/2/1",
     "t": "<p>Beräkna</p><p>\\[\\int_1^e(\\ln x)^2\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minska logaritmens exponent med partiell integration</p><p>Välj \\(u=(\\ln x)^2\\), \\(u\\prime=2\\ln x/x\\) och \\(v=x\\).</p>\\[F(x)=x(\\ln x)^2-2\\int\\ln x\\,dx\\]</li><li><p class=\"facit-rubrik\">Beräkna logaritmens primitiva funktion</p><p>Partiell integration med \\(u=\\ln x\\) och \\(v=x\\) ger</p>\\[\\begin{aligned}\\int\\ln x\\,dx&=x\\ln x-\\int1\\,dx\\\\&=x\\ln x-x.\\end{aligned}\\]\\[F(x)=x(\\ln x)^2-2x\\ln x+2x\\]</li><li><p class=\"facit-rubrik\">Sätt in gränserna och ta differensen</p>\\[F(e)=e\\cdot1^2-2e\\cdot1+2e=e\\]\\[F(1)=1\\cdot0^2-2\\cdot1\\cdot0+2=2\\]\\[\\begin{aligned}\\int_1^e(\\ln x)^2\\,dx\\\\=F(e)-F(1)=e-2\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minska logaritmens exponent med partiell integration</p><p>Välj \\(u=(\\ln x)^2\\), \\(u'=2\\ln x/x\\) och \\(v=x\\).</p>\\[F(x)=x(\\ln x)^2-2\\int\\ln x\\,dx\\]</li><li><p class=\"facit-rubrik\">Beräkna logaritmens primitiva funktion</p><p>Partiell integration med \\(u=\\ln x\\) och \\(v=x\\) ger</p>\\[\\begin{aligned}\\int\\ln x\\,dx&=x\\ln x-\\int1\\,dx\\\\&=x\\ln x-x.\\end{aligned}\\]\\[F(x)=x(\\ln x)^2-2x\\ln x+2x\\]</li><li><p class=\"facit-rubrik\">Sätt in gränserna och ta differensen</p>\\[F(e)=e\\cdot1^2-2e\\cdot1+2e=e\\]\\[F(1)=1\\cdot0^2-2\\cdot1\\cdot0+2=2\\]\\[\\begin{aligned}\\int_1^e(\\ln x)^2\\,dx\\\\=F(e)-F(1)=e-2\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e-2\\).</p></div>",
     "id": "3.97",
     "miniräknare": true,
     "geogebra": false,
@@ -20549,7 +20561,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration med polynom",
     "poang": "4/0/0",
     "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><ol type=\"a\"><li>\\(\\displaystyle\\int2xe^x\\,dx\\)</li><li>\\(\\displaystyle\\int(x+1)\\sin x\\,dx\\)</li><li>\\(\\displaystyle\\int t\\cos3t\\,dt\\)</li><li>\\(\\displaystyle\\int xe^{-2x}\\,dx\\)</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera 2x och integrera eˣ</p><p>Välj \\(u=2x\\), \\(u\\prime=2\\) och \\(v=e^x\\).</p>\\[\\int2xe^x\\,dx=2xe^x-2\\int e^x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera eˣ och samla termerna</p>\\[=2xe^x-2e^x+C\\]\\[=2(x-1)e^x+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x-1)e^x+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x+1 och integrera sinus</p><p>Välj \\(u=x+1\\), \\(u\\prime=1\\) och \\(v=-\\cos x\\).</p>\\[\\int(x+1)\\sin x\\,dx\\]\\[=-(x+1)\\cos x+\\int\\cos x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera den återstående cosinusfunktionen</p><p>En primitiv funktion till cos x är sin x. Lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-(x+1)\\cos x+\\sin x+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd t som integrationsvariabel</p><p>Välj \\(u=t\\), \\(u\\prime=1\\) och \\(v=\\sin(3t)/3\\).</p>\\[\\int t\\cos(3t)\\,dt\\]\\[=\\frac{t\\sin(3t)}3-\\frac13\\int\\sin(3t)\\,dt\\]</li><li><p class=\"facit-rubrik\">Integrera sinus med rätt tecken</p><p>En primitiv funktion till \\(\\sin(3t)\\) är \\(-\\cos(3t)/3\\). Produkten av de två negativa faktorerna ger plus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\sin(3t)/3+\\cos(3t)/9+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera exponentialfunktionen</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=-e^{-2x}/2\\).</p>\\[\\int xe^{-2x}\\,dx\\]\\[=-\\frac{xe^{-2x}}2+\\frac12\\int e^{-2x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen en gång till</p>\\[=-\\frac{xe^{-2x}}2-\\frac{e^{-2x}}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-xe^{-2x}/2-e^{-2x}/4+C\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera 2x och integrera eˣ</p><p>Välj \\(u=2x\\), \\(u'=2\\) och \\(v=e^x\\).</p>\\[\\int2xe^x\\,dx=2xe^x-2\\int e^x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera eˣ och samla termerna</p>\\[=2xe^x-2e^x+C\\]\\[=2(x-1)e^x+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x-1)e^x+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x+1 och integrera sinus</p><p>Välj \\(u=x+1\\), \\(u'=1\\) och \\(v=-\\cos x\\).</p>\\[\\int(x+1)\\sin x\\,dx\\]\\[=-(x+1)\\cos x+\\int\\cos x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera den återstående cosinusfunktionen</p><p>En primitiv funktion till cos x är sin x. Lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-(x+1)\\cos x+\\sin x+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd t som integrationsvariabel</p><p>Välj \\(u=t\\), \\(u'=1\\) och \\(v=\\sin(3t)/3\\).</p>\\[\\int t\\cos(3t)\\,dt\\]\\[=\\frac{t\\sin(3t)}3-\\frac13\\int\\sin(3t)\\,dt\\]</li><li><p class=\"facit-rubrik\">Integrera sinus med rätt tecken</p><p>En primitiv funktion till \\(\\sin(3t)\\) är \\(-\\cos(3t)/3\\). Produkten av de två negativa faktorerna ger plus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\sin(3t)/3+\\cos(3t)/9+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera exponentialfunktionen</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=-e^{-2x}/2\\).</p>\\[\\int xe^{-2x}\\,dx\\]\\[=-\\frac{xe^{-2x}}2+\\frac12\\int e^{-2x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen en gång till</p>\\[=-\\frac{xe^{-2x}}2-\\frac{e^{-2x}}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-xe^{-2x}/2-e^{-2x}/4+C\\).</p></div></div></div></div>",
     "id": "3.318",
     "miniräknare": true,
     "geogebra": false,
@@ -20581,7 +20593,7 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm alla primitiva funktioner med partiell integration.</p>",
-    "spelDelar": [{"etikett": "a", "fraga": "\\(\\displaystyle\\int2xe^x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int2xe^x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera 2x och integrera eˣ</p><p>Välj \\(u=2x\\), \\(u\\prime=2\\) och \\(v=e^x\\).</p>\\[\\int2xe^x\\,dx=2xe^x-2\\int e^x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera eˣ och samla termerna</p>\\[=2xe^x-2e^x+C\\]\\[=2(x-1)e^x+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x-1)e^x+C\\).</p></div>", "ledtrad": "<p>Låt 2x vara faktorn som deriveras. Vad blir dess derivata?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "b", "fraga": "\\(\\displaystyle\\int(x+1)\\sin x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int(x+1)\\sin x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x+1 och integrera sinus</p><p>Välj \\(u=x+1\\), \\(u\\prime=1\\) och \\(v=-\\cos x\\).</p>\\[\\int(x+1)\\sin x\\,dx\\]\\[=-(x+1)\\cos x+\\int\\cos x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera den återstående cosinusfunktionen</p><p>En primitiv funktion till cos x är sin x. Lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-(x+1)\\cos x+\\sin x+C\\).</p></div>", "ledtrad": "<p>Vilken faktor ska deriveras? Vilket tecken får en primitiv funktion till \\(\\sin x\\)?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "c", "fraga": "\\(\\displaystyle\\int t\\cos3t\\,dt\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int t\\cos3t\\,dt\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd t som integrationsvariabel</p><p>Välj \\(u=t\\), \\(u\\prime=1\\) och \\(v=\\sin(3t)/3\\).</p>\\[\\int t\\cos(3t)\\,dt\\]\\[=\\frac{t\\sin(3t)}3-\\frac13\\int\\sin(3t)\\,dt\\]</li><li><p class=\"facit-rubrik\">Integrera sinus med rätt tecken</p><p>En primitiv funktion till \\(\\sin(3t)\\) är \\(-\\cos(3t)/3\\). Produkten av de två negativa faktorerna ger plus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\sin(3t)/3+\\cos(3t)/9+C\\).</p></div>", "ledtrad": "<p>Vilken faktor blir enklare när den deriveras? Vad är en primitiv funktion till \\(\\cos3t\\)?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "d", "fraga": "\\(\\displaystyle\\int xe^{-2x}\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int xe^{-2x}\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera exponentialfunktionen</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=-e^{-2x}/2\\).</p>\\[\\int xe^{-2x}\\,dx\\]\\[=-\\frac{xe^{-2x}}2+\\frac12\\int e^{-2x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen en gång till</p>\\[=-\\frac{xe^{-2x}}2-\\frac{e^{-2x}}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-xe^{-2x}/2-e^{-2x}/4+C\\).</p></div>", "ledtrad": "<p>Vad är en primitiv funktion till \\(e^{-2x}\\)? Vilka tecken och faktorer ska med?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}],
+    "spelDelar": [{"etikett": "a", "fraga": "\\(\\displaystyle\\int2xe^x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int2xe^x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera 2x och integrera eˣ</p><p>Välj \\(u=2x\\), \\(u'=2\\) och \\(v=e^x\\).</p>\\[\\int2xe^x\\,dx=2xe^x-2\\int e^x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera eˣ och samla termerna</p>\\[=2xe^x-2e^x+C\\]\\[=2(x-1)e^x+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x-1)e^x+C\\).</p></div>", "ledtrad": "<p>Låt 2x vara faktorn som deriveras. Vad blir dess derivata?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "b", "fraga": "\\(\\displaystyle\\int(x+1)\\sin x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int(x+1)\\sin x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x+1 och integrera sinus</p><p>Välj \\(u=x+1\\), \\(u'=1\\) och \\(v=-\\cos x\\).</p>\\[\\int(x+1)\\sin x\\,dx\\]\\[=-(x+1)\\cos x+\\int\\cos x\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera den återstående cosinusfunktionen</p><p>En primitiv funktion till cos x är sin x. Lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-(x+1)\\cos x+\\sin x+C\\).</p></div>", "ledtrad": "<p>Vilken faktor ska deriveras? Vilket tecken får en primitiv funktion till \\(\\sin x\\)?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "c", "fraga": "\\(\\displaystyle\\int t\\cos3t\\,dt\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int t\\cos3t\\,dt\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd t som integrationsvariabel</p><p>Välj \\(u=t\\), \\(u'=1\\) och \\(v=\\sin(3t)/3\\).</p>\\[\\int t\\cos(3t)\\,dt\\]\\[=\\frac{t\\sin(3t)}3-\\frac13\\int\\sin(3t)\\,dt\\]</li><li><p class=\"facit-rubrik\">Integrera sinus med rätt tecken</p><p>En primitiv funktion till \\(\\sin(3t)\\) är \\(-\\cos(3t)/3\\). Produkten av de två negativa faktorerna ger plus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\sin(3t)/3+\\cos(3t)/9+C\\).</p></div>", "ledtrad": "<p>Vilken faktor blir enklare när den deriveras? Vad är en primitiv funktion till \\(\\cos3t\\)?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}, {"etikett": "d", "fraga": "\\(\\displaystyle\\int xe^{-2x}\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><p>\\(\\displaystyle\\int xe^{-2x}\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera x och integrera exponentialfunktionen</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=-e^{-2x}/2\\).</p>\\[\\int xe^{-2x}\\,dx\\]\\[=-\\frac{xe^{-2x}}2+\\frac12\\int e^{-2x}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera exponentialfunktionen en gång till</p>\\[=-\\frac{xe^{-2x}}2-\\frac{e^{-2x}}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-xe^{-2x}/2-e^{-2x}/4+C\\).</p></div>", "ledtrad": "<p>Vad är en primitiv funktion till \\(e^{-2x}\\)? Vilka tecken och faktorer ska med?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 2}],
     "ledtrad": "<p>Vilken av faktorerna blir enklare när den deriveras? Integrera den andra.</p>",
     "traningsniva": 2
   },
@@ -20592,7 +20604,7 @@ window.BANKMATF1 = [
     "typ": "partiell integration med logaritm och upprepning",
     "poang": "0/6/2",
     "t": "<p>Bestäm alla primitiva funktioner.</p><ol type=\"a\"><li>\\(\\displaystyle\\int x\\ln x\\,dx\\)</li><li>\\(\\displaystyle\\int x^2\\sin x\\,dx\\)</li><li>\\(\\displaystyle\\int\\dfrac{\\ln x}{x^2}\\,dx\\)</li><li>\\(\\displaystyle\\int e^x\\cos x\\,dx\\)</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen i produkten</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u\\prime=1/x\\) och \\(v=x^2/2\\).</p></li><li><p class=\"facit-rubrik\">Integrera den återstående potensen</p>\\[\\begin{aligned}\\int x\\ln x\\,dx\\\\=\\frac{x^2\\ln x}2-\\frac12\\int x\\,dx\\end{aligned}\\]\\[=\\frac{x^2\\ln x}2-\\frac{x^2}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\ln x/2-x^2/4+C\\), för \\(x>0\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första omgången ger x cos x</p><p>Välj \\(u=x^2\\), \\(u\\prime=2x\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}I&=\\int x^2\\sin x\\,dx\\\\&=-x^2\\cos x+2J\\end{aligned}\\]<p>Här är \\(J=\\int x\\cos x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J med en andra partiell integration</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=\\sin x\\).</p>\\[J=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Sätt in hela J och multiplicera med 2</p>\\[\\begin{aligned}I={}&-x^2\\cos x\\\\&+2(x\\sin x+\\cos x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera x⁻² med potensregeln</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u\\prime=1/x\\), \\(v\\prime=x^{-2}\\) och \\(v=-1/x\\).</p></li><li><p class=\"facit-rubrik\">Förenkla produkten efter partiell integration</p>\\[\\int\\frac{\\ln x}{x^2}\\,dx=-\\frac{\\ln x}{x}+\\int\\frac1{x^2}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera x⁻² en gång till</p>\\[\\int x^{-2}\\,dx=-x^{-1}+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\ln x/x-1/x+C\\), för \\(x>0\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koppla cosinusintegralen till sinusintegralen</p><p>Sätt \\(I=\\int e^x\\cos x\\,dx\\). Välj \\(u=\\cos x\\), \\(u\\prime=-\\sin x\\) och \\(v=e^x\\).</p>\\[I=e^x\\cos x+J\\]<p>Här är \\(J=\\int e^x\\sin x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera J så att I återkommer</p><p>Med \\(u=\\sin x\\), \\(u\\prime=\\cos x\\) och \\(v=e^x\\) får vi</p>\\[J=e^x\\sin x-I.\\]</li><li><p class=\"facit-rubrik\">Sätt in J och samla I-termerna</p>\\[I=e^x\\cos x+e^x\\sin x-I\\]\\[2I=e^x(\\cos x+\\sin x)\\]<p>Dividera med 2 och lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\cos x+\\sin x)/2+C\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen i produkten</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u'=1/x\\) och \\(v=x^2/2\\).</p></li><li><p class=\"facit-rubrik\">Integrera den återstående potensen</p>\\[\\begin{aligned}\\int x\\ln x\\,dx\\\\=\\frac{x^2\\ln x}2-\\frac12\\int x\\,dx\\end{aligned}\\]\\[=\\frac{x^2\\ln x}2-\\frac{x^2}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\ln x/2-x^2/4+C\\), för \\(x>0\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första omgången ger x cos x</p><p>Välj \\(u=x^2\\), \\(u'=2x\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}I&=\\int x^2\\sin x\\,dx\\\\&=-x^2\\cos x+2J\\end{aligned}\\]<p>Här är \\(J=\\int x\\cos x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J med en andra partiell integration</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=\\sin x\\).</p>\\[J=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Sätt in hela J och multiplicera med 2</p>\\[\\begin{aligned}I={}&-x^2\\cos x\\\\&+2(x\\sin x+\\cos x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera x⁻² med potensregeln</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u'=1/x\\), \\(v'=x^{-2}\\) och \\(v=-1/x\\).</p></li><li><p class=\"facit-rubrik\">Förenkla produkten efter partiell integration</p>\\[\\int\\frac{\\ln x}{x^2}\\,dx=-\\frac{\\ln x}{x}+\\int\\frac1{x^2}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera x⁻² en gång till</p>\\[\\int x^{-2}\\,dx=-x^{-1}+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\ln x/x-1/x+C\\), för \\(x>0\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koppla cosinusintegralen till sinusintegralen</p><p>Sätt \\(I=\\int e^x\\cos x\\,dx\\). Välj \\(u=\\cos x\\), \\(u'=-\\sin x\\) och \\(v=e^x\\).</p>\\[I=e^x\\cos x+J\\]<p>Här är \\(J=\\int e^x\\sin x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera J så att I återkommer</p><p>Med \\(u=\\sin x\\), \\(u'=\\cos x\\) och \\(v=e^x\\) får vi</p>\\[J=e^x\\sin x-I.\\]</li><li><p class=\"facit-rubrik\">Sätt in J och samla I-termerna</p>\\[I=e^x\\cos x+e^x\\sin x-I\\]\\[2I=e^x(\\cos x+\\sin x)\\]<p>Dividera med 2 och lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\cos x+\\sin x)/2+C\\).</p></div></div></div></div>",
     "id": "3.319",
     "miniräknare": true,
     "geogebra": false,
@@ -20625,7 +20637,7 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm alla primitiva funktioner.</p>",
-    "spelDelar": [{"etikett": "a", "fraga": "\\(\\displaystyle\\int x\\ln x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner.</p><p>\\(\\displaystyle\\int x\\ln x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen i produkten</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u\\prime=1/x\\) och \\(v=x^2/2\\).</p></li><li><p class=\"facit-rubrik\">Integrera den återstående potensen</p>\\[\\begin{aligned}\\int x\\ln x\\,dx\\\\=\\frac{x^2\\ln x}2-\\frac12\\int x\\,dx\\end{aligned}\\]\\[=\\frac{x^2\\ln x}2-\\frac{x^2}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\ln x/2-x^2/4+C\\), för \\(x>0\\).</p></div>", "ledtrad": "<p>Vilken av faktorerna \\(x\\) och \\(\\ln x\\) har du en känd primitiv funktion till?</p>", "niva": "C", "poang": "0/1/0", "traningsniva": 3}, {"etikett": "b", "fraga": "\\(\\displaystyle\\int x^2\\sin x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner.</p><p>\\(\\displaystyle\\int x^2\\sin x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första omgången ger x cos x</p><p>Välj \\(u=x^2\\), \\(u\\prime=2x\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}I&=\\int x^2\\sin x\\,dx\\\\&=-x^2\\cos x+2J\\end{aligned}\\]<p>Här är \\(J=\\int x\\cos x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J med en andra partiell integration</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=\\sin x\\).</p>\\[J=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Sätt in hela J och multiplicera med 2</p>\\[\\begin{aligned}I={}&-x^2\\cos x\\\\&+2(x\\sin x+\\cos x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\).</p></div>", "ledtrad": "<p>Hur många gånger behöver \\(x^2\\) deriveras? Vilket tecken får varje ny integral?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 4}, {"etikett": "c", "fraga": "\\(\\displaystyle\\int\\dfrac{\\ln x}{x^2}\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner.</p><p>\\(\\displaystyle\\int\\dfrac{\\ln x}{x^2}\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera x⁻² med potensregeln</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u\\prime=1/x\\), \\(v\\prime=x^{-2}\\) och \\(v=-1/x\\).</p></li><li><p class=\"facit-rubrik\">Förenkla produkten efter partiell integration</p>\\[\\int\\frac{\\ln x}{x^2}\\,dx=-\\frac{\\ln x}{x}+\\int\\frac1{x^2}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera x⁻² en gång till</p>\\[\\int x^{-2}\\,dx=-x^{-1}+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\ln x/x-1/x+C\\), för \\(x>0\\).</p></div>", "ledtrad": "<p>Hur kan bråket skrivas som en produkt? Vilken av faktorerna ska deriveras?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 4}, {"etikett": "d", "fraga": "\\(\\displaystyle\\int e^x\\cos x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner.</p><p>\\(\\displaystyle\\int e^x\\cos x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koppla cosinusintegralen till sinusintegralen</p><p>Sätt \\(I=\\int e^x\\cos x\\,dx\\). Välj \\(u=\\cos x\\), \\(u\\prime=-\\sin x\\) och \\(v=e^x\\).</p>\\[I=e^x\\cos x+J\\]<p>Här är \\(J=\\int e^x\\sin x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera J så att I återkommer</p><p>Med \\(u=\\sin x\\), \\(u\\prime=\\cos x\\) och \\(v=e^x\\) får vi</p>\\[J=e^x\\sin x-I.\\]</li><li><p class=\"facit-rubrik\">Sätt in J och samla I-termerna</p>\\[I=e^x\\cos x+e^x\\sin x-I\\]\\[2I=e^x(\\cos x+\\sin x)\\]<p>Dividera med 2 och lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\cos x+\\sin x)/2+C\\).</p></div>", "ledtrad": "<p>Vad händer efter två partiella integrationer? Känner du igen integralen som dyker upp?</p>", "niva": "A", "poang": "0/1/2", "traningsniva": 5}],
+    "spelDelar": [{"etikett": "a", "fraga": "\\(\\displaystyle\\int x\\ln x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner.</p><p>\\(\\displaystyle\\int x\\ln x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen i produkten</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u'=1/x\\) och \\(v=x^2/2\\).</p></li><li><p class=\"facit-rubrik\">Integrera den återstående potensen</p>\\[\\begin{aligned}\\int x\\ln x\\,dx\\\\=\\frac{x^2\\ln x}2-\\frac12\\int x\\,dx\\end{aligned}\\]\\[=\\frac{x^2\\ln x}2-\\frac{x^2}4+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2\\ln x/2-x^2/4+C\\), för \\(x>0\\).</p></div>", "ledtrad": "<p>Vilken av faktorerna \\(x\\) och \\(\\ln x\\) har du en känd primitiv funktion till?</p>", "niva": "C", "poang": "0/1/0", "traningsniva": 3}, {"etikett": "b", "fraga": "\\(\\displaystyle\\int x^2\\sin x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner.</p><p>\\(\\displaystyle\\int x^2\\sin x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första omgången ger x cos x</p><p>Välj \\(u=x^2\\), \\(u'=2x\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}I&=\\int x^2\\sin x\\,dx\\\\&=-x^2\\cos x+2J\\end{aligned}\\]<p>Här är \\(J=\\int x\\cos x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Beräkna J med en andra partiell integration</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=\\sin x\\).</p>\\[J=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Sätt in hela J och multiplicera med 2</p>\\[\\begin{aligned}I={}&-x^2\\cos x\\\\&+2(x\\sin x+\\cos x)+C\\end{aligned}\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\).</p></div>", "ledtrad": "<p>Hur många gånger behöver \\(x^2\\) deriveras? Vilket tecken får varje ny integral?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 4}, {"etikett": "c", "fraga": "\\(\\displaystyle\\int\\dfrac{\\ln x}{x^2}\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner.</p><p>\\(\\displaystyle\\int\\dfrac{\\ln x}{x^2}\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera x⁻² med potensregeln</p><p>För \\(x>0\\) väljer vi \\(u=\\ln x\\), \\(u'=1/x\\), \\(v'=x^{-2}\\) och \\(v=-1/x\\).</p></li><li><p class=\"facit-rubrik\">Förenkla produkten efter partiell integration</p>\\[\\int\\frac{\\ln x}{x^2}\\,dx=-\\frac{\\ln x}{x}+\\int\\frac1{x^2}\\,dx\\]</li><li><p class=\"facit-rubrik\">Integrera x⁻² en gång till</p>\\[\\int x^{-2}\\,dx=-x^{-1}+C\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\ln x/x-1/x+C\\), för \\(x>0\\).</p></div>", "ledtrad": "<p>Hur kan bråket skrivas som en produkt? Vilken av faktorerna ska deriveras?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 4}, {"etikett": "d", "fraga": "\\(\\displaystyle\\int e^x\\cos x\\,dx\\)", "t": "<p>Bestäm alla primitiva funktioner.</p><p>\\(\\displaystyle\\int e^x\\cos x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koppla cosinusintegralen till sinusintegralen</p><p>Sätt \\(I=\\int e^x\\cos x\\,dx\\). Välj \\(u=\\cos x\\), \\(u'=-\\sin x\\) och \\(v=e^x\\).</p>\\[I=e^x\\cos x+J\\]<p>Här är \\(J=\\int e^x\\sin x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera J så att I återkommer</p><p>Med \\(u=\\sin x\\), \\(u'=\\cos x\\) och \\(v=e^x\\) får vi</p>\\[J=e^x\\sin x-I.\\]</li><li><p class=\"facit-rubrik\">Sätt in J och samla I-termerna</p>\\[I=e^x\\cos x+e^x\\sin x-I\\]\\[2I=e^x(\\cos x+\\sin x)\\]<p>Dividera med 2 och lägg till en godtycklig konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^x(\\cos x+\\sin x)/2+C\\).</p></div>", "ledtrad": "<p>Vad händer efter två partiella integrationer? Känner du igen integralen som dyker upp?</p>", "niva": "A", "poang": "0/1/2", "traningsniva": 5}],
     "ledtrad": "<p>Vilken av faktorerna blir enklare när den deriveras? Vilken kan du integrera?</p>",
     "traningsniva": 5
   },
@@ -20636,7 +20648,7 @@ window.BANKMATF1 = [
     "typ": "primitiv funktion med villkor",
     "poang": "2/2/0",
     "t": "<p>Bestäm den primitiva funktion \\(F\\) som uppfyller villkoret.</p><ol type=\"a\"><li>\\(f(x)=(x+2)\\sin x\\) och \\(F(0)=2\\)</li><li>\\(f(x)=2xe^{-x}\\) och \\(F(0)=3\\)</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten genom att derivera x+2</p><p>Välj \\(u=x+2\\), \\(u\\prime=1\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}F(x)={}&-(x+2)\\cos x\\\\&+\\int\\cos x\\,dx\\end{aligned}\\]\\[=-(x+2)\\cos x+\\sin x+C\\]</li><li><p class=\"facit-rubrik\">Bestäm konstanten ur F(0) = 2</p>\\[F(0)=-2\\cdot1+0+C=2\\]\\[-2+C=2\\quad\\Rightarrow\\quad C=4\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-(x+2)\\cos x+\\sin x+4\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten med rätt minustecken</p><p>Välj \\(u=2x\\), \\(u\\prime=2\\) och \\(v=-e^{-x}\\).</p>\\[F(x)=-2xe^{-x}+2\\int e^{-x}\\,dx\\]\\[=-2xe^{-x}-2e^{-x}+C\\]</li><li><p class=\"facit-rubrik\">Bestäm konstanten ur F(0) = 3</p>\\[F(0)=0-2\\cdot1+C=3\\]\\[-2+C=3\\quad\\Rightarrow\\quad C=5\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-2xe^{-x}-2e^{-x}+5\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten genom att derivera x+2</p><p>Välj \\(u=x+2\\), \\(u'=1\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}F(x)={}&-(x+2)\\cos x\\\\&+\\int\\cos x\\,dx\\end{aligned}\\]\\[=-(x+2)\\cos x+\\sin x+C\\]</li><li><p class=\"facit-rubrik\">Bestäm konstanten ur F(0) = 2</p>\\[F(0)=-2\\cdot1+0+C=2\\]\\[-2+C=2\\quad\\Rightarrow\\quad C=4\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-(x+2)\\cos x+\\sin x+4\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten med rätt minustecken</p><p>Välj \\(u=2x\\), \\(u'=2\\) och \\(v=-e^{-x}\\).</p>\\[F(x)=-2xe^{-x}+2\\int e^{-x}\\,dx\\]\\[=-2xe^{-x}-2e^{-x}+C\\]</li><li><p class=\"facit-rubrik\">Bestäm konstanten ur F(0) = 3</p>\\[F(0)=0-2\\cdot1+C=3\\]\\[-2+C=3\\quad\\Rightarrow\\quad C=5\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-2xe^{-x}-2e^{-x}+5\\).</p></div></div></div></div>",
     "id": "3.320",
     "miniräknare": true,
     "geogebra": false,
@@ -20665,7 +20677,7 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Bestäm den primitiva funktion \\(F\\) som uppfyller villkoret.</p>",
-    "spelDelar": [{"etikett": "a", "fraga": "\\(f(x)=(x+2)\\sin x\\) och \\(F(0)=2\\)", "t": "<p>Bestäm den primitiva funktion \\(F\\) som uppfyller villkoret.</p><p>\\(f(x)=(x+2)\\sin x\\) och \\(F(0)=2\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten genom att derivera x+2</p><p>Välj \\(u=x+2\\), \\(u\\prime=1\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}F(x)={}&-(x+2)\\cos x\\\\&+\\int\\cos x\\,dx\\end{aligned}\\]\\[=-(x+2)\\cos x+\\sin x+C\\]</li><li><p class=\"facit-rubrik\">Bestäm konstanten ur F(0) = 2</p>\\[F(0)=-2\\cdot1+0+C=2\\]\\[-2+C=2\\quad\\Rightarrow\\quad C=4\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-(x+2)\\cos x+\\sin x+4\\).</p></div>", "ledtrad": "<p>Vilken faktor blir enklare när den deriveras? Vad säger \\(F(0)=2\\) om konstanten?</p>", "niva": "C", "poang": "1/1/0", "traningsniva": 3}, {"etikett": "b", "fraga": "\\(f(x)=2xe^{-x}\\) och \\(F(0)=3\\)", "t": "<p>Bestäm den primitiva funktion \\(F\\) som uppfyller villkoret.</p><p>\\(f(x)=2xe^{-x}\\) och \\(F(0)=3\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten med rätt minustecken</p><p>Välj \\(u=2x\\), \\(u\\prime=2\\) och \\(v=-e^{-x}\\).</p>\\[F(x)=-2xe^{-x}+2\\int e^{-x}\\,dx\\]\\[=-2xe^{-x}-2e^{-x}+C\\]</li><li><p class=\"facit-rubrik\">Bestäm konstanten ur F(0) = 3</p>\\[F(0)=0-2\\cdot1+C=3\\]\\[-2+C=3\\quad\\Rightarrow\\quad C=5\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-2xe^{-x}-2e^{-x}+5\\).</p></div>", "ledtrad": "<p>Vad är en primitiv funktion till \\(e^{-x}\\)? Vad säger \\(F(0)=3\\) om konstanten?</p>", "niva": "C", "poang": "1/1/0", "traningsniva": 3}],
+    "spelDelar": [{"etikett": "a", "fraga": "\\(f(x)=(x+2)\\sin x\\) och \\(F(0)=2\\)", "t": "<p>Bestäm den primitiva funktion \\(F\\) som uppfyller villkoret.</p><p>\\(f(x)=(x+2)\\sin x\\) och \\(F(0)=2\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten genom att derivera x+2</p><p>Välj \\(u=x+2\\), \\(u'=1\\) och \\(v=-\\cos x\\).</p>\\[\\begin{aligned}F(x)={}&-(x+2)\\cos x\\\\&+\\int\\cos x\\,dx\\end{aligned}\\]\\[=-(x+2)\\cos x+\\sin x+C\\]</li><li><p class=\"facit-rubrik\">Bestäm konstanten ur F(0) = 2</p>\\[F(0)=-2\\cdot1+0+C=2\\]\\[-2+C=2\\quad\\Rightarrow\\quad C=4\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-(x+2)\\cos x+\\sin x+4\\).</p></div>", "ledtrad": "<p>Vilken faktor blir enklare när den deriveras? Vad säger \\(F(0)=2\\) om konstanten?</p>", "niva": "C", "poang": "1/1/0", "traningsniva": 3}, {"etikett": "b", "fraga": "\\(f(x)=2xe^{-x}\\) och \\(F(0)=3\\)", "t": "<p>Bestäm den primitiva funktion \\(F\\) som uppfyller villkoret.</p><p>\\(f(x)=2xe^{-x}\\) och \\(F(0)=3\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera produkten med rätt minustecken</p><p>Välj \\(u=2x\\), \\(u'=2\\) och \\(v=-e^{-x}\\).</p>\\[F(x)=-2xe^{-x}+2\\int e^{-x}\\,dx\\]\\[=-2xe^{-x}-2e^{-x}+C\\]</li><li><p class=\"facit-rubrik\">Bestäm konstanten ur F(0) = 3</p>\\[F(0)=0-2\\cdot1+C=3\\]\\[-2+C=3\\quad\\Rightarrow\\quad C=5\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-2xe^{-x}-2e^{-x}+5\\).</p></div>", "ledtrad": "<p>Vad är en primitiv funktion till \\(e^{-x}\\)? Vad säger \\(F(0)=3\\) om konstanten?</p>", "niva": "C", "poang": "1/1/0", "traningsniva": 3}],
     "ledtrad": "<p>Vilken primitiv funktion får du med partiell integration? Hur använder du villkoret för att bestämma konstanten?</p>",
     "traningsniva": 3
   },
@@ -20676,7 +20688,7 @@ window.BANKMATF1 = [
     "typ": "bestämd integral med partiell integration",
     "poang": "0/4/0",
     "t": "<p>Beräkna integralen exakt.</p><ol type=\"a\"><li>\\(\\displaystyle\\int_0^{\\pi/2}x\\sin2x\\,dx\\)</li><li>\\(\\displaystyle\\int_1^2x^2\\ln x\\,dx\\)</li></ol>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion med partiell integration</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=-\\cos(2x)/2\\).</p>\\[\\begin{aligned}F(x)={}&-\\frac{x\\cos(2x)}2\\\\&+\\frac12\\int\\cos(2x)\\,dx\\end{aligned}\\]\\[=-\\frac{x\\cos(2x)}2+\\frac{\\sin(2x)}4\\]</li><li><p class=\"facit-rubrik\">Beräkna värdet vid båda gränserna</p>\\[\\begin{aligned}F(\\pi/2)&=-\\frac{(\\pi/2)(-1)}2+0\\\\&=\\frac\\pi4\\end{aligned}\\]\\[F(0)=0+0=0\\]</li><li><p class=\"facit-rubrik\">Ta differensen mellan gränsvärdena</p>\\[\\int_0^{\\pi/2}x\\sin(2x)\\,dx=\\frac\\pi4-0\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/4\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen och integrera x²</p><p>Välj \\(u=\\ln x\\), \\(u\\prime=1/x\\) och \\(v=x^3/3\\).</p>\\[F(x)=\\frac{x^3\\ln x}3-\\frac13\\int x^2\\,dx\\]\\[=\\frac{x^3\\ln x}3-\\frac{x^3}9\\]</li><li><p class=\"facit-rubrik\">Sätt in de två integrationsgränserna</p>\\[F(2)=\\frac{8\\ln2}3-\\frac89\\]\\[F(1)=0-\\frac19=-\\frac19\\]</li><li><p class=\"facit-rubrik\">Subtrahera och samla bråken</p>\\[F(2)-F(1)=\\frac{8\\ln2}3-\\frac89+\\frac19\\]\\[=\\frac{8\\ln2}3-\\frac79\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\ln(2)/3-7/9\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion med partiell integration</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=-\\cos(2x)/2\\).</p>\\[\\begin{aligned}F(x)={}&-\\frac{x\\cos(2x)}2\\\\&+\\frac12\\int\\cos(2x)\\,dx\\end{aligned}\\]\\[=-\\frac{x\\cos(2x)}2+\\frac{\\sin(2x)}4\\]</li><li><p class=\"facit-rubrik\">Beräkna värdet vid båda gränserna</p>\\[\\begin{aligned}F(\\pi/2)&=-\\frac{(\\pi/2)(-1)}2+0\\\\&=\\frac\\pi4\\end{aligned}\\]\\[F(0)=0+0=0\\]</li><li><p class=\"facit-rubrik\">Ta differensen mellan gränsvärdena</p>\\[\\int_0^{\\pi/2}x\\sin(2x)\\,dx=\\frac\\pi4-0\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/4\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen och integrera x²</p><p>Välj \\(u=\\ln x\\), \\(u'=1/x\\) och \\(v=x^3/3\\).</p>\\[F(x)=\\frac{x^3\\ln x}3-\\frac13\\int x^2\\,dx\\]\\[=\\frac{x^3\\ln x}3-\\frac{x^3}9\\]</li><li><p class=\"facit-rubrik\">Sätt in de två integrationsgränserna</p>\\[F(2)=\\frac{8\\ln2}3-\\frac89\\]\\[F(1)=0-\\frac19=-\\frac19\\]</li><li><p class=\"facit-rubrik\">Subtrahera och samla bråken</p>\\[F(2)-F(1)=\\frac{8\\ln2}3-\\frac89+\\frac19\\]\\[=\\frac{8\\ln2}3-\\frac79\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\ln(2)/3-7/9\\).</p></div></div></div></div>",
     "id": "3.321",
     "miniräknare": true,
     "geogebra": false,
@@ -20705,7 +20717,7 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Beräkna integralen exakt.</p>",
-    "spelDelar": [{"etikett": "a", "fraga": "\\(\\displaystyle\\int_0^{\\pi/2}x\\sin2x\\,dx\\)", "t": "<p>Beräkna integralen exakt.</p><p>\\(\\displaystyle\\int_0^{\\pi/2}x\\sin2x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion med partiell integration</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=-\\cos(2x)/2\\).</p>\\[\\begin{aligned}F(x)={}&-\\frac{x\\cos(2x)}2\\\\&+\\frac12\\int\\cos(2x)\\,dx\\end{aligned}\\]\\[=-\\frac{x\\cos(2x)}2+\\frac{\\sin(2x)}4\\]</li><li><p class=\"facit-rubrik\">Beräkna värdet vid båda gränserna</p>\\[\\begin{aligned}F(\\pi/2)&=-\\frac{(\\pi/2)(-1)}2+0\\\\&=\\frac\\pi4\\end{aligned}\\]\\[F(0)=0+0=0\\]</li><li><p class=\"facit-rubrik\">Ta differensen mellan gränsvärdena</p>\\[\\int_0^{\\pi/2}x\\sin(2x)\\,dx=\\frac\\pi4-0\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/4\\).</p></div>", "ledtrad": "<p>Vad är en primitiv funktion till \\(\\sin2x\\)? Vilka värden får sinus och cosinus i gränserna?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3}, {"etikett": "b", "fraga": "\\(\\displaystyle\\int_1^2x^2\\ln x\\,dx\\)", "t": "<p>Beräkna integralen exakt.</p><p>\\(\\displaystyle\\int_1^2x^2\\ln x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen och integrera x²</p><p>Välj \\(u=\\ln x\\), \\(u\\prime=1/x\\) och \\(v=x^3/3\\).</p>\\[F(x)=\\frac{x^3\\ln x}3-\\frac13\\int x^2\\,dx\\]\\[=\\frac{x^3\\ln x}3-\\frac{x^3}9\\]</li><li><p class=\"facit-rubrik\">Sätt in de två integrationsgränserna</p>\\[F(2)=\\frac{8\\ln2}3-\\frac89\\]\\[F(1)=0-\\frac19=-\\frac19\\]</li><li><p class=\"facit-rubrik\">Subtrahera och samla bråken</p>\\[F(2)-F(1)=\\frac{8\\ln2}3-\\frac89+\\frac19\\]\\[=\\frac{8\\ln2}3-\\frac79\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\ln(2)/3-7/9\\).</p></div>", "ledtrad": "<p>Vilken av faktorerna ska deriveras? Vad är \\(\\ln1\\)?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 4}],
+    "spelDelar": [{"etikett": "a", "fraga": "\\(\\displaystyle\\int_0^{\\pi/2}x\\sin2x\\,dx\\)", "t": "<p>Beräkna integralen exakt.</p><p>\\(\\displaystyle\\int_0^{\\pi/2}x\\sin2x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion med partiell integration</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=-\\cos(2x)/2\\).</p>\\[\\begin{aligned}F(x)={}&-\\frac{x\\cos(2x)}2\\\\&+\\frac12\\int\\cos(2x)\\,dx\\end{aligned}\\]\\[=-\\frac{x\\cos(2x)}2+\\frac{\\sin(2x)}4\\]</li><li><p class=\"facit-rubrik\">Beräkna värdet vid båda gränserna</p>\\[\\begin{aligned}F(\\pi/2)&=-\\frac{(\\pi/2)(-1)}2+0\\\\&=\\frac\\pi4\\end{aligned}\\]\\[F(0)=0+0=0\\]</li><li><p class=\"facit-rubrik\">Ta differensen mellan gränsvärdena</p>\\[\\int_0^{\\pi/2}x\\sin(2x)\\,dx=\\frac\\pi4-0\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/4\\).</p></div>", "ledtrad": "<p>Vad är en primitiv funktion till \\(\\sin2x\\)? Vilka värden får sinus och cosinus i gränserna?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3}, {"etikett": "b", "fraga": "\\(\\displaystyle\\int_1^2x^2\\ln x\\,dx\\)", "t": "<p>Beräkna integralen exakt.</p><p>\\(\\displaystyle\\int_1^2x^2\\ln x\\,dx\\)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera logaritmen och integrera x²</p><p>Välj \\(u=\\ln x\\), \\(u'=1/x\\) och \\(v=x^3/3\\).</p>\\[F(x)=\\frac{x^3\\ln x}3-\\frac13\\int x^2\\,dx\\]\\[=\\frac{x^3\\ln x}3-\\frac{x^3}9\\]</li><li><p class=\"facit-rubrik\">Sätt in de två integrationsgränserna</p>\\[F(2)=\\frac{8\\ln2}3-\\frac89\\]\\[F(1)=0-\\frac19=-\\frac19\\]</li><li><p class=\"facit-rubrik\">Subtrahera och samla bråken</p>\\[F(2)-F(1)=\\frac{8\\ln2}3-\\frac89+\\frac19\\]\\[=\\frac{8\\ln2}3-\\frac79\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\ln(2)/3-7/9\\).</p></div>", "ledtrad": "<p>Vilken av faktorerna ska deriveras? Vad är \\(\\ln1\\)?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 4}],
     "ledtrad": "<p>Vilken faktor blir enklare när den deriveras? Vad ska du göra med gränserna i de båda delarna?</p>",
     "traningsniva": 4
   },
@@ -25887,7 +25899,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens homogen med begynnelsevillkor",
     "poang": "1/0/0",
     "t": "<p>Bestäm den lösning till \\(y''+4y'-5y=0\\) som uppfyller \\(y(0)=0\\) och \\(y'(0)=6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><p>För \\(y=e^{rx}\\) blir differentialekvationen</p><div class=\"facit-matte\">\\[r^2+4r-5=(r-1)(r+5)=0.\\]</div><p>De två olika rötterna ger den allmänna lösningen</p><div class=\"facit-matte\">\\[y=Ae^x+Be^{-5x}.\\]</div></li><li><p class=\"facit-rubrik\">Använd startvillkoren</p><div class=\"facit-matte\">\\[y(0)=A+B=0.\\]</div><div class=\"facit-matte\">\\[y\\prime=Ae^x-5Be^{-5x}.\\]</div><div class=\"facit-matte\">\\[y\\prime(0)=A-5B=6.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna</p><p>Första villkoret ger \\(B=-A\\). Sätt in i det andra:</p><div class=\"facit-matte\">\\[A-5(-A)=6\\quad\\Rightarrow\\quad6A=6.\\]</div><div class=\"facit-matte\">\\[A=1,\\qquad B=-1.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdena</p><div class=\"facit-matte\">\\[y(0)=1-1=0.\\]</div><div class=\"facit-matte\">\\[y\\prime(0)=1+5=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^x-e^{-5x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><p>För \\(y=e^{rx}\\) blir differentialekvationen</p><div class=\"facit-matte\">\\[r^2+4r-5=(r-1)(r+5)=0.\\]</div><p>De två olika rötterna ger den allmänna lösningen</p><div class=\"facit-matte\">\\[y=Ae^x+Be^{-5x}.\\]</div></li><li><p class=\"facit-rubrik\">Använd startvillkoren</p><div class=\"facit-matte\">\\[y(0)=A+B=0.\\]</div><div class=\"facit-matte\">\\[y'=Ae^x-5Be^{-5x}.\\]</div><div class=\"facit-matte\">\\[y'(0)=A-5B=6.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna</p><p>Första villkoret ger \\(B=-A\\). Sätt in i det andra:</p><div class=\"facit-matte\">\\[A-5(-A)=6\\quad\\Rightarrow\\quad6A=6.\\]</div><div class=\"facit-matte\">\\[A=1,\\qquad B=-1.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdena</p><div class=\"facit-matte\">\\[y(0)=1-1=0.\\]</div><div class=\"facit-matte\">\\[y'(0)=1+5=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^x-e^{-5x}\\).</p></div>",
     "id": "4.01",
     "miniräknare": true,
     "geogebra": false,
@@ -25917,7 +25929,7 @@ window.BANKMATF1 = [
     "typ": "bestäm funktion från andra ordningens begynnelsevärde",
     "poang": "1/0/0",
     "t": "<p>Funktionen \\(y=f(x)\\) löser \\(y''+7y'+10y=0\\) och uppfyller \\(y(0)=0\\), \\(y'(0)=3\\). Bestäm \\(y\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+7r+10=(r+2)(r+5)=0.\\]</div><p>Rötterna \\(-2\\) och \\(-5\\) ger</p><div class=\"facit-matte\">\\[y=Ae^{-2x}+Be^{-5x}.\\]</div></li><li><p class=\"facit-rubrik\">Använd startvillkoren</p><div class=\"facit-matte\">\\[A+B=0.\\]</div><div class=\"facit-matte\">\\[-2A-5B=3.\\]</div></li><li><p class=\"facit-rubrik\">Lös för konstanterna</p><p>Från \\(B=-A\\) får vi</p><div class=\"facit-matte\">\\[-2A+5A=3\\quad\\Rightarrow\\quad3A=3.\\]</div><div class=\"facit-matte\">\\[A=1,\\qquad B=-1.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdena</p><div class=\"facit-matte\">\\[y(0)=1-1=0.\\]</div><div class=\"facit-matte\">\\[y\\prime(0)=-2+5=3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-2x}-e^{-5x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+7r+10=(r+2)(r+5)=0.\\]</div><p>Rötterna \\(-2\\) och \\(-5\\) ger</p><div class=\"facit-matte\">\\[y=Ae^{-2x}+Be^{-5x}.\\]</div></li><li><p class=\"facit-rubrik\">Använd startvillkoren</p><div class=\"facit-matte\">\\[A+B=0.\\]</div><div class=\"facit-matte\">\\[-2A-5B=3.\\]</div></li><li><p class=\"facit-rubrik\">Lös för konstanterna</p><p>Från \\(B=-A\\) får vi</p><div class=\"facit-matte\">\\[-2A+5A=3\\quad\\Rightarrow\\quad3A=3.\\]</div><div class=\"facit-matte\">\\[A=1,\\qquad B=-1.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera startvärdena</p><div class=\"facit-matte\">\\[y(0)=1-1=0.\\]</div><div class=\"facit-matte\">\\[y'(0)=-2+5=3.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-2x}-e^{-5x}\\).</p></div>",
     "id": "4.02",
     "miniräknare": true,
     "geogebra": false,
@@ -31944,8 +31956,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kombinationer – grundläggande urval",
     "poang": "1/0/0",
-    "t": "<p>På hur många sätt kan man välja 2 punkter för en linje bland 12 olika punkter där inga tre ligger på samma linje om ordningen inte spelar någon roll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\">Resonemang och beräkning</p><p>Ordningen inom urvalet saknar betydelse. Ett ordnat urval skulle räkna varje grupp 2! gånger; därför dividerar vi med 2!.</p><div class=\"facit-matte\">\\[\\binom{12}{2}=\\frac{12!}{2!\\,10!}=66\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 66 urval.</p></div>",
+    "t": "<p>I ett plan är 12 punkter markerade så att inga tre ligger på samma linje. Hur många olika linjer går genom två av punkterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\">Kombinationer: \\(\\binom nk=\\frac{n!}{k!\\,(n-k)!}\\)</p><p>Varje linje bestäms av två punkter. Ordningen saknar betydelse, eftersom linjen genom A och B är samma som linjen genom B och A.</p><div class=\"facit-matte\">\\[\\binom{12}{2}=\\frac{12!}{2!\\,10!}=66\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 66 linjer.</p></div>",
     "id": "1.529",
     "miniräknare": false,
     "geogebra": false,
@@ -47321,7 +47333,7 @@ window.BANKMATF1 = [
     "typ": "jämföra två kroppar",
     "poang": "1/2/0",
     "t": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p><ol type=\"a\"><li>Hur snabbt ökar kubens sida?</li><li>Hur snabbt ökar klotets radie?</li></ol>",
-    "kgInstruktion": "a) Avrunda till två värdesiffror. b) Avrunda till två värdesiffror.",
+    "kgInstruktion": "Avrunda till två värdesiffror.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[4{,}0=3\\cdot12^2\\cdot\\frac{ds}{dt}=432\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{4{,}0}{432}\\approx0{,}0093\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan ökar med cirka 0,093 mm/s, alltså 93 µm/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm klotets radie</p><div class=\"facit-matte\">\\[V=12^3=1\\,728\\ \\mathrm{cm^3}\\]</div><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=1\\,728\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac{4{,}0}{4\\pi\\cdot7{,}44^2}\\approx0{,}0057\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,057 mm/s, alltså 57 µm/s.</p></div></div></div>",
     "id": "3.297",
     "miniräknare": true,
@@ -47356,7 +47368,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur snabbt ökar kubens sida?",
         "t": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p><p>Hur snabbt ökar kubens sida?</p>",
@@ -47377,7 +47390,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Hur beror varje volym på sidan eller radien? Vad vet man om klotets volym?</p>",
     "traningsniva": 3
   },
@@ -47388,7 +47402,7 @@ window.BANKMATF1 = [
     "typ": "växande cirkulär våg",
     "poang": "2/0/0",
     "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><ol type=\"a\"><li>Hur snabbt ökar arean innanför vågen efter 2,0 s?</li><li>Hur snabbt ökar arean innanför vågen efter 4,0 s?</li></ol>",
-    "kgInstruktion": "a) Avrunda till två värdesiffror. b) Avrunda till två värdesiffror.",
+    "kgInstruktion": "Avrunda till två värdesiffror.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot2{,}0=2{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot2{,}0\\cdot1{,}0=4\\pi\\approx12{,}6\\ \\mathrm{m^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 13 m²/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot4{,}0=4{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4{,}0\\cdot1{,}0=8\\pi\\approx25\\ \\mathrm{m^2/s}\\]</div><p>Arean ökar allt snabbare trots att vågens fart är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 25 m²/s.</p></div></div></div>",
     "id": "3.298",
     "miniräknare": true,
@@ -47422,9 +47436,30 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p>",
-    "spelDelar": [{"etikett": "a", "fraga": "Hur snabbt ökar arean innanför vågen efter 2,0 s?", "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><p>Hur snabbt ökar arean innanför vågen efter 2,0 s?</p>",
-"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot2{,}0=2{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot2{,}0\\cdot1{,}0=4\\pi\\approx12{,}6\\ \\mathrm{m^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 13 m²/s.</p></div>", "ledtrad": "<p>Hur långt har vågen hunnit efter 2,0 s?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 1}, {"etikett": "b", "fraga": "Hur snabbt ökar arean innanför vågen efter 4,0 s?", "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><p>Hur snabbt ökar arean innanför vågen efter 4,0 s?</p>",
-"kgInstruktion": "Avrunda till två värdesiffror.", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot4{,}0=4{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4{,}0\\cdot1{,}0=8\\pi\\approx25\\ \\mathrm{m^2/s}\\]</div><p>Arean ökar allt snabbare trots att vågens fart är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 25 m²/s.</p></div>", "ledtrad": "<p>Hur långt har vågen hunnit efter 4,0 s?</p>", "niva": "E", "poang": "1/0/0", "traningsniva": 1}],
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Hur snabbt ökar arean innanför vågen efter 2,0 s?",
+        "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><p>Hur snabbt ökar arean innanför vågen efter 2,0 s?</p>",
+        "kgInstruktion": "Avrunda till två värdesiffror.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot2{,}0=2{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot2{,}0\\cdot1{,}0=4\\pi\\approx12{,}6\\ \\mathrm{m^2/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 13 m²/s.</p></div>",
+        "ledtrad": "<p>Hur långt har vågen hunnit efter 2,0 s?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      },
+      {
+        "etikett": "b",
+        "fraga": "Hur snabbt ökar arean innanför vågen efter 4,0 s?",
+        "t": "<p>En sten kastas i en sjö. En cirkulär våg rör sig utåt från nedslagsplatsen med den konstanta farten 1,0 m/s.</p><p>Hur snabbt ökar arean innanför vågen efter 4,0 s?</p>",
+        "kgInstruktion": "Avrunda till två värdesiffror.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm radien</p><div class=\"facit-matte\">\\[r=1{,}0\\cdot4{,}0=4{,}0\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[A=\\pi r^2\\]</div><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi r\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=2\\pi\\cdot4{,}0\\cdot1{,}0=8\\pi\\approx25\\ \\mathrm{m^2/s}\\]</div><p>Arean ökar allt snabbare trots att vågens fart är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ökar med cirka 25 m²/s.</p></div>",
+        "ledtrad": "<p>Hur långt har vågen hunnit efter 4,0 s?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1
+      }
+    ],
     "ledtrad": "<p>Hur stor är radien vid de två tidpunkterna?</p>",
     "traningsniva": 1
   },
@@ -47562,7 +47597,7 @@ window.BANKMATF1 = [
     "typ": "vätska i kon",
     "poang": "1/3/0",
     "t": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p><ol type=\"a\"><li>Bestäm \\(\\dfrac{dh}{dt}\\) när vattnet står 5,0 m högt.</li><li>Bestäm \\(\\dfrac{dr}{dt}\\) för vattenytans radie när vattnet står 5,0 m högt.</li></ol>",
-    "kgInstruktion": "a) Avrunda till två värdesiffror. b) Avrunda till två värdesiffror.",
+    "kgInstruktion": "Avrunda till två värdesiffror.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[\\frac rh=\\frac{3{,}0}{8{,}0}\\]</div><div class=\"facit-matte\">\\[r=\\frac{3h}{8}\\]</div></li><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av höjden</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac\\pi3\\cdot\\left(\\frac{3h}{8}\\right)^2\\cdot h=\\frac{3\\pi h^3}{64}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{9\\pi h^2}{64}\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><p>Volymen minskar, så \\(\\frac{dV}{dt}=-0{,}20\\) m³/h.</p><div class=\"facit-matte\">\\[-0{,}20=\\frac{9\\pi\\cdot5{,}0^2}{64}\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=-\\frac{0{,}20\\cdot64}{225\\pi}\\approx-0{,}018\\ \\mathrm{m/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dh}{dt}\\approx-1{,}8\\) cm/h.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet ger radien</p><div class=\"facit-matte\">\\[r=\\frac{3h}{8}\\]</div><div class=\"facit-matte\">\\[\\frac{dr}{dt}=\\frac38\\cdot\\frac{dh}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hur snabbt höjden ändras</p><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac{3\\pi h^3}{64}\\]</div><div class=\"facit-matte\">\\[\\frac{dV}{dt}=\\frac{9\\pi h^2}{64}\\cdot\\frac{dh}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dh}{dt}=-\\frac{0{,}20\\cdot64}{9\\pi\\cdot5{,}0^2}\\approx-0{,}0181\\ \\mathrm{m/h}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna radiens förändringshastighet</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac38\\cdot(-0{,}0181)\\approx-0{,}0068\\ \\mathrm{m/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{dr}{dt}\\approx-0{,}68\\) cm/h.</p></div></div></div>",
     "id": "3.304",
     "miniräknare": true,
@@ -47597,7 +47632,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Bestäm \\(\\dfrac{dh}{dt}\\) när vattnet står 5,0 m högt.",
         "t": "<p>En kon med spetsen nedåt har öppningens diameter 6,0 m och höjden 8,0 m. Vatten rinner ut genom spetsen med 0,20 m³/h.</p><p>Bestäm \\(\\dfrac{dh}{dt}\\) när vattnet står 5,0 m högt.</p>",
@@ -47618,7 +47654,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
-      }],
+      }
+    ],
     "ledtrad": "<p>Hur stor är vattenytans radie jämfört med djupet? Vilket tecken har volymens derivata?</p>",
     "traningsniva": 4
   },
@@ -47653,7 +47690,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "triangel med två varierande sidor",
     "poang": "0/4/0",
-    "t": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p><ol type=\"a\"><li>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</li><li>Bestäm hur snabbt triangelns area förändras.</li></ol>",
+    "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><ol type=\"a\"><li>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</li><li>Bestäm hur snabbt triangelns area förändras.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{12^2+16^2}=20\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[20\\cdot\\frac{ds}{dt}=12\\cdot3{,}0+16\\cdot(-3{,}0)=-12\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=-\\frac{12}{20}=-0{,}60\\ \\mathrm{cm/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}60\\) cm/h. Hypotenusan minskar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med kateterna</p><div class=\"facit-matte\">\\[A=\\frac{xy}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(\\frac{dx}{dt}\\cdot y+x\\cdot\\frac{dy}{dt}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(3{,}0\\cdot16+12\\cdot(-3{,}0)\\right)=6{,}0\\ \\mathrm{cm^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h. Arean ökar.</p></div></div></div>",
     "id": "3.306",
     "miniräknare": true,
@@ -47687,8 +47724,29 @@ window.BANKMATF1 = [
       "cm²/h"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p>",
-    "spelDelar": [{"etikett": "a", "fraga": "Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)", "t": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{12^2+16^2}=20\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[20\\cdot\\frac{ds}{dt}=12\\cdot3{,}0+16\\cdot(-3{,}0)=-12\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=-\\frac{12}{20}=-0{,}60\\ \\mathrm{cm/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}60\\) cm/h. Hypotenusan minskar.</p></div>", "ledtrad": "<p>Vilket samband gäller mellan kateterna och hypotenusan?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3}, {"etikett": "b", "fraga": "Bestäm hur snabbt triangelns area förändras.", "t": "<p>I en rätvinklig triangel är den ena kateten 12 cm och ökar med 3,0 cm/h, medan den andra kateten är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt triangelns area förändras.</p>", "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med kateterna</p><div class=\"facit-matte\">\\[A=\\frac{xy}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(\\frac{dx}{dt}\\cdot y+x\\cdot\\frac{dy}{dt}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(3{,}0\\cdot16+12\\cdot(-3{,}0)\\right)=6{,}0\\ \\mathrm{cm^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h. Arean ökar.</p></div>", "ledtrad": "<p>Vilken deriveringsregel behövs när båda kateterna ändras?</p>", "niva": "C", "poang": "0/2/0", "traningsniva": 3}],
+    "spelIntro": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)",
+        "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt hypotenusan förändras. (Ett negativt svar betyder att den minskar.)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><div class=\"facit-matte\">\\[s^2=x^2+y^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{12^2+16^2}=20\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}+2y\\cdot\\frac{dy}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}+y\\cdot\\frac{dy}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[20\\cdot\\frac{ds}{dt}=12\\cdot3{,}0+16\\cdot(-3{,}0)=-12\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=-\\frac{12}{20}=-0{,}60\\ \\mathrm{cm/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}60\\) cm/h. Hypotenusan minskar.</p></div>",
+        "ledtrad": "<p>Vilket samband gäller mellan kateterna och hypotenusan?</p>",
+        "niva": "C",
+        "poang": "0/2/0",
+        "traningsniva": 3
+      },
+      {
+        "etikett": "b",
+        "fraga": "Bestäm hur snabbt triangelns area förändras.",
+        "t": "<p>I en rätvinklig triangel ändras kateternas längder. Den ena är 12 cm och ökar med 3,0 cm/h. Den andra är 16 cm och minskar med 3,0 cm/h.</p><p>Bestäm hur snabbt triangelns area förändras.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv arean med kateterna</p><div class=\"facit-matte\">\\[A=\\frac{xy}{2}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med produktregeln</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(\\frac{dx}{dt}\\cdot y+x\\cdot\\frac{dy}{dt}\\right)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dA}{dt}=\\frac12\\left(3{,}0\\cdot16+12\\cdot(-3{,}0)\\right)=6{,}0\\ \\mathrm{cm^2/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 cm²/h. Arean ökar.</p></div>",
+        "ledtrad": "<p>Vilken deriveringsregel behövs när båda kateterna ändras?</p>",
+        "niva": "C",
+        "poang": "0/2/0",
+        "traningsniva": 3
+      }
+    ],
     "ledtrad": "<p>Vilket samband gäller mellan sidorna? Hur beror arean på kateterna?</p>",
     "traningsniva": 3
   },
@@ -49526,7 +49584,7 @@ window.BANKMATF1 = [
     "typ": "styra tillväxtkonstanten",
     "poang": "0/4/0",
     "t": "<p>En uppfödare kan hålla högst 1 000 kaniner. Antalet följer \\(y^{\\prime}=ky(1-0{,}001y)\\) med \\(y(0)=8\\), där \\(t\\) är tiden i månader. Genom miljön kan uppfödaren påverka \\(k\\).</p><ol type=\"a\"><li>Vilket värde på \\(k\\) ger 150 kaniner efter 6 månader?</li><li>Vilket värde på \\(k\\) gör att antalet når 999 kaniner efter 18 månader?</li></ol>",
-    "kgInstruktion": "a) Avrunda till tre decimaler. b) Avrunda till tre decimaler.",
+    "kgInstruktion": "Avrunda till tre decimaler.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logistisk tillväxt</p><div class=\"facit-matte\">\\[y=\\frac{M}{1+Ce^{-kt}}\\]</div><div class=\"facit-matte\">\\[C=\\frac{M}{y(0)}-1\\]</div><div class=\"facit-matte\">\\[M=\\frac{1}{0{,}001}=1\\,000\\]</div><div class=\"facit-matte\">\\[C=\\frac{1\\,000}{8}-1=124\\]</div><div class=\"facit-matte\">\\[y=\\frac{1\\,000}{1+124e^{-kt}}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y(6)=150\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+124e^{-6k}}=150\\]</div><div class=\"facit-matte\">\\[124e^{-6k}=\\frac{1\\,000}{150}-1=\\frac{17}{3}\\]</div><div class=\"facit-matte\">\\[e^{-6k}=\\frac{17}{372}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[k=-\\frac{\\ln\\frac{17}{372}}{6}\\approx0{,}514\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}514\\) per månad.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y(18)=999\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{1+124e^{-18k}}=999\\]</div><div class=\"facit-matte\">\\[124e^{-18k}=\\frac{1\\,000}{999}-1=\\frac{1}{999}\\]</div><div class=\"facit-matte\">\\[e^{-18k}=\\frac{1}{123\\,876}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[k=\\frac{\\ln123\\,876}{18}\\approx0{,}652\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\approx0{,}652\\) per månad.</p></div></div></div>",
     "id": "4.532",
     "miniräknare": true,
@@ -49556,7 +49614,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En uppfödare kan hålla högst 1 000 kaniner. Antalet följer \\(y^{\\prime}=ky(1-0{,}001y)\\) med \\(y(0)=8\\), där \\(t\\) är tiden i månader. Genom miljön kan uppfödaren påverka \\(k\\).</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Vilket värde på \\(k\\) ger 150 kaniner efter 6 månader?",
         "t": "<p>En uppfödare kan hålla högst 1 000 kaniner. Antalet följer \\(y^{\\prime}=ky(1-0{,}001y)\\) med \\(y(0)=8\\), där \\(t\\) är tiden i månader. Genom miljön kan uppfödaren påverka \\(k\\).</p><p>Vilket värde på \\(k\\) ger 150 kaniner efter 6 månader?</p>",
@@ -49577,7 +49636,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Vad är \\(M\\) när \\(\\frac1M=0{,}001\\)?</p>",
     "traningsniva": 3
   },
@@ -49802,7 +49862,7 @@ window.BANKMATF1 = [
     "typ": "tolka given logistisk lösning",
     "poang": "2/3/0",
     "t": "<p>Andelen smittade \\(y\\) i ett samhälle efter \\(t\\) dygn ges av \\[y=\\frac{0{,}90}{1+45e^{-0{,}15t}}.\\]</p><ol type=\"a\"><li>Hur stor andel är smittade från början?</li><li>Hur stor andel är smittade efter 10 dygn?</li><li>Efter hur många dygn är 80 % smittade?</li><li>Vilken andel smittade närmar sig modellen på lång sikt?</li></ol>",
-    "kgInstruktion": "a) Avrunda till tre decimaler. b) Avrunda till tre decimaler. c) Avrunda till heltal.",
+    "kgInstruktion": "a) och b) Avrunda till tre decimaler. c) Avrunda till heltal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[y(0)=\\frac{0{,}90}{1+45e^0}=\\frac{0{,}90}{46}\\approx0{,}0196\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,020, alltså cirka 2,0 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[y(10)=\\frac{0{,}90}{1+45e^{-0{,}15\\cdot10}}\\approx0{,}082\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,082, alltså cirka 8,2 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt andelen lika med 0,80</p><div class=\"facit-matte\">\\[\\frac{0{,}90}{1+45e^{-0{,}15t}}=0{,}80\\]</div><div class=\"facit-matte\">\\[1+45e^{-0{,}15t}=1{,}125\\]</div><div class=\"facit-matte\">\\[e^{-0{,}15t}=\\frac{0{,}125}{45}=\\frac{1}{360}\\]</div></li><li><p class=\"facit-rubrik\">Logaritmera</p><div class=\"facit-matte\">\\[t=\\frac{\\ln360}{0{,}15}\\approx39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 39 dygn.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök vad som händer när \\(t\\to\\infty\\)</p><p>\\(e^{-0{,}15t}\\) går mot 0. Nämnaren går då mot 1.</p><div class=\"facit-matte\">\\[y\\to\\frac{0{,}90}{1}=0{,}90\\]</div><p>Andelen smittade når alltså aldrig 100 % i modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,90, alltså 90 %.</p></div></div></div>",
     "id": "4.536",
     "miniräknare": true,
@@ -49841,7 +49901,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Andelen smittade \\(y\\) i ett samhälle efter \\(t\\) dygn ges av \\[y=\\frac{0{,}90}{1+45e^{-0{,}15t}}.\\]</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur stor andel är smittade från början?",
         "t": "<p>Andelen smittade \\(y\\) i ett samhälle efter \\(t\\) dygn ges av \\[y=\\frac{0{,}90}{1+45e^{-0{,}15t}}.\\]</p><p>Hur stor andel är smittade från början?</p>",
@@ -49883,7 +49944,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilket värde har \\(t\\) från början? Vad händer med exponentialtermen när \\(t\\) växer?</p>",
     "traningsniva": 3
   },
@@ -50558,7 +50620,7 @@ window.BANKMATF1 = [
     "typ": "bestämma starttid ur två mätningar",
     "poang": "0/4/0",
     "t": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Antag att Newtons avsvalningslag gäller.</p><ol type=\"a\"><li>Hur många minuter före klockan 12.15 ställdes föremålet ut?</li><li>Hur många minuter efter klockan 12.15 är föremålet 40 °C?</li></ol>",
-    "kgInstruktion": "a) Avrunda till en decimal. b) Avrunda till en decimal.",
+    "kgInstruktion": "Avrunda till en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden var \\(150-35=115\\) i starten</p><div class=\"facit-matte\">\\[85=115e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{115}{85}}{0{,}08706}\\approx3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,5 minuter före klockan 12.15.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons avsvalningslag: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden är \\(120-35=85\\) klockan 12.15 och \\(90-35=55\\) klockan 12.20.</p><div class=\"facit-matte\">\\[55=85e^{-5k}\\]</div><div class=\"facit-matte\">\\[k=\\frac{\\ln\\frac{85}{55}}{5}\\approx0{,}08706\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(40-35=5\\)</p><div class=\"facit-matte\">\\[5=85e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{85}{5}}{0{,}08706}\\approx32{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32,5 minuter efter klockan 12.15.</p></div></div></div>",
     "id": "4.542",
     "miniräknare": true,
@@ -50593,7 +50655,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Antag att Newtons avsvalningslag gäller.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur många minuter före klockan 12.15 ställdes föremålet ut?",
         "t": "<p>Ett föremål som är 150 °C ställs ut där det är 35 °C. Klockan 12.15 är föremålet 120 °C och klockan 12.20 är det 90 °C. Antag att Newtons avsvalningslag gäller.</p><p>Hur många minuter före klockan 12.15 ställdes föremålet ut?</p>",
@@ -50614,7 +50677,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 4
-      }],
+      }
+    ],
     "ledtrad": "<p>Hur stor är temperaturskillnaden mot omgivningen vid de två klockslagen?</p>",
     "traningsniva": 4
   },
@@ -50778,7 +50842,7 @@ window.BANKMATF1 = [
     "typ": "uppvärmning i kokande vatten",
     "poang": "2/2/0",
     "t": "<p>En metallbit som är 20 °C läggs i kokande vatten (100 °C). Efter 1,0 s har den blivit 2,0 °C varmare. Antag att Newtons lag för uppvärmning gäller.</p><ol type=\"a\"><li>Efter hur många sekunder är metallbiten 90 °C?</li><li>Efter hur många sekunder är metallbiten 98 °C?</li></ol>",
-    "kgInstruktion": "a) Avrunda till heltal. b) Avrunda till heltal.",
+    "kgInstruktion": "Avrunda till heltal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot vattnet är \\(100-20=80\\) i starten och \\(100-22=78\\) efter 1,0 s.</p><div class=\"facit-matte\">\\[78=80e^{-k}\\]</div><div class=\"facit-matte\">\\[k=\\ln\\frac{80}{78}\\approx0{,}02532\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(100-90=10\\)</p><div class=\"facit-matte\">\\[10=80e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln8}{0{,}02532}\\approx82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 82 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons lag för uppvärmning: skillnaden mot omgivningen avtar exponentiellt</p><p>Skillnaden mot vattnet är \\(100-20=80\\) i starten och \\(100-22=78\\) efter 1,0 s.</p><div class=\"facit-matte\">\\[78=80e^{-k}\\]</div><div class=\"facit-matte\">\\[k=\\ln\\frac{80}{78}\\approx0{,}02532\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden ska bli \\(100-98=2\\)</p><div class=\"facit-matte\">\\[2=80e^{-kt}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln40}{0{,}02532}\\approx146\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 146 s.</p></div></div></div>",
     "id": "4.549",
     "miniräknare": true,
@@ -50812,7 +50876,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En metallbit som är 20 °C läggs i kokande vatten (100 °C). Efter 1,0 s har den blivit 2,0 °C varmare. Antag att Newtons lag för uppvärmning gäller.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Efter hur många sekunder är metallbiten 90 °C?",
         "t": "<p>En metallbit som är 20 °C läggs i kokande vatten (100 °C). Efter 1,0 s har den blivit 2,0 °C varmare. Antag att Newtons lag för uppvärmning gäller.</p><p>Efter hur många sekunder är metallbiten 90 °C?</p>",
@@ -50833,7 +50898,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "1/1/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Hur stor är temperaturskillnaden mot vattnet i starten och efter en sekund?</p>",
     "traningsniva": 3
   },
@@ -50986,7 +51052,7 @@ window.BANKMATF1 = [
     "typ": "tillväxt med konstant uttag",
     "poang": "1/2/0",
     "t": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{dM}{dt}=0{,}03M\\), med \\(M(0)=175\\).</p><ol type=\"a\"><li>Hur många sniglar finns efter 5 dygn?</li><li>Trädgårdsägaren tar bort 24 sniglar per dygn, så att \\(\\dfrac{dM}{dt}=0{,}03M-24\\) med \\(M(0)=175\\). Hur många sniglar finns efter 5 dygn?</li></ol>",
-    "kgInstruktion": "a) Avrunda till heltal. b) Avrunda till heltal.",
+    "kgInstruktion": "Avrunda till heltal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[M(t)=175e^{0{,}03t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[M(5)=175e^{0{,}15}\\approx203\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 203 sniglar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[0{,}03M-24=0\\]</div><div class=\"facit-matte\">\\[M=\\frac{24}{0{,}03}=800\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten växer exponentiellt</p><div class=\"facit-matte\">\\[M(t)=800+Ce^{0{,}03t}\\]</div><p>Startvärdet \\(M(0)=175\\) ger \\(C=-625\\).</p><div class=\"facit-matte\">\\[M(5)=800-625e^{0{,}15}\\approx74\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 74 sniglar.</p></div></div></div>",
     "id": "4.555",
     "miniräknare": true,
@@ -51016,7 +51082,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{dM}{dt}=0{,}03M\\), med \\(M(0)=175\\).</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur många sniglar finns efter 5 dygn?",
         "t": "<p>Antalet mördarsniglar \\(M\\) i en trädgård efter \\(t\\) dygn ökar enligt \\(\\dfrac{dM}{dt}=0{,}03M\\), med \\(M(0)=175\\).</p><p>Hur många sniglar finns efter 5 dygn?</p>",
@@ -51037,7 +51104,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vad är tillväxten proportionell mot utan uttag? Vilket antal skulle vara oförändrat med uttag?</p>",
     "traningsniva": 3
   },
@@ -51048,7 +51116,7 @@ window.BANKMATF1 = [
     "typ": "kol-14-datering med felmarginal",
     "poang": "1/3/0",
     "t": "<p>1,00 g kol i levande materia innehåller i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. När organismen dör avtar antalet med en hastighet som är proportionell mot antalet atomer. Halveringstiden är 5 700 år. I ett ben innehåller 1,00 g kol \\(1{,}80\\cdot10^{10}\\) kol-14-atomer.</p><ol type=\"a\"><li>Hur gammalt är benet?</li><li>Antalet atomer i benet är mätt med en felmarginal på ±10 %. Hur gammalt kan benet som mest vara?</li></ol>",
-    "kgInstruktion": "a) Avrunda till hundratal år. b) Avrunda till hundratal år.",
+    "kgInstruktion": "Avrunda till hundratal år.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=6{,}50\\cdot10^{10}\\cdot e^{-kt}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(k\\) med halveringstiden</p><div class=\"facit-matte\">\\[k=\\frac{\\ln2}{5\\,700}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut åldern</p><div class=\"facit-matte\">\\[e^{-kt}=\\frac{1{,}80}{6{,}50}\\]</div><div class=\"facit-matte\">\\[t=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{1{,}80}}{\\ln2}\\approx10\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10 600 år.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Benet är äldst om antalet atomer är som lägst</p><div class=\"facit-matte\">\\[0{,}90\\cdot1{,}80=1{,}62\\]</div><p>Det lägsta möjliga antalet är \\(1{,}62\\cdot10^{10}\\).</p></li><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningen \\(y=y(0)e^{kt}\\)</p><div class=\"facit-matte\">\\[N(t)=6{,}50\\cdot10^{10}\\cdot e^{-kt}\\]</div><p>Halveringstiden ger \\(k=\\frac{\\ln2}{5\\,700}\\).</p><div class=\"facit-matte\">\\[t=\\frac{5\\,700\\cdot\\ln\\frac{6{,}50}{1{,}62}}{\\ln2}\\approx11\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11 400 år.</p></div></div></div>",
     "id": "4.561",
     "miniräknare": true,
@@ -51084,7 +51152,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>1,00 g kol i levande materia innehåller i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. När organismen dör avtar antalet med en hastighet som är proportionell mot antalet atomer. Halveringstiden är 5 700 år. I ett ben innehåller 1,00 g kol \\(1{,}80\\cdot10^{10}\\) kol-14-atomer.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur gammalt är benet?",
         "t": "<p>1,00 g kol i levande materia innehåller i genomsnitt \\(6{,}50\\cdot10^{10}\\) kol-14-atomer. När organismen dör avtar antalet med en hastighet som är proportionell mot antalet atomer. Halveringstiden är 5 700 år. I ett ben innehåller 1,00 g kol \\(1{,}80\\cdot10^{10}\\) kol-14-atomer.</p><p>Hur gammalt är benet?</p>",
@@ -51105,7 +51174,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Hur hänger halveringstiden ihop med konstanten i exponenten?</p>",
     "traningsniva": 3
   },
@@ -56824,7 +56894,7 @@ window.BANKMATF1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Bestäm alla primitiva funktioner med partiell integration.</p><div class=\"facit-matte\">\\[f(x)=e^{2x}\\sin x\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koppla sinusintegralen till cosinusintegralen</p><p>Sätt \\(I=\\int e^{2x}\\sin x\\,dx\\). Välj \\(u=\\sin x\\), \\(u\\prime=\\cos x\\) och \\(v=e^{2x}/2\\).</p>\\[I=\\frac{e^{2x}\\sin x}2-\\frac J2\\]<p>Här är \\(J=\\int e^{2x}\\cos x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera J så att I kommer tillbaka</p><p>Välj \\(u=\\cos x\\), \\(u\\prime=-\\sin x\\) och \\(v=e^{2x}/2\\).</p>\\[J=\\frac{e^{2x}\\cos x}2+\\frac I2\\]</li><li><p class=\"facit-rubrik\">Sätt in hela uttrycket för J</p>\\[I=\\frac{e^{2x}\\sin x}2-\\frac{e^{2x}\\cos x}4-\\frac I4\\]\\[\\frac54I=\\frac{e^{2x}\\sin x}2-\\frac{e^{2x}\\cos x}4\\]<p>Multiplicera båda leden med 4/5. Lägg sedan till den fria konstanten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^{2x}(2\\sin x-\\cos x)/5+C\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koppla sinusintegralen till cosinusintegralen</p><p>Sätt \\(I=\\int e^{2x}\\sin x\\,dx\\). Välj \\(u=\\sin x\\), \\(u'=\\cos x\\) och \\(v=e^{2x}/2\\).</p>\\[I=\\frac{e^{2x}\\sin x}2-\\frac J2\\]<p>Här är \\(J=\\int e^{2x}\\cos x\\,dx\\).</p></li><li><p class=\"facit-rubrik\">Integrera J så att I kommer tillbaka</p><p>Välj \\(u=\\cos x\\), \\(u'=-\\sin x\\) och \\(v=e^{2x}/2\\).</p>\\[J=\\frac{e^{2x}\\cos x}2+\\frac I2\\]</li><li><p class=\"facit-rubrik\">Sätt in hela uttrycket för J</p>\\[I=\\frac{e^{2x}\\sin x}2-\\frac{e^{2x}\\cos x}4-\\frac I4\\]\\[\\frac54I=\\frac{e^{2x}\\sin x}2-\\frac{e^{2x}\\cos x}4\\]<p>Multiplicera båda leden med 4/5. Lägg sedan till den fria konstanten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^{2x}(2\\sin x-\\cos x)/5+C\\).</p></div>",
     "ledtrad": "<p>Vad händer med integralen efter två omgångar? Kan du lösa ut den ur en ekvation?</p>",
     "rättSvar": "e^(2*x)*(2*sin(x)-cos(x))/5+C",
     "svarstyp": "text",
@@ -56849,7 +56919,7 @@ window.BANKMATF1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Beräkna arean av det skuggade området exakt med partiell integration. Kurvan är \\(y=x\\cos x\\) och gränserna är \\(x=0\\) och \\(x=\\pi/2\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 300\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"Området under y=x cos x mellan x=0 och x=pi/2.\"><title>Området under y=x cos x mellan x=0 och x=pi/2.</title><rect width=\"500\" height=\"300\" fill=\"white\" rx=\"10\"/><polygon points=\"65,250 65.00,250.00 68.50,246.86 72.00,243.72 75.50,240.59 79.00,237.46 82.50,234.34 86.00,231.23 89.50,228.14 93.00,225.07 96.50,222.01 100.00,218.97 103.50,215.96 107.00,212.97 110.50,210.01 114.00,207.08 117.50,204.18 121.00,201.31 124.50,198.49 128.00,195.70 131.50,192.95 135.00,190.24 138.50,187.58 142.00,184.97 145.50,182.41 149.00,179.90 152.50,177.44 156.00,175.04 159.50,172.69 163.00,170.41 166.50,168.18 170.00,166.02 173.50,163.93 177.00,161.90 180.50,159.95 184.00,158.06 187.50,156.25 191.00,154.51 194.50,152.85 198.00,151.26 201.50,149.76 205.00,148.34 208.50,147.00 212.00,145.74 215.50,144.57 219.00,143.49 222.50,142.50 226.00,141.60 229.50,140.79 233.00,140.07 236.50,139.45 240.00,138.93 243.50,138.50 247.00,138.17 250.50,137.94 254.00,137.81 257.50,137.78 261.00,137.86 264.50,138.04 268.00,138.32 271.50,138.71 275.00,139.21 278.50,139.81 282.00,140.52 285.50,141.34 289.00,142.27 292.50,143.30 296.00,144.45 299.50,145.71 303.00,147.08 306.50,148.57 310.00,150.16 313.50,151.87 317.00,153.69 320.50,155.62 324.00,157.67 327.50,159.83 331.00,162.11 334.50,164.49 338.00,166.99 341.50,169.61 345.00,172.34 348.50,175.18 352.00,178.13 355.50,181.19 359.00,184.37 362.50,187.66 366.00,191.06 369.50,194.57 373.00,198.20 376.50,201.93 380.00,205.77 383.50,209.72 387.00,213.78 390.50,217.94 394.00,222.21 397.50,226.58 401.00,231.06 404.50,235.65 408.00,240.33 411.50,245.11 415.00,250.00 415,250\" fill=\"#d4e8f7\"/><polyline points=\"65.00,250.00 68.50,246.86 72.00,243.72 75.50,240.59 79.00,237.46 82.50,234.34 86.00,231.23 89.50,228.14 93.00,225.07 96.50,222.01 100.00,218.97 103.50,215.96 107.00,212.97 110.50,210.01 114.00,207.08 117.50,204.18 121.00,201.31 124.50,198.49 128.00,195.70 131.50,192.95 135.00,190.24 138.50,187.58 142.00,184.97 145.50,182.41 149.00,179.90 152.50,177.44 156.00,175.04 159.50,172.69 163.00,170.41 166.50,168.18 170.00,166.02 173.50,163.93 177.00,161.90 180.50,159.95 184.00,158.06 187.50,156.25 191.00,154.51 194.50,152.85 198.00,151.26 201.50,149.76 205.00,148.34 208.50,147.00 212.00,145.74 215.50,144.57 219.00,143.49 222.50,142.50 226.00,141.60 229.50,140.79 233.00,140.07 236.50,139.45 240.00,138.93 243.50,138.50 247.00,138.17 250.50,137.94 254.00,137.81 257.50,137.78 261.00,137.86 264.50,138.04 268.00,138.32 271.50,138.71 275.00,139.21 278.50,139.81 282.00,140.52 285.50,141.34 289.00,142.27 292.50,143.30 296.00,144.45 299.50,145.71 303.00,147.08 306.50,148.57 310.00,150.16 313.50,151.87 317.00,153.69 320.50,155.62 324.00,157.67 327.50,159.83 331.00,162.11 334.50,164.49 338.00,166.99 341.50,169.61 345.00,172.34 348.50,175.18 352.00,178.13 355.50,181.19 359.00,184.37 362.50,187.66 366.00,191.06 369.50,194.57 373.00,198.20 376.50,201.93 380.00,205.77 383.50,209.72 387.00,213.78 390.50,217.94 394.00,222.21 397.50,226.58 401.00,231.06 404.50,235.65 408.00,240.33 411.50,245.11 415.00,250.00\" fill=\"none\" stroke=\"#096c9a\" stroke-width=\"3\"/><path d=\"M65 35V250H455\" fill=\"none\" stroke=\"#173548\" stroke-width=\"2\"/><text x=\"65\" y=\"278\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#173548\">0</text><text x=\"415\" y=\"278\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#173548\">π/2</text><text x=\"456\" y=\"278\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#173548\">x</text><text x=\"48\" y=\"25\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#173548\">y</text><text x=\"245\" y=\"65\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#173548\">y = x cos x</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den skuggade arean är en positiv integral</p><p>För \\(0\\le x\\le\\pi/2\\) är både x och cos x icke-negativa. Arean är därför integralen av x cos x över detta intervall.</p></li><li><p class=\"facit-rubrik\">Derivera x när produkten integreras</p><p>Välj \\(u=x\\), \\(u\\prime=1\\) och \\(v=\\sin x\\).</p>\\[F(x)=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Ta värdet vid π/2 minus värdet vid noll</p>\\[F(\\pi/2)=\\frac\\pi2\\cdot1+0=\\frac\\pi2\\]\\[F(0)=0\\cdot0+1=1\\]\\[A=F(\\pi/2)-F(0)=\\frac\\pi2-1\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/2-1\\) areaenheter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den skuggade arean är en positiv integral</p><p>För \\(0\\le x\\le\\pi/2\\) är både x och cos x icke-negativa. Arean är därför integralen av x cos x över detta intervall.</p></li><li><p class=\"facit-rubrik\">Derivera x när produkten integreras</p><p>Välj \\(u=x\\), \\(u'=1\\) och \\(v=\\sin x\\).</p>\\[F(x)=x\\sin x-\\int\\sin x\\,dx\\]\\[=x\\sin x+\\cos x\\]</li><li><p class=\"facit-rubrik\">Ta värdet vid π/2 minus värdet vid noll</p>\\[F(\\pi/2)=\\frac\\pi2\\cdot1+0=\\frac\\pi2\\]\\[F(0)=0\\cdot0+1=1\\]\\[A=F(\\pi/2)-F(0)=\\frac\\pi2-1\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi/2-1\\) areaenheter.</p></div>",
     "ledtrad": "<p>Ligger kurvan över eller under \\(x\\)-axeln mellan gränserna? Vilken faktor ska deriveras?</p>",
     "rättSvar": "pi/2-1",
     "svarstyp": "text",
@@ -57293,7 +57363,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En lösningskurva till \\(y\\prime=t-y\\) går genom punkten \\((2,2)\\). Vilket påstående om kurvan är riktigt?</p>",
+  "t": "<p>En lösningskurva till \\(y'=t-y\\) går genom punkten \\((2,2)\\). Vilket påstående om kurvan är riktigt?</p>",
   "ledtrad": "<p>Vad krävs i en enda punkt för en vågrät tangent? Vad krävs för en konstant lösning?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva lutningen i punkten</p><p>När t = y = 2 är t − y = 0. Kurvan har alltså en vågrät tangent där.</p></li><li><p class=\"facit-rubrik\">Pröva om lösningen kan vara konstant</p><p>För den konstanta funktionen y = 2 är derivatan alltid noll. Högerledet t − 2 är däremot noll bara vid t = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kurvan har en vågrät tangent vid t = 2.</p></div>",
   "svarstyp": "alternativ",
@@ -57339,7 +57409,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>I en behållare med omrörning förändras saltmängden enligt \\(m\\prime=a-0{,}06m\\), där \\(m\\) mäts i gram och \\(a\\) är tillförseln i gram per minut. Vilken tillförsel gör att saltmängden håller sig vid 150 g om den är 150 g från början?</p>",
+  "t": "<p>I en behållare med omrörning förändras saltmängden enligt \\(m'=a-0{,}06m\\), där \\(m\\) mäts i gram och \\(a\\) är tillförseln i gram per minut. Vilken tillförsel gör att saltmängden håller sig vid 150 g om den är 150 g från början?</p>",
   "ledtrad": "<p>Vad är förändringstakten när mängden hålls konstant?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret för jämvikt</p><p>För att saltmängden ska vara konstant måste m′ vara noll vid m = 150.</p></li><li><p class=\"facit-rubrik\">Bestäm tillförseln</p><p>0 = a − 0,06 · 150 ger a = 9 g/min. Då tillförs lika mycket salt per minut som lämnar behållaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 g/min.</p></div>",
   "svarstyp": "numeriskt",
@@ -57364,7 +57434,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En population beskrivs av \\(y\\prime=0{,}1y(y-2)(5-y)\\), där \\(y\\) är antalet individer i tusental. Från början är \\(y=1{,}5\\). Vilket värde närmar sig \\(y\\) på lång sikt enligt modellen?</p>",
+  "t": "<p>En population beskrivs av \\(y'=0{,}1y(y-2)(5-y)\\), där \\(y\\) är antalet individer i tusental. Från början är \\(y=1{,}5\\). Vilket värde närmar sig \\(y\\) på lång sikt enligt modellen?</p>",
   "ledtrad": "<p>Vilka är jämviktslägena? Vilket tecken har \\(y'\\) där populationen börjar?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta jämvikterna</p><p>Högerledet är noll vid y = 0, 2 och 5.</p></li><li><p class=\"facit-rubrik\">Följ lösningen från startvärdet</p><p>För 0 < y < 2 är faktorn y − 2 negativ och de övriga faktorerna positiva. Lösningen minskar mot närmaste jämvikt nedåt, y = 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
   "svarstyp": "numeriskt",
@@ -57618,7 +57688,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En ändlig lista med positiva tal har medelvärdet 12. Ett av talen är 17. Anta att alla övriga tal är minst 12. Om man drar bort 12 från varje tal, vilken är den skarpaste undre gräns för summan av differenserna som följer av att ett tal är 17 och resten minst 12?</p>",
+  "t": "<p>En ändlig lista med positiva tal har medelvärdet 12. Ett av talen är 17. Anta att alla övriga tal är minst 12. Dra bort 12 från varje tal. Hur stor måste summan av differenserna minst vara enligt antagandet?</p>",
   "ledtrad": "<p>Vilket bidrag ger talet 17? Kan något av de andra bidragen vara negativt?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bidragen under antagandet</p><p>Talet 17 ger differensen 5. Alla andra differenser är minst noll, så deras summa tillsammans med 5 är minst 5.</p></li><li><p class=\"facit-rubrik\">Jämför med det givna medelvärdet</p><p>Summan av differenserna från medelvärdet är noll. Under antagandet blir summan minst 5, så något tal måste i själva verket vara mindre än 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
   "svarstyp": "numeriskt",
@@ -57949,7 +58019,7 @@ window.BANKMATF1 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>Ljusstyrkan hos en lampa under ett försök följer \\(L\\prime=-kL\\) med konstant \\(k>0\\). Klockan 10.00 är ljusstyrkan 81 enheter och klockan 10.20 är den 36 enheter. Vilken ljusstyrka hade lampan klockan 10.10 enligt modellen?</p>",
+  "t": "<p>Ljusstyrkan hos en lampa under ett försök följer \\(L'=-kL\\) med konstant \\(k>0\\). Klockan 10.00 är ljusstyrkan 81 enheter och klockan 10.20 är den 36 enheter. Vilken ljusstyrka hade lampan klockan 10.10 enligt modellen?</p>",
   "ledtrad": "<p>Hur lång tid är det till klockan 10.10 från var och en av mätningarna? Vad händer med ljusstyrkan på lika långa tider?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två lika långa tidsintervall</p><p>För en lösning till L′ = −kL är förändringsfaktorn densamma för varje intervall på tio minuter.</p></li><li><p class=\"facit-rubrik\">Bestäm värdet i mitten</p><p>Om mittvärdet är M gäller M/81 = 36/M. Då är M² = 81 · 36 och M = 9 · 6 = 54 eftersom ljusstyrkan är positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54 enheter.</p></div>",
   "svarstyp": "numeriskt",
@@ -57973,7 +58043,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En mängd avtar enligt \\(y\\prime=-0{,}25y\\), där tiden mäts i timmar. Vid en mätning ritar en elev tangenten till lösningskurvan och följer tangenten till tidsaxeln. Hur många timmar efter mätningen skär tangenten tidsaxeln, om mängden vid mätningen är positiv?</p>",
+  "t": "<p>En mängd avtar enligt \\(y'=-0{,}25y\\), där tiden mäts i timmar. Vid en mätning ritar en elev tangenten till lösningskurvan och följer tangenten till tidsaxeln. Hur många timmar efter mätningen skär tangenten tidsaxeln, om mängden vid mätningen är positiv?</p>",
   "ledtrad": "<p>Hur beror tangentens lutning på mängden vid mätningen? Behöver du veta hur stor mängden är?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv tangenten från mättillfället</p><p>Kalla mängden vid mätningen för M. Då är lutningen −0,25M per timme. Efter h timmar ger tangenten värdet M − 0,25Mh.</p></li><li><p class=\"facit-rubrik\">Hitta tangentens nollställe</p><p>Sätt M − 0,25Mh = 0. Eftersom M är positivt kan vi dividera med M. Det ger h = 4 timmar. Lösningskurvan själv förblir positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 timmar.</p></div>",
   "svarstyp": "numeriskt",
@@ -57998,7 +58068,7 @@ window.BANKMATF1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>Funktionerna \\(f\\) och \\(g\\) löser båda \\(y\\prime=0{,}3y\\). Vid \\(x=1\\) gäller \\(f(1)=8\\) och \\(g(1)=12\\). När \\(f(x)=20\\), vilket värde har då \\(g(x)\\)?</p>",
+  "t": "<p>Funktionerna \\(f\\) och \\(g\\) löser båda \\(y'=0{,}3y\\). Vid \\(x=1\\) gäller \\(f(1)=8\\) och \\(g(1)=12\\). När \\(f(x)=20\\), vilket värde har då \\(g(x)\\)?</p>",
   "ledtrad": "<p>Vad är kvoten mellan \\(g\\) och \\(f\\) när \\(x=1\\)? Ändras den kvoten?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför lösningsformerna</p><p>Båda lösningarna har formen \\(Ce^{0{,}3x}\\) med olika konstant C. Kvoten g(x)/f(x) är därför konstant.</p></li><li><p class=\"facit-rubrik\">Använd den kända kvoten</p><p>Vid x = 1 är kvoten 12/8 = 1,5. När f(x) är 20 är g(x) alltså 1,5 · 20 = 30.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30.</p></div>",
   "svarstyp": "numeriskt",
@@ -58022,7 +58092,7 @@ window.BANKMATF1 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En givare visar hur tryckskillnaden \\(p\\) mellan en behållare och omgivningen avtar. Vilken rad i tabellen kan komma från en lösning till \\(p\\prime=kp\\) med konstant \\(k\\)? Tryckskillnaden anges i kPa.</p><table class=\"data\"><thead><tr><th scope=\"col\">Rad</th><th scope=\"col\">0 min</th><th scope=\"col\">1 min</th><th scope=\"col\">3 min</th></tr></thead><tbody><tr><td>A</td><td>64</td><td>48</td><td>32</td></tr><tr><td>B</td><td>64</td><td>48</td><td>27</td></tr><tr><td>C</td><td>64</td><td>32</td><td>16</td></tr><tr><td>D</td><td>64</td><td>56</td><td>40</td></tr></tbody></table>",
+  "t": "<p>En givare visar hur tryckskillnaden \\(p\\) mellan en behållare och omgivningen avtar. Vilken rad i tabellen kan komma från en lösning till \\(p'=kp\\) med konstant \\(k\\)? Tryckskillnaden anges i kPa.</p><table class=\"data\"><thead><tr><th scope=\"col\">Rad</th><th scope=\"col\">0 min</th><th scope=\"col\">1 min</th><th scope=\"col\">3 min</th></tr></thead><tbody><tr><td>A</td><td>64</td><td>48</td><td>32</td></tr><tr><td>B</td><td>64</td><td>48</td><td>27</td></tr><tr><td>C</td><td>64</td><td>32</td><td>16</td></tr><tr><td>D</td><td>64</td><td>56</td><td>40</td></tr></tbody></table>",
   "ledtrad": "<p>Hur stor är minskningen per minut i procent under vart och ett av intervallen? Är intervallen lika långa?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två minuter motsvarar två enminutersintervall</p><p>Om faktorn från 0 till 1 min är r måste faktorn från 1 till 3 min vara r².</p></li><li><p class=\"facit-rubrik\">Pröva rad B</p><p>Från 64 till 48 är faktorn 3/4. Efter ytterligare två minuter blir värdet 48 · (3/4)² = 27. I de andra raderna följer det tredje värdet inte den faktorn som de två första värdena bestämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rad B.</p></div>",
   "svarstyp": "alternativ",

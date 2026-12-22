@@ -236215,7 +236215,7 @@ window.BANK = [
     "niva": "E",
     "typ": "hålla en låda på en friktionsfri ramp",
     "poang": "(1/0/0)",
-    "t": "<p>Hur stor kraft längs rampen behövs för att hålla en låda med massan 35 kg stilla på en friktionsfri ramp som lutar 20°?</p>",
+    "t": "<p>En låda väger 35 kg och står på en friktionsfri ramp som lutar 20°. Hur stor kraft måste du dra med längs rampen för att hålla lådan stilla?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraftens komposant längs rampen: \\(F_x=mg\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[F_x=35\\cdot9{,}82\\cdot\\sin20^\\circ\\approx118\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Kraftjämvikt längs rampen</p><p>Din kraft ska vara lika stor som komposanten, riktad uppför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 118 N.</p></div>",
     "familj": "Krafter på lutande plan",
     "familjNyckel": "lutande_plan__krafter_pa_lutande_plan",

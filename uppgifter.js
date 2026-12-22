@@ -196454,7 +196454,7 @@ window.BANK = [
     "niva": "E",
     "typ": "masstal i neutroninfångning",
     "poang": "(1/0/0)",
-    "t": "<p>Bor används i kärnkraftverkens styrstavar eftersom borkärnor fångar neutroner: ¹⁰₅B + ¹₀n → ⁷₃Li + X.</p><p>Vilket masstal har partikeln X?</p>",
+    "t": "<p>Styrstavar i kärnkraftverk kan innehålla bor. När en borkärna fångar en neutron kan följande reaktion ske. ¹⁰₅B + ¹₀n → ⁷₃Li + X.</p><p>Vilket masstal har X?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Masstalet och atomnumret bevaras i en kärnreaktion</p><div class=\"facit-matte\">\\[10+1=7+A\\quad\\Rightarrow\\quad A=4\\]</div></li><li><p class=\"facit-rubrik\">Atomnumret ger vilken partikel det är</p><div class=\"facit-matte\">\\[5+0=3+Z\\quad\\Rightarrow\\quad Z=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 (X är en alfapartikel, \\({}^4_2\\mathrm{He}\\))</p></div>",
     "familj": "Reaktionsformler och bevarandelagar",
     "formaga": [

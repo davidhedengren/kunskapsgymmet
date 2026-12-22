@@ -21441,7 +21441,7 @@ window.BANK2 = [
     "typ": "beräkna fart och de Broglie-våglängd för accelererade protoner, ur text, sökt fart och våglängd",
     "poang": "(1/2/0)",
     "t": "<p>Protoner accelereras genom 2,0 MV och riktas sedan mot ett tunt mål. Bortse från relativistiska effekter.</p><ol type=\"a\"><li>Bestäm protonernas fart.</li><li>Hur stor de Broglie-våglängd har protonerna?</li><li>Jämför våglängden med en typisk atomstorlek 0,10 nm.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Protonens rörelseenergi efter accelerationen är \\(eU\\).</p></li><li><div class=\"facit-matte\">\\[K=eU=1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6=3{,}204\\cdot10^{-13}\\ \\mathrm J\\]\\[v=\\sqrt{\\frac{2K}{m_p}}=1{,}96\\cdot10^7\\ \\mathrm{m/s}\\]</div></li><li><div class=\"facit-berakning\"><p>de Broglie-våglängden fås av</p><div class=\"facit-matte\">\\[\\lambda=h/p=h/(mv)\\].</div></div></li><li><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{1{,}67\\cdot10^{-27}\\cdot1{,}96\\cdot10^7}=2{,}02\\cdot10^{-14}\\ \\mathrm m\\]\\[\\frac{0{,}10\\ \\mathrm{nm}}{\\lambda}\\approx5{,}0\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är \\(1{,}96\\cdot10^7\\ \\mathrm{m/s}\\) och våglängden \\(2{,}0\\cdot10^{-14}\\ \\mathrm m\\), ungefär 5000 gånger mindre än en typisk atom.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6}{1{,}673\\cdot10^{-27}}}\\approx1{,}957\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonernas fart är 2,0·10⁷ m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6}{1{,}673\\cdot10^{-27}}}\\approx1{,}957\\cdot10^7\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{1{,}673\\cdot10^{-27}\\cdot1{,}957\\cdot10^7}\\approx2{,}02\\cdot10^{-14}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonernas de Broglie-våglängd är 2,0·10⁻¹⁴ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan atomens storlek och våglängden</p><div class=\"facit-matte\">\\[\\frac{0{,}10\\cdot10^{-9}}{2{,}02\\cdot10^{-14}}\\approx5{,}0\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är cirka 5 000 gånger mindre än en typisk atom.</p></div></div></div>",
     "familj": "Materievågor",
     "formaga": [
       "procedur",
@@ -21481,14 +21481,14 @@ window.BANK2 = [
       "c"
     ],
     "familjNyckelTidigare": "partikelstralar__styrning_av_partikelstrale",
-    "ledtrad": "<p>Protonens rörelseenergi efter accelerationen är \\(eU\\). Sätt den lika med \\(\\frac{m_pv^2}{2}\\) för att få farten, och använd sedan de Broglies samband \\(\\lambda=\\frac{h}{m_pv}\\).</p>",
+    "ledtrad": "<p>Vilken rörelseenergi får protonerna? Hur hör våglängden ihop med farten?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Protoner accelereras genom 2,0 MV och riktas sedan mot ett tunt mål. Bortse från relativistiska effekter.</p><div class=\"spel-en-del\"><p>Bestäm protonernas fart.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[K=eU=1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6=3{,}204\\cdot10^{-13}\\ \\mathrm J\\]</div></li><li><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2K}{m_p}}=1{,}96\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonernas fart är cirka \\(1{,}96\\cdot10^7\\ \\mathrm{m/s}\\).</p></div></div>",
-        "ledtrad": "<p>Protonens rörelseenergi efter accelerationen är \\(eU\\). Sätt \\(eU=\\frac{m_pv^2}{2}\\) och lös ut \\(v\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6}{1{,}673\\cdot10^{-27}}}\\approx1{,}957\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonernas fart är 2,0·10⁷ m/s.</p></div>",
+        "ledtrad": "<p>Vilken rörelseenergi får protonerna av spänningen?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -21496,8 +21496,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Protoner accelereras genom 2,0 MV och riktas sedan mot ett tunt mål. Bortse från relativistiska effekter.</p><div class=\"spel-en-del\"><p>Hur stor de Broglie-våglängd har protonerna?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Accelerationsspänningen ger protonen rörelseenergin</p><div class=\"facit-matte\">\\[K=eU\\].</div></div></li><li><div class=\"facit-matte\">\\[K=1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6=3{,}204\\cdot10^{-13}\\ \\mathrm J\\]\\[v=\\sqrt{\\frac{2K}{m_p}}=1{,}96\\cdot10^7\\ \\mathrm{m/s}\\]</div></li><li><p>Använd sedan de Broglies samband.</p></li><li><div class=\"facit-matte\">\\[\\lambda=\\frac{h}{m_pv}=\\frac{6{,}626\\cdot10^{-34}}{1{,}67\\cdot10^{-27}\\cdot1{,}96\\cdot10^7}=2{,}02\\cdot10^{-14}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> de Broglie-våglängden är cirka \\(2{,}02\\cdot10^{-14}\\ \\mathrm m\\).</p></div></div>",
-        "ledtrad": "<p>Bestäm först farten ur \\(eU=\\frac{m_pv^2}{2}\\). Använd sedan de Broglies samband \\(\\lambda=\\frac{h}{p}=\\frac{h}{m_pv}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot2{,}0\\cdot10^6}{1{,}673\\cdot10^{-27}}}\\approx1{,}957\\cdot10^7\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{1{,}673\\cdot10^{-27}\\cdot1{,}957\\cdot10^7}\\approx2{,}02\\cdot10^{-14}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonernas de Broglie-våglängd är 2,0·10⁻¹⁴ m.</p></div>",
+        "ledtrad": "<p>Vilken fart får protonerna? Hur hör våglängden ihop med farten?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -21505,8 +21505,8 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>Protoner accelereras genom 2,0 MV och riktas sedan mot ett tunt mål. Bortse från relativistiska effekter.</p><div class=\"spel-en-del\"><p>Protonernas de Broglie-våglängd är cirka \\(2{,}02\\cdot10^{-14}\\ \\mathrm m\\). Jämför den med en typisk atomstorlek \\(0{,}10\\ \\mathrm{nm}\\).</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv atomstorleken i meter:</p><div class=\"facit-matte\">\\[0{,}10\\ \\mathrm{nm}=1{,}0\\cdot10^{-10}\\ \\mathrm m\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{1{,}0\\cdot10^{-10}}{2{,}02\\cdot10^{-14}}\\approx5{,}0\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomstorleken är ungefär \\(5{,}0\\cdot10^3\\) gånger större. Protonens våglängd är alltså mycket mindre än en typisk atom.</p></div></div>",
-        "ledtrad": "<p>Skriv atomstorleken i meter och dividera den med våglängden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan atomens storlek och våglängden</p><div class=\"facit-matte\">\\[\\frac{0{,}10\\cdot10^{-9}}{2{,}02\\cdot10^{-14}}\\approx5{,}0\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är cirka 5 000 gånger mindre än en typisk atom.</p></div>",
+        "ledtrad": "<p>Hur många gånger större är atomen än våglängden?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 1
@@ -21535,7 +21535,7 @@ window.BANK2 = [
     "typ": "avgöra om foton avges eller absorberas och beräkna dess energi, ur figur, sökt energi",
     "poang": "(2/0/0)",
     "t": "<p>En elektron i en atom går från energinivån −1,5 eV till −3,4 eV. Avges eller absorberas en foton, och vilken energi har den?</p><span class=\"fig bred\"><svg viewBox=\"8.740 8.611 243.268 111.347\" width=\"620\" height=\"284\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Elektronövergång mellan två energinivåer.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Elektronövergång mellan två energinivåer.</title><g transform=\"translate(-28.6,-17.98)\"><line x1=\"82\" y1=\"56\" x2=\"218\" y2=\"56\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"226\" y=\"60\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">−1,5 eV</text><line x1=\"82\" y1=\"128\" x2=\"218\" y2=\"128\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"226\" y=\"132\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">−3,4 eV</text><text x=\"74\" y=\"38\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">energi</text><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"111.9\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"150,122 145.6,112.5 154.4,112.5\" fill=\"#2B2527\"/><path d=\"M 162 92 L 163.11 93.54 L 164.22 94.89 L 165.33 95.9 L 166.44 96.43 L 167.56 96.43 L 168.67 95.9 L 169.78 94.89 L 170.89 93.54 L 172 92 L 173.11 90.46 L 174.22 89.11 L 175.33 88.1 L 176.44 87.57 L 177.56 87.57 L 178.67 88.1 L 179.78 89.11 L 180.89 90.46 L 182 92 L 183.11 93.54 L 184.22 94.89 L 185.33 95.9 L 186.44 96.43 L 187.56 96.43 L 188.67 95.9 L 189.78 94.89 L 190.89 93.54 L 192 92 L 193.11 90.46 L 194.22 89.11 L 195.33 88.1 L 196.44 87.57 L 197.56 87.57 L 198.67 88.1 L 199.78 89.11 L 200.89 90.46 L 202 92 L 203.11 93.54 L 204.22 94.89 L 205.33 95.9 L 206.44 96.43 L 207.56 96.43 L 208.67 95.9 L 209.78 94.89 L 210.89 93.54 L 212 92 L 213.11 90.46 L 214.22 89.11 L 215.33 88.1 L 216.44 87.57 L 217.56 87.57 L 218.67 88.1 L 219.78 89.11 L 220.89 90.46 L 222 92 L 223.11 93.54 L 224.22 94.89 L 225.33 95.9 L 226.44 96.43 L 227.56 96.43 L 228.67 95.9 L 229.78 94.89 L 230.89 93.54 L 232 92 L 233.11 90.46 L 234.22 89.11 L 235.33 88.1 L 236.44 87.57 L 237.56 87.57 L 238.67 88.1 L 239.78 89.11 L 240.89 90.46 L 242 92 L 243.11 93.54 L 244.22 94.89 L 245.33 95.9 L 246.44 96.43 L 247.56 96.43 L 248.67 95.9 L 249.78 94.89 L 250.89 93.54 L 252 92 L 253.11 90.46 L 254.22 89.11 L 255.33 88.1 L 256.44 87.57 L 257.56 87.57 L 258.67 88.1 L 259.78 89.11 L 260.89 90.46 L 262 92\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"92\" x2=\"261.9\" y2=\"92\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"272,92 262.5,96.4 262.5,87.6\" fill=\"#B43123\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Elektronen går till en lägre energinivå, så energiskillnaden avges som en foton.</p></li><li><div class=\"facit-matte\">\\[E_\\gamma=E_i-E_f=(-1{,}5)-(-3{,}4)=1{,}9\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton avges med energin \\(1{,}9\\ \\mathrm{eV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En foton avges när elektronen går till en lägre nivå</p></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E=-1{,}5-(-3{,}4)=1{,}9\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton avges. Den har energin 1,9 eV.</p></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "begrepp",
@@ -21548,7 +21548,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Elektronen går till en lägre energinivå, så energiskillnaden avges som en foton.</p>",
+    "ledtrad": "<p>Går elektronen till en högre eller en lägre nivå? Vart tar energiskillnaden vägen?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -21564,7 +21564,7 @@ window.BANK2 = [
     "typ": "beräkna fotonenergi ur våglängd och koppla till energinivåer, ur figur, sökt energi",
     "poang": "(1/2/0)",
     "t": "<p>En atom avger en spektrallinje med våglängden 656 nm.</p><ol type=\"a\"><li>Bestäm fotonens energi i eV.</li><li>Vad säger denna energi om skillnaden mellan de två atomära energinivåerna?</li></ol><span class=\"fig bred\"><svg viewBox=\"8.765 8.636 241.327 109.928\" width=\"620\" height=\"282\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Spektrallinje med våglängden 656 nm från en atom.\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spektrallinje med våglängden 656 nm från en atom.</title><g transform=\"translate(-22.6,-17.98)\"><line x1=\"76\" y1=\"56\" x2=\"202\" y2=\"56\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"210\" y=\"60\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">högre nivå</text><line x1=\"76\" y1=\"126\" x2=\"202\" y2=\"126\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"210\" y=\"130\" text-anchor=\"start\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">lägre nivå</text><text x=\"68\" y=\"38\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" fill=\"#5C575E\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">energi</text><line x1=\"140\" y1=\"60\" x2=\"140\" y2=\"109.9\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"140,120 135.6,110.5 144.4,110.5\" fill=\"#2B2527\"/><path d=\"M 152 91 L 153.13 92.83 L 154.27 94.34 L 155.4 95.28 L 156.53 95.48 L 157.67 94.9 L 158.8 93.65 L 159.93 91.94 L 161.07 90.06 L 162.2 88.35 L 163.33 87.1 L 164.47 86.52 L 165.6 86.72 L 166.73 87.66 L 167.87 89.17 L 169 91 L 170.13 92.83 L 171.27 94.34 L 172.4 95.28 L 173.53 95.48 L 174.67 94.9 L 175.8 93.65 L 176.93 91.94 L 178.07 90.06 L 179.2 88.35 L 180.33 87.1 L 181.47 86.52 L 182.6 86.72 L 183.73 87.66 L 184.87 89.17 L 186 91 L 187.13 92.83 L 188.27 94.34 L 189.4 95.28 L 190.53 95.48 L 191.67 94.9 L 192.8 93.65 L 193.93 91.94 L 195.07 90.06 L 196.2 88.35 L 197.33 87.1 L 198.47 86.52 L 199.6 86.72 L 200.73 87.66 L 201.87 89.17 L 203 91 L 204.13 92.83 L 205.27 94.34 L 206.4 95.28 L 207.53 95.48 L 208.67 94.9 L 209.8 93.65 L 210.93 91.94 L 212.07 90.06 L 213.2 88.35 L 214.33 87.1 L 215.47 86.52 L 216.6 86.72 L 217.73 87.66 L 218.87 89.17 L 220 91 L 221.13 92.83 L 222.27 94.34 L 223.4 95.28 L 224.53 95.48 L 225.67 94.9 L 226.8 93.65 L 227.93 91.94 L 229.07 90.06 L 230.2 88.35 L 231.33 87.1 L 232.47 86.52 L 233.6 86.72 L 234.73 87.66 L 235.87 89.17 L 237 91 L 238.13 92.83 L 239.27 94.34 L 240.4 95.28 L 241.53 95.48 L 242.67 94.9 L 243.8 93.65 L 244.93 91.94 L 246.07 90.06 L 247.2 88.35 L 248.33 87.1 L 249.47 86.52 L 250.6 86.72 L 251.73 87.66 L 252.87 89.17 L 254 91\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"254\" y1=\"91\" x2=\"253.9\" y2=\"91\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"264,91 254.5,95.4 254.5,86.6\" fill=\"#B43123\"/><text x=\"264\" y=\"79\" text-anchor=\"end\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" fill=\"#B43123\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\">λ</text></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Spektrallinjens våglängd bestämmer fotonenergin.</p></li><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{656\\ \\mathrm{nm}}=1{,}89\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-metod\">Vid emission är fotonenergin lika med skillnaden mellan den högre och lägre atomära nivån.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin och nivåskillnaden är båda \\(1{,}89\\ \\mathrm{eV}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{656\\cdot10^{-9}}\\approx3{,}028\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}028\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}89\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,89 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><p>Atomen förlorar lika mycket energi som fotonen får.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden mellan energinivåerna är 1,89 eV.</p></div></div></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "begrepp",
@@ -21597,14 +21597,14 @@ window.BANK2 = [
       "a",
       "b"
     ],
-    "ledtrad": "<p>Spektrallinjens våglängd bestämmer fotonenergin. En foton avges eller absorberas när elektronen byter energinivå.</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Varifrån får fotonen sin energi?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En atom avger en spektrallinje med våglängden 656 nm.</p><span class=\"fig bred\"><svg aria-label=\"Spektrallinje med våglängden 656 nm från en atom.\" height=\"282\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"8.765 8.636 241.327 109.928\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spektrallinje med våglängden 656 nm från en atom.</title><g transform=\"translate(-22.6,-17.98)\"><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.4\" x1=\"76\" x2=\"202\" y1=\"56\" y2=\"56\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"210\" y=\"60\">högre nivå</text><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.4\" x1=\"76\" x2=\"202\" y1=\"126\" y2=\"126\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"210\" y=\"130\">lägre nivå</text><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"end\" x=\"68\" y=\"38\">energi</text><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.4\" x1=\"140\" x2=\"140\" y1=\"60\" y2=\"109.9\"></line><polygon fill=\"#2B2527\" points=\"140,120 135.6,110.5 144.4,110.5\"></polygon><path d=\"M 152 91 L 153.13 92.83 L 154.27 94.34 L 155.4 95.28 L 156.53 95.48 L 157.67 94.9 L 158.8 93.65 L 159.93 91.94 L 161.07 90.06 L 162.2 88.35 L 163.33 87.1 L 164.47 86.52 L 165.6 86.72 L 166.73 87.66 L 167.87 89.17 L 169 91 L 170.13 92.83 L 171.27 94.34 L 172.4 95.28 L 173.53 95.48 L 174.67 94.9 L 175.8 93.65 L 176.93 91.94 L 178.07 90.06 L 179.2 88.35 L 180.33 87.1 L 181.47 86.52 L 182.6 86.72 L 183.73 87.66 L 184.87 89.17 L 186 91 L 187.13 92.83 L 188.27 94.34 L 189.4 95.28 L 190.53 95.48 L 191.67 94.9 L 192.8 93.65 L 193.93 91.94 L 195.07 90.06 L 196.2 88.35 L 197.33 87.1 L 198.47 86.52 L 199.6 86.72 L 200.73 87.66 L 201.87 89.17 L 203 91 L 204.13 92.83 L 205.27 94.34 L 206.4 95.28 L 207.53 95.48 L 208.67 94.9 L 209.8 93.65 L 210.93 91.94 L 212.07 90.06 L 213.2 88.35 L 214.33 87.1 L 215.47 86.52 L 216.6 86.72 L 217.73 87.66 L 218.87 89.17 L 220 91 L 221.13 92.83 L 222.27 94.34 L 223.4 95.28 L 224.53 95.48 L 225.67 94.9 L 226.8 93.65 L 227.93 91.94 L 229.07 90.06 L 230.2 88.35 L 231.33 87.1 L 232.47 86.52 L 233.6 86.72 L 234.73 87.66 L 235.87 89.17 L 237 91 L 238.13 92.83 L 239.27 94.34 L 240.4 95.28 L 241.53 95.48 L 242.67 94.9 L 243.8 93.65 L 244.93 91.94 L 246.07 90.06 L 247.2 88.35 L 248.33 87.1 L 249.47 86.52 L 250.6 86.72 L 251.73 87.66 L 252.87 89.17 L 254 91\" fill=\"none\" stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.2\"></path><line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"254\" x2=\"253.9\" y1=\"91\" y2=\"91\"></line><polygon fill=\"#B43123\" points=\"264,91 254.5,95.4 254.5,86.6\"></polygon><text fill=\"#B43123\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"end\" x=\"264\" y=\"79\">λ</text></g></svg></span><div class=\"spel-en-del\"><p>Bestäm fotonens energi i eV.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{656\\ \\mathrm{nm}}=1{,}89\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är cirka \\(1{,}89\\ \\mathrm{eV}\\).</p></div></div>",
-        "ledtrad": "<p>Spektrallinjens våglängd bestämmer fotonenergin. En foton avges eller absorberas när elektronen byter energinivå.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{656\\cdot10^{-9}}\\approx3{,}028\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{3{,}028\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx1{,}89\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,89 eV.</p></div>",
+        "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -21612,8 +21612,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En atom avger en spektrallinje med våglängden 656 nm.</p><span class=\"fig bred\"><svg aria-label=\"Spektrallinje med våglängden 656 nm från en atom.\" height=\"282\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"8.765 8.636 241.327 109.928\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Spektrallinje med våglängden 656 nm från en atom.</title><g transform=\"translate(-22.6,-17.98)\"><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.4\" x1=\"76\" x2=\"202\" y1=\"56\" y2=\"56\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"210\" y=\"60\">högre nivå</text><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.4\" x1=\"76\" x2=\"202\" y1=\"126\" y2=\"126\"></line><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"start\" x=\"210\" y=\"130\">lägre nivå</text><text fill=\"#5C575E\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9\" font-weight=\"400\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"end\" x=\"68\" y=\"38\">energi</text><line stroke=\"#2B2527\" stroke-linecap=\"round\" stroke-width=\"2.4\" x1=\"140\" x2=\"140\" y1=\"60\" y2=\"109.9\"></line><polygon fill=\"#2B2527\" points=\"140,120 135.6,110.5 144.4,110.5\"></polygon><path d=\"M 152 91 L 153.13 92.83 L 154.27 94.34 L 155.4 95.28 L 156.53 95.48 L 157.67 94.9 L 158.8 93.65 L 159.93 91.94 L 161.07 90.06 L 162.2 88.35 L 163.33 87.1 L 164.47 86.52 L 165.6 86.72 L 166.73 87.66 L 167.87 89.17 L 169 91 L 170.13 92.83 L 171.27 94.34 L 172.4 95.28 L 173.53 95.48 L 174.67 94.9 L 175.8 93.65 L 176.93 91.94 L 178.07 90.06 L 179.2 88.35 L 180.33 87.1 L 181.47 86.52 L 182.6 86.72 L 183.73 87.66 L 184.87 89.17 L 186 91 L 187.13 92.83 L 188.27 94.34 L 189.4 95.28 L 190.53 95.48 L 191.67 94.9 L 192.8 93.65 L 193.93 91.94 L 195.07 90.06 L 196.2 88.35 L 197.33 87.1 L 198.47 86.52 L 199.6 86.72 L 200.73 87.66 L 201.87 89.17 L 203 91 L 204.13 92.83 L 205.27 94.34 L 206.4 95.28 L 207.53 95.48 L 208.67 94.9 L 209.8 93.65 L 210.93 91.94 L 212.07 90.06 L 213.2 88.35 L 214.33 87.1 L 215.47 86.52 L 216.6 86.72 L 217.73 87.66 L 218.87 89.17 L 220 91 L 221.13 92.83 L 222.27 94.34 L 223.4 95.28 L 224.53 95.48 L 225.67 94.9 L 226.8 93.65 L 227.93 91.94 L 229.07 90.06 L 230.2 88.35 L 231.33 87.1 L 232.47 86.52 L 233.6 86.72 L 234.73 87.66 L 235.87 89.17 L 237 91 L 238.13 92.83 L 239.27 94.34 L 240.4 95.28 L 241.53 95.48 L 242.67 94.9 L 243.8 93.65 L 244.93 91.94 L 246.07 90.06 L 247.2 88.35 L 248.33 87.1 L 249.47 86.52 L 250.6 86.72 L 251.73 87.66 L 252.87 89.17 L 254 91\" fill=\"none\" stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.2\"></path><line stroke=\"#B43123\" stroke-linecap=\"round\" stroke-width=\"2.2\" x1=\"254\" x2=\"253.9\" y1=\"91\" y2=\"91\"></line><polygon fill=\"#B43123\" points=\"264,91 254.5,95.4 254.5,86.6\"></polygon><text fill=\"#B43123\" font-family=\"'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace\" font-size=\"9.5\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#FFFFFF\" stroke-linejoin=\"round\" stroke-width=\"4\" text-anchor=\"end\" x=\"264\" y=\"79\">λ</text></g></svg></span><div class=\"spel-en-del\"><p>Fotonens energi är \\(1{,}89\\ \\mathrm{eV}\\). Vad säger detta om energiskillnaden mellan de två atomära energinivåerna som deltar i övergången?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_\\gamma=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{656\\ \\mathrm{nm}}=1{,}89\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den energin är exakt energiskillnaden mellan de två nivåerna som deltar i övergången.</p></div></div>",
-        "ledtrad": "<p>Spektrallinjens våglängd bestämmer fotonenergin. En foton avges eller absorberas när elektronen byter energinivå.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><p>Atomen förlorar lika mycket energi som fotonen får.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden mellan energinivåerna är 1,89 eV.</p></div>",
+        "ledtrad": "<p>Varifrån får fotonen sin energi?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 1
@@ -21634,7 +21634,7 @@ window.BANK2 = [
     "typ": "beräkna absorberad fotonenergi och antal spektrallinjer, ur figur, sökt energi och antal",
     "poang": "(1/2/0)",
     "t": "<p>En väteatom befinner sig i grundtillståndet. Energinivåerna ges av E<sub>n</sub>=−13,6/n² eV.</p><p>Atomen absorberar en foton som precis exciterar elektronen till n=4. När elektronen sedan återgår till grundtillståndet kan flera olika fotoner avges i en kaskad. Bestäm energin hos den absorberade fotonen och hur många olika spektrallinjer som maximalt kan uppstå i ett prov med många sådana atomer från nivåerna n=1 till n=4.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Elektronens energinivåer och övergång i väte\" style=\"max-width:100%;height:auto\"><title>Elektronens energinivåer och övergång i väte</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"55.000\" y1=\"242.000\" x2=\"55.000\" y2=\"31.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,25 51.0,34.0 59.0,34.0\" fill=\"#7b8797\"/><text x=\"40.00\" y=\"25.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">E</text><line x1=\"110.000\" y1=\"222.000\" x2=\"380.000\" y2=\"222.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"227.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 1</text><line x1=\"110.000\" y1=\"166.000\" x2=\"380.000\" y2=\"166.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"171.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 2</text><line x1=\"110.000\" y1=\"113.000\" x2=\"380.000\" y2=\"113.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"118.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 3</text><line x1=\"110.000\" y1=\"65.000\" x2=\"380.000\" y2=\"65.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 4</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Bestäm energin på nivå \\(n=4\\) och jämför med grundtillståndet.</p></li><li><div class=\"facit-matte\">\\[E_1=-13{,}6\\ \\mathrm{eV},\\qquad E_4=-\\frac{13{,}6}{4^2}=-0{,}850\\ \\mathrm{eV}\\]\\[E_\\gamma=E_4-E_1=12{,}75\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-metod\">Varje par av nivåer kan ge en egen spektrallinje.</p></li><li><p class=\"facit-metod\">Med fyra nivåer är antalet par</p></li><li><div class=\"facit-matte\">\\[N=\\binom42=\\frac{4\\cdot3}{2}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absorberade fotonen har energin \\(12{,}75\\ \\mathrm{eV}\\). Maximalt kan 6 olika spektrallinjer uppstå.</p></div><ol class=\"facit-steglista\" role=\"list\"><li><p>De sex linjerna är möjliga övergångar i ett prov med många exciterade atomer.</p></li><li><p>En enda atom kan vid en återgång från n = 4 till n = 1 avge högst tre fotoner i följd.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_1=-13{,}6\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4=-\\frac{13{,}6}{4^2}=-0{,}85\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E=-0{,}85-(-13{,}6)=12{,}75\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Räkna de möjliga hoppen nedåt</p><p>Från nivå 4 finns tre hopp, från nivå 3 två hopp och från nivå 2 ett hopp.</p><div class=\"facit-matte\">\\[3+2+1=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absorberade fotonen har energin 12,75 eV. Det kan uppstå högst 6 olika spektrallinjer.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "begrepp",
@@ -21645,7 +21645,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Bestäm energin på nivå \\(n=4\\) och jämför med grundtillståndet.</p>",
+    "ledtrad": "<p>Vilken energi har nivå 4? Hur många olika hopp nedåt finns mellan de fyra nivåerna?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -21799,7 +21799,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "bestämma accelerationsspänning ur önskad de Broglie-våglängd, ur text, sökt spänning",
     "t": "<p>I ett elektronmikroskop vill man att elektronernas de Broglie-våglängd ska vara 0,10 nm, ungefär lika stor som en atom. Vilken accelerationsspänning krävs? Bortse från relativistiska effekter. Förklara kort varför ett elektronmikroskop kan visa mindre detaljer än ett ljusmikroskop.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">de Broglies samband ger den rörelsemängd som krävs.</p></li><li><div class=\"facit-matte\">\\[p=\\frac h\\lambda=\\frac{6{,}626\\cdot10^{-34}}{0{,}10\\cdot10^{-9}}=6{,}626\\cdot10^{-24}\\ \\mathrm{kg\\,m/s}\\]</div></li><li><p class=\"facit-metod\">Kombinera \\(K=p^2/(2m_e)\\) med \\(K=eU\\).</p></li><li><div class=\"facit-matte\">\\[K=\\frac{p^2}{2m_e}=2{,}41\\cdot10^{-17}\\ \\mathrm J\\]\\[U=\\frac Ke=\\frac{2{,}41\\cdot10^{-17}}{1{,}602\\cdot10^{-19}}=150\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationsspänningen är cirka \\(150\\ \\mathrm V\\). Elektronernas mycket kortare våglängd ger bättre möjlig upplösning än synligt ljus.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot0{,}10\\cdot10^{-9}}\\approx7{,}274\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Elektronernas rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}109\\cdot10^{-31}\\cdot(7{,}274\\cdot10^6)^2}{2}\\approx2{,}410\\cdot10^{-17}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=E_k\\), lös ut \\(U\\)</p><div class=\"facit-matte\">\\[U=\\frac{2{,}410\\cdot10^{-17}}{1{,}602\\cdot10^{-19}}\\approx150\\ \\mathrm{V}\\]</div></li><li><p class=\"facit-rubrik\">Mindre detaljer kräver kortare våglängd</p><p>Synligt ljus har våglängder på 400–700 nm. Det är flera tusen gånger längre än elektronernas våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationsspänningen är 150 V. Elektronmikroskopet visar mindre detaljer, eftersom elektronernas våglängd är mycket kortare än ljusets.</p></div>",
     "familj": "Materievågor",
     "formaga": [
       "procedur",
@@ -21811,7 +21811,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": false,
     "familjNyckelTidigare": "partikelstralar__styrning_av_partikelstrale",
-    "ledtrad": "<p>de Broglies samband ger den rörelsemängd som krävs.</p>",
+    "ledtrad": "<p>Vilken fart ska elektronerna ha för att få den våglängden? Hur får de den farten?</p>",
     "omrTidigare": [
       "partikelstralar"
     ],
@@ -21830,7 +21830,7 @@ window.BANK2 = [
     "poang": "(1/2/0)",
     "typ": "beräkna längsta våglängd som joniserar väte, ur text, sökt våglängd",
     "t": "<p>En väteatom i grundtillståndet har energin −13,6 eV. För att jonisera atomen måste elektronen lyftas ända upp till energin noll. Hur stor energi krävs? Vilken är den längsta våglängd hos en foton som klarar att jonisera atomen? Inom vilket område i det elektromagnetiska spektret ligger den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Jonisationsgränsen ligger vid</p><div class=\"facit-matte\">\\[E=0\\].</div></div></li><li><div class=\"facit-matte\">\\[E_{\\mathrm{jon}}=0-(-13{,}6)=13{,}6\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-metod\">Den längsta användbara våglängden har precis denna fotonenergi.</p></li><li><div class=\"facit-matte\">\\[\\lambda_{\\max}=\\frac{1240\\ \\mathrm{eV\\,nm}}{13{,}6\\ \\mathrm{eV}}=91{,}2\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonisationsenergin är \\(13{,}6\\ \\mathrm{eV}\\), och den längsta joniserande våglängden cirka \\(91\\ \\mathrm{nm}\\), i ultraviolett.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jonisationsenergin är avståndet från grundtillståndet till noll</p><div class=\"facit-matte\">\\[E=0-(-13{,}6)=13{,}6\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=13{,}6\\cdot1{,}602\\cdot10^{-19}\\approx2{,}179\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}179\\cdot10^{-18}}\\approx91{,}2\\cdot10^{-9}\\ \\mathrm{m}\\]</div><p>En längre våglängd ger för liten fotonenergi. Våglängden är kortare än för synligt ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonisationen kräver 13,6 eV. Den längsta våglängden är 91,2 nm, och den ligger i det ultravioletta området.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "begrepp",
@@ -21841,7 +21841,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Jonisationsgränsen ligger vid \\(E=0\\). En foton avges eller absorberas när elektronen byter energinivå.</p>",
+    "ledtrad": "<p>Hur långt är det från grundtillståndet upp till energin noll? Vilken våglängd har en foton med den energin?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -22190,7 +22190,7 @@ window.BANK2 = [
     "typ": "jämföra de Broglie-våglängder vid samma fart, ur text, sökt våglängd",
     "poang": "(2/0/0)",
     "t": "<p>Tre partikelstrålar består av elektroner, protoner respektive alfapartiklar. Alla tre har samma fart 1,0 Mm/s.</p><ol type=\"a\"><li>Vilken partikel har längst de Broglie-våglängd?</li><li>Beräkna denna våglängd.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>de Broglie-våglängden är</p><div class=\"facit-matte\">\\[\\lambda=h/(mv)\\].</div></div></li><li><p class=\"facit-metod\">Vid samma fart ger mindre massa större våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har längst våglängd.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\frac{h}{m_ev}=\\frac{6{,}626\\cdot10^{-34}}{9{,}11\\cdot10^{-31}\\cdot1{,}0\\cdot10^6}\\approx7{,}27\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lambda\\approx7{,}3\\cdot10^{-10}\\ \\mathrm{m}=0{,}73\\ \\mathrm{nm}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>Farten är densamma. Då ger den minsta massan den längsta våglängden, och elektronen har minst massa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har längst de Broglie-våglängd.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot1{,}0\\cdot10^6}\\approx7{,}3\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är 0,73 nm.</p></div></div></div>",
     "familj": "Materievågor",
     "formaga": [
       "procedur"
@@ -22223,14 +22223,14 @@ window.BANK2 = [
       "b"
     ],
     "familjNyckelTidigare": "partikelstralar__styrning_av_partikelstrale",
-    "ledtrad": "<p>de Broglie-våglängden är \\(\\lambda=h/(mv)\\). Vid samma fart ger mindre massa större våglängd.</p>",
+    "ledtrad": "<p>Hur beror våglängden på partikelns massa när farten är densamma?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Tre partikelstrålar består av elektroner, protoner respektive alfapartiklar. Alla tre har samma fart 1,0 Mm/s.</p><div class=\"spel-en-del\"><p>Vilken partikel har längst de Broglie-våglängd?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>de Broglie-våglängden är</p><div class=\"facit-matte\">\\[\\lambda=h/(mv)\\].</div></div></li><li><p class=\"facit-metod\">Vid samma fart ger mindre massa större våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har längst våglängd.</p></div></div>",
-        "ledtrad": "<p>de Broglie-våglängden är \\(\\lambda=h/(mv)\\). Vid samma fart ger mindre massa större våglängd.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>Farten är densamma. Då ger den minsta massan den längsta våglängden, och elektronen har minst massa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen har längst de Broglie-våglängd.</p></div>",
+        "ledtrad": "<p>Hur beror våglängden på partikelns massa när farten är densamma?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -22238,8 +22238,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Tre partikelstrålar består av elektroner, protoner respektive alfapartiklar. Alla tre har samma fart 1,0 Mm/s.</p><div class=\"spel-en-del\"><p>Elektronen har längst de Broglie-våglängd av de tre partiklarna. Beräkna elektronens våglängd när farten är \\(1{,}0\\ \\mathrm{Mm/s}\\).</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\frac{h}{m_ev}=\\frac{6{,}626\\cdot10^{-34}}{9{,}11\\cdot10^{-31}\\cdot1{,}0\\cdot10^6}\\approx7{,}27\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lambda\\approx7{,}3\\cdot10^{-10}\\ \\mathrm{m}=0{,}73\\ \\mathrm{nm}\\).</p></div></div>",
-        "ledtrad": "<p>de Broglie-våglängden är \\(\\lambda=h/(mv)\\). Vid samma fart ger mindre massa större våglängd.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot1{,}0\\cdot10^6}\\approx7{,}3\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är 0,73 nm.</p></div>",
+        "ledtrad": "<p>Vilken massa har elektronen? Hur hör våglängden ihop med massan och farten?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -22561,7 +22561,7 @@ window.BANK2 = [
     "typ": "jämföra de Broglie-våglängd för elektron och proton efter samma acceleration, ur text, sökt våglängder",
     "poang": "(1/2/0)",
     "t": "<p>Elektroner och protoner accelereras var för sig från stillastående genom samma spänning 150 V.</p><ol type=\"a\"><li>Vilken partikel får störst de Broglie-våglängd?</li><li>Beräkna båda våglängderna.</li><li>Hur många gånger större är den största våglängden?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid given accelerationsspänning gäller</p><div class=\"facit-matte\">\\[\\lambda=h/\\sqrt{2mqU}\\].</div></div></li><li><p class=\"facit-metod\">Mindre massa ger större våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen får störst de Broglie-våglängd.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_e=\\frac{h}{\\sqrt{2m_e eU}}\\approx1{,}00\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li><li><div class=\"facit-matte\">\\[\\lambda_p=\\frac{h}{\\sqrt{2m_p eU}}\\approx2{,}34\\cdot10^{-12}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lambda_e\\approx0{,}100\\ \\mathrm{nm}\\) och \\(\\lambda_p\\approx2{,}34\\ \\mathrm{pm}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{\\lambda_e}{\\lambda_p}\\approx42{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är ungefär \\(43\\) gånger större.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda får rörelseenergin \\(eU\\)</p><p>Med samma rörelseenergi har den lättaste partikeln minst rörelsemängd, eftersom \\(mv=\\sqrt{2mE_k}\\).</p></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>Minst rörelsemängd ger längst våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen får störst de Broglie-våglängd.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v_{\\text{e}}=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot150}{9{,}109\\cdot10^{-31}}}\\approx7{,}264\\cdot10^6\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v_{\\text{p}}=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot150}{1{,}673\\cdot10^{-27}}}\\approx1{,}695\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\text{e}}=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot7{,}264\\cdot10^6}\\approx1{,}00\\cdot10^{-10}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_{\\text{p}}=\\frac{6{,}626\\cdot10^{-34}}{1{,}673\\cdot10^{-27}\\cdot1{,}695\\cdot10^5}\\approx2{,}34\\cdot10^{-12}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är 1,00·10⁻¹⁰ m och protonens 2,34·10⁻¹² m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan våglängderna: \\(\\lambda=\\dfrac{h}{mv}\\) med \\(mv=\\sqrt{2mE_k}\\)</p><p>Partiklarna har samma rörelseenergi, så bara massorna skiljer sig åt.</p><div class=\"facit-matte\">\\[\\frac{\\lambda_{\\text{e}}}{\\lambda_{\\text{p}}}=\\sqrt{\\frac{m_{\\text{p}}}{m_{\\text{e}}}}=\\sqrt{\\frac{1{,}673\\cdot10^{-27}}{9{,}109\\cdot10^{-31}}}\\approx43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är 43 gånger större.</p></div></div></div>",
     "familj": "Materievågor",
     "formaga": [
       "procedur"
@@ -22600,14 +22600,14 @@ window.BANK2 = [
       "c"
     ],
     "familjNyckelTidigare": "partikelstralar__styrning_av_partikelstrale",
-    "ledtrad": "<p>Vid given accelerationsspänning gäller \\(\\lambda=h/\\sqrt{2mqU}\\). Mindre massa ger större våglängd.</p>",
+    "ledtrad": "<p>Vad är lika för de två partiklarna efter accelerationen? Hur beror farten på massan?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Elektroner och protoner accelereras var för sig från stillastående genom samma spänning 150 V.</p><div class=\"spel-en-del\"><p>Vilken partikel får störst de Broglie-våglängd?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid given accelerationsspänning gäller</p><div class=\"facit-matte\">\\[\\lambda=h/\\sqrt{2mqU}\\].</div></div></li><li><p class=\"facit-metod\">Mindre massa ger större våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen får störst de Broglie-våglängd.</p></div></div>",
-        "ledtrad": "<p>Vid given accelerationsspänning gäller \\(\\lambda=h/\\sqrt{2mqU}\\). Mindre massa ger större våglängd.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda får rörelseenergin \\(eU\\)</p><p>Med samma rörelseenergi har den lättaste partikeln minst rörelsemängd, eftersom \\(mv=\\sqrt{2mE_k}\\).</p></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>Minst rörelsemängd ger längst våglängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen får störst de Broglie-våglängd.</p></div>",
+        "ledtrad": "<p>Vad är lika för de två partiklarna efter accelerationen? Vilken av dem har minst rörelsemängd?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -22615,8 +22615,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Elektroner och protoner accelereras var för sig från stillastående genom samma spänning 150 V.</p><div class=\"spel-en-del\"><p>Beräkna båda våglängderna.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda_e=\\frac{h}{\\sqrt{2m_e eU}}\\approx1{,}00\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li><li><div class=\"facit-matte\">\\[\\lambda_p=\\frac{h}{\\sqrt{2m_p eU}}\\approx2{,}34\\cdot10^{-12}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\lambda_e\\approx0{,}100\\ \\mathrm{nm}\\) och \\(\\lambda_p\\approx2{,}34\\ \\mathrm{pm}\\).</p></div></div>",
-        "ledtrad": "<p>Vid given accelerationsspänning gäller \\(\\lambda=h/\\sqrt{2mqU}\\). Mindre massa ger större våglängd.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v_{\\text{e}}=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot150}{9{,}109\\cdot10^{-31}}}\\approx7{,}264\\cdot10^6\\ \\mathrm{m/s}\\]</div><div class=\"facit-matte\">\\[v_{\\text{p}}=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot150}{1{,}673\\cdot10^{-27}}}\\approx1{,}695\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\text{e}}=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot7{,}264\\cdot10^6}\\approx1{,}00\\cdot10^{-10}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_{\\text{p}}=\\frac{6{,}626\\cdot10^{-34}}{1{,}673\\cdot10^{-27}\\cdot1{,}695\\cdot10^5}\\approx2{,}34\\cdot10^{-12}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är 1,00·10⁻¹⁰ m och protonens 2,34·10⁻¹² m.</p></div>",
+        "ledtrad": "<p>Vilken fart får varje partikel?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -22624,8 +22624,8 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>Elektroner och protoner accelereras var för sig från stillastående genom samma spänning 150 V.</p><div class=\"spel-en-del\"><p>Hur många gånger större är den största våglängden?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{\\lambda_e}{\\lambda_p}\\approx42{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är ungefär \\(43\\) gånger större.</p></div></div>",
-        "ledtrad": "<p>Vid given accelerationsspänning gäller \\(\\lambda=h/\\sqrt{2mqU}\\). Mindre massa ger större våglängd.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan våglängderna: \\(\\lambda=\\dfrac{h}{mv}\\) med \\(mv=\\sqrt{2mE_k}\\)</p><p>Partiklarna har samma rörelseenergi, så bara massorna skiljer sig åt.</p><div class=\"facit-matte\">\\[\\frac{\\lambda_{\\text{e}}}{\\lambda_{\\text{p}}}=\\sqrt{\\frac{m_{\\text{p}}}{m_{\\text{e}}}}=\\sqrt{\\frac{1{,}673\\cdot10^{-27}}{9{,}109\\cdot10^{-31}}}\\approx43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är 43 gånger större.</p></div>",
+        "ledtrad": "<p>Vilken våglängd har varje partikel?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -28828,7 +28828,7 @@ window.BANK2 = [
     "typ": "beräkna energinivåer i väteatomen ur formeln för nivåerna, ur text, sökta energinivåer",
     "poang": "(2/0/0)",
     "t": "<p>Väteatomens energinivåer ges av <em>E</em><sub>n</sub> = −13,6/<em>n</em><sup>2</sup> eV, där <em>n</em> = 1, 2, 3, …</p><p>Beräkna energin för nivåerna <em>n</em> = 2 och <em>n</em> = 3. Vilken av de två nivåerna ligger högst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt in respektive <em>n</em> i formeln.</p></li><li><div class=\"facit-matte\">\\[E_2=\\frac{-13{,}6}{2^2}=-3{,}40\\ \\mathrm{eV}\\]\\[E_3=\\frac{-13{,}6}{3^2}=-1{,}51\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E_2=-3{,}40\\ \\mathrm{eV}\\) och \\(E_3=-1{,}51\\ \\mathrm{eV}\\). Nivån \\(n=3\\) ligger högst, eftersom \\(-1{,}51\\) är ett större tal än \\(-3{,}40\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Energierna är negativa därför att nollnivån lagts vid den fria elektronen.</p></li><li><p class=\"facit-not\">Ju närmare noll, desto lösare sitter elektronen.</p></li><li><p class=\"facit-not\">Nivåerna ligger tätare och tätare ju större n blir.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_2=-\\frac{13{,}6}{2^2}=-3{,}40\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_3=-\\frac{13{,}6}{3^2}\\approx-1{,}51\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Jämför energierna</p><p>Talet −1,51 är större än −3,40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nivå 2 har energin −3,40 eV och nivå 3 har −1,51 eV. Nivå 3 ligger högst.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "procedur"
@@ -28838,7 +28838,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
+    "ledtrad": "<p>Vilket av de två negativa talen är störst?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -37191,7 +37191,7 @@ window.BANK2 = [
     "typ": "beräkna våglängderna i Balmerserien och seriegränsen ur väteatomens energinivåer, ur text, sökta våglängder",
     "poang": "(0/2/2)",
     "t": "<p>Väteatomens energinivåer ges av <em>E</em><sub>n</sub> = −13,6/<em>n</em><sup>2</sup> eV. Balmerserien består av de övergångar som slutar på nivån <em>n</em> = 2.</p><ol type=\"a\"><li>Beräkna våglängderna för övergångarna 3→2, 4→2 och 5→2. Vilka av dem ligger inom det synliga området 400–700 nm?</li><li>Bestäm seriegränsen, alltså den kortaste våglängden i Balmerserien, och förklara vilken övergång den svarar mot.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Fotonens energi är skillnaden mellan nivåerna, och våglängden fås ur</p><div class=\"facit-matte\">\\[\\lambda=hc/E\\].</div></div></li><li><div class=\"facit-matte\">\\[E_2=-3{,}400,\\quad E_3=-1{,}511,\\quad E_4=-0{,}850,\\quad E_5=-0{,}544\\ \\mathrm{eV}\\]\\[3\\to2:\\ \\Delta E=1{,}889\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=\\frac{1240}{1{,}889}=656\\ \\mathrm{nm}\\]\\[4\\to2:\\ \\Delta E=2{,}550\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=486\\ \\mathrm{nm}\\]\\[5\\to2:\\ \\Delta E=2{,}856\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=434\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängderna är \\(656\\), \\(486\\) och \\(434\\ \\mathrm{nm}\\). Alla tre ligger inom det synliga området: rött, blågrönt respektive violett.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Seriegränsen svarar mot det största möjliga energisprånget ned till \\(n=2\\), alltså från en elektron som är precis fri.</p></li><li><div class=\"facit-matte\">\\[\\Delta E_{\\max}=0-(-3{,}400)=3{,}400\\ \\mathrm{eV}\\]\\[\\lambda_{\\min}=\\frac{1240}{3{,}400}=365\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Seriegränsen ligger vid \\(365\\ \\mathrm{nm}\\), i ultraviolett. Den svarar mot övergången \\(n=\\infty\\to2\\), alltså när en fri elektron fångas in direkt till nivå 2.</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Linjerna ligger tätare mot seriegränsen eftersom energinivåerna ligger allt tätare när \\(n\\) ökar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_2=-3{,}400\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_3\\approx-1{,}511\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4=-0{,}850\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_5=-0{,}544\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E_3-E_2=1{,}889\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4-E_2=2{,}550\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_5-E_2=2{,}856\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda_{3\\to2}=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{1{,}889\\cdot1{,}602\\cdot10^{-19}}\\approx656\\cdot10^{-9}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_{4\\to2}=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}550\\cdot1{,}602\\cdot10^{-19}}\\approx486\\cdot10^{-9}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_{5\\to2}=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}856\\cdot1{,}602\\cdot10^{-19}}\\approx434\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängderna är 656 nm, 486 nm och 434 nm. Alla tre är synliga.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortast våglängd ger det största hoppet ned till nivå 2</p><p>Då kommer elektronen från energin noll, där den är precis fri.</p><div class=\"facit-matte\">\\[E=0-(-3{,}400)=3{,}400\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{3{,}400\\cdot1{,}602\\cdot10^{-19}}\\approx365\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Seriegränsen är 365 nm. Den svarar mot att en fri elektron fångas in på nivå 2.</p></div></div></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "problemlösning",
@@ -37202,14 +37202,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Fotonens energi är skillnaden mellan nivåerna, och våglängden fås ur \\(\\lambda=hc/E\\).</p>",
+    "ledtrad": "<p>Vilken energi har varje nivå? Hur hör skillnaden mellan två nivåer ihop med ljusets våglängd?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Väteatomens energinivåer ges av <em>E</em><sub>n</sub> = −13,6/<em>n</em><sup>2</sup> eV. Balmerserien består av de övergångar som slutar på nivån <em>n</em> = 2.</p><div class=\"spel-en-del\"><p>Beräkna våglängderna för övergångarna 3→2, 4→2 och 5→2. Vilka av dem ligger inom det synliga området 400–700 nm?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Fotonens energi är skillnaden mellan nivåerna, och våglängden fås ur</p><div class=\"facit-matte\">\\[\\lambda=hc/E\\].</div></div></li><li><div class=\"facit-matte\">\\[E_2=-3{,}400,\\quad E_3=-1{,}511,\\quad E_4=-0{,}850,\\quad E_5=-0{,}544\\ \\mathrm{eV}\\]\\[3\\to2:\\ \\Delta E=1{,}889\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=\\frac{1240}{1{,}889}=656\\ \\mathrm{nm}\\]\\[4\\to2:\\ \\Delta E=2{,}550\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=486\\ \\mathrm{nm}\\]\\[5\\to2:\\ \\Delta E=2{,}856\\ \\mathrm{eV}\\ \\Longrightarrow\\ \\lambda=434\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängderna är \\(656\\), \\(486\\) och \\(434\\ \\mathrm{nm}\\). Alla tre ligger inom det synliga området: rött, blågrönt respektive violett.</p></div></div>",
-        "ledtrad": "<p>Fotonens energi är skillnaden mellan nivåerna, och våglängden fås ur \\(\\lambda=hc/E\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_2=-3{,}400\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_3\\approx-1{,}511\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4=-0{,}850\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_5=-0{,}544\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E_3-E_2=1{,}889\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4-E_2=2{,}550\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_5-E_2=2{,}856\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda_{3\\to2}=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{1{,}889\\cdot1{,}602\\cdot10^{-19}}\\approx656\\cdot10^{-9}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_{4\\to2}=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}550\\cdot1{,}602\\cdot10^{-19}}\\approx486\\cdot10^{-9}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_{5\\to2}=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{2{,}856\\cdot1{,}602\\cdot10^{-19}}\\approx434\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängderna är 656 nm, 486 nm och 434 nm. Alla tre är synliga.</p></div>",
+        "ledtrad": "<p>Vilken energi har varje nivå? Hur hör skillnaden mellan två nivåer ihop med ljusets våglängd?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -37217,8 +37217,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Väteatomens energinivåer ges av <em>E</em><sub>n</sub> = −13,6/<em>n</em><sup>2</sup> eV. Balmerserien består av de övergångar som slutar på nivån <em>n</em> = 2.</p><div class=\"spel-en-del\"><p>Bestäm seriegränsen, alltså den kortaste våglängden i Balmerserien, och förklara vilken övergång den svarar mot.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Seriegränsen svarar mot det största möjliga energisprånget ned till \\(n=2\\), alltså från en elektron som är precis fri.</p></li><li><div class=\"facit-matte\">\\[\\Delta E_{\\max}=0-(-3{,}400)=3{,}400\\ \\mathrm{eV}\\]\\[\\lambda_{\\min}=\\frac{1240}{3{,}400}=365\\ \\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Seriegränsen ligger vid \\(365\\ \\mathrm{nm}\\), i ultraviolett. Den svarar mot övergången \\(n=\\infty\\to2\\), alltså när en fri elektron fångas in direkt till nivå 2.</p></div></div>",
-        "ledtrad": "<p>Fotonens energi är skillnaden mellan nivåerna, och våglängden fås ur \\(\\lambda=hc/E\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortast våglängd ger det största hoppet ned till nivå 2</p><p>Då kommer elektronen från energin noll, där den är precis fri.</p><div class=\"facit-matte\">\\[E=0-(-3{,}400)=3{,}400\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{3{,}400\\cdot1{,}602\\cdot10^{-19}}\\approx365\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Seriegränsen är 365 nm. Den svarar mot att en fri elektron fångas in på nivå 2.</p></div>",
+        "ledtrad": "<p>Från vilken nivå är hoppet ned till nivå 2 som störst?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -43578,7 +43578,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>I väteatomen gäller \\(E_n=-13{,}6/n^2\\) eV. Bestäm energin för nivån \\(n=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> I Bohrs modell är energin negativ för en bunden elektron.</p></li><li><p>Ju större \\(n\\) är, desto närmare 0 ligger nivån.</p></li><li><p>\\[E_4=-\\frac{13{,}6}{16}=-0{,}85\\ \\mathrm{eV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −0,85 eV.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_4=-\\frac{13{,}6}{4^2}=-0{,}85\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nivå 4 har energin −0,85 eV.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "procedur"
@@ -43590,7 +43590,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
+    "ledtrad": "<p>Vilket värde ska sättas in i formeln för energinivåerna?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -43605,7 +43605,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>En elektron i väte går från \\(n=3\\) till \\(n=2\\). Hur stor energi har den foton som avges?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Elektronens energinivåer och övergång i väte\" style=\"max-width:100%;height:auto\"><title>Elektronens energinivåer och övergång i väte</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"55.000\" y1=\"242.000\" x2=\"55.000\" y2=\"31.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,25 51.0,34.0 59.0,34.0\" fill=\"#7b8797\"/><text x=\"40.00\" y=\"25.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">E</text><line x1=\"110.000\" y1=\"222.000\" x2=\"380.000\" y2=\"222.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"227.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 1</text><line x1=\"110.000\" y1=\"166.000\" x2=\"380.000\" y2=\"166.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"171.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 2</text><line x1=\"110.000\" y1=\"113.000\" x2=\"380.000\" y2=\"113.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"118.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 3</text><line x1=\"110.000\" y1=\"65.000\" x2=\"380.000\" y2=\"65.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 4</text><line x1=\"245.000\" y1=\"113.000\" x2=\"245.000\" y2=\"159.700\" stroke=\"#b54b42\" stroke-width=\"3\"/><polygon points=\"245,166 249.0,157.0 241.0,157.0\" fill=\"#b54b42\"/><text x=\"286.00\" y=\"139.50\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#b54b42\" text-anchor=\"middle\">foton</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Atomen absorberar eller avger en foton vars energi är lika med energiskillnaden mellan två tillåtna nivåer.</p></li><li><div class=\"facit-berakning\"><p>Använd därför</p><div class=\"facit-matte\">\\[E_\\gamma=|E_{slut}-E_{start}|\\].</div></div></li><li><p>\\[E_3=-1{,}51\\ \\mathrm{eV},\\quad E_2=-3{,}40\\ \\mathrm{eV}\\]</p></li><li><p>Fotonenergin är skillnaden: \\(1{,}89\\) eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,89 eV.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_3=-\\frac{13{,}6}{3^2}\\approx-1{,}51\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_2=-\\frac{13{,}6}{2^2}=-3{,}40\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E=-1{,}51-(-3{,}40)=1{,}89\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 1,89 eV.</p></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "procedur"
@@ -43617,7 +43617,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
+    "ledtrad": "<p>Vilken energi har varje nivå? Hur mycket energi förlorar elektronen?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -43632,7 +43632,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Hur mycket energi krävs för att jonisera en väteatom vars elektron befinner sig på nivån \\(n=2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Jonisation betyder att elektronen förs från en bunden nivå med negativ energi upp till \\(0\\,\\mathrm{eV}\\).</p></li><li><p>Energin som krävs är därför avståndet från nivån till 0.</p></li><li><p>På \\(n=2\\) är energin −3,40 eV.</p></li><li><p>Jonisationsgränsen är 0 eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 3,40 eV.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_2=-\\frac{13{,}6}{2^2}=-3{,}40\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">En fri elektron har minst energin noll</p><div class=\"facit-matte\">\\[E=0-(-3{,}40)=3{,}40\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs 3,40 eV.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "begrepp",
@@ -43645,7 +43645,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
+    "ledtrad": "<p>Vilken energi har elektronen på nivå 2? Vilken energi har den när den är fri?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -43660,7 +43660,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En väteatom absorberar en foton och elektronen går från \\(n=2\\) till \\(n=4\\). Bestäm fotonens energi.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Elektronens energinivåer och övergång i väte\" style=\"max-width:100%;height:auto\"><title>Elektronens energinivåer och övergång i väte</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"55.000\" y1=\"242.000\" x2=\"55.000\" y2=\"31.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,25 51.0,34.0 59.0,34.0\" fill=\"#7b8797\"/><text x=\"40.00\" y=\"25.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">E</text><line x1=\"110.000\" y1=\"222.000\" x2=\"380.000\" y2=\"222.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"227.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 1</text><line x1=\"110.000\" y1=\"166.000\" x2=\"380.000\" y2=\"166.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"171.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 2</text><line x1=\"110.000\" y1=\"113.000\" x2=\"380.000\" y2=\"113.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"118.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 3</text><line x1=\"110.000\" y1=\"65.000\" x2=\"380.000\" y2=\"65.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 4</text><line x1=\"245.000\" y1=\"166.000\" x2=\"245.000\" y2=\"71.300\" stroke=\"#b54b42\" stroke-width=\"3\"/><polygon points=\"245,65 241.0,74.0 249.0,74.0\" fill=\"#b54b42\"/><text x=\"286.00\" y=\"115.50\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#b54b42\" text-anchor=\"middle\">foton</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Atomen absorberar eller avger en foton vars energi är lika med energiskillnaden mellan två tillåtna nivåer.</p></li><li><div class=\"facit-berakning\"><p>Använd därför</p><div class=\"facit-matte\">\\[E_\\gamma=|E_{slut}-E_{start}|\\].</div></div></li><li><p>\\[E_2=-3{,}40\\ \\mathrm{eV},\\quad E_4=-0{,}85\\ \\mathrm{eV}\\]</p></li><li><p>\\[E_\\gamma=E_4-E_2=2{,}55\\ \\mathrm{eV}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,55 eV.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_2=-\\frac{13{,}6}{2^2}=-3{,}40\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4=-\\frac{13{,}6}{4^2}=-0{,}85\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E=-0{,}85-(-3{,}40)=2{,}55\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 2,55 eV.</p></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "procedur"
@@ -43672,7 +43672,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
+    "ledtrad": "<p>Vilken energi har varje nivå? Hur mycket energi får elektronen?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -43687,7 +43687,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>En väteelektron har energin −0,85 eV. Vilket huvudkvanttal \\(n\\) motsvarar detta i Bohrs modell?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> I Bohrs modell är energin negativ för en bunden elektron.</p></li><li><p>Ju större \\(n\\) är, desto närmare 0 ligger nivån.</p></li><li><p>\\[-0{,}85=-13{,}6/n^2\\Rightarrow n^2=16\\Rightarrow n=4\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=4\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\), lös ut \\(n\\)</p><div class=\"facit-matte\">\\[n^2=\\frac{13{,}6}{0{,}85}=16\\]</div><div class=\"facit-matte\">\\[n=\\sqrt{16}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Huvudkvanttalet är 4.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "procedur"
@@ -43698,7 +43698,7 @@ window.BANK2 = [
     "tolerans": 0,
     "självrättning": true,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Fysikalisk idé: I Bohrs modell är energin negativ för en bunden elektron. Ju större \\(n\\) är, desto närmare 0 ligger nivån.</p>",
+    "ledtrad": "<p>Vilken storhet är okänd i formeln för energinivåerna?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -43713,7 +43713,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vilken övergång i väte ger en foton med störst energi?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Atomen absorberar eller avger en foton vars energi är lika med energiskillnaden mellan två tillåtna nivåer.</p></li><li><div class=\"facit-berakning\"><p>Använd därför</p><div class=\"facit-matte\">\\[E_\\gamma=|E_{slut}-E_{start}|\\].</div></div></li><li><p>Fotonenergin är skillnaden mellan energinivåerna.</p></li><li><div class=\"facit-berakning\"><p>Skillnaden är klart störst för övergången</p><div class=\"facit-matte\">\\[n=2\\to1\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=2\\to1\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_1=-13{,}6\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_2=-3{,}40\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_3\\approx-1{,}51\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_4=-0{,}85\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><p>Skillnaden är 10,2 eV från nivå 2 till nivå 1. Mellan högre nivåer är den mindre än 2 eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övergången från n = 2 till n = 1 ger störst fotonenergi.</p></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "begrepp"
@@ -43723,7 +43723,7 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>En foton avges eller absorberas när elektronen byter energinivå. Använd \\(|\\Delta E|=hf=hc/\\lambda\\) och håll reda på om övergången går uppåt eller nedåt.</p>",
+    "ledtrad": "<p>Vilken energi har varje nivå? Mellan vilka nivåer är skillnaden störst?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -48229,7 +48229,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>I Bohrs modell för väte gäller \\(E_n=-13{,}6/n^2\\) eV.</p><p>Bestäm elektronens energi i nivån \\(n=2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> I Bohrs modell är energin negativ för en bunden elektron.</p></li><li><p>Ju större \\(n\\) är, desto närmare 0 ligger nivån.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt in huvudkvanttalet i uttrycket för energinivåerna.</p></li><li><div class=\"facit-matte\">\\[E_2=\\frac{-13{,}6}{2^2}=-3{,}4\\,\\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3{,}4\\,\\mathrm{eV}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_2=-\\frac{13{,}6}{2^2}=-3{,}40\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens energi är −3,40 eV.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "procedur"
@@ -48241,7 +48241,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Sätt in huvudkvanttalet i uttrycket för energinivåerna. En foton avges eller absorberas när elektronen byter energinivå.</p>",
+    "ledtrad": "<p>Vilket värde ska sättas in i formeln för energinivåerna?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -48255,20 +48255,20 @@ window.BANK2 = [
     "omr": "atomstruktur",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>I Bohrs modell för väte gäller \\(E_n=-13{,}6/n^2\\) eV.</p><p>Bestäm elektronens energi i nivån \\(n=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> I Bohrs modell är energin negativ för en bunden elektron.</p></li><li><p>Ju större \\(n\\) är, desto närmare 0 ligger nivån.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt in huvudkvanttalet i uttrycket för energinivåerna.</p></li><li><div class=\"facit-matte\">\\[E_4=\\frac{-13{,}6}{4^2}=-0{,}85\\,\\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}85\\,\\mathrm{eV}\\).</p></div></div></div>",
+    "t": "<p>I Bohrs modell för väte gäller \\(E_n=-13{,}6/n^2\\) eV.</p><p>Bestäm elektronens energi i nivån \\(n=5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_5=-\\frac{13{,}6}{5^2}=-0{,}544\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens energi är −0,544 eV.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "atomstruktur__bohrs_atommodell",
     "svarstyp": "numeriskt",
-    "rättSvar": -0.85,
-    "tolerans": 0.01275,
+    "rättSvar": -0.544,
+    "tolerans": 0.00816,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "eV",
-    "ledtrad": "<p>Sätt in huvudkvanttalet i uttrycket för energinivåerna. En foton avges eller absorberas när elektronen byter energinivå.</p>",
+    "ledtrad": "<p>Vilket värde ska sättas in i formeln för energinivåerna?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -48283,7 +48283,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En väteatom går från nivån \\(n=3\\) till \\(n=2\\).</p><p>Vilken våglängd får den utsända fotonen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Elektronens energinivåer och övergång i väte\" style=\"max-width:100%;height:auto\"><title>Elektronens energinivåer och övergång i väte</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"55.000\" y1=\"242.000\" x2=\"55.000\" y2=\"31.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,25 51.0,34.0 59.0,34.0\" fill=\"#7b8797\"/><text x=\"40.00\" y=\"25.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">E</text><line x1=\"110.000\" y1=\"222.000\" x2=\"380.000\" y2=\"222.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"227.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 1</text><line x1=\"110.000\" y1=\"166.000\" x2=\"380.000\" y2=\"166.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"171.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 2</text><line x1=\"110.000\" y1=\"113.000\" x2=\"380.000\" y2=\"113.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"118.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 3</text><line x1=\"110.000\" y1=\"65.000\" x2=\"380.000\" y2=\"65.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 4</text><line x1=\"245.000\" y1=\"113.000\" x2=\"245.000\" y2=\"159.700\" stroke=\"#b54b42\" stroke-width=\"3\"/><polygon points=\"245,166 249.0,157.0 241.0,157.0\" fill=\"#b54b42\"/><text x=\"286.00\" y=\"139.50\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#b54b42\" text-anchor=\"middle\">foton</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Skillnaden mellan energinivåerna blir fotonens energi.</p></li><li><div class=\"facit-berakning\"><p>Använd sedan</p><div class=\"facit-matte\">\\[E=hc/\\lambda\\].</div></div></li><li><div class=\"facit-matte\">\\[\\Delta E=13{,}6\\left(\\frac1{2^2}-\\frac1{3^2}\\right)=1{,}889\\,\\mathrm{eV}\\]\\[\\lambda=\\frac{1240}{1{,}889}=656{,}4\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(656\\,\\mathrm{nm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_3=-\\frac{13{,}6}{3^2}\\approx-1{,}511\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_2=-\\frac{13{,}6}{2^2}=-3{,}400\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E=-1{,}511-(-3{,}400)=1{,}889\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=1{,}889\\cdot1{,}602\\cdot10^{-19}\\approx3{,}026\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{3{,}026\\cdot10^{-19}}\\approx656\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 656 nm.</p></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "procedur"
@@ -48295,7 +48295,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
-    "ledtrad": "<p>Skillnaden mellan energinivåerna blir fotonens energi. Använd sedan \\(E=hc/\\lambda\\).</p>",
+    "ledtrad": "<p>Hur mycket energi förlorar elektronen? Hur hör den energin ihop med ljusets våglängd?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -48310,7 +48310,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En väteatom går från nivån \\(n=4\\) till \\(n=2\\).</p><p>Vilken våglängd får den utsända fotonen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Elektronens energinivåer och övergång i väte\" style=\"max-width:100%;height:auto\"><title>Elektronens energinivåer och övergång i väte</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"55.000\" y1=\"242.000\" x2=\"55.000\" y2=\"31.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,25 51.0,34.0 59.0,34.0\" fill=\"#7b8797\"/><text x=\"40.00\" y=\"25.00\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#223047\" text-anchor=\"middle\">E</text><line x1=\"110.000\" y1=\"222.000\" x2=\"380.000\" y2=\"222.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"227.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 1</text><line x1=\"110.000\" y1=\"166.000\" x2=\"380.000\" y2=\"166.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"171.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 2</text><line x1=\"110.000\" y1=\"113.000\" x2=\"380.000\" y2=\"113.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"118.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 3</text><line x1=\"110.000\" y1=\"65.000\" x2=\"380.000\" y2=\"65.000\" stroke=\"#2867a8\" stroke-width=\"2\"/><text x=\"404.00\" y=\"70.00\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#223047\" text-anchor=\"middle\">n = 4</text><line x1=\"245.000\" y1=\"65.000\" x2=\"245.000\" y2=\"159.700\" stroke=\"#b54b42\" stroke-width=\"3\"/><polygon points=\"245,166 249.0,157.0 241.0,157.0\" fill=\"#b54b42\"/><text x=\"286.00\" y=\"115.50\" font-family=\"Arial, sans-serif\" font-size=\"15.75\" fill=\"#b54b42\" text-anchor=\"middle\">foton</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Skillnaden mellan energinivåerna blir fotonens energi.</p></li><li><div class=\"facit-berakning\"><p>Använd sedan</p><div class=\"facit-matte\">\\[E=hc/\\lambda\\].</div></div></li><li><div class=\"facit-matte\">\\[\\Delta E=13{,}6\\left(\\frac1{2^2}-\\frac1{4^2}\\right)=2{,}550\\,\\mathrm{eV}\\]\\[\\lambda=\\frac{1240}{2{,}550}=486{,}2\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(486\\,\\mathrm{nm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_4=-\\frac{13{,}6}{4^2}=-0{,}850\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_2=-\\frac{13{,}6}{2^2}=-3{,}400\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E=-0{,}850-(-3{,}400)=2{,}550\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=2{,}550\\cdot1{,}602\\cdot10^{-19}\\approx4{,}085\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}085\\cdot10^{-19}}\\approx486\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens våglängd är 486 nm.</p></div>",
     "familj": "Spektrallinjer och fotoner",
     "formaga": [
       "procedur"
@@ -48322,7 +48322,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
-    "ledtrad": "<p>Skillnaden mellan energinivåerna blir fotonens energi. Använd sedan \\(E=hc/\\lambda\\).</p>",
+    "ledtrad": "<p>Hur mycket energi förlorar elektronen? Hur hör den energin ihop med ljusets våglängd?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -48337,7 +48337,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>I Bohrs modell är radien \\(r_n=n^2a_0\\), där \\(a_0=5{,}29\\cdot10^{-11}\\) m.</p><p>Bestäm radien för nivån \\(n=5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Tänk så här:</strong> Använd energibevarande på mikronivå.</p></li><li><div class=\"facit-berakning\"><p>En fotons energi motsvarar skillnaden mellan två energinivåer eller ges av</p><div class=\"facit-matte\">\\[E=hf=hc/\\lambda\\].</div></div></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> I Bohrs modell är energin negativ för en bunden elektron.</p></li><li><p>Ju större \\(n\\) är, desto närmare 0 ligger nivån.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Radien växer med kvadraten på huvudkvanttalet.</p></li><li><div class=\"facit-matte\">\\[r_5=25\\cdot5{,}29\\cdot10^{-11}\\,\\mathrm m=1{,}3225\\cdot10^{-9}\\,\\mathrm m=1{,}3225\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}32\\,\\mathrm{nm}\\).</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll och insikt:</strong> En emitterad foton ska ha positiv energi.</p></li><li><p class=\"facit-not\">Större energiskillnad ger högre frekvens och kortare våglängd.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Banans radie i Bohrs modell: \\(r_n=n^2a_0\\)</p><div class=\"facit-matte\">\\[r_5=5^2\\cdot5{,}29\\cdot10^{-11}\\approx1{,}32\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 1,32 nm.</p></div>",
     "familj": "Energinivåer i väteatomen",
     "formaga": [
       "procedur"
@@ -48349,7 +48349,7 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
-    "ledtrad": "<p>Radien växer med kvadraten på huvudkvanttalet. En foton avges eller absorberas när elektronen byter energinivå.</p>",
+    "ledtrad": "<p>Hur många gånger större än den innersta banan är bana 5?</p>",
     "familjTidigare": [
       "Bohrs atommodell"
     ],
@@ -48362,7 +48362,7 @@ window.BANK2 = [
     "typ": "våglängd ur två andra övergångar",
     "poang": "(0/1/1)",
     "t": "<p>En atom sänder ut ljus med våglängden 520 nm vid övergången från nivå 6 till nivå 3, och 410 nm vid övergången från nivå 7 till nivå 3. Vilken våglängd har ljuset vid övergången från nivå 7 till nivå 6?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Energierna adderas: \\(E_{7\\to3}=E_{7\\to6}+E_{6\\to3}\\), alltså \\(\\dfrac1{\\lambda}=\\dfrac1{410}-\\dfrac1{520}\\) (nm).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}94\\cdot10^{-6}\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energierna läggs ihop</p><p>Hoppet från nivå 7 till nivå 3 kan delas upp i 7 till 6 och 6 till 3.</p><div class=\"facit-matte\">\\[E_{7\\to3}=E_{7\\to6}+E_{6\\to3}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><p>Energin är proportionell mot \\(\\dfrac{1}{\\lambda}\\).</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=\\frac{1}{410\\cdot10^{-9}}-\\frac{1}{520\\cdot10^{-9}}\\approx5{,}160\\cdot10^5\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{5{,}160\\cdot10^5}\\approx1{,}94\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,94·10⁻⁶ m.</p></div>",
     "id": "4.366",
     "miniräknare": true,
     "geogebra": false,
@@ -48376,7 +48376,7 @@ window.BANK2 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Fotonenergin är proportionell mot \\(\\dfrac1\\lambda\\).</p>",
+    "ledtrad": "<p>Hur hör energierna för de tre övergångarna ihop?</p>",
     "traningsniva": 4,
     "svarEnhet": "m",
     "familjNyckel": "atomstruktur__spektrallinjer_och_fotoner"
@@ -48388,7 +48388,7 @@ window.BANK2 = [
     "typ": "Lymanserien",
     "poang": "(3/1/0)",
     "t": "<p>Vätets spektrallinjer ges av \\(\\dfrac1\\lambda=R_H\\left(\\dfrac1{m^2}-\\dfrac1{n^2}\\right)\\), där \\(R_H=1{,}0967758\\cdot10^7\\ \\text{m}^{-1}\\), \\(m\\) är slutnivån och \\(n\\) startnivån.</p><ol type=\"a\"><li>Beräkna våglängden för den första linjen i Lymanserien (\\(m=1\\), \\(n=2\\)).</li><li>Beräkna den kortaste möjliga våglängden i Lymanserien.</li><li>Beräkna våglängden för den första linjen i Balmerserien (\\(m=2\\), \\(n=3\\)).</li><li>Beräkna våglängden för den första linjen i Paschenserien (\\(m=3\\), \\(n=4\\)).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac1\\lambda=R_H\\left(1-\\dfrac14\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}216\\cdot10^{-7}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(n\\to\\infty\\): \\(\\dfrac1\\lambda=R_H\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}118\\cdot10^{-8}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac1\\lambda=R_H\\left(\\dfrac14-\\dfrac19\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}565\\cdot10^{-7}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac1\\lambda=R_H\\left(\\dfrac19-\\dfrac1{16}\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}876\\cdot10^{-6}\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{1^2}-\\frac{1}{2^2}\\right)\\approx8{,}2258\\cdot10^6\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{8{,}2258\\cdot10^6}\\approx1{,}216\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,216·10⁻⁷ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortast våglängd ger det största hoppet</p><p>Då kommer elektronen från en mycket hög nivå, och \\(\\dfrac{1}{n^2}\\) går mot noll.</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{1^2}-0\\right)=1{,}0967758\\cdot10^7\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{1{,}0967758\\cdot10^7}\\approx9{,}118\\cdot10^{-8}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kortaste våglängden är 9,118·10⁻⁸ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{2^2}-\\frac{1}{3^2}\\right)\\approx1{,}5233\\cdot10^6\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{1{,}5233\\cdot10^6}\\approx6{,}565\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 6,565·10⁻⁷ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{3^2}-\\frac{1}{4^2}\\right)\\approx5{,}3315\\cdot10^5\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{5{,}3315\\cdot10^5}\\approx1{,}876\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,876·10⁻⁶ m.</p></div></div></div>",
     "id": "4.367",
     "miniräknare": true,
     "geogebra": false,
@@ -48436,8 +48436,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna våglängden för den första linjen i Lymanserien (\\(m=1\\), \\(n=2\\)).",
         "t": "<p>Vätets spektrallinjer ges av \\(\\dfrac1\\lambda=R_H\\left(\\dfrac1{m^2}-\\dfrac1{n^2}\\right)\\), där \\(R_H=1{,}0967758\\cdot10^7\\ \\text{m}^{-1}\\), \\(m\\) är slutnivån och \\(n\\) startnivån.</p><p>Beräkna våglängden för den första linjen i Lymanserien (\\(m=1\\), \\(n=2\\)).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac1\\lambda=R_H\\left(1-\\dfrac14\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}216\\cdot10^{-7}\\) m</p></div>",
-        "ledtrad": "<p>Sätt in \\(m=1\\) och \\(n=2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{1^2}-\\frac{1}{2^2}\\right)\\approx8{,}2258\\cdot10^6\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{8{,}2258\\cdot10^6}\\approx1{,}216\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,216·10⁻⁷ m.</p></div>",
+        "ledtrad": "<p>Vilka värden ska sättas in för start- och slutnivån?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -48446,8 +48446,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna den kortaste möjliga våglängden i Lymanserien.",
         "t": "<p>Vätets spektrallinjer ges av \\(\\dfrac1\\lambda=R_H\\left(\\dfrac1{m^2}-\\dfrac1{n^2}\\right)\\), där \\(R_H=1{,}0967758\\cdot10^7\\ \\text{m}^{-1}\\), \\(m\\) är slutnivån och \\(n\\) startnivån.</p><p>Beräkna den kortaste möjliga våglängden i Lymanserien.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(n\\to\\infty\\): \\(\\dfrac1\\lambda=R_H\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}118\\cdot10^{-8}\\) m</p></div>",
-        "ledtrad": "<p>Vad händer med \\(\\dfrac1{n^2}\\) när \\(n\\) blir mycket stort?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortast våglängd ger det största hoppet</p><p>Då kommer elektronen från en mycket hög nivå, och \\(\\dfrac{1}{n^2}\\) går mot noll.</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{1^2}-0\\right)=1{,}0967758\\cdot10^7\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{1{,}0967758\\cdot10^7}\\approx9{,}118\\cdot10^{-8}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kortaste våglängden är 9,118·10⁻⁸ m.</p></div>",
+        "ledtrad": "<p>Från vilken startnivå är hoppet ned till nivå 1 som störst?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
@@ -48456,8 +48456,8 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Beräkna våglängden för den första linjen i Balmerserien (\\(m=2\\), \\(n=3\\)).",
         "t": "<p>Vätets spektrallinjer ges av \\(\\dfrac1\\lambda=R_H\\left(\\dfrac1{m^2}-\\dfrac1{n^2}\\right)\\), där \\(R_H=1{,}0967758\\cdot10^7\\ \\text{m}^{-1}\\), \\(m\\) är slutnivån och \\(n\\) startnivån.</p><p>Beräkna våglängden för den första linjen i Balmerserien (\\(m=2\\), \\(n=3\\)).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac1\\lambda=R_H\\left(\\dfrac14-\\dfrac19\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}565\\cdot10^{-7}\\) m</p></div>",
-        "ledtrad": "<p>Sätt in \\(m=2\\) och \\(n=3\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{2^2}-\\frac{1}{3^2}\\right)\\approx1{,}5233\\cdot10^6\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{1{,}5233\\cdot10^6}\\approx6{,}565\\cdot10^{-7}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 6,565·10⁻⁷ m.</p></div>",
+        "ledtrad": "<p>Vilka värden ska sättas in för start- och slutnivån?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -48466,14 +48466,14 @@ window.BANK2 = [
         "etikett": "d",
         "fraga": "Beräkna våglängden för den första linjen i Paschenserien (\\(m=3\\), \\(n=4\\)).",
         "t": "<p>Vätets spektrallinjer ges av \\(\\dfrac1\\lambda=R_H\\left(\\dfrac1{m^2}-\\dfrac1{n^2}\\right)\\), där \\(R_H=1{,}0967758\\cdot10^7\\ \\text{m}^{-1}\\), \\(m\\) är slutnivån och \\(n\\) startnivån.</p><p>Beräkna våglängden för den första linjen i Paschenserien (\\(m=3\\), \\(n=4\\)).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac1\\lambda=R_H\\left(\\dfrac19-\\dfrac1{16}\\right)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}876\\cdot10^{-6}\\) m</p></div>",
-        "ledtrad": "<p>Sätt in \\(m=3\\) och \\(n=4\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vätets spektrallinjer: \\(\\dfrac{1}{\\lambda}=R_H\\left(\\dfrac{1}{m^2}-\\dfrac{1}{n^2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{1}{\\lambda}=1{,}0967758\\cdot10^7\\cdot\\left(\\frac{1}{3^2}-\\frac{1}{4^2}\\right)\\approx5{,}3315\\cdot10^5\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{1}{5{,}3315\\cdot10^5}\\approx1{,}876\\cdot10^{-6}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,876·10⁻⁶ m.</p></div>",
+        "ledtrad": "<p>Vilka värden ska sättas in för start- och slutnivån?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Rydbergs formel för väte.</p>",
+    "ledtrad": "<p>Vilka värden har start- och slutnivån i varje övergång?</p>",
     "traningsniva": 3,
     "familjNyckel": "atomstruktur__energinivaer_i_vateatomen"
   },
@@ -48484,7 +48484,7 @@ window.BANK2 = [
     "typ": "Bohrradien och banfarten",
     "poang": "(2/0/0)",
     "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><ol type=\"a\"><li>Beräkna Bohrradien \\(r_1\\).</li><li>Beräkna \\(v_1\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r_1=\\dfrac{8{,}854\\cdot10^{-12}\\cdot(6{,}626\\cdot10^{-34})^2}{\\pi\\cdot9{,}109\\cdot10^{-31}\\cdot(1{,}602\\cdot10^{-19})^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}29\\cdot10^{-11}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_1=\\dfrac{(1{,}602\\cdot10^{-19})^2}{2\\cdot8{,}854\\cdot10^{-12}\\cdot6{,}626\\cdot10^{-34}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}19\\cdot10^{6}\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bohrradien: \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_{\\text{e}}e^2}\\)</p><div class=\"facit-matte\">\\[r_1=\\frac{8{,}854\\cdot10^{-12}\\cdot(6{,}626\\cdot10^{-34})^2}{\\pi\\cdot9{,}109\\cdot10^{-31}\\cdot(1{,}602\\cdot10^{-19})^2}\\approx5{,}29\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bohrradien är 5,29·10⁻¹¹ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten i den innersta banan: \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\)</p><div class=\"facit-matte\">\\[v_1=\\frac{(1{,}602\\cdot10^{-19})^2}{2\\cdot8{,}854\\cdot10^{-12}\\cdot6{,}626\\cdot10^{-34}}\\approx2{,}19\\cdot10^6\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten \\(v_1\\) är 2,19·10⁶ m/s.</p></div></div></div>",
     "id": "4.507",
     "miniräknare": true,
     "geogebra": false,
@@ -48522,8 +48522,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna Bohrradien \\(r_1\\).",
         "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>Beräkna Bohrradien \\(r_1\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r_1=\\dfrac{8{,}854\\cdot10^{-12}\\cdot(6{,}626\\cdot10^{-34})^2}{\\pi\\cdot9{,}109\\cdot10^{-31}\\cdot(1{,}602\\cdot10^{-19})^2}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}29\\cdot10^{-11}\\) m</p></div>",
-        "ledtrad": "<p>Sätt in konstanterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bohrradien: \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_{\\text{e}}e^2}\\)</p><div class=\"facit-matte\">\\[r_1=\\frac{8{,}854\\cdot10^{-12}\\cdot(6{,}626\\cdot10^{-34})^2}{\\pi\\cdot9{,}109\\cdot10^{-31}\\cdot(1{,}602\\cdot10^{-19})^2}\\approx5{,}29\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bohrradien är 5,29·10⁻¹¹ m.</p></div>",
+        "ledtrad": "<p>Vilka konstanter ingår i formeln? Var ska parenteserna stå på räknaren?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -48532,14 +48532,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna \\(v_1\\).",
         "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>Beräkna \\(v_1\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_1=\\dfrac{(1{,}602\\cdot10^{-19})^2}{2\\cdot8{,}854\\cdot10^{-12}\\cdot6{,}626\\cdot10^{-34}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}19\\cdot10^{6}\\) m/s</p></div>",
-        "ledtrad": "<p>Sätt in konstanterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten i den innersta banan: \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\)</p><div class=\"facit-matte\">\\[v_1=\\frac{(1{,}602\\cdot10^{-19})^2}{2\\cdot8{,}854\\cdot10^{-12}\\cdot6{,}626\\cdot10^{-34}}\\approx2{,}19\\cdot10^6\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten \\(v_1\\) är 2,19·10⁶ m/s.</p></div>",
+        "ledtrad": "<p>Vilka konstanter ingår i formeln? Var ska parenteserna stå på räknaren?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Var noga med parenteser och potenser.</p>",
+    "ledtrad": "<p>Vilka konstanter ingår i formlerna? Var ska parenteserna stå på räknaren?</p>",
     "traningsniva": 2,
     "familjNyckel": "atomstruktur__energinivaer_i_vateatomen"
   },
@@ -48550,7 +48550,7 @@ window.BANK2 = [
     "typ": "elektronen i tillståndet n = 3",
     "poang": "(2/1/0)",
     "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>En väteatom är i tillståndet \\(n=3\\). Här är \\(r_1=5{,}29\\cdot10^{-11}\\) m och \\(v_1=2{,}19\\cdot10^6\\) m/s.</p><ol type=\"a\"><li>Bestäm banradien.</li><li>Bestäm elektronens fart.</li><li>Bestäm elektronens de Broglie-våglängd.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r_3=9r_1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}76\\cdot10^{-10}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_3=\\dfrac{v_1}{3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}30\\cdot10^{5}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{h}{m_ev_3}\\].</div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[3\\lambda=2\\pi r_3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}96\\cdot10^{-10}\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Banans radie: \\(r_n=n^2r_1\\)</p><div class=\"facit-matte\">\\[r_3=3^2\\cdot5{,}29\\cdot10^{-11}\\approx4{,}76\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Banradien är 4,76·10⁻¹⁰ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronens fart: \\(v_n=\\dfrac{v_1}{n}\\)</p><div class=\"facit-matte\">\\[v_3=\\frac{2{,}19\\cdot10^6}{3}=7{,}30\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens fart är 7,30·10⁵ m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot7{,}30\\cdot10^5}\\approx9{,}96\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens de Broglie-våglängd är 9,96·10⁻¹⁰ m.</p></div></div></div>",
     "id": "4.508",
     "miniräknare": true,
     "geogebra": false,
@@ -48594,8 +48594,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm banradien.",
         "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>En väteatom är i tillståndet \\(n=3\\). Här är \\(r_1=5{,}29\\cdot10^{-11}\\) m och \\(v_1=2{,}19\\cdot10^6\\) m/s.</p><p>Bestäm banradien.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r_3=9r_1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}76\\cdot10^{-10}\\) m</p></div>",
-        "ledtrad": "<p>\\(r_n=n^2r_1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Banans radie: \\(r_n=n^2r_1\\)</p><div class=\"facit-matte\">\\[r_3=3^2\\cdot5{,}29\\cdot10^{-11}\\approx4{,}76\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Banradien är 4,76·10⁻¹⁰ m.</p></div>",
+        "ledtrad": "<p>Vilken av formlerna ger banans radie?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -48604,8 +48604,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm elektronens fart.",
         "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>En väteatom är i tillståndet \\(n=3\\). Här är \\(r_1=5{,}29\\cdot10^{-11}\\) m och \\(v_1=2{,}19\\cdot10^6\\) m/s.</p><p>Bestäm elektronens fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v_3=\\dfrac{v_1}{3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}30\\cdot10^{5}\\) m/s</p></div>",
-        "ledtrad": "<p>\\(v_n=\\dfrac{v_1}{n}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elektronens fart: \\(v_n=\\dfrac{v_1}{n}\\)</p><div class=\"facit-matte\">\\[v_3=\\frac{2{,}19\\cdot10^6}{3}=7{,}30\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens fart är 7,30·10⁵ m/s.</p></div>",
+        "ledtrad": "<p>Vilken av formlerna ger elektronens fart?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -48614,14 +48614,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "Bestäm elektronens de Broglie-våglängd.",
         "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>En väteatom är i tillståndet \\(n=3\\). Här är \\(r_1=5{,}29\\cdot10^{-11}\\) m och \\(v_1=2{,}19\\cdot10^6\\) m/s.</p>Elektronens fart är \\(7{,}30\\cdot10^5\\) m/s.<p>Bestäm elektronens de Broglie-våglängd.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{h}{m_ev_3}\\].</div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[3\\lambda=2\\pi r_3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9{,}96\\cdot10^{-10}\\) m</p></div>",
-        "ledtrad": "<p>\\(\\lambda=\\dfrac{h}{mv}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot7{,}30\\cdot10^5}\\approx9{,}96\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens de Broglie-våglängd är 9,96·10⁻¹⁰ m.</p></div>",
+        "ledtrad": "<p>Hur hör våglängden ihop med massan och farten?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Bohrs postulat: \\(2\\pi r_n=n\\lambda\\).</p>",
+    "ledtrad": "<p>Vilka av formlerna ger radien och farten? Hur hör våglängden ihop med farten?</p>",
     "traningsniva": 2,
     "familjNyckel": "atomstruktur__energinivaer_i_vateatomen"
   },
@@ -48632,7 +48632,7 @@ window.BANK2 = [
     "typ": "omloppstid i Bohrs modell",
     "poang": "(1/1/0)",
     "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>Omloppstiden i tillståndet \\(n\\) är \\(T_n=\\dfrac{2\\pi r_n}{v_n}=n^3t_0\\). Här är \\(r_1=5{,}29\\cdot10^{-11}\\) m och \\(v_1=2{,}19\\cdot10^6\\) m/s.</p><ol type=\"a\"><li>Bestäm \\(t_0\\).</li><li>En elektron stannar i genomsnitt 10 µs i tillståndet \\(n=2\\). Hur många varv hinner den?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t_0=\\dfrac{2\\pi r_1}{v_1}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}52\\cdot10^{-16}\\) s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T_2=8t_0\\approx1{,}21\\cdot10^{-15}\\) s.</p></li><li><p>Antal varv: \\(\\dfrac{10\\cdot10^{-6}}{T_2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\cdot10^{9}\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I tillståndet \\(n=1\\) är omloppstiden \\(t_0=\\dfrac{2\\pi r_1}{v_1}\\)</p><div class=\"facit-matte\">\\[t_0=\\frac{2\\pi\\cdot5{,}29\\cdot10^{-11}}{2{,}19\\cdot10^6}\\approx1{,}52\\cdot10^{-16}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden \\(t_0\\) är 1,52·10⁻¹⁶ s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omloppstiden: \\(T_n=n^3t_0\\)</p><div class=\"facit-matte\">\\[T_2=2^3\\cdot1{,}52\\cdot10^{-16}=1{,}216\\cdot10^{-15}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Antalet varv på 10 µs</p><div class=\"facit-matte\">\\[\\frac{10\\cdot10^{-6}}{1{,}216\\cdot10^{-15}}\\approx8{,}2\\cdot10^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen hinner 8,2·10⁹ varv.</p></div></div></div>",
     "id": "4.509",
     "miniräknare": true,
     "geogebra": false,
@@ -48671,8 +48671,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm \\(t_0\\).",
         "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>Omloppstiden i tillståndet \\(n\\) är \\(T_n=\\dfrac{2\\pi r_n}{v_n}=n^3t_0\\). Här är \\(r_1=5{,}29\\cdot10^{-11}\\) m och \\(v_1=2{,}19\\cdot10^6\\) m/s.</p><p>Bestäm \\(t_0\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[t_0=\\dfrac{2\\pi r_1}{v_1}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}52\\cdot10^{-16}\\) s</p></div>",
-        "ledtrad": "<p>\\(n=1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I tillståndet \\(n=1\\) är omloppstiden \\(t_0=\\dfrac{2\\pi r_1}{v_1}\\)</p><div class=\"facit-matte\">\\[t_0=\\frac{2\\pi\\cdot5{,}29\\cdot10^{-11}}{2{,}19\\cdot10^6}\\approx1{,}52\\cdot10^{-16}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tiden \\(t_0\\) är 1,52·10⁻¹⁶ s.</p></div>",
+        "ledtrad": "<p>Vilket tillstånd ger omloppstiden \\(t_0\\)?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -48681,14 +48681,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "En elektron stannar i genomsnitt 10 µs i tillståndet \\(n=2\\). Hur många varv hinner den?",
         "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>Omloppstiden i tillståndet \\(n\\) är \\(T_n=\\dfrac{2\\pi r_n}{v_n}=n^3t_0\\). Här är \\(r_1=5{,}29\\cdot10^{-11}\\) m och \\(v_1=2{,}19\\cdot10^6\\) m/s.</p>\\(t_0=1{,}52\\cdot10^{-16}\\) s.<p>En elektron stannar i genomsnitt 10 µs i tillståndet \\(n=2\\). Hur många varv hinner den?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T_2=8t_0\\approx1{,}21\\cdot10^{-15}\\) s.</p></li><li><p>Antal varv: \\(\\dfrac{10\\cdot10^{-6}}{T_2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}2\\cdot10^{9}\\)</p></div>",
-        "ledtrad": "<p>Bestäm omloppstiden för \\(n=2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omloppstiden: \\(T_n=n^3t_0\\)</p><div class=\"facit-matte\">\\[T_2=2^3\\cdot1{,}52\\cdot10^{-16}=1{,}216\\cdot10^{-15}\\ \\mathrm{s}\\]</div></li><li><p class=\"facit-rubrik\">Antalet varv på 10 µs</p><div class=\"facit-matte\">\\[\\frac{10\\cdot10^{-6}}{1{,}216\\cdot10^{-15}}\\approx8{,}2\\cdot10^9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen hinner 8,2·10⁹ varv.</p></div>",
+        "ledtrad": "<p>Hur lång tid tar ett varv i tillståndet \\(n=2\\)?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>\\(T_n=n^3t_0\\).</p>",
+    "ledtrad": "<p>Vilket tillstånd ger omloppstiden \\(t_0\\)? Hur lång tid tar ett varv i tillståndet \\(n=2\\)?</p>",
     "traningsniva": 3,
     "familjNyckel": "atomstruktur__energinivaer_i_vateatomen"
   },
@@ -48699,7 +48699,7 @@ window.BANK2 = [
     "typ": "energi ur banans diameter",
     "poang": "(0/2/0)",
     "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\).</p><p>Hur stor energi har en väteatom vars elektron går i en bana med diametern 5,18 nm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(r=2{,}59\\) nm, \\(n^2=\\dfrac{2{,}59\\cdot10^{-9}}{5{,}29\\cdot10^{-11}}\\approx49\\), så \\(n=7\\).</p></li><li><p>\\(E_7=-\\dfrac{13{,}6}{49}\\) eV.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}278\\) eV</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bohrradien: \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_{\\text{e}}e^2}\\)</p><div class=\"facit-matte\">\\[r_1=\\frac{8{,}854\\cdot10^{-12}\\cdot(6{,}626\\cdot10^{-34})^2}{\\pi\\cdot9{,}109\\cdot10^{-31}\\cdot(1{,}602\\cdot10^{-19})^2}\\approx5{,}29\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Banans radie: \\(r_n=n^2r_1\\), lös ut \\(n\\)</p><p>Radien är hälften av diametern, 2,59 nm.</p><div class=\"facit-matte\">\\[n^2=\\frac{2{,}59\\cdot10^{-9}}{5{,}29\\cdot10^{-11}}\\approx49\\]</div><div class=\"facit-matte\">\\[n=\\sqrt{49}=7\\]</div></li><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_7=-\\frac{13{,}6}{7^2}\\approx-0{,}278\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väteatomens energi är −0,278 eV.</p></div>",
     "id": "4.510",
     "miniräknare": true,
     "geogebra": false,
@@ -48713,7 +48713,7 @@ window.BANK2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm \\(n\\) först.</p>",
+    "ledtrad": "<p>Vilket tillstånd har en bana med den diametern?</p>",
     "traningsniva": 3,
     "svarEnhet": "eV",
     "familjNyckel": "atomstruktur__energinivaer_i_vateatomen"
@@ -48725,7 +48725,7 @@ window.BANK2 = [
     "typ": "huvudkvanttal ur banradie",
     "poang": "(0/1/0)",
     "t": "<p>I Bohrs modell för väte är \\(r_n=n^2r_1\\), \\(v_n=\\dfrac{v_1}{n}\\) och \\(E_n=-\\dfrac{13{,}6\\text{ eV}}{n^2}\\), där \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_ee^2}\\) och \\(v_1=\\dfrac{e^2}{2\\varepsilon_0h}\\).</p><p>I vilket tillstånd \\(n\\) har vätets elektronbana diametern ungefär 500 nm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(n=\\sqrt{\\dfrac{250\\cdot10^{-9}}{5{,}29\\cdot10^{-11}}}\\approx68{,}7\\), alltså \\(n\\approx69\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(69\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bohrradien: \\(r_1=\\dfrac{\\varepsilon_0h^2}{\\pi m_{\\text{e}}e^2}\\)</p><div class=\"facit-matte\">\\[r_1=\\frac{8{,}854\\cdot10^{-12}\\cdot(6{,}626\\cdot10^{-34})^2}{\\pi\\cdot9{,}109\\cdot10^{-31}\\cdot(1{,}602\\cdot10^{-19})^2}\\approx5{,}29\\cdot10^{-11}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Banans radie: \\(r_n=n^2r_1\\), lös ut \\(n\\)</p><p>Radien är hälften av diametern, 250 nm.</p><div class=\"facit-matte\">\\[n=\\sqrt{\\frac{250\\cdot10^{-9}}{5{,}29\\cdot10^{-11}}}\\approx68{,}7\\]</div><p>Tillståndet måste vara ett heltal. Närmast ligger 69.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomen är i tillståndet n = 69.</p></div>",
     "id": "4.511",
     "miniräknare": true,
     "geogebra": false,
@@ -48739,7 +48739,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(r_n=n^2r_1\\).</p>",
+    "ledtrad": "<p>Vilken radie har banan? Vilket samband finns mellan radien och tillståndet?</p>",
     "traningsniva": 3,
     "familjNyckel": "atomstruktur__energinivaer_i_vateatomen"
   },
@@ -51890,8 +51890,8 @@ window.BANK2 = [
     "omr": "de_broglie",
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Elektroner accelereras genom \\(150\\ \\mathrm V\\). Uppskatta deras de Broglie-våglängd utan relativistisk korrektion.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elektronens elektriska energi blir rörelseenergi:</p></li><li><p>\\[eU=\\frac{p^2}{2m_e}\\Rightarrow p=\\sqrt{2m_e eU}.\\]</p></li><li><div class=\"facit-berakning\"><p>Med</p><div class=\"facit-matte\">\\[m_e=9{,}11\\cdot10^{-31}\\ \\mathrm{kg}\\],</div></div></li><li><p>\\(e=1{,}60\\cdot10^{-19}\\ \\mathrm C\\) och \\(h=6{,}626\\cdot10^{-34}\\ \\mathrm{Js}\\) fås</p></li><li><p>\\[\\lambda=\\frac{h}{\\sqrt{2m_e eU}}\\approx1{,}00\\cdot10^{-10}\\ \\mathrm m.\\]</p></li><li><p>Våglängden är i storleksordningen atomavstånd, vilket gör elektrondiffraktion möjlig.</p></li></ol></div>",
+    "t": "<p>Elektroner accelereras genom \\(54\\ \\mathrm V\\). Uppskatta deras de Broglie-våglängd utan relativistisk korrektion.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot54}{9{,}109\\cdot10^{-31}}}\\approx4{,}358\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot4{,}358\\cdot10^6}\\approx1{,}7\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronernas de Broglie-våglängd är 1,7·10⁻¹⁰ m. Det är ungefär avståndet mellan atomerna i en kristall.</p></div>",
     "familj": "Materievågor",
     "formaga": [
       "begrepp",
@@ -51903,7 +51903,7 @@ window.BANK2 = [
     "självrättning": false,
     "miniräknare": true,
     "geogebra": false,
-    "ledtrad": "<p>Lös först ut rörelsemängden ur energisambandet och sätt sedan in den i \\(\\lambda=h/p\\).</p>",
+    "ledtrad": "<p>Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?</p>",
     "omrTidigare": [
       "ljus_partikelstrom"
     ],
@@ -51919,7 +51919,7 @@ window.BANK2 = [
     "typ": "fart ur de Broglie-våglängd",
     "poang": "(2/0/0)",
     "t": "<p>En partikel har de Broglie-våglängden 1,00 nm.</p><ol type=\"a\"><li>Bestäm farten hos en elektron.</li><li>Bestäm farten hos en proton.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{h}{m_e\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}27\\cdot10^{5}\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{h}{m_p\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(396\\) m/s</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot1{,}00\\cdot10^{-9}}\\approx7{,}27\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens fart är 7,27·10⁵ m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{1{,}673\\cdot10^{-27}\\cdot1{,}00\\cdot10^{-9}}\\approx396\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonens fart är 396 m/s.</p></div></div></div>",
     "id": "4.500",
     "miniräknare": true,
     "geogebra": false,
@@ -51957,8 +51957,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm farten hos en elektron.",
         "t": "<p>En partikel har de Broglie-våglängden 1,00 nm.</p><p>Bestäm farten hos en elektron.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{h}{m_e\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}27\\cdot10^{5}\\) m/s</p></div>",
-        "ledtrad": "<p>Lös ut \\(v\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot1{,}00\\cdot10^{-9}}\\approx7{,}27\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens fart är 7,27·10⁵ m/s.</p></div>",
+        "ledtrad": "<p>Vilken massa har elektronen? Hur hör våglängden ihop med massan och farten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -51967,14 +51967,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm farten hos en proton.",
         "t": "<p>En partikel har de Broglie-våglängden 1,00 nm.</p><p>Bestäm farten hos en proton.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\dfrac{h}{m_p\\lambda}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(396\\) m/s</p></div>",
-        "ledtrad": "<p>Lös ut \\(v\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{1{,}673\\cdot10^{-27}\\cdot1{,}00\\cdot10^{-9}}\\approx396\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonens fart är 396 m/s.</p></div>",
+        "ledtrad": "<p>Vilken massa har protonen? Hur hör våglängden ihop med massan och farten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(\\lambda=\\dfrac{h}{mv}\\).</p>",
+    "ledtrad": "<p>Hur hör våglängden ihop med massan och farten?</p>",
     "traningsniva": 1,
     "familjNyckel": "de_broglie__materievagor"
   },
@@ -52011,7 +52011,7 @@ window.BANK2 = [
     "typ": "accelererade elektroner",
     "poang": "(3/3/0)",
     "t": "<p>Elektroner accelereras från stillastående med spänningen \\(U\\). Beräkna de Broglie-våglängden när</p><ol type=\"a\"><li>\\(U=12\\) V</li><li>\\(U=30\\) V</li><li>\\(U=60\\) V</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2eU}{m_e}}\\],</div></li><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{h}{m_ev}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\cdot10^{-10}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2eU}{m_e}}\\],</div></li><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{h}{m_ev}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}2\\cdot10^{-10}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2eU}{m_e}}\\],</div></li><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{h}{m_ev}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}6\\cdot10^{-10}\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot12}{9{,}109\\cdot10^{-31}}}\\approx2{,}054\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot2{,}054\\cdot10^6}\\approx3{,}5\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 3,5·10⁻¹⁰ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot30}{9{,}109\\cdot10^{-31}}}\\approx3{,}248\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot3{,}248\\cdot10^6}\\approx2{,}2\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 2,2·10⁻¹⁰ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot60}{9{,}109\\cdot10^{-31}}}\\approx4{,}594\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot4{,}594\\cdot10^6}\\approx1{,}6\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,6·10⁻¹⁰ m.</p></div></div></div>",
     "id": "4.502",
     "miniräknare": true,
     "geogebra": false,
@@ -52054,8 +52054,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "\\(U=12\\) V",
         "t": "<p>Elektroner accelereras från stillastående med spänningen \\(U\\). Beräkna de Broglie-våglängden när</p><p>\\(U=12\\) V</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2eU}{m_e}}\\],</div></li><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{h}{m_ev}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\cdot10^{-10}\\) m</p></div>",
-        "ledtrad": "<p>Bestäm farten först.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot12}{9{,}109\\cdot10^{-31}}}\\approx2{,}054\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot2{,}054\\cdot10^6}\\approx3{,}5\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 3,5·10⁻¹⁰ m.</p></div>",
+        "ledtrad": "<p>Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -52064,8 +52064,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "\\(U=30\\) V",
         "t": "<p>Elektroner accelereras från stillastående med spänningen \\(U\\). Beräkna de Broglie-våglängden när</p><p>\\(U=30\\) V</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2eU}{m_e}}\\],</div></li><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{h}{m_ev}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}2\\cdot10^{-10}\\) m</p></div>",
-        "ledtrad": "<p>Bestäm farten först.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot30}{9{,}109\\cdot10^{-31}}}\\approx3{,}248\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot3{,}248\\cdot10^6}\\approx2{,}2\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 2,2·10⁻¹⁰ m.</p></div>",
+        "ledtrad": "<p>Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -52074,14 +52074,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "\\(U=60\\) V",
         "t": "<p>Elektroner accelereras från stillastående med spänningen \\(U\\). Beräkna de Broglie-våglängden när</p><p>\\(U=60\\) V</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=\\sqrt{\\dfrac{2eU}{m_e}}\\],</div></li><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{h}{m_ev}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}6\\cdot10^{-10}\\) m</p></div>",
-        "ledtrad": "<p>Bestäm farten först.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot60}{9{,}109\\cdot10^{-31}}}\\approx4{,}594\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot4{,}594\\cdot10^6}\\approx1{,}6\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden är 1,6·10⁻¹⁰ m.</p></div>",
+        "ledtrad": "<p>Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Rörelseenergin kommer från accelerationsspänningen.</p>",
+    "ledtrad": "<p>Vilken fart får elektronerna av spänningen? Hur hör våglängden ihop med farten?</p>",
     "traningsniva": 2,
     "familjNyckel": "de_broglie__materievagor"
   },
@@ -52092,7 +52092,7 @@ window.BANK2 = [
     "typ": "rörelseenergi ur våglängd",
     "poang": "(2/1/0)",
     "t": "<p>En partikel har de Broglie-våglängden 0,30 nm.</p><ol type=\"a\"><li>Beräkna rörelseenergin hos en elektron.</li><li>Beräkna rörelseenergin hos en neutron.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{p^2}{2m}=\\dfrac{(h/\\lambda)^2}{2m_e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\cdot10^{-18}\\) J</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{(h/\\lambda)^2}{2m_n}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\cdot10^{-21}\\) J</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot0{,}30\\cdot10^{-9}}\\approx2{,}425\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}109\\cdot10^{-31}\\cdot(2{,}425\\cdot10^6)^2}{2}\\approx2{,}7\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens rörelseenergi är 2,7·10⁻¹⁸ J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{1{,}675\\cdot10^{-27}\\cdot0{,}30\\cdot10^{-9}}\\approx1319\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{1{,}675\\cdot10^{-27}\\cdot1319^2}{2}\\approx1{,}46\\cdot10^{-21}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronens rörelseenergi är 1,5·10⁻²¹ J.</p></div></div></div>",
     "id": "4.503",
     "miniräknare": true,
     "geogebra": false,
@@ -52130,8 +52130,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna rörelseenergin hos en elektron.",
         "t": "<p>En partikel har de Broglie-våglängden 0,30 nm.</p><p>Beräkna rörelseenergin hos en elektron.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{p^2}{2m}=\\dfrac{(h/\\lambda)^2}{2m_e}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}7\\cdot10^{-18}\\) J</p></div>",
-        "ledtrad": "<p>\\(E_k=\\dfrac{p^2}{2m}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot0{,}30\\cdot10^{-9}}\\approx2{,}425\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}109\\cdot10^{-31}\\cdot(2{,}425\\cdot10^6)^2}{2}\\approx2{,}7\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens rörelseenergi är 2,7·10⁻¹⁸ J.</p></div>",
+        "ledtrad": "<p>Vilken fart har elektronen? Hur hör rörelseenergin ihop med farten?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -52140,14 +52140,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna rörelseenergin hos en neutron.",
         "t": "<p>En partikel har de Broglie-våglängden 0,30 nm.</p><p>Beräkna rörelseenergin hos en neutron.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[E_k=\\dfrac{(h/\\lambda)^2}{2m_n}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\cdot10^{-21}\\) J</p></div>",
-        "ledtrad": "<p>\\(E_k=\\dfrac{p^2}{2m}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{1{,}675\\cdot10^{-27}\\cdot0{,}30\\cdot10^{-9}}\\approx1319\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{1{,}675\\cdot10^{-27}\\cdot1319^2}{2}\\approx1{,}46\\cdot10^{-21}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronens rörelseenergi är 1,5·10⁻²¹ J.</p></div>",
+        "ledtrad": "<p>Vilken fart har neutronen? Hur hör rörelseenergin ihop med farten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Samma rörelsemängd, olika massa.</p>",
+    "ledtrad": "<p>Vilken fart har partikeln? Hur hör rörelseenergin ihop med farten?</p>",
     "traningsniva": 2,
     "familjNyckel": "de_broglie__materievagor"
   },
@@ -52158,7 +52158,7 @@ window.BANK2 = [
     "typ": "accelerationsspänning för given våglängd",
     "poang": "(0/1/0)",
     "t": "<p>Hur stor spänning krävs för att accelerera en elektron från stillastående så att dess de Broglie-våglängd blir 0,050 nm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p=\\dfrac h\\lambda\\],</div></li><li><div class=\"facit-matte\">\\[eU=\\dfrac{p^2}{2m_e}\\iff U=\\dfrac{(h/\\lambda)^2}{2m_ee}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(602\\) V</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot0{,}050\\cdot10^{-9}}\\approx1{,}455\\cdot10^7\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Elektronens rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}109\\cdot10^{-31}\\cdot(1{,}455\\cdot10^7)^2}{2}\\approx9{,}64\\cdot10^{-17}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=E_k\\), lös ut \\(U\\)</p><div class=\"facit-matte\">\\[U=\\frac{9{,}64\\cdot10^{-17}}{1{,}602\\cdot10^{-19}}\\approx602\\ \\mathrm{V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det krävs spänningen 602 V.</p></div>",
     "id": "4.504",
     "miniräknare": true,
     "geogebra": false,
@@ -52172,7 +52172,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(eU=\\dfrac{p^2}{2m}\\).</p>",
+    "ledtrad": "<p>Vilken fart ska elektronen ha för att få den våglängden? Hur får den den farten?</p>",
     "traningsniva": 3,
     "svarEnhet": "V",
     "familjNyckel": "de_broglie__materievagor"
@@ -52184,7 +52184,7 @@ window.BANK2 = [
     "typ": "bilens de Broglie-våglängd",
     "poang": "(1/0/0)",
     "t": "<p>En bil med massan 1 200 kg kör med 90 km/h. Beräkna bilens de Broglie-våglängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lambda=\\dfrac{6{,}626\\cdot10^{-34}}{1\\,200\\cdot25}\\].</div></li><li><p>Så kort våglängd ger inga märkbara vågegenskaper.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}2\\cdot10^{-38}\\) m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilens fart i m/s</p><div class=\"facit-matte\">\\[\\frac{90}{3{,}6}=25\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{1200\\cdot25}\\approx2{,}2\\cdot10^{-38}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilens de Broglie-våglängd är 2,2·10⁻³⁸ m.</p></div>",
     "id": "4.505",
     "miniräknare": true,
     "geogebra": false,
@@ -52198,7 +52198,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>90 km/h = 25 m/s.</p>",
+    "ledtrad": "<p>Vilken fart har bilen i m/s? Hur hör våglängden ihop med massan och farten?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "de_broglie__materievagor"
@@ -52210,7 +52210,7 @@ window.BANK2 = [
     "typ": "proton och elektron med samma våglängd",
     "poang": "(0/1/0)",
     "t": "<p>En proton och en elektron har samma de Broglie-våglängd. Beräkna kvoten \\(\\dfrac{v_p}{v_e}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Samma \\(\\lambda\\) ger samma rörelsemängd: \\(\\dfrac{v_p}{v_e}=\\dfrac{m_e}{m_p}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}00054\\) </p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma våglängd ger samma rörelsemängd: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[m_{\\text{p}}v_{\\text{p}}=m_{\\text{e}}v_{\\text{e}}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut kvoten mellan farterna</p><div class=\"facit-matte\">\\[\\frac{v_{\\text{p}}}{v_{\\text{e}}}=\\frac{m_{\\text{e}}}{m_{\\text{p}}}=\\frac{9{,}109\\cdot10^{-31}}{1{,}673\\cdot10^{-27}}\\approx0{,}000545\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten är 0,00054.</p></div>",
     "id": "4.506",
     "miniräknare": true,
     "geogebra": false,
@@ -52224,7 +52224,7 @@ window.BANK2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Samma våglängd betyder samma \\(mv\\).</p>",
+    "ledtrad": "<p>Vad är lika för två partiklar som har samma våglängd?</p>",
     "traningsniva": 2,
     "familjNyckel": "de_broglie__materievagor"
   },
@@ -58640,7 +58640,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "termisk neutron",
   "t": "<p>Neutroner från en kärnreaktor bromsas in till farten 2 200 m/s. Beräkna en sådan neutrons de Broglie-våglängd.</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(\\lambda=\\dfrac{h}{m_nv}=\\dfrac{6{,}626\\cdot10^{-34}}{1{,}675\\cdot10^{-27}\\cdot2200}\\approx1{,}8\\cdot10^{-10}\\) m.</p><p>Det är ungefär avståndet mellan atomer i en kristall, därför används sådana neutroner för att undersöka kristallstrukturer.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{1{,}675\\cdot10^{-27}\\cdot2200}\\approx1{,}8\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronens de Broglie-våglängd är 1,8·10⁻¹⁰ m.</p></div>",
   "familj": "Materievågor i experiment och jämförelser",
   "formaga": [
     "procedur"
@@ -58651,7 +58651,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Neutronens massa finns i formelsamlingen.</p>",
+  "ledtrad": "<p>Vilken massa har neutronen? Hur hör våglängden ihop med massan och farten?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 1.8e-10,
   "tolerans": 5e-12,
@@ -58667,7 +58667,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "elektron och proton med samma fart",
   "t": "<p>En elektron och en proton har samma fart. Hur många gånger längre är elektronens de Broglie-våglängd än protonens?</p>",
-  "s": "<div class=\"facit-v2\"><p>Med samma fart är \\(\\lambda\\) omvänt proportionell mot massan: \\(\\dfrac{\\lambda_e}{\\lambda_p}=\\dfrac{m_p}{m_e}=\\dfrac{1{,}6726\\cdot10^{-27}}{9{,}109\\cdot10^{-31}}\\approx1836\\).</p><p>Med avrundade konstanter kan svaret bli 1 837. Båda godtas.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p></li><li><p class=\"facit-rubrik\">Kvoten mellan våglängderna</p><p>Farten och Plancks konstant är desamma och förkortas bort.</p><div class=\"facit-matte\">\\[\\frac{\\lambda_{\\text{e}}}{\\lambda_{\\text{p}}}=\\frac{m_{\\text{p}}}{m_{\\text{e}}}=\\frac{1{,}6726\\cdot10^{-27}}{9{,}109\\cdot10^{-31}}\\approx1836\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens våglängd är 1 836 gånger längre.</p></div>",
   "familj": "Materievågor i experiment och jämförelser",
   "formaga": [
     "procedur",
@@ -58679,7 +58679,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Bilda kvoten λₑ/λₚ. Vad tar ut varandra?</p>",
+  "ledtrad": "<p>Bilda kvoten mellan våglängderna. Vilka storheter förkortas bort?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 1836.5,
   "tolerans": 0.6,
@@ -58695,7 +58695,7 @@ window.BANK2 = [
   "typ": "graf för våglängd mot fart",
   "t": "<p>Vilken graf visar hur de Broglie-våglängden för en elektron beror av farten?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 320\" role=\"img\" aria-label=\"Tre grafer av våglängden som funktion av farten. A är en hyperbel som avtar mot noll, B är en stigande rät linje och C är en avtagande rät linje.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"81.0\" y1=\"22\" x2=\"81.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"114.0\" y1=\"22\" x2=\"114.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"147.0\" y1=\"22\" x2=\"147.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"22\" x2=\"180.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"213.0\" y1=\"22\" x2=\"213.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"246.0\" y1=\"22\" x2=\"246.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"279.0\" y1=\"22\" x2=\"279.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"312.0\" y1=\"22\" x2=\"312.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"345.0\" y1=\"22\" x2=\"345.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"378.0\" y1=\"22\" x2=\"378.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"278.0\" x2=\"378\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"252.4\" x2=\"378\" y2=\"252.4\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"226.8\" x2=\"378\" y2=\"226.8\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"201.2\" x2=\"378\" y2=\"201.2\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"175.6\" x2=\"378\" y2=\"175.6\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"150.0\" x2=\"378\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"124.4\" x2=\"378\" y2=\"124.4\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"98.8\" x2=\"378\" y2=\"98.8\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"73.2\" x2=\"378\" y2=\"73.2\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"47.6\" x2=\"378\" y2=\"47.6\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"378\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"278.0\" x2=\"388\" y2=\"278.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"392,278.0 382,273.0 382,283.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"278\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"390\" y=\"269.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" text-anchor=\"end\">v</text><text x=\"56.0\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\">λ</text><text x=\"114.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><text x=\"180.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><text x=\"246.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">6</text><text x=\"312.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">8</text><text x=\"378.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">10</text><text x=\"42.0\" y=\"230.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"42.0\" y=\"179.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"128.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"42.0\" y=\"77.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">8</text><text x=\"42.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">10</text><text x=\"42.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"k4949e2a7\"><rect x=\"48\" y=\"22\" width=\"330\" height=\"256\"/></clipPath><polyline clip-path=\"url(#k4949e2a7)\" points=\"68.6,-49.7 69.5,-37.1 70.3,-25.4 71.1,-14.6 71.9,-4.5 72.8,4.9 73.6,13.7 74.4,22.0 75.2,29.8 76.0,37.1 76.9,43.9 77.7,50.4 78.5,56.6 79.3,62.4 80.2,67.9 81.0,73.2 81.8,78.2 82.7,83.0 83.5,87.5 84.3,91.8 85.1,96.0 85.9,99.9 86.8,103.7 87.6,107.3 88.4,110.8 89.2,114.2 90.1,117.4 90.9,120.5 91.7,123.4 92.6,126.3 93.4,129.1 94.2,131.7 95.0,134.3 95.8,136.8 96.7,139.2 97.5,141.5 98.3,143.7 99.2,145.9 100.0,148.0 100.8,150.0 101.6,152.0 102.4,153.9 103.3,155.7 104.1,157.5 104.9,159.3 105.8,161.0 106.6,162.6 107.4,164.2 108.2,165.8 109.0,167.3 109.9,168.8 110.7,170.2 111.5,171.6 112.4,173.0 113.2,174.3 114.0,175.6 114.8,176.9 115.6,178.1 116.5,179.3 117.3,180.5 118.1,181.6 119.0,182.7 119.8,183.8 120.6,184.9 121.4,186.0 122.2,187.0 123.1,188.0 123.9,189.0 124.7,189.9 125.6,190.9 126.4,191.8 127.2,192.7 128.0,193.5 128.9,194.4 129.7,195.3 130.5,196.1 131.3,196.9 132.2,197.7 133.0,198.5 133.8,199.2 134.6,200.0 135.4,200.7 136.3,201.4 137.1,202.1 137.9,202.8 138.8,203.5 139.6,204.2 140.4,204.9 141.2,205.5 142.1,206.1 142.9,206.8 143.7,207.4 144.5,208.0 145.4,208.6 146.2,209.2 147.0,209.7 147.8,210.3 148.6,210.9 149.5,211.4 150.3,211.9 151.1,212.5 151.9,213.0 152.8,213.5 153.6,214.0 154.4,214.5 155.2,215.0 156.1,215.5 156.9,215.9 157.7,216.4 158.6,216.9 159.4,217.3 160.2,217.8 161.0,218.2 161.9,218.6 162.7,219.1 163.5,219.5 164.3,219.9 165.1,220.3 166.0,220.7 166.8,221.1 167.6,221.5 168.4,221.9 169.3,222.3 170.1,222.6 170.9,223.0 171.8,223.4 172.6,223.7 173.4,224.1 174.2,224.5 175.1,224.8 175.9,225.1 176.7,225.5 177.5,225.8 178.3,226.2 179.2,226.5 180.0,226.8 180.8,227.1 181.6,227.4 182.5,227.7 183.3,228.0 184.1,228.4 185.0,228.7 185.8,228.9 186.6,229.2 187.4,229.5 188.2,229.8 189.1,230.1 189.9,230.4 190.7,230.6 191.5,230.9 192.4,231.2 193.2,231.5 194.0,231.7 194.8,232.0 195.7,232.2 196.5,232.5 197.3,232.7 198.1,233.0 199.0,233.2 199.8,233.5 200.6,233.7 201.5,234.0 202.3,234.2 203.1,234.4 203.9,234.7 204.8,234.9 205.6,235.1 206.4,235.3 207.2,235.6 208.0,235.8 208.9,236.0 209.7,236.2 210.5,236.4 211.3,236.6 212.2,236.8 213.0,237.0 213.8,237.2 214.7,237.4 215.5,237.6 216.3,237.8 217.1,238.0 218.0,238.2 218.8,238.4 219.6,238.6 220.4,238.8 221.2,239.0 222.1,239.2 222.9,239.4 223.7,239.5 224.5,239.7 225.4,239.9 226.2,240.1 227.0,240.2 227.9,240.4 228.7,240.6 229.5,240.8 230.3,240.9 231.1,241.1 232.0,241.3 232.8,241.4 233.6,241.6 234.5,241.8 235.3,241.9 236.1,242.1 236.9,242.2 237.7,242.4 238.6,242.5 239.4,242.7 240.2,242.8 241.0,243.0 241.9,243.1 242.7,243.3 243.5,243.4 244.3,243.6 245.2,243.7 246.0,243.9 246.8,244.0 247.7,244.1 248.5,244.3 249.3,244.4 250.1,244.6 250.9,244.7 251.8,244.8 252.6,245.0 253.4,245.1 254.2,245.2 255.1,245.4 255.9,245.5 256.7,245.6 257.6,245.7 258.4,245.9 259.2,246.0 260.0,246.1 260.9,246.2 261.7,246.4 262.5,246.5 263.3,246.6 264.1,246.7 265.0,246.9 265.8,247.0 266.6,247.1 267.5,247.2 268.3,247.3 269.1,247.4 269.9,247.5 270.8,247.7 271.6,247.8 272.4,247.9 273.2,248.0 274.0,248.1 274.9,248.2 275.7,248.3 276.5,248.4 277.4,248.5 278.2,248.6 279.0,248.7 279.8,248.8 280.6,249.0 281.5,249.1 282.3,249.2 283.1,249.3 284.0,249.4 284.8,249.5 285.6,249.6 286.4,249.7 287.2,249.8 288.1,249.8 288.9,249.9 289.7,250.0 290.5,250.1 291.4,250.2 292.2,250.3 293.0,250.4 293.9,250.5 294.7,250.6 295.5,250.7 296.3,250.8 297.1,250.9 298.0,251.0 298.8,251.1 299.6,251.1 300.5,251.2 301.3,251.3 302.1,251.4 302.9,251.5 303.8,251.6 304.6,251.7 305.4,251.7 306.2,251.8 307.0,251.9 307.9,252.0 308.7,252.1 309.5,252.2 310.4,252.2 311.2,252.3 312.0,252.4 312.8,252.5 313.7,252.6 314.5,252.6 315.3,252.7 316.1,252.8 317.0,252.9 317.8,252.9 318.6,253.0 319.4,253.1 320.2,253.2 321.1,253.3 321.9,253.3 322.7,253.4 323.6,253.5 324.4,253.5 325.2,253.6 326.0,253.7 326.8,253.8 327.7,253.8 328.5,253.9 329.3,254.0 330.2,254.0 331.0,254.1 331.8,254.2 332.6,254.3 333.4,254.3 334.3,254.4 335.1,254.5 335.9,254.5 336.8,254.6 337.6,254.7 338.4,254.7 339.2,254.8 340.1,254.9 340.9,254.9 341.7,255.0 342.5,255.1 343.3,255.1 344.2,255.2 345.0,255.2 345.8,255.3 346.7,255.4 347.5,255.4 348.3,255.5 349.1,255.6 349.9,255.6 350.8,255.7 351.6,255.7 352.4,255.8 353.2,255.9 354.1,255.9 354.9,256.0 355.7,256.0 356.5,256.1 357.4,256.2 358.2,256.2 359.0,256.3 359.8,256.3 360.7,256.4 361.5,256.4 362.3,256.5 363.2,256.6 364.0,256.6 364.8,256.7 365.6,256.7 366.5,256.8 367.3,256.8 368.1,256.9 368.9,256.9 369.8,257.0 370.6,257.0 371.4,257.1 372.2,257.2 373.1,257.2 373.9,257.3 374.7,257.3 375.5,257.4 376.3,257.4 377.2,257.5 378.0,257.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"81.0\" y=\"57.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2f6fca\">A</text><polyline clip-path=\"url(#k4949e2a7)\" points=\"48.0,252.4 48.8,251.9 49.6,251.4 50.5,250.9 51.3,250.4 52.1,249.8 53.0,249.3 53.8,248.8 54.6,248.3 55.4,247.8 56.2,247.3 57.1,246.8 57.9,246.3 58.7,245.7 59.5,245.2 60.4,244.7 61.2,244.2 62.0,243.7 62.9,243.2 63.7,242.7 64.5,242.2 65.3,241.6 66.2,241.1 67.0,240.6 67.8,240.1 68.6,239.6 69.5,239.1 70.3,238.6 71.1,238.1 71.9,237.6 72.8,237.0 73.6,236.5 74.4,236.0 75.2,235.5 76.0,235.0 76.9,234.5 77.7,234.0 78.5,233.5 79.3,232.9 80.2,232.4 81.0,231.9 81.8,231.4 82.7,230.9 83.5,230.4 84.3,229.9 85.1,229.4 85.9,228.8 86.8,228.3 87.6,227.8 88.4,227.3 89.2,226.8 90.1,226.3 90.9,225.8 91.7,225.3 92.6,224.8 93.4,224.2 94.2,223.7 95.0,223.2 95.8,222.7 96.7,222.2 97.5,221.7 98.3,221.2 99.2,220.7 100.0,220.1 100.8,219.6 101.6,219.1 102.4,218.6 103.3,218.1 104.1,217.6 104.9,217.1 105.8,216.6 106.6,216.0 107.4,215.5 108.2,215.0 109.0,214.5 109.9,214.0 110.7,213.5 111.5,213.0 112.4,212.5 113.2,212.0 114.0,211.4 114.8,210.9 115.6,210.4 116.5,209.9 117.3,209.4 118.1,208.9 119.0,208.4 119.8,207.9 120.6,207.3 121.4,206.8 122.2,206.3 123.1,205.8 123.9,205.3 124.7,204.8 125.6,204.3 126.4,203.8 127.2,203.2 128.0,202.7 128.9,202.2 129.7,201.7 130.5,201.2 131.3,200.7 132.2,200.2 133.0,199.7 133.8,199.2 134.6,198.6 135.4,198.1 136.3,197.6 137.1,197.1 137.9,196.6 138.8,196.1 139.6,195.6 140.4,195.1 141.2,194.5 142.1,194.0 142.9,193.5 143.7,193.0 144.5,192.5 145.4,192.0 146.2,191.5 147.0,191.0 147.8,190.4 148.6,189.9 149.5,189.4 150.3,188.9 151.1,188.4 151.9,187.9 152.8,187.4 153.6,186.9 154.4,186.4 155.2,185.8 156.1,185.3 156.9,184.8 157.7,184.3 158.6,183.8 159.4,183.3 160.2,182.8 161.0,182.3 161.9,181.7 162.7,181.2 163.5,180.7 164.3,180.2 165.1,179.7 166.0,179.2 166.8,178.7 167.6,178.2 168.4,177.6 169.3,177.1 170.1,176.6 170.9,176.1 171.8,175.6 172.6,175.1 173.4,174.6 174.2,174.1 175.1,173.6 175.9,173.0 176.7,172.5 177.5,172.0 178.3,171.5 179.2,171.0 180.0,170.5 180.8,170.0 181.6,169.5 182.5,168.9 183.3,168.4 184.1,167.9 185.0,167.4 185.8,166.9 186.6,166.4 187.4,165.9 188.2,165.4 189.1,164.8 189.9,164.3 190.7,163.8 191.5,163.3 192.4,162.8 193.2,162.3 194.0,161.8 194.8,161.3 195.7,160.8 196.5,160.2 197.3,159.7 198.1,159.2 199.0,158.7 199.8,158.2 200.6,157.7 201.5,157.2 202.3,156.7 203.1,156.1 203.9,155.6 204.8,155.1 205.6,154.6 206.4,154.1 207.2,153.6 208.0,153.1 208.9,152.6 209.7,152.0 210.5,151.5 211.3,151.0 212.2,150.5 213.0,150.0 213.8,149.5 214.7,149.0 215.5,148.5 216.3,148.0 217.1,147.4 218.0,146.9 218.8,146.4 219.6,145.9 220.4,145.4 221.2,144.9 222.1,144.4 222.9,143.9 223.7,143.3 224.5,142.8 225.4,142.3 226.2,141.8 227.0,141.3 227.9,140.8 228.7,140.3 229.5,139.8 230.3,139.2 231.1,138.7 232.0,138.2 232.8,137.7 233.6,137.2 234.5,136.7 235.3,136.2 236.1,135.7 236.9,135.2 237.7,134.6 238.6,134.1 239.4,133.6 240.2,133.1 241.0,132.6 241.9,132.1 242.7,131.6 243.5,131.1 244.3,130.5 245.2,130.0 246.0,129.5 246.8,129.0 247.7,128.5 248.5,128.0 249.3,127.5 250.1,127.0 250.9,126.4 251.8,125.9 252.6,125.4 253.4,124.9 254.2,124.4 255.1,123.9 255.9,123.4 256.7,122.9 257.6,122.4 258.4,121.8 259.2,121.3 260.0,120.8 260.9,120.3 261.7,119.8 262.5,119.3 263.3,118.8 264.1,118.3 265.0,117.7 265.8,117.2 266.6,116.7 267.5,116.2 268.3,115.7 269.1,115.2 269.9,114.7 270.8,114.2 271.6,113.6 272.4,113.1 273.2,112.6 274.0,112.1 274.9,111.6 275.7,111.1 276.5,110.6 277.4,110.1 278.2,109.6 279.0,109.0 279.8,108.5 280.6,108.0 281.5,107.5 282.3,107.0 283.1,106.5 284.0,106.0 284.8,105.5 285.6,104.9 286.4,104.4 287.2,103.9 288.1,103.4 288.9,102.9 289.7,102.4 290.5,101.9 291.4,101.4 292.2,100.8 293.0,100.3 293.9,99.8 294.7,99.3 295.5,98.8 296.3,98.3 297.1,97.8 298.0,97.3 298.8,96.8 299.6,96.2 300.5,95.7 301.3,95.2 302.1,94.7 302.9,94.2 303.8,93.7 304.6,93.2 305.4,92.7 306.2,92.1 307.0,91.6 307.9,91.1 308.7,90.6 309.5,90.1 310.4,89.6 311.2,89.1 312.0,88.6 312.8,88.0 313.7,87.5 314.5,87.0 315.3,86.5 316.1,86.0 317.0,85.5 317.8,85.0 318.6,84.5 319.4,84.0 320.2,83.4 321.1,82.9 321.9,82.4 322.7,81.9 323.6,81.4 324.4,80.9 325.2,80.4 326.0,79.9 326.8,79.3 327.7,78.8 328.5,78.3 329.3,77.8 330.2,77.3 331.0,76.8 331.8,76.3 332.6,75.8 333.4,75.2 334.3,74.7 335.1,74.2 335.9,73.7 336.8,73.2 337.6,72.7 338.4,72.2 339.2,71.7 340.1,71.2 340.9,70.6 341.7,70.1 342.5,69.6 343.3,69.1 344.2,68.6 345.0,68.1 345.8,67.6 346.7,67.1 347.5,66.5 348.3,66.0 349.1,65.5 349.9,65.0 350.8,64.5 351.6,64.0 352.4,63.5 353.2,63.0 354.1,62.4 354.9,61.9 355.7,61.4 356.5,60.9 357.4,60.4 358.2,59.9 359.0,59.4 359.8,58.9 360.7,58.4 361.5,57.8 362.3,57.3 363.2,56.8 364.0,56.3 364.8,55.8 365.6,55.3 366.5,54.8 367.3,54.3 368.1,53.7 368.9,53.2 369.8,52.7 370.6,52.2 371.4,51.7 372.2,51.2 373.1,50.7 373.9,50.2 374.7,49.6 375.5,49.1 376.3,48.6 377.2,48.1 378.0,47.6\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><text x=\"331.8\" y=\"57.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#d9622b\">B</text><polyline clip-path=\"url(#k4949e2a7)\" points=\"48.0,47.6 48.8,48.1 49.6,48.6 50.5,49.1 51.3,49.6 52.1,50.2 53.0,50.7 53.8,51.2 54.6,51.7 55.4,52.2 56.2,52.7 57.1,53.2 57.9,53.7 58.7,54.3 59.5,54.8 60.4,55.3 61.2,55.8 62.0,56.3 62.9,56.8 63.7,57.3 64.5,57.8 65.3,58.4 66.2,58.9 67.0,59.4 67.8,59.9 68.6,60.4 69.5,60.9 70.3,61.4 71.1,61.9 71.9,62.4 72.8,63.0 73.6,63.5 74.4,64.0 75.2,64.5 76.0,65.0 76.9,65.5 77.7,66.0 78.5,66.5 79.3,67.1 80.2,67.6 81.0,68.1 81.8,68.6 82.7,69.1 83.5,69.6 84.3,70.1 85.1,70.6 85.9,71.2 86.8,71.7 87.6,72.2 88.4,72.7 89.2,73.2 90.1,73.7 90.9,74.2 91.7,74.7 92.6,75.2 93.4,75.8 94.2,76.3 95.0,76.8 95.8,77.3 96.7,77.8 97.5,78.3 98.3,78.8 99.2,79.3 100.0,79.9 100.8,80.4 101.6,80.9 102.4,81.4 103.3,81.9 104.1,82.4 104.9,82.9 105.8,83.4 106.6,84.0 107.4,84.5 108.2,85.0 109.0,85.5 109.9,86.0 110.7,86.5 111.5,87.0 112.4,87.5 113.2,88.0 114.0,88.6 114.8,89.1 115.6,89.6 116.5,90.1 117.3,90.6 118.1,91.1 119.0,91.6 119.8,92.1 120.6,92.7 121.4,93.2 122.2,93.7 123.1,94.2 123.9,94.7 124.7,95.2 125.6,95.7 126.4,96.2 127.2,96.8 128.0,97.3 128.9,97.8 129.7,98.3 130.5,98.8 131.3,99.3 132.2,99.8 133.0,100.3 133.8,100.8 134.6,101.4 135.4,101.9 136.3,102.4 137.1,102.9 137.9,103.4 138.8,103.9 139.6,104.4 140.4,104.9 141.2,105.5 142.1,106.0 142.9,106.5 143.7,107.0 144.5,107.5 145.4,108.0 146.2,108.5 147.0,109.0 147.8,109.6 148.6,110.1 149.5,110.6 150.3,111.1 151.1,111.6 151.9,112.1 152.8,112.6 153.6,113.1 154.4,113.6 155.2,114.2 156.1,114.7 156.9,115.2 157.7,115.7 158.6,116.2 159.4,116.7 160.2,117.2 161.0,117.7 161.9,118.3 162.7,118.8 163.5,119.3 164.3,119.8 165.1,120.3 166.0,120.8 166.8,121.3 167.6,121.8 168.4,122.4 169.3,122.9 170.1,123.4 170.9,123.9 171.8,124.4 172.6,124.9 173.4,125.4 174.2,125.9 175.1,126.4 175.9,127.0 176.7,127.5 177.5,128.0 178.3,128.5 179.2,129.0 180.0,129.5 180.8,130.0 181.6,130.5 182.5,131.1 183.3,131.6 184.1,132.1 185.0,132.6 185.8,133.1 186.6,133.6 187.4,134.1 188.2,134.6 189.1,135.2 189.9,135.7 190.7,136.2 191.5,136.7 192.4,137.2 193.2,137.7 194.0,138.2 194.8,138.7 195.7,139.2 196.5,139.8 197.3,140.3 198.1,140.8 199.0,141.3 199.8,141.8 200.6,142.3 201.5,142.8 202.3,143.3 203.1,143.9 203.9,144.4 204.8,144.9 205.6,145.4 206.4,145.9 207.2,146.4 208.0,146.9 208.9,147.4 209.7,148.0 210.5,148.5 211.3,149.0 212.2,149.5 213.0,150.0 213.8,150.5 214.7,151.0 215.5,151.5 216.3,152.0 217.1,152.6 218.0,153.1 218.8,153.6 219.6,154.1 220.4,154.6 221.2,155.1 222.1,155.6 222.9,156.1 223.7,156.7 224.5,157.2 225.4,157.7 226.2,158.2 227.0,158.7 227.9,159.2 228.7,159.7 229.5,160.2 230.3,160.8 231.1,161.3 232.0,161.8 232.8,162.3 233.6,162.8 234.5,163.3 235.3,163.8 236.1,164.3 236.9,164.8 237.7,165.4 238.6,165.9 239.4,166.4 240.2,166.9 241.0,167.4 241.9,167.9 242.7,168.4 243.5,168.9 244.3,169.5 245.2,170.0 246.0,170.5 246.8,171.0 247.7,171.5 248.5,172.0 249.3,172.5 250.1,173.0 250.9,173.6 251.8,174.1 252.6,174.6 253.4,175.1 254.2,175.6 255.1,176.1 255.9,176.6 256.7,177.1 257.6,177.6 258.4,178.2 259.2,178.7 260.0,179.2 260.9,179.7 261.7,180.2 262.5,180.7 263.3,181.2 264.1,181.7 265.0,182.3 265.8,182.8 266.6,183.3 267.5,183.8 268.3,184.3 269.1,184.8 269.9,185.3 270.8,185.8 271.6,186.4 272.4,186.9 273.2,187.4 274.0,187.9 274.9,188.4 275.7,188.9 276.5,189.4 277.4,189.9 278.2,190.4 279.0,191.0 279.8,191.5 280.6,192.0 281.5,192.5 282.3,193.0 283.1,193.5 284.0,194.0 284.8,194.5 285.6,195.1 286.4,195.6 287.2,196.1 288.1,196.6 288.9,197.1 289.7,197.6 290.5,198.1 291.4,198.6 292.2,199.2 293.0,199.7 293.9,200.2 294.7,200.7 295.5,201.2 296.3,201.7 297.1,202.2 298.0,202.7 298.8,203.2 299.6,203.8 300.5,204.3 301.3,204.8 302.1,205.3 302.9,205.8 303.8,206.3 304.6,206.8 305.4,207.3 306.2,207.9 307.0,208.4 307.9,208.9 308.7,209.4 309.5,209.9 310.4,210.4 311.2,210.9 312.0,211.4 312.8,212.0 313.7,212.5 314.5,213.0 315.3,213.5 316.1,214.0 317.0,214.5 317.8,215.0 318.6,215.5 319.4,216.0 320.2,216.6 321.1,217.1 321.9,217.6 322.7,218.1 323.6,218.6 324.4,219.1 325.2,219.6 326.0,220.1 326.8,220.7 327.7,221.2 328.5,221.7 329.3,222.2 330.2,222.7 331.0,223.2 331.8,223.7 332.6,224.2 333.4,224.8 334.3,225.3 335.1,225.8 335.9,226.3 336.8,226.8 337.6,227.3 338.4,227.8 339.2,228.3 340.1,228.8 340.9,229.4 341.7,229.9 342.5,230.4 343.3,230.9 344.2,231.4 345.0,231.9 345.8,232.4 346.7,232.9 347.5,233.5 348.3,234.0 349.1,234.5 349.9,235.0 350.8,235.5 351.6,236.0 352.4,236.5 353.2,237.0 354.1,237.6 354.9,238.1 355.7,238.6 356.5,239.1 357.4,239.6 358.2,240.1 359.0,240.6 359.8,241.1 360.7,241.6 361.5,242.2 362.3,242.7 363.2,243.2 364.0,243.7 364.8,244.2 365.6,244.7 366.5,245.2 367.3,245.7 368.1,246.3 368.9,246.8 369.8,247.3 370.6,247.8 371.4,248.3 372.2,248.8 373.1,249.3 373.9,249.8 374.7,250.4 375.5,250.9 376.3,251.4 377.2,251.9 378.0,252.4\" fill=\"none\" stroke=\"#2e9b6f\" stroke-width=\"3\"/><text x=\"335.1\" y=\"203.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2e9b6f\">C</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>\\(\\lambda=\\dfrac{h}{m}\\cdot\\dfrac1v\\): våglängden är omvänt proportionell mot farten. Dubbla farten ger halva våglängden, och grafen är en hyperbel, A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>Våglängden är omvänt proportionell mot farten. När farten fördubblas halveras våglängden. Grafen är en hyperbel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graf A visar hur våglängden beror av farten.</p></div>",
   "familj": "Materievågor i experiment och jämförelser",
   "formaga": [
     "begrepp"
@@ -58706,7 +58706,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Är λ proportionell eller omvänt proportionell mot v?</p>",
+  "ledtrad": "<p>Vad händer med våglängden när farten blir dubbelt så stor?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -58737,7 +58737,7 @@ window.BANK2 = [
   "typ": "fördubblad fart",
   "t": "<p>En elektrons fart fördubblas (utan relativistiska effekter). Hur ändras dess de Broglie-våglängd?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>\\(\\lambda=\\dfrac{h}{mv}\\). När \\(v\\) blir dubbelt så stort blir \\(\\lambda\\) hälften så stor.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>Våglängden är omvänt proportionell mot farten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våglängden halveras.</p></div>",
   "familj": "Materievågor i experiment och jämförelser",
   "formaga": [
     "begrepp"
@@ -58748,7 +58748,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Var står v i formeln?</p>",
+  "ledtrad": "<p>Är våglängden proportionell eller omvänt proportionell mot farten?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -58783,7 +58783,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "elektrondiffraktion i en kristall",
   "t": "<p>Elektroner med de Broglie-våglängden 0,10 nm träffar en kristall där atomraderna ligger på avståndet \\(d=0{,}20\\) nm. Kristallen fungerar som ett gitter. Beräkna vinkeln \\(\\theta\\) för första ordningens maximum.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" role=\"img\" aria-label=\"En elektronstråle från vänster träffar ett kristallgitter med avståndet d mellan raderna. Bakom gittret syns en central stråle och två avböjda strålar i vinkeln θ.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20\" y1=\"110\" x2=\"150\" y2=\"110\" stroke=\"#2f6fca\" stroke-width=\"3\"/><polygon points=\"150,110 140,104 140,116\" fill=\"#2f6fca\"/><text x=\"30\" y=\"98\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2f6fca\">elektroner</text><circle cx=\"170\" cy=\"50\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"170\" cy=\"70\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"170\" cy=\"90\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"170\" cy=\"110\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"170\" cy=\"130\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"170\" cy=\"150\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"170\" cy=\"170\" r=\"4\" fill=\"#172b3a\"/><line x1=\"156\" y1=\"50\" x2=\"156\" y2=\"70\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"152\" y1=\"50\" x2=\"160\" y2=\"50\" stroke=\"#172b3a\"/><line x1=\"152\" y1=\"70\" x2=\"160\" y2=\"70\" stroke=\"#172b3a\"/><text x=\"146\" y=\"65\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#172b3a\" text-anchor=\"end\">d</text><line x1=\"170\" y1=\"110\" x2=\"390\" y2=\"110\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"170\" y1=\"110\" x2=\"380\" y2=\"-11.2\" stroke=\"#d9622b\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"110\" x2=\"380\" y2=\"231.2\" stroke=\"#d9622b\" stroke-width=\"2.5\"/><path d=\"M 250 110 A 80 80 0 0 0 239.3 70.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"258\" y=\"94\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#172b3a\">θ</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Första ordningen, \\(n=1\\): \\(\\sin\\theta=\\dfrac{\\lambda}{d}=\\dfrac{0{,}10}{0{,}20}=0{,}5\\), så \\(\\theta=30^\\circ\\).</p><p>Att elektroner ger ett interferensmönster visar att de har vågegenskaper.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gitterekvationen: \\(d\\sin\\theta=n\\lambda\\), lös ut \\(\\sin\\theta\\)</p><div class=\"facit-matte\">\\[\\sin\\theta=\\frac{1\\cdot0{,}10}{0{,}20}=0{,}50\\]</div><div class=\"facit-matte\">\\[\\theta=30^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln för första ordningens maximum är 30°.</p></div>",
   "familj": "Materievågor i experiment och jämförelser",
   "formaga": [
     "procedur",
@@ -58795,7 +58795,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Använd gitterformeln med n = 1.</p>",
+  "ledtrad": "<p>Vilket samband gäller för maximum bakom ett gitter?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 30,
   "tolerans": 0.5,
@@ -58810,7 +58810,7 @@ window.BANK2 = [
   "typ": "varför fotbollar inte böjs av",
   "t": "<p>En fotboll med massan 0,43 kg skjuts med farten 20 m/s. Varför ser vi aldrig att den uppför sig som en våg?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>\\(\\lambda=\\dfrac{h}{mv}=\\dfrac{6{,}626\\cdot10^{-34}}{0{,}43\\cdot20}\\approx7{,}7\\cdot10^{-35}\\) m.</p><p>Våglängden är oerhört mycket mindre än allt som bollen kan passera, till exempel ett mål. Böjning och interferens märks bara när öppningar är ungefär lika stora som våglängden.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{0{,}43\\cdot20}\\approx7{,}7\\cdot10^{-35}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Vågegenskaper märks när öppningar är ungefär lika stora som våglängden</p><p>Bollens våglängd är oerhört mycket mindre än allt som bollen kan passera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollens våglängd är omkring 10⁻³⁴ m, alldeles för liten för att märkas.</p></div>",
   "familj": "Materievågor i experiment och jämförelser",
   "formaga": [
     "begrepp",
@@ -58822,7 +58822,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Beräkna våglängden och jämför med storleken på saker omkring bollen.</p>",
+  "ledtrad": "<p>Hur stor är bollens våglängd? Jämför den med storleken på sakerna omkring bollen.</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -69486,7 +69486,7 @@ window.BANK2 = [
   "typ": "protonens de Broglie-våglängd",
   "poang": "(1/0/0)",
   "t": "<p>En proton rör sig med farten \\(1{,}0\\cdot10^{5}\\) m/s. Hur stor är dess de Broglie-våglängd?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">de Broglie-våglängden är \\(\\lambda=\\dfrac{h}{mv}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{6{,}626\\cdot10^{-34}}{1{,}673\\cdot10^{-27}\\cdot1{,}0\\cdot10^{5}}\\ \\mathrm m\\\\\\approx4{,}0\\cdot10^{-12}\\ \\mathrm m\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}0\\cdot10^{-12}\\) m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{1{,}673\\cdot10^{-27}\\cdot1{,}0\\cdot10^5}\\approx4{,}0\\cdot10^{-12}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Protonens de Broglie-våglängd är 4,0·10⁻¹² m.</p></div>",
   "familj": "Materievågor",
   "formaga": [
     "procedur"
@@ -69497,7 +69497,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd \\(\\lambda=\\dfrac{h}{mv}\\) med protonens massa.</p>",
+  "ledtrad": "<p>Vilken massa har protonen? Hur hör våglängden ihop med massan och farten?</p>",
   "familjNyckel": "de_broglie__materievagor",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69514,7 +69514,7 @@ window.BANK2 = [
   "typ": "våglängd ur rörelsemängd",
   "poang": "(1/0/0)",
   "t": "<p>En elektron har rörelsemängden \\(2{,}0\\cdot10^{-24}\\) kgm/s. Hur stor är dess de Broglie-våglängd?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">de Broglie-våglängden är Plancks konstant delad med rörelsemängden, \\(\\lambda=\\dfrac hp\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{2{,}0\\cdot10^{-24}}\\ \\mathrm m\\approx3{,}3\\cdot10^{-10}\\ \\mathrm m\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}3\\cdot10^{-10}\\) m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{p}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{2{,}0\\cdot10^{-24}}\\approx3{,}3\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens de Broglie-våglängd är 3,3·10⁻¹⁰ m.</p></div>",
   "familj": "Materievågor",
   "formaga": [
     "procedur"
@@ -69525,7 +69525,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Rörelsemängden är redan given. Använd \\(\\lambda=\\dfrac hp\\).</p>",
+  "ledtrad": "<p>Hur hör våglängden ihop med rörelsemängden?</p>",
   "familjNyckel": "de_broglie__materievagor",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69543,7 +69543,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>Två partiklar har samma fart, men den ena har dubbelt så stor massa. Hur förhåller sig de Broglie-våglängderna?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Eftersom \\(\\lambda=\\dfrac{h}{mv}\\) är våglängden omvänt proportionell mot massan när farten är densamma. Dubbel massa ger halva våglängden.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Den tyngre partikeln har halva våglängden.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><p>När farten är densamma är våglängden omvänt proportionell mot massan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den tyngre partikeln har halva våglängden.</p></div>",
   "familj": "Materievågor",
   "formaga": [
     "begrepp"
@@ -69554,7 +69554,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Står massan i täljaren eller i nämnaren i \\(\\lambda=\\dfrac{h}{mv}\\)?</p>",
+  "ledtrad": "<p>Är våglängden proportionell eller omvänt proportionell mot massan?</p>",
   "familjNyckel": "de_broglie__materievagor",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -69589,7 +69589,7 @@ window.BANK2 = [
   "typ": "neutronens fart ur våglängden",
   "poang": "(1/0/0)",
   "t": "<p>Neutroner används för att undersöka kristaller. Vilken fart ska en neutron ha för att få de Broglie-våglängden 0,20 nm?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Lös ut farten ur \\(\\lambda=\\dfrac{h}{mv}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}v =\\frac{h}{m_n\\lambda}\\\\=\\frac{6{,}626\\cdot10^{-34}}{1{,}675\\cdot10^{-27}\\cdot0{,}20\\cdot10^{-9}}\\ \\mathrm{m/s}\\\\\\approx2{,}0\\cdot10^{3}\\ \\mathrm{m/s}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\cdot10^{3}\\) m/s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{1{,}675\\cdot10^{-27}\\cdot0{,}20\\cdot10^{-9}}\\approx2{,}0\\cdot10^3\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Neutronen ska ha farten 2,0·10³ m/s.</p></div>",
   "familj": "Materievågor",
   "formaga": [
     "procedur"
@@ -69600,7 +69600,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Byt plats på v och λ i formeln. 0,20 nm = \\(0{,}20\\cdot10^{-9}\\) m.</p>",
+  "ledtrad": "<p>Vilken massa har neutronen? Hur hör våglängden ihop med massan och farten?</p>",
   "familjNyckel": "de_broglie__materievagor",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69617,7 +69617,7 @@ window.BANK2 = [
   "typ": "våglängd efter acceleration genom 100 V",
   "poang": "(1/0/0)",
   "t": "<p>En elektron accelereras från stillastående genom spänningen 100 V. Hur stor blir dess de Broglie-våglängd?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Rörelseenergin är \\(eU=\\dfrac{p^2}{2m}\\), så rörelsemängden är \\(p=\\sqrt{2meU}\\). Sätt in i \\(\\lambda=\\dfrac hp\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E_k=eU=1{,}602\\cdot10^{-19}\\cdot100\\ \\mathrm J\\\\=1{,}60\\cdot10^{-17}\\ \\mathrm J\\\\p=\\sqrt{2m_eE_k}\\\\=\\sqrt{2\\cdot9{,}109\\cdot10^{-31}\\cdot1{,}60\\cdot10^{-17}}\\\\\\approx5{,}40\\cdot10^{-24}\\ \\mathrm{kgm/s}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{6{,}626\\cdot10^{-34}}{5{,}40\\cdot10^{-24}}\\ \\mathrm m \\approx1{,}23\\cdot10^{-10}\\ \\mathrm m\\\\=0{,}12\\ \\mathrm{nm}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 0,12 nm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den elektriska energin blir rörelseenergi: \\(eU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot1{,}602\\cdot10^{-19}\\cdot100}{9{,}109\\cdot10^{-31}}}\\approx5{,}931\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot5{,}931\\cdot10^6}\\approx1{,}23\\cdot10^{-10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens de Broglie-våglängd är 0,12 nm.</p></div>",
   "familj": "Materievågor",
   "formaga": [
     "procedur"
@@ -69628,7 +69628,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Bestäm först rörelsemängden ur rörelseenergin \\(eU\\).</p>",
+  "ledtrad": "<p>Vilken fart får elektronen av spänningen? Hur hör våglängden ihop med farten?</p>",
   "familjNyckel": "de_broglie__materievagor",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69645,7 +69645,7 @@ window.BANK2 = [
   "typ": "elektron med samma våglängd som grönt ljus",
   "poang": "(1/0/0)",
   "t": "<p>Vilken fart måste en elektron ha för att dess de Broglie-våglängd ska vara lika stor som våglängden för grönt ljus, 530 nm?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Lös ut farten ur \\(\\lambda=\\dfrac{h}{m_ev}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}v =\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot530\\cdot10^{-9}}\\ \\mathrm{m/s}\\\\\\approx1{,}4\\cdot10^{3}\\ \\mathrm{m/s}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">En så långsam elektron har mycket lång våglängd. Elektroner i elektronmikroskop går miljontals gånger fortare och har därför mycket kortare våglängd än ljus.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}4\\cdot10^{3}\\) m/s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot530\\cdot10^{-9}}\\approx1{,}4\\cdot10^3\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen måste ha farten 1,4·10³ m/s.</p></div>",
   "familj": "Materievågor",
   "formaga": [
     "procedur"
@@ -69656,7 +69656,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd \\(\\lambda=\\dfrac{h}{mv}\\) och lös ut v.</p>",
+  "ledtrad": "<p>Vilken våglängd ska elektronen ha? Hur hör den ihop med farten?</p>",
   "familjNyckel": "de_broglie__materievagor",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69673,7 +69673,7 @@ window.BANK2 = [
   "typ": "rörelseenergi i eV ur våglängden",
   "poang": "(1/0/0)",
   "t": "<p>En elektron har de Broglie-våglängden 0,20 nm. Hur stor är dess rörelseenergi?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Rörelsemängden är \\(p=\\dfrac h\\lambda\\) och rörelseenergin \\(E_k=\\dfrac{p^2}{2m}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}p =\\frac{6{,}626\\cdot10^{-34}}{0{,}20\\cdot10^{-9}}\\ \\mathrm{kgm/s}\\\\=3{,}31\\cdot10^{-24}\\ \\mathrm{kgm/s}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E_k =\\frac{(3{,}31\\cdot10^{-24})^2}{2\\cdot9{,}109\\cdot10^{-31}}\\ \\mathrm J\\\\\\approx6{,}0\\cdot10^{-18}\\ \\mathrm J =\\frac{6{,}0\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\ \\mathrm{eV}\\\\\\approx38\\ \\mathrm{eV}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 38 eV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">de Broglie-våglängden: \\(\\lambda=\\dfrac{h}{mv}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\frac{6{,}626\\cdot10^{-34}}{9{,}109\\cdot10^{-31}\\cdot0{,}20\\cdot10^{-9}}\\approx3{,}637\\cdot10^6\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{9{,}109\\cdot10^{-31}\\cdot(3{,}637\\cdot10^6)^2}{2}\\approx6{,}02\\cdot10^{-18}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E_k=\\frac{6{,}02\\cdot10^{-18}}{1{,}602\\cdot10^{-19}}\\approx38\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens rörelseenergi är 38 eV.</p></div>",
   "familj": "Materievågor",
   "formaga": [
     "procedur"
@@ -69684,7 +69684,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Bestäm rörelsemängden ur våglängden och använd \\(E_k=\\dfrac{p^2}{2m}\\).</p>",
+  "ledtrad": "<p>Vilken fart har elektronen? Hur hör rörelseenergin ihop med farten?</p>",
   "familjNyckel": "de_broglie__materievagor",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69702,7 +69702,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>När en elektronstråle skickas genom en tunn kristall syns ett mönster av ringar på en skärm, ungefär som när ljus passerar ett gitter. Vad visar försöket?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Ett diffraktionsmönster uppstår när vågor interfererar. Att elektroner ger ett sådant mönster visar att de har vågegenskaper, med de Broglie-våglängden \\(\\lambda=\\dfrac hp\\).</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Elektroner har vågegenskaper.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Interferens uppstår bara med vågor</p><p>Ringarna är ett interferensmönster, precis som mönstret bakom ett gitter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektroner har vågegenskaper.</p></div>",
   "familj": "Materievågor i experiment och jämförelser",
   "formaga": [
     "begrepp"
@@ -69713,7 +69713,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilken sorts fenomen ger interferens- och diffraktionsmönster?</p>",
+  "ledtrad": "<p>Vad har ljus och elektroner gemensamt om båda ger ett sådant mönster?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -69747,7 +69747,7 @@ window.BANK2 = [
   "typ": "fotonenergi ur energinivådiagram",
   "poang": "(1/0/0)",
   "t": "<p>Figuren visar de lägsta energinivåerna i väteatomen. Pilen visar en övergång.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"450\" height=\"315\" viewBox=\"0 0 450 315\" role=\"img\" aria-label=\"Energinivådiagram för väte: n = 1 vid −13,6 eV, n = 2 vid −3,4 eV, n = 3 vid −1,51 eV, n = 4 vid −0,85 eV. En pil går nedåt från n = 4 till n = 3.\"><title>Energinivådiagram för väte: n = 1 vid −13,6 eV, n = 2 vid −3,4 eV, n = 3 vid −1,51 eV, n = 4 vid −0,85 eV. En pil går nedåt från n = 4 till n = 3.</title><rect x=\"1\" y=\"1\" width=\"448\" height=\"313\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"150\" y1=\"290\" x2=\"360\" y2=\"290\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"140.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"end\" fill=\"#243447\" font-weight=\"bold\">n = 1</text><text x=\"370.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">−13,6 eV</text><line x1=\"150\" y1=\"175\" x2=\"360\" y2=\"175\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"140.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"end\" fill=\"#243447\" font-weight=\"bold\">n = 2</text><text x=\"370.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">−3,4 eV</text><line x1=\"150\" y1=\"120\" x2=\"360\" y2=\"120\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"140.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"end\" fill=\"#243447\" font-weight=\"bold\">n = 3</text><text x=\"370.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">−1,51 eV</text><line x1=\"150\" y1=\"90\" x2=\"360\" y2=\"90\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"140.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"end\" fill=\"#243447\" font-weight=\"bold\">n = 4</text><text x=\"370.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">−0,85 eV</text><line x1=\"150\" y1=\"34\" x2=\"360\" y2=\"34\" stroke=\"#5b6773\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><text x=\"370.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">0 eV</text><line x1=\"230.0\" y1=\"90.0\" x2=\"230.0\" y2=\"112.0\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><polygon points=\"230.0,120.0 225.5,110.0 234.5,110.0\" fill=\"#c2410c\"/></svg></span><p>Hur stor energi har fotonen som sänds ut?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonens energi är skillnaden mellan nivåerna.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=-0{,}85-(-1{,}51)\\ \\mathrm{eV}=0{,}66\\ \\mathrm{eV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,66 eV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E=-0{,}85-(-1{,}51)=0{,}66\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonens energi är 0,66 eV.</p></div>",
   "familj": "Energinivåer i väteatomen",
   "formaga": [
     "procedur"
@@ -69758,7 +69758,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Fotonen bär med sig energiskillnaden mellan start- och slutnivån.</p>",
+  "ledtrad": "<p>Mellan vilka nivåer går pilen? Vart tar energiskillnaden vägen?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69775,7 +69775,7 @@ window.BANK2 = [
   "typ": "antal möjliga spektrallinjer",
   "poang": "(1/0/0)",
   "t": "<p>En väteatom är exciterad till nivån n = 3. Den kan falla tillbaka till grundtillståndet i ett eller flera steg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"450\" height=\"315\" viewBox=\"0 0 450 315\" role=\"img\" aria-label=\"Energinivådiagram för väte med nivåerna n = 1, 2 och 3. Tre pilar visar övergångarna 3 till 1, 3 till 2 och 2 till 1.\"><title>Energinivådiagram för väte med nivåerna n = 1, 2 och 3. Tre pilar visar övergångarna 3 till 1, 3 till 2 och 2 till 1.</title><rect x=\"1\" y=\"1\" width=\"448\" height=\"313\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"150\" y1=\"290\" x2=\"360\" y2=\"290\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"140.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"end\" fill=\"#243447\" font-weight=\"bold\">n = 1</text><text x=\"370.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">−13,6 eV</text><line x1=\"150\" y1=\"175\" x2=\"360\" y2=\"175\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"140.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"end\" fill=\"#243447\" font-weight=\"bold\">n = 2</text><text x=\"370.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">−3,4 eV</text><line x1=\"150\" y1=\"120\" x2=\"360\" y2=\"120\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"140.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"end\" fill=\"#243447\" font-weight=\"bold\">n = 3</text><text x=\"370.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">−1,51 eV</text><line x1=\"150\" y1=\"34\" x2=\"360\" y2=\"34\" stroke=\"#5b6773\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><text x=\"370.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"14.77\" text-anchor=\"start\" fill=\"#5b6773\">0 eV</text><line x1=\"230.0\" y1=\"120.0\" x2=\"230.0\" y2=\"282.0\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><polygon points=\"230.0,290.0 225.5,280.0 234.5,280.0\" fill=\"#c2410c\"/><line x1=\"270.0\" y1=\"120.0\" x2=\"270.0\" y2=\"167.0\" stroke=\"#216d87\" stroke-width=\"2.6\"/><polygon points=\"270.0,175.0 265.5,165.0 274.5,165.0\" fill=\"#216d87\"/><line x1=\"310.0\" y1=\"175.0\" x2=\"310.0\" y2=\"282.0\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><polygon points=\"310.0,290.0 305.5,280.0 314.5,280.0\" fill=\"#2f7d4a\"/></svg></span><p>Hur många olika spektrallinjer kan atomen ge upphov till?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Möjliga övergångar nedåt är 3 → 1, 3 → 2 och 2 → 1. Varje övergång ger en foton med sin egen energi, alltså sin egen spektrallinje.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 3 spektrallinjer.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de möjliga hoppen nedåt</p><p>Elektronen kan gå från nivå 3 till 1, från 3 till 2 och från 2 till 1. Varje hopp ger en foton med sin egen energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomen kan ge 3 olika spektrallinjer.</p></div>",
   "familj": "Spektrallinjer och fotoner",
   "formaga": [
     "begrepp"
@@ -69786,7 +69786,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Räkna alla par av nivåer där elektronen kan hoppa nedåt.</p>",
+  "ledtrad": "<p>Vilka hopp nedåt kan elektronen göra mellan de tre nivåerna?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69802,7 +69802,7 @@ window.BANK2 = [
   "typ": "våglängden för övergången från n = 5 till n = 2",
   "poang": "(1/0/0)",
   "t": "<p>I väteatomen gäller \\(E_n=-\\dfrac{13{,}6}{n^2}\\) eV. Bestäm våglängden för det ljus som sänds ut när elektronen går från n = 5 till n = 2.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonens energi är energiskillnaden mellan nivåerna, och våglängden fås ur \\(E=\\dfrac{hc}{\\lambda}\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\Delta E=-\\frac{13{,}6}{25}-\\left(-\\frac{13{,}6}{4}\\right)=2{,}856\\ \\mathrm{eV}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}\\lambda =\\frac{hc}{\\Delta E}\\\\=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}}{2{,}856\\cdot1{,}602\\cdot10^{-19}}\\ \\mathrm m\\\\\\approx4{,}34\\cdot10^{-7}\\ \\mathrm m =434\\ \\mathrm{nm}\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-metod\">Det är violett ljus, en av Balmerseriens synliga linjer.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 434 nm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_5=-\\frac{13{,}6}{5^2}=-0{,}544\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_2=-\\frac{13{,}6}{2^2}=-3{,}400\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi är skillnaden mellan energinivåerna</p><div class=\"facit-matte\">\\[E=-0{,}544-(-3{,}400)=2{,}856\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=2{,}856\\cdot1{,}602\\cdot10^{-19}\\approx4{,}575\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}575\\cdot10^{-19}}\\approx434\\cdot10^{-9}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusets våglängd är 434 nm.</p></div>",
   "familj": "Spektrallinjer och fotoner",
   "formaga": [
     "procedur"
@@ -69813,7 +69813,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Beräkna energiskillnaden i eV, gör om till joule och använd \\(\\lambda=\\dfrac{hc}{E}\\).</p>",
+  "ledtrad": "<p>Hur mycket energi förlorar elektronen? Hur hör den energin ihop med ljusets våglängd?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69831,7 +69831,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>En väteatom är i grundtillståndet, −13,6 eV. Nivån n = 2 ligger på −3,4 eV och n = 3 på −1,51 eV. Vilken av fotonerna kan atomen absorbera?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">En foton kan bara absorberas om dess energi exakt motsvarar en skillnad mellan två nivåer. Från grundtillståndet är skillnaderna 10,2 eV (till n = 2) och 12,09 eV (till n = 3).</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen med energin 10,2 eV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi måste vara precis lika stor som skillnaden mellan två nivåer</p><div class=\"facit-matte\">\\[E_2-E_1=-3{,}4-(-13{,}6)=10{,}2\\ \\mathrm{eV}\\]</div><div class=\"facit-matte\">\\[E_3-E_1=-1{,}51-(-13{,}6)=12{,}09\\ \\mathrm{eV}\\]</div><p>Av fotonerna är det bara den med 10,2 eV som stämmer med en skillnad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Atomen kan absorbera fotonen med energin 10,2 eV.</p></div>",
   "familj": "Energinivåer i väteatomen",
   "formaga": [
     "begrepp",
@@ -69843,7 +69843,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Beräkna energiskillnaderna från grundtillståndet till n = 2 och n = 3.</p>",
+  "ledtrad": "<p>Hur stora är hoppen från grundtillståndet till de högre nivåerna?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -69878,7 +69878,7 @@ window.BANK2 = [
   "typ": "minsta frekvens för att jonisera från n = 3",
   "poang": "(1/0/0)",
   "t": "<p>En väteatom är exciterad till nivån n = 3, där energin är −1,51 eV. Vilken frekvens måste en foton minst ha för att jonisera atomen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">För att jonisera atomen måste elektronen få minst 1,51 eV, så att energin blir 0. Fotonens energi är \\(E=hf\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}f =\\frac{E}{h} =\\frac{1{,}51\\cdot1{,}602\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\ \\mathrm{Hz}\\\\\\approx3{,}7\\cdot10^{14}\\ \\mathrm{Hz}\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}7\\cdot10^{14}\\) Hz.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jonisationsenergin är avståndet från nivå 3 till noll</p><div class=\"facit-matte\">\\[E=0-(-1{,}51)=1{,}51\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till joule: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=1{,}51\\cdot1{,}602\\cdot10^{-19}\\approx2{,}419\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\), lös ut \\(f\\)</p><div class=\"facit-matte\">\\[f=\\frac{2{,}419\\cdot10^{-19}}{6{,}626\\cdot10^{-34}}\\approx3{,}7\\cdot10^{14}\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonen måste minst ha frekvensen 3,7·10¹⁴ Hz.</p></div>",
   "familj": "Spektrallinjer och fotoner",
   "formaga": [
     "procedur"
@@ -69889,7 +69889,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur mycket energi behövs för att nå nivån 0 eV? Använd sedan \\(E=hf\\).</p>",
+  "ledtrad": "<p>Hur mycket energi behöver elektronen för att bli fri? Hur hör fotonens energi ihop med frekvensen?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69906,7 +69906,7 @@ window.BANK2 = [
   "typ": "energin för nivån n = 6",
   "poang": "(1/0/0)",
   "t": "<p>I väteatomen gäller \\(E_n=-\\dfrac{13{,}6}{n^2}\\) eV. Bestäm energin för nivån n = 6.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Sätt in n = 6 i formeln.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E_6=-\\frac{13{,}6}{36}\\ \\mathrm{eV}\\approx-0{,}38\\ \\mathrm{eV}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> −0,38 eV.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\)</p><div class=\"facit-matte\">\\[E_6=-\\frac{13{,}6}{6^2}\\approx-0{,}38\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nivå 6 har energin −0,38 eV.</p></div>",
   "familj": "Energinivåer i väteatomen",
   "formaga": [
     "procedur"
@@ -69917,7 +69917,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt in n = 6. Energin är negativ, och den närmar sig 0 när n växer.</p>",
+  "ledtrad": "<p>Vilket värde ska sättas in i formeln för energinivåerna?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69935,7 +69935,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "t": "<p>En väteatom i grundtillståndet (−13,6 eV) absorberar en foton med energin 13,06 eV. I väteatomen gäller \\(E_n=-\\dfrac{13{,}6}{n^2}\\) eV. Till vilken nivå n hamnar elektronen?</p>",
   "kgInstruktion": "Svara med värdet på n.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Elektronens nya energi är startenergin plus fotonens energi.</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[E=-13{,}6+13{,}06=-0{,}54\\ \\mathrm{eV}\\]</div></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}-\\frac{13{,}6}{n^2}=-0{,}54\\quad \\Rightarrow n^2=\\frac{13{,}6}{0{,}54}\\approx25\\\\\\Rightarrow n=5\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> n = 5.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Atomens energi ökar med fotonens energi</p><div class=\"facit-matte\">\\[E_n=-13{,}6+13{,}06=-0{,}54\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Väteatomens energinivåer: \\(E_n=-\\dfrac{13{,}6}{n^2}\\), lös ut \\(n\\)</p><div class=\"facit-matte\">\\[n^2=\\frac{13{,}6}{0{,}54}\\approx25{,}2\\]</div><div class=\"facit-matte\">\\[n\\approx5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronen hamnar på nivån n = 5.</p></div>",
   "familj": "Energinivåer i väteatomen",
   "formaga": [
     "procedur",
@@ -69947,7 +69947,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Lägg till fotonens energi och se vilken nivå som har den energin.</p>",
+  "ledtrad": "<p>Vilken energi har atomen efter absorptionen? Vilken nivå har den energin?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -69962,7 +69962,7 @@ window.BANK2 = [
   "typ": "fotonens energi ur frekvensen",
   "poang": "(1/0/0)",
   "t": "<p>Ljus från en lampa har frekvensen \\(6{,}2\\cdot10^{14}\\) Hz. Hur stor energi har en foton?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Fotonens energi är \\(E=hf\\).</p></div><div class=\"facit-stycke\"><div class=\"facit-matte\">\\[\\begin{gathered}E =6{,}626\\cdot10^{-34}\\cdot6{,}2\\cdot10^{14}\\ \\mathrm J\\\\\\approx4{,}1\\cdot10^{-19}\\ \\mathrm J\\end{gathered}\\]</div></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}1\\cdot10^{-19}\\) J.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=hf\\)</p><div class=\"facit-matte\">\\[E=6{,}626\\cdot10^{-34}\\cdot6{,}2\\cdot10^{14}\\approx4{,}1\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En foton har energin 4,1·10⁻¹⁹ J.</p></div>",
   "familj": "Spektrallinjer och fotoner",
   "formaga": [
     "procedur"
@@ -69973,7 +69973,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd \\(E=hf\\).</p>",
+  "ledtrad": "<p>Hur hör en fotons energi ihop med frekvensen?</p>",
   "familjNyckel": "atomstruktur__bohrs_atommodell",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",

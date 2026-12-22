@@ -44886,7 +44886,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "typ av funktion, x i basen",
     "t": "<p>Vilken typ av funktion är \\(f(x)=2x^5\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x står i basen och exponenten är ett konstant tal</p><p>Variabeln x står i basen och exponenten är ett konstant tal. Det är en potensfunktion.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensfunktion</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(2x^5\\) står \\(x\\) i basen och exponenten 5 är fast</p><p>Det är formen \\(y=k\\cdot x^n\\) med \\(k=2\\) och \\(n=5\\).</p></li><li><p class=\"facit-rubrik\">Inte exponentiell, eftersom \\(x\\) inte står i exponenten</p><p>Inte heller linjär, eftersom \\(x\\) är upphöjt till 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potensfunktion</p></div>",
     "familj": "Klassificera funktionstyp",
     "formaga": [
       "begrepp"
@@ -44916,7 +44916,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "x är upphöjt till 5."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1184",
@@ -44930,7 +44931,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "formel ur tabell",
     "t": "<p>Vilken formel passar tabellen?</p><table class=\"data\"><tbody><tr><th>\\(x\\)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th>\\(y\\)</th><td>1</td><td>3</td><td>9</td><td>27</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Se hur y ändras när x ökar med 1</p><p>y multipliceras med 3 för varje steg i x, och \\(y=1\\) när \\(x=0\\). Det är \\(y=3^x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3^x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) multipliceras med 3 när \\(x\\) ökar med 1</p><p>\\(1,\\ 3,\\ 9,\\ 27\\) och \\(y=1\\) när \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=3^x\\)</p><div class=\"facit-matte\">\\[3^0=1\\]</div><div class=\"facit-matte\">\\[3^3=27\\]</div><p>\\(y=x^3\\) ger \\(0\\) när \\(x=0\\), och \\(y=3x\\) ökar bara med 3 i varje steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3^x\\)</p></div>",
     "familj": "Jämföra med grafer och tabeller",
     "formaga": [
       "begrepp"
@@ -44941,7 +44942,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad händer med y när x ökar med 1?</p>",
+    "ledtrad": "<p>Vad händer med \\(y\\) när \\(x\\) ökar med 1? Pröva också \\(x=0\\) i formlerna.</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -44965,7 +44966,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Den ger 2, 3, 6, 11."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1185",
@@ -45025,7 +45027,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "känna igen exponentialekvation",
     "t": "<p>Vilken av ekvationerna är en exponentialekvation?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en exponentialekvation står den obekanta i exponenten</p><p>I en exponentialekvation står den obekanta i exponenten, som i \\(5^x=125\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5^x=125\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en exponentialekvation står \\(x\\) i exponenten</p><p>Det gäller bara \\(5^x=125\\).</p></li><li><p class=\"facit-rubrik\">I de andra står \\(x\\) i basen eller som faktor</p><p>\\(x^5=125\\) och \\(x^2=125\\) är potensekvationer, och \\(5x=125\\) är en linjär ekvation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5^x=125\\)</p></div>",
     "familj": "Klassificera funktionstyp",
     "formaga": [
       "begrepp"
@@ -45060,7 +45062,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "txt": "\\(5^x=125\\)",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1187",
@@ -45074,7 +45077,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "lösa en potens- och en exponentialekvation",
     "t": "<p>Lös ekvationerna \\(x^3=64\\) och \\(4^x=64\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: ta tredje roten</p><div class=\"facit-matte\">\\[x^3=64\\Rightarrow x=\\sqrt[3]{64}=4\\]</div></li><li><p class=\"facit-rubrik\">Exponentialekvation: skriv 64 som en potens av 4</p><div class=\"facit-matte\">\\[4^x=64=4^3\\Rightarrow x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) respektive \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^3=64\\) är en potensekvation: ta tredje roten</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{64}\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">\\(4^x=64\\) är en exponentialekvation: skriv 64 som \\(4^3\\)</p><div class=\"facit-matte\">\\[4^x=4^3\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) respektive \\(x=3\\)</p></div>",
     "familj": "Jämföra tillväxt och funktionsvärden",
     "formaga": [
       "procedur"
@@ -45088,7 +45091,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Den första löser du med en rot, den andra genom att skriva 64 som en potens av 4.</p>",
+    "ledtrad": "<p>\\(x^3=64\\) löser du med en rot. I \\(4^x=64\\) skriver du 64 som en potens av 4.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       4,
@@ -45106,7 +45109,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "x³ = 64",
       "4ˣ = 64"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1188",
@@ -45120,7 +45124,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "snabbast tillväxt på lång sikt",
     "t": "<p>Vilken funktion växer snabbast på lång sikt: \\(f(x)=100x^2\\) eller \\(g(x)=1{,}1^x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför tillväxten för mycket stora x</p><p>En exponentialfunktion med förändringsfaktor större än 1 växer till slut snabbare än varje potensfunktion, oavsett konstanter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(x)=1{,}1^x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vid \\(x=200\\)</p><div class=\"facit-matte\">\\[f(200)=100\\cdot200^2=4\\cdot10^6\\]</div><div class=\"facit-matte\">\\[g(200)=1{,}1^{200}\\approx1{,}9\\cdot10^8\\]</div><p>\\(g\\) har redan gått om \\(f\\) med stor marginal.</p></li><li><p class=\"facit-rubrik\">\\(g\\) har fast förändringsfaktor \\(1{,}1\\)</p><p>En exponentialfunktion med faktor större än 1 växer till slut snabbare än varje potensfunktion, oavsett konstanter som 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(x)=1{,}1^x\\)</p></div>",
     "familj": "Jämföra tillväxt och funktionsvärden",
     "formaga": [
       "begrepp"
@@ -45150,7 +45154,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Exponentiell tillväxt vinner till slut."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1189",
@@ -45164,7 +45169,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "ytterligare lika funktionsvärde",
     "t": "<p>Funktionerna \\(f(x)=x^2\\) och \\(g(x)=2^x\\) har samma värde när \\(x=2\\). För vilket annat positivt heltal \\(x\\) har de samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva heltal efter \\(x=2\\); vid \\(x=3\\) är \\(f(3)=9\\) och \\(g(3)=8\\)</p><div class=\"facit-matte\">\\[f(4)=16,\\quad g(4)=2^4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(x=3\\): \\(f(3)=9\\) och \\(g(3)=8\\)</p><p>Funktionerna är inte lika.</p></li><li><p class=\"facit-rubrik\">Pröva \\(x=4\\)</p><div class=\"facit-matte\">\\[f(4)=4^2=16\\]</div><div class=\"facit-matte\">\\[g(4)=2^4=16\\]</div><p>Här är de lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Jämföra med grafer och tabeller",
     "formaga": [
       "procedur",
@@ -45180,7 +45185,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1190",
@@ -45194,7 +45200,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "när exponentiell modell går om linjär",
     "t": "<p>Två modeller är \\(P(t)=1000\\cdot1{,}05^t\\) och \\(Q(t)=1000+65t\\). Efter hur många hela år är \\(P\\) större än \\(Q\\) för första gången (för \\(t\\gt 0\\))?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 11 år är den linjära modellen fortfarande större</p><div class=\"facit-matte\">\\[P(11)\\approx1710\\lt Q(11)=1715\\]</div></li><li><p class=\"facit-rubrik\">Efter 12 år har den exponentiella modellen gått om</p><div class=\"facit-matte\">\\[P(12)\\approx1796\\gt Q(12)=1780\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 12 år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(t=11\\): den linjära modellen är fortfarande större</p><div class=\"facit-matte\">\\[P(11)=1000\\cdot1{,}05^{11}\\approx1710\\]</div><div class=\"facit-matte\">\\[Q(11)=1000+65\\cdot11=1715\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(t=12\\): den exponentiella modellen har gått om</p><div class=\"facit-matte\">\\[P(12)=1000\\cdot1{,}05^{12}\\approx1796\\]</div><div class=\"facit-matte\">\\[Q(12)=1000+65\\cdot12=1780\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 12 år</p></div>",
     "familj": "Jämföra tillväxt och funktionsvärden",
     "formaga": [
       "procedur",
@@ -45210,7 +45216,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 12,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1191",
@@ -45273,7 +45280,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "förändring när x ökar från 4 till 8",
     "t": "<p>Med vilken faktor ändras \\(f(x)=x^3\\) respektive \\(g(x)=3^x\\) när \\(x\\) ökar från 4 till 8?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensfunktionen: faktorn beror på kvoten mellan x-värdena</p><div class=\"facit-matte\">\\[\\frac{f(8)}{f(4)}=\\left(\\frac84\\right)^3=8\\]</div></li><li><p class=\"facit-rubrik\">Exponentialfunktionen: faktorn beror på skillnaden mellan x-värdena</p><div class=\"facit-matte\">\\[\\frac{g(8)}{g(4)}=3^{8-4}=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 respektive 81</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x)=x^3\\): faktorn beror på kvoten \\(\\frac{8}{4}\\)</p><div class=\"facit-matte\">\\[\\frac{f(8)}{f(4)}=\\left(\\frac{8}{4}\\right)^3\\]</div><div class=\"facit-matte\">\\[=2^3=8\\]</div></li><li><p class=\"facit-rubrik\">\\(g(x)=3^x\\): faktorn beror på skillnaden \\(8-4\\)</p><div class=\"facit-matte\">\\[\\frac{g(8)}{g(4)}=3^{8-4}\\]</div><div class=\"facit-matte\">\\[=3^4=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 respektive 81</p></div>",
     "familj": "Jämföra tillväxt och funktionsvärden",
     "formaga": [
       "procedur",
@@ -45306,7 +45313,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "f",
       "g"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1193",
@@ -45320,7 +45328,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "konstant procentuell ökning",
     "t": "<p>En storhet ökar med 30 % varje gång \\(x\\) ökar med 1, oavsett vilket värde \\(x\\) har. Vilken typ av modell passar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma procentuella ökning för varje steg i x betyder samma förändringsfaktor</p><p>Samma förändringsfaktor 1,3 för varje steg i x betyder exponentiell tillväxt, \\(y=C\\cdot1{,}3^x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentiell modell</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 30 % ger faktorn \\(1{,}3\\) i varje steg</p><p>Samma förändringsfaktor för varje steg i \\(x\\) betyder exponentiell tillväxt:</p><div class=\"facit-matte\">\\[y=C\\cdot1{,}3^x\\]</div></li><li><p class=\"facit-rubrik\">En linjär modell ökar med samma tal, inte samma procent</p><p>En potensmodell \\(y=Cx^n\\) har ingen fast procentuell ökning per steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentiell modell</p></div>",
     "familj": "Klassificera funktionstyp",
     "formaga": [
       "begrepp"
@@ -45331,7 +45339,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad kännetecknar en exponentialfunktion?</p>",
+    "ledtrad": "<p>Med vilket tal multipliceras storheten när \\(x\\) ökar med 1? Vilken modell har en fast förändringsfaktor?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -45350,7 +45358,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "txt": "Exponentiell modell",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1194",

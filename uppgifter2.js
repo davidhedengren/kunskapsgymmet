@@ -56328,7 +56328,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "klätterväggens höjd",
     "poang": "(1/0/0)",
-    "t": "<p>En klätterlina med karbinhakar i änden hänger från toppen av en klättervägg och svänger en hel gång på 6,5 s. Hur hög är väggen?</p>",
+    "t": "<p>En klätterlina hänger från toppen av en klättervägg och når precis ner till golvet. Karbinhakarna i änden svänger som en pendel. En hel svängning tar 6,5 s. Hur hög är väggen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängningstid för pendel: \\(T=2\\pi\\sqrt{\\frac lg}\\)</p><p>Linan med karbinhakarna fungerar som en pendel lika lång som väggen.</p><div class=\"facit-matte\">\\[l=\\frac{gT^2}{4\\pi^2}=\\frac{9{,}82\\cdot6{,}5^2}{4\\pi^2}\\approx11\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 11 m</p></div>",
     "id": "2.490",
     "miniräknare": true,

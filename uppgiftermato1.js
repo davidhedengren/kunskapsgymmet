@@ -46217,7 +46217,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Funktionen</p><p>\\[F(x)=\\frac{x^3}{3}-2x^2+3x\\]</p><p>är en primitiv funktion till \\(f\\). a) Bestäm var \\(F\\) är växande.<br>b) Bestäm var \\(F\\) är avtagande genom att undersöka \\(f\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">F är primitiv till f, så \\(F'(x)=f(x)\\)</p><div class=\"facit-matte\">\\[F'(x)=x^2-4x+3\\]</div></li><li><p class=\"facit-rubrik\">Nollställen med pq-formeln</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}=2\\pm1\\quad\\Rightarrow\\quad x=1,\\ x=3\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(F'(x)=(x-1)(x-3)\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & 1 &  & 3 & \\\\ \\hline F'(x) & + & 0 & - & 0 & +\\\\ F(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">a) Växande där \\(F'\\gt0\\), b) avtagande där \\(F'\\lt0\\)</p><p>F växer för \\(x\\lt1\\) och \\(x\\gt3\\), och avtar för \\(1\\lt x\\lt3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(x\\lt1\\) eller \\(x\\gt3\\), b) \\(1\\lt x\\lt3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">F är primitiv till f, så \\(F'(x)=f(x)\\)</p><div class=\"facit-matte\">\\[F'(x)=x^2-4x+3\\]</div></li><li><p class=\"facit-rubrik\">Nollställen med pq-formeln</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}=2\\pm1\\quad\\Rightarrow\\quad x=1,\\ x=3\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(F'(x)=(x-1)(x-3)\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}x &  & 1 &  & 3 & \\\\ \\hline F'(x) & + & 0 & - & 0 & +\\\\ F(x) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">a) Växande där \\(F'\\gt0\\), b) avtagande där \\(F'\\lt0\\)</p><p>\\(F\\) är växande för \\(x\\le1\\) och \\(x\\ge3\\) och avtagande för \\(1\\le x\\le3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(x\\le1\\) eller \\(x\\ge3\\). b) \\(1\\le x\\le3\\).</p></div>",
     "familj": "Bestämma primitiva funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -46240,8 +46240,8 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarFormat": [
-      "intervall",
-      "intervall"
+      "intervall_monotoni",
+      "intervall_monotoni"
     ],
     "svarsstruktur": "ordnad",
     "omrTidigare": [

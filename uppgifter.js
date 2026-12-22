@@ -181622,7 +181622,7 @@ window.BANK = [
     "niva": "E",
     "typ": "normalkraft vid konstant fart",
     "poang": "(1/0/0)",
-    "t": "<p>En person i rullstol har tillsammans med rullstolen massan 72 kg och åker i en hiss som går uppåt med den konstanta farten 1,0 m/s.</p><p>Bestäm normalkraften från hissgolvet på rullstolen.</p>",
+    "t": "<p>En person åker hiss i sin rullstol. Personen och rullstolen väger totalt 72 kg. Hissen går uppåt med jämn fart, 1,0 m/s.</p><p>Hur stor är normalkraften från hissgolvet på rullstolen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant fart: \\(F_N=mg\\)</p><div class=\"facit-matte\">\\[F_N=72\\cdot9{,}82\\approx707\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 707 N.</p></div>",
     "familj": "Normalkraft i hiss",
     "formaga": [

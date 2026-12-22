@@ -223585,7 +223585,7 @@ window.BANK = [
   "niva": "E",
   "typ": "jämför röntgenfoton och ljusfoton",
   "poang": "(1/0/0)",
-  "t": "<p>Hur många gånger större energi har en röntgenfoton med våglängden 0,10 nm än en foton synligt ljus med våglängden 500 nm?</p>",
+  "t": "<p>En röntgenfoton har våglängden 0,10 nm. En foton i synligt ljus har våglängden 500 nm. Hur många gånger större är röntgenfotonens energi?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\frac{hc}{\\lambda}\\)</p><p>Energin är omvänt proportionell mot våglängden. Kvoten mellan energierna är därför kvoten mellan våglängderna, men omvänd.</p><div class=\"facit-matte\">\\[\\frac{E_{\\text{röntgen}}}{E_{\\text{ljus}}}=\\frac{\\lambda_{\\text{ljus}}}{\\lambda_{\\text{röntgen}}}\\]</div><div class=\"facit-matte\">\\[\\frac{500}{0{,}10}=5\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 000 gånger.</p></div>",
   "familj": "Fotonenergi",
   "formaga": [

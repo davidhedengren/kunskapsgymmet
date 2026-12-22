@@ -389,7 +389,7 @@ test('Elastisk stöt definieras av rörelseenergin utan ett andra sant alternati
  assert.match(correct[0].txt,/rörelseenergin/);
  assert.ok(!q.alternativ.some(a=>!a.ratt&&a.txt==='Rörelsemängden bevaras.'));
  assert.match(q.alternativ[3].txt,/Varje boll/);
- assert.match(q.alternativ[3].kommentar,/sammanlagda/);
+ assert.match(q.alternativ[3].kommentar,/totala/);
 });
 
 test('Ett fristående korts uttryckliga metadata går före huvuduppgiftens',()=>{

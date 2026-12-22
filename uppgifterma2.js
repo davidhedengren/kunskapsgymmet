@@ -76505,7 +76505,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(2x^4=162\\), där \\(x\\gt0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x^4=81\\]</div></li><li><p class=\"facit-rubrik\">Fjärderoten ur båda leden: \\(x=\\sqrt[4]{81}\\)</p><div class=\"facit-matte\">\\[x=3\\quad\\text{eftersom }3^4=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x^4=81\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent och \\(x\\gt0\\): ta den positiva fjärderoten</p><div class=\"facit-matte\">\\[x=\\sqrt[4]{81}\\]</div><div class=\"facit-matte\">\\[x=3\\]</div><p>Det stämmer, eftersom \\(3^4=81\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur"
@@ -76521,7 +76521,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Få \\(x^4\\) ensamt först. Vilket positivt tal blir 81 när det upphöjs till 4?</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1716",
@@ -76533,7 +76534,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar grafen till \\(y=ax^3\\). Bestäm \\(a\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"340\" height=\"340\" role=\"img\" aria-label=\"Grafen till en potensfunktion av tredje graden med en utsatt punkt på kurvan\" style=\"max-width:100%;height:auto\"><title>Grafen till en potensfunktion av tredje graden med en utsatt punkt på kurvan</title><rect width=\"340\" height=\"340\" fill=\"#fff\"/><line x1=\"198.1\" y1=\"300.0\" x2=\"198.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"254.4\" y1=\"300.0\" x2=\"254.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"310.7\" y1=\"300.0\" x2=\"310.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"274.4\" x2=\"322.0\" y2=\"274.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.2\" x2=\"322.0\" y2=\"240.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.0\" x2=\"322.0\" y2=\"206.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"171.8\" x2=\"322.0\" y2=\"171.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"137.6\" x2=\"322.0\" y2=\"137.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"103.5\" x2=\"322.0\" y2=\"103.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"69.3\" x2=\"322.0\" y2=\"69.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"35.1\" x2=\"322.0\" y2=\"35.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.2\" x2=\"323.0\" y2=\"240.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,240.2 323.0,244.2 323.0,236.1\" fill=\"#203746\"/><line x1=\"141.8\" y1=\"300.0\" x2=\"141.8\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"141.8,8.0 145.8,17.0 137.7,17.0\" fill=\"#203746\"/><line x1=\"198.1\" y1=\"236.2\" x2=\"198.1\" y2=\"244.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"198.1\" y=\"258.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"254.4\" y1=\"236.2\" x2=\"254.4\" y2=\"244.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"254.4\" y=\"258.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"310.7\" y1=\"236.2\" x2=\"310.7\" y2=\"244.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"310.7\" y=\"258.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"137.8\" y1=\"274.4\" x2=\"145.8\" y2=\"274.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"133.8\" y=\"278.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"137.8\" y1=\"240.2\" x2=\"145.8\" y2=\"240.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"137.8\" y1=\"206.0\" x2=\"145.8\" y2=\"206.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"133.8\" y=\"210.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"137.8\" y1=\"171.8\" x2=\"145.8\" y2=\"171.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"133.8\" y=\"176.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"137.8\" y1=\"137.6\" x2=\"145.8\" y2=\"137.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"133.8\" y=\"142.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"137.8\" y1=\"103.5\" x2=\"145.8\" y2=\"103.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"133.8\" y=\"108.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"137.8\" y1=\"69.3\" x2=\"145.8\" y2=\"69.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"133.8\" y=\"73.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"137.8\" y1=\"35.1\" x2=\"145.8\" y2=\"35.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"133.8\" y=\"39.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><text x=\"330.0\" y=\"231.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"150.8\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"51.6,292.7 52.6,291.0 53.6,289.3 54.6,287.7 55.6,286.1 56.5,284.6 57.5,283.1 58.5,281.6 59.5,280.1 60.5,278.7 61.4,277.3 62.4,276.0 63.4,274.7 64.4,273.4 65.4,272.2 66.3,270.9 67.3,269.8 68.3,268.6 69.3,267.5 70.3,266.4 71.3,265.3 72.2,264.3 73.2,263.3 74.2,262.3 75.2,261.3 76.2,260.4 77.1,259.5 78.1,258.7 79.1,257.8 80.1,257.0 81.1,256.2 82.0,255.5 83.0,254.7 84.0,254.0 85.0,253.3 86.0,252.6 86.9,252.0 87.9,251.4 88.9,250.8 89.9,250.2 90.9,249.6 91.9,249.1 92.8,248.6 93.8,248.1 94.8,247.6 95.8,247.2 96.8,246.7 97.7,246.3 98.7,245.9 99.7,245.5 100.7,245.2 101.7,244.8 102.6,244.5 103.6,244.2 104.6,243.9 105.6,243.6 106.6,243.3 107.6,243.1 108.5,242.8 109.5,242.6 110.5,242.4 111.5,242.2 112.5,242.0 113.4,241.8 114.4,241.6 115.4,241.5 116.4,241.4 117.4,241.2 118.3,241.1 119.3,241.0 120.3,240.9 121.3,240.8 122.3,240.7 123.2,240.6 124.2,240.6 125.2,240.5 126.2,240.5 127.2,240.4 128.2,240.4 129.1,240.3 130.1,240.3 131.1,240.3 132.1,240.2 133.1,240.2 134.0,240.2 135.0,240.2 136.0,240.2 137.0,240.2 138.0,240.2 138.9,240.2 139.9,240.2 140.9,240.2 141.9,240.2 142.9,240.2 143.8,240.2 144.8,240.2 145.8,240.2 146.8,240.2 147.8,240.2 148.8,240.2 149.7,240.1 150.7,240.1 151.7,240.1 152.7,240.1 153.7,240.1 154.6,240.0 155.6,240.0 156.6,239.9 157.6,239.9 158.6,239.8 159.5,239.8 160.5,239.7 161.5,239.6 162.5,239.5 163.5,239.4 164.4,239.3 165.4,239.2 166.4,239.1 167.4,239.0 168.4,238.8 169.4,238.7 170.3,238.5 171.3,238.3 172.3,238.1 173.3,237.9 174.3,237.7 175.2,237.5 176.2,237.2 177.2,237.0 178.2,236.7 179.2,236.4 180.1,236.1 181.1,235.8 182.1,235.5 183.1,235.1 184.1,234.7 185.1,234.4 186.0,234.0 187.0,233.5 188.0,233.1 189.0,232.6 190.0,232.1 190.9,231.6 191.9,231.1 192.9,230.6 193.9,230.0 194.9,229.4 195.8,228.8 196.8,228.2 197.8,227.6 198.8,226.9 199.8,226.2 200.7,225.5 201.7,224.7 202.7,223.9 203.7,223.1 204.7,222.3 205.7,221.5 206.6,220.6 207.6,219.7 208.6,218.8 209.6,217.8 210.6,216.8 211.5,215.8 212.5,214.8 213.5,213.7 214.5,212.6 215.5,211.5 216.4,210.3 217.4,209.1 218.4,207.9 219.4,206.6 220.4,205.3 221.3,204.0 222.3,202.7 223.3,201.3 224.3,199.9 225.3,198.4 226.3,196.9 227.2,195.4 228.2,193.8 229.2,192.2 230.2,190.6 231.2,188.9 232.1,187.2 233.1,185.5 234.1,183.7 235.1,181.9 236.1,180.0 237.0,178.1 238.0,176.2 239.0,174.2 240.0,172.2 241.0,170.1 242.0,168.0 242.9,165.9 243.9,163.7 244.9,161.5 245.9,159.2 246.9,156.9 247.8,154.6 248.8,152.2 249.8,149.7 250.8,147.2 251.8,144.7 252.7,142.1 253.7,139.5 254.7,136.8 255.7,134.1 256.7,131.3 257.6,128.5 258.6,125.7 259.6,122.8 260.6,119.8 261.6,116.8 262.6,113.8 263.5,110.6 264.5,107.5 265.5,104.3 266.5,101.0 267.5,97.7 268.4,94.4 269.4,90.9 270.4,87.5 271.4,84.0 272.4,80.4 273.3,76.7 274.3,73.1 275.3,69.3 276.3,65.5 277.3,61.7 278.2,57.8 279.2,53.8 280.2,49.8 281.2,45.7 282.2,41.6 283.2,37.4 284.1,33.2 285.1,28.8 286.1,24.5 287.1,20.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"254.4\" cy=\"137.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"246.4\" y=\"129.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2, 6)</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av en punkt på grafen</p><p>Grafen går genom \\((2,\\,6)\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=6\\) i \\(y=ax^3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6=a\\cdot2^3\\\\&6=8a\\\\&a=\\frac68=0{,}75\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=0{,}75\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av punkten \\((2,\\ 6)\\) på grafen</p><p>Punkten är utsatt i figuren, och där kan både \\(x\\) och \\(y\\) läsas av exakt.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=6\\) i \\(y=ax^3\\)</p><div class=\"facit-matte\">\\[6=a\\cdot2^3\\]</div><div class=\"facit-matte\">\\[6=8a\\]</div><div class=\"facit-matte\">\\[a=\\frac{6}{8}=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=0{,}75\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur"
@@ -76549,7 +76550,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Välj en punkt på grafen där du kan läsa av både \\(x\\) och \\(y\\). Sätt in den i \\(y=ax^3\\).</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1717",
@@ -76751,7 +76753,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Tabellen visar värden för en potensfunktion \\(y=ax^n\\). Bestäm \\(a\\) och \\(n\\).</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\)</td><td style=\"text-align:center;white-space:nowrap\">2</td><td style=\"text-align:center;white-space:nowrap\">16</td><td style=\"text-align:center;white-space:nowrap\">54</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=1\\) ger \\(a\\) direkt, eftersom \\(1^n=1\\)</p><div class=\"facit-matte\">\\[y=a\\cdot1^n=a=2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(x=2\\): \\(16=2\\cdot2^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^n=8\\\\&n=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=3\\)</p><div class=\"facit-matte\">\\[2\\cdot3^3=2\\cdot27=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2,\\ n=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=1\\) ger \\(a\\) direkt, eftersom \\(1^n=1\\)</p><div class=\"facit-matte\">\\[y=a\\cdot1^n=a\\]</div><div class=\"facit-matte\">\\[a=2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(x=2\\): \\(16=2\\cdot2^n\\)</p><div class=\"facit-matte\">\\[2^n=8\\]</div><div class=\"facit-matte\">\\[n=3\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(x=3\\) i \\(y=2x^3\\)</p><div class=\"facit-matte\">\\[2\\cdot3^3=2\\cdot27=54\\]</div><p>Det stämmer med tabellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2,\\ n=3\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur"
@@ -76782,7 +76784,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "n"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1724",
@@ -76794,7 +76797,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(3x^{0{,}5}=21\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[x^{0{,}5}=7\\]</div></li><li><p class=\"facit-rubrik\">\\(x^{0{,}5}=\\sqrt x\\): kvadrera båda leden</p><div class=\"facit-matte\">\\[\\sqrt x=7\\quad\\Rightarrow\\quad x=7^2=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=49\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[x^{0{,}5}=7\\]</div></li><li><p class=\"facit-rubrik\">\\(x^{0{,}5}=\\sqrt{x}\\): kvadrera båda leden</p><div class=\"facit-matte\">\\[\\sqrt{x}=7\\]</div><div class=\"facit-matte\">\\[x=7^2=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=49\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur"
@@ -76810,7 +76813,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Få \\(x^{0{,}5}\\) ensamt. Vad ska du göra med båda leden för att bli av med en kvadratrot?</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1725",
@@ -76878,7 +76882,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\(x^3=50\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredjeroten ur båda leden: \\(x=\\sqrt[3]{50}\\)</p><div class=\"facit-matte\">\\[x=50^{1/3}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna med räknaren</p><div class=\"facit-matte\">\\[x\\approx3{,}684\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[3{,}684^3\\approx50{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx3{,}684\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: tredjeroten ur båda leden ger \\(x=\\sqrt[3]{50}\\)</p><div class=\"facit-matte\">\\[x=50^{1/3}\\]</div><div class=\"facit-matte\">\\[x\\approx3{,}684\\]</div></li><li><p class=\"facit-rubrik\">Rimligt: \\(3^3=27\\) och \\(4^3=64\\)</p><p>50 ligger mellan 27 och 64, så \\(x\\) ligger mellan 3 och 4.</p><div class=\"facit-matte\">\\[3{,}684^3\\approx50{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx3{,}684\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur"
@@ -76894,7 +76898,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilken rot tar bort en tredje potens? Svaret ligger mellan 3 och 4 eftersom \\(3^3=27\\) och \\(4^3=64\\).</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1728",
@@ -76906,7 +76911,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>För en potensfunktion \\(y=ax^n\\) gäller att \\(y\\) blir en fjärdedel så stort när \\(x\\) fördubblas. Bestäm \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubblat \\(x\\) multiplicerar \\(y\\) med \\(2^n\\)</p><div class=\"facit-matte\">\\[\\frac{a(2x)^n}{ax^n}=2^n\\]</div></li><li><p class=\"facit-rubrik\">\\(2^n=\\frac14\\)</p><div class=\"facit-matte\">\\[\\frac14=\\frac1{2^2}=2^{-2}\\quad\\Rightarrow\\quad n=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubblat \\(x\\) multiplicerar \\(y\\) med \\(2^n\\)</p><div class=\"facit-matte\">\\[\\frac{a(2x)^n}{ax^n}=2^n\\]</div></li><li><p class=\"facit-rubrik\">\\(y\\) blir en fjärdedel: \\(2^n=\\frac{1}{4}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1}{2^2}=2^{-2}\\]</div><div class=\"facit-matte\">\\[n=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=-2\\)</p></div>",
     "familj": "Skalning med potensfunktioner",
     "formaga": [
       "begrepp"
@@ -76922,7 +76927,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Med vilken faktor multipliceras \\(y\\) när \\(x\\) fördubblas? Skriv \\(\\frac14\\) som en potens av 2.</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1729",
@@ -76934,7 +76940,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En potensfunktion \\(y=ax^n\\) går genom punkterna \\((1,\\,4)\\) och \\((2,\\,32)\\). Bestäm \\(a\\) och \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((1,\\,4)\\) ger \\(a\\), eftersom \\(1^n=1\\)</p><div class=\"facit-matte\">\\[4=a\\cdot1^n\\quad\\Rightarrow\\quad a=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((2,\\,32)\\) i \\(y=4x^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&32=4\\cdot2^n\\\\&2^n=8\\\\&n=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4,\\ n=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((1,\\ 4)\\) ger \\(a\\), eftersom \\(1^n=1\\)</p><div class=\"facit-matte\">\\[4=a\\cdot1^n\\]</div><div class=\"facit-matte\">\\[a=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((2,\\ 32)\\) i \\(y=4x^n\\)</p><div class=\"facit-matte\">\\[32=4\\cdot2^n\\]</div><div class=\"facit-matte\">\\[2^n=8\\]</div><div class=\"facit-matte\">\\[n=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4,\\ n=3\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur"
@@ -76965,7 +76971,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "n"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1730",
@@ -76977,7 +76984,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vilket påstående stämmer för funktionen \\(y=5x^{-1}\\) när \\(x\\gt0\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om: \\(5x^{-1}=\\frac5x\\)</p><p>När \\(x\\) blir större blir nämnaren större.</p></li><li><p class=\"facit-rubrik\">Några värden</p><div class=\"facit-matte\">\\[x=1:\\ y=5,\\qquad x=5:\\ y=1,\\qquad x=10:\\ y=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>\\(y\\) minskar när \\(x\\) ökar, men blir aldrig noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\) minskar när \\(x\\) ökar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om: \\(5x^{-1}=\\frac{5}{x}\\)</p><p>När \\(x\\) blir större blir nämnaren större och bråket mindre.</p></li><li><p class=\"facit-rubrik\">Pröva \\(x=1\\), \\(x=5\\) och \\(x=10\\)</p><div class=\"facit-matte\">\\[x=1\\text{ ger }y=5\\]</div><div class=\"facit-matte\">\\[x=5\\text{ ger }y=1\\]</div><div class=\"facit-matte\">\\[x=10\\text{ ger }y=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{5}{x}\\) minskar men blir aldrig 0</p><p>Täljaren är 5, så bråket är positivt för alla \\(x\\gt0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\) minskar när \\(x\\) ökar.</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "begrepp"
@@ -77014,7 +77021,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv \\(5x^{-1}\\) som ett bråk och pröva några värden på \\(x\\).</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1731",
@@ -77055,7 +77063,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En potensfunktion \\(y=ax^n\\) går genom punkterna \\((2,\\,10)\\) och \\((6,\\,90)\\). Bestäm \\(a\\) och \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera ekvationerna så att \\(a\\) försvinner</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{90}{10}=\\frac{a\\cdot6^n}{a\\cdot2^n}\\\\&9=3^n\\\\&n=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((2,\\,10)\\) i \\(y=ax^2\\)</p><div class=\"facit-matte\">\\[10=a\\cdot4\\quad\\Rightarrow\\quad a=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\((6,\\,90)\\)</p><div class=\"facit-matte\">\\[2{,}5\\cdot36=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2{,}5,\\ n=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera ekvationerna så att \\(a\\) försvinner</p><div class=\"facit-matte\">\\[\\frac{90}{10}=\\frac{a\\cdot6^n}{a\\cdot2^n}\\]</div><div class=\"facit-matte\">\\[9=3^n\\]</div><div class=\"facit-matte\">\\[n=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((2,\\ 10)\\) i \\(y=ax^2\\)</p><div class=\"facit-matte\">\\[10=a\\cdot4\\]</div><div class=\"facit-matte\">\\[a=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\((6,\\ 90)\\) i \\(y=2{,}5x^2\\)</p><div class=\"facit-matte\">\\[2{,}5\\cdot36=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2{,}5,\\ n=2\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur"
@@ -77086,7 +77094,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "n"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1733",
@@ -77128,7 +77137,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En modell är \\(y=2{,}4x^{0{,}6}\\), där \\(x\\gt0\\). Lös ekvationen \\(y=12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få potensen ensam</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}4x^{0{,}6}=12\\\\&x^{0{,}6}=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Upphöj båda leden till \\(\\frac1{0{,}6}\\)</p><div class=\"facit-matte\">\\[x=5^{1/0{,}6}=5^{5/3}\\approx14{,}62\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2{,}4\\cdot14{,}62^{0{,}6}\\approx12{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx14{,}62\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=12\\) och dela med 2,4</p><div class=\"facit-matte\">\\[2{,}4x^{0{,}6}=12\\]</div><div class=\"facit-matte\">\\[x^{0{,}6}=5\\]</div></li><li><p class=\"facit-rubrik\">Upphöj båda leden till \\(\\frac{1}{0{,}6}\\), eftersom \\(0{,}6\\cdot\\frac{1}{0{,}6}=1\\)</p><div class=\"facit-matte\">\\[x=5^{1/0{,}6}=5^{5/3}\\]</div><div class=\"facit-matte\">\\[x\\approx14{,}62\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\(x=14{,}62\\) i modellen</p><div class=\"facit-matte\">\\[2{,}4\\cdot14{,}62^{0{,}6}\\approx12{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx14{,}62\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur"
@@ -77144,7 +77153,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Dela först med \\(2{,}4\\). Vilken exponent tar bort exponenten \\(0{,}6\\)?</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1735",
@@ -77185,7 +77195,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två modeller är \\(f(x)=4x^{0{,}5}\\) och \\(g(x)=x^2\\), där \\(x\\gt0\\). För vilket \\(x\\) ger modellerna samma värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt modellerna lika och dela med \\(x^{0{,}5}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x^{0{,}5}=x^2\\\\&4=x^{1{,}5}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Upphöj båda leden till \\(\\frac1{1{,}5}\\)</p><div class=\"facit-matte\">\\[x=4^{1/1{,}5}=4^{2/3}\\approx2{,}52\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[4\\cdot2{,}52^{0{,}5}\\approx6{,}35,\\qquad2{,}52^2\\approx6{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx2{,}52\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt modellerna lika och dela med \\(x^{0{,}5}\\)</p><div class=\"facit-matte\">\\[4x^{0{,}5}=x^2\\]</div><div class=\"facit-matte\">\\[4=x^{1{,}5}\\]</div></li><li><p class=\"facit-rubrik\">Upphöj båda leden till \\(\\frac{1}{1{,}5}=\\frac{2}{3}\\)</p><div class=\"facit-matte\">\\[x=4^{2/3}\\]</div><div class=\"facit-matte\">\\[x\\approx2{,}52\\]</div></li><li><p class=\"facit-rubrik\">Båda modellerna ger samma värde för \\(x=2{,}52\\)</p><div class=\"facit-matte\">\\[f(2{,}52)=4\\cdot2{,}52^{0{,}5}\\approx6{,}35\\]</div><div class=\"facit-matte\">\\[g(2{,}52)=2{,}52^2\\approx6{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx2{,}52\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur",
@@ -77202,7 +77212,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Sätt \\(4x^{0{,}5}=x^2\\). Potenslagarna ger \\(\\frac{x^2}{x^{0{,}5}}=x^{1{,}5}\\).</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1737",
@@ -77214,7 +77225,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Tiden \\(T\\) sekunder för en pendelsvängning kan beskrivas med \\(T=2{,}0\\cdot L^{0{,}5}\\), där \\(L\\) är pendelns längd i meter. Hur många gånger längre måste pendeln bli för att svängningstiden ska öka med 50 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om \\(L\\) multipliceras med \\(k\\) multipliceras \\(T\\) med \\(k^{0{,}5}\\)</p><div class=\"facit-matte\">\\[\\frac{2{,}0\\cdot(kL)^{0{,}5}}{2{,}0\\cdot L^{0{,}5}}=k^{0{,}5}\\]</div></li><li><p class=\"facit-rubrik\">\\(T\\) ska multipliceras med \\(1{,}5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k^{0{,}5}=1{,}5\\\\&k=1{,}5^2=2{,}25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln måste bli \\(2{,}25\\) gånger så lång.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om \\(L\\) multipliceras med \\(k\\) multipliceras \\(T\\) med \\(k^{0{,}5}\\)</p><div class=\"facit-matte\">\\[\\frac{2{,}0\\cdot(kL)^{0{,}5}}{2{,}0\\cdot L^{0{,}5}}=k^{0{,}5}\\]</div></li><li><p class=\"facit-rubrik\">En ökning med 50 % ger faktorn 1,5: \\(k^{0{,}5}=1{,}5\\)</p><p>Kvadrera båda leden.</p><div class=\"facit-matte\">\\[k=1{,}5^2=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln måste bli \\(2{,}25\\) gånger så lång.</p></div>",
     "familj": "Skalning med potensfunktioner",
     "formaga": [
       "problemlösning",
@@ -77231,7 +77242,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Kalla faktorn för längden \\(k\\). Med vilken faktor ändras då \\(T\\)? Ökning med 50 % ger faktorn \\(1{,}5\\).</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1738",
@@ -77243,7 +77255,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En potensfunktion \\(y=ax^n\\) går genom punkterna \\((4,\\,10)\\) och \\((9,\\,15)\\). Bestäm \\(a\\) och \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera ekvationerna så att \\(a\\) försvinner</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{15}{10}=\\frac{a\\cdot9^n}{a\\cdot4^n}\\\\&1{,}5=\\left(\\frac94\\right)^n\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac94=1{,}5^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}5=\\left(1{,}5^2\\right)^n=1{,}5^{2n}\\\\&2n=1\\\\&n=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((4,\\,10)\\) i \\(y=ax^{0{,}5}\\)</p><div class=\"facit-matte\">\\[10=a\\cdot\\sqrt4=2a\\quad\\Rightarrow\\quad a=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\((9,\\,15)\\)</p><div class=\"facit-matte\">\\[5\\cdot\\sqrt9=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5,\\ n=0{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera ekvationerna så att \\(a\\) försvinner</p><div class=\"facit-matte\">\\[\\frac{15}{10}=\\frac{a\\cdot9^n}{a\\cdot4^n}\\]</div><div class=\"facit-matte\">\\[1{,}5=\\left(\\frac{9}{4}\\right)^n\\]</div></li><li><p class=\"facit-rubrik\">\\(\\frac{9}{4}=1{,}5^2\\), så båda leden är potenser av 1,5</p><div class=\"facit-matte\">\\[1{,}5=\\left(1{,}5^2\\right)^n=1{,}5^{2n}\\]</div><div class=\"facit-matte\">\\[2n=1\\]</div><div class=\"facit-matte\">\\[n=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((4,\\ 10)\\) i \\(y=ax^{0{,}5}\\)</p><div class=\"facit-matte\">\\[10=a\\cdot\\sqrt{4}=2a\\]</div><div class=\"facit-matte\">\\[a=5\\]</div></li><li><p class=\"facit-rubrik\">Pröva \\((9,\\ 15)\\) i \\(y=5x^{0{,}5}\\)</p><div class=\"facit-matte\">\\[5\\cdot\\sqrt{9}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5,\\ n=0{,}5\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "procedur",
@@ -77275,7 +77287,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "n"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1739",
@@ -77317,7 +77330,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>För en potensfunktion \\(f(x)=ax^n\\) gäller att \\(f(2)=6\\) och \\(f(8)=48\\). Bestäm \\(f(32)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera så att \\(a\\) försvinner: \\(\\frac{f(8)}{f(2)}=4^n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4^n=\\frac{48}{6}=8\\\\&2^{2n}=2^3\\\\&n=1{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Från \\(x=8\\) till \\(x=32\\) multipliceras \\(x\\) också med 4</p><div class=\"facit-matte\">\\[\\frac{f(32)}{f(8)}=4^n=8\\]</div></li><li><p class=\"facit-rubrik\">Beräkna</p><div class=\"facit-matte\">\\[f(32)=48\\cdot8=384\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(32)=384\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera så att \\(a\\) försvinner: \\(\\frac{f(8)}{f(2)}=4^n\\)</p><div class=\"facit-matte\">\\[4^n=\\frac{48}{6}=8\\]</div><div class=\"facit-matte\">\\[2^{2n}=2^3\\]</div><div class=\"facit-matte\">\\[n=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Från \\(x=8\\) till \\(x=32\\) multipliceras \\(x\\) också med 4</p><div class=\"facit-matte\">\\[\\frac{f(32)}{f(8)}=4^n=8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(f(8)\\) med 8</p><div class=\"facit-matte\">\\[f(32)=48\\cdot8=384\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(32)=384\\)</p></div>",
     "familj": "Tolka och använda potensfunktioner",
     "formaga": [
       "problemlösning",
@@ -77334,7 +77347,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Jämför \\(x\\)-värdena 2, 8 och 32. Med vilken faktor ändras \\(f\\) när \\(x\\) multipliceras med 4?</p>",
-    "tillagd": "ma2 potensfunktioner 2026-12-09"
+    "tillagd": "ma2 potensfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1741",

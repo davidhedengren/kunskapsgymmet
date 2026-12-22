@@ -23838,7 +23838,7 @@ window.BANK = [
     "niva": "E",
     "typ": "beräkna tyngdkraft från massa och g",
     "poang": "(2/0/0)",
-    "t": "<p>Ett föremål med massan 18 kg flyttas från en plats där tyngdaccelerationen är 3,7 m/s² till en plats där den är 7,4 m/s². Hur mycket ökar tyngdkraften?</p>",
+    "t": "<p>Ett föremål har massan 18 kg. Du flyttar det från en plats där tyngdaccelerationen är 3,7 m/s² till en där den är 7,4 m/s². Hur mycket ökar tyngdkraften på föremålet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\) på båda platserna</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_1=18\\cdot3{,}7=66{,}6\\ \\mathrm N\\\\&F_2=18\\cdot7{,}4=133{,}2\\ \\mathrm N\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ökningen: \\(\\Delta F=F_2-F_1\\)</p><div class=\"facit-matte\">\\[\\Delta F=133{,}2-66{,}6=66{,}6\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66,6 N.</p></div>",
     "familj": "Massa och tyngd",
     "formaga": [

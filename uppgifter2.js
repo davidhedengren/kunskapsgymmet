@@ -33198,7 +33198,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna vågrät och lodrät komposant av jordens magnetfält ur inklinationsvinkeln, ur text, sökta komposanter",
     "poang": "(2/0/0)",
-    "t": "<p>På en plats är jordens magnetfält 48 μT och inklinationen 70°, det vill säga fältet lutar 70° nedåt under horisontalplanet.</p><p>Bestäm fältets horisontella och vertikala komposant.</p>",
+    "t": "<p>Jordens magnetfält är 48 μT och lutar 70° nedåt från horisontalplanet.</p><p>Hur stora är fältets horisontella och vertikala komposanter?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontell komposant: \\(B_h=B\\cos v\\)</p><div class=\"facit-matte\">\\[B_h=48\\cdot\\cos70^\\circ\\approx16~\\mu T\\]</div></li><li><p class=\"facit-rubrik\">Vertikal komposant: \\(B_v=B\\sin v\\)</p><div class=\"facit-matte\">\\[B_v=48\\cdot\\sin70^\\circ\\approx45~\\mu T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den horisontella komposanten är 16 µT och den vertikala är 45 µT.</p></div>",
     "familj": "Jordens magnetfält som vektor",
     "formaga": [

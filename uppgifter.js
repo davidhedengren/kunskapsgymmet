@@ -263537,7 +263537,7 @@ window.BANK = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "de två krafter vi märker i vardagen",
-    "t": "<p>Av de fyra fundamentala krafterna är det bara två som du märker direkt i vardagen, till exempel när du går, lyfter något eller tänder en lampa. Vilka två?</p>",
+    "t": "<p>När du går, lyfter något eller tänder en lampa märker du av två av de fyra fundamentala krafterna. Vilka två?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räckvidden avgör</p><p>Den starka kraften når cirka \\(10^{-15}\\) m och den svaga ännu kortare. De verkar bara inne i atomkärnor.</p></li><li><p class=\"facit-rubrik\">Två krafter med obegränsad räckvidd</p><p>Gravitationen märks när du faller eller lyfter något. Den elektromagnetiska kraften ligger bakom bland annat friktion, normalkraft, magneter och el.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gravitationen och den elektromagnetiska kraften.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
@@ -268446,7 +268446,7 @@ window.BANK = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "elektricitet och magnetism",
-    "t": "<p>Förr trodde man att elektriska och magnetiska krafter var två olika saker. I dag vet man att en elektrisk ström ger ett magnetfält och att en magnet som rör sig kan ge en ström.</p><p>Hur räknas de i dag bland de fyra fundamentala krafterna?</p>",
+    "t": "<p>Elektrisk ström kan skapa ett magnetfält. En magnet som rör sig kan i sin tur ge upphov till en ström.</p><p>Hur hör elektriska och magnetiska krafter ihop med de fyra fundamentala krafterna?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ström och magnetfält hänger ihop</p><p>En ström i en ledning får en kompassnål att vrida sig, och en magnet som rör sig i en spole ger en ström.</p></li><li><p class=\"facit-rubrik\">En kraft</p><p>Därför räknas elektriska och magnetiska krafter som en enda fundamental kraft, den elektromagnetiska. Fotonen förmedlar den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De räknas som en enda kraft, den elektromagnetiska.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [

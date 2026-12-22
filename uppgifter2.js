@@ -69861,7 +69861,7 @@ window.BANK2 = [
   "niva": "E",
   "typ": "vad elektrondiffraktion visar",
   "poang": "(1/0/0)",
-  "t": "<p>När en elektronstråle skickas genom en tunn kristall syns ett mönster av ringar på en skärm, ungefär som när ljus passerar ett gitter. Vad visar försöket?</p>",
+  "t": "<p>Du skickar elektroner genom en tunn kristall. På skärmen ser du ringar som påminner om ett diffraktionsmönster för ljus. Vad visar försöket?</p>",
   "visaAlternativ": true,
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Interferens uppstår bara med vågor</p><p>Ringarna är ett interferensmönster, precis som mönstret bakom ett gitter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektroner har vågegenskaper.</p></div>",
   "familj": "Materievågor i experiment och jämförelser",

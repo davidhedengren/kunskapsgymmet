@@ -10591,7 +10591,7 @@ window.BANKMATF1 = [
     "typ": "bestämma stor potens modulo ett heltal",
     "poang": "0/2/0",
     "t": "<p>Bestäm resten när \\(2^{20}\\) divideras med 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Leta efter perioden för potenser av 2 modulo 7.</p></li><li><p>\\[2^1\\equiv2,\\quad2^2\\equiv4,\\quad2^3\\equiv1\\pmod7.\\]</p></li><li><p>Perioden är alltså 3.</p></li><li><p>Eftersom \\(20=6\\cdot3+2\\) får vi</p></li><li><p>\\[2^{20}\\equiv2^2\\equiv4\\pmod7.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> resten är 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta mönstret i potensernas rester</p><div class=\"facit-matte\">\\[2^1\\equiv2\\pmod7\\]</div><div class=\"facit-matte\">\\[2^2\\equiv4\\pmod7\\]</div><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten med hjälp av \\(2^3\\)</p><div class=\"facit-matte\">\\[20=6\\cdot3+2\\]</div><div class=\"facit-matte\">\\[2^{20}=(2^3)^6\\cdot2^2\\equiv1^6\\cdot4=4\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 4.</p></div>",
     "id": "2.387",
     "miniräknare": false,
     "geogebra": false,
@@ -10605,7 +10605,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna de första potenserna av 2 modulo 7 tills resten upprepar sig. Använd sedan mönstret för den stora exponenten.</p>",
+    "ledtrad": "<p>Vilka rester ger \\(2^1\\), \\(2^2\\), \\(2^3\\) och så vidare vid division med 7? När börjar de om?</p>",
     "traningsniva": 3
   },
   {
@@ -10615,7 +10615,7 @@ window.BANKMATF1 = [
     "typ": "bestämma restklass",
     "poang": "1/0/0",
     "t": "<p>Bestäm \\(n\\) om \\(29\\equiv n\\pmod5\\) och \\(0\\le n&lt;5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talet på formen \\(n=q m+r\\), där \\(0\\le r\\lt m\\).</p></li><li><p>Resten \\(r\\) är den restklass talet tillhör modulo \\(m\\), och det är den som efterfrågas.</p></li><li><p><strong>Metod:</strong> Här arbetar vi modulo 5, alltså tittar vi på resten vid division med 5.</p></li><li><p>\\[29=5\\cdot5+4.\\]</p></li><li><p>Resten är 4.</p></li><li><p>Därför gäller</p></li><li><p>\\[29\\equiv4\\pmod5.\\]</p></li><li><p>Alltså är <strong>\\(n=4\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[29=5\\cdot5+4\\]</div><div class=\"facit-matte\">\\[29\\equiv4\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=4\\).</p></div>",
     "id": "2.19",
     "miniräknare": false,
     "geogebra": false,
@@ -10629,7 +10629,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela med modulen och se vad som blir kvar. Resten ska ligga mellan 0 och modulen minus 1.</p>",
+    "ledtrad": "<p>Hur många femmor ryms i 29? Vad blir kvar?</p>",
     "traningsniva": 1
   },
   {
@@ -10639,7 +10639,7 @@ window.BANKMATF1 = [
     "typ": "förenkla produkt modulo",
     "poang": "1/0/0",
     "t": "<p>Förenkla \\(21\\cdot102\\pmod4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Ersätt först varje faktor med dess rest vid division med 4.</p></li><li><p>Det gör talen mindre men ändrar inte vilken rest produkten får.</p></li><li><p>\\[21\\equiv1\\pmod4,\\qquad102\\equiv2\\pmod4.\\]</p></li><li><p>Därför</p></li><li><p>\\[21\\cdot102\\equiv1\\cdot2\\equiv\\mathbf2\\pmod4.\\]</p></li><li><p>Alltså är resten <strong>2</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[21=5\\cdot4+1\\qquad102=25\\cdot4+2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera resterna</p><div class=\"facit-matte\">\\[21\\cdot102\\equiv1\\cdot2=2\\pmod4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
     "id": "2.20",
     "miniräknare": false,
     "geogebra": false,
@@ -10652,7 +10652,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>",
+    "ledtrad": "<p>Vilken rest ger varje faktor vid division med 4?</p>",
     "traningsniva": 1
   },
   {
@@ -10662,7 +10662,7 @@ window.BANKMATF1 = [
     "typ": "lösa linjär kongruens med multiplikativ invers",
     "poang": "0/2/0",
     "t": "<p>Lös kongruensen \\(3x+2\\equiv 4\\pmod{7}\\) och ange den minsta icke-negativa lösningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först termen med \\(x\\).</p></li><li><p>\\[3x+2\\equiv4\\pmod7\\Rightarrow3x\\equiv2\\pmod7.\\]</p></li><li><p>Talet 5 är invers till 3 modulo 7 eftersom \\(3\\cdot5\\equiv1\\pmod7\\).</p></li><li><p>Multiplicera båda led med 5:</p></li><li><p>\\[x\\equiv10\\equiv3\\pmod7.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> den minsta icke-negativa lösningen är 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera 2 från båda leden</p><div class=\"facit-matte\">\\[3x\\equiv2\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Hitta inversen till 3</p><div class=\"facit-matte\">\\[3\\cdot5=15\\equiv1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 5</p><div class=\"facit-matte\">\\[x\\equiv2\\cdot5=10\\equiv3\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[3\\cdot3+2=11\\equiv4\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\).</p></div>",
     "id": "2.388",
     "miniräknare": false,
     "geogebra": false,
@@ -10676,7 +10676,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera \\(ax\\equiv b\\pmod m\\). Leta sedan efter en multiplikativ invers till \\(a\\) modulo \\(m\\), eller prova de få möjliga restklasserna.</p>",
+    "ledtrad": "<p>Vad blir \\(3x\\) kongruent med? Vilket tal kan man multiplicera med för att bara få \\(x\\) kvar?</p>",
     "traningsniva": 3
   },
   {
@@ -10686,7 +10686,7 @@ window.BANKMATF1 = [
     "typ": "ge exempel på kongruenta tal",
     "poang": "1/0/0",
     "t": "<p>Ge två olika heltal som är kongruenta med 7 modulo 9. Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två tal är kongruenta modulo 9 om de ger samma rest vid division med 9.</p></li><li><p>Talet 7 ger förstås resten 7.</p></li><li><p>Vi kan därför lägga till eller dra bort multiplar av 9 utan att ändra resten.</p></li><li><p>Exempel:</p></li><li><p>\\[7+9=16,\\qquad 7+18=25.\\]</p></li><li><p>Alltså är till exempel <strong>16 och 25</strong> kongruenta med 7 modulo 9.</p></li><li><p>Kontroll: \\(16-7=9\\) och \\(25-7=18\\), som båda är delbara med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel 16 och 25, eftersom \\(16-7=9\\) och \\(25-7=18\\) är delbara med 9.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg till multipler av 9</p><p>Resten vid division med 9 ändras inte om man lägger till eller drar bort 9.</p><div class=\"facit-matte\">\\[7+9=16\\]</div><div class=\"facit-matte\">\\[7+2\\cdot9=25\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att skillnaden är delbar med 9</p><div class=\"facit-matte\">\\[16-7=9\\]</div><div class=\"facit-matte\">\\[25-7=18=2\\cdot9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel 16 och 25, eftersom \\(16-7\\) och \\(25-7\\) är delbara med 9.</p></div>",
     "id": "2.21",
     "miniräknare": false,
     "geogebra": false,
@@ -10700,7 +10700,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>\\(a\\equiv b\\pmod m\\) betyder att \\(a-b\\) är delbart med m, alltså att a och b ger samma rest vid division med m. Lägg till eller dra bort multiplar av 9.</p>",
+    "ledtrad": "<p>Vad händer med resten om man lägger till 9?</p>",
     "traningsniva": 2
   },
   {
@@ -10710,7 +10710,7 @@ window.BANKMATF1 = [
     "typ": "multiplikation modulo",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(18\\cdot33\\pmod{16}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Eftersom vi arbetar modulo 16 kan vi först ersätta varje faktor med dess rest vid division med 16.</p></li><li><p>\\[18\\equiv2\\pmod{16},\\qquad33\\equiv1\\pmod{16}.\\]</p></li><li><p>Då blir</p></li><li><p>\\[18\\cdot33\\equiv2\\cdot1\\equiv\\mathbf2\\pmod{16}.\\]</p></li><li><p>Alltså är resten <strong>2</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[18=1\\cdot16+2\\qquad33=2\\cdot16+1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera resterna</p><div class=\"facit-matte\">\\[18\\cdot33\\equiv2\\cdot1=2\\pmod{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
     "id": "2.22",
     "miniräknare": false,
     "geogebra": false,
@@ -10723,7 +10723,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>",
+    "ledtrad": "<p>Vilken rest ger varje faktor vid division med 16?</p>",
     "traningsniva": 1
   },
   {
@@ -10733,7 +10733,7 @@ window.BANKMATF1 = [
     "typ": "rest vid division",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(21\\pmod2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><p>Här arbetar vi modulo 2, alltså tittar vi på resten vid division med 2.</p></li><li><p>Eftersom 21 är udda kan vi skriva</p></li><li><p>\\[21=2\\cdot10+1.\\]</p></li><li><p>Resten är därför 1, alltså</p></li><li><p><strong>\\(21\\equiv1\\pmod2\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[21=10\\cdot2+1\\]</div><div class=\"facit-matte\">\\[21\\equiv1\\pmod2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
     "id": "2.23",
     "miniräknare": false,
     "geogebra": false,
@@ -10746,7 +10746,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela med modulen och se vad som blir kvar. Resten ska ligga mellan 0 och modulen minus 1.</p>",
+    "ledtrad": "<p>Vilken rest ger ett udda tal vid division med 2?</p>",
     "traningsniva": 1
   },
   {
@@ -10756,7 +10756,7 @@ window.BANKMATF1 = [
     "typ": "använda modulo i klockaritmetik",
     "poang": "2/0/0",
     "t": "<p>En tolvtimmarsklocka visar 6.00. Vad visar den efter 100014 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> En tolvtimmarsklocka upprepar sig efter 12 timmar.</p></li><li><p>\\[100014\\equiv6\\pmod{12}.\\]</p></li><li><p>Sex timmar efter 6.00 är <strong>12.00</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan visar 12.00.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klockan upprepas var tolfte timme: räkna modulo 12</p><div class=\"facit-matte\">\\[100\\,014=8334\\cdot12+6\\]</div><div class=\"facit-matte\">\\[100\\,014\\equiv6\\pmod{12}\\]</div></li><li><p class=\"facit-rubrik\">Flytta visaren 6 timmar</p><div class=\"facit-matte\">\\[6+6=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan visar 12.00.</p></div>",
     "id": "2.389",
     "miniräknare": false,
     "geogebra": false,
@@ -10770,7 +10770,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>En tolvtimmarsklocka har period 12. Reducera antalet timmar modulo 12 innan du flyttar visaren.</p>",
+    "ledtrad": "<p>Efter hur många timmar visar klockan samma tid igen?</p>",
     "traningsniva": 2
   },
   {
@@ -10780,7 +10780,7 @@ window.BANKMATF1 = [
     "typ": "veckodag med modulo 7",
     "poang": "1/0/0",
     "t": "<p>Idag är det tisdag. Vilken veckodag är det om 209 dagar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Situationen upprepas periodiskt och kan därför beskrivas med kongruensräkning.</p></li><li><p>Veckodagar upprepas med period 7, så vi räknar modulo 7:</p></li><li><p>\\[209=7\\cdot29+6\\quad\\Rightarrow\\quad209\\equiv6\\pmod7.\\]</p></li><li><p>Sex dagar efter tisdag är <strong>måndag</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Måndag.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p><div class=\"facit-matte\">\\[209=29\\cdot7+6\\]</div><div class=\"facit-matte\">\\[209\\equiv6\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Räkna 6 dagar framåt från tisdag</p><p>Sex dagar framåt är samma veckodag som en dag bakåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Måndag.</p></div>",
     "id": "2.24",
     "miniräknare": false,
     "geogebra": false,
@@ -10794,7 +10794,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Veckodagar upprepas med period 7. Bestäm först hur många dagar förskjutningen motsvarar modulo 7.</p>",
+    "ledtrad": "<p>Hur många hela veckor ryms i 209 dagar? Hur många dagar blir över?</p>",
     "traningsniva": 2
   },
   {
@@ -10804,7 +10804,7 @@ window.BANKMATF1 = [
     "typ": "tolka kongruensnotation",
     "poang": "2/0/0",
     "t": "<p>Förklara med ord vad följande betyder.</p><ol type=\"a\"><li>\\(38\\equiv3\\pmod5\\)</li><li>\\(17\\equiv23\\pmod3\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(38\\equiv3\\pmod5\\) betyder att 38 och 3 ger samma rest vid division med 5.</p></li><li><p>Det kan också kontrolleras genom att skillnaden</p></li><li><p>\\[38-3=35\\]</p></li><li><p>är delbar med 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 och 3 ger samma rest vid division med 5.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(17\\equiv23\\pmod3\\) betyder att 17 och 23 ger samma rest vid division med 3.</p></li><li><p>Skillnaden</p></li><li><p>\\[17-23=-6\\]</p></li><li><p>är delbar med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 och 23 ger samma rest vid division med 3.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför resterna</p><div class=\"facit-matte\">\\[38=7\\cdot5+3\\qquad3=0\\cdot5+3\\]</div><p>Skillnaden \\(38-3=35\\) är delbar med 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 och 3 ger samma rest vid division med 5.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför resterna</p><div class=\"facit-matte\">\\[17=5\\cdot3+2\\qquad23=7\\cdot3+2\\]</div><p>Skillnaden \\(23-17=6\\) är delbar med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 och 23 ger samma rest vid division med 3.</p></div></div></div>",
     "id": "2.25",
     "miniräknare": false,
     "geogebra": false,
@@ -10817,7 +10817,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>\\(a\\equiv b\\pmod m\\) betyder att \\(a-b\\) är delbart med m, alltså att a och b ger samma rest vid division med m.</p>",
+    "ledtrad": "<p>Vad har de två talen gemensamt när de divideras?</p>",
     "traningsniva": 2
   },
   {
@@ -10827,7 +10827,7 @@ window.BANKMATF1 = [
     "typ": "bevisa universell delbarhet med kongruensresonemang",
     "poang": "0/2/0",
     "t": "<p>Visa med kongruenser att \\(n(n-1)(n+1)\\) är delbart med 6 för varje heltal \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De tre faktorerna \\(n-1,n,n+1\\) är tre på varandra följande heltal.</p></li><li><p>Bland tre på varandra följande heltal är ett delbart med 3.</p></li><li><p>Dessutom är minst ett av talen jämnt.</p></li><li><p>Produkten \\(n(n-1)(n+1)\\) innehåller därför både en faktor 2 och en faktor 3, och är alltså delbar med \\(2\\cdot3=6\\).</p></li><li><p>Med kongruensnotation: \\[n(n-1)(n+1)\\equiv0\\pmod6.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten av tre på varandra följande heltal innehåller faktorerna 2 och 3, så \\(n(n-1)(n+1)\\equiv0\\pmod6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp 6 i primfaktorer</p><div class=\"facit-matte\">\\[6=2\\cdot3\\]</div><p>Det räcker att visa att produkten är kongruent med 0 både modulo 2 och modulo 3.</p></li><li><p class=\"facit-rubrik\">Undersök produkten modulo 2</p><div class=\"facit-matte\">\\[n\\equiv0\\pmod2:\\quad n(n-1)(n+1)\\equiv0\\]</div><div class=\"facit-matte\">\\[n\\equiv1\\pmod2:\\quad n-1\\equiv0\\]</div></li><li><p class=\"facit-rubrik\">Undersök produkten modulo 3</p><div class=\"facit-matte\">\\[n\\equiv0\\pmod3:\\quad n(n-1)(n+1)\\equiv0\\]</div><div class=\"facit-matte\">\\[n\\equiv1\\pmod3:\\quad n-1\\equiv0\\]</div><div class=\"facit-matte\">\\[n\\equiv2\\pmod3:\\quad n+1\\equiv3\\equiv0\\]</div><p>I varje fall är en av faktorerna kongruent med 0. Då är hela produkten det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten är kongruent med 0 modulo 2 och modulo 3. Därför är den delbar med \\(2\\cdot3=6\\).</p></div>",
     "id": "2.390",
     "miniräknare": false,
     "geogebra": false,
@@ -10841,7 +10841,7 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Översätt delbarhet till kongruens. Dela vid behov upp heltalen i möjliga restklasser och visa att uttrycket alltid får resten 0.</p>",
+    "ledtrad": "<p>Vilka rester kan \\(n\\) ha modulo 2 och modulo 3? Vad blir produkten i varje fall?</p>",
     "traningsniva": 4
   },
   {
@@ -10852,7 +10852,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.64",
     "t": "<p>Bestäm resten då 58 divideras med 7 och skriv sedan en kongruens.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><div class=\"facit-matte\">\\[58=56+2=8\\cdot 7+2\\].</div></li><li><p>Resten är alltså 2.</p></li><li><p>Med kongruensnotation skrivs detta</p></li><li><p><strong>\\(58\\equiv 2\\pmod 7\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 2, och \\(58\\equiv2\\pmod7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[58=8\\cdot7+2\\]</div></li><li><p class=\"facit-rubrik\">Skriv kongruensen</p><p>58 och 2 ger samma rest vid division med 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 2, och \\(58\\equiv2\\pmod7\\).</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Räkna med modularitet och kongruenser",
@@ -10864,7 +10864,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Dela med modulen och se vad som blir kvar. Resten ska ligga mellan 0 och modulen minus 1.</p>",
+    "ledtrad": "<p>Hur många sjuor ryms i 58? Vad blir kvar?</p>",
     "traningsniva": 1
   },
   {
@@ -10874,7 +10874,7 @@ window.BANKMATF1 = [
     "typ": "bestäm restklass",
     "poang": "2/0/0",
     "t": "<p>Bestäm \\(n\\) om \\(83\\equiv n\\pmod 6\\) och \\(0\\le n\\lt6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talet på formen \\(n=q m+r\\), där \\(0\\le r\\lt m\\).</p></li><li><p>Resten \\(r\\) är den restklass talet tillhör modulo \\(m\\), och det är den som efterfrågas.</p></li><li><p>\\(83=13\\cdot6+5\\), alltså <strong>\\(n=5\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[83=13\\cdot6+5\\]</div><div class=\"facit-matte\">\\[83\\equiv5\\pmod6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5\\).</p></div>",
     "id": "2.87",
     "miniräknare": false,
     "geogebra": false,
@@ -10888,7 +10888,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela med modulen och se vad som blir kvar. Resten ska ligga mellan 0 och modulen minus 1.</p>",
+    "ledtrad": "<p>Hur många sexor ryms i 83? Vad blir kvar?</p>",
     "traningsniva": 1
   },
   {
@@ -10898,7 +10898,7 @@ window.BANKMATF1 = [
     "typ": "kongruenta eller inte",
     "poang": "2/0/0",
     "t": "<p>Är 41 och 17 kongruenta modulo 8? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talet på formen \\(n=q m+r\\), där \\(0\\le r\\lt m\\).</p></li><li><p>Resten \\(r\\) är den restklass talet tillhör modulo \\(m\\), och det är den som efterfrågas.</p></li><li><p>Skillnaden är \\(41-17=24\\), som är delbar med 8.</p></li><li><p>Därför</p></li><li><p><strong>\\(41\\equiv17\\pmod8\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, eftersom \\(41-17=24\\) är delbart med 8.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök skillnaden</p><div class=\"facit-matte\">\\[41-17=24=3\\cdot8\\]</div><p>Skillnaden är delbar med 8, så talen ger samma rest vid division med 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, \\(41\\equiv17\\pmod8\\), eftersom \\(41-17=24\\) är delbart med 8.</p></div>",
     "id": "2.88",
     "miniräknare": false,
     "geogebra": false,
@@ -10911,7 +10911,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>\\(a\\equiv b\\pmod m\\) betyder att \\(a-b\\) är delbart med m, alltså att a och b ger samma rest vid division med m.</p>",
+    "ledtrad": "<p>Vad ska gälla för skillnaden mellan två tal som är kongruenta modulo 8?</p>",
     "traningsniva": 2
   },
   {
@@ -10921,7 +10921,7 @@ window.BANKMATF1 = [
     "typ": "ge representant i restklass",
     "poang": "2/0/0",
     "t": "<p>Ge ett negativt heltal som är kongruent med 4 modulo 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talet på formen \\(n=q m+r\\), där \\(0\\le r\\lt m\\).</p></li><li><p>Resten \\(r\\) är den restklass talet tillhör modulo \\(m\\), och det är den som efterfrågas.</p></li><li><div class=\"facit-berakning\"><p>Vi kan subtrahera 7 från 4:</p><div class=\"facit-matte\">\\[4-7=-3\\].</div></div></li><li><p>Alltså är exempelvis <strong>\\(-3\\)</strong> kongruent med 4 modulo 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(-3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort en multipel av 7</p><div class=\"facit-matte\">\\[4-7=-3\\]</div><p>Skillnaden mellan 4 och \\(-3\\) är 7, så talen är kongruenta modulo 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(-3\\).</p></div>",
     "id": "2.89",
     "miniräknare": false,
     "geogebra": false,
@@ -10934,7 +10934,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(a\\equiv b\\pmod m\\) betyder att \\(a-b\\) är delbart med m, alltså att a och b ger samma rest vid division med m. Dra bort 7 tills talet blir negativt.</p>",
+    "ledtrad": "<p>Vad händer med resten om man drar bort 7?</p>",
     "traningsniva": 2
   },
   {
@@ -10944,7 +10944,7 @@ window.BANKMATF1 = [
     "typ": "skriva flera representanter",
     "poang": "2/0/0",
     "t": "<p>Skriv tre heltal som är kongruenta med 2 modulo 6.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talet på formen \\(n=q m+r\\), där \\(0\\le r\\lt m\\).</p></li><li><p>Resten \\(r\\) är den restklass talet tillhör modulo \\(m\\), och det är den som efterfrågas.</p></li><li><p>Vi kan addera eller subtrahera multiplar av 6.</p></li><li><p>Exempel:</p></li><li><p><strong>\\(-4,2,8\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(-4\\), 2 och 8.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg till och dra bort multipler av 6</p><div class=\"facit-matte\">\\[2-6=-4\\]</div><div class=\"facit-matte\">\\[2+6=8\\]</div><p>Talet 2 är också kongruent med sig självt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(-4\\), 2 och 8.</p></div>",
     "id": "2.118",
     "miniräknare": false,
     "geogebra": false,
@@ -10956,7 +10956,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>\\(a\\equiv b\\pmod m\\) betyder att \\(a-b\\) är delbart med m, alltså att a och b ger samma rest vid division med m. Lägg till multiplar av 6.</p>",
+    "ledtrad": "<p>Vad händer med resten om man lägger till eller drar bort 6?</p>",
     "traningsniva": 2
   },
   {
@@ -10966,7 +10966,7 @@ window.BANKMATF1 = [
     "typ": "klockaritmetik",
     "poang": "2/0/0",
     "t": "<p>Klockan är 9. Vad pekar timvisaren på om 110 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talet på formen \\(n=q m+r\\), där \\(0\\le r\\lt m\\).</p></li><li><p>Resten \\(r\\) är den restklass talet tillhör modulo \\(m\\), och det är den som efterfrågas.</p></li><li><p>Klockans timvisare upprepar sig efter 12 timmar, så vi räknar modulo 12:</p></li><li><p>\\[110=12\\cdot9+2\\quad\\Rightarrow\\quad110\\equiv2\\pmod{12}.\\]</p></li><li><p>Två timmar efter 9 pekar timvisaren på <strong>11</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Timvisaren pekar på 11.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klockan upprepas var tolfte timme: räkna modulo 12</p><div class=\"facit-matte\">\\[110=9\\cdot12+2\\]</div><div class=\"facit-matte\">\\[110\\equiv2\\pmod{12}\\]</div></li><li><p class=\"facit-rubrik\">Flytta visaren 2 timmar</p><div class=\"facit-matte\">\\[9+2=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Timvisaren pekar på 11.</p></div>",
     "id": "2.26",
     "miniräknare": false,
     "geogebra": false,
@@ -10980,7 +10980,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>En tolvtimmarsklocka har period 12. Reducera antalet timmar modulo 12 innan du flyttar visaren.</p>",
+    "ledtrad": "<p>Efter hur många timmar pekar timvisaren på samma siffra igen?</p>",
     "traningsniva": 2
   },
   {
@@ -10990,7 +10990,7 @@ window.BANKMATF1 = [
     "typ": "blandad kongruensberäkning",
     "poang": "2/1/0",
     "t": "<p>Förenkla \\(23+39\\cdot12\\pmod5\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Vi arbetar modulo 5.</p></li><li><p>Ersätt därför 23, 39 och 12 med deras respektive rester vid division med 5:</p></li><li><p>\\[23\\equiv3,\\qquad39\\equiv4,\\qquad12\\equiv2\\pmod5.\\]</p></li><li><p>Uttrycket får då samma rest som</p></li><li><p>\\[3+4\\cdot2=11.\\]</p></li><li><p>Eftersom \\(11\\equiv1\\pmod5\\) blir svaret <strong>1</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[23\\equiv3\\qquad39\\equiv4\\qquad12\\equiv2\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Räkna med resterna</p><div class=\"facit-matte\">\\[23+39\\cdot12\\equiv3+4\\cdot2=11\\equiv1\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
     "id": "2.27",
     "miniräknare": false,
     "geogebra": false,
@@ -11004,7 +11004,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>",
+    "ledtrad": "<p>Vilken rest ger varje tal vid division med 5?</p>",
     "traningsniva": 3
   },
   {
@@ -11014,7 +11014,7 @@ window.BANKMATF1 = [
     "typ": "flera modularitetsberäkningar med potenser",
     "poang": "2/2/0",
     "t": "<p>Förenkla.</p><ol type=\"a\"><li>\\(21+15+38\\pmod5\\)</li><li>\\(13\\cdot11\\pmod5\\)</li><li>\\(2^{30}\\pmod3\\)</li><li>\\(2^{30}\\pmod5\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> I varje del räcker det att behålla resten.</p></li><li><p>För potenser letar vi efter ett kort upprepningsmönster i resterna.</p></li></ol><ol type=\"a\"><li>Modulo 5 gäller \\(21\\equiv1\\), \\(15\\equiv0\\) och \\(38\\equiv3\\). Därför \\[21+15+38\\equiv1+0+3=4\\pmod5.\\]</li><li>Modulo 5 är \\(13\\equiv3\\) och \\(11\\equiv1\\). Alltså \\[13\\cdot11\\equiv3\\cdot1=3\\pmod5.\\]</li><li>Modulo 3 är \\(2\\equiv-1\\). Eftersom exponenten 30 är jämn får vi \\[2^{30}\\equiv(-1)^{30}=1\\pmod3.\\]</li><li>Modulo 5 upprepas potenserna av 2 efter fyra steg eftersom \\(2^4=16\\equiv1\\pmod5\\). Skriv \\(30=7\\cdot4+2\\): \\[2^{30}=(2^4)^7\\cdot2^2\\equiv1^7\\cdot4=4\\pmod5.\\]</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 4, b) 3, c) 1, d) 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[21\\equiv1\\qquad15\\equiv0\\qquad38\\equiv3\\pmod5\\]</div><div class=\"facit-matte\">\\[21+15+38\\equiv1+0+3=4\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[13\\equiv3\\qquad11\\equiv1\\pmod5\\]</div><div class=\"facit-matte\">\\[13\\cdot11\\equiv3\\cdot1=3\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt basen mot \\(-1\\)</p><div class=\"facit-matte\">\\[2\\equiv-1\\pmod3\\]</div><div class=\"facit-matte\">\\[2^{30}\\equiv(-1)^{30}=1\\pmod3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[2^4=16\\equiv1\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten med hjälp av \\(2^4\\)</p><div class=\"facit-matte\">\\[30=7\\cdot4+2\\]</div><div class=\"facit-matte\">\\[2^{30}=(2^4)^7\\cdot2^2\\equiv1^7\\cdot4=4\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div>",
     "id": "2.29",
     "miniräknare": false,
     "geogebra": false,
@@ -11060,33 +11060,33 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Förenkla.</p><div class=\"spel-en-del\">\\(21+15+38\\pmod5\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Ersätt varje term med dess rest modulo 5.</p></li><li><p>\\[21+15+38\\equiv1+0+3=4\\pmod5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[21\\equiv1\\qquad15\\equiv0\\qquad38\\equiv3\\pmod5\\]</div><div class=\"facit-matte\">\\[21+15+38\\equiv1+0+3=4\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Förenkla.</p><div class=\"spel-en-del\">\\(13\\cdot11\\pmod5\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Reducera faktorerna före multiplikationen.</p></li><li><p>\\[13\\cdot11\\equiv3\\cdot1=3\\pmod5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[13\\equiv3\\qquad11\\equiv1\\pmod5\\]</div><div class=\"facit-matte\">\\[13\\cdot11\\equiv3\\cdot1=3\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Förenkla.</p><div class=\"spel-en-del\">\\(2^{30}\\pmod3\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Modulo 3 är \\(2\\equiv-1\\).</p></li><li><p>En jämn exponent ger därför resten 1.</p></li><li><p>\\[2^{30}\\equiv(-1)^{30}=1\\pmod3.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt basen mot \\(-1\\)</p><div class=\"facit-matte\">\\[2\\equiv-1\\pmod3\\]</div><div class=\"facit-matte\">\\[2^{30}\\equiv(-1)^{30}=1\\pmod3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "d",
         "t": "<p>Förenkla.</p><div class=\"spel-en-del\">\\(2^{30}\\pmod5\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Potenserna av 2 upprepas med period 4 modulo 5 eftersom \\(2^4\\equiv1\\).</p></li><li><p>\\[30=7\\cdot4+2,\\qquad 2^{30}\\equiv2^2=4\\pmod5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[2^4=16\\equiv1\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten med hjälp av \\(2^4\\)</p><div class=\"facit-matte\">\\[30=7\\cdot4+2\\]</div><div class=\"facit-matte\">\\[2^{30}=(2^4)^7\\cdot2^2\\equiv1^7\\cdot4=4\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "niva": "C",
         "poang": "0/1/0"
       }
     ],
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna. För potenserna letar du efter ett mönster i resterna.</p>",
+    "ledtrad": "<p>Vilken rest ger varje tal? Finns det en potens som är kongruent med 1 eller \\(-1\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -11096,7 +11096,7 @@ window.BANKMATF1 = [
     "typ": "bestämma slutsiffra med modularitet",
     "poang": "0/2/0",
     "t": "<p>Bestäm slutsiffran i \\(7^{2026}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> För att bestämma slutsiffran räcker det att undersöka potenserna av 7 modulo 10.</p></li><li><p>\\[7^1\\equiv7,\\qquad7^2\\equiv9,\\qquad7^3\\equiv3,\\qquad7^4\\equiv1\\pmod{10}.\\]</p></li><li><p>Därefter upprepas samma fyra slutsiffror.</p></li><li><p>Eftersom</p></li><li><p>\\[2026=4\\cdot506+2,\\]</p></li><li><p>har \\(7^{2026}\\) samma slutsiffra som \\(7^2\\).</p></li><li><p>Alltså är slutsiffran <strong>9</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutsiffran är resten modulo 10</p><div class=\"facit-matte\">\\[7^1=7\\]</div><div class=\"facit-matte\">\\[7^2=49\\equiv9\\pmod{10}\\]</div><div class=\"facit-matte\">\\[7^3\\equiv9\\cdot7=63\\equiv3\\pmod{10}\\]</div><div class=\"facit-matte\">\\[7^4\\equiv3\\cdot7=21\\equiv1\\pmod{10}\\]</div><p>Slutsiffrorna 7, 9, 3 och 1 upprepas.</p></li><li><p class=\"facit-rubrik\">Dela upp exponenten med hjälp av \\(7^4\\)</p><div class=\"facit-matte\">\\[2026=506\\cdot4+2\\]</div><div class=\"facit-matte\">\\[7^{2026}=(7^4)^{506}\\cdot7^2\\equiv1\\cdot9=9\\pmod{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsiffran är 9.</p></div>",
     "id": "2.30",
     "miniräknare": false,
     "geogebra": false,
@@ -11110,7 +11110,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Slutsiffran är resten modulo 10. Undersök slutsiffrorna i de första potenserna och leta efter ett mönster.</p>",
+    "ledtrad": "<p>Vilka slutsiffror får \\(7^1\\), \\(7^2\\), \\(7^3\\) och så vidare? När börjar de om?</p>",
     "traningsniva": 3
   },
   {
@@ -11120,7 +11120,7 @@ window.BANKMATF1 = [
     "typ": "stor veckodagsberäkning modulo 7",
     "poang": "0/2/0",
     "t": "<p>Idag är det fredag. Vilken veckodag är det om \\(3^{20}+5\\cdot10^4\\) dagar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Vi behöver bara veta antalet dagar modulo 7.</p></li><li><p>Potenser av 3 modulo 7 har period 6, så</p></li><li><p>\\[3^{20}\\equiv3^2\\equiv2\\pmod7.\\]</p></li><li><p>Dessutom är \\(10\\equiv3\\pmod7\\), vilket ger</p></li><li><p>\\[5\\cdot10^4\\equiv5\\cdot3^4\\equiv5\\cdot4=20\\equiv6\\pmod7.\\]</p></li><li><p>Totalt blir förskjutningen \\(2+6\\equiv1\\pmod7\\).</p></li><li><p>En dag efter fredag är <strong>lördag</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lördag.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p></li><li><p class=\"facit-rubrik\">Den första termen</p><div class=\"facit-matte\">\\[3^3=27\\equiv-1\\pmod7\\]</div><div class=\"facit-matte\">\\[3^6\\equiv(-1)^2=1\\pmod7\\]</div><div class=\"facit-matte\">\\[3^{20}=(3^6)^3\\cdot3^2\\equiv1\\cdot9\\equiv2\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Den andra termen</p><div class=\"facit-matte\">\\[10\\equiv3\\pmod7\\]</div><div class=\"facit-matte\">\\[5\\cdot10^4\\equiv5\\cdot3^4=5\\cdot81\\equiv5\\cdot4=20\\equiv6\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Addera resterna</p><div class=\"facit-matte\">\\[2+6=8\\equiv1\\pmod7\\]</div><p>En dag efter fredag är lördag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lördag.</p></div>",
     "id": "2.31",
     "miniräknare": false,
     "geogebra": false,
@@ -11134,7 +11134,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Veckodagar upprepas med period 7. Bestäm först hur många dagar förskjutningen motsvarar modulo 7.</p>",
+    "ledtrad": "<p>Vilken rest ger antalet dagar vid division med 7? Räkna med en term i taget.</p>",
     "traningsniva": 4
   },
   {
@@ -11144,7 +11144,7 @@ window.BANKMATF1 = [
     "typ": "veckodag med stor exponent",
     "poang": "0/2/0",
     "t": "<p>Antag att den 1 januari är en måndag. Vilken veckodag är det \\(10^{100}\\) dagar senare?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi behöver \\(10^{100}\\pmod7\\).</p></li><li><p>Eftersom \\(10\\equiv3\\pmod7\\) och \\(3^6\\equiv1\\pmod7\\), medan \\(100\\equiv4\\pmod6\\), får vi</p></li><li><p>\\[10^{100}\\equiv3^4=81\\equiv4\\pmod7.\\]</p></li><li><p>Fyra dagar efter måndag är <strong>fredag</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fredag.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p></li><li><p class=\"facit-rubrik\">Byt basen mot dess rest</p><div class=\"facit-matte\">\\[10\\equiv3\\pmod7\\]</div><div class=\"facit-matte\">\\[10^{100}\\equiv3^{100}\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[3^3=27\\equiv-1\\pmod7\\]</div><div class=\"facit-matte\">\\[3^6\\equiv(-1)^2=1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten med hjälp av \\(3^6\\)</p><div class=\"facit-matte\">\\[100=16\\cdot6+4\\]</div><div class=\"facit-matte\">\\[3^{100}=(3^6)^{16}\\cdot3^4\\equiv1\\cdot81\\equiv4\\pmod7\\]</div><p>Fyra dagar efter måndag är fredag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fredag.</p></div>",
     "id": "2.58",
     "miniräknare": false,
     "geogebra": false,
@@ -11159,7 +11159,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Veckodagar upprepas med period 7. Bestäm först hur många dagar förskjutningen motsvarar modulo 7.</p>",
+    "ledtrad": "<p>Vilken rest ger 10 vid division med 7? Vilken potens av den resten är kongruent med 1?</p>",
     "traningsniva": 4
   },
   {
@@ -11170,7 +11170,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "id": "2.66",
     "t": "<p>På ett företag ska de anställda delas in i grupper. Företaget har mellan 500 och 800 anställda, men 10 personer deltar inte i gruppindelningen.</p><p>Antalet deltagare ger resten 1 vid indelning i grupper om 4 eller 8, men saknar 1 person för att gå jämnt upp vid indelning i grupper om 3, 6 eller 9.</p><p>Om deltagarna delas in i grupper om 5 går det jämnt upp. Hur många anställda har företaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(N\\) vara antalet deltagare.</p></li><li><p>Villkoren ger</p></li><li><p>\\[N\\equiv 1\\pmod 4,\\quad N\\equiv 1\\pmod 8,\\quad N\\equiv -1\\pmod 3,\\quad N\\equiv -1\\pmod 6,\\quad N\\equiv -1\\pmod 9,\\quad N\\equiv 0\\pmod 5.\\]</p></li><li><p>Villkoren modulo 4 och 8 sammanfattas av det starkaste, alltså \\(N\\equiv 1\\pmod 8\\).</p></li><li><p>På samma sätt sammanfattas villkoren modulo 3, 6 och 9 av</p></li><li><p>\\[N\\equiv -1\\pmod{18},\\qquad\\text{det vill säga}\\qquad N\\equiv 17\\pmod{18}.\\]</p></li><li><p>Kvar är tre kongruenser:</p></li><li><p>\\[N\\equiv 1\\pmod 8,\\qquad N\\equiv 17\\pmod{18},\\qquad N\\equiv 0\\pmod 5.\\]</p></li><li><div class=\"facit-berakning\"><p>Från den sista är</p><div class=\"facit-matte\">\\[N=5m\\].</div></div></li><li><p>Insatt i den första ger \\(5m\\equiv 1\\pmod 8\\), och eftersom \\(5\\cdot 5=25\\equiv 1\\pmod 8\\) är 5 sin egen invers modulo 8.</p></li><li><p>Multiplikation med 5 ger</p></li><li><p>\\[m\\equiv 5\\pmod 8,\\qquad\\text{alltså}\\qquad N\\equiv 25\\pmod{40}.\\]</p></li><li><p>Skriv \\(N=40k+25\\) och sätt in i den andra kongruensen:</p></li><li><p>\\[40k+25\\equiv 17\\pmod{18}\\Rightarrow 4k\\equiv 10\\pmod{18}\\Rightarrow 2k\\equiv 5\\pmod 9.\\]</p></li><li><p>Eftersom \\(2\\cdot 5=10\\equiv 1\\pmod 9\\) är 5 invers till 2 modulo 9, och</p></li><li><p>\\[k\\equiv 25\\equiv 7\\pmod 9.\\]</p></li><li><p>Med \\(k=9j+7\\) blir</p></li><li><p>\\[N=40(9j+7)+25=360j+305.\\]</p></li><li><p>Deltagarna är 10 färre än de anställda, så \\(N\\) ska ligga mellan 490 och 790.</p></li><li><p>Det ger \\(j=1\\) och</p></li><li><p>\\[N=665.\\]</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[665=83\\cdot 8+1\\],</div></div></li><li><p>\\(665=36\\cdot 18+17\\) och \\(665=133\\cdot 5\\).</p></li><li><p>Antalet anställda blir</p></li></ol><p class=\"facit-svar\"><strong>\\[665+10=675.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt villkoren till delbarhet</p><p>Kalla antalet deltagare \\(N\\). Tio personer deltar inte, så \\(N\\) ligger mellan 490 och 790.</p><div class=\"facit-matte\">\\[N-1\\text{ är delbart med 8}\\]</div><div class=\"facit-matte\">\\[N+1\\text{ är delbart med }\\text{MGM}(3, 6, 9)=18\\]</div><div class=\"facit-matte\">\\[N\\text{ är delbart med 5}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm slutsiffran</p><p>\\(N\\) är delbart med 5 och \\(N-1\\) är jämnt. Därför slutar \\(N\\) på 5, och \\(N+1\\) slutar på 6.</p></li><li><p class=\"facit-rubrik\">Pröva multipler av 18 som slutar på 6</p><p>Mellan 491 och 791 finns 576, 666 och 756.</p><table><tbody><tr><th>\\(N+1\\)</th><th>\\(N\\)</th><th>\\(N-1\\)</th><th>Rest vid division med 8</th></tr><tr><td>\\(576\\)</td><td>\\(575\\)</td><td>\\(574\\)</td><td>\\(6\\)</td></tr><tr><td>\\(666\\)</td><td>\\(665\\)</td><td>\\(664\\)</td><td>\\(0\\)</td></tr><tr><td>\\(756\\)</td><td>\\(755\\)</td><td>\\(754\\)</td><td>\\(2\\)</td></tr></tbody></table><p>Bara \\(N=665\\) uppfyller alla villkor.</p></li><li><p class=\"facit-rubrik\">Lägg till dem som inte deltar</p><div class=\"facit-matte\">\\[665+10=675\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 675 anställda.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Räkna med modularitet och kongruenser",
@@ -11185,7 +11185,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med en av kongruenserna, skriv talen i den restklassen och använd sedan nästa villkor. Vid större tal kan du sätta \\(x=mk+r\\) och lösa vidare modulo nästa tal.</p>",
+    "ledtrad": "<p>Vad vet du om talet före och talet efter antalet deltagare? Vilken slutsiffra har antalet?</p>",
     "traningsniva": 5
   },
   {
@@ -11194,8 +11194,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "veckodag med exponent",
     "poang": "0/2/0",
-    "t": "<p>En måndag inträffar en händelse. Vilken veckodag är det \\(2^{20}\\) dagar senare?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi behöver \\(2^{20}\\pmod7\\).</p></li><li><div class=\"facit-berakning\"><p>Potenser av 2 modulo 7 har period 3 eftersom</p><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod7\\].</div></div></li><li><p>Eftersom \\(20\\equiv2\\pmod3\\):</p></li><li><p>\\[2^{20}\\equiv2^2=4\\pmod7.\\]</p></li><li><p>Fyra dagar efter måndag är <strong>fredag</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fredag.</p></div>",
+    "t": "<p>En måndag inträffar en händelse. Vilken veckodag är det \\(5^8\\) dagar senare?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p></li><li><p class=\"facit-rubrik\">Beräkna potensens rest stegvis</p><div class=\"facit-matte\">\\[5^2=25\\equiv4\\pmod7\\]</div><div class=\"facit-matte\">\\[5^4\\equiv4^2=16\\equiv2\\pmod7\\]</div><div class=\"facit-matte\">\\[5^8\\equiv2^2=4\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Räkna 4 dagar framåt från måndag</p><p>Fyra dagar efter måndag är fredag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fredag.</p></div>",
     "id": "2.95",
     "miniräknare": false,
     "geogebra": false,
@@ -11209,7 +11209,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Veckodagar upprepas med period 7. Bestäm först hur många dagar förskjutningen motsvarar modulo 7.</p>",
+    "ledtrad": "<p>Vilken rest ger \\(5^8\\) vid division med 7?</p>",
     "traningsniva": 3
   },
   {
@@ -11219,7 +11219,7 @@ window.BANKMATF1 = [
     "typ": "slutsiffra",
     "poang": "2/0/0",
     "t": "<p>Bestäm slutsiffran i \\(6^{2026}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reducera basen modulo det givna talet och leta efter ett kort återkommande mönster i potenserna.</p></li><li><p>Då behöver den stora exponenten inte beräknas direkt.</p></li><li><p>Alla positiva potenser av 6 slutar på 6.</p></li><li><p>Slutsiffran är <strong>6</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutsiffran är resten modulo 10</p><div class=\"facit-matte\">\\[6^2=36\\equiv6\\pmod{10}\\]</div><div class=\"facit-matte\">\\[6^3\\equiv6\\cdot6=36\\equiv6\\pmod{10}\\]</div><p>Slutsiffran är alltid 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsiffran är 6.</p></div>",
     "id": "2.121",
     "miniräknare": false,
     "geogebra": false,
@@ -11233,7 +11233,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Slutsiffran är resten modulo 10. Undersök slutsiffrorna i de första potenserna och leta efter ett mönster.</p>",
+    "ledtrad": "<p>Vilken slutsiffra får \\(6^2\\)? Och \\(6^3\\)?</p>",
     "traningsniva": 2
   },
   {
@@ -11243,7 +11243,7 @@ window.BANKMATF1 = [
     "typ": "två restvillkor",
     "poang": "0/2/0",
     "t": "<p>Bestäm det minsta positiva heltalet \\(n\\) som uppfyller \\(n\\equiv2\\pmod5\\) och \\(n\\equiv1\\pmod3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><p>Tal som är \\(2\\pmod5\\) är \\(2,7,12,17,\\ldots\\).</p></li><li><p>Av dessa är 7 det första som ger resten 1 vid division med 3.</p></li><li><p>Alltså <strong>\\(n=7\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=7\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp talen som ger resten 2 vid division med 5</p><div class=\"facit-matte\">\\[2, 7, 12, 17, \\ldots\\]</div></li><li><p class=\"facit-rubrik\">Pröva resten vid division med 3</p><div class=\"facit-matte\">\\[2=0\\cdot3+2\\]</div><div class=\"facit-matte\">\\[7=2\\cdot3+1\\]</div><p>Talet 7 är det första som ger resten 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=7\\).</p></div>",
     "id": "2.122",
     "miniräknare": false,
     "geogebra": false,
@@ -11258,7 +11258,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med en av kongruenserna, skriv talen i den restklassen och använd sedan nästa villkor. Vid större tal kan du sätta \\(x=mk+r\\) och lösa vidare modulo nästa tal.</p>",
+    "ledtrad": "<p>Vilka tal uppfyller det första villkoret? Vilket av dem uppfyller också det andra?</p>",
     "traningsniva": 3
   },
   {
@@ -11268,7 +11268,7 @@ window.BANKMATF1 = [
     "typ": "lösa simultana kongruenser",
     "poang": "0/3/0",
     "t": "<p>Bestäm det minsta positiva heltalet \\(x\\) som uppfyller</p><p>\\[x\\equiv2\\pmod5,\\qquad x\\equiv4\\pmod7.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Villkoret \\(x\\equiv2\\pmod5\\) betyder att \\(x\\) kan skrivas</p></li><li><p>\\[x=5k+2\\]</p></li><li><p>för något heltal \\(k\\ge0\\).</p></li><li><p>Det andra villkoret kräver att</p></li><li><p>\\[5k+2\\equiv4\\pmod7,\\]</p></li><li><p>alltså</p></li><li><p>\\[5k\\equiv2\\pmod7.\\]</p></li><li><p>Eftersom \\(5\\cdot3=15\\equiv1\\pmod7\\) kan vi multiplicera båda leden med 3:</p></li><li><p>\\[k\\equiv6\\pmod7.\\]</p></li><li><div class=\"facit-berakning\"><p>Det minsta icke-negativa värdet är därför</p><div class=\"facit-matte\">\\[k=6\\].</div></div></li><li><p>Då får vi</p></li><li><p>\\[x=5\\cdot6+2=32.\\]</p></li><li><p>Kontroll: \\(32\\) ger resten 2 vid division med 5 och resten 4 vid division med 7.</p></li><li><p>Alltså är <strong>\\(x=32\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=32\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck \\(x\\) med det första villkoret</p><div class=\"facit-matte\">\\[x=5k+2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i det andra villkoret</p><div class=\"facit-matte\">\\[5k+2\\equiv4\\pmod7\\]</div><div class=\"facit-matte\">\\[5k\\equiv2\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med inversen till 5</p><div class=\"facit-matte\">\\[5\\cdot3=15\\equiv1\\pmod7\\]</div><div class=\"facit-matte\">\\[k\\equiv2\\cdot3=6\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det minsta talet</p><div class=\"facit-matte\">\\[x=5\\cdot6+2=32\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[32=6\\cdot5+2\\]</div><div class=\"facit-matte\">\\[32=4\\cdot7+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=32\\).</p></div>",
     "id": "2.32",
     "miniräknare": false,
     "geogebra": false,
@@ -11283,7 +11283,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Börja med en av kongruenserna, skriv talen i den restklassen och använd sedan nästa villkor. Vid större tal kan du sätta \\(x=mk+r\\) och lösa vidare modulo nästa tal.</p>",
+    "ledtrad": "<p>Hur kan ett tal som ger resten 2 vid division med 5 skrivas? Vad kräver det andra villkoret?</p>",
     "traningsniva": 4
   },
   {
@@ -11293,7 +11293,7 @@ window.BANKMATF1 = [
     "typ": "stor exponent modulo",
     "poang": "0/2/0",
     "t": "<p>Bestäm resten när \\(3^{2026}+5^{2026}\\) divideras med 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi behöver bara hålla reda på resterna vid division med 7.</p></li><li><p>För båda baserna gäller</p></li><li><p>\\[3^6\\equiv1\\pmod7,\\qquad5^6\\equiv1\\pmod7.\\]</p></li><li><p>Därför upprepas resterna efter sex exponentsteg i den här beräkningen.</p></li><li><p>Eftersom</p></li><li><p>\\[2026=6\\cdot337+4\\]</p></li><li><p>räcker det att beräkna fjärde potensen:</p></li><li><p>\\[3^{2026}\\equiv3^4=81\\equiv4\\pmod7,\\]</p></li><li><p>\\[5^{2026}\\equiv5^4=625\\equiv2\\pmod7.\\]</p></li><li><p>Summan ger då</p></li><li><p>\\[4+2=6.\\]</p></li><li><p>Resten är alltså <strong>6</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta potenser som är kongruenta med 1</p><div class=\"facit-matte\">\\[3^3=27\\equiv-1\\pmod7\\]</div><div class=\"facit-matte\">\\[3^6\\equiv(-1)^2=1\\pmod7\\]</div><div class=\"facit-matte\">\\[5^3=125\\equiv-1\\pmod7\\]</div><div class=\"facit-matte\">\\[5^6\\equiv(-1)^2=1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten</p><div class=\"facit-matte\">\\[2026=337\\cdot6+4\\]</div><div class=\"facit-matte\">\\[3^{2026}\\equiv3^4=81\\equiv4\\pmod7\\]</div><div class=\"facit-matte\">\\[5^{2026}\\equiv5^4=625\\equiv2\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Addera resterna</p><div class=\"facit-matte\">\\[4+2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 6.</p></div>",
     "id": "2.57",
     "miniräknare": false,
     "geogebra": false,
@@ -11308,7 +11308,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna de första potenserna av 3 modulo 7 tills resten upprepar sig. Använd sedan mönstret för den stora exponenten. Gör likadant med 5 och addera resterna.</p>",
+    "ledtrad": "<p>Vilken potens av 3 är kongruent med 1 modulo 7? Vilken potens av 5 är det?</p>",
     "traningsniva": 4
   },
   {
@@ -11319,7 +11319,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.65",
     "t": "<p>Förenkla \\(17\\cdot 23\\pmod 5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Vi arbetar modulo 5, så vi ersätter först faktorerna med deras rester vid division med 5:</p></li><li><p>\\[17\\equiv2\\pmod5,\\qquad23\\equiv3\\pmod5.\\]</p></li><li><p>Då får produkten samma rest som</p></li><li><p>\\[2\\cdot3=6\\equiv1\\pmod5.\\]</p></li><li><p>Alltså är resten <strong>1</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[17\\equiv2\\qquad23\\equiv3\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera resterna</p><div class=\"facit-matte\">\\[17\\cdot23\\equiv2\\cdot3=6\\equiv1\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Räkna med modularitet och kongruenser",
@@ -11331,7 +11331,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>",
+    "ledtrad": "<p>Vilken rest ger varje faktor vid division med 5?</p>",
     "traningsniva": 1
   },
   {
@@ -11341,7 +11341,7 @@ window.BANKMATF1 = [
     "typ": "summa modulo",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\((37+58)\\pmod 9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><p>\\(37\\equiv1\\pmod9\\) och \\(58\\equiv4\\pmod9\\).</p></li><li><p>Alltså</p></li><li><p>\\[37+58\\equiv1+4=5\\pmod9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Resten är 5.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[37\\equiv1\\qquad58\\equiv4\\pmod9\\]</div></li><li><p class=\"facit-rubrik\">Addera resterna</p><div class=\"facit-matte\">\\[37+58\\equiv1+4=5\\pmod9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
     "id": "2.90",
     "miniräknare": false,
     "geogebra": false,
@@ -11354,7 +11354,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>",
+    "ledtrad": "<p>Vilken rest ger varje term vid division med 9?</p>",
     "traningsniva": 1
   },
   {
@@ -11364,7 +11364,7 @@ window.BANKMATF1 = [
     "typ": "potens modulo med kort period",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\(2^{10}\\pmod3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reducera basen modulo det givna talet och leta efter ett kort återkommande mönster i potenserna.</p></li><li><p>Då behöver den stora exponenten inte beräknas direkt.</p></li><li><p>\\(2\\equiv-1\\pmod3\\).</p></li><li><p>Då</p></li><li><p>\\[2^{10}\\equiv(-1)^{10}=1\\pmod3.\\]</p></li></ol><p class=\"facit-svar\"><strong>Resten är 1.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt basen mot \\(-1\\)</p><div class=\"facit-matte\">\\[2\\equiv-1\\pmod3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potensen</p><div class=\"facit-matte\">\\[2^{10}\\equiv(-1)^{10}=1\\pmod3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
     "id": "2.91",
     "miniräknare": false,
     "geogebra": false,
@@ -11377,7 +11377,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna de första potenserna av 2 modulo 3 tills resten upprepar sig. Använd sedan mönstret för den stora exponenten.</p>",
+    "ledtrad": "<p>Vilket negativt tal är 2 kongruent med modulo 3?</p>",
     "traningsniva": 2
   },
   {
@@ -11386,8 +11386,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "produkt modulo",
     "poang": "2/0/0",
-    "t": "<p>Beräkna \\(46\\cdot29\\pmod7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><p>\\(46\\equiv4\\pmod7\\) och \\(29\\equiv1\\pmod7\\).</p></li><li><p>Produkten är därför</p></li><li><p>\\[4\\cdot1=4\\pmod7.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+    "t": "<p>46 lådor med 29 äpplen i varje packas om i påsar med 7 äpplen.</p><p>Hur många äpplen blir över?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[46\\equiv4\\qquad29\\equiv1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera resterna</p><div class=\"facit-matte\">\\[46\\cdot29\\equiv4\\cdot1=4\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 äpplen.</p></div>",
     "id": "2.92",
     "miniräknare": false,
     "geogebra": false,
@@ -11400,7 +11400,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>",
+    "ledtrad": "<p>Vilken rest ger varje faktor vid division med 7?</p>",
     "traningsniva": 1
   },
   {
@@ -11409,14 +11409,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "stor exponent med cykel",
     "poang": "0/2/0",
-    "t": "<p>Bestäm resten när \\(7^{2027}\\) divideras med 10.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reducera basen modulo det givna talet och leta efter ett kort återkommande mönster i potenserna.</p></li><li><p>Då behöver den stora exponenten inte beräknas direkt.</p></li><li><p>Sista siffrorna för potenser av 7 följer cykeln \\(7,9,3,1\\) med period 4.</p></li><li><p>Eftersom</p></li><li><p>\\[2027\\equiv3\\pmod4\\]</p></li><li><p>får \\(7^{2027}\\) samma slutsiffra som \\(7^3\\), alltså <strong>3</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+    "t": "<p>Bestäm resten när \\(8^{2027}\\) divideras med 10.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutsiffran är resten modulo 10</p><div class=\"facit-matte\">\\[8^1=8\\]</div><div class=\"facit-matte\">\\[8^2=64\\equiv4\\pmod{10}\\]</div><div class=\"facit-matte\">\\[8^3\\equiv4\\cdot8=32\\equiv2\\pmod{10}\\]</div><div class=\"facit-matte\">\\[8^4\\equiv2\\cdot8=16\\equiv6\\pmod{10}\\]</div><div class=\"facit-matte\">\\[8^5\\equiv6\\cdot8=48\\equiv8\\pmod{10}\\]</div><p>Slutsiffrorna 8, 4, 2 och 6 upprepas.</p></li><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[2027=506\\cdot4+3\\]</div><p>Slutsiffran är alltså densamma som för \\(8^3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 2.</p></div>",
     "id": "2.93",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Räkna med modularitet och kongruenser",
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 2,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -11425,7 +11425,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Slutsiffran är resten modulo 10. Undersök slutsiffrorna i de första potenserna och leta efter ett mönster.</p>",
+    "ledtrad": "<p>Vilka slutsiffror får \\(8^1\\), \\(8^2\\), \\(8^3\\) och så vidare? När börjar de om?</p>",
     "traningsniva": 3
   },
   {
@@ -11435,7 +11435,7 @@ window.BANKMATF1 = [
     "typ": "subtraktion modulo",
     "poang": "2/0/0",
     "t": "<p>Beräkna \\((18-47)\\pmod5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><p>\\(18\\equiv3\\) och \\(47\\equiv2\\pmod5\\).</p></li><li><div class=\"facit-berakning\"><p>Skillnaden är</p><div class=\"facit-matte\">\\[3-2=1\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Resten är 1.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[18\\equiv3\\qquad47\\equiv2\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera resterna</p><div class=\"facit-matte\">\\[18-47\\equiv3-2=1\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
     "id": "2.119",
     "miniräknare": false,
     "geogebra": false,
@@ -11448,7 +11448,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna. Om resten blir negativ lägger du till 5.</p>",
+    "ledtrad": "<p>Vad blir differensen? Vilken multipel av 5 kan man lägga till för att få ett tal mellan 0 och 4?</p>",
     "traningsniva": 2
   },
   {
@@ -11458,7 +11458,7 @@ window.BANKMATF1 = [
     "typ": "potenssumma modulo",
     "poang": "0/2/0",
     "t": "<p>Bestäm resten när \\(3^{50}+4^{50}\\) divideras med 5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reducera basen modulo det givna talet och leta efter ett kort återkommande mönster i potenserna.</p></li><li><p>Då behöver den stora exponenten inte beräknas direkt.</p></li><li><p>\\(3^4\\equiv1\\pmod5\\) och \\(50\\equiv2\\pmod4\\), så \\(3^{50}\\equiv3^2=9\\equiv4\\).</p></li><li><p>Vidare \\(4\\equiv-1\\), så \\(4^{50}\\equiv1\\).</p></li><li><div class=\"facit-berakning\"><p>Summan är</p><div class=\"facit-matte\">\\[4+1=5\\equiv0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Resten är 0.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta potenser som är kongruenta med \\(-1\\)</p><div class=\"facit-matte\">\\[3^2=9\\equiv-1\\pmod5\\]</div><div class=\"facit-matte\">\\[4\\equiv-1\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna de två potenserna</p><div class=\"facit-matte\">\\[3^{50}=(3^2)^{25}\\equiv(-1)^{25}=-1\\pmod5\\]</div><div class=\"facit-matte\">\\[4^{50}\\equiv(-1)^{50}=1\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Addera resterna</p><div class=\"facit-matte\">\\[-1+1=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 0.</p></div>",
     "id": "2.120",
     "miniräknare": false,
     "geogebra": false,
@@ -11472,7 +11472,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(3^2\\equiv-1\\) och \\(4\\equiv-1\\pmod5\\). Vad blir då \\(3^{50}\\) och \\(4^{50}\\)?</p>",
+    "ledtrad": "<p>Vad är 4 kongruent med modulo 5? Vad är \\(3^2\\) kongruent med?</p>",
     "traningsniva": 4
   },
   {
@@ -11482,7 +11482,7 @@ window.BANKMATF1 = [
     "typ": "negativa tal modulo",
     "poang": "2/0/0",
     "t": "<p>Bestäm den minsta icke-negativa resten till \\(-23\\pmod7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><div class=\"facit-matte\">\\[-23+28=5\\].</div></li><li><p>Alltså \\(-23\\equiv5\\pmod7\\).</p></li></ol><p class=\"facit-svar\"><strong>Resten är 5.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg till en multipel av 7</p><div class=\"facit-matte\">\\[-23+4\\cdot7=-23+28=5\\]</div><div class=\"facit-matte\">\\[-23\\equiv5\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
     "id": "2.137",
     "miniräknare": false,
     "geogebra": false,
@@ -11496,7 +11496,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lägg till multiplar av 7 till −23 tills du får ett tal mellan 0 och 6.</p>",
+    "ledtrad": "<p>Vilken multipel av 7 ska man lägga till för att få ett tal mellan 0 och 6?</p>",
     "traningsniva": 2
   },
   {
@@ -11529,8 +11529,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "addition modulo nio",
     "poang": "2/0/0",
-    "t": "<p>Bestäm resten när \\(58+79\\) divideras med 9.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><p>Arbeta med resterna vid division med 9:</p></li><li><p>\\[58\\equiv4\\pmod9,\\qquad79\\equiv7\\pmod9.\\]</p></li><li><p>Då</p></li><li><p>\\[58+79\\equiv4+7=11\\equiv2\\pmod9.\\]</p></li></ol><p class=\"facit-svar\"><strong>Resten är 2.</strong></p></div>",
+    "t": "<p>På en idrottsdag ska 58 elever i årskurs 1 och 79 elever i årskurs 2 tillsammans delas in i lag med 9 elever i varje.</p><p>Hur många elever blir över?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[58\\equiv4\\qquad79\\equiv7\\pmod9\\]</div></li><li><p class=\"facit-rubrik\">Addera resterna</p><div class=\"facit-matte\">\\[58+79\\equiv4+7=11\\equiv2\\pmod9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 elever.</p></div>",
     "id": "2.196",
     "miniräknare": false,
     "geogebra": false,
@@ -11544,7 +11544,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>",
+    "ledtrad": "<p>Vilken rest ger varje term vid division med 9?</p>",
     "traningsniva": 1
   },
   {
@@ -11554,7 +11554,7 @@ window.BANKMATF1 = [
     "typ": "potens modulo fem",
     "poang": "2/0/0",
     "t": "<p>Bestäm resten när \\(17^2\\) divideras med 5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reducera basen modulo det givna talet och leta efter ett kort återkommande mönster i potenserna.</p></li><li><p>Då behöver den stora exponenten inte beräknas direkt.</p></li><li><p>Eftersom \\(17\\equiv2\\pmod5\\) får vi</p></li><li><p>\\[17^2\\equiv2^2=4\\pmod5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Resten är 4.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[17\\equiv2\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera resten</p><div class=\"facit-matte\">\\[17^2\\equiv2^2=4\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 4.</p></div>",
     "id": "2.197",
     "miniräknare": false,
     "geogebra": false,
@@ -11568,7 +11568,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna. Byt först 17 mot dess rest.</p>",
+    "ledtrad": "<p>Vilken rest ger 17 vid division med 5?</p>",
     "traningsniva": 2
   },
   {
@@ -11578,7 +11578,7 @@ window.BANKMATF1 = [
     "typ": "lösa linjär kongruens",
     "poang": "0/2/0",
     "t": "<p>Lös kongruensen</p><p>\\[4x\\equiv3\\pmod7.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Byt varje tal mot dess rest modulo det givna talet.</p></li><li><p>Addition och multiplikation kan sedan göras med de mindre resterna, eftersom kongruensen bevaras av dessa operationer.</p></li><li><p>Vi behöver inversen till 4 modulo 7.</p></li><li><p>Eftersom</p></li><li><p>\\[4\\cdot2=8\\equiv1\\pmod7\\]</p></li><li><p>kan vi multiplicera båda leden med 2:</p></li><li><p>\\[x\\equiv6\\pmod7.\\]</p></li></ol><p class=\"facit-svar\"><strong>Lösning: \\(x=6+7k\\), där \\(k\\in\\mathbb Z\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta inversen till 4</p><div class=\"facit-matte\">\\[4\\cdot2=8\\equiv1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[x\\equiv3\\cdot2=6\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[4\\cdot6=24\\equiv3\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\equiv6\\pmod7\\), alltså \\(x=6+7k\\), där \\(k\\) är ett heltal.</p></div>",
     "id": "2.199",
     "miniräknare": false,
     "geogebra": false,
@@ -11591,7 +11591,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Isolera \\(ax\\equiv b\\pmod m\\). Leta sedan efter en multiplikativ invers till \\(a\\) modulo \\(m\\), eller prova de få möjliga restklasserna.</p>",
+    "ledtrad": "<p>Vilket tal ska 4 multipliceras med för att ge resten 1 vid division med 7?</p>",
     "traningsniva": 3
   },
   {
@@ -11601,7 +11601,7 @@ window.BANKMATF1 = [
     "typ": "sista två siffror med potenscykel",
     "poang": "0/2/0",
     "t": "<p>Bestäm de två sista siffrorna i \\(3^{20}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> De två sista siffrorna bestäms av resten modulo 100.</p></li><li><p>Vi kan bygga upp potensen utan att beräkna hela talet:</p></li><li><p>\\[3^{10}=59049\\equiv49\\pmod{100}.\\]</p></li><li><p>Därför</p></li><li><p>\\[3^{20}\\equiv49^2=2401\\equiv1\\pmod{100}.\\]</p></li><li><p>Resten 1 modulo 100 skrivs med två siffror som <strong>01</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 01.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två sista siffrorna är resten modulo 100</p><div class=\"facit-matte\">\\[3^{10}=59\\,049\\equiv49\\pmod{100}\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera resten</p><div class=\"facit-matte\">\\[3^{20}=(3^{10})^2\\equiv49^2=2401\\equiv1\\pmod{100}\\]</div><p>Resten 1 skrivs 01 med två siffror.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 01.</p></div>",
     "id": "2.200",
     "miniräknare": false,
     "geogebra": false,
@@ -11616,7 +11616,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>De två sista siffrorna är resten modulo 100. Beräkna \\(3^{10}\\) först och kvadrera sedan.</p>",
+    "ledtrad": "<p>Vad ska talet divideras med för att resten ska bli de två sista siffrorna?</p>",
     "traningsniva": 4
   },
   {
@@ -11625,7 +11625,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm resten när \\(7^3\\) divideras med 5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reducera basen först: \\(7\\equiv2\\pmod5\\).</p></li><li><p>\\[7^3\\equiv2^3=8\\equiv3\\pmod5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> resten är 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[7\\equiv2\\pmod5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potensen</p><div class=\"facit-matte\">\\[7^3\\equiv2^3=8\\equiv3\\pmod5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 3.</p></div>",
     "id": "2.318",
     "miniräknare": false,
     "geogebra": false,
@@ -11638,7 +11638,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna. Byt först 7 mot dess rest.</p>",
+    "ledtrad": "<p>Vilken rest ger 7 vid division med 5?</p>",
     "traningsniva": 2,
     "typ": "beräkna potens modulo ett heltal"
   },
@@ -11648,7 +11648,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm resten när \\(23^7\\) divideras med 8.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(23\\equiv7\\equiv-1\\pmod8\\).</p></li><li><p>Därför</p></li><li><p>\\[23^7\\equiv(-1)^7=-1\\equiv7\\pmod8.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> resten är 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt basen mot \\(-1\\)</p><div class=\"facit-matte\">\\[23=3\\cdot8-1\\]</div><div class=\"facit-matte\">\\[23\\equiv-1\\pmod8\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potensen</p><div class=\"facit-matte\">\\[23^7\\equiv(-1)^7=-1\\equiv7\\pmod8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 7.</p></div>",
     "id": "2.319",
     "miniräknare": false,
     "geogebra": false,
@@ -11661,7 +11661,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(23\\equiv-1\\pmod8\\). Vad blir då \\(23^7\\)?</p>",
+    "ledtrad": "<p>Vilken multipel av 8 ligger närmast 23?</p>",
     "traningsniva": 2,
     "typ": "beräkna potens modulo ett heltal"
   },
@@ -11671,7 +11671,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm resten när \\(2026^2\\) divideras med 11.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Reducera talet före kvadreringen:</p></li><li><p>\\[2026\\equiv2\\pmod{11}.\\]</p></li><li><p>Därför</p></li><li><p>\\[2026^2\\equiv2^2=4\\pmod{11}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> resten är 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[2026=184\\cdot11+2\\]</div><div class=\"facit-matte\">\\[2026\\equiv2\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera resten</p><div class=\"facit-matte\">\\[2026^2\\equiv2^2=4\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 4.</p></div>",
     "id": "2.320",
     "miniräknare": false,
     "geogebra": false,
@@ -11684,7 +11684,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna. Byt först 2026 mot dess rest modulo 11.</p>",
+    "ledtrad": "<p>Vilken rest ger 2026 vid division med 11?</p>",
     "traningsniva": 2,
     "typ": "beräkna kvadrat modulo ett heltal"
   },
@@ -18715,7 +18715,7 @@ window.BANKMATF1 = [
     "typ": "beskriva induktionsbevisets struktur",
     "poang": "1/1/0",
     "t": "<p>Beskriv huvudstegen i ett induktionsbevis och förklara varför de tillsammans räcker för att visa ett påstående för alla heltal \\(n\\ge n_0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1.</p></li><li><div class=\"facit-berakning\"><p><strong>Bassteg:</strong> kontrollera påståendet för</p><div class=\"facit-matte\">\\[n=n_0\\].</div></div></li><li><p>2.</p></li><li><div class=\"facit-berakning\"><p><strong>Induktionsantagande:</strong> anta att påståendet gäller för ett godtyckligt</p><div class=\"facit-matte\">\\[n=k\\].</div></div></li><li><p>3.</p></li><li><div class=\"facit-berakning\"><p><strong>Induktionssteg:</strong> visa med hjälp av antagandet att det då också gäller för</p><div class=\"facit-matte\">\\[n=k+1\\].</div></div></li><li><p>4.</p></li><li><p><strong>Slutsats:</strong> eftersom kedjan startar i \\(n_0\\) och varje sant fall tvingar fram nästa, gäller påståendet för alla \\(n\\ge n_0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfall, induktionsantagande och induktionssteg. Basfallet startar kedjan och steget för den vidare till alla \\(n\\ge n_0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>Kontrollera att påståendet gäller för det första värdet, \\(n=n_0\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att påståendet gäller för ett heltal \\(n=k\\), där \\(k\\ge n_0\\).</p></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Visa med hjälp av antagandet att påståendet också gäller för \\(n=k+1\\).</p></li><li><p class=\"facit-rubrik\">Varför stegen räcker</p><p>Basfallet ger att påståendet gäller för \\(n_0\\). Induktionssteget ger då att det gäller för \\(n_0+1\\), sedan för \\(n_0+2\\) och så vidare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfall, induktionsantagande och induktionssteg. Basfallet startar kedjan, och induktionssteget för den vidare till alla \\(n\\ge n_0\\).</p></div>",
     "id": "2.12",
     "miniräknare": true,
     "geogebra": false,
@@ -18728,7 +18728,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Ett induktionsbevis har ett basfall och ett induktionssteg. Varför räcker de tillsammans för att nå varje heltal?</p>",
+    "ledtrad": "<p>Vad startar kedjan? Vad för den vidare från ett heltal till nästa?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "bevismetoder"
@@ -18741,7 +18741,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis för geometrisk summa",
     "poang": "0/2/1",
     "t": "<p>Visa med induktion att</p><p>\\[a+ak+ak^2+\\cdots+ak^{n-1}=a\\frac{k^n-1}{k-1}\\]</p><p>för \\(n\\ge1\\) och \\(k\\ne1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Bas:</strong> \\(n=1\\): vänsterledet är \\(a\\), högerledet \\(a(k-1)/(k-1)=a\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Antagande:</strong> formeln gäller för</p><div class=\"facit-matte\">\\[n=p\\].</div></div></li></ol><p><strong>Steg:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[S_{p+1}=S_p+ak^p=a\\frac{k^p-1}{k-1}+ak^p=a\\frac{k^{p+1}-1}{k-1}.\\]</p></li><li><p>Alltså gäller formeln även för \\(p+1\\), och därmed för alla \\(n\\ge1\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så formeln gäller för alla \\(n\\ge1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>För \\(n=1\\) är vänsterledet \\(a\\). Högerledet är</p><div class=\"facit-matte\">\\[a\\cdot\\frac{k^1-1}{k-1}=a\\]</div></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Bokstaven \\(k\\) är upptagen, så vi använder \\(p\\). Anta att formeln gäller för \\(n=p\\):</p><div class=\"facit-matte\">\\[a+ak+\\cdots+ak^{p-1}=a\\cdot\\frac{k^p-1}{k-1}\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Nästa term är \\(ak^p\\). Addera den till båda leden.</p><div class=\"facit-matte\">\\[a+ak+\\cdots+ak^p=a\\cdot\\frac{k^p-1}{k-1}+ak^p\\]</div><div class=\"facit-matte\">\\[=a\\cdot\\frac{k^p-1+k^p(k-1)}{k-1}\\]</div><div class=\"facit-matte\">\\[=a\\cdot\\frac{k^{p+1}-1}{k-1}\\]</div><p>Det är formeln för \\(n=p+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför gäller formeln för alla heltal \\(n\\ge1\\).</p></div>",
     "id": "2.36",
     "miniräknare": true,
     "geogebra": false,
@@ -18753,7 +18753,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Lägg till nästa term på båda sidor av antagandet.</p>",
+    "ledtrad": "<p>Vad blir vänsterledet när \\(n=1\\)? Vilken term tillkommer när antalet termer ökar med 1?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -18766,7 +18766,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis av delbarhet",
     "poang": "0/2/0",
     "t": "<p>Visa med induktion att \\(3\\mid(n^3+2n)\\) för alla positiva heltal \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Bas:</strong> \\(n=1\\) ger 3.</p></li><li><p>Anta att \\(k^3+2k\\) är delbart med 3.</p></li><li><p>Då</p></li><li><p>\\[(k+1)^3+2(k+1)=k^3+2k+3(k^2+k+1).\\]</p></li><li><p>Första delen är delbar med 3 enligt antagandet och den andra har faktor 3.</p></li><li><p>Alltså gäller påståendet för \\(k+1\\), och därmed för alla positiva \\(n\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((k+1)^3+2(k+1)=(k^3+2k)+3(k^2+k+1)\\), så \\(3\\mid(n^3+2n)\\) för alla positiva heltal \\(n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><div class=\"facit-matte\">\\[1^3+2\\cdot1=3\\]</div><p>3 är delbart med 3.</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att \\(k^3+2k\\) är delbart med 3.</p></li><li><p class=\"facit-rubrik\">Induktionssteg</p><div class=\"facit-matte\">\\[(k+1)^3+2(k+1)=k^3+3k^2+3k+1+2k+2\\]</div><div class=\"facit-matte\">\\[=(k^3+2k)+3k^2+3k+3\\]</div><div class=\"facit-matte\">\\[=(k^3+2k)+3(k^2+k+1)\\]</div><p>Den första delen är delbar med 3 enligt antagandet. Den andra har faktorn 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför gäller \\(3\\mid(n^3+2n)\\) för alla positiva heltal \\(n\\).</p></div>",
     "id": "2.37",
     "miniräknare": true,
     "geogebra": false,
@@ -18778,7 +18778,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Skriv uttrycket för \\(k+1\\) så att uttrycket för k syns. Utveckla \\((k+1)^3+2(k+1)\\).</p>",
+    "ledtrad": "<p>Hur kan \\((k+1)^3+2(k+1)\\) skrivas så att \\(k^3+2k\\) syns?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -18791,7 +18791,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis för summan 1 till n",
     "poang": "0/2/0",
     "t": "<p>Visa med induktion att \\(1+2+\\cdots+n=\\frac{n(n+1)}2\\) för alla positiva heltal \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Basfall:</strong> För \\(n=1\\): \\(1=\\frac{1\\cdot2}{2}\\).</p></li><li><p><strong>Induktionsantagande:</strong> Anta att</p></li><li><p>\\[1+2+\\cdots+k=\\frac{k(k+1)}2.\\]</p></li><li><p><strong>Induktionssteg:</strong> För \\(k+1\\) får vi</p></li><li><p>\\[1+2+\\cdots+k+(k+1)=\\frac{k(k+1)}2+(k+1).\\]</p></li><li><p>Faktorisera \\(k+1\\):</p></li><li><p>\\[=(k+1)\\left(\\frac{k}{2}+1\\right)=\\frac{(k+1)(k+2)}2.\\]</p></li><li><div class=\"facit-berakning\"><p>Det är exakt formeln med</p><div class=\"facit-matte\">\\[n=k+1\\].</div></div></li><li><p>Alltså gäller formeln för alla positiva heltal \\(n\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(1+2+\\cdots+n=\\dfrac{n(n+1)}{2}\\) för alla positiva heltal \\(n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>För \\(n=1\\) är vänsterledet 1 och högerledet \\(\\frac{1\\cdot2}{2}=1\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att formeln gäller för \\(n=k\\):</p><div class=\"facit-matte\">\\[1+2+\\cdots+k=\\frac{k(k+1)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Addera nästa term, \\(k+1\\), till båda leden.</p><div class=\"facit-matte\">\\[1+2+\\cdots+k+(k+1)=\\frac{k(k+1)}{2}+(k+1)\\]</div><div class=\"facit-matte\">\\[=\\frac{k(k+1)+2(k+1)}{2}\\]</div><div class=\"facit-matte\">\\[=\\frac{(k+1)(k+2)}{2}\\]</div><p>Det är formeln för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(1+2+\\cdots+n=\\frac{n(n+1)}{2}\\) för alla positiva heltal \\(n\\).</p></div>",
     "id": "2.40",
     "miniräknare": true,
     "geogebra": false,
@@ -18803,7 +18803,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Lägg till nästa term på båda sidor av antagandet.</p>",
+    "ledtrad": "<p>Vilken term tillkommer när summan går till \\(k+1\\) i stället för \\(k\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -18816,7 +18816,7 @@ window.BANKMATF1 = [
     "typ": "förklara induktionsbevis",
     "poang": "0/2/0",
     "t": "<p>Alva säger: ”I ett induktionsbevis räcker det att kontrollera \\(n=1\\) och sedan prova några fler värden.” Förklara varför detta inte räcker och vad som måste visas i stället.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ändligt många kontroller visar inte ett påstående för alla heltal.</p></li><li><p>Efter bassteget måste man anta att påståendet gäller för ett <em>godtyckligt</em> \\(n=k\\) och därefter visa att detta medför att det gäller för \\(k+1\\).</p></li><li><p>Det är just denna generella övergång som gör beviset giltigt för alla efterföljande heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Några exempel visar inget för alla \\(n\\). Man måste visa att påståendet för \\(n=k\\) medför påståendet för \\(n=k+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Några exempel räcker inte</p><p>Prövningen visar bara att påståendet gäller för just de prövade talen. Det kan vara falskt för något större tal.</p></li><li><p class=\"facit-rubrik\">Det som måste visas</p><p>Anta att påståendet gäller för ett godtyckligt heltal \\(n=k\\). Visa sedan att det också gäller för \\(n=k+1\\). Då följer varje fall av det föregående.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Några exempel visar inte att påståendet gäller för alla \\(n\\). Man måste visa att om det gäller för \\(n=k\\), så gäller det för \\(n=k+1\\).</p></div>",
     "id": "2.42",
     "miniräknare": true,
     "geogebra": false,
@@ -18828,7 +18828,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Exempel visar bara att påståendet gäller för just de talen. Vad måste visas för att det ska gälla för alla?</p>",
+    "ledtrad": "<p>Vad vet man om talen som inte har prövats?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -18841,7 +18841,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis för explicit form av rekursiv följd",
     "poang": "0/1/2",
     "t": "<p>Följden definieras av \\(a_0=0\\), \\(a_1=1\\) och \\(a_{n+1}=5a_n-6a_{n-1}\\) för \\(n\\ge1\\). Visa med induktion att \\(a_n=3^n-2^n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom rekursionen använder två föregående termer kontrolleras två basfall: \\(a_0=0=1-1\\) och \\(a_1=1=3-2\\).</p></li><li><p>Anta sedan att formlerna gäller för \\(a_k\\) och \\(a_{k-1}\\).</p></li><li><p>Då</p></li><li><p>\\[a_{k+1}=5(3^k-2^k)-6(3^{k-1}-2^{k-1})=3^{k+1}-2^{k+1}.\\]</p></li><li><p>Alltså gäller formeln för alla \\(n\\ge0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Två basfall och induktionssteget ger \\(a_n=3^n-2^n\\) för alla \\(n\\ge0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två basfall</p><p>Formeln för \\(a_{n+1}\\) använder de två föregående talen. Därför behövs två basfall.</p><div class=\"facit-matte\">\\[a_0=3^0-2^0=1-1=0\\]</div><div class=\"facit-matte\">\\[a_1=3^1-2^1=3-2=1\\]</div><p>Båda stämmer med de givna värdena.</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att formeln gäller för \\(n=k-1\\) och \\(n=k\\).</p><div class=\"facit-matte\">\\[a_{k-1}=3^{k-1}-2^{k-1}\\qquad a_k=3^k-2^k\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><div class=\"facit-matte\">\\[a_{k+1}=5a_k-6a_{k-1}\\]</div><div class=\"facit-matte\">\\[=5\\cdot3^k-5\\cdot2^k-6\\cdot3^{k-1}+6\\cdot2^{k-1}\\]</div><p>Skriv om med \\(6\\cdot3^{k-1}=2\\cdot3^k\\) och \\(6\\cdot2^{k-1}=3\\cdot2^k\\).</p><div class=\"facit-matte\">\\[=5\\cdot3^k-2\\cdot3^k-5\\cdot2^k+3\\cdot2^k\\]</div><div class=\"facit-matte\">\\[=3\\cdot3^k-2\\cdot2^k=3^{k+1}-2^{k+1}\\]</div><p>Det är formeln för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallen och induktionssteget gäller. Därför är \\(a_n=3^n-2^n\\) för alla heltal \\(n\\ge0\\).</p></div>",
     "id": "2.43",
     "miniräknare": true,
     "geogebra": false,
@@ -18853,7 +18853,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Här behövs att formeln gäller för två föregående index. Visa två basfall och använd rekursionen i steget.</p>",
+    "ledtrad": "<p>Hur många tidigare tal använder rekursionsformeln? Hur många basfall behövs då?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "bevismetoder"
@@ -18866,7 +18866,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis för kubsumma",
     "poang": "0/2/1",
     "t": "<p>Visa med induktion att</p><p>\\[\\sum_{k=1}^{n}k^3=\\frac{n^2(n+1)^2}{4}\\]</p><p>för alla positiva heltal \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Bas:</strong> \\(n=1\\) ger 1 i båda led.</p></li><li><div class=\"facit-berakning\"><p>Anta formeln för</p><div class=\"facit-matte\">\\[n=p\\].</div></div></li><li><p>Då</p></li><li><p>\\[S_{p+1}=\\frac{p^2(p+1)^2}{4}+(p+1)^3=(p+1)^2\\left(\\frac{p^2}{4}+p+1\\right)\\]</p></li><li><p>\\[=(p+1)^2\\frac{(p+2)^2}{4}=\\frac{(p+1)^2((p+1)+1)^2}{4}.\\]</p></li><li><p>Det är precis formeln för \\(p+1\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(\\sum_{k=1}^{n}k^3=\\dfrac{n^2(n+1)^2}{4}\\) för alla positiva heltal \\(n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>För \\(n=1\\) är vänsterledet \\(1^3=1\\) och högerledet \\(\\frac{1^2\\cdot2^2}{4}=1\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Bokstaven \\(k\\) är upptagen, så vi använder \\(p\\). Anta att formeln gäller för \\(n=p\\):</p><div class=\"facit-matte\">\\[1^3+2^3+\\cdots+p^3=\\frac{p^2(p+1)^2}{4}\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Addera nästa term, \\((p+1)^3\\), till båda leden.</p><div class=\"facit-matte\">\\[1^3+2^3+\\cdots+p^3+(p+1)^3=\\frac{p^2(p+1)^2}{4}+(p+1)^3\\]</div><div class=\"facit-matte\">\\[=\\frac{(p+1)^2\\left(p^2+4(p+1)\\right)}{4}\\]</div><div class=\"facit-matte\">\\[=\\frac{(p+1)^2(p^2+4p+4)}{4}\\]</div><div class=\"facit-matte\">\\[=\\frac{(p+1)^2(p+2)^2}{4}\\]</div><p>Det är formeln för \\(n=p+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför gäller formeln för alla positiva heltal \\(n\\).</p></div>",
     "id": "2.45",
     "miniräknare": true,
     "geogebra": false,
@@ -18878,7 +18878,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Lägg till nästa term på båda sidor av antagandet.</p>",
+    "ledtrad": "<p>Vilken term tillkommer när summan går ett steg längre? Vad kan sedan brytas ut?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "bevismetoder"
@@ -18891,7 +18891,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis för Fibonacci-summa",
     "poang": "0/1/2",
     "t": "<p>Fibonacciföljden definieras av \\(F_1=F_2=1\\) och \\(F_{n+2}=F_{n+1}+F_n\\). Visa att</p><p>\\[\\sum_{n=1}^{k}F_n=F_{k+2}-1\\]</p><p>för alla \\(k\\ge1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Bas:</strong> \\(k=1\\): \\(F_1=1=F_3-1=2-1\\).</p></li><li><div class=\"facit-berakning\"><p>Anta</p><div class=\"facit-matte\">\\[\\sum_{n=1}^{k}F_n=F_{k+2}-1\\].</div></div></li><li><p>Då</p></li><li><p>\\[\\sum_{n=1}^{k+1}F_n=F_{k+2}-1+F_{k+1}=F_{k+3}-1\\]</p></li><li><p>genom Fibonaccis rekursion.</p></li><li><p>Alltså gäller formeln för \\(k+1\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(\\sum_{n=1}^{k}F_n=F_{k+2}-1\\) för alla \\(k\\ge1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>För \\(k=1\\) är vänsterledet \\(F_1=1\\).</p><div class=\"facit-matte\">\\[F_3=F_2+F_1=1+1=2\\]</div><p>Högerledet är \\(F_3-1=2-1=1\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att formeln gäller för \\(k=p\\):</p><div class=\"facit-matte\">\\[F_1+F_2+\\cdots+F_p=F_{p+2}-1\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Addera nästa term, \\(F_{p+1}\\), till båda leden.</p><div class=\"facit-matte\">\\[F_1+F_2+\\cdots+F_p+F_{p+1}=F_{p+2}-1+F_{p+1}\\]</div><p>Enligt rekursionsformeln är \\(F_{p+2}+F_{p+1}=F_{p+3}\\).</p><div class=\"facit-matte\">\\[F_1+F_2+\\cdots+F_{p+1}=F_{p+3}-1\\]</div><p>Det är formeln för \\(k=p+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför gäller formeln för alla heltal \\(k\\ge1\\).</p></div>",
     "id": "2.46",
     "miniräknare": true,
     "geogebra": false,
@@ -18903,7 +18903,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Använd rekursionen \\(F_{k+3}=F_{k+2}+F_{k+1}\\).</p>",
+    "ledtrad": "<p>Vilken term tillkommer när summan går ett steg längre? Hur kan två tal i följd i Fibonacciföljden adderas?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "bevismetoder"
@@ -18916,7 +18916,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis för linjär summa",
     "poang": "0/2/0",
     "t": "<p>Visa med induktion att \\(2+5+8+\\cdots+(3n-1)=\\frac{n(3n+1)}2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basfallet \\(n=1\\) ger 2 i båda led.</p></li><li><div class=\"facit-berakning\"><p>Anta formeln för</p><div class=\"facit-matte\">\\[n=k\\].</div></div></li><li><div class=\"facit-berakning\"><p>Nästa term är</p><div class=\"facit-matte\">\\[3(k+1)-1=3k+2\\]:</div></div></li><li><p>\\[\\frac{k(3k+1)}2+3k+2=\\frac{3k^2+7k+4}{2}=\\frac{(k+1)(3k+4)}2,\\]</p></li><li><div class=\"facit-berakning\"><p>vilket är formeln med</p><div class=\"facit-matte\">\\[n=k+1\\].</div></div></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(2+5+\\cdots+(3n-1)=\\dfrac{n(3n+1)}{2}\\) för alla positiva heltal \\(n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>För \\(n=1\\) är vänsterledet 2 och högerledet \\(\\frac{1\\cdot4}{2}=2\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att formeln gäller för \\(n=k\\):</p><div class=\"facit-matte\">\\[2+5+\\cdots+(3k-1)=\\frac{k(3k+1)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Nästa term är \\(3(k+1)-1=3k+2\\). Addera den till båda leden.</p><div class=\"facit-matte\">\\[2+5+\\cdots+(3k-1)+(3k+2)=\\frac{k(3k+1)}{2}+(3k+2)\\]</div><div class=\"facit-matte\">\\[=\\frac{3k^2+k+6k+4}{2}\\]</div><div class=\"facit-matte\">\\[=\\frac{3k^2+7k+4}{2}\\]</div><div class=\"facit-matte\">\\[=\\frac{(k+1)(3k+4)}{2}\\]</div><p>Eftersom \\(3(k+1)+1=3k+4\\) är det formeln för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(2+5+\\cdots+(3n-1)=\\frac{n(3n+1)}{2}\\) för alla positiva heltal \\(n\\).</p></div>",
     "id": "2.47",
     "miniräknare": true,
     "geogebra": false,
@@ -18928,7 +18928,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Lägg till nästa term på båda sidor av antagandet.</p>",
+    "ledtrad": "<p>Vilken är nästa term i summan när \\(n\\) ökar från \\(k\\) till \\(k+1\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -18941,7 +18941,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis av olikhet",
     "poang": "0/2/0",
     "t": "<p>Visa med induktion att \\(2^n\\ge n+1\\) för alla heltal \\(n\\ge0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Basfall:</strong> För \\(n=0\\) är \\(2^0=1\\) och \\(0+1=1\\), så olikheten gäller.</p></li><li><p><strong>Induktionsantagande:</strong> Anta att \\(2^k\\ge k+1\\).</p></li></ol><p><strong>Induktionssteg:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[2^{k+1}=2\\cdot2^k\\ge2(k+1)=2k+2.\\]</p></li><li><p>För \\(k\\ge0\\) gäller \\(2k+2\\ge k+2\\).</p></li><li><p>Alltså</p></li><li><p>\\[2^{k+1}\\ge k+2=(k+1)+1.\\]</p></li><li><p>Därmed gäller olikheten för \\(k+1\\), och alltså för alla heltal \\(n\\ge0\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(2^n\\ge n+1\\) för alla heltal \\(n\\ge0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><div class=\"facit-matte\">\\[2^0=1\\qquad0+1=1\\]</div><p>Olikheten gäller för \\(n=0\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att olikheten gäller för \\(n=k\\):</p><div class=\"facit-matte\">\\[2^k\\ge k+1\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><div class=\"facit-matte\">\\[2^{k+1}=2\\cdot2^k\\ge2(k+1)=2k+2\\]</div><p>Eftersom \\(k\\ge0\\) är \\(2k+2\\ge k+2\\).</p><div class=\"facit-matte\">\\[2^{k+1}\\ge k+2=(k+1)+1\\]</div><p>Det är olikheten för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(2^n\\ge n+1\\) för alla heltal \\(n\\ge0\\).</p></div>",
     "id": "2.48",
     "miniräknare": true,
     "geogebra": false,
@@ -18953,7 +18953,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Använd att \\(2^{k+1}=2\\cdot2^k\\).</p>",
+    "ledtrad": "<p>Hur hänger \\(2^{k+1}\\) ihop med \\(2^k\\)?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -18966,7 +18966,7 @@ window.BANKMATF1 = [
     "typ": "hitta fel i induktionsbevis",
     "poang": "0/0/3",
     "t": "<p>Elias försöker bevisa att alla positiva heltal är lika genom induktion och säger: ”Antag att alla tal från 1 till \\(k\\) är lika. Då överlappar mängderna \\(\\{1,\\ldots,k\\}\\) och \\(\\{2,\\ldots,k+1\\}\\), så även \\(k+1\\) måste vara lika med de andra.” Var brister argumentet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Överlappningsargumentet fungerar bara om de två mängderna faktiskt har ett gemensamt element.</p></li><li><p>I steget från \\(k=1\\) till \\(k=2\\) är mängderna \\(\\{1\\}\\) och \\(\\{2\\}\\) disjunkta.</p></li><li><p>Därför kan man inte koppla ihop de två påståendena.</p></li></ol><p class=\"facit-svar\"><strong>Induktionssteget gäller alltså inte för basövergången.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök induktionssteget</p><p>Argumentet kräver att mängderna \\(\\{1, \\ldots, k\\}\\) och \\(\\{2, \\ldots, k+1\\}\\) har minst ett gemensamt element.</p></li><li><p class=\"facit-rubrik\">Pröva \\(k=1\\)</p><p>Mängderna är då \\(\\{1\\}\\) och \\(\\{2\\}\\). De har inget gemensamt element, så inget säger att 1 och 2 är lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Argumentet brister i steget från \\(k=1\\) till \\(k=2\\). Mängderna \\(\\{1\\}\\) och \\(\\{2\\}\\) överlappar inte.</p></div>",
     "id": "2.50",
     "miniräknare": true,
     "geogebra": false,
@@ -18978,7 +18978,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Undersök steget från \\(k=1\\) till \\(k=2\\). Överlappar mängderna då?</p>",
+    "ledtrad": "<p>Vad händer i steget från \\(k=1\\) till \\(k=2\\)? Överlappar mängderna då?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "bevismetoder"
@@ -18994,7 +18994,7 @@ window.BANKMATF1 = [
     "typ": "induktionsbevis av delbarhet",
     "poang": "0/2/0",
     "t": "<p>Visa med induktion att \\(5^{2n}-1\\) är delbart med 24 för alla heltal \\(n\\ge1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Basfall:</strong> För \\(n=1\\) är \\(5^2-1=24\\), alltså delbart med 24.</p></li><li><p><strong>Induktionsantagande:</strong> Anta att \\(5^{2k}-1=24m\\) för något heltal \\(m\\).</p></li></ol><p><strong>Induktionssteg:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[5^{2(k+1)}-1=25\\cdot5^{2k}-1=25(5^{2k}-1)+24.\\]</p></li><li><p>Med antagandet blir detta \\(25\\cdot24m+24=24(25m+1)\\), som är delbart med 24.</p></li><li><p>Därmed gäller påståendet för alla \\(n\\ge1\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(5^{2(k+1)}-1=24(25m+1)\\), så \\(5^{2n}-1\\) är delbart med 24 för alla \\(n\\ge1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><div class=\"facit-matte\">\\[5^2-1=24\\]</div><p>Påståendet gäller för \\(n=1\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att \\(5^{2k}-1\\) är delbart med 24:</p><div class=\"facit-matte\">\\[5^{2k}-1=24m\\]</div><p>Här är \\(m\\) ett heltal. Då är \\(5^{2k}=24m+1\\).</p></li><li><p class=\"facit-rubrik\">Induktionssteg</p><div class=\"facit-matte\">\\[5^{2(k+1)}-1=5^2\\cdot5^{2k}-1\\]</div><div class=\"facit-matte\">\\[=25(24m+1)-1\\]</div><div class=\"facit-matte\">\\[=25\\cdot24m+24\\]</div><div class=\"facit-matte\">\\[=24(25m+1)\\]</div><p>\\(25m+1\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(5^{2n}-1\\) delbart med 24 för alla heltal \\(n\\ge1\\).</p></div>",
     "id": "2.60",
     "miniräknare": true,
     "geogebra": false,
@@ -19006,7 +19006,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Skriv uttrycket för \\(k+1\\) så att uttrycket för k syns. Skriv \\(5^{2(k+1)}=25\\cdot5^{2k}\\).</p>",
+    "ledtrad": "<p>Hur kan \\(5^{2(k+1)}\\) skrivas så att \\(5^{2k}\\) syns?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -19020,7 +19020,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.75",
     "t": "<p>Visa med induktion att</p><p>\\[1+3+5+\\ldots +(2n-1)=n^2\\]</p><p>för alla heltal \\(n\\ge 1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Basfall:</strong> För \\(n=1\\) är vänsterledet \\(1\\) och högerledet \\(1^2=1\\).</p></li><li><p>Påståendet stämmer.</p></li><li><p><strong>Induktionsantagande:</strong> Anta att</p></li><li><p>\\[1+3+5+\\ldots +(2k-1)=k^2.\\]</p></li><li><p><strong>Induktionssteg:</strong> För \\(n=k+1\\) får vi</p></li><li><p>\\[1+3+\\ldots +(2k-1)+(2(k+1)-1).\\]</p></li><li><p>Med induktionsantagandet blir detta</p></li><li><p>\\[k^2+(2k+1)=(k+1)^2.\\]</p></li><li><p>Därmed gäller formeln också för \\(k+1\\).</p></li><li><p>Alltså är påståendet sant för alla \\(n\\ge 1\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(1+3+\\cdots+(2n-1)=n^2\\) för alla \\(n\\ge1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>För \\(n=1\\) är vänsterledet 1 och högerledet \\(1^2=1\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att formeln gäller för \\(n=k\\):</p><div class=\"facit-matte\">\\[1+3+5+\\cdots+(2k-1)=k^2\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Nästa term är \\(2(k+1)-1=2k+1\\). Addera den till båda leden.</p><div class=\"facit-matte\">\\[1+3+5+\\cdots+(2k-1)+(2k+1)=k^2+2k+1\\]</div><div class=\"facit-matte\">\\[=(k+1)^2\\]</div><p>Det är formeln för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(1+3+5+\\cdots+(2n-1)=n^2\\) för alla heltal \\(n\\ge1\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Matematiska induktionsbevis",
@@ -19032,7 +19032,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Lägg till nästa term på båda sidor av antagandet.</p>",
+    "ledtrad": "<p>Vilken är nästa term i summan när \\(n\\) ökar från \\(k\\) till \\(k+1\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "bevismetoder"
@@ -19046,7 +19046,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "id": "2.76",
     "t": "<p>Visa med induktion att</p><p>\\[7^{2n}-1\\]</p><p>är delbart med 48 för alla heltal \\(n\\ge 1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Basfall:</strong> För \\(n=1\\) är \\(7^2-1=49-1=48\\), alltså delbart med 48.</p></li><li><p><strong>Induktionsantagande:</strong> Anta att \\(7^{2k}-1\\) är delbart med 48, alltså att</p></li><li><p>\\[7^{2k}-1=48m\\]</p></li><li><p>för något heltal \\(m\\).</p></li></ol><p><strong>Induktionssteg:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[7^{2(k+1)}-1=49\\cdot 7^{2k}-1=48\\cdot 7^{2k}+(7^{2k}-1).\\]</p></li><li><p>Den första termen är delbar med 48 eftersom den har faktorn 48.</p></li><li><p>Den andra termen, \\(7^{2k}-1\\), är delbar med 48 enligt induktionsantagandet.</p></li><li><p>Summan är därför också delbar med 48.</p></li><li><p>Alltså gäller påståendet för alla \\(n\\ge 1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(7^{2n}-1\\) är delbart med 48 för alla \\(n\\ge1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><div class=\"facit-matte\">\\[7^2-1=48\\]</div><p>Påståendet gäller för \\(n=1\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att \\(7^{2k}-1\\) är delbart med 48:</p><div class=\"facit-matte\">\\[7^{2k}-1=48m\\]</div><p>Här är \\(m\\) ett heltal. Då är \\(7^{2k}=48m+1\\).</p></li><li><p class=\"facit-rubrik\">Induktionssteg</p><div class=\"facit-matte\">\\[7^{2(k+1)}-1=7^2\\cdot7^{2k}-1\\]</div><div class=\"facit-matte\">\\[=49(48m+1)-1\\]</div><div class=\"facit-matte\">\\[=49\\cdot48m+48\\]</div><div class=\"facit-matte\">\\[=48(49m+1)\\]</div><p>\\(49m+1\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(7^{2n}-1\\) delbart med 48 för alla heltal \\(n\\ge1\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Matematiska induktionsbevis",
@@ -19057,7 +19057,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Skriv uttrycket för \\(k+1\\) så att uttrycket för k syns. Skriv \\(7^{2(k+1)}=49\\cdot7^{2k}\\).</p>",
+    "ledtrad": "<p>Hur kan \\(7^{2(k+1)}\\) skrivas så att \\(7^{2k}\\) syns?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "bevismetoder"
@@ -19070,7 +19070,7 @@ window.BANKMATF1 = [
     "typ": "induktion för aritmetisk summa",
     "poang": "2/0/0",
     "t": "<p>Visa med induktion att</p><p>\\[2+4+6+\\cdots+2n=n(n+1)\\]</p><p>för alla \\(n\\ge1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Håll isär basfall, induktionsantagande och induktionssteg.</p></li><li><p class=\"facit-metod\">Det avgörande är att steget från \\(k\\) till \\(k+1\\) använder induktionsantagandet.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Basfall:</strong> \\(n=1\\): \\(2=1\\cdot2\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Antagande:</strong> anta</p><div class=\"facit-matte\">\\[2+4+\\cdots+2k=k(k+1)\\].</div></div></li></ol><p><strong>Steg:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[2+4+\\cdots+2k+2(k+1)=k(k+1)+2(k+1)=(k+1)(k+2).\\]</p></li><li><div class=\"facit-berakning\"><p>Detta är formeln för</p><div class=\"facit-matte\">\\[n=k+1\\].</div></div></li><li><p>Alltså gäller påståendet för alla \\(n\\ge1\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(2+4+\\cdots+2n=n(n+1)\\) för alla \\(n\\ge1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>För \\(n=1\\) är vänsterledet 2 och högerledet \\(1\\cdot2=2\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att formeln gäller för \\(n=k\\):</p><div class=\"facit-matte\">\\[2+4+6+\\cdots+2k=k(k+1)\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Addera nästa term, \\(2(k+1)\\), till båda leden.</p><div class=\"facit-matte\">\\[2+4+6+\\cdots+2k+2(k+1)=k(k+1)+2(k+1)\\]</div><div class=\"facit-matte\">\\[=(k+1)(k+2)\\]</div><p>Det är formeln för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(2+4+6+\\cdots+2n=n(n+1)\\) för alla heltal \\(n\\ge1\\).</p></div>",
     "id": "2.111",
     "miniräknare": true,
     "geogebra": false,
@@ -19082,7 +19082,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Lägg till nästa term på båda sidor av antagandet.</p>",
+    "ledtrad": "<p>Vilken är nästa term i summan när \\(n\\) ökar från \\(k\\) till \\(k+1\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "bevismetoder"
@@ -19095,7 +19095,7 @@ window.BANKMATF1 = [
     "typ": "induktion för delbarhet",
     "poang": "0/2/0",
     "t": "<p>Visa med induktion att \\(4^n-1\\) är delbart med 3 för alla heltal \\(n\\ge1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Ett induktionsbevis har två delar som båda behövs: kontrollera först basfallet och anta sedan att påståendet gäller för ett godtyckligt</p><div class=\"facit-matte\">\\[n=k\\].</div></div></li><li><p>Använd just detta antagande för att visa fallet \\(k+1\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Basfall:</strong></p><div class=\"facit-matte\">\\[4^1-1=3\\].</div></div></li><li><div class=\"facit-berakning\"><p><strong>Antagande:</strong> anta</p><div class=\"facit-matte\">\\[4^k-1=3m\\].</div></div></li></ol><p><strong>Steg:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[4^{k+1}-1=4(4^k-1)+3.\\]</p></li><li><p>Med antagandet blir detta \\(4\\cdot3m+3=3(4m+1)\\), alltså delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4^{k+1}-1=3(4m+1)\\), så \\(4^n-1\\) är delbart med 3 för alla \\(n\\ge1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><div class=\"facit-matte\">\\[4^1-1=3\\]</div><p>Påståendet gäller för \\(n=1\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att \\(4^k-1\\) är delbart med 3:</p><div class=\"facit-matte\">\\[4^k-1=3m\\]</div><p>Här är \\(m\\) ett heltal. Då är \\(4^k=3m+1\\).</p></li><li><p class=\"facit-rubrik\">Induktionssteg</p><div class=\"facit-matte\">\\[4^{k+1}-1=4\\cdot4^k-1\\]</div><div class=\"facit-matte\">\\[=4(3m+1)-1\\]</div><div class=\"facit-matte\">\\[=12m+3\\]</div><div class=\"facit-matte\">\\[=3(4m+1)\\]</div><p>\\(4m+1\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(4^n-1\\) delbart med 3 för alla heltal \\(n\\ge1\\).</p></div>",
     "id": "2.112",
     "miniräknare": true,
     "geogebra": false,
@@ -19107,7 +19107,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Skriv uttrycket för \\(k+1\\) så att uttrycket för k syns. Skriv \\(4^{k+1}=4\\cdot4^k\\).</p>",
+    "ledtrad": "<p>Hur kan \\(4^{k+1}\\) skrivas så att \\(4^k\\) syns?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -19120,7 +19120,7 @@ window.BANKMATF1 = [
     "typ": "induktion geometrisk summa",
     "poang": "0/2/0",
     "t": "<p>Visa med induktion att \\(1+2+4+\\cdots+2^n=2^{n+1}-1\\) för \\(n\\ge0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Ett induktionsbevis har två delar som båda behövs: kontrollera först basfallet och anta sedan att påståendet gäller för ett godtyckligt</p><div class=\"facit-matte\">\\[n=k\\].</div></div></li><li><p>Använd just detta antagande för att visa fallet \\(k+1\\).</p></li><li><p><strong>Basfall \\(n=0\\):</strong> \\(1=2^1-1\\).</p></li><li><p><strong>Antagande:</strong> anta summan till \\(2^k\\) är \\(2^{k+1}-1\\).</p></li></ol><p><strong>Steg:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[(2^{k+1}-1)+2^{k+1}=2^{k+2}-1.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller, så \\(1+2+\\cdots+2^n=2^{n+1}-1\\) för alla \\(n\\ge0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basfall</p><p>För \\(n=0\\) är vänsterledet 1 och högerledet \\(2^1-1=1\\).</p></li><li><p class=\"facit-rubrik\">Induktionsantagande</p><p>Anta att formeln gäller för \\(n=k\\):</p><div class=\"facit-matte\">\\[1+2+4+\\cdots+2^k=2^{k+1}-1\\]</div></li><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Addera nästa term, \\(2^{k+1}\\), till båda leden.</p><div class=\"facit-matte\">\\[1+2+4+\\cdots+2^k+2^{k+1}=2^{k+1}-1+2^{k+1}\\]</div><div class=\"facit-matte\">\\[=2\\cdot2^{k+1}-1\\]</div><div class=\"facit-matte\">\\[=2^{k+2}-1\\]</div><p>Det är formeln för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet och induktionssteget gäller. Därför är \\(1+2+4+\\cdots+2^n=2^{n+1}-1\\) för alla heltal \\(n\\ge0\\).</p></div>",
     "id": "2.133",
     "miniräknare": true,
     "geogebra": false,
@@ -19132,7 +19132,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa basfallet. Anta sedan att påståendet gäller för \\(n=k\\) och visa att det då gäller för \\(n=k+1\\). Lägg till nästa term på båda sidor av antagandet.</p>",
+    "ledtrad": "<p>Vilken är nästa term i summan när \\(n\\) ökar från \\(k\\) till \\(k+1\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -19145,7 +19145,7 @@ window.BANKMATF1 = [
     "typ": "indirekt bevis – motsägelsebevis av irrationalitet",
     "poang": "0/2/0",
     "t": "<p>Visa med motsägelsebevis att \\(\\sqrt2\\) är irrationellt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen: \\(\\sqrt2=p/q\\) i förkortad form.</p></li><li><p>Då \\(p^2=2q^2\\), så \\(p^2\\) och därmed \\(p\\) är jämnt.</p></li><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[p=2r\\].</div></div></li><li><p>Då \\(4r^2=2q^2\\), alltså \\(q^2=2r^2\\), så även \\(q\\) är jämnt.</p></li><li><p>Då har \\(p\\) och \\(q\\) gemensam faktor 2, i strid med att bråket var förkortat.</p></li><li><p>Alltså är <strong>\\(\\sqrt2\\) irrationellt</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Antagandet \\(\\sqrt2=p/q\\) i förkortad form ger att både \\(p\\) och \\(q\\) är jämna, en motsägelse. Alltså är \\(\\sqrt2\\) irrationellt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Anta att \\(\\sqrt2\\) är rationellt. Då kan talet skrivas i förkortad form:</p><div class=\"facit-matte\">\\[\\sqrt2=\\frac pq\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera</p><div class=\"facit-matte\">\\[2=\\frac{p^2}{q^2}\\]</div><div class=\"facit-matte\">\\[p^2=2q^2\\]</div><p>\\(p^2\\) är jämnt. Då är även \\(p\\) jämnt.</p></li><li><p class=\"facit-rubrik\">Sätt \\(p=2r\\)</p><div class=\"facit-matte\">\\[(2r)^2=2q^2\\]</div><div class=\"facit-matte\">\\[4r^2=2q^2\\]</div><div class=\"facit-matte\">\\[q^2=2r^2\\]</div><p>\\(q^2\\) är jämnt. Då är även \\(q\\) jämnt.</p></li><li><p class=\"facit-rubrik\">Motsägelsen</p><p>Både \\(p\\) och \\(q\\) är delbara med 2, men bråket var förkortat. Antagandet är alltså falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antagandet att \\(\\sqrt2=\\frac pq\\) i förkortad form leder till att både \\(p\\) och \\(q\\) är jämna. Det är en motsägelse, så \\(\\sqrt2\\) är irrationellt.</p></div>",
     "id": "2.51",
     "miniräknare": true,
     "geogebra": false,
@@ -19158,7 +19158,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Anta motsatsen till det som ska visas och visa att det leder till något orimligt. Anta att \\(\\sqrt2=p/q\\) i förkortad form och kvadrera.</p>",
+    "ledtrad": "<p>Vad händer om man antar att \\(\\sqrt2\\) är ett bråk i förkortad form och kvadrerar?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -19171,7 +19171,7 @@ window.BANKMATF1 = [
     "typ": "indirekt bevis – motsägelsebevis om oändligt många primtal",
     "poang": "0/1/2",
     "t": "<p>Visa med ett motsägelsebevis att det finns oändligt många primtal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta att det bara finns ändligt många primtal \\(p_1,\\ldots,p_n\\).</p></li><li><div class=\"facit-berakning\"><p>Betrakta</p><div class=\"facit-matte\">\\[N=p_1p_2\\cdots p_n+1\\].</div></div></li><li><p>Talet \\(N\\gt 1\\) har en primtalsdelare \\(p\\).</p></li><li><p>Men inget \\(p_i\\) delar \\(N\\), eftersom division med \\(p_i\\) ger resten 1.</p></li><li><p>Därmed finns ett primtal som inte finns i listan, en motsägelse.</p></li><li><p>Alltså finns <strong>oändligt många primtal</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet \\(N=p_1p_2\\cdots p_n+1\\) har en primtalsdelare som inte finns i listan, en motsägelse. Alltså finns oändligt många primtal.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Anta att det bara finns ändligt många primtal: \\(p_1, p_2, \\ldots, p_n\\).</p></li><li><p class=\"facit-rubrik\">Bilda ett nytt tal</p><div class=\"facit-matte\">\\[N=p_1\\cdot p_2\\cdot\\ldots\\cdot p_n+1\\]</div><p>Varje heltal större än 1 är delbart med något primtal. Det gäller även \\(N\\).</p></li><li><p class=\"facit-rubrik\">Motsägelsen</p><p>När \\(N\\) divideras med något av primtalen i listan blir resten 1. Inget av dem delar alltså \\(N\\). Det måste finnas ett primtal som inte är med i listan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N\\) är delbart med ett primtal som inte finns i listan. Det är en motsägelse, så det finns oändligt många primtal.</p></div>",
     "id": "2.52",
     "miniräknare": true,
     "geogebra": false,
@@ -19184,7 +19184,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Anta motsatsen till det som ska visas och visa att det leder till något orimligt. Multiplicera alla primtal och lägg till 1.</p>",
+    "ledtrad": "<p>Vad händer om man multiplicerar alla primtal och lägger till 1?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "bevismetoder"
@@ -19197,7 +19197,7 @@ window.BANKMATF1 = [
     "typ": "motsägelsebevis för irrationalitet",
     "poang": "0/1/3",
     "t": "<p>Visa att \\(\\sqrt2+\\sqrt3\\) är irrationellt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen: \\(r=\\sqrt2+\\sqrt3\\) är rationellt.</p></li><li><p>Då är \\(r^2=5+2\\sqrt6\\) rationellt, vilket innebär att \\(\\sqrt6=(r^2-5)/2\\) är rationellt.</p></li><li><p>Men \\(\\sqrt6\\) är irrationellt eftersom 6 inte är en perfekt kvadrat (ett standardargument med primtalsfaktorisering ger motsägelse).</p></li><li><p>Alltså var antagandet fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(\\sqrt2+\\sqrt3\\) vore rationellt skulle \\(\\sqrt6\\) vara rationellt, en motsägelse. Alltså är \\(\\sqrt2+\\sqrt3\\) irrationellt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Anta att \\(\\sqrt2+\\sqrt3=r\\), där \\(r\\) är rationellt.</p></li><li><p class=\"facit-rubrik\">Kvadrera</p><div class=\"facit-matte\">\\[r^2=2+2\\sqrt2\\cdot\\sqrt3+3=5+2\\sqrt6\\]</div><div class=\"facit-matte\">\\[\\sqrt6=\\frac{r^2-5}{2}\\]</div><p>Högerledet är rationellt. Då måste \\(\\sqrt6\\) vara rationellt.</p></li><li><p class=\"facit-rubrik\">Visa att \\(\\sqrt6\\) är irrationellt</p><p>Anta att \\(\\sqrt6=\\frac ab\\) i förkortad form.</p><div class=\"facit-matte\">\\[a^2=6b^2\\]</div><p>\\(a^2\\) är jämnt, så \\(a=2c\\) för något heltal \\(c\\).</p><div class=\"facit-matte\">\\[4c^2=6b^2\\]</div><div class=\"facit-matte\">\\[2c^2=3b^2\\]</div><p>\\(3b^2\\) är jämnt, så även \\(b\\) är jämnt. Det går inte, eftersom bråket var förkortat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(\\sqrt2+\\sqrt3\\) var rationellt skulle \\(\\sqrt6\\) vara det också. Det är en motsägelse, så \\(\\sqrt2+\\sqrt3\\) är irrationellt.</p></div>",
     "id": "2.59",
     "miniräknare": true,
     "geogebra": false,
@@ -19210,7 +19210,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Anta motsatsen till det som ska visas och visa att det leder till något orimligt. Anta att \\(\\sqrt2+\\sqrt3=r\\) är rationellt och kvadrera.</p>",
+    "ledtrad": "<p>Vad händer om man antar att summan är ett rationellt tal \\(r\\) och kvadrerar?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "bevismetoder"
@@ -19224,7 +19224,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "id": "2.77",
     "t": "<p>Visa med ett motsägelsebevis att \\(\\sqrt{12}\\) är irrationellt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen: att \\(\\sqrt{12}\\) är rationellt.</p></li><li><p>Då kan det skrivas</p></li><li><p>\\[\\sqrt{12}=\\frac{a}{b}\\]</p></li><li><p>där \\(a\\) och \\(b\\) är heltal utan gemensamma faktorer och \\(b\\ne 0\\).</p></li><li><p>Kvadrera:</p></li><li><p>\\[12=\\frac{a^2}{b^2}\\Rightarrow a^2=12b^2.\\]</p></li><li><p>Då är \\(a^2\\) delbart med 3, alltså är \\(a\\) delbart med 3.</p></li><li><div class=\"facit-berakning\"><p>Skriv</p><div class=\"facit-matte\">\\[a=3k\\].</div></div></li><li><p>Insättning ger</p></li><li><p>\\[9k^2=12b^2\\Rightarrow 3k^2=4b^2.\\]</p></li><li><p>Då är \\(b^2\\) delbart med 3, alltså är \\(b\\) också delbart med 3.</p></li><li><p>Men då har \\(a\\) och \\(b\\) en gemensam faktor 3, i strid med antagandet att bråket är förkortat.</p></li><li><p>Motsägelse.</p></li><li><p>Alltså är <strong>\\(\\sqrt{12}\\) irrationellt</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Antagandet \\(\\sqrt{12}=a/b\\) i förkortad form ger att både \\(a\\) och \\(b\\) är delbara med 3, en motsägelse. Alltså är \\(\\sqrt{12}\\) irrationellt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Anta att \\(\\sqrt{12}\\) är rationellt. Då kan talet skrivas i förkortad form:</p><div class=\"facit-matte\">\\[\\sqrt{12}=\\frac ab\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera</p><div class=\"facit-matte\">\\[a^2=12b^2\\]</div><p>\\(a^2\\) är delbart med 3. Då är även \\(a\\) delbart med 3.</p></li><li><p class=\"facit-rubrik\">Sätt \\(a=3k\\)</p><div class=\"facit-matte\">\\[9k^2=12b^2\\]</div><div class=\"facit-matte\">\\[3k^2=4b^2\\]</div><p>\\(4b^2\\) är delbart med 3. Då är även \\(b\\) delbart med 3.</p></li><li><p class=\"facit-rubrik\">Motsägelsen</p><p>Både \\(a\\) och \\(b\\) är delbara med 3, men bråket var förkortat. Antagandet är alltså falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antagandet att \\(\\sqrt{12}=\\frac ab\\) i förkortad form leder till att både \\(a\\) och \\(b\\) är delbara med 3. Det är en motsägelse, så \\(\\sqrt{12}\\) är irrationellt.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Motsägelsebevis",
@@ -19236,7 +19236,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv först kontrapositionen till påståendet. Bevisa sedan den i stället; den är logiskt ekvivalent med ursprungspåståendet.</p>",
+    "ledtrad": "<p>Vad händer om man antar att \\(\\sqrt{12}\\) är ett bråk i förkortad form? Vilket primtal delar då täljaren?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -19249,7 +19249,7 @@ window.BANKMATF1 = [
     "typ": "indirekt bevis – motsägelsebevis om jämn/udda",
     "poang": "0/2/0",
     "t": "<p>Visa med motsägelsebevis att om \\(n^2\\) är udda så är \\(n\\) udda.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen: \\(n^2\\) är udda men \\(n\\) är jämnt.</p></li><li><p>Då finns ett heltal \\(k\\) så att \\(n=2k\\).</p></li><li><p>Då</p></li><li><p>\\[n^2=4k^2=2(2k^2),\\]</p></li><li><p>vilket är jämnt.</p></li><li><p>Det motsäger att \\(n^2\\) är udda.</p></li><li><p>Alltså måste \\(n\\) vara udda.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n\\) vore jämnt skulle \\(n^2=2(2k^2)\\) vara jämnt, en motsägelse. Alltså är \\(n\\) udda.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Anta att \\(n^2\\) är udda men att \\(n\\) är jämnt.</p></li><li><p class=\"facit-rubrik\">Kvadrera</p><div class=\"facit-matte\">\\[n=2k\\]</div><div class=\"facit-matte\">\\[n^2=4k^2=2\\cdot2k^2\\]</div><p>\\(2k^2\\) är ett heltal, så \\(n^2\\) är jämnt.</p></li><li><p class=\"facit-rubrik\">Motsägelsen</p><p>\\(n^2\\) kan inte vara både udda och jämnt. Antagandet är alltså falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n\\) är jämnt är \\(n^2=2\\cdot2k^2\\) jämnt. Det är en motsägelse, så \\(n\\) är udda.</p></div>",
     "id": "2.113",
     "miniräknare": true,
     "geogebra": false,
@@ -19262,7 +19262,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Anta motsatsen till det som ska visas och visa att det leder till något orimligt. Om n är jämnt, vad blir då \\(n^2\\)?</p>",
+    "ledtrad": "<p>Vad är motsatsen till att \\(n\\) är udda? Vad blir då \\(n^2\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -19275,7 +19275,7 @@ window.BANKMATF1 = [
     "typ": "indirekt bevis – motsägelse om minsta rationella positiva tal",
     "poang": "2/0/0",
     "t": "<p>Visa med motsägelse att det inte finns något minsta positivt rationellt tal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta att \\(r\\gt0\\) är det minsta positiva rationella talet.</p></li><li><p>Då är \\(r/2\\) också positivt och rationellt, men \\(r/2\\lt r\\).</p></li><li><p>Det motsäger att \\(r\\) var minst.</p></li><li><p>Alltså finns inget minsta positivt rationellt tal.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(r\\) vore minst skulle \\(r/2\\) vara ett mindre positivt rationellt tal, en motsägelse. Det finns alltså inget minsta.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Anta att \\(r\\) är det minsta positiva rationella talet.</p></li><li><p class=\"facit-rubrik\">Bilda ett mindre tal</p><p>Talet \\(\\frac r2\\) är också positivt och rationellt.</p><div class=\"facit-matte\">\\[\\frac r2\\lt r\\]</div></li><li><p class=\"facit-rubrik\">Motsägelsen</p><p>\\(r\\) var det minsta talet, men \\(\\frac r2\\) är mindre. Antagandet är alltså falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac r2\\) är ett mindre positivt rationellt tal än \\(r\\). Det är en motsägelse, så det finns inget minsta.</p></div>",
     "id": "2.134",
     "miniräknare": true,
     "geogebra": false,
@@ -19288,7 +19288,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Anta motsatsen till det som ska visas och visa att det leder till något orimligt. Om q är det minsta positiva rationella talet, vad är då \\(q/2\\)?</p>",
+    "ledtrad": "<p>Om det fanns ett minsta tal, hur kan man bilda ett som är ännu mindre?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "bevismetoder"
@@ -19302,7 +19302,7 @@ window.BANKMATF1 = [
     "typ": "direkt bevis – jämna tal",
     "poang": "2/0/0",
     "t": "<p>Visa med ett <strong>direkt bevis</strong> att summan av två jämna heltal alltid är jämn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> I ett direkt bevis utgår vi från det vi vet och arbetar steg för steg fram till det som ska visas.</p></li><li><p>Låt de två jämna heltalen vara \\(a\\) och \\(b\\).</p></li><li><p>Eftersom de är jämna finns heltal \\(m\\) och \\(n\\) sådana att</p></li><li><p>\\[a=2m,\\qquad b=2n.\\]</p></li><li><p>Då är</p></li><li><p>\\[a+b=2m+2n=2(m+n).\\]</p></li><li><p>Eftersom \\(m+n\\) är ett heltal är \\(a+b\\) två gånger ett heltal.</p></li><li><p>Därför är <strong>\\(a+b\\) jämnt</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a+b=2m+2n=2(m+n)\\), som är jämnt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv de jämna talen med variabler</p><div class=\"facit-matte\">\\[a=2m\\qquad b=2n\\]</div><p>Här är \\(m\\) och \\(n\\) heltal.</p></li><li><p class=\"facit-rubrik\">Addera och bryt ut 2</p><div class=\"facit-matte\">\\[a+b=2m+2n=2(m+n)\\]</div><p>\\(m+n\\) är ett heltal. Summan är alltså 2 gånger ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a+b=2(m+n)\\), som är jämnt.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Direkta bevis och metodval",
@@ -19313,7 +19313,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv jämna tal som \\(2a\\) och udda tal som \\(2a+1\\), där a är ett heltal.</p>",
+    "ledtrad": "<p>Hur kan ett jämnt heltal skrivas med en variabel?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "bevismetoder"
@@ -19330,7 +19330,7 @@ window.BANKMATF1 = [
     "typ": "direkt bevis – udda tal",
     "poang": "2/0/0",
     "t": "<p>Visa med ett direkt bevis att summan av två udda heltal alltid är jämn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt de udda talen vara</p></li><li><p>\\[a=2m+1,\\qquad b=2n+1\\]</p></li><li><p>där \\(m\\) och \\(n\\) är heltal.</p></li><li><p>Då blir</p></li><li><p>\\[a+b=(2m+1)+(2n+1)=2m+2n+2=2(m+n+1).\\]</p></li><li><p>Uttrycket är alltså två gånger ett heltal.</p></li><li><p>Därför är <strong>summan jämn</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(a+b=2(m+n+1)\\), som är jämnt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv de udda talen med variabler</p><div class=\"facit-matte\">\\[a=2m+1\\qquad b=2n+1\\]</div><p>Här är \\(m\\) och \\(n\\) heltal.</p></li><li><p class=\"facit-rubrik\">Addera och bryt ut 2</p><div class=\"facit-matte\">\\[a+b=2m+1+2n+1=2m+2n+2=2(m+n+1)\\]</div><p>\\(m+n+1\\) är ett heltal. Summan är alltså 2 gånger ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a+b=2(m+n+1)\\), som är jämnt.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Direkta bevis och metodval",
@@ -19341,7 +19341,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv jämna tal som \\(2a\\) och udda tal som \\(2a+1\\), där a är ett heltal.</p>",
+    "ledtrad": "<p>Hur kan ett udda heltal skrivas med en variabel?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "bevismetoder"
@@ -19358,7 +19358,7 @@ window.BANKMATF1 = [
     "typ": "direkt bevis – rationella tal",
     "poang": "2/0/0",
     "t": "<p>Visa med ett direkt bevis att summan av två rationella tal är rationell.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) och \\(y\\) vara rationella.</p></li><li><p>Då kan de skrivas</p></li><li><p>\\[x=\\frac{a}{b},\\qquad y=\\frac{c}{d}\\]</p></li><li><p>där \\(a,b,c,d\\) är heltal och \\(b\\ne0\\),</p></li><li><p>\\(d\\ne0\\).</p></li><li><p>Då är</p></li><li><p>\\[x+y=\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}.\\]</p></li><li><p>Täljaren \\(ad+bc\\) är ett heltal och nämnaren \\(bd\\ne0\\) är ett heltal.</p></li><li><p>Alltså kan summan skrivas som en kvot av två heltal.</p></li><li><p>Därför är <strong>\\(x+y\\) rationellt</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=\\dfrac{ad+bc}{bd}\\), en kvot av två heltal, så summan är rationell.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen som bråk</p><div class=\"facit-matte\">\\[x=\\frac ab\\qquad y=\\frac cd\\]</div><p>Här är \\(a\\), \\(b\\), \\(c\\) och \\(d\\) heltal, och \\(b\\) och \\(d\\) är inte 0.</p></li><li><p class=\"facit-rubrik\">Addera bråken</p><div class=\"facit-matte\">\\[x+y=\\frac ab+\\frac cd=\\frac{ad+bc}{bd}\\]</div><p>Täljaren och nämnaren är heltal, och \\(bd\\ne0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+y=\\frac{ad+bc}{bd}\\) är en kvot av två heltal. Summan är alltså rationell.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Direkta bevis och metodval",
@@ -19369,7 +19369,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv talen som \\(\\frac ab\\) och \\(\\frac cd\\) med heltal och addera.</p>",
+    "ledtrad": "<p>Hur kan ett rationellt tal skrivas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "bevismetoder"
@@ -19386,7 +19386,7 @@ window.BANKMATF1 = [
     "typ": "indirekt bevis – kontraposition",
     "poang": "2/0/0",
     "t": "<p>Visa med ett <strong>indirekt bevis</strong> att om \\(n^2\\) är jämnt, så är \\(n\\) jämnt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Kontraposition:</strong> I stället för att visa</p></li><li><p>\\[n^2\\text{ jämnt}\\Rightarrow n\\text{ jämnt}\\]</p></li><li><p>visar vi det logiskt likvärdiga påståendet</p></li><li><p>\\[n\\text{ udda}\\Rightarrow n^2\\text{ udda}.\\]</p></li><li><p>Anta därför att \\(n\\) är udda.</p></li><li><p>Då finns ett heltal \\(k\\) sådant att</p></li><li><p>\\[n=2k+1.\\]</p></li><li><p>Då</p></li><li><div class=\"facit-matte\">\\[n^2=(2k+1)^2=4k^2+4k+1.\\]</div><div class=\"facit-matte\">\\[n^2=2(2k^2+2k)+1.\\]</div></li><li><p>Detta är udda.</p></li><li><p>Kontrapositionen är alltså bevisad, och därmed gäller det ursprungliga påståendet: <strong>om \\(n^2\\) är jämnt så är \\(n\\) jämnt</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n\\) är udda är \\(n^2=2(2k^2+2k)+1\\) udda. Kontrapositionen gäller, så om \\(n^2\\) är jämnt är \\(n\\) jämnt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition: om slutsatsen är falsk, så är antagandet falskt</p><p>Visa att om \\(n\\) är udda, så är \\(n^2\\) udda.</p></li><li><p class=\"facit-rubrik\">Kvadrera det udda talet</p><div class=\"facit-matte\">\\[n=2k+1\\]</div><div class=\"facit-matte\">\\[n^2=(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1\\]</div><p>\\(2k^2+2k\\) är ett heltal, så \\(n^2\\) är udda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n\\) är udda är \\(n^2=2(2k^2+2k)+1\\) udda. Därför gäller också att om \\(n^2\\) är jämnt, så är \\(n\\) jämnt.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kontraposition och motexempel",
@@ -19398,7 +19398,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Visa det kontrapositiva påståendet: om n inte har egenskapen, så har inte \\(n^2\\) det heller.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att \\(n\\) är jämnt? Vad blir då \\(n^2\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "bevismetoder"
@@ -19415,7 +19415,7 @@ window.BANKMATF1 = [
     "typ": "välja bevismetod",
     "poang": "1/1/0",
     "t": "<p>Förklara kort skillnaden mellan ett <strong>direkt bevis</strong> och ett <strong>indirekt bevis</strong>.</p><p>Nämn också två vanliga sätt att genomföra ett indirekt bevis.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett <strong>direkt bevis</strong> utgår man från antagandena och härleder steg för steg det som ska visas.</p></li><li><p>I ett <strong>indirekt bevis</strong> visar man påståendet via ett logiskt likvärdigt eller motsatt resonemang i stället för att gå direkt från antagande till slutsats.</p></li><li><p>Två vanliga indirekta metoder är:</p></li><li><p>1.</p></li><li><p><strong>Kontraposition:</strong> för att visa \\(P\\Rightarrow Q\\) visar man i stället \\(\\neg Q\\Rightarrow\\neg P\\).</p></li><li><p>2.</p></li><li><p><strong>Motsägelsebevis:</strong> man antar att det man vill visa är falskt och visar att antagandet leder till en motsägelse.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett direkt bevis går från antagandet till slutsatsen. Ett indirekt bevis görs till exempel med kontraposition eller med motsägelsebevis.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Direkt bevis</p><p>Man börjar med antagandet och går steg för steg fram till det som ska visas.</p></li><li><p class=\"facit-rubrik\">Indirekt bevis</p><p>Man visar ett annat påstående, som gör att det ursprungliga måste vara sant.</p><p>Kontraposition: för att visa att \\(P\\) ger \\(Q\\) visar man att om \\(Q\\) är falskt, så är \\(P\\) falskt.</p><p>Motsägelsebevis: man antar motsatsen till det som ska visas och kommer fram till något omöjligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett direkt bevis går från antagandet till slutsatsen. Ett indirekt bevis går en annan väg, till exempel med kontraposition eller motsägelsebevis.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kontraposition och motexempel",
@@ -19427,7 +19427,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Titta på påståendets logiska form. Direkt bevis utgår från antagandet, kontraposition visar ”inte slutsatsen ⇒ inte antagandet”, och motsägelsebevis antar motsatsen till det som ska visas.</p>",
+    "ledtrad": "<p>Var börjar man i de två bevisen? Vad är det man visar?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "bevismetoder"
@@ -19444,7 +19444,7 @@ window.BANKMATF1 = [
     "typ": "direkt bevis – delbarhet",
     "poang": "0/2/0",
     "t": "<p>Låt \\(a,b,c\\) vara heltal. Visa med ett direkt bevis att om \\(a\\mid b\\) och \\(b\\mid c\\), så gäller \\(a\\mid c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antag att \\(a\\mid b\\).</p></li><li><p>Då finns ett heltal \\(m\\) sådant att</p></li><li><p>\\[b=am.\\]</p></li><li><p>Antag också att \\(b\\mid c\\).</p></li><li><p>Då finns ett heltal \\(n\\) sådant att</p></li><li><p>\\[c=bn.\\]</p></li><li><div class=\"facit-berakning\"><p>Sätt in</p><div class=\"facit-matte\">\\[b=am\\]:</div></div></li><li><p>\\[c=(am)n=a(mn).\\]</p></li><li><p>Produkten \\(mn\\) är ett heltal.</p></li><li><p>Alltså kan \\(c\\) skrivas som \\(a\\) gånger ett heltal.</p></li><li><p>Därför gäller <strong>\\(a\\mid c\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=bn=(am)n=a(mn)\\), så \\(a\\mid c\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv delbarheten som likheter</p><div class=\"facit-matte\">\\[b=am\\qquad c=bn\\]</div><p>Här är \\(m\\) och \\(n\\) heltal.</p></li><li><p class=\"facit-rubrik\">Sätt in det första uttrycket i det andra</p><div class=\"facit-matte\">\\[c=bn=(am)n=a(mn)\\]</div><p>\\(mn\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=a(mn)\\), alltså gäller \\(a\\mid c\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Direkta bevis och metodval",
@@ -19455,7 +19455,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>\\(a\\mid b\\) betyder att \\(b=a\\cdot k\\) för något heltal k. Skriv b och c på det sättet och sätt in.</p>",
+    "ledtrad": "<p>Vad betyder \\(a\\mid b\\) skrivet som en likhet?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -19472,7 +19472,7 @@ window.BANKMATF1 = [
     "typ": "direkt bevis – udda kvadrat modulo 8",
     "poang": "0/2/0",
     "t": "<p>Visa med ett direkt bevis att kvadraten av varje udda heltal ger resten 1 vid division med 8.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(n\\) vara udda.</p></li><li><p>Då kan vi skriva</p></li><li><p>\\[n=2k+1\\]</p></li><li><p>för något heltal \\(k\\).</p></li><li><p>Kvadrera:</p></li><li><p>\\[n^2=(2k+1)^2=4k^2+4k+1=4k(k+1)+1.\\]</p></li><li><p>Två heltal i följd, \\(k\\) och \\(k+1\\), innehåller alltid ett jämnt tal.</p></li><li><p>Därför är \\(k(k+1)\\) jämnt.</p></li><li><div class=\"facit-berakning\"><p>Skriv</p><div class=\"facit-matte\">\\[k(k+1)=2m\\].</div></div></li><li><p>Då</p></li><li><p>\\[n^2=4\\cdot2m+1=8m+1.\\]</p></li><li><p>Alltså ger \\(n^2\\) resten <strong>1</strong> vid division med 8.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2=4k(k+1)+1=8m+1\\), så resten är 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv det udda talet med en variabel</p><div class=\"facit-matte\">\\[n=2k+1\\]</div><p>Här är \\(k\\) ett heltal.</p></li><li><p class=\"facit-rubrik\">Kvadrera</p><div class=\"facit-matte\">\\[n^2=(2k+1)^2=4k^2+4k+1=4k(k+1)+1\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(k(k+1)\\) är jämnt</p><p>Ett av två heltal i följd är jämnt. Därför är \\(k(k+1)=2m\\) för något heltal \\(m\\).</p><div class=\"facit-matte\">\\[n^2=4\\cdot2m+1=8m+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2=8m+1\\). Resten vid division med 8 är alltså 1.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Direkta bevis och metodval",
@@ -19483,7 +19483,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv det udda talet som \\(2k+1\\) och kvadrera. Ett av talen k och \\(k+1\\) är jämnt.</p>",
+    "ledtrad": "<p>Hur kan ett udda tal skrivas? Vad gäller för två heltal i följd?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -19500,7 +19500,7 @@ window.BANKMATF1 = [
     "typ": "indirekt bevis – kontraposition och delbarhet",
     "poang": "0/2/0",
     "t": "<p>Visa med ett indirekt bevis att om \\(n^2\\) är delbart med 3, så är \\(n\\) delbart med 3.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi visar kontrapositionen:</p></li></ol><p><strong>Om \\(n\\) inte är delbart med 3, så är \\(n^2\\) inte delbart med 3.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Om \\(n\\) inte är delbart med 3 ger det resten 1 eller 2 vid division med 3.</p></li><li><p>Fall 1:</p></li><li><p>\\[n\\equiv1\\pmod3\\Rightarrow n^2\\equiv1^2=1\\pmod3.\\]</p></li><li><p>Fall 2:</p></li><li><div class=\"facit-matte\">\\[n\\equiv2\\pmod3.\\]</div><div class=\"facit-matte\">\\[n^2\\equiv2^2=4\\equiv1\\pmod3.\\]</div></li><li><p>I båda fallen ger \\(n^2\\) resten 1 och är alltså inte delbart med 3.</p></li><li><p>Kontrapositionen är bevisad.</p></li><li><p>Därför gäller det ursprungliga påståendet.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n\\) inte är delbart med 3 ger \\(n^2\\) resten 1. Kontrapositionen gäller, så om \\(3\\mid n^2\\) är \\(3\\mid n\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition: om slutsatsen är falsk, så är antagandet falskt</p><p>Visa att om \\(n\\) inte är delbart med 3, så är \\(n^2\\) inte delbart med 3.</p></li><li><p class=\"facit-rubrik\">Fall 1: \\(n\\) ger resten 1</p><div class=\"facit-matte\">\\[n\\equiv1\\pmod3\\]</div><div class=\"facit-matte\">\\[n^2\\equiv1^2=1\\pmod3\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: \\(n\\) ger resten 2</p><div class=\"facit-matte\">\\[n\\equiv2\\pmod3\\]</div><div class=\"facit-matte\">\\[n^2\\equiv2^2=4\\equiv1\\pmod3\\]</div><p>I båda fallen ger \\(n^2\\) resten 1 och är alltså inte delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n\\) inte är delbart med 3 ger \\(n^2\\) resten 1. Därför gäller också att om \\(n^2\\) är delbart med 3, så är \\(n\\) delbart med 3.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kontraposition och motexempel",
@@ -19512,7 +19512,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Visa det kontrapositiva påståendet: om n inte har egenskapen, så har inte \\(n^2\\) det heller. Skriv n som \\(3k+1\\) eller \\(3k+2\\).</p>",
+    "ledtrad": "<p>Hur kan ett tal som inte är delbart med 3 skrivas? Vad blir kvadraten?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -19529,7 +19529,7 @@ window.BANKMATF1 = [
     "typ": "indirekt bevis – kontraposition av produkt",
     "poang": "0/2/0",
     "t": "<p>Visa indirekt att om produkten \\(ab\\) är udda, så är både \\(a\\) och \\(b\\) udda.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är smidigare att visa kontrapositionen:</p></li></ol><p><strong>Om minst ett av talen \\(a\\) och \\(b\\) är jämnt, så är produkten \\(ab\\) jämn.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta till exempel att \\(a\\) är jämnt.</p></li><li><p>Då finns ett heltal \\(k\\) sådant att</p></li><li><p>\\[a=2k.\\]</p></li><li><p>Då blir</p></li><li><p>\\[ab=(2k)b=2(kb).\\]</p></li><li><p>Eftersom \\(kb\\) är ett heltal är produkten jämn.</p></li><li><p>Samma resonemang gäller om \\(b\\) är jämnt.</p></li><li><p>Alltså är kontrapositionen sann.</p></li><li><p>Därför gäller det ursprungliga påståendet: om \\(ab\\) är udda måste <strong>både \\(a\\) och \\(b\\) vara udda</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(a\\) eller \\(b\\) är jämnt är \\(ab\\) jämnt. Kontrapositionen gäller, så om \\(ab\\) är udda är både \\(a\\) och \\(b\\) udda.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition: om slutsatsen är falsk, så är antagandet falskt</p><p>Visa att om minst ett av talen är jämnt, så är produkten jämn.</p></li><li><p class=\"facit-rubrik\">Skriv det jämna talet med en variabel</p><p>Anta att \\(a\\) är jämnt.</p><div class=\"facit-matte\">\\[a=2k\\]</div><div class=\"facit-matte\">\\[ab=2kb\\]</div><p>\\(kb\\) är ett heltal, så produkten är jämn. Det blir likadant om \\(b\\) är jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(a\\) eller \\(b\\) är jämnt är \\(ab\\) jämnt. Därför gäller också att om \\(ab\\) är udda, så är både \\(a\\) och \\(b\\) udda.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Kontraposition och motexempel",
@@ -19541,7 +19541,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv först kontrapositionen till påståendet. Bevisa sedan den i stället; den är logiskt ekvivalent med ursprungspåståendet.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att både \\(a\\) och \\(b\\) är udda? Vad blir då produkten?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -19557,8 +19557,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "direkt bevis – tre konsekutiva heltal",
     "poang": "0/3/0",
-    "t": "<p>Visa med ett direkt bevis att produkten av tre på varandra följande heltal alltid är delbar med 6.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt de tre heltalen vara</p></li><li><p>\\[n,\\qquad n+1,\\qquad n+2.\\]</p></li><li><p>För att produkten ska vara delbar med 6 måste den innehålla både en faktor 2 och en faktor 3.</p></li><li><p><strong>Faktor 2:</strong> Bland tre på varandra följande heltal finns alltid minst ett jämnt tal.</p></li><li><p>Produkten är därför delbar med 2.</p></li><li><p><strong>Faktor 3:</strong> Tre på varandra följande heltal ger vid division med 3 resterna 0, 1 och 2 i någon ordning.</p></li><li><p>Därför är exakt ett av dem delbart med 3.</p></li><li><p>Produkten är alltså delbar med 3.</p></li><li><p>Eftersom 2 och 3 saknar gemensamma primfaktorer är produkten delbar med</p></li><li><p>\\[2\\cdot3=6.\\]</p></li><li><p>Alltså är <strong>\\(n(n+1)(n+2)\\) alltid delbart med 6</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten innehåller alltid en faktor 2 och en faktor 3, och är därför delbar med 6.</p></div>",
+    "t": "<p>Visa med ett direkt bevis att \\(n^3-n\\) är delbart med 24 för alla udda heltal \\(n\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera med konjugatregeln</p><div class=\"facit-matte\">\\[n^3-n=n(n^2-1)=(n-1)n(n+1)\\]</div><p>Faktorerna är tre heltal i följd.</p></li><li><p class=\"facit-rubrik\">Delbarhet med 3</p><p>Ett av tre heltal i följd är delbart med 3.</p></li><li><p class=\"facit-rubrik\">Delbarhet med 8</p><p>\\(n\\) är udda. Därför är \\(n-1\\) och \\(n+1\\) två jämna tal i följd. Ett av dem är delbart med 4 och det andra med 2. Produkten är då delbar med \\(4\\cdot2=8\\).</p></li><li><p class=\"facit-rubrik\">Kombinera faktorerna</p><p>3 och 8 har ingen gemensam faktor. Produkten är därför delbar med \\(3\\cdot8=24\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^3-n=(n-1)n(n+1)\\) är delbart med både 3 och 8 och därför med 24.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Direkta bevis och metodval",
@@ -19569,7 +19569,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Bland tre på varandra följande heltal finns alltid ett jämnt tal och ett som är delbart med 3.</p>",
+    "ledtrad": "<p>Hur kan \\(n^3-n\\) faktoriseras? Vad vet du om faktorerna när \\(n\\) är udda?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "bevismetoder"
@@ -19585,7 +19585,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du vill bevisa med motsägelse att \\(\\sqrt3\\) är irrationellt. Vilket är rätt första antagande?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen till det som ska visas och följ konsekvenserna av detta antagande.</p></li><li><p>När antagandet leder till något som strider mot ett känt villkor eller ett tidigare resultat måste motsatsen vara falsk.</p></li><li><p>I ett motsägelsebevis antar man motsatsen till det som ska visas.</p></li><li><p>Här antar man alltså att \\(\\sqrt3\\) är rationellt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att \\(\\sqrt3\\) är rationellt och kan skrivas \\(p/q\\) i förkortad form.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till att \\(\\sqrt3\\) är irrationellt är att \\(\\sqrt3\\) är rationellt. Ett rationellt tal kan skrivas som ett förkortat bråk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att \\(\\sqrt3\\) är rationellt och kan skrivas \\(p/q\\) i förkortad form.</p></div>",
     "familj": "Motsägelsebevis",
     "miniräknare": true,
     "geogebra": false,
@@ -19597,7 +19597,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Motsägelsebeviset börjar med motsatsen till det som ska visas.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att ett tal är irrationellt?</p>",
     "traningsniva": 1,
     "typ": "välja startantagande i motsägelsebevis",
     "omrTidigare": [
@@ -19612,7 +19612,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För att bevisa att det finns oändligt många primtal med motsägelsebevis, vilket antagande startar man med?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen till det som ska visas och följ konsekvenserna av detta antagande.</p></li><li><p>När antagandet leder till något som strider mot ett känt villkor eller ett tidigare resultat måste motsatsen vara falsk.</p></li><li><p>Motsatsen till ”det finns oändligt många primtal” är att antalet primtal är ändligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det bara finns ändligt många primtal.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till att det finns oändligt många primtal är att de är ändligt många.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det bara finns ändligt många primtal.</p></div>",
     "familj": "Motsägelsebevis",
     "miniräknare": true,
     "geogebra": false,
@@ -19624,7 +19624,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Motsägelsebeviset börjar med motsatsen till det som ska visas.</p>",
+    "ledtrad": "<p>Vad är motsatsen till ”oändligt många”?</p>",
     "traningsniva": 1,
     "typ": "välja startantagande i motsägelsebevis",
     "omrTidigare": [
@@ -19639,7 +19639,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I ett motsägelsebevis antar du \\(P\\) och härleder både \\(Q\\) och \\(\\neg Q\\). Vad kan du då dra för slutsats?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen till det som ska visas och följ konsekvenserna av detta antagande.</p></li><li><p>När antagandet leder till något som strider mot ett känt villkor eller ett tidigare resultat måste motsatsen vara falsk.</p></li><li><p>Att samma antagande leder till en logisk motsägelse innebär att antagandet måste förkastas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antagandet \\(P\\) kan inte vara sant.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka motsägelsen</p><p>\\(Q\\) och \\(\\neg Q\\) kan inte vara sanna samtidigt. Ett antagande som leder till båda måste därför vara falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antagandet \\(P\\) kan inte vara sant.</p></div>",
     "familj": "Motsägelsebevis",
     "miniräknare": true,
     "geogebra": false,
@@ -19651,7 +19651,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad betyder det att ett antagande leder till en motsägelse?</p>",
+    "ledtrad": "<p>Kan både \\(Q\\) och \\(\\neg Q\\) vara sanna?</p>",
     "traningsniva": 1,
     "typ": "tolka motsägelse i bevis",
     "omrTidigare": [
@@ -19666,7 +19666,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du vill visa att inget heltal kan vara både jämnt och udda. Vilket antagande passar för ett motsägelsebevis?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen till det som ska visas och följ konsekvenserna av detta antagande.</p></li><li><p>När antagandet leder till något som strider mot ett känt villkor eller ett tidigare resultat måste motsatsen vara falsk.</p></li><li><p>Man antar motsatsen till påståendet: att ett sådant heltal faktiskt finns, och visar sedan att detta leder till en omöjlighet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att det finns ett heltal n som är både jämnt och udda.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till att inget heltal är både jämnt och udda är att det finns minst ett sådant heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att det finns ett heltal \\(n\\) som är både jämnt och udda.</p></div>",
     "familj": "Motsägelsebevis",
     "miniräknare": true,
     "geogebra": false,
@@ -19678,7 +19678,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Motsägelsebeviset börjar med motsatsen till det som ska visas.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att inget sådant heltal finns?</p>",
     "traningsniva": 1,
     "typ": "välja antagande i motsägelsebevis",
     "omrTidigare": [
@@ -19693,7 +19693,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du vill bevisa påståendet: ”Om \\(n^2\\) är jämnt så är \\(n\\) jämnt.” Vilken metod är särskilt naturlig?</p>",
-    "s": "<div class=\"facit-v2\"><p>Ett indirekt bevis kan göras genom att visa det logiskt likvärdiga påståendet: om n är udda, så är n² udda. Denna variant kallas kontraposition.</p><div class=\"facit-matte\">\\[n=2k+1\\quad\\Rightarrow\\quad n^2=2(2k^2+2k)+1.\\]</div><p>Det sista uttrycket är udda för varje heltal k. Alltså kan n² inte vara jämnt när n är udda.</p><p class=\"facit-svar\"><strong>Svar:</strong> Indirekt bevis: visa att om n är udda så är \\(n^2\\) udda.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition: om slutsatsen är falsk, så är antagandet falskt</p><p>Det är svårt att gå från \\(n^2\\) till \\(n\\). Kontrapositionen börjar i stället med \\(n\\): om \\(n\\) är udda, så är \\(n^2\\) udda.</p><div class=\"facit-matte\">\\[n=2k+1\\]</div><div class=\"facit-matte\">\\[n^2=2(2k^2+2k)+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Indirekt bevis: visa att om \\(n\\) är udda så är \\(n^2\\) udda.</p></div>",
     "familj": "Kontraposition och motexempel",
     "miniräknare": true,
     "geogebra": false,
@@ -19705,7 +19705,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Det är svårt att gå direkt från \\(n^2\\) till n. Kan du gå åt andra hållet?</p>",
+    "ledtrad": "<p>Är det lättare att börja med \\(n\\) än med \\(n^2\\)?</p>",
     "traningsniva": 1,
     "typ": "välja bevismetod",
     "omrTidigare": [
@@ -19724,7 +19724,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken metod är naturligast för att bevisa att summan av två jämna heltal alltid är jämn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Välj bevismetod efter påståendets logiska form.</p></li><li><p>För ett påstående ”om P så Q” kan kontrapositionen ”om inte Q så inte P” vara enklare, medan ett direkt bevis börjar i P och arbetar fram till Q.</p></li><li><p><strong>Idé:</strong> Skriv de jämna talen som \\(2a\\) och \\(2b\\).</p></li><li><p>Summan blir \\(2a+2b=2(a+b)\\), alltså jämn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> direkt bevis.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva att börja med antagandet</p><p>Skriv de jämna talen som \\(2a\\) och \\(2b\\).</p><div class=\"facit-matte\">\\[2a+2b=2(a+b)\\]</div><p>Antagandet leder direkt till att summan är jämn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Direkt bevis.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Matematiska induktionsbevis",
@@ -19736,7 +19736,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Titta på påståendets logiska form. Direkt bevis utgår från antagandet, kontraposition visar ”inte slutsatsen ⇒ inte antagandet”, och motsägelsebevis antar motsatsen till det som ska visas.</p>",
+    "ledtrad": "<p>Hur kan två jämna heltal skrivas? Leder det direkt till slutsatsen?</p>",
     "traningsniva": 1,
     "typ": "välja bevismetod",
     "omrTidigare": [
@@ -19753,7 +19753,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Visa med motsägelsebevis att det inte finns något största jämnt heltal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen till det som ska visas och följ konsekvenserna av detta antagande.</p></li><li><p>När antagandet leder till något som strider mot ett känt villkor eller ett tidigare resultat måste motsatsen vara falsk.</p></li><li><p><strong>Bevisidé:</strong> Anta att ett största jämnt heltal N finns.</p></li><li><p>Då är N+2 också jämnt och större än N, vilket motsäger antagandet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N+2\\) är ett större jämnt tal än \\(N\\), en motsägelse. Det finns alltså inget största jämnt heltal.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Anta att \\(N\\) är det största jämna heltalet.</p></li><li><p class=\"facit-rubrik\">Bilda ett större tal</p><p>\\(N=2k\\) för något heltal \\(k\\).</p><div class=\"facit-matte\">\\[N+2=2k+2=2(k+1)\\]</div><p>\\(N+2\\) är också jämnt.</p></li><li><p class=\"facit-rubrik\">Motsägelsen</p><p>\\(N+2\\) är större än \\(N\\), men \\(N\\) skulle vara störst. Antagandet är alltså falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N+2\\) är ett större jämnt heltal än \\(N\\). Det är en motsägelse, så det finns inget största jämnt heltal.</p></div>",
     "id": "2.312",
     "miniräknare": true,
     "geogebra": false,
@@ -19765,7 +19765,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Anta motsatsen till det som ska visas och visa att det leder till något orimligt. Om N är det största jämna talet, vad är då \\(N+2\\)?</p>",
+    "ledtrad": "<p>Om det fanns ett största jämnt heltal, hur kan man bilda ett som är ännu större?</p>",
     "traningsniva": 2,
     "typ": "enkelt motsägelsebevis",
     "omrTidigare": [
@@ -19778,7 +19778,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Visa med motsägelsebevis att två udda heltal inte kan ha en udda summa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Anta motsatsen till det som ska visas och följ konsekvenserna av detta antagande.</p></li><li><p>När antagandet leder till något som strider mot ett känt villkor eller ett tidigare resultat måste motsatsen vara falsk.</p></li><li><p><strong>Bevisidé:</strong> Anta att två udda tal har udda summa.</p></li><li><p>Skriv talen 2m+1 och 2n+1.</p></li><li><p>Summan är 2(m+n+1), alltså jämn, motsägelse.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan \\(2(m+n+1)\\) är jämn, en motsägelse. Två udda tal kan alltså inte ha en udda summa.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Anta att det finns två udda heltal med en udda summa.</p></li><li><p class=\"facit-rubrik\">Addera talen</p><div class=\"facit-matte\">\\[(2m+1)+(2n+1)=2m+2n+2=2(m+n+1)\\]</div><p>\\(m+n+1\\) är ett heltal, så summan är jämn.</p></li><li><p class=\"facit-rubrik\">Motsägelsen</p><p>Summan kan inte vara både udda och jämn. Antagandet är alltså falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Summan \\(2(m+n+1)\\) är jämn. Det är en motsägelse, så två udda heltal kan inte ha en udda summa.</p></div>",
     "id": "2.314",
     "miniräknare": true,
     "geogebra": false,
@@ -19790,7 +19790,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Anta motsatsen till det som ska visas och visa att det leder till något orimligt. Skriv de udda talen som \\(2a+1\\) och \\(2b+1\\), där a och b är heltal.</p>",
+    "ledtrad": "<p>Hur kan två udda tal skrivas? Vad blir deras summa?</p>",
     "traningsniva": 2,
     "typ": "enkelt motsägelsebevis med jämn/udda",
     "omrTidigare": [
@@ -19803,7 +19803,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bevisa direkt att summan av två tal som är delbara med 5 också är delbar med 5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Börja med de givna antagandena och skriv dem i en algebraisk form som kan användas.</p></li><li><p>Målet är att varje steg ska följa direkt av föregående steg tills det påstående som ska visas nås.</p></li><li><p><strong>Bevis:</strong> Skriv talen 5m och 5n.</p></li><li><p>Summan är 5(m+n), alltså delbar med 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5m+5n=5(m+n)\\), som är delbart med 5.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen som multipler av 5</p><div class=\"facit-matte\">\\[a=5m\\qquad b=5n\\]</div><p>Här är \\(m\\) och \\(n\\) heltal.</p></li><li><p class=\"facit-rubrik\">Addera och bryt ut 5</p><div class=\"facit-matte\">\\[a+b=5m+5n=5(m+n)\\]</div><p>\\(m+n\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a+b=5(m+n)\\), som är delbart med 5.</p></div>",
     "id": "2.315",
     "miniräknare": true,
     "geogebra": false,
@@ -19815,7 +19815,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>\\(a\\mid b\\) betyder att \\(b=a\\cdot k\\) för något heltal k. Skriv talen som \\(5a\\) och \\(5b\\).</p>",
+    "ledtrad": "<p>Hur kan ett tal som är delbart med 5 skrivas?</p>",
     "traningsniva": 2,
     "typ": "direkt bevis – delbarhet",
     "omrTidigare": [
@@ -19831,7 +19831,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Visa med ett indirekt bevis: Om \\(n^2\\) är udda så är \\(n\\) udda.</p>",
-    "s": "<div class=\"facit-v2\"><p>Vi gör ett indirekt bevis genom att visa: om n är jämnt, så är n² jämnt. Det är kontrapositionen till påståendet i frågan.</p><div class=\"facit-matte\">\\[n=2k\\quad\\Rightarrow\\quad n^2=4k^2=2(2k^2).\\]</div><p>Kvadraten är alltså jämn för varje heltal k. Därmed måste n vara udda om n² är udda.</p><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n\\) är jämnt är \\(n^2=2(2k^2)\\) jämnt. Kontrapositionen gäller, så om \\(n^2\\) är udda är \\(n\\) udda.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition: om slutsatsen är falsk, så är antagandet falskt</p><p>Visa att om \\(n\\) är jämnt, så är \\(n^2\\) jämnt.</p></li><li><p class=\"facit-rubrik\">Kvadrera det jämna talet</p><div class=\"facit-matte\">\\[n=2k\\]</div><div class=\"facit-matte\">\\[n^2=4k^2=2\\cdot2k^2\\]</div><p>\\(2k^2\\) är ett heltal, så \\(n^2\\) är jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n\\) är jämnt är \\(n^2=2\\cdot2k^2\\) jämnt. Därför gäller också att om \\(n^2\\) är udda, så är \\(n\\) udda.</p></div>",
     "id": "2.316",
     "miniräknare": true,
     "geogebra": false,
@@ -19843,7 +19843,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Visa det kontrapositiva påståendet: om n inte har egenskapen, så har inte \\(n^2\\) det heller.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att \\(n\\) är udda? Vad blir då \\(n^2\\)?</p>",
     "traningsniva": 2,
     "typ": "kontraposition – jämn/udda",
     "omrTidigare": [
@@ -19859,7 +19859,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Välj lämplig bevismetod och visa: om ett heltal är delbart med 6 så är det delbart med 3.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Välj bevismetod efter påståendets logiska form.</p></li><li><p>För ett påstående ”om P så Q” kan kontrapositionen ”om inte Q så inte P” vara enklare, medan ett direkt bevis börjar i P och arbetar fram till Q.</p></li><li><p><strong>Bevis:</strong> Direkt bevis: n=6k=3(2k), alltså är n delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Direkt bevis: \\(n=6k=3(2k)\\), alltså är \\(n\\) delbart med 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Direkt bevis: börja med antagandet</p><p>Talet \\(n\\) är delbart med 6.</p><div class=\"facit-matte\">\\[n=6k\\]</div><p>Här är \\(k\\) ett heltal.</p></li><li><p class=\"facit-rubrik\">Bryt ut 3</p><div class=\"facit-matte\">\\[n=6k=3\\cdot2k\\]</div><p>\\(2k\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Direkt bevis: \\(n=3\\cdot2k\\), alltså är \\(n\\) delbart med 3.</p></div>",
     "id": "2.317",
     "miniräknare": true,
     "geogebra": false,
@@ -19871,7 +19871,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Titta på påståendets logiska form. Direkt bevis utgår från antagandet, kontraposition visar ”inte slutsatsen ⇒ inte antagandet”, och motsägelsebevis antar motsatsen till det som ska visas.</p>",
+    "ledtrad": "<p>Hur kan ett tal som är delbart med 6 skrivas? Leder det direkt till slutsatsen?</p>",
     "traningsniva": 2,
     "typ": "välja och genomföra direkt bevis",
     "omrTidigare": [
@@ -19888,7 +19888,7 @@ window.BANKMATF1 = [
     "typ": "direkt bevis",
     "poang": "0/2/0",
     "t": "<p>Visa att om \\(a\\mid b\\) och \\(a\\mid c\\), så gäller \\(a\\mid (3b-2c)\\).</p><p>Ange tydligt vilken bevismetod du använder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Direkt.</p></li><li><div class=\"facit-berakning\"><p>Skriv</p><div class=\"facit-matte\">\\[b=am\\],</div></div></li><li><div class=\"facit-matte\">\\[c=an\\].</div></li><li><p>Då \\(3b-2c=a(3m-2n)\\), och parentesen är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Direkt bevis: \\(3b-2c=a(3m-2n)\\), så \\(a\\mid(3b-2c)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Direkt bevis: skriv delbarheten som likheter</p><div class=\"facit-matte\">\\[b=am\\qquad c=an\\]</div><p>Här är \\(m\\) och \\(n\\) heltal.</p></li><li><p class=\"facit-rubrik\">Sätt in och bryt ut \\(a\\)</p><div class=\"facit-matte\">\\[3b-2c=3am-2an=a(3m-2n)\\]</div><p>\\(3m-2n\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Direkt bevis: \\(3b-2c=a(3m-2n)\\), alltså gäller \\(a\\mid(3b-2c)\\).</p></div>",
     "id": "2.508",
     "miniräknare": true,
     "geogebra": false,
@@ -19901,7 +19901,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>\\(a\\mid b\\) betyder att \\(b=a\\cdot k\\) för något heltal k. Skriv b och c som multipler av a och sätt in i \\(3b-2c\\).</p>",
+    "ledtrad": "<p>Vad betyder \\(a\\mid b\\) och \\(a\\mid c\\) skrivet som likheter?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "bevismetoder"
@@ -30287,7 +30287,7 @@ window.BANKMATF1 = [
     "traningsniva": 2,
     "typ": "direkt bevis – två konsekutiva heltal",
     "t": "<p>Visa att summan av kvadraterna av två på varandra följande heltal alltid är udda.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Skriv de två heltalen som \\(n\\) och \\(n+1\\).</p></li><li><p>Då är</p></li><li><p>\\[n^2+(n+1)^2=2n^2+2n+1=2n(n+1)+1.\\]</p></li><li><p>Uttrycket \\(2n(n+1)\\) är jämnt, så hela summan är ett jämnt tal plus 1.</p></li></ol><p class=\"facit-svar\"><strong>Alltså är summan udda.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med en variabel</p><p>Talen är \\(n\\) och \\(n+1\\), där \\(n\\) är ett heltal.</p></li><li><p class=\"facit-rubrik\">Kvadrera och addera</p><div class=\"facit-matte\">\\[n^2+(n+1)^2=n^2+n^2+2n+1=2n^2+2n+1\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 2 ur de två första termerna</p><div class=\"facit-matte\">\\[2n^2+2n+1=2(n^2+n)+1\\]</div><p>\\(n^2+n\\) är ett heltal. Summan är alltså ett jämnt tal plus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2+(n+1)^2=2(n^2+n)+1\\), som är udda.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Direkta bevis och metodval",
@@ -30298,7 +30298,7 @@ window.BANKMATF1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Skriv talen som n och \\(n+1\\), kvadrera och addera. Är summan av formen \\(2k+1\\)?</p>",
+    "ledtrad": "<p>Hur kan två heltal i följd skrivas? Hur ser ett udda tal ut?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -36820,8 +36820,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "veckodag med modulo 7",
     "poang": "1/0/0",
-    "t": "<p>Idag är det tisdag. Vilken veckodag är det om 1000 dagar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Veckodagar upprepas med period 7.</p></li><li><p>\\(1000\\equiv 6\\pmod 7\\).</p></li><li><p>6 dagar efter tisdag är <strong>måndag</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Måndag.</p></div>",
+    "t": "<p>En hiss ska kontrolleras var 1 000:e dag. Den senaste kontrollen gjordes på en tisdag.</p><p>På vilken veckodag infaller nästa kontroll?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p><div class=\"facit-matte\">\\[1000=142\\cdot7+6\\]</div><div class=\"facit-matte\">\\[1000\\equiv6\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Räkna 6 dagar framåt från tisdag</p><p>Sex dagar framåt är samma veckodag som en dag bakåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Måndag.</p></div>",
     "id": "2.535",
     "miniräknare": false,
     "geogebra": false,
@@ -36836,7 +36836,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Bestäm först resten när antalet dagar divideras med 7.</p>"
+    "ledtrad": "<p>Hur många hela veckor ryms i 1 000 dagar? Hur många dagar blir över?</p>"
   },
   {
     "kap": 2,
@@ -36844,8 +36844,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "veckodag med modulo 7",
     "poang": "1/0/0",
-    "t": "<p>Idag är det måndag. Vilken veckodag är det om 100 dagar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Veckodagar upprepas med period 7.</p></li><li><p>\\(100\\equiv 2\\pmod 7\\).</p></li><li><p>2 dagar efter måndag är <strong>onsdag</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Onsdag.</p></div>",
+    "t": "<p>Studentdagen är en fredag. Vilken veckodag är det 100 dagar före studentdagen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p><div class=\"facit-matte\">\\[100=14\\cdot7+2\\]</div><div class=\"facit-matte\">\\[100\\equiv2\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Räkna 2 dagar bakåt från fredag</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Onsdag.</p></div>",
     "id": "2.536",
     "miniräknare": false,
     "geogebra": false,
@@ -36860,7 +36860,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Bestäm först resten när antalet dagar divideras med 7.</p>"
+    "ledtrad": "<p>Hur många hela veckor ryms i 100 dagar? Åt vilket håll ska man räkna?</p>"
   },
   {
     "kap": 2,
@@ -36892,8 +36892,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "veckodag med modulo 7",
     "poang": "1/0/0",
-    "t": "<p>Idag är det onsdag. Vilken veckodag är det om 365 dagar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Veckodagar upprepas med period 7.</p></li><li><p>\\(365\\equiv 1\\pmod 7\\).</p></li><li><p>1 dagar efter onsdag är <strong>torsdag</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Torsdag.</p></div>",
+    "t": "<p>Ett år infaller julafton på en onsdag. Det går 365 dagar till nästa julafton. Vilken veckodag infaller den på?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p><div class=\"facit-matte\">\\[365=52\\cdot7+1\\]</div><div class=\"facit-matte\">\\[365\\equiv1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Räkna 1 dag framåt från onsdag</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Torsdag.</p></div>",
     "id": "2.538",
     "miniräknare": false,
     "geogebra": false,
@@ -36908,7 +36908,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Bestäm först resten när antalet dagar divideras med 7.</p>"
+    "ledtrad": "<p>Hur många hela veckor ryms i 365 dagar? Hur många dagar blir över?</p>"
   },
   {
     "kap": 2,
@@ -37070,7 +37070,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
     "t": "<p>I ett direkt delbarhetsbevis vet du att \\(3\\mid n\\). Vilket uttryck får du skriva?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Rätt svar: \\(n=3k\\) för något heltal \\(k\\).</strong> Definitionen av \\(3\\mid n\\) är att \\(n=3k\\) för något heltal \\(k\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen av delbarhet</p><p>\\(3\\mid n\\) betyder att \\(n\\) är 3 gånger ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=3k\\) för något heltal \\(k\\).</p></div>",
     "id": "2.542",
     "miniräknare": true,
     "geogebra": false,
@@ -37084,7 +37084,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>\\(a\\mid b\\) betyder att \\(b=a\\cdot k\\) för något heltal k.</p>",
+    "ledtrad": "<p>Vad betyder det att 3 går jämnt upp i \\(n\\)?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -37100,7 +37100,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
     "t": "<p>Vilket är rätt första steg i ett motsägelsebevis av påståendet ”det finns inga heltal \\(a,b\\) med egenskap P”?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Rätt svar: Anta att det faktiskt finns heltal \\(a,b\\) med egenskap P.</strong> I ett motsägelsebevis antar man negationen av det man vill visa och söker en motsägelse.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till ”det finns inga” är ”det finns minst ett par”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att det faktiskt finns heltal \\(a, b\\) med egenskap P.</p></div>",
     "id": "2.543",
     "miniräknare": true,
     "geogebra": false,
@@ -37114,7 +37114,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Motsägelsebeviset börjar med motsatsen till det som ska visas.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att det inte finns några sådana heltal?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -37127,7 +37127,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
     "t": "<p>Vilken del kommer först i ett induktionsbevis?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Rätt svar: Basfallet.</strong> Man börjar med att kontrollera att påståendet gäller för det första värdet, vanligtvis \\(n=1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen i ett induktionsbevis</p><p>Först kontrolleras att påståendet gäller för det första värdet, ofta \\(n=1\\). Sedan kommer induktionsantagandet och induktionssteget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet.</p></div>",
     "id": "2.544",
     "miniräknare": true,
     "geogebra": false,
@@ -37154,7 +37154,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
     "t": "<p>I induktionssteget antar man att påståendet gäller för \\(n=k\\). Vad ska man sedan visa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Rätt svar: Att det gäller för \\(n=k+1\\).</strong> Induktionssteget visar att sanningen för \\(k\\) medför sanningen för \\(k+1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Induktionssteg</p><p>Antagandet gäller för \\(n=k\\). Steget ska visa att påståendet då också gäller för nästa heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det gäller för \\(n=k+1\\).</p></div>",
     "id": "2.545",
     "miniräknare": true,
     "geogebra": false,
@@ -37168,7 +37168,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Induktionssteget ska ta dig ett steg vidare.</p>",
+    "ledtrad": "<p>Vilket heltal kommer efter \\(k\\)?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -37232,7 +37232,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
     "t": "<p>För att visa att ett påstående är falskt räcker det ofta att hitta …</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Rätt svar: ett motexempel.</strong> Ett enda motexempel räcker för att motbevisa ett påstående som påstås gälla för alla fall.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel räcker</p><p>Ett påstående som gäller alla fall är falskt om det finns ett enda fall där det inte stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett motexempel.</p></div>",
     "id": "2.547",
     "miniräknare": true,
     "geogebra": false,
@@ -37246,7 +37246,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>Ett enda fall där påståendet inte stämmer räcker.</p>",
+    "ledtrad": "<p>Hur många fall behövs för att visa att något inte alltid gäller?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -44907,7 +44907,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm resten när 26 039 divideras med 13.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Skriv talet som en delbar del plus en liten rest.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[26\\,039=26\\,000+39\\].</div></li><li><p>Både \\(26\\,000\\) och 39 är delbara med 13, så resten är 0.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet</p><div class=\"facit-matte\">\\[26\\,039=26\\,000+39\\]</div></li><li><p class=\"facit-rubrik\">Undersök delarna</p><div class=\"facit-matte\">\\[26\\,000=2000\\cdot13\\]</div><div class=\"facit-matte\">\\[39=3\\cdot13\\]</div><p>Båda delarna är delbara med 13.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 0.</p></div>",
     "id": "2.557",
     "miniräknare": false,
     "geogebra": false,
@@ -44922,7 +44922,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela med modulen och se vad som blir kvar. Resten ska ligga mellan 0 och modulen minus 1.</p>"
+    "ledtrad": "<p>Kan talet delas upp i två delar som är lätta att dividera med 13?</p>"
   },
   {
     "kap": 2,
@@ -44930,14 +44930,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
-    "t": "<p>Bestäm resten när 1 734 divideras med 17.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Dela upp talet i delar som är enkla att reducera modulo 17.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1734=17\\cdot102\\].</div></li><li><p>Alltså är resten 0.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div></div>",
+    "t": "<p>Bestäm resten när 1 750 divideras med 17.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet</p><div class=\"facit-matte\">\\[1750=1700+50\\]</div></li><li><p class=\"facit-rubrik\">Undersök delarna</p><div class=\"facit-matte\">\\[1700=100\\cdot17\\]</div><div class=\"facit-matte\">\\[50=2\\cdot17+16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 16.</p></div>",
     "id": "2.558",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Räkna med modularitet och kongruenser",
     "svarstyp": "numeriskt",
-    "rättSvar": 0,
+    "rättSvar": 16,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -44946,7 +44946,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela med modulen och se vad som blir kvar. Resten ska ligga mellan 0 och modulen minus 1.</p>"
+    "ledtrad": "<p>Kan talet delas upp så att en del är lätt att dividera med 17?</p>"
   },
   {
     "kap": 2,
@@ -44955,7 +44955,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm resten när \\(2^{10}\\) divideras med 6.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Följ potensernas rester modulo 6.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2^1\\equiv2\\],</div></li><li><p>\\(2^2\\equiv4\\) och därefter växlar resterna 2,4.</p></li><li><p>Exponenten 10 är jämn, alltså blir resten 4.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta mönstret i potensernas rester</p><div class=\"facit-matte\">\\[2^1\\equiv2\\pmod6\\]</div><div class=\"facit-matte\">\\[2^2\\equiv4\\pmod6\\]</div><div class=\"facit-matte\">\\[2^3=8\\equiv2\\pmod6\\]</div><p>Resterna växlar mellan 2 och 4. Jämna exponenter ger 4.</p></li><li><p class=\"facit-rubrik\">Använd mönstret</p><p>Exponenten 10 är jämn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 4.</p></div>",
     "id": "2.559",
     "miniräknare": false,
     "geogebra": false,
@@ -44970,7 +44970,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna de första potenserna av 2 modulo 6 tills resten upprepar sig. Använd sedan mönstret för den stora exponenten.</p>"
+    "ledtrad": "<p>Vilka rester ger \\(2^1\\), \\(2^2\\), \\(2^3\\) och så vidare vid division med 6? När börjar de om?</p>"
   },
   {
     "kap": 2,
@@ -44979,7 +44979,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm resten när \\(3^{20}\\) divideras med 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Leta efter en kort period i potensresterna modulo 7.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3^6\\equiv1\\pmod7\\].</div></li><li><p>Eftersom \\(20=3\\cdot6+2\\) får vi \\(3^{20}\\equiv3^2=9\\equiv2\\pmod7\\).</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[3^3=27\\equiv-1\\pmod7\\]</div><div class=\"facit-matte\">\\[3^6\\equiv(-1)^2=1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten med hjälp av \\(3^6\\)</p><div class=\"facit-matte\">\\[20=3\\cdot6+2\\]</div><div class=\"facit-matte\">\\[3^{20}=(3^6)^3\\cdot3^2\\equiv1\\cdot9\\equiv2\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 2.</p></div>",
     "id": "2.560",
     "miniräknare": false,
     "geogebra": false,
@@ -44994,7 +44994,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna de första potenserna av 3 modulo 7 tills resten upprepar sig. Använd sedan mönstret för den stora exponenten.</p>"
+    "ledtrad": "<p>Vilken potens av 3 är kongruent med 1 modulo 7?</p>"
   },
   {
     "kap": 2,
@@ -45003,7 +45003,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm slutsiffran i \\(7^{23}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Slutsiffror motsvarar beräkning modulo 10.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Potensresterna för 7 modulo 10 är \\(7,9,3,1\\) med period 4.</p></li><li><p>\\(23\\equiv3\\pmod4\\), alltså är slutsiffran 3.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutsiffran är resten modulo 10</p><p>Slutsiffrorna för 7, 49, 343 och 2 401 är 7, 9, 3 och 1. Sedan börjar de om.</p></li><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[23=5\\cdot4+3\\]</div><p>Slutsiffran är densamma som för \\(7^3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsiffran är 3.</p></div>",
     "id": "2.561",
     "miniräknare": false,
     "geogebra": false,
@@ -45018,7 +45018,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Slutsiffran är resten modulo 10. Undersök slutsiffrorna i de första potenserna och leta efter ett mönster.</p>"
+    "ledtrad": "<p>Vilka slutsiffror får \\(7^1\\), \\(7^2\\), \\(7^3\\) och så vidare? När börjar de om?</p>"
   },
   {
     "kap": 2,
@@ -45027,7 +45027,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm slutsiffran i \\(3^{14}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Följ slutsiffrorna i de första potenserna av 3.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slutsiffrorna är \\(3,9,7,1\\) med period 4.</p></li><li><p>\\(14\\equiv2\\pmod4\\), så slutsiffran är 9.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutsiffran är resten modulo 10</p><p>Slutsiffrorna för 3, 9, 27 och 81 är 3, 9, 7 och 1. Sedan börjar de om.</p></li><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[14=3\\cdot4+2\\]</div><p>Slutsiffran är densamma som för \\(3^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsiffran är 9.</p></div>",
     "id": "2.562",
     "miniräknare": false,
     "geogebra": false,
@@ -45042,7 +45042,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Slutsiffran är resten modulo 10. Undersök slutsiffrorna i de första potenserna och leta efter ett mönster.</p>"
+    "ledtrad": "<p>Vilka slutsiffror får \\(3^1\\), \\(3^2\\), \\(3^3\\) och så vidare? När börjar de om?</p>"
   },
   {
     "kap": 2,
@@ -45051,7 +45051,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Om \\(a\\equiv2\\pmod7\\) och \\(b\\equiv3\\pmod7\\), vilken rest ger \\(a+b\\) vid division med 7?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Räkna direkt med restrepresentanterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a+b\\equiv2+3=5\\pmod7\\].</div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><div class=\"facit-matte\">\\[a+b\\equiv2+3=5\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 5.</p></div>",
     "id": "2.563",
     "miniräknare": false,
     "geogebra": false,
@@ -45066,7 +45066,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>"
+    "ledtrad": "<p>Vilka rester ger \\(a\\) och \\(b\\)? Vad händer när talen adderas?</p>"
   },
   {
     "kap": 2,
@@ -45075,7 +45075,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Om \\(a\\equiv2\\pmod7\\) och \\(b\\equiv3\\pmod7\\), vilken rest ger \\(ab\\) vid division med 7?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Multiplicera resterna och reducera modulo 7.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[ab\\equiv2\\cdot3=6\\pmod7\\].</div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><div class=\"facit-matte\">\\[ab\\equiv2\\cdot3=6\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 6.</p></div>",
     "id": "2.564",
     "miniräknare": false,
     "geogebra": false,
@@ -45090,7 +45090,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>"
+    "ledtrad": "<p>Vilka rester ger \\(a\\) och \\(b\\)? Vad händer när talen multipliceras?</p>"
   },
   {
     "kap": 2,
@@ -45099,7 +45099,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Om \\(a\\equiv5\\pmod7\\), vilken rest ger \\(a^2\\) vid division med 7?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Kvadrera restrepresentanten.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a^2\\equiv5^2=25\\equiv4\\pmod7\\].</div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera resten</p><div class=\"facit-matte\">\\[a^2\\equiv5^2=25\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[25=3\\cdot7+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 4.</p></div>",
     "id": "2.565",
     "miniräknare": false,
     "geogebra": false,
@@ -45114,7 +45114,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Byt varje tal mot dess rest modulo talet först. Räkna sedan med de små resterna.</p>"
+    "ledtrad": "<p>Vilken rest ger \\(a\\)? Vad händer när talet kvadreras?</p>"
   },
   {
     "kap": 2,
@@ -45123,7 +45123,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm det minsta heltalet \\(n&gt;7\\) som ger resten 1 vid division med 3, 5 och 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Om alla rester är 1 är \\(n-1\\) delbart med alla tre talen.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(n-1\\) måste vara en multipel av \\(\\operatorname{mgm}(3,5,7)=105\\).</p></li><li><p>Den triviala lösningen \\(n=1\\) är inte större än 7.</p></li><li><div class=\"facit-berakning\"><p>Nästa möjlighet är därför</p><div class=\"facit-matte\">\\[n=105+1=106\\].</div></div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Kontrollera att 106 ger resten 1 vid division med 3, 5 och 7, och att den föregående kandidaten 1 inte uppfyller villkoret n&gt;7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 106</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet \\(n-1\\) är delbart med 3, 5 och 7</p><div class=\"facit-matte\">\\[\\text{MGM}(3, 5, 7)=3\\cdot5\\cdot7=105\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det minsta talet</p><p>\\(n\\) är större än 7, så \\(n-1=0\\) är inte möjligt.</p><div class=\"facit-matte\">\\[n-1=105\\]</div><div class=\"facit-matte\">\\[n=106\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=106\\).</p></div>",
     "id": "2.566",
     "miniräknare": false,
     "geogebra": false,
@@ -45138,7 +45138,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Talet minus 1 ska vara delbart med 3, 5 och 7. Vilket är det minsta sådana tal som är större än 0?</p>"
+    "ledtrad": "<p>Vad vet du om talet \\(n-1\\)?</p>"
   },
   {
     "kap": 2,
@@ -45147,7 +45147,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm resten när \\(10^6\\) divideras med 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Reducera successivt och utnyttja en period.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(10\\equiv3\\pmod7\\).</p></li><li><p>Vidare är \\(3^6\\equiv1\\pmod7\\).</p></li><li><p>Alltså är resten 1.</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[10\\equiv3\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Beräkna potensen stegvis</p><div class=\"facit-matte\">\\[10^2\\equiv3^2=9\\equiv2\\pmod7\\]</div><div class=\"facit-matte\">\\[10^6=(10^2)^3\\equiv2^3=8\\equiv1\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 1.</p></div>",
     "id": "2.567",
     "miniräknare": false,
     "geogebra": false,
@@ -45162,7 +45162,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 2,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna de första potenserna av 10 modulo 7 tills resten upprepar sig. Använd sedan mönstret för den stora exponenten.</p>"
+    "ledtrad": "<p>Vilken rest ger 10 vid division med 7? Vad blir den resten i kvadrat?</p>"
   },
   {
     "kap": 2,
@@ -45171,7 +45171,7 @@ window.BANKMATF1 = [
     "typ": "kongruensräkning – grundträning",
     "poang": "1/0/0",
     "t": "<p>Bestäm resten när \\(10^4+3\\) divideras med 9.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Nyckelidé:</strong> Eftersom \\(10\\equiv1\\pmod9\\) förenklas potensen kraftigt.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[10^4+3\\equiv1^4+3=4\\pmod9\\].</div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Svaret ska vara en rest mellan 0 och modulen minus 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[10\\equiv1\\pmod9\\]</div></li><li><p class=\"facit-rubrik\">Räkna med resten</p><div class=\"facit-matte\">\\[10^4+3\\equiv1^4+3=4\\pmod9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 4.</p></div>",
     "id": "2.568",
     "miniräknare": false,
     "geogebra": false,
@@ -45186,7 +45186,7 @@ window.BANKMATF1 = [
     ],
     "traningsniva": 1,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(10\\equiv1\\pmod9\\). Vad blir då \\(10^4\\)?</p>"
+    "ledtrad": "<p>Vilken rest ger 10 vid division med 9?</p>"
   },
   {
     "id": "2.586",
@@ -45194,8 +45194,8 @@ window.BANKMATF1 = [
     "omr": "kongruens",
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Bestäm den sista siffran i talet \\(7^{2026}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den sista siffran är resten vid division med 10.</p></li><li><p>Potenserna av 7 modulo 10:</p><div class=\"facit-matte\">\\[7^1\\equiv7\\],</div></li><li><div class=\"facit-matte\">\\[7^2\\equiv9\\],</div></li><li><div class=\"facit-matte\">\\[7^3\\equiv3\\],</div></li><li><div class=\"facit-matte\">\\[7^4\\equiv1\\pmod{10}\\].</div></li><li><p>Mönstret upprepas med perioden 4.</p></li><li><p>\\(2026=4\\cdot506+2\\), så \\(7^{2026}=(7^4)^{506}\\cdot7^2\\equiv1\\cdot9=9\\pmod{10}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
+    "t": "<p>Bestäm den sista siffran i talet \\(3^{2026}+7^{2026}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta potenser som är kongruenta med 1 modulo 10</p><div class=\"facit-matte\">\\[3^4=81\\equiv1\\pmod{10}\\]</div><div class=\"facit-matte\">\\[7^4=2401\\equiv1\\pmod{10}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten</p><div class=\"facit-matte\">\\[2026=506\\cdot4+2\\]</div><div class=\"facit-matte\">\\[3^{2026}=(3^4)^{506}\\cdot3^2\\equiv1\\cdot9=9\\pmod{10}\\]</div><div class=\"facit-matte\">\\[7^{2026}=(7^4)^{506}\\cdot7^2\\equiv1\\cdot49\\equiv9\\pmod{10}\\]</div></li><li><p class=\"facit-rubrik\">Addera slutsiffrorna</p><div class=\"facit-matte\">\\[9+9=18\\equiv8\\pmod{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den sista siffran är 8.</p></div>",
     "familj": "Restklasser och tillämpningar av modulo",
     "formaga": [
       "problemlösning",
@@ -45204,11 +45204,11 @@ window.BANKMATF1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Undersök sista siffran i \\(7, 7^2, 7^3, 7^4, \\dots\\). Hur långt är mönstret?</p>",
+    "ledtrad": "<p>Vilken slutsiffra får varje potens? När börjar slutsiffrorna om?</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
-    "rättSvar": 9,
+    "rättSvar": 8,
     "tolerans": null,
     "typ": "sista siffran med periodicitet modulo 10"
   },
@@ -45219,7 +45219,7 @@ window.BANKMATF1 = [
     "typ": "minsta icke-negativa rest",
     "poang": "3/0/0",
     "t": "<p>Bestäm det minsta icke-negativa heltal som är kongruent med talet.</p><ol type=\"a\"><li>\\(18\\pmod 7\\)</li><li>\\(147\\pmod{17}\\)</li><li>\\(3\\,401\\pmod 3\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[18=2\\cdot7+4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[147=8\\cdot17+11\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Siffersumman är</p><div class=\"facit-matte\">\\[3+4+0+1=8\\equiv2\\pmod 3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[18=2\\cdot7+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[147=8\\cdot17+11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd siffersumman</p><p>Ett tal och dess siffersumma ger samma rest vid division med 3.</p><div class=\"facit-matte\">\\[3+4+0+1=8\\]</div><div class=\"facit-matte\">\\[8=2\\cdot3+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
     "id": "2.674",
     "miniräknare": false,
     "geogebra": false,
@@ -45257,7 +45257,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(18\\pmod 7\\)",
         "t": "<p>Bestäm det minsta icke-negativa heltal som är kongruent med talet.</p><p>\\(18\\pmod 7\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[18=2\\cdot7+4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[18=2\\cdot7+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "ledtrad": "<p>Vad blir resten vid division med 7?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45267,7 +45267,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(147\\pmod{17}\\)",
         "t": "<p>Bestäm det minsta icke-negativa heltal som är kongruent med talet.</p><p>\\(147\\pmod{17}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[147=8\\cdot17+11\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[147=8\\cdot17+11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11.</p></div>",
         "ledtrad": "<p>Hur många gånger går 17 i 147?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45277,14 +45277,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(3\\,401\\pmod 3\\)",
         "t": "<p>Bestäm det minsta icke-negativa heltal som är kongruent med talet.</p><p>\\(3\\,401\\pmod 3\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Siffersumman är</p><div class=\"facit-matte\">\\[3+4+0+1=8\\equiv2\\pmod 3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd siffersumman</p><p>Ett tal och dess siffersumma ger samma rest vid division med 3.</p><div class=\"facit-matte\">\\[3+4+0+1=8\\]</div><div class=\"facit-matte\">\\[8=2\\cdot3+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
         "ledtrad": "<p>Ett tal och dess siffersumma ger samma rest vid division med 3.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Resten vid division är den minsta icke-negativa representanten.</p>",
+    "ledtrad": "<p>Vad blir resten vid divisionen?</p>",
     "traningsniva": 2
   },
   {
@@ -45317,7 +45317,7 @@ window.BANKMATF1 = [
     "typ": "två kongruensvillkor",
     "poang": "0/2/0",
     "t": "<p>Ett positivt heltal \\(a\\lt120\\) uppfyller \\(a\\equiv5\\pmod 8\\) och \\(a\\equiv14\\pmod{15}\\). Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a\\equiv14\\pmod{15}\\): 14, 29, 44, 59, 74, 89, 104, 119.</p></li><li><p>Vilka ger resten 5 vid division med 8?</p></li><li><div class=\"facit-matte\">\\[29=3\\cdot8+5\\].</div></li><li><p>De övriga gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=29\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp talen som ger resten 14 vid division med 15</p><p>14, 29, 44, 59, 74, 89, 104 och 119.</p></li><li><p class=\"facit-rubrik\">Pröva resten vid division med 8</p><p>\\(a\\) ska ge resten 5 och måste därför vara udda.</p><div class=\"facit-matte\">\\[29=3\\cdot8+5\\]</div><div class=\"facit-matte\">\\[59=7\\cdot8+3\\]</div><div class=\"facit-matte\">\\[89=11\\cdot8+1\\]</div><div class=\"facit-matte\">\\[119=14\\cdot8+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=29\\).</p></div>",
     "id": "2.676",
     "miniräknare": false,
     "geogebra": false,
@@ -45330,7 +45330,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Lista talen som uppfyller det ena villkoret och pröva det andra.</p>",
+    "ledtrad": "<p>Vilka tal under 120 uppfyller ett av villkoren? Vilket av dem uppfyller också det andra?</p>",
     "traningsniva": 3
   },
   {
@@ -45340,7 +45340,7 @@ window.BANKMATF1 = [
     "typ": "bestämma modul",
     "poang": "0/2/0",
     "t": "<p>Bestäm alla heltal \\(k\\) med \\(3\\le k\\le10\\) som uppfyller kongruensen.</p><ol type=\"a\"><li>\\(13\\equiv4\\pmod k\\)</li><li>\\(38\\equiv18\\pmod k\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k\\mid13-4=9\\].</div></li><li><p>Delare av 9 mellan 3 och 10: 3 och 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(k=9\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k\\mid20\\).</p></li><li><p>Delare mellan 3 och 10: 4, 5 och 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\), \\(5\\) och \\(10\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden ska vara delbar med \\(k\\)</p><div class=\"facit-matte\">\\[13-4=9\\]</div></li><li><p class=\"facit-rubrik\">Räkna upp delarna</p><p>Delarna till 9 är 1, 3 och 9. Av dem ligger 3 och 9 mellan 3 och 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(k=9\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden ska vara delbar med \\(k\\)</p><div class=\"facit-matte\">\\[38-18=20\\]</div></li><li><p class=\"facit-rubrik\">Räkna upp delarna</p><p>Delarna till 20 är 1, 2, 4, 5, 10 och 20. Av dem ligger 4, 5 och 10 mellan 3 och 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\), \\(k=5\\) och \\(k=10\\).</p></div></div></div>",
     "id": "2.677",
     "miniräknare": false,
     "geogebra": false,
@@ -45374,7 +45374,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(13\\equiv4\\pmod k\\)",
         "t": "<p>Bestäm alla heltal \\(k\\) med \\(3\\le k\\le10\\) som uppfyller kongruensen.</p><p>\\(13\\equiv4\\pmod k\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k\\mid13-4=9\\].</div></li><li><p>Delare av 9 mellan 3 och 10: 3 och 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(k=9\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden ska vara delbar med \\(k\\)</p><div class=\"facit-matte\">\\[13-4=9\\]</div></li><li><p class=\"facit-rubrik\">Räkna upp delarna</p><p>Delarna till 9 är 1, 3 och 9. Av dem ligger 3 och 9 mellan 3 och 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(k=9\\).</p></div>",
         "ledtrad": "<p>\\(a\\equiv b\\pmod k\\) betyder att \\(k\\) delar \\(a-b\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -45384,14 +45384,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(38\\equiv18\\pmod k\\)",
         "t": "<p>Bestäm alla heltal \\(k\\) med \\(3\\le k\\le10\\) som uppfyller kongruensen.</p><p>\\(38\\equiv18\\pmod k\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(k\\mid20\\).</p></li><li><p>Delare mellan 3 och 10: 4, 5 och 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\), \\(5\\) och \\(10\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden ska vara delbar med \\(k\\)</p><div class=\"facit-matte\">\\[38-18=20\\]</div></li><li><p class=\"facit-rubrik\">Räkna upp delarna</p><p>Delarna till 20 är 1, 2, 4, 5, 10 och 20. Av dem ligger 4, 5 och 10 mellan 3 och 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\), \\(k=5\\) och \\(k=10\\).</p></div>",
         "ledtrad": "<p>Vilka tal delar \\(38-18\\)?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Använd att \\(k\\) delar differensen.</p>",
+    "ledtrad": "<p>Vad måste \\(k\\) dela för att de två talen ska vara kongruenta?</p>",
     "traningsniva": 3
   },
   {
@@ -45401,7 +45401,7 @@ window.BANKMATF1 = [
     "typ": "representant i intervall",
     "poang": "3/0/0",
     "t": "<p>Bestäm heltalet \\(a\\) som uppfyller villkoren.</p><ol type=\"a\"><li>\\(a\\equiv43\\pmod{23}\\) och \\(-22\\le a\\le0\\)</li><li>\\(a\\equiv-11\\pmod{21}\\) och \\(90\\le a\\le110\\)</li><li>\\(a\\equiv24\\pmod{31}\\) och \\(-15\\le a\\le15\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[43-2\\cdot23=-3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-11+5\\cdot21=94\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=94\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[24-31=-7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-7\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort multipler av 23</p><div class=\"facit-matte\">\\[43-23=20\\]</div><div class=\"facit-matte\">\\[20-23=-3\\]</div><p>Talet \\(-3\\) ligger i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg till multipler av 21</p><div class=\"facit-matte\">\\[-11+5\\cdot21=94\\]</div><p>Talet 94 ligger i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=94\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort en multipel av 31</p><div class=\"facit-matte\">\\[24-31=-7\\]</div><p>Talet \\(-7\\) ligger i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-7\\).</p></div></div></div>",
     "id": "2.678",
     "miniräknare": false,
     "geogebra": false,
@@ -45439,7 +45439,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(a\\equiv43\\pmod{23}\\) och \\(-22\\le a\\le0\\)",
         "t": "<p>Bestäm heltalet \\(a\\) som uppfyller villkoren.</p><p>\\(a\\equiv43\\pmod{23}\\) och \\(-22\\le a\\le0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[43-2\\cdot23=-3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort multipler av 23</p><div class=\"facit-matte\">\\[43-23=20\\]</div><div class=\"facit-matte\">\\[20-23=-3\\]</div><p>Talet \\(-3\\) ligger i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\).</p></div>",
         "ledtrad": "<p>Lägg till eller dra ifrån multiplar av 23.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45449,7 +45449,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(a\\equiv-11\\pmod{21}\\) och \\(90\\le a\\le110\\)",
         "t": "<p>Bestäm heltalet \\(a\\) som uppfyller villkoren.</p><p>\\(a\\equiv-11\\pmod{21}\\) och \\(90\\le a\\le110\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-11+5\\cdot21=94\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=94\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg till multipler av 21</p><div class=\"facit-matte\">\\[-11+5\\cdot21=94\\]</div><p>Talet 94 ligger i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=94\\).</p></div>",
         "ledtrad": "<p>Lägg till multiplar av 21 tills du hamnar i intervallet.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45459,14 +45459,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(a\\equiv24\\pmod{31}\\) och \\(-15\\le a\\le15\\)",
         "t": "<p>Bestäm heltalet \\(a\\) som uppfyller villkoren.</p><p>\\(a\\equiv24\\pmod{31}\\) och \\(-15\\le a\\le15\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[24-31=-7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-7\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort en multipel av 31</p><div class=\"facit-matte\">\\[24-31=-7\\]</div><p>Talet \\(-7\\) ligger i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-7\\).</p></div>",
         "ledtrad": "<p>Är 24 i intervallet? Annars, dra ifrån 31.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Alla tal som skiljer sig med en multipel av modulen är kongruenta.</p>",
+    "ledtrad": "<p>Vilka tal är kongruenta med det givna? Vilket av dem ligger i intervallet?</p>",
     "traningsniva": 2
   },
   {
@@ -45476,7 +45476,7 @@ window.BANKMATF1 = [
     "typ": "klockaritmetik",
     "poang": "3/0/0",
     "t": "<ol type=\"a\"><li>En analog klocka (12 timmar) visar 11. Vad visar den om 80 timmar?</li><li>En digital klocka (24 timmar) visar 12.00. Vad visar timvisningen om 45 timmar?</li><li>I dag är det tisdag. Vilken veckodag är det om exakt 1 000 dagar?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(80\\equiv8\\pmod{12}\\) och \\(11+8=19\\equiv7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 (klockan 7.00)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(45\\equiv21\\pmod{24}\\) och \\(12+21=33\\equiv9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 09.00</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1\\,000=142\\cdot7+6\\].</div></li><li><p>Sex dagar efter tisdag är måndag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> måndag</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klockan upprepas var tolfte timme: räkna modulo 12</p><div class=\"facit-matte\">\\[80=6\\cdot12+8\\]</div></li><li><p class=\"facit-rubrik\">Flytta visaren 8 timmar</p><div class=\"facit-matte\">\\[11+8=19\\equiv7\\pmod{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.00.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klockan upprepas var 24:e timme: räkna modulo 24</p><div class=\"facit-matte\">\\[45=1\\cdot24+21\\]</div></li><li><p class=\"facit-rubrik\">Räkna 21 timmar framåt</p><div class=\"facit-matte\">\\[12+21=33\\equiv9\\pmod{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 09.00.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p><div class=\"facit-matte\">\\[1000=142\\cdot7+6\\]</div><p>Sex dagar efter tisdag är måndag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Måndag.</p></div></div></div>",
     "id": "2.679",
     "miniräknare": false,
     "geogebra": false,
@@ -45514,7 +45514,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "En analog klocka (12 timmar) visar 11. Vad visar den om 80 timmar?",
         "t": "<p>En analog klocka (12 timmar) visar 11. Vad visar den om 80 timmar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(80\\equiv8\\pmod{12}\\) och \\(11+8=19\\equiv7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 (klockan 7.00)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klockan upprepas var tolfte timme: räkna modulo 12</p><div class=\"facit-matte\">\\[80=6\\cdot12+8\\]</div></li><li><p class=\"facit-rubrik\">Flytta visaren 8 timmar</p><div class=\"facit-matte\">\\[11+8=19\\equiv7\\pmod{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.00.</p></div>",
         "ledtrad": "<p>Räkna modulo 12.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45524,7 +45524,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "En digital klocka (24 timmar) visar 12.00. Vad visar timvisningen om 45 timmar?",
         "t": "<p>En digital klocka (24 timmar) visar 12.00. Vad visar timvisningen om 45 timmar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(45\\equiv21\\pmod{24}\\) och \\(12+21=33\\equiv9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 09.00</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klockan upprepas var 24:e timme: räkna modulo 24</p><div class=\"facit-matte\">\\[45=1\\cdot24+21\\]</div></li><li><p class=\"facit-rubrik\">Räkna 21 timmar framåt</p><div class=\"facit-matte\">\\[12+21=33\\equiv9\\pmod{24}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 09.00.</p></div>",
         "ledtrad": "<p>Räkna modulo 24.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45534,14 +45534,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "I dag är det tisdag. Vilken veckodag är det om exakt 1 000 dagar?",
         "t": "<p>I dag är det tisdag. Vilken veckodag är det om exakt 1 000 dagar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1\\,000=142\\cdot7+6\\].</div></li><li><p>Sex dagar efter tisdag är måndag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> måndag</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Veckodagarna upprepas var sjunde dag: räkna modulo 7</p><div class=\"facit-matte\">\\[1000=142\\cdot7+6\\]</div><p>Sex dagar efter tisdag är måndag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Måndag.</p></div>",
         "ledtrad": "<p>Räkna modulo 7.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Räkna modulo klockans eller veckans längd.</p>",
+    "ledtrad": "<p>Efter hur lång tid visar klockan samma tid igen? Hur är det med veckodagarna?</p>",
     "traningsniva": 2
   },
   {
@@ -45551,7 +45551,7 @@ window.BANKMATF1 = [
     "typ": "samma rest vid flera divisioner",
     "poang": "1/1/0",
     "t": "<p>Ett positivt heltal ger resten 2 vid division med 3, med 5 och med 7. Vilket är det minsta sådant tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a-2\\) är delbart med 3, 5 och 7, alltså med \\(\\text{MGM}=105\\).</p></li><li><div class=\"facit-berakning\"><p>Minsta positiva:</p><div class=\"facit-matte\">\\[a=2\\].</div></div></li><li><p>Om man kräver att \\(a\\) är större än divisorerna blir det \\(105+2=107\\).</p></li><li><p>Talet 2 ger dock resten 2 vid alla tre divisionerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet minus 2 är delbart med 3, 5 och 7</p><p>Kalla talet \\(a\\). Då är \\(a-2\\) en multipel av \\(3\\cdot5\\cdot7=105\\).</p><div class=\"facit-matte\">\\[a=2+105k\\]</div></li><li><p class=\"facit-rubrik\">Hitta det minsta positiva talet</p><p>\\(k=0\\) ger \\(a=2\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera</p><p>Talet 2 är mindre än 3, 5 och 7. Kvoten blir därför 0 och resten 2 i alla tre divisionerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
     "id": "2.680",
     "miniräknare": false,
     "geogebra": false,
@@ -45564,7 +45564,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad måste gälla för \\(a-2\\)?</p>",
+    "ledtrad": "<p>Vad måste gälla för \\(a-2\\)? Vilket är det minsta möjliga värdet på det talet?</p>",
     "traningsniva": 2
   },
   {
@@ -45574,7 +45574,7 @@ window.BANKMATF1 = [
     "typ": "samma rest vid flera divisioner",
     "poang": "0/2/0",
     "t": "<p>Kalle har mer än ett guldmynt. Om han delar mynten i 3, 12 eller 18 lika stora högar blir det alltid ett mynt över. Vilket är det minsta antal mynt han kan ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Antalet minus 1 ska vara delbart med 3, 12 och 18, alltså med</p><div class=\"facit-matte\">\\[\\text{MGM}=36\\].</div></div></li><li><div class=\"facit-berakning\"><p>Minsta antal större än 1:</p><div class=\"facit-matte\">\\[36+1=37\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37 mynt</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet minus 1 är delbart med 3, 12 och 18</p><div class=\"facit-matte\">\\[12=2^2\\cdot3\\]</div><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[\\text{MGM}(3, 12, 18)=2^2\\cdot3^2=36\\]</div></li><li><p class=\"facit-rubrik\">Lägg till myntet som blir över</p><div class=\"facit-matte\">\\[36+1=37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37 mynt.</p></div>",
     "id": "2.681",
     "miniräknare": false,
     "geogebra": false,
@@ -45686,7 +45686,7 @@ window.BANKMATF1 = [
     "typ": "räkneregler med större modul",
     "poang": "2/1/0",
     "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{13}\\) och \\(b\\equiv9\\pmod{13}\\). Bestäm \\(c\\) med \\(0\\le c\\le12\\).</p><ol type=\"a\"><li>\\(c\\equiv2a+3b\\pmod{13}\\)</li><li>\\(c\\equiv a^2+b^2\\pmod{13}\\)</li><li>\\(c\\equiv a^3-b^3\\pmod{13}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[8+27=35=2\\cdot13+9\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=9\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[16+81=97=7\\cdot13+6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=6\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[64-729=-665=-52\\cdot13+11\\].</div></li><li><p>Eller: \\(4^3=64\\equiv12\\) och \\(9^3=729\\equiv1\\), så \\(12-1=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=11\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[2a+3b\\equiv2\\cdot4+3\\cdot9=35\\pmod{13}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[35=2\\cdot13+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=9\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[a^2+b^2\\equiv4^2+9^2=97\\pmod{13}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[97=7\\cdot13+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=6\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[a^3\\equiv4^3=64\\equiv12\\pmod{13}\\]</div><div class=\"facit-matte\">\\[b^3\\equiv9^3=729\\equiv1\\pmod{13}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[a^3-b^3\\equiv12-1=11\\pmod{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=11\\).</p></div></div></div>",
     "id": "2.683",
     "miniräknare": false,
     "geogebra": false,
@@ -45724,7 +45724,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(c\\equiv2a+3b\\pmod{13}\\)",
         "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{13}\\) och \\(b\\equiv9\\pmod{13}\\). Bestäm \\(c\\) med \\(0\\le c\\le12\\).</p><p>\\(c\\equiv2a+3b\\pmod{13}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[8+27=35=2\\cdot13+9\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=9\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[2a+3b\\equiv2\\cdot4+3\\cdot9=35\\pmod{13}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[35=2\\cdot13+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=9\\).</p></div>",
         "ledtrad": "<p>Sätt in resterna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45734,7 +45734,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(c\\equiv a^2+b^2\\pmod{13}\\)",
         "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{13}\\) och \\(b\\equiv9\\pmod{13}\\). Bestäm \\(c\\) med \\(0\\le c\\le12\\).</p><p>\\(c\\equiv a^2+b^2\\pmod{13}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[16+81=97=7\\cdot13+6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=6\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[a^2+b^2\\equiv4^2+9^2=97\\pmod{13}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[97=7\\cdot13+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=6\\).</p></div>",
         "ledtrad": "<p>Sätt in resterna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45744,14 +45744,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(c\\equiv a^3-b^3\\pmod{13}\\)",
         "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{13}\\) och \\(b\\equiv9\\pmod{13}\\). Bestäm \\(c\\) med \\(0\\le c\\le12\\).</p><p>\\(c\\equiv a^3-b^3\\pmod{13}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[64-729=-665=-52\\cdot13+11\\].</div></li><li><p>Eller: \\(4^3=64\\equiv12\\) och \\(9^3=729\\equiv1\\), så \\(12-1=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=11\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[a^3\\equiv4^3=64\\equiv12\\pmod{13}\\]</div><div class=\"facit-matte\">\\[b^3\\equiv9^3=729\\equiv1\\pmod{13}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[a^3-b^3\\equiv12-1=11\\pmod{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=11\\).</p></div>",
         "ledtrad": "<p>Reducera varje potens för sig.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Räkna med resterna.</p>",
+    "ledtrad": "<p>Vad blir uttrycket när \\(a\\) och \\(b\\) byts mot sina rester?</p>",
     "traningsniva": 3
   },
   {
@@ -45761,7 +45761,7 @@ window.BANKMATF1 = [
     "typ": "rest av stora potenser",
     "poang": "0/4/0",
     "t": "<p>Bestäm resten utan räknare.</p><ol type=\"a\"><li>\\(2^{101}\\) divideras med 3.</li><li>\\(2^{101}\\) divideras med 7.</li><li>\\(3^{456}\\) divideras med 7.</li><li>Vilken är sista siffran i \\(7^{104}\\)?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(2\\equiv-1\\pmod 3\\), så \\(2^{101}\\equiv(-1)^{101}=-1\\equiv2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod 7\\].</div></li><li><div class=\"facit-matte\">\\[2^{101}=(2^3)^{33}\\cdot2^2\\equiv4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(3^6=729\\equiv1\\pmod 7\\) och \\(456=6\\cdot76\\), så \\(3^{456}\\equiv1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modulo 10:</p><div class=\"facit-matte\">\\[7^4=2\\,401\\equiv1\\].</div></div></li><li><div class=\"facit-matte\">\\[7^{104}=(7^4)^{26}\\equiv1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt basen mot \\(-1\\)</p><div class=\"facit-matte\">\\[2\\equiv-1\\pmod3\\]</div><div class=\"facit-matte\">\\[2^{101}\\equiv(-1)^{101}=-1\\equiv2\\pmod3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten</p><div class=\"facit-matte\">\\[101=33\\cdot3+2\\]</div><div class=\"facit-matte\">\\[2^{101}=(2^3)^{33}\\cdot2^2\\equiv1\\cdot4=4\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[3^3=27\\equiv-1\\pmod7\\]</div><div class=\"facit-matte\">\\[3^6\\equiv(-1)^2=1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten</p><div class=\"facit-matte\">\\[456=76\\cdot6\\]</div><div class=\"facit-matte\">\\[3^{456}=(3^6)^{76}\\equiv1^{76}=1\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutsiffran är resten modulo 10</p><div class=\"facit-matte\">\\[7^2=49\\equiv-1\\pmod{10}\\]</div><div class=\"facit-matte\">\\[7^4\\equiv(-1)^2=1\\pmod{10}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten</p><div class=\"facit-matte\">\\[104=26\\cdot4\\]</div><div class=\"facit-matte\">\\[7^{104}=(7^4)^{26}\\equiv1^{26}=1\\pmod{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div></div>",
     "id": "2.684",
     "miniräknare": false,
     "geogebra": false,
@@ -45804,7 +45804,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "\\(2^{101}\\) divideras med 3.",
         "t": "<p>Bestäm resten utan räknare.</p><p>\\(2^{101}\\) divideras med 3.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(2\\equiv-1\\pmod 3\\), så \\(2^{101}\\equiv(-1)^{101}=-1\\equiv2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt basen mot \\(-1\\)</p><div class=\"facit-matte\">\\[2\\equiv-1\\pmod3\\]</div><div class=\"facit-matte\">\\[2^{101}\\equiv(-1)^{101}=-1\\equiv2\\pmod3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
         "ledtrad": "<p>Skriv 2 som \\(-1\\) modulo 3.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -45814,7 +45814,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "\\(2^{101}\\) divideras med 7.",
         "t": "<p>Bestäm resten utan räknare.</p><p>\\(2^{101}\\) divideras med 7.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod 7\\].</div></li><li><div class=\"facit-matte\">\\[2^{101}=(2^3)^{33}\\cdot2^2\\equiv4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten</p><div class=\"facit-matte\">\\[101=33\\cdot3+2\\]</div><div class=\"facit-matte\">\\[2^{101}=(2^3)^{33}\\cdot2^2\\equiv1\\cdot4=4\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "ledtrad": "<p>Vilken potens av 2 är kongruent med 1 modulo 7?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -45824,7 +45824,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "\\(3^{456}\\) divideras med 7.",
         "t": "<p>Bestäm resten utan räknare.</p><p>\\(3^{456}\\) divideras med 7.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(3^6=729\\equiv1\\pmod 7\\) och \\(456=6\\cdot76\\), så \\(3^{456}\\equiv1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens som är kongruent med 1</p><div class=\"facit-matte\">\\[3^3=27\\equiv-1\\pmod7\\]</div><div class=\"facit-matte\">\\[3^6\\equiv(-1)^2=1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten</p><div class=\"facit-matte\">\\[456=76\\cdot6\\]</div><div class=\"facit-matte\">\\[3^{456}=(3^6)^{76}\\equiv1^{76}=1\\pmod7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
         "ledtrad": "<p>Leta efter en potens av 3 som är kongruent med 1.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -45834,14 +45834,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Vilken är sista siffran i \\(7^{104}\\)?",
         "t": "<p>Bestäm resten utan räknare.</p><p>Vilken är sista siffran i \\(7^{104}\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modulo 10:</p><div class=\"facit-matte\">\\[7^4=2\\,401\\equiv1\\].</div></div></li><li><div class=\"facit-matte\">\\[7^{104}=(7^4)^{26}\\equiv1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutsiffran är resten modulo 10</p><div class=\"facit-matte\">\\[7^2=49\\equiv-1\\pmod{10}\\]</div><div class=\"facit-matte\">\\[7^4\\equiv(-1)^2=1\\pmod{10}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten</p><div class=\"facit-matte\">\\[104=26\\cdot4\\]</div><div class=\"facit-matte\">\\[7^{104}=(7^4)^{26}\\equiv1^{26}=1\\pmod{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
         "ledtrad": "<p>Sista siffran är resten modulo 10.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Hitta en potens som är kongruent med 1 eller med −1.</p>",
+    "ledtrad": "<p>Vilken potens är kongruent med 1 eller med \\(-1\\)?</p>",
     "traningsniva": 3
   },
   {
@@ -45874,7 +45874,7 @@ window.BANKMATF1 = [
     "typ": "linjär kongruens",
     "poang": "0/2/0",
     "t": "<p>Bestäm det minsta positiva heltal \\(x\\) som uppfyller \\(5x-10\\equiv30\\pmod 7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(5x\\equiv40\\equiv5\\pmod 7\\).</p></li><li><p>Eftersom 5 och 7 är relativt prima kan vi dividera med 5: \\(x\\equiv1\\pmod 7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera 10 till båda leden</p><div class=\"facit-matte\">\\[5x\\equiv40\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Dela med 5</p><p>5 och 7 har ingen gemensam faktor. Därför får båda leden delas med 5.</p><div class=\"facit-matte\">\\[x\\equiv8\\equiv1\\pmod7\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[5\\cdot1-10=-5\\]</div><div class=\"facit-matte\">\\[30-(-5)=35=5\\cdot7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\).</p></div>",
     "id": "2.686",
     "miniräknare": false,
     "geogebra": false,
@@ -45888,7 +45888,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förenkla högerledet och dela med 5. Varför är det tillåtet?</p>",
+    "ledtrad": "<p>Vad blir \\(5x\\) kongruent med? Får man dela båda leden med 5?</p>",
     "traningsniva": 4
   },
   {
@@ -45898,7 +45898,7 @@ window.BANKMATF1 = [
     "typ": "kvot och rest med variabler",
     "poang": "2/1/0",
     "t": "<p>För heltalen \\(m\\) och \\(n\\) gäller att \\(m\\) ger resten 3 och \\(n\\) resten 6 vid division med 8.</p><ol type=\"a\"><li>Vilken rest ger \\(5m+2n\\) vid division med 8?</li><li>Vilken rest ger \\(3mn\\) vid division med 8?</li><li>Vilken rest ger \\(3m-2n\\) vid division med 8?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5\\cdot3+2\\cdot6=27=3\\cdot8+3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3\\cdot3\\cdot6=54=6\\cdot8+6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[9-12=-3\\equiv5\\pmod 8\\].</div></li><li><p>Resten ska vara mellan 0 och 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[5m+2n\\equiv5\\cdot3+2\\cdot6=27\\pmod8\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[27=3\\cdot8+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[3mn\\equiv3\\cdot3\\cdot6=54\\pmod8\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[54=6\\cdot8+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 6.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[3m-2n\\equiv3\\cdot3-2\\cdot6=-3\\pmod8\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 8 så att resten blir positiv</p><div class=\"facit-matte\">\\[-3+8=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 5.</p></div></div></div>",
     "id": "2.687",
     "miniräknare": false,
     "geogebra": false,
@@ -45937,7 +45937,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Vilken rest ger \\(5m+2n\\) vid division med 8?",
         "t": "<p>För heltalen \\(m\\) och \\(n\\) gäller att \\(m\\) ger resten 3 och \\(n\\) resten 6 vid division med 8.</p><p>Vilken rest ger \\(5m+2n\\) vid division med 8?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[5\\cdot3+2\\cdot6=27=3\\cdot8+3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[5m+2n\\equiv5\\cdot3+2\\cdot6=27\\pmod8\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[27=3\\cdot8+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 3.</p></div>",
         "ledtrad": "<p>Ersätt \\(m\\) och \\(n\\) med resterna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45947,7 +45947,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Vilken rest ger \\(3mn\\) vid division med 8?",
         "t": "<p>För heltalen \\(m\\) och \\(n\\) gäller att \\(m\\) ger resten 3 och \\(n\\) resten 6 vid division med 8.</p><p>Vilken rest ger \\(3mn\\) vid division med 8?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3\\cdot3\\cdot6=54=6\\cdot8+6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[3mn\\equiv3\\cdot3\\cdot6=54\\pmod8\\]</div></li><li><p class=\"facit-rubrik\">Bestäm resten</p><div class=\"facit-matte\">\\[54=6\\cdot8+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 6.</p></div>",
         "ledtrad": "<p>Ersätt \\(m\\) och \\(n\\) med resterna.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45957,14 +45957,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Vilken rest ger \\(3m-2n\\) vid division med 8?",
         "t": "<p>För heltalen \\(m\\) och \\(n\\) gäller att \\(m\\) ger resten 3 och \\(n\\) resten 6 vid division med 8.</p><p>Vilken rest ger \\(3m-2n\\) vid division med 8?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[9-12=-3\\equiv5\\pmod 8\\].</div></li><li><p>Resten ska vara mellan 0 och 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt talen mot deras rester</p><div class=\"facit-matte\">\\[3m-2n\\equiv3\\cdot3-2\\cdot6=-3\\pmod8\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 8 så att resten blir positiv</p><div class=\"facit-matte\">\\[-3+8=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resten är 5.</p></div>",
         "ledtrad": "<p>En negativ rest räknas om genom att lägga till 8.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Räkna med resterna.</p>",
+    "ledtrad": "<p>Vad blir uttrycket när \\(m\\) och \\(n\\) byts mot sina rester?</p>",
     "traningsniva": 3
   },
   {
@@ -45974,7 +45974,7 @@ window.BANKMATF1 = [
     "typ": "kvot och rest",
     "poang": "2/1/0",
     "t": "<p>Använd att \\(a=k\\cdot b+r\\) med \\(0\\le r\\lt b\\).</p><ol type=\"a\"><li>Bestäm \\(r\\) om \\(-39=k\\cdot11+r\\).</li><li>Bestäm \\(a\\) om \\(102=11a+3\\) och \\(0\\le3\\lt a\\).</li><li>När 452 divideras med \\(a\\) blir kvoten 18 och resten 20. Bestäm \\(a\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-39=-4\\cdot11+5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r=5\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[11a=99\\iff a=9\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=9\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[452=18a+20\\iff a=24\\].</div></li><li><p>Kontroll: \\(20\\lt24\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=24\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta multipeln av 11 närmast under \\(-39\\)</p><div class=\"facit-matte\">\\[-4\\cdot11=-44\\]</div></li><li><p class=\"facit-rubrik\">Beräkna resten</p><div class=\"facit-matte\">\\[r=-39-(-44)=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r=5\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[11a=102-3=99\\]</div><div class=\"facit-matte\">\\[a=9\\]</div><p>Villkoret \\(3\\lt a\\) är uppfyllt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=9\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[452=18a+20\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[18a=432\\]</div><div class=\"facit-matte\">\\[a=24\\]</div><p>Resten 20 är mindre än 24, så villkoret är uppfyllt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=24\\).</p></div></div></div>",
     "id": "2.688",
     "miniräknare": false,
     "geogebra": false,
@@ -46012,7 +46012,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Bestäm \\(r\\) om \\(-39=k\\cdot11+r\\).",
         "t": "<p>Använd att \\(a=k\\cdot b+r\\) med \\(0\\le r\\lt b\\).</p><p>Bestäm \\(r\\) om \\(-39=k\\cdot11+r\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[-39=-4\\cdot11+5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r=5\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta multipeln av 11 närmast under \\(-39\\)</p><div class=\"facit-matte\">\\[-4\\cdot11=-44\\]</div></li><li><p class=\"facit-rubrik\">Beräkna resten</p><div class=\"facit-matte\">\\[r=-39-(-44)=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r=5\\).</p></div>",
         "ledtrad": "<p>Resten får inte vara negativ.</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -46022,7 +46022,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Bestäm \\(a\\) om \\(102=11a+3\\) och \\(0\\le3\\lt a\\).",
         "t": "<p>Använd att \\(a=k\\cdot b+r\\) med \\(0\\le r\\lt b\\).</p><p>Bestäm \\(a\\) om \\(102=11a+3\\) och \\(0\\le3\\lt a\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[11a=99\\iff a=9\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=9\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[11a=102-3=99\\]</div><div class=\"facit-matte\">\\[a=9\\]</div><p>Villkoret \\(3\\lt a\\) är uppfyllt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=9\\).</p></div>",
         "ledtrad": "<p>Lös ekvationen.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46032,14 +46032,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "När 452 divideras med \\(a\\) blir kvoten 18 och resten 20. Bestäm \\(a\\).",
         "t": "<p>Använd att \\(a=k\\cdot b+r\\) med \\(0\\le r\\lt b\\).</p><p>När 452 divideras med \\(a\\) blir kvoten 18 och resten 20. Bestäm \\(a\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[452=18a+20\\iff a=24\\].</div></li><li><p>Kontroll: \\(20\\lt24\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=24\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[452=18a+20\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[18a=432\\]</div><div class=\"facit-matte\">\\[a=24\\]</div><p>Resten 20 är mindre än 24, så villkoret är uppfyllt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=24\\).</p></div>",
         "ledtrad": "<p>Skriv sambandet \\(a=k\\cdot b+r\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Resten är alltid icke-negativ och mindre än divisorn.</p>",
+    "ledtrad": "<p>Vad gäller alltid för resten jämfört med divisorn?</p>",
     "traningsniva": 3
   },
   {
@@ -46500,7 +46500,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
     "t": "<p>Du ska visa att summan av två jämna heltal är jämn. Vilket är bäst första steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämna heltal skrivs \\(2a\\) och \\(2b\\).</p></li><li><p>Då är summan \\(2a+2b=2(a+b)\\), alltså jämn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skriv talen som \\(2a\\) och \\(2b\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antagandet med variabler</p><p>Ett jämnt heltal är 2 gånger ett heltal. Talen kan därför skrivas \\(2a\\) och \\(2b\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera att det leder fram</p><div class=\"facit-matte\">\\[2a+2b=2(a+b)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skriv talen som \\(2a\\) och \\(2b\\).</p></div>",
     "id": "2.569",
     "miniräknare": true,
     "geogebra": false,
@@ -46514,7 +46514,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>Hur skrivs ett jämnt heltal med en heltalsvariabel?</p>",
+    "ledtrad": "<p>Hur skrivs ett jämnt heltal med en variabel?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -46560,7 +46560,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
     "t": "<p>Om ett heltal inte är delbart med 3, vilka två former räcker det att undersöka?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje heltal har rest 0, 1 eller 2 modulo 3.</p></li><li><p>Om talet inte är delbart med 3 återstår rest 1 eller 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3k+1\\) och \\(3k+2\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp resterna</p><p>Resten vid division med 3 är 0, 1 eller 2. Resten 0 betyder att talet är delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3k+1\\) och \\(3k+2\\).</p></div>",
     "id": "2.571",
     "miniräknare": true,
     "geogebra": false,
@@ -46574,7 +46574,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vilka rester kan ett tal ge vid division med 3 om resten inte är 0?</p>",
+    "ledtrad": "<p>Vilka rester kan ett tal ge vid division med 3?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -46590,7 +46590,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
     "t": "<p>Du ska göra ett indirekt bevis. Vilket påstående är logiskt likvärdigt med ”om \\(n\\) är jämnt så är \\(n^2\\) jämnt”?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontrapositionen till \\(P\\Rightarrow Q\\) är \\(\\neg Q\\Rightarrow\\neg P\\).</p></li><li><p>Här blir det: om \\(n^2\\) inte är jämnt, alltså udda, så är \\(n\\) udda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n^2\\) är udda så är \\(n\\) udda.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition: om slutsatsen är falsk, så är antagandet falskt</p><p>Slutsatsen är att \\(n^2\\) är jämnt. Motsatsen är att \\(n^2\\) är udda.</p><p>Antagandet är att \\(n\\) är jämnt. Motsatsen är att \\(n\\) är udda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(n^2\\) är udda så är \\(n\\) udda.</p></div>",
     "id": "2.572",
     "miniräknare": true,
     "geogebra": false,
@@ -46604,7 +46604,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Ett indirekt bevis vänder och negerar båda leden i implikationen.</p>",
+    "ledtrad": "<p>Vad är motsatsen till slutsatsen? Vad är motsatsen till antagandet?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -46620,7 +46620,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
     "t": "<p>Du ska göra ett motsägelsebevis av påståendet ”det finns inga heltal \\(a,b\\) som uppfyller P”. Vad antar du först?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett motsägelsebevis antar man negationen av påståendet.</p></li><li><p>Negationen av ”det finns inga” är ”det finns minst ett par”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det finns heltal \\(a,b\\) som uppfyller P.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till ”det finns inga” är ”det finns minst ett par”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det finns heltal \\(a, b\\) som uppfyller P.</p></div>",
     "id": "2.573",
     "miniräknare": true,
     "geogebra": false,
@@ -46634,7 +46634,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Motsägelsebeviset börjar med motsatsen till det som ska visas.</p>",
+    "ledtrad": "<p>Vad är motsatsen till att det inte finns några sådana heltal?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -46647,7 +46647,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
     "t": "<p>I ett direkt bevis vet du att \\(5\\mid n\\). Vilken skrivning följer direkt av definitionen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(5\\mid n\\) betyder exakt att \\(n\\) är 5 gånger ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5k\\) för något heltal \\(k\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen av delbarhet</p><p>\\(5\\mid n\\) betyder att \\(n\\) är 5 gånger ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5k\\) för något heltal \\(k\\).</p></div>",
     "id": "2.574",
     "miniräknare": true,
     "geogebra": false,
@@ -46661,7 +46661,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>\\(a\\mid b\\) betyder att \\(b=a\\cdot k\\) för något heltal k.</p>",
+    "ledtrad": "<p>Vad betyder det att 5 går jämnt upp i \\(n\\)?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -46677,7 +46677,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
     "t": "<p>Vilken observation visar direkt att \\(n(n+1)\\) är jämnt för varje heltal \\(n\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talen \\(n\\) och \\(n+1\\) är på varandra följande.</p></li><li><p>Ett av dem är jämnt, så produkten innehåller faktor 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Av två på varandra följande heltal är ett alltid jämnt.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök faktorerna</p><p>\\(n\\) och \\(n+1\\) är två heltal i följd. Ett av dem är jämnt, så produkten innehåller faktorn 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Av två på varandra följande heltal är ett alltid jämnt.</p></div>",
     "id": "2.575",
     "miniräknare": true,
     "geogebra": false,
@@ -46691,7 +46691,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Talen n och \\(n+1\\) följer direkt på varandra. Vad vet du om två sådana tal?</p>",
+    "ledtrad": "<p>Vad vet du om två heltal som följer direkt på varandra?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -46707,7 +46707,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Produkten av tre på varandra följande heltal, \\(n(n+1)(n+2)\\), är alltid delbar med vissa tal.</p><p>Vilket är det största heltal som delar \\(n(n+1)(n+2)\\) för alla heltal \\(n\\)? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bland två på varandra följande heltal är ett jämnt, så produkten är delbar med 2.</p></li><li><p>Bland tre på varandra följande heltal är ett delbart med 3, så produkten är delbar med 3.</p></li><li><p>Eftersom 2 och 3 saknar gemensamma faktorer är produkten delbar med 6.</p></li><li><p>Inget större tal fungerar: för \\(n=1\\) är produkten \\(1\\cdot2\\cdot3=6\\).</p></li><li><p>Ett tal som delar alla produkter måste dela 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta tal som alltid delar produkten</p><p>Bland tre heltal i följd är minst ett jämnt och ett delbart med 3. 2 och 3 saknar gemensam faktor, så produkten är alltid delbar med \\(2\\cdot3=6\\).</p></li><li><p class=\"facit-rubrik\">Visa att inget större tal fungerar</p><p>Sätt in \\(n=1\\).</p><div class=\"facit-matte\">\\[1\\cdot2\\cdot3=6\\]</div><p>Ett tal som är större än 6 kan inte dela 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
     "familj": "Direkta bevis och metodval",
     "formaga": [
       "resonemang",
@@ -46716,7 +46716,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Pröva några värden på \\(n\\). Vad måste alltid finnas bland två, respektive tre, tal i rad?</p>",
+    "ledtrad": "<p>Vad blir produkten för små värden på \\(n\\)? Vad finns alltid bland tre tal i rad?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "numeriskt",
@@ -46731,7 +46731,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Bestäm det största heltal som delar \\(n^5-n\\) för alla heltal \\(n\\). Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Faktorisera:</p><div class=\"facit-matte\">\\[n^5-n=n(n^4-1)=(n-1)n(n+1)(n^2+1)\\].</div></div></li><li><p>\\((n-1)n(n+1)\\) är tre tal i rad och därför delbart med 2 och 3.</p></li><li><p>Delbarhet med 5: om \\(n\\equiv0,1,4\\pmod5\\) är någon av \\(n\\),</p></li><li><p>\\(n-1\\),</p></li><li><p>\\(n+1\\) delbar med 5.</p></li><li><p>Om \\(n\\equiv2\\) eller \\(3\\pmod5\\) är \\(n^2\\equiv4\\), så \\(n^2+1\\equiv0\\pmod5\\).</p></li><li><p>Alltså är \\(n^5-n\\) alltid delbart med \\(2\\cdot3\\cdot5=30\\).</p></li><li><p>Inget större tal fungerar, eftersom \\(n=2\\) ger \\(32-2=30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva ett litet värde</p><div class=\"facit-matte\">\\[2^5-2=32-2=30\\]</div><p>Talet vi söker måste dela 30. Det kan alltså inte vara större än 30.</p></li><li><p class=\"facit-rubrik\">Faktorisera</p><div class=\"facit-matte\">\\[n^5-n=n(n^4-1)=(n-1)n(n+1)(n^2+1)\\]</div></li><li><p class=\"facit-rubrik\">Delbarhet med 2 och 3</p><p>\\(n-1\\), \\(n\\) och \\(n+1\\) är tre heltal i följd. Minst ett är jämnt och ett är delbart med 3.</p></li><li><p class=\"facit-rubrik\">Delbarhet med 5</p><div class=\"facit-matte\">\\[n\\equiv0\\pmod5:\\quad n\\equiv0\\]</div><div class=\"facit-matte\">\\[n\\equiv1\\pmod5:\\quad n-1\\equiv0\\]</div><div class=\"facit-matte\">\\[n\\equiv2\\pmod5:\\quad n^2+1\\equiv5\\equiv0\\]</div><div class=\"facit-matte\">\\[n\\equiv3\\pmod5:\\quad n^2+1\\equiv10\\equiv0\\]</div><div class=\"facit-matte\">\\[n\\equiv4\\pmod5:\\quad n+1\\equiv5\\equiv0\\]</div><p>I alla fall är en av faktorerna delbar med 5. Uttrycket är alltså alltid delbart med \\(2\\cdot3\\cdot5=30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30.</p></div>",
     "familj": "Direkta bevis och metodval",
     "formaga": [
       "resonemang",
@@ -46740,7 +46740,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Faktorisera uttrycket så långt som möjligt. Pröva sedan små värden på \\(n\\) för att se vilket tal som kan vara svaret.</p>",
+    "ledtrad": "<p>Vad blir uttrycket för \\(n=2\\)? Hur kan det faktoriseras?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "numeriskt",
@@ -46806,7 +46806,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
     "t": "<p>Vilken formulering beskriver bäst ett indirekt bevis av \\(P\\Rightarrow Q\\)?</p>",
-    "s": "<div class=\"facit-v2\"><p>I ett indirekt bevis med kontraposition visar man att om slutsatsen Q är falsk, så är antagandet P också falskt. Detta är logiskt likvärdigt med det ursprungliga påståendet.</p><div class=\"facit-matte\">\\[\\neg Q\\Rightarrow\\neg P.\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Visa \\(\\neg Q\\Rightarrow\\neg P\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition: om slutsatsen är falsk, så är antagandet falskt</p><p>Visa att om \\(Q\\) är falskt, så är \\(P\\) falskt. Det påståendet är logiskt likvärdigt med \\(P\\Rightarrow Q\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Visa \\(\\neg Q\\Rightarrow\\neg P\\).</p></div>",
     "id": "2.577",
     "miniräknare": true,
     "geogebra": false,
@@ -46820,7 +46820,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Ett indirekt bevis vänder och negerar båda leden i implikationen.</p>",
+    "ledtrad": "<p>Vilket påstående är logiskt likvärdigt med att \\(P\\) ger \\(Q\\)?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -46836,7 +46836,7 @@ window.BANKMATF1 = [
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
     "t": "<p>I ett motsägelsebevis har du kommit fram till att samma heltal både måste vara jämnt och udda. Vad betyder det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett heltal kan inte samtidigt vara jämnt och udda.</p></li><li><p>Därför kan antagandet som ledde dit inte vara sant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antagandet har lett till en motsägelse.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka resultatet</p><p>Inget heltal är både jämnt och udda. Antagandet som ledde dit måste vara falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antagandet har lett till en motsägelse.</p></div>",
     "id": "2.578",
     "miniräknare": true,
     "geogebra": false,
@@ -46850,7 +46850,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vad betyder det att ett antagande leder till en motsägelse?</p>",
+    "ledtrad": "<p>Kan ett heltal vara både jämnt och udda?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -53588,7 +53588,7 @@ window.BANKMATF1 = [
   "typ": "dominoliknelsen",
   "t": "<p>Ett induktionsbevis brukar jämföras med en lång rad dominobrickor. Vad i beviset motsvarar att <strong>den första brickan faller</strong>?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 190\" role=\"img\" aria-label=\"En rad dominobrickor. Den första brickan, nummer 1, håller på att falla mot nästa.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20\" y1=\"141\" x2=\"360\" y2=\"141\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"40\" y=\"60\" width=\"14\" height=\"80\" rx=\"2\" fill=\"#d9622b\" stroke=\"#172b3a\" stroke-width=\"1.5\" transform=\"rotate(25 54 140)\"/><rect x=\"86\" y=\"60\" width=\"14\" height=\"80\" rx=\"2\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.5\" transform=\"rotate(0 100 140)\"/><rect x=\"132\" y=\"60\" width=\"14\" height=\"80\" rx=\"2\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.5\" transform=\"rotate(0 146 140)\"/><rect x=\"178\" y=\"60\" width=\"14\" height=\"80\" rx=\"2\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.5\" transform=\"rotate(0 192 140)\"/><rect x=\"224\" y=\"60\" width=\"14\" height=\"80\" rx=\"2\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.5\" transform=\"rotate(0 238 140)\"/><rect x=\"270\" y=\"60\" width=\"14\" height=\"80\" rx=\"2\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.5\" transform=\"rotate(0 284 140)\"/><rect x=\"316\" y=\"60\" width=\"14\" height=\"80\" rx=\"2\" fill=\"#eef1f4\" stroke=\"#172b3a\" stroke-width=\"1.5\" transform=\"rotate(0 330 140)\"/><text x=\"47\" y=\"168\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><text x=\"323\" y=\"168\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">…</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Att den första brickan faller motsvarar basfallet: påståendet gäller för det första värdet, till exempel \\(n=1\\).</p><p>Att varje bricka som faller fäller nästa motsvarar induktionssteget: om påståendet gäller för \\(n=k\\) så gäller det för \\(n=k+1\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med dominobrickorna</p><p>Den första brickan motsvarar basfallet: påståendet gäller för det första värdet.</p><p>Att varje bricka fäller nästa motsvarar induktionssteget: om påståendet gäller för \\(n=k\\), så gäller det för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Basfallet.</p></div>",
   "familj": "Delar av induktionsbevis",
   "formaga": [
     "begrepp"
@@ -53634,7 +53634,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "rätt basfall för en olikhet",
   "t": "<p>Påståendet \\(2^n\\gt n^2\\) ska bevisas med induktion för alla heltal \\(n\\ge n_0\\). Vilket är det minsta värde \\(n_0\\) som fungerar som basfall, så att påståendet gäller för \\(n_0\\) och alla större heltal?</p>",
-  "s": "<div class=\"facit-v2\"><p>Pröva: \\(n=1\\): \\(2\\gt1\\) sant. \\(n=2\\): \\(4\\gt4\\) falskt. \\(n=3\\): \\(8\\gt9\\) falskt. \\(n=4\\): \\(16\\gt16\\) falskt. \\(n=5\\): \\(32\\gt25\\) sant, och därefter gäller olikheten för alla större \\(n\\).</p><p>Basfallet ska därför vara \\(n_0=5\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n_0=5\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva värden på \\(n\\)</p><table><tbody><tr><th>\\(n\\)</th><td>\\(1\\)</td><td>\\(2\\)</td><td>\\(3\\)</td><td>\\(4\\)</td><td>\\(5\\)</td><td>\\(6\\)</td></tr><tr><th>\\(2^n\\)</th><td>\\(2\\)</td><td>\\(4\\)</td><td>\\(8\\)</td><td>\\(16\\)</td><td>\\(32\\)</td><td>\\(64\\)</td></tr><tr><th>\\(n^2\\)</th><td>\\(1\\)</td><td>\\(4\\)</td><td>\\(9\\)</td><td>\\(16\\)</td><td>\\(25\\)</td><td>\\(36\\)</td></tr></tbody></table><p>Olikheten gäller för 1, men inte för 2, 3 och 4.</p></li><li><p class=\"facit-rubrik\">Från \\(n=5\\) gäller olikheten alltid</p><p>När \\(n\\) ökar med 1 fördubblas \\(2^n\\), medan \\(n^2\\) ökar med mindre än det dubbla.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n_0=5\\).</p></div>",
   "familj": "Delar av induktionsbevis",
   "formaga": [
     "procedur",
@@ -53646,7 +53646,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Pröva n = 1, 2, 3, … och leta efter det värde från vilket olikheten alltid gäller.</p>",
+  "ledtrad": "<p>För vilka små värden på \\(n\\) gäller olikheten? Från vilket värde gäller den alltid?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 5,
   "tolerans": 0,
@@ -53661,7 +53661,7 @@ window.BANKMATF1 = [
   "typ": "algebran i induktionssteget",
   "t": "<p>I ett bevis av \\(1+2+\\dots+n=\\dfrac{n(n+1)}{2}\\) antar man att formeln gäller för \\(n=k\\). Summan för \\(n=k+1\\) blir då \\(\\dfrac{k(k+1)}{2}+(k+1)\\). Vilket uttryck är det lika med?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>\\(\\dfrac{k(k+1)}{2}+(k+1)=\\dfrac{k(k+1)+2(k+1)}{2}=\\dfrac{(k+1)(k+2)}{2}\\).</p><p>Det är formeln med \\(n=k+1\\) insatt, vilket är det som skulle visas.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{(k+1)(k+2)}{2}\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv på gemensamt bråkstreck</p><div class=\"facit-matte\">\\[\\frac{k(k+1)}{2}+(k+1)=\\frac{k(k+1)+2(k+1)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(k+1\\)</p><div class=\"facit-matte\">\\[\\frac{k(k+1)+2(k+1)}{2}=\\frac{(k+1)(k+2)}{2}\\]</div><p>Det är formeln för \\(n=k+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{(k+1)(k+2)}{2}\\).</p></div>",
   "familj": "Delar av induktionsbevis",
   "formaga": [
     "procedur"
@@ -53672,7 +53672,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Skriv på gemensamt bråkstreck och bryt ut (k + 1).</p>",
+  "ledtrad": "<p>Hur skrivs termerna på gemensamt bråkstreck? Vad kan sedan brytas ut?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -53708,7 +53708,7 @@ window.BANKMATF1 = [
   "typ": "omskrivning i ett delbarhetsbevis",
   "t": "<p>Man vill visa att \\(7^n-1\\) är delbart med 6 för alla \\(n\\ge1\\). I induktionssteget antas \\(7^k-1\\) vara delbart med 6. Vilken omskrivning av \\(7^{k+1}-1\\) gör det lätt att avsluta beviset?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>\\(7^{k+1}-1=7\\cdot7^k-7+6=7(7^k-1)+6\\).</p><p>Båda termerna är delbara med 6: den första enligt induktionsantagandet och den andra direkt. Alltså är \\(7^{k+1}-1\\) delbart med 6.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(7^{k+1}-1=7(7^k-1)+6\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om så att \\(7^k-1\\) syns</p><div class=\"facit-matte\">\\[7^{k+1}-1=7\\cdot7^k-1\\]</div><div class=\"facit-matte\">\\[=7\\cdot7^k-7+6\\]</div><div class=\"facit-matte\">\\[=7(7^k-1)+6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera delbarheten</p><p>Den första termen är delbar med 6 enligt antagandet. Den andra är 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7^{k+1}-1=7(7^k-1)+6\\).</p></div>",
   "familj": "Delar av induktionsbevis",
   "formaga": [
     "procedur",
@@ -53720,7 +53720,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Försök få fram uttrycket 7ᵏ − 1 som en faktor.</p>",
+  "ledtrad": "<p>Hur kan \\(7^{k+1}\\) skrivas så att \\(7^k-1\\) syns?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -53756,7 +53756,7 @@ window.BANKMATF1 = [
   "typ": "felet i hästbeviset",
   "t": "<p>Ett felaktigt ”bevis” säger att alla hästar har samma färg. Basfallet: en häst har samma färg som sig själv. Steget: om alla grupper med \\(k\\) hästar har samma färg, ta en grupp med \\(k+1\\) hästar. Ta bort den första och den sista hästen var för sig; båda grupperna med \\(k\\) hästar är enfärgade och överlappar, så alla har samma färg. Var fallerar beviset?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Argumentet kräver att de två grupperna med \\(k\\) hästar har minst en gemensam häst. När \\(k=1\\) och gruppen har 2 hästar finns ingen överlappning: den ena gruppen är häst 1 och den andra häst 2.</p><p>Steget från \\(n=1\\) till \\(n=2\\) fungerar alltså inte, och då faller hela kedjan.</p><p class=\"facit-svar\"><strong>Svar:</strong> Steget från \\(k=1\\) till \\(k+1=2\\): de två grupperna med en häst har ingen gemensam häst.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök induktionssteget</p><p>Argumentet kräver att de två grupperna med \\(k\\) hästar har minst en gemensam häst.</p></li><li><p class=\"facit-rubrik\">Pröva \\(k=1\\)</p><p>Med två hästar består den ena gruppen av häst 1 och den andra av häst 2. Ingen häst finns i båda grupperna.</p><p>Steget från \\(k=1\\) till \\(k=2\\) fungerar alltså inte. Då faller hela kedjan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Steget från \\(k=1\\) till \\(k+1=2\\): de två grupperna med en häst har ingen gemensam häst.</p></div>",
   "familj": "Delar av induktionsbevis",
   "formaga": [
     "resonemang"
@@ -53767,7 +53767,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Pröva steget för en grupp med två hästar. Överlappar grupperna?</p>",
+  "ledtrad": "<p>Vad händer med de två grupperna när det bara finns två hästar?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -53827,7 +53827,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "motexempel till en primtalsformel",
   "t": "<p>Någon påstår att \\(n^2+n+41\\) är ett primtal för alla positiva heltal \\(n\\). Det stämmer för \\(n=1,2,3,\\dots\\) en lång bit. Vilket är det minsta positiva \\(n\\) som är ett motexempel?</p>",
-  "s": "<div class=\"facit-v2\"><p>För \\(n=40\\): \\(40^2+40+41=1600+40+41=1681=41^2\\), som inte är ett primtal.</p><p>Alla mindre \\(n\\) ger primtal. Ett enda motexempel räcker för att visa att påståendet är falskt, hur många exempel som än stämmer.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=40\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(n\\) ur de två första termerna</p><div class=\"facit-matte\">\\[n^2+n+41=n(n+1)+41\\]</div><p>Om \\(n+1=41\\) har båda termerna faktorn 41.</p></li><li><p class=\"facit-rubrik\">Pröva \\(n=40\\)</p><div class=\"facit-matte\">\\[40\\cdot41+41=41\\cdot41=1681\\]</div><p>Talet är inte ett primtal.</p></li><li><p class=\"facit-rubrik\">Kontrollera de mindre värdena</p><p>För \\(n=1\\) till \\(n=39\\) är alla talen primtal. Det kan kontrolleras med ett kalkylblad eller ett program.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=40\\).</p></div>",
   "familj": "Motexempel, omvändningar och felsökning i bevis",
   "formaga": [
     "problemlösning",
@@ -53839,7 +53839,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Pröva n = 40 och n = 41. Kan uttrycket skrivas som en produkt?</p>",
+  "ledtrad": "<p>För vilket värde på \\(n\\) får \\(n^2+n\\) och 41 en gemensam faktor?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 40,
   "tolerans": 0,
@@ -53854,7 +53854,7 @@ window.BANKMATF1 = [
   "typ": "påstående och omvändning",
   "t": "<p>Påståendet ”Om \\(n\\) är delbart med 6, så är \\(n\\) jämnt” är sant. Vad gäller om omvändningen ”Om \\(n\\) är jämnt, så är \\(n\\) delbart med 6”?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Omvändningen är falsk. Motexempel: \\(n=4\\) är jämnt men inte delbart med 6.</p><p>Att ett påstående är sant säger ingenting om att dess omvändning är sann.</p><p class=\"facit-svar\"><strong>Svar:</strong> Omvändningen är falsk. Till exempel är 4 jämnt men inte delbart med 6.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök ett motexempel till omvändningen</p><p>Talet 4 är jämnt men inte delbart med 6.</p><p>Ett sant påstående kan alltså ha en falsk omvändning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omvändningen är falsk. Till exempel är 4 jämnt men inte delbart med 6.</p></div>",
   "familj": "Motexempel, omvändningar och felsökning i bevis",
   "formaga": [
     "resonemang",
@@ -53866,7 +53866,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hitta ett jämnt tal som inte är delbart med 6.</p>",
+  "ledtrad": "<p>Finns det ett jämnt tal som inte är delbart med 6?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -53902,7 +53902,7 @@ window.BANKMATF1 = [
   "typ": "vinkelsumman i en fyrhörning",
   "t": "<p>Man vill bevisa att vinkelsumman i en fyrhörning är \\(360^\\circ\\). Vilket argument bygger ett korrekt direkt bevis utifrån figuren?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\" role=\"img\" aria-label=\"En fyrhörning ABCD med diagonalen AC dragen, så att fyrhörningen delas i två trianglar ABC och ACD.\" style=\"width:100%;max-width:440px\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"102.8,194.0 300.2,194.0 337.2,70.7 152.2,46.0\" fill=\"#f2f6fb\" stroke=\"none\"/><line x1=\"102.8\" y1=\"194.0\" x2=\"300.2\" y2=\"194.0\" stroke=\"#172b3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"300.2\" y1=\"194.0\" x2=\"337.2\" y2=\"70.7\" stroke=\"#172b3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"337.2\" y1=\"70.7\" x2=\"152.2\" y2=\"46.0\" stroke=\"#172b3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"152.2\" y1=\"46.0\" x2=\"102.8\" y2=\"194.0\" stroke=\"#172b3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"102.8\" y1=\"194.0\" x2=\"337.2\" y2=\"70.7\" stroke=\"#172b3a\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><circle cx=\"102.8\" cy=\"194.0\" r=\"3.5\" fill=\"#172b3a\" stroke=\"#172b3a\"/><text x=\"86.8\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#172b3a\">A</text><circle cx=\"300.2\" cy=\"194.0\" r=\"3.5\" fill=\"#172b3a\" stroke=\"#172b3a\"/><text x=\"308.2\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#172b3a\">B</text><circle cx=\"337.2\" cy=\"70.7\" r=\"3.5\" fill=\"#172b3a\" stroke=\"#172b3a\"/><text x=\"345.2\" y=\"66.7\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#172b3a\">C</text><circle cx=\"152.2\" cy=\"46.0\" r=\"3.5\" fill=\"#172b3a\" stroke=\"#172b3a\"/><text x=\"140.2\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#172b3a\">D</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Diagonalen \\(AC\\) delar fyrhörningen i två trianglar. Vinklarna i de två trianglarna utgör tillsammans exakt fyrhörningens vinklar.</p><p>Varje triangel har vinkelsumman \\(180^\\circ\\), så fyrhörningens vinkelsumma är \\(2\\cdot180^\\circ=360^\\circ\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Diagonalen delar fyrhörningen i två trianglar, så vinkelsumman är \\(2\\cdot180^\\circ=360^\\circ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela fyrhörningen i trianglar</p><p>Diagonalen \\(AC\\) delar fyrhörningen i två trianglar. Trianglarnas vinklar bildar tillsammans fyrhörningens vinklar.</p></li><li><p class=\"facit-rubrik\">Addera vinkelsummorna</p><div class=\"facit-matte\">\\[2\\cdot180^\\circ=360^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diagonalen delar fyrhörningen i två trianglar, så vinkelsumman är \\(2\\cdot180^\\circ=360^\\circ\\).</p></div>",
   "familj": "Motexempel, omvändningar och felsökning i bevis",
   "formaga": [
     "resonemang"
@@ -53913,7 +53913,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad vet du om vinkelsumman i en triangel?</p>",
+  "ledtrad": "<p>Vilka figurer bildas av diagonalen? Vad vet du om deras vinklar?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -53949,7 +53949,7 @@ window.BANKMATF1 = [
   "typ": "motexempel med negativa tal",
   "t": "<p>Påståendet ”Om \\(a^2\\gt b^2\\), så är \\(a\\gt b\\)” är falskt. Vilket talpar är ett motexempel?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Med \\(a=-3\\) och \\(b=2\\) är \\(a^2=9\\gt4=b^2\\), men \\(a=-3\\lt2=b\\). Förutsättningen gäller men slutsatsen inte.</p><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(a=-3\\) och \\(b=2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera förutsättningen</p><p>Välj \\(a=-3\\) och \\(b=2\\).</p><div class=\"facit-matte\">\\[a^2=(-3)^2=9\\qquad b^2=2^2=4\\]</div><div class=\"facit-matte\">\\[9\\gt4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera slutsatsen</p><div class=\"facit-matte\">\\[-3\\lt2\\]</div><p>Förutsättningen gäller, men slutsatsen gäller inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(a=-3\\) och \\(b=2\\).</p></div>",
   "familj": "Motexempel, omvändningar och felsökning i bevis",
   "formaga": [
     "resonemang"
@@ -53960,7 +53960,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ett motexempel måste uppfylla förutsättningen men inte slutsatsen. Tänk på negativa tal.</p>",
+  "ledtrad": "<p>Vad måste gälla för \\(a\\) och \\(b\\) i ett motexempel? Hur påverkas ett negativt tal av en kvadrering?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -53996,7 +53996,7 @@ window.BANKMATF1 = [
   "typ": "felet i ett \"bevis\" för 2 = 1",
   "t": "<p>Ett ”bevis” att 2 = 1: Låt \\(a=b\\). Då är \\(a^2=ab\\), alltså \\(a^2-b^2=ab-b^2\\), som ger \\((a+b)(a-b)=b(a-b)\\). Division med \\((a-b)\\) ger \\(a+b=b\\), alltså \\(2b=b\\) och \\(2=1\\). Vilket steg är felaktigt?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Eftersom \\(a=b\\) är \\(a-b=0\\). Division med \\((a-b)\\) är division med noll, vilket inte är tillåtet. Där blir beviset fel.</p><p class=\"facit-svar\"><strong>Svar:</strong> Divisionen med \\(a-b\\), eftersom \\(a-b=0\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök divisionen</p><div class=\"facit-matte\">\\[a=b\\]</div><div class=\"facit-matte\">\\[a-b=0\\]</div><p>Division med \\(a-b\\) är alltså division med 0. Det är inte tillåtet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Divisionen med \\(a-b\\), eftersom \\(a-b=0\\).</p></div>",
   "familj": "Motexempel, omvändningar och felsökning i bevis",
   "formaga": [
     "resonemang"
@@ -54007,7 +54007,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Vad är värdet av a − b?</p>",
+  "ledtrad": "<p>Vilket värde har \\(a-b\\) när \\(a=b\\)?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -54042,7 +54042,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "saknad siffra med niondelsregeln",
   "t": "<p>Ett tal är delbart med 9 om och endast om dess siffersumma är delbar med 9. Talet \\(47\\square2\\) är delbart med 9. Vilken siffra står i rutan?</p>",
-  "s": "<div class=\"facit-v2\"><p>Siffersumman är \\(4+7+\\square+2=13+\\square\\). Den ska vara delbar med 9, och den enda siffran som ger det är \\(\\square=5\\) (summan 18).</p><p>Kontroll: \\(4752=9\\cdot528\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök siffersumman</p><p>Kalla siffran \\(x\\).</p><div class=\"facit-matte\">\\[4+7+x+2=13+x\\]</div><p>Den närmaste multipeln av 9 är 18.</p><div class=\"facit-matte\">\\[13+x=18\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[4752=528\\cdot9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
   "familj": "Motexempel, omvändningar och felsökning i bevis",
   "formaga": [
     "procedur",
@@ -54054,7 +54054,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilken siffra gör 13 + siffran delbar med 9?</p>",
+  "ledtrad": "<p>Vad måste gälla för siffersumman?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 5,
   "tolerans": 0,
@@ -54069,7 +54069,7 @@ window.BANKMATF1 = [
   "typ": "negation av ett allpåstående",
   "t": "<p>Vad är negationen av påståendet ”Alla primtal är udda”?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Negationen av \"alla \\(x\\) har egenskapen\" är \"det finns minst ett \\(x\\) som saknar egenskapen\". Här: det finns ett primtal som är jämnt.</p><p>Negationen är sann, eftersom 2 är ett jämnt primtal. Därför är ursprungspåståendet falskt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ett primtal som är jämnt.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen till ”alla” är ”minst en som inte”</p><p>Påståendet är falskt om minst ett primtal inte är udda, alltså är jämnt.</p></li><li><p class=\"facit-rubrik\">Avgör vilket påstående som är sant</p><p>2 är ett jämnt primtal. Därför är negationen sann och det ursprungliga påståendet falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ett primtal som är jämnt.</p></div>",
   "familj": "Negation, lådprincip och bevissteg",
   "formaga": [
     "begrepp"
@@ -54080,7 +54080,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Negationen av \"alla\" är \"det finns minst en som inte\".</p>",
+  "ledtrad": "<p>Hur många undantag behövs för att ”alla” inte ska stämma?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -54115,7 +54115,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "lådprincipen med strumpor",
   "t": "<p>I en låda finns många röda och många blå strumpor. Du tar strumpor i mörker. Hur många måste du minst ta för att vara säker på att få två av samma färg?</p>",
-  "s": "<div class=\"facit-v2\"><p>Det finns två färger (två \"lådor\"). Med två strumpor kan du ha otur och få en av varje. Med tre strumpor måste två hamna i samma färg.</p><p>Svaret är 3.</p><p class=\"facit-svar\"><strong>Svar:</strong> 3 strumpor.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna med högst en strumpa av varje färg</p><p>Det finns två färger. Två strumpor kan ha olika färg.</p></li><li><p class=\"facit-rubrik\">Lägg till en strumpa</p><p>Den tredje strumpan får samma färg som någon av de andra.</p><div class=\"facit-matte\">\\[2+1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 strumpor.</p></div>",
   "familj": "Negation, lådprincip och bevissteg",
   "formaga": [
     "problemlösning"
@@ -54126,7 +54126,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur många färger finns det? Vad är värsta tänkbara fall?</p>",
+  "ledtrad": "<p>Hur många strumpor kan man ta utan att få två av samma färg?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 3,
   "tolerans": 0,
@@ -54140,7 +54140,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "lådprincipen med födelsemånader",
   "t": "<p>Hur många personer måste minst finnas i ett rum för att det säkert ska finnas två som fyller år samma månad?</p>",
-  "s": "<div class=\"facit-v2\"><p>Det finns 12 månader. Tolv personer kan alla fylla år olika månader. Med 13 personer måste minst två dela månad enligt lådprincipen.</p><p class=\"facit-svar\"><strong>Svar:</strong> 13 personer.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna med högst en person per månad</p><p>Det finns 12 månader. Tolv personer kan fylla år i olika månader.</p></li><li><p class=\"facit-rubrik\">Lägg till en person</p><p>Den trettonde personen måste dela månad med någon annan.</p><div class=\"facit-matte\">\\[12+1=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 personer.</p></div>",
   "familj": "Negation, lådprincip och bevissteg",
   "formaga": [
     "problemlösning",
@@ -54152,7 +54152,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Tänk på det värsta fallet: hur många kan ha olika månader?</p>",
+  "ledtrad": "<p>Hur många personer kan fylla år i olika månader?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 13,
   "tolerans": 0,
@@ -54167,7 +54167,7 @@ window.BANKMATF1 = [
   "typ": "kontraposition av ett konkret påstående",
   "t": "<p>Vilket påstående är kontrapositionen till ”Om \\(x^2\\ne4\\), så är \\(x\\ne2\\)”?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Kontrapositionen till \"Om \\(P\\) så \\(Q\\)\" är \"Om inte \\(Q\\) så inte \\(P\\)\". Här: om \\(x=2\\), så är \\(x^2=4\\).</p><p>Kontrapositionen är logiskt likvärdig med det ursprungliga påståendet.</p><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(x=2\\), så är \\(x^2=4\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontraposition: om slutsatsen är falsk, så är antagandet falskt</p><p>Slutsatsen är \\(x\\ne2\\). Motsatsen är \\(x=2\\).</p><p>Förutsättningen är \\(x^2\\ne4\\). Motsatsen är \\(x^2=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om \\(x=2\\), så är \\(x^2=4\\).</p></div>",
   "familj": "Negation, lådprincip och bevissteg",
   "formaga": [
     "begrepp"
@@ -54178,7 +54178,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Byt plats på förutsättning och slutsats och negera båda.</p>",
+  "ledtrad": "<p>Vad är motsatsen till slutsatsen? Vad är motsatsen till förutsättningen?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -54213,7 +54213,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "Euklides tal behöver inte vara primtal",
   "t": "<p>I Euklides bevis för att det finns oändligt många primtal bildas talet \\(N=2\\cdot3\\cdot5\\cdot7\\cdot11\\cdot13+1=30\\,031\\). Talet är inte ett primtal. Vilket är det minsta primtal som delar \\(N\\)?</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(30\\,031=59\\cdot509\\). Det minsta primtalet som delar \\(N\\) är 59.</p><p>Beviset kräver inte att \\(N\\) är ett primtal. Det räcker att \\(N\\) har en primfaktor som inte finns bland 2, 3, 5, 7, 11 och 13, eftersom de alla ger resten 1. Här är det 59 (och 509).</p><p class=\"facit-svar\"><strong>Svar:</strong> 59.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uteslut de första primtalen</p><p>\\(N\\) ger resten 1 vid division med 2, 3, 5, 7, 11 och 13. Inget av dem delar \\(N\\).</p></li><li><p class=\"facit-rubrik\">Pröva de följande primtalen i ordning</p><p>17, 19, 23, 29, 31, 37, 41, 43, 47 och 53 delar inte \\(N\\).</p><div class=\"facit-matte\">\\[30\\,031=59\\cdot509\\]</div><p>Euklides bevis kräver inte att \\(N\\) är ett primtal. Det räcker att \\(N\\) har en primfaktor som inte är med i listan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 59.</p></div>",
   "familj": "Negation, lådprincip och bevissteg",
   "formaga": [
     "procedur"
@@ -54224,7 +54224,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Pröva att dividera med primtal större än 13. Inget av 2–13 delar N.</p>",
+  "ledtrad": "<p>Vilken rest ger \\(N\\) vid division med 2, 3, 5, 7, 11 och 13? Vilka primtal är då möjliga?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 59,
   "tolerans": 0,
@@ -54239,7 +54239,7 @@ window.BANKMATF1 = [
   "typ": "ett steg i beviset att √2 är irrationellt",
   "t": "<p>I beviset att \\(\\sqrt2\\) är irrationellt antar man \\(\\sqrt2=\\dfrac pq\\) i förkortad form och får \\(p^2=2q^2\\). Då är \\(p\\) jämnt, så \\(p=2k\\). Vad blir \\(q^2\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Insättning: \\((2k)^2=2q^2\\), alltså \\(4k^2=2q^2\\) och \\(q^2=2k^2\\).</p><p>Då är också \\(q\\) jämnt. Både \\(p\\) och \\(q\\) är jämna, vilket motsäger att bråket var förkortat.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(q^2=2k^2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(p=2k\\)</p><div class=\"facit-matte\">\\[(2k)^2=2q^2\\]</div><div class=\"facit-matte\">\\[4k^2=2q^2\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[q^2=2k^2\\]</div><p>Då är även \\(q\\) jämnt. Det strider mot att bråket är förkortat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q^2=2k^2\\).</p></div>",
   "familj": "Negation, lådprincip och bevissteg",
   "formaga": [
     "procedur",
@@ -54251,7 +54251,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Sätt in p = 2k i p² = 2q² och lös ut q².</p>",
+  "ledtrad": "<p>Vad blir \\(p^2\\) när \\(p=2k\\)?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,

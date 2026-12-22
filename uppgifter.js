@@ -13220,7 +13220,7 @@ window.BANK = [
     "niva": "E",
     "typ": "bestämma mötestid och mötespunkt för två kroppar som närmar sig varandra, ur text, sökt tid och sträcka",
     "poang": "(2/0/0)",
-    "t": "<p>Två tåg befinner sig 120 km från varandra på parallella raka spår och kör mot varandra med konstanta farter 90 km/h och 110 km/h.</p><ol type=\"a\"><li>Efter hur många minuter är tågens fronter i höjd med varandra?</li><li>Hur långt hinner det snabbare tåget köra?</li></ol>",
+    "t": "<p>Två tåg kör mot varandra på raka, parallella spår. Avståndet mellan tågen är 120 km. Det ena tåget håller 90 km/h och det andra 110 km/h. Båda håller konstant fart.</p><ol type=\"a\"><li>Efter hur många minuter är tågens fronter i höjd med varandra?</li><li>Hur långt hinner det snabbare tåget köra?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ fart mot varandra: \\(v_{\\text{rel}}=v_1+v_2\\)</p><div class=\"facit-matte\">\\[v_{\\text{rel}}=90+110=200\\ \\mathrm{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Tid med konstant fart: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}t&=\\frac{120}{200}\\\\&=0{,}60\\ \\mathrm h\\\\&=0{,}60\\cdot60\\ \\mathrm{min}\\\\&=36\\ \\mathrm{min}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 min.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=110\\cdot0{,}60=66\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66 km.</p></div></div></div>",
     "familj": "Relativ hastighet",
     "formaga": [
@@ -13255,12 +13255,12 @@ window.BANK = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Två tåg befinner sig 120 km från varandra på parallella raka spår och kör mot varandra med konstanta farter 90 km/h och 110 km/h.</p>",
+    "spelIntro": "<p>Två tåg kör mot varandra på raka, parallella spår. Avståndet mellan tågen är 120 km. Det ena tåget håller 90 km/h och det andra 110 km/h. Båda håller konstant fart.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Efter hur många minuter är tågens fronter i höjd med varandra?",
-        "t": "<p>Två tåg befinner sig 120 km från varandra på parallella raka spår och kör mot varandra med konstanta farter 90 km/h och 110 km/h.</p><p>Efter hur många minuter är tågens fronter i höjd med varandra?</p>",
+        "t": "<p>Två tåg kör mot varandra på raka, parallella spår. Avståndet mellan tågen är 120 km. Det ena tåget håller 90 km/h och det andra 110 km/h. Båda håller konstant fart.</p><p>Efter hur många minuter är tågens fronter i höjd med varandra?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ fart mot varandra: \\(v_{\\text{rel}}=v_1+v_2\\)</p><div class=\"facit-matte\">\\[v_{\\text{rel}}=90+110=200\\ \\mathrm{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Tid med konstant fart: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}t&=\\frac{120}{200}\\\\&=0{,}60\\ \\mathrm h\\\\&=0{,}60\\cdot60\\ \\mathrm{min}\\\\&=36\\ \\mathrm{min}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 min.</p></div>",
         "ledtrad": "<p>Hur snabbt minskar avståndet mellan tågen?</p>",
         "niva": "E",
@@ -13271,7 +13271,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Det tar 0,60 h innan tågen möts. Hur långt hinner det snabbare tåget köra?",
-        "t": "<p>Två tåg befinner sig 120 km från varandra på parallella raka spår och kör mot varandra med konstanta farter 90 km/h och 110 km/h.</p><p>Det tar 0,60 h innan tågen möts. Hur långt hinner det snabbare tåget köra?</p>",
+        "t": "<p>Två tåg kör mot varandra på raka, parallella spår. Avståndet mellan tågen är 120 km. Det ena tåget håller 90 km/h och det andra 110 km/h. Båda håller konstant fart.</p><p>Det tar 0,60 h innan tågen möts. Hur långt hinner det snabbare tåget köra?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=110\\cdot0{,}60=66\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66 km.</p></div>",
         "ledtrad": "<p>Hur snabbt minskar avståndet mellan tågen?</p>",
         "niva": "E",
@@ -217584,7 +217584,7 @@ window.BANK = [
   "niva": "C",
   "typ": "addera planets hastighet och vinden via komposanter, ur text, sökta fart och vinkel",
   "poang": "(0/1/0)",
-  "t": "<p>Ett flygplan håller 220 m/s rakt norrut i förhållande till luften. Det blåser 30 m/s rakt österut.</p><p>Bestäm planets fart i förhållande till marken och hur många grader kursen avviker från norr.</p>",
+  "t": "<p>Ett flygplan flyger rakt norrut med 220 m/s i förhållande till luften. Vinden blåser rakt österut med 30 m/s.</p><p>Vilken fart har planet i förhållande till marken? Hur många grader avviker färdriktningen från norr?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheterna är vinkelräta. Pythagoras sats: \\(v=\\sqrt{v_x^2+v_y^2}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{220^2+30^2}\\approx222{,}0\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Riktning: \\(\\tan\\alpha=\\dfrac{\\text{motstående}}{\\text{närliggande}}\\) från norr</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tan\\alpha=\\frac{30}{220}\\\\&\\Rightarrow\\ \\alpha\\approx7{,}8^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 222,0 m/s, 7,8° öster om norr.</p></div>",
   "familj": "Addera vektorer",
   "formaga": [

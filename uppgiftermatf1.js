@@ -25849,7 +25849,7 @@ window.BANKMATF1 = [
     "typ": "inhomogen differentialekvation av andra ordningen med resonans",
     "poang": "0/3/0",
     "t": "<p>Lös \\(y''+4y=\\cos(2x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den homogena lösningen är</p></li><li><p>\\[y_h=C_1\\cos2x+C_2\\sin2x.\\]</p></li><li><p>Eftersom högerledet \\(\\cos2x\\) ligger i den homogena lösningen uppstår resonans.</p></li><li><p>Pröva</p></li><li><p>\\[y_p=Ax\\sin2x.\\]</p></li><li><p>Insättning ger \\(4A\\cos2x=\\cos2x\\), alltså \\(A=1/4\\).</p></li></ol><p class=\"facit-svar\"><strong>\\[y=C_1\\cos2x+C_2\\sin2x+\\frac14x\\sin2x.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+4=0\\]</div><div class=\"facit-matte\">\\[r=\\pm2i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos2x+C_2\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ansatsen med \\(x\\) när högerledet ingår i \\(y_h\\)</p><p>Högerledet \\(\\cos2x\\) löser den homogena ekvationen. Pröva därför \\(y_p=Ax\\sin2x\\).</p><div class=\"facit-matte\">\\[y_p'=A\\sin2x+2Ax\\cos2x\\]</div><div class=\"facit-matte\">\\[y_p''=4A\\cos2x-4Ax\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ansatsen i differentialekvationen</p><div class=\"facit-matte\">\\[4A\\cos2x-4Ax\\sin2x+4Ax\\sin2x=\\cos2x\\]</div><div class=\"facit-matte\">\\[4A\\cos2x=\\cos2x\\]</div><div class=\"facit-matte\">\\[A=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos2x+C_2\\sin2x+\\frac14x\\sin2x\\).</p></div>",
     "id": "4.386",
     "miniräknare": true,
     "geogebra": false,
@@ -25863,9 +25863,9 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Den vanliga trigonometriska ansatsen ligger redan i den homogena lösningen. Multiplicera därför ansatsen med \\(x\\).</p>",
+    "ledtrad": "<p>Ingår högerledet redan i den homogena lösningen? Hur måste ansatsen i så fall ändras?</p>",
     "traningsniva": 5,
-    "svarFormat": "uttryck",
+    "svarFormat": "diffekv_losning",
     "omrTidigare": [
       "andra_ordningen"
     ]
@@ -25939,7 +25939,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Lös differentialekvationen \\(y''-12y'+32y=0\\).</p>",
     "kgInstruktion": "Kalla de godtyckliga konstanterna C och D.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> För en homogen linjär differentialekvation med konstanta koefficienter använder vi den karakteristiska ekvationen.</p></li><li><p>\\[r^2-12r+32=0=(r-4)(r-8).\\]</p></li><li><p>Rötterna är \\(r=4\\) och \\(r=8\\).</p></li><li><p>Två olika reella rötter ger <strong>\\(y=Ae^{4x}+Be^{8x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=Ce^{4x}+De^{8x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-12r+32=0\\]</div><div class=\"facit-matte\">\\[r=6\\pm\\sqrt{36-32}=6\\pm2\\]</div><div class=\"facit-matte\">\\[r_1=4\\]</div><div class=\"facit-matte\">\\[r_2=8\\]</div></li><li><p class=\"facit-rubrik\">Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=Ce^{4x}+De^{8x}\\).</p></div>",
     "id": "4.04",
     "miniräknare": true,
     "geogebra": false,
@@ -25953,7 +25953,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\).</p>",
+    "ledtrad": "<p>Vilken andragradsekvation i \\(r\\) får du om du sätter in \\(y=e^{rx}\\)?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "andra_ordningen"
@@ -25963,23 +25963,46 @@ window.BANKMATF1 = [
     "kap": 4,
     "omr": "homogena_andra",
     "niva": "E",
-    "typ": "ange en partikulär lösning till homogen differentialekvation",
+    "typ": "välja en lösning till en homogen differentialekvation",
     "poang": "2/0/0",
-    "t": "<p>Differentialekvationen \\(y''+8y'-9y=0\\) har många lösningar. Bestäm en lösning som inte är identiskt noll.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den karakteristiska ekvationen är \\[r^2+8r-9=0=(r-1)(r+9).\\]</p></li><li><p>Rötterna är \\(r=1\\) och \\(r=-9\\).</p></li><li><p>Därför är både \\(e^x\\) och \\(e^{-9x}\\) lösningar.</p></li><li><p>En sådan lösning är exempelvis <strong>\\(y=e^x\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(y=e^x\\).</p></div>",
+    "t": "<p>Vilken av funktionerna är en lösning till differentialekvationen \\(y''+8y'-9y=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen \\(e^{rx}\\) är en lösning när \\(r\\) löser den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+8r-9=0\\]</div><div class=\"facit-matte\">\\[r=-4\\pm\\sqrt{16+9}=-4\\pm5\\]</div><div class=\"facit-matte\">\\[r_1=1\\]</div><div class=\"facit-matte\">\\[r_2=-9\\]</div></li><li><p class=\"facit-rubrik\">Jämför med alternativen</p><p>Både \\(e^x\\) och \\(e^{-9x}\\) löser ekvationen. Av dem finns bara \\(e^{-9x}\\) bland alternativen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-9x}\\).</p></div>",
     "id": "4.05",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Homogena differentialekvationer av andra ordningen",
-    "svarstyp": "text",
+    "svarstyp": "alternativ",
+    "visaAlternativ": true,
+    "alternativ": [
+      {
+        "txt": "\\(y=e^{-x}\\)",
+        "ratt": false,
+        "kommentar": "Insättning ger 1 − 8 − 9 = −16, inte 0."
+      },
+      {
+        "txt": "\\(y=e^{9x}\\)",
+        "ratt": false,
+        "kommentar": "Roten är −9, inte 9."
+      },
+      {
+        "txt": "\\(y=e^{-9x}\\)",
+        "ratt": true,
+        "kommentar": "Talet −9 är en rot till den karakteristiska ekvationen."
+      },
+      {
+        "txt": "\\(y=e^{8x}\\)",
+        "ratt": false,
+        "kommentar": "Talet 8 är koefficienten framför y′, inte en rot."
+      }
+    ],
     "rättSvar": null,
     "tolerans": null,
-    "självrättning": false,
+    "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\). Välj till exempel \\(C_2=0\\).</p>",
+    "ledtrad": "<p>Vilka värden på \\(r\\) gör att \\(y=e^{rx}\\) uppfyller ekvationen?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "andra_ordningen"
@@ -25997,7 +26020,7 @@ window.BANKMATF1 = [
     "id": "4.53",
     "t": "<p>Lös differentialekvationen</p><p>\\[y''-5y'+6y=0.\\]</p>",
     "kgInstruktion": "Kalla de godtyckliga konstanterna C och D.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><p>Karakteristiska ekvationen är</p></li><li><p>\\[r^2-5r+6=0=(r-2)(r-3).\\]</p></li><li><p>Rötterna är \\(r=2\\) och \\(r=3\\).</p></li><li><p>Därför blir den allmänna lösningen</p></li><li><p><strong>\\(y=Ce^{2x}+De^{3x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=Ce^{2x}+De^{3x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-5r+6=0\\]</div><div class=\"facit-matte\">\\[r=2{,}5\\pm\\sqrt{6{,}25-6}=2{,}5\\pm0{,}5\\]</div><div class=\"facit-matte\">\\[r_1=2\\]</div><div class=\"facit-matte\">\\[r_2=3\\]</div></li><li><p class=\"facit-rubrik\">Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=Ce^{2x}+De^{3x}\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Homogena differentialekvationer av andra ordningen",
@@ -26010,7 +26033,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\).</p>",
+    "ledtrad": "<p>Hur många reella rötter har den karakteristiska ekvationen?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "andra_ordningen"
@@ -26023,7 +26046,7 @@ window.BANKMATF1 = [
     "typ": "karakteristisk ekvation med två rötter",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+y'-6y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><div class=\"facit-berakning\"><p>Karakteristiska ekvationen är</p><div class=\"facit-matte\">\\[r^2+r-6=0=(r-2)(r+3)\\].</div></div></li><li><p>Rötterna är 2 och -3:</p></li><li><p><strong>\\(y=C_1e^{2x}+C_2e^{-3x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^{2x}+C_2e^{-3x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+r-6=0\\]</div><div class=\"facit-matte\">\\[r=-0{,}5\\pm\\sqrt{0{,}25+6}=-0{,}5\\pm2{,}5\\]</div><div class=\"facit-matte\">\\[r_1=2\\]</div><div class=\"facit-matte\">\\[r_2=-3\\]</div></li><li><p class=\"facit-rubrik\">Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^{2x}+C_2e^{-3x}\\).</p></div>",
     "id": "4.73",
     "miniräknare": true,
     "geogebra": false,
@@ -26037,7 +26060,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\).</p>",
+    "ledtrad": "<p>Vad blir den karakteristiska ekvationen? Var noga med tecknet på konstanttermen.</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "andra_ordningen"
@@ -26050,7 +26073,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningen reella negativa rötter",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+5y'+6y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><p>\\[r^2+5r+6=(r+2)(r+3)=0.\\]</p></li><li><p>Alltså <strong>\\(y=C_1e^{-2x}+C_2e^{-3x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^{-2x}+C_2e^{-3x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+5r+6=0\\]</div><div class=\"facit-matte\">\\[(r+2)(r+3)=0\\]</div><div class=\"facit-matte\">\\[r_1=-2\\]</div><div class=\"facit-matte\">\\[r_2=-3\\]</div></li><li><p class=\"facit-rubrik\">Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^{-2x}+C_2e^{-3x}\\).</p></div>",
     "id": "4.74",
     "miniräknare": true,
     "geogebra": false,
@@ -26063,7 +26086,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\).</p>",
+    "ledtrad": "<p>Vilka två tal har produkten 6 och summan 5? Vilka tecken får rötterna?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "andra_ordningen"
@@ -26076,7 +26099,7 @@ window.BANKMATF1 = [
     "typ": "reella rötter 1 och -4",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+3y'-4y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><p>\\[r^2+3r-4=(r-1)(r+4)=0.\\]</p></li><li><p><strong>\\(y=C_1e^x+C_2e^{-4x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-4x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+3r-4=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r+4)=0\\]</div><div class=\"facit-matte\">\\[r_1=1\\]</div><div class=\"facit-matte\">\\[r_2=-4\\]</div></li><li><p class=\"facit-rubrik\">Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-4x}\\).</p></div>",
     "id": "4.97",
     "miniräknare": true,
     "geogebra": false,
@@ -26089,7 +26112,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Två olika reella rötter ger \\(y=C_1e^{r_1x}+C_2e^{r_2x}\\).</p>",
+    "ledtrad": "<p>Vilka rötter har den karakteristiska ekvationen, och vilken form får då lösningen?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "andra_ordningen"
@@ -26102,7 +26125,7 @@ window.BANKMATF1 = [
     "typ": "begynnelsevillkor reella rötter",
     "poang": "3/0/0",
     "t": "<p>Lös \\(y''-3y'+2y=0\\), \\(y(0)=4\\), \\(y'(0)=5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först den allmänna lösningen.</p></li><li><p>Sätt därefter in begynnelsevillkoren i både \\(y\\) och, när det behövs, \\(y'\\) för att få ekvationer som bestämmer de fria konstanterna.</p></li><li><div class=\"facit-berakning\"><p>Allmän lösning</p><div class=\"facit-matte\">\\[y=C_1e^x+C_2e^{2x}\\].</div></div></li><li><p>Villkoren ger</p></li><li><p>\\[C_1+C_2=4,\\qquad C_1+2C_2=5.\\]</p></li><li><div class=\"facit-berakning\"><p>Därför</p><div class=\"facit-matte\">\\[C_2=1\\],</div></div></li><li><div class=\"facit-matte\">\\[C_1=3\\]:</div></li><li><p><strong>\\(y=3e^x+e^{2x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3e^x+e^{2x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-3r+2=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r-2)=0\\]</div><p>Rötterna är \\(r_1=1\\) och \\(r_2=2\\).</p><div class=\"facit-matte\">\\[y=C_1e^x+C_2e^{2x}\\]</div><div class=\"facit-matte\">\\[y'=C_1e^x+2C_2e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1+C_2=4\\]</div><div class=\"facit-matte\">\\[y'(0)=C_1+2C_2=5\\]</div><p>Subtrahera den första ekvationen från den andra.</p><div class=\"facit-matte\">\\[C_2=1\\]</div><div class=\"facit-matte\">\\[C_1=4-1=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3e^x+e^{2x}\\).</p></div>",
     "id": "4.98",
     "miniräknare": true,
     "geogebra": false,
@@ -26115,7 +26138,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Hur många konstanter har den allmänna lösningen? Vilket villkor gäller derivatan?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26131,7 +26154,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens homogen med dubbelrot",
     "poang": "3/0/0",
     "t": "<p>Bestäm den allmänna lösningen till \\(y''+4y'+4y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> En dubbelrot ger två linjärt oberoende lösningar: \\(e^{rx}\\) och \\(xe^{rx}\\).</p></li><li><p>Den karakteristiska ekvationen är</p></li><li><p>\\[r^2+4r+4=(r+2)^2=0.\\]</p></li><li><div class=\"facit-berakning\"><p>Dubbelroten är</p><div class=\"facit-matte\">\\[r=-2\\].</div></div></li><li><p>Därför</p></li></ol><p class=\"facit-svar\"><strong>\\[y=(C_1+C_2x)e^{-2x}.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+4r+4=0\\]</div><div class=\"facit-matte\">\\[(r+2)^2=0\\]</div><div class=\"facit-matte\">\\[r=-2\\]</div></li><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) ger \\(y=(C_1+C_2x)e^{rx}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^{-2x}\\).</p></div>",
     "id": "4.10",
     "miniräknare": true,
     "geogebra": false,
@@ -26145,7 +26168,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. En dubbelrot r ger \\(y=(C_1+C_2x)e^{rx}\\).</p>",
+    "ledtrad": "<p>Hur många olika rötter har den karakteristiska ekvationen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26157,8 +26180,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "komplexa rötter i karakteristisk ekvation",
     "poang": "2/2/0",
-    "t": "<p>Lös differentialekvationerna.</p><ol type=\"a\"><li>\\(y'-8y=0\\) med \\(y(0)=10\\).</li><li>\\(y''+4y'+13y=0\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Deluppgifterna kräver två olika standardmetoder.</p></li><li><p>För en första ordningens ekvation av typen \\(y'=ky\\) används exponentiallösningen direkt.</p></li><li><p>För en homogen ekvation av andra ordningen används den karakteristiska ekvationen.</p></li></ol><ol type=\"a\"><li>\\(y'-8y=0\\) ger \\(y=Ce^{8x}\\). Begynnelsevillkoret \\(y(0)=10\\) ger \\(C=10\\), alltså <strong>\\(y=10e^{8x}\\)</strong>.</li><li>Den karakteristiska ekvationen är \\[r^2+4r+13=0.\\]Rötterna blir \\(r=-2\\pm3i\\). Ett komplext rotpar \\(a\\pm bi\\) ger \\(e^{ax}(C_1\\cos bx+C_2\\sin bx)\\), alltså <strong>\\(y=e^{-2x}(C_1\\cos3x+C_2\\sin3x)\\)</strong>.</li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=10e^{8x}\\). b) \\(y=e^{-2x}(C_1\\cos3x+C_2\\sin3x)\\).</p></div>",
+    "t": "<p>Lös differentialekvationerna.</p><ol type=\"a\"><li>\\(y'-8y=0\\) med \\(y(0)=10\\).</li><li>\\(y''+6y'+25y=0\\).</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningarna \\(y=Ce^{kx}\\)</p><div class=\"facit-matte\">\\[y'=8y\\]</div><div class=\"facit-matte\">\\[y=Ce^{8x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanten med startvärdet</p><div class=\"facit-matte\">\\[y(0)=C=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10e^{8x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+6r+25=0\\]</div><div class=\"facit-matte\">\\[r=-3\\pm\\sqrt{9-25}=-3\\pm4i\\]</div></li><li><p class=\"facit-rubrik\">Rötterna \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\)</p><p>Här är \\(a=-3\\) och \\(b=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-3x}(C_1\\cos4x+C_2\\sin4x)\\).</p></div></div></div>",
     "id": "4.12",
     "miniräknare": true,
     "geogebra": false,
@@ -26171,7 +26194,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Den första är av första ordningen: \\(y=Ce^{8x}\\). Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Komplexa rötter \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\).</p>",
+    "ledtrad": "<p>Vilken ordning har de två ekvationerna? Vilken lösningsmetod hör till varje ordning?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26183,8 +26206,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "allmän lösning med komplexa rötter",
     "poang": "1/2/0",
-    "t": "<p>Bestäm den allmänna lösningen till \\(y''+4y'+13y=0\\) och kontrollera genom insättning vilken differentialekvation lösningen uppfyller.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rötterna till \\(r^2+4r+13=0\\) är \\(-2\\pm3i\\).</p></li><li><p>Därför</p></li></ol><p><strong>\\[y=e^{-2x}(A\\cos3x+B\\sin3x).\\]</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Deriverar man två gånger och bildar \\(y''+4y'+13y\\) tar både cosinus- och sinustermerna ut varandra, vilket ger 0.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-2x}(A\\cos3x+B\\sin3x)\\). Insättning ger \\(y''+4y'+13y=0\\).</p></div>",
+    "t": "<p>Bestäm den allmänna lösningen till \\(y''+4y'+13y=0\\). Kontrollera sedan lösningen genom insättning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+4r+13=0\\]</div><div class=\"facit-matte\">\\[r=-2\\pm\\sqrt{4-13}=-2\\pm3i\\]</div></li><li><p class=\"facit-rubrik\">Rötterna \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\)</p><div class=\"facit-matte\">\\[y=e^{-2x}(C_1\\cos3x+C_2\\sin3x)\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom insättning</p><p>Kalla parentesen \\(u\\). Då är \\(u''=-9u\\), eftersom varje derivering ger en inre derivata 3 och två deriveringar byter tecken.</p><div class=\"facit-matte\">\\[y=e^{-2x}u\\]</div><div class=\"facit-matte\">\\[y'=e^{-2x}(u'-2u)\\]</div><div class=\"facit-matte\">\\[y''=e^{-2x}(u''-4u'+4u)\\]</div><div class=\"facit-matte\">\\[y''+4y'+13y=e^{-2x}(u''-4u'+4u+4u'-8u+13u)\\]</div><div class=\"facit-matte\">\\[y''+4y'+13y=e^{-2x}(u''+9u)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-2x}(C_1\\cos3x+C_2\\sin3x)\\).</p></div>",
     "id": "4.13",
     "miniräknare": true,
     "geogebra": false,
@@ -26198,7 +26221,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös den karakteristiska ekvationen. När du kontrollerar lösningen räcker det att visa att insättning ger vänsterledet 0 för godtyckliga konstanter.</p>",
+    "ledtrad": "<p>Vilken form har lösningen när rötterna är komplexa? Vad ska vänsterledet bli när du sätter in den?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [
@@ -26212,7 +26235,7 @@ window.BANKMATF1 = [
     "typ": "begynnelsevillkor vid dubbelrot",
     "poang": "3/0/0",
     "t": "<p>Lös \\(y''-6y'+9y=0\\) med \\(y(0)=2\\) och \\(y'(0)=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Vid dubbelrot behövs både \\(e^{rx}\\) och \\(xe^{rx}\\) för två oberoende lösningar.</p></li><li><p>Dubbelroten är \\(r=3\\), så \\(y=(A+Bx)e^{3x}\\).</p></li><li><div class=\"facit-matte\">\\[y(0)=A=2\\].</div></li><li><p>Vidare \\(y'=e^{3x}[B+3(A+Bx)]\\), så \\(y'(0)=B+3A=1\\), vilket ger \\(B=-5\\).</p></li><li><p><strong>\\(y=(2-5x)e^{3x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(2-5x)e^{3x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-6r+9=0\\]</div><div class=\"facit-matte\">\\[(r-3)^2=0\\]</div><div class=\"facit-matte\">\\[r=3\\]</div></li><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) ger \\(y=(C_1+C_2x)e^{rx}\\)</p><div class=\"facit-matte\">\\[y=(C_1+C_2x)e^{3x}\\]</div><div class=\"facit-matte\">\\[y'=(C_2+3C_1+3C_2x)e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=2\\]</div><div class=\"facit-matte\">\\[y'(0)=C_2+3C_1=1\\]</div><div class=\"facit-matte\">\\[C_2=1-6=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(2-5x)e^{3x}\\).</p></div>",
     "id": "4.22",
     "miniräknare": true,
     "geogebra": false,
@@ -26226,7 +26249,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna. Den karakteristiska ekvationen har en dubbelrot.</p>",
+    "ledtrad": "<p>Den karakteristiska ekvationen har bara en rot. Vilken form får då lösningen?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26242,7 +26265,7 @@ window.BANKMATF1 = [
     "typ": "tolka lösningsform vid dubbelrot",
     "poang": "0/2/0",
     "t": "<p>En homogen differentialekvation av andra ordningen har den allmänna lösningen</p><p>\\[y=(C_1+C_2x)e^{-3x}.\\]</p><ol type=\"a\"><li>Bestäm den karakteristiska ekvationen.</li><li>Skriv en differentialekvation som har denna allmänna lösning.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Faktorn \\(e^{-3x}\\) tillsammans med \\(xe^{-3x}\\) visar att \\(r=-3\\) är en dubbelrot.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Karakteristiska ekvationen är</p></li><li><p>\\[(r+3)^2=r^2+6r+9=0.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r^2+6r+9=0\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En motsvarande differentialekvation är</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y''+6y'+9y=0\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lösningsformen \\((C_1+C_2x)e^{rx}\\) hör till en dubbelrot</p><p>Exponenten \\(-3x\\) visar att dubbelroten är \\(r=-3\\).</p><div class=\"facit-matte\">\\[(r+3)^2=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r^2+6r+9=0\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(r^2\\) mot \\(y''\\), \\(r\\) mot \\(y'\\) och 1 mot \\(y\\)</p><div class=\"facit-matte\">\\[r^2+6r+9=0\\]</div><div class=\"facit-matte\">\\[y''+6y'+9y=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y''+6y'+9y=0\\).</p></div></div></div>",
     "id": "4.43",
     "miniräknare": true,
     "geogebra": false,
@@ -26256,7 +26279,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Lösningen har formen för en dubbelrot \\(r=-3\\). Den karakteristiska ekvationen är alltså \\((r+3)^2=0\\).</p>",
+    "ledtrad": "<p>Vad berättar faktorn \\(x\\) i parentesen om rötterna?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [
@@ -26271,7 +26294,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "4.54",
     "t": "<p>Lös differentialekvationen</p><p>\\[y''-4y'+4y=0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><p>Karakteristiska ekvationen är</p></li><li><p>\\[r^2-4r+4=0=(r-2)^2.\\]</p></li><li><p>Roten \\(r=2\\) är en dubbelrot.</p></li><li><p>Då får lösningen formen</p></li><li><p><strong>\\(y=(C_1+C_2x)e^{2x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^{2x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-4r+4=0\\]</div><div class=\"facit-matte\">\\[(r-2)^2=0\\]</div><div class=\"facit-matte\">\\[r=2\\]</div></li><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) ger \\(y=(C_1+C_2x)e^{rx}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^{2x}\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Homogena differentialekvationer av andra ordningen",
@@ -26284,7 +26307,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. En dubbelrot r ger \\(y=(C_1+C_2x)e^{rx}\\).</p>",
+    "ledtrad": "<p>Kan du skriva den karakteristiska ekvationens vänsterled som en kvadrat?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26297,7 +26320,7 @@ window.BANKMATF1 = [
     "typ": "homogen med dubbelrot",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+6y'+9y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><p>\\[(r+3)^2=0\\] ger dubbelroten \\(r=-3\\).</p></li><li><p>Därför</p></li><li><p><strong>\\(y=(C_1+C_2x)e^{-3x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^{-3x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+6r+9=0\\]</div><div class=\"facit-matte\">\\[r=-3\\pm\\sqrt{9-9}=-3\\]</div></li><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) ger \\(y=(C_1+C_2x)e^{rx}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^{-3x}\\).</p></div>",
     "id": "4.75",
     "miniräknare": true,
     "geogebra": false,
@@ -26311,7 +26334,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. En dubbelrot r ger \\(y=(C_1+C_2x)e^{rx}\\).</p>",
+    "ledtrad": "<p>Vad händer under rottecknet när du löser den karakteristiska ekvationen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26352,7 +26375,7 @@ window.BANKMATF1 = [
     "typ": "dubbelrot negativ",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+8y'+16y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><p>\\[(r+4)^2=0\\].</p></li><li><p>Därför</p></li><li><p><strong>\\(y=(C_1+C_2x)e^{-4x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^{-4x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+8r+16=0\\]</div><div class=\"facit-matte\">\\[(r+4)^2=0\\]</div><div class=\"facit-matte\">\\[r=-4\\]</div></li><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) ger \\(y=(C_1+C_2x)e^{rx}\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^{-4x}\\).</p></div>",
     "id": "4.99",
     "miniräknare": true,
     "geogebra": false,
@@ -26366,7 +26389,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. En dubbelrot r ger \\(y=(C_1+C_2x)e^{rx}\\).</p>",
+    "ledtrad": "<p>Den karakteristiska ekvationen har en dubbelrot. Vilken?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26379,7 +26402,7 @@ window.BANKMATF1 = [
     "typ": "begynnelsevillkor dubbelrot",
     "poang": "3/0/0",
     "t": "<p>Lös \\(y''-2y'+y=0\\), \\(y(0)=1\\), \\(y'(0)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först den allmänna lösningen.</p></li><li><p>Sätt därefter in begynnelsevillkoren i både \\(y\\) och, när det behövs, \\(y'\\) för att få ekvationer som bestämmer de fria konstanterna.</p></li><li><p>Dubbelroten är \\(r=1\\), så \\(y=(C_1+C_2x)e^x\\).</p></li><li><div class=\"facit-matte\">\\[y(0)=1\\Rightarrow C_1=1\\].</div></li><li><p>Derivatan är \\((C_1+C_2+C_2x)e^x\\), så \\(y'(0)=C_1+C_2=0\\Rightarrow C_2=-1\\).</p></li><li><p><strong>\\(y=(1-x)e^x\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(1-x)e^x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-2r+1=0\\]</div><div class=\"facit-matte\">\\[(r-1)^2=0\\]</div><div class=\"facit-matte\">\\[r=1\\]</div></li><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) ger \\(y=(C_1+C_2x)e^{rx}\\)</p><div class=\"facit-matte\">\\[y=(C_1+C_2x)e^x\\]</div><div class=\"facit-matte\">\\[y'=(C_1+C_2+C_2x)e^x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=1\\]</div><div class=\"facit-matte\">\\[y'(0)=C_1+C_2=0\\]</div><div class=\"facit-matte\">\\[C_2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(1-x)e^x\\).</p></div>",
     "id": "4.100",
     "miniräknare": true,
     "geogebra": false,
@@ -26393,7 +26416,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vilken form har lösningen vid en dubbelrot? Vilken deriveringsregel behöver du för villkoret \\(y'(0)=0\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26409,7 +26432,7 @@ window.BANKMATF1 = [
     "typ": "begynnelsevillkor med komplexa rötter",
     "poang": "0/3/0",
     "t": "<p>Lös \\(y''+2y'+10y=0\\) med \\(y(0)=3\\) och \\(y'(0)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Komplexa rötter \\(a\\pm bi\\) ger lösningar av formen \\(e^{ax}(C\\cos bx+D\\sin bx)\\).</p></li><li><p>Rötterna är \\(-1\\pm3i\\), så \\(y=e^{-x}(A\\cos3x+B\\sin3x)\\).</p></li><li><p>Av \\(y(0)=3\\) fås \\(A=3\\).</p></li><li><p>Derivatan vid 0 är \\(-A+3B=0\\), så \\(B=1\\).</p></li><li><p><strong>\\(y=e^{-x}(3\\cos3x+\\sin3x)\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-x}(3\\cos3x+\\sin3x)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+2r+10=0\\]</div><div class=\"facit-matte\">\\[r=-1\\pm\\sqrt{1-10}=-1\\pm3i\\]</div></li><li><p class=\"facit-rubrik\">Rötterna \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\)</p><div class=\"facit-matte\">\\[y=e^{-x}(C_1\\cos3x+C_2\\sin3x)\\]</div></li><li><p class=\"facit-rubrik\">Derivera med produktregeln</p><div class=\"facit-matte\">\\[y'=-e^{-x}(C_1\\cos3x+C_2\\sin3x)+e^{-x}(-3C_1\\sin3x+3C_2\\cos3x)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=3\\]</div><div class=\"facit-matte\">\\[y'(0)=-C_1+3C_2=0\\]</div><div class=\"facit-matte\">\\[C_2=\\frac{C_1}{3}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-x}(3\\cos3x+\\sin3x)\\).</p></div>",
     "id": "4.23",
     "miniräknare": true,
     "geogebra": false,
@@ -26423,7 +26446,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>De komplexa rötterna ger en dämpad sinus/cosinus-lösning. Använd sedan både \\(y(0)\\) och \\(y'(0)\\).</p>",
+    "ledtrad": "<p>Vilka komplexa rötter har den karakteristiska ekvationen? Vad blir \\(y'(0)\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26440,7 +26463,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "4.55",
     "t": "<p>Lös differentialekvationen</p><p>\\[y''+9y=0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Karakteristiska ekvationen är \\(r^2+9=0\\), vilket ger rötterna \\(r=\\pm 3i\\).</p></li><li><p>Vid rötter av typen \\(\\alpha\\pm \\beta i\\) blir lösningen</p></li><li><p>\\[y=e^{\\alpha x}(C_1\\cos \\beta x + C_2\\sin \\beta x).\\]</p></li><li><p>Här är \\(\\alpha=0\\) och \\(\\beta=3\\), alltså</p></li><li><p><strong>\\(y=C_1\\cos 3x+C_2\\sin 3x\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos3x+C_2\\sin3x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+9=0\\]</div><div class=\"facit-matte\">\\[r^2=-9\\]</div><div class=\"facit-matte\">\\[r=\\pm3i\\]</div></li><li><p class=\"facit-rubrik\">Rötterna \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\)</p><p>Här är \\(a=0\\) och \\(b=3\\). Faktorn \\(e^{0\\cdot x}\\) är 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos3x+C_2\\sin3x\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Homogena differentialekvationer av andra ordningen",
@@ -26453,7 +26476,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Komplexa rötter \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\).</p>",
+    "ledtrad": "<p>Vilka tal har kvadraten \\(-9\\)?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26466,7 +26489,7 @@ window.BANKMATF1 = [
     "typ": "komplexa rötter med dämpning",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+2y'+5y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><p>\\[r^2+2r+5=0\\Rightarrow r=-1\\pm2i.\\]</p></li><li><p>Därför</p></li><li><p><strong>\\(y=e^{-x}(C_1\\cos2x+C_2\\sin2x)\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-x}(C_1\\cos2x+C_2\\sin2x)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+2r+5=0\\]</div><div class=\"facit-matte\">\\[r=-1\\pm\\sqrt{1-5}=-1\\pm2i\\]</div></li><li><p class=\"facit-rubrik\">Rötterna \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\)</p><p>Här är \\(a=-1\\) och \\(b=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-x}(C_1\\cos2x+C_2\\sin2x)\\).</p></div>",
     "id": "4.77",
     "miniräknare": true,
     "geogebra": false,
@@ -26480,7 +26503,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Komplexa rötter \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\).</p>",
+    "ledtrad": "<p>Vad blir realdelen och imaginärdelen av rötterna till den karakteristiska ekvationen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26580,7 +26603,7 @@ window.BANKMATF1 = [
     "typ": "ren harmonisk svängning",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+16y=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><div class=\"facit-berakning\"><p>Rötterna är</p><div class=\"facit-matte\">\\[r=\\pm4i\\].</div></div></li><li><p>Därför</p></li><li><p><strong>\\(y=C_1\\cos4x+C_2\\sin4x\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos4x+C_2\\sin4x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+16=0\\]</div><div class=\"facit-matte\">\\[r=\\pm4i\\]</div></li><li><p class=\"facit-rubrik\">Rötterna \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\)</p><p>Här är \\(a=0\\) och \\(b=4\\), så exponentialfaktorn är 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos4x+C_2\\sin4x\\).</p></div>",
     "id": "4.101",
     "miniräknare": true,
     "geogebra": false,
@@ -26593,7 +26616,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Sätt \\(y=e^{rx}\\). Då får du den karakteristiska ekvationen \\(r^2+ar+b=0\\), som du löser med pq-formeln. Komplexa rötter \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\).</p>",
+    "ledtrad": "<p>Rötterna är rent imaginära. Vad blir då exponentialfaktorn i lösningen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26605,21 +26628,21 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "begynnelsevillkor dämpad svängning",
     "poang": "0/2/0",
-    "t": "<p>Lös \\(y''+4y'+13y=0\\), \\(y(0)=2\\), \\(y'(0)=0\\).</p>",
-    "s": "<div class=\"facit-v2\"><p>Den karakteristiska ekvationen har rötterna \\(-2\\pm3i\\), så</p>\\[y=e^{-2x}(C\\cos3x+D\\sin3x).\\]<p>Villkoret \\(y(0)=2\\) ger \\(C=2\\). Derivering vid 0 ger \\(y^{\\prime}(0)=-2C+3D=0\\), alltså \\(D=4/3\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\[y=e^{-2x}\\left(2\\cos3x+\\frac43\\sin3x\\right).\\]</p></div>",
+    "t": "<p>Lös \\(y''+6y'+13y=0\\), \\(y(0)=2\\), \\(y'(0)=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+6r+13=0\\]</div><div class=\"facit-matte\">\\[r=-3\\pm\\sqrt{9-13}=-3\\pm2i\\]</div></li><li><p class=\"facit-rubrik\">Rötterna \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\)</p><div class=\"facit-matte\">\\[y=e^{-3x}(C_1\\cos2x+C_2\\sin2x)\\]</div></li><li><p class=\"facit-rubrik\">Derivera med produktregeln</p><div class=\"facit-matte\">\\[y'=-3e^{-3x}(C_1\\cos2x+C_2\\sin2x)+e^{-3x}(-2C_1\\sin2x+2C_2\\cos2x)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=2\\]</div><div class=\"facit-matte\">\\[y'(0)=-3C_1+2C_2=0\\]</div><div class=\"facit-matte\">\\[C_2=\\frac{3C_1}{2}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-3x}(2\\cos2x+3\\sin2x)\\).</p></div>",
     "id": "4.102",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Begynnelsevärdesproblem",
     "svarstyp": "text",
-    "rättSvar": "e^(-2*x)*(2*cos(3*x)+4*sin(3*x)/3)",
+    "rättSvar": "e^(-3*x)*(2*cos(2*x)+3*sin(2*x))",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vilken form har lösningen när rötterna är komplexa? Vilka två ekvationer ger villkoren?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26636,7 +26659,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "t": "<p>Bestäm den allmänna lösningen till</p><p>\\[y''-3y'+2y=6.\\]</p>",
     "kgInstruktion": "Kalla de godtyckliga konstanterna C och D.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den homogena ekvationen har karakteristiska ekvationen</p></li><li><p>\\[r^2-3r+2=0\\quad\\Rightarrow\\quad r=1\\text{ eller }r=2.\\]</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[y_h=Ce^x+De^{2x}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Eftersom högerledet är konstant söker vi en partikulär lösning</p><div class=\"facit-matte\">\\[y_p=A\\].</div></div></li><li><p>Insättning ger \\(2A=6\\), alltså \\(A=3\\).</p></li><li><p><strong>\\(y=Ce^x+De^{2x}+3\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=Ce^x+De^{2x}+3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-3r+2=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r-2)=0\\]</div><div class=\"facit-matte\">\\[y_h=Ce^x+De^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><p>En konstant har derivatan 0, så bara termen \\(2y\\) blir kvar.</p><div class=\"facit-matte\">\\[2A=6\\]</div><div class=\"facit-matte\">\\[A=3\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=Ce^x+De^{2x}+3\\).</p></div>",
     "id": "4.27",
     "miniräknare": true,
     "geogebra": false,
@@ -26650,7 +26673,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Ett konstant högerled ger en konstant ansats \\(y_p=A\\).</p>",
+    "ledtrad": "<p>Vilken sorts funktion har derivatan 0 och kan ge ett konstant högerled?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26663,7 +26686,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens inhomogen med linjärt polynom",
     "poang": "1/2/0",
     "t": "<p>Bestäm den allmänna lösningen till</p><p>\\[y''+y'-2y=4x.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Homogena delen: \\(r^2+r-2=(r-1)(r+2)=0\\), så</p></li><li><p>\\[y_h=C_1e^x+C_2e^{-2x}.\\]</p></li><li><div class=\"facit-berakning\"><p>Sök</p><div class=\"facit-matte\">\\[y_p=ax+b\\].</div></div></li><li><p>Då \\(y_p'=a\\) och \\(y_p''=0\\).</p></li><li><p>Insättning ger</p></li><li><p>\\[a-2(ax+b)=4x.\\]</p></li><li><p>Jämför koefficienter: \\(-2a=4\\Rightarrow a=-2\\) och \\(a-2b=0\\Rightarrow b=-1\\).</p></li><li><p><strong>\\(y=C_1e^x+C_2e^{-2x}-2x-1\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-2x}-2x-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+r-2=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r+2)=0\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^x+C_2e^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en linjär funktion: pröva \\(y_p=ax+b\\)</p><p>Då är \\(y_p'=a\\) och \\(y_p''=0\\).</p><div class=\"facit-matte\">\\[a-2(ax+b)=4x\\]</div><div class=\"facit-matte\">\\[-2ax+(a-2b)=4x\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna i båda leden</p><div class=\"facit-matte\">\\[-2a=4\\]</div><div class=\"facit-matte\">\\[a=-2\\]</div><div class=\"facit-matte\">\\[a-2b=0\\]</div><div class=\"facit-matte\">\\[b=-1\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-2x}-2x-1\\).</p></div>",
     "id": "4.28",
     "miniräknare": true,
     "geogebra": false,
@@ -26677,7 +26700,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Eftersom högerledet är linjärt söker du en partikulärlösning \\(ax+b\\).</p>",
+    "ledtrad": "<p>Vilken sorts funktion bör partikulärlösningen vara när högerledet är \\(4x\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26690,7 +26713,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens inhomogen med exponentialterm",
     "poang": "1/2/0",
     "t": "<p>Bestäm den allmänna lösningen till</p><p>\\[y''-5y'+6y=3e^x.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Karakteristiska ekvationen \\(r^2-5r+6=0\\) har rötterna 2 och 3:</p></li><li><p>\\[y_h=C_1e^{2x}+C_2e^{3x}.\\]</p></li><li><p>Eftersom \\(e^x\\) inte ingår i den homogena lösningen söker vi \\(y_p=Ae^x\\).</p></li><li><p>Då</p></li><li><p>\\[Ae^x-5Ae^x+6Ae^x=2Ae^x=3e^x,\\]</p></li><li><div class=\"facit-berakning\"><p>så</p><div class=\"facit-matte\">\\[A=3/2\\].</div></div></li><li><p><strong>\\(y=C_1e^{2x}+C_2e^{3x}+\\frac32e^x\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^{2x}+C_2e^{3x}+\\tfrac32e^x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-5r+6=0\\]</div><div class=\"facit-matte\">\\[(r-2)(r-3)=0\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^{2x}+C_2e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en exponentialfunktion: pröva \\(y_p=Ae^x\\)</p><p>Talet 1 är ingen rot till den karakteristiska ekvationen, så ansatsen fungerar.</p><div class=\"facit-matte\">\\[Ae^x-5Ae^x+6Ae^x=3e^x\\]</div><div class=\"facit-matte\">\\[2A=3\\]</div><div class=\"facit-matte\">\\[A=\\frac32\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^{2x}+C_2e^{3x}+\\frac32e^x\\).</p></div>",
     "id": "4.29",
     "miniräknare": true,
     "geogebra": false,
@@ -26704,7 +26727,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Pröva sedan \\(y_p=Ae^x\\) och kontrollera att exponenten 1 inte är en homogen rot.</p>",
+    "ledtrad": "<p>Är exponenten i högerledet en rot till den karakteristiska ekvationen? Vilken ansats passar?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26716,14 +26739,14 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "exponentialterm som ingår i den homogena lösningen",
     "poang": "0/0/3",
-    "t": "<p>Bestäm den allmänna lösningen till</p><p>\\[y''-3y'+2y=e^x.\\]</p>",
-    "s": "<div class=\"facit-v2\"><p>Den homogena ekvationens rötter är 1 och 2, vilket ger \\(y_h=C_1e^x+C_2e^{2x}\\).</p><p>Eftersom \\(e^x\\) redan ingår där prövar vi \\(y_p=Axe^x\\). Derivering ger</p>\\[y_p'=A(1+x)e^x,\\qquad y_p''=A(2+x)e^x.\\]<p>Insättning i differentialekvationen ger \\(-Ae^x=e^x\\), så \\(A=-1\\). Den allmänna lösningen är därför</p>\\[\\boxed{y=C_1e^x+C_2e^{2x}-xe^x.}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{2x}-xe^x\\).</p></div>",
+    "t": "<p>Bestäm den allmänna lösningen till</p><p>\\[y''-4y'+3y=4e^x.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-4r+3=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r-3)=0\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^x+C_2e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ansatsen med \\(x\\) när högerledet ingår i \\(y_h\\)</p><p>Funktionen \\(e^x\\) ingår i den homogena lösningen. Pröva därför \\(y_p=Axe^x\\).</p><div class=\"facit-matte\">\\[y_p'=A(1+x)e^x\\]</div><div class=\"facit-matte\">\\[y_p''=A(2+x)e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ansatsen i differentialekvationen</p><div class=\"facit-matte\">\\[A(2+x)e^x-4A(1+x)e^x+3Axe^x=4e^x\\]</div><p>Termerna med \\(x\\) tar ut varandra.</p><div class=\"facit-matte\">\\[-2A=4\\]</div><div class=\"facit-matte\">\\[A=-2\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{3x}-2xe^x\\).</p></div>",
     "id": "4.30",
     "miniräknare": true,
     "geogebra": true,
     "familj": "Inhomogena differentialekvationer av andra ordningen",
     "svarstyp": "text",
-    "rättSvar": "C_1e^x+C_2e^{2x}-xe^x",
+    "rättSvar": "C_1e^x+C_2e^{3x}-2xe^x",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -26731,7 +26754,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Kontrollera först om exponenten i högerledet är en rot till den karakteristiska ekvationen. Om den är det måste ansatsen multipliceras med \\(x\\).</p>",
+    "ledtrad": "<p>Ingår \\(e^x\\) redan i den homogena lösningen? Vad gör du då med ansatsen?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "andra_ordningen"
@@ -26748,7 +26771,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens inhomogen med trigonometriskt högerled",
     "poang": "0/2/0",
     "t": "<p>Bestäm den allmänna lösningen till</p><p>\\[y''+4y=8\\cos x.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Homogena lösningen är</p></li><li><p>\\[y_h=C_1\\cos2x+C_2\\sin2x.\\]</p></li><li><div class=\"facit-berakning\"><p>Sök</p><div class=\"facit-matte\">\\[y_p=A\\cos x+B\\sin x\\].</div></div></li><li><p>Då är \\(y_p''=-A\\cos x-B\\sin x\\), så</p></li><li><p>\\[y_p''+4y_p=3A\\cos x+3B\\sin x.\\]</p></li><li><p>Jämförelse med \\(8\\cos x\\) ger \\(A=8/3\\),</p></li><li><div class=\"facit-matte\">\\[B=0\\].</div></li><li><p><strong>\\(y=C_1\\cos2x+C_2\\sin2x+\\frac83\\cos x\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos2x+C_2\\sin2x+\\tfrac83\\cos x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+4=0\\]</div><div class=\"facit-matte\">\\[r=\\pm2i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos2x+C_2\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en cosinusfunktion: pröva \\(y_p=A\\cos x+B\\sin x\\)</p><div class=\"facit-matte\">\\[y_p''=-A\\cos x-B\\sin x\\]</div><div class=\"facit-matte\">\\[y_p''+4y_p=3A\\cos x+3B\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna i båda leden</p><div class=\"facit-matte\">\\[3A=8\\]</div><div class=\"facit-matte\">\\[A=\\frac83\\]</div><div class=\"facit-matte\">\\[3B=0\\]</div><div class=\"facit-matte\">\\[B=0\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos2x+C_2\\sin2x+\\frac83\\cos x\\).</p></div>",
     "id": "4.31",
     "miniräknare": true,
     "geogebra": false,
@@ -26762,7 +26785,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Efter den homogena lösningen kan du pröva \\(y_p=A\\cos x+B\\sin x\\). Frekvensen 1 är inte en homogen frekvens här.</p>",
+    "ledtrad": "<p>Har högerledet samma frekvens som den homogena lösningen? Vilka funktioner bör ansatsen innehålla?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26774,8 +26797,8 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "välja ansats när högerledet ingår i den homogena lösningen",
     "poang": "0/0/2",
-    "t": "<p>För differentialekvationen</p><p>\\[y''-4y'+4y=e^{2x}\\]</p><p>förklarar Signe att ansatsen \\(y_p=Ae^{2x}\\) inte fungerar.</p><ol type=\"a\"><li>Förklara varför.</li><li>Ange en lämplig ansats för en partikulärlösning.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den homogena karakteristiska ekvationen är</p><div class=\"facit-matte\">\\[(r-2)^2=0\\].</div></div></li><li><p>Därför innehåller den homogena lösningen både \\(e^{2x}\\) och \\(xe^{2x}\\).</p></li><li><p>Ansatsen \\(Ae^{2x}\\) ligger alltså redan i den homogena lösningsrymden.</p></li><li><p>Eftersom roten 2 är en <strong>dubbelrot</strong> måste ansatsen multipliceras med \\(x^2\\).</p></li><li><p>En lämplig ansats är <strong>\\(y_p=Ax^2e^{2x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{2x}\\) och \\(xe^{2x}\\) löser redan den homogena ekvationen. En lämplig ansats är \\(y_p=Ax^2e^{2x}\\).</p></div>",
+    "t": "<p>För differentialekvationen</p><p>\\[y''+2y'+y=e^{-x}\\]</p><p>förklarar Signe att ansatsen \\(y_p=Ae^{-x}\\) inte fungerar.</p><ol type=\"a\"><li>Förklara varför.</li><li>Ange en lämplig ansats för en partikulärlösning.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+2r+1=0\\]</div><div class=\"facit-matte\">\\[(r+1)^2=0\\]</div><div class=\"facit-matte\">\\[y_h=(C_1+C_2x)e^{-x}\\]</div></li><li><p class=\"facit-rubrik\">En homogen lösning ger 0 i vänsterledet</p><p>Ansatsen \\(Ae^{-x}\\) ingår i \\(y_h\\). Vänsterledet blir 0 för alla \\(A\\) och kan aldrig bli \\(e^{-x}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Funktionen \\(e^{-x}\\) löser den homogena ekvationen. Ansatsen ger därför 0 i vänsterledet, inte \\(e^{-x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ansatsen med \\(x\\) tills den inte ingår i \\(y_h\\)</p><p>Roten \\(-1\\) är en dubbelrot, så även \\(xe^{-x}\\) ingår i \\(y_h\\). Det behövs två faktorer \\(x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=Ax^2e^{-x}\\).</p></div></div></div>",
     "id": "4.32",
     "miniräknare": true,
     "geogebra": true,
@@ -26789,7 +26812,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Bestäm multipliciteten för roten \\(r=2\\). Ansatsen måste multipliceras med \\(x\\) så många gånger att den inte längre ingår i den homogena lösningen.</p>",
+    "ledtrad": "<p>Vilka funktioner löser den homogena ekvationen? Hur många gånger måste ansatsen multipliceras med \\(x\\) för att inte vara en av dem?</p>",
     "traningsniva": 5,
     "spel": false,
     "omrTidigare": [
@@ -26803,7 +26826,7 @@ window.BANKMATF1 = [
     "typ": "inhomogent begynnelsevärdesproblem med polynom",
     "poang": "0/3/0",
     "t": "<p>Lös begynnelsevärdesproblemet</p><p>\\[y''-y=2x+1,\\qquad y(0)=0,\\qquad y'(0)=0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Homogena lösningen är</p><div class=\"facit-matte\">\\[y_h=C_1e^{-x}+C_2e^x\\].</div></div></li><li><div class=\"facit-berakning\"><p>Sök</p><div class=\"facit-matte\">\\[y_p=ax+b\\].</div></div></li><li><p>Då \\(0-(ax+b)=2x+1\\), vilket ger \\(a=-2\\),</p></li><li><div class=\"facit-matte\">\\[b=-1\\].</div></li><li><p>Alltså</p></li><li><p>\\[y=C_1e^{-x}+C_2e^x-2x-1.\\]</p></li><li><p>Villkoret \\(y(0)=0\\) ger \\(C_1+C_2=1\\).</p></li><li><p>Derivatan är</p></li><li><p>\\[y'=-C_1e^{-x}+C_2e^x-2,\\]</p></li><li><p>och \\(y'(0)=0\\) ger \\(-C_1+C_2=2\\).</p></li><li><div class=\"facit-berakning\"><p>Lösning av systemet ger</p><div class=\"facit-matte\">\\[C_1=-1/2\\],</div></div></li><li><div class=\"facit-matte\">\\[C_2=3/2\\].</div></li><li><p><strong>\\(y=-\\frac{1}{2}e^{-x}+\\frac32e^x-2x-1\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-\\tfrac12e^{-x}+\\tfrac32e^x-2x-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-1=0\\]</div><div class=\"facit-matte\">\\[r=\\pm1\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^{-x}+C_2e^x\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en linjär funktion: pröva \\(y_p=ax+b\\)</p><div class=\"facit-matte\">\\[0-(ax+b)=2x+1\\]</div><div class=\"facit-matte\">\\[a=-2\\]</div><div class=\"facit-matte\">\\[b=-1\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p><div class=\"facit-matte\">\\[y=C_1e^{-x}+C_2e^x-2x-1\\]</div><div class=\"facit-matte\">\\[y'=-C_1e^{-x}+C_2e^x-2\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1+C_2-1=0\\]</div><div class=\"facit-matte\">\\[y'(0)=-C_1+C_2-2=0\\]</div><p>Addera ekvationerna.</p><div class=\"facit-matte\">\\[2C_2=3\\]</div><div class=\"facit-matte\">\\[C_2=\\frac32\\]</div><div class=\"facit-matte\">\\[C_1=1-\\frac32=-\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-\\frac12e^{-x}+\\frac32e^x-2x-1\\).</p></div>",
     "id": "4.33",
     "miniräknare": true,
     "geogebra": false,
@@ -26817,7 +26840,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Lös den homogena ekvationen och sök sedan en linjär partikulärlösning \\(ax+b\\). Först därefter använder du begynnelsevillkoren.</p>",
+    "ledtrad": "<p>Vilken sorts funktion passar som partikulärlösning? När i lösningen ska villkoren användas?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "andra_ordningen"
@@ -26832,8 +26855,8 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "periodiskt högerled som ingår i den homogena lösningen och begynnelsevillkor",
     "poang": "0/1/3",
-    "t": "<p>Lös</p><p>\\[y''+4y=6\\cos(2x),\\qquad y(0)=0,\\qquad y'(0)=0.\\]</p><p>Beskriv också vad som är speciellt med lösningens amplitud.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den homogena lösningen är</p><div class=\"facit-matte\">\\[y_h=C_1\\cos2x+C_2\\sin2x\\].</div></div></li><li><p>Högerledets \\(\\cos2x\\) har alltså samma form som en term som redan finns i den homogena lösningen.</p></li><li><p>Därför fungerar inte en vanlig ansats med bara sinus och cosinus.</p></li><li><p>Vi prövar i stället</p></li><li><p>\\[y_p=Ax\\sin2x.\\]</p></li><li><p>Insättning ger \\(4A\\cos2x=6\\cos2x\\), alltså \\(A=3/2\\).</p></li><li><p>Den allmänna lösningen är</p></li><li><p>\\[y=C_1\\cos2x+C_2\\sin2x+\\frac32x\\sin2x.\\]</p></li><li><p>Begynnelsevillkoren ger \\(C_1=0\\) och \\(C_2=0\\).</p></li><li><p>Alltså</p></li><li><p><strong>\\(y=\\frac32x\\sin2x\\)</strong>.</p></li><li><p>Faktorn \\(x\\) gör att svängningarnas amplitud växer med tiden.</p></li><li><p>Lösningen är därför inte begränsad.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\tfrac32x\\sin2x\\). Amplituden \\(\\tfrac32x\\) växer obegränsat.</p></div>",
+    "t": "<p>Lös begynnelsevärdesproblemet</p><p>\\[y''+9y=6\\cos(3x),\\qquad y(0)=0,\\qquad y'(0)=0.\\]</p><p>Beskriv också vad som är speciellt med lösningens amplitud.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+9=0\\]</div><div class=\"facit-matte\">\\[r=\\pm3i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos3x+C_2\\sin3x\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ansatsen med \\(x\\) när högerledet ingår i \\(y_h\\)</p><p>Högerledet har samma frekvens som den homogena lösningen. Pröva \\(y_p=Ax\\sin3x\\).</p><div class=\"facit-matte\">\\[y_p'=A\\sin3x+3Ax\\cos3x\\]</div><div class=\"facit-matte\">\\[y_p''=6A\\cos3x-9Ax\\sin3x\\]</div><div class=\"facit-matte\">\\[y_p''+9y_p=6A\\cos3x\\]</div><div class=\"facit-matte\">\\[6A=6\\]</div><div class=\"facit-matte\">\\[A=1\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p><div class=\"facit-matte\">\\[y=C_1\\cos3x+C_2\\sin3x+x\\sin3x\\]</div><div class=\"facit-matte\">\\[y'=-3C_1\\sin3x+3C_2\\cos3x+\\sin3x+3x\\cos3x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=0\\]</div><div class=\"facit-matte\">\\[y'(0)=3C_2=0\\]</div><div class=\"facit-matte\">\\[y=x\\sin3x\\]</div></li><li><p class=\"facit-rubrik\">Faktorn framför sinus är amplituden</p><p>Amplituden är \\(x\\) och växer utan gräns. Det kallas resonans: kraften svänger i takt med systemets egen frekvens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=x\\sin3x\\). Amplituden är inte konstant utan växer obegränsat.</p></div>",
     "id": "4.34",
     "miniräknare": true,
     "geogebra": true,
@@ -26846,7 +26869,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Högerledet \\(\\cos2x\\) har samma frekvens som den homogena lösningen. Därför krävs en extra faktor \\(x\\) i partikuläransatsen.</p>",
+    "ledtrad": "<p>Jämför frekvensen i högerledet med frekvensen i den homogena lösningen. Vad betyder det för ansatsen?</p>",
     "traningsniva": 5,
     "spel": false,
     "omrTidigare": [
@@ -26863,7 +26886,7 @@ window.BANKMATF1 = [
     "typ": "bestämma högerled från partikulärlösning",
     "poang": "0/2/0",
     "t": "<p>En partikulärlösning till differentialekvationen</p><p>\\[y''-2y'+y=g(x)\\]</p><p>är \\(y_p=x^2\\). Bestäm \\(g(x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Eftersom \\(y_p=x^2\\) ska vara en partikulärlösning måste vänsterledet, efter insättning av \\(y_p\\), bli exakt \\(g(x)\\).</p></li><li><p>\\[y_p'=2x,\\qquad y_p''=2.\\]</p></li><li><p>Sätt in:</p></li><li><p>\\[g(x)=y_p''-2y_p'+y_p=2-4x+x^2.\\]</p></li><li><p>Alltså <strong>\\(g(x)=x^2-4x+2\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(x)=x^2-4x+2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En partikulärlösning uppfyller differentialekvationen</p><div class=\"facit-matte\">\\[y_p=x^2\\]</div><div class=\"facit-matte\">\\[y_p'=2x\\]</div><div class=\"facit-matte\">\\[y_p''=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i vänsterledet</p><div class=\"facit-matte\">\\[g(x)=y_p''-2y_p'+y_p\\]</div><div class=\"facit-matte\">\\[g(x)=2-2\\cdot2x+x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g(x)=x^2-4x+2\\).</p></div>",
     "id": "4.35",
     "miniräknare": true,
     "geogebra": false,
@@ -26876,7 +26899,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Du behöver inte lösa differentialekvationen. Sätt bara in den givna partikulärlösningen och dess derivator i vänsterledet.</p>",
+    "ledtrad": "<p>Vad ska vänsterledet bli när du sätter in partikulärlösningen?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -26889,7 +26912,7 @@ window.BANKMATF1 = [
     "typ": "konstant partikulärlösning",
     "poang": "2/0/0",
     "t": "<p>Bestäm den allmänna lösningen till \\(y''+y'-2y=8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lös först den homogena ekvationen med den karakteristiska ekvationen.</p></li><li><p>Hitta sedan en partikulär lösning som motsvarar högerledets form; om ansatsen redan ingår i den homogena lösningen måste den multipliceras med \\(x\\) tillräckligt många gånger.</p></li><li><p>Homogent: \\(r^2+r-2=(r-1)(r+2)\\), så \\(y_h=C_1e^x+C_2e^{-2x}\\).</p></li><li><p>Sök \\(y_p=A\\): \\(-2A=8\\Rightarrow A=-4\\).</p></li><li><p><strong>\\(y=C_1e^x+C_2e^{-2x}-4\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-2x}-4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+r-2=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r+2)=0\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^x+C_2e^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><div class=\"facit-matte\">\\[-2A=8\\]</div><div class=\"facit-matte\">\\[A=-4\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-2x}-4\\).</p></div>",
     "id": "4.79",
     "miniräknare": true,
     "geogebra": false,
@@ -26902,7 +26925,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Ett konstant högerled ger en konstant ansats \\(y_p=A\\).</p>",
+    "ledtrad": "<p>Högerledet är konstant. Vad blir \\(y'\\) och \\(y''\\) om även partikulärlösningen är konstant?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26915,7 +26938,7 @@ window.BANKMATF1 = [
     "typ": "polynom som högerled",
     "poang": "2/0/0",
     "t": "<p>Bestäm en partikulärlösning till \\(y''-y=6x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lös först den homogena ekvationen med den karakteristiska ekvationen.</p></li><li><p>Hitta sedan en partikulär lösning som motsvarar högerledets form; om ansatsen redan ingår i den homogena lösningen måste den multipliceras med \\(x\\) tillräckligt många gånger.</p></li><li><div class=\"facit-berakning\"><p>Sök</p><div class=\"facit-matte\">\\[y_p=ax+b\\].</div></div></li><li><p>Då \\(y_p''=0\\), så</p></li><li><p>\\[-(ax+b)=6x.\\]</p></li><li><div class=\"facit-berakning\"><p>Jämförelse ger</p><div class=\"facit-matte\">\\[a=-6\\],</div></div></li><li><div class=\"facit-matte\">\\[b=0\\].</div></li><li><p>En partikulärlösning är <strong>\\(y_p=-6x\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=-6x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerledet är en linjär funktion: pröva \\(y_p=ax+b\\)</p><p>Andraderivatan av en linjär funktion är 0.</p><div class=\"facit-matte\">\\[0-(ax+b)=6x\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna i båda leden</p><div class=\"facit-matte\">\\[a=-6\\]</div><div class=\"facit-matte\">\\[b=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=-6x\\).</p></div>",
     "id": "4.80",
     "miniräknare": true,
     "geogebra": false,
@@ -26928,7 +26951,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Högerledet är ett förstagradspolynom, så pröva \\(y_p=Ax+B\\).</p>",
+    "ledtrad": "<p>Vilken sorts funktion är högerledet? Vad blir andraderivatan av en sådan funktion?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26940,8 +26963,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "sinusterm som ingår i den homogena lösningen",
     "poang": "0/2/0",
-    "t": "<p>Bestäm lämplig ansats för en partikulärlösning till \\(y''+4y=\\sin2x\\). Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den homogena lösningen till \\(y''+4y=0\\) innehåller både \\(\\cos2x\\) och \\(\\sin2x\\).</p></li><li><p>Ansatsen \\(A\\cos2x+B\\sin2x\\) skulle därför bara ge termer som redan ligger i den homogena lösningen.</p></li><li><p>Multiplicera därför med \\(x\\):</p></li></ol><p><strong>\\[y_p=x(A\\cos2x+B\\sin2x).\\]</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är resonansen som gör den extra faktorn \\(x\\) nödvändig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=x(A\\cos2x+B\\sin2x)\\), eftersom \\(\\cos2x\\) och \\(\\sin2x\\) redan löser den homogena ekvationen.</p></div>",
+    "t": "<p>Bestäm en lämplig ansats för en partikulärlösning till \\(y''+25y=\\sin5x\\). Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+25=0\\]</div><div class=\"facit-matte\">\\[r=\\pm5i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos5x+C_2\\sin5x\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ansatsen med \\(x\\) när den ingår i \\(y_h\\)</p><p>Ansatsen \\(A\\cos5x+B\\sin5x\\) är själv en lösning till den homogena ekvationen. Den ger 0 i vänsterledet och kan aldrig ge \\(\\sin5x\\).</p><p>Med en extra faktor \\(x\\) ingår ansatsen inte längre i den homogena lösningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=x(A\\cos5x+B\\sin5x)\\), eftersom \\(\\cos5x\\) och \\(\\sin5x\\) redan löser den homogena ekvationen.</p></div>",
     "id": "4.81",
     "miniräknare": true,
     "geogebra": false,
@@ -26955,7 +26978,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Den homogena lösningen innehåller redan \\(\\sin2x\\) och \\(\\cos2x\\). Då måste ansatsen multipliceras med x.</p>",
+    "ledtrad": "<p>Vilka funktioner löser den homogena ekvationen? Finns högerledet bland dem?</p>",
     "traningsniva": 4,
     "spel": false,
     "omrTidigare": [
@@ -26969,7 +26992,7 @@ window.BANKMATF1 = [
     "typ": "exponentialterm som inte ingår i den homogena lösningen",
     "poang": "2/0/0",
     "t": "<p>Bestäm den allmänna lösningen till \\(y''-y=4e^{2x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><div class=\"facit-berakning\"><p>Homogent:</p><div class=\"facit-matte\">\\[y_h=C_1e^x+C_2e^{-x}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Sök</p><div class=\"facit-matte\">\\[y_p=Ae^{2x}\\]:</div></div></li><li><p>\\[4Ae^{2x}-Ae^{2x}=3Ae^{2x}=4e^{2x}\\Rightarrow A=4/3.\\]</p></li><li><p><strong>\\(y=C_1e^x+C_2e^{-x}+\\frac43e^{2x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-x}+\\tfrac43e^{2x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-1=0\\]</div><div class=\"facit-matte\">\\[r=\\pm1\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^x+C_2e^{-x}\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en exponentialfunktion: pröva \\(y_p=Ae^{2x}\\)</p><div class=\"facit-matte\">\\[y_p''=4Ae^{2x}\\]</div><div class=\"facit-matte\">\\[4Ae^{2x}-Ae^{2x}=4e^{2x}\\]</div><div class=\"facit-matte\">\\[3A=4\\]</div><div class=\"facit-matte\">\\[A=\\frac43\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-x}+\\frac43e^{2x}\\).</p></div>",
     "id": "4.103",
     "miniräknare": true,
     "geogebra": false,
@@ -26983,7 +27006,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Pröva \\(y_p=Ae^{2x}\\).</p>",
+    "ledtrad": "<p>Är 2 en rot till den karakteristiska ekvationen? Vilken ansats passar till högerledet?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -26999,7 +27022,7 @@ window.BANKMATF1 = [
     "typ": "cosinusterm som inte ingår i den homogena lösningen",
     "poang": "2/0/0",
     "t": "<p>Bestäm en partikulärlösning till \\(y''+9y=8\\cos2x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[y=e^{rx}\\].</div></div></li><li><p>Då omvandlas differentialekvationen till en karakteristisk andragradsekvation i \\(r\\).</p></li><li><p>Roternas typ avgör lösningsformen: två reella rötter, dubbelrot eller ett komplext konjugatpar.</p></li><li><div class=\"facit-berakning\"><p>Sök</p><div class=\"facit-matte\">\\[y_p=A\\cos2x+B\\sin2x\\].</div></div></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[y_p''=-4A\\cos2x-4B\\sin2x\\].</div></div></li><li><p>Vänsterled blir \\(5A\\cos2x+5B\\sin2x\\).</p></li><li><div class=\"facit-berakning\"><p>Därför</p><div class=\"facit-matte\">\\[A=8/5\\],</div></div></li><li><div class=\"facit-matte\">\\[B=0\\].</div></li><li><p><strong>\\(y_p=\\frac85\\cos2x\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=\\tfrac85\\cos2x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerledet är en cosinusfunktion: pröva \\(y_p=A\\cos2x+B\\sin2x\\)</p><div class=\"facit-matte\">\\[y_p''=-4A\\cos2x-4B\\sin2x\\]</div><div class=\"facit-matte\">\\[y_p''+9y_p=5A\\cos2x+5B\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna i båda leden</p><div class=\"facit-matte\">\\[5A=8\\]</div><div class=\"facit-matte\">\\[A=\\frac85\\]</div><div class=\"facit-matte\">\\[5B=0\\]</div><div class=\"facit-matte\">\\[B=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=\\frac85\\cos2x\\).</p></div>",
     "id": "4.104",
     "miniräknare": true,
     "geogebra": false,
@@ -27013,7 +27036,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Pröva \\(y_p=A\\cos2x+B\\sin2x\\) och sätt in i ekvationen.</p>",
+    "ledtrad": "<p>Vilka två trigonometriska funktioner bör ansatsen innehålla?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -27029,7 +27052,7 @@ window.BANKMATF1 = [
     "typ": "linjärt polynom partikulär",
     "poang": "0/2/0",
     "t": "<p>Bestäm den allmänna lösningen till \\(y''+y=3x-2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lös först den homogena ekvationen med den karakteristiska ekvationen.</p></li><li><p>Hitta sedan en partikulär lösning som motsvarar högerledets form; om ansatsen redan ingår i den homogena lösningen måste den multipliceras med \\(x\\) tillräckligt många gånger.</p></li><li><div class=\"facit-berakning\"><p>Homogent:</p><div class=\"facit-matte\">\\[y_h=C_1\\cos x+C_2\\sin x\\].</div></div></li><li><div class=\"facit-berakning\"><p>Sök</p><div class=\"facit-matte\">\\[y_p=ax+b\\].</div></div></li><li><p>Då \\(y_p''=0\\), så \\(ax+b=3x-2\\).</p></li><li><div class=\"facit-berakning\"><p>Därför</p><div class=\"facit-matte\">\\[a=3,b=-2\\].</div></div></li><li><p><strong>\\(y=C_1\\cos x+C_2\\sin x+3x-2\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos x+C_2\\sin x+3x-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+1=0\\]</div><div class=\"facit-matte\">\\[r=\\pm i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos x+C_2\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en linjär funktion: pröva \\(y_p=ax+b\\)</p><p>Andraderivatan är 0.</p><div class=\"facit-matte\">\\[0+ax+b=3x-2\\]</div><div class=\"facit-matte\">\\[a=3\\]</div><div class=\"facit-matte\">\\[b=-2\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos x+C_2\\sin x+3x-2\\).</p></div>",
     "id": "4.105",
     "miniräknare": true,
     "geogebra": false,
@@ -27042,7 +27065,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös först \\(y''+y=0\\). För högerledet \\(3x-2\\) räcker en linjär partikuläransats.</p>",
+    "ledtrad": "<p>Vilka funktioner löser \\(y''+y=0\\)? Vilken sorts funktion är högerledet?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -27055,7 +27078,7 @@ window.BANKMATF1 = [
     "typ": "exponentialterm som ingår i den homogena lösningen",
     "poang": "0/2/0",
     "t": "<p>Bestäm en partikulärlösning till \\(y''-4y'+4y=e^{2x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den homogena ekvationen har dubbelroten \\(r=2\\), så både \\(e^{2x}\\) och \\(xe^{2x}\\) ingår i den homogena lösningen.</p></li><li><div class=\"facit-berakning\"><p>Därför behövs ansatsen</p><div class=\"facit-matte\">\\[y_p=Ax^2e^{2x}\\].</div></div></li><li><p>Insättning ger \\(2Ae^{2x}=e^{2x}\\), så \\(A=1/2\\).</p></li><li><p><strong>\\(y_p=\\frac12x^2e^{2x}\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=\\tfrac12x^2e^{2x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-4r+4=0\\]</div><div class=\"facit-matte\">\\[(r-2)^2=0\\]</div><div class=\"facit-matte\">\\[y_h=(C_1+C_2x)e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ansatsen med \\(x\\) när högerledet ingår i \\(y_h\\)</p><p>Både \\(e^{2x}\\) och \\(xe^{2x}\\) ingår i \\(y_h\\). Det behövs två faktorer \\(x\\).</p><div class=\"facit-matte\">\\[y_p=Ax^2e^{2x}\\]</div><div class=\"facit-matte\">\\[y_p'=A(2x+2x^2)e^{2x}\\]</div><div class=\"facit-matte\">\\[y_p''=A(2+8x+4x^2)e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ansatsen i differentialekvationen</p><div class=\"facit-matte\">\\[A\\left(2+8x+4x^2-8x-8x^2+4x^2\\right)e^{2x}=e^{2x}\\]</div><div class=\"facit-matte\">\\[2A=1\\]</div><div class=\"facit-matte\">\\[A=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=\\frac12x^2e^{2x}\\).</p></div>",
     "id": "4.106",
     "miniräknare": true,
     "geogebra": false,
@@ -27069,7 +27092,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Här är \\(r=2\\) en dubbelrot. Därför krävs två extra faktorer av \\(x\\) jämfört med \\(Ae^{2x}\\).</p>",
+    "ledtrad": "<p>Är 2 en enkel rot eller en dubbelrot till den karakteristiska ekvationen? Vad betyder det för ansatsen?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "andra_ordningen"
@@ -27086,20 +27109,21 @@ window.BANKMATF1 = [
     "typ": "konstant högerled dubbelrot",
     "poang": "2/0/0",
     "t": "<p>Bestäm den allmänna lösningen till \\(y''-2y'+y=5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lös först den homogena ekvationen med den karakteristiska ekvationen.</p></li><li><p>Hitta sedan en partikulär lösning som motsvarar högerledets form; om ansatsen redan ingår i den homogena lösningen måste den multipliceras med \\(x\\) tillräckligt många gånger.</p></li><li><p>Homogent: dubbelrot \\(r=1\\), så \\(y_h=(C_1+C_2x)e^x\\).</p></li><li><p>Sök konstant \\(y_p=A\\): \\(A=5\\).</p></li><li><p>Alltså</p></li><li><p><strong>\\(y=(C_1+C_2x)e^x+5\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^x+5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-2r+1=0\\]</div><div class=\"facit-matte\">\\[(r-1)^2=0\\]</div><div class=\"facit-matte\">\\[y_h=(C_1+C_2x)e^x\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><div class=\"facit-matte\">\\[0-2\\cdot0+A=5\\]</div><div class=\"facit-matte\">\\[A=5\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(C_1+C_2x)e^x+5\\).</p></div>",
     "id": "4.119",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Inhomogena differentialekvationer av andra ordningen",
     "svarstyp": "text",
-    "rättSvar": null,
+    "rättSvar": "(C_1+C_2*x)*e^x+5",
     "tolerans": null,
-    "självrättning": false,
+    "självrättning": true,
+    "svarFormat": "diffekv_losning",
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Ett konstant högerled ger en konstant ansats \\(y_p=A\\).</p>",
+    "ledtrad": "<p>Hur många olika rötter har den karakteristiska ekvationen? Vilken konstant uppfyller hela ekvationen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -27112,7 +27136,7 @@ window.BANKMATF1 = [
     "typ": "inhomogen andra ordningen konstant högerled",
     "poang": "2/0/0",
     "t": "<p>Lös</p><p>\\[y''-y=6.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lös först den homogena ekvationen med den karakteristiska ekvationen.</p></li><li><p>Hitta sedan en partikulär lösning som motsvarar högerledets form; om ansatsen redan ingår i den homogena lösningen måste den multipliceras med \\(x\\) tillräckligt många gånger.</p></li><li><p>Homogena ekvationen har rötterna \\(\\pm1\\):</p></li><li><p>\\[y_h=C_1e^x+C_2e^{-x}.\\]</p></li><li><div class=\"facit-berakning\"><p>Pröva en konstant partikulär lösning</p><div class=\"facit-matte\">\\[y_p=A\\].</div></div></li><li><p>Då</p></li><li><p>\\[-A=6\\Rightarrow A=-6.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\[y=C_1e^x+C_2e^{-x}-6.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-1=0\\]</div><div class=\"facit-matte\">\\[r=\\pm1\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^x+C_2e^{-x}\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><div class=\"facit-matte\">\\[0-A=6\\]</div><div class=\"facit-matte\">\\[A=-6\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{-x}-6\\).</p></div>",
     "id": "4.151",
     "miniräknare": true,
     "geogebra": false,
@@ -27126,7 +27150,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Ett konstant högerled ger en konstant ansats \\(y_p=A\\).</p>",
+    "ledtrad": "<p>Vilka funktioner är lika med sin egen andraderivata? Vilken konstant löser hela ekvationen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -27139,7 +27163,7 @@ window.BANKMATF1 = [
     "typ": "inhomogen andra ordningen exponentialhögerled",
     "poang": "2/0/0",
     "t": "<p>Lös</p><p>\\[y''-3y'+2y=e^{4x}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Homogena rötter är 1 och 2:</p></li><li><p>\\[y_h=C_1e^x+C_2e^{2x}.\\]</p></li><li><div class=\"facit-berakning\"><p>Eftersom 4 inte är en homogen rot prövar vi</p><div class=\"facit-matte\">\\[y_p=Ae^{4x}\\].</div></div></li><li><p>Insättning ger</p></li><li><p>\\[(16-12+2)Ae^{4x}=e^{4x}\\Rightarrow6A=1.\\]</p></li><li><p>\\[A=\\frac16.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\[y=C_1e^x+C_2e^{2x}+\\frac16e^{4x}.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-3r+2=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r-2)=0\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^x+C_2e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en exponentialfunktion: pröva \\(y_p=Ae^{4x}\\)</p><div class=\"facit-matte\">\\[y_p'=4Ae^{4x}\\]</div><div class=\"facit-matte\">\\[y_p''=16Ae^{4x}\\]</div><div class=\"facit-matte\">\\[(16A-12A+2A)e^{4x}=e^{4x}\\]</div><div class=\"facit-matte\">\\[6A=1\\]</div><div class=\"facit-matte\">\\[A=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^x+C_2e^{2x}+\\frac16e^{4x}\\).</p></div>",
     "id": "4.152",
     "miniräknare": true,
     "geogebra": false,
@@ -27153,7 +27177,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Pröva \\(y_p=Ae^{4x}\\).</p>",
+    "ledtrad": "<p>Är 4 en rot till den karakteristiska ekvationen? Vilken ansats passar till högerledet?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "andra_ordningen"
@@ -27166,20 +27190,21 @@ window.BANKMATF1 = [
     "typ": "exponentialhögerled som ingår i den homogena lösningen",
     "poang": "0/0/3",
     "t": "<p>Lös</p><p>\\[y''-5y'+6y=e^{2x}.\\]</p>",
-    "s": "<div class=\"facit-v2\"><p>Den homogena ekvationens rötter är 2 och 3, vilket ger \\(y_h=C_1e^{2x}+C_2e^{3x}\\).</p><p>Eftersom \\(e^{2x}\\) redan ingår där prövar vi \\(y_p=Axe^{2x}\\). Derivering ger</p>\\[y_p'=A(1+2x)e^{2x},\\qquad y_p''=A(4+4x)e^{2x}.\\]<p>Insättning i differentialekvationen ger \\(-Ae^{2x}=e^{2x}\\), så \\(A=-1\\). Den allmänna lösningen är därför</p>\\[\\boxed{y=C_1e^{2x}+C_2e^{3x}-xe^{2x}.}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^{2x}+C_2e^{3x}-xe^{2x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-5r+6=0\\]</div><div class=\"facit-matte\">\\[(r-2)(r-3)=0\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^{2x}+C_2e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ansatsen med \\(x\\) när högerledet ingår i \\(y_h\\)</p><p>Funktionen \\(e^{2x}\\) ingår i den homogena lösningen. Pröva därför \\(y_p=Axe^{2x}\\).</p><div class=\"facit-matte\">\\[y_p'=A(1+2x)e^{2x}\\]</div><div class=\"facit-matte\">\\[y_p''=A(4+4x)e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ansatsen i differentialekvationen</p><div class=\"facit-matte\">\\[A(4+4x-5-10x+6x)e^{2x}=e^{2x}\\]</div><div class=\"facit-matte\">\\[-A=1\\]</div><div class=\"facit-matte\">\\[A=-1\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1e^{2x}+C_2e^{3x}-xe^{2x}\\).</p></div>",
     "id": "4.153",
     "miniräknare": true,
     "geogebra": true,
     "familj": "Inhomogena differentialekvationer av andra ordningen",
     "svarstyp": "text",
-    "rättSvar": null,
+    "rättSvar": "C_1*e^(2*x)+C_2*e^(3*x)-x*e^(2*x)",
     "tolerans": null,
-    "självrättning": false,
+    "självrättning": true,
+    "svarFormat": "diffekv_losning",
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Högerledet \\(e^{2x}\\) motsvarar en enkel homogen rot. Multiplicera därför den vanliga ansatsen med \\(x\\).</p>",
+    "ledtrad": "<p>Är exponenten i högerledet en rot till den karakteristiska ekvationen? Hur ändras ansatsen då?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "andra_ordningen"
@@ -27192,14 +27217,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "inhomogen andra ordningen trigonometriskt högerled",
     "poang": "0/2/0",
-    "t": "<p>Lös</p><p>\\[y''+4y=\\cos x.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Homogena lösningen är</p></li><li><p>\\[y_h=C_1\\cos2x+C_2\\sin2x.\\]</p></li><li><div class=\"facit-berakning\"><p>Pröva</p><div class=\"facit-matte\">\\[y_p=A\\cos x+B\\sin x\\].</div></div></li><li><p>Eftersom högerledet bara innehåller cosinus kommer \\(B=0\\) efter koefficientjämförelse.</p></li><li><p>Med \\(y_p=A\\cos x\\) får vi</p></li><li><p>\\[y_p''+4y_p=-A\\cos x+4A\\cos x=3A\\cos x.\\]</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[3A=1\\Rightarrow A=\\frac13\\].</div></div></li></ol><p class=\"facit-svar\"><strong>\\[y=C_1\\cos2x+C_2\\sin2x+\\frac13\\cos x.\\]</strong></p></div>",
+    "t": "<p>Bestäm den allmänna lösningen till</p><p>\\[y''+16y=30\\sin x.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+16=0\\]</div><div class=\"facit-matte\">\\[r=\\pm4i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos4x+C_2\\sin4x\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en sinusfunktion: pröva \\(y_p=A\\cos x+B\\sin x\\)</p><div class=\"facit-matte\">\\[y_p''=-A\\cos x-B\\sin x\\]</div><div class=\"facit-matte\">\\[y_p''+16y_p=15A\\cos x+15B\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna i båda leden</p><div class=\"facit-matte\">\\[15A=0\\]</div><div class=\"facit-matte\">\\[A=0\\]</div><div class=\"facit-matte\">\\[15B=30\\]</div><div class=\"facit-matte\">\\[B=2\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=C_1\\cos4x+C_2\\sin4x+2\\sin x\\).</p></div>",
     "id": "4.155",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Inhomogena differentialekvationer av andra ordningen",
     "svarstyp": "text",
-    "rättSvar": "C_1\\cos2x+C_2\\sin2x+\\frac13\\cos x",
+    "rättSvar": "C_1*cos(4*x)+C_2*sin(4*x)+2*sin(x)",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -27207,7 +27232,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "diffekv_losning",
-    "ledtrad": "<p>Den homogena frekvensen är 2 medan högerledets frekvens är 1, så en vanlig trigonometrisk ansats fungerar.</p>",
+    "ledtrad": "<p>Svänger högerledet i samma takt som den homogena lösningen? Vilken ansats passar?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "andra_ordningen"
@@ -27226,7 +27251,7 @@ window.BANKMATF1 = [
     "spel": false,
     "familj": "Inhomogena differentialekvationer av andra ordningen",
     "t": "<p>Betrakta differentialekvationen</p><p>\\[y''-6y'+9y=e^{ax}.\\]</p><ol type=\"a\"><li>För vilket värde på parametern \\(a\\) fungerar inte standardansatsen \\(y_p=Ae^{ax}\\)? Motivera.</li><li>Bestäm en partikulärlösning för detta värde på \\(a\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den homogena karakteristiska ekvationen är</p></li><li><p>\\[r^2-6r+9=(r-3)^2=0.\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Standardansatsen misslyckas när \\(a=3\\), eftersom \\(e^{3x}\\) redan ingår i den homogena lösningen.</p></li><li><p>Dessutom är \\(r=3\\) en dubbelrot, så även \\(xe^{3x}\\) ingår i den homogena lösningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\), eftersom både \\(e^{3x}\\) och \\(xe^{3x}\\) ingår i den homogena lösningen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vi måste därför pröva</p><div class=\"facit-matte\">\\[y_p=Ax^2e^{3x}\\].</div></div></li><li><p>Derivatorna är</p></li><li><p>\\[y_p'=Ae^{3x}(2x+3x^2),\\]</p></li><li><p>\\[y_p''=Ae^{3x}(2+12x+9x^2).\\]</p></li><li><p>Insättning i vänsterledet ger</p></li><li><p>\\[Ae^{3x}\\bigl(2+12x+9x^2-6(2x+3x^2)+9x^2\\bigr)=2Ae^{3x}.\\]</p></li><li><p>För att få högerledet \\(e^{3x}\\) krävs \\(2A=1\\), alltså</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=\\frac12x^2e^{3x}\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-6r+9=0\\]</div><div class=\"facit-matte\">\\[(r-3)^2=0\\]</div><div class=\"facit-matte\">\\[y_h=(C_1+C_2x)e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Ansatsen misslyckas när den löser den homogena ekvationen</p><p>För \\(a=3\\) ingår \\(Ae^{ax}\\) i \\(y_h\\) och ger 0 i vänsterledet. För andra värden på \\(a\\) fungerar ansatsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\), eftersom \\(e^{3x}\\) då löser den homogena ekvationen.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ansatsen med \\(x\\) när högerledet ingår i \\(y_h\\)</p><p>Både \\(e^{3x}\\) och \\(xe^{3x}\\) ingår i \\(y_h\\). Det behövs två faktorer \\(x\\).</p><div class=\"facit-matte\">\\[y_p=Ax^2e^{3x}\\]</div><div class=\"facit-matte\">\\[y_p'=A(2x+3x^2)e^{3x}\\]</div><div class=\"facit-matte\">\\[y_p''=A(2+12x+9x^2)e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in ansatsen i differentialekvationen</p><div class=\"facit-matte\">\\[A\\left(2+12x+9x^2-12x-18x^2+9x^2\\right)e^{3x}=e^{3x}\\]</div><div class=\"facit-matte\">\\[2A=1\\]</div><div class=\"facit-matte\">\\[A=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=\\frac12x^2e^{3x}\\).</p></div></div></div>",
     "svarstyp": "resonemang",
     "rättSvar": null,
     "tolerans": null,
@@ -27236,7 +27261,7 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Studera först den karakteristiska ekvationens rot och dess multiplicitet. Hur många gånger måste standardansatsen multipliceras med \\(x\\)?</p>",
+    "ledtrad": "<p>Vilken rot har den karakteristiska ekvationen, och är den enkel eller dubbel? Vad betyder det för ansatsen?</p>",
     "omrTidigare": [
       "andra_ordningen"
     ],
@@ -27280,7 +27305,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens begynnelsevärdesproblem",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+6y'+8y=0\\) med \\(y(0)=1\\) och \\(y'(0)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Bestäm först den allmänna lösningen och använd sedan villkoren för att bestämma konstanterna.</p></li><li><div class=\"facit-berakning\"><p>Rötterna är −2 och −4:</p><div class=\"facit-matte\">\\[y=Ae^{-2x}+Be^{-4x}\\].</div></div></li><li><p>Villkoren ger \\(A+B=1\\) och \\(-2A-4B=0\\).</p></li><li><div class=\"facit-berakning\"><p>Därav</p><div class=\"facit-matte\">\\[A=2\\],</div></div></li><li><div class=\"facit-matte\">\\[B=-1\\].</div></li><li><p><strong>\\(y=2e^{-2x}-e^{-4x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2e^{-2x}-e^{-4x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+6r+8=0\\]</div><div class=\"facit-matte\">\\[(r+2)(r+4)=0\\]</div><p>Rötterna är \\(r_1=-2\\) och \\(r_2=-4\\).</p><div class=\"facit-matte\">\\[y=C_1e^{-2x}+C_2e^{-4x}\\]</div><div class=\"facit-matte\">\\[y'=-2C_1e^{-2x}-4C_2e^{-4x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[C_1+C_2=1\\]</div><div class=\"facit-matte\">\\[-2C_1-4C_2=0\\]</div><p>Den andra ekvationen ger \\(C_1=-2C_2\\). Sätt in det i den första.</p><div class=\"facit-matte\">\\[-2C_2+C_2=1\\]</div><div class=\"facit-matte\">\\[C_2=-1\\]</div><div class=\"facit-matte\">\\[C_1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2e^{-2x}-e^{-4x}\\).</p></div>",
     "id": "4.06",
     "miniräknare": true,
     "geogebra": false,
@@ -27293,7 +27318,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vad är \\(y\\) respektive \\(y'\\) när \\(x=0\\), uttryckt i de två konstanterna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -27339,7 +27364,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens begynnelsevärde med positiva rötter",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''-8y'+12y=0\\) med \\(y(0)=1\\) och \\(y'(0)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Bestäm först den allmänna lösningen och använd sedan villkoren för att bestämma konstanterna.</p></li><li><div class=\"facit-berakning\"><p>Rötterna är 2 och 6:</p><div class=\"facit-matte\">\\[y=Ae^{2x}+Be^{6x}\\].</div></div></li><li><p>\\(A+B=1\\) och \\(2A+6B=0\\), vilket ger \\(A=3/2\\),</p></li><li><div class=\"facit-matte\">\\[B=-1/2\\].</div></li><li><p><strong>\\(y=\\frac32e^{2x}-\\frac{1}{2}e^{6x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\tfrac32e^{2x}-\\tfrac12e^{6x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-8r+12=0\\]</div><div class=\"facit-matte\">\\[(r-2)(r-6)=0\\]</div><p>Rötterna är \\(r_1=2\\) och \\(r_2=6\\).</p><div class=\"facit-matte\">\\[y=C_1e^{2x}+C_2e^{6x}\\]</div><div class=\"facit-matte\">\\[y'=2C_1e^{2x}+6C_2e^{6x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[C_1+C_2=1\\]</div><div class=\"facit-matte\">\\[2C_1+6C_2=0\\]</div><p>Den andra ekvationen ger \\(C_1=-3C_2\\). Sätt in det i den första.</p><div class=\"facit-matte\">\\[-3C_2+C_2=1\\]</div><div class=\"facit-matte\">\\[C_2=-\\frac12\\]</div><div class=\"facit-matte\">\\[C_1=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac32e^{2x}-\\frac12e^{6x}\\).</p></div>",
     "id": "4.07",
     "miniräknare": true,
     "geogebra": false,
@@ -27352,7 +27377,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Bestäm först den allmänna lösningen. Vilka två ekvationer ger villkoren?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -27404,8 +27429,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "integrera två gånger med begynnelsevillkor",
     "poang": "2/0/0",
-    "t": "<p>En funktion uppfyller \\(y''=2\\), \\(y(0)=2\\) och \\(y'(0)=3\\).</p><p>Bestäm \\(y(3)\\) och förklara hur de två begynnelsevillkoren används.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Bestäm först den allmänna lösningen.</p></li><li><p>Använd sedan begynnelsevillkoren ett i taget för att bestämma integrationskonstanterna och kontrollera lösningen i båda villkoren.</p></li><li><p>Integrera två gånger:</p></li><li><p>\\[y'=2x+C_1,\\qquad y=x^2+C_1x+C_2.\\]</p></li><li><p>Villkoren ger \\(C_1=3\\) och \\(C_2=2\\).</p></li><li><p>Alltså</p></li><li><p>\\[y(3)=20.\\]</p></li><li><p><strong>Kontroll:</strong> \\(y=x^2+3x+2\\) ger \\(y\\prime\\prime=2\\), \\(y(0)=2\\) och \\(y\\prime(0)=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(3)=20\\). Villkoret \\(y'(0)=3\\) bestämmer \\(C_1\\) och \\(y(0)=2\\) bestämmer \\(C_2\\).</p></div>",
+    "t": "<p>En funktion uppfyller \\(y''=2\\), \\(y(0)=2\\) och \\(y'(0)=3\\).</p><p>Bestäm \\(y(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera en gång och använd \\(y'(0)=3\\)</p><div class=\"facit-matte\">\\[y'=2x+C_1\\]</div><div class=\"facit-matte\">\\[y'(0)=C_1=3\\]</div><div class=\"facit-matte\">\\[y'=2x+3\\]</div></li><li><p class=\"facit-rubrik\">Integrera en gång till och använd \\(y(0)=2\\)</p><div class=\"facit-matte\">\\[y=x^2+3x+C_2\\]</div><div class=\"facit-matte\">\\[y(0)=C_2=2\\]</div><div class=\"facit-matte\">\\[y=x^2+3x+2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y(3)=3^2+3\\cdot3+2=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(3)=20\\).</p></div>",
     "id": "4.400",
     "miniräknare": false,
     "geogebra": false,
@@ -27419,7 +27444,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Integrera två gånger. Begynnelsevillkoren bestämmer de två konstanterna.</p>",
+    "ledtrad": "<p>Vilken funktion har derivatan 2? Vilket villkor kan du använda redan efter den första integrationen?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -27436,7 +27461,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "4.56",
     "t": "<p>Bestäm lösningen till differentialekvationen \\(y''-y=0\\) som uppfyller \\(y(0)=2\\) och \\(y'(0)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Bestäm först den allmänna lösningen.</p></li><li><p class=\"facit-metod\">Använd sedan begynnelsevillkoren för att bestämma de fria konstanterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den allmänna lösningen till \\(y''-y=0\\) är</p></li><li><p>\\[y=C_1e^x+C_2e^{-x}.\\]</p></li><li><p>Då är</p></li><li><p>\\[y(0)=C_1+C_2=2\\]</p></li><li><p>och</p></li><li><p>\\[y'=C_1e^x-C_2e^{-x}\\Rightarrow y'(0)=C_1-C_2=0.\\]</p></li><li><div class=\"facit-berakning\"><p>Systemet ger</p><div class=\"facit-matte\">\\[C_1=C_2=1\\].</div></div></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Derivera den färdiga funktionen och kontrollera både differentialekvationen och begynnelsevillkoren.</p></li></ol><p class=\"facit-svar\"><strong>Alltså är \\(y=e^x+e^{-x}\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-1=0\\]</div><div class=\"facit-matte\">\\[r=\\pm1\\]</div><div class=\"facit-matte\">\\[y=C_1e^x+C_2e^{-x}\\]</div><div class=\"facit-matte\">\\[y'=C_1e^x-C_2e^{-x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1+C_2=2\\]</div><div class=\"facit-matte\">\\[y'(0)=C_1-C_2=0\\]</div><p>Den andra ekvationen visar att konstanterna är lika stora.</p><div class=\"facit-matte\">\\[C_1=C_2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^x+e^{-x}\\).</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Begynnelsevärdesproblem",
@@ -27448,7 +27473,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vilka två tal är rötter till den karakteristiska ekvationen? Vad säger \\(y'(0)=0\\) om konstanterna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -27464,7 +27489,7 @@ window.BANKMATF1 = [
     "typ": "bestäm konstanter andra ordningen",
     "poang": "2/0/0",
     "t": "<p>Bestäm lösningen till \\(y''-4y=0\\) med \\(y(0)=3\\) och \\(y'(0)=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först den allmänna lösningen.</p></li><li><p>Sätt därefter in begynnelsevillkoren i både \\(y\\) och, när det behövs, \\(y'\\) för att få ekvationer som bestämmer de fria konstanterna.</p></li><li><div class=\"facit-matte\">\\[y=C_1e^{2x}+C_2e^{-2x}\\].</div></li><li><p>Villkoren ger</p></li><li><p>\\[C_1+C_2=3,\\qquad2C_1-2C_2=0.\\]</p></li><li><p>Därför \\(C_1=C_2=1{,}5\\) och</p></li><li><p><strong>\\(y=1{,}5e^{2x}+1{,}5e^{-2x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1{,}5e^{2x}+1{,}5e^{-2x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-4=0\\]</div><div class=\"facit-matte\">\\[r=\\pm2\\]</div><div class=\"facit-matte\">\\[y=C_1e^{2x}+C_2e^{-2x}\\]</div><div class=\"facit-matte\">\\[y'=2C_1e^{2x}-2C_2e^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1+C_2=3\\]</div><div class=\"facit-matte\">\\[y'(0)=2C_1-2C_2=0\\]</div><p>Den andra ekvationen ger \\(C_1=C_2\\).</p><div class=\"facit-matte\">\\[C_1=C_2=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1{,}5e^{2x}+1{,}5e^{-2x}\\).</p></div>",
     "id": "4.82",
     "miniräknare": true,
     "geogebra": false,
@@ -27477,7 +27502,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vad säger villkoret \\(y'(0)=0\\) om de två konstanterna?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -27493,7 +27518,7 @@ window.BANKMATF1 = [
     "typ": "begynnelsevillkor komplex lösning",
     "poang": "2/0/0",
     "t": "<p>Lös \\(y''+4y=0\\), \\(y(0)=2\\), \\(y'(0)=-4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först den allmänna lösningen.</p></li><li><p>Sätt därefter in begynnelsevillkoren i både \\(y\\) och, när det behövs, \\(y'\\) för att få ekvationer som bestämmer de fria konstanterna.</p></li><li><div class=\"facit-matte\">\\[y=C_1\\cos2x+C_2\\sin2x\\].</div></li><li><p>Från \\(y(0)=2\\) fås \\(C_1=2\\).</p></li><li><div class=\"facit-berakning\"><p>Derivatan är</p><div class=\"facit-matte\">\\[y'=-2C_1\\sin2x+2C_2\\cos2x\\].</div></div></li><li><p>Då \\(y'(0)=2C_2=-4\\), så \\(C_2=-2\\).</p></li><li><p><strong>\\(y=2\\cos2x-2\\sin2x\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2\\cos2x-2\\sin2x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+4=0\\]</div><div class=\"facit-matte\">\\[r=\\pm2i\\]</div><div class=\"facit-matte\">\\[y=C_1\\cos2x+C_2\\sin2x\\]</div><div class=\"facit-matte\">\\[y'=-2C_1\\sin2x+2C_2\\cos2x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=2\\]</div><div class=\"facit-matte\">\\[y'(0)=2C_2=-4\\]</div><div class=\"facit-matte\">\\[C_2=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2\\cos2x-2\\sin2x\\).</p></div>",
     "id": "4.83",
     "miniräknare": true,
     "geogebra": false,
@@ -27507,7 +27532,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vad är \\(\\cos0\\) och \\(\\sin0\\)? Vilken konstant ger varje villkor?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -27552,7 +27577,7 @@ window.BANKMATF1 = [
     "typ": "initialvillkor andra inhomogen",
     "poang": "0/2/0",
     "t": "<p>Lös \\(y''+y=2\\), \\(y(0)=0\\), \\(y'(0)=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först den allmänna lösningen.</p></li><li><p>Sätt därefter in begynnelsevillkoren i både \\(y\\) och, när det behövs, \\(y'\\) för att få ekvationer som bestämmer de fria konstanterna.</p></li><li><div class=\"facit-berakning\"><p>Homogent</p><div class=\"facit-matte\">\\[y_h=C_1\\cos x+C_2\\sin x\\].</div></div></li><li><div class=\"facit-berakning\"><p>Partikulärt</p><div class=\"facit-matte\">\\[y_p=2\\].</div></div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[y=C_1\\cos x+C_2\\sin x+2\\].</div></div></li><li><div class=\"facit-matte\">\\[y(0)=0\\Rightarrow C_1=-2\\].</div></li><li><div class=\"facit-matte\">\\[y'(0)=C_2=1\\].</div></li><li><p><strong>\\(y=-2\\cos x+\\sin x+2\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2\\cos x+\\sin x+2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+1=0\\]</div><div class=\"facit-matte\">\\[r=\\pm i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos x+C_2\\sin x\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><div class=\"facit-matte\">\\[0+A=2\\]</div><div class=\"facit-matte\">\\[A=2\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p><div class=\"facit-matte\">\\[y=C_1\\cos x+C_2\\sin x+2\\]</div><div class=\"facit-matte\">\\[y'=-C_1\\sin x+C_2\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1+2=0\\]</div><div class=\"facit-matte\">\\[C_1=-2\\]</div><div class=\"facit-matte\">\\[y'(0)=C_2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2\\cos x+\\sin x+2\\).</p></div>",
     "id": "4.108",
     "miniräknare": true,
     "geogebra": false,
@@ -27565,7 +27590,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Ett konstant högerled ger en konstant ansats \\(y_p=A\\). Sätt sedan in begynnelsevillkoren.</p>",
+    "ledtrad": "<p>Vilken konstant löser \\(y''+y=2\\)? Vad blir \\(y(0)\\) när både den homogena delen och partikulärlösningen räknas med?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -27581,7 +27606,7 @@ window.BANKMATF1 = [
     "typ": "harmonisk svängning med amplitud och fasförskjutning",
     "poang": "0/1/2",
     "t": "<span class=\"fig\"><svg width=\"470\" height=\"320\" viewBox=\"0 0 470 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Svängningskurva med amplituden 5 och streckade linjer vid y lika med 5 och minus 5\">\n<rect width=\"470\" height=\"320\" fill=\"white\"/>\n<line x1=\"60\" y1=\"45\" x2=\"425\" y2=\"45\" stroke=\"#B23A2E\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/>\n<line x1=\"60\" y1=\"265\" x2=\"425\" y2=\"265\" stroke=\"#B23A2E\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/>\n<path d=\"M 60.0,89.0 L 60.6,90.3 L 61.1,91.7 L 61.7,93.0 L 62.3,94.4 L 62.9,95.8 L 63.5,97.2 L 64.0,98.6 L 64.6,100.0 L 65.2,101.4 L 65.8,102.9 L 66.3,104.4 L 66.9,105.8 L 67.5,107.3 L 68.0,108.8 L 68.6,110.3 L 69.2,111.8 L 69.8,113.3 L 70.3,114.9 L 70.9,116.4 L 71.5,118.0 L 72.1,119.5 L 72.7,121.1 L 73.2,122.7 L 73.8,124.2 L 74.4,125.8 L 75.0,127.4 L 75.5,129.0 L 76.1,130.6 L 76.7,132.2 L 77.2,133.8 L 77.8,135.5 L 78.4,137.1 L 79.0,138.7 L 79.5,140.4 L 80.1,142.0 L 80.7,143.6 L 81.3,145.3 L 81.8,146.9 L 82.4,148.6 L 83.0,150.2 L 83.6,151.9 L 84.2,153.5 L 84.7,155.2 L 85.3,156.8 L 85.9,158.5 L 86.5,160.1 L 87.0,161.8 L 87.6,163.4 L 88.2,165.1 L 88.8,166.7 L 89.3,168.3 L 89.9,170.0 L 90.5,171.6 L 91.0,173.2 L 91.6,174.9 L 92.2,176.5 L 92.8,178.1 L 93.3,179.7 L 93.9,181.3 L 94.5,182.9 L 95.1,184.5 L 95.7,186.1 L 96.2,187.7 L 96.8,189.2 L 97.4,190.8 L 98.0,192.4 L 98.5,193.9 L 99.1,195.4 L 99.7,197.0 L 100.2,198.5 L 100.8,200.0 L 101.4,201.5 L 102.0,203.0 L 102.5,204.5 L 103.1,205.9 L 103.7,207.4 L 104.3,208.8 L 104.8,210.3 L 105.4,211.7 L 106.0,213.1 L 106.6,214.5 L 107.2,215.9 L 107.7,217.2 L 108.3,218.6 L 108.9,219.9 L 109.4,221.3 L 110.0,222.6 L 110.6,223.9 L 111.2,225.1 L 111.8,226.4 L 112.3,227.7 L 112.9,228.9 L 113.5,230.1 L 114.0,231.3 L 114.6,232.5 L 115.2,233.6 L 115.8,234.8 L 116.3,235.9 L 116.9,237.0 L 117.5,238.1 L 118.1,239.2 L 118.7,240.2 L 119.2,241.3 L 119.8,242.3 L 120.4,243.3 L 121.0,244.3 L 121.5,245.2 L 122.1,246.1 L 122.7,247.1 L 123.2,247.9 L 123.8,248.8 L 124.4,249.7 L 125.0,250.5 L 125.5,251.3 L 126.1,252.1 L 126.7,252.9 L 127.3,253.6 L 127.8,254.3 L 128.4,255.0 L 129.0,255.7 L 129.6,256.3 L 130.1,257.0 L 130.7,257.6 L 131.3,258.2 L 131.9,258.7 L 132.4,259.3 L 133.0,259.8 L 133.6,260.3 L 134.2,260.7 L 134.8,261.2 L 135.3,261.6 L 135.9,262.0 L 136.5,262.4 L 137.1,262.7 L 137.6,263.0 L 138.2,263.3 L 138.8,263.6 L 139.3,263.9 L 139.9,264.1 L 140.5,264.3 L 141.1,264.5 L 141.6,264.6 L 142.2,264.7 L 142.8,264.8 L 143.4,264.9 L 143.9,265.0 L 144.5,265.0 L 145.1,265.0 L 145.7,265.0 L 146.2,264.9 L 146.8,264.9 L 147.4,264.8 L 148.0,264.6 L 148.6,264.5 L 149.1,264.3 L 149.7,264.1 L 150.3,263.9 L 150.9,263.7 L 151.4,263.4 L 152.0,263.1 L 152.6,262.8 L 153.2,262.5 L 153.7,262.1 L 154.3,261.7 L 154.9,261.3 L 155.4,260.8 L 156.0,260.4 L 156.6,259.9 L 157.2,259.4 L 157.8,258.9 L 158.3,258.3 L 158.9,257.7 L 159.5,257.1 L 160.1,256.5 L 160.6,255.9 L 161.2,255.2 L 161.8,254.5 L 162.4,253.8 L 162.9,253.0 L 163.5,252.3 L 164.1,251.5 L 164.7,250.7 L 165.2,249.9 L 165.8,249.0 L 166.4,248.2 L 166.9,247.3 L 167.5,246.4 L 168.1,245.4 L 168.7,244.5 L 169.2,243.5 L 169.8,242.5 L 170.4,241.5 L 171.0,240.5 L 171.6,239.4 L 172.1,238.4 L 172.7,237.3 L 173.3,236.2 L 173.8,235.1 L 174.4,233.9 L 175.0,232.8 L 175.6,231.6 L 176.2,230.4 L 176.7,229.2 L 177.3,228.0 L 177.9,226.7 L 178.4,225.5 L 179.0,224.2 L 179.6,222.9 L 180.2,221.6 L 180.8,220.3 L 181.3,218.9 L 181.9,217.6 L 182.5,216.2 L 183.1,214.8 L 183.6,213.4 L 184.2,212.0 L 184.8,210.6 L 185.4,209.2 L 185.9,207.7 L 186.5,206.3 L 187.1,204.8 L 187.7,203.4 L 188.2,201.9 L 188.8,200.4 L 189.4,198.9 L 189.9,197.3 L 190.5,195.8 L 191.1,194.3 L 191.7,192.7 L 192.2,191.2 L 192.8,189.6 L 193.4,188.0 L 194.0,186.5 L 194.5,184.9 L 195.1,183.3 L 195.7,181.7 L 196.3,180.1 L 196.8,178.5 L 197.4,176.9 L 198.0,175.2 L 198.6,173.6 L 199.2,172.0 L 199.7,170.4 L 200.3,168.7 L 200.9,167.1 L 201.4,165.4 L 202.0,163.8 L 202.6,162.2 L 203.2,160.5 L 203.8,158.9 L 204.3,157.2 L 204.9,155.6 L 205.5,153.9 L 206.1,152.3 L 206.6,150.6 L 207.2,149.0 L 207.8,147.3 L 208.3,145.7 L 208.9,144.0 L 209.5,142.4 L 210.1,140.8 L 210.7,139.1 L 211.2,137.5 L 211.8,135.9 L 212.4,134.2 L 213.0,132.6 L 213.5,131.0 L 214.1,129.4 L 214.7,127.8 L 215.2,126.2 L 215.8,124.6 L 216.4,123.0 L 217.0,121.5 L 217.6,119.9 L 218.1,118.3 L 218.7,116.8 L 219.3,115.2 L 219.8,113.7 L 220.4,112.2 L 221.0,110.7 L 221.6,109.2 L 222.1,107.7 L 222.7,106.2 L 223.3,104.7 L 223.9,103.2 L 224.4,101.8 L 225.0,100.4 L 225.6,98.9 L 226.2,97.5 L 226.8,96.1 L 227.3,94.7 L 227.9,93.4 L 228.5,92.0 L 229.0,90.6 L 229.6,89.3 L 230.2,88.0 L 230.8,86.7 L 231.3,85.4 L 231.9,84.1 L 232.5,82.9 L 233.1,81.7 L 233.7,80.4 L 234.2,79.2 L 234.8,78.0 L 235.4,76.9 L 236.0,75.7 L 236.5,74.6 L 237.1,73.5 L 237.7,72.4 L 238.2,71.3 L 238.8,70.2 L 239.4,69.2 L 240.0,68.2 L 240.6,67.2 L 241.1,66.2 L 241.7,65.2 L 242.3,64.3 L 242.9,63.3 L 243.4,62.4 L 244.0,61.6 L 244.6,60.7 L 245.2,59.9 L 245.7,59.0 L 246.3,58.2 L 246.9,57.5 L 247.4,56.7 L 248.0,56.0 L 248.6,55.3 L 249.2,54.6 L 249.8,53.9 L 250.3,53.3 L 250.9,52.7 L 251.5,52.1 L 252.0,51.5 L 252.6,51.0 L 253.2,50.4 L 253.8,49.9 L 254.3,49.5 L 254.9,49.0 L 255.5,48.6 L 256.1,48.2 L 256.6,47.8 L 257.2,47.4 L 257.8,47.1 L 258.4,46.8 L 258.9,46.5 L 259.5,46.2 L 260.1,46.0 L 260.7,45.8 L 261.2,45.6 L 261.8,45.5 L 262.4,45.3 L 263.0,45.2 L 263.6,45.1 L 264.1,45.1 L 264.7,45.0 L 265.3,45.0 L 265.9,45.0 L 266.4,45.0 L 267.0,45.1 L 267.6,45.2 L 268.1,45.3 L 268.7,45.4 L 269.3,45.6 L 269.9,45.8 L 270.5,46.0 L 271.0,46.2 L 271.6,46.5 L 272.2,46.8 L 272.8,47.1 L 273.3,47.4 L 273.9,47.8 L 274.5,48.1 L 275.1,48.5 L 275.6,49.0 L 276.2,49.4 L 276.8,49.9 L 277.4,50.4 L 277.9,50.9 L 278.5,51.4 L 279.1,52.0 L 279.6,52.6 L 280.2,53.2 L 280.8,53.9 L 281.4,54.5 L 281.9,55.2 L 282.5,55.9 L 283.1,56.6 L 283.7,57.4 L 284.2,58.2 L 284.8,59.0 L 285.4,59.8 L 286.0,60.6 L 286.5,61.5 L 287.1,62.3 L 287.7,63.2 L 288.3,64.2 L 288.9,65.1 L 289.4,66.1 L 290.0,67.0 L 290.6,68.0 L 291.1,69.1 L 291.7,70.1 L 292.3,71.2 L 292.9,72.2 L 293.4,73.3 L 294.0,74.4 L 294.6,75.6 L 295.2,76.7 L 295.8,77.9 L 296.3,79.1 L 296.9,80.3 L 297.5,81.5 L 298.0,82.7 L 298.6,84.0 L 299.2,85.3 L 299.8,86.5 L 300.4,87.8 L 300.9,89.2 L 301.5,90.5 L 302.1,91.8 L 302.6,93.2 L 303.2,94.6 L 303.8,95.9 L 304.4,97.3 L 304.9,98.8 L 305.5,100.2 L 306.1,101.6 L 306.7,103.1 L 307.2,104.5 L 307.8,106.0 L 308.4,107.5 L 309.0,109.0 L 309.5,110.5 L 310.1,112.0 L 310.7,113.5 L 311.3,115.0 L 311.9,116.6 L 312.4,118.1 L 313.0,119.7 L 313.6,121.3 L 314.1,122.8 L 314.7,124.4 L 315.3,126.0 L 315.9,127.6 L 316.4,129.2 L 317.0,130.8 L 317.6,132.4 L 318.2,134.0 L 318.8,135.7 L 319.3,137.3 L 319.9,138.9 L 320.5,140.6 L 321.1,142.2 L 321.6,143.8 L 322.2,145.5 L 322.8,147.1 L 323.4,148.8 L 323.9,150.4 L 324.5,152.1 L 325.1,153.7 L 325.7,155.4 L 326.2,157.0 L 326.8,158.7 L 327.4,160.3 L 327.9,162.0 L 328.5,163.6 L 329.1,165.2 L 329.7,166.9 L 330.2,168.5 L 330.8,170.2 L 331.4,171.8 L 332.0,173.4 L 332.6,175.1 L 333.1,176.7 L 333.7,178.3 L 334.3,179.9 L 334.9,181.5 L 335.4,183.1 L 336.0,184.7 L 336.6,186.3 L 337.2,187.9 L 337.7,189.4 L 338.3,191.0 L 338.9,192.5 L 339.5,194.1 L 340.0,195.6 L 340.6,197.2 L 341.2,198.7 L 341.8,200.2 L 342.3,201.7 L 342.9,203.2 L 343.5,204.7 L 344.1,206.1 L 344.6,207.6 L 345.2,209.0 L 345.8,210.4 L 346.4,211.9 L 346.9,213.3 L 347.5,214.7 L 348.1,216.0 L 348.6,217.4 L 349.2,218.8 L 349.8,220.1 L 350.4,221.4 L 350.9,222.7 L 351.5,224.0 L 352.1,225.3 L 352.7,226.6 L 353.2,227.8 L 353.8,229.0 L 354.4,230.2 L 355.0,231.4 L 355.5,232.6 L 356.1,233.8 L 356.7,234.9 L 357.3,236.0 L 357.8,237.2 L 358.4,238.2 L 359.0,239.3 L 359.6,240.4 L 360.1,241.4 L 360.7,242.4 L 361.3,243.4 L 361.9,244.4 L 362.4,245.3 L 363.0,246.3 L 363.6,247.2 L 364.2,248.1 L 364.8,248.9 L 365.3,249.8 L 365.9,250.6 L 366.5,251.4 L 367.1,252.2 L 367.6,252.9 L 368.2,253.7 L 368.8,254.4 L 369.3,255.1 L 369.9,255.8 L 370.5,256.4 L 371.1,257.1 L 371.6,257.7 L 372.2,258.2 L 372.8,258.8 L 373.4,259.3 L 373.9,259.8 L 374.5,260.3 L 375.1,260.8 L 375.7,261.2 L 376.2,261.6 L 376.8,262.0 L 377.4,262.4 L 378.0,262.8 L 378.6,263.1 L 379.1,263.4 L 379.7,263.6 L 380.3,263.9 L 380.9,264.1 L 381.4,264.3 L 382.0,264.5 L 382.6,264.6 L 383.2,264.7 L 383.7,264.8 L 384.3,264.9 L 384.9,265.0 L 385.4,265.0 L 386.0,265.0 L 386.6,265.0 L 387.2,264.9 L 387.8,264.8 L 388.3,264.7 L 388.9,264.6 L 389.5,264.5 L 390.1,264.3 L 390.6,264.1 L 391.2,263.9 L 391.8,263.6 L 392.4,263.4 L 392.9,263.1 L 393.5,262.8 L 394.1,262.4 L 394.7,262.0 L 395.2,261.6 L 395.8,261.2 L 396.4,260.8 L 397.0,260.3 L 397.5,259.8 L 398.1,259.3 L 398.7,258.8 L 399.2,258.2 L 399.8,257.7 L 400.4,257.1 L 401.0,256.4 L 401.6,255.8 L 402.1,255.1 L 402.7,254.4 L 403.3,253.7 L 403.9,252.9 L 404.4,252.2 L 405.0,251.4 L 405.6,250.6 L 406.1,249.8 L 406.7,248.9 L 407.3,248.1 L 407.9,247.2 L 408.4,246.2 L 409.0,245.3 L 409.6,244.4 L 410.2,243.4 L 410.8,242.4 L 411.3,241.4 L 411.9,240.4 L 412.5,239.3 L 413.0,238.2 L 413.6,237.2 L 414.2,236.0 L 414.8,234.9 L 415.3,233.8 L 415.9,232.6 L 416.5,231.4 L 417.1,230.2 L 417.6,229.0 L 418.2,227.8 L 418.8,226.6 L 419.4,225.3 L 419.9,224.0 L 420.5,222.7 L 421.1,221.4 L 421.7,220.1 L 422.2,218.8 L 422.8,217.4 L 423.4,216.0 L 424.0,214.7 L 424.6,213.3 L 425.1,211.9 L 425.7,210.4 L 426.3,209.0 L 426.8,207.6 L 427.4,206.1 L 428.0,204.6\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.6\"/>\n<line x1=\"40\" y1=\"155\" x2=\"440\" y2=\"155\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"10\" x2=\"60\" y2=\"300\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"175\" y1=\"155\" x2=\"175\" y2=\"160\" stroke=\"#222\"/><text x=\"175\" y=\"175\" font-size=\"15.42\" text-anchor=\"middle\">1</text><line x1=\"290\" y1=\"155\" x2=\"290\" y2=\"160\" stroke=\"#222\"/><text x=\"290\" y=\"175\" font-size=\"15.42\" text-anchor=\"middle\">2</text><line x1=\"405\" y1=\"155\" x2=\"405\" y2=\"160\" stroke=\"#222\"/><text x=\"405\" y=\"175\" font-size=\"15.42\" text-anchor=\"middle\">3</text><line x1=\"55\" y1=\"265\" x2=\"65\" y2=\"265\" stroke=\"#222\"/><text x=\"50\" y=\"270\" font-size=\"15.42\" text-anchor=\"end\">-5</text><line x1=\"55\" y1=\"221\" x2=\"65\" y2=\"221\" stroke=\"#222\"/><text x=\"50\" y=\"226\" font-size=\"15.42\" text-anchor=\"end\">-3</text><line x1=\"55\" y1=\"89\" x2=\"65\" y2=\"89\" stroke=\"#222\"/><text x=\"50\" y=\"94\" font-size=\"15.42\" text-anchor=\"end\">3</text><line x1=\"55\" y1=\"45\" x2=\"65\" y2=\"45\" stroke=\"#222\"/><text x=\"50\" y=\"50\" font-size=\"15.42\" text-anchor=\"end\">5</text>\n<circle cx=\"60\" cy=\"89\" r=\"5\" fill=\"#B23A2E\"/>\n<text x=\"70\" y=\"80\" font-size=\"17.27\" fill=\"#B23A2E\">y(0) = 3</text>\n<text x=\"428\" y=\"36\" font-size=\"16.04\" fill=\"#B23A2E\" text-anchor=\"end\">största utslag</text>\n<text x=\"443\" y=\"160\" font-size=\"17.27\">x</text><text x=\"68\" y=\"22\" font-size=\"17.27\">y</text>\n<text x=\"40\" y=\"304\" font-size=\"17.27\" fill=\"#777\">Lika stort utslag åt båda håll: odämpad svängning.</text>\n</svg></span><p>En odämpad svängning beskrivs av</p><p>\\[y''+9y=0,\\qquad y(0)=3,\\qquad y'(0)=-12.\\]</p><ol type=\"a\"><li>Bestäm \\(y(x)\\).</li><li>Skriv lösningen på formen \\(y=A\\cos(3x+\\varphi)\\) och bestäm amplituden \\(A\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Karakteristiska ekvationen är \\(r^2+9=0\\) med rötterna \\(r=\\pm3i\\).</p></li><li><p>Rent imaginära rötter \\(\\pm\\beta i\\) ger lösningen</p></li><li><p>\\[y=C_1\\cos3x+C_2\\sin3x.\\]</p></li><li><p>Villkoret \\(y(0)=3\\) ger direkt \\(C_1=3\\).</p></li><li><p>Derivatan är</p></li><li><p>\\[y'=-3C_1\\sin3x+3C_2\\cos3x,\\]</p></li><li><p>så \\(y'(0)=3C_2=-12\\), alltså \\(C_2=-4\\).</p></li><li><p>Lösningen är</p></li><li><p>\\[y=\\mathbf{3\\cos3x-4\\sin3x}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\cos3x-4\\sin3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Utveckla den önskade formen med additionsformeln:</p></li><li><p>\\[A\\cos(3x+\\varphi)=A\\cos\\varphi\\cos3x-A\\sin\\varphi\\sin3x.\\]</p></li><li><p>Jämförelse av koefficienterna framför \\(\\cos3x\\) och \\(\\sin3x\\) ger</p></li><li><p>\\[A\\cos\\varphi=3,\\qquad A\\sin\\varphi=4.\\]</p></li><li><p>Kvadrera och addera.</p></li><li><p>Eftersom \\(\\cos^2\\varphi+\\sin^2\\varphi=1\\) faller \\(\\varphi\\) bort:</p></li><li><p>\\[A^2=3^2+4^2=25\\Rightarrow A=5.\\]</p></li><li><p>Vinkeln fås ur \\(\\tan\\varphi=4/3\\), och eftersom både \\(\\cos\\varphi\\) och \\(\\sin\\varphi\\) är positiva ligger \\(\\varphi\\) i första kvadranten:</p></li><li><p>\\[\\varphi=\\arctan\\frac43\\approx0{,}927.\\]</p></li><li><p>Alltså \\(y\\approx5\\cos(3x+0{,}927)\\), och <strong>amplituden är 5</strong>.</p></li><li><p>Det stämmer med figuren, där kurvan precis når \\(\\pm5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\approx5\\cos(3x+0{,}927)\\). Amplituden är 5.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+9=0\\]</div><div class=\"facit-matte\">\\[r=\\pm3i\\]</div><div class=\"facit-matte\">\\[y=C_1\\cos3x+C_2\\sin3x\\]</div><div class=\"facit-matte\">\\[y'=-3C_1\\sin3x+3C_2\\cos3x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=3\\]</div><div class=\"facit-matte\">\\[y'(0)=3C_2=-12\\]</div><div class=\"facit-matte\">\\[C_2=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\cos3x-4\\sin3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsformeln för cosinus: \\(\\cos(u+v)=\\cos u\\cos v-\\sin u\\sin v\\)</p><div class=\"facit-matte\">\\[A\\cos(3x+\\varphi)=A\\cos\\varphi\\cos3x-A\\sin\\varphi\\sin3x\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna</p><div class=\"facit-matte\">\\[A\\cos\\varphi=3\\]</div><div class=\"facit-matte\">\\[A\\sin\\varphi=4\\]</div></li><li><p class=\"facit-rubrik\">Trigonometriska ettan ger amplituden</p><p>Kvadrera båda ekvationerna och addera dem.</p><div class=\"facit-matte\">\\[A^2\\left(\\cos^2\\varphi+\\sin^2\\varphi\\right)=3^2+4^2\\]</div><div class=\"facit-matte\">\\[A^2=25\\]</div><div class=\"facit-matte\">\\[A=5\\]</div><p>Figuren visar samma sak: kurvan når precis 5 och \\(-5\\).</p></li><li><p class=\"facit-rubrik\">Kvoten mellan sinus och cosinus ger vinkeln</p><p>Både \\(\\cos\\varphi\\) och \\(\\sin\\varphi\\) är positiva, så \\(\\varphi\\) ligger i första kvadranten.</p><div class=\"facit-matte\">\\[\\tan\\varphi=\\frac43\\]</div><div class=\"facit-matte\">\\[\\varphi\\approx0{,}927\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y\\approx5\\cos(3x+0{,}927)\\). Amplituden är 5.</p></div></div></div>",
     "id": "4.121",
     "miniräknare": true,
     "geogebra": false,
@@ -27594,7 +27619,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna. Skriv sedan \\(C_1\\cos3x+C_2\\sin3x\\) som \\(A\\cos(3x+\\varphi)\\) med \\(A=\\sqrt{C_1^2+C_2^2}\\).</p>",
+    "ledtrad": "<p>Vilka värden får de två konstanterna av villkoren? Hur kan en summa av cosinus och sinus skrivas som en enda cosinusfunktion?</p>",
     "traningsniva": 5,
     "spel": false,
     "omrTidigare": [
@@ -27963,7 +27988,7 @@ window.BANKMATF1 = [
     "typ": "andra ordningens begynnelsevärdesproblem med två reella rötter",
     "poang": "3/0/0",
     "t": "<p>Lös</p><p>\\[y''-5y'+6y=0,\\qquad y(0)=2,\\quad y'(0)=1.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Karakteristiska ekvationen är \\(r^2-5r+6=0\\), med rötterna 2 och 3.</p></li><li><p>\\[y=C_1e^{2x}+C_2e^{3x}.\\]</p></li><li><p>Villkoren ger</p></li><li><p>\\[C_1+C_2=2,\\qquad2C_1+3C_2=1.\\]</p></li><li><p>Subtrahera två gånger den första ekvationen från den andra:</p></li><li><p>\\[C_2=-3,\\qquad C_1=5.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\[y=5e^{2x}-3e^{3x}.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-5r+6=0\\]</div><div class=\"facit-matte\">\\[(r-2)(r-3)=0\\]</div><p>Rötterna är \\(r_1=2\\) och \\(r_2=3\\).</p><div class=\"facit-matte\">\\[y=C_1e^{2x}+C_2e^{3x}\\]</div><div class=\"facit-matte\">\\[y'=2C_1e^{2x}+3C_2e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[C_1+C_2=2\\]</div><div class=\"facit-matte\">\\[2C_1+3C_2=1\\]</div><p>Subtrahera två gånger den första ekvationen från den andra.</p><div class=\"facit-matte\">\\[C_2=1-4=-3\\]</div><div class=\"facit-matte\">\\[C_1=2-(-3)=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5e^{2x}-3e^{3x}\\).</p></div>",
     "id": "4.127",
     "miniräknare": true,
     "geogebra": false,
@@ -27976,7 +28001,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vilka två ekvationer får du när du sätter \\(x=0\\) i \\(y\\) och \\(y'\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -27991,14 +28016,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "harmonisk svängning med begynnelsevillkor",
     "poang": "3/0/0",
-    "t": "<p>Lös</p><p>\\[y''+4y=0,\\qquad y(0)=0,\\quad y'(0)=6.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm först den allmänna lösningen.</p></li><li><p>Sätt därefter in begynnelsevillkoren i både \\(y\\) och, när det behövs, \\(y'\\) för att få ekvationer som bestämmer de fria konstanterna.</p></li><li><p>Karakteristiska rötter är \\(r=\\pm2i\\), så</p></li><li><p>\\[y=C_1\\cos2x+C_2\\sin2x.\\]</p></li><li><p>Av \\(y(0)=0\\) fås \\(C_1=0\\).</p></li><li><p>\\[y'=2C_2\\cos2x\\]</p></li><li><p>och \\(y'(0)=6\\) ger \\(2C_2=6\\Rightarrow C_2=3\\).</p></li></ol><p class=\"facit-svar\"><strong>\\[y=3\\sin2x.\\]</strong></p></div>",
+    "t": "<p>Lös begynnelsevärdesproblemet</p><p>\\[y''+25y=0,\\qquad y(0)=0,\\quad y'(0)=10.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+25=0\\]</div><div class=\"facit-matte\">\\[r=\\pm5i\\]</div><div class=\"facit-matte\">\\[y=C_1\\cos5x+C_2\\sin5x\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(y(0)=0\\)</p><div class=\"facit-matte\">\\[C_1\\cos0+C_2\\sin0=0\\]</div><div class=\"facit-matte\">\\[C_1=0\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(y'(0)=10\\)</p><div class=\"facit-matte\">\\[y'=5C_2\\cos5x\\]</div><div class=\"facit-matte\">\\[5C_2=10\\]</div><div class=\"facit-matte\">\\[C_2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2\\sin5x\\).</p></div>",
     "id": "4.128",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Begynnelsevärdesproblem",
     "svarstyp": "ekvation",
-    "rättSvar": "y=3*sin(2*x)",
+    "rättSvar": "y=2*sin(5*x)",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -28006,7 +28031,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vilken av termerna försvinner på grund av villkoret \\(y(0)=0\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -28022,7 +28047,7 @@ window.BANKMATF1 = [
     "typ": "dämpad svängning med begynnelsevillkor",
     "poang": "0/3/0",
     "t": "<p>Lös</p><p>\\[y''+2y'+5y=0,\\qquad y(0)=1,\\quad y'(0)=0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Bestäm först den allmänna lösningen.</p></li><li><p class=\"facit-metod\">Använd sedan begynnelsevillkoren för att bestämma de fria konstanterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Karakteristiska ekvationen \\(r^2+2r+5=0\\) ger \\(r=-1\\pm2i\\).</p></li><li><p>\\[y=e^{-x}(C_1\\cos2x+C_2\\sin2x).\\]</p></li><li><p>Av \\(y(0)=1\\) fås \\(C_1=1\\).</p></li><li><p>Derivatan vid \\(x=0\\) är \\(y'(0)=-C_1+2C_2\\).</p></li><li><p>Villkoret \\(y'(0)=0\\) ger</p></li><li><p>\\[-1+2C_2=0\\Rightarrow C_2=\\frac12.\\]</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Derivera den färdiga funktionen och kontrollera både differentialekvationen och begynnelsevillkoren.</p></li></ol><p class=\"facit-svar\"><strong>\\[y=e^{-x}\\left(\\cos2x+\\frac12\\sin2x\\right).\\]</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+2r+5=0\\]</div><div class=\"facit-matte\">\\[r=-1\\pm\\sqrt{1-5}=-1\\pm2i\\]</div></li><li><p class=\"facit-rubrik\">Rötterna \\(a\\pm bi\\) ger \\(y=e^{ax}(C_1\\cos bx+C_2\\sin bx)\\)</p><div class=\"facit-matte\">\\[y=e^{-x}(C_1\\cos2x+C_2\\sin2x)\\]</div></li><li><p class=\"facit-rubrik\">Derivera med produktregeln</p><div class=\"facit-matte\">\\[y'=-e^{-x}(C_1\\cos2x+C_2\\sin2x)+e^{-x}(-2C_1\\sin2x+2C_2\\cos2x)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=1\\]</div><div class=\"facit-matte\">\\[y'(0)=-C_1+2C_2=0\\]</div><div class=\"facit-matte\">\\[C_2=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=e^{-x}\\left(\\cos2x+\\frac12\\sin2x\\right)\\).</p></div>",
     "id": "4.129",
     "miniräknare": true,
     "geogebra": false,
@@ -28036,7 +28061,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vilka komplexa rötter har den karakteristiska ekvationen? Vilken deriveringsregel behövs?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -28052,7 +28077,7 @@ window.BANKMATF1 = [
     "typ": "dubbelrot med begynnelsevillkor",
     "poang": "0/3/0",
     "t": "<p>Lös</p><p>\\[y''-4y'+4y=0,\\qquad y(0)=2,\\quad y'(0)=1.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Bestäm först den allmänna lösningen.</p></li><li><p class=\"facit-metod\">Använd sedan begynnelsevillkoren för att bestämma de fria konstanterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Karakteristiska ekvationen är</p><div class=\"facit-matte\">\\[(r-2)^2=0\\].</div></div></li><li><p>Alltså</p></li><li><p>\\[y=(C_1+C_2x)e^{2x}.\\]</p></li><li><p>Av \\(y(0)=2\\) fås \\(C_1=2\\).</p></li><li><p>Derivera:</p></li><li><p>\\[y'=\\bigl(C_2+2C_1+2C_2x\\bigr)e^{2x}.\\]</p></li><li><p>Vid \\(x=0\\): \\(1=C_2+4\\), alltså \\(C_2=-3\\).</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Derivera den färdiga funktionen och kontrollera både differentialekvationen och begynnelsevillkoren.</p></li></ol><p class=\"facit-svar\"><strong>\\[y=(2-3x)e^{2x}.\\]</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2-4r+4=0\\]</div><div class=\"facit-matte\">\\[(r-2)^2=0\\]</div><div class=\"facit-matte\">\\[r=2\\]</div></li><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) ger \\(y=(C_1+C_2x)e^{rx}\\)</p><div class=\"facit-matte\">\\[y=(C_1+C_2x)e^{2x}\\]</div><div class=\"facit-matte\">\\[y'=(C_2+2C_1+2C_2x)e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=2\\]</div><div class=\"facit-matte\">\\[y'(0)=C_2+2C_1=1\\]</div><div class=\"facit-matte\">\\[C_2=1-4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(2-3x)e^{2x}\\).</p></div>",
     "id": "4.130",
     "miniräknare": true,
     "geogebra": false,
@@ -28065,7 +28090,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv om uttrycken med samma bas om det går. Annars kan en logaritm göra exponenten åtkomlig.</p>",
+    "ledtrad": "<p>Hur många olika rötter har den karakteristiska ekvationen? Vilken deriveringsregel behövs?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -28081,7 +28106,7 @@ window.BANKMATF1 = [
     "typ": "inhomogen andra ordningen med begynnelsevillkor",
     "poang": "0/3/0",
     "t": "<p>Lös</p><p>\\[y''-3y'+2y=4,\\qquad y(0)=1,\\quad y'(0)=0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Bestäm först den allmänna lösningen.</p></li><li><p class=\"facit-metod\">Använd sedan begynnelsevillkoren för att bestämma de fria konstanterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den homogena ekvationen har rötterna 1 och 2:</p></li><li><p>\\[y_h=C_1e^x+C_2e^{2x}.\\]</p></li><li><div class=\"facit-berakning\"><p>För högerledet 4 prövar vi en konstant</p><div class=\"facit-matte\">\\[y_p=A\\].</div></div></li><li><p>Insättning ger \\(2A=4\\), alltså \\(A=2\\).</p></li><li><p>\\[y=C_1e^x+C_2e^{2x}+2.\\]</p></li><li><p>Villkoren ger</p></li><li><p>\\[C_1+C_2=-1,\\qquad C_1+2C_2=0.\\]</p></li><li><p>Alltså \\(C_2=1\\) och \\(C_1=-2\\).</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Derivera den färdiga funktionen och kontrollera både differentialekvationen och begynnelsevillkoren.</p></li></ol><p class=\"facit-svar\"><strong>\\[y=-2e^x+e^{2x}+2.\\]</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2-3r+2=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r-2)=0\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^x+C_2e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><div class=\"facit-matte\">\\[2A=4\\]</div><div class=\"facit-matte\">\\[A=2\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p><div class=\"facit-matte\">\\[y=C_1e^x+C_2e^{2x}+2\\]</div><div class=\"facit-matte\">\\[y'=C_1e^x+2C_2e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1+C_2+2=1\\]</div><div class=\"facit-matte\">\\[y'(0)=C_1+2C_2=0\\]</div><p>Den andra ekvationen ger \\(C_1=-2C_2\\). Sätt in det i den första.</p><div class=\"facit-matte\">\\[-2C_2+C_2=-1\\]</div><div class=\"facit-matte\">\\[C_2=1\\]</div><div class=\"facit-matte\">\\[C_1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2e^x+e^{2x}+2\\).</p></div>",
     "id": "4.131",
     "miniräknare": true,
     "geogebra": false,
@@ -28094,7 +28119,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Ett konstant högerled ger en konstant ansats \\(y_p=A\\). Sätt sedan in begynnelsevillkoren.</p>",
+    "ledtrad": "<p>Vilken konstant löser hela ekvationen? Ska villkoren användas på \\(y_h\\) eller på hela lösningen?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -28202,14 +28227,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "harmonisk begynnelsevärdesproblem",
     "poang": "3/0/0",
-    "t": "<p>Lös</p><p>\\[y''+9y=0,\\qquad y(0)=4,\\quad y'(0)=-3.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Bestäm först den allmänna lösningen.</p></li><li><p class=\"facit-metod\">Använd sedan begynnelsevillkoren för att bestämma de fria konstanterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den allmänna lösningen är</p></li><li><p>\\[y=C_1\\cos3x+C_2\\sin3x.\\]</p></li><li><p>Av \\(y(0)=4\\) fås \\(C_1=4\\).</p></li><li><p>\\[y'=-3C_1\\sin3x+3C_2\\cos3x.\\]</p></li><li><p>Villkoret \\(y'(0)=-3\\) ger \\(3C_2=-3\\), alltså \\(C_2=-1\\).</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Derivera den färdiga funktionen och kontrollera både differentialekvationen och begynnelsevillkoren.</p></li></ol><p class=\"facit-svar\"><strong>\\[y=4\\cos3x-\\sin3x.\\]</strong></p></div></div>",
+    "t": "<p>Lös begynnelsevärdesproblemet</p><p>\\[y''+49y=0,\\qquad y(0)=4,\\quad y'(0)=-7.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+49=0\\]</div><div class=\"facit-matte\">\\[r=\\pm7i\\]</div><div class=\"facit-matte\">\\[y=C_1\\cos7x+C_2\\sin7x\\]</div><div class=\"facit-matte\">\\[y'=-7C_1\\sin7x+7C_2\\cos7x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=4\\]</div><div class=\"facit-matte\">\\[y'(0)=7C_2=-7\\]</div><div class=\"facit-matte\">\\[C_2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4\\cos7x-\\sin7x\\).</p></div>",
     "id": "4.169",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Begynnelsevärdesproblem",
     "svarstyp": "ekvation",
-    "rättSvar": "y=4*cos(3*x)-sin(3*x)",
+    "rättSvar": "y=4*cos(7*x)-sin(7*x)",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -28217,7 +28242,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Bestäm först den allmänna lösningen. Sätt sedan in \\(y(0)\\) och \\(y'(0)\\) och lös ut konstanterna.</p>",
+    "ledtrad": "<p>Vilken konstant bestäms av \\(y(0)\\) och vilken bestäms av \\(y'(0)\\)?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -28233,7 +28258,7 @@ window.BANKMATF1 = [
     "typ": "dubbelrot med nya begynnelsevillkor",
     "poang": "0/3/0",
     "t": "<p>Lös</p><p>\\[y''+4y'+4y=0,\\qquad y(0)=1,\\quad y'(0)=0.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Bestäm först den allmänna lösningen.</p></li><li><p class=\"facit-metod\">Använd sedan begynnelsevillkoren för att bestämma de fria konstanterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Karakteristiska ekvationen är</p><div class=\"facit-matte\">\\[(r+2)^2=0\\].</div></div></li><li><p>Därför</p></li><li><p>\\[y=(C_1+C_2x)e^{-2x}.\\]</p></li><li><p>Av \\(y(0)=1\\) fås \\(C_1=1\\).</p></li><li><p>Vid \\(x=0\\) är</p></li><li><p>\\[y'(0)=C_2-2C_1=C_2-2.\\]</p></li><li><p>Villkoret \\(y'(0)=0\\) ger \\(C_2=2\\).</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Derivera den färdiga funktionen och kontrollera både differentialekvationen och begynnelsevillkoren.</p></li></ol><p class=\"facit-svar\"><strong>\\[y=(1+2x)e^{-2x}.\\]</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+4r+4=0\\]</div><div class=\"facit-matte\">\\[(r+2)^2=0\\]</div><div class=\"facit-matte\">\\[r=-2\\]</div></li><li><p class=\"facit-rubrik\">En dubbelrot \\(r\\) ger \\(y=(C_1+C_2x)e^{rx}\\)</p><div class=\"facit-matte\">\\[y=(C_1+C_2x)e^{-2x}\\]</div><div class=\"facit-matte\">\\[y'=(C_2-2C_1-2C_2x)e^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=1\\]</div><div class=\"facit-matte\">\\[y'(0)=C_2-2C_1=0\\]</div><div class=\"facit-matte\">\\[C_2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=(1+2x)e^{-2x}\\).</p></div>",
     "id": "4.170",
     "miniräknare": true,
     "geogebra": false,
@@ -28246,7 +28271,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Skriv om uttrycken med samma bas om det går. Annars kan en logaritm göra exponenten åtkomlig.</p>",
+    "ledtrad": "<p>Vilken form har lösningen vid en dubbelrot? Vad blir derivatan när \\(x=0\\)?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -28263,7 +28288,7 @@ window.BANKMATF1 = [
     "poang": "0/1/2",
     "t": "<p>Lös begynnelsevärdesproblemet</p><p>\\[y''+4y=0,\\quad y(0)=1,\\quad y'(0)=2,\\]</p><p>och bestäm lösningens största värde.</p>",
     "kgInstruktion": "Svara exakt eller med tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Karaktäristisk ekvation: \\(r^2+4=0\\), alltså \\(r=\\pm2i\\).</p></li><li><div class=\"facit-berakning\"><p>Den allmänna lösningen är</p><div class=\"facit-matte\">\\[y=A\\cos2x+B\\sin2x\\].</div></div></li><li><div class=\"facit-matte\">\\[y(0)=A=1\\].</div></li><li><p>\\(y'=-2A\\sin2x+2B\\cos2x\\), så \\(y'(0)=2B=2\\) och \\(B=1\\).</p></li><li><div class=\"facit-matte\">\\[y=\\cos2x+\\sin2x=\\sqrt2\\sin\\left(2x+\\frac\\pi4\\right)\\].</div></li><li><p>Det största värdet är amplituden \\(\\sqrt2\\approx1{,}414\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\cos2x+\\sin2x\\), största värdet \\(\\sqrt2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den karakteristiska ekvationen</p><div class=\"facit-matte\">\\[r^2+4=0\\]</div><div class=\"facit-matte\">\\[r=\\pm2i\\]</div><div class=\"facit-matte\">\\[y=C_1\\cos2x+C_2\\sin2x\\]</div><div class=\"facit-matte\">\\[y'=-2C_1\\sin2x+2C_2\\cos2x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1=1\\]</div><div class=\"facit-matte\">\\[y'(0)=2C_2=2\\]</div><div class=\"facit-matte\">\\[C_2=1\\]</div><div class=\"facit-matte\">\\[y=\\cos2x+\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv om till en enda sinusfunktion: \\(a\\sin u+b\\cos u=\\sqrt{a^2+b^2}\\sin(u+v)\\)</p><div class=\"facit-matte\">\\[\\cos2x+\\sin2x=\\sqrt{1^2+1^2}\\sin(2x+v)=\\sqrt2\\sin(2x+v)\\]</div><p>Sinus har som störst värdet 1. Amplituden är därför det största värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\cos2x+\\sin2x\\). Det största värdet är \\(\\sqrt2\\approx1{,}414\\).</p></div>",
     "familj": "Begynnelsevärdesproblem",
     "formaga": [
       "procedur",
@@ -28272,7 +28297,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Lös den karaktäristiska ekvationen och bestäm konstanterna. Skriv sedan lösningen som en enda sinusfunktion.</p>",
+    "ledtrad": "<p>Vilka värden får konstanterna? Kan du skriva lösningen som en enda sinusfunktion?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "numeriskt",
@@ -28286,14 +28311,14 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "inhomogen harmonisk ekvation med begynnelsevillkor",
     "poang": "0/3/0",
-    "t": "<p>Lös</p><p>\\[y''+y=2,\\qquad y(0)=0,\\quad y'(0)=1.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Bestäm först den allmänna lösningen.</p></li><li><p class=\"facit-metod\">Använd sedan begynnelsevillkoren för att bestämma de fria konstanterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Homogena lösningen är \\(C_1\\cos x+C_2\\sin x\\).</p></li><li><div class=\"facit-berakning\"><p>En konstant partikulär lösning är</p><div class=\"facit-matte\">\\[y_p=2\\].</div></div></li><li><p>\\[y=C_1\\cos x+C_2\\sin x+2.\\]</p></li><li><p>Av \\(y(0)=0\\): \\(C_1+2=0\\Rightarrow C_1=-2\\).</p></li><li><p>\\[y'=-C_1\\sin x+C_2\\cos x\\]</p></li><li><p>och \\(y'(0)=1\\) ger \\(C_2=1\\).</p></li></ol><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\"><strong>Kontroll:</strong> Derivera den färdiga funktionen och kontrollera både differentialekvationen och begynnelsevillkoren.</p></li></ol><p class=\"facit-svar\"><strong>\\[y=-2\\cos x+\\sin x+2.\\]</strong></p></div></div>",
+    "t": "<p>Lös begynnelsevärdesproblemet</p><p>\\[y''+4y=8,\\qquad y(0)=0,\\quad y'(0)=2.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+4=0\\]</div><div class=\"facit-matte\">\\[r=\\pm2i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos2x+C_2\\sin2x\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><div class=\"facit-matte\">\\[0+4A=8\\]</div><div class=\"facit-matte\">\\[A=2\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p><div class=\"facit-matte\">\\[y=C_1\\cos2x+C_2\\sin2x+2\\]</div><div class=\"facit-matte\">\\[y'=-2C_1\\sin2x+2C_2\\cos2x\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1+2=0\\]</div><div class=\"facit-matte\">\\[C_1=-2\\]</div><div class=\"facit-matte\">\\[y'(0)=2C_2=2\\]</div><div class=\"facit-matte\">\\[C_2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2\\cos2x+\\sin2x+2\\).</p></div>",
     "id": "4.171",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Begynnelsevärdesproblem",
     "svarstyp": "text",
-    "rättSvar": "-2\\cos x+\\sin x+2",
+    "rättSvar": "-2*cos(2*x)+sin(2*x)+2",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -28301,7 +28326,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Ett konstant högerled ger en konstant ansats \\(y_p=A\\). Sätt sedan in begynnelsevillkoren.</p>",
+    "ledtrad": "<p>Vilken frekvens har den homogena lösningen? Vilken konstant löser hela ekvationen?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "begynnelsevillkor"
@@ -28317,7 +28342,7 @@ window.BANKMATF1 = [
     "typ": "Eulersteg flera steg",
     "poang": "2/0/0",
     "t": "<p>Använd Eulers stegmetod med steglängden \\(h=0{,}5\\) för att approximera \\(y(1)\\) om \\(y'=x+y\\) och \\(y(0)=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Eulers metod följer riktningsfältet stegvis med</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+h f(x_n,y_n)\\].</div></div></li><li><p>Start \\((0,1)\\).</p></li><li><p>Första steg: \\(y_1=1+0{,}5(0+1)=1{,}5\\) vid \\(x=0{,}5\\).</p></li><li><div class=\"facit-berakning\"><p>Andra steg:</p><div class=\"facit-matte\">\\[y_2=1{,}5+0{,}5(0{,}5+1{,}5)=2{,}5\\].</div></div></li><li><p><strong>\\(y(1)\\approx2{,}5\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx2{,}5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><p>Här är \\(f(x,\\ y)=x+y\\) och \\(h=0{,}5\\). Det behövs två steg.</p></li><li><p class=\"facit-rubrik\">Steg 1 från \\((0;\\ 1)\\)</p><div class=\"facit-matte\">\\[y_1=1+0{,}5\\cdot(0+1)=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Steg 2 från \\((0{,}5;\\ 1{,}5)\\)</p><div class=\"facit-matte\">\\[y_2=1{,}5+0{,}5\\cdot(0{,}5+1{,}5)=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx2{,}5\\).</p></div>",
     "id": "4.19",
     "miniräknare": false,
     "geogebra": false,
@@ -28331,7 +28356,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>I vilken punkt räknas lutningen i varje steg? Hur många steg behövs för att nå \\(x=1\\)?</p>",
     "traningsniva": 2
   },
   {
@@ -28340,14 +28365,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Eulersteg och jämförelse med riktningsfält",
     "poang": "2/0/0",
-    "t": "<p>För differentialekvationen \\(y'=x-y\\) gäller \\(y(0)=1\\). Använd Eulers stegmetod med steglängden \\(h=0{,}25\\) för att uppskatta \\(y(0{,}50)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Eulerformeln är</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+h(x_n-y_n)\\].</div></div></li><li><p>Första steget:</p></li><li><p>\\[y_1=1+0{,}25(0-1)=0{,}75.\\]</p></li><li><div class=\"facit-berakning\"><p>Nu är</p><div class=\"facit-matte\">\\[(x_1;\\ y_1)=(0{,}25;\\ 0{,}75)\\].</div></div></li><li><p>Andra steget:</p></li><li><p>\\[y_2=0{,}75+0{,}25(0{,}25-0{,}75)=0{,}625.\\]</p></li><li><p>Alltså <strong>\\(y(0{,}50)\\approx0{,}625\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(0{,}50)\\approx0{,}625\\).</p></div>",
+    "t": "<p>För differentialekvationen \\(y'=x-y\\) gäller \\(y(0)=3\\). Använd Eulers stegmetod med steglängden \\(h=0{,}5\\) för att uppskatta \\(y(1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><p>Här är \\(f(x,\\ y)=x-y\\) och \\(h=0{,}5\\). Det behövs två steg.</p></li><li><p class=\"facit-rubrik\">Steg 1 från \\((0;\\ 3)\\)</p><div class=\"facit-matte\">\\[y_1=3+0{,}5\\cdot(0-3)=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Steg 2 från \\((0{,}5;\\ 1{,}5)\\)</p><div class=\"facit-matte\">\\[y_2=1{,}5+0{,}5\\cdot(0{,}5-1{,}5)=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx1\\).</p></div>",
     "id": "4.39",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Eulers metod",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.625,
+    "rättSvar": 1,
     "tolerans": 0.001,
     "självrättning": true,
     "formaga": [
@@ -28355,7 +28380,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>Vilken lutning har lösningskurvan i startpunkten? Var hamnar du efter första steget?</p>",
     "traningsniva": 2,
     "svarFormat": "numeriskt"
   },
@@ -28367,7 +28392,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "4.58",
     "t": "<span class=\"fig\"><svg height=\"285\" width=\"420\" viewBox=\"0 0 420 285\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graf med punkten noll komma ett och Eulersteg mot noll komma fem\">\n<rect width=\"420\" height=\"285\" fill=\"white\"/>\n<g stroke=\"#e6e6e6\">\n<line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"245\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"245\"/><line x1=\"210\" y1=\"30\" x2=\"210\" y2=\"245\"/><line x1=\"290\" y1=\"30\" x2=\"290\" y2=\"245\"/><line x1=\"370\" y1=\"30\" x2=\"370\" y2=\"245\"/>\n<line x1=\"40\" y1=\"245\" x2=\"390\" y2=\"245\"/><line x1=\"40\" y1=\"190\" x2=\"390\" y2=\"190\"/><line x1=\"40\" y1=\"135\" x2=\"390\" y2=\"135\"/><line x1=\"40\" y1=\"80\" x2=\"390\" y2=\"80\"/>\n</g>\n<line x1=\"40\" y1=\"245\" x2=\"395\" y2=\"245\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"50\" y1=\"255\" x2=\"50\" y2=\"25\" stroke=\"#222\" stroke-width=\"2\"/>\n<circle cx=\"50\" cy=\"135\" r=\"4\" fill=\"#222\"/><text x=\"58\" y=\"128\" font-size=\"13\">(0, 1)</text>\n<line x1=\"50\" y1=\"135\" x2=\"130\" y2=\"190\" stroke=\"#777\" stroke-width=\"2.2\"/>\n<circle cx=\"130\" cy=\"190\" r=\"4\" fill=\"#777\"/>\n<text x=\"138\" y=\"184\" font-size=\"13\">första steg</text>\n</svg></span><p>Använd ett Eulersteg med steglängden \\(h=0{,}5\\) för att approximera \\(y(0{,}5)\\) om \\(y'=x-y\\) och \\(y(0)=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> I ett riktningsfält är lutningen lika med differentialekvationens högerled.</p></li><li><p class=\"facit-metod\">I Eulers metod används lutningen i början av varje steg.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid startpunkten \\((0,1)\\) är lutningen</p></li><li><p>\\[y'=x-y=0-1=-1.\\]</p></li><li><div class=\"facit-berakning\"><p>Eulerformeln är</p><div class=\"facit-matte\">\\[y_{1}=y_0+h\\,f(x_0,y_0)\\].</div></div></li><li><p>Alltså</p></li><li><p>\\[y(0{,}5)\\approx 1+0{,}5\\cdot(-1)=0{,}5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Approximationen blir \\(y(0{,}5)\\approx 0{,}5\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lutningen i startpunkten</p><div class=\"facit-matte\">\\[y'=x-y=0-1=-1\\]</div></li><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y(0{,}5)\\approx1+0{,}5\\cdot(-1)=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(0{,}5)\\approx0{,}5\\).</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Eulers metod",
@@ -28380,7 +28405,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>Vilken lutning har lösningskurvan i startpunkten? Hur mycket ändras \\(y\\) om lutningen är densamma under hela steget?</p>",
     "traningsniva": 1
   },
   {
@@ -28390,7 +28415,7 @@ window.BANKMATF1 = [
     "typ": "två Eulersteg",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg height=\"275\" width=\"430\" viewBox=\"0 0 430 275\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två Eulersteg som linjesegment\">\n<rect width=\"430\" height=\"275\" fill=\"white\"/><g stroke=\"#e3e3e3\"><line x1=\"60\" y1=\"35\" x2=\"60\" y2=\"235\"/><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"235\"/><line x1=\"240\" y1=\"35\" x2=\"240\" y2=\"235\"/><line x1=\"330\" y1=\"35\" x2=\"330\" y2=\"235\"/><line x1=\"45\" y1=\"215\" x2=\"390\" y2=\"215\"/><line x1=\"45\" y1=\"160\" x2=\"390\" y2=\"160\"/><line x1=\"45\" y1=\"105\" x2=\"390\" y2=\"105\"/></g>\n<line x1=\"45\" y1=\"215\" x2=\"395\" y2=\"215\" stroke=\"#222\"/><line x1=\"60\" y1=\"240\" x2=\"60\" y2=\"25\" stroke=\"#222\"/>\n<circle cx=\"60\" cy=\"105\" r=\"4\"/><line x1=\"60\" y1=\"105\" x2=\"150\" y2=\"132\" stroke=\"#555\" stroke-width=\"2.5\"/><circle cx=\"150\" cy=\"132\" r=\"4\"/><line x1=\"150\" y1=\"132\" x2=\"240\" y2=\"151\" stroke=\"#555\" stroke-width=\"2.5\"/><circle cx=\"240\" cy=\"151\" r=\"4\"/>\n<text x=\"68\" y=\"95\" font-size=\"14\">start</text><text x=\"250\" y=\"150\" font-size=\"14\">Euler</text>\n</svg></span><p>Använd Eulers metod med \\(h=0{,}5\\) för \\(y'=2-y\\), \\(y(0)=1\\). Bestäm en approximation av \\(y(1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Euler-metoden följer riktningsfältets lokala tangent steg för steg.</p></li><li><p>Vid varje steg beräknas lutningen \\(f(x_n,y_n)\\) och nästa värde fås av \\(y_{n+1}=y_n+h f(x_n,y_n)\\).</p></li><li><div class=\"facit-berakning\"><p>Start:</p><div class=\"facit-matte\">\\[x_0=0,y_0=1\\].</div></div></li><li><div class=\"facit-berakning\"><p>Steg 1:</p><div class=\"facit-matte\">\\[y_1=1+0{,}5(2-1)=1{,}5\\].</div></div></li><li><div class=\"facit-berakning\"><p>Steg 2:</p><div class=\"facit-matte\">\\[y_2=1{,}5+0{,}5(2-1{,}5)=1{,}75\\].</div></div></li><li><p><strong>\\(y(1)\\approx1{,}75\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx1{,}75\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><p>Här är \\(f(x,\\ y)=2-y\\) och \\(h=0{,}5\\).</p></li><li><p class=\"facit-rubrik\">Steg 1 från \\((0;\\ 1)\\)</p><div class=\"facit-matte\">\\[y_1=1+0{,}5\\cdot(2-1)=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Steg 2 från \\((0{,}5;\\ 1{,}5)\\)</p><div class=\"facit-matte\">\\[y_2=1{,}5+0{,}5\\cdot(2-1{,}5)=1{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx1{,}75\\).</p></div>",
     "id": "4.85",
     "miniräknare": false,
     "geogebra": false,
@@ -28404,31 +28429,31 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>Hur ändras lutningen från det första steget till det andra?</p>",
     "traningsniva": 2
   },
   {
     "kap": 4,
     "omr": "riktningsfalt_euler",
     "niva": "E",
-    "typ": "tre Eulersteg",
+    "typ": "tre Eulersteg för en bakterieodling",
     "poang": "2/0/0",
-    "t": "<p>Använd Eulers metod med \\(h=0{,}2\\) för \\(y'=y\\), \\(y(0)=1\\). Bestäm \\(y(0{,}6)\\) approximativt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Euler-metoden följer riktningsfältets lokala tangent steg för steg.</p></li><li><p>Vid varje steg beräknas lutningen \\(f(x_n,y_n)\\) och nästa värde fås av \\(y_{n+1}=y_n+h f(x_n,y_n)\\).</p></li><li><div class=\"facit-berakning\"><p>Euler:</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}2y_n=1{,}2y_n\\].</div></div></li><li><p>\\[y_1=1{,}2,\\quad y_2=1{,}44,\\quad y_3=1{,}728.\\]</p></li><li><p><strong>\\(y(0{,}6)\\approx1{,}728\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(0{,}6)\\approx1{,}728\\).</p></div>",
+    "t": "<p>En bakterieodling växer enligt \\(N'=0{,}5N\\), där \\(N\\) är antalet bakterier efter \\(t\\) timmar. När \\(t=0\\) finns det 200 bakterier.</p><p>Använd Eulers metod med steglängden 1 timme för att uppskatta antalet bakterier efter 3 timmar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><p>Steglängden är 1 timme.</p><div class=\"facit-matte\">\\[N_{n+1}=N_n+1\\cdot0{,}5N_n=1{,}5N_n\\]</div><p>Varje steg multiplicerar alltså antalet med 1,5.</p></li><li><p class=\"facit-rubrik\">Räkna ut tre steg</p><div class=\"facit-matte\">\\[N_1=1{,}5\\cdot200=300\\]</div><div class=\"facit-matte\">\\[N_2=1{,}5\\cdot300=450\\]</div><div class=\"facit-matte\">\\[N_3=1{,}5\\cdot450=675\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 675 bakterier.</p></div>",
     "id": "4.111",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Eulers metod",
     "svarstyp": "numeriskt",
-    "rättSvar": 1.728,
-    "tolerans": 0.001,
+    "rättSvar": 675,
+    "tolerans": 0.5,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>Med vilken faktor ändras antalet i varje steg?</p>",
     "traningsniva": 2
   },
   {
@@ -28437,8 +28462,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "jämföra steglängder",
     "poang": "0/2/0",
-    "t": "<p>För \\(y'=y\\), \\(y(0)=1\\), ger Euler med \\(h=1\\) approximationen \\(y(1)\\approx2\\). Med \\(h=0{,}5\\) fås \\(y(1)\\approx2{,}25\\). Det exakta värdet är \\(e\\approx2{,}718\\). Vad visar jämförelsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> I ett riktningsfält är lutningen lika med differentialekvationens högerled.</p></li><li><p class=\"facit-metod\">I Eulers metod används lutningen i början av varje steg.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den mindre steglängden ger här ett värde närmare det exakta.</p></li><li><p>Euler bygger på lokala linjära steg; mindre steg följer den krökta lösningskurvan bättre.</p></li><li><p>Jämförelsen visar därför att <strong>mindre steglängd normalt ger bättre noggrannhet</strong>, på bekostnad av fler steg.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Mindre steglängd ger en bättre approximation, men kräver fler steg.</p></div>",
+    "t": "<p>Begynnelsevärdesproblemet \\(y'=y\\), \\(y(0)=1\\) löses med Eulers metod. Med \\(h=1\\) blir \\(y(1)\\approx2\\), och med \\(h=0{,}5\\) blir \\(y(1)\\approx2{,}25\\). Det exakta värdet är \\(e\\approx2{,}718\\).</p><p>Vad visar jämförelsen om steglängden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför felen</p><div class=\"facit-matte\">\\[2{,}718-2=0{,}718\\]</div><div class=\"facit-matte\">\\[2{,}718-2{,}25=0{,}468\\]</div><p>Felet minskar när steglängden halveras.</p></li><li><p class=\"facit-rubrik\">Eulers metod följer en tangent under varje steg</p><p>Lösningskurvan är krökt, men tangenten är rak. Med kortare steg hinner tangenten inte avvika lika mycket från kurvan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mindre steglängd ger ett bättre närmevärde, men kräver fler steg.</p></div>",
     "id": "4.112",
     "miniräknare": true,
     "geogebra": false,
@@ -28452,7 +28477,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför felen för de två steglängderna. Hur ändras felet när steget halveras?</p>",
+    "ledtrad": "<p>Hur stort är felet med den större steglängden? Hur ändras det när steglängden halveras?</p>",
     "traningsniva": 3,
     "spel": false
   },
@@ -28463,7 +28488,7 @@ window.BANKMATF1 = [
     "typ": "tolka lutningar i riktningsfält utan figur",
     "poang": "0/2/0",
     "t": "<p>För differentialekvationen \\(y'=x-y\\), bestäm riktningsfältets lutning i punkterna \\((0,0)\\), \\((2,1)\\) och \\((1,3)\\). Förklara också på vilken linje fältet har horisontella riktningsstreck.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Lutningen i en punkt fås genom att sätta punktens koordinater i differentialekvationens högerled.</p></li><li><p>Lutningen är \\(x-y\\).</p></li><li><p>Den blir <strong>0, 1 och −2</strong> i de tre punkterna.</p></li><li><p>Horisontella streck fås när \\(x-y=0\\), alltså längs <strong>linjen \\(y=x\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningarna är 0, 1 och \\(-2\\). Riktningsstrecken är horisontella längs linjen \\(y=x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[(0,\\ 0):\\quad y'=0-0=0\\]</div><div class=\"facit-matte\">\\[(2,\\ 1):\\quad y'=2-1=1\\]</div><div class=\"facit-matte\">\\[(1,\\ 3):\\quad y'=1-3=-2\\]</div></li><li><p class=\"facit-rubrik\">Horisontella streck har lutningen 0</p><div class=\"facit-matte\">\\[x-y=0\\]</div><div class=\"facit-matte\">\\[y=x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningarna är 0, 1 och \\(-2\\). Riktningsstrecken är horisontella längs linjen \\(y=x\\).</p></div>",
     "id": "4.20",
     "miniräknare": false,
     "geogebra": false,
@@ -28477,7 +28502,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Lutningen i en punkt får du genom att sätta in punktens koordinater i högerledet. Fältet är horisontellt där \\(x-y=0\\).</p>",
+    "ledtrad": "<p>Vad anger högerledet i en punkt? Vad är lutningen för ett vågrätt streck?</p>",
     "traningsniva": 3,
     "spel": false
   },
@@ -28488,7 +28513,7 @@ window.BANKMATF1 = [
     "typ": "identifiera differentialekvation från riktningsfält",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg height=\"300\" width=\"430\" viewBox=\"0 0 430 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält för differentialekvationen y prim lika med x minus y\">\n<rect width=\"430\" height=\"300\" fill=\"white\"/>\n<line x1=\"79.0\" y1=\"35\" x2=\"79.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"233.0\" x2=\"395\" y2=\"233.0\" stroke=\"#e1e1e1\"/><text x=\"74.0\" y=\"162.0\" font-size=\"11\">-2</text><text x=\"222.0\" y=\"237.0\" font-size=\"11\">-2</text><line x1=\"147.0\" y1=\"35\" x2=\"147.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"189.0\" x2=\"395\" y2=\"189.0\" stroke=\"#e1e1e1\"/><text x=\"142.0\" y=\"162.0\" font-size=\"11\">-1</text><text x=\"222.0\" y=\"193.0\" font-size=\"11\">-1</text><line x1=\"215.0\" y1=\"35\" x2=\"215.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"145.0\" x2=\"395\" y2=\"145.0\" stroke=\"#e1e1e1\"/><line x1=\"283.0\" y1=\"35\" x2=\"283.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"101.0\" x2=\"395\" y2=\"101.0\" stroke=\"#e1e1e1\"/><text x=\"278.0\" y=\"162.0\" font-size=\"11\">1</text><text x=\"222.0\" y=\"105.0\" font-size=\"11\">1</text><line x1=\"351.0\" y1=\"35\" x2=\"351.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"57.0\" x2=\"395\" y2=\"57.0\" stroke=\"#e1e1e1\"/><text x=\"346.0\" y=\"162.0\" font-size=\"11\">2</text><text x=\"222.0\" y=\"61.0\" font-size=\"11\">2</text>\n<line x1=\"35\" y1=\"145.0\" x2=\"400\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"215.0\" y1=\"270\" x2=\"215.0\" y2=\"25\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"67.0\" y1=\"233.0\" x2=\"91.0\" y2=\"233.0\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"70.5\" y1=\"180.5\" x2=\"87.5\" y2=\"197.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"73.6\" y1=\"134.3\" x2=\"84.4\" y2=\"155.7\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"75.2\" y1=\"89.6\" x2=\"82.8\" y2=\"112.4\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"76.1\" y1=\"45.4\" x2=\"81.9\" y2=\"68.6\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"138.5\" y1=\"241.5\" x2=\"155.5\" y2=\"224.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"135.0\" y1=\"189.0\" x2=\"159.0\" y2=\"189.0\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"138.5\" y1=\"136.5\" x2=\"155.5\" y2=\"153.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"141.6\" y1=\"90.3\" x2=\"152.4\" y2=\"111.7\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"143.2\" y1=\"45.6\" x2=\"150.8\" y2=\"68.4\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"209.6\" y1=\"243.7\" x2=\"220.4\" y2=\"222.3\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"206.5\" y1=\"197.5\" x2=\"223.5\" y2=\"180.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"203.0\" y1=\"145.0\" x2=\"227.0\" y2=\"145.0\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"206.5\" y1=\"92.5\" x2=\"223.5\" y2=\"109.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"209.6\" y1=\"46.3\" x2=\"220.4\" y2=\"67.7\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"279.2\" y1=\"244.4\" x2=\"286.8\" y2=\"221.6\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"277.6\" y1=\"199.7\" x2=\"288.4\" y2=\"178.3\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"274.5\" y1=\"153.5\" x2=\"291.5\" y2=\"136.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"271.0\" y1=\"101.0\" x2=\"295.0\" y2=\"101.0\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"274.5\" y1=\"48.5\" x2=\"291.5\" y2=\"65.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"348.1\" y1=\"244.6\" x2=\"353.9\" y2=\"221.4\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"347.2\" y1=\"200.4\" x2=\"354.8\" y2=\"177.6\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"345.6\" y1=\"155.7\" x2=\"356.4\" y2=\"134.3\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"342.5\" y1=\"109.5\" x2=\"359.5\" y2=\"92.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"339.0\" y1=\"57.0\" x2=\"363.0\" y2=\"57.0\" stroke=\"#666\" stroke-width=\"1.7\"/>\n\n<text x=\"400\" y=\"139.0\" font-size=\"13\">x</text><text x=\"222.0\" y=\"28\" font-size=\"13\">y</text>\n</svg></span><p>Riktningsfältet hör till en av differentialekvationerna nedan. Vilken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> I ett riktningsfält är lutningen lika med differentialekvationens högerled.</p></li><li><p class=\"facit-metod\">I Eulers metod används lutningen i början av varje steg.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På linjen \\(y=x\\) är de små linjestyckena horisontella, vilket betyder \\(y'=0\\).</p></li><li><div class=\"facit-berakning\"><p>Det stämmer med</p><div class=\"facit-matte\">\\[x-y=0\\].</div></div></li><li><p>Dessutom är lutningen positiv under linjen \\(y=x\\) och negativ ovanför den.</p></li><li><p>Rätt svar är därför <strong>\\(y'=x-y\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'=x-y\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontella streck har lutningen 0</p><p>I figuren är strecken horisontella längs linjen \\(y=x\\). Högerledet ska vara 0 där. Det stämmer för \\(x-y\\) och \\(y-x\\).</p></li><li><p class=\"facit-rubrik\">Undersök lutningen på ena sidan om linjen</p><p>Under linjen, till exempel i \\((2,\\ 0)\\), lutar strecken uppåt.</p><div class=\"facit-matte\">\\[x-y=2-0=2\\]</div><div class=\"facit-matte\">\\[y-x=0-2=-2\\]</div><p>Lutningen är positiv bara för \\(x-y\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'=x-y\\).</p></div>",
     "id": "4.37",
     "miniräknare": true,
     "geogebra": false,
@@ -28500,7 +28525,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Var är linjeelementen horisontella i figuren? Där är högerledet noll.</p>",
+    "ledtrad": "<p>Var är strecken horisontella? Vad är högerledet där?</p>",
     "traningsniva": 2,
     "alternativ": [{"txt": "\\(y'=x-y\\)", "ratt": true}, {"txt": "\\(y'=x+y\\)", "ratt": false, "kommentar": "Med y′ = x + y blir lutningen 0 på linjen y = −x, inte på y = x."}, {"txt": "\\(y'=xy\\)", "ratt": false, "kommentar": "Med y′ = xy blir lutningen 0 på axlarna, inte på linjen y = x."}, {"txt": "\\(y'=y-x\\)", "ratt": false, "kommentar": "Med y′ = y − x blir lutningen positiv ovanför y = x, men i fältet är den negativ där."}]
   },
@@ -28511,7 +28536,7 @@ window.BANKMATF1 = [
     "typ": "bestämma lösningskurva ur riktningsfält och allmän lösning",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg height=\"300\" width=\"430\" viewBox=\"0 0 430 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält för differentialekvationen y prim lika med x minus y med en lösningskurva\">\n<rect width=\"430\" height=\"300\" fill=\"white\"/>\n<line x1=\"79.0\" y1=\"35\" x2=\"79.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"233.0\" x2=\"395\" y2=\"233.0\" stroke=\"#e1e1e1\"/><text x=\"74.0\" y=\"162.0\" font-size=\"11\">-2</text><text x=\"222.0\" y=\"237.0\" font-size=\"11\">-2</text><line x1=\"147.0\" y1=\"35\" x2=\"147.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"189.0\" x2=\"395\" y2=\"189.0\" stroke=\"#e1e1e1\"/><text x=\"142.0\" y=\"162.0\" font-size=\"11\">-1</text><text x=\"222.0\" y=\"193.0\" font-size=\"11\">-1</text><line x1=\"215.0\" y1=\"35\" x2=\"215.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"145.0\" x2=\"395\" y2=\"145.0\" stroke=\"#e1e1e1\"/><line x1=\"283.0\" y1=\"35\" x2=\"283.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"101.0\" x2=\"395\" y2=\"101.0\" stroke=\"#e1e1e1\"/><text x=\"278.0\" y=\"162.0\" font-size=\"11\">1</text><text x=\"222.0\" y=\"105.0\" font-size=\"11\">1</text><line x1=\"351.0\" y1=\"35\" x2=\"351.0\" y2=\"265\" stroke=\"#e1e1e1\"/><line x1=\"35\" y1=\"57.0\" x2=\"395\" y2=\"57.0\" stroke=\"#e1e1e1\"/><text x=\"346.0\" y=\"162.0\" font-size=\"11\">2</text><text x=\"222.0\" y=\"61.0\" font-size=\"11\">2</text>\n<line x1=\"35\" y1=\"145.0\" x2=\"400\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"215.0\" y1=\"270\" x2=\"215.0\" y2=\"25\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"67.0\" y1=\"233.0\" x2=\"91.0\" y2=\"233.0\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"70.5\" y1=\"180.5\" x2=\"87.5\" y2=\"197.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"73.6\" y1=\"134.3\" x2=\"84.4\" y2=\"155.7\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"75.2\" y1=\"89.6\" x2=\"82.8\" y2=\"112.4\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"76.1\" y1=\"45.4\" x2=\"81.9\" y2=\"68.6\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"138.5\" y1=\"241.5\" x2=\"155.5\" y2=\"224.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"135.0\" y1=\"189.0\" x2=\"159.0\" y2=\"189.0\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"138.5\" y1=\"136.5\" x2=\"155.5\" y2=\"153.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"141.6\" y1=\"90.3\" x2=\"152.4\" y2=\"111.7\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"143.2\" y1=\"45.6\" x2=\"150.8\" y2=\"68.4\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"209.6\" y1=\"243.7\" x2=\"220.4\" y2=\"222.3\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"206.5\" y1=\"197.5\" x2=\"223.5\" y2=\"180.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"203.0\" y1=\"145.0\" x2=\"227.0\" y2=\"145.0\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"206.5\" y1=\"92.5\" x2=\"223.5\" y2=\"109.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"209.6\" y1=\"46.3\" x2=\"220.4\" y2=\"67.7\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"279.2\" y1=\"244.4\" x2=\"286.8\" y2=\"221.6\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"277.6\" y1=\"199.7\" x2=\"288.4\" y2=\"178.3\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"274.5\" y1=\"153.5\" x2=\"291.5\" y2=\"136.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"271.0\" y1=\"101.0\" x2=\"295.0\" y2=\"101.0\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"274.5\" y1=\"48.5\" x2=\"291.5\" y2=\"65.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"348.1\" y1=\"244.6\" x2=\"353.9\" y2=\"221.4\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"347.2\" y1=\"200.4\" x2=\"354.8\" y2=\"177.6\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"345.6\" y1=\"155.7\" x2=\"356.4\" y2=\"134.3\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"342.5\" y1=\"109.5\" x2=\"359.5\" y2=\"92.5\" stroke=\"#666\" stroke-width=\"1.7\"/><line x1=\"339.0\" y1=\"57.0\" x2=\"363.0\" y2=\"57.0\" stroke=\"#666\" stroke-width=\"1.7\"/>\n<path d=\"M 163.8,35.2 L 165.6,39.0 L 167.4,42.6 L 169.2,46.1 L 171.0,49.4 L 172.8,52.7 L 174.7,55.8 L 176.5,58.8 L 178.3,61.8 L 180.1,64.6 L 181.9,67.2 L 183.7,69.8 L 185.5,72.3 L 187.3,74.7 L 189.2,77.0 L 191.0,79.3 L 192.8,81.4 L 194.6,83.4 L 196.4,85.4 L 198.2,87.2 L 200.0,89.0 L 201.9,90.7 L 203.7,92.4 L 205.5,93.9 L 207.3,95.4 L 209.1,96.8 L 210.9,98.2 L 212.7,99.5 L 214.5,100.7 L 216.4,101.9 L 218.2,103.0 L 220.0,104.0 L 221.8,105.0 L 223.6,105.9 L 225.4,106.8 L 227.2,107.6 L 229.1,108.3 L 230.9,109.0 L 232.7,109.7 L 234.5,110.3 L 236.3,110.9 L 238.1,111.4 L 239.9,111.9 L 241.7,112.3 L 243.6,112.7 L 245.4,113.0 L 247.2,113.4 L 249.0,113.6 L 250.8,113.9 L 252.6,114.1 L 254.4,114.2 L 256.3,114.3 L 258.1,114.4 L 259.9,114.5 L 261.7,114.5 L 263.5,114.5 L 265.3,114.5 L 267.1,114.4 L 268.9,114.3 L 270.8,114.2 L 272.6,114.0 L 274.4,113.8 L 276.2,113.6 L 278.0,113.4 L 279.8,113.1 L 281.6,112.9 L 283.5,112.5 L 285.3,112.2 L 287.1,111.9 L 288.9,111.5 L 290.7,111.1 L 292.5,110.7 L 294.3,110.3 L 296.1,109.8 L 298.0,109.3 L 299.8,108.9 L 301.6,108.3 L 303.4,107.8 L 305.2,107.3 L 307.0,106.7 L 308.8,106.1 L 310.7,105.6 L 312.5,104.9 L 314.3,104.3 L 316.1,103.7 L 317.9,103.0 L 319.7,102.4 L 321.5,101.7 L 323.3,101.0 L 325.2,100.3 L 327.0,99.6 L 328.8,98.9 L 330.6,98.1 L 332.4,97.4 L 334.2,96.6 L 336.0,95.8 L 337.9,95.1 L 339.7,94.3 L 341.5,93.5 L 343.3,92.6 L 345.1,91.8 L 346.9,91.0 L 348.7,90.2 L 350.5,89.3 L 352.4,88.4 L 354.2,87.6 L 356.0,86.7 L 357.8,85.8 L 359.6,84.9 L 361.4,84.0 L 363.2,83.1 L 365.1,82.2 L 366.9,81.3 L 368.7,80.4 L 370.5,79.4 L 372.3,78.5 L 374.1,77.6 L 375.9,76.6 L 377.7,75.7 L 379.6,74.7 L 381.4,73.7 L 383.2,72.8 L 385.0,71.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.8\"/><circle cx=\"215.0\" cy=\"101.0\" r=\"4\" fill=\"#222\"/><text x=\"223.0\" y=\"94.0\" font-size=\"13\">(0, 1)</text>\n<text x=\"400\" y=\"139.0\" font-size=\"13\">x</text><text x=\"222.0\" y=\"28\" font-size=\"13\">y</text>\n</svg></span><p>Riktningsfältet till \\(y'=x-y\\) visas tillsammans med en lösningskurva som går genom punkten \\((0,1)\\).</p><p>Den allmänna lösningen är \\(y=x-1+Ce^{-x}\\). Bestäm den ritade lösningskurvans ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Lutningen i en punkt fås genom att sätta punktens koordinater i differentialekvationens högerled.</p></li><li><p>Punkten \\((0,1)\\) ger</p></li><li><p>\\[1=0-1+C e^0=-1+C,\\]</p></li><li><div class=\"facit-berakning\"><p>så</p><div class=\"facit-matte\">\\[C=2\\].</div></div></li><li><p>Lösningskurvan är därför</p></li><li><p><strong>\\(y=x-1+2e^{-x}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=x-1+2e^{-x}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((0,\\ 1)\\) ska uppfylla lösningens ekvation</p><div class=\"facit-matte\">\\[1=0-1+Ce^0\\]</div><div class=\"facit-matte\">\\[1=-1+C\\]</div><div class=\"facit-matte\">\\[C=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=x-1+2e^{-x}\\).</p></div>",
     "id": "4.38",
     "miniräknare": true,
     "geogebra": false,
@@ -28524,7 +28549,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Sätt in punkten \\((0,1)\\) i den allmänna lösningen och bestäm C.</p>",
+    "ledtrad": "<p>Vad vet du om \\(x\\) och \\(y\\) i en punkt som ligger på kurvan?</p>",
     "traningsniva": 2,
     "svarFormat": "uttryck"
   },
@@ -28536,7 +28561,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "4.57",
     "t": "<p>För differentialekvationen \\(y'=x+y\\), vilken lutning har lösningskurvan i punkten \\((1,2)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett riktningsfält är linjeelementets lutning lika med differentialekvationens högerled i just den punkten.</p></li><li><p>Sätt därför in punktens koordinater i uttrycket för \\(y'\\).</p></li><li><p>Lutningen i en punkt fås genom att sätta in punktens koordinater i högerledet:</p></li><li><p>\\[y'=x+y=1+2=3.\\]</p></li></ol><p class=\"facit-svar\"><strong>Lösningskurvans lutning är 3.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=x+y=1+2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 3.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Tolka riktningsfält och lösningskurvor",
@@ -28547,7 +28572,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Lutningen i en punkt får du genom att sätta in punktens koordinater i högerledet.</p>",
+    "ledtrad": "<p>Vad anger högerledet i differentialekvationen?</p>",
     "traningsniva": 1,
     "svarFormat": "numeriskt"
   },
@@ -28558,7 +28583,7 @@ window.BANKMATF1 = [
     "typ": "tolka stabil jämvikt ur riktningsfält",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"460\" height=\"318\" viewBox=\"0 45 460 318\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält till y-prim lika med 2 minus y med jämviktslinjen y lika med 2\">\n<rect x=\"0\" y=\"45\" width=\"460\" height=\"318\" fill=\"white\"/>\n<line x1=\"72.8\" y1=\"351.5\" x2=\"79.2\" y2=\"332.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"71.5\" y1=\"298.9\" x2=\"80.5\" y2=\"281.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"68.9\" y1=\"245.1\" x2=\"83.1\" y2=\"230.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"66.0\" y1=\"186.0\" x2=\"86.0\" y2=\"186.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"68.9\" y1=\"126.9\" x2=\"83.1\" y2=\"141.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"71.5\" y1=\"73.1\" x2=\"80.5\" y2=\"90.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"124.8\" y1=\"351.5\" x2=\"131.2\" y2=\"332.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"123.5\" y1=\"298.9\" x2=\"132.5\" y2=\"281.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"120.9\" y1=\"245.1\" x2=\"135.1\" y2=\"230.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"118.0\" y1=\"186.0\" x2=\"138.0\" y2=\"186.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"120.9\" y1=\"126.9\" x2=\"135.1\" y2=\"141.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"123.5\" y1=\"73.1\" x2=\"132.5\" y2=\"90.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"176.8\" y1=\"351.5\" x2=\"183.2\" y2=\"332.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"175.5\" y1=\"298.9\" x2=\"184.5\" y2=\"281.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"172.9\" y1=\"245.1\" x2=\"187.1\" y2=\"230.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"170.0\" y1=\"186.0\" x2=\"190.0\" y2=\"186.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"172.9\" y1=\"126.9\" x2=\"187.1\" y2=\"141.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"175.5\" y1=\"73.1\" x2=\"184.5\" y2=\"90.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"228.8\" y1=\"351.5\" x2=\"235.2\" y2=\"332.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"227.5\" y1=\"298.9\" x2=\"236.5\" y2=\"281.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"224.9\" y1=\"245.1\" x2=\"239.1\" y2=\"230.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"222.0\" y1=\"186.0\" x2=\"242.0\" y2=\"186.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"224.9\" y1=\"126.9\" x2=\"239.1\" y2=\"141.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"227.5\" y1=\"73.1\" x2=\"236.5\" y2=\"90.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"280.8\" y1=\"351.5\" x2=\"287.2\" y2=\"332.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"279.5\" y1=\"298.9\" x2=\"288.5\" y2=\"281.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"276.9\" y1=\"245.1\" x2=\"291.1\" y2=\"230.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"274.0\" y1=\"186.0\" x2=\"294.0\" y2=\"186.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"276.9\" y1=\"126.9\" x2=\"291.1\" y2=\"141.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"279.5\" y1=\"73.1\" x2=\"288.5\" y2=\"90.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"332.8\" y1=\"351.5\" x2=\"339.2\" y2=\"332.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"331.5\" y1=\"298.9\" x2=\"340.5\" y2=\"281.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"328.9\" y1=\"245.1\" x2=\"343.1\" y2=\"230.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"326.0\" y1=\"186.0\" x2=\"346.0\" y2=\"186.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"328.9\" y1=\"126.9\" x2=\"343.1\" y2=\"141.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"331.5\" y1=\"73.1\" x2=\"340.5\" y2=\"90.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"384.8\" y1=\"351.5\" x2=\"391.2\" y2=\"332.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"383.5\" y1=\"298.9\" x2=\"392.5\" y2=\"281.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"380.9\" y1=\"245.1\" x2=\"395.1\" y2=\"230.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"378.0\" y1=\"186.0\" x2=\"398.0\" y2=\"186.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"380.9\" y1=\"126.9\" x2=\"395.1\" y2=\"141.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"383.5\" y1=\"73.1\" x2=\"392.5\" y2=\"90.9\" stroke=\"#555\" stroke-width=\"1.8\"/>\n<line x1=\"44.79999999999998\" y1=\"290\" x2=\"419.20000000000005\" y2=\"290\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"232\" y1=\"51\" x2=\"232\" y2=\"373\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"76\" y1=\"286\" x2=\"76\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"76\" y=\"312.87\" text-anchor=\"middle\" fill=\"#444\">-3</text><line x1=\"128\" y1=\"286\" x2=\"128\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"128\" y=\"312.87\" text-anchor=\"middle\" fill=\"#444\">-2</text><line x1=\"180\" y1=\"286\" x2=\"180\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"180\" y=\"312.87\" text-anchor=\"middle\" fill=\"#444\">-1</text><line x1=\"284\" y1=\"286\" x2=\"284\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"284\" y=\"312.87\" text-anchor=\"middle\" fill=\"#444\">1</text><line x1=\"336\" y1=\"286\" x2=\"336\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"336\" y=\"312.87\" text-anchor=\"middle\" fill=\"#444\">2</text><line x1=\"388\" y1=\"286\" x2=\"388\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"388\" y=\"312.87\" text-anchor=\"middle\" fill=\"#444\">3</text><line x1=\"228\" y1=\"342\" x2=\"236\" y2=\"342\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"222\" y=\"347.88\" text-anchor=\"end\" fill=\"#444\">-1</text><line x1=\"228\" y1=\"238\" x2=\"236\" y2=\"238\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"222\" y=\"243.88\" text-anchor=\"end\" fill=\"#444\">1</text><line x1=\"228\" y1=\"186\" x2=\"236\" y2=\"186\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"222\" y=\"191.88\" text-anchor=\"end\" fill=\"#444\">2</text><line x1=\"228\" y1=\"134\" x2=\"236\" y2=\"134\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"222\" y=\"139.88\" text-anchor=\"end\" fill=\"#444\">3</text><line x1=\"228\" y1=\"82\" x2=\"236\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"15.09\" x=\"222\" y=\"87.88\" text-anchor=\"end\" fill=\"#444\">4</text>\n<text font-size=\"16.91\" x=\"427.20000000000005\" y=\"295\">x</text><text font-size=\"16.91\" x=\"241\" y=\"63\">y</text>\n<line x1=\"60\" y1=\"186\" x2=\"392\" y2=\"186\" stroke=\"#B23A2E\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><text font-size=\"15.7\" x=\"60\" y=\"178\" fill=\"#B23A2E\">jämvikt y = 2</text></svg></span><p>Riktningsfältet motsvarar \\(y'=2-y\\). Beskriv vad som händer med lösningar som startar med \\(y(0)\\gt2\\) respektive \\(y(0)\\lt2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Läs tecknet på \\(y'\\) i olika områden: positiv lutning gör att lösningskurvor stiger och negativ lutning gör att de sjunker.</p></li><li><p>Horisontella element markerar där \\(y'=0\\), ofta jämvikter eller linjer där lutningen är noll.</p></li><li><p>Om \\(y\\gt2\\) är \\(2-y\\lt0\\), så lösningen minskar.</p></li><li><p>Om \\(y\\lt2\\) är \\(2-y\\gt0\\), så lösningen ökar.</p></li><li><p>Båda typerna rör sig mot <strong>jämvikten \\(y=2\\)</strong>, som därför är stabil.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningar med \\(y(0)\\gt2\\) minskar och lösningar med \\(y(0)\\lt2\\) ökar. Alla närmar sig den stabila jämvikten \\(y=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök om lutningen är positiv eller negativ</p><p>Om \\(y\\gt2\\) är \\(2-y\\lt0\\). Lösningen minskar.</p><p>Om \\(y\\lt2\\) är \\(2-y\\gt0\\). Lösningen ökar.</p></li><li><p class=\"facit-rubrik\">Vid jämvikt är lutningen 0</p><div class=\"facit-matte\">\\[2-y=0\\]</div><div class=\"facit-matte\">\\[y=2\\]</div><p>Lösningar på båda sidor rör sig mot \\(y=2\\), så jämvikten är stabil.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningar med \\(y(0)\\gt2\\) minskar och lösningar med \\(y(0)\\lt2\\) ökar. Alla närmar sig den stabila jämvikten \\(y=2\\).</p></div>",
     "id": "4.84",
     "miniräknare": true,
     "geogebra": false,
@@ -28571,7 +28596,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>\\(y'=2-y\\) är negativ när \\(y>2\\) och positiv när \\(y<2\\). Vad händer då med lösningarna?</p>",
+    "ledtrad": "<p>Är \\(y'\\) positiv eller negativ när \\(y\\) är större än 2? Och när \\(y\\) är mindre än 2?</p>",
     "traningsniva": 3,
     "spel": false
   },
@@ -28582,7 +28607,7 @@ window.BANKMATF1 = [
     "typ": "identifiera jämviktslinje",
     "poang": "2/0/0",
     "t": "<span class=\"fig\"><svg width=\"460\" height=\"318\" viewBox=\"0 45 460 318\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält till y-prim lika med y gånger tre minus y\">\n<rect x=\"0\" y=\"45\" width=\"460\" height=\"318\" fill=\"white\"/>\n<line x1=\"73.6\" y1=\"332.3\" x2=\"78.4\" y2=\"351.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"66.0\" y1=\"290.0\" x2=\"86.0\" y2=\"290.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"71.5\" y1=\"246.9\" x2=\"80.5\" y2=\"229.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"71.5\" y1=\"194.9\" x2=\"80.5\" y2=\"177.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"66.0\" y1=\"134.0\" x2=\"86.0\" y2=\"134.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"73.6\" y1=\"72.3\" x2=\"78.4\" y2=\"91.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"125.6\" y1=\"332.3\" x2=\"130.4\" y2=\"351.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"118.0\" y1=\"290.0\" x2=\"138.0\" y2=\"290.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"123.5\" y1=\"246.9\" x2=\"132.5\" y2=\"229.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"123.5\" y1=\"194.9\" x2=\"132.5\" y2=\"177.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"118.0\" y1=\"134.0\" x2=\"138.0\" y2=\"134.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"125.6\" y1=\"72.3\" x2=\"130.4\" y2=\"91.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"177.6\" y1=\"332.3\" x2=\"182.4\" y2=\"351.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"170.0\" y1=\"290.0\" x2=\"190.0\" y2=\"290.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"175.5\" y1=\"246.9\" x2=\"184.5\" y2=\"229.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"175.5\" y1=\"194.9\" x2=\"184.5\" y2=\"177.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"170.0\" y1=\"134.0\" x2=\"190.0\" y2=\"134.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"177.6\" y1=\"72.3\" x2=\"182.4\" y2=\"91.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"229.6\" y1=\"332.3\" x2=\"234.4\" y2=\"351.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"222.0\" y1=\"290.0\" x2=\"242.0\" y2=\"290.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"227.5\" y1=\"246.9\" x2=\"236.5\" y2=\"229.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"227.5\" y1=\"194.9\" x2=\"236.5\" y2=\"177.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"222.0\" y1=\"134.0\" x2=\"242.0\" y2=\"134.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"229.6\" y1=\"72.3\" x2=\"234.4\" y2=\"91.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"281.6\" y1=\"332.3\" x2=\"286.4\" y2=\"351.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"274.0\" y1=\"290.0\" x2=\"294.0\" y2=\"290.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"279.5\" y1=\"246.9\" x2=\"288.5\" y2=\"229.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"279.5\" y1=\"194.9\" x2=\"288.5\" y2=\"177.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"274.0\" y1=\"134.0\" x2=\"294.0\" y2=\"134.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"281.6\" y1=\"72.3\" x2=\"286.4\" y2=\"91.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"333.6\" y1=\"332.3\" x2=\"338.4\" y2=\"351.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"326.0\" y1=\"290.0\" x2=\"346.0\" y2=\"290.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"331.5\" y1=\"246.9\" x2=\"340.5\" y2=\"229.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"331.5\" y1=\"194.9\" x2=\"340.5\" y2=\"177.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"326.0\" y1=\"134.0\" x2=\"346.0\" y2=\"134.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"333.6\" y1=\"72.3\" x2=\"338.4\" y2=\"91.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"385.6\" y1=\"332.3\" x2=\"390.4\" y2=\"351.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"378.0\" y1=\"290.0\" x2=\"398.0\" y2=\"290.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"383.5\" y1=\"246.9\" x2=\"392.5\" y2=\"229.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"383.5\" y1=\"194.9\" x2=\"392.5\" y2=\"177.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"378.0\" y1=\"134.0\" x2=\"398.0\" y2=\"134.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"385.6\" y1=\"72.3\" x2=\"390.4\" y2=\"91.7\" stroke=\"#555\" stroke-width=\"1.8\"/>\n<line x1=\"44.79999999999998\" y1=\"290\" x2=\"419.20000000000005\" y2=\"290\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"232\" y1=\"51\" x2=\"232\" y2=\"373\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"76\" y1=\"286\" x2=\"76\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"76\" y=\"311\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#444\">-3</text><line x1=\"128\" y1=\"286\" x2=\"128\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"128\" y=\"311\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#444\">-2</text><line x1=\"180\" y1=\"286\" x2=\"180\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"180\" y=\"311\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#444\">-1</text><line x1=\"284\" y1=\"286\" x2=\"284\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"284\" y=\"311\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#444\">1</text><line x1=\"336\" y1=\"286\" x2=\"336\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"336\" y=\"311\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#444\">2</text><line x1=\"388\" y1=\"286\" x2=\"388\" y2=\"294\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"388\" y=\"311\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#444\">3</text><line x1=\"228\" y1=\"342\" x2=\"236\" y2=\"342\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"222\" y=\"347\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#444\">-1</text><line x1=\"228\" y1=\"238\" x2=\"236\" y2=\"238\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"222\" y=\"243\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#444\">1</text><line x1=\"228\" y1=\"186\" x2=\"236\" y2=\"186\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"222\" y=\"191\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#444\">2</text><line x1=\"228\" y1=\"134\" x2=\"236\" y2=\"134\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"222\" y=\"139\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#444\">3</text><line x1=\"228\" y1=\"82\" x2=\"236\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"222\" y=\"87\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#444\">4</text>\n<text x=\"427.20000000000005\" y=\"295\" font-size=\"16.91\">x</text><text x=\"241\" y=\"63\" font-size=\"16.91\">y</text>\n</svg></span><p>Riktningsfältet kommer från \\(y'=y(3-y)\\). Vilka konstanta lösningar finns?</p>",
-    "s": "<div class=\"facit-v2\"><p>För en konstant lösning är derivatan 0. I riktningsfältet motsvarar det vågräta linjesegment längs en hel horisontell linje.</p><div class=\"facit-matte\">\\[y(3-y)=0\\quad\\Rightarrow\\quad y=0\\text{ eller }y=3.\\]</div><p>Båda konstanta funktionerna ger 0 i differentialekvationens båda led.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(x)=0\\) och \\(y(x)=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En konstant lösning har derivatan 0</p><p>I riktningsfältet syns en konstant lösning som vågräta streck längs hela linjen.</p><div class=\"facit-matte\">\\[y(3-y)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en av faktorerna är 0</p><div class=\"facit-matte\">\\[y=0\\]</div><p>eller</p><div class=\"facit-matte\">\\[y=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=0\\) och \\(y=3\\).</p></div>",
     "id": "4.109",
     "miniräknare": false,
     "geogebra": false,
@@ -28597,7 +28622,7 @@ window.BANKMATF1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilka värden på y ger lutningen 0 längs hela den horisontella linjen?</p>",
+    "ledtrad": "<p>Vilken lutning har en konstant lösning? Hur syns det i riktningsfältet?</p>",
     "traningsniva": 2,
     "svarFormat": [
       "numeriskt",
@@ -28611,7 +28636,7 @@ window.BANKMATF1 = [
     "typ": "skissa kvalitativ lösning",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"460\" height=\"322\" viewBox=\"0 -6 460 322\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält till y-prim lika med x minus y med linjen y lika med x markerad\">\n<rect x=\"0\" y=\"-6\" width=\"460\" height=\"322\" fill=\"white\"/>\n<line x1=\"68.9\" y1=\"230.9\" x2=\"83.1\" y2=\"245.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"71.5\" y1=\"177.1\" x2=\"80.5\" y2=\"194.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"72.8\" y1=\"124.5\" x2=\"79.2\" y2=\"143.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"73.6\" y1=\"72.3\" x2=\"78.4\" y2=\"91.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"74.0\" y1=\"20.2\" x2=\"78.0\" y2=\"39.8\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"118.0\" y1=\"238.0\" x2=\"138.0\" y2=\"238.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"120.9\" y1=\"178.9\" x2=\"135.1\" y2=\"193.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"123.5\" y1=\"125.1\" x2=\"132.5\" y2=\"142.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"124.8\" y1=\"72.5\" x2=\"131.2\" y2=\"91.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"125.6\" y1=\"20.3\" x2=\"130.4\" y2=\"39.7\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"172.9\" y1=\"245.1\" x2=\"187.1\" y2=\"230.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"170.0\" y1=\"186.0\" x2=\"190.0\" y2=\"186.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"172.9\" y1=\"126.9\" x2=\"187.1\" y2=\"141.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"175.5\" y1=\"73.1\" x2=\"184.5\" y2=\"90.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"176.8\" y1=\"20.5\" x2=\"183.2\" y2=\"39.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"227.5\" y1=\"246.9\" x2=\"236.5\" y2=\"229.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"224.9\" y1=\"193.1\" x2=\"239.1\" y2=\"178.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"222.0\" y1=\"134.0\" x2=\"242.0\" y2=\"134.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"224.9\" y1=\"74.9\" x2=\"239.1\" y2=\"89.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"227.5\" y1=\"21.1\" x2=\"236.5\" y2=\"38.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"280.8\" y1=\"247.5\" x2=\"287.2\" y2=\"228.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"279.5\" y1=\"194.9\" x2=\"288.5\" y2=\"177.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"276.9\" y1=\"141.1\" x2=\"291.1\" y2=\"126.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"274.0\" y1=\"82.0\" x2=\"294.0\" y2=\"82.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"276.9\" y1=\"22.9\" x2=\"291.1\" y2=\"37.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"333.6\" y1=\"247.7\" x2=\"338.4\" y2=\"228.3\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"332.8\" y1=\"195.5\" x2=\"339.2\" y2=\"176.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"331.5\" y1=\"142.9\" x2=\"340.5\" y2=\"125.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"328.9\" y1=\"89.1\" x2=\"343.1\" y2=\"74.9\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"326.0\" y1=\"30.0\" x2=\"346.0\" y2=\"30.0\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"386.0\" y1=\"247.8\" x2=\"390.0\" y2=\"228.2\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"385.6\" y1=\"195.7\" x2=\"390.4\" y2=\"176.3\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"384.8\" y1=\"143.5\" x2=\"391.2\" y2=\"124.5\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"383.5\" y1=\"90.9\" x2=\"392.5\" y2=\"73.1\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"380.9\" y1=\"37.1\" x2=\"395.1\" y2=\"22.9\" stroke=\"#555\" stroke-width=\"1.8\"/>\n<line x1=\"44.79999999999998\" y1=\"134\" x2=\"419.20000000000005\" y2=\"134\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"232\" y1=\"-1\" x2=\"232\" y2=\"269\" stroke=\"#222\" stroke-width=\"1.8\"/>\n<line x1=\"76\" y1=\"130\" x2=\"76\" y2=\"138\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"76\" y=\"155.93\" text-anchor=\"middle\" fill=\"#444\">-3</text><line x1=\"128\" y1=\"130\" x2=\"128\" y2=\"138\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"128\" y=\"155.93\" text-anchor=\"middle\" fill=\"#444\">-2</text><line x1=\"180\" y1=\"130\" x2=\"180\" y2=\"138\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"180\" y=\"155.93\" text-anchor=\"middle\" fill=\"#444\">-1</text><line x1=\"284\" y1=\"130\" x2=\"284\" y2=\"138\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"284\" y=\"155.93\" text-anchor=\"middle\" fill=\"#444\">1</text><line x1=\"336\" y1=\"130\" x2=\"336\" y2=\"138\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"336\" y=\"155.93\" text-anchor=\"middle\" fill=\"#444\">2</text><line x1=\"388\" y1=\"130\" x2=\"388\" y2=\"138\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"388\" y=\"155.93\" text-anchor=\"middle\" fill=\"#444\">3</text><line x1=\"228\" y1=\"238\" x2=\"236\" y2=\"238\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"222\" y=\"243.44\" text-anchor=\"end\" fill=\"#444\">-2</text><line x1=\"228\" y1=\"186\" x2=\"236\" y2=\"186\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"222\" y=\"191.44\" text-anchor=\"end\" fill=\"#444\">-1</text><line x1=\"228\" y1=\"82\" x2=\"236\" y2=\"82\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"222\" y=\"87.44\" text-anchor=\"end\" fill=\"#444\">1</text><line x1=\"228\" y1=\"30\" x2=\"236\" y2=\"30\" stroke=\"#222\" stroke-width=\"1.3\"/><text font-size=\"13.8\" x=\"222\" y=\"35.44\" text-anchor=\"end\" fill=\"#444\">2</text>\n<text font-size=\"16.91\" x=\"427.20000000000005\" y=\"139\">x</text><text font-size=\"16.91\" x=\"241\" y=\"11\">y</text>\n<line x1=\"76\" y1=\"312\" x2=\"388\" y2=\"0\" stroke=\"#B23A2E\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><text font-size=\"14.35\" x=\"300\" y=\"52\" fill=\"#B23A2E\">y = x</text></svg></span><p>Riktningsfältet hör till \\(y'=x-y\\). En lösning startar i \\((0,3)\\). Beskriv först om den stiger eller sjunker och vad som händer när den närmar sig linjen \\(y=x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> I ett riktningsfält är lutningen lika med differentialekvationens högerled.</p></li><li><p class=\"facit-metod\">I Eulers metod används lutningen i början av varje steg.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I startpunkten är \\(y'=0-3=-3\\), så lösningen sjunker.</p></li><li><p>På linjen \\(y=x\\) är lutningen 0.</p></li><li><p>Ovanför linjen gäller \\(x-y\\lt0\\), under den \\(x-y\\gt0\\).</p></li><li><p>Lösningen böjer därför av när den närmar sig noll-lutningslinjen och följer sedan fältets riktning.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen sjunker till att börja med. Nära linjen \\(y=x\\) blir lutningen 0 och kurvan böjer av.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lutningen i startpunkten</p><div class=\"facit-matte\">\\[y'=0-3=-3\\]</div><p>Lutningen är negativ, så lösningen sjunker.</p></li><li><p class=\"facit-rubrik\">Nära linjen \\(y=x\\) går lutningen mot 0</p><p>Ovanför linjen är \\(x-y\\lt0\\) och kurvan sjunker. På linjen är lutningen 0. Under linjen är \\(x-y\\gt0\\) och kurvan stiger.</p><p>Kurvan planar alltså ut, passerar linjen vågrätt och börjar sedan stiga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen sjunker först. Den planar ut när den närmar sig linjen \\(y=x\\), är vågrät på linjen och stiger därefter.</p></div>",
     "id": "4.110",
     "miniräknare": true,
     "geogebra": false,
@@ -28624,7 +28649,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Lutningen i en punkt får du genom att sätta in punktens koordinater i högerledet. Vid \\((0,3)\\) är \\(y'=-3\\). Vad händer med lutningen när kurvan närmar sig \\(y=x-1\\)?</p>",
+    "ledtrad": "<p>Vilken lutning har lösningskurvan i startpunkten? Hur ändras lutningen närmare linjen?</p>",
     "traningsniva": 3,
     "spel": false
   },
@@ -28635,7 +28660,7 @@ window.BANKMATF1 = [
     "typ": "Eulers metod jämförd med exakt lösning",
     "poang": "0/3/0",
     "t": "<span class=\"fig\"><svg width=\"470\" height=\"290\" viewBox=\"0 0 470 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Eulers metod med fyra steg jämförd med den exakta lösningen till y prim lika med minus två y\">\n<rect width=\"470\" height=\"290\" fill=\"white\"/>\n<path d=\"M 70.0,50.0 L 71.7,51.8 L 73.3,53.7 L 75.0,55.5 L 76.6,57.3 L 78.2,59.0 L 79.9,60.8 L 81.5,62.5 L 83.2,64.2 L 84.8,65.9 L 86.5,67.6 L 88.2,69.3 L 89.8,70.9 L 91.5,72.6 L 93.1,74.2 L 94.8,75.8 L 96.4,77.4 L 98.0,78.9 L 99.7,80.5 L 101.3,82.0 L 103.0,83.5 L 104.7,85.0 L 106.3,86.5 L 108.0,88.0 L 109.6,89.5 L 111.2,90.9 L 112.9,92.4 L 114.6,93.8 L 116.2,95.2 L 117.8,96.6 L 119.5,97.9 L 121.2,99.3 L 122.8,100.7 L 124.5,102.0 L 126.1,103.3 L 127.8,104.6 L 129.4,105.9 L 131.1,107.2 L 132.7,108.5 L 134.4,109.7 L 136.0,111.0 L 137.6,112.2 L 139.3,113.4 L 140.9,114.7 L 142.6,115.9 L 144.2,117.0 L 145.9,118.2 L 147.6,119.4 L 149.2,120.5 L 150.8,121.7 L 152.5,122.8 L 154.2,123.9 L 155.8,125.0 L 157.4,126.1 L 159.1,127.2 L 160.8,128.3 L 162.4,129.3 L 164.1,130.4 L 165.7,131.4 L 167.3,132.4 L 169.0,133.5 L 170.6,134.5 L 172.3,135.5 L 173.9,136.5 L 175.6,137.5 L 177.2,138.4 L 178.9,139.4 L 180.6,140.3 L 182.2,141.3 L 183.8,142.2 L 185.5,143.1 L 187.1,144.0 L 188.8,145.0 L 190.4,145.8 L 192.1,146.7 L 193.8,147.6 L 195.4,148.5 L 197.1,149.3 L 198.7,150.2 L 200.3,151.0 L 202.0,151.9 L 203.7,152.7 L 205.3,153.5 L 206.9,154.3 L 208.6,155.1 L 210.2,155.9 L 211.9,156.7 L 213.6,157.5 L 215.2,158.3 L 216.8,159.0 L 218.5,159.8 L 220.2,160.5 L 221.8,161.3 L 223.5,162.0 L 225.1,162.7 L 226.8,163.5 L 228.4,164.2 L 230.0,164.9 L 231.7,165.6 L 233.3,166.3 L 235.0,166.9 L 236.7,167.6 L 238.3,168.3 L 240.0,169.0 L 241.6,169.6 L 243.2,170.3 L 244.9,170.9 L 246.6,171.5 L 248.2,172.2 L 249.9,172.8 L 251.5,173.4 L 253.2,174.0 L 254.8,174.6 L 256.4,175.2 L 258.1,175.8 L 259.8,176.4 L 261.4,177.0 L 263.0,177.6 L 264.7,178.2 L 266.4,178.7 L 268.0,179.3 L 269.6,179.8 L 271.3,180.4 L 272.9,180.9 L 274.6,181.5 L 276.2,182.0 L 277.9,182.5 L 279.6,183.0 L 281.2,183.6 L 282.9,184.1 L 284.5,184.6 L 286.1,185.1 L 287.8,185.6 L 289.5,186.1 L 291.1,186.6 L 292.8,187.0 L 294.4,187.5 L 296.1,188.0 L 297.7,188.5 L 299.4,188.9 L 301.0,189.4 L 302.6,189.8 L 304.3,190.3 L 305.9,190.7 L 307.6,191.2 L 309.2,191.6 L 310.9,192.0 L 312.5,192.5 L 314.2,192.9 L 315.9,193.3 L 317.5,193.7 L 319.1,194.1 L 320.8,194.5 L 322.5,194.9 L 324.1,195.3 L 325.8,195.7 L 327.4,196.1 L 329.1,196.5 L 330.7,196.9 L 332.4,197.3 L 334.0,197.6 L 335.7,198.0 L 337.3,198.4 L 338.9,198.8 L 340.6,199.1 L 342.2,199.5 L 343.9,199.8 L 345.6,200.2 L 347.2,200.5 L 348.8,200.9 L 350.5,201.2 L 352.1,201.5 L 353.8,201.9 L 355.4,202.2 L 357.1,202.5 L 358.8,202.9 L 360.4,203.2 L 362.1,203.5 L 363.7,203.8 L 365.4,204.1 L 367.0,204.4 L 368.7,204.7 L 370.3,205.0 L 371.9,205.3 L 373.6,205.6 L 375.2,205.9 L 376.9,206.2 L 378.6,206.5 L 380.2,206.8 L 381.8,207.1 L 383.5,207.3 L 385.1,207.6 L 386.8,207.9 L 388.4,208.1 L 390.1,208.4 L 391.8,208.7 L 393.4,208.9 L 395.1,209.2 L 396.7,209.5 L 398.4,209.7 L 400.0,210.0\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.6\"/>\n<path d=\"M 70.0,50.0 L 152.5,142.5 L 235.0,188.8 L 317.5,211.9 L 400.0,223.4\" fill=\"none\" stroke=\"#B23A2E\" stroke-width=\"2.2\" stroke-dasharray=\"7 4\"/>\n<circle cx=\"70.0\" cy=\"50.0\" r=\"4.5\" fill=\"#B23A2E\"/><circle cx=\"152.5\" cy=\"142.5\" r=\"4.5\" fill=\"#B23A2E\"/><circle cx=\"235.0\" cy=\"188.8\" r=\"4.5\" fill=\"#B23A2E\"/><circle cx=\"317.5\" cy=\"211.9\" r=\"4.5\" fill=\"#B23A2E\"/><circle cx=\"400.0\" cy=\"223.4\" r=\"4.5\" fill=\"#B23A2E\"/>\n<line x1=\"52\" y1=\"235\" x2=\"435\" y2=\"235\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"251\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"152\" y1=\"235\" x2=\"152\" y2=\"240\" stroke=\"#222\"/><text x=\"152\" y=\"255\" font-size=\"15.42\" text-anchor=\"middle\">0,25</text><line x1=\"235\" y1=\"235\" x2=\"235\" y2=\"240\" stroke=\"#222\"/><text x=\"235\" y=\"255\" font-size=\"15.42\" text-anchor=\"middle\">0,5</text><line x1=\"318\" y1=\"235\" x2=\"318\" y2=\"240\" stroke=\"#222\"/><text x=\"318\" y=\"255\" font-size=\"15.42\" text-anchor=\"middle\">0,75</text><line x1=\"400\" y1=\"235\" x2=\"400\" y2=\"240\" stroke=\"#222\"/><text x=\"400\" y=\"255\" font-size=\"15.42\" text-anchor=\"middle\">1</text><line x1=\"65\" y1=\"189\" x2=\"75\" y2=\"189\" stroke=\"#222\"/><text x=\"60\" y=\"194\" font-size=\"15.42\" text-anchor=\"end\">0,25</text><line x1=\"65\" y1=\"142\" x2=\"75\" y2=\"142\" stroke=\"#222\"/><text x=\"60\" y=\"148\" font-size=\"15.42\" text-anchor=\"end\">0,5</text><line x1=\"65\" y1=\"96\" x2=\"75\" y2=\"96\" stroke=\"#222\"/><text x=\"60\" y=\"101\" font-size=\"15.42\" text-anchor=\"end\">0,75</text><line x1=\"65\" y1=\"50\" x2=\"75\" y2=\"50\" stroke=\"#222\"/><text x=\"60\" y=\"55\" font-size=\"15.42\" text-anchor=\"end\">1</text>\n<line x1=\"300\" y1=\"60\" x2=\"330\" y2=\"60\" stroke=\"#2C62A8\" stroke-width=\"2.6\"/>\n<text x=\"338\" y=\"65\" font-size=\"17.27\" fill=\"#2C62A8\">exakt lösning</text>\n<line x1=\"300\" y1=\"84\" x2=\"330\" y2=\"84\" stroke=\"#B23A2E\" stroke-width=\"2.2\" stroke-dasharray=\"7 4\"/>\n<text x=\"338\" y=\"89\" font-size=\"17.27\" fill=\"#B23A2E\">Euler, h = 0,25</text>\n<text x=\"433\" y=\"240\" font-size=\"17.27\">t</text><text x=\"78\" y=\"42\" font-size=\"17.27\">y</text>\n</svg></span><p>Betrakta begynnelsevärdesproblemet</p><p>\\[y'=-2y,\\qquad y(0)=1.\\]</p><ol type=\"a\"><li>Använd Eulers metod med \\(h=0{,}25\\) för att approximera \\(y(1)\\).</li><li>Lös differentialekvationen exakt och beräkna det absoluta felet.</li><li>Figuren visar att Eulerkurvan hela tiden ligger under den exakta lösningen. Förklara varför.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Eulerformeln är</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+h\\,f(x_n,y_n)\\].</div></div></li><li><p>Här blir</p></li><li><p>\\[y_{n+1}=y_n+0{,}25\\cdot(-2y_n)=y_n(1-0{,}5)=0{,}5\\,y_n.\\]</p></li><li><p>Varje steg halverar alltså värdet:</p></li><li><p>\\[y_1=0{,}5,\\quad y_2=0{,}25,\\quad y_3=0{,}125,\\quad y_4=0{,}0625.\\]</p></li><li><p>Efter fyra steg är \\(x=1\\), så \\(y(1)\\approx\\mathbf{0{,}0625}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eulers metod ger approximationen av \\(y(1)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ekvationen är av typen \\(y'=ky\\) med \\(k=-2\\), så \\(y=Ce^{-2x}\\).</p></li><li><p>Begynnelsevillkoret ger \\(C=1\\), alltså \\(y=e^{-2x}\\) och</p></li><li><p>\\[y(1)=e^{-2}\\approx0{,}1353.\\]</p></li><li><p>Det absoluta felet blir</p></li><li><p>\\[|0{,}0625-0{,}1353|\\approx\\mathbf{0{,}073}.\\]</p></li><li><p>Felet är stort i förhållande till värdet, eftersom steglängden 0,25 är grov för en så snabbt avtagande lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det absoluta felet är skillnaden mellan exakt värde och approximation.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den exakta lösningen \\(e^{-2x}\\) är konvex, alltså krökt uppåt.</p></li><li><p>Eulers metod följer i varje steg tangenten i den aktuella punkten, och en tangent till en konvex kurva ligger under kurvan.</p></li><li><p>Varje steg hamnar därför lite för lågt, och eftersom felen ackumuleras ligger Eulerkurvan under den exakta lösningen hela vägen.</p></li><li><p>Mindre \\(h\\) skulle minska avvikelsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningskurvan är konvex, och tangenterna ligger under den. Varje Eulersteg hamnar därför för lågt.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}25\\cdot(-2y_n)=0{,}5y_n\\]</div><p>Varje steg halverar värdet. Det behövs fyra steg för att nå \\(x=1\\).</p><div class=\"facit-matte\">\\[y_1=0{,}5\\]</div><div class=\"facit-matte\">\\[y_2=0{,}25\\]</div><div class=\"facit-matte\">\\[y_3=0{,}125\\]</div><div class=\"facit-matte\">\\[y_4=0{,}0625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}0625\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(y'=ky\\) har lösningarna \\(y=Ce^{kx}\\)</p><p>Startvärdet \\(y(0)=1\\) ger \\(C=1\\).</p><div class=\"facit-matte\">\\[y=e^{-2x}\\]</div><div class=\"facit-matte\">\\[y(1)=e^{-2}\\approx0{,}1353\\]</div></li><li><p class=\"facit-rubrik\">Absolut fel är skillnaden mellan exakt värde och närmevärde</p><div class=\"facit-matte\">\\[|0{,}0625-0{,}1353|\\approx0{,}073\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är \\(y=e^{-2x}\\). Det absoluta felet är cirka 0,073.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent till en konvex kurva ligger under kurvan</p><p>Lösningen \\(y=e^{-2x}\\) har andraderivatan \\(4e^{-2x}\\gt0\\) och är därför konvex.</p><p>Det första steget följer kurvans tangent och hamnar för lågt. De följande stegen utgår från punkter som redan ligger för lågt, och de följer i sin tur tangenter till konvexa lösningskurvor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningskurvan är konvex, så tangenterna ligger under den. Varje Eulersteg hamnar därför för lågt.</p></div></div></div>",
     "id": "4.122",
     "miniräknare": true,
     "geogebra": false,
@@ -28649,7 +28674,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget. Den exakta lösningen är \\(y=e^{-2x}\\).</p>",
+    "ledtrad": "<p>Vilken faktor ändrar värdet i varje Eulersteg? Hur ligger en tangent till en konvex kurva jämfört med kurvan?</p>",
     "traningsniva": 4,
     "spel": false
   },
@@ -28660,7 +28685,7 @@ window.BANKMATF1 = [
     "typ": "ett Eulersteg",
     "poang": "2/0/0",
     "t": "<p>För \\(y'=1+x-y\\) gäller \\(y(0)=2\\). Använd ett Eulersteg med \\(h=0{,}25\\) för att approximera \\(y(0{,}25)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Euler-metoden följer riktningsfältets lokala tangent steg för steg.</p></li><li><p>Vid varje steg beräknas lutningen \\(f(x_n,y_n)\\) och nästa värde fås av \\(y_{n+1}=y_n+h f(x_n,y_n)\\).</p></li><li><div class=\"facit-berakning\"><p>Startpunkten är</p><div class=\"facit-matte\">\\[(x_0,y_0)=(0,2)\\].</div></div></li><li><p>Lutningen där är</p></li><li><p>\\[f(0,2)=1+0-2=-1.\\]</p></li><li><p>Eulers formel ger</p></li><li><p>\\[y_1=y_0+h f(x_0,y_0)=2+0{,}25(-1)=1{,}75.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\(y(0{,}25)\\approx1{,}75\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm lutningen i startpunkten</p><div class=\"facit-matte\">\\[f(0,\\ 2)=1+0-2=-1\\]</div></li><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y(0{,}25)\\approx2+0{,}25\\cdot(-1)=1{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(0{,}25)\\approx1{,}75\\).</p></div>",
     "id": "4.132",
     "miniräknare": false,
     "geogebra": false,
@@ -28674,7 +28699,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>Vad är högerledets värde i startpunkten?</p>",
     "traningsniva": 1
   },
   {
@@ -28684,7 +28709,7 @@ window.BANKMATF1 = [
     "typ": "flera Eulersteg",
     "poang": "3/0/0",
     "t": "<p>För \\(y'=1-y\\) gäller \\(y(0)=0\\). Använd Eulers metod med \\(h=0{,}5\\) för att approximera \\(y(2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> I ett riktningsfält är lutningen lika med differentialekvationens högerled.</p></li><li><p class=\"facit-metod\">I Eulers metod används lutningen i början av varje steg.</p></li></ol><div class=\"facit-arbete\"><span class=\"fig\"><svg width=\"430\" height=\"280\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Eulerpolygon för y prim lika med ett minus y med steglängd noll komma fem\"><rect width=\"430\" height=\"280\" fill=\"white\"/><line x1=\"55\" y1=\"235\" x2=\"390\" y2=\"235\" stroke=\"#555\" stroke-width=\"1.3\"/><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"235\" stroke=\"#555\" stroke-width=\"1.3\"/><polyline points=\"55.0,235.0 138.8,141.8 222.5,95.2 306.2,71.9 390.0,60.3\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.6\"/><circle cx=\"55.0\" cy=\"235.0\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"62.0\" y=\"228.0\">(0; 0)</text><circle cx=\"138.8\" cy=\"141.8\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"145.8\" y=\"134.8\">(0,5; 0,5)</text><circle cx=\"222.5\" cy=\"95.2\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"229.5\" y=\"88.2\">(1; 0,75)</text><circle cx=\"306.2\" cy=\"71.9\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"313.2\" y=\"64.9\">(1,5; 0,875)</text><circle cx=\"390.0\" cy=\"60.3\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"328.0\" y=\"53.3\">(2; 0,9375)</text><text font-size=\"14.11\" x=\"55.0\" y=\"255\" text-anchor=\"middle\">0</text><text font-size=\"14.11\" x=\"138.8\" y=\"255\" text-anchor=\"middle\">0,5</text><text font-size=\"14.11\" x=\"222.5\" y=\"255\" text-anchor=\"middle\">1</text><text font-size=\"14.11\" x=\"306.2\" y=\"255\" text-anchor=\"middle\">1,5</text><text font-size=\"14.11\" x=\"390.0\" y=\"255\" text-anchor=\"middle\">2</text><text font-size=\"16.46\" x=\"401\" y=\"230\">t</text><text font-size=\"16.46\" x=\"63\" y=\"27\">y</text></svg></span><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Eulers formel är</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+h(1-y_n)\\].</div></div></li><li><p>\\[y_1=0+0{,}5(1)=0{,}5\\]</p></li><li><p>\\[y_2=0{,}5+0{,}5(0{,}5)=0{,}75\\]</p></li><li><p>\\[y_3=0{,}75+0{,}5(0{,}25)=0{,}875\\]</p></li><li><p>\\[y_4=0{,}875+0{,}5(0{,}125)=0{,}9375.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\(y(2)\\approx0{,}9375\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><p>Här är \\(f(x,\\ y)=1-y\\) och \\(h=0{,}5\\). Det behövs fyra steg.</p><p><svg width=\"430\" height=\"280\" viewBox=\"0 0 430 280\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Eulerpolygon för y prim lika med ett minus y med steglängd noll komma fem\"><rect width=\"430\" height=\"280\" fill=\"white\"/><line x1=\"55\" y1=\"235\" x2=\"390\" y2=\"235\" stroke=\"#555\" stroke-width=\"1.3\"/><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"235\" stroke=\"#555\" stroke-width=\"1.3\"/><polyline points=\"55.0,235.0 138.8,141.8 222.5,95.2 306.2,71.9 390.0,60.3\" fill=\"none\" stroke=\"#2C62A8\" stroke-width=\"2.6\"/><circle cx=\"55.0\" cy=\"235.0\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"62.0\" y=\"228.0\">(0; 0)</text><circle cx=\"138.8\" cy=\"141.8\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"145.8\" y=\"134.8\">(0,5; 0,5)</text><circle cx=\"222.5\" cy=\"95.2\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"229.5\" y=\"88.2\">(1; 0,75)</text><circle cx=\"306.2\" cy=\"71.9\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"313.2\" y=\"64.9\">(1,5; 0,875)</text><circle cx=\"390.0\" cy=\"60.3\" r=\"4.5\" fill=\"#2C62A8\"/><text font-size=\"11.97\" x=\"328.0\" y=\"53.3\">(2; 0,9375)</text><text font-size=\"14.11\" x=\"55.0\" y=\"255\" text-anchor=\"middle\">0</text><text font-size=\"14.11\" x=\"138.8\" y=\"255\" text-anchor=\"middle\">0,5</text><text font-size=\"14.11\" x=\"222.5\" y=\"255\" text-anchor=\"middle\">1</text><text font-size=\"14.11\" x=\"306.2\" y=\"255\" text-anchor=\"middle\">1,5</text><text font-size=\"14.11\" x=\"390.0\" y=\"255\" text-anchor=\"middle\">2</text><text font-size=\"16.46\" x=\"401\" y=\"230\">t</text><text font-size=\"16.46\" x=\"63\" y=\"27\">y</text></svg></p></li><li><p class=\"facit-rubrik\">Räkna ut fyra steg</p><div class=\"facit-matte\">\\[y_1=0+0{,}5\\cdot(1-0)=0{,}5\\]</div><div class=\"facit-matte\">\\[y_2=0{,}5+0{,}5\\cdot(1-0{,}5)=0{,}75\\]</div><div class=\"facit-matte\">\\[y_3=0{,}75+0{,}5\\cdot(1-0{,}75)=0{,}875\\]</div><div class=\"facit-matte\">\\[y_4=0{,}875+0{,}5\\cdot(1-0{,}875)=0{,}9375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(2)\\approx0{,}9375\\).</p></div>",
     "id": "4.133",
     "miniräknare": false,
     "geogebra": false,
@@ -28698,7 +28723,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>Hur många steg behövs för att nå \\(x=2\\)? Vad händer med avståndet till 1 i varje steg?</p>",
     "traningsniva": 2
   },
   {
@@ -28708,7 +28733,7 @@ window.BANKMATF1 = [
     "typ": "lutning i punkter",
     "poang": "3/0/0",
     "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p><ol type=\"a\"><li>Bestäm lutningen i punkten \\((0,1)\\).</li><li>Bestäm lutningen i punkten \\((1,0)\\).</li><li>Bestäm lutningen i punkten \\((2,3)\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett riktningsfält är linjeelementets lutning lika med differentialekvationens högerled i just den punkten.</p></li><li><p>Sätt därför in punktens koordinater i uttrycket för \\(y'\\).</p></li><li><p>Lutningen fås genom att sätta in punktens koordinater i \\(2x-y\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot0-1=-1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot1-0=2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot2-3=1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot0-1=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot1-0=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot2-3=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 1.</p></div></div></div>",
     "id": "4.134",
     "miniräknare": false,
     "geogebra": false,
@@ -28741,7 +28766,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p><p>Bestäm lutningen i punkten \\((0,1)\\).</p>",
-        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot0-1=-1.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot0-1=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-1\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Bestäm lutningen i punkten \\((0,1)\\)."
@@ -28749,7 +28774,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p><p>Bestäm lutningen i punkten \\((1,0)\\).</p>",
-        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot1-0=2.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot1-0=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 2.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Bestäm lutningen i punkten \\((1,0)\\)."
@@ -28757,13 +28782,13 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p><p>Bestäm lutningen i punkten \\((2,3)\\).</p>",
-        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2\\cdot2-3=1.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2\\cdot2-3=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 1.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Bestäm lutningen i punkten \\((2,3)\\)."
       }
     ],
-    "ledtrad": "<p>Lutningen i en punkt får du genom att sätta in punktens koordinater i högerledet.</p>",
+    "ledtrad": "<p>Vad anger högerledet i en punkt?</p>",
     "traningsniva": 1,
     "spelIntro": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=2x-y\\).</p>"
   },
@@ -28774,7 +28799,7 @@ window.BANKMATF1 = [
     "typ": "jämviktslösningar från differentialekvation",
     "poang": "2/0/0",
     "t": "<p>Bestäm de konstanta lösningarna till</p><p>\\[y'=(y-1)(3-y).\\]</p>",
-    "s": "<div class=\"facit-v2\"><p>En konstant lösning har derivatan 0. Då ska någon av högerledets faktorer vara 0.</p><div class=\"facit-matte\">\\[(y-1)(3-y)=0\\quad\\Rightarrow\\quad y=1\\text{ eller }y=3.\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(x)=1\\) och \\(y(x)=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En konstant lösning har derivatan 0</p><div class=\"facit-matte\">\\[(y-1)(3-y)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en av faktorerna är 0</p><div class=\"facit-matte\">\\[y=1\\]</div><p>eller</p><div class=\"facit-matte\">\\[y=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1\\) och \\(y=3\\).</p></div>",
     "id": "4.135",
     "miniräknare": false,
     "geogebra": false,
@@ -28790,7 +28815,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vad måste högerledet bli om y är konstant?</p>",
+    "ledtrad": "<p>Vad måste högerledet bli om \\(y\\) är konstant?</p>",
     "traningsniva": 2,
     "svarFormat": [
       "numeriskt",
@@ -28804,7 +28829,7 @@ window.BANKMATF1 = [
     "typ": "jämföra Eulersteg med olika steglängd",
     "poang": "0/2/0",
     "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><ol type=\"a\"><li>Approximera \\(y(1)\\) med Eulers metod och \\(h=0{,}5\\).</li><li>Gör samma sak med \\(h=0{,}25\\).</li><li>Det exakta värdet är \\(e^{-1}\\approx0{,}3679\\). Vilken steglängd ger den bästa approximationen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> I ett riktningsfält är lutningen lika med differentialekvationens högerled.</p></li><li><p class=\"facit-metod\">I Eulers metod används lutningen i början av varje steg.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(h=0{,}5\\) multipliceras värdet varje steg med \\(1-h=0{,}5\\):</p></li><li><p>\\[y(1)\\approx0{,}5^2=0{,}25.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}25\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(h=0{,}25\\) multipliceras värdet med \\(0{,}75\\) vid varje av fyra steg:</p></li><li><p>\\[y(1)\\approx0{,}75^4=0{,}31640625.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}3164\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Felet blir ungefär \\(0{,}1179\\) respektive \\(0{,}0515\\).</p></li><li><p>Den mindre steglängden \\(h=0{,}25\\) ger alltså den bättre approximationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}25\\) ger den bästa approximationen.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}5\\cdot(-y_n)=0{,}5y_n\\]</div><p>Två steg behövs för att nå \\(x=1\\).</p><div class=\"facit-matte\">\\[y(1)\\approx0{,}5^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}25\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}25\\cdot(-y_n)=0{,}75y_n\\]</div><p>Fyra steg behövs för att nå \\(x=1\\).</p><div class=\"facit-matte\">\\[y(1)\\approx0{,}75^4\\approx0{,}3164\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}3164\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför närmevärdena med det exakta värdet</p><p>Med \\(h=0{,}5\\) är närmevärdet 0,25 och med \\(h=0{,}25\\) är det 0,3164.</p><div class=\"facit-matte\">\\[0{,}3679-0{,}25=0{,}1179\\]</div><div class=\"facit-matte\">\\[0{,}3679-0{,}3164=0{,}0515\\]</div><p>Felet är minst med den mindre steglängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}25\\) ger den bästa approximationen.</p></div></div></div>",
     "id": "4.136",
     "miniräknare": true,
     "geogebra": false,
@@ -28842,23 +28867,23 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Approximera \\(y(1)\\) med Eulers metod och \\(h=0,5\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> I Eulers metod beräknas lutningen \\(f(x_n,y_n)\\) i början av varje steg och nästa värde fås av \\(y_{n+1}=y_n+h f(x_n,y_n)\\).</p></li><li><p>Här är \\(f(x,y)=-y\\), så \\(y_{n+1}=(1-h)y_n\\).</p></li><li><p>Med \\(h=0,5\\) behövs två steg, och värdet multipliceras med \\(1-h=0,5\\) varje steg:</p></li><li><p>\\[y(1)\\approx1\\cdot0{,}5^2=0{,}25.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}25\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}5\\cdot(-y_n)=0{,}5y_n\\]</div><p>Två steg behövs för att nå \\(x=1\\).</p><div class=\"facit-matte\">\\[y(1)\\approx0{,}5^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}25\\).</p></div>",
         "niva": "C"
       },
       {
         "etikett": "b",
         "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Approximera \\(y(1)\\) med Eulers metod och \\(h=0{,}25\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> I Eulers metod beräknas lutningen \\(f(x_n,y_n)\\) i början av varje steg och nästa värde fås av \\(y_{n+1}=y_n+h f(x_n,y_n)\\).</p></li><li><p>Här är \\(f(x,y)=-y\\), så \\(y_{n+1}=(1-h)y_n\\).</p></li><li><p>Med \\(h=0{,}25\\) behövs fyra steg, och värdet multipliceras med \\(1-h=0{,}75\\) varje steg:</p></li><li><p>\\[y(1)\\approx1\\cdot0{,}75^4=0{,}31640625\\approx0{,}316.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}316\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}25\\cdot(-y_n)=0{,}75y_n\\]</div><p>Fyra steg behövs för att nå \\(x=1\\).</p><div class=\"facit-matte\">\\[y(1)\\approx0{,}75^4\\approx0{,}3164\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx0{,}3164\\).</p></div>",
         "niva": "C"
       },
       {
         "etikett": "c",
         "t": "<p>För \\(y'=-y\\) gäller \\(y(0)=1\\).</p><div class=\"spel-en-del\">Det exakta värdet är \\(e^{-1}\\approx0{,}3679\\). Vilken av steglängderna \\(h=0,5\\) och \\(h=0{,}25\\) ger den bästa approximationen av \\(y(1)\\) med Eulers metod? Ange steglängden.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> I Eulers metod beräknas lutningen \\(f(x_n,y_n)\\) i början av varje steg och nästa värde fås av \\(y_{n+1}=y_n+h f(x_n,y_n)\\).</p></li><li><p>Här är \\(f(x,y)=-y\\), så \\(y_{n+1}=(1-h)y_n\\).</p></li><li><p>Med \\(h=0,5\\) blir \\(y(1)\\approx0{,}5^2=0{,}25\\) och med \\(h=0{,}25\\) blir \\(y(1)\\approx0{,}75^4\\approx0{,}3164\\).</p></li><li><p>Felen blir ungefär \\(0{,}3679-0{,}25\\approx0{,}1179\\) respektive \\(0{,}3679-0{,}3164\\approx0{,}0515\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> steglängden \\(h=0{,}25\\) ger den bästa approximationen.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför närmevärdena med det exakta värdet</p><p>Med \\(h=0{,}5\\) är närmevärdet 0,25 och med \\(h=0{,}25\\) är det 0,3164.</p><div class=\"facit-matte\">\\[0{,}3679-0{,}25=0{,}1179\\]</div><div class=\"facit-matte\">\\[0{,}3679-0{,}3164=0{,}0515\\]</div><p>Felet är minst med den mindre steglängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}25\\) ger den bästa approximationen.</p></div>",
         "niva": "C"
       }
     ],
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget. Jämför sedan båda värdena med det exakta.</p>",
+    "ledtrad": "<p>Med vilken faktor ändras värdet i varje steg? Hur många steg behövs?</p>",
     "traningsniva": 3
   },
   {
@@ -28868,7 +28893,7 @@ window.BANKMATF1 = [
     "typ": "tolka riktningsfält och linjen där lutningen är noll",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"420\" height=\"300\" viewBox=\"0 0 420 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält för y prim lika med x minus två y\"><rect width=\"420\" height=\"300\" fill=\"white\"/><line x1=\"42\" y1=\"150\" x2=\"378\" y2=\"150\" stroke=\"#555\" stroke-width=\"1.4\"/><line x1=\"210\" y1=\"28\" x2=\"210\" y2=\"272\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"66\" y=\"170\" font-size=\"13.78\" text-anchor=\"middle\">-2</text><text x=\"138\" y=\"170\" font-size=\"13.78\" text-anchor=\"middle\">-1</text><text x=\"210\" y=\"170\" font-size=\"13.78\" text-anchor=\"middle\">0</text><text x=\"282\" y=\"170\" font-size=\"13.78\" text-anchor=\"middle\">1</text><text x=\"354\" y=\"170\" font-size=\"13.78\" text-anchor=\"middle\">2</text><text x=\"198\" y=\"264\" font-size=\"13.78\" text-anchor=\"end\">-2</text><text x=\"198\" y=\"209\" font-size=\"13.78\" text-anchor=\"end\">-1</text><text x=\"198\" y=\"99\" font-size=\"13.78\" text-anchor=\"end\">1</text><text x=\"198\" y=\"44\" font-size=\"13.78\" text-anchor=\"end\">2</text><line x1=\"58.9\" y1=\"270.9\" x2=\"73.1\" y2=\"249.1\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"53.0\" y1=\"205.0\" x2=\"79.0\" y2=\"205.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"58.9\" y1=\"139.1\" x2=\"73.1\" y2=\"160.9\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"82.6\" x2=\"70.0\" y2=\"107.4\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"63.2\" y1=\"27.3\" x2=\"68.8\" y2=\"52.7\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"132.8\" y1=\"271.9\" x2=\"143.2\" y2=\"248.1\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"127.7\" y1=\"212.9\" x2=\"148.3\" y2=\"197.1\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"127.7\" y1=\"142.1\" x2=\"148.3\" y2=\"157.9\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"132.8\" y1=\"83.1\" x2=\"143.2\" y2=\"106.9\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"134.7\" y1=\"27.4\" x2=\"141.3\" y2=\"52.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"206.0\" y1=\"272.4\" x2=\"214.0\" y2=\"247.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"202.9\" y1=\"215.9\" x2=\"217.1\" y2=\"194.1\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"197.0\" y1=\"150.0\" x2=\"223.0\" y2=\"150.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"202.9\" y1=\"84.1\" x2=\"217.1\" y2=\"105.9\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"206.0\" y1=\"27.6\" x2=\"214.0\" y2=\"52.4\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"278.7\" y1=\"272.6\" x2=\"285.3\" y2=\"247.4\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"276.8\" y1=\"216.9\" x2=\"287.2\" y2=\"193.1\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"271.7\" y1=\"157.9\" x2=\"292.3\" y2=\"142.1\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"271.7\" y1=\"87.1\" x2=\"292.3\" y2=\"102.9\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"276.8\" y1=\"28.1\" x2=\"287.2\" y2=\"51.9\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"351.2\" y1=\"272.7\" x2=\"356.8\" y2=\"247.3\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"217.4\" x2=\"358.0\" y2=\"192.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"346.9\" y1=\"160.9\" x2=\"361.1\" y2=\"139.1\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"95.0\" x2=\"367.0\" y2=\"95.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"346.9\" y1=\"29.1\" x2=\"361.1\" y2=\"50.9\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"66\" y1=\"205\" x2=\"354\" y2=\"95\" stroke=\"#B23A2E\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><text x=\"312\" y=\"103\" font-size=\"14.93\" fill=\"#B23A2E\">y = x/2</text><text x=\"387\" y=\"145\" font-size=\"16.08\">x</text><text x=\"218\" y=\"24\" font-size=\"16.08\">y</text></svg></span><p>Riktningsfältet hör till \\(y'=x-2y\\).</p><ol type=\"a\"><li>Förklara varför segmenten är horisontella längs linjen \\(y=x/2\\).</li><li>En lösning går genom \\((0,1)\\). Stiger eller sjunker den precis där?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> I ett riktningsfält är lutningen lika med differentialekvationens högerled.</p></li><li><p class=\"facit-metod\">I Eulers metod används lutningen i början av varje steg.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Segmenten är horisontella där lutningen är noll:</p></li><li><p>\\[x-2y=0\\Rightarrow y=\\frac{x}{2}.\\]</p></li><li><p>Alltså ligger de horisontella segmenten längs linjen <strong>\\(y=x/2\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Där är \\(x-2y=0\\), så lutningen är 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I punkten \\((0,1)\\) är</p></li><li><p>\\[y'=0-2\\cdot1=-2.\\]</p></li><li><p>Lösningen <strong>sjunker</strong> precis där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-2\\), så lösningen sjunker.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Horisontella segment har lutningen 0</p><div class=\"facit-matte\">\\[x-2y=0\\]</div><div class=\"facit-matte\">\\[y=\\frac x2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> På linjen \\(y=\\frac x2\\) är \\(x-2y=0\\), så lutningen är 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=0-2\\cdot1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-2\\), så lösningen sjunker.</p></div></div></div>",
     "id": "4.137",
     "miniräknare": true,
     "geogebra": false,
@@ -28881,7 +28906,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Lutningen i en punkt får du genom att sätta in punktens koordinater i högerledet. Högerledet är noll där \\(x-2y=0\\).</p>",
+    "ledtrad": "<p>Vad är högerledet på linjen? Vad blir det i punkten?</p>",
     "traningsniva": 3,
     "spel": false
   },
@@ -28892,7 +28917,7 @@ window.BANKMATF1 = [
     "typ": "logistiskt riktningsfält",
     "poang": "0/2/0",
     "t": "<span class=\"fig\"><svg width=\"430\" height=\"300\" viewBox=\"0 0 430 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Riktningsfält för y prim lika med y gånger två minus y\"><rect width=\"430\" height=\"300\" fill=\"white\"/><line x1=\"55\" y1=\"209.5\" x2=\"390\" y2=\"209.5\" stroke=\"#777\" stroke-width=\"1.2\"/><line x1=\"55\" y1=\"28\" x2=\"55\" y2=\"270\" stroke=\"#777\" stroke-width=\"1.2\"/><text x=\"45\" y=\"274.0\" font-size=\"14.11\" text-anchor=\"end\">-1</text><text x=\"45\" y=\"213.5\" font-size=\"14.11\" text-anchor=\"end\">0</text><text x=\"45\" y=\"153.0\" font-size=\"14.11\" text-anchor=\"end\">1</text><text x=\"45\" y=\"92.5\" font-size=\"14.11\" text-anchor=\"end\">2</text><text x=\"45\" y=\"32.0\" font-size=\"14.11\" text-anchor=\"end\">3</text><text x=\"55.0\" y=\"286\" font-size=\"14.11\" text-anchor=\"middle\">0</text><text x=\"138.8\" y=\"286\" font-size=\"14.11\" text-anchor=\"middle\">1</text><text x=\"222.5\" y=\"286\" font-size=\"14.11\" text-anchor=\"middle\">2</text><text x=\"306.2\" y=\"286\" font-size=\"14.11\" text-anchor=\"middle\">3</text><text x=\"390.0\" y=\"286\" font-size=\"14.11\" text-anchor=\"middle\">4</text><line x1=\"50.4\" y1=\"260.0\" x2=\"59.6\" y2=\"280.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"209.5\" x2=\"66.0\" y2=\"209.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"45.3\" y1=\"184.5\" x2=\"64.7\" y2=\"174.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"46.1\" y1=\"155.4\" x2=\"63.9\" y2=\"142.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"45.3\" y1=\"124.0\" x2=\"64.7\" y2=\"113.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"88.5\" x2=\"66.0\" y2=\"88.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"46.8\" y1=\"50.9\" x2=\"63.2\" y2=\"65.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50.4\" y1=\"18.0\" x2=\"59.6\" y2=\"38.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"134.1\" y1=\"260.0\" x2=\"143.4\" y2=\"280.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"127.8\" y1=\"209.5\" x2=\"149.8\" y2=\"209.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"129.1\" y1=\"184.5\" x2=\"148.4\" y2=\"174.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"129.8\" y1=\"155.4\" x2=\"147.7\" y2=\"142.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"129.1\" y1=\"124.0\" x2=\"148.4\" y2=\"113.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"127.8\" y1=\"88.5\" x2=\"149.8\" y2=\"88.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.6\" y1=\"50.9\" x2=\"146.9\" y2=\"65.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"134.1\" y1=\"18.0\" x2=\"143.4\" y2=\"38.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"217.9\" y1=\"260.0\" x2=\"227.1\" y2=\"280.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"211.5\" y1=\"209.5\" x2=\"233.5\" y2=\"209.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.8\" y1=\"184.5\" x2=\"232.2\" y2=\"174.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"213.6\" y1=\"155.4\" x2=\"231.4\" y2=\"142.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.8\" y1=\"124.0\" x2=\"232.2\" y2=\"113.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"211.5\" y1=\"88.5\" x2=\"233.5\" y2=\"88.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214.3\" y1=\"50.9\" x2=\"230.7\" y2=\"65.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"217.9\" y1=\"18.0\" x2=\"227.1\" y2=\"38.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"301.6\" y1=\"260.0\" x2=\"310.9\" y2=\"280.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"295.2\" y1=\"209.5\" x2=\"317.2\" y2=\"209.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"296.6\" y1=\"184.5\" x2=\"315.9\" y2=\"174.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"297.3\" y1=\"155.4\" x2=\"315.2\" y2=\"142.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"296.6\" y1=\"124.0\" x2=\"315.9\" y2=\"113.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"295.2\" y1=\"88.5\" x2=\"317.2\" y2=\"88.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"298.1\" y1=\"50.9\" x2=\"314.4\" y2=\"65.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"301.6\" y1=\"18.0\" x2=\"310.9\" y2=\"38.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"385.4\" y1=\"260.0\" x2=\"394.6\" y2=\"280.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"379.0\" y1=\"209.5\" x2=\"401.0\" y2=\"209.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"380.3\" y1=\"184.5\" x2=\"399.7\" y2=\"174.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"381.1\" y1=\"155.4\" x2=\"398.9\" y2=\"142.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"380.3\" y1=\"124.0\" x2=\"399.7\" y2=\"113.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"379.0\" y1=\"88.5\" x2=\"401.0\" y2=\"88.5\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"381.8\" y1=\"50.9\" x2=\"398.2\" y2=\"65.6\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"385.4\" y1=\"18.0\" x2=\"394.6\" y2=\"38.0\" stroke=\"#2C62A8\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"55\" y1=\"209.5\" x2=\"390\" y2=\"209.5\" stroke=\"#B23A2E\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><text x=\"315\" y=\"202.5\" font-size=\"15.29\" fill=\"#B23A2E\">y = 0</text><line x1=\"55\" y1=\"88.5\" x2=\"390\" y2=\"88.5\" stroke=\"#B23A2E\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><text x=\"315\" y=\"81.5\" font-size=\"15.29\" fill=\"#B23A2E\">y = 2</text><text x=\"400\" y=\"251\" font-size=\"16.46\">t</text><text x=\"63\" y=\"24\" font-size=\"16.46\">y</text></svg></span><p>Riktningsfältet hör till \\(y'=y(2-y)\\).</p><ol type=\"a\"><li>Vilka konstanta lösningar finns?</li><li>Vad händer på lång sikt med en lösning som startar vid \\(y(0)=0{,}5\\)?</li><li>Vad händer om \\(y(0)=3\\)?</li></ol>",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong> En konstant lösning har derivatan 0.</p><div class=\"facit-matte\">\\[y(2-y)=0\\quad\\Rightarrow\\quad y=0\\text{ eller }y=2.\\]</div><p><strong>b)</strong> Mellan 0 och 2 är båda faktorerna positiva, så y ökar. När y närmar sig 2 blir tillväxten allt mindre. Från startvärdet 0,5 närmar sig lösningen därför 2 underifrån.</p><p><strong>c)</strong> Över 2 är faktorn 2−y negativ, så y minskar. Från startvärdet 3 närmar sig lösningen därför 2 ovanifrån.</p><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=0\\) och \\(y=2\\). b) Lösningen närmar sig 2 underifrån. c) Lösningen närmar sig 2 ovanifrån.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En konstant lösning har derivatan 0</p><div class=\"facit-matte\">\\[y(2-y)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en av faktorerna är 0</p><div class=\"facit-matte\">\\[y=0\\]</div><p>eller</p><div class=\"facit-matte\">\\[y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=0\\) och \\(y=2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan 0 och 2 är lutningen positiv</p><p>Båda faktorerna i \\(y(2-y)\\) är positiva när \\(0\\lt y\\lt2\\). Lösningen ökar, men allt långsammare när \\(y\\) närmar sig 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen ökar och närmar sig 2 underifrån.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Över 2 är lutningen negativ</p><p>När \\(y\\gt2\\) är faktorn \\(2-y\\) negativ. Lösningen minskar, men allt långsammare när \\(y\\) närmar sig 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen minskar och närmar sig 2 ovanifrån.</p></div></div></div>",
     "id": "4.138",
     "miniräknare": true,
     "geogebra": false,
@@ -28929,7 +28954,7 @@ window.BANKMATF1 = [
       "start y(0)=0,5",
       "start y(0)=3"
     ],
-    "ledtrad": "<p>Bestäm först var högerledet är 0. Undersök sedan om högerledet är positivt eller negativt mellan och utanför dessa värden.</p>",
+    "ledtrad": "<p>Var är högerledet 0? Är det positivt eller negativt på var sida om dessa värden?</p>",
     "traningsniva": 4,
     "delfacit": ["<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Sätt derivatan till noll</strong></p><p>För en konstant lösning gäller \\(y'=0\\). Därför måste \\(y(2-y)=0\\).</p><p><strong>Svar:</strong> \\(y=0\\) och \\(y=2\\).</p></div>", "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Undersök tecknet från startvärdet</strong></p><p>Mellan 0 och 2 är både \\(y\\) och \\(2-y\\) positiva, så lösningen växer. Den närmar sig jämviktslösningen \\(y=2\\) underifrån.</p><p><strong>Svar:</strong> \\(y\\) närmar sig 2 underifrån.</p></div>", "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Undersök tecknet från startvärdet</strong></p><p>För \\(y&gt;2\\) är \\(y\\) positiv och \\(2-y\\) negativ, så lösningen avtar. Den närmar sig jämviktslösningen \\(y=2\\) ovanifrån.</p><p><strong>Svar:</strong> \\(y\\) närmar sig 2 ovanifrån.</p></div>"]
   },
@@ -28940,7 +28965,7 @@ window.BANKMATF1 = [
     "typ": "Euler i koncentrationsmodell",
     "poang": "0/2/0",
     "t": "<p>En koncentration \\(C(t)\\) modelleras av</p><p>\\[C'=4-0{,}2C,\\qquad C(0)=10,\\]</p><p>där \\(t\\) mäts i timmar. Använd Eulers metod med \\(h=1\\) för att approximera \\(C(3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Euler-metoden följer riktningsfältets lokala tangent steg för steg.</p></li><li><p>Vid varje steg beräknas lutningen \\(f(x_n,y_n)\\) och nästa värde fås av \\(y_{n+1}=y_n+h f(x_n,y_n)\\).</p></li><li><p>Eulers formel är</p></li><li><p>\\[C_{n+1}=C_n+1\\cdot(4-0{,}2C_n).\\]</p></li><li><p>\\[C_1=10+(4-2)=12\\]</p></li><li><p>\\[C_2=12+(4-2{,}4)=13{,}6\\]</p></li><li><p>\\[C_3=13{,}6+(4-2{,}72)=14{,}88.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\(C(3)\\approx14{,}88\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><p>Steglängden är 1 timme.</p><div class=\"facit-matte\">\\[C_{n+1}=C_n+1\\cdot(4-0{,}2C_n)\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut tre steg</p><div class=\"facit-matte\">\\[C_1=10+4-0{,}2\\cdot10=12\\]</div><div class=\"facit-matte\">\\[C_2=12+4-0{,}2\\cdot12=13{,}6\\]</div><div class=\"facit-matte\">\\[C_3=13{,}6+4-0{,}2\\cdot13{,}6=14{,}88\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C(3)\\approx14{,}88\\).</p></div>",
     "id": "4.139",
     "miniräknare": true,
     "geogebra": false,
@@ -28954,7 +28979,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>Vilket värde har \\(C'\\) i starten? Hur ändras det efter varje timme?</p>",
     "traningsniva": 3
   },
   {
@@ -28964,7 +28989,7 @@ window.BANKMATF1 = [
     "typ": "lutning i riktningsfält med x-kvadrat",
     "poang": "3/0/0",
     "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p><ol type=\"a\"><li>Bestäm lutningen i punkten \\((0,2)\\).</li><li>Bestäm lutningen i punkten \\((1,1)\\).</li><li>Bestäm lutningen i punkten \\((2,3)\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett riktningsfält är linjeelementets lutning lika med differentialekvationens högerled i just den punkten.</p></li><li><p>Sätt därför in punktens koordinater i uttrycket för \\(y'\\).</p></li><li><p>Sätt in koordinaterna i \\(y-x^2\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2-0^2=2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-1^2=0\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3-2^2=-1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2-0^2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=1-1^2=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=3-2^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-1\\).</p></div></div></div>",
     "id": "4.172",
     "miniräknare": false,
     "geogebra": false,
@@ -28997,7 +29022,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p><p>Bestäm lutningen i punkten \\((0,2)\\).</p>",
-        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[2-0^2=2.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=2-0^2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 2.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Bestäm lutningen i punkten \\((0,2)\\)."
@@ -29005,7 +29030,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p><p>Bestäm lutningen i punkten \\((1,1)\\).</p>",
-        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[1-1^2=0.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=1-1^2=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är 0.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Bestäm lutningen i punkten \\((1,1)\\)."
@@ -29013,13 +29038,13 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "t": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p><p>Bestäm lutningen i punkten \\((2,3)\\).</p>",
-        "s": "<div class=\"facit-v2\"><p>Sätt in punktens koordinater i differentialekvationens högerled. Lutningen blir</p>\\[3-2^2=-1.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punktens koordinater i högerledet</p><div class=\"facit-matte\">\\[y'=3-2^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-1\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Bestäm lutningen i punkten \\((2,3)\\)."
       }
     ],
-    "ledtrad": "<p>Lutningen i en punkt får du genom att sätta in punktens koordinater i högerledet.</p>",
+    "ledtrad": "<p>Vad anger högerledet i en punkt?</p>",
     "traningsniva": 1,
     "spelIntro": "<p>Ett riktningsfält hör till differentialekvationen \\(y'=y-x^2\\).</p>"
   },
@@ -29029,14 +29054,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "två Eulersteg",
     "poang": "3/0/0",
-    "t": "<p>För \\(y'=x+y\\) gäller \\(y(0)=1\\). Använd Eulers metod med \\(h=0{,}2\\) för att approximera \\(y(0{,}4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Euler-metoden följer riktningsfältets lokala tangent steg för steg.</p></li><li><p>Vid varje steg beräknas lutningen \\(f(x_n,y_n)\\) och nästa värde fås av \\(y_{n+1}=y_n+h f(x_n,y_n)\\).</p></li><li><p>Första steget:</p></li><li><p>\\[y_1=1+0{,}2(0+1)=1{,}2.\\]</p></li><li><div class=\"facit-berakning\"><p>Nu är</p><div class=\"facit-matte\">\\[x_1=0{,}2\\].</div></div></li><li><div class=\"facit-berakning\"><p>Lutningen där är</p><div class=\"facit-matte\">\\[0{,}2+1{,}2=1{,}4\\].</div></div></li><li><p>Andra steget:</p></li><li><p>\\[y_2=1{,}2+0{,}2\\cdot1{,}4=1{,}48.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\(y(0{,}4)\\approx1{,}48\\).</strong></p></div>",
+    "t": "<p>För \\(y'=2x+y\\) gäller \\(y(0)=1\\). Använd Eulers metod med \\(h=0{,}2\\) för att approximera \\(y(0{,}4)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><p>Här är \\(f(x,\\ y)=2x+y\\) och \\(h=0{,}2\\). Det behövs två steg.</p></li><li><p class=\"facit-rubrik\">Steg 1 från \\((0;\\ 1)\\)</p><div class=\"facit-matte\">\\[y_1=1+0{,}2\\cdot(2\\cdot0+1)=1{,}2\\]</div></li><li><p class=\"facit-rubrik\">Steg 2 från \\((0{,}2;\\ 1{,}2)\\)</p><div class=\"facit-matte\">\\[y_2=1{,}2+0{,}2\\cdot(2\\cdot0{,}2+1{,}2)=1{,}52\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(0{,}4)\\approx1{,}52\\).</p></div>",
     "id": "4.173",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Eulers metod",
     "svarstyp": "numeriskt",
-    "rättSvar": 1.48,
+    "rättSvar": 1.52,
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
@@ -29044,7 +29069,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget.</p>",
+    "ledtrad": "<p>Vilka koordinater har punkten där det andra steget börjar?</p>",
     "traningsniva": 2
   },
   {
@@ -29054,7 +29079,7 @@ window.BANKMATF1 = [
     "typ": "stabilitet hos två jämvikter",
     "poang": "0/3/0",
     "t": "<p>Betrakta differentialekvationen</p><p>\\[y'=(1-y)(y+2).\\]</p><ol type=\"a\"><li>Bestäm de konstanta lösningarna.</li><li>Avgör vilken konstant lösning som är stabil och vilken som är instabil.</li></ol>",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong> En konstant lösning har derivatan 0.</p><div class=\"facit-matte\">\\[(1-y)(y+2)=0\\quad\\Rightarrow\\quad y=-2\\text{ eller }y=1.\\]</div><p><strong>b)</strong> Under −2 är högerledet negativt och y minskar. Mellan −2 och 1 är det positivt och y ökar. Över 1 är det negativt och y minskar.</p><p>Lösningar på båda sidor om −2 rör sig bort från −2: den konstanta lösningen är instabil. Lösningar på båda sidor om 1 rör sig mot 1: den konstanta lösningen är stabil.</p><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=-2\\) och \\(y=1\\). b) \\(y=1\\) är stabil och \\(y=-2\\) är instabil.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En konstant lösning har derivatan 0</p><div class=\"facit-matte\">\\[(1-y)(y+2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: en av faktorerna är 0</p><div class=\"facit-matte\">\\[y=1\\]</div><p>eller</p><div class=\"facit-matte\">\\[y=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2\\) och \\(y=1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök om lutningen är positiv eller negativ i varje område</p><table><tr><th>Område</th><th>\\(y'\\)</th><th>Lösningen</th></tr><tr><td>\\(y\\lt-2\\)</td><td>negativ</td><td>minskar, bort från \\(-2\\)</td></tr><tr><td>\\(-2\\lt y\\lt1\\)</td><td>positiv</td><td>ökar, bort från \\(-2\\) och mot 1</td></tr><tr><td>\\(y\\gt1\\)</td><td>negativ</td><td>minskar, mot 1</td></tr></table></li><li><p class=\"facit-rubrik\">En stabil lösning drar till sig lösningarna på båda sidor</p><p>Lösningarna rör sig mot 1 från båda sidor. De rör sig bort från \\(-2\\) på båda sidor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1\\) är stabil och \\(y=-2\\) är instabil.</p></div></div></div>",
     "id": "4.174",
     "miniräknare": true,
     "geogebra": false,
@@ -29089,7 +29114,7 @@ window.BANKMATF1 = [
       "konstanta lösningar",
       "stabilitet"
     ],
-    "ledtrad": "<p>Bestäm först var högerledet är 0. Undersök sedan om högerledet är positivt eller negativt mellan och utanför dessa värden.</p>",
+    "ledtrad": "<p>Var är högerledet 0? Rör sig lösningarna mot eller bort från dessa värden?</p>",
     "traningsniva": 4,
     "spel": false
   },
@@ -29298,7 +29323,7 @@ window.BANKMATF1 = [
     "typ": "massa-fjäder med periodisk kraft",
     "poang": "0/1/2",
     "t": "<span class=\"fig\"><svg height=\"270\" width=\"500\" viewBox=\"0 0 500 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Massa på fjäder med yttre periodisk kraft\">\n<rect width=\"500\" height=\"270\" fill=\"white\"/>\n<rect x=\"25\" y=\"35\" width=\"25\" height=\"200\" fill=\"#777\"/>\n<path d=\"M50 125 L75 125 L90 100 L115 150 L140 100 L165 150 L190 100 L215 150 L235 125 L255 125\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"255\" y=\"85\" width=\"105\" height=\"80\" rx=\"5\" fill=\"#999\" fill-opacity=\".22\" stroke=\"#333\" stroke-width=\"2.5\"/>\n<text x=\"296\" y=\"132\" font-size=\"18\">m</text>\n<line x1=\"360\" y1=\"125\" x2=\"450\" y2=\"125\" stroke=\"#222\" stroke-width=\"3\"/>\n<path d=\"M435 117 l15 8 -15 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<text x=\"370\" y=\"102\" font-size=\"16\">F(t)</text>\n<line x1=\"307\" y1=\"185\" x2=\"307\" y2=\"225\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<line x1=\"250\" y1=\"215\" x2=\"365\" y2=\"215\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<path d=\"M352 207 l13 8 -13 8\" fill=\"none\" stroke=\"#777\" stroke-width=\"1.5\"/>\n<text x=\"372\" y=\"220\" font-size=\"15\">y</text>\n<text x=\"105\" y=\"75\" font-size=\"15\">fjäder</text>\n</svg></span><p>En vikt med massan 1,0 kg sitter i en fjäder med fjäderkonstanten 9,0 N/m. Förskjutningen \\(y(t)\\) mäts från jämviktsläget. En yttre kraft \\(F(t)=6\\cos(2t)\\) N verkar på massan. Friktion försummas.</p><p>Massan släpps från jämviktsläget utan begynnelsehastighet.</p><ol type=\"a\"><li>Ställ upp differentialekvationen med begynnelsevillkor.</li><li>Bestäm \\(y(t)\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Newtons andra lag ger</p><div class=\"facit-matte\">\\[my''=F(t)-ky\\].</div></div></li><li><p>Med \\(m=1\\) och \\(k=9\\):</p></li><li><p>\\[y''+9y=6\\cos2t,\\qquad y(0)=0,\\quad y'(0)=0.\\]</p></li><li><p>Homogena lösningen är \\(C_1\\cos3t+C_2\\sin3t\\).</p></li><li><div class=\"facit-berakning\"><p>Sök</p><div class=\"facit-matte\">\\[y_p=A\\cos2t\\].</div></div></li><li><p>Då</p></li><li><p>\\[(-4A+9A)\\cos2t=6\\cos2t\\Rightarrow A=\\frac65.\\]</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[y=C_1\\cos3t+C_2\\sin3t+\\frac65\\cos2t\\].</div></div></li><li><p>Villkoren ger \\(C_1=-6/5\\) och \\(C_2=0\\).</p></li><li><p>Därmed</p></li><li><p><strong>\\(y(t)=\\frac65(\\cos2t-\\cos3t)\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y''+9y=6\\cos2t,\\ y(0)=0,\\ y'(0)=0\\). b) \\(y(t)=\\tfrac65(\\cos2t-\\cos3t)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag</p><p>Fjäderkraften är \\(-ky\\), eftersom den alltid är riktad mot jämviktsläget.</p><div class=\"facit-matte\">\\[F_{\\text{res}}=ma\\]</div><div class=\"facit-matte\">\\[F(t)-ky=my''\\]</div><div class=\"facit-matte\">\\[6\\cos2t-9y=1\\cdot y''\\]</div><p>Vikten startar i jämviktsläget utan hastighet, så \\(y(0)=0\\) och \\(y'(0)=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y''+9y=6\\cos2t\\) med \\(y(0)=0\\) och \\(y'(0)=0\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+9=0\\]</div><div class=\"facit-matte\">\\[r=\\pm3i\\]</div><div class=\"facit-matte\">\\[y_h=C_1\\cos3t+C_2\\sin3t\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är en cosinusfunktion: pröva \\(y_p=A\\cos2t+B\\sin2t\\)</p><div class=\"facit-matte\">\\[y_p''+9y_p=5A\\cos2t+5B\\sin2t\\]</div><p>Jämför med \\(6\\cos2t\\).</p><div class=\"facit-matte\">\\[A=\\frac65\\]</div><div class=\"facit-matte\">\\[B=0\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p><div class=\"facit-matte\">\\[y=C_1\\cos3t+C_2\\sin3t+\\frac65\\cos2t\\]</div><div class=\"facit-matte\">\\[y'=-3C_1\\sin3t+3C_2\\cos3t-\\frac{12}{5}\\sin2t\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=C_1+\\frac65=0\\]</div><div class=\"facit-matte\">\\[C_1=-\\frac65\\]</div><div class=\"facit-matte\">\\[y'(0)=3C_2=0\\]</div><div class=\"facit-matte\">\\[C_2=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(t)=\\frac65(\\cos2t-\\cos3t)\\).</p></div></div></div>",
     "id": "4.41",
     "miniräknare": true,
     "geogebra": false,
@@ -29313,7 +29338,7 @@ window.BANKMATF1 = [
       "modellering",
       "problemlösning"
     ],
-    "ledtrad": "<p>Newtons andra lag ger \\(y''+9y=6\\cos2t\\). Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Pröva \\(y_p=A\\cos2t+B\\sin2t\\).</p>",
+    "ledtrad": "<p>Vilka krafter verkar på vikten i rörelsens riktning? Vad vet du om läge och hastighet i starten?</p>",
     "traningsniva": 5,
     "spel": false,
     "omrTidigare": [
@@ -29360,7 +29385,7 @@ window.BANKMATF1 = [
     "typ": "dämpat system med konstant yttre kraft",
     "poang": "0/1/2",
     "t": "<p>En modell för ett dämpat mekaniskt system är</p><p>\\[y''+2y'+5y=10,\\qquad y(0)=0,\\qquad y'(0)=0.\\]</p><ol type=\"a\"><li>Bestäm \\(y(t)\\).</li><li>Bestäm det värde som \\(y(t)\\) närmar sig när \\(t\\to\\infty\\) och förklara varför detta är rimligt utifrån differentialekvationen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den homogena ekvationen har rötterna \\(-1\\pm2i\\):</p></li><li><p>\\[y_h=e^{-t}(C_1\\cos2t+C_2\\sin2t).\\]</p></li><li><p>En konstant partikulärlösning \\(y_p=A\\) ger \\(5A=10\\), alltså \\(A=2\\).</p></li><li><p>\\[y=2+e^{-t}(C_1\\cos2t+C_2\\sin2t).\\]</p></li><li><p>Av \\(y(0)=0\\) fås \\(C_1=-2\\).</p></li><li><p>Derivering och \\(y'(0)=0\\) ger \\(C_2=-1\\).</p></li><li><p>Alltså</p></li><li><p><strong>\\(y=2-e^{-t}(2\\cos2t+\\sin2t)\\)</strong>.</p></li><li><p>När \\(t\\to\\infty\\) går exponentialfaktorn mot 0, så \\(y\\to2\\).</p></li><li><p>Det är också systemets jämviktsläge: om rörelsen har stannat är \\(y'=y''=0\\), och ekvationen ger \\(5y=10\\Rightarrow y=2\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2-e^{-t}(2\\cos2t+\\sin2t)\\). När \\(t\\to\\infty\\) gäller \\(y\\to2\\), som är jämviktsläget.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+2r+5=0\\]</div><div class=\"facit-matte\">\\[r=-1\\pm\\sqrt{1-5}=-1\\pm2i\\]</div><div class=\"facit-matte\">\\[y_h=e^{-t}(C_1\\cos2t+C_2\\sin2t)\\]</div></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><div class=\"facit-matte\">\\[5A=10\\]</div><div class=\"facit-matte\">\\[A=2\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p><div class=\"facit-matte\">\\[y=2+e^{-t}(C_1\\cos2t+C_2\\sin2t)\\]</div><div class=\"facit-matte\">\\[y'=-e^{-t}(C_1\\cos2t+C_2\\sin2t)+e^{-t}(-2C_1\\sin2t+2C_2\\cos2t)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanterna med villkoren</p><div class=\"facit-matte\">\\[y(0)=2+C_1=0\\]</div><div class=\"facit-matte\">\\[C_1=-2\\]</div><div class=\"facit-matte\">\\[y'(0)=-C_1+2C_2=0\\]</div><div class=\"facit-matte\">\\[C_2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2-e^{-t}(2\\cos2t+\\sin2t)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den homogena delen går mot 0</p><p>Faktorn \\(e^{-t}\\) går mot 0 när \\(t\\to\\infty\\). Parentesen är begränsad, så bara 2 blir kvar.</p></li><li><p class=\"facit-rubrik\">Vid jämvikt är både \\(y'\\) och \\(y''\\) lika med 0</p><div class=\"facit-matte\">\\[0+2\\cdot0+5y=10\\]</div><div class=\"facit-matte\">\\[y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(t)\\to2\\). Det är rimligt, eftersom \\(y=2\\) är det läge där systemet kan vara i vila.</p></div></div></div>",
     "id": "4.42",
     "miniräknare": true,
     "geogebra": false,
@@ -29375,7 +29400,7 @@ window.BANKMATF1 = [
       "resonemang",
       "problemlösning"
     ],
-    "ledtrad": "<p>Lös först den homogena ekvationen. Lägg sedan till en partikulärlösning av samma typ som högerledet. Ett konstant högerled ger en konstant ansats \\(y_p=A\\). När t blir stor går de homogena termerna mot 0.</p>",
+    "ledtrad": "<p>Vilken konstant löser hela ekvationen? Vad händer med den homogena delen när tiden går?</p>",
     "traningsniva": 5,
     "spel": false,
     "omrTidigare": [
@@ -29586,7 +29611,7 @@ window.BANKMATF1 = [
     "typ": "kontrollera digital lösning till differentialekvation",
     "poang": "0/2/0",
     "t": "<p>GeoGebra påstår att lösningen till \\(y'=2y-x\\), \\(y(0)=1\\), är \\(y=\\frac{x}{2}+\\frac14+\\frac34e^{2x}\\). Kontrollera resultatet utan att lösa differentialekvationen från början.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Derivera:</p><div class=\"facit-matte\">\\[y'=\\frac{1}{2}+\\frac32e^{2x}\\].</div></div></li><li><p>Högerledet blir</p></li><li><p>\\[2y-x=x+\\frac{1}{2}+\\frac32e^{2x}-x=\\frac{1}{2}+\\frac32e^{2x}=y'.\\]</p></li><li><div class=\"facit-berakning\"><p>Dessutom</p><div class=\"facit-matte\">\\[y(0)=1/4+3/4=1\\].</div></div></li><li><p>Resultatet är alltså <strong>korrekt</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Både differentialekvationen och villkoret \\(y(0)=1\\) stämmer, så GeoGebras lösning är korrekt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera den föreslagna lösningen</p><div class=\"facit-matte\">\\[y'=\\frac12+\\frac34\\cdot2e^{2x}=\\frac12+\\frac32e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in lösningen i högerledet</p><div class=\"facit-matte\">\\[2y-x=x+\\frac12+\\frac32e^{2x}-x\\]</div><div class=\"facit-matte\">\\[2y-x=\\frac12+\\frac32e^{2x}\\]</div><p>Högerledet är lika med derivatan.</p></li><li><p class=\"facit-rubrik\">Kontrollera startvärdet</p><div class=\"facit-matte\">\\[y(0)=0+\\frac14+\\frac34=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Både differentialekvationen och villkoret \\(y(0)=1\\) stämmer, så GeoGebras lösning är korrekt.</p></div>",
     "id": "4.25",
     "miniräknare": true,
     "geogebra": true,
@@ -29600,7 +29625,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Kontrollera genom att derivera den givna lösningen och sätta in den i differentialekvationen. Kontrollera också att \\(y(0)=1\\).</p>",
+    "ledtrad": "<p>Vilka två krav ska en lösning till ett begynnelsevärdesproblem uppfylla?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [
@@ -29613,8 +29638,8 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "jämföra Eulerapproximation med exakt lösning",
     "poang": "0/1/2",
-    "t": "<p>För begynnelsevärdesproblemet \\(y'=y\\), \\(y(0)=1\\), används Eulers metod på intervallet \\(0\\le x\\le 1\\).</p><ol type=\"a\"><li>Bestäm approximationen av \\(y(1)\\) med \\(h=0{,}5\\).</li><li>Bestäm approximationen med \\(h=0{,}25\\).</li><li>Jämför med exakt värde och kommentera hur steglängden påverkar felet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\"><strong>Metod:</strong> Definiera först den storhet som förändras.</p></li><li><p class=\"facit-metod\">Skriv sedan nettot av de processer som ökar och minskar storheten och kontrollera enheterna.</p></li></ol><div class=\"facit-arbete\"><ol type=\"a\"><li>Två steg: \\(1\\to1{,}5\\to2{,}25\\), alltså <strong>2,25</strong>.</li><li>Fyra steg multiplicerar varje gång med \\(1{,}25\\): \\(1{,}25^4\\approx\\mathbf{2{,}4414}\\).</li><li>Exakt är \\(e\\approx2{,}7183\\). Felen är cirka 0,4683 respektive 0,2769. <strong>Mindre steglängd ger här bättre approximation</strong>, men kräver fler steg.</li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> a) 2,25. b) Ungefär 2,4414. Mindre steglängd ger mindre fel.</p></div>",
+    "t": "<p>Begynnelsevärdesproblemet \\(y'=0{,}8y\\), \\(y(0)=5\\) löses med Eulers metod på intervallet \\(0\\le x\\le1\\).</p><ol type=\"a\"><li>Bestäm approximationen av \\(y(1)\\) med \\(h=0{,}5\\).</li><li>Bestäm approximationen av \\(y(1)\\) med \\(h=0{,}25\\).</li><li>Jämför med det exakta värdet och kommentera hur steglängden påverkar felet.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}5\\cdot0{,}8y_n=1{,}4y_n\\]</div><p>Det behövs två steg.</p><div class=\"facit-matte\">\\[y(1)\\approx5\\cdot1{,}4^2=9{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx9{,}8\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,\\ y_n)\\)</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+0{,}25\\cdot0{,}8y_n=1{,}2y_n\\]</div><p>Det behövs fyra steg.</p><div class=\"facit-matte\">\\[y(1)\\approx5\\cdot1{,}2^4\\approx10{,}37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)\\approx10{,}37\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm det exakta värdet</p><p>Ekvationen \\(y'=0{,}8y\\) med \\(y(0)=5\\) har lösningen \\(y=5e^{0{,}8x}\\).</p><div class=\"facit-matte\">\\[y(1)=5e^{0{,}8}\\approx11{,}13\\]</div></li><li><p class=\"facit-rubrik\">Jämför felen</p><div class=\"facit-matte\">\\[11{,}13-9{,}8=1{,}33\\]</div><div class=\"facit-matte\">\\[11{,}13-10{,}37=0{,}76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det exakta värdet är cirka 11,13. Felet minskar från cirka 1,33 till cirka 0,76 när steglängden halveras.</p></div></div></div>",
     "id": "4.26",
     "miniräknare": true,
     "geogebra": false,
@@ -29628,7 +29653,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Eulers metod: \\(y_{n+1}=y_n+h\\cdot f(x_n,y_n)\\), där lutningen räknas i den gamla punkten. Gör ett steg i taget. Jämför sedan med det exakta värdet e.</p>",
+    "ledtrad": "<p>Med vilken faktor ändras värdet i varje steg? Hur många steg behövs för de två steglängderna?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "modellering_digitalt"
@@ -29641,7 +29666,7 @@ window.BANKMATF1 = [
     "typ": "kontroll av digital lösning till inhomogen andra ordningens ekvation",
     "poang": "0/2/0",
     "t": "<p>GeoGebra ger lösningen</p><p>\\[y=C_1e^x+C_2e^{2x}-xe^x\\]</p><p>till differentialekvationen \\(y''-3y'+2y=e^x\\).</p><p>Kontrollera lösningen genom insättning och förklara varför de två första termerna försvinner i vänsterledet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Operatorn är</p><div class=\"facit-matte\">\\[L[y]=y''-3y'+2y\\].</div></div></li><li><p>Termerna \\(e^x\\) och \\(e^{2x}\\) motsvarar rötterna 1 och 2 till den karakteristiska ekvationen, så</p></li><li><p>\\[L[C_1e^x+C_2e^{2x}]=0.\\]</p></li><li><div class=\"facit-berakning\"><p>Det räcker därför att kontrollera</p><div class=\"facit-matte\">\\[y_p=-xe^x\\].</div></div></li><li><p>Vi får</p></li><li><p>\\[y_p'=-(x+1)e^x,\\qquad y_p''=-(x+2)e^x.\\]</p></li><li><p>Då</p></li><li><p>\\[L[y_p]=[-(x+2)+3(x+1)-2x]e^x=e^x.\\]</p></li><li><p>Verktygets lösning är alltså korrekt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är korrekt. \\(e^x\\) och \\(e^{2x}\\) löser den homogena ekvationen, så de ger 0 i vänsterledet.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rötterna till den karakteristiska ekvationen ger de homogena lösningarna</p><div class=\"facit-matte\">\\[r^2-3r+2=0\\]</div><div class=\"facit-matte\">\\[(r-1)(r-2)=0\\]</div><p>Rötterna är 1 och 2. Därför löser \\(C_1e^x+C_2e^{2x}\\) den homogena ekvationen och ger 0 i vänsterledet.</p></li><li><p class=\"facit-rubrik\">Derivera den tredje termen</p><div class=\"facit-matte\">\\[y_p=-xe^x\\]</div><div class=\"facit-matte\">\\[y_p'=-(1+x)e^x\\]</div><div class=\"facit-matte\">\\[y_p''=-(2+x)e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i vänsterledet</p><div class=\"facit-matte\">\\[y_p''-3y_p'+2y_p=(-2-x+3+3x-2x)e^x\\]</div><div class=\"facit-matte\">\\[y_p''-3y_p'+2y_p=e^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lösningen är korrekt. De två första termerna löser den homogena ekvationen, så de ger 0 i vänsterledet.</p></div>",
     "id": "4.45",
     "miniräknare": true,
     "geogebra": true,
@@ -29655,7 +29680,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Kontrollera genom att derivera den givna lösningen och sätta in den i differentialekvationen. Termerna med \\(C_1\\) och \\(C_2\\) löser den homogena ekvationen.</p>",
+    "ledtrad": "<p>Vilken ekvation löser \\(e^x\\) och \\(e^{2x}\\)? Vilken term behöver du då kontrollera?</p>",
     "traningsniva": 4,
     "spel": false,
     "omrTidigare": [
@@ -29670,7 +29695,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "4.60",
     "t": "<p>Ett CAS ger lösningen \\(y=Ce^{4x}\\) till differentialekvationen \\(y'=4y\\).</p><p>Bestäm den lösning som uppfyller \\(y(1)=6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> CAS-resultatet \\(y=Ce^{4x}\\) är en hel lösningsfamilj.</p></li><li><p>Begynnelsevillkoret väljer den enda medlem av familjen som går genom punkten \\((1,6)\\).</p></li><li><p>Sätt in \\(x=1\\) och \\(y=6\\):</p></li><li><p>\\[6=Ce^4\\Rightarrow C=6e^{-4}.\\]</p></li><li><p>Alltså blir lösningen</p></li><li><p>\\[y=6e^{-4}e^{4x}=6e^{4(x-1)}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6e^{4(x-1)}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm konstanten med villkoret \\(y(1)=6\\)</p><div class=\"facit-matte\">\\[6=Ce^{4\\cdot1}\\]</div><div class=\"facit-matte\">\\[C=6e^{-4}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in konstanten i lösningen</p><div class=\"facit-matte\">\\[y=6e^{-4}\\cdot e^{4x}=6e^{4x-4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6e^{4x-4}\\).</p></div>",
     "miniräknare": true,
     "geogebra": true,
     "familj": "Tolka och kontrollera digitala differentialekvationslösningar",
@@ -29682,7 +29707,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Sätt in \\(x=1\\) och \\(y=6\\) i \\(y=Ce^{4x}\\) och lös ut C.</p>",
+    "ledtrad": "<p>Vad betyder villkoret för \\(x\\) och \\(y\\)?</p>",
     "traningsniva": 2,
     "spel": false,
     "omrTidigare": [
@@ -29696,7 +29721,7 @@ window.BANKMATF1 = [
     "typ": "kontrollera numerisk lösning",
     "poang": "2/0/0",
     "t": "<p>GeoGebra ger \\(y=5-3e^{-2x}\\) som lösning till \\(y'+2y=10\\). Kontrollera snabbt genom insättning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> För att kontrollera ett digitalt lösningsförslag deriverar vi uttrycket och sätter in både \\(y\\) och \\(y^{\\prime}\\) i differentialekvationen.</p></li><li><p>För \\(y=5-3e^{-2x}\\) är</p></li><li><p>\\[y^{\\prime}=6e^{-2x}.\\]</p></li><li><p>Då blir</p></li><li><p>\\[y^{\\prime}+2y=6e^{-2x}+2(5-3e^{-2x})=10.\\]</p></li><li><p>Vänsterledet blir alltså exakt högerledet för alla \\(x\\).</p></li><li><p><strong>Slutsats:</strong> Verktygets lösning är korrekt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y'+2y=10\\), så lösningen är korrekt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera den föreslagna lösningen</p><div class=\"facit-matte\">\\[y'=-3\\cdot(-2)e^{-2x}=6e^{-2x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i vänsterledet</p><div class=\"facit-matte\">\\[y'+2y=6e^{-2x}+2\\left(5-3e^{-2x}\\right)\\]</div><div class=\"facit-matte\">\\[y'+2y=6e^{-2x}+10-6e^{-2x}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vänsterledet blir 10, så lösningen är korrekt.</p></div>",
     "id": "4.87",
     "miniräknare": true,
     "geogebra": false,
@@ -29710,7 +29735,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Kontrollera genom att derivera den givna lösningen och sätta in den i differentialekvationen. Kontrollera att vänsterledet blir 10.</p>",
+    "ledtrad": "<p>Vad ska vänsterledet bli om lösningen är korrekt?</p>",
     "traningsniva": 2,
     "spel": false,
     "omrTidigare": [
@@ -29777,8 +29802,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "jämföra numerisk och analytisk lösning",
     "poang": "0/2/0",
-    "t": "<p>För \\(y'=-y\\), \\(y(0)=1\\), ger Euler med \\(h=0{,}5\\) värdet \\(y(1)\\approx0{,}25\\). Den analytiska lösningen ger \\(e^{-1}\\approx0{,}368\\). Beräkna det absoluta felet och kommentera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Kontrollera varje Eulersteg med</p><div class=\"facit-matte\">\\[y_{n+1}=y_n+h f(x_n,y_n)\\].</div></div></li><li><p>Lutningen ska alltid beräknas i den punkt där steget börjar, inte i den nya punkten.</p></li><li><p>Det absoluta felet är</p></li><li><p>\\[|0{,}25-0{,}368|=0{,}118.\\]</p></li><li><p>Felet är relativt stort eftersom steglängden 0,5 är grov.</p></li><li><p>Mindre \\(h\\) skulle normalt förbättra approximationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det absoluta felet är ungefär 0,118. Steglängden är grov.</p></div>",
+    "t": "<p>För \\(y'=-0{,}4y\\) gäller \\(y(0)=10\\). Eulers metod med \\(h=1\\) ger \\(y(2)\\approx3{,}60\\). Den exakta lösningen ger \\(y(2)\\approx4{,}49\\).</p><p>Beräkna det absoluta felet. Hur kan felet bli mindre?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut fel är skillnaden mellan exakt värde och närmevärde</p><div class=\"facit-matte\">\\[|3{,}60-4{,}49|=0{,}89\\]</div></li><li><p class=\"facit-rubrik\">Mindre steglängd ger mindre fel</p><p>Steglängden 1 är stor jämfört med intervallet, som bara har längden 2. Lutningen hinner ändras mycket under varje steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det absoluta felet är 0,89. Med mindre steglängd blir felet mindre.</p></div>",
     "id": "4.118",
     "miniräknare": false,
     "geogebra": false,
@@ -29791,7 +29816,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Det absoluta felet är skillnaden mellan det exakta och det approximativa värdet.</p>",
+    "ledtrad": "<p>Vilka två värden ska jämföras? Vad kan du ändra i Eulers metod?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
@@ -29832,7 +29857,7 @@ window.BANKMATF1 = [
     "typ": "tolka CAS-konstant",
     "poang": "2/0/0",
     "t": "<p>Ett CAS ger den allmänna lösningen</p><p>\\[T(t)=18+Ce^{-0{,}12t}\\]</p><p>till en temperaturmodell. Vad representerar talet 18 i modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(t\\to\\infty\\) går exponentialtermen mot 0.</p></li><li><p>Då närmar sig temperaturen</p></li><li><p>\\[T(t)\\to18.\\]</p></li></ol><p class=\"facit-svar\"><strong>Talet 18 är modellens omgivnings- eller jämviktstemperatur.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök vad som händer efter lång tid</p><p>När \\(t\\to\\infty\\) går \\(Ce^{-0{,}12t}\\) mot 0.</p><div class=\"facit-matte\">\\[T(t)\\to18\\]</div><p>Temperaturen närmar sig alltså 18, oavsett vilket värde \\(C\\) har.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet 18 är omgivningens temperatur, som föremålet till slut får.</p></div>",
     "id": "4.163",
     "miniräknare": true,
     "geogebra": false,
@@ -29845,7 +29870,7 @@ window.BANKMATF1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Vad händer med \\(T(t)\\) när t blir mycket stort?</p>",
+    "ledtrad": "<p>Vad händer med exponentialtermen när \\(t\\) blir mycket stort?</p>",
     "traningsniva": 1,
     "spel": false,
     "omrTidigare": [
@@ -29940,7 +29965,7 @@ window.BANKMATF1 = [
     "typ": "tolka numeriskt fel",
     "poang": "0/2/0",
     "t": "<p>GeoGebra ger ett närmevärde \\(y(4)\\approx7{,}82\\), medan en analytisk lösning ger \\(y(4)=8{,}00\\).</p><ol type=\"a\"><li>Bestäm det absoluta felet.</li><li>Bestäm det relativa felet i procent.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Absolut fel:</p></li><li><p>\\[|7{,}82-8{,}00|=0{,}18.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Relativt fel:</p></li><li><p>\\[\\frac{0{,}18}{8{,}00}\\cdot100\\%=2{,}25\\%.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}25\\,\\%\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut fel är skillnaden mellan exakt värde och närmevärde</p><div class=\"facit-matte\">\\[|7{,}82-8{,}00|=0{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det absoluta felet är 0,18.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativt fel är det absoluta felet delat med det exakta värdet</p><p>Det absoluta felet är \\(8{,}00-7{,}82=0{,}18\\).</p><div class=\"facit-matte\">\\[\\frac{0{,}18}{8{,}00}=0{,}0225\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det relativa felet är 2,25 %.</p></div></div></div>",
     "id": "4.167",
     "miniräknare": true,
     "geogebra": false,
@@ -29970,19 +29995,19 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>GeoGebra ger ett närmevärde \\(y(4)\\approx7{,}82\\), medan en analytisk lösning ger \\(y(4)=8{,}00\\).</p><div class=\"spel-en-del\">Bestäm det absoluta felet.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det absoluta felet är avståndet mellan det numeriska och det exakta värdet:</p></li><li><p>\\[|7{,}82-8{,}00|=0{,}18.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut fel är skillnaden mellan exakt värde och närmevärde</p><div class=\"facit-matte\">\\[|7{,}82-8{,}00|=0{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det absoluta felet är 0,18.</p></div>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>GeoGebra ger ett närmevärde \\(y(4)\\approx7{,}82\\), medan en analytisk lösning ger \\(y(4)=8{,}00\\).</p><div class=\"spel-en-del\">Bestäm det relativa felet i procent.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Det absoluta felet är</p><div class=\"facit-matte\">\\[|7{,}82-8{,}00|=0{,}18\\].</div></div></li><li><p>Det relativa felet jämför det med det exakta värdet:</p></li><li><p>\\[\\frac{0{,}18}{8{,}00}\\cdot100\\,\\%=2{,}25\\,\\%.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}25\\,\\%\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativt fel är det absoluta felet delat med det exakta värdet</p><p>Det absoluta felet är \\(8{,}00-7{,}82=0{,}18\\).</p><div class=\"facit-matte\">\\[\\frac{0{,}18}{8{,}00}=0{,}0225\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det relativa felet är 2,25 %.</p></div>",
         "niva": "C",
         "poang": "0/1/0"
       }
     ],
-    "ledtrad": "<p>Omvandla procent till decimalform. Vid en förändring använder du faktorn \\(1\\pm p\\), inte bara procentsatsen.</p>",
+    "ledtrad": "<p>Vilket värde ska det relativa felet jämföras med?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
@@ -53172,7 +53197,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "långsiktigt beteende ur partikulärlösning",
   "t": "<p>Figuren visar fyra lösningar till \\(y^{\\prime\\prime}+3y^{\\prime}+2y=6\\). Vilket värde närmar sig alla lösningar när \\(x\\) blir stort?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" role=\"img\" aria-label=\"Fyra lösningskurvor med olika startvärden. Några stiger, en sjunker och en svänger först förbi nivån, men alla planar ut mot samma vågräta nivå.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"83.0\" y1=\"22\" x2=\"83.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"118.0\" y1=\"22\" x2=\"118.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"153.0\" y1=\"22\" x2=\"153.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"188.0\" y1=\"22\" x2=\"188.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"223.0\" y1=\"22\" x2=\"223.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"258.0\" y1=\"22\" x2=\"258.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"293.0\" y1=\"22\" x2=\"293.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"328.0\" y1=\"22\" x2=\"328.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"363.0\" y1=\"22\" x2=\"363.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"398.0\" y1=\"22\" x2=\"398.0\" y2=\"278\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"278.0\" x2=\"398\" y2=\"278.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"235.3\" x2=\"398\" y2=\"235.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"192.7\" x2=\"398\" y2=\"192.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"150.0\" x2=\"398\" y2=\"150.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"107.3\" x2=\"398\" y2=\"107.3\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"64.7\" x2=\"398\" y2=\"64.7\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"22.0\" x2=\"398\" y2=\"22.0\" stroke=\"#e3e9f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"278.0\" x2=\"408\" y2=\"278.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"412,278.0 402,273.0 402,283.0\" fill=\"#172b3a\"/><line x1=\"48.0\" y1=\"278\" x2=\"48.0\" y2=\"12\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polygon points=\"48.0,8 43.0,18 53.0,18\" fill=\"#172b3a\"/><text x=\"410\" y=\"269.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\" text-anchor=\"end\">x</text><text x=\"56.0\" y=\"20\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" font-style=\"italic\">y</text><text x=\"118.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><text x=\"188.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><text x=\"258.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><text x=\"328.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><text x=\"398.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">5</text><text x=\"42.0\" y=\"239.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><text x=\"42.0\" y=\"196.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><text x=\"42.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">3</text><text x=\"42.0\" y=\"111.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><text x=\"42.0\" y=\"68.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">5</text><text x=\"42.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">6</text><text x=\"42.0\" y=\"295.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">0</text><clipPath id=\"k5e2a9761\"><rect x=\"48\" y=\"22\" width=\"350\" height=\"256\"/></clipPath><polyline clip-path=\"url(#k5e2a9761)\" points=\"48.0,278.0 48.9,276.4 49.8,274.8 50.6,273.3 51.5,271.8 52.4,270.2 53.2,268.8 54.1,267.3 55.0,265.8 55.9,264.4 56.8,263.0 57.6,261.6 58.5,260.2 59.4,258.8 60.2,257.5 61.1,256.1 62.0,254.8 62.9,253.5 63.8,252.2 64.6,250.9 65.5,249.7 66.4,248.4 67.2,247.2 68.1,246.0 69.0,244.8 69.9,243.6 70.8,242.5 71.6,241.3 72.5,240.2 73.4,239.1 74.2,238.0 75.1,236.9 76.0,235.8 76.9,234.7 77.8,233.7 78.6,232.6 79.5,231.6 80.4,230.6 81.2,229.6 82.1,228.6 83.0,227.6 83.9,226.7 84.8,225.7 85.6,224.8 86.5,223.8 87.4,222.9 88.2,222.0 89.1,221.1 90.0,220.2 90.9,219.4 91.8,218.5 92.6,217.7 93.5,216.8 94.4,216.0 95.2,215.2 96.1,214.4 97.0,213.6 97.9,212.8 98.8,212.0 99.6,211.2 100.5,210.5 101.4,209.7 102.2,209.0 103.1,208.2 104.0,207.5 104.9,206.8 105.8,206.1 106.6,205.4 107.5,204.7 108.4,204.0 109.2,203.4 110.1,202.7 111.0,202.0 111.9,201.4 112.8,200.8 113.6,200.1 114.5,199.5 115.4,198.9 116.2,198.3 117.1,197.7 118.0,197.1 118.9,196.5 119.8,195.9 120.6,195.4 121.5,194.8 122.4,194.2 123.2,193.7 124.1,193.1 125.0,192.6 125.9,192.1 126.8,191.6 127.6,191.0 128.5,190.5 129.4,190.0 130.2,189.5 131.1,189.0 132.0,188.6 132.9,188.1 133.8,187.6 134.6,187.1 135.5,186.7 136.4,186.2 137.2,185.8 138.1,185.3 139.0,184.9 139.9,184.5 140.8,184.0 141.6,183.6 142.5,183.2 143.4,182.8 144.2,182.4 145.1,182.0 146.0,181.6 146.9,181.2 147.8,180.8 148.6,180.4 149.5,180.0 150.4,179.7 151.2,179.3 152.1,178.9 153.0,178.6 153.9,178.2 154.8,177.9 155.6,177.5 156.5,177.2 157.4,176.8 158.2,176.5 159.1,176.2 160.0,175.8 160.9,175.5 161.8,175.2 162.6,174.9 163.5,174.6 164.4,174.3 165.2,174.0 166.1,173.7 167.0,173.4 167.9,173.1 168.8,172.8 169.6,172.5 170.5,172.2 171.4,172.0 172.2,171.7 173.1,171.4 174.0,171.2 174.9,170.9 175.8,170.6 176.6,170.4 177.5,170.1 178.4,169.9 179.2,169.6 180.1,169.4 181.0,169.1 181.9,168.9 182.8,168.7 183.6,168.4 184.5,168.2 185.4,168.0 186.2,167.8 187.1,167.5 188.0,167.3 188.9,167.1 189.8,166.9 190.6,166.7 191.5,166.5 192.4,166.3 193.2,166.1 194.1,165.9 195.0,165.7 195.9,165.5 196.8,165.3 197.6,165.1 198.5,164.9 199.4,164.7 200.2,164.5 201.1,164.4 202.0,164.2 202.9,164.0 203.8,163.8 204.6,163.7 205.5,163.5 206.4,163.3 207.2,163.2 208.1,163.0 209.0,162.8 209.9,162.7 210.8,162.5 211.6,162.4 212.5,162.2 213.4,162.1 214.2,161.9 215.1,161.8 216.0,161.6 216.9,161.5 217.8,161.3 218.6,161.2 219.5,161.0 220.4,160.9 221.2,160.8 222.1,160.6 223.0,160.5 223.9,160.4 224.8,160.2 225.6,160.1 226.5,160.0 227.4,159.9 228.2,159.7 229.1,159.6 230.0,159.5 230.9,159.4 231.8,159.3 232.6,159.2 233.5,159.0 234.4,158.9 235.2,158.8 236.1,158.7 237.0,158.6 237.9,158.5 238.8,158.4 239.6,158.3 240.5,158.2 241.4,158.1 242.2,158.0 243.1,157.9 244.0,157.8 244.9,157.7 245.8,157.6 246.6,157.5 247.5,157.4 248.4,157.3 249.2,157.2 250.1,157.1 251.0,157.0 251.9,157.0 252.8,156.9 253.6,156.8 254.5,156.7 255.4,156.6 256.2,156.5 257.1,156.5 258.0,156.4 258.9,156.3 259.8,156.2 260.6,156.1 261.5,156.1 262.4,156.0 263.2,155.9 264.1,155.8 265.0,155.8 265.9,155.7 266.8,155.6 267.6,155.6 268.5,155.5 269.4,155.4 270.2,155.3 271.1,155.3 272.0,155.2 272.9,155.2 273.8,155.1 274.6,155.0 275.5,155.0 276.4,154.9 277.2,154.8 278.1,154.8 279.0,154.7 279.9,154.7 280.8,154.6 281.6,154.5 282.5,154.5 283.4,154.4 284.2,154.4 285.1,154.3 286.0,154.3 286.9,154.2 287.8,154.2 288.6,154.1 289.5,154.1 290.4,154.0 291.2,154.0 292.1,153.9 293.0,153.9 293.9,153.8 294.8,153.8 295.6,153.7 296.5,153.7 297.4,153.6 298.2,153.6 299.1,153.5 300.0,153.5 300.9,153.5 301.8,153.4 302.6,153.4 303.5,153.3 304.4,153.3 305.2,153.2 306.1,153.2 307.0,153.2 307.9,153.1 308.8,153.1 309.6,153.0 310.5,153.0 311.4,153.0 312.2,152.9 313.1,152.9 314.0,152.9 314.9,152.8 315.8,152.8 316.6,152.8 317.5,152.7 318.4,152.7 319.2,152.7 320.1,152.6 321.0,152.6 321.9,152.6 322.8,152.5 323.6,152.5 324.5,152.5 325.4,152.4 326.2,152.4 327.1,152.4 328.0,152.3 328.9,152.3 329.8,152.3 330.6,152.3 331.5,152.2 332.4,152.2 333.2,152.2 334.1,152.1 335.0,152.1 335.9,152.1 336.8,152.1 337.6,152.0 338.5,152.0 339.4,152.0 340.2,152.0 341.1,151.9 342.0,151.9 342.9,151.9 343.8,151.9 344.6,151.8 345.5,151.8 346.4,151.8 347.3,151.8 348.1,151.8 349.0,151.7 349.9,151.7 350.8,151.7 351.6,151.7 352.5,151.7 353.4,151.6 354.2,151.6 355.1,151.6 356.0,151.6 356.9,151.6 357.8,151.5 358.6,151.5 359.5,151.5 360.4,151.5 361.2,151.5 362.1,151.4 363.0,151.4 363.9,151.4 364.8,151.4 365.6,151.4 366.5,151.4 367.4,151.3 368.2,151.3 369.1,151.3 370.0,151.3 370.9,151.3 371.8,151.3 372.6,151.2 373.5,151.2 374.4,151.2 375.2,151.2 376.1,151.2 377.0,151.2 377.9,151.1 378.8,151.1 379.6,151.1 380.5,151.1 381.4,151.1 382.2,151.1 383.1,151.1 384.0,151.1 384.9,151.0 385.8,151.0 386.6,151.0 387.5,151.0 388.4,151.0 389.2,151.0 390.1,151.0 391.0,151.0 391.9,150.9 392.8,150.9 393.6,150.9 394.5,150.9 395.4,150.9 396.2,150.9 397.1,150.9 398.0,150.9\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"3\"/><polyline clip-path=\"url(#k5e2a9761)\" points=\"48.0,64.7 48.9,65.7 49.8,66.8 50.6,67.8 51.5,68.8 52.4,69.8 53.2,70.8 54.1,71.8 55.0,72.8 55.9,73.7 56.8,74.7 57.6,75.6 58.5,76.6 59.4,77.5 60.2,78.4 61.1,79.3 62.0,80.1 62.9,81.0 63.8,81.9 64.6,82.7 65.5,83.5 66.4,84.4 67.2,85.2 68.1,86.0 69.0,86.8 69.9,87.6 70.8,88.3 71.6,89.1 72.5,89.9 73.4,90.6 74.2,91.4 75.1,92.1 76.0,92.8 76.9,93.5 77.8,94.2 78.6,94.9 79.5,95.6 80.4,96.3 81.2,96.9 82.1,97.6 83.0,98.2 83.9,98.9 84.8,99.5 85.6,100.1 86.5,100.8 87.4,101.4 88.2,102.0 89.1,102.6 90.0,103.2 90.9,103.7 91.8,104.3 92.6,104.9 93.5,105.5 94.4,106.0 95.2,106.6 96.1,107.1 97.0,107.6 97.9,108.2 98.8,108.7 99.6,109.2 100.5,109.7 101.4,110.2 102.2,110.7 103.1,111.2 104.0,111.7 104.9,112.1 105.8,112.6 106.6,113.1 107.5,113.5 108.4,114.0 109.2,114.4 110.1,114.9 111.0,115.3 111.9,115.7 112.8,116.2 113.6,116.6 114.5,117.0 115.4,117.4 116.2,117.8 117.1,118.2 118.0,118.6 118.9,119.0 119.8,119.4 120.6,119.8 121.5,120.1 122.4,120.5 123.2,120.9 124.1,121.2 125.0,121.6 125.9,121.9 126.8,122.3 127.6,122.6 128.5,123.0 129.4,123.3 130.2,123.6 131.1,124.0 132.0,124.3 132.9,124.6 133.8,124.9 134.6,125.2 135.5,125.6 136.4,125.9 137.2,126.2 138.1,126.5 139.0,126.7 139.9,127.0 140.8,127.3 141.6,127.6 142.5,127.9 143.4,128.2 144.2,128.4 145.1,128.7 146.0,129.0 146.9,129.2 147.8,129.5 148.6,129.7 149.5,130.0 150.4,130.2 151.2,130.5 152.1,130.7 153.0,131.0 153.9,131.2 154.8,131.4 155.6,131.7 156.5,131.9 157.4,132.1 158.2,132.3 159.1,132.6 160.0,132.8 160.9,133.0 161.8,133.2 162.6,133.4 163.5,133.6 164.4,133.8 165.2,134.0 166.1,134.2 167.0,134.4 167.9,134.6 168.8,134.8 169.6,135.0 170.5,135.2 171.4,135.4 172.2,135.5 173.1,135.7 174.0,135.9 174.9,136.1 175.8,136.2 176.6,136.4 177.5,136.6 178.4,136.7 179.2,136.9 180.1,137.1 181.0,137.2 181.9,137.4 182.8,137.6 183.6,137.7 184.5,137.9 185.4,138.0 186.2,138.2 187.1,138.3 188.0,138.5 188.9,138.6 189.8,138.7 190.6,138.9 191.5,139.0 192.4,139.2 193.2,139.3 194.1,139.4 195.0,139.6 195.9,139.7 196.8,139.8 197.6,139.9 198.5,140.1 199.4,140.2 200.2,140.3 201.1,140.4 202.0,140.5 202.9,140.7 203.8,140.8 204.6,140.9 205.5,141.0 206.4,141.1 207.2,141.2 208.1,141.3 209.0,141.4 209.9,141.6 210.8,141.7 211.6,141.8 212.5,141.9 213.4,142.0 214.2,142.1 215.1,142.2 216.0,142.3 216.9,142.4 217.8,142.4 218.6,142.5 219.5,142.6 220.4,142.7 221.2,142.8 222.1,142.9 223.0,143.0 223.9,143.1 224.8,143.2 225.6,143.3 226.5,143.3 227.4,143.4 228.2,143.5 229.1,143.6 230.0,143.7 230.9,143.7 231.8,143.8 232.6,143.9 233.5,144.0 234.4,144.0 235.2,144.1 236.1,144.2 237.0,144.3 237.9,144.3 238.8,144.4 239.6,144.5 240.5,144.5 241.4,144.6 242.2,144.7 243.1,144.7 244.0,144.8 244.9,144.9 245.8,144.9 246.6,145.0 247.5,145.1 248.4,145.1 249.2,145.2 250.1,145.2 251.0,145.3 251.9,145.4 252.8,145.4 253.6,145.5 254.5,145.5 255.4,145.6 256.2,145.6 257.1,145.7 258.0,145.8 258.9,145.8 259.8,145.9 260.6,145.9 261.5,146.0 262.4,146.0 263.2,146.1 264.1,146.1 265.0,146.2 265.9,146.2 266.8,146.3 267.6,146.3 268.5,146.3 269.4,146.4 270.2,146.4 271.1,146.5 272.0,146.5 272.9,146.6 273.8,146.6 274.6,146.6 275.5,146.7 276.4,146.7 277.2,146.8 278.1,146.8 279.0,146.9 279.9,146.9 280.8,146.9 281.6,147.0 282.5,147.0 283.4,147.0 284.2,147.1 285.1,147.1 286.0,147.2 286.9,147.2 287.8,147.2 288.6,147.3 289.5,147.3 290.4,147.3 291.2,147.4 292.1,147.4 293.0,147.4 293.9,147.5 294.8,147.5 295.6,147.5 296.5,147.5 297.4,147.6 298.2,147.6 299.1,147.6 300.0,147.7 300.9,147.7 301.8,147.7 302.6,147.8 303.5,147.8 304.4,147.8 305.2,147.8 306.1,147.9 307.0,147.9 307.9,147.9 308.8,147.9 309.6,148.0 310.5,148.0 311.4,148.0 312.2,148.0 313.1,148.1 314.0,148.1 314.9,148.1 315.8,148.1 316.6,148.2 317.5,148.2 318.4,148.2 319.2,148.2 320.1,148.3 321.0,148.3 321.9,148.3 322.8,148.3 323.6,148.3 324.5,148.4 325.4,148.4 326.2,148.4 327.1,148.4 328.0,148.4 328.9,148.5 329.8,148.5 330.6,148.5 331.5,148.5 332.4,148.5 333.2,148.5 334.1,148.6 335.0,148.6 335.9,148.6 336.8,148.6 337.6,148.6 338.5,148.7 339.4,148.7 340.2,148.7 341.1,148.7 342.0,148.7 342.9,148.7 343.8,148.8 344.6,148.8 345.5,148.8 346.4,148.8 347.3,148.8 348.1,148.8 349.0,148.8 349.9,148.9 350.8,148.9 351.6,148.9 352.5,148.9 353.4,148.9 354.2,148.9 355.1,148.9 356.0,149.0 356.9,149.0 357.8,149.0 358.6,149.0 359.5,149.0 360.4,149.0 361.2,149.0 362.1,149.0 363.0,149.1 363.9,149.1 364.8,149.1 365.6,149.1 366.5,149.1 367.4,149.1 368.2,149.1 369.1,149.1 370.0,149.1 370.9,149.2 371.8,149.2 372.6,149.2 373.5,149.2 374.4,149.2 375.2,149.2 376.1,149.2 377.0,149.2 377.9,149.2 378.8,149.2 379.6,149.3 380.5,149.3 381.4,149.3 382.2,149.3 383.1,149.3 384.0,149.3 384.9,149.3 385.8,149.3 386.6,149.3 387.5,149.3 388.4,149.3 389.2,149.3 390.1,149.4 391.0,149.4 391.9,149.4 392.8,149.4 393.6,149.4 394.5,149.4 395.4,149.4 396.2,149.4 397.1,149.4 398.0,149.4\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"3\"/><polyline clip-path=\"url(#k5e2a9761)\" points=\"48.0,150.0 48.9,147.9 49.8,145.9 50.6,143.9 51.5,142.1 52.4,140.3 53.2,138.6 54.1,136.9 55.0,135.3 55.9,133.8 56.8,132.3 57.6,130.9 58.5,129.5 59.4,128.2 60.2,127.0 61.1,125.8 62.0,124.7 62.9,123.6 63.8,122.5 64.6,121.5 65.5,120.6 66.4,119.7 67.2,118.8 68.1,118.0 69.0,117.2 69.9,116.5 70.8,115.8 71.6,115.1 72.5,114.5 73.4,113.9 74.2,113.3 75.1,112.8 76.0,112.3 76.9,111.8 77.8,111.4 78.6,111.0 79.5,110.6 80.4,110.2 81.2,109.9 82.1,109.6 83.0,109.3 83.9,109.0 84.8,108.8 85.6,108.5 86.5,108.3 87.4,108.2 88.2,108.0 89.1,107.9 90.0,107.7 90.9,107.6 91.8,107.5 92.6,107.5 93.5,107.4 94.4,107.4 95.2,107.3 96.1,107.3 97.0,107.3 97.9,107.3 98.8,107.4 99.6,107.4 100.5,107.5 101.4,107.5 102.2,107.6 103.1,107.7 104.0,107.8 104.9,107.9 105.8,108.0 106.6,108.1 107.5,108.2 108.4,108.4 109.2,108.5 110.1,108.7 111.0,108.8 111.9,109.0 112.8,109.2 113.6,109.3 114.5,109.5 115.4,109.7 116.2,109.9 117.1,110.1 118.0,110.3 118.9,110.5 119.8,110.7 120.6,111.0 121.5,111.2 122.4,111.4 123.2,111.6 124.1,111.9 125.0,112.1 125.9,112.3 126.8,112.6 127.6,112.8 128.5,113.1 129.4,113.3 130.2,113.6 131.1,113.8 132.0,114.1 132.9,114.3 133.8,114.6 134.6,114.9 135.5,115.1 136.4,115.4 137.2,115.6 138.1,115.9 139.0,116.2 139.9,116.4 140.8,116.7 141.6,117.0 142.5,117.2 143.4,117.5 144.2,117.8 145.1,118.0 146.0,118.3 146.9,118.6 147.8,118.8 148.6,119.1 149.5,119.4 150.4,119.6 151.2,119.9 152.1,120.2 153.0,120.4 153.9,120.7 154.8,120.9 155.6,121.2 156.5,121.5 157.4,121.7 158.2,122.0 159.1,122.2 160.0,122.5 160.9,122.8 161.8,123.0 162.6,123.3 163.5,123.5 164.4,123.8 165.2,124.0 166.1,124.3 167.0,124.5 167.9,124.8 168.8,125.0 169.6,125.3 170.5,125.5 171.4,125.7 172.2,126.0 173.1,126.2 174.0,126.5 174.9,126.7 175.8,126.9 176.6,127.2 177.5,127.4 178.4,127.6 179.2,127.8 180.1,128.1 181.0,128.3 181.9,128.5 182.8,128.7 183.6,129.0 184.5,129.2 185.4,129.4 186.2,129.6 187.1,129.8 188.0,130.0 188.9,130.2 189.8,130.4 190.6,130.7 191.5,130.9 192.4,131.1 193.2,131.3 194.1,131.5 195.0,131.7 195.9,131.9 196.8,132.1 197.6,132.2 198.5,132.4 199.4,132.6 200.2,132.8 201.1,133.0 202.0,133.2 202.9,133.4 203.8,133.5 204.6,133.7 205.5,133.9 206.4,134.1 207.2,134.3 208.1,134.4 209.0,134.6 209.9,134.8 210.8,134.9 211.6,135.1 212.5,135.3 213.4,135.4 214.2,135.6 215.1,135.8 216.0,135.9 216.9,136.1 217.8,136.2 218.6,136.4 219.5,136.5 220.4,136.7 221.2,136.8 222.1,137.0 223.0,137.1 223.9,137.3 224.8,137.4 225.6,137.6 226.5,137.7 227.4,137.9 228.2,138.0 229.1,138.1 230.0,138.3 230.9,138.4 231.8,138.5 232.6,138.7 233.5,138.8 234.4,138.9 235.2,139.1 236.1,139.2 237.0,139.3 237.9,139.4 238.8,139.5 239.6,139.7 240.5,139.8 241.4,139.9 242.2,140.0 243.1,140.1 244.0,140.3 244.9,140.4 245.8,140.5 246.6,140.6 247.5,140.7 248.4,140.8 249.2,140.9 250.1,141.0 251.0,141.1 251.9,141.2 252.8,141.3 253.6,141.4 254.5,141.5 255.4,141.6 256.2,141.7 257.1,141.8 258.0,141.9 258.9,142.0 259.8,142.1 260.6,142.2 261.5,142.3 262.4,142.4 263.2,142.5 264.1,142.6 265.0,142.7 265.9,142.7 266.8,142.8 267.6,142.9 268.5,143.0 269.4,143.1 270.2,143.2 271.1,143.2 272.0,143.3 272.9,143.4 273.8,143.5 274.6,143.6 275.5,143.6 276.4,143.7 277.2,143.8 278.1,143.9 279.0,143.9 279.9,144.0 280.8,144.1 281.6,144.2 282.5,144.2 283.4,144.3 284.2,144.4 285.1,144.4 286.0,144.5 286.9,144.6 287.8,144.6 288.6,144.7 289.5,144.8 290.4,144.8 291.2,144.9 292.1,144.9 293.0,145.0 293.9,145.1 294.8,145.1 295.6,145.2 296.5,145.2 297.4,145.3 298.2,145.4 299.1,145.4 300.0,145.5 300.9,145.5 301.8,145.6 302.6,145.6 303.5,145.7 304.4,145.7 305.2,145.8 306.1,145.8 307.0,145.9 307.9,145.9 308.8,146.0 309.6,146.0 310.5,146.1 311.4,146.1 312.2,146.2 313.1,146.2 314.0,146.3 314.9,146.3 315.8,146.4 316.6,146.4 317.5,146.4 318.4,146.5 319.2,146.5 320.1,146.6 321.0,146.6 321.9,146.7 322.8,146.7 323.6,146.7 324.5,146.8 325.4,146.8 326.2,146.9 327.1,146.9 328.0,146.9 328.9,147.0 329.8,147.0 330.6,147.0 331.5,147.1 332.4,147.1 333.2,147.1 334.1,147.2 335.0,147.2 335.9,147.3 336.8,147.3 337.6,147.3 338.5,147.4 339.4,147.4 340.2,147.4 341.1,147.4 342.0,147.5 342.9,147.5 343.8,147.5 344.6,147.6 345.5,147.6 346.4,147.6 347.3,147.7 348.1,147.7 349.0,147.7 349.9,147.7 350.8,147.8 351.6,147.8 352.5,147.8 353.4,147.9 354.2,147.9 355.1,147.9 356.0,147.9 356.9,148.0 357.8,148.0 358.6,148.0 359.5,148.0 360.4,148.1 361.2,148.1 362.1,148.1 363.0,148.1 363.9,148.1 364.8,148.2 365.6,148.2 366.5,148.2 367.4,148.2 368.2,148.3 369.1,148.3 370.0,148.3 370.9,148.3 371.8,148.3 372.6,148.4 373.5,148.4 374.4,148.4 375.2,148.4 376.1,148.4 377.0,148.5 377.9,148.5 378.8,148.5 379.6,148.5 380.5,148.5 381.4,148.6 382.2,148.6 383.1,148.6 384.0,148.6 384.9,148.6 385.8,148.6 386.6,148.7 387.5,148.7 388.4,148.7 389.2,148.7 390.1,148.7 391.0,148.7 391.9,148.8 392.8,148.8 393.6,148.8 394.5,148.8 395.4,148.8 396.2,148.8 397.1,148.8 398.0,148.9\" fill=\"none\" stroke=\"#2e9b6f\" stroke-width=\"3\"/><polyline clip-path=\"url(#k5e2a9761)\" points=\"48.0,64.7 48.9,67.8 49.8,70.9 50.6,73.9 51.5,76.7 52.4,79.6 53.2,82.3 54.1,84.9 55.0,87.5 55.9,90.0 56.8,92.4 57.6,94.7 58.5,97.0 59.4,99.2 60.2,101.4 61.1,103.4 62.0,105.5 62.9,107.4 63.8,109.3 64.6,111.2 65.5,112.9 66.4,114.7 67.2,116.4 68.1,118.0 69.0,119.6 69.9,121.1 70.8,122.6 71.6,124.0 72.5,125.4 73.4,126.7 74.2,128.0 75.1,129.3 76.0,130.5 76.9,131.7 77.8,132.8 78.6,134.0 79.5,135.0 80.4,136.1 81.2,137.1 82.1,138.0 83.0,139.0 83.9,139.9 84.8,140.8 85.6,141.6 86.5,142.4 87.4,143.2 88.2,144.0 89.1,144.7 90.0,145.4 90.9,146.1 91.8,146.8 92.6,147.4 93.5,148.0 94.4,148.6 95.2,149.2 96.1,149.8 97.0,150.3 97.9,150.8 98.8,151.3 99.6,151.8 100.5,152.2 101.4,152.7 102.2,153.1 103.1,153.5 104.0,153.9 104.9,154.3 105.8,154.6 106.6,155.0 107.5,155.3 108.4,155.6 109.2,155.9 110.1,156.2 111.0,156.5 111.9,156.7 112.8,157.0 113.6,157.2 114.5,157.5 115.4,157.7 116.2,157.9 117.1,158.1 118.0,158.3 118.9,158.5 119.8,158.6 120.6,158.8 121.5,159.0 122.4,159.1 123.2,159.2 124.1,159.4 125.0,159.5 125.9,159.6 126.8,159.7 127.6,159.8 128.5,159.9 129.4,160.0 130.2,160.1 131.1,160.2 132.0,160.2 132.9,160.3 133.8,160.3 134.6,160.4 135.5,160.4 136.4,160.5 137.2,160.5 138.1,160.6 139.0,160.6 139.9,160.6 140.8,160.6 141.6,160.6 142.5,160.7 143.4,160.7 144.2,160.7 145.1,160.7 146.0,160.7 146.9,160.7 147.8,160.7 148.6,160.6 149.5,160.6 150.4,160.6 151.2,160.6 152.1,160.6 153.0,160.5 153.9,160.5 154.8,160.5 155.6,160.5 156.5,160.4 157.4,160.4 158.2,160.4 159.1,160.3 160.0,160.3 160.9,160.2 161.8,160.2 162.6,160.1 163.5,160.1 164.4,160.0 165.2,160.0 166.1,159.9 167.0,159.9 167.9,159.8 168.8,159.8 169.6,159.7 170.5,159.7 171.4,159.6 172.2,159.6 173.1,159.5 174.0,159.4 174.9,159.4 175.8,159.3 176.6,159.3 177.5,159.2 178.4,159.1 179.2,159.1 180.1,159.0 181.0,158.9 181.9,158.9 182.8,158.8 183.6,158.8 184.5,158.7 185.4,158.6 186.2,158.6 187.1,158.5 188.0,158.4 188.9,158.4 189.8,158.3 190.6,158.2 191.5,158.2 192.4,158.1 193.2,158.0 194.1,158.0 195.0,157.9 195.9,157.8 196.8,157.8 197.6,157.7 198.5,157.6 199.4,157.6 200.2,157.5 201.1,157.4 202.0,157.4 202.9,157.3 203.8,157.2 204.6,157.2 205.5,157.1 206.4,157.0 207.2,157.0 208.1,156.9 209.0,156.8 209.9,156.8 210.8,156.7 211.6,156.6 212.5,156.6 213.4,156.5 214.2,156.5 215.1,156.4 216.0,156.3 216.9,156.3 217.8,156.2 218.6,156.2 219.5,156.1 220.4,156.0 221.2,156.0 222.1,155.9 223.0,155.9 223.9,155.8 224.8,155.7 225.6,155.7 226.5,155.6 227.4,155.6 228.2,155.5 229.1,155.5 230.0,155.4 230.9,155.3 231.8,155.3 232.6,155.2 233.5,155.2 234.4,155.1 235.2,155.1 236.1,155.0 237.0,155.0 237.9,154.9 238.8,154.9 239.6,154.8 240.5,154.8 241.4,154.7 242.2,154.7 243.1,154.6 244.0,154.6 244.9,154.5 245.8,154.5 246.6,154.4 247.5,154.4 248.4,154.3 249.2,154.3 250.1,154.2 251.0,154.2 251.9,154.1 252.8,154.1 253.6,154.0 254.5,154.0 255.4,154.0 256.2,153.9 257.1,153.9 258.0,153.8 258.9,153.8 259.8,153.7 260.6,153.7 261.5,153.7 262.4,153.6 263.2,153.6 264.1,153.5 265.0,153.5 265.9,153.5 266.8,153.4 267.6,153.4 268.5,153.3 269.4,153.3 270.2,153.3 271.1,153.2 272.0,153.2 272.9,153.2 273.8,153.1 274.6,153.1 275.5,153.1 276.4,153.0 277.2,153.0 278.1,152.9 279.0,152.9 279.9,152.9 280.8,152.8 281.6,152.8 282.5,152.8 283.4,152.8 284.2,152.7 285.1,152.7 286.0,152.7 286.9,152.6 287.8,152.6 288.6,152.6 289.5,152.5 290.4,152.5 291.2,152.5 292.1,152.4 293.0,152.4 293.9,152.4 294.8,152.4 295.6,152.3 296.5,152.3 297.4,152.3 298.2,152.3 299.1,152.2 300.0,152.2 300.9,152.2 301.8,152.2 302.6,152.1 303.5,152.1 304.4,152.1 305.2,152.1 306.1,152.0 307.0,152.0 307.9,152.0 308.8,152.0 309.6,151.9 310.5,151.9 311.4,151.9 312.2,151.9 313.1,151.8 314.0,151.8 314.9,151.8 315.8,151.8 316.6,151.8 317.5,151.7 318.4,151.7 319.2,151.7 320.1,151.7 321.0,151.7 321.9,151.6 322.8,151.6 323.6,151.6 324.5,151.6 325.4,151.6 326.2,151.5 327.1,151.5 328.0,151.5 328.9,151.5 329.8,151.5 330.6,151.5 331.5,151.4 332.4,151.4 333.2,151.4 334.1,151.4 335.0,151.4 335.9,151.4 336.8,151.3 337.6,151.3 338.5,151.3 339.4,151.3 340.2,151.3 341.1,151.3 342.0,151.2 342.9,151.2 343.8,151.2 344.6,151.2 345.5,151.2 346.4,151.2 347.3,151.2 348.1,151.1 349.0,151.1 349.9,151.1 350.8,151.1 351.6,151.1 352.5,151.1 353.4,151.1 354.2,151.0 355.1,151.0 356.0,151.0 356.9,151.0 357.8,151.0 358.6,151.0 359.5,151.0 360.4,151.0 361.2,150.9 362.1,150.9 363.0,150.9 363.9,150.9 364.8,150.9 365.6,150.9 366.5,150.9 367.4,150.9 368.2,150.9 369.1,150.9 370.0,150.8 370.9,150.8 371.8,150.8 372.6,150.8 373.5,150.8 374.4,150.8 375.2,150.8 376.1,150.8 377.0,150.8 377.9,150.8 378.8,150.7 379.6,150.7 380.5,150.7 381.4,150.7 382.2,150.7 383.1,150.7 384.0,150.7 384.9,150.7 385.8,150.7 386.6,150.7 387.5,150.7 388.4,150.6 389.2,150.6 390.1,150.6 391.0,150.6 391.9,150.6 392.8,150.6 393.6,150.6 394.5,150.6 395.4,150.6 396.2,150.6 397.1,150.6 398.0,150.6\" fill=\"none\" stroke=\"#9b4fb0\" stroke-width=\"3\"/></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Karakteristiska ekvationen \\(r^2+3r+2=0\\) ger \\(r=-1\\) och \\(r=-2\\). Den homogena delen \\(C_1e^{-x}+C_2e^{-2x}\\) går mot 0.</p><p>Partikulärlösningen är en konstant: \\(2y_p=6\\) ger \\(y_p=3\\). Alla lösningar \\(y=3+C_1e^{-x}+C_2e^{-2x}\\) närmar sig 3.</p><p class=\"facit-svar\"><strong>Svar:</strong> Alla lösningar närmar sig 3.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös den homogena ekvationen</p><div class=\"facit-matte\">\\[r^2+3r+2=0\\]</div><div class=\"facit-matte\">\\[(r+1)(r+2)=0\\]</div><div class=\"facit-matte\">\\[y_h=C_1e^{-x}+C_2e^{-2x}\\]</div><p>Båda termerna går mot 0 när \\(x\\) blir stort.</p></li><li><p class=\"facit-rubrik\">Högerledet är konstant: pröva \\(y_p=A\\)</p><div class=\"facit-matte\">\\[2A=6\\]</div><div class=\"facit-matte\">\\[A=3\\]</div></li><li><p class=\"facit-rubrik\">Den allmänna lösningen är \\(y=y_h+y_p\\)</p><div class=\"facit-matte\">\\[y=C_1e^{-x}+C_2e^{-2x}+3\\]</div><p>Oavsett konstanterna närmar sig lösningen 3. Det är nivån som kurvorna planar ut mot i figuren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla lösningar närmar sig 3.</p></div>",
   "familj": "Ansatser, superposition och långsiktigt beteende",
   "formaga": [
     "begrepp",
@@ -53184,7 +53209,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad händer med den homogena delen när rötterna är negativa? Vilken konstant löser ekvationen?</p>",
+  "ledtrad": "<p>Vad händer med \\(e^{-x}\\) när \\(x\\) blir stort? Vilken konstant löser hela ekvationen?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 3,
   "tolerans": 0,
@@ -53199,7 +53224,7 @@ window.BANKMATF1 = [
   "typ": "välja ansats för partikulärlösning",
   "t": "<p>Vilken ansats passar för en partikulärlösning till \\(y^{\\prime\\prime}+y^{\\prime}-6y=5e^{x}\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Högerledet är \\(5e^x\\), så ansatsen \\(y_p=Ae^x\\) passar, eftersom \\(e^x\\) inte löser den homogena ekvationen (rötterna till \\(r^2+r-6=0\\) är \\(2\\) och \\(-3\\)).</p><p>Insättning: \\(A+A-6A=-4A=5\\), alltså \\(A=-\\tfrac54\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=Ae^x\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högerledet är en exponentialfunktion: pröva samma exponentialfunktion</p><div class=\"facit-matte\">\\[y_p=Ae^x\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att ansatsen inte ingår i den homogena lösningen</p><div class=\"facit-matte\">\\[r^2+r-6=0\\]</div><div class=\"facit-matte\">\\[(r-2)(r+3)=0\\]</div><p>Rötterna är 2 och \\(-3\\). Talet 1 är ingen rot, så ansatsen fungerar.</p><div class=\"facit-matte\">\\[A+A-6A=5\\]</div><div class=\"facit-matte\">\\[A=-\\frac54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_p=Ae^x\\).</p></div>",
   "familj": "Ansatser, superposition och långsiktigt beteende",
   "formaga": [
     "begrepp"
@@ -53210,7 +53235,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ansatsen ska likna högerledet. Kontrollera att den inte redan löser den homogena ekvationen.</p>",
+  "ledtrad": "<p>Vilken sorts funktion är högerledet? Löser den redan den homogena ekvationen?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -53270,7 +53295,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "amplitud för påtvingad svängning",
   "t": "<p>En fjäder drivs av en periodisk kraft så att utslaget uppfyller \\(y^{\\prime\\prime}+4y=6\\cos x\\). Den påtvingade svängningen är en partikulärlösning av formen \\(y_p=A\\cos x\\). Bestäm amplituden \\(A\\).</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(y_p^{\\prime\\prime}=-A\\cos x\\). Insättning: \\(-A\\cos x+4A\\cos x=3A\\cos x=6\\cos x\\), så \\(A=2\\).</p><p>Den homogena delen \\(C_1\\cos2x+C_2\\sin2x\\) är fjäderns egensvängning. Den påtvingade svängningen följer kraftens takt.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in ansatsen i differentialekvationen</p><div class=\"facit-matte\">\\[y_p=A\\cos x\\]</div><div class=\"facit-matte\">\\[y_p''=-A\\cos x\\]</div><div class=\"facit-matte\">\\[-A\\cos x+4A\\cos x=6\\cos x\\]</div><div class=\"facit-matte\">\\[3A=6\\]</div><div class=\"facit-matte\">\\[A=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=2\\).</p></div>",
   "familj": "Ansatser, superposition och långsiktigt beteende",
   "formaga": [
     "procedur"
@@ -53281,7 +53306,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Derivera A cos x två gånger och sätt in.</p>",
+  "ledtrad": "<p>Vad blir andraderivatan av \\(A\\cos x\\)?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 2,
   "tolerans": 0,
@@ -53320,7 +53345,7 @@ window.BANKMATF1 = [
   "poang": "1/0/0",
   "typ": "begynnelsevärdesproblem genom integrering",
   "t": "<p>En funktion uppfyller \\(y^{\\prime\\prime}=6x\\), \\(y(0)=1\\) och \\(y^{\\prime}(0)=2\\). Bestäm \\(y(1)\\).</p>",
-  "s": "<div class=\"facit-v2\"><p>Integrera: \\(y^{\\prime}=3x^2+C\\). \\(y^{\\prime}(0)=2\\) ger \\(C=2\\).</p><p>Integrera igen: \\(y=x^3+2x+D\\). \\(y(0)=1\\) ger \\(D=1\\). Alltså \\(y=x^3+2x+1\\) och \\(y(1)=4\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)=4\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Integrera en gång och använd \\(y'(0)=2\\)</p><div class=\"facit-matte\">\\[y'=3x^2+C_1\\]</div><div class=\"facit-matte\">\\[y'(0)=C_1=2\\]</div><div class=\"facit-matte\">\\[y'=3x^2+2\\]</div></li><li><p class=\"facit-rubrik\">Integrera en gång till och använd \\(y(0)=1\\)</p><div class=\"facit-matte\">\\[y=x^3+2x+C_2\\]</div><div class=\"facit-matte\">\\[y(0)=C_2=1\\]</div><div class=\"facit-matte\">\\[y=x^3+2x+1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[y(1)=1+2+1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(1)=4\\).</p></div>",
   "familj": "Ansatser, superposition och långsiktigt beteende",
   "formaga": [
     "procedur"
@@ -53331,7 +53356,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Integrera två gånger och använd ett villkor efter varje steg.</p>",
+  "ledtrad": "<p>Vilken funktion har derivatan \\(6x\\)? Vilket villkor bestämmer den första konstanten?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 4,
   "tolerans": 0,
@@ -53346,7 +53371,7 @@ window.BANKMATF1 = [
   "typ": "superposition av partikulärlösningar",
   "t": "<p>\\(y_1\\) löser \\(y^{\\prime\\prime}+y=x\\) och \\(y_2\\) löser \\(y^{\\prime\\prime}+y=1\\). Vilken funktion löser \\(y^{\\prime\\prime}+y=x+3\\)?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Vänsterledet är linjärt: \\((y_1+3y_2)^{\\prime\\prime}+(y_1+3y_2)=(y_1^{\\prime\\prime}+y_1)+3(y_2^{\\prime\\prime}+y_2)=x+3\\cdot1\\).</p><p>Alltså löser \\(y_1+3y_2\\) ekvationen. Exempel: \\(y_1=x\\) och \\(y_2=1\\) ger \\(x+3\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_1+3y_2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjär ekvation: summan av lösningar ger summan av högerleden</p><p>Funktionen \\(y_1\\) ger högerledet \\(x\\) och \\(y_2\\) ger högerledet 1. För att få \\(x+3\\) behövs \\(y_1\\) och tre gånger \\(y_2\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera genom insättning</p><div class=\"facit-matte\">\\[(y_1+3y_2)''+(y_1+3y_2)\\]</div><div class=\"facit-matte\">\\[=(y_1''+y_1)+3(y_2''+y_2)\\]</div><div class=\"facit-matte\">\\[=x+3\\cdot1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_1+3y_2\\).</p></div>",
   "familj": "Ansatser, superposition och långsiktigt beteende",
   "formaga": [
     "resonemang",
@@ -53358,7 +53383,7 @@ window.BANKMATF1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Sätt in kombinationen i vänsterledet och använd att derivering är linjär.</p>",
+  "ledtrad": "<p>Hur kan högerledet \\(x+3\\) byggas av högerleden \\(x\\) och 1?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,

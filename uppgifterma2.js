@@ -49082,7 +49082,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "yttervinkel på en triangulär skylt",
     "t": "<p>En varningsskylt har formen av en triangel. Två av skyltens vinklar är \\(52^\\circ\\) och \\(71^\\circ\\). Sidan \\(AC\\) förlängs förbi \\(C\\). Bestäm yttervinkeln \\(x\\) vid \\(C\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC med vinkeln 52 grader vid A och 71 grader vid B. Sidan AC är förlängd förbi C och yttervinkeln x vid C är markerad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"128.1,232.0 271.0,232.0 227.3,105.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"227.3\" y1=\"105.1\" x2=\"271.9\" y2=\"48.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M 158.1 232.0 A 30 30 0 0 0 146.6 208.4\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"168.6\" y=\"217.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">52°</text><path d=\"M 262.5 207.4 A 26 26 0 0 0 245.0 232.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"237.6\" y=\"213.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">71°</text><path d=\"M 243.3 84.6 A 26 26 0 0 1 235.7 129.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"267.7\" y=\"116.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"116.4\" y=\"246.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"278.6\" y=\"249.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"228.1\" y=\"95.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><p>Yttervinkeln är lika stor som summan av de två motstående inre vinklarna.</p><div class=\"facit-matte\">\\[x=52^\\circ+71^\\circ=123^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(123^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen: yttervinkeln vid \\(C\\) är \\(\\angle A+\\angle B\\)</p><div class=\"facit-matte\">\\[x=52^\\circ+71^\\circ\\]</div><div class=\"facit-matte\">\\[x=123^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(123^\\circ\\)</p></div>",
     "familj": "Beräkna vinklar med yttervinkelsatsen",
     "formaga": [
       "procedur",
@@ -49099,7 +49099,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 123,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2054",
@@ -49114,7 +49115,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "motstående inre vinkel ur yttervinkel",
     "t": "<p>Sidan \\(AC\\) är förlängd förbi \\(C\\). Yttervinkeln vid \\(C\\) är \\(140^\\circ\\) och vinkeln vid \\(A\\) är \\(58^\\circ\\). Bestäm vinkeln \\(x\\) vid \\(B\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC där AC är förlängd förbi C. Yttervinkeln vid C är 140 grader, vinkeln vid A är 58 grader och vinkeln x vid B är okänd.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"142.5,232.0 243.1,232.0 224.6,100.6\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"224.6\" y1=\"100.6\" x2=\"257.5\" y2=\"48.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M 172.5 232.0 A 30 30 0 0 0 158.4 206.6\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"181.9\" y=\"215.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">58°</text><path d=\"M 239.8 208.2 A 24 24 0 0 0 219.1 232.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"213.7\" y=\"211.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><path d=\"M 236.3 81.9 A 22 22 0 0 1 227.7 122.4\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"260.8\" y=\"113.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">140°</text><text x=\"132.2\" y=\"247.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"247.8\" y=\"251.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"226.8\" y=\"90.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><div class=\"facit-matte\">\\[58^\\circ+x=140^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[x=140^\\circ-58^\\circ=82^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(82^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen: \\(140^\\circ=\\angle A+\\angle B\\)</p><div class=\"facit-matte\">\\[58^\\circ+x=140^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Ta bort \\(58^\\circ\\) från båda leden</p><div class=\"facit-matte\">\\[x=140^\\circ-58^\\circ\\]</div><div class=\"facit-matte\">\\[x=82^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(82^\\circ\\)</p></div>",
     "familj": "Beräkna vinklar med yttervinkelsatsen",
     "formaga": [
       "procedur",
@@ -49126,12 +49127,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Yttervinkeln är summan av vinklarna vid A och B.</p>",
+    "ledtrad": "<p>Yttervinkeln är summan av vinklarna vid \\(A\\) och \\(B\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 82,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2055",
@@ -49146,7 +49148,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "yttervinkel ur två givna vinklar i figur",
     "t": "<p>Sidan \\(BC\\) är förlängd förbi \\(C\\). Bestäm yttervinkeln \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC med vinkeln 44 grader vid A och 47 grader vid B. Sidan BC är förlängd förbi C och yttervinkeln x vid C är markerad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"79.3,232.0 320.7,232.0 206.3,109.3\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"206.3\" y1=\"109.3\" x2=\"149.1\" y2=\"48.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M 111.3 232.0 A 32 32 0 0 0 102.3 209.8\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"122.9\" y=\"219.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">44°</text><path d=\"M 298.9 208.6 A 32 32 0 0 0 288.7 232.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"277.6\" y=\"218.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">47°</text><path d=\"M 190.0 91.8 A 24 24 0 0 0 189.1 126.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"167.3\" y=\"113.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"67.0\" y=\"245.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"333.7\" y=\"244.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"211.6\" y=\"100.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><div class=\"facit-matte\">\\[x=44^\\circ+47^\\circ=91^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(91^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen: \\(x=\\angle A+\\angle B\\)</p><div class=\"facit-matte\">\\[x=44^\\circ+47^\\circ\\]</div><div class=\"facit-matte\">\\[x=91^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(91^\\circ\\)</p></div>",
     "familj": "Beräkna vinklar med yttervinkelsatsen",
     "formaga": [
       "procedur",
@@ -49158,12 +49160,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Yttervinkeln vid C är summan av de inre vinklarna vid A och B.</p>",
+    "ledtrad": "<p>Yttervinkeln vid \\(C\\) är summan av de inre vinklarna vid \\(A\\) och \\(B\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 91,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2056",
@@ -49178,7 +49181,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "yttervinkel och intilliggande inre vinkel",
     "t": "<p>Sidan \\(BA\\) är förlängd förbi \\(A\\). Den inre vinkeln vid \\(A\\) är \\(58^\\circ\\). Bestäm yttervinkeln \\(x\\) vid \\(A\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC där sidan BA är förlängd förbi A. Den inre vinkeln vid A är 58 grader och yttervinkeln x vid A är markerad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"162.0,225.4 352.0,225.4 268.7,54.6\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"162.0\" y1=\"225.4\" x2=\"48.0\" y2=\"225.4\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M 192.0 225.4 A 30 30 0 0 0 177.9 199.9\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"201.4\" y=\"208.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">58°</text><path d=\"M 138.0 225.4 A 24 24 0 0 1 174.7 205.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"143.1\" y=\"196.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"151.0\" y=\"240.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"366.4\" y=\"234.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"275.2\" y=\"46.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkel och inre vinkel bildar ett rakt vinkelpar</p><div class=\"facit-matte\">\\[x+58^\\circ=180^\\circ\\ \\Rightarrow\\ x=122^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(122^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidovinklar: \\(x+58^\\circ=180^\\circ\\)</p><p>Yttervinkeln och den inre vinkeln i samma hörn ligger längs en rät linje.</p><div class=\"facit-matte\">\\[x=180^\\circ-58^\\circ\\]</div><div class=\"facit-matte\">\\[x=122^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(122^\\circ\\)</p></div>",
     "familj": "Beräkna vinklar med yttervinkelsatsen",
     "formaga": [
       "begrepp"
@@ -49194,7 +49197,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 122,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2057",
@@ -49209,7 +49213,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "yttervinkel vid basen i likbent triangel",
     "t": "<p>Triangeln \\(ABC\\) är likbent med \\(AC=BC\\). Toppvinkeln vid \\(C\\) är \\(28^\\circ\\). Basen \\(AB\\) förlängs förbi \\(B\\). Bestäm yttervinkeln \\(x\\) vid \\(B\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Likbent triangel ABC med AC = BC och toppvinkeln 28 grader vid C. Basen AB är förlängd förbi B och yttervinkeln x vid B är markerad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"133.5,232.0 225.2,232.0 179.4,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"225.2\" y1=\"232.0\" x2=\"266.5\" y2=\"232.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M 171.1 81.0 A 34 34 0 0 0 187.6 81.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"179.4\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">28°</text><path d=\"M 249.2 232.0 A 24 24 0 0 0 219.4 208.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"249.2\" y=\"206.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"121.1\" y=\"245.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"232.2\" y=\"250.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"177.0\" y=\"38.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basvinklarna</p><div class=\"facit-matte\">\\[\\angle A=\\angle B=\\frac{180^\\circ-28^\\circ}{2}=76^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><div class=\"facit-matte\">\\[x=\\angle A+\\angle C=76^\\circ+28^\\circ=104^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(104^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basvinklarna: \\(\\angle A=\\angle B\\) eftersom \\(AC=BC\\)</p><div class=\"facit-matte\">\\[\\angle A=\\frac{180^\\circ-28^\\circ}{2}\\]</div><div class=\"facit-matte\">\\[\\angle A=76^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen: yttervinkeln vid \\(B\\) är \\(\\angle A+\\angle C\\)</p><div class=\"facit-matte\">\\[x=76^\\circ+28^\\circ\\]</div><div class=\"facit-matte\">\\[x=104^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(104^\\circ\\)</p></div>",
     "familj": "Yttervinkelsatsen med ekvationer och likbenta trianglar",
     "formaga": [
       "procedur",
@@ -49221,12 +49225,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm basvinkeln vid A. Vilka inre vinklar ligger mitt emot yttervinkeln vid B?</p>",
+    "ledtrad": "<p>Bestäm basvinkeln vid \\(A\\). Vilka inre vinklar ligger mitt emot yttervinkeln vid \\(B\\)?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 104,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2058",
@@ -49241,7 +49246,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "ekvation med yttervinkelsatsen",
     "t": "<p>Sidan \\(AC\\) är förlängd förbi \\(C\\). Vinklarna är angivna i grader. Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Triangel ABC där AC är förlängd förbi C. Vinkeln vid A är 2x + 12, vinkeln vid B är x + 30 och yttervinkeln vid C är 5x grader.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"112.5,232.0 307.5,232.0 204.7,105.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"204.7\" y1=\"105.1\" x2=\"246.2\" y2=\"48.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M 146.5 232.0 A 34 34 0 0 0 132.5 204.5\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"164.2\" y=\"210.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2x + 12</text><path d=\"M 286.1 205.6 A 34 34 0 0 0 273.5 232.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"263.3\" y=\"215.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x + 30</text><path d=\"M 218.8 85.7 A 24 24 0 0 1 219.8 123.8\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"243.7\" y=\"109.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">5x</text><text x=\"100.5\" y=\"245.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"318.8\" y=\"246.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"200.9\" y=\"95.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><div class=\"facit-matte\">\\[5x=(2x+12)+(x+30)\\]</div></li><li><p class=\"facit-rubrik\">Lös</p><div class=\"facit-matte\">\\[5x=3x+42\\ \\Rightarrow\\ 2x=42\\ \\Rightarrow\\ x=21\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Vinklarna blir \\(54^\\circ\\) och \\(51^\\circ\\), och yttervinkeln \\(105^\\circ=54^\\circ+51^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=21\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen: \\(5x=(2x+12)+(x+30)\\)</p><div class=\"facit-matte\">\\[5x=3x+42\\]</div><div class=\"facit-matte\">\\[2x=42\\]</div><div class=\"facit-matte\">\\[x=21\\]</div></li><li><p class=\"facit-rubrik\">Pröva: vinklarna \\(54^\\circ\\) och \\(51^\\circ\\) och yttervinkeln \\(105^\\circ\\)</p><div class=\"facit-matte\">\\[54^\\circ+51^\\circ=105^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=21\\)</p></div>",
     "familj": "Yttervinkelsatsen med ekvationer och likbenta trianglar",
     "formaga": [
       "procedur",
@@ -49253,11 +49258,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Yttervinkeln är lika med summan av de två motstående inre vinklarna. Ställ upp en ekvation.</p>",
+    "ledtrad": "<p>Vilka två inre vinklar ligger mitt emot yttervinkeln? Ställ upp en ekvation.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 21,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2059",
@@ -49272,7 +49278,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "yttervinkel i deltriangel",
     "t": "<p>Punkten \\(D\\) ligger på sidan \\(BC\\). Vinkeln \\(B\\) är \\(42^\\circ\\) och vinkeln \\(BAD\\) är \\(29^\\circ\\). Bestäm vinkeln \\(x=\\angle ADC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC med punkten D på BC och sträckan AD. Vinkeln vid B är 42 grader, vinkeln BAD är 29 grader och vinkeln ADC är x.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"71.4,232.0 328.6,232.0 124.2,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"71.4\" y1=\"232.0\" x2=\"230.6\" y2=\"143.8\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><path d=\"M 306.3 211.9 A 30 30 0 0 0 298.6 232.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"286.5\" y=\"220.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">42°</text><path d=\"M 117.4 232.0 A 46 46 0 0 0 111.7 209.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"130.5\" y=\"221.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">29°</text><path d=\"M 211.3 154.5 A 22 22 0 0 1 214.2 129.1\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"193.8\" y=\"144.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"58.5\" y=\"244.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"342.0\" y=\"243.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"116.9\" y=\"39.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"244.1\" y=\"142.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Titta på triangeln ABD</p><p>Vinkeln \\(ADC\\) är en yttervinkel till triangeln \\(ABD\\), eftersom \\(BD\\) förlängs till \\(C\\).</p></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><div class=\"facit-matte\">\\[x=42^\\circ+29^\\circ=71^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(71^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\angle ADC\\) är en yttervinkel till triangeln \\(ABD\\)</p><p>Sidan \\(BD\\) fortsätter till \\(C\\).</p></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen: \\(x=\\angle B+\\angle BAD\\)</p><div class=\"facit-matte\">\\[x=42^\\circ+29^\\circ\\]</div><div class=\"facit-matte\">\\[x=71^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(71^\\circ\\)</p></div>",
     "familj": "Hitta yttervinkeln i sammansatta figurer",
     "formaga": [
       "procedur"
@@ -49283,12 +49289,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vinkeln ADC är en yttervinkel till en av de små trianglarna. Vilken?</p>",
+    "ledtrad": "<p>Vinkeln \\(ADC\\) är en yttervinkel till en av de små trianglarna. Vilken?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 71,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2060",
@@ -49303,7 +49310,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "vinklar i förhållandet 2 : 3",
     "t": "<p>I en triangel är en yttervinkel \\(135^\\circ\\). De två motstående inre vinklarna förhåller sig som \\(2:3\\). Bestäm den större av de två inre vinklarna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla vinklarna 2v och 3v</p><div class=\"facit-matte\">\\[2v+3v=135^\\circ\\ \\Rightarrow\\ v=27^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den största vinkeln</p><div class=\"facit-matte\">\\[3v=81^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(81^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla vinklarna \\(2v\\) och \\(3v\\)</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\" role=\"img\" aria-label=\"Triangel med de motstående inre vinklarna 2v och 3v och yttervinkeln 135 grader\" style=\"max-width:100%;height:auto\"><title>Triangel med de motstående inre vinklarna 2v och 3v och yttervinkeln 135 grader</title><rect width=\"320\" height=\"185\" fill=\"#fff\"/><polygon points=\"120.0,40.0 30.0,155.0 200.0,155.0\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"200.0\" y1=\"155.0\" x2=\"300.0\" y2=\"155.0\" stroke=\"#203746\" stroke-width=\"2.2\" stroke-dasharray=\"6 5\"/><path d=\"M56.0,155.0 A26,26 0 0 0 46.0,134.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><text x=\"74.9\" y=\"138.1\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3v</text><path d=\"M106.4,57.3 A22,22 0 0 0 132.6,58.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><text x=\"118.8\" y=\"89.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2v</text><path d=\"M224.0,155.0 A24,24 0 0 0 186.3,135.3\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><text x=\"222.2\" y=\"117.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">135°</text><text x=\"120.0\" y=\"30.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"26.0\" y=\"175.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">B</text><text x=\"200.0\" y=\"175.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">C</text></svg></span></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen: \\(2v+3v=135^\\circ\\)</p><div class=\"facit-matte\">\\[5v=135^\\circ\\]</div><div class=\"facit-matte\">\\[v=27^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den större vinkeln är \\(3v\\)</p><div class=\"facit-matte\">\\[3\\cdot27^\\circ=81^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(81^\\circ\\)</p></div>",
     "familj": "Yttervinkelsatsen med ekvationer och likbenta trianglar",
     "formaga": [
       "procedur",
@@ -49315,12 +49322,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skriv vinklarna som 2v och 3v. Deras summa är lika med yttervinkeln.</p>",
+    "ledtrad": "<p>Skriv vinklarna som \\(2v\\) och \\(3v\\). Deras summa är lika med yttervinkeln.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 81,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2061",
@@ -49336,7 +49344,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kan yttervinkeln vara mindre än en motstående vinkel",
     "t": "<p>Avgör om en yttervinkel i en triangel kan vara mindre än en av de två motstående inre vinklarna. Motivera ditt svar.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd satsen</p><p>Yttervinkeln är summan av de två motstående inre vinklarna. Båda är större än \\(0^\\circ\\), så yttervinkeln är alltid större än var och en av dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den är alltid större än var och en av dem.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen: \\(y=u+w\\)</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\" role=\"img\" aria-label=\"Triangel med de motstående inre vinklarna u och w och yttervinkeln y\" style=\"max-width:100%;height:auto\"><title>Triangel med de motstående inre vinklarna u och w och yttervinkeln y</title><rect width=\"320\" height=\"185\" fill=\"#fff\"/><polygon points=\"120.0,40.0 30.0,155.0 200.0,155.0\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"200.0\" y1=\"155.0\" x2=\"300.0\" y2=\"155.0\" stroke=\"#203746\" stroke-width=\"2.2\" stroke-dasharray=\"6 5\"/><path d=\"M56.0,155.0 A26,26 0 0 0 46.0,134.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><text x=\"74.9\" y=\"138.1\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">w</text><path d=\"M106.4,57.3 A22,22 0 0 0 132.6,58.1\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><text x=\"118.8\" y=\"89.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">u</text><path d=\"M224.0,155.0 A24,24 0 0 0 186.3,135.3\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.2\"/><text x=\"222.2\" y=\"117.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><text x=\"120.0\" y=\"30.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"26.0\" y=\"175.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">B</text><text x=\"200.0\" y=\"175.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">C</text></svg></span></li><li><p class=\"facit-rubrik\">\\(u\\gt0^\\circ\\) och \\(w\\gt0^\\circ\\), så \\(y\\gt u\\) och \\(y\\gt w\\)</p><p>En summa av två positiva tal är större än vart och ett av talen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den är alltid större än var och en av dem.</p></div>",
     "familj": "Beräkna vinklar med yttervinkelsatsen",
     "formaga": [
       "resonemang",
@@ -49373,7 +49381,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Satsen handlar bara om vinklar."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2062",
@@ -49388,7 +49397,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "toppvinkel ur yttervinkel vid basen",
     "t": "<p>Triangeln \\(ABC\\) är likbent med \\(AB=BC\\). Sidan \\(CA\\) förlängs förbi \\(A\\). Yttervinkeln vid \\(A\\) är \\(128^\\circ\\). Bestäm vinkeln \\(x\\) vid \\(B\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Likbent triangel ABC med AB = BC. Sidan CA är förlängd förbi A och yttervinkeln vid A är 128 grader. Vinkeln x vid B är okänd.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"134.9,209.5 243.4,70.5 352.0,209.5\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"134.9\" y1=\"209.5\" x2=\"48.0\" y2=\"209.5\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M 110.9 209.5 A 24 24 0 0 1 149.6 190.6\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"117.8\" y=\"179.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">128°</text><path d=\"M 225.0 94.2 A 30 30 0 0 0 261.9 94.2\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"243.4\" y=\"120.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"121.9\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"249.8\" y=\"61.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"366.6\" y=\"217.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den inre vinkeln vid A</p><div class=\"facit-matte\">\\[\\angle A=180^\\circ-128^\\circ=52^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Likbent triangel</p><p>Eftersom \\(AB=BC\\) är \\(\\angle C=\\angle A=52^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><div class=\"facit-matte\">\\[x+52^\\circ=128^\\circ\\ \\Rightarrow\\ x=76^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(76^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidovinklar vid \\(A\\): \\(\\angle A=180^\\circ-128^\\circ\\)</p><div class=\"facit-matte\">\\[\\angle A=52^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(AB=BC\\) ger \\(\\angle C=\\angle A=52^\\circ\\)</p></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen: yttervinkeln vid \\(A\\) är \\(\\angle B+\\angle C\\)</p><div class=\"facit-matte\">\\[x+52^\\circ=128^\\circ\\]</div><div class=\"facit-matte\">\\[x=76^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(76^\\circ\\)</p></div>",
     "familj": "Yttervinkelsatsen med ekvationer och likbenta trianglar",
     "formaga": [
       "procedur"
@@ -49399,12 +49408,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilka vinklar är lika stora i en likbent triangel med AB = BC?</p>",
+    "ledtrad": "<p>Vilka vinklar är lika stora i en likbent triangel med \\(AB=BC\\)?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 76,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2063",
@@ -49419,7 +49429,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "motivera ett steg i beviset av yttervinkelsatsen",
     "t": "<p>Så här kan yttervinkelsatsen bevisas: sidan \\(BC\\) förlängs förbi \\(C\\) till \\(D\\), och genom \\(C\\) dras \\(CE\\) parallell med \\(BA\\). Varför är vinkeln \\(ECD\\) lika stor som vinkeln \\(B\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC där BC är förlängd förbi C till D och CE är dragen parallell med BA. Vinkeln B och vinkeln ECD är markerade med b. Vinkeln A och vinkeln ACE är markerade med a.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"132.9,232.0 267.1,232.0 213.4,117.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"213.4\" y1=\"117.0\" x2=\"181.3\" y2=\"48.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"213.4\" y1=\"117.0\" x2=\"139.7\" y2=\"117.0\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><path d=\"M 254.4 204.8 A 30 30 0 0 0 237.1 232.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"229.1\" y=\"212.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">b</text><path d=\"M 200.8 89.8 A 30 30 0 0 0 183.4 117.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"175.5\" y=\"97.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">b</text><path d=\"M 162.9 232.0 A 30 30 0 0 0 150.1 207.4\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"172.8\" y=\"216.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">a</text><path d=\"M 193.9 144.9 A 34 34 0 0 1 179.4 117.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"170.0\" y=\"144.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">a</text><text x=\"124.7\" y=\"249.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"277.5\" y=\"247.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"223.0\" y=\"110.4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"180.4\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"127.3\" y=\"113.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likbelägna vinklar</p><p>\\(CE\\parallel BA\\) och linjen \\(BD\\) skär båda. Vinklarna \\(B\\) och \\(ECD\\) ligger på samma sätt vid de två parallella linjerna, så de är likbelägna och lika stora.</p></li><li><p class=\"facit-rubrik\">Resten av beviset</p><p>På samma sätt är \\(\\angle ACE=\\angle A\\) (alternatvinklar). Yttervinkeln \\(ACD=\\angle ACE+\\angle ECD=\\angle A+\\angle B\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De är likbelägna vinklar vid parallella linjer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likbelägna vinklar: \\(CE\\parallel BA\\) och \\(BD\\) skär båda</p><p>Vinklarna \\(B\\) och \\(ECD\\) ligger på samma sätt vid de två parallella linjerna, så de är lika stora.</p></li><li><p class=\"facit-rubrik\">Alternatvinklar: \\(\\angle ACE=\\angle A\\)</p><p>Här är det \\(AC\\) som skär de parallella linjerna.</p></li><li><p class=\"facit-rubrik\">Yttervinkeln \\(\\angle ACD=\\angle ACE+\\angle ECD\\)</p><div class=\"facit-matte\">\\[\\angle ACD=\\angle A+\\angle B\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De är likbelägna vinklar vid parallella linjer.</p></div>",
     "familj": "Hitta yttervinkeln i sammansatta figurer",
     "formaga": [
       "resonemang",
@@ -49431,7 +49441,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilken linje skär de två parallella linjerna CE och BA? Hur ligger vinklarna i förhållande till varandra?</p>",
+    "ledtrad": "<p>Vilken linje skär de två parallella linjerna \\(CE\\) och \\(BA\\)? Hur ligger vinklarna i förhållande till varandra?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -49456,7 +49466,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Det används inte i just detta steg."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2064",
@@ -49471,7 +49482,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "hur mycket en bilist svänger i en vägkorsning",
     "t": "<p>Tre raka vägar bildar en triangel \\(ABC\\). Vinkeln mellan vägarna är \\(48^\\circ\\) i korsningen \\(A\\) och \\(77^\\circ\\) i korsningen \\(B\\). En bilist kör från \\(A\\) till \\(C\\) och svänger där in mot \\(B\\). Hur många grader svänger bilisten i \\(C\\)? Med svängen menas vinkeln mellan riktningen rakt fram och vägen mot \\(B\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Triangel ABC av vägar med vinkeln 48 grader vid A och 77 grader vid B. Vägen från A till C är förlängd rakt fram förbi C. Svängen x vid C är vinkeln mellan rakt fram och vägen mot B.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"117.2,232.0 260.7,232.0 231.4,105.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"231.4\" y1=\"105.1\" x2=\"282.8\" y2=\"48.0\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M 147.2 232.0 A 30 30 0 0 0 137.2 209.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"158.3\" y=\"218.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">48°</text><path d=\"M 254.9 206.7 A 26 26 0 0 0 234.7 232.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"228.6\" y=\"211.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">77°</text><path d=\"M 247.5 87.3 A 24 24 0 0 1 236.8 128.5\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"269.2\" y=\"119.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"105.1\" y=\"245.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"267.3\" y=\"250.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"233.9\" y=\"95.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"286.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">rakt fram</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängen är en yttervinkel</p><p>Bilisten skulle annars ha fortsatt rakt fram längs \\(AC\\). Svängen är vinkeln mellan förlängningen av \\(AC\\) och vägen \\(CB\\), alltså yttervinkeln vid \\(C\\).</p></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><div class=\"facit-matte\">\\[x=48^\\circ+77^\\circ=125^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(125^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svängen är yttervinkeln vid \\(C\\)</p><p>Bilisten skulle annars ha fortsatt rakt fram längs \\(AC\\). Svängen är vinkeln mellan förlängningen av \\(AC\\) och vägen \\(CB\\).</p></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen: \\(x=\\angle A+\\angle B\\)</p><div class=\"facit-matte\">\\[x=48^\\circ+77^\\circ\\]</div><div class=\"facit-matte\">\\[x=125^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(125^\\circ\\)</p></div>",
     "familj": "Beräkna vinklar med yttervinkelsatsen",
     "formaga": [
       "begrepp",
@@ -49488,7 +49499,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 125,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2065",
@@ -49503,7 +49515,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "summan av tre yttervinklar",
     "t": "<p>En triangel har vinklarna \\(50^\\circ\\), \\(60^\\circ\\) och \\(70^\\circ\\). Vid varje hörn ritas en yttervinkel. Bestäm summan av de tre yttervinklarna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinklarna</p><div class=\"facit-matte\">\\[180^\\circ-50^\\circ=130^\\circ,\\quad180^\\circ-60^\\circ=120^\\circ,\\quad180^\\circ-70^\\circ=110^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Summan</p><div class=\"facit-matte\">\\[130^\\circ+120^\\circ+110^\\circ=360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Allmänt</p><p>Summan blir alltid \\(3\\cdot180^\\circ-180^\\circ=360^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(360^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidovinklar: yttervinkeln \\(=180^\\circ-\\) den inre vinkeln</p><div class=\"facit-matte\">\\[180^\\circ-50^\\circ=130^\\circ\\]</div><div class=\"facit-matte\">\\[180^\\circ-60^\\circ=120^\\circ\\]</div><div class=\"facit-matte\">\\[180^\\circ-70^\\circ=110^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop yttervinklarna</p><div class=\"facit-matte\">\\[130^\\circ+120^\\circ+110^\\circ=360^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Summan är alltid \\(3\\cdot180^\\circ-180^\\circ\\)</p><p>Tre sidovinkelpar ger \\(3\\cdot180^\\circ\\), och de inre vinklarna tar bort \\(180^\\circ\\).</p><div class=\"facit-matte\">\\[540^\\circ-180^\\circ=360^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(360^\\circ\\)</p></div>",
     "familj": "Beräkna vinklar med yttervinkelsatsen",
     "formaga": [
       "procedur",
@@ -49520,7 +49532,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 360,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2066",
@@ -49535,7 +49548,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "tredje yttervinkeln ur två yttervinklar",
     "t": "<p>I triangeln \\(ABC\\) är yttervinkeln vid \\(A\\) \\(112^\\circ\\) och yttervinkeln vid \\(B\\) \\(136^\\circ\\). Bestäm yttervinkeln vid \\(C\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inre vinklar vid A och B</p><div class=\"facit-matte\">\\[\\angle A=180^\\circ-112^\\circ=68^\\circ,\\qquad\\angle B=180^\\circ-136^\\circ=44^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Yttervinkeln vid C</p><div class=\"facit-matte\">\\[68^\\circ+44^\\circ=112^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Summan av yttervinklarna blir \\(112^\\circ+136^\\circ+112^\\circ=360^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(112^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidovinklar: de inre vinklarna vid \\(A\\) och \\(B\\)</p><div class=\"facit-matte\">\\[\\angle A=180^\\circ-112^\\circ=68^\\circ\\]</div><div class=\"facit-matte\">\\[\\angle B=180^\\circ-136^\\circ=44^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen: yttervinkeln vid \\(C\\) är \\(\\angle A+\\angle B\\)</p><div class=\"facit-matte\">\\[68^\\circ+44^\\circ=112^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Pröva: yttervinklarnas summa är \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[112^\\circ+136^\\circ+112^\\circ=360^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(112^\\circ\\)</p></div>",
     "familj": "Yttervinkelsatsen med ekvationer och likbenta trianglar",
     "formaga": [
       "problemlösning",
@@ -49547,12 +49560,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Räkna ut de inre vinklarna vid A och B först.</p>",
+    "ledtrad": "<p>Räkna ut de inre vinklarna vid \\(A\\) och \\(B\\) först.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 112,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2067",
@@ -49567,7 +49581,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "yttervinkelsatsen två gånger",
     "t": "<p>I triangeln \\(ABC\\) ligger \\(D\\) på \\(AC\\) och \\(E\\) på \\(AB\\). Sträckorna \\(BD\\) och \\(CE\\) skär varandra i \\(P\\). Vinkeln \\(A\\) är \\(54^\\circ\\), vinkeln \\(ABD\\) är \\(22^\\circ\\) och vinkeln \\(ACE\\) är \\(27^\\circ\\). Bestäm vinkeln \\(x=\\angle BPC\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Triangel ABC med D på AC och E på AB. BD och CE skär varandra i P. Vinkeln A är 54 grader, vinkeln ABD 22 grader, vinkeln ACE 27 grader och vinkeln BPC är x.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"69.9,252.0 350.1,252.0 218.1,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"350.1\" y1=\"252.0\" x2=\"133.5\" y2=\"164.5\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><line x1=\"218.1\" y1=\"48.0\" x2=\"185.8\" y2=\"252.0\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><path d=\"M 99.9 252.0 A 30 30 0 0 0 87.5 227.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"110.0\" y=\"236.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">54°</text><path d=\"M 294.1 252.0 A 56 56 0 0 1 298.2 231.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"280.4\" y=\"243.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">22°</text><path d=\"M 187.6 90.1 A 52 52 0 0 0 210.0 99.4\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"192.5\" y=\"114.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">27°</text><path d=\"M 216.1 197.9 A 22 22 0 0 0 199.1 167.9\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"227.9\" y=\"176.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"56.4\" y=\"263.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"364.1\" y=\"262.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"220.8\" y=\"38.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"120.0\" y=\"162.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"184.2\" y=\"271.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text><text x=\"180.7\" y=\"205.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">P</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln ABD</p><p>Vinkeln \\(BDC\\) är en yttervinkel till triangeln \\(ABD\\).</p><div class=\"facit-matte\">\\[\\angle BDC=54^\\circ+22^\\circ=76^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Triangeln PDC</p><p>Vinkeln \\(BPC\\) är en yttervinkel till triangeln \\(PDC\\), och \\(\\angle PCD=\\angle ACE=27^\\circ\\).</p><div class=\"facit-matte\">\\[x=76^\\circ+27^\\circ=103^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(103^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen i triangeln \\(ABD\\): \\(\\angle BDC=\\angle A+\\angle ABD\\)</p><div class=\"facit-matte\">\\[\\angle BDC=54^\\circ+22^\\circ\\]</div><div class=\"facit-matte\">\\[\\angle BDC=76^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Yttervinkelsatsen i triangeln \\(PDC\\): \\(x=\\angle PDC+\\angle PCD\\)</p><p>\\(\\angle PCD=\\angle ACE=27^\\circ\\), och \\(BP\\) fortsätter förbi \\(P\\) till \\(D\\).</p><div class=\"facit-matte\">\\[x=76^\\circ+27^\\circ\\]</div><div class=\"facit-matte\">\\[x=103^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(103^\\circ\\)</p></div>",
     "familj": "Hitta yttervinkeln i sammansatta figurer",
     "formaga": [
       "problemlösning",
@@ -49579,12 +49593,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Börja med vinkeln BDC i triangeln ABD. Använd sedan yttervinkelsatsen en gång till.</p>",
+    "ledtrad": "<p>Börja med vinkeln \\(BDC\\) i triangeln \\(ABD\\). Använd sedan yttervinkelsatsen en gång till.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 103,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2068",
@@ -54431,7 +54446,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "samband mellan vinklar ur yttervinkel 4v",
     "t": "<p>Teckna med hjälp av figuren ett samband mellan \\(u\\) och \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"En triangel där en sida är förlängd. Den inre vinkeln u och vinkeln v ligger mitt emot yttervinkeln, som är 4v.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"114.1,166.3 352.0,166.3 132.2,63.7\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"114.1\" y1=\"166.3\" x2=\"48.0\" y2=\"166.3\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M 127.6 89.3 A 26 26 0 0 0 155.7 74.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"151.1\" y=\"105.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">u</text><path d=\"M 321.2 151.9 A 34 34 0 0 0 318.0 166.3\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"304.2\" y=\"160.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">v</text><path d=\"M 90.1 166.3 A 24 24 0 0 1 118.3 142.6\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"89.0\" y=\"141.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4v</text></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen</p><p>Yttervinkeln är lika med summan av de två motstående inre vinklarna.</p><div class=\"facit-matte\">\\[u+v=4v\\ \\Rightarrow\\ u=3v\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(u=3v\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen: \\(4v=u+v\\)</p><p>\\(u\\) och \\(v\\) är de motstående inre vinklarna.</p></li><li><p class=\"facit-rubrik\">Ta bort \\(v\\) från båda leden</p><div class=\"facit-matte\">\\[u=3v\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(u=3v\\)</p></div>",
     "familj": "Beräkna vinklar med yttervinkelsatsen",
     "formaga": [
       "begrepp",
@@ -54443,7 +54458,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilka två inre vinklar ligger mitt emot yttervinkeln 4v?</p>",
+    "ledtrad": "<p>Vilka två inre vinklar ligger mitt emot yttervinkeln \\(4v\\)?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -54468,7 +54483,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Kontrollera vilken vinkel som är störst."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2166",

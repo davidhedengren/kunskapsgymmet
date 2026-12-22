@@ -44188,13 +44188,13 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Temperatur kan omvandlas med \\(F=1{,}8C+32\\), där C är grader Celsius och F grader Fahrenheit.</p><p>Vid vilken temperatur visar en Celsius- och en Fahrenheittermometer samma tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tal betyder \\(F=C\\): ersätt \\(F\\) med \\(C\\)</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(1{,}8C\\) från båda leden</p><div class=\"facit-matte\">\\[-0{,}8C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-0{,}8\\)</p><div class=\"facit-matte\">\\[C=-40\\]</div><p>Kontroll: \\(1{,}8\\cdot(-40)+32=-72+32=-40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-40\\) grader.</p></div>",
+    "t": "<p>Temperatur kan omvandlas med \\(F=1{,}8C+32\\), där C är grader Celsius och F grader Fahrenheit.</p><p>Vid vilken temperatur i grader Celsius är talet på Fahrenheittermometern dubbelt så stort som talet på Celsiustermometern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbelt så stort betyder \\(F=2C\\): ersätt \\(F\\) med \\(2C\\)</p><div class=\"facit-matte\">\\[2C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(1{,}8C\\) från båda leden</p><div class=\"facit-matte\">\\[0{,}2C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(0{,}2\\)</p><div class=\"facit-matte\">\\[C=160\\]</div><p>Kontroll: \\(1{,}8\\cdot160+32=288+32=320=2\\cdot160\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(160\\) °C.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": -40,
+    "rättSvar": 160,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -44202,7 +44202,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad betyder det att båda termometrarna visar samma tal? Ersätt F med C.</p>",
+    "ledtrad": "<p>Hur skriver du med F och C att det ena talet är dubbelt så stort som det andra? Vad kan du då sätta in i stället för F?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -155294,7 +155294,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Ett människohjärta slår i genomsnitt 70 gånger per minut. Gör ett överslag av hur många gånger det slår under ett liv som är 80 år långt.</p>",
     "kgInstruktion": "Svara i grundpotensform med en värdesiffra.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slag per timme: cirka 4 000</p><div class=\"facit-matte\">\\[70\\cdot60=4\\,200\\approx4\\,000\\]</div></li><li><p class=\"facit-rubrik\">Timmar per år: cirka 9 000</p><div class=\"facit-matte\">\\[24\\cdot365=8\\,760\\approx9\\,000\\]</div></li><li><p class=\"facit-rubrik\">Under 80 år</p><div class=\"facit-matte\">\\[4\\,000\\cdot9\\,000\\cdot80\\]</div><div class=\"facit-matte\">\\[=2\\,880\\,000\\,000\\approx3\\cdot10^9\\]</div><p>Exakt med samma antaganden blir det cirka \\(2{,}94\\cdot10^9\\). Överslaget stämmer bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(3\\cdot10^9\\) slag</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slag per timme: cirka 4 000</p><div class=\"facit-matte\">\\[70\\cdot60=4\\,200\\approx4\\,000\\]</div></li><li><p class=\"facit-rubrik\">Timmar per år: cirka 9 000</p><div class=\"facit-matte\">\\[24\\cdot365=8\\,760\\approx9\\,000\\]</div></li><li><p class=\"facit-rubrik\">Under 80 år</p><div class=\"facit-matte\">\\[4\\,000\\cdot9\\,000\\cdot80\\]</div><div class=\"facit-matte\">\\[=2\\,880\\,000\\,000\\approx3\\cdot10^9\\]</div><p>Utan avrundningar på vägen blir det cirka \\(2{,}94\\cdot10^9\\). Överslaget stämmer bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(3\\cdot10^9\\) slag</p></div>",
     "familj": "Överslag och rimlighet",
     "formaga": [
       "procedur"
@@ -209600,31 +209600,31 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>En taxiresa kostar 40 kr i grundavgift och 12 kr per kilometer. Vilken formel beskriver priset \\(y\\) kr för \\(x\\) km?</p>",
-    "ledtrad": "<p>Pröva en resa på 2 km. Vilken formel ger samma pris som när du räknar med grundavgiften och de två kilometrarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundavgift 40 kr och 12 kr per kilometer</p><p>Startavgiften är 40 kr. Varje kilometer kostar ytterligare 12 kr.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=12x+40\\)</p><p>För \\(x=0\\) ger formeln \\(y=40\\). För \\(x=1\\) ger den \\(y=52\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=12x+40\\).</p></div>",
+    "t": "<p>Att hyra en elsparkcykel kostar 15 kr i startavgift och 4 kr per minut. Vilken formel beskriver priset \\(y\\) kr för \\(x\\) minuter?</p>",
+    "ledtrad": "<p>Pröva en tur på 2 minuter. Vilken formel ger samma pris som när du räknar med startavgiften och de två minuterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgift 15 kr och 4 kr per minut</p><p>Startavgiften är 15 kr. Varje minut kostar ytterligare 4 kr.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=4x+15\\)</p><p>För \\(x=0\\) ger formeln \\(y=15\\). För \\(x=1\\) ger den \\(y=19\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x+15\\).</p></div>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "\\(y=12x+40\\)",
+        "txt": "\\(y=4x+15\\)",
         "ratt": true
       },
       {
-        "txt": "\\(y=40x+12\\)",
+        "txt": "\\(y=15x+4\\)",
         "ratt": false,
-        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=12\\). Rätt värde är 40."
+        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=4\\). Rätt värde är 15."
       },
       {
-        "txt": "\\(y=12x\\)",
+        "txt": "\\(y=4x\\)",
         "ratt": false,
-        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=0\\). Rätt värde är 40."
+        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=0\\). Rätt värde är 15."
       },
       {
-        "txt": "\\(y=x+52\\)",
+        "txt": "\\(y=x+19\\)",
         "ratt": false,
-        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=52\\). Rätt värde är 40."
+        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=19\\). Rätt värde är 15."
       }
     ],
     "visaAlternativ": true,
@@ -209649,31 +209649,31 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Ett ljus är 20 cm långt. När det brinner minskar längden med 1,5 cm per timme. Vilken funktion beskriver längden \\(y\\) cm efter \\(x\\) timmar medan ljuset brinner?</p>",
-    "ledtrad": "<p>Hur långt är ljuset efter två timmar? Pröva \\(x=2\\) i formlerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ljuset börjar på 20 cm och blir 1,5 cm kortare per timme</p><p>Ljuset är 20 cm från början. Efter två timmar är det \\(20-3=17\\) cm långt.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=-1{,}5x+20\\)</p><p>För \\(x=0\\) ger formeln \\(y=20\\). För \\(x=2\\) ger den \\(y=17\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-1{,}5x+20\\).</p></div>",
+    "t": "<p>En tank innehåller 90 liter vatten. När kranen öppnas minskar volymen med 4 liter per minut. Vilken funktion beskriver volymen \\(y\\) liter efter \\(x\\) minuter medan vattnet rinner ut?</p>",
+    "ledtrad": "<p>Hur mycket vatten är kvar efter två minuter? Pröva \\(x=2\\) i formlerna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen börjar på 90 liter och minskar med 4 liter per minut</p><p>Tanken innehåller 90 liter från början. Efter två minuter är \\(90-8=82\\) liter kvar.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=-4x+90\\)</p><p>För \\(x=0\\) ger formeln \\(y=90\\). För \\(x=2\\) ger den \\(y=82\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-4x+90\\).</p></div>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "\\(y=1{,}5x+20\\)",
+        "txt": "\\(y=4x+90\\)",
         "ratt": false,
-        "kommentar": "För \\(x=2\\) ger den här formeln \\(y=23\\). Rätt värde är 17."
+        "kommentar": "För \\(x=2\\) ger den här formeln \\(y=98\\). Rätt värde är 82."
       },
       {
-        "txt": "\\(y=-1{,}5x+20\\)",
+        "txt": "\\(y=-4x+90\\)",
         "ratt": true
       },
       {
-        "txt": "\\(y=-x+20\\)",
+        "txt": "\\(y=-x+90\\)",
         "ratt": false,
-        "kommentar": "För \\(x=2\\) ger den här formeln \\(y=18\\). Rätt värde är 17."
+        "kommentar": "För \\(x=2\\) ger den här formeln \\(y=88\\). Rätt värde är 82."
       },
       {
-        "txt": "\\(y=-1{,}5x\\)",
+        "txt": "\\(y=-4x\\)",
         "ratt": false,
-        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=0\\). Rätt värde är 20."
+        "kommentar": "För \\(x=0\\) ger den här formeln \\(y=0\\). Rätt värde är 90."
       }
     ],
     "visaAlternativ": true,

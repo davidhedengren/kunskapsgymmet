@@ -24321,8 +24321,8 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "typ": "beräkna avstånd från föremålets diameter och synvinkel, ur figur, sökt tre avstånd",
-    "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><ol type=\"a\"><li>Synvinkeln är 2,0°. Svara i meter.</li><li>Synvinkeln är 2,0 bågminuter. Svara i kilometer.</li><li>Synvinkeln är 2,0 bågsekunder. Svara i kilometer.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För en liten synvinkel i radianer gäller \\(\\alpha\\approx D/d\\), alltså \\(d\\approx D/\\alpha\\).</p></li><li><p class=\"facit-metod\">Vinklarna måste först skrivas i radianer.</p></li><li><div class=\"facit-matte\">\\[2{,}0^\\circ=0{,}03491\\ \\mathrm{rad}\\Rightarrow d=\\frac{0{,}60}{0{,}03491}=17{,}2\\ \\mathrm m\\]\\[2{,}0'=\\frac{2}{60}^\\circ=5{,}818\\cdot10^{-4}\\ \\mathrm{rad}\\Rightarrow d=1{,}03\\cdot10^3\\ \\mathrm m\\]\\[2{,}0''=\\frac{2}{3600}^\\circ=9{,}696\\cdot10^{-6}\\ \\mathrm{rad}\\Rightarrow d=6{,}19\\cdot10^4\\ \\mathrm m\\]</div></li><li><p class=\"facit-metod\">När synvinkeln blir mycket mindre måste föremålet vara mycket längre bort för att se lika litet ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avstånden är a) \\(17\\ \\mathrm m\\), b) \\(1{,}03\\ \\mathrm{km}\\) och c) \\(61{,}9\\ \\mathrm{km}\\).</p></div>",
+    "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><ol type=\"a\"><li>Synvinkeln är 2,0°.</li><li>Synvinkeln är 2,0 bågminuter.</li><li>Synvinkeln är 2,0 bågsekunder.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan2{,}0^\\circ}\\approx17\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 17 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågminut är \\(\\dfrac{1}{60}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{2{,}0}{60}\\approx0{,}0333^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan0{,}0333^\\circ}\\approx1030\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,03 km.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågsekund är \\(\\dfrac{1}{3600}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{2{,}0}{3600}\\approx5{,}556\\cdot10^{-4}{}^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan(5{,}556\\cdot10^{-4}{}^\\circ)}\\approx61900\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 61,9 km.</p></div></div></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "modellering",
@@ -24331,14 +24331,14 @@ window.BANK2 = [
     "familjNyckel": "avstandsmatning__astronomisk_avstandsmatning",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      17.188733853924695,
-      1.0313240312354817,
-      61.87944187412891
+      17.1818,
+      1.03132,
+      61.8794
     ],
     "tolerans": [
-      0.17188733853924695,
-      0.010313240312354817,
-      0.618794418741289
+      0.257726,
+      0.0154699,
+      0.928192
     ],
     "självrättning": [
       true,
@@ -24349,27 +24349,27 @@ window.BANK2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0°. Svara i meter.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2{,}0^\\circ=0{,}03491\\,\\mathrm{rad}\\].</div></li><li><p>Med \\(d\\approx D/\\alpha\\) fås \\(d\\approx0{,}60/0{,}03491=17,2\\,\\mathrm m\\).</p></li></ol></div>",
-        "ledtrad": "<p>Gör om vinkeln till radianer. Vid små vinklar är avståndet ungefär diametern delad med vinkeln i radianer.</p>",
+        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0°.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan2{,}0^\\circ}\\approx17\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 17 m.</p></div>",
+        "ledtrad": "<p>Hur hör vinkeln ihop med diametern och avståndet?</p>",
         "niva": "E",
-        "fraga": "Synvinkeln är 2,0°. Svara i meter."
+        "fraga": "Synvinkeln är 2,0°."
       },
       {
         "etikett": "b",
-        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0 bågminuter. Svara i kilometer.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2{,}0'=(2/60)^\\circ=5{,}818\\cdot10^{-4}\\,\\mathrm{rad}\\].</div></li><li><p>Då blir \\(d\\approx0{,}60/\\alpha\\approx1{,}03\\,\\mathrm{km}\\).</p></li></ol></div>",
-        "ledtrad": "<p>En grad är 60 bågminuter. Gör om vinkeln till radianer innan du använder \\(d\\approx D/\\alpha\\).</p>",
+        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0 bågminuter.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågminut är \\(\\dfrac{1}{60}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{2{,}0}{60}\\approx0{,}0333^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan0{,}0333^\\circ}\\approx1030\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,03 km.</p></div>",
+        "ledtrad": "<p>Hur många grader är en bågminut?</p>",
         "niva": "E",
-        "fraga": "Synvinkeln är 2,0 bågminuter. Svara i kilometer."
+        "fraga": "Synvinkeln är 2,0 bågminuter."
       },
       {
         "etikett": "c",
-        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0 bågsekunder. Svara i kilometer.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2{,}0''=(2/3600)^\\circ=9{,}696\\cdot10^{-6}\\,\\mathrm{rad}\\].</div></li><li><p>Då blir \\(d\\approx61{,}9\\,\\mathrm{km}\\).</p></li></ol></div>",
-        "ledtrad": "<p>En grad är 3 600 bågsekunder. Gör om vinkeln till radianer innan du använder \\(d\\approx D/\\alpha\\).</p>",
+        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0 bågsekunder.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågsekund är \\(\\dfrac{1}{3600}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{2{,}0}{3600}\\approx5{,}556\\cdot10^{-4}{}^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan(5{,}556\\cdot10^{-4}{}^\\circ)}\\approx61900\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 61,9 km.</p></div>",
+        "ledtrad": "<p>Hur många grader är en bågsekund?</p>",
         "niva": "E",
-        "fraga": "Synvinkeln är 2,0 bågsekunder. Svara i kilometer."
+        "fraga": "Synvinkeln är 2,0 bågsekunder."
       }
     ],
     "svarFormat": [
@@ -24382,7 +24382,7 @@ window.BANK2 = [
       "km",
       "km"
     ],
-    "ledtrad": "<p>Rita hastigheten tangent till banan och kraftresultanten mot centrum. Använd sedan \\(a_c=v^2/r\\) eller periodens samband.</p>",
+    "ledtrad": "<p>Hur stor är vinkeln i grader? Hur hör den ihop med diametern och avståndet?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -24411,7 +24411,7 @@ window.BANK2 = [
     "typ": "bestämma största och minsta avstånd från varierande synvinkel, ur text, sökt avståndsintervall",
     "t": "<p>Månens diameter är 3474 km. Under en månad varierar dess synvinkel mellan 0,491° och 0,568°.</p><div class=\"fig smal\"><svg width=\"460\" height=\"220\" viewBox=\"0 0 460 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Synvinkeln mot ett avlägset föremål\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><circle cx=\"320\" cy=\"110\" r=\"55\" fill=\"#e5e7eb\" stroke=\"#24262b\" stroke-width=\"2\"/><circle cx=\"302\" cy=\"96\" r=\"9\" fill=\"#d1d5db\"/><circle cx=\"336\" cy=\"128\" r=\"12\" fill=\"#d1d5db\"/><line x1=\"50\" y1=\"110\" x2=\"320\" y2=\"55\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"110\" x2=\"320\" y2=\"165\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"320\" y1=\"55\" x2=\"320\" y2=\"165\" stroke=\"#c0392b\" stroke-width=\"2\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><ellipse cx=\"50\" cy=\"110\" rx=\"9\" ry=\"6\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.5\"/><circle cx=\"52\" cy=\"110\" r=\"2.5\" fill=\"#24262b\"/><path d=\"M118.6 96.0 A70 70 0 0 1 118.6 124.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"138\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">v</text><text x=\"408\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">3474 km</text><line x1=\"50\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"185\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d</text><text x=\"230\" y=\"26\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Beräkna månens största och minsta avstånd från jorden.</p>",
     "kgInstruktion": "Svara i km, största avståndet först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd den exakta geometrin</p><div class=\"facit-matte\">\\[d=D/[2\\tan(\\alpha/2)]\\].</div></div></li><li><p class=\"facit-metod\">En mindre synvinkel betyder ett större avstånd.</p></li><li><div class=\"facit-matte\">\\[d_{\\max}=\\frac{3474}{2\\tan(0{,}491^\\circ/2)}=4{,}05\\cdot10^5\\ \\mathrm{km}\\]\\[d_{\\min}=\\frac{3474}{2\\tan(0{,}568^\\circ/2)}=3{,}50\\cdot10^5\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet varierar ungefär mellan \\(3{,}50\\cdot10^5\\) km och \\(4{,}05\\cdot10^5\\) km. Den mindre vinkeln, 0,491°, ger det största avståndet.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><p>Minst synvinkel ger störst avstånd.</p><div class=\"facit-matte\">\\[d=\\frac{3474}{\\tan0{,}491^\\circ}\\approx4{,}05\\cdot10^5\\ \\mathrm{km}\\]</div><p>Störst synvinkel ger minst avstånd.</p><div class=\"facit-matte\">\\[d=\\frac{3474}{\\tan0{,}568^\\circ}\\approx3{,}50\\cdot10^5\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månens största avstånd är 4,05·10⁵ km och det minsta är 3,50·10⁵ km.</p></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "modellering",
@@ -24431,7 +24431,7 @@ window.BANK2 = [
       true,
       true
     ],
-    "ledtrad": "<p>Använd den exakta geometrin \\(d=D/[2\\tan(\\alpha/2)]\\). En mindre synvinkel betyder ett större avstånd.</p>",
+    "ledtrad": "<p>Ser månen störst ut när den är nära eller långt bort? Vilken vinkel hör till det största avståndet?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -24465,7 +24465,7 @@ window.BANK2 = [
     "typ": "jämföra två planeters synvinklar från diameter och avstånd, ur tabell, sökt vinklar och jämförelse",
     "t": "<p>Vid två observationer samlas följande data in:</p><table class=\"facit-tabell\"><thead><tr><th>Planet</th><th>Diameter</th><th>Avstånd från jorden</th></tr></thead><tbody><tr><td>Mars</td><td>6779 km</td><td>62·10<sup>6</sup> km</td></tr><tr><td>Venus</td><td>12 104 km</td><td>45·10<sup>6</sup> km</td></tr></tbody></table><p>Beräkna planeternas synvinklar och avgör vilken planet som ser störst ut.</p>",
     "kgInstruktion": "Svara med synvinklarna i bågsekunder och namnet på planeten.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">För små vinklar gäller \\(\\alpha\\approx D/d\\).</p></li><li><p class=\"facit-metod\">Resultatet i radianer multipliceras med 206 265 för att få bågsekunder.</p></li><li><div class=\"facit-matte\">\\[\\alpha_{\\mathrm{Mars}}=\\frac{6779}{62\\cdot10^6}\\cdot206265=22{,}6''\\]\\[\\alpha_{\\mathrm{Venus}}=\\frac{12104}{45\\cdot10^6}\\cdot206265=55{,}5''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mars synvinkel är cirka \\(22{,}6''\\) och Venus synvinkel cirka \\(55{,}5''\\). Venus ser störst ut.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Liten synvinkel i radianer: \\(\\alpha=\\dfrac{D}{d}\\)</p><div class=\"facit-matte\">\\[\\alpha_{\\text{Mars}}=\\frac{6779}{62\\cdot10^6}\\approx1{,}093\\cdot10^{-4}~\\text{rad}\\]</div><div class=\"facit-matte\">\\[\\alpha_{\\text{Venus}}=\\frac{12104}{45\\cdot10^6}\\approx2{,}690\\cdot10^{-4}~\\text{rad}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till bågsekunder: 1° är 3600″</p><p>Mars synvinkel är</p><div class=\"facit-matte\">\\[1{,}093\\cdot10^{-4}\\cdot\\frac{180}{\\pi}\\cdot3600\\approx22{,}5''\\]</div><p>Venus synvinkel är</p><div class=\"facit-matte\">\\[2{,}690\\cdot10^{-4}\\cdot\\frac{180}{\\pi}\\cdot3600\\approx55{,}5''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mars synvinkel är 22,5″ och Venus synvinkel är 55,5″. Venus ser störst ut.</p></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "modellering",
@@ -24488,7 +24488,7 @@ window.BANK2 = [
       true,
       true
     ],
-    "ledtrad": "<p>Skriv vad som faktiskt observeras och vilket astronomiskt samband som kopplar observationen till den sökta storheten.</p>",
+    "ledtrad": "<p>Hur stor blir synvinkeln i radianer? Hur många bågsekunder är en grad?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -24525,7 +24525,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "typ": "omvandla ett astronomiskt avstånd från kiloparsec till meter och ljusår, ur text, sökt två enheter",
     "t": "<p>En dvärggalax ligger 62 kpc från jorden.</p><ol type=\"a\"><li>Hur långt är det till galaxen i meter?</li><li>Hur långt är det till galaxen i ljusår?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Prefixet kilo betyder tusen, så</p><div class=\"facit-matte\">\\[62\\ \\mathrm{kpc}=62\\,000\\ \\mathrm{pc}\\].</div></div></li><li><div class=\"facit-matte\">\\[d=62000\\cdot3{,}086\\cdot10^{16}=1{,}91\\cdot10^{21}\\ \\mathrm m\\]\\[d=62000\\cdot3{,}262=2{,}02\\cdot10^5\\ \\mathrm{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är a) \\(1{,}91\\cdot10^{21}\\ \\mathrm m\\) och b) cirka \\(202\\,000\\) ljusår.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=62000\\cdot3{,}086\\cdot10^{16}\\approx1{,}91\\cdot10^{21}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,91·10²¹ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=62000\\cdot3{,}26\\approx2{,}02\\cdot10^5~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka 202 000 ljusår.</p></div></div></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "modellering",
@@ -24550,8 +24550,8 @@ window.BANK2 = [
       {
         "etikett": "a",
         "t": "<p>En dvärggalax ligger 62 kpc från jorden.</p><p>Hur långt är det till galaxen i meter?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(62\\,\\mathrm{kpc}=62000\\,\\mathrm{pc}\\), så \\(d=62000\\cdot3{,}086\\cdot10^{16}\\approx1{,}91\\cdot10^{21}\\,\\mathrm m\\).</p></li></ol></div>",
-        "ledtrad": "<p>Gör först om kiloparsec till parsec. En parsec är ungefär \\(3{,}086\\cdot10^{16}\\) m.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=62000\\cdot3{,}086\\cdot10^{16}\\approx1{,}91\\cdot10^{21}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,91·10²¹ m.</p></div>",
+        "ledtrad": "<p>Hur många meter är en parsec?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Hur långt är det till galaxen i meter?"
@@ -24559,8 +24559,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En dvärggalax ligger 62 kpc från jorden.</p><p>Hur långt är det till galaxen i ljusår?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[62\\,\\mathrm{kpc}=62000\\,\\mathrm{pc}\\].</div></li><li><p>Därför blir \\(d=62000\\cdot3{,}262\\approx2{,}02\\cdot10^5\\) ljusår.</p></li></ol></div>",
-        "ledtrad": "<p>Gör först om kiloparsec till parsec. En parsec motsvarar ungefär 3,262 ljusår.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=62000\\cdot3{,}26\\approx2{,}02\\cdot10^5~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka 202 000 ljusår.</p></div>",
+        "ledtrad": "<p>Hur många ljusår är en parsec?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Hur långt är det till galaxen i ljusår?"
@@ -24574,7 +24574,7 @@ window.BANK2 = [
       "m",
       "ljusår"
     ],
-    "ledtrad": "<p>Prefixet kilo betyder tusen, så \\(62\\ \\mathrm{kpc}=62\\,000\\ \\mathrm{pc}\\).</p>",
+    "ledtrad": "<p>Hur många parsec är 62 kpc?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -24599,8 +24599,8 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "typ": "beräkna stjärnavstånd från parallax och omvandla till meter, ur figur, sökt två enheter",
-    "t": "<p>En stjärnas parallax mäts till 0,393 bågsekunder.</p><span class=\"fig\"><svg viewBox=\"72.514 10.034 394.971 219.966\" width=\"500\" height=\"278\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.\"><title>Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.</title><circle cx=\"270\" cy=\"188\" r=\"17\" fill=\"#F4C95D\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"188\" rx=\"174\" ry=\"28\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"7 6\"/><circle cx=\"96\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"444\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"270\" cy=\"34\" r=\"7\" fill=\"#fff\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"444\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><path d=\"M252 50 A25 25 0 0 0 270 59\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"245\" y=\"68\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#B43123\">p</text><text x=\"270\" y=\"217\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">jordens bana</text><text x=\"287\" y=\"30\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\">stjärna</text></svg></span><ol type=\"a\"><li>Hur långt bort ligger stjärnan? Svara i parsec.</li><li>Hur långt bort ligger stjärnan? Svara i meter.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">När parallaxen \\(p\\) anges i bågsekunder fås avståndet i parsec direkt från \\(d=1/p\\).</p></li><li><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}393}=2{,}54\\ \\mathrm{pc}\\]\\[d=2{,}54\\cdot3{,}086\\cdot10^{16}=7{,}85\\cdot10^{16}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är a) \\(2{,}54\\ \\mathrm{pc}\\) och b) \\(7{,}85\\cdot10^{16}\\ \\mathrm m\\).</p></div>",
+    "t": "<p>En stjärnas parallax mäts till 0,393 bågsekunder.</p><span class=\"fig\"><svg viewBox=\"72.514 10.034 394.971 219.966\" width=\"500\" height=\"278\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.\"><title>Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.</title><circle cx=\"270\" cy=\"188\" r=\"17\" fill=\"#F4C95D\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"188\" rx=\"174\" ry=\"28\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"7 6\"/><circle cx=\"96\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"444\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"270\" cy=\"34\" r=\"7\" fill=\"#fff\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"444\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><path d=\"M252 50 A25 25 0 0 0 270 59\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"245\" y=\"68\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#B43123\">p</text><text x=\"270\" y=\"217\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">jordens bana</text><text x=\"287\" y=\"30\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\">stjärna</text></svg></span><ol type=\"a\"><li>Hur långt bort ligger stjärnan i parsec?</li><li>Hur långt bort ligger stjärnan i meter?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}393}\\approx2{,}54\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 2,54 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=2{,}545\\cdot3{,}086\\cdot10^{16}\\approx7{,}85\\cdot10^{16}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 7,85·10¹⁶ m.</p></div></div></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "modellering",
@@ -24625,21 +24625,21 @@ window.BANK2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En stjärnas parallax mäts till 0,393 bågsekunder.</p><span class=\"fig\"><svg viewBox=\"72.514 10.034 394.971 219.966\" width=\"500\" height=\"278\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.\"><title>Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.</title><circle cx=\"270\" cy=\"188\" r=\"17\" fill=\"#F4C95D\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"188\" rx=\"174\" ry=\"28\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"7 6\"/><circle cx=\"96\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"444\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"270\" cy=\"34\" r=\"7\" fill=\"#fff\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"444\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><path d=\"M252 50 A25 25 0 0 0 270 59\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"245\" y=\"68\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#B43123\">p</text><text x=\"270\" y=\"217\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">jordens bana</text><text x=\"287\" y=\"30\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\">stjärna</text></svg></span><p>Hur långt bort ligger stjärnan? Svara i parsec.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När parallaxen anges i bågsekunder gäller \\(d=1/p\\): \\(d=1/0{,}393\\approx2{,}54\\,\\mathrm{pc}\\).</p></li></ol></div>",
-        "ledtrad": "<p>Dela 1 med parallaxen i bågsekunder för att få avståndet i parsec.</p>",
+        "t": "<p>En stjärnas parallax mäts till 0,393 bågsekunder.</p><span class=\"fig\"><svg viewBox=\"72.514 10.034 394.971 219.966\" width=\"500\" height=\"278\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.\"><title>Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.</title><circle cx=\"270\" cy=\"188\" r=\"17\" fill=\"#F4C95D\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"188\" rx=\"174\" ry=\"28\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"7 6\"/><circle cx=\"96\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"444\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"270\" cy=\"34\" r=\"7\" fill=\"#fff\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"444\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><path d=\"M252 50 A25 25 0 0 0 270 59\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"245\" y=\"68\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#B43123\">p</text><text x=\"270\" y=\"217\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">jordens bana</text><text x=\"287\" y=\"30\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\">stjärna</text></svg></span><p>Hur långt bort ligger stjärnan i parsec?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}393}\\approx2{,}54\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 2,54 pc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Hur långt bort ligger stjärnan? Svara i parsec."
+        "fraga": "Hur långt bort ligger stjärnan i parsec?"
       },
       {
         "etikett": "b",
-        "t": "<p>En stjärnas parallax mäts till 0,393 bågsekunder.</p><span class=\"fig\"><svg viewBox=\"72.514 10.034 394.971 219.966\" width=\"500\" height=\"278\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.\"><title>Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.</title><circle cx=\"270\" cy=\"188\" r=\"17\" fill=\"#F4C95D\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"188\" rx=\"174\" ry=\"28\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"7 6\"/><circle cx=\"96\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"444\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"270\" cy=\"34\" r=\"7\" fill=\"#fff\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"444\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><path d=\"M252 50 A25 25 0 0 0 270 59\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"245\" y=\"68\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#B43123\">p</text><text x=\"270\" y=\"217\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">jordens bana</text><text x=\"287\" y=\"30\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\">stjärna</text></svg></span><p>Hur långt bort ligger stjärnan? Svara i meter.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Först</p><div class=\"facit-matte\">\\[d=1/0{,}393\\approx2{,}54\\,\\mathrm{pc}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därefter</p><div class=\"facit-matte\">\\[d\\approx2{,}54\\cdot3{,}086\\cdot10^{16}=7{,}85\\cdot10^{16}\\,\\mathrm m\\].</div></div></li></ol></div>",
-        "ledtrad": "<p>Räkna först ut avståndet i parsec. Använd sedan \\(1\\ \\mathrm{pc}\\approx3{,}086\\cdot10^{16}\\ \\mathrm m\\).</p>",
+        "t": "<p>En stjärnas parallax mäts till 0,393 bågsekunder.</p><span class=\"fig\"><svg viewBox=\"72.514 10.034 394.971 219.966\" width=\"500\" height=\"278\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.\"><title>Jorden observerar en närbelägen stjärna från två platser i sin bana med sex månaders mellanrum.</title><circle cx=\"270\" cy=\"188\" r=\"17\" fill=\"#F4C95D\" stroke=\"#2B2527\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"188\" rx=\"174\" ry=\"28\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.5\" stroke-dasharray=\"7 6\"/><circle cx=\"96\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"444\" cy=\"188\" r=\"7\" fill=\"#2A5D9E\"/><circle cx=\"270\" cy=\"34\" r=\"7\" fill=\"#fff\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"444\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#5C575E\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"188\" x2=\"270\" y2=\"34\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><path d=\"M252 50 A25 25 0 0 0 270 59\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"245\" y=\"68\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#B43123\">p</text><text x=\"270\" y=\"217\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">jordens bana</text><text x=\"287\" y=\"30\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\">stjärna</text></svg></span><p>Hur långt bort ligger stjärnan i meter?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}393}\\approx2{,}54\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=2{,}545\\cdot3{,}086\\cdot10^{16}\\approx7{,}85\\cdot10^{16}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 7,85·10¹⁶ m.</p></div>",
+        "ledtrad": "<p>Hur stort är avståndet i parsec? Hur många meter är en parsec?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "fraga": "Hur långt bort ligger stjärnan? Svara i meter."
+        "fraga": "Hur långt bort ligger stjärnan i meter?"
       }
     ],
     "svarFormat": [
@@ -24650,7 +24650,7 @@ window.BANK2 = [
       "pc",
       "m"
     ],
-    "ledtrad": "<p>När parallaxen \\(p\\) anges i bågsekunder fås avståndet i parsec direkt från \\(d=1/p\\).</p>",
+    "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -24676,7 +24676,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "typ": "omvandla ljusår till parsec och bestämma parallax, ur text, sökt parallax",
     "t": "<p>Stjärnan Procyon ligger 11,40 ljusår från jorden. Bestäm avståndet i parsec och stjärnans parallax.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Procyon</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"308\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = ?</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = 11,40 ljusår</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Omvandla först avståndet till parsec och använd sedan</p><div class=\"facit-matte\">\\[p=1/d\\].</div></div></li><li><div class=\"facit-matte\">\\[d=\\frac{11{,}40}{3{,}262}=3{,}495\\ \\mathrm{pc}\\]\\[p=\\frac{1}{3{,}495}=0{,}286''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(3{,}50\\ \\mathrm{pc}\\) och parallaxen är \\(0{,}286''\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till parsec: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=\\frac{11{,}40}{3{,}26}\\approx3{,}50\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{3{,}50}\\approx0{,}286''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,50 pc och parallaxen 0,286″.</p></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "modellering",
@@ -24697,7 +24697,7 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Omvandla först avståndet till parsec och använd sedan \\(p=1/d\\).</p>",
+    "ledtrad": "<p>Hur många ljusår är en parsec? Hur hör avståndet ihop med parallaxen?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -24731,7 +24731,7 @@ window.BANK2 = [
     "typ": "beräkna avstånd med felmarginal från parallax med osäkerhet, ur text, sökt avstånd och osäkerhet",
     "t": "<p>Parallaxen för en närbelägen stjärna mäts till (0,76850 ± 0,00020) bågsekunder.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"283\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,76850″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Bestäm avståndet i ljusår och dess osäkerhet.</p>",
     "kgInstruktion": "Svara med avståndet och osäkerheten i ljusår.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Eftersom \\(d=1/p\\) får avståndet samma relativa osäkerhet som parallaxen.</p></li><li><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}76850}\\cdot3{,}262=4{,}2441\\ \\mathrm{ljusår}\\]\\[\\Delta d=d\\frac{\\Delta p}{p}=4{,}2441\\frac{0{,}00020}{0{,}76850}=0{,}0011\\ \\mathrm{ljusår}\\]</div></li><li><p class=\"facit-metod\">Fler decimaler än så stöds inte av mätosäkerheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\((4{,}244\\pm0{,}001)\\) ljusår.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}76850}\\approx1{,}3012\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}262~\\text{ljusår}\\)</p><p>Parallaxen är mätt mycket noggrant. Därför behövs fler siffror än 3,26.</p><div class=\"facit-matte\">\\[d=1{,}3012\\cdot3{,}262\\approx4{,}244~\\text{ljusår}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet har samma relativa osäkerhet som parallaxen: \\(\\dfrac{\\Delta d}{d}=\\dfrac{\\Delta p}{p}\\)</p><div class=\"facit-matte\">\\[\\Delta d=4{,}244\\cdot\\frac{0{,}00020}{0{,}76850}\\approx0{,}0011~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är (4,244 ± 0,001) ljusår.</p></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "modellering",
@@ -24744,7 +24744,7 @@ window.BANK2 = [
       0.001104518388109563
     ],
     "tolerans": [
-      0.0015,
+      0.004,
       0.0002
     ],
     "självrättning": [
@@ -24752,7 +24752,7 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Eftersom \\(d=1/p\\) får avståndet samma relativa osäkerhet som parallaxen.</p>",
+    "ledtrad": "<p>Hur stor är osäkerheten jämfört med parallaxen? Vad betyder det för avståndet?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -24781,7 +24781,7 @@ window.BANK2 = [
     "poang": "(0/3/0)",
     "typ": "beräkna förändrad parallax för en stjärna med radialhastighet, ur text, sökt framtida parallax",
     "t": "<p>En stjärna har i dag parallaxen 0,54831 bågsekunder och rör sig rakt bort från solsystemet med 110 km/s.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"283\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,54831″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Vilken parallax får stjärnan om 100 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Beräkna först dagens avstånd, lägg sedan till den sträcka stjärnan rör sig på 100 år och omvandla tillbaka till parallax.</p></li><li><div class=\"facit-matte\">\\[d_0=\\frac{1}{0{,}54831}\\cdot3{,}262=5{,}948\\ \\mathrm{ljusår}\\]\\[\\Delta d=\\frac{110\\cdot100\\cdot365{,}25\\cdot24\\cdot3600}{9{,}461\\cdot10^{12}}=0{,}0367\\ \\mathrm{ljusår}\\]\\[d_1=5{,}985\\ \\mathrm{ljusår}=1{,}835\\ \\mathrm{pc}\\]\\[p_1=\\frac{1}{1{,}835}=0{,}54495''\\]</div></li><li><p class=\"facit-metod\">Parallaxen minskar eftersom stjärnan kommer längre bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 100 år är parallaxen cirka \\(0{,}54495''\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}54831}\\approx1{,}82379\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan på 100 år: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s=110\\cdot10^3\\cdot100\\cdot3{,}156\\cdot10^7\\approx3{,}472\\cdot10^{14}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\frac{3{,}472\\cdot10^{14}}{3{,}086\\cdot10^{16}}\\approx0{,}01125\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet efter 100 år</p><div class=\"facit-matte\">\\[d=1{,}82379+0{,}01125=1{,}83504\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{1{,}83504}\\approx0{,}54495''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 100 år är parallaxen 0,54495″.</p></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "modellering",
@@ -24793,7 +24793,7 @@ window.BANK2 = [
     "tolerans": 3e-05,
     "självrättning": true,
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Beräkna först dagens avstånd, lägg sedan till den sträcka stjärnan rör sig på 100 år och omvandla tillbaka till parallax.</p>",
+    "ledtrad": "<p>Hur långt bort är stjärnan i dag? Hur långt hinner den på 100 år?</p>",
     "familjTidigare": [
       "Astronomisk avståndsmätning"
     ],
@@ -24809,7 +24809,7 @@ window.BANK2 = [
     "poang": "(2/0/0)",
     "typ": "tolka apparent och absolut magnitud samt avståndsmodulen, ur text, sökt jämförelse och begrepp",
     "t": "<p>Stjärna A har apparent magnitud +3,2 och absolut magnitud +5,0. Stjärna B har apparent magnitud +9,1.</p><ol type=\"a\"><li>Vilken stjärna ser ljusast ut från jorden?</li><li>Ligger stjärna A närmare eller längre bort än 10 pc?</li><li>Vad är skillnaden mellan apparent och absolut magnitud?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">På magnitudskalan betyder ett lägre tal större observerad ljusstyrka.</p></li><li><p class=\"facit-metod\">Absolut magnitud är den magnitud stjärnan skulle ha på avståndet 10 pc.</p></li><li><div class=\"facit-matte\">\\[m_A=3{,}2&lt;m_B=9{,}1\\]\\[m_A&lt;M_A\\Rightarrow d_A&lt;10\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ser ljusast ut och ligger närmare än 10 pc. Apparent magnitud beskriver hur ljus stjärnan ser ut från jorden; absolut magnitud beskriver hur ljus den skulle se ut på 10 pc.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst apparent magnitud ser ljusast ut</p><p>Talet +3,2 är mindre än +9,1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A ser ljusast ut.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud är magnituden på avståndet 10 pc</p><p>Stjärna A ser ljusare ut än den skulle göra på 10 pc, eftersom +3,2 är mindre än +5,0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A ligger närmare än 10 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet skiljer de två magnituderna åt</p><p>Den apparenta magnituden ändras om stjärnan flyttas. Den absoluta gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Apparent magnitud är hur ljus stjärnan ser ut härifrån. Absolut magnitud är hur ljus den skulle se ut på 10 pc.</p></div></div></div>",
     "familj": "Apparent och absolut magnitud",
     "formaga": [
       "modellering",
@@ -24833,14 +24833,14 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "avstandsmatning__avstandsmodul",
-    "ledtrad": "<p>Vilka två tal beskriver hur ljusa stjärnorna ser ut från jorden? Börja med att jämföra dem.</p>",
+    "ledtrad": "<p>Vilka två tal beskriver hur ljusa stjärnorna ser ut från jorden?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Stjärna A har apparent magnitud +3,2 och absolut magnitud +5,0. Stjärna B har apparent magnitud +9,1.</p><div class=\"spel-en-del\"><p>Vilken stjärna ser ljusast ut från jorden?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m_A=3{,}2&lt;m_B=9{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A ser ljusast ut eftersom dess apparenta magnitud är lägre: +3,2 jämfört med +9,1.</p></div></div>",
-        "ledtrad": "<p>Vilka värden i uppgiften är apparenta magnituder? På magnitudskalan motsvarar ett lägre tal en ljusare stjärna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst apparent magnitud ser ljusast ut</p><p>Talet +3,2 är mindre än +9,1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A ser ljusast ut eftersom dess apparenta magnitud är lägre: +3,2 jämfört med +9,1.</p></div>",
+        "ledtrad": "<p>Vilka två tal beskriver hur ljusa stjärnorna ser ut från jorden?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
@@ -24867,8 +24867,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Stjärna A har apparent magnitud +3,2 och absolut magnitud +5,0. Stjärna B har apparent magnitud +9,1.</p><div class=\"spel-en-del\"><p>Ligger stjärna A närmare eller längre bort än 10 pc?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m_A&lt;M_A\\Rightarrow d_A&lt;10\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger närmare än 10 pc eftersom \\(m_A\\lt M_A\\).</p></div></div>",
-        "ledtrad": "<p>Jämför hur ljus A ser ut från jorden med hur ljus den skulle se ut på 10 pc. Vad händer med ljusstyrkan när avståndet ökar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud är magnituden på avståndet 10 pc</p><p>Stjärna A ser ljusare ut än den skulle göra på 10 pc, eftersom +3,2 är mindre än +5,0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger närmare än 10 pc eftersom \\(m_A\\lt M_A\\).</p></div>",
+        "ledtrad": "<p>På vilket avstånd är apparent och absolut magnitud lika stora? Ser stjärnan ljusare eller svagare ut än så?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
@@ -24900,8 +24900,8 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>Stjärna A har apparent magnitud +3,2 och absolut magnitud +5,0. Stjärna B har apparent magnitud +9,1.</p><div class=\"spel-en-del\"><p>Vad är skillnaden mellan apparent och absolut magnitud?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Apparent magnitud beskriver hur ljus stjärnan ser ut från jorden. Absolut magnitud är den magnitud den skulle ha på avståndet 10 pc.</p></div></div>",
-        "ledtrad": "<p>Tänk dig att två lika ljusstarka stjärnor ligger olika långt bort. Vilken magnitud skulle vara densamma för båda?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet skiljer de två magnituderna åt</p><p>Den apparenta magnituden ändras om stjärnan flyttas. Den absoluta gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Apparent magnitud beskriver hur ljus stjärnan ser ut från jorden. Absolut magnitud är den magnitud den skulle ha på avståndet 10 pc.</p></div>",
+        "ledtrad": "<p>Vad händer med de två magnituderna om stjärnan flyttas längre bort?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
@@ -24971,8 +24971,8 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(2/2/0)",
     "typ": "beräkna avstånd från apparent och absolut magnitud, ur text, sökt avstånd och parallax",
-    "t": "<p>En stjärna har apparent magnitud m = +4,10 och absolut magnitud M = +1,30.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"308\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = ?</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><ol type=\"a\"><li>Hur långt bort ligger stjärnan? Svara i parsec.</li><li>Hur stor är stjärnans parallax i bågsekunder?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd avståndsmodulen \\(m-M=5\\log_{10}d-5\\), där \\(d\\) anges i parsec.</p></li><li><div class=\"facit-matte\">\\[d=10^{(m-M+5)/5}=10^{(4{,}10-1{,}30+5)/5}=36{,}3\\ \\mathrm{pc}\\]\\[p=\\frac1d=\\frac{1}{36{,}3}=0{,}0275''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(36{,}3\\ \\mathrm{pc}\\) och parallaxen är \\(0{,}0275''\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Avståndsmodulen använder avstånd i parsec.</p></li><li><p class=\"facit-not\">När avståndet väl är känt ger parallaxsambandet \\(p=1/d\\) parallaxen i bågsekunder.</p></li></ol></div>",
+    "t": "<p>En stjärna har apparent magnitud m = +4,10 och absolut magnitud M = +1,30.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"308\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = ?</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><ol type=\"a\"><li>Hur långt bort ligger stjärnan i parsec?</li><li>Hur stor är stjärnans parallax i bågsekunder?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{4{,}10-1{,}30}{5}=0{,}56\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{0{,}56}\\approx36{,}3\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 36,3 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{36{,}3}\\approx0{,}0275''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,0275″.</p></div></div></div>",
     "familj": "Apparent och absolut magnitud",
     "formaga": [
       "modellering",
@@ -24997,17 +24997,17 @@ window.BANK2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En stjärna har apparent magnitud m = +4,10 och absolut magnitud M = +1,30.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"308\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = ?</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Hur långt bort ligger stjärnan? Svara i parsec.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Avståndsmodulen ger</p><div class=\"facit-matte\">\\[d=10^{(m-M+5)/5}=10^{1{,}56}\\approx36{,}3\\,\\mathrm{pc}\\].</div></div></li></ol></div>",
-        "ledtrad": "<p>Lös ut avståndet \\(d\\) i parsec ur \\(m-M=5\\lg d-5\\).</p>",
+        "t": "<p>En stjärna har apparent magnitud m = +4,10 och absolut magnitud M = +1,30.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"308\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = ?</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Hur långt bort ligger stjärnan i parsec?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{4{,}10-1{,}30}{5}=0{,}56\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{0{,}56}\\approx36{,}3\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 36,3 pc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
         "niva": "C",
-        "fraga": "Hur långt bort ligger stjärnan? Svara i parsec."
+        "fraga": "Hur långt bort ligger stjärnan i parsec?"
       },
       {
         "etikett": "b",
         "t": "<p>En stjärna har apparent magnitud m = +4,10 och absolut magnitud M = +1,30.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"308\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = ?</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Hur stor är stjärnans parallax i bågsekunder?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först ger avståndsmodulen \\(d\\approx36{,}3\\,\\mathrm{pc}\\).</p></li><li><div class=\"facit-berakning\"><p>Sedan</p><div class=\"facit-matte\">\\[p=1/d\\approx0{,}0275''\\].</div></div></li></ol></div>",
-        "ledtrad": "<p>Beräkna först avståndet i parsec från magnituderna. Parallaxen i bågsekunder är sedan \\(1/d\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{4{,}10-1{,}30}{5}=0{,}56\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{0{,}56}\\approx36{,}3\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{36{,}3}\\approx0{,}0275''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,0275″.</p></div>",
+        "ledtrad": "<p>Hur långt bort är stjärnan? Hur hör det ihop med parallaxen?</p>",
         "niva": "C",
         "fraga": "Hur stor är stjärnans parallax i bågsekunder?"
       }
@@ -25020,7 +25020,7 @@ window.BANK2 = [
       "pc",
       "″"
     ],
-    "ledtrad": "<p>Använd avståndsmodulen \\(m-M=5\\log_{10}d-5\\), där \\(d\\) anges i parsec.</p>",
+    "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
     "omrTidigare": [
       "avstandsmatning"
     ],
@@ -25049,7 +25049,7 @@ window.BANK2 = [
     "poang": "(2/2/0)",
     "typ": "bestämma absolut magnitud från parallax och apparent magnitud, ur text, sökt absolut magnitud",
     "t": "<p>En stjärna har apparent magnitud m = +6,80 och parallaxen 0,125 bågsekunder. Bestäm stjärnans absoluta magnitud.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"290\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,125″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Parallaxen ger först avståndet.</p></li><li><p class=\"facit-metod\">Sätt sedan in avståndet i magnitudformeln.</p></li><li><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}125}=8{,}00\\ \\mathrm{pc}\\]\\[M=m+5-5\\log_{10}d=6{,}80+5-5\\log_{10}8{,}00=7{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans absoluta magnitud är \\(M\\approx+7{,}28\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Parallaxen ska först omvandlas till avstånd i parsec.</p></li><li><p class=\"facit-not\">Den absoluta magnituden är den apparent magnitud stjärnan skulle ha på 10 pc, vilket är vad avståndsmodulen korrigerar för.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}125}=8{,}00\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=6{,}80-5\\lg\\frac{8{,}00}{10}\\approx7{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans absoluta magnitud är +7,28.</p></div>",
     "familj": "Apparent och absolut magnitud",
     "formaga": [
       "modellering",
@@ -25063,7 +25063,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": null,
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Parallaxen ger först avståndet. Sätt sedan in avståndet i magnitudformeln.</p>",
+    "ledtrad": "<p>Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?</p>",
     "omrTidigare": [
       "avstandsmatning"
     ],
@@ -25082,7 +25082,7 @@ window.BANK2 = [
     "poang": "(2/2/0)",
     "typ": "bestämma apparent magnitud från absolut magnitud och parallax samt bedöma synlighet, ur text, sökt magnitud",
     "t": "<p>En stjärna har absolut magnitud M = +9,20 och parallaxen 0,200 bågsekunder.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"290\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,200″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><ol type=\"a\"><li>Bestäm stjärnans apparenta magnitud.</li><li>Kan den ses med blotta ögat om gränsen är m = +6,0?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Parallaxen ger</p><div class=\"facit-matte\">\\[d=1/p\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därefter används</p><div class=\"facit-matte\">\\[m=M-5+5\\log_{10}d\\].</div></div></li><li><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}200}=5{,}00\\ \\mathrm{pc}\\]\\[m=9{,}20-5+5\\log_{10}5{,}00=7{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är \\(m\\approx+7{,}69\\). Stjärnan är svagare än gränsen +6,0 och kan därför inte ses med blotta ögat under de givna förhållandena.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}200}=5{,}00\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=9{,}20+5\\lg\\frac{5{,}00}{10}\\approx7{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är +7,69.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>Den apparenta magnituden +7,69 är större än +6,0. Större tal betyder svagare ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stjärnan är för ljussvag för att ses med blotta ögat.</p></div></div></div>",
     "familj": "Apparent och absolut magnitud",
     "formaga": [
       "modellering",
@@ -25116,22 +25116,22 @@ window.BANK2 = [
       "b"
     ],
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Parallaxen ger \\(d=1/p\\). Därefter används \\(m=M-5+5\\log_{10}d\\).</p>",
+    "ledtrad": "<p>Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En stjärna har absolut magnitud M = +9,20 och parallaxen 0,200 bågsekunder.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"290\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,200″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><div class=\"spel-en-del\"><p>Bestäm stjärnans apparenta magnitud.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}200}=5{,}00\\ \\mathrm{pc}\\]</div></li><li><div class=\"facit-matte\">\\[m=9{,}20-5+5\\log_{10}5{,}00=7{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är cirka \\(m=7{,}69\\).</p></div></div>",
-        "ledtrad": "<p>Parallaxen ger \\(d=1/p\\). Därefter används \\(m=M-5+5\\log_{10}d\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}200}=5{,}00\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=9{,}20+5\\lg\\frac{5{,}00}{10}\\approx7{,}69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är +7,69.</p></div>",
+        "ledtrad": "<p>Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>En stjärna har absolut magnitud M = +9,20 och parallaxen 0,200 bågsekunder.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">stjärna</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"290\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,200″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><div class=\"spel-en-del\"><p>Kan den ses med blotta ögat om gränsen är m = +6,0?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Nej. \\(7{,}69\\\\gt 6{,}0\\), så stjärnan ligger under den angivna gränsen för blotta ögat.</p></div></div>",
-        "ledtrad": "<p>Parallaxen ger \\(d=1/p\\). Därefter används \\(m=M-5+5\\log_{10}d\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}200}=5{,}00\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=9{,}20+5\\lg\\frac{5{,}00}{10}\\approx7{,}69\\]</div></li><li><p class=\"facit-rubrik\">Jämför med gränsen</p><p>Den apparenta magnituden +7,69 är större än +6,0. Större tal betyder svagare ljus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. \\(7{,}69\\\\gt 6{,}0\\), så stjärnan ligger under den angivna gränsen för blotta ögat.</p></div>",
+        "ledtrad": "<p>Vilken apparent magnitud har stjärnan? Har ljussvaga stjärnor höga eller låga tal?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "svarstyp": "alternativ",
@@ -25173,7 +25173,7 @@ window.BANK2 = [
     "typ": "fylla i tabell med parallax, avstånd och magnituder, ur tabell, sökt saknade värden",
     "t": "<p>Fyll i de tomma rutorna. Avståndet anges i parsec och parallaxen i bågsekunder.</p><table class=\"facit-tabell\"><thead><tr><th>Stjärna</th><th>m</th><th>p</th><th>d</th><th>M</th></tr></thead><tbody><tr><td>A</td><td>+1,00</td><td>0,100</td><td>?</td><td>?</td></tr><tr><td>B</td><td>+4,00</td><td>?</td><td>25,0</td><td>?</td></tr><tr><td>C</td><td>?</td><td>0,0500</td><td>?</td><td>−1,50</td></tr><tr><td>D</td><td>+8,00</td><td>?</td><td>?</td><td>+3,00</td></tr></tbody></table>",
     "kgInstruktion": "Svara i ordningen A: d och M, B: p och M, C: d och m, D: d och p.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Använd \\(d=1/p\\) och \\(M=m+5-5\\log_{10}d\\).</p></li><li><p class=\"facit-metod\">För D löses avståndet ur avståndsmodulen.</p></li><li><div class=\"facit-matte\">\\[A:\\quad d=10{,}0\\ \\mathrm{pc},\\quad M=+1{,}00\\]\\[B:\\quad p=0{,}0400'',\\quad M=4{,}00+5-5\\log_{10}25=+2{,}01\\]\\[C:\\quad d=20{,}0\\ \\mathrm{pc},\\quad m=-1{,}50-5+5\\log_{10}20\\approx0{,}00\\]\\[D:\\quad d=10^{(8-3+5)/5}=100\\ \\mathrm{pc},\\quad p=0{,}0100''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De saknade värdena är A: \\(d=10{,}0\\), \\(M=+1{,}00\\); B: \\(p=0{,}0400''\\), \\(M=+2{,}01\\); C: \\(m\\approx0{,}00\\), \\(d=20{,}0\\); D: \\(p=0{,}0100''\\), \\(d=100\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stjärna A: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}100}=10{,}0\\ \\mathrm{pc}\\]</div><p>På avståndet 10 pc är de två magnituderna lika, så \\(M=+1{,}00\\).</p></li><li><p class=\"facit-rubrik\">Stjärna B: \\(p=\\dfrac{1}{d}\\) och \\(M=m-5\\lg\\dfrac{d}{10}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{25{,}0}=0{,}0400''\\]</div><div class=\"facit-matte\">\\[M=4{,}00-5\\lg\\frac{25{,}0}{10}\\approx2{,}01\\]</div></li><li><p class=\"facit-rubrik\">Stjärna C: \\(d=\\dfrac{1}{p}\\) och \\(m=M+5\\lg\\dfrac{d}{10}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}0500}=20{,}0\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[m=-1{,}50+5\\lg\\frac{20{,}0}{10}\\approx0{,}0051\\]</div></li><li><p class=\"facit-rubrik\">Stjärna D: \\(m-M=5\\lg\\dfrac{d}{10}\\) och \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{8{,}00-3{,}00}{5}=1\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^1=100\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[p=\\frac{1}{100}=0{,}0100''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: d = 10,0 pc och M = +1,00. B: p = 0,0400″ och M = +2,01. C: d = 20,0 pc och m = 0,01. D: d = 100 pc och p = 0,0100″.</p></div>",
     "familj": "Apparent och absolut magnitud",
     "formaga": [
       "modellering",
@@ -25212,7 +25212,7 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Använd \\(d=1/p\\) och \\(M=m+5-5\\log_{10}d\\). För D löses avståndet ur avståndsmodulen.</p>",
+    "ledtrad": "<p>Vilka två storheter är kända för varje stjärna? Vilket samband innehåller just dem?</p>",
     "omrTidigare": [
       "avstandsmatning"
     ],
@@ -25262,7 +25262,7 @@ window.BANK2 = [
     "poang": "(0/3/0)",
     "typ": "bestämma största synavstånd från magnitudskillnad och omvandla AU till parsec, ur text, sökt avstånd",
     "t": "<p>Solen har apparent magnitud −26,74 på avståndet 1 AU. Antag att den svagaste ljuskälla som kan ses med blotta ögat har apparent magnitud +6,0.</p><p>Hur långt från solen skulle en observatör som mest kunna befinna sig och fortfarande se den med blotta ögat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">När samma källa flyttas ändras flödet som \\(1/d^2\\).</p></li><li><p class=\"facit-metod\">Magnitudskillnaden ger avståndsfaktorn \\(10^{\\Delta m/5}\\).</p></li><li><div class=\"facit-matte\">\\[\\Delta m=6{,}0-(-26{,}74)=32{,}74\\]\\[\\frac{d}{1\\ \\mathrm{AU}}=10^{32{,}74/5}=3{,}53\\cdot10^6\\]\\[d=\\frac{3{,}53\\cdot10^6}{206265}=17{,}1\\ \\mathrm{pc}\\]\\[d=17{,}1\\cdot3{,}262=55{,}8\\ \\mathrm{ljusår}\\]</div></li><li><p class=\"facit-metod\">Beräkningen bortser från ljusabsorption mellan solen och observatören.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största avståndet är cirka \\(17{,}1\\ \\mathrm{pc}\\), eller \\(55{,}8\\) ljusår.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma stjärna på två avstånd: \\(m_2-m_1=5\\lg\\dfrac{d_2}{d_1}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_2}{d_1}=\\frac{6{,}0-(-26{,}74)}{5}=6{,}548\\]</div><div class=\"facit-matte\">\\[\\frac{d_2}{d_1}=10^{6{,}548}\\approx3{,}532\\cdot10^6\\]</div></li><li><p class=\"facit-rubrik\">Räkna om från AU till meter och parsec</p><div class=\"facit-matte\">\\[d_2=3{,}532\\cdot10^6\\cdot1{,}496\\cdot10^{11}\\approx5{,}284\\cdot10^{17}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[d_2=\\frac{5{,}284\\cdot10^{17}}{3{,}086\\cdot10^{16}}\\approx17{,}1\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d_2=17{,}12\\cdot3{,}26\\approx55{,}8~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen syns på avstånd upp till 17,1 pc, vilket är 55,8 ljusår.</p></div>",
     "familj": "Apparent och absolut magnitud",
     "formaga": [
       "modellering",
@@ -25283,7 +25283,7 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "avstandsmatning__avstandsmodul",
-    "ledtrad": "<p>När samma källa flyttas ändras flödet som \\(1/d^2\\). Magnitudskillnaden ger avståndsfaktorn \\(10^{\\Delta m/5}\\).</p>",
+    "ledtrad": "<p>Hur mycket får magnituden öka? Hur många gånger längre bort motsvarar det?</p>",
     "omrTidigare": [
       "avstandsmatning"
     ],
@@ -25317,8 +25317,8 @@ window.BANK2 = [
     "poang": "0/1/1",
     "typ": "beräkna luminositet från absolut magnitud, ur text, sökt luminositet",
     "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger större effekt strålar stjärnan ut än solen?</li><li>Hur stor effekt strålar stjärnan ut?</li></ol>",
-    "kgInstruktion": "Svara med en faktor.",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong></p><div class=\"facit-v2\"><p>Skillnaden i absolut magnitud bestämmer hur stor effekt stjärnan strålar ut jämfört med solen.</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{(4{,}74-0{,}58)/2{,}5}\\approx46{,}1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut cirka 46,1 gånger solens effekt.</p></div><p><strong>b)</strong></p><div class=\"facit-v2\"><p>Skillnaden i absolut magnitud bestämmer hur stor effekt stjärnan strålar ut jämfört med solen.</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{(4{,}74-0{,}58)/2{,}5}\\approx46{,}1\\]</div><p>Multiplicera kvoten med solens utstrålade effekt. Behåll fler siffror i beräkningen än i det avrundade svaret.</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=10^{4{,}16/2{,}5}\\cdot3{,}828\\cdot10^{26}\\\\&\\approx1{,}77\\cdot10^{28}\\ \\mathrm W\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}77\\cdot10^{28}\\) W.</p></div></div>",
+    "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 46,1 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med solens effekt</p><div class=\"facit-matte\">\\[L=46{,}1\\cdot3{,}83\\cdot10^{26}\\approx1{,}77\\cdot10^{28}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut effekten 1,77·10²⁸ W.</p></div></div></div>",
     "familj": "Magnitud och luminositet",
     "formaga": [
       "modellering",
@@ -25344,9 +25344,9 @@ window.BANK2 = [
       {
         "etikett": "a",
         "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger större effekt strålar stjärnan ut än solen?</p>",
-        "kgInstruktion": "Svara med en faktor.",
-        "s": "<div class=\"facit-v2\"><p>Skillnaden i absolut magnitud bestämmer hur stor effekt stjärnan strålar ut jämfört med solen.</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{(4{,}74-0{,}58)/2{,}5}\\approx46{,}1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut cirka 46,1 gånger solens effekt.</p></div>",
-        "ledtrad": "<p>Jämför den absoluta magnituden med solens.</p>",
+        "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 46,1 gånger solens effekt.</p></div>",
+        "ledtrad": "<p>Hur hör skillnaden i absolut magnitud ihop med stjärnornas effekter?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 4,
@@ -25356,10 +25356,11 @@ window.BANK2 = [
         "arbetsinsats": 2
       },
       {
+        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
         "etikett": "b",
         "t": "<p>En stjärna har absolut magnitud \\(M=+0{,}58\\).</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur stor effekt strålar stjärnan ut?</p>",
-        "s": "<div class=\"facit-v2\"><p>Skillnaden i absolut magnitud bestämmer hur stor effekt stjärnan strålar ut jämfört med solen.</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{(4{,}74-0{,}58)/2{,}5}\\approx46{,}1\\]</div><p>Multiplicera kvoten med solens utstrålade effekt. Behåll fler siffror i beräkningen än i det avrundade svaret.</p><div class=\"facit-matte\">\\[\\begin{aligned}L&=10^{4{,}16/2{,}5}\\cdot3{,}828\\cdot10^{26}\\\\&\\approx1{,}77\\cdot10^{28}\\ \\mathrm W\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}77\\cdot10^{28}\\) W.</p></div>",
-        "ledtrad": "<p>Beräkna först effektkvoten och därefter effekten i watt.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}58}{2{,}5}=1{,}664\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}664}\\approx46{,}1\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med solens effekt</p><div class=\"facit-matte\">\\[L=46{,}1\\cdot3{,}83\\cdot10^{26}\\approx1{,}77\\cdot10^{28}\\ \\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut effekten 1,77·10²⁸ W.</p></div>",
+        "ledtrad": "<p>Hur många gånger större är effekten än solens? Hur stor är solens effekt?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5,
@@ -25377,7 +25378,7 @@ window.BANK2 = [
       null,
       "W"
     ],
-    "ledtrad": "<p>Magnitudskillnaden ger förhållandet mellan stjärnans och solens utstrålade effekt.</p>",
+    "ledtrad": "<p>Hur stor är skillnaden i magnitud mellan stjärnan och solen?</p>",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
@@ -25396,6 +25397,7 @@ window.BANK2 = [
     "arbetsinsats": 3
   },
 {
+  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
   "id": "5.31",
   "kap": 5,
   "omr": "magnituder",
@@ -25403,7 +25405,7 @@ window.BANK2 = [
   "poang": "0/1/0",
   "typ": "beräkna absolut magnitud från luminositet, ur text, sökt magnitud",
   "t": "<p>En röd dvärgstjärna strålar ut 6,89·10<sup>23</sup> W. Bestäm stjärnans absoluta magnitud.</p><p>Magnituderna gäller all strålning från stjärnan.</p>",
-  "s": "<div class=\"facit-v2\"><p>Jämför först stjärnans utstrålade effekt med solens. Därefter kan skillnaden i magnitud beräknas.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L}{L_\\odot}&=\\frac{6{,}89\\cdot10^{23}}{3{,}828\\cdot10^{26}}\\approx0{,}00180\\\\M&=4{,}74-2{,}5\\lg(L/L_\\odot)\\\\&\\approx11{,}6\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är cirka +11,6.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med solens luminositet</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=\\frac{6{,}89\\cdot10^{23}}{3{,}83\\cdot10^{26}}\\approx0{,}001799\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg0{,}001799\\approx11{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans absoluta magnitud är +11,6.</p></div>",
   "familj": "Magnitud och luminositet",
   "formaga": [
     "modellering",
@@ -25415,7 +25417,7 @@ window.BANK2 = [
   "tolerans": 0.13583874636367882,
   "självrättning": true,
   "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-  "ledtrad": "<p>Skriv först luminositeten som andel av solens och använd sedan magnitudformeln.</p>",
+  "ledtrad": "<p>Hur stor är stjärnans effekt jämfört med solens?</p>",
   "svarEnhet": null,
   "svarFormat": "numeriskt",
   "omrTidigare": [
@@ -25587,8 +25589,8 @@ window.BANK2 = [
     "poang": "0/1/2",
     "typ": "jämföra två stjärnors luminositet, absoluta magnitud och avstånd, ur tabell, sökt flera storheter",
     "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger solens effekt strålar respektive stjärna ut?</li><li>Bestäm den absoluta magnituden för A och för B.</li><li>Hur långt bort ligger A och B?</li></ol>",
-    "kgInstruktion": "Ange faktorn för A och för B.",
-    "s": "<div class=\"facit-v2\"><p>Stefan–Boltzmanns lag ger effekten från hela stjärnans yta. Jämför radie och temperatur med solen:</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L_A}{L_\\odot}&=2{,}8^2\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\\\\\frac{L_B}{L_\\odot}&=8{,}8^2\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\end{aligned}\\]</div><p>Använd sedan effektkvoterna för att bestämma de absoluta magnituderna. Beräkna vidare med de oavrundade kvoterna.</p><div class=\"facit-matte\">\\[\\begin{aligned}M_A&=4{,}74-2{,}5\\lg(L_A/L_\\odot)\\\\&\\approx-0{,}0109\\\\M_B&=4{,}74-2{,}5\\lg(L_B/L_\\odot)\\\\&\\approx+0{,}910\\end{aligned}\\]</div><p>Jämför skenbar magnitud m med absolut magnitud M för att bestämma avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}d_A&=10^{(1{,}58-M_A+5)/5}\\approx20{,}8\\ \\mathrm{pc}\\\\d_B&=10^{(1{,}14-M_B+5)/5}\\approx11{,}1\\ \\mathrm{pc}\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> a) A: 79,5, B: 34,0 gånger solens effekt. b) A: −0,0109, B: +0,910. c) A: 20,8 pc, B: 11,1 pc.</p></div>",
+    "kgInstruktion": "Solens absoluta magnitud är +4,74. Ange faktorn för A och för B.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A strålar ut 79,5 och B 34,0 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −0,01 för A och +0,91 för B.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_A}{10}=\\frac{1{,}58-(-0{,}011)}{5}\\approx0{,}3182\\]</div><div class=\"facit-matte\">\\[d_A=10\\cdot10^{0{,}3182}\\approx20{,}8\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[\\lg\\frac{d_B}{10}=\\frac{1{,}14-0{,}91}{5}=0{,}046\\]</div><div class=\"facit-matte\">\\[d_B=10\\cdot10^{0{,}046}\\approx11{,}1\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger 20,8 pc bort och B 11,1 pc bort.</p></div></div></div>",
     "familj": "Magnitud och luminositet",
     "formaga": [
       "modellering",
@@ -25630,15 +25632,15 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-    "ledtrad": "<p>Gå från radie och temperatur till effekt, sedan till magnitud och avstånd.</p>",
+    "ledtrad": "<p>Vad säger radien och temperaturen om effekten? Vilken storhet får du ur effekten?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger solens effekt strålar respektive stjärna ut?</p>",
         "kgInstruktion": "Ange faktorn för A och för B.",
-        "s": "<div class=\"facit-v2\"><p>Stefan–Boltzmanns lag ger effekten från hela stjärnans yta. Jämför radie och temperatur med solen:</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L_A}{L_\\odot}&=2{,}8^2\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\\\\\frac{L_B}{L_\\odot}&=8{,}8^2\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> A: 79,5 gånger solens effekt. B: 34,0 gånger solens effekt.</p></div>",
-        "ledtrad": "<p>Jämför stjärnornas radier och temperaturer med solens.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A strålar ut 79,5 och B 34,0 gånger solens effekt.</p></div>",
+        "ledtrad": "<p>Hur hör effekten ihop med radien och temperaturen? Jämför med solen.</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -25673,10 +25675,11 @@ window.BANK2 = [
         ]
       },
       {
+        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
         "etikett": "b",
         "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Bestäm den absoluta magnituden för A och för B.</p>",
-        "s": "<div class=\"facit-v2\"><p>Stefan–Boltzmanns lag ger effekten från hela stjärnans yta. Jämför radie och temperatur med solen:</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L_A}{L_\\odot}&=2{,}8^2\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\\\\\frac{L_B}{L_\\odot}&=8{,}8^2\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\end{aligned}\\]</div><p>Använd sedan effektkvoterna för att bestämma de absoluta magnituderna. Beräkna vidare med de oavrundade kvoterna.</p><div class=\"facit-matte\">\\[\\begin{aligned}M_A&=4{,}74-2{,}5\\lg(L_A/L_\\odot)\\\\&\\approx-0{,}0109\\\\M_B&=4{,}74-2{,}5\\lg(L_B/L_\\odot)\\\\&\\approx+0{,}910\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> A: −0,0109. B: +0,910.</p></div>",
-        "ledtrad": "<p>Beräkna effekten relativt solen innan du bestämmer magnituden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −0,01 för A och +0,91 för B.</p></div>",
+        "ledtrad": "<p>Vad får du veta om stjärnornas effekt ur tabellen? Hur hör effekten ihop med den absoluta magnituden?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5,
@@ -25711,10 +25714,11 @@ window.BANK2 = [
         ]
       },
       {
+        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
         "etikett": "c",
         "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur långt bort ligger A och B?</p>",
-        "s": "<div class=\"facit-v2\"><p>Stefan–Boltzmanns lag ger effekten från hela stjärnans yta. Jämför radie och temperatur med solen:</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L_A}{L_\\odot}&=2{,}8^2\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\\\\\frac{L_B}{L_\\odot}&=8{,}8^2\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\end{aligned}\\]</div><p>Använd sedan effektkvoterna för att bestämma de absoluta magnituderna. Beräkna vidare med de oavrundade kvoterna.</p><div class=\"facit-matte\">\\[\\begin{aligned}M_A&=4{,}74-2{,}5\\lg(L_A/L_\\odot)\\\\&\\approx-0{,}0109\\\\M_B&=4{,}74-2{,}5\\lg(L_B/L_\\odot)\\\\&\\approx+0{,}910\\end{aligned}\\]</div><p>Jämför skenbar magnitud m med absolut magnitud M för att bestämma avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}d_A&=10^{(1{,}58-M_A+5)/5}\\approx20{,}8\\ \\mathrm{pc}\\\\d_B&=10^{(1{,}14-M_B+5)/5}\\approx11{,}1\\ \\mathrm{pc}\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> A: 20,8 pc. B: 11,1 pc.</p></div>",
-        "ledtrad": "<p>Bestäm först absolut magnitud och jämför med den skenbara.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_A}{10}=\\frac{1{,}58-(-0{,}011)}{5}\\approx0{,}3182\\]</div><div class=\"facit-matte\">\\[d_A=10\\cdot10^{0{,}3182}\\approx20{,}8\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[\\lg\\frac{d_B}{10}=\\frac{1{,}14-0{,}91}{5}=0{,}046\\]</div><div class=\"facit-matte\">\\[d_B=10\\cdot10^{0{,}046}\\approx11{,}1\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger 20,8 pc bort och B 11,1 pc bort.</p></div>",
+        "ledtrad": "<p>Vilken absolut magnitud har stjärnorna? Hur hör den ihop med avståndet?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5,
@@ -25796,7 +25800,7 @@ window.BANK2 = [
     "poang": "(2/2/0)",
     "typ": "bestämma temperaturförhållande från magnitudskillnad vid samma radie, ur text, sökt förhållande",
     "t": "<p>Två stjärnor har samma radie. Stjärna A har absolut magnitud +2,0 och stjärna B absolut magnitud +3,0.</p><p>Hur många gånger högre är A:s yttemperatur än B:s?</p><p>Magnituderna gäller all strålning från stjärnan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En magnitudskillnad på 1,0 motsvarar luminositetskvoten</p><div class=\"facit-matte\">\\[10^{0{,}4}=2{,}512\\].</div></div></li><li><p class=\"facit-metod\">Vid samma radie gäller \\(L\\propto T^4\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{L_A}{L_B}=10^{-0{,}4(M_A-M_B)}=10^{0{,}4}=2{,}512\\]\\[\\frac{T_A}{T_B}=\\left(\\frac{L_A}{L_B}\\right)^{1/4}=2{,}512^{1/4}=1{,}259\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A:s yttemperatur är cirka \\(1{,}26\\) gånger B:s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i magnitud: \\(\\Delta M=2{,}5\\lg\\dfrac{L_A}{L_B}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L_A}{L_B}=\\frac{3{,}0-2{,}0}{2{,}5}=0{,}40\\]</div><div class=\"facit-matte\">\\[\\frac{L_A}{L_B}=10^{0{,}40}\\approx2{,}51\\]</div></li><li><p class=\"facit-rubrik\">Samma radie ger \\(\\dfrac{L_A}{L_B}=\\left(\\dfrac{T_A}{T_B}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{T_A}{T_B}=2{,}51^{0{,}25}\\approx1{,}26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har 1,26 gånger högre yttemperatur än B.</p></div>",
     "familj": "Magnitud och luminositet",
     "formaga": [
       "modellering",
@@ -25810,7 +25814,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": null,
     "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-    "ledtrad": "<p>En magnitudskillnad på 1,0 motsvarar luminositetskvoten \\(10^{0{,}4}=2{,}512\\). Vid samma radie gäller \\(L\\propto T^4\\).</p>",
+    "ledtrad": "<p>Hur många gånger större luminositet har A? Vilken storhet skiljer stjärnorna åt?</p>",
     "omrTidigare": [
       "farg_ljusstyrka"
     ],
@@ -25829,7 +25833,7 @@ window.BANK2 = [
     "poang": "(2/2/0)",
     "typ": "jämföra luminositet och absolut magnitud för två stjärnor med olika radie och temperatur, ur text, sökt två förhållanden",
     "t": "<p>Stjärna B har hälften så stor radie som stjärna A men dubbelt så hög yttemperatur.</p><ol type=\"a\"><li>Bestäm luminositetsförhållandet L<sub>B</sub>/L<sub>A</sub>.</li><li>B har lägst absolut magnitud. Hur stor är skillnaden mellan stjärnornas absoluta magnituder?</li></ol><p>Magnituderna gäller all strålning från stjärnan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Luminositeten beror på radien i kvadrat och temperaturen upphöjd till fyra.</p></li><li><div class=\"facit-matte\">\\[\\frac{L_B}{L_A}=0{,}5^2\\cdot2^4=4\\]\\[M_B-M_A=-2{,}5\\log_{10}\\left(\\frac{L_B}{L_A}\\right)=-2{,}5\\log_{10}4=-1{,}51\\]</div></li><li><p class=\"facit-metod\">Den högre temperaturen påverkar luminositeten mycket kraftigt eftersom den står upphöjd till fyra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B har fyra gånger större luminositet och dess absoluta magnitud är cirka 1,51 magnitudenheter lägre än A:s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(L=4\\pi R^2\\sigma T^4\\)</p><p>Luminositeten är proportionell mot \\(R^2T^4\\).</p><div class=\"facit-matte\">\\[\\frac{L_B}{L_A}=0{,}5^2\\cdot2^4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna B har 4 gånger större luminositet än A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i magnitud: \\(\\Delta M=2{,}5\\lg\\dfrac{L_B}{L_A}\\)</p><div class=\"facit-matte\">\\[\\Delta M=2{,}5\\lg4\\approx1{,}51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden är 1,51 magnituder.</p></div></div></div>",
     "familj": "Magnitud och luminositet",
     "formaga": [
       "modellering",
@@ -25850,22 +25854,22 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-    "ledtrad": "<p>Luminositeten beror på radien i kvadrat och temperaturen upphöjd till fyra.</p>",
+    "ledtrad": "<p>Hur beror luminositeten på radien och på temperaturen?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Stjärna B har hälften så stor radie som stjärna A men dubbelt så hög yttemperatur.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm luminositetsförhållandet L<sub>B</sub>/L<sub>A</sub>.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{L_B}{L_A}=0{,}5^2\\cdot2^4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L_B/L_A=4\\). B har alltså fyra gånger större luminositet.</p></div></div>",
-        "ledtrad": "<p>Luminositeten beror på radien i kvadrat och temperaturen upphöjd till fyra.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(L=4\\pi R^2\\sigma T^4\\)</p><p>Luminositeten är proportionell mot \\(R^2T^4\\).</p><div class=\"facit-matte\">\\[\\frac{L_B}{L_A}=0{,}5^2\\cdot2^4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna B har 4 gånger större luminositet än A.</p></div>",
+        "ledtrad": "<p>Hur beror luminositeten på radien och på temperaturen?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>Stjärna B har hälften så stor radie som stjärna A men dubbelt så hög yttemperatur.</p><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>B har lägst absolut magnitud. Hur stor är skillnaden mellan stjärnornas absoluta magnituder?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M_B-M_A=-2{,}5\\log_{10}\\left(\\frac{L_B}{L_A}\\right)=-2{,}5\\log_{10}4=-1{,}51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M_B-M_A\\approx-1{,}51\\). B har ungefär 1,51 magnitudenheter lägre absolut magnitud.</p></div></div>",
-        "ledtrad": "<p>Luminositeten beror på radien i kvadrat och temperaturen upphöjd till fyra.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag: \\(L=4\\pi R^2\\sigma T^4\\)</p><p>Luminositeten är proportionell mot \\(R^2T^4\\).</p><div class=\"facit-matte\">\\[\\frac{L_B}{L_A}=0{,}5^2\\cdot2^4=4\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i magnitud: \\(\\Delta M=2{,}5\\lg\\dfrac{L_B}{L_A}\\)</p><div class=\"facit-matte\">\\[\\Delta M=2{,}5\\lg4\\approx1{,}51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden är 1,51 magnituder.</p></div>",
+        "ledtrad": "<p>Hur många gånger större luminositet har B? Vad betyder det i magnituder?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -26082,6 +26086,7 @@ window.BANK2 = [
   {
     "miniräknare": true,
     "geogebra": false,
+    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
     "id": "5.40",
     "kap": 5,
     "omr": "magnituder",
@@ -26089,7 +26094,7 @@ window.BANK2 = [
     "poang": "(2/2/2)",
     "typ": "kombinera parallax, magnitud och temperatur för att bestämma avstånd, luminositet och radie, ur text, sökt fyra storheter",
     "t": "<p>En röd superjätte har parallaxen 0,00451 bågsekunder, apparent magnitud +0,50 och yttemperaturen 3500 K.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">röd superjätte</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"283\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,00451″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><ol type=\"a\"><li>Bestäm avståndet i parsec.</li><li>Bestäm den absoluta magnituden.</li><li>Bestäm luminositeten i L<sub>sol</sub>.</li><li>Bestäm radien i R<sub>sol</sub>.</li></ol><p>Magnituderna gäller all strålning från stjärnan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Magnituderna avser här den totala strålningen.</p></li><li><p></p></li><li><div class=\"facit-matte\">\\[d=\\frac1p=222\\ \\mathrm{pc}\\]</div></li><li><div class=\"facit-matte\">\\[M=0{,}50+5-5\\log_{10}(221{,}729)\\approx-6{,}23\\]</div></li><li><div class=\"facit-matte\">\\[\\frac L{L_\\odot}=10^{-0{,}4(M-4{,}74)}\\approx2{,}44\\cdot10^{4}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac R{R_\\odot}=\\sqrt{\\frac L{L_\\odot}}\\left(\\frac{5772}{3500}\\right)^2\\approx425\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d\\approx222\\ \\mathrm{pc}\\), \\(M\\approx-6{,}23\\), \\(L\\approx2{,}44\\cdot10^{4}L_\\odot\\), \\(R\\approx425R_\\odot\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}00451}\\approx222\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 222 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=0{,}50-5\\lg\\frac{221{,}7}{10}\\approx-6{,}23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −6,23.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-(-6{,}23)}{2{,}5}=4{,}388\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{4{,}388}\\approx2{,}44\\cdot10^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Luminositeten är 2,44·10⁴ gånger solens.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{2{,}44\\cdot10^4}\\cdot\\left(\\frac{5772}{3500}\\right)^2\\approx425\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 425 solradier.</p></div></div></div>",
     "familj": "Magnitud och luminositet",
     "formaga": [
       "modellering",
@@ -26135,38 +26140,40 @@ window.BANK2 = [
       "d"
     ],
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Uppgiften bildar en kedja: parallax ger avstånd, avstånd och apparent magnitud ger absolut magnitud, och den ger sedan luminositet och radie.</p>",
+    "ledtrad": "<p>Vilken storhet får du direkt ur parallaxen? Vad kan du räkna ut med hjälp av den?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En röd superjätte har parallaxen 0,00451 bågsekunder, apparent magnitud +0,50 och yttemperaturen 3500 K.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">röd superjätte</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"283\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,00451″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm avståndet i parsec.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\frac1p=222\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(222\\ \\mathrm{pc}\\).</p></div></div>",
-        "ledtrad": "<p>Uppgiften bildar en kedja: parallax ger avstånd, avstånd och apparent magnitud ger absolut magnitud, och den ger sedan luminositet och radie.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}00451}\\approx222\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 222 pc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
         "niva": "A",
         "poang": "0/0/1"
       },
       {
         "etikett": "b",
         "t": "<p>En röd superjätte har parallaxen 0,00451 bågsekunder, apparent magnitud +0,50 och yttemperaturen 3500 K.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">röd superjätte</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"283\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,00451″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm den absoluta magnituden.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=0{,}50+5-5\\log_{10}(221{,}729)\\approx-6{,}23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är cirka \\(M=-6{,}23\\).</p></div></div>",
-        "ledtrad": "<p>Uppgiften bildar en kedja: parallax ger avstånd, avstånd och apparent magnitud ger absolut magnitud, och den ger sedan luminositet och radie.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}00451}\\approx222\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=0{,}50-5\\lg\\frac{221{,}7}{10}\\approx-6{,}23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −6,23.</p></div>",
+        "ledtrad": "<p>Hur långt bort är stjärnan? Hur hör det ihop med magnituderna?</p>",
         "niva": "A",
         "poang": "0/0/1"
       },
       {
+        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
         "etikett": "c",
         "t": "<p>En röd superjätte har parallaxen 0,00451 bågsekunder, apparent magnitud +0,50 och yttemperaturen 3500 K.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">röd superjätte</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"283\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,00451″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm luminositeten i L<sub>sol</sub>.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac L{L_\\odot}=10^{-0{,}4(M-4{,}74)}\\approx2{,}44\\cdot10^{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Luminositeten är cirka \\(2{,}44\\cdot10^4L_\\odot\\).</p></div></div>",
-        "ledtrad": "<p>Uppgiften bildar en kedja: parallax ger avstånd, avstånd och apparent magnitud ger absolut magnitud, och den ger sedan luminositet och radie.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}00451}\\approx222\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=0{,}50-5\\lg\\frac{221{,}7}{10}\\approx-6{,}23\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-(-6{,}23)}{2{,}5}=4{,}388\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{4{,}388}\\approx2{,}44\\cdot10^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Luminositeten är 2,44·10⁴ gånger solens.</p></div>",
+        "ledtrad": "<p>Vilken absolut magnitud har stjärnan? Jämför med solens.</p>",
         "niva": "A",
         "poang": "0/0/1"
       },
       {
+        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
         "etikett": "d",
         "t": "<p>En röd superjätte har parallaxen 0,00451 bågsekunder, apparent magnitud +0,50 och yttemperaturen 3500 K.</p><div class=\"fig smal\"><svg width=\"480\" height=\"250\" viewBox=\"0 0 480 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallax: vinkeln p vid stjärnan mellan riktningarna mot solen och jorden\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><ellipse cx=\"90\" cy=\"150\" rx=\"48\" ry=\"62\" fill=\"none\" stroke=\"#9aa3b2\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"150\" r=\"13\" fill=\"#f2b632\" stroke=\"#a36f00\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">solen</text><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"#2b6cb0\"/><text x=\"60\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">jorden</text><polygon points=\"395.0,139.0 397.9,146.0 405.5,146.6 399.7,151.5 401.5,158.9 395.0,154.9 388.5,158.9 390.3,151.5 384.5,146.6 392.1,146.0\" fill=\"#f2b632\" stroke=\"#a36f00\" stroke-width=\"1\"/><text x=\"395\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">röd superjätte</text><line x1=\"90\" y1=\"150\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"88\" x2=\"395\" y2=\"150\" stroke=\"#24262b\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"88\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"116\" y=\"125\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">1 AU</text><path d=\"M335.0 150 A60 60 0 0 1 336.2 138.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"283\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">p = 0,00451″</text><path d=\"M102 138 h12 v12\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1\"/><line x1=\"90\" y1=\"190\" x2=\"395\" y2=\"190\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"242\" y=\"210\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">d = ?</text><text x=\"250\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Figuren är inte skalenlig.</text></svg></div><p>Magnituderna gäller all strålning från stjärnan.</p><div class=\"spel-en-del\"><p>Bestäm radien i R<sub>sol</sub>.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac R{R_\\odot}=\\sqrt{\\frac L{L_\\odot}}\\left(\\frac{5772}{3500}\\right)^2\\approx425\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är cirka \\(425R_\\odot\\).</p></div></div>",
-        "ledtrad": "<p>Uppgiften bildar en kedja: parallax ger avstånd, avstånd och apparent magnitud ger absolut magnitud, och den ger sedan luminositet och radie.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}00451}\\approx222\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=0{,}50-5\\lg\\frac{221{,}7}{10}\\approx-6{,}23\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-(-6{,}23)}{2{,}5}=4{,}388\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{4{,}388}\\approx2{,}44\\cdot10^4\\]</div></li><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{2{,}44\\cdot10^4}\\cdot\\left(\\frac{5772}{3500}\\right)^2\\approx425\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 425 solradier.</p></div>",
+        "ledtrad": "<p>Vilken luminositet har stjärnan? Hur hör den ihop med radien och temperaturen?</p>",
         "niva": "A",
         "poang": "0/0/1"
       }
@@ -26188,7 +26195,7 @@ window.BANK2 = [
   "typ": "tolka absolut magnitud utan magnitudberäkning",
   "t": "<p>Stjärna A har absolut magnitud −1,83 och stjärna B har absolut magnitud +2,00. Magnituderna gäller den totala strålningen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 210\" role=\"img\" aria-label=\"Två stjärnor med angivna magnituder. Symbolernas storlek visar inte stjärnornas verkliga storlek.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"210\" fill=\"white\"/><rect x=\"35\" y=\"35\" width=\"185\" height=\"140\" rx=\"12\" fill=\"#f0f5fb\" stroke=\"#2b67a2\" stroke-width=\"2\"/><rect x=\"260\" y=\"35\" width=\"185\" height=\"140\" rx=\"12\" fill=\"#f0f5fb\" stroke=\"#2b67a2\" stroke-width=\"2\"/><circle cx=\"127\" cy=\"75\" r=\"15\" fill=\"#f6cc64\" stroke=\"#846024\" stroke-width=\"2\"/><text x=\"127\" y=\"119\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">A</text><text x=\"127\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">M = −1,83</text><circle cx=\"352\" cy=\"75\" r=\"15\" fill=\"#f6cc64\" stroke=\"#846024\" stroke-width=\"2\"/><text x=\"352\" y=\"119\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">B</text><text x=\"352\" y=\"150\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">M = +2,00</text></svg></span><p>Vilken stjärna strålar ut mest energi per sekund?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Absolut magnitud jämför hur ljusstarka stjärnorna skulle vara på samma avstånd. Lägre absolut magnitud betyder större utstrålad effekt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst absolut magnitud ger störst effekt</p><p>Absolut magnitud jämför stjärnorna på samma avstånd. Talet −1,83 är lägst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A strålar ut mest energi per sekund.</p></div>",
   "familj": "Magnitud och luminositet",
   "formaga": [
     "begrepp"
@@ -26199,7 +26206,7 @@ window.BANK2 = [
   "tolerans": null,
   "självrättning": true,
   "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-  "ledtrad": "<p>Vid jämförelse av absolut magnitud tänker man sig samma avstånd till stjärnorna.</p>",
+  "ledtrad": "<p>På vilket avstånd jämförs stjärnorna när absolut magnitud används?</p>",
   "omrTidigare": [
     "farg_ljusstyrka"
   ],
@@ -26241,9 +26248,9 @@ window.BANK2 = [
     "niva": "A",
     "poang": "2/1/3",
     "typ": "kombinera parallax, magnitud, Wiens lag, luminositet och fotonenergi, ur text, sökt sex storheter",
-    "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 225\" role=\"img\" aria-label=\"Parallax p vid stjärnan. Vinkelrät sträcka 1 AU från solen till jorden.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"225\" fill=\"white\"/><path d=\"M65 145L410 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 55L410 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 55L65 145\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"145\" r=\"9\" fill=\"#f6cc64\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"55\" r=\"6\" fill=\"#2b67a2\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"410\" cy=\"145\" r=\"8\" fill=\"#f6cc64\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"36\" y=\"170\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">Solen</text><text x=\"65\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Jorden</text><text x=\"410\" y=\"173\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Stjärnan</text><text x=\"90\" y=\"105\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#243447\">1 AU</text><path d=\"M77 145L77 133\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M77 133L65 133\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"235\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">Figuren är inte skalenlig.</text><text x=\"242\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Avstånd d</text><path d=\"M350 145 A60 60 0 0 1 351.94 129.85\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"300\" y=\"136\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">p</text></svg></span><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><ol type=\"a\"><li>Hur långt bort ligger stjärnan?</li><li>Bestäm stjärnans absoluta magnitud.</li><li>Vilken yttemperatur har stjärnan?</li><li>Hur många gånger solens effekt strålar stjärnan ut?</li><li>Vilken intensitet har strålningen vid jorden?</li><li>Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm.</li></ol>",
-    "kgInstruktion": "Svara med en faktor.",
-    "s": "<div class=\"facit-v2\"><p>Parallaxen ger avståndet i parsec.</p><div class=\"facit-matte\">\\[d=\\frac1{0{,}01925}\\approx51{,}948\\ \\mathrm{pc}\\]</div><p>Jämför skenbar och absolut magnitud med hjälp av avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}M&=4{,}36+5-5\\lg(51{,}948)\\\\&\\approx0{,}78215\\end{aligned}\\]</div><p>Wiens lag kopplar strålningsmaximum till temperaturen.</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{632\\cdot10^{-9}}\\approx4585\\ \\mathrm K\\]</div><p>Den absoluta magnituden ger utstrålad effekt relativt solen.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L}{L_\\odot}&=10^{(4{,}74-M)/2{,}5}\\approx38{,}2947\\\\L&\\approx1{,}466\\cdot10^{28}\\ \\mathrm W\\end{aligned}\\]</div><p>Effekten sprids över en sfär med radien lika med avståndet. Omvandla avståndet till meter.</p><div class=\"facit-matte\">\\[\\begin{aligned}d&\\approx51{,}948\\cdot3{,}086\\cdot10^{16}\\ \\mathrm m\\\\I&=\\frac{L}{4\\pi d^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div><p>Teleskopets öppning tar emot effekten P=IA. Varje foton har energin E=hc/λ. Effekten dividerad med energin per foton ger antalet fotoner varje sekund.</p><div class=\"facit-matte\">\\[\\begin{aligned}A&=\\pi\\cdot3{,}0^2\\approx28{,}27\\ \\mathrm{m^2}\\\\P&=IA\\approx1{,}283\\cdot10^{-8}\\ \\mathrm W\\\\E&=\\frac{hc}{632\\cdot10^{-9}}\\approx3{,}14\\cdot10^{-19}\\ \\mathrm J\\\\\\frac{N}{t}&=\\frac{P}{E}\\approx4{,}08\\cdot10^{10}\\ \\mathrm{s^{-1}}\\end{aligned}\\]</div><p>Här räknas alla fotoner som om de hade våglängden 632 nm, precis som frågan anger. Det behövs ingen extra formel utöver sambanden ovan.</p><p class=\"facit-svar\"><strong>Svar:</strong> a) 51,95 pc.<br>b) +0,782.<br>c) 4585 K.<br>d) 38,3 gånger solens effekt.<br>e) \\(4{,}54\\cdot10^{-10}\\) W/m².<br>f) \\(4{,}08\\cdot10^{10}\\) fotoner/s.</p></div>",
+    "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 225\" role=\"img\" aria-label=\"Parallax p vid stjärnan. Vinkelrät sträcka 1 AU från solen till jorden.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"225\" fill=\"white\"/><path d=\"M65 145L410 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 55L410 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 55L65 145\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"145\" r=\"9\" fill=\"#f6cc64\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"55\" r=\"6\" fill=\"#2b67a2\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"410\" cy=\"145\" r=\"8\" fill=\"#f6cc64\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"36\" y=\"170\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">Solen</text><text x=\"65\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Jorden</text><text x=\"410\" y=\"173\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Stjärnan</text><text x=\"90\" y=\"105\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#243447\">1 AU</text><path d=\"M77 145L77 133\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M77 133L65 133\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"235\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">Figuren är inte skalenlig.</text><text x=\"242\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Avstånd d</text><path d=\"M350 145 A60 60 0 0 1 351.94 129.85\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"300\" y=\"136\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">p</text></svg></span><ol type=\"a\"><li>Hur långt bort ligger stjärnan?</li><li>Bestäm stjärnans absoluta magnitud.</li><li>Vilken yttemperatur har stjärnan?</li><li>Hur många gånger solens effekt strålar stjärnan ut?</li><li>Vilken intensitet har strålningen vid jorden?</li><li>Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm.</li></ol>",
+    "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 51,9 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +0,78.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{632\\cdot10^{-9}}\\approx4590\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Yttemperaturen är 4 590 K.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 38,3 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">e)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är 4,54·10⁻¹⁰ W/m².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">f)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teleskopets öppning tar emot effekten \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=4{,}54\\cdot10^{-10}\\cdot\\pi\\cdot3{,}0^2\\approx1{,}284\\cdot10^{-8}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{632\\cdot10^{-9}}\\approx3{,}143\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner per sekund: \\(\\dfrac{P}{E}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}284\\cdot10^{-8}}{3{,}143\\cdot10^{-19}}\\approx4{,}1\\cdot10^{10}~\\text{s}^{-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje sekund träffar 4,1·10¹⁰ fotoner öppningen.</p></div></div></div>",
     "familj": "Magnitud och luminositet",
     "formaga": [
       "modellering",
@@ -26301,14 +26308,14 @@ window.BANK2 = [
       "f"
     ],
     "familjNyckelTidigare": "avstandsmatning__parallax",
-    "ledtrad": "<p>Avstånd och magnitud ger utstrålad effekt. Intensitet och öppningens area ger mottagen effekt. Jämför sedan med energin per foton.</p>",
+    "ledtrad": "<p>Vilka storheter får du ur parallaxen och ur våglängden? Vad kan du räkna ut med dem?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Hur långt bort ligger stjärnan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 225\" role=\"img\" aria-label=\"Parallax p vid stjärnan. Vinkelrät sträcka 1 AU från solen till jorden.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"225\" fill=\"white\"/><path d=\"M65 145L410 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 55L410 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M65 55L65 145\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"145\" r=\"9\" fill=\"#f6cc64\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"55\" r=\"6\" fill=\"#2b67a2\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"410\" cy=\"145\" r=\"8\" fill=\"#f6cc64\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"36\" y=\"170\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">Solen</text><text x=\"65\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Jorden</text><text x=\"410\" y=\"173\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">Stjärnan</text><text x=\"90\" y=\"105\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#243447\">1 AU</text><path d=\"M77 145L77 133\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M77 133L65 133\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"235\" y=\"24\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">Figuren är inte skalenlig.</text><text x=\"242\" y=\"201\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">Avstånd d</text><path d=\"M350 145 A60 60 0 0 1 351.94 129.85\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"300\" y=\"136\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#243447\">p</text></svg></span>",
-        "s": "<div class=\"facit-v2\"><p>Parallaxen ger avståndet i parsec.</p><div class=\"facit-matte\">\\[d=\\frac1{0{,}01925}\\approx51{,}948\\ \\mathrm{pc}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 51,95 pc.</p></div>",
-        "ledtrad": "<p>Parallaxen anges i bågsekunder.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 51,9 pc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -26321,8 +26328,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Bestäm stjärnans absoluta magnitud.</p>",
-        "s": "<div class=\"facit-v2\"><p>Parallaxen ger avståndet i parsec.</p><div class=\"facit-matte\">\\[d=\\frac1{0{,}01925}\\approx51{,}948\\ \\mathrm{pc}\\]</div><p>Jämför skenbar och absolut magnitud med hjälp av avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}M&=4{,}36+5-5\\lg(51{,}948)\\\\&\\approx0{,}78215\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> +0,782.</p></div>",
-        "ledtrad": "<p>Bestäm avståndet innan du beräknar den absoluta magnituden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +0,78.</p></div>",
+        "ledtrad": "<p>Hur långt bort är stjärnan? Hur hör det ihop med magnituderna?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 4,
@@ -26335,8 +26342,8 @@ window.BANK2 = [
       {
         "etikett": "c",
         "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Vilken yttemperatur har stjärnan?</p>",
-        "s": "<div class=\"facit-v2\"><p>Wiens lag kopplar strålningsmaximum till temperaturen.</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{632\\cdot10^{-9}}\\approx4585\\ \\mathrm K\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 4585 K.</p></div>",
-        "ledtrad": "<p>Koppla våglängden vid maximum till temperaturen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag: \\(\\lambda_{\\text{max}}T=2{,}898\\cdot10^{-3}\\), lös ut \\(T\\)</p><div class=\"facit-matte\">\\[T=\\frac{2{,}898\\cdot10^{-3}}{632\\cdot10^{-9}}\\approx4590\\ \\mathrm{K}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Yttemperaturen är 4 590 K.</p></div>",
+        "ledtrad": "<p>Hur hör våglängden vid maximum ihop med temperaturen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -26349,9 +26356,9 @@ window.BANK2 = [
       {
         "etikett": "d",
         "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Hur många gånger solens effekt strålar stjärnan ut?</p>",
-        "kgInstruktion": "Svara med en faktor.",
-        "s": "<div class=\"facit-v2\"><p>Parallaxen ger avståndet i parsec.</p><div class=\"facit-matte\">\\[d=\\frac1{0{,}01925}\\approx51{,}948\\ \\mathrm{pc}\\]</div><p>Jämför skenbar och absolut magnitud med hjälp av avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}M&=4{,}36+5-5\\lg(51{,}948)\\\\&\\approx0{,}78215\\end{aligned}\\]</div><p>Den absoluta magnituden ger utstrålad effekt relativt solen.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L}{L_\\odot}&=10^{(4{,}74-M)/2{,}5}\\approx38{,}2947\\\\L&\\approx1{,}466\\cdot10^{28}\\ \\mathrm W\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 38,3 gånger solens effekt.</p></div>",
-        "ledtrad": "<p>Bestäm avstånd och absolut magnitud först.</p>",
+        "kgInstruktion": "Solens absoluta magnitud är +4,74. Svara med en faktor.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan strålar ut 38,3 gånger solens effekt.</p></div>",
+        "ledtrad": "<p>Vilken absolut magnitud har stjärnan? Jämför med solens.</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5,
@@ -26362,10 +26369,11 @@ window.BANK2 = [
         "fraga": "Hur många gånger solens effekt strålar stjärnan ut?"
       },
       {
+        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
         "etikett": "e",
         "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Vilken intensitet har strålningen vid jorden?</p>",
-        "s": "<div class=\"facit-v2\"><p>Parallaxen ger avståndet i parsec.</p><div class=\"facit-matte\">\\[d=\\frac1{0{,}01925}\\approx51{,}948\\ \\mathrm{pc}\\]</div><p>Jämför skenbar och absolut magnitud med hjälp av avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}M&=4{,}36+5-5\\lg(51{,}948)\\\\&\\approx0{,}78215\\end{aligned}\\]</div><p>Den absoluta magnituden ger utstrålad effekt relativt solen.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L}{L_\\odot}&=10^{(4{,}74-M)/2{,}5}\\approx38{,}2947\\\\L&\\approx1{,}466\\cdot10^{28}\\ \\mathrm W\\end{aligned}\\]</div><p>Effekten sprids över en sfär med radien lika med avståndet. Omvandla avståndet till meter.</p><div class=\"facit-matte\">\\[\\begin{aligned}d&\\approx51{,}948\\cdot3{,}086\\cdot10^{16}\\ \\mathrm m\\\\I&=\\frac{L}{4\\pi d^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}54\\cdot10^{-10}\\) W/m².</p></div>",
-        "ledtrad": "<p>Beräkna utstrålad effekt och hur den sprids på vägen hit.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten är 4,54·10⁻¹⁰ W/m².</p></div>",
+        "ledtrad": "<p>Hur stor effekt strålar stjärnan ut? Hur stor yta har strålningen spridit sig över vid jorden?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5,
@@ -26376,10 +26384,11 @@ window.BANK2 = [
         "fraga": "Vilken intensitet har strålningen vid jorden?"
       },
       {
+        "kgInstruktion": "Solens absoluta magnitud är +4,74.",
         "etikett": "f",
         "t": "<p>En stjärna har skenbar magnitud +4,36, parallaxen 0,01925 bågsekunder och strålningsmaximum vid 632 nm.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Ljuset antas nå jorden utan att absorberas på vägen.</p><p>Ett teleskop har en cirkelformad öppning med radien 3,0 m. Hur många fotoner träffar öppningen varje sekund? Räkna som om alla infallande fotoner har våglängden 632 nm.</p>",
-        "s": "<div class=\"facit-v2\"><p>Parallaxen ger avståndet i parsec.</p><div class=\"facit-matte\">\\[d=\\frac1{0{,}01925}\\approx51{,}948\\ \\mathrm{pc}\\]</div><p>Jämför skenbar och absolut magnitud med hjälp av avståndet.</p><div class=\"facit-matte\">\\[\\begin{aligned}M&=4{,}36+5-5\\lg(51{,}948)\\\\&\\approx0{,}78215\\end{aligned}\\]</div><p>Den absoluta magnituden ger utstrålad effekt relativt solen.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac{L}{L_\\odot}&=10^{(4{,}74-M)/2{,}5}\\approx38{,}2947\\\\L&\\approx1{,}466\\cdot10^{28}\\ \\mathrm W\\end{aligned}\\]</div><p>Effekten sprids över en sfär med radien lika med avståndet. Omvandla avståndet till meter.</p><div class=\"facit-matte\">\\[\\begin{aligned}d&\\approx51{,}948\\cdot3{,}086\\cdot10^{16}\\ \\mathrm m\\\\I&=\\frac{L}{4\\pi d^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\end{aligned}\\]</div><p>Teleskopets öppning tar emot effekten P=IA. Varje foton har energin E=hc/λ. Effekten dividerad med energin per foton ger antalet fotoner varje sekund.</p><div class=\"facit-matte\">\\[\\begin{aligned}A&=\\pi\\cdot3{,}0^2\\approx28{,}27\\ \\mathrm{m^2}\\\\P&=IA\\approx1{,}283\\cdot10^{-8}\\ \\mathrm W\\\\E&=\\frac{hc}{632\\cdot10^{-9}}\\approx3{,}14\\cdot10^{-19}\\ \\mathrm J\\\\\\frac{N}{t}&=\\frac{P}{E}\\approx4{,}08\\cdot10^{10}\\ \\mathrm{s^{-1}}\\end{aligned}\\]</div><p>Här räknas alla fotoner som om de hade våglängden 632 nm, precis som frågan anger. Det behövs ingen extra formel utöver sambanden ovan.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}08\\cdot10^{10}\\) fotoner/s.</p></div>",
-        "ledtrad": "<p>Bestäm först intensiteten vid jorden, sedan mottagen effekt och energi per foton.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}01925}\\approx51{,}95\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=4{,}36-5\\lg\\frac{51{,}95}{10}\\approx0{,}782\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-0{,}782}{2{,}5}\\approx1{,}583\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}583}\\approx38{,}3\\]</div></li><li><p class=\"facit-rubrik\">Stjärnans effekt i watt</p><div class=\"facit-matte\">\\[L=38{,}3\\cdot3{,}83\\cdot10^{26}\\approx1{,}467\\cdot10^{28}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=51{,}95\\cdot3{,}086\\cdot10^{16}\\approx1{,}603\\cdot10^{18}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\)</p><div class=\"facit-matte\">\\[I=\\frac{1{,}467\\cdot10^{28}}{4\\pi\\cdot(1{,}603\\cdot10^{18})^2}\\approx4{,}54\\cdot10^{-10}\\ \\mathrm{W/m^2}\\]</div></li><li><p class=\"facit-rubrik\">Teleskopets öppning tar emot effekten \\(P=IA\\)</p><div class=\"facit-matte\">\\[P=4{,}54\\cdot10^{-10}\\cdot\\pi\\cdot3{,}0^2\\approx1{,}284\\cdot10^{-8}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{632\\cdot10^{-9}}\\approx3{,}143\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Antalet fotoner per sekund: \\(\\dfrac{P}{E}\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}284\\cdot10^{-8}}{3{,}143\\cdot10^{-19}}\\approx4{,}1\\cdot10^{10}~\\text{s}^{-1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje sekund träffar 4,1·10¹⁰ fotoner öppningen.</p></div>",
+        "ledtrad": "<p>Hur stor effekt tar teleskopet emot? Hur stor energi har en foton?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 5,
@@ -26412,8 +26421,8 @@ window.BANK2 = [
     "niva": "A",
     "poang": "(1/2/2)",
     "typ": "rangordna stjärnors apparenta ljusstyrka från radie, temperatur och avstånd, ur tabell, sökt ordning",
-    "t": "<p>Rangordna stjärnorna efter störst till minst totalt strålningsflöde vid jorden.</p><table class=\"facit-tabell\"><thead><tr><th>Stjärna</th><th>Temperatur</th><th>Radie</th><th>Avstånd</th></tr></thead><tbody><tr><td>Altair</td><td>7992 K</td><td>1,75 R<sub>sol</sub></td><td>16,6 ljusår</td></tr><tr><td>Canopus</td><td>7350 K</td><td>71,4 R<sub>sol</sub></td><td>310 ljusår</td></tr><tr><td>Sigma Draconis</td><td>5255 K</td><td>0,776 R<sub>sol</sub></td><td>18,6 ljusår</td></tr><tr><td>Vega</td><td>9602 K</td><td>2,50 R<sub>sol</sub></td><td>25,0 ljusår</td></tr></tbody></table><p>Vilken ordning är rätt?</p><p>Magnituderna gäller all strålning från stjärnan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Magnituderna avser här den totala strålningen.</p></li><li><p></p></li><li><p>Det totala flödet är proportionellt mot R²T⁴/d².</p></li><li><p>Samma radie- och avståndsenheter kan användas för alla stjärnor eftersom bara en rangordning söks.</p></li><li><p>Altair: 0,04085 i samma relativa flödesenhet.</p></li><li><p>Canopus: 0,13948 i samma relativa flödesenhet.</p></li><li><p>Sigma Draconis: 0,0012 i samma relativa flödesenhet.</p></li><li><p>Vega: 0,07658 i samma relativa flödesenhet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Canopus, Vega, Altair och sist Sigma Draconis. Jämförelsen gäller totalt strålningsflöde, inte ljusstyrkan genom ett visst färgfilter.</p></div>",
+    "t": "<p>Rangordna stjärnorna efter störst till minst totalt strålningsflöde vid jorden.</p><table class=\"facit-tabell\"><thead><tr><th>Stjärna</th><th>Temperatur</th><th>Radie</th><th>Avstånd</th></tr></thead><tbody><tr><td>Altair</td><td>7992 K</td><td>1,75 R<sub>sol</sub></td><td>16,6 ljusår</td></tr><tr><td>Canopus</td><td>7350 K</td><td>71,4 R<sub>sol</sub></td><td>310 ljusår</td></tr><tr><td>Sigma Draconis</td><td>5255 K</td><td>0,776 R<sub>sol</sub></td><td>18,6 ljusår</td></tr><tr><td>Vega</td><td>9602 K</td><td>2,50 R<sub>sol</sub></td><td>25,0 ljusår</td></tr></tbody></table><p>Vilken ordning är rätt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningsflödet: \\(I=\\dfrac{L}{4\\pi d^2}\\) med \\(L=4\\pi R^2\\sigma T^4\\)</p><p>Flödet är proportionellt mot \\(\\left(\\dfrac{R}{d}\\right)^2T^4\\). Radien kan stå i solradier, avståndet i ljusår och temperaturen i tusental kelvin, eftersom bara ordningen söks.</p></li><li><p class=\"facit-rubrik\">Jämför stjärnorna</p><p>Altair:</p><div class=\"facit-matte\">\\[\\left(\\frac{1{,}75}{16{,}6}\\right)^2\\cdot7{,}992^4\\approx45\\]</div><p>Canopus:</p><div class=\"facit-matte\">\\[\\left(\\frac{71{,}4}{310}\\right)^2\\cdot7{,}350^4\\approx155\\]</div><p>Sigma Draconis:</p><div class=\"facit-matte\">\\[\\left(\\frac{0{,}776}{18{,}6}\\right)^2\\cdot5{,}255^4\\approx1{,}33\\]</div><p>Vega:</p><div class=\"facit-matte\">\\[\\left(\\frac{2{,}50}{25{,}0}\\right)^2\\cdot9{,}602^4\\approx85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ordningen är Canopus, Vega, Altair, Sigma Draconis.</p></div>",
     "familj": "Magnitud och luminositet",
     "formaga": [
       "modellering",
@@ -26425,7 +26434,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "avstandsmatning__avstandsmodul",
-    "ledtrad": "<p>Beräkna \\(L/L_\\odot=R^2(T/T_\\odot)^4\\), sedan \\(M=4{,}83-2{,}5\\log_{10}(L/L_\\odot)\\) och till sist \\(m=M-5+5\\log_{10}d\\), där \\(d\\) anges i parsec.</p>",
+    "ledtrad": "<p>Hur hör effekten ihop med radien och temperaturen? Hur minskar strålningen med avståndet?</p>",
     "omrTidigare": [
       "avstandsmatning"
     ],
@@ -29383,7 +29392,7 @@ window.BANK2 = [
   "poang": "1/0/0",
   "t": "<p>Sirius har skenbar magnitud −1,46 och Polstjärnan +1,98.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 255\" role=\"img\" aria-label=\"Skenbar magnitud: Sirius −1,46 och Polstjärnan +1,98 på samma skala.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"255\" fill=\"white\"/><path d=\"M60 110L420 110\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M60 105L60 115\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"60\" y=\"138\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">−2</text><path d=\"M132 105L132 115\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"132\" y=\"138\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">−1</text><path d=\"M204 105L204 115\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"204\" y=\"138\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">0</text><path d=\"M276 105L276 115\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"276\" y=\"138\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">1</text><path d=\"M348 105L348 115\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"348\" y=\"138\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">2</text><path d=\"M420 105L420 115\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"420\" y=\"138\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#243447\">3</text><circle cx=\"98.88\" cy=\"110\" r=\"5\" fill=\"#2b67a2\" stroke=\"#2b67a2\" stroke-width=\"2\"/><path d=\"M98.88 100L98.88 68\" fill=\"none\" stroke=\"#2b67a2\" stroke-width=\"1.5\"/><text x=\"98.88\" y=\"57\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#2b67a2\">Sirius</text><circle cx=\"346.56\" cy=\"110\" r=\"5\" fill=\"#087f8c\" stroke=\"#087f8c\" stroke-width=\"2\"/><path d=\"M346.56 100L346.56 68\" fill=\"none\" stroke=\"#087f8c\" stroke-width=\"1.5\"/><text x=\"346.56\" y=\"57\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#087f8c\">Polstjärnan</text><text x=\"240\" y=\"235\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#243447\">Skenbar magnitud</text></svg></span><p>Vilket påstående stämmer?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Lägre skenbar magnitud betyder att stjärnan ser ljusare ut från jorden. Men en närbelägen stjärna kan se ljus ut utan att stråla ut mest energi.</p><p class=\"facit-svar\"><strong>Svar:</strong> Sirius ser ljusast ut. För att jämföra stjärnornas utstrålade effekt behövs också deras avstånd.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst skenbar magnitud ser ljusast ut</p><p>Sirius har det lägsta talet. En stjärna kan se ljus ut bara för att den ligger nära.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sirius ser ljusast ut, men avstånden behövs för att jämföra utstrålad effekt.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "begrepp",
@@ -29395,7 +29404,7 @@ window.BANK2 = [
   "tolerans": null,
   "självrättning": true,
   "familjNyckelTidigare": "farg_ljusstyrka__magnitudskalan",
-  "ledtrad": "<p>Skilj på hur ljus stjärnan ser ut härifrån och hur mycket energi den strålar ut.</p>",
+  "ledtrad": "<p>Beskriver den skenbara magnituden hur stjärnan ser ut härifrån eller hur mycket den strålar ut?</p>",
   "omrTidigare": [
     "farg_ljusstyrka"
   ],
@@ -37823,8 +37832,8 @@ window.BANK2 = [
     "niva": "A",
     "typ": "bestämma en galax avstånd med en cepheids perioden-luminositetsrelation och avståndsmodulen, ur text, sökt avstånd",
     "poang": "(0/2/2)",
-    "t": "<p>I en avlägsen galax observeras en cepheidvariabel med perioden 30 dygn och den apparenta magnituden +24,0. För cepheider gäller ungefär <em>M</em> = −2,81·log<em>P</em> − 1,43, där <em>P</em> anges i dygn.</p><ol type=\"a\"><li>Bestäm cepheidens absoluta magnitud.</li><li>Bestäm galaxens avstånd.</li><li>Uppskatta med vilken fart galaxen rör sig bort från oss. Hubblekonstanten är 70 km/(s·Mpc).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=-2{,}81\\log30-1{,}43=-2{,}81\\cdot1{,}477-1{,}43=-5{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är \\(-5{,}58\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Avståndsmodulen ger avståndet.</p></li><li><div class=\"facit-matte\">\\[m-M=24{,}0-(-5{,}58)=29{,}58\\]\\[d=10^{(m-M+5)/5}=10^{34{,}58/5}=10^{6{,}92}=8{,}2\\cdot10^{6}\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(8{,}2\\ \\mathrm{Mpc}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=H_0d=70\\cdot8{,}2=5{,}8\\cdot10^{2}\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Recessionsfarten är cirka \\(580\\ \\mathrm{km/s}\\).</p></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-not\">Cepheider kan användas som standardljus: perioden ger den absoluta magnituden, och tillsammans med den skenbara magnituden kan avståndet bestämmas.</p></li></ol></div>",
+    "t": "<p>I en avlägsen galax observeras en cepheidvariabel med perioden 30 dygn och den apparenta magnituden +24,0. För cepheider gäller ungefär <em>M</em> = −2,81·lg <em>P</em> − 1,43, där <em>P</em> anges i dygn.</p><ol type=\"a\"><li>Bestäm cepheidens absoluta magnitud.</li><li>Bestäm galaxens avstånd.</li><li>Uppskatta med vilken fart galaxen rör sig bort från oss. Hubblekonstanten är 70 km/(s·Mpc).</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cepheidens period ger den absoluta magnituden</p><div class=\"facit-matte\">\\[M=-2{,}81\\cdot\\lg30-1{,}43\\approx-5{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −5,58.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{24{,}0-(-5{,}58)}{5}=5{,}916\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{5{,}916}\\approx8{,}24\\cdot10^6\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 8,2 Mpc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot8{,}24\\approx577\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 580 km/s.</p></div></div></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
       "problemlösning",
@@ -37847,30 +37856,30 @@ window.BANK2 = [
       true,
       true
     ],
-    "ledtrad": "<p>Markera jämviktsläget, amplituden och tiden för en hel svängning. Behöver du använda \\(F=-kx\\), energi eller \\(f=1/T\\)?</p>",
+    "ledtrad": "<p>Vad säger perioden om den absoluta magnituden? Vad behövs sedan för att få avståndet?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>I en avlägsen galax observeras en cepheidvariabel med perioden 30 dygn och den apparenta magnituden +24,0. För cepheider gäller ungefär <em>M</em> = −2,81·log<em>P</em> − 1,43, där <em>P</em> anges i dygn.</p><div class=\"spel-en-del\"><p>Bestäm cepheidens absoluta magnitud.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=-2{,}81\\log30-1{,}43=-2{,}81\\cdot1{,}477-1{,}43=-5{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är \\(-5{,}58\\).</p></div></div>",
-        "ledtrad": "<p>Markera jämviktsläget, amplituden och tiden för en hel svängning. Behöver du använda \\(F=-kx\\), energi eller \\(f=1/T\\)?</p>",
+        "t": "<p>I en avlägsen galax observeras en cepheidvariabel med perioden 30 dygn och den apparenta magnituden +24,0. För cepheider gäller ungefär <em>M</em> = −2,81·lg <em>P</em> − 1,43, där <em>P</em> anges i dygn.</p><div class=\"spel-en-del\"><p>Bestäm cepheidens absoluta magnitud.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cepheidens period ger den absoluta magnituden</p><div class=\"facit-matte\">\\[M=-2{,}81\\cdot\\lg30-1{,}43\\approx-5{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −5,58.</p></div>",
+        "ledtrad": "<p>Vilket värde ska sättas in för perioden?</p>",
         "niva": "A",
         "poang": "0/0/1"
       },
       {
         "etikett": "b",
-        "t": "<p>I en avlägsen galax observeras en cepheidvariabel med perioden 30 dygn och den apparenta magnituden +24,0. För cepheider gäller ungefär <em>M</em> = −2,81·log<em>P</em> − 1,43, där <em>P</em> anges i dygn.</p><div class=\"spel-en-del\"><p>Bestäm galaxens avstånd.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Avståndsmodulen ger avståndet.</p></li><li><div class=\"facit-matte\">\\[m-M=24{,}0-(-5{,}58)=29{,}58\\]\\[d=10^{(m-M+5)/5}=10^{34{,}58/5}=10^{6{,}92}=8{,}2\\cdot10^{6}\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(8{,}2\\ \\mathrm{Mpc}\\).</p></div></div>",
-        "ledtrad": "<p>Markera jämviktsläget, amplituden och tiden för en hel svängning. Behöver du använda \\(F=-kx\\), energi eller \\(f=1/T\\)?</p>",
+        "t": "<p>I en avlägsen galax observeras en cepheidvariabel med perioden 30 dygn och den apparenta magnituden +24,0. För cepheider gäller ungefär <em>M</em> = −2,81·lg <em>P</em> − 1,43, där <em>P</em> anges i dygn.</p><div class=\"spel-en-del\"><p>Bestäm galaxens avstånd.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cepheidens period ger den absoluta magnituden</p><div class=\"facit-matte\">\\[M=-2{,}81\\cdot\\lg30-1{,}43\\approx-5{,}58\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{24{,}0-(-5{,}58)}{5}=5{,}916\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{5{,}916}\\approx8{,}24\\cdot10^6\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 8,2 Mpc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
         "niva": "A",
         "poang": "0/0/1"
       },
       {
         "etikett": "c",
-        "t": "<p>I en avlägsen galax observeras en cepheidvariabel med perioden 30 dygn och den apparenta magnituden +24,0. För cepheider gäller ungefär <em>M</em> = −2,81·log<em>P</em> − 1,43, där <em>P</em> anges i dygn.</p><div class=\"spel-en-del\"><p>Uppskatta med vilken fart galaxen rör sig bort från oss. Hubblekonstanten är 70 km/(s·Mpc).</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[v=H_0d=70\\cdot8{,}2=5{,}8\\cdot10^{2}\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Recessionsfarten är cirka \\(580\\ \\mathrm{km/s}\\).</p></div></div>",
-        "ledtrad": "<p>Markera jämviktsläget, amplituden och tiden för en hel svängning. Behöver du använda \\(F=-kx\\), energi eller \\(f=1/T\\)?</p>",
+        "t": "<p>I en avlägsen galax observeras en cepheidvariabel med perioden 30 dygn och den apparenta magnituden +24,0. För cepheider gäller ungefär <em>M</em> = −2,81·lg <em>P</em> − 1,43, där <em>P</em> anges i dygn.</p><div class=\"spel-en-del\"><p>Uppskatta med vilken fart galaxen rör sig bort från oss. Hubblekonstanten är 70 km/(s·Mpc).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cepheidens period ger den absoluta magnituden</p><div class=\"facit-matte\">\\[M=-2{,}81\\cdot\\lg30-1{,}43\\approx-5{,}58\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{24{,}0-(-5{,}58)}{5}=5{,}916\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{5{,}916}\\approx8{,}24\\cdot10^6\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot8{,}24\\approx577\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 580 km/s.</p></div>",
+        "ledtrad": "<p>Hur hör galaxens fart ihop med avståndet?</p>",
         "niva": "A",
         "poang": "0/0/1"
       }
@@ -37908,7 +37917,7 @@ window.BANK2 = [
     "typ": "fotboll på olika avstånd",
     "poang": "(3/0/0)",
     "t": "<p>En fotboll har diametern 22 cm. Hur långt bort ska den vara för att synvinkeln ska bli</p><ol type=\"a\"><li>1 grad?</li><li>1 bågminut?</li><li>1 bågsekund?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\dfrac{0{,}22}{\\tan1^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>1′</p><div class=\"facit-matte\">\\[=\\dfrac{1}{60}^\\circ\\].</div></div></li><li><div class=\"facit-matte\">\\[d=\\dfrac{0{,}22}{\\tan(1/60)^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(756\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>1″</p><div class=\"facit-matte\">\\[=\\dfrac{1}{3\\,600}^\\circ\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\,378\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}22}{\\tan1^\\circ}\\approx12{,}6\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen ska vara 13 m bort.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågminut är \\(\\dfrac{1}{60}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{1}{60}\\approx0{,}01667^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}22}{\\tan0{,}01667^\\circ}\\approx756\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen ska vara 760 m bort.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågsekund är \\(\\dfrac{1}{3600}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{1}{3600}\\approx2{,}778\\cdot10^{-4}{}^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}22}{\\tan(2{,}778\\cdot10^{-4}{}^\\circ)}\\approx45400\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen ska vara 45 km bort.</p></div></div></div>",
     "id": "5.338",
     "miniräknare": true,
     "geogebra": false,
@@ -37951,8 +37960,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "1 grad?",
         "t": "<p>En fotboll har diametern 22 cm. Hur långt bort ska den vara för att synvinkeln ska bli</p><p>1 grad?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\dfrac{0{,}22}{\\tan1^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(13\\) m</p></div>",
-        "ledtrad": "<p>Synvinkeln är diametern delad med avståndet (i radianer).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}22}{\\tan1^\\circ}\\approx12{,}6\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen ska vara 13 m bort.</p></div>",
+        "ledtrad": "<p>Hur hör vinkeln ihop med diametern och avståndet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -37961,8 +37970,8 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "1 bågminut?",
         "t": "<p>En fotboll har diametern 22 cm. Hur långt bort ska den vara för att synvinkeln ska bli</p><p>1 bågminut?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>1′</p><div class=\"facit-matte\">\\[=\\dfrac{1}{60}^\\circ\\].</div></div></li><li><div class=\"facit-matte\">\\[d=\\dfrac{0{,}22}{\\tan(1/60)^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(756\\) m</p></div>",
-        "ledtrad": "<p>Omvandla till grader.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågminut är \\(\\dfrac{1}{60}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{1}{60}\\approx0{,}01667^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}22}{\\tan0{,}01667^\\circ}\\approx756\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen ska vara 760 m bort.</p></div>",
+        "ledtrad": "<p>Hur många grader är en bågminut?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -37971,14 +37980,14 @@ window.BANK2 = [
         "etikett": "c",
         "fraga": "1 bågsekund?",
         "t": "<p>En fotboll har diametern 22 cm. Hur långt bort ska den vara för att synvinkeln ska bli</p><p>1 bågsekund?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>1″</p><div class=\"facit-matte\">\\[=\\dfrac{1}{3\\,600}^\\circ\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\,378\\) m</p></div>",
-        "ledtrad": "<p>Omvandla till grader.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågsekund är \\(\\dfrac{1}{3600}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{1}{3600}\\approx2{,}778\\cdot10^{-4}{}^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}22}{\\tan(2{,}778\\cdot10^{-4}{}^\\circ)}\\approx45400\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bollen ska vara 45 km bort.</p></div>",
+        "ledtrad": "<p>Hur många grader är en bågsekund?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>För små vinklar är \\(\\alpha\\approx\\dfrac{D}{d}\\) i radianer.</p>",
+    "ledtrad": "<p>Hur hör synvinkeln ihop med bollens diameter och avståndet?</p>",
     "traningsniva": 2,
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
   },
@@ -37988,20 +37997,20 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avståndet till månen",
     "poang": "(2/0/0)",
-    "t": "<p>Månens diameter är 3 474 km. Månens synvinkel varierar mellan 0,4908° och 0,5683°.</p><ol type=\"a\"><li>Beräkna det största avståndet till månen.</li><li>Beräkna det minsta avståndet till månen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Minsta synvinkeln:</p><div class=\"facit-matte\">\\[d=\\dfrac{3\\,474}{\\tan0{,}4908^\\circ}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}06\\cdot10^{8}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\dfrac{3\\,474}{\\tan0{,}5683^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}50\\cdot10^{8}\\) m</p></li></ol></div>",
+    "t": "<p>En rymdfarare på månen ser jorden, som har diametern 12 742 km. Jordens synvinkel varierar mellan 1,80° och 2,05°.</p><ol type=\"a\"><li>Beräkna det största avståndet till jorden.</li><li>Beräkna det minsta avståndet till jorden.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><p>Minst synvinkel ger störst avstånd.</p><div class=\"facit-matte\">\\[d=\\frac{12742\\cdot10^3}{\\tan1{,}80^\\circ}\\approx4{,}05\\cdot10^8\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största avståndet är 4,05·10⁸ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><p>Störst synvinkel ger minst avstånd.</p><div class=\"facit-matte\">\\[d=\\frac{12742\\cdot10^3}{\\tan2{,}05^\\circ}\\approx3{,}56\\cdot10^8\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta avståndet är 3,56·10⁸ m.</p></div></div></div>",
     "id": "5.339",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Synvinkel, parallax och avståndsenheter",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      405543336.40218604,
-      350235809.55556375
+      405457000.0,
+      355976000.0
     ],
     "tolerans": [
-      6080000.0,
-      5250000.0
+      6081860.0,
+      5339640.0
     ],
     "självrättning": true,
     "formaga": [
@@ -38021,30 +38030,30 @@ window.BANK2 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Månens diameter är 3 474 km. Månens synvinkel varierar mellan 0,4908° och 0,5683°.</p>",
+    "spelIntro": "<p>En rymdfarare på månen ser jorden, som har diametern 12 742 km. Jordens synvinkel varierar mellan 1,80° och 2,05°.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Beräkna det största avståndet till månen.",
-        "t": "<p>Månens diameter är 3 474 km. Månens synvinkel varierar mellan 0,4908° och 0,5683°.</p><p>Beräkna det största avståndet till månen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Minsta synvinkeln:</p><div class=\"facit-matte\">\\[d=\\dfrac{3\\,474}{\\tan0{,}4908^\\circ}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}06\\cdot10^{8}\\) m</p></div>",
-        "ledtrad": "<p>Liten synvinkel betyder stort avstånd.</p>",
+        "fraga": "Beräkna det största avståndet till jorden.",
+        "t": "<p>En rymdfarare på månen ser jorden, som har diametern 12 742 km. Jordens synvinkel varierar mellan 1,80° och 2,05°.</p><p>Beräkna det största avståndet till jorden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><p>Minst synvinkel ger störst avstånd.</p><div class=\"facit-matte\">\\[d=\\frac{12742\\cdot10^3}{\\tan1{,}80^\\circ}\\approx4{,}05\\cdot10^8\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största avståndet är 4,05·10⁸ m.</p></div>",
+        "ledtrad": "<p>Vilken av de två vinklarna hör till det största avståndet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
         "etikett": "b",
-        "fraga": "Beräkna det minsta avståndet till månen.",
-        "t": "<p>Månens diameter är 3 474 km. Månens synvinkel varierar mellan 0,4908° och 0,5683°.</p><p>Beräkna det minsta avståndet till månen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\dfrac{3\\,474}{\\tan0{,}5683^\\circ}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}50\\cdot10^{8}\\) m</p></div>",
-        "ledtrad": "<p>Använd den största synvinkeln.</p>",
+        "fraga": "Beräkna det minsta avståndet till jorden.",
+        "t": "<p>En rymdfarare på månen ser jorden, som har diametern 12 742 km. Jordens synvinkel varierar mellan 1,80° och 2,05°.</p><p>Beräkna det minsta avståndet till jorden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><p>Störst synvinkel ger minst avstånd.</p><div class=\"facit-matte\">\\[d=\\frac{12742\\cdot10^3}{\\tan2{,}05^\\circ}\\approx3{,}56\\cdot10^8\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta avståndet är 3,56·10⁸ m.</p></div>",
+        "ledtrad": "<p>Vilken av de två vinklarna hör till det minsta avståndet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(d=\\dfrac{D}{\\tan\\alpha}\\).</p>",
+    "ledtrad": "<p>Ser jorden störst ut när den är nära eller långt bort?</p>",
     "traningsniva": 2,
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
   },
@@ -38055,7 +38064,7 @@ window.BANK2 = [
     "typ": "avståndet till solen",
     "poang": "(2/1/0)",
     "t": "<p>Solens diameter är 1 392 700 km. Dess synvinkel varierar mellan 31′27″ och 32′32″.</p><ol type=\"a\"><li>Beräkna det största avståndet till solen.</li><li>Beräkna det minsta avståndet till solen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>31′27″ \\(\\approx0{,}5242^\\circ\\).</p></li><li><p>\\(d=\\dfrac{1\\,392\\,700}{\\tan0{,}5242^\\circ}\\) km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}52\\cdot10^{11}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>32′32″ \\(\\approx0{,}5422^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}47\\cdot10^{11}\\) m</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta synvinkeln i grader</p><div class=\"facit-matte\">\\[\\alpha=\\frac{31}{60}+\\frac{27}{3600}\\approx0{,}5242^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{1392700\\cdot10^3}{\\tan0{,}5242^\\circ}\\approx1{,}52\\cdot10^{11}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största avståndet är 1,52·10¹¹ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största synvinkeln i grader</p><div class=\"facit-matte\">\\[\\alpha=\\frac{32}{60}+\\frac{32}{3600}\\approx0{,}5422^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{1392700\\cdot10^3}{\\tan0{,}5422^\\circ}\\approx1{,}47\\cdot10^{11}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta avståndet är 1,47·10¹¹ m.</p></div></div></div>",
     "id": "5.340",
     "miniräknare": true,
     "geogebra": false,
@@ -38093,8 +38102,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna det största avståndet till solen.",
         "t": "<p>Solens diameter är 1 392 700 km. Dess synvinkel varierar mellan 31′27″ och 32′32″.</p><p>Beräkna det största avståndet till solen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>31′27″ \\(\\approx0{,}5242^\\circ\\).</p></li><li><p>\\(d=\\dfrac{1\\,392\\,700}{\\tan0{,}5242^\\circ}\\) km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}52\\cdot10^{11}\\) m</p></div>",
-        "ledtrad": "<p>Omvandla bågminuter och bågsekunder till grader.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta synvinkeln i grader</p><div class=\"facit-matte\">\\[\\alpha=\\frac{31}{60}+\\frac{27}{3600}\\approx0{,}5242^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{1392700\\cdot10^3}{\\tan0{,}5242^\\circ}\\approx1{,}52\\cdot10^{11}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största avståndet är 1,52·10¹¹ m.</p></div>",
+        "ledtrad": "<p>Vilken av vinklarna hör till det största avståndet? Hur stor är den i grader?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -38103,14 +38112,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna det minsta avståndet till solen.",
         "t": "<p>Solens diameter är 1 392 700 km. Dess synvinkel varierar mellan 31′27″ och 32′32″.</p><p>Beräkna det minsta avståndet till solen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>32′32″ \\(\\approx0{,}5422^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}47\\cdot10^{11}\\) m</p></div>",
-        "ledtrad": "<p>Använd den största synvinkeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den största synvinkeln i grader</p><div class=\"facit-matte\">\\[\\alpha=\\frac{32}{60}+\\frac{32}{3600}\\approx0{,}5422^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{1392700\\cdot10^3}{\\tan0{,}5422^\\circ}\\approx1{,}47\\cdot10^{11}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta avståndet är 1,47·10¹¹ m.</p></div>",
+        "ledtrad": "<p>Vilken av vinklarna hör till det minsta avståndet? Hur stor är den i grader?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Jämför med 1 AU \\(=1{,}496\\cdot10^{11}\\) m.</p>",
+    "ledtrad": "<p>Hur skriver du vinklarna i grader? Vilken av dem hör till det största avståndet?</p>",
     "traningsniva": 2,
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
   },
@@ -38120,22 +38129,22 @@ window.BANK2 = [
     "niva": "E",
     "typ": "Mars synvinkel",
     "poang": "(1/0/0)",
-    "t": "<p>När Mars är närmast jorden är avståndet \\(55{,}76\\cdot10^6\\) km. Mars diameter är 6 679 km. Vilken synvinkel har Mars?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\alpha=\\dfrac{6\\,679}{55{,}76\\cdot10^6}\\) rad, omräknat till grader.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0069\\) °</p></div>",
+    "t": "<p>När Mars är närmast jorden är avståndet \\(55{,}76\\cdot10^6\\) km. Mars diameter är 6 779 km. Vilken synvinkel har Mars?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Liten synvinkel i radianer: \\(\\alpha=\\dfrac{D}{d}\\)</p><div class=\"facit-matte\">\\[\\alpha=\\frac{6779}{55{,}76\\cdot10^6}\\approx1{,}216\\cdot10^{-4}~\\text{rad}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till grader</p><div class=\"facit-matte\">\\[\\alpha=1{,}216\\cdot10^{-4}\\cdot\\frac{180}{\\pi}\\approx0{,}00697^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mars synvinkel är 0,0070°.</p></div>",
     "id": "5.341",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Synvinkel, parallax och avståndsenheter",
     "svarstyp": "numeriskt",
-    "rättSvar": 0.006862957520944706,
-    "tolerans": 0.0001,
+    "rättSvar": 0.00696571,
+    "tolerans": 0.000104486,
     "självrättning": true,
     "formaga": [
       "procedur",
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vinkeln i radianer är diametern delad med avståndet.</p>",
+    "ledtrad": "<p>Hur stor blir vinkeln i radianer? Hur räknar du om den till grader?</p>",
     "traningsniva": 2,
     "svarEnhet": "°",
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
@@ -38147,7 +38156,7 @@ window.BANK2 = [
     "typ": "Venus synvinkel",
     "poang": "(1/0/0)",
     "t": "<p>Venus är vid ett tillfälle \\(40\\cdot10^6\\) km från jorden. Dess diameter är 12 104 km. Vilken synvinkel har Venus?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\alpha=\\dfrac{12\\,104}{40\\cdot10^6}\\) rad \\(=\\dfrac{12\\,104}{40\\cdot10^6}\\cdot\\dfrac{180}{\\pi}\\cdot3\\,600\\)″.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(62\\) ″</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Liten synvinkel i radianer: \\(\\alpha=\\dfrac{D}{d}\\)</p><div class=\"facit-matte\">\\[\\alpha=\\frac{12104}{40\\cdot10^6}\\approx3{,}026\\cdot10^{-4}~\\text{rad}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till bågsekunder: 1° är 3600″</p><div class=\"facit-matte\">\\[3{,}026\\cdot10^{-4}\\cdot\\frac{180}{\\pi}\\cdot3600\\approx62''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Venus synvinkel är 62″.</p></div>",
     "id": "5.342",
     "miniräknare": true,
     "geogebra": false,
@@ -38161,7 +38170,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>1° = 3 600″.</p>",
+    "ledtrad": "<p>Hur stor blir vinkeln i radianer? Hur många bågsekunder är en grad?</p>",
     "traningsniva": 2,
     "svarEnhet": "″",
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
@@ -38173,7 +38182,7 @@ window.BANK2 = [
     "typ": "stora Magellanska molnet",
     "poang": "(2/0/0)",
     "t": "<p>Stora Magellanska molnet ligger 50 000 pc från oss.</p><ol type=\"a\"><li>Bestäm avståndet i meter.</li><li>Bestäm avståndet i ljusår.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[50\\,000\\cdot3{,}086\\cdot10^{16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\cdot10^{21}\\) m</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[50\\,000\\cdot3{,}264\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}63\\cdot10^{5}\\) ljusår</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=50000\\cdot3{,}086\\cdot10^{16}\\approx1{,}54\\cdot10^{21}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,5·10²¹ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=50000\\cdot3{,}26=163000~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 163 000 ljusår.</p></div></div></div>",
     "id": "5.343",
     "miniräknare": true,
     "geogebra": false,
@@ -38211,8 +38220,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm avståndet i meter.",
         "t": "<p>Stora Magellanska molnet ligger 50 000 pc från oss.</p><p>Bestäm avståndet i meter.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[50\\,000\\cdot3{,}086\\cdot10^{16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}5\\cdot10^{21}\\) m</p></div>",
-        "ledtrad": "<p>1 pc \\(=3{,}086\\cdot10^{16}\\) m.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=50000\\cdot3{,}086\\cdot10^{16}\\approx1{,}54\\cdot10^{21}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,5·10²¹ m.</p></div>",
+        "ledtrad": "<p>Hur många meter är en parsec?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -38221,14 +38230,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Bestäm avståndet i ljusår.",
         "t": "<p>Stora Magellanska molnet ligger 50 000 pc från oss.</p><p>Bestäm avståndet i ljusår.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[50\\,000\\cdot3{,}264\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}63\\cdot10^{5}\\) ljusår</p></div>",
-        "ledtrad": "<p>1 pc \\(=3{,}264\\) ljusår.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=50000\\cdot3{,}26=163000~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 163 000 ljusår.</p></div>",
+        "ledtrad": "<p>Hur många ljusår är en parsec?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>Enhetsomvandling.</p>",
+    "ledtrad": "<p>Hur stor är en parsec i de andra enheterna?</p>",
     "traningsniva": 1,
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
   },
@@ -38238,20 +38247,20 @@ window.BANK2 = [
     "niva": "E",
     "typ": "avstånd ur parallax",
     "poang": "(2/0/0)",
-    "t": "<p>En stjärnas parallax är 0,393″.</p><ol type=\"a\"><li>Hur långt bort är stjärnan i parsec?</li><li>Hur långt bort är stjärnan i meter?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\dfrac{1}{0{,}393}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}54\\) pc</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2{,}54\\cdot3{,}086\\cdot10^{16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}85\\cdot10^{16}\\) m</p></li></ol></div>",
+    "t": "<p>En stjärnas parallax är 0,176″.</p><ol type=\"a\"><li>Hur långt bort är stjärnan i parsec?</li><li>Hur långt bort är stjärnan i meter?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}176}\\approx5{,}68\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 5,68 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=5{,}68\\cdot3{,}086\\cdot10^{16}\\approx1{,}75\\cdot10^{17}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,75·10¹⁷ m.</p></div></div></div>",
     "id": "5.344",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Synvinkel, parallax och avståndsenheter",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      2.544529262086514,
-      7.852417302798982e+16
+      5.68182,
+      1.75341e+17
     ],
     "tolerans": [
-      0.0382,
-      1180000000000000.0
+      0.0852273,
+      2630110000000000.0
     ],
     "självrättning": true,
     "formaga": [
@@ -38271,14 +38280,14 @@ window.BANK2 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En stjärnas parallax är 0,393″.</p>",
+    "spelIntro": "<p>En stjärnas parallax är 0,176″.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur långt bort är stjärnan i parsec?",
-        "t": "<p>En stjärnas parallax är 0,393″.</p><p>Hur långt bort är stjärnan i parsec?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\dfrac{1}{0{,}393}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}54\\) pc</p></div>",
-        "ledtrad": "<p>\\(r=\\dfrac1p\\).</p>",
+        "t": "<p>En stjärnas parallax är 0,176″.</p><p>Hur långt bort är stjärnan i parsec?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}176}\\approx5{,}68\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 5,68 pc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -38286,15 +38295,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Hur långt bort är stjärnan i meter?",
-        "t": "<p>En stjärnas parallax är 0,393″.</p>Avståndet är 2,54 pc.<p>Hur långt bort är stjärnan i meter?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2{,}54\\cdot3{,}086\\cdot10^{16}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}85\\cdot10^{16}\\) m</p></div>",
-        "ledtrad": "<p>Omvandla parsec till meter.</p>",
+        "t": "<p>En stjärnas parallax är 0,176″.</p>Avståndet är 5,68 pc.<p>Hur långt bort är stjärnan i meter?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=5{,}68\\cdot3{,}086\\cdot10^{16}\\approx1{,}75\\cdot10^{17}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,75·10¹⁷ m.</p></div>",
+        "ledtrad": "<p>Hur många meter är en parsec?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(r=\\dfrac1p\\).</p>",
+    "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
     "traningsniva": 1,
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
   },
@@ -38304,20 +38313,20 @@ window.BANK2 = [
     "niva": "E",
     "typ": "Procyons parallax",
     "poang": "(2/0/0)",
-    "t": "<p>Procyon är 11,40 ljusår bort.</p><ol type=\"a\"><li>Hur många parsec är det?</li><li>Bestäm parallaxen.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{11{,}40}{3{,}264}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}49\\) pc</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p=\\dfrac{1}{3{,}49}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}286\\) ″</p></li></ol></div>",
+    "t": "<p>Stjärnan Epsilon Eridani är 10,5 ljusår bort.</p><ol type=\"a\"><li>Hur många parsec är det?</li><li>Bestäm parallaxen.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till parsec: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=\\frac{10{,}5}{3{,}26}\\approx3{,}22\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,22 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{3{,}22}\\approx0{,}311''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,311″.</p></div></div></div>",
     "id": "5.345",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Synvinkel, parallax och avståndsenheter",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      3.49264705882353,
-      0.2863157894736842
+      3.22086,
+      0.310476
     ],
     "tolerans": [
-      0.0524,
-      0.00429
+      0.0483129,
+      0.00465714
     ],
     "självrättning": true,
     "formaga": [
@@ -38337,14 +38346,14 @@ window.BANK2 = [
       "″"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Procyon är 11,40 ljusår bort.</p>",
+    "spelIntro": "<p>Stjärnan Epsilon Eridani är 10,5 ljusår bort.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Hur många parsec är det?",
-        "t": "<p>Procyon är 11,40 ljusår bort.</p><p>Hur många parsec är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\dfrac{11{,}40}{3{,}264}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}49\\) pc</p></div>",
-        "ledtrad": "<p>Omvandla ljusår till parsec.</p>",
+        "t": "<p>Stjärnan Epsilon Eridani är 10,5 ljusår bort.</p><p>Hur många parsec är det?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till parsec: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=\\frac{10{,}5}{3{,}26}\\approx3{,}22\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,22 pc.</p></div>",
+        "ledtrad": "<p>Hur många ljusår är en parsec?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -38352,15 +38361,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm parallaxen.",
-        "t": "<p>Procyon är 11,40 ljusår bort.</p>Avståndet är 3,49 pc.<p>Bestäm parallaxen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p=\\dfrac{1}{3{,}49}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}286\\) ″</p></div>",
-        "ledtrad": "<p>\\(p=\\dfrac1r\\).</p>",
+        "t": "<p>Stjärnan Epsilon Eridani är 10,5 ljusår bort.</p>Avståndet är 3,22 pc.<p>Bestäm parallaxen.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{3{,}22}\\approx0{,}311''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,311″.</p></div>",
+        "ledtrad": "<p>Hur hör parallaxen ihop med avståndet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(r=\\dfrac1p\\).</p>",
+    "ledtrad": "<p>Hur många ljusår är en parsec? Hur hör avståndet ihop med parallaxen?</p>",
     "traningsniva": 1,
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
   },
@@ -38452,7 +38461,7 @@ window.BANK2 = [
     "typ": "bestäm stjärnavstånd med avståndsmodul",
     "poang": "(2/0/0)",
     "t": "<p>En stjärna har apparent magnitud \\(m=10\\) och absolut magnitud \\(M=5\\).</p><p>Bestäm avståndet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt in magnituderna i avståndsmodulen och lös ut d.</p></li><li><div class=\"facit-matte\">\\[5=5\\log_{10}(d/10)\\]\\[d=100{,}0\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(100\\ \\mathrm{pc}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{10-5}{5}=1\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^1=100\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 100 pc.</p></div>",
     "familj": "Apparent och absolut magnitud",
     "familjNyckel": "avstandsmatning__astronomisk_avstandsmatning",
     "formaga": [
@@ -38466,7 +38475,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "pc",
     "familjNyckelTidigare": "avstandsmatning__avstandsmodul",
-    "ledtrad": "<p>Sätt in magnituderna i avståndsmodulen och lös ut d. Identifiera vilken avståndsmetod uppgiften använder.</p>",
+    "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
     "omrTidigare": [
       "avstandsmatning"
     ],
@@ -38485,7 +38494,7 @@ window.BANK2 = [
     "typ": "bestäm stjärnavstånd med avståndsmodul",
     "poang": "(1/2/0)",
     "t": "<p>En stjärna har apparent magnitud \\(m=15\\) och absolut magnitud \\(M=0\\).</p><p>Bestäm avståndet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt in magnituderna i avståndsmodulen och lös ut d.</p></li><li><div class=\"facit-matte\">\\[15=5\\log_{10}(d/10)\\]\\[d=10000{,}0\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är cirka \\(1\\cdot10^{4}\\ \\mathrm{pc}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{15-0}{5}=3\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^3=10000\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 10 000 pc.</p></div>",
     "familj": "Apparent och absolut magnitud",
     "familjNyckel": "avstandsmatning__astronomisk_avstandsmatning",
     "formaga": [
@@ -38499,7 +38508,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "pc",
     "familjNyckelTidigare": "avstandsmatning__avstandsmodul",
-    "ledtrad": "<p>Sätt in magnituderna i avståndsmodulen och lös ut d. Identifiera vilken avståndsmetod uppgiften använder.</p>",
+    "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
     "omrTidigare": [
       "avstandsmatning"
     ],
@@ -38518,7 +38527,7 @@ window.BANK2 = [
     "typ": "bestäm apparent magnitud från avstånd och absolut magnitud",
     "poang": "(1/2/0)",
     "t": "<p>En stjärna har absolut magnitud M = +4,0 och ligger 250 pc bort.</p><p>Vilken apparent magnitud får den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd</p><div class=\"facit-matte\">\\[m-M=5\\log_{10}(d/10\\,\\mathrm{pc})\\].</div></div></li><li><div class=\"facit-matte\">\\[m=4{,}0+5\\log_{10}(250/10)=10{,}99\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är cirka \\(10{,}99\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=4{,}0+5\\lg\\frac{250}{10}\\approx10{,}99\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är +11,0.</p></div>",
     "familj": "Apparent och absolut magnitud",
     "familjNyckel": "avstandsmatning__astronomisk_avstandsmatning",
     "formaga": [
@@ -38532,7 +38541,7 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": null,
     "familjNyckelTidigare": "avstandsmatning__avstandsmodul",
-    "ledtrad": "<p>Använd \\(m-M=5\\log_{10}(d/10\\,\\mathrm{pc})\\). Identifiera vilken avståndsmetod uppgiften använder.</p>",
+    "ledtrad": "<p>Ligger stjärnan närmare eller längre bort än 10 pc? Blir den apparenta magnituden större eller mindre?</p>",
     "omrTidigare": [
       "avstandsmatning"
     ],
@@ -38548,7 +38557,7 @@ window.BANK2 = [
     "typ": "Tau Ceti",
     "poang": "(2/1/0)",
     "t": "<p>Tau Ceti har den apparenta magnituden +3,49 och den absoluta magnituden +5,69.</p><ol type=\"a\"><li>Bestäm avståndet till stjärnan.</li><li>Vilken parallax har stjärnan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lg r=\\dfrac{m-M+5}{5}=\\dfrac{3{,}49-5{,}69+5}{5}=0{,}56\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}63\\) pc</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p=\\dfrac{1}{3{,}63}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}275\\) ″</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{3{,}49-5{,}69}{5}=-0{,}44\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{-0{,}44}\\approx3{,}63\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,63 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{3{,}63}\\approx0{,}275''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,275″.</p></div></div></div>",
     "id": "5.349",
     "miniräknare": true,
     "geogebra": false,
@@ -38586,8 +38595,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm avståndet till stjärnan.",
         "t": "<p>Tau Ceti har den apparenta magnituden +3,49 och den absoluta magnituden +5,69.</p><p>Bestäm avståndet till stjärnan.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\lg r=\\dfrac{m-M+5}{5}=\\dfrac{3{,}49-5{,}69+5}{5}=0{,}56\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}63\\) pc</p></div>",
-        "ledtrad": "<p>Lös ut \\(\\lg r\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{3{,}49-5{,}69}{5}=-0{,}44\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{-0{,}44}\\approx3{,}63\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,63 pc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
         "niva": "E",
         "poang": "(1/1/0)",
         "traningsniva": 2
@@ -38596,14 +38605,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken parallax har stjärnan?",
         "t": "<p>Tau Ceti har den apparenta magnituden +3,49 och den absoluta magnituden +5,69.</p><p>Avståndet är 3,63 pc.</p><p>Vilken parallax har stjärnan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[p=\\dfrac{1}{3{,}63}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}275\\) ″</p></div>",
-        "ledtrad": "<p>\\(p=\\dfrac1r\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{3{,}63}\\approx0{,}275''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,275″.</p></div>",
+        "ledtrad": "<p>Hur hör parallaxen ihop med avståndet?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(M=m+5-5\\lg r\\).</p>",
+    "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
     "traningsniva": 2,
     "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
   },
@@ -38614,7 +38623,7 @@ window.BANK2 = [
     "typ": "DX Cancri",
     "poang": "(2/0/0)",
     "t": "<p>DX Cancri har den apparenta magnituden +14,78 och parallaxen 0,2758″.</p><ol type=\"a\"><li>Bestäm avståndet.</li><li>Vilken absolut magnitud har stjärnan?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\dfrac{1}{0{,}2758}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}63\\) pc</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=14{,}78+5-5\\lg3{,}626\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16{,}98\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}2758}\\approx3{,}63\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,63 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=14{,}78-5\\lg\\frac{3{,}626}{10}\\approx16{,}98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +16,98.</p></div></div></div>",
     "id": "5.350",
     "miniräknare": true,
     "geogebra": false,
@@ -38652,8 +38661,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm avståndet.",
         "t": "<p>DX Cancri har den apparenta magnituden +14,78 och parallaxen 0,2758″.</p><p>Bestäm avståndet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\dfrac{1}{0{,}2758}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}63\\) pc</p></div>",
-        "ledtrad": "<p>\\(r=\\dfrac1p\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}2758}\\approx3{,}63\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 3,63 pc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -38662,14 +38671,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Vilken absolut magnitud har stjärnan?",
         "t": "<p>DX Cancri har den apparenta magnituden +14,78 och parallaxen 0,2758″.</p><p>Avståndet är 3,626 pc.</p><p>Vilken absolut magnitud har stjärnan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=14{,}78+5-5\\lg3{,}626\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16{,}98\\)</p></div>",
-        "ledtrad": "<p>\\(M=m+5-5\\lg r\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=14{,}78-5\\lg\\frac{3{,}626}{10}\\approx16{,}98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +16,98.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(M=m+5-5\\lg r\\).</p>",
+    "ledtrad": "<p>Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?</p>",
     "traningsniva": 2,
     "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
   },
@@ -38680,7 +38689,7 @@ window.BANK2 = [
     "typ": "61 Cygni B",
     "poang": "(2/0/0)",
     "t": "<p>61 Cygni B har den apparenta magnituden +6,09 och är 11,52 ljusår bort.</p><ol type=\"a\"><li>Bestäm stjärnans parallax.</li><li>Bestäm stjärnans absoluta magnitud.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(r=\\dfrac{11{,}52}{3{,}264}\\approx3{,}529\\) pc.</p></li><li><div class=\"facit-matte\">\\[p=\\dfrac1r\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}283\\) ″</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=6{,}09+5-5\\lg3{,}529\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}35\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till parsec: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=\\frac{11{,}52}{3{,}26}\\approx3{,}53\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{3{,}53}\\approx0{,}283''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,283″.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=6{,}09-5\\lg\\frac{3{,}53}{10}\\approx8{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +8,35.</p></div></div></div>",
     "id": "5.351",
     "miniräknare": true,
     "geogebra": false,
@@ -38718,8 +38727,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Bestäm stjärnans parallax.",
         "t": "<p>61 Cygni B har den apparenta magnituden +6,09 och är 11,52 ljusår bort.</p><p>Bestäm stjärnans parallax.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(r=\\dfrac{11{,}52}{3{,}264}\\approx3{,}529\\) pc.</p></li><li><div class=\"facit-matte\">\\[p=\\dfrac1r\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}283\\) ″</p></div>",
-        "ledtrad": "<p>Omvandla till parsec.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till parsec: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=\\frac{11{,}52}{3{,}26}\\approx3{,}53\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Parallaxen ur avståndet: \\(p=\\dfrac{1}{d}\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{3{,}53}\\approx0{,}283''\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen är 0,283″.</p></div>",
+        "ledtrad": "<p>Hur många parsec är avståndet? Hur hör det ihop med parallaxen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
@@ -38727,15 +38736,15 @@ window.BANK2 = [
       {
         "etikett": "b",
         "fraga": "Bestäm stjärnans absoluta magnitud.",
-        "t": "<p>61 Cygni B har den apparenta magnituden +6,09 och är 11,52 ljusår bort.</p><p>Avståndet är 3,529 pc.</p><p>Bestäm stjärnans absoluta magnitud.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=6{,}09+5-5\\lg3{,}529\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}35\\)</p></div>",
-        "ledtrad": "<p>\\(M=m+5-5\\lg r\\).</p>",
+        "t": "<p>61 Cygni B har den apparenta magnituden +6,09 och är 11,52 ljusår bort.</p><p>Avståndet är 3,53 pc.</p><p>Bestäm stjärnans absoluta magnitud.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=6{,}09-5\\lg\\frac{3{,}53}{10}\\approx8{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +8,35.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(M=m+5-5\\lg r\\).</p>",
+    "ledtrad": "<p>Hur många parsec bort är stjärnan?</p>",
     "traningsniva": 2,
     "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
   },
@@ -38746,7 +38755,7 @@ window.BANK2 = [
     "typ": "Kapteyns stjärna",
     "poang": "(2/0/0)",
     "t": "<p>Kapteyns stjärna har parallaxen 0,250″ och den absoluta magnituden +10,89. Med blotta ögat ser man stjärnor ned till magnitud +6,0.</p><ol type=\"a\"><li>Beräkna avståndet.</li><li>Beräkna den apparenta magnituden.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\dfrac1{0{,}250}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}00\\) pc</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m=M-5+5\\lg r=10{,}89-5+5\\lg4{,}00\\].</div></li><li><p>Större än 6,0, så stjärnan syns inte med blotta ögat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}90\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}250}=4{,}00\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 4,00 pc.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=10{,}89+5\\lg\\frac{4{,}00}{10}\\approx8{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är +8,90.</p></div></div></div>",
     "id": "5.352",
     "miniräknare": true,
     "geogebra": false,
@@ -38784,8 +38793,8 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "Beräkna avståndet.",
         "t": "<p>Kapteyns stjärna har parallaxen 0,250″ och den absoluta magnituden +10,89. Med blotta ögat ser man stjärnor ned till magnitud +6,0.</p><p>Beräkna avståndet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=\\dfrac1{0{,}250}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}00\\) pc</p></div>",
-        "ledtrad": "<p>\\(r=\\dfrac1p\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}250}=4{,}00\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 4,00 pc.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -38794,14 +38803,14 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "Beräkna den apparenta magnituden.",
         "t": "<p>Kapteyns stjärna har parallaxen 0,250″ och den absoluta magnituden +10,89. Med blotta ögat ser man stjärnor ned till magnitud +6,0.</p><p>Avståndet är 4,00 pc.</p><p>Beräkna den apparenta magnituden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m=M-5+5\\lg r=10{,}89-5+5\\lg4{,}00\\].</div></li><li><p>Större än 6,0, så stjärnan syns inte med blotta ögat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8{,}90\\)</p></div>",
-        "ledtrad": "<p>Lös ut \\(m\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=10{,}89+5\\lg\\frac{4{,}00}{10}\\approx8{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är +8,90.</p></div>",
+        "ledtrad": "<p>Hur hör avståndet ihop med de två magnituderna?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(M=m+5-5\\lg r\\).</p>",
+    "ledtrad": "<p>Vilken storhet får du direkt ur parallaxen? Hur hör den ihop med magnituderna?</p>",
     "traningsniva": 2,
     "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
   },
@@ -38862,21 +38871,21 @@ window.BANK2 = [
     "niva": "A",
     "typ": "hur långt bort syns solen",
     "poang": "(0/1/1)",
-    "t": "<p>Solen har den apparenta magnituden −26,74 på avståndet 1 AU. Med blotta ögat syns stjärnor ned till magnitud +6,0. Hur långt bort kan man vara och fortfarande se solen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M_\\odot=-26{,}74+5-5\\lg(4{,}848\\cdot10^{-6})\\approx4{,}83\\].</div></li><li><div class=\"facit-matte\">\\[\\lg r=\\dfrac{6{,}0-4{,}83+5}{5}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\) pc</p></div>",
+    "t": "<p>Solen har den apparenta magnituden −26,74 på avståndet 1 AU. I en handkikare syns stjärnor ned till magnitud +9,0. Hur långt bort kan man vara och fortfarande se solen i kikaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma stjärna på två avstånd: \\(m_2-m_1=5\\lg\\dfrac{d_2}{d_1}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_2}{d_1}=\\frac{9{,}0-(-26{,}74)}{5}=7{,}148\\]</div><div class=\"facit-matte\">\\[\\frac{d_2}{d_1}=10^{7{,}148}\\approx1{,}406\\cdot10^7\\]</div></li><li><p class=\"facit-rubrik\">Räkna om från AU till meter och parsec</p><div class=\"facit-matte\">\\[d_2=1{,}406\\cdot10^7\\cdot1{,}496\\cdot10^{11}\\approx2{,}103\\cdot10^{18}\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[d_2=\\frac{2{,}103\\cdot10^{18}}{3{,}086\\cdot10^{16}}\\approx68\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solen syns i kikaren på avstånd upp till 68 pc.</p></div>",
     "id": "5.355",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Apparent och absolut magnitud",
     "svarstyp": "numeriskt",
-    "rättSvar": 17.12125800417261,
-    "tolerans": 0.51,
+    "rättSvar": 68.161,
+    "tolerans": 1.02241,
     "självrättning": true,
     "formaga": [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm solens absoluta magnitud först.</p>",
+    "ledtrad": "<p>Hur mycket får magnituden öka? Hur många gånger längre bort motsvarar det?</p>",
     "traningsniva": 4,
     "svarEnhet": "pc",
     "familjNyckel": "magnituder__apparent_och_absolut_magnitud"
@@ -38888,7 +38897,8 @@ window.BANK2 = [
     "typ": "luminositet ur absolut magnitud (Altair)",
     "poang": "(1/0/0)",
     "t": "<p>Stjärnan Altair har den absoluta magnituden +2,2.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger större luminositet än solen har Altair?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämför med solens absoluta magnitud, cirka +4,7.</p></li><li><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{0{,}4(4{,}74-2{,}2)}\\approx10{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10 gånger.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-2{,}2}{2{,}5}=1{,}016\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{1{,}016}\\approx10{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Altair har cirka 10 gånger större luminositet än solen.</p></div>",
+    "kgInstruktion": "Solens absoluta magnitud är +4,74.",
     "id": "5.356",
     "miniräknare": true,
     "geogebra": false,
@@ -38901,7 +38911,7 @@ window.BANK2 = [
       "procedur",
       "modellering"
     ],
-    "ledtrad": "<p>Skillnaden i absolut magnitud mot solen ger luminositetskvoten. 5 magnituder motsvarar en faktor 100.</p>",
+    "ledtrad": "<p>Hur stor är skillnaden mot solens absoluta magnitud?</p>",
     "traningsniva": 2,
     "familjNyckel": "magnituder__magnitud_och_luminositet",
     "svarFormat": "numeriskt"
@@ -38913,7 +38923,8 @@ window.BANK2 = [
   "typ": "absolut magnitud ur luminositet (Wolf 359)",
   "poang": "(1/0/0)",
   "t": "<p>Den röda dvärgen Wolf 359 har en luminositet som är 0,0010 gånger solens.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Vilken absolut magnitud har Wolf 359?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=M_\\odot-2{,}5\\lg\\frac{L}{L_\\odot}\\]</div></li><li><div class=\"facit-matte\">\\[\\begin{gathered}M=4{,}74-2{,}5\\lg0{,}0010\\\\=4{,}74+7{,}5\\approx12{,}2\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(+12{,}2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg0{,}0010\\approx12{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +12,2.</p></div>",
+  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
   "id": "5.357",
   "miniräknare": true,
   "geogebra": false,
@@ -38926,7 +38937,7 @@ window.BANK2 = [
     "procedur",
     "modellering"
   ],
-  "ledtrad": "<p>En tusendel av solens luminositet är tre faktorer 10. Varje faktor 10 motsvarar 2,5 magnituder.</p>",
+  "ledtrad": "<p>Ska den absoluta magnituden bli större eller mindre än solens?</p>",
   "traningsniva": 2,
   "familjNyckel": "magnituder__magnitud_och_luminositet",
   "svarFormat": "numeriskt"
@@ -38938,7 +38949,8 @@ window.BANK2 = [
   "typ": "absolut magnitud ur luminositet (Canopus)",
   "poang": "(1/0/0)",
   "t": "<p>Canopus är den näst ljusaste stjärnan på natthimlen. Den har 10 700 gånger solens luminositet.</p><p>Magnituderna gäller all strålning från stjärnan.</p><p>Vilken absolut magnitud har Canopus?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\begin{gathered}M=4{,}74-2{,}5\\lg10\\,700\\\\\\approx-5{,}33\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(-5{,}3\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg10700\\approx-5{,}33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −5,3.</p></div>",
+  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
   "id": "5.358",
   "miniräknare": true,
   "geogebra": false,
@@ -38951,7 +38963,7 @@ window.BANK2 = [
     "procedur",
     "modellering"
   ],
-  "ledtrad": "<p>Ju större luminositet, desto lägre (mer negativ) absolut magnitud.</p>",
+  "ledtrad": "<p>Ska den absoluta magnituden bli större eller mindre än solens?</p>",
   "traningsniva": 2,
   "familjNyckel": "magnituder__magnitud_och_luminositet",
   "svarFormat": "numeriskt"
@@ -60157,7 +60169,7 @@ window.BANK2 = [
   "typ": "störst parallax",
   "t": "<p>Figuren visar (inte skalenligt) hur tre stjärnor A, B och C ses från jorden med ett halvårs mellanrum. Vilken stjärna har störst parallax?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" role=\"img\" aria-label=\"Jordens bana runt solen nederst. Tre stjärnor A, B och C ligger på olika avstånd rakt ovanför. Från jordens två lägen i banan dras linjer till varje stjärna, och vinklarna blir mindre ju längre bort stjärnan ligger.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><ellipse cx=\"210\" cy=\"225\" rx=\"90\" ry=\"18\" fill=\"none\" stroke=\"#9aa7b4\" stroke-dasharray=\"5 4\"/><circle cx=\"210\" cy=\"225\" r=\"9\" fill=\"#f5c542\" stroke=\"#172b3a\"/><circle cx=\"120\" cy=\"225\" r=\"6\" fill=\"#2f6fca\"/><circle cx=\"300\" cy=\"225\" r=\"6\" fill=\"#2f6fca\"/><text x=\"120\" y=\"250\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">jorden i januari</text><text x=\"300\" y=\"250\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">jorden i juli</text><line x1=\"120\" y1=\"225\" x2=\"210\" y2=\"150\" stroke=\"#d9622b\" stroke-width=\"1.2\"/><line x1=\"300\" y1=\"225\" x2=\"210\" y2=\"150\" stroke=\"#d9622b\" stroke-width=\"1.2\"/><circle cx=\"210\" cy=\"150\" r=\"5\" fill=\"#172b3a\"/><text x=\"222\" y=\"155\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#172b3a\">A</text><line x1=\"120\" y1=\"225\" x2=\"210\" y2=\"90\" stroke=\"#d9622b\" stroke-width=\"1.2\"/><line x1=\"300\" y1=\"225\" x2=\"210\" y2=\"90\" stroke=\"#d9622b\" stroke-width=\"1.2\"/><circle cx=\"210\" cy=\"90\" r=\"5\" fill=\"#172b3a\"/><text x=\"222\" y=\"95\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#172b3a\">B</text><line x1=\"120\" y1=\"225\" x2=\"210\" y2=\"30\" stroke=\"#d9622b\" stroke-width=\"1.2\"/><line x1=\"300\" y1=\"225\" x2=\"210\" y2=\"30\" stroke=\"#d9622b\" stroke-width=\"1.2\"/><circle cx=\"210\" cy=\"30\" r=\"5\" fill=\"#172b3a\"/><text x=\"222\" y=\"35\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#172b3a\">C</text></svg></span>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Parallaxen är halva vinkeln vid stjärnan mellan siktlinjerna från jordens två lägen. Ju närmare stjärnan är, desto större blir vinkeln. A ligger närmast och har störst parallax.</p><p>Sambandet är \\(d=\\dfrac1p\\) (d i parsec, p i bågsekunder): stor parallax ger litet avstånd.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallaxen är halva vinkeln mellan siktlinjerna</p><p>Ju närmare stjärnan är, desto större blir vinkeln. A ligger närmast jorden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har störst parallax.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "begrepp"
@@ -60198,7 +60210,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "avstånd ur ljusstyrka",
   "t": "<p>Två stjärnor har lika stor luminositet. Den ena ser bara \\(\\tfrac19\\) så ljusstark ut som den andra från jorden. Hur många gånger längre bort är den?</p>",
-  "s": "<div class=\"facit-v2\"><p>Ljusstyrkan som når oss avtar med kvadraten på avståndet: \\(I\\propto\\dfrac{1}{d^2}\\).</p><p>\\(\\tfrac19\\) av ljusstyrkan betyder \\(d^2\\) nio gånger så stort, alltså \\(d\\) tre gånger så stort.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten avtar med kvadraten på avståndet: \\(I\\propto\\dfrac{1}{d^2}\\)</p><p>En niondel så stor ljusstyrka betyder att \\(d^2\\) är 9 gånger så stort.</p><div class=\"facit-matte\">\\[\\sqrt{9}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den ligger 3 gånger längre bort.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "begrepp",
@@ -60210,7 +60222,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur beror ljusstyrkan på avståndet?</p>",
+  "ledtrad": "<p>Hur ändras ljusstyrkan när avståndet blir dubbelt så stort?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 3,
   "tolerans": 0,
@@ -60224,7 +60236,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "ljusets tid från solen",
   "t": "<p>Hur lång tid tar det för ljuset från solen att nå jorden?</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(t=\\dfrac{s}{c}=\\dfrac{1{,}496\\cdot10^{11}}{2{,}998\\cdot10^8}\\approx499\\) s \\(\\approx8{,}3\\) minuter.</p><p>Vi ser alltså solen som den var för drygt åtta minuter sedan.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid, sträcka och fart: \\(t=\\dfrac{s}{c}\\)</p><div class=\"facit-matte\">\\[t=\\frac{1{,}496\\cdot10^{11}}{2{,}998\\cdot10^8}\\approx499\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{499}{60}\\approx8{,}3\\ \\mathrm{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 8,3 minuter för solljuset att nå jorden.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "procedur"
@@ -60235,7 +60247,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd t = s/v med ljusets hastighet.</p>",
+  "ledtrad": "<p>Hur långt är det till solen? Hur snabbt går ljuset?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 8.3,
   "tolerans": 0.05,
@@ -60252,7 +60264,7 @@ window.BANK2 = [
   "typ": "definitionen av parsec",
   "t": "<p>Vad är en parsec?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>En parsec är det avstånd från vilket jordbanans radie, 1 AU, ser ut att vara 1 bågsekund stor. Det motsvarar en stjärna med parallaxen 1″, ungefär 3,26 ljusår.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><p>Parallaxen är vinkeln som 1 AU syns under från stjärnan. En stjärna på avståndet 1 pc har parallaxen 1″.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En parsec är avståndet där 1 AU syns under vinkeln 1 bågsekund.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "begrepp"
@@ -60263,7 +60275,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ordet kommer från \"parallax\" och \"sekund\".</p>",
+  "ledtrad": "<p>Ordet kommer från parallax och sekund. Vilken vinkel handlar det om?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -60298,7 +60310,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "gränsen för parallaxmätning",
   "t": "<p>Rymdteleskopet Gaia kan mäta parallaxer ned till ungefär 20 mikrobågsekunder (\\(20\\cdot10^{-6}\\)″). Hur långt bort ligger en stjärna med den parallaxen?</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(d=\\dfrac1p=\\dfrac{1}{20\\cdot10^{-6}}=50\\,000\\) pc.</p><p>Det är ungefär avståndet till Stora Magellanska molnet. Längre bort måste man använda andra metoder, till exempel standardljus.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{20\\cdot10^{-6}}=50000\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger 50 000 pc bort.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "procedur"
@@ -60309,7 +60321,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd d = 1/p med p i bågsekunder.</p>",
+  "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 50000,
   "tolerans": 50,
@@ -60324,7 +60336,7 @@ window.BANK2 = [
   "poang": "(1/0/0)",
   "typ": "radareko från Venus",
   "t": "<p>En radarsignal skickas mot Venus. Ekot kommer tillbaka efter 276 s. Hur långt bort är Venus?</p>",
-  "s": "<div class=\"facit-v2\"><p>Signalen går fram och tillbaka, så sträckan till Venus är hälften: \\(d=\\dfrac{ct}{2}=\\dfrac{2{,}998\\cdot10^8\\cdot276}{2}\\approx4{,}14\\cdot10^{10}\\) m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Signalen går fram och tillbaka: \\(2d=ct\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{2{,}998\\cdot10^8\\cdot276}{2}\\approx4{,}14\\cdot10^{10}\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till Venus är 4,14·10¹⁰ m.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "procedur",
@@ -60336,7 +60348,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Tänk på att signalen färdas både dit och tillbaka.</p>",
+  "ledtrad": "<p>Hur långt har signalen gått när ekot kommer tillbaka?</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 41400000000,
   "tolerans": 50000000,
@@ -65993,7 +66005,7 @@ window.BANK2 = [
   "typ": "stjärna på 10 parsecs avstånd",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna ligger precis 10 parsec från jorden och har apparent magnitud +3,2. Vilken absolut magnitud har den?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den absoluta magnituden är den magnitud stjärnan skulle ha på avståndet 10 pc. Här är stjärnan redan på 10 pc.</p></li><li><div class=\"facit-matte\">\\[M=m=+3{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M=+3{,}2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud är magnituden på avståndet 10 pc</p><p>Stjärnan ligger redan på avståndet 10 pc, så de två magnituderna är lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +3,2.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "begrepp"
@@ -66004,7 +66016,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur är absolut magnitud definierad?</p>",
+  "ledtrad": "<p>På vilket avstånd är de två magnituderna lika stora?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66019,7 +66031,7 @@ window.BANK2 = [
   "typ": "fem magnituder är faktor hundra",
   "poang": "(1/0/0)",
   "t": "<p>Stjärna A har absolut magnitud +1 och stjärna B har absolut magnitud +6. Hur många gånger större luminositet har A?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden är 5 magnituder, och 5 magnituder motsvarar en faktor 100 i ljusstyrka.</p></li><li><div class=\"facit-matte\">\\[10^{0{,}4\\cdot5}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 gånger.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i magnitud: \\(\\Delta M=2{,}5\\lg\\dfrac{L_A}{L_B}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L_A}{L_B}=\\frac{6-1}{2{,}5}=2\\]</div><div class=\"facit-matte\">\\[\\frac{L_A}{L_B}=10^2=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har 100 gånger större luminositet.</p></div>",
   "familj": "Magnitud och luminositet",
   "formaga": [
     "begrepp"
@@ -66030,7 +66042,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur många gånger ljusare är en stjärna som har 5 magnituder lägre värde?</p>",
+  "ledtrad": "<p>Vilken av stjärnorna är ljusstarkast? Hur stor är skillnaden i magnitud?</p>",
   "familjNyckel": "magnituder__magnitud_och_luminositet",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66045,7 +66057,7 @@ window.BANK2 = [
   "typ": "avståndsmodul tio",
   "poang": "(1/0/0)",
   "t": "<p>För en stjärna är skillnaden mellan apparent och absolut magnitud \\(m-M=10\\). Hur långt bort är stjärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m-M=5\\lg r-5\\]</div></li><li><div class=\"facit-matte\">\\[10=5\\lg r-5\\Rightarrow\\lg r=3\\]</div></li><li><div class=\"facit-matte\">\\[r=1000\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000 pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{10}{5}=2\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^2=1000\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger 1 000 pc bort.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur"
@@ -66056,7 +66068,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Använd sambandet mellan m, M och avståndet i formelsamlingen.</p>",
+  "ledtrad": "<p>Vilket samband innehåller skillnaden mellan de två magnituderna?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66073,7 +66085,7 @@ window.BANK2 = [
   "typ": "vilken stjärna ligger längst bort",
   "poang": "(1/0/0)",
   "t": "<p>Två stjärnor har samma absoluta magnitud. Stjärna A har apparent magnitud +2 och stjärna B +7. Vilken ligger längst bort?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De är lika ljusstarka på riktigt. B ser svagare ut, så den måste ligga längre bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma absoluta magnitud betyder samma luminositet</p><p>Stjärna B har störst apparent magnitud och ser svagast ut. Den måste alltså ligga längre bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna B ligger längst bort.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "begrepp"
@@ -66191,7 +66203,7 @@ window.BANK2 = [
   "typ": "apparent magnitud ur avstånd",
   "poang": "(1/0/0)",
   "t": "<p>En jättestjärna har absolut magnitud −2,0 och ligger 500 pc bort. Bestäm den apparenta magnituden.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m=M-5+5\\lg r\\]</div></li><li><div class=\"facit-matte\">\\[m=-2{,}0-5+5\\lg500\\approx6{,}5\\]</div></li><li><p>Den syns alltså knappt eller inte med blotta ögat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m\\approx6{,}5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(m\\)</p><div class=\"facit-matte\">\\[m=-2{,}0+5\\lg\\frac{500}{10}\\approx6{,}49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är +6,5.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur"
@@ -66202,7 +66214,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Lös ut m ur sambandet mellan m, M och r.</p>",
+  "ledtrad": "<p>Ligger stjärnan närmare eller längre bort än 10 pc? Blir den apparenta magnituden större eller mindre?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66236,6 +66248,7 @@ window.BANK2 = [
   "tolerans": 0.1
 },
 {
+  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
   "id": "5.428",
   "kap": 5,
   "omr": "magnituder",
@@ -66243,7 +66256,7 @@ window.BANK2 = [
   "typ": "luminositet jämfört med solen",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna har absolut magnitud −0,26. Hur många gånger större luminositet har den än solen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Solens absoluta magnitud är cirka +4,74 (formelsamlingen).</p></li><li><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{0{,}4(4{,}74-(-0{,}26))}=10^{2}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 100 gånger.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-(-0{,}26)}{2{,}5}=2\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^2=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan har 100 gånger större luminositet än solen.</p></div>",
   "familj": "Magnitud och luminositet",
   "formaga": [
     "procedur"
@@ -66254,7 +66267,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Jämför med solens absoluta magnitud.</p>",
+  "ledtrad": "<p>Hur stor är skillnaden mot solens absoluta magnitud?</p>",
   "familjNyckel": "magnituder__magnitud_och_luminositet",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66269,7 +66282,7 @@ window.BANK2 = [
   "typ": "avstånd med hjälp av HR-diagrammet",
   "poang": "(1/0/0)",
   "t": "<p>Stjärnan S ligger på huvudserien. Dess apparenta magnitud är +10.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"400\" viewBox=\"0 0 470 400\" role=\"img\" aria-label=\"HR-diagram med huvudserien. Stjärnan S ligger på huvudserien vid ungefär 5 600 K och absolut magnitud +5. Små prickar visar verkliga stjärnor.\"><title>HR-diagram med huvudserien. Stjärnan S ligger på huvudserien vid ungefär 5 600 K och absolut magnitud +5. Små prickar visar verkliga stjärnor.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"398\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"59.3\" x2=\"440\" y2=\"59.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"70.6\" x2=\"440\" y2=\"70.6\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"81.9\" x2=\"440\" y2=\"81.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"93.2\" x2=\"440\" y2=\"93.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"104.5\" x2=\"440\" y2=\"104.5\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"115.8\" x2=\"440\" y2=\"115.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"127.2\" x2=\"440\" y2=\"127.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"138.5\" x2=\"440\" y2=\"138.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"149.8\" x2=\"440\" y2=\"149.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"161.1\" x2=\"440\" y2=\"161.1\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"172.4\" x2=\"440\" y2=\"172.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"183.7\" x2=\"440\" y2=\"183.7\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"195.0\" x2=\"440\" y2=\"195.0\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"206.3\" x2=\"440\" y2=\"206.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"217.6\" x2=\"440\" y2=\"217.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"228.9\" x2=\"440\" y2=\"228.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"240.2\" x2=\"440\" y2=\"240.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"251.5\" x2=\"440\" y2=\"251.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"262.8\" x2=\"440\" y2=\"262.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"274.2\" x2=\"440\" y2=\"274.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"285.5\" x2=\"440\" y2=\"285.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"296.8\" x2=\"440\" y2=\"296.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"308.1\" x2=\"440\" y2=\"308.1\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"319.4\" x2=\"440\" y2=\"319.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"330.7\" x2=\"440\" y2=\"330.7\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"342.0\" x2=\"440\" y2=\"342.0\" stroke=\"#22324a\" stroke-width=\"1\"/><polyline points=\"78.0,96.6 115.6,115.8 168.5,133.9 206.1,147.5 259.0,167.9 284.9,182.6 301.9,191.6 313.3,200.7 325.7,210.8 330.1,214.2 344.4,227.8 366.2,244.8 385.3,261.7 407.8,300.2 425.2,330.7\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".13\"/><circle cx=\"330.8\" cy=\"215.4\" r=\"1.8\" fill=\"#ffefca\" opacity=\".85\"/><circle cx=\"330.3\" cy=\"210.8\" r=\"1.9\" fill=\"#ffefcb\" opacity=\".85\"/><circle cx=\"342.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe4ae\" opacity=\".85\"/><circle cx=\"340.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe5b2\" opacity=\".85\"/><circle cx=\"347.4\" cy=\"231.2\" r=\"1.6\" fill=\"#ffe0a4\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"245.9\" r=\"1.6\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"377.3\" cy=\"254.9\" r=\"1.6\" fill=\"#ffba7a\" opacity=\".85\"/><circle cx=\"359.5\" cy=\"240.2\" r=\"1.6\" fill=\"#ffd091\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"223.3\" r=\"1.7\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"326.3\" cy=\"213.1\" r=\"1.8\" fill=\"#fff3d4\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"227.8\" r=\"1.6\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"339.5\" cy=\"221.0\" r=\"1.7\" fill=\"#ffe7b6\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"213.1\" r=\"1.8\" fill=\"#ffebc0\" opacity=\".85\"/><circle cx=\"328.6\" cy=\"199.5\" r=\"2.0\" fill=\"#fff1cf\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"208.6\" r=\"1.9\" fill=\"#fff0cb\" opacity=\".85\"/><circle cx=\"314.6\" cy=\"191.6\" r=\"2.1\" fill=\"#faf4e4\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"186.0\" r=\"2.2\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"278.8\" cy=\"180.3\" r=\"2.3\" fill=\"#e1eaff\" opacity=\".85\"/><circle cx=\"259.8\" cy=\"176.9\" r=\"2.4\" fill=\"#cedfff\" opacity=\".85\"/><circle cx=\"264.3\" cy=\"167.9\" r=\"2.5\" fill=\"#d3e2ff\" opacity=\".85\"/><circle cx=\"255.1\" cy=\"167.9\" r=\"2.5\" fill=\"#ccdeff\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"179.2\" r=\"2.3\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"182.6\" r=\"2.3\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"269.9\" cy=\"167.9\" r=\"2.5\" fill=\"#d8e5ff\" opacity=\".85\"/><circle cx=\"305.6\" cy=\"174.6\" r=\"2.4\" fill=\"#f5f4f1\" opacity=\".85\"/><circle cx=\"230.3\" cy=\"154.3\" r=\"2.7\" fill=\"#c7daff\" opacity=\".85\"/><circle cx=\"224.7\" cy=\"159.9\" r=\"2.6\" fill=\"#c6d9ff\" opacity=\".85\"/><circle cx=\"206.1\" cy=\"129.4\" r=\"3.1\" fill=\"#c2d6ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"129.4\" r=\"3.1\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"137.8\" cy=\"121.5\" r=\"3.2\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"124.6\" cy=\"113.6\" r=\"3.3\" fill=\"#a4c1ff\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"117.0\" r=\"3.2\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"114.7\" r=\"3.3\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"103.4\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"100.0\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"120.0\" cy=\"101.1\" r=\"3.5\" fill=\"#a2c0ff\" opacity=\".85\"/><circle cx=\"414.5\" cy=\"336.3\" r=\"1.6\" fill=\"#ff8e5b\" opacity=\".85\"/><circle cx=\"410.7\" cy=\"310.3\" r=\"1.6\" fill=\"#ff925e\" opacity=\".85\"/><circle cx=\"408.2\" cy=\"313.7\" r=\"1.6\" fill=\"#ff9560\" opacity=\".85\"/><circle cx=\"405.7\" cy=\"309.2\" r=\"1.6\" fill=\"#ff9762\" opacity=\".85\"/><circle cx=\"409.8\" cy=\"295.6\" r=\"1.6\" fill=\"#ff935e\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"279.8\" r=\"1.6\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"284.3\" r=\"1.6\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"388.8\" cy=\"277.5\" r=\"1.6\" fill=\"#ffac6f\" opacity=\".85\"/><circle cx=\"389.2\" cy=\"269.6\" r=\"1.6\" fill=\"#ffab6f\" opacity=\".85\"/><circle cx=\"404.9\" cy=\"293.4\" r=\"1.6\" fill=\"#ff9862\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"278.7\" r=\"1.6\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"381.9\" cy=\"259.5\" r=\"1.6\" fill=\"#ffb475\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"287.7\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"284.3\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"369.5\" cy=\"157.7\" r=\"2.7\" fill=\"#ffc484\" opacity=\".85\"/><circle cx=\"381.6\" cy=\"154.3\" r=\"2.7\" fill=\"#ffb575\" opacity=\".85\"/><circle cx=\"350.3\" cy=\"155.4\" r=\"2.7\" fill=\"#ffdd9f\" opacity=\".85\"/><circle cx=\"360.7\" cy=\"173.5\" r=\"2.4\" fill=\"#ffcf90\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"155.4\" r=\"2.7\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"140.7\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"358.7\" cy=\"148.6\" r=\"2.8\" fill=\"#ffd192\" opacity=\".85\"/><circle cx=\"377.7\" cy=\"150.9\" r=\"2.8\" fill=\"#ffba79\" opacity=\".85\"/><circle cx=\"363.8\" cy=\"166.7\" r=\"2.5\" fill=\"#ffcb8b\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"143.0\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"374.8\" cy=\"141.9\" r=\"2.9\" fill=\"#ffbd7d\" opacity=\".85\"/><circle cx=\"396.1\" cy=\"94.4\" r=\"3.6\" fill=\"#ffa269\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"101.1\" r=\"3.5\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"75.1\" r=\"3.9\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"234.1\" cy=\"72.9\" r=\"3.9\" fill=\"#c8dbff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"66.1\" r=\"4.0\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"325.7\" cy=\"120.4\" r=\"3.2\" fill=\"#fff4d6\" opacity=\".85\"/><circle cx=\"298.3\" cy=\"97.8\" r=\"3.5\" fill=\"#f1f4fc\" opacity=\".85\"/><circle cx=\"318.3\" cy=\"110.2\" r=\"3.4\" fill=\"#fcf4e0\" opacity=\".85\"/><circle cx=\"323.5\" cy=\"83.1\" r=\"3.8\" fill=\"#fef4d9\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"113.6\" r=\"3.3\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"88.7\" r=\"3.7\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"134.2\" cy=\"92.1\" r=\"3.6\" fill=\"#a9c4ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"287.7\" r=\"1.6\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"292.4\" cy=\"308.1\" r=\"1.6\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"193.6\" cy=\"285.5\" r=\"1.6\" fill=\"#bed4ff\" opacity=\".85\"/><circle cx=\"321.4\" cy=\"321.6\" r=\"1.6\" fill=\"#fdf4db\" opacity=\".85\"/><circle cx=\"303.7\" cy=\"312.6\" r=\"1.6\" fill=\"#f4f4f4\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"296.8\" r=\"1.6\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"217.6\" r=\"6.5\" fill=\"#f7e08a\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"341.7\" y=\"197.6\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"345.7\" y=\"210.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">S</text><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"342\" x2=\"115.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"115.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"342\" x2=\"168.5\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"168.5\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"342\" x2=\"259.0\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"259.0\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"342\" x2=\"325.7\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"325.7\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"342\" x2=\"378.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"378.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"342\" x2=\"416.2\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"416.2\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.23\" x=\"259.0\" y=\"382.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"13.21\" x=\"71.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−10</text><text font-size=\"13.21\" x=\"71.0\" y=\"108.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−5</text><text font-size=\"13.21\" x=\"71.0\" y=\"165.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text font-size=\"13.21\" x=\"71.0\" y=\"221.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+5</text><text font-size=\"13.21\" x=\"71.0\" y=\"278.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+10</text><text font-size=\"13.21\" x=\"71.0\" y=\"334.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+15</text><text font-size=\"18.23\" x=\"18\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 195.0)\">absolut magnitud</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text></svg></span><p class=\"fig-text\"><small>De små prickarna i diagrammet är verkliga stjärnor.</small></p><p>Läs av S:s absoluta magnitud i diagrammet. Bestäm sedan stjärnans avstånd.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>S ligger på rutlinjen för +5.</p></li><li><div class=\"facit-matte\">\\[m-M=10-5=5\\]</div></li><li><div class=\"facit-matte\">\\[5=5\\lg r-5\\Rightarrow\\lg r=2\\]</div></li><li><div class=\"facit-matte\">\\[r=100\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M=+5\\) och \\(r=100\\) pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av den lodräta axeln</p><p>Stjärnan S ligger på linjen för \\(M=+5\\).</p></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{10-5}{5}=1\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^1=100\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är +5 och avståndet är 100 pc.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur",
@@ -66281,7 +66294,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Absolut magnitud ur diagrammet, apparent ur texten. Skillnaden ger avståndet.</p>",
+  "ledtrad": "<p>Vilken absolut magnitud har S? Vad säger skillnaden mot den apparenta?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -66313,8 +66326,8 @@ window.BANK2 = [
   "niva": "C",
   "typ": "avstånd till en röd jätte via HR-diagram",
   "poang": "(0/1/0)",
-  "t": "<p>HR-diagrammet visar sex stjärnor A–F. Stjärna C har apparent magnitud +7,5.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"400\" viewBox=\"0 0 470 400\" role=\"img\" aria-label=\"HR-diagram med absolut magnitud mot yttemperatur. Stjärnorna: A vid 20 000 K och −5, B vid 10 000 K och +1, C vid 4 000 K och 0, D vid 15 000 K och +12, E vid 3 500 K och −7, F vid 3 200 K och +12. Små prickar visar verkliga stjärnor.\"><title>HR-diagram med absolut magnitud mot yttemperatur. Stjärnorna: A vid 20 000 K och −5, B vid 10 000 K och +1, C vid 4 000 K och 0, D vid 15 000 K och +12, E vid 3 500 K och −7, F vid 3 200 K och +12. Små prickar visar verkliga stjärnor.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"398\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"59.3\" x2=\"440\" y2=\"59.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"70.6\" x2=\"440\" y2=\"70.6\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"81.9\" x2=\"440\" y2=\"81.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"93.2\" x2=\"440\" y2=\"93.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"104.5\" x2=\"440\" y2=\"104.5\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"115.8\" x2=\"440\" y2=\"115.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"127.2\" x2=\"440\" y2=\"127.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"138.5\" x2=\"440\" y2=\"138.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"149.8\" x2=\"440\" y2=\"149.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"161.1\" x2=\"440\" y2=\"161.1\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"172.4\" x2=\"440\" y2=\"172.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"183.7\" x2=\"440\" y2=\"183.7\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"195.0\" x2=\"440\" y2=\"195.0\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"206.3\" x2=\"440\" y2=\"206.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"217.6\" x2=\"440\" y2=\"217.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"228.9\" x2=\"440\" y2=\"228.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"240.2\" x2=\"440\" y2=\"240.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"251.5\" x2=\"440\" y2=\"251.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"262.8\" x2=\"440\" y2=\"262.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"274.2\" x2=\"440\" y2=\"274.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"285.5\" x2=\"440\" y2=\"285.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"296.8\" x2=\"440\" y2=\"296.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"308.1\" x2=\"440\" y2=\"308.1\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"319.4\" x2=\"440\" y2=\"319.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"330.7\" x2=\"440\" y2=\"330.7\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"342.0\" x2=\"440\" y2=\"342.0\" stroke=\"#22324a\" stroke-width=\"1\"/><polyline points=\"78.0,96.6 115.6,115.8 168.5,133.9 206.1,147.5 259.0,167.9 284.9,182.6 301.9,191.6 313.3,200.7 325.7,210.8 330.1,214.2 344.4,227.8 366.2,244.8 385.3,261.7 407.8,300.2 425.2,330.7\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".13\"/><circle cx=\"330.8\" cy=\"215.4\" r=\"1.8\" fill=\"#ffefca\" opacity=\".85\"/><circle cx=\"330.3\" cy=\"210.8\" r=\"1.9\" fill=\"#ffefcb\" opacity=\".85\"/><circle cx=\"342.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe4ae\" opacity=\".85\"/><circle cx=\"340.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe5b2\" opacity=\".85\"/><circle cx=\"347.4\" cy=\"231.2\" r=\"1.6\" fill=\"#ffe0a4\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"245.9\" r=\"1.6\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"377.3\" cy=\"254.9\" r=\"1.6\" fill=\"#ffba7a\" opacity=\".85\"/><circle cx=\"359.5\" cy=\"240.2\" r=\"1.6\" fill=\"#ffd091\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"223.3\" r=\"1.7\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"326.3\" cy=\"213.1\" r=\"1.8\" fill=\"#fff3d4\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"227.8\" r=\"1.6\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"339.5\" cy=\"221.0\" r=\"1.7\" fill=\"#ffe7b6\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"213.1\" r=\"1.8\" fill=\"#ffebc0\" opacity=\".85\"/><circle cx=\"328.6\" cy=\"199.5\" r=\"2.0\" fill=\"#fff1cf\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"208.6\" r=\"1.9\" fill=\"#fff0cb\" opacity=\".85\"/><circle cx=\"314.6\" cy=\"191.6\" r=\"2.1\" fill=\"#faf4e4\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"186.0\" r=\"2.2\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"278.8\" cy=\"180.3\" r=\"2.3\" fill=\"#e1eaff\" opacity=\".85\"/><circle cx=\"259.8\" cy=\"176.9\" r=\"2.4\" fill=\"#cedfff\" opacity=\".85\"/><circle cx=\"264.3\" cy=\"167.9\" r=\"2.5\" fill=\"#d3e2ff\" opacity=\".85\"/><circle cx=\"255.1\" cy=\"167.9\" r=\"2.5\" fill=\"#ccdeff\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"179.2\" r=\"2.3\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"182.6\" r=\"2.3\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"269.9\" cy=\"167.9\" r=\"2.5\" fill=\"#d8e5ff\" opacity=\".85\"/><circle cx=\"305.6\" cy=\"174.6\" r=\"2.4\" fill=\"#f5f4f1\" opacity=\".85\"/><circle cx=\"230.3\" cy=\"154.3\" r=\"2.7\" fill=\"#c7daff\" opacity=\".85\"/><circle cx=\"224.7\" cy=\"159.9\" r=\"2.6\" fill=\"#c6d9ff\" opacity=\".85\"/><circle cx=\"206.1\" cy=\"129.4\" r=\"3.1\" fill=\"#c2d6ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"129.4\" r=\"3.1\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"137.8\" cy=\"121.5\" r=\"3.2\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"124.6\" cy=\"113.6\" r=\"3.3\" fill=\"#a4c1ff\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"117.0\" r=\"3.2\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"114.7\" r=\"3.3\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"103.4\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"100.0\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"120.0\" cy=\"101.1\" r=\"3.5\" fill=\"#a2c0ff\" opacity=\".85\"/><circle cx=\"414.5\" cy=\"336.3\" r=\"1.6\" fill=\"#ff8e5b\" opacity=\".85\"/><circle cx=\"410.7\" cy=\"310.3\" r=\"1.6\" fill=\"#ff925e\" opacity=\".85\"/><circle cx=\"408.2\" cy=\"313.7\" r=\"1.6\" fill=\"#ff9560\" opacity=\".85\"/><circle cx=\"405.7\" cy=\"309.2\" r=\"1.6\" fill=\"#ff9762\" opacity=\".85\"/><circle cx=\"409.8\" cy=\"295.6\" r=\"1.6\" fill=\"#ff935e\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"279.8\" r=\"1.6\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"284.3\" r=\"1.6\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"388.8\" cy=\"277.5\" r=\"1.6\" fill=\"#ffac6f\" opacity=\".85\"/><circle cx=\"389.2\" cy=\"269.6\" r=\"1.6\" fill=\"#ffab6f\" opacity=\".85\"/><circle cx=\"404.9\" cy=\"293.4\" r=\"1.6\" fill=\"#ff9862\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"278.7\" r=\"1.6\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"381.9\" cy=\"259.5\" r=\"1.6\" fill=\"#ffb475\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"287.7\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"284.3\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"369.5\" cy=\"157.7\" r=\"2.7\" fill=\"#ffc484\" opacity=\".85\"/><circle cx=\"381.6\" cy=\"154.3\" r=\"2.7\" fill=\"#ffb575\" opacity=\".85\"/><circle cx=\"350.3\" cy=\"155.4\" r=\"2.7\" fill=\"#ffdd9f\" opacity=\".85\"/><circle cx=\"360.7\" cy=\"173.5\" r=\"2.4\" fill=\"#ffcf90\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"155.4\" r=\"2.7\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"140.7\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"358.7\" cy=\"148.6\" r=\"2.8\" fill=\"#ffd192\" opacity=\".85\"/><circle cx=\"377.7\" cy=\"150.9\" r=\"2.8\" fill=\"#ffba79\" opacity=\".85\"/><circle cx=\"363.8\" cy=\"166.7\" r=\"2.5\" fill=\"#ffcb8b\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"143.0\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"374.8\" cy=\"141.9\" r=\"2.9\" fill=\"#ffbd7d\" opacity=\".85\"/><circle cx=\"396.1\" cy=\"94.4\" r=\"3.6\" fill=\"#ffa269\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"101.1\" r=\"3.5\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"75.1\" r=\"3.9\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"234.1\" cy=\"72.9\" r=\"3.9\" fill=\"#c8dbff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"66.1\" r=\"4.0\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"325.7\" cy=\"120.4\" r=\"3.2\" fill=\"#fff4d6\" opacity=\".85\"/><circle cx=\"298.3\" cy=\"97.8\" r=\"3.5\" fill=\"#f1f4fc\" opacity=\".85\"/><circle cx=\"318.3\" cy=\"110.2\" r=\"3.4\" fill=\"#fcf4e0\" opacity=\".85\"/><circle cx=\"323.5\" cy=\"83.1\" r=\"3.8\" fill=\"#fef4d9\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"113.6\" r=\"3.3\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"88.7\" r=\"3.7\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"134.2\" cy=\"92.1\" r=\"3.6\" fill=\"#a9c4ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"287.7\" r=\"1.6\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"292.4\" cy=\"308.1\" r=\"1.6\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"193.6\" cy=\"285.5\" r=\"1.6\" fill=\"#bed4ff\" opacity=\".85\"/><circle cx=\"321.4\" cy=\"321.6\" r=\"1.6\" fill=\"#fdf4db\" opacity=\".85\"/><circle cx=\"303.7\" cy=\"312.6\" r=\"1.6\" fill=\"#f4f4f4\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"296.8\" r=\"1.6\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"168.5\" cy=\"104.5\" r=\"6.5\" fill=\"#8fb3ef\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"175.5\" y=\"84.5\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"179.5\" y=\"97.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"259.0\" cy=\"172.4\" r=\"6.5\" fill=\"#c9d9f7\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"266.0\" y=\"152.4\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"270.0\" y=\"165.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"378.6\" cy=\"161.1\" r=\"6.5\" fill=\"#f4b26b\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"385.6\" y=\"141.1\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"389.6\" y=\"154.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"206.1\" cy=\"296.8\" r=\"6.5\" fill=\"#dfe8ff\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"213.1\" y=\"276.8\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"217.1\" y=\"289.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">D</text><circle cx=\"396.1\" cy=\"81.9\" r=\"6.5\" fill=\"#e9765a\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"403.1\" y=\"61.9\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"407.1\" y=\"74.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">E</text><circle cx=\"407.8\" cy=\"296.8\" r=\"6.5\" fill=\"#e9765a\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"414.8\" y=\"276.8\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"418.8\" y=\"289.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"342\" x2=\"115.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"115.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"342\" x2=\"168.5\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"168.5\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"342\" x2=\"259.0\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"259.0\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"342\" x2=\"325.7\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"325.7\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"342\" x2=\"378.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"378.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"342\" x2=\"416.2\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"416.2\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.23\" x=\"259.0\" y=\"382.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"13.21\" x=\"71.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−10</text><text font-size=\"13.21\" x=\"71.0\" y=\"108.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−5</text><text font-size=\"13.21\" x=\"71.0\" y=\"165.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text font-size=\"13.21\" x=\"71.0\" y=\"221.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+5</text><text font-size=\"13.21\" x=\"71.0\" y=\"278.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+10</text><text font-size=\"13.21\" x=\"71.0\" y=\"334.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+15</text><text font-size=\"18.23\" x=\"18\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 195.0)\">absolut magnitud</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text></svg></span><p class=\"fig-text\"><small>De små prickarna i diagrammet är verkliga stjärnor.</small></p><p>Bestäm avståndet till C.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ur diagrammet: \\(M=0\\).</p></li><li><div class=\"facit-matte\">\\[\\lg r=\\frac{m-M+5}{5}=\\frac{7{,}5+5}{5}=2{,}5\\]</div></li><li><div class=\"facit-matte\">\\[r=10^{2{,}5}\\approx316\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 320 pc.</p></div>",
+  "t": "<p>HR-diagrammet visar sex stjärnor A–F. Stjärna C har apparent magnitud +8,0.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"400\" viewBox=\"0 0 470 400\" role=\"img\" aria-label=\"HR-diagram med absolut magnitud mot yttemperatur. Stjärnorna: A vid 20 000 K och −5, B vid 10 000 K och +1, C vid 4 000 K och 0, D vid 15 000 K och +12, E vid 3 500 K och −7, F vid 3 200 K och +12. Små prickar visar verkliga stjärnor.\"><title>HR-diagram med absolut magnitud mot yttemperatur. Stjärnorna: A vid 20 000 K och −5, B vid 10 000 K och +1, C vid 4 000 K och 0, D vid 15 000 K och +12, E vid 3 500 K och −7, F vid 3 200 K och +12. Små prickar visar verkliga stjärnor.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"398\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"59.3\" x2=\"440\" y2=\"59.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"70.6\" x2=\"440\" y2=\"70.6\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"81.9\" x2=\"440\" y2=\"81.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"93.2\" x2=\"440\" y2=\"93.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"104.5\" x2=\"440\" y2=\"104.5\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"115.8\" x2=\"440\" y2=\"115.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"127.2\" x2=\"440\" y2=\"127.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"138.5\" x2=\"440\" y2=\"138.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"149.8\" x2=\"440\" y2=\"149.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"161.1\" x2=\"440\" y2=\"161.1\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"172.4\" x2=\"440\" y2=\"172.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"183.7\" x2=\"440\" y2=\"183.7\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"195.0\" x2=\"440\" y2=\"195.0\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"206.3\" x2=\"440\" y2=\"206.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"217.6\" x2=\"440\" y2=\"217.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"228.9\" x2=\"440\" y2=\"228.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"240.2\" x2=\"440\" y2=\"240.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"251.5\" x2=\"440\" y2=\"251.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"262.8\" x2=\"440\" y2=\"262.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"274.2\" x2=\"440\" y2=\"274.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"285.5\" x2=\"440\" y2=\"285.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"296.8\" x2=\"440\" y2=\"296.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"308.1\" x2=\"440\" y2=\"308.1\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"319.4\" x2=\"440\" y2=\"319.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"330.7\" x2=\"440\" y2=\"330.7\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"342.0\" x2=\"440\" y2=\"342.0\" stroke=\"#22324a\" stroke-width=\"1\"/><polyline points=\"78.0,96.6 115.6,115.8 168.5,133.9 206.1,147.5 259.0,167.9 284.9,182.6 301.9,191.6 313.3,200.7 325.7,210.8 330.1,214.2 344.4,227.8 366.2,244.8 385.3,261.7 407.8,300.2 425.2,330.7\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".13\"/><circle cx=\"330.8\" cy=\"215.4\" r=\"1.8\" fill=\"#ffefca\" opacity=\".85\"/><circle cx=\"330.3\" cy=\"210.8\" r=\"1.9\" fill=\"#ffefcb\" opacity=\".85\"/><circle cx=\"342.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe4ae\" opacity=\".85\"/><circle cx=\"340.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe5b2\" opacity=\".85\"/><circle cx=\"347.4\" cy=\"231.2\" r=\"1.6\" fill=\"#ffe0a4\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"245.9\" r=\"1.6\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"377.3\" cy=\"254.9\" r=\"1.6\" fill=\"#ffba7a\" opacity=\".85\"/><circle cx=\"359.5\" cy=\"240.2\" r=\"1.6\" fill=\"#ffd091\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"223.3\" r=\"1.7\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"326.3\" cy=\"213.1\" r=\"1.8\" fill=\"#fff3d4\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"227.8\" r=\"1.6\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"339.5\" cy=\"221.0\" r=\"1.7\" fill=\"#ffe7b6\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"213.1\" r=\"1.8\" fill=\"#ffebc0\" opacity=\".85\"/><circle cx=\"328.6\" cy=\"199.5\" r=\"2.0\" fill=\"#fff1cf\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"208.6\" r=\"1.9\" fill=\"#fff0cb\" opacity=\".85\"/><circle cx=\"314.6\" cy=\"191.6\" r=\"2.1\" fill=\"#faf4e4\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"186.0\" r=\"2.2\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"278.8\" cy=\"180.3\" r=\"2.3\" fill=\"#e1eaff\" opacity=\".85\"/><circle cx=\"259.8\" cy=\"176.9\" r=\"2.4\" fill=\"#cedfff\" opacity=\".85\"/><circle cx=\"264.3\" cy=\"167.9\" r=\"2.5\" fill=\"#d3e2ff\" opacity=\".85\"/><circle cx=\"255.1\" cy=\"167.9\" r=\"2.5\" fill=\"#ccdeff\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"179.2\" r=\"2.3\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"182.6\" r=\"2.3\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"269.9\" cy=\"167.9\" r=\"2.5\" fill=\"#d8e5ff\" opacity=\".85\"/><circle cx=\"305.6\" cy=\"174.6\" r=\"2.4\" fill=\"#f5f4f1\" opacity=\".85\"/><circle cx=\"230.3\" cy=\"154.3\" r=\"2.7\" fill=\"#c7daff\" opacity=\".85\"/><circle cx=\"224.7\" cy=\"159.9\" r=\"2.6\" fill=\"#c6d9ff\" opacity=\".85\"/><circle cx=\"206.1\" cy=\"129.4\" r=\"3.1\" fill=\"#c2d6ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"129.4\" r=\"3.1\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"137.8\" cy=\"121.5\" r=\"3.2\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"124.6\" cy=\"113.6\" r=\"3.3\" fill=\"#a4c1ff\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"117.0\" r=\"3.2\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"114.7\" r=\"3.3\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"103.4\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"100.0\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"120.0\" cy=\"101.1\" r=\"3.5\" fill=\"#a2c0ff\" opacity=\".85\"/><circle cx=\"414.5\" cy=\"336.3\" r=\"1.6\" fill=\"#ff8e5b\" opacity=\".85\"/><circle cx=\"410.7\" cy=\"310.3\" r=\"1.6\" fill=\"#ff925e\" opacity=\".85\"/><circle cx=\"408.2\" cy=\"313.7\" r=\"1.6\" fill=\"#ff9560\" opacity=\".85\"/><circle cx=\"405.7\" cy=\"309.2\" r=\"1.6\" fill=\"#ff9762\" opacity=\".85\"/><circle cx=\"409.8\" cy=\"295.6\" r=\"1.6\" fill=\"#ff935e\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"279.8\" r=\"1.6\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"284.3\" r=\"1.6\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"388.8\" cy=\"277.5\" r=\"1.6\" fill=\"#ffac6f\" opacity=\".85\"/><circle cx=\"389.2\" cy=\"269.6\" r=\"1.6\" fill=\"#ffab6f\" opacity=\".85\"/><circle cx=\"404.9\" cy=\"293.4\" r=\"1.6\" fill=\"#ff9862\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"278.7\" r=\"1.6\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"381.9\" cy=\"259.5\" r=\"1.6\" fill=\"#ffb475\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"287.7\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"284.3\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"369.5\" cy=\"157.7\" r=\"2.7\" fill=\"#ffc484\" opacity=\".85\"/><circle cx=\"381.6\" cy=\"154.3\" r=\"2.7\" fill=\"#ffb575\" opacity=\".85\"/><circle cx=\"350.3\" cy=\"155.4\" r=\"2.7\" fill=\"#ffdd9f\" opacity=\".85\"/><circle cx=\"360.7\" cy=\"173.5\" r=\"2.4\" fill=\"#ffcf90\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"155.4\" r=\"2.7\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"140.7\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"358.7\" cy=\"148.6\" r=\"2.8\" fill=\"#ffd192\" opacity=\".85\"/><circle cx=\"377.7\" cy=\"150.9\" r=\"2.8\" fill=\"#ffba79\" opacity=\".85\"/><circle cx=\"363.8\" cy=\"166.7\" r=\"2.5\" fill=\"#ffcb8b\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"143.0\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"374.8\" cy=\"141.9\" r=\"2.9\" fill=\"#ffbd7d\" opacity=\".85\"/><circle cx=\"396.1\" cy=\"94.4\" r=\"3.6\" fill=\"#ffa269\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"101.1\" r=\"3.5\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"75.1\" r=\"3.9\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"234.1\" cy=\"72.9\" r=\"3.9\" fill=\"#c8dbff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"66.1\" r=\"4.0\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"325.7\" cy=\"120.4\" r=\"3.2\" fill=\"#fff4d6\" opacity=\".85\"/><circle cx=\"298.3\" cy=\"97.8\" r=\"3.5\" fill=\"#f1f4fc\" opacity=\".85\"/><circle cx=\"318.3\" cy=\"110.2\" r=\"3.4\" fill=\"#fcf4e0\" opacity=\".85\"/><circle cx=\"323.5\" cy=\"83.1\" r=\"3.8\" fill=\"#fef4d9\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"113.6\" r=\"3.3\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"88.7\" r=\"3.7\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"134.2\" cy=\"92.1\" r=\"3.6\" fill=\"#a9c4ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"287.7\" r=\"1.6\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"292.4\" cy=\"308.1\" r=\"1.6\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"193.6\" cy=\"285.5\" r=\"1.6\" fill=\"#bed4ff\" opacity=\".85\"/><circle cx=\"321.4\" cy=\"321.6\" r=\"1.6\" fill=\"#fdf4db\" opacity=\".85\"/><circle cx=\"303.7\" cy=\"312.6\" r=\"1.6\" fill=\"#f4f4f4\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"296.8\" r=\"1.6\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"168.5\" cy=\"104.5\" r=\"6.5\" fill=\"#8fb3ef\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"175.5\" y=\"84.5\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"179.5\" y=\"97.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"259.0\" cy=\"172.4\" r=\"6.5\" fill=\"#c9d9f7\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"266.0\" y=\"152.4\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"270.0\" y=\"165.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"378.6\" cy=\"161.1\" r=\"6.5\" fill=\"#f4b26b\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"385.6\" y=\"141.1\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"389.6\" y=\"154.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"206.1\" cy=\"296.8\" r=\"6.5\" fill=\"#dfe8ff\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"213.1\" y=\"276.8\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"217.1\" y=\"289.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">D</text><circle cx=\"396.1\" cy=\"81.9\" r=\"6.5\" fill=\"#e9765a\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"403.1\" y=\"61.9\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"407.1\" y=\"74.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">E</text><circle cx=\"407.8\" cy=\"296.8\" r=\"6.5\" fill=\"#e9765a\" stroke=\"#fff\" stroke-width=\"1.8\"/><rect x=\"414.8\" y=\"276.8\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"418.8\" y=\"289.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"342\" x2=\"115.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"115.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"342\" x2=\"168.5\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"168.5\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"342\" x2=\"259.0\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"259.0\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"342\" x2=\"325.7\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"325.7\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"342\" x2=\"378.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"378.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"342\" x2=\"416.2\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"416.2\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.23\" x=\"259.0\" y=\"382.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"13.21\" x=\"71.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−10</text><text font-size=\"13.21\" x=\"71.0\" y=\"108.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−5</text><text font-size=\"13.21\" x=\"71.0\" y=\"165.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text font-size=\"13.21\" x=\"71.0\" y=\"221.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+5</text><text font-size=\"13.21\" x=\"71.0\" y=\"278.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+10</text><text font-size=\"13.21\" x=\"71.0\" y=\"334.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+15</text><text font-size=\"18.23\" x=\"18\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 195.0)\">absolut magnitud</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text></svg></span><p class=\"fig-text\"><small>De små prickarna i diagrammet är verkliga stjärnor.</small></p><p>Bestäm avståndet till C.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av den lodräta axeln</p><p>Stjärnan C ligger på linjen för \\(M=0\\).</p></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{8{,}0-0}{5}=1{,}6\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{1{,}6}\\approx398\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna C ligger cirka 400 pc bort.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur",
@@ -66326,12 +66339,12 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Läs av C:s absoluta magnitud och använd m − M.</p>",
+  "ledtrad": "<p>Vilken absolut magnitud har C? Vad säger skillnaden mot den apparenta?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
-  "rättSvar": 316.22776601683796,
-  "tolerans": 40,
+  "rättSvar": 398.107,
+  "tolerans": 51.0,
   "svarEnhet": "pc"
 },
 {
@@ -66398,7 +66411,7 @@ window.BANK2 = [
   "typ": "vilken vinkel är parallaxen",
   "poang": "(1/0/0)",
   "t": "<p>Figuren visar solen, jorden och en stjärna. Tre storheter är markerade med A, B och C.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"300\" viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"Solen, jorden och en stjärna. A markerar vinkeln vid stjärnan, B vinkeln vid jorden och C avståndet från solen till stjärnan.\"><title>Solen, jorden och en stjärna. A markerar vinkeln vid stjärnan, B vinkeln vid jorden och C avståndet från solen till stjärnan.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><ellipse cx=\"210\" cy=\"250\" rx=\"120\" ry=\"28\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><circle cx=\"210\" cy=\"250\" r=\"11\" fill=\"#f7c948\" stroke=\"#c98a00\"/><rect x=\"153.0\" y=\"268.0\" width=\"47.0\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"196.0\" y=\"280.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">solen</text><circle cx=\"330\" cy=\"250\" r=\"7\" fill=\"#3b82c4\"/><rect x=\"338.0\" y=\"260.0\" width=\"54.8\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"342.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">jorden</text><circle cx=\"230\" cy=\"50\" r=\"7\" fill=\"#e9765a\"/><rect x=\"238.0\" y=\"34.0\" width=\"62.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"242.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">stjärna</text><line x1=\"210\" y1=\"250\" x2=\"230\" y2=\"50\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"330\" y1=\"250\" x2=\"230\" y2=\"50\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"210\" y1=\"250\" x2=\"330\" y2=\"250\" stroke=\"#216d87\" stroke-width=\"2.4\"/><rect x=\"250.4\" y=\"260.0\" width=\"39.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"270.0\" y=\"272.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">1 AU</text><path d=\"M225.4 95.8 A46 46 0 0 0 250.6 91.1\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"260.0\" y=\"91.0\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"264.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">A</text><path d=\"M317.5 225.0 A28 28 0 0 0 302.0 250.0\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><rect x=\"287.6\" y=\"203.0\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"300.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f7d4a\" font-weight=\"bold\">B</text><rect x=\"163.6\" y=\"137.0\" width=\"16.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"176.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#6b4fa0\" font-weight=\"bold\">C</text><line x1=\"184\" y1=\"145.0\" x2=\"216.0\" y2=\"145.0\" stroke=\"#6b4fa0\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/></svg></span><p>Vilken av dem är stjärnans parallax?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Parallaxen är vinkeln vid stjärnan, mellan riktningarna till solen och till jorden. Den står mot sträckan 1 AU.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallaxen är vinkeln vid stjärnan</p><p>Den ligger mellan riktningarna till solen och till jorden och står mot sträckan 1 AU.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans parallax är A.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "begrepp"
@@ -66409,7 +66422,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Parallaxen ses från stjärnan.</p>",
+  "ledtrad": "<p>Vid vilken av himlakropparna finns parallaxens vinkel?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -66439,7 +66452,7 @@ window.BANK2 = [
   "typ": "halverad parallax",
   "poang": "(1/0/0)",
   "t": "<p>Stjärna Y har hälften så stor parallax som stjärna X. Vad gäller för avstånden?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avståndet är omvänt proportionellt mot parallaxen. Halva parallaxen ger dubbla avståndet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Y ligger dubbelt så långt bort.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><p>Halva parallaxen ger dubbla avståndet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna Y ligger dubbelt så långt bort som X.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "begrepp"
@@ -66450,7 +66463,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ju längre bort, desto mindre parallax.</p>",
+  "ledtrad": "<p>Hur hör avståndet ihop med parallaxen?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -66485,7 +66498,7 @@ window.BANK2 = [
   "typ": "parsec till ljusår",
   "poang": "(1/0/0)",
   "t": "<p>Stjärnan Wolf 359 ligger 2,4 pc bort. Hur långt är det i ljusår?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1\\ \\mathrm{pc}\\approx3{,}26\\ \\mathrm{ljusår}\\]</div></li><li><div class=\"facit-matte\">\\[2{,}4\\cdot3{,}26\\approx7{,}8\\ \\mathrm{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,8 ljusår.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[2{,}4\\cdot3{,}26\\approx7{,}8~\\text{ljusår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 7,8 ljusår.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur"
@@ -66513,7 +66526,7 @@ window.BANK2 = [
   "typ": "parallax ur bildförskjutning",
   "poang": "(1/0/0)",
   "t": "<p>En närbelägen stjärna fotograferas i januari och i juli. Mellan bilderna har den flyttat sig 0,40″ i förhållande till bakgrundsstjärnorna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"220\" viewBox=\"0 0 440 220\" role=\"img\" aria-label=\"Två bilder av samma stjärnfält. En närbelägen stjärna har flyttat sig 0,40 bågsekunder mellan januari och juli.\"><title>Två bilder av samma stjärnfält. En närbelägen stjärna har flyttat sig 0,40 bågsekunder mellan januari och juli.</title><rect x=\"1\" y=\"1\" width=\"438\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"20\" width=\"400\" height=\"180\" rx=\"6\" fill=\"#0f1b2d\"/><circle cx=\"40\" cy=\"50\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"95\" cy=\"150\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"150\" cy=\"70\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"260\" cy=\"40\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"330\" cy=\"170\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"380\" cy=\"80\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"300\" cy=\"110\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"60\" cy=\"180\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"200\" cy=\"185\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"410\" cy=\"140\" r=\"2.6\" fill=\"#dfe8ff\"/><circle cx=\"170\" cy=\"115\" r=\"6\" fill=\"#9fc4ff\" stroke=\"#fff\"/><rect x=\"95.6\" y=\"97.0\" width=\"58.4\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.22\" x=\"150.0\" y=\"108.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#1f4f8f\" font-weight=\"bold\">januari</text><circle cx=\"270\" cy=\"115\" r=\"6\" fill=\"#ffb27a\" stroke=\"#fff\"/><rect x=\"286.0\" y=\"97.0\" width=\"36.8\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.22\" x=\"290.0\" y=\"108.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#a8481b\" font-weight=\"bold\">juli</text><line x1=\"178\" y1=\"132\" x2=\"262\" y2=\"132\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"178\" y1=\"126\" x2=\"178\" y2=\"138\" stroke=\"#ffd166\" stroke-width=\"2\"/><line x1=\"262\" y1=\"126\" x2=\"262\" y2=\"138\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"196.5\" y=\"144.0\" width=\"47.0\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"14.32\" x=\"220.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">0,40″</text></svg></span><p>Hur långt bort är stjärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mellan januari och juli har jorden flyttat sig till andra sidan solen, 2 AU. Parallaxen definieras mot 1 AU och är därför halva förskjutningen.</p></li><li><div class=\"facit-matte\">\\[p=\\frac{0{,}40''}{2}=0{,}20''\\]</div></li><li><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}20}=5{,}0\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,0 pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallaxen är halva förskjutningen</p><p>På ett halvår flyttar jorden sig 2 AU, men parallaxen hör till 1 AU.</p><div class=\"facit-matte\">\\[p=\\frac{0{,}40}{2}=0{,}20''\\]</div></li><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}20}=5{,}0\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger 5,0 pc bort.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur",
@@ -66525,7 +66538,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Hur stor baslinje motsvarar ett halvår, jämfört med den som parallaxen definieras mot?</p>",
+  "ledtrad": "<p>Hur långt har jorden flyttat sig på ett halvår? Vilken sträcka hör till parallaxen?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66542,7 +66555,7 @@ window.BANK2 = [
   "typ": "parallax räcker inte till galaxer",
   "poang": "(1/0/0)",
   "t": "<p>Andromedagalaxen ligger cirka 2,5 miljoner ljusår bort. Varför kan avståndet inte mätas med parallax?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Parallaxen blir omätbart liten på så stora avstånd. I stället används standardljuskällor, till exempel cepheider, vars luminositet är känd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen blir för liten.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längre avstånd ger mindre parallax: \\(d=\\dfrac{1}{p}\\)</p><p>På så stort avstånd blir vinkeln omätbart liten. Då används i stället cepheider, vars luminositet är känd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parallaxen blir för liten för att mätas.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "begrepp"
@@ -66553,7 +66566,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Hur stor blir vinkeln när avståndet blir enormt?</p>",
+  "ledtrad": "<p>Hur stor blir vinkeln när avståndet är enormt?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -66587,7 +66600,7 @@ window.BANK2 = [
   "typ": "ljusets gångtid från Sirius",
   "poang": "(1/0/0)",
   "t": "<p>Sirius ligger 8,6 ljusår bort. För hur länge sedan lämnade det ljus Sirius som vi ser i kväll?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett ljusår är den sträcka ljuset går på ett år. 8,6 ljusår tar alltså 8,6 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För 8,6 år sedan.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett ljusår är sträckan som ljuset går på ett år</p><p>Ljuset behöver 8,6 år för 8,6 ljusår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljuset lämnade Sirius för 8,6 år sedan.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "begrepp"
@@ -66598,7 +66611,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad betyder enheten ljusår?</p>",
+  "ledtrad": "<p>Hur långt går ljuset på ett år?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 8.6,
@@ -66614,7 +66627,7 @@ window.BANK2 = [
   "typ": "lika ljusstarka stjärnor på olika avstånd",
   "poang": "(1/0/0)",
   "t": "<p>Två stjärnor har samma luminositet. Den ena ligger tre gånger så långt bort som den andra. Hur många gånger svagare ser den ut?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Strålningen sprids över en sfär, så intensiteten avtar med kvadraten på avståndet.</p></li><li><div class=\"facit-matte\">\\[3^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 gånger svagare.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten avtar med kvadraten på avståndet: \\(I\\propto\\dfrac{1}{d^2}\\)</p><div class=\"facit-matte\">\\[3^2=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ser 9 gånger svagare ut.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "begrepp"
@@ -66625,7 +66638,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Ljuset sprids över en sfärisk yta som växer med r².</p>",
+  "ledtrad": "<p>Ljuset sprids över en sfär. Hur växer sfärens area när radien ökar?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 9,
@@ -66639,7 +66652,7 @@ window.BANK2 = [
   "typ": "en parsec i astronomiska enheter",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna med parallaxen 1″ ligger på avståndet 1 pc. Hur många astronomiska enheter är det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vinkeln 1″ står mot 1 AU.</p></li><li><div class=\"facit-matte\">\\[1''=\\frac{1}{3600}^\\circ\\]</div></li><li><div class=\"facit-matte\">\\[d=\\frac{1\\ \\mathrm{AU}}{\\tan(1/3600)^\\circ}\\approx206\\,000\\ \\mathrm{AU}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 206 000 AU.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln 1″ står mot kateten 1 AU: \\(\\tan p=\\dfrac{1~\\text{AU}}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[p=\\frac{1}{3600}\\approx2{,}778\\cdot10^{-4}{}^\\circ\\]</div><div class=\"facit-matte\">\\[d=\\frac{1}{\\tan(2{,}778\\cdot10^{-4}{}^\\circ)}\\approx206000\\ \\mathrm{AU}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger cirka 206 000 AU bort.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur"
@@ -66650,7 +66663,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Rita en rätvinklig triangel där vinkeln 1″ står mot kateten 1 AU.</p>",
+  "ledtrad": "<p>I vilken rätvinklig triangel är kateten 1 AU och vinkeln 1″?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66875,6 +66888,7 @@ window.BANK2 = [
   "tolerans": 0.05
 },
 {
+  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
   "id": "5.447",
   "kap": 5,
   "omr": "magnituder",
@@ -66882,7 +66896,7 @@ window.BANK2 = [
   "typ": "kedja från parallax till radie (Arcturus)",
   "poang": "(0/2/1)",
   "t": "<p>Den orange jättestjärnan Arcturus har parallaxen 0,0889″, apparent magnitud −0,05 och yttemperaturen 4 290 K.</p><p>Magnituderna gäller all strålning från stjärnan, vid alla våglängder.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"400\" viewBox=\"0 0 470 400\" role=\"img\" aria-label=\"HR-diagram med verkliga stjärnor där Arcturus och solen är utmärkta. Små prickar visar verkliga stjärnor.\"><title>HR-diagram med verkliga stjärnor där Arcturus och solen är utmärkta. Små prickar visar verkliga stjärnor.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"398\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"342\" stroke=\"#2b3c55\" stroke-width=\"1\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"59.3\" x2=\"440\" y2=\"59.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"70.6\" x2=\"440\" y2=\"70.6\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"81.9\" x2=\"440\" y2=\"81.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"93.2\" x2=\"440\" y2=\"93.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"104.5\" x2=\"440\" y2=\"104.5\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"115.8\" x2=\"440\" y2=\"115.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"127.2\" x2=\"440\" y2=\"127.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"138.5\" x2=\"440\" y2=\"138.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"149.8\" x2=\"440\" y2=\"149.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"161.1\" x2=\"440\" y2=\"161.1\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"172.4\" x2=\"440\" y2=\"172.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"183.7\" x2=\"440\" y2=\"183.7\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"195.0\" x2=\"440\" y2=\"195.0\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"206.3\" x2=\"440\" y2=\"206.3\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"217.6\" x2=\"440\" y2=\"217.6\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"228.9\" x2=\"440\" y2=\"228.9\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"240.2\" x2=\"440\" y2=\"240.2\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"251.5\" x2=\"440\" y2=\"251.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"262.8\" x2=\"440\" y2=\"262.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"274.2\" x2=\"440\" y2=\"274.2\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"285.5\" x2=\"440\" y2=\"285.5\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"296.8\" x2=\"440\" y2=\"296.8\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"308.1\" x2=\"440\" y2=\"308.1\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"319.4\" x2=\"440\" y2=\"319.4\" stroke=\"#22324a\" stroke-width=\"1\"/><line x1=\"78\" y1=\"330.7\" x2=\"440\" y2=\"330.7\" stroke=\"#3a4e6b\" stroke-width=\"1\"/><line x1=\"78\" y1=\"342.0\" x2=\"440\" y2=\"342.0\" stroke=\"#22324a\" stroke-width=\"1\"/><polyline points=\"78.0,96.6 115.6,115.8 168.5,133.9 206.1,147.5 259.0,167.9 284.9,182.6 301.9,191.6 313.3,200.7 325.7,210.8 330.1,214.2 344.4,227.8 366.2,244.8 385.3,261.7 407.8,300.2 425.2,330.7\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" opacity=\".13\"/><circle cx=\"330.3\" cy=\"210.8\" r=\"1.9\" fill=\"#ffefcb\" opacity=\".85\"/><circle cx=\"342.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe4ae\" opacity=\".85\"/><circle cx=\"340.9\" cy=\"225.5\" r=\"1.7\" fill=\"#ffe5b2\" opacity=\".85\"/><circle cx=\"347.4\" cy=\"231.2\" r=\"1.6\" fill=\"#ffe0a4\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"245.9\" r=\"1.6\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"377.3\" cy=\"254.9\" r=\"1.6\" fill=\"#ffba7a\" opacity=\".85\"/><circle cx=\"359.5\" cy=\"240.2\" r=\"1.6\" fill=\"#ffd091\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"223.3\" r=\"1.7\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"326.3\" cy=\"213.1\" r=\"1.8\" fill=\"#fff3d4\" opacity=\".85\"/><circle cx=\"341.9\" cy=\"227.8\" r=\"1.6\" fill=\"#ffe5b0\" opacity=\".85\"/><circle cx=\"339.5\" cy=\"221.0\" r=\"1.7\" fill=\"#ffe7b6\" opacity=\".85\"/><circle cx=\"334.7\" cy=\"213.1\" r=\"1.8\" fill=\"#ffebc0\" opacity=\".85\"/><circle cx=\"328.6\" cy=\"199.5\" r=\"2.0\" fill=\"#fff1cf\" opacity=\".85\"/><circle cx=\"330.1\" cy=\"208.6\" r=\"1.9\" fill=\"#fff0cb\" opacity=\".85\"/><circle cx=\"314.6\" cy=\"191.6\" r=\"2.1\" fill=\"#faf4e4\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"186.0\" r=\"2.2\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"278.8\" cy=\"180.3\" r=\"2.3\" fill=\"#e1eaff\" opacity=\".85\"/><circle cx=\"259.8\" cy=\"176.9\" r=\"2.4\" fill=\"#cedfff\" opacity=\".85\"/><circle cx=\"264.3\" cy=\"167.9\" r=\"2.5\" fill=\"#d3e2ff\" opacity=\".85\"/><circle cx=\"255.1\" cy=\"167.9\" r=\"2.5\" fill=\"#ccdeff\" opacity=\".85\"/><circle cx=\"293.1\" cy=\"179.2\" r=\"2.3\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"182.6\" r=\"2.3\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"269.9\" cy=\"167.9\" r=\"2.5\" fill=\"#d8e5ff\" opacity=\".85\"/><circle cx=\"305.6\" cy=\"174.6\" r=\"2.4\" fill=\"#f5f4f1\" opacity=\".85\"/><circle cx=\"230.3\" cy=\"154.3\" r=\"2.7\" fill=\"#c7daff\" opacity=\".85\"/><circle cx=\"224.7\" cy=\"159.9\" r=\"2.6\" fill=\"#c6d9ff\" opacity=\".85\"/><circle cx=\"206.1\" cy=\"129.4\" r=\"3.1\" fill=\"#c2d6ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"129.4\" r=\"3.1\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"137.8\" cy=\"121.5\" r=\"3.2\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"124.6\" cy=\"113.6\" r=\"3.3\" fill=\"#a4c1ff\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"117.0\" r=\"3.2\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"156.1\" cy=\"114.7\" r=\"3.3\" fill=\"#b2cbff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"103.4\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"100.0\" r=\"3.5\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"120.0\" cy=\"101.1\" r=\"3.5\" fill=\"#a2c0ff\" opacity=\".85\"/><circle cx=\"414.5\" cy=\"336.3\" r=\"1.6\" fill=\"#ff8e5b\" opacity=\".85\"/><circle cx=\"410.7\" cy=\"310.3\" r=\"1.6\" fill=\"#ff925e\" opacity=\".85\"/><circle cx=\"408.2\" cy=\"313.7\" r=\"1.6\" fill=\"#ff9560\" opacity=\".85\"/><circle cx=\"405.7\" cy=\"309.2\" r=\"1.6\" fill=\"#ff9762\" opacity=\".85\"/><circle cx=\"409.8\" cy=\"295.6\" r=\"1.6\" fill=\"#ff935e\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"279.8\" r=\"1.6\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"284.3\" r=\"1.6\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"388.8\" cy=\"277.5\" r=\"1.6\" fill=\"#ffac6f\" opacity=\".85\"/><circle cx=\"389.2\" cy=\"269.6\" r=\"1.6\" fill=\"#ffab6f\" opacity=\".85\"/><circle cx=\"404.9\" cy=\"293.4\" r=\"1.6\" fill=\"#ff9862\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"278.7\" r=\"1.6\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"381.9\" cy=\"259.5\" r=\"1.6\" fill=\"#ffb475\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"287.7\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"399.9\" cy=\"284.3\" r=\"1.6\" fill=\"#ff9e66\" opacity=\".85\"/><circle cx=\"381.6\" cy=\"154.3\" r=\"2.7\" fill=\"#ffb575\" opacity=\".85\"/><circle cx=\"350.3\" cy=\"155.4\" r=\"2.7\" fill=\"#ffdd9f\" opacity=\".85\"/><circle cx=\"360.7\" cy=\"173.5\" r=\"2.4\" fill=\"#ffcf90\" opacity=\".85\"/><circle cx=\"392.4\" cy=\"155.4\" r=\"2.7\" fill=\"#ffa76c\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"140.7\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"358.7\" cy=\"148.6\" r=\"2.8\" fill=\"#ffd192\" opacity=\".85\"/><circle cx=\"377.7\" cy=\"150.9\" r=\"2.8\" fill=\"#ffba79\" opacity=\".85\"/><circle cx=\"363.8\" cy=\"166.7\" r=\"2.5\" fill=\"#ffcb8b\" opacity=\".85\"/><circle cx=\"385.3\" cy=\"143.0\" r=\"2.9\" fill=\"#ffb072\" opacity=\".85\"/><circle cx=\"374.8\" cy=\"141.9\" r=\"2.9\" fill=\"#ffbd7d\" opacity=\".85\"/><circle cx=\"396.1\" cy=\"94.4\" r=\"3.6\" fill=\"#ffa269\" opacity=\".85\"/><circle cx=\"393.5\" cy=\"101.1\" r=\"3.5\" fill=\"#ffa66b\" opacity=\".85\"/><circle cx=\"394.2\" cy=\"75.1\" r=\"3.9\" fill=\"#ffa56a\" opacity=\".85\"/><circle cx=\"234.1\" cy=\"72.9\" r=\"3.9\" fill=\"#c8dbff\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"66.1\" r=\"4.0\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"325.7\" cy=\"120.4\" r=\"3.2\" fill=\"#fff4d6\" opacity=\".85\"/><circle cx=\"298.3\" cy=\"97.8\" r=\"3.5\" fill=\"#f1f4fc\" opacity=\".85\"/><circle cx=\"318.3\" cy=\"110.2\" r=\"3.4\" fill=\"#fcf4e0\" opacity=\".85\"/><circle cx=\"323.5\" cy=\"83.1\" r=\"3.8\" fill=\"#fef4d9\" opacity=\".85\"/><circle cx=\"366.2\" cy=\"113.6\" r=\"3.3\" fill=\"#ffc888\" opacity=\".85\"/><circle cx=\"129.3\" cy=\"88.7\" r=\"3.7\" fill=\"#a7c3ff\" opacity=\".85\"/><circle cx=\"134.2\" cy=\"92.1\" r=\"3.6\" fill=\"#a9c4ff\" opacity=\".85\"/><circle cx=\"139.4\" cy=\"287.7\" r=\"1.6\" fill=\"#abc6ff\" opacity=\".85\"/><circle cx=\"292.4\" cy=\"308.1\" r=\"1.6\" fill=\"#edf2ff\" opacity=\".85\"/><circle cx=\"193.6\" cy=\"285.5\" r=\"1.6\" fill=\"#bed4ff\" opacity=\".85\"/><circle cx=\"321.4\" cy=\"321.6\" r=\"1.6\" fill=\"#fdf4db\" opacity=\".85\"/><circle cx=\"303.7\" cy=\"312.6\" r=\"1.6\" fill=\"#f4f4f4\" opacity=\".85\"/><circle cx=\"280.2\" cy=\"296.8\" r=\"1.6\" fill=\"#e2ebff\" opacity=\".85\"/><circle cx=\"369.5\" cy=\"157.7\" r=\"5.5\" fill=\"#ffc484\" stroke=\"#fff\" stroke-width=\"1.6\"/><rect x=\"374.5\" y=\"140.7\" width=\"65.6\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"378.5\" y=\"151.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Arcturus</text><circle cx=\"330.8\" cy=\"215.4\" r=\"5.5\" fill=\"#ffefca\" stroke=\"#fff\" stroke-width=\"1.6\"/><rect x=\"335.8\" y=\"218.4\" width=\"44.0\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text x=\"339.8\" y=\"229.4\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">Solen</text><rect x=\"78\" y=\"48\" width=\"362\" height=\"294\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"342\" x2=\"115.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"115.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"342\" x2=\"168.5\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"168.5\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"342\" x2=\"259.0\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"259.0\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"342\" x2=\"325.7\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"325.7\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"342\" x2=\"378.6\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"378.6\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"342\" x2=\"416.2\" y2=\"347\" stroke=\"#172b3a\"/><text font-size=\"13.21\" x=\"416.2\" y=\"361.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.23\" x=\"259.0\" y=\"382.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"13.21\" x=\"71.0\" y=\"52.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−10</text><text font-size=\"13.21\" x=\"71.0\" y=\"108.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−5</text><text font-size=\"13.21\" x=\"71.0\" y=\"165.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text font-size=\"13.21\" x=\"71.0\" y=\"221.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+5</text><text font-size=\"13.21\" x=\"71.0\" y=\"278.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+10</text><text font-size=\"13.21\" x=\"71.0\" y=\"334.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+15</text><text font-size=\"18.23\" x=\"18\" y=\"195.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 195.0)\">absolut magnitud</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"13.21\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text></svg></span><p class=\"fig-text\"><small>De små prickarna i diagrammet är verkliga stjärnor.</small></p><p>Bestäm avståndet, den absoluta magnituden, luminositeten och radien.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}0889}\\approx11{,}2\\ \\mathrm{pc}\\]</div></li><li><div class=\"facit-matte\">\\[M=m+5-5\\lg d=-0{,}05+5-5\\lg11{,}2\\approx-0{,}31\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{0{,}4(4{,}74-(-0{,}31))}\\approx104\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{\\frac{L}{L_\\odot}}\\left(\\frac{T_\\odot}{T}\\right)^2=\\sqrt{104}\\cdot\\left(\\frac{5772}{4290}\\right)^2\\approx18{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11,2 pc, \\(M\\approx-0{,}31\\), cirka 104 \\(L_\\odot\\) och cirka 18 \\(R_\\odot\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}0889}\\approx11{,}25\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=-0{,}05-5\\lg\\frac{11{,}25}{10}\\approx-0{,}306\\]</div></li><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\), lös ut \\(\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{L}{L_\\odot}=\\frac{4{,}74-(-0{,}306)}{2{,}5}\\approx2{,}018\\]</div><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=10^{2{,}018}\\approx104\\]</div></li><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen, lös ut radien: \\(\\dfrac{R}{R_\\odot}=\\sqrt{\\dfrac{L}{L_\\odot}}\\cdot\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\frac{R}{R_\\odot}=\\sqrt{104}\\cdot\\left(\\frac{5772}{4290}\\right)^2\\approx18{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 11,2 pc och den absoluta magnituden −0,31. Luminositeten är 104 gånger solens och radien 18 solradier.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur",
@@ -66894,7 +66908,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 4,
   "arbetsinsats": 3,
-  "ledtrad": "<p>Parallax ger avstånd. Avstånd och m ger M. M ger luminositeten jämfört med solen. Luminositet och temperatur ger radien.</p>",
+  "ledtrad": "<p>Vilken storhet får du direkt ur parallaxen? Vad kan du räkna ut med hjälp av den?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -66930,6 +66944,7 @@ window.BANK2 = [
   ]
 },
 {
+  "kgInstruktion": "Solens absoluta magnitud är +4,74.",
   "id": "5.448",
   "kap": 5,
   "omr": "magnituder",
@@ -66937,7 +66952,7 @@ window.BANK2 = [
   "typ": "absolut magnitud ur luminositet",
   "poang": "(1/0/0)",
   "t": "<p>En stjärna strålar ut 1 000 gånger så mycket som solen.</p><p>Magnituderna gäller all strålning från stjärnan, vid alla våglängder.</p><p>Vilken absolut magnitud har stjärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[M=M_\\odot-2{,}5\\lg\\frac{L}{L_\\odot}=4{,}74-2{,}5\\cdot3=-2{,}76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M\\approx-2{,}8\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M=4{,}74-2{,}5\\lg1000=-2{,}76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −2,8.</p></div>",
   "familj": "Magnitud och luminositet",
   "formaga": [
     "procedur"
@@ -66948,7 +66963,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Varje faktor 10 i luminositet motsvarar 2,5 magnituder.</p>",
+  "ledtrad": "<p>Ska den absoluta magnituden bli större eller mindre än solens?</p>",
   "familjNyckel": "magnituder__magnitud_och_luminositet",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66963,7 +66978,7 @@ window.BANK2 = [
   "typ": "dubbelstjärna, luminositetskvot",
   "poang": "(1/0/0)",
   "t": "<p>Två stjärnor i en dubbelstjärna ligger lika långt bort. Stjärna A har apparent magnitud +2,0 och stjärna B +4,5.</p><p>Hur många gånger större luminositet har A?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Samma avstånd gör att skillnaden i apparent magnitud är lika stor som skillnaden i absolut magnitud.</p></li><li><div class=\"facit-matte\">\\[\\frac{L_A}{L_B}=10^{0{,}4\\cdot2{,}5}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 gånger.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i magnitud: \\(\\Delta M=2{,}5\\lg\\dfrac{L_A}{L_B}\\)</p><p>På samma avstånd är skillnaden lika stor i apparent som i absolut magnitud.</p><div class=\"facit-matte\">\\[\\lg\\frac{L_A}{L_B}=\\frac{4{,}5-2{,}0}{2{,}5}=1\\]</div><div class=\"facit-matte\">\\[\\frac{L_A}{L_B}=10^1=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A har 10 gånger större luminositet.</p></div>",
   "familj": "Magnitud och luminositet",
   "formaga": [
     "procedur",
@@ -66975,7 +66990,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Vad betyder det att de ligger på samma avstånd?</p>",
+  "ledtrad": "<p>Vad betyder det att stjärnorna ligger på samma avstånd?</p>",
   "familjNyckel": "magnituder__magnitud_och_luminositet",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -66990,7 +67005,7 @@ window.BANK2 = [
   "typ": "Sirius jämfört med Polstjärnan",
   "poang": "(1/0/0)",
   "t": "<p>Sirius har apparent magnitud −1,46 och Polstjärnan +1,98.</p><p>Hur många gånger ljusare ser Sirius ut från jorden?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\Delta m=1{,}98-(-1{,}46)=3{,}44\\]</div></li><li><div class=\"facit-matte\">\\[10^{0{,}4\\cdot3{,}44}\\approx24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 24 gånger.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i magnitud: \\(\\Delta m=2{,}5\\lg\\dfrac{I_1}{I_2}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{I_1}{I_2}=\\frac{1{,}98-(-1{,}46)}{2{,}5}=1{,}376\\]</div><div class=\"facit-matte\">\\[\\frac{I_1}{I_2}=10^{1{,}376}\\approx23{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sirius ser cirka 24 gånger ljusare ut.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur"
@@ -67001,7 +67016,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>En magnitud motsvarar en faktor \\(10^{0{,}4}\\approx2{,}5\\).</p>",
+  "ledtrad": "<p>Hur stor är skillnaden i magnitud? Vad betyder den för strålningen som når jorden?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -67016,7 +67031,7 @@ window.BANK2 = [
   "typ": "Sirius flyttad till 10 parsec",
   "poang": "(1/0/0)",
   "t": "<p>Sirius ligger 2,64 pc bort och har apparent magnitud −1,46. Vilken apparent magnitud skulle Sirius ha om den låg 10 pc bort?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På 10 pc är den apparenta magnituden lika med den absoluta.</p></li><li><div class=\"facit-matte\">\\[M=-1{,}46+5-5\\lg2{,}64\\approx1{,}43\\]</div></li><li><p>Sirius skulle alltså se svagare ut än nu, eftersom den skulle ligga längre bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(1{,}4\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Magnituden på 10 pc är den absoluta: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(M\\)</p><div class=\"facit-matte\">\\[M=-1{,}46-5\\lg\\frac{2{,}64}{10}\\approx1{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sirius skulle ha den apparenta magnituden +1,4.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur",
@@ -67028,7 +67043,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Vilken magnitud har en stjärna på avståndet 10 pc?</p>",
+  "ledtrad": "<p>Vad kallas den magnitud en stjärna har på avståndet 10 pc?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -67043,7 +67058,7 @@ window.BANK2 = [
   "typ": "mest ljusstark på riktigt",
   "poang": "(1/0/0)",
   "t": "<p>Tabellen visar fyra stjärnors absoluta magnitud.</p><table class=\"data\"><tbody><tr><th>Stjärna</th><th>Absolut magnitud</th></tr><tr><td>A</td><td>+1,2</td></tr><tr><td>B</td><td>−3,5</td></tr><tr><td>C</td><td>+8,0</td></tr><tr><td>D</td><td>+4,7</td></tr></tbody></table><p>Vilken stjärna har störst luminositet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Absolut magnitud jämför stjärnorna på samma avstånd. Lägst värde betyder störst luminositet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst absolut magnitud ger störst luminositet</p><p>Talet −3,5 är lägst i tabellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna B har störst luminositet.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "begrepp"
@@ -67054,7 +67069,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Lägre magnitud betyder ljusstarkare.</p>",
+  "ledtrad": "<p>Betyder ett lågt eller ett högt tal att stjärnan är ljusstark?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "alternativ",
   "rättSvar": null,
@@ -67089,7 +67104,7 @@ window.BANK2 = [
   "typ": "avstånd till en stjärnhop med huvudseriepassning",
   "poang": "(0/2/1)",
   "t": "<p>Diagrammet visar stjärnorna i en öppen stjärnhop, med apparent magnitud mot yttemperatur. Den streckade linjen är huvudserien med absolut magnitud, som för stjärnor på 10 pc avstånd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"416\" viewBox=\"0 0 470 416\" role=\"img\" aria-label=\"Diagram där hopens stjärnor ligger längs en huvudserie som är förskjuten 7,5 magnituder nedåt jämfört med standardhuvudserien.\"><title>Diagram där hopens stjärnor ligger längs en huvudserie som är förskjuten 7,5 magnituder nedåt jämfört med standardhuvudserien.</title><rect x=\"1\" y=\"1\" width=\"468\" height=\"414\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"292\" fill=\"#0f1b2d\"/><line x1=\"115.6\" y1=\"48\" x2=\"115.6\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"168.5\" y1=\"48\" x2=\"168.5\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"206.1\" y1=\"48\" x2=\"206.1\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"259.0\" y1=\"48\" x2=\"259.0\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"288.1\" y1=\"48\" x2=\"288.1\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"325.7\" y1=\"48\" x2=\"325.7\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"349.5\" y1=\"48\" x2=\"349.5\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"378.6\" y1=\"48\" x2=\"378.6\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"416.2\" y1=\"48\" x2=\"416.2\" y2=\"340\" stroke=\"#2b3c55\"/><line x1=\"78\" y1=\"48.0\" x2=\"440\" y2=\"48.0\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"57.7\" x2=\"440\" y2=\"57.7\" stroke=\"#3a4e6b\"/><line x1=\"78\" y1=\"67.5\" x2=\"440\" y2=\"67.5\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"77.2\" x2=\"440\" y2=\"77.2\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"86.9\" x2=\"440\" y2=\"86.9\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"96.7\" x2=\"440\" y2=\"96.7\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"106.4\" x2=\"440\" y2=\"106.4\" stroke=\"#3a4e6b\"/><line x1=\"78\" y1=\"116.1\" x2=\"440\" y2=\"116.1\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"125.9\" x2=\"440\" y2=\"125.9\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"135.6\" x2=\"440\" y2=\"135.6\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"145.3\" x2=\"440\" y2=\"145.3\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"155.1\" x2=\"440\" y2=\"155.1\" stroke=\"#3a4e6b\"/><line x1=\"78\" y1=\"164.8\" x2=\"440\" y2=\"164.8\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"174.5\" x2=\"440\" y2=\"174.5\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"184.3\" x2=\"440\" y2=\"184.3\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"194.0\" x2=\"440\" y2=\"194.0\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"203.7\" x2=\"440\" y2=\"203.7\" stroke=\"#3a4e6b\"/><line x1=\"78\" y1=\"213.5\" x2=\"440\" y2=\"213.5\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"223.2\" x2=\"440\" y2=\"223.2\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"232.9\" x2=\"440\" y2=\"232.9\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"242.7\" x2=\"440\" y2=\"242.7\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"252.4\" x2=\"440\" y2=\"252.4\" stroke=\"#3a4e6b\"/><line x1=\"78\" y1=\"262.1\" x2=\"440\" y2=\"262.1\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"271.9\" x2=\"440\" y2=\"271.9\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"281.6\" x2=\"440\" y2=\"281.6\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"291.3\" x2=\"440\" y2=\"291.3\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"301.1\" x2=\"440\" y2=\"301.1\" stroke=\"#3a4e6b\"/><line x1=\"78\" y1=\"310.8\" x2=\"440\" y2=\"310.8\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"320.5\" x2=\"440\" y2=\"320.5\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"330.3\" x2=\"440\" y2=\"330.3\" stroke=\"#22324a\"/><line x1=\"78\" y1=\"340.0\" x2=\"440\" y2=\"340.0\" stroke=\"#22324a\"/><polyline points=\"78.0,50.9 115.6,67.5 168.5,83.0 206.1,94.7 259.0,112.2 284.9,124.9 301.9,132.7 313.3,140.5 325.7,149.2 330.1,152.1 344.4,163.8 366.2,178.4 385.3,193.0 407.8,226.1 425.2,252.4\" fill=\"none\" stroke=\"#9fc4ff\" stroke-width=\"2.4\" stroke-dasharray=\"8 5\"/><circle cx=\"182.3\" cy=\"162.8\" r=\"3.6\" fill=\"#bbd1ff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"191.7\" cy=\"161.3\" r=\"3.6\" fill=\"#bed3ff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"201.2\" cy=\"167.2\" r=\"3.6\" fill=\"#c0d5ff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"210.7\" cy=\"166.3\" r=\"3.6\" fill=\"#c3d7ff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"220.2\" cy=\"175.3\" r=\"3.6\" fill=\"#c5d8ff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"229.6\" cy=\"175.5\" r=\"3.6\" fill=\"#c7daff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"239.1\" cy=\"177.2\" r=\"3.6\" fill=\"#c9dbff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"248.6\" cy=\"183.7\" r=\"3.6\" fill=\"#cbddff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"258.1\" cy=\"182.5\" r=\"3.6\" fill=\"#cddeff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"267.5\" cy=\"190.9\" r=\"3.6\" fill=\"#d6e4ff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"277.0\" cy=\"193.5\" r=\"3.6\" fill=\"#dfe9ff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"286.5\" cy=\"201.5\" r=\"3.6\" fill=\"#e8efff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"296.0\" cy=\"200.0\" r=\"3.6\" fill=\"#f0f4ff\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"305.4\" cy=\"208.6\" r=\"3.6\" fill=\"#f5f4f2\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"314.9\" cy=\"216.6\" r=\"3.6\" fill=\"#faf4e4\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"324.4\" cy=\"220.3\" r=\"3.6\" fill=\"#fef4d8\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"333.9\" cy=\"230.6\" r=\"3.6\" fill=\"#ffecc2\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"343.3\" cy=\"234.0\" r=\"3.6\" fill=\"#ffe3ad\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"352.8\" cy=\"243.4\" r=\"3.6\" fill=\"#ffd99b\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"362.3\" cy=\"248.8\" r=\"3.6\" fill=\"#ffcd8d\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"371.8\" cy=\"253.2\" r=\"3.6\" fill=\"#ffc181\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"381.2\" cy=\"264.4\" r=\"3.6\" fill=\"#ffb576\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"390.7\" cy=\"276.4\" r=\"3.6\" fill=\"#ffa96d\" stroke=\"#fff\" stroke-width=\".6\"/><circle cx=\"400.2\" cy=\"286.0\" r=\"3.6\" fill=\"#ff9e66\" stroke=\"#fff\" stroke-width=\".6\"/><rect x=\"78\" y=\"48\" width=\"362\" height=\"292\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"115.6\" y1=\"340\" x2=\"115.6\" y2=\"345\" stroke=\"#172b3a\"/><text font-size=\"14.32\" x=\"115.6\" y=\"359.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">30 000</text><line x1=\"168.5\" y1=\"340\" x2=\"168.5\" y2=\"345\" stroke=\"#172b3a\"/><text font-size=\"14.32\" x=\"168.5\" y=\"359.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">20 000</text><line x1=\"259.0\" y1=\"340\" x2=\"259.0\" y2=\"345\" stroke=\"#172b3a\"/><text font-size=\"14.32\" x=\"259.0\" y=\"359.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10 000</text><line x1=\"325.7\" y1=\"340\" x2=\"325.7\" y2=\"345\" stroke=\"#172b3a\"/><text font-size=\"14.32\" x=\"325.7\" y=\"359.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6 000</text><line x1=\"378.6\" y1=\"340\" x2=\"378.6\" y2=\"345\" stroke=\"#172b3a\"/><text font-size=\"14.32\" x=\"378.6\" y=\"359.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4 000</text><line x1=\"416.2\" y1=\"340\" x2=\"416.2\" y2=\"345\" stroke=\"#172b3a\"/><text font-size=\"14.32\" x=\"416.2\" y=\"359.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3 000</text><text font-size=\"18.22\" x=\"259.0\" y=\"380.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">yttemperatur (K)</text><text font-size=\"14.32\" x=\"71.0\" y=\"61.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">−5</text><text font-size=\"14.32\" x=\"71.0\" y=\"110.4\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text font-size=\"14.32\" x=\"71.0\" y=\"159.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+5</text><text font-size=\"14.32\" x=\"71.0\" y=\"207.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+10</text><text font-size=\"14.32\" x=\"71.0\" y=\"256.4\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+15</text><text font-size=\"14.32\" x=\"71.0\" y=\"305.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">+20</text><text font-size=\"18.22\" x=\"18\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-weight=\"bold\" fill=\"#172b3a\" text-anchor=\"middle\" transform=\"rotate(-90 18 194.0)\">magnitud</text><rect x=\"78.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#6d8fd6\" stroke=\"#fff\"/><text font-size=\"14.32\" x=\"96.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><rect x=\"115.6\" y=\"28\" width=\"143.4\" height=\"16\" fill=\"#8fb3ef\" stroke=\"#fff\"/><text font-size=\"14.32\" x=\"187.3\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"259.0\" y=\"28\" width=\"37.6\" height=\"16\" fill=\"#c9d9f7\" stroke=\"#fff\"/><text font-size=\"14.32\" x=\"277.8\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"296.6\" y=\"28\" width=\"29.1\" height=\"16\" fill=\"#f5f0d9\" stroke=\"#fff\"/><text font-size=\"14.32\" x=\"311.1\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">F</text><rect x=\"325.7\" y=\"28\" width=\"18.7\" height=\"16\" fill=\"#f7e08a\" stroke=\"#fff\"/><text font-size=\"14.32\" x=\"335.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">G</text><rect x=\"344.4\" y=\"28\" width=\"44.4\" height=\"16\" fill=\"#f4b26b\" stroke=\"#fff\"/><text font-size=\"14.32\" x=\"366.6\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K</text><rect x=\"388.8\" y=\"28\" width=\"51.2\" height=\"16\" fill=\"#e9765a\" stroke=\"#fff\"/><text font-size=\"14.32\" x=\"414.4\" y=\"40.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">M</text><line x1=\"90\" y1=\"396\" x2=\"118\" y2=\"396\" stroke=\"#2f6fca\" stroke-width=\"2.4\" stroke-dasharray=\"8 5\"/><text font-size=\"14.32\" x=\"124.0\" y=\"400.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\">huvudserien på 10 pc (M)</text><circle cx=\"293\" cy=\"396\" r=\"4\" fill=\"#f4b26b\" stroke=\"#172b3a\" stroke-width=\".6\"/><text font-size=\"14.32\" x=\"301.0\" y=\"400.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\">hopens stjärnor (m)</text></svg></span><p>Använd förskjutningen mellan hopens huvudserie och standardhuvudserien för att bestämma hopens avstånd.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid samma temperatur ligger hopens stjärnor cirka 7,5 magnituder under standardhuvudserien. Det är avståndsmodulen \\(m-M\\).</p></li><li><div class=\"facit-matte\">\\[m-M=7{,}5=5\\lg d-5\\]</div></li><li><div class=\"facit-matte\">\\[\\lg d=2{,}5\\Rightarrow d=10^{2{,}5}\\approx316\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 320 pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av förskjutningen vid samma temperatur</p><p>Hopens stjärnor ligger 7,5 magnituder under den streckade linjen, så \\(m-M=7{,}5\\).</p></li><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{7{,}5}{5}=1{,}5\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{1{,}5}\\approx316\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnhopen ligger cirka 320 pc bort.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "problemlösning",
@@ -67101,7 +67116,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 4,
   "arbetsinsats": 3,
-  "ledtrad": "<p>Mät hur många magnituder hopens stjärnor ligger under den streckade linjen vid samma temperatur. Det är m − M.</p>",
+  "ledtrad": "<p>Hur långt under den streckade linjen ligger hopens stjärnor? Vad betyder den skillnaden?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -67349,7 +67364,7 @@ window.BANK2 = [
   "typ": "avstånd ur lika skenbar ljusstyrka",
   "poang": "(0/1/0)",
   "t": "<p>Två stjärnor ser lika ljusa ut från jorden. Stjärna B har samma luminositet som solen och ligger 10 pc bort. Stjärna A har 25 gånger så stor luminositet.</p><p>Hur långt bort ligger A?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lika flöden: \\(\\frac{L_A}{d_A^2}=\\frac{L_B}{d_B^2}\\).</p></li><li><div class=\"facit-matte\">\\[d_A=d_B\\sqrt{\\frac{L_A}{L_B}}=10\\cdot\\sqrt{25}=50\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma intensitet vid jorden: \\(\\dfrac{L_A}{4\\pi d_A^2}=\\dfrac{L_B}{4\\pi d_B^2}\\), lös ut \\(d_A\\)</p><div class=\"facit-matte\">\\[d_A=d_B\\sqrt{\\frac{L_A}{L_B}}\\]</div><div class=\"facit-matte\">\\[d_A=10\\cdot\\sqrt{25}=50\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A ligger 50 pc bort.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "procedur",
@@ -67361,7 +67376,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Flödet är proportionellt mot \\(L/d^2\\).</p>",
+  "ledtrad": "<p>Vad är lika för de två stjärnorna? Hur hör det ihop med luminositeten och avståndet?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 50,
@@ -67377,7 +67392,7 @@ window.BANK2 = [
   "typ": "solens strålning vid Mars",
   "poang": "(1/0/0)",
   "t": "<p>Vid jorden är solens strålningsintensitet 1 361 W/m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"175\" viewBox=\"0 0 440 175\" role=\"img\" aria-label=\"Solen, jorden på avståndet 1,00 AU och Mars på avståndet 1,52 AU.\"><title>Solen, jorden på avståndet 1,00 AU och Mars på avståndet 1,52 AU.</title><rect x=\"1\" y=\"1\" width=\"438\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"50\" y1=\"34\" x2=\"270\" y2=\"34\" stroke=\"#216d87\" stroke-width=\"1.6\"/><rect x=\"130.8\" y=\"17.0\" width=\"58.4\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.22\" x=\"160.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">1,00 AU</text><line x1=\"50\" y1=\"62\" x2=\"384.4\" y2=\"62\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><rect x=\"188.0\" y=\"69.0\" width=\"58.4\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.22\" x=\"217.2\" y=\"80.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">1,52 AU</text><line x1=\"50.0\" y1=\"28\" x2=\"50.0\" y2=\"68\" stroke=\"#5b6773\" stroke-width=\"1\"/><line x1=\"270.0\" y1=\"28\" x2=\"270.0\" y2=\"40\" stroke=\"#5b6773\" stroke-width=\"1\"/><line x1=\"384.4\" y1=\"56\" x2=\"384.4\" y2=\"68\" stroke=\"#5b6773\" stroke-width=\"1\"/><circle cx=\"50\" cy=\"115\" r=\"16\" fill=\"#f7c948\" stroke=\"#c98a00\"/><rect x=\"28.0\" y=\"145.0\" width=\"44.0\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.22\" x=\"50.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">solen</text><circle cx=\"270\" cy=\"115\" r=\"6\" fill=\"#3b82c4\"/><rect x=\"244.4\" y=\"129.0\" width=\"51.2\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.22\" x=\"270.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">jorden</text><circle cx=\"384.4\" cy=\"115\" r=\"5\" fill=\"#c1440e\"/><rect x=\"366.0\" y=\"129.0\" width=\"36.8\" height=\"16\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.22\" x=\"384.4\" y=\"140.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Mars</text><line x1=\"270.0\" y1=\"68\" x2=\"270.0\" y2=\"108\" stroke=\"#5b6773\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"384.4\" y1=\"68\" x2=\"384.4\" y2=\"108\" stroke=\"#5b6773\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/></svg></span><p>Hur stor är intensiteten vid Mars?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[I\\propto\\frac{1}{r^2}\\]</div></li><li><div class=\"facit-matte\">\\[I_{\\text{Mars}}=\\frac{1361}{1{,}52^2}\\approx589\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 590 W/m².</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteten avtar med kvadraten på avståndet: \\(I\\propto\\dfrac{1}{d^2}\\)</p><p>Avståndet är 1,52 gånger så stort som jordens.</p><div class=\"facit-matte\">\\[I=\\frac{1361}{1{,}52^2}\\approx589\\ \\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intensiteten vid Mars är 590 W/m².</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "procedur"
@@ -67404,7 +67419,7 @@ window.BANK2 = [
   "typ": "luminositet ur uppmätt flöde",
   "poang": "(0/1/0)",
   "t": "<p>Från en stjärna 10,0 pc bort når strålningsflödet 2,0·10⁻⁹ W/m² jorden.</p><p>Bestäm stjärnans luminositet i watt och jämför med solens.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[L=4\\pi d^2 F\\]</div></li><li><div class=\"facit-matte\">\\[L=4\\pi\\cdot(10{,}0\\cdot3{,}086\\cdot10^{16})^2\\cdot2{,}0\\cdot10^{-9}\\approx2{,}4\\cdot10^{27}\\ \\mathrm W\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=\\frac{2{,}39\\cdot10^{27}}{3{,}828\\cdot10^{26}}\\approx6{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(2{,}4\\cdot10^{27}\\) W, ungefär 6,3 gånger solens.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet i meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=10{,}0\\cdot3{,}086\\cdot10^{16}=3{,}086\\cdot10^{17}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Strålningen sprids över en sfär: \\(I=\\dfrac{L}{4\\pi d^2}\\), lös ut \\(L\\)</p><div class=\"facit-matte\">\\[L=4\\pi\\cdot(3{,}086\\cdot10^{17})^2\\cdot2{,}0\\cdot10^{-9}\\approx2{,}39\\cdot10^{27}\\ \\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med solens luminositet</p><div class=\"facit-matte\">\\[\\frac{L}{L_\\odot}=\\frac{2{,}39\\cdot10^{27}}{3{,}83\\cdot10^{26}}\\approx6{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnans luminositet är 2,4·10²⁷ W, vilket är 6,2 gånger solens.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "procedur",
@@ -67416,7 +67431,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Strålningen sprids över en sfär med radien d. Gör om avståndet till meter.</p>",
+  "ledtrad": "<p>Hur stor yta har strålningen spridit sig över? Hur många meter är 10,0 pc?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     2.3929903657270123e+27,
@@ -67448,7 +67463,7 @@ window.BANK2 = [
   "typ": "den kosmiska avståndsstegen",
   "poang": "(1/0/0)",
   "t": "<p>Astronomer använder olika metoder beroende på avståndet. Vilken ordning är rätt, från de närmaste till de mest avlägsna föremålen?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Radar fungerar inom solsystemet. Parallax fungerar för stjärnor upp till några tusen parsec. Cepheider fungerar i närliggande galaxer, och Hubbles lag med rödförskjutning för mycket avlägsna galaxer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radar, parallax, cepheider, rödförskjutning.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje metod har sin räckvidd</p><p>Radar används i solsystemet och parallax för stjärnor i Vintergatan. Cepheider syns i närliggande galaxer. Rödförskjutningen används för de mest avlägsna galaxerna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ordningen är radar, parallax, cepheider, rödförskjutning.</p></div>",
   "familj": "Parallax, ljus och radar i rymden",
   "formaga": [
     "begrepp"
@@ -67459,7 +67474,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Vilken metod kräver att föremålet är nära, och vilken fungerar bara på mycket stora avstånd?</p>",
+  "ledtrad": "<p>Vilken metod kräver att föremålet är nära? Vilken fungerar bara på mycket stora avstånd?</p>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -68451,7 +68466,7 @@ window.BANK2 = [
   "typ": "avstånd med osäker parallax",
   "poang": "(0/1/0)",
   "t": "<p>Rymdteleskopet Gaia mäter en stjärnas parallax till \\((4{,}0\\pm0{,}4)\\cdot10^{-3}\\) bågsekunder. Mellan vilka avstånd ligger stjärnan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Avståndet i parsec är \\(d=1/p\\) med p i bågsekunder. Störst parallax ger minst avstånd.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}d_{\\min}=\\frac{1}{4{,}4\\cdot10^{-3}}\\approx227\\ \\mathrm{pc},\\\\d_{\\max}=\\frac{1}{3{,}6\\cdot10^{-3}}\\approx278\\ \\mathrm{pc}\\end{gathered}\\]</div></li><li><p class=\"facit-metod\">Osäkerheten blir inte symmetrisk kring 250 pc: −23 pc och +28 pc.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan ungefär 227 pc och 278 pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><p>Störst parallax ger minst avstånd.</p><div class=\"facit-matte\">\\[d_{\\text{min}}=\\frac{1}{4{,}4\\cdot10^{-3}}\\approx227\\ \\mathrm{pc}\\]</div><p>Minst parallax ger störst avstånd.</p><div class=\"facit-matte\">\\[d_{\\text{max}}=\\frac{1}{3{,}6\\cdot10^{-3}}\\approx278\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan ligger mellan 227 pc och 278 pc bort.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur",
@@ -68466,7 +68481,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Räkna avståndet för den största och den minsta möjliga parallaxen.</p>",
+  "ledtrad": "<p>Vilken är den största och vilken är den minsta möjliga parallaxen?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -68499,7 +68514,7 @@ window.BANK2 = [
   "typ": "galaxens diameter ur synvinkel",
   "poang": "(0/1/0)",
   "t": "<p>En galax 25 Mpc bort ser ut att ha diametern 3,0 bågminuter på himlen. Hur stor är galaxens diameter?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3{,}0'=\\frac{3{,}0}{60}^\\circ=0{,}050^\\circ=8{,}73\\cdot10^{-4}\\ \\mathrm{rad}\\]</div></li><li><p class=\"facit-metod\">För små vinklar är diametern avståndet gånger vinkeln i radianer.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}D =25\\cdot10^6\\ \\mathrm{pc}\\cdot8{,}73\\cdot10^{-4}\\\\\\approx2{,}2\\cdot10^4\\ \\mathrm{pc} =22\\ \\mathrm{kpc}\\end{gathered}\\]</div></li><li><p class=\"facit-metod\">Det är ungefär två tredjedelar av Vintergatans diameter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 22 kpc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågminut är \\(\\dfrac{1}{60}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{3{,}0}{60}=0{,}050^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(D\\)</p><div class=\"facit-matte\">\\[D=25\\cdot10^6\\cdot\\tan0{,}050^\\circ\\approx2{,}18\\cdot10^4\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxens diameter är 22 kpc.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur",
@@ -68511,7 +68526,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Gör om bågminuterna till radianer. För små vinklar gäller \\(D\\approx d\\cdot v\\).</p>",
+  "ledtrad": "<p>Hur stor är vinkeln i grader? Hur hör den ihop med diametern och avståndet?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68528,7 +68543,7 @@ window.BANK2 = [
   "typ": "solens synvinkel från Mars",
   "poang": "(0/1/0)",
   "t": "<p>Mars ligger i medeltal 1,52 AU från solen. Hur stor synvinkel har solen sedd från Mars?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Solens diameter och AU finns i formelsamlingen.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}v \\approx\\frac{D}{d} =\\frac{1{,}39\\cdot10^9}{1{,}52\\cdot1{,}496\\cdot10^{11}}\\\\\\approx6{,}1\\cdot10^{-3}\\ \\mathrm{rad} \\approx0{,}35^\\circ\\end{gathered}\\]</div></li><li><p class=\"facit-metod\">Från jorden är solens synvinkel ungefär 0,53°, så från Mars ser solen ut att vara ungefär två tredjedelar så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 0,35°.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet i meter</p><div class=\"facit-matte\">\\[d=1{,}52\\cdot1{,}496\\cdot10^{11}\\approx2{,}274\\cdot10^{11}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Liten synvinkel i radianer: \\(\\alpha=\\dfrac{D}{d}\\)</p><div class=\"facit-matte\">\\[\\alpha=\\frac{1{,}39\\cdot10^9}{2{,}274\\cdot10^{11}}\\approx6{,}11\\cdot10^{-3}~\\text{rad}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till grader</p><div class=\"facit-matte\">\\[\\alpha=6{,}11\\cdot10^{-3}\\cdot\\frac{180}{\\pi}\\approx0{,}350^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solens synvinkel från Mars är 0,35°.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur",
@@ -68540,7 +68555,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>För små vinklar är synvinkeln i radianer diametern delad med avståndet.</p>",
+  "ledtrad": "<p>Hur stor diameter har solen? Hur långt är det från Mars till solen i meter?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68557,7 +68572,7 @@ window.BANK2 = [
   "typ": "resa till Proxima Centauri",
   "poang": "(0/1/0)",
   "t": "<p>Proxima Centauri har parallaxen 0,768 bågsekunder. Rymdsonden Voyager 1 färdas med ungefär 17 km/s.</p><p>Hur många ljusår bort ligger Proxima Centauri, och hur många år skulle det ta för Voyager att färdas dit?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Avståndet i parsec är det inverterade värdet av parallaxen i bågsekunder. Restiden är sträckan delad med farten.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}d =\\frac{1}{0{,}768}\\ \\mathrm{pc} \\approx1{,}30\\ \\mathrm{pc}\\\\=1{,}30\\cdot3{,}26\\ \\text{ljusår} \\approx4{,}25\\ \\text{ljusår}\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[\\begin{gathered}t =\\frac{1{,}30\\cdot3{,}086\\cdot10^{16}\\ \\mathrm m}{17\\cdot10^3\\ \\mathrm{m/s}}\\\\\\approx2{,}4\\cdot10^{12}\\ \\mathrm s \\approx7{,}5\\cdot10^4\\ \\text{år}\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4,25 ljusår och 75 000 år.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet ur parallaxen: \\(d=\\dfrac{1}{p}\\)</p><div class=\"facit-matte\">\\[d=\\frac{1}{0{,}768}\\approx1{,}302\\ \\mathrm{pc}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till ljusår: \\(1~\\text{pc}=3{,}26~\\text{ljusår}\\)</p><div class=\"facit-matte\">\\[d=1{,}302\\cdot3{,}26\\approx4{,}24~\\text{ljusår}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till meter: \\(1~\\text{pc}=3{,}086\\cdot10^{16}~\\text{m}\\)</p><div class=\"facit-matte\">\\[d=1{,}302\\cdot3{,}086\\cdot10^{16}\\approx4{,}018\\cdot10^{16}\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Restiden: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[t=\\frac{4{,}018\\cdot10^{16}}{17\\cdot10^3}\\approx2{,}364\\cdot10^{12}\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{2{,}364\\cdot10^{12}}{3{,}156\\cdot10^7}\\approx74900~\\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Proxima Centauri ligger 4,24 ljusår bort, och resan skulle ta cirka 75 000 år.</p></div>",
   "familj": "Synvinkel, parallax och avståndsenheter",
   "formaga": [
     "procedur",
@@ -68572,7 +68587,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Avståndet i parsec är 1/p. Gör om till meter för att räkna ut restiden.</p>",
+  "ledtrad": "<p>Hur hör avståndet ihop med parallaxen? Hur långt är det i meter?</p>",
   "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -68605,7 +68620,7 @@ window.BANK2 = [
   "typ": "sammanlagd magnitud för en dubbelstjärna",
   "poang": "(0/1/0)",
   "t": "<p>I en dubbelstjärna har de två stjärnorna de apparenta magnituderna +2,0 och +3,0. På himlen ser de ut som en enda stjärna. Vilken apparent magnitud har den?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Magnituder kan inte adderas. Det är strålningsflödena som läggs ihop.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}\\frac{I_{\\text{tot}}}{I_0} =10^{-0{,}4\\cdot2{,}0}+10^{-0{,}4\\cdot3{,}0}\\\\=0{,}158+0{,}063 =0{,}222\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[m=-2{,}5\\lg0{,}222\\approx1{,}64\\]</div></li><li><p class=\"facit-metod\">Den sammanlagda stjärnan ser ljusare ut än den ljusaste av dem, och därför blir magnituden lägre än 2,0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär +1,64.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intensiteterna adderas: \\(I\\propto10^{-m/2{,}5}\\)</p><div class=\"facit-matte\">\\[10^{-2{,}0/2{,}5}+10^{-3{,}0/2{,}5}\\approx0{,}2216\\]</div></li><li><p class=\"facit-rubrik\">Räkna tillbaka till magnitud: \\(m=-2{,}5\\lg I\\)</p><div class=\"facit-matte\">\\[m=-2{,}5\\lg0{,}2216\\approx1{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den apparenta magnituden är +1,64.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur",
@@ -68617,7 +68632,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Räkna om varje magnitud till ett relativt strålningsflöde, addera flödena och räkna tillbaka till magnitud.</p>",
+  "ledtrad": "<p>Går det att addera magnituder? Vilken storhet kan adderas?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68633,7 +68648,7 @@ window.BANK2 = [
   "typ": "hur långt bort stjärnan syns med blotta ögat",
   "poang": "(0/1/0)",
   "t": "<p>En stjärna 50 pc bort har den apparenta magnituden +8,2. Med blotta ögat kan man se stjärnor ned till magnitud +6,0. Hur nära oss måste stjärnan ligga för att synas med blotta ögat?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Samma stjärna på två avstånd: magnitudskillnaden beror bara på avståndet.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}m_2-m_1=5\\lg\\frac{d_2}{d_1}\\\\\\Rightarrow 6{,}0-8{,}2=5\\lg\\frac{d}{50}\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[\\begin{gathered}\\lg\\frac{d}{50}=-0{,}44\\\\\\Rightarrow d=50\\cdot10^{-0{,}44}\\approx18\\ \\mathrm{pc}\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Närmare än ungefär 18 pc.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma stjärna på två avstånd: \\(m_2-m_1=5\\lg\\dfrac{d_2}{d_1}\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_2}{50}=\\frac{6{,}0-8{,}2}{5}=-0{,}44\\]</div><div class=\"facit-matte\">\\[d_2=50\\cdot10^{-0{,}44}\\approx18{,}2\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärnan måste ligga närmare än 18 pc.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur",
@@ -68645,7 +68660,7 @@ window.BANK2 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Använd \\(m-M=5\\lg\\frac{d}{10}\\) två gånger, eller direkt sambandet mellan två avstånd.</p>",
+  "ledtrad": "<p>Hur mycket måste magnituden minska? Hur många gånger närmare motsvarar det?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
@@ -68663,7 +68678,7 @@ window.BANK2 = [
   "poang": "(0/1/0)",
   "t": "<p>En stjärna flyttas i tanken från 40 pc till 10 pc från jorden.</p><p>Hur mycket ändras dess apparenta magnitud, och hur många gånger större blir strålningsflödet vid jorden?</p>",
   "kgInstruktion": "Svara med magnitudskillnaden som ett positivt tal.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Strålningsflödet är omvänt proportionellt mot kvadraten på avståndet.</p></li><li><div class=\"facit-matte\">\\[\\frac{I_2}{I_1}=\\left(\\frac{40}{10}\\right)^2=16\\]</div></li><li><div class=\"facit-matte\">\\[\\Delta m=2{,}5\\lg16=5\\lg4\\approx3{,}0\\]</div></li><li><p class=\"facit-metod\">Magnituden minskar med 3,0, eftersom stjärnan ser ljusare ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnituden minskar med 3,0 och flödet blir 16 gånger större.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Strålningsflödet avtar med kvadraten på avståndet: \\(I\\propto\\dfrac{1}{d^2}\\)</p><div class=\"facit-matte\">\\[\\frac{I_2}{I_1}=\\left(\\frac{40}{10}\\right)^2=16\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i magnitud: \\(\\Delta m=2{,}5\\lg\\dfrac{I_2}{I_1}\\)</p><div class=\"facit-matte\">\\[\\Delta m=2{,}5\\lg16\\approx3{,}0\\]</div><p>Stjärnan ser ljusare ut, så magnituden minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Magnituden minskar med 3,0 och strålningsflödet blir 16 gånger större.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur",
@@ -68678,7 +68693,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Hur många gånger närmare kommer stjärnan? Ljusflödet följer omvända kvadratlagen.</p>",
+  "ledtrad": "<p>Hur många gånger närmare kommer stjärnan? Vad händer då med strålningsflödet?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "flera_delar",
   "rättSvar": [
@@ -68711,7 +68726,7 @@ window.BANK2 = [
   "typ": "supernova som standardljus",
   "poang": "(0/1/0)",
   "t": "<p>Supernovor av typ Ia har i sitt ljusaste läge den absoluta magnituden ungefär −19,3. En sådan supernova observeras med största apparenta magnituden +16,2. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Hur långt bort är värdgalaxen, och hur snabbt rör den sig bort från oss?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Supernovan är ett standardljus: när den absoluta magnituden är känd ger avståndsmodulen \\(m-M\\) avståndet.</p></li><li><div class=\"facit-matte\">\\[\\begin{gathered}m-M=5\\lg\\frac{d}{10\\ \\mathrm{pc}}\\\\\\Rightarrow 16{,}2+19{,}3=35{,}5=5\\lg\\frac{d}{10}\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[\\begin{gathered}d =10\\cdot10^{7{,}1}\\ \\mathrm{pc} \\approx1{,}26\\cdot10^8\\ \\mathrm{pc}\\\\=126\\ \\mathrm{Mpc}\\end{gathered}\\]</div></li><li><div class=\"facit-matte\">\\[v=H_0d=70\\cdot126\\approx8{,}8\\cdot10^3\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 126 Mpc och 8,8·10³ km/s.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d}{10}=\\frac{16{,}2-(-19{,}3)}{5}=7{,}1\\]</div><div class=\"facit-matte\">\\[d=10\\cdot10^{7{,}1}\\approx1{,}26\\cdot10^8\\ \\mathrm{pc}\\]</div><p>Avståndet är 126 Mpc.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot126=8820\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen ligger 126 Mpc bort och rör sig bort från oss med farten 8,8·10³ km/s.</p></div>",
   "familj": "Apparent och absolut magnitud",
   "formaga": [
     "procedur",
@@ -68726,7 +68741,7 @@ window.BANK2 = [
   ],
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Avståndsmodulen \\(m-M\\) ger avståndet. Använd sedan Hubbles lag.</p>",
+  "ledtrad": "<p>Vad är känt om alla supernovor av typ Ia? Hur hör avståndet ihop med farten?</p>",
   "familjNyckel": "magnituder__apparent_och_absolut_magnitud",
   "svarstyp": "flera_delar",
   "rättSvar": [

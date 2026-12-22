@@ -8123,7 +8123,7 @@ window.BANKMATF1 = [
     "typ": "största gemensamma delare i kontext",
     "poang": "0/2/0",
     "t": "<p>462 enkronor, 105 tvåkronor och 182 femkronor ska fördelas lika mellan så många kassor som möjligt, utan att några mynt blir över. Hur många kassor kan användas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet kassor måste dela alla tre talen.</p></li><li><p>\\(\\gcd(462,105)=21\\) och \\(\\gcd(21,182)=7\\).</p></li><li><p>Alltså kan man använda <strong>7 kassor</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 kassor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet kassor ska dela alla tre antalen</p><p>Vi söker alltså SGD för 462, 105 och 182.</p></li><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[462=2\\cdot3\\cdot7\\cdot11\\]</div><div class=\"facit-matte\">\\[105=3\\cdot5\\cdot7\\]</div><div class=\"facit-matte\">\\[182=2\\cdot7\\cdot13\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><p>Bara 7 finns i alla tre talen.</p><div class=\"facit-matte\">\\[\\text{SGD}(462, 105, 182)=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 kassor.</p></div>",
     "id": "2.35",
     "miniräknare": false,
     "geogebra": false,
@@ -8137,7 +8137,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Det största antalet lika grupper måste dela samtliga givna antal. Bestäm därför deras största gemensamma delare.</p>",
+    "ledtrad": "<p>Vad måste gälla för antalet kassor om alla mynt ska räcka jämnt?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -8153,7 +8153,7 @@ window.BANKMATF1 = [
     "typ": "använda rest för att uppnå delbarhet",
     "poang": "1/0/0",
     "t": "<p>Bestäm det minsta icke-negativa heltalet \\(k\\) så att \\(4+k\\) är delbart med 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi söker \\(4+k\\equiv0\\pmod{7}\\).</p></li><li><p>Därför \\(k\\equiv-4\\equiv 3\\pmod{7}\\).</p></li><li><p>Det minsta icke-negativa värdet är <strong>3</strong>.</p></li><li><p><strong>Kontroll:</strong> \\(4+3=7\\), som är delbart med 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta nästa multipel av 7</p><p>Den minsta multipeln av 7 som är minst 4 är 7.</p><div class=\"facit-matte\">\\[4+k=7\\]</div><div class=\"facit-matte\">\\[k=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\).</p></div>",
     "id": "2.325",
     "miniräknare": false,
     "geogebra": false,
@@ -8167,7 +8167,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm vilket tal som behöver adderas för att nå nästa multipel av divisorn.</p>",
+    "ledtrad": "<p>Vilken är den första multipeln av 7 som är minst 4?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "delbarhet"
@@ -8183,8 +8183,8 @@ window.BANKMATF1 = [
     "typ": "största gemensamma delare",
     "poang": "2/0/0",
     "id": "2.61",
-    "t": "<p>Bestäm \\(\\mathrm{sgd}(84,126)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera båda talen:</p></li><li><p>\\[84=2^2\\cdot 3\\cdot 7,\\qquad 126=2\\cdot 3^2\\cdot 7.\\]</p></li><li><p>Gemensamma faktorer med minsta exponent är \\(2\\),</p></li><li><p>\\(3\\) och \\(7\\).</p></li><li><p>\\[\\mathrm{sgd}(84,126)=2\\cdot 3\\cdot 7=42.\\]</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\mathrm{sgd}(84,126)=42\\).</p></div>",
+    "t": "<p>Bestäm \\(\\text{SGD}(84, 126)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[84=2^2\\cdot3\\cdot7\\]</div><div class=\"facit-matte\">\\[126=2\\cdot3^2\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(84, 126)=2\\cdot3\\cdot7=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{SGD}(84, 126)=42\\).</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
@@ -8197,7 +8197,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Det största antalet lika grupper måste dela samtliga givna antal. Bestäm därför deras största gemensamma delare.</p>",
+    "ledtrad": "<p>Vilka primfaktorer har talen gemensamt?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "delbarhet"
@@ -8213,7 +8213,7 @@ window.BANKMATF1 = [
     "typ": "direkt bevis med definitionen av delbarhet",
     "poang": "0/2/0",
     "t": "<p>Visa att om ett heltal \\(n\\) är delbart med 3, så är \\(n^2+3n\\) också delbart med 3.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv \\(n=3k\\) för något heltal \\(k\\).</p></li><li><p>Då</p></li><li><p>\\[n^2+3n=(3k)^2+3(3k)=3\\bigl(3k^2+3k\\bigr).\\]</p></li><li><p>Parentesen är ett heltal, alltså är uttrycket delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2+3n=3(3k^2+3k)\\), som är delbart med 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(n\\) som en multipel av 3</p><p>\\(n\\) är delbart med 3, så \\(n=3k\\) för något heltal \\(k\\).</p></li><li><p class=\"facit-rubrik\">Sätt in och bryt ut 3</p><div class=\"facit-matte\">\\[n^2+3n=(3k)^2+3\\cdot3k=9k^2+9k=3(3k^2+3k)\\]</div><p>Parentesen är ett heltal, eftersom \\(k\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2+3n=3(3k^2+3k)\\), som är delbart med 3.</p></div>",
     "id": "2.326",
     "miniräknare": false,
     "geogebra": false,
@@ -8226,7 +8226,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Översätt delbarhet till formen (n=dk) eller till en kongruens. Visa sedan att uttrycket får en faktor som ger den önskade delbarheten.</p>",
+    "ledtrad": "<p>Hur kan ett tal som är delbart med 3 skrivas?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -8242,8 +8242,8 @@ window.BANKMATF1 = [
     "typ": "delbarhetskontroll",
     "poang": "3/0/0",
     "id": "2.62",
-    "t": "<p>Avgör om 693 är delbart med 3, 9 och 11.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan av siffrorna är</p><div class=\"facit-matte\">\\[6+9+3=18\\].</div></div></li><li><p>Därför är 693 delbart med 3 och också med 9.</p></li><li><p>För 11 kan vi använda regeln med växlande summa:</p></li><li><p>\\[(6+3)-9=0.\\]</p></li><li><p>Eftersom resultatet är delbart med 11 är även 693 delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Alltså är 693 delbart med 3, 9 och 11.</strong></p></div>",
+    "t": "<p>Undersök talet 693.</p><ol type=\"a\"><li>Är talet delbart med 3?</li><li>Är talet delbart med 9?</li><li>Är talet delbart med 11?</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 3: undersök siffersumman</p><div class=\"facit-matte\">\\[6+9+3=18\\]</div><p>18 är delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[6+9+3=18\\]</div><p>18 är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 9.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 11: växla mellan plus och minus</p><div class=\"facit-matte\">\\[6-9+3=0\\]</div><p>0 är delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 11.</p></div></div></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Delbarhet, delbarhetsregler och primtalsfaktorisering",
@@ -8263,7 +8263,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Använd delbarhetsregler eller primtalsfaktorisering och kontrollera resultatet genom multiplikation.</p>",
+    "ledtrad": "<p>Vad säger siffersumman? Vilken regel gäller för 11?</p>",
     "traningsniva": 2,
     "svarFormat": [
       "text",
@@ -8285,7 +8285,7 @@ window.BANKMATF1 = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "fraga": "<p>Är 693 delbart med 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffersumman är (6+9+3=18), som är delbar med 3.</p></li></ol><p class=\"facit-svar\"><strong>Ja.</strong></p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 3: undersök siffersumman</p><div class=\"facit-matte\">\\[6+9+3=18\\]</div><p>18 är delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 3.</p></div>"
       },
       {
         "etikett": "b",
@@ -8293,7 +8293,7 @@ window.BANKMATF1 = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "fraga": "<p>Är 693 delbart med 9?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffersumman är 18, som är delbar med 9.</p></li></ol><p class=\"facit-svar\"><strong>Ja.</strong></p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[6+9+3=18\\]</div><p>18 är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 9.</p></div>"
       },
       {
         "etikett": "c",
@@ -8301,7 +8301,7 @@ window.BANKMATF1 = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "fraga": "<p>Är 693 delbart med 11?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den växlande summan är ((6+3)-9=0), som är delbar med 11.</p></li></ol><p class=\"facit-svar\"><strong>Ja.</strong></p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 11: växla mellan plus och minus</p><div class=\"facit-matte\">\\[6-9+3=0\\]</div><p>0 är delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 693 är delbart med 11.</p></div>"
       }
     ],
     "omrTidigare": [
@@ -8348,7 +8348,7 @@ window.BANKMATF1 = [
     "typ": "primtalsfaktorisering",
     "poang": "2/0/0",
     "t": "<p>Skriv 360 som en produkt av primtal. Du får använda potenser eller upprepa faktorerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Primtalsfaktorisering fortsätter tills varje faktor är ett primtal.</p></li><li><p>\\[360=36\\cdot10=(2^2\\cdot3^2)(2\\cdot5)=2^3\\cdot3^2\\cdot5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(360=2^3\\cdot3^2\\cdot5\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med primtal tills kvoten är ett primtal</p><div class=\"facit-matte\">\\[360=2\\cdot180\\]</div><div class=\"facit-matte\">\\[=2\\cdot2\\cdot90\\]</div><div class=\"facit-matte\">\\[=2\\cdot2\\cdot2\\cdot45\\]</div><div class=\"facit-matte\">\\[=2\\cdot2\\cdot2\\cdot3\\cdot3\\cdot5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(360=2^3\\cdot3^2\\cdot5\\).</p></div>",
     "id": "2.79",
     "miniräknare": false,
     "geogebra": false,
@@ -8362,7 +8362,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "primtalsfaktorisering",
-    "ledtrad": "<p>Använd delbarhetsregler eller primtalsfaktorisering och kontrollera resultatet genom multiplikation.</p>",
+    "ledtrad": "<p>Vilka små primtal går jämnt upp i 360?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8377,8 +8377,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "största gemensamma delare",
     "poang": "2/0/0",
-    "t": "<p>Bestäm \\(\\mathrm{sgd}(168,252)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera talen och jämför faktorerna.</p></li><li><p>SGD innehåller de gemensamma primfaktorerna med minsta förekommande exponent, medan MGM använder varje primfaktor med största förekommande exponent.</p></li><li><p>\\(168=2^3\\cdot3\\cdot7\\) och \\(252=2^2\\cdot3^2\\cdot7\\).</p></li><li><p>Gemensamma faktorer med lägsta exponent ger</p></li><li><p>\\[\\mathrm{sgd}=2^2\\cdot3\\cdot7=84.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\mathrm{sgd}(168,252)=84\\).</p></div>",
+    "t": "<p>Bestäm \\(\\text{SGD}(168, 252)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[168=2^3\\cdot3\\cdot7\\]</div><div class=\"facit-matte\">\\[252=2^2\\cdot3^2\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(168, 252)=2^2\\cdot3\\cdot7=84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{SGD}(168, 252)=84\\).</p></div>",
     "id": "2.80",
     "miniräknare": false,
     "geogebra": false,
@@ -8392,7 +8392,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Det största antalet lika grupper måste dela samtliga givna antal. Bestäm därför deras största gemensamma delare.</p>",
+    "ledtrad": "<p>Vilka primfaktorer har talen gemensamt? Hur många av varje?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8408,7 +8408,7 @@ window.BANKMATF1 = [
     "typ": "minsta gemensamma multipel",
     "poang": "2/0/0",
     "t": "<p>Bestäm minsta positiva tal som är delbart med både 18 och 24.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bryt ned talet i primfaktorer genom att dela med små primtal i tur och ordning.</p></li><li><p>Fortsätt tills alla faktorer är primtal; produkten ger sedan en kontroll av faktoriseringen.</p></li><li><p>\\(18=2\\cdot3^2\\) och \\(24=2^3\\cdot3\\).</p></li><li><p>För minsta gemensamma multipel tar vi högsta exponenten av varje primfaktor:</p></li><li><p>\\[2^3\\cdot3^2=72.\\]</p></li><li><p><strong>72</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[24=2^3\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(18, 24)=2^3\\cdot3^2=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72.</p></div>",
     "id": "2.81",
     "miniräknare": false,
     "geogebra": false,
@@ -8422,7 +8422,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera talen eller använd sambandet mellan SGD och MGM. MGM måste innehålla alla primfaktorer med högsta nödvändiga exponent.</p>",
+    "ledtrad": "<p>Vilka primfaktorer måste talet innehålla för att vara delbart med båda?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8438,7 +8438,7 @@ window.BANKMATF1 = [
     "typ": "fördela lika stora paket med sgd",
     "poang": "0/2/0",
     "t": "<p>En förening har 144 vattenflaskor och 216 energibars. Man vill göra så många identiska paket som möjligt utan att något blir över. Hur många paket kan göras och vad innehåller varje paket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet paket måste dela både 144 och 216.</p></li><li><p>Det största möjliga antalet är</p></li><li><p>\\[\\mathrm{sgd}(144,216)=72.\\]</p></li><li><p>Varje paket innehåller då (144/72=2) vattenflaskor och (216/72=3) energibars.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 paket, med 2 vattenflaskor och 3 energibars i varje.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Antalet paket ska dela båda antalen.</p><div class=\"facit-matte\">\\[144=2^4\\cdot3^2\\]</div><div class=\"facit-matte\">\\[216=2^3\\cdot3^3\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(144, 216)=2^3\\cdot3^2=72\\]</div></li><li><p class=\"facit-rubrik\">Fördela innehållet</p><div class=\"facit-matte\">\\[\\frac{144}{72}=2\\text{ vattenflaskor}\\]</div><div class=\"facit-matte\">\\[\\frac{216}{72}=3\\text{ energibars}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 paket med 2 vattenflaskor och 3 energibars i varje.</p></div>",
     "id": "2.82",
     "miniräknare": false,
     "geogebra": false,
@@ -8464,7 +8464,7 @@ window.BANKMATF1 = [
       "numeriskt",
       "numeriskt"
     ],
-    "ledtrad": "<p>Det största antalet lika grupper måste dela samtliga givna antal. Bestäm därför deras största gemensamma delare.</p>",
+    "ledtrad": "<p>Vad måste gälla för antalet paket om inget får bli över?</p>",
     "traningsniva": 3,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -8485,8 +8485,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Euklides algoritm",
     "poang": "2/0/0",
-    "t": "<p>Använd Euklides algoritm för att bestämma \\(\\mathrm{sgd}(391,299)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Euklides algoritm: dividera det större talet med det mindre och fortsätt med divisorn och resten. Den sista resten som inte är 0 är den största gemensamma delaren.</p></li><li><p>\\[391=1\\cdot299+92\\]</p></li><li><p>\\[299=3\\cdot92+23\\]</p></li><li><p>\\[92=4\\cdot23+0.\\]</p></li><li><p>Alltså <strong>\\(\\mathrm{sgd}(391,299)=23\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\mathrm{sgd}(391,299)=23\\).</p></div>",
+    "t": "<p>Använd Euklides algoritm för att bestämma \\(\\text{SGD}(391, 299)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Euklides algoritm: fortsätt med divisorn och resten tills resten är 0</p><div class=\"facit-matte\">\\[391=1\\cdot299+92\\]</div><div class=\"facit-matte\">\\[299=3\\cdot92+23\\]</div><div class=\"facit-matte\">\\[92=4\\cdot23+0\\]</div><p>Den sista resten som inte är 0 är 23.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{SGD}(391, 299)=23\\).</p></div>",
     "id": "2.114",
     "miniräknare": false,
     "geogebra": false,
@@ -8500,7 +8500,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd Euklides algoritm. Om en heltalskombination efterfrågas, substituera sedan bakåt från den sista icke-nollresten.</p>",
+    "ledtrad": "<p>Vilken rest får man när det större talet delas med det mindre? Vilka tal ska sedan delas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8546,7 +8546,7 @@ window.BANKMATF1 = [
     "typ": "delbarhet med algebra",
     "poang": "0/2/0",
     "t": "<p>Visa att produkten av tre på varandra följande heltal alltid är delbar med 6.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bland tre på varandra följande heltal finns alltid ett jämnt tal, alltså en faktor 2.</p></li><li><p>Dessutom finns alltid ett tal delbart med 3, alltså en faktor 3.</p></li><li><p>Produkten innehåller därför faktorn \\(2\\cdot3=6\\) och är delbar med 6.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> Produkten innehåller alltid en faktor 2 och en faktor 3, och är därför delbar med 6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 2</p><p>Vartannat heltal är jämnt. Bland tre heltal i följd finns därför minst ett jämnt tal.</p></li><li><p class=\"facit-rubrik\">Delbarhet med 3</p><p>Vart tredje heltal är delbart med 3. Bland tre heltal i följd finns därför exakt ett sådant tal.</p></li><li><p class=\"facit-rubrik\">Kombinera faktorerna</p><p>2 och 3 är olika primtal. Produkten innehåller båda och är därför delbar med \\(2\\cdot3=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten innehåller alltid faktorerna 2 och 3 och är därför delbar med 6.</p></div>",
     "id": "2.136",
     "miniräknare": false,
     "geogebra": false,
@@ -8560,7 +8560,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Välj mellan delbarhetsregel, primtalsfaktorisering, SGD och MGM beroende på vad frågan efterfrågar.</p>",
+    "ledtrad": "<p>Vilka rester kan tre heltal i följd ge vid division med 2 och med 3?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -8576,7 +8576,7 @@ window.BANKMATF1 = [
     "typ": "delbarhet med sammansatt modul",
     "poang": "0/1/2",
     "t": "<p>Visa att \\(n^5-n\\) är delbart med 30 för varje heltal \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Eftersom \\(30=2\\cdot3\\cdot5\\) och faktorerna är olika primtal räcker det att visa delbarhet med 2, 3 och 5 var för sig.</p></li><li><p>Faktorisera först:</p></li><li><p>\\[n^5-n=n(n^4-1)=n(n^2-1)(n^2+1)=(n-1)n(n+1)(n^2+1).\\]</p></li><li><p><strong>Delbarhet med 2 och 3.</strong> Faktorerna \\(n-1\\),</p></li><li><p>\\(n\\) och \\(n+1\\) är tre på varandra följande heltal.</p></li><li><p>Bland tre sådana finns alltid minst ett jämnt tal och alltid exakt ett som är delbart med 3.</p></li><li><p>Produkten är därför delbar med både 2 och 3.</p></li><li><p><strong>Delbarhet med 5.</strong> Undersök resten av \\(n\\) vid division med 5.</p></li><li><p>Om \\(n\\equiv0\\pmod5\\) är faktorn \\(n\\) delbar med 5.</p></li><li><p>Om \\(n\\equiv1\\) är \\(n-1\\) delbar med 5, och om \\(n\\equiv4\\equiv-1\\) är \\(n+1\\) delbar med 5.</p></li><li><p>Återstår \\(n\\equiv\\pm2\\pmod5\\), och då gäller</p></li><li><p>\\[n^2\\equiv4\\pmod 5\\Rightarrow n^2+1\\equiv5\\equiv0\\pmod5,\\]</p></li><li><p>så faktorn \\(n^2+1\\) är delbar med 5.</p></li><li><p>I samtliga fall är produkten delbar med 5.</p></li><li><p><strong>Slutsats.</strong> Talet är delbart med 2, 3 och 5.</p></li><li><p>Eftersom dessa är olika primtal är det delbart med deras produkt, alltså med <strong>30</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^5-n\\) är delbart med 2, 3 och 5, och därmed med \\(2\\cdot3\\cdot5=30\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp 30 i primfaktorer</p><div class=\"facit-matte\">\\[30=2\\cdot3\\cdot5\\]</div><p>Det räcker att visa att uttrycket är delbart med 2, 3 och 5.</p></li><li><p class=\"facit-rubrik\">Faktorisera med konjugatregeln</p><div class=\"facit-matte\">\\[n^5-n=n(n^4-1)=n(n^2-1)(n^2+1)\\]</div><div class=\"facit-matte\">\\[n^5-n=(n-1)n(n+1)(n^2+1)\\]</div></li><li><p class=\"facit-rubrik\">Delbarhet med 2 och 3</p><p>\\(n-1\\), \\(n\\) och \\(n+1\\) är tre heltal i följd. Minst ett av dem är jämnt och exakt ett är delbart med 3.</p></li><li><p class=\"facit-rubrik\">Delbarhet med 5: undersök resten när \\(n\\) delas med 5</p><table><tbody><tr><th>\\(n\\)</th><th>Faktor som är delbar med 5</th></tr><tr><td>\\(5k\\)</td><td>\\(n=5k\\)</td></tr><tr><td>\\(5k+1\\)</td><td>\\(n-1=5k\\)</td></tr><tr><td>\\(5k+2\\)</td><td>\\(n^2+1=25k^2+20k+5\\)</td></tr><tr><td>\\(5k+3\\)</td><td>\\(n^2+1=25k^2+30k+10\\)</td></tr><tr><td>\\(5k+4\\)</td><td>\\(n+1=5k+5\\)</td></tr></tbody></table><p>I alla fall är en av faktorerna delbar med 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^5-n\\) är delbart med 2, 3 och 5 och därför med \\(2\\cdot3\\cdot5=30\\).</p></div>",
     "id": "2.155",
     "miniräknare": false,
     "geogebra": false,
@@ -8590,7 +8590,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Välj mellan delbarhetsregel, primtalsfaktorisering, SGD och MGM beroende på vad frågan efterfrågar.</p>",
+    "ledtrad": "<p>Vilka primtal är 30 uppbyggt av? Vad visar uttryckets faktorer när det är helt faktoriserat?</p>",
     "traningsniva": 5,
     "omrTidigare": [
       "delbarhet"
@@ -8606,7 +8606,7 @@ window.BANKMATF1 = [
     "typ": "primtalsfaktorisering",
     "poang": "2/0/0",
     "t": "<p>Skriv 756 som en produkt av primtal. Du får använda potenser eller upprepa faktorerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bryt ned talet i primfaktorer genom att dela med små primtal i tur och ordning.</p></li><li><p>Fortsätt tills alla faktorer är primtal; produkten ger sedan en kontroll av faktoriseringen.</p></li><li><p>Vi delar stegvis med primtal:</p></li><li><p>\\[756=2\\cdot378=2^2\\cdot189=2^2\\cdot3\\cdot63=2^2\\cdot3^3\\cdot7.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\boxed{756=2^2\\cdot3^3\\cdot7}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med primtal tills kvoten är ett primtal</p><div class=\"facit-matte\">\\[756=2\\cdot378\\]</div><div class=\"facit-matte\">\\[=2^2\\cdot189\\]</div><div class=\"facit-matte\">\\[=2^2\\cdot3\\cdot63\\]</div><div class=\"facit-matte\">\\[=2^2\\cdot3^2\\cdot21\\]</div><div class=\"facit-matte\">\\[=2^2\\cdot3^3\\cdot7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(756=2^2\\cdot3^3\\cdot7\\).</p></div>",
     "id": "2.157",
     "miniräknare": false,
     "geogebra": false,
@@ -8620,7 +8620,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "primtalsfaktorisering",
-    "ledtrad": "<p>Dela stegvis med små primtal tills kvoten är 1. Samla sedan lika primfaktorer som potenser.</p>",
+    "ledtrad": "<p>Vilka små primtal går jämnt upp i 756?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8635,8 +8635,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "största gemensamma delare med Euklides algoritm",
     "poang": "2/0/0",
-    "t": "<p>Bestäm \\(\\mathrm{sgd}(420,588)\\) med Euklides algoritm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Euklides algoritm: dividera det större talet med det mindre och fortsätt med divisorn och resten. Den sista resten som inte är 0 är den största gemensamma delaren.</p></li><li><p>Vi dividerar successivt och använder resten:</p></li><li><p>\\[588=1\\cdot420+168\\]</p></li><li><p>\\[420=2\\cdot168+84\\]</p></li><li><p>\\[168=2\\cdot84.\\]</p></li><li><p>Den sista icke-nollresten är 84.</p></li><li><p>Alltså är <strong>\\(\\mathrm{sgd}(420,588)=84\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\mathrm{sgd}(420,588)=84\\).</p></div>",
+    "t": "<p>Bestäm \\(\\text{SGD}(420, 588)\\) med Euklides algoritm.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Euklides algoritm: fortsätt med divisorn och resten tills resten är 0</p><div class=\"facit-matte\">\\[588=1\\cdot420+168\\]</div><div class=\"facit-matte\">\\[420=2\\cdot168+84\\]</div><div class=\"facit-matte\">\\[168=2\\cdot84+0\\]</div><p>Den sista resten som inte är 0 är 84.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{SGD}(420, 588)=84\\).</p></div>",
     "id": "2.158",
     "miniräknare": false,
     "geogebra": false,
@@ -8650,7 +8650,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd Euklides algoritm. Om en heltalskombination efterfrågas, gå sedan baklänges genom divisionerna.</p>",
+    "ledtrad": "<p>Vilken rest får man när 588 delas med 420? Vilka tal ska sedan delas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8665,14 +8665,14 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "använda rest för att uppnå delbarhet",
     "poang": "1/0/0",
-    "t": "<p>Bestäm det minsta icke-negativa heltalet \\(k\\) så att \\(2+k\\) är delbart med 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi söker \\(2+k\\equiv0\\pmod{7}\\).</p></li><li><p>Därför \\(k\\equiv-2\\equiv 5\\pmod{7}\\).</p></li><li><p>Det minsta icke-negativa värdet är <strong>5</strong>.</p></li><li><p><strong>Kontroll:</strong> \\(2+5=7\\), som är delbart med 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=5\\).</p></div>",
+    "t": "<p>Bestäm det minsta icke-negativa heltalet \\(k\\) så att \\(52+k\\) är delbart med 9.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta nästa multipel av 9</p><div class=\"facit-matte\">\\[9\\cdot5=45\\]</div><div class=\"facit-matte\">\\[9\\cdot6=54\\]</div><p>Den minsta multipeln av 9 som är minst 52 är 54.</p><div class=\"facit-matte\">\\[52+k=54\\]</div><div class=\"facit-matte\">\\[k=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\).</p></div>",
     "id": "2.335",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Delbarhet, delbarhetsregler och primtalsfaktorisering",
     "svarstyp": "numeriskt",
-    "rättSvar": 5,
+    "rättSvar": 2,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -8680,7 +8680,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm nästa multipel av divisorn och jämför med det givna talet.</p>",
+    "ledtrad": "<p>Vilken är den första multipeln av 9 som är minst 52?</p>",
     "traningsniva": 1,
     "omrTidigare": [
       "delbarhet"
@@ -8696,7 +8696,7 @@ window.BANKMATF1 = [
     "typ": "minsta gemensamma multipel",
     "poang": "2/0/0",
     "t": "<p>Bestäm minsta gemensamma multipel till 36 och 84.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera:</p></li><li><p>\\[36=2^2\\cdot3^2,\\qquad84=2^2\\cdot3\\cdot7.\\]</p></li><li><p>För MGM tar vi den högsta förekommande potensen av varje primtal:</p></li><li><p>\\[\\mathrm{mgm}(36,84)=2^2\\cdot3^2\\cdot7=252.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: 252.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[36=2^2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[84=2^2\\cdot3\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(36, 84)=2^2\\cdot3^2\\cdot7=252\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 252.</p></div>",
     "id": "2.159",
     "miniräknare": false,
     "geogebra": false,
@@ -8710,7 +8710,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du söker första gången eller minsta tal som är en multipel av samtliga givna tal. Bestäm deras minsta gemensamma multipel.</p>",
+    "ledtrad": "<p>Vilka primfaktorer måste ett tal ha för att vara delbart med både 36 och 84?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8725,8 +8725,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "direkt bevis med definitionen av delbarhet",
     "poang": "0/2/0",
-    "t": "<p>Visa att om ett heltal \\(n\\) är delbart med 7, så är \\(n^2+7n\\) också delbart med 7.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv \\(n=7k\\) för något heltal \\(k\\).</p></li><li><p>Då</p></li><li><p>\\[n^2+7n=(7k)^2+7(7k)=7\\bigl(7k^2+7k\\bigr).\\]</p></li><li><p>Parentesen är ett heltal, alltså är uttrycket delbart med 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2+7n=7(7k^2+7k)\\), som är delbart med 7.</p></div>",
+    "t": "<p>Visa att om ett heltal \\(n\\) är delbart med 6, så är \\(n^2\\) delbart med 36.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(n\\) som en multipel av 6</p><p>\\(n\\) är delbart med 6, så \\(n=6k\\) för något heltal \\(k\\).</p></li><li><p class=\"facit-rubrik\">Kvadrera</p><div class=\"facit-matte\">\\[n^2=(6k)^2=36k^2\\]</div><p>\\(k^2\\) är ett heltal, eftersom \\(k\\) är ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n^2=36k^2\\), som är delbart med 36.</p></div>",
     "id": "2.336",
     "miniräknare": false,
     "geogebra": false,
@@ -8739,7 +8739,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Utgå från definitionen av delbarhet eller SGD. Skriv de delbara talen som multiplar och visa att samma delare fungerar i det nya uttrycket.</p>",
+    "ledtrad": "<p>Hur kan ett tal som är delbart med 6 skrivas?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -8755,7 +8755,7 @@ window.BANKMATF1 = [
     "typ": "delbarhetsregler",
     "poang": "3/0/0",
     "t": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p><ol type=\"a\"><li>Är talet delbart med 4?</li><li>Är talet delbart med 9?</li><li>Är talet delbart med 11?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De två sista siffrorna är 72 och \\(72\\) är delbart med 4.</p></li><li><p>Alltså är 2772 delbart med 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffersumman är \\(2+7+7+2=18\\), som är delbar med 9.</p></li><li><p>Alltså är 2772 delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den alternerande summan är \\(2-7+7-2=0\\), som är delbar med 11.</p></li><li><p>Alltså är 2772 också delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 4: undersök de två sista siffrorna</p><div class=\"facit-matte\">\\[72=4\\cdot18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 4.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[2+7+7+2=18\\]</div><p>18 är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 9.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 11: växla mellan plus och minus</p><div class=\"facit-matte\">\\[2-7+7-2=0\\]</div><p>0 är delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 11.</p></div></div></div>",
     "id": "2.160",
     "miniräknare": false,
     "geogebra": false,
@@ -8788,7 +8788,7 @@ window.BANKMATF1 = [
       {
         "etikett": "a",
         "t": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p><p>Är talet delbart med 4?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök de två sista siffrorna</p><p>De två sista siffrorna är 72 och \\(72\\) är delbart med 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 4.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 4: undersök de två sista siffrorna</p><div class=\"facit-matte\">\\[72=4\\cdot18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 4.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Är talet delbart med 4?"
@@ -8796,7 +8796,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "t": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p><p>Är talet delbart med 9?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna siffersumman</p><p>Siffersumman är \\(2+7+7+2=18\\), som är delbar med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 9.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[2+7+7+2=18\\]</div><p>18 är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 9.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Är talet delbart med 9?"
@@ -8804,13 +8804,13 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "t": "<p>Använd delbarhetsreglerna för att undersöka talet 2772.</p><p>Är talet delbart med 11?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna den alternerande siffersumman</p><p>Den alternerande summan är \\(2-7+7-2=0\\), som är delbar med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 11.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 11: växla mellan plus och minus</p><div class=\"facit-matte\">\\[2-7+7-2=0\\]</div><p>0 är delbart med 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 2772 är delbart med 11.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "fraga": "Är talet delbart med 11?"
       }
     ],
-    "ledtrad": "<p>Välj mellan delbarhetsregel, primtalsfaktorisering, SGD och MGM beroende på vad frågan efterfrågar.</p>",
+    "ledtrad": "<p>Vilka siffror behöver man titta på för 4, för 9 och för 11?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8827,7 +8827,7 @@ window.BANKMATF1 = [
     "typ": "identiska paket med sgd",
     "poang": "2/0/0",
     "t": "<p>Ett lager har 180 röda och 252 blå reflexband. Man vill göra så många <em>identiska</em> paket som möjligt utan att något band blir över.</p><p>Hur många paket kan göras, och hur många band av varje färg ligger i varje paket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet identiska paket måste dela både 180 och 252.</p></li><li><p>Det största möjliga antalet är därför</p></li><li><p>\\[\\operatorname{SGD}(180,252)=36.\\]</p></li><li><p>Varje paket innehåller</p></li><li><p>\\[180/36=5\\text{ röda},\\qquad252/36=7\\text{ blå}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 paket med 5 röda och 7 blå reflexband i varje.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Antalet paket ska dela båda antalen.</p><div class=\"facit-matte\">\\[180=2^2\\cdot3^2\\cdot5\\]</div><div class=\"facit-matte\">\\[252=2^2\\cdot3^2\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(180, 252)=2^2\\cdot3^2=36\\]</div></li><li><p class=\"facit-rubrik\">Fördela banden</p><div class=\"facit-matte\">\\[\\frac{180}{36}=5\\text{ röda}\\]</div><div class=\"facit-matte\">\\[\\frac{252}{36}=7\\text{ blå}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 paket med 5 röda och 7 blå reflexband i varje.</p></div>",
     "id": "2.161",
     "miniräknare": false,
     "geogebra": false,
@@ -8848,7 +8848,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Antalet paket är SGD av 180 och 252. Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+    "ledtrad": "<p>Vad måste gälla för antalet paket om inget band får bli över?</p>",
     "traningsniva": 2,
     "svarFormat": [
       "numeriskt",
@@ -8875,7 +8875,7 @@ window.BANKMATF1 = [
     "typ": "minsta faktor för delbarhet",
     "poang": "0/2/0",
     "t": "<p>Bestäm det minsta positiva heltalet \\(k\\) som gör produkten \\(18k\\) delbar med 84.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera:</p></li><li><p>\\[18=2\\cdot3^2,\\qquad84=2^2\\cdot3\\cdot7.\\]</p></li><li><p>Produkten \\(18k\\) har redan en faktor 2 och minst en faktor 3.</p></li><li><p>För att bli delbar med 84 saknas därför minst en extra faktor 2 och en faktor 7.</p></li><li><p>Det minsta möjliga \\(k\\) är</p></li><li><p>\\[k=2\\cdot7=14.\\]</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[18\\cdot14=252=3\\cdot84\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(k=14\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[84=2^2\\cdot3\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">Lägg till de faktorer som saknas</p><p>18 har en faktor 2, men 84 kräver två. 18 saknar också faktorn 7.</p><div class=\"facit-matte\">\\[k=2\\cdot7=14\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[18\\cdot14=252=3\\cdot84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=14\\).</p></div>",
     "id": "2.162",
     "miniräknare": false,
     "geogebra": false,
@@ -8890,7 +8890,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera båda talen och jämför vilka primfaktorer som saknas i produkten.</p>",
+    "ledtrad": "<p>Vilka primfaktorer finns i 84 men saknas i 18?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -8905,8 +8905,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "största kvadratiska platta med sgd",
     "poang": "0/2/0",
-    "t": "<p>Ett rektangulärt golv är 378 cm långt och 630 cm brett. Golvet ska täckas helt av lika stora kvadratiska plattor utan att plattor behöver kapas.</p><p>Vilken är den största möjliga sidlängden på plattorna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Plattans sida måste dela både 378 och 630.</p></li><li><p>Den största möjliga sidan är därför deras största gemensamma delare.</p></li><li><p>Med Euklides algoritm:</p></li><li><p>\\[630=1\\cdot378+252,\\quad378=1\\cdot252+126,\\quad252=2\\cdot126.\\]</p></li><li><div class=\"facit-berakning\"><p>Alltså är</p><div class=\"facit-matte\">\\[\\mathrm{sgd}(378,630)=126\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Plattorna kan som mest ha sidan 126 cm.</strong></p></div></div>",
+    "t": "<p>Två brädor är 378 cm och 630 cm långa. De ska kapas i lika långa bitar utan att något blir över.</p><p>Hur långa kan bitarna som mest bli?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bitarnas längd ska dela båda längderna</p><p>Vi söker alltså SGD för 378 och 630.</p></li><li><p class=\"facit-rubrik\">Euklides algoritm: fortsätt med divisorn och resten tills resten är 0</p><div class=\"facit-matte\">\\[630=1\\cdot378+252\\]</div><div class=\"facit-matte\">\\[378=1\\cdot252+126\\]</div><div class=\"facit-matte\">\\[252=2\\cdot126+0\\]</div><p>Den sista resten som inte är 0 är 126.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126 cm.</p></div>",
     "id": "2.163",
     "miniräknare": false,
     "geogebra": false,
@@ -8920,7 +8920,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Plattans sida ska dela båda måtten. Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+    "ledtrad": "<p>Vad måste gälla för bitarnas längd om inget får bli över?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -8936,7 +8936,7 @@ window.BANKMATF1 = [
     "typ": "antal positiva delare",
     "poang": "0/2/0",
     "t": "<p>Hur många positiva delare har talet 720?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera först:</p></li><li><p>\\[720=72\\cdot10=2^4\\cdot3^2\\cdot5.\\]</p></li><li><p>En positiv delare kan innehålla \\(2^a3^b5^c\\), där</p></li><li><p>\\[a=0,1,2,3,4,\\qquad b=0,1,2,\\qquad c=0{,}1.\\]</p></li><li><p>Det finns alltså</p></li><li><p>\\[(4+1)(2+1)(1+1)=5\\cdot3\\cdot2=30\\]</p></li><li><p>möjliga delare.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 30.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[720=2^4\\cdot3^2\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">Antalet delare: addera 1 till varje exponent och multiplicera</p><p>En delare har formen \\(2^a\\cdot3^b\\cdot5^c\\), där \\(a\\) är 0–4, \\(b\\) är 0–2 och \\(c\\) är 0–1.</p><div class=\"facit-matte\">\\[(4+1)(2+1)(1+1)=5\\cdot3\\cdot2=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 delare.</p></div>",
     "id": "2.164",
     "miniräknare": false,
     "geogebra": false,
@@ -8950,7 +8950,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera talet. Om talet är \\(p^a q^b\\cdots\\) finns \\((a+1)(b+1)\\cdots\\) positiva delare.</p>",
+    "ledtrad": "<p>Vilka exponenter kan varje primfaktor ha i en delare till 720?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -8965,8 +8965,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "största gemensamma delare ny variant",
     "poang": "2/0/0",
-    "t": "<p>Bestäm \\(\\mathrm{sgd}(945,630)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Euklides algoritm: dividera det större talet med det mindre och fortsätt med divisorn och resten. Den sista resten som inte är 0 är den största gemensamma delaren.</p></li><li><p>Med Euklides algoritm:</p></li><li><p>\\[945=1\\cdot630+315\\]</p></li><li><p>\\[630=2\\cdot315.\\]</p></li><li><p>Alltså är <strong>\\(\\mathrm{sgd}(945,630)=315\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\mathrm{sgd}(945,630)=315\\).</p></div>",
+    "t": "<p>Bestäm \\(\\text{SGD}(945, 630)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Euklides algoritm: fortsätt med divisorn och resten tills resten är 0</p><div class=\"facit-matte\">\\[945=1\\cdot630+315\\]</div><div class=\"facit-matte\">\\[630=2\\cdot315+0\\]</div><p>Den sista resten som inte är 0 är 315.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{SGD}(945, 630)=315\\).</p></div>",
     "id": "2.207",
     "miniräknare": false,
     "geogebra": false,
@@ -8980,7 +8980,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+    "ledtrad": "<p>Vad blir resten när 945 delas med 630?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -8997,7 +8997,7 @@ window.BANKMATF1 = [
     "poang": "0/2/0",
     "t": "<p>Tre busslinjer avgår samtidigt klockan 06.00. De avgår sedan var 18:e, 24:e respektive 30:e minut.</p><p>När avgår alla tre samtidigt nästa gång?</p>",
     "kgInstruktion": "Svara med klockslaget i formatet hh.mm.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi söker minsta gemensamma multipel av 18, 24 och 30.</p></li><li><p>\\[18=2\\cdot3^2,\\quad24=2^3\\cdot3,\\quad30=2\\cdot3\\cdot5.\\]</p></li><li><p>\\[\\operatorname{MGM}(18,24,30)=2^3\\cdot3^2\\cdot5=360\\text{ min}=6\\text{ h}.\\]</p></li><li><p>Sex timmar efter 06.00 är <strong>12.00</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan 12.00.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Tiden ska vara delbar med alla tre intervallen.</p><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[24=2^3\\cdot3\\]</div><div class=\"facit-matte\">\\[30=2\\cdot3\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(18, 24, 30)=2^3\\cdot3^2\\cdot5=360\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till timmar</p><div class=\"facit-matte\">\\[\\frac{360}{60}=6\\]</div><p>Sex timmar efter 06.00 är klockan 12.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan 12.00.</p></div>",
     "id": "2.208",
     "miniräknare": false,
     "geogebra": false,
@@ -9011,7 +9011,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Du söker första gången eller minsta tal som är en multipel av samtliga givna tal. Bestäm deras minsta gemensamma multipel.</p>",
+    "ledtrad": "<p>Vad måste gälla för antalet minuter när alla tre avgår samtidigt?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -9028,7 +9028,7 @@ window.BANKMATF1 = [
     "typ": "primtalsfaktorisering",
     "poang": "2/0/0",
     "t": "<p>Skriv 840 som en produkt av primtal. Du får använda potenser eller upprepa faktorerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bryt ned talet i primfaktorer genom att dela med små primtal i tur och ordning.</p></li><li><p>Fortsätt tills alla faktorer är primtal; produkten ger sedan en kontroll av faktoriseringen.</p></li><li><p>Vi delar steg för steg med primtal:</p></li><li><p>\\[840=84\\cdot10=(2\\cdot2\\cdot3\\cdot7)(2\\cdot5).\\]</p></li><li><p>Samla lika faktorer:</p></li><li><p>\\[840=2^3\\cdot3\\cdot5\\cdot7.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(840=2^3\\cdot3\\cdot5\\cdot7\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i två faktorer och fortsätt med varje faktor</p><div class=\"facit-matte\">\\[840=84\\cdot10\\]</div><div class=\"facit-matte\">\\[=(2\\cdot2\\cdot3\\cdot7)\\cdot(2\\cdot5)\\]</div><div class=\"facit-matte\">\\[=2^3\\cdot3\\cdot5\\cdot7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(840=2^3\\cdot3\\cdot5\\cdot7\\).</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Delbarhet, delbarhetsregler och primtalsfaktorisering",
@@ -9041,7 +9041,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "primtalsfaktorisering",
-    "ledtrad": "<p>Dela stegvis med små primtal tills kvoten är 1. Samla sedan lika primfaktorer som potenser.</p>",
+    "ledtrad": "<p>Vilka små primtal går jämnt upp i 840?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -9057,8 +9057,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "största gemensamma delare med primtalsfaktorisering",
     "poang": "2/0/0",
-    "t": "<p>Bestäm \\(\\mathrm{{sgd}}(672,840)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera båda talen:</p></li><li><p>\\[672=2^5\\cdot3\\cdot7,\\qquad 840=2^3\\cdot3\\cdot5\\cdot7.\\]</p></li><li><p>Den största gemensamma delaren fås av de gemensamma primtalen med minsta exponent:</p></li><li><p>\\[\\mathrm{{sgd}}(672,840)=2^3\\cdot3\\cdot7=168.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(\\mathrm{{sgd}}(672,840)=168\\).</strong></p></div></div>",
+    "t": "<p>Bestäm \\(\\text{SGD}(672, 840)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[672=2^5\\cdot3\\cdot7\\]</div><div class=\"facit-matte\">\\[840=2^3\\cdot3\\cdot5\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(672, 840)=2^3\\cdot3\\cdot7=168\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{SGD}(672, 840)=168\\).</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
@@ -9071,7 +9071,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+    "ledtrad": "<p>Vilka primfaktorer har talen gemensamt? Hur många av varje?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -9088,7 +9088,7 @@ window.BANKMATF1 = [
     "typ": "minsta gemensamma multipel med primtalsfaktorisering",
     "poang": "2/0/0",
     "t": "<p>Bestäm minsta gemensamma multipel till \\(45\\) och \\(72\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera:</p></li><li><p>\\[45=3^2\\cdot5,\\qquad 72=2^3\\cdot3^2.\\]</p></li><li><p>För minsta gemensamma multipel tar vi med alla primtal med största exponent:</p></li><li><p>\\[\\mathrm{{mgm}}(45,72)=2^3\\cdot3^2\\cdot5=360.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: minsta gemensamma multipel är \\(360\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[45=3^2\\cdot5\\]</div><div class=\"facit-matte\">\\[72=2^3\\cdot3^2\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(45, 72)=2^3\\cdot3^2\\cdot5=360\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
@@ -9101,7 +9101,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du söker första gången eller minsta tal som är en multipel av samtliga givna tal. Bestäm deras minsta gemensamma multipel.</p>",
+    "ledtrad": "<p>Vilka primfaktorer måste ett tal ha för att vara delbart med både 45 och 72?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -9117,8 +9117,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "Euklides algoritm",
     "poang": "2/0/0",
-    "t": "<p>Använd Euklides algoritm för att bestämma \\(\\mathrm{{sgd}}(714,546)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Använd divisionsalgoritmen steg för steg:</p></li><li><p>\\[714=546\\cdot1+168\\]</p></li><li><p>\\[546=168\\cdot3+42\\]</p></li><li><p>\\[168=42\\cdot4+0\\]</p></li><li><p>När resten blir 0 är den sista positiva resten största gemensamma delaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(\\mathrm{{sgd}}(714,546)=42\\).</strong></p></div></div>",
+    "t": "<p>Använd Euklides algoritm för att bestämma \\(\\text{SGD}(714, 546)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Euklides algoritm: fortsätt med divisorn och resten tills resten är 0</p><div class=\"facit-matte\">\\[714=1\\cdot546+168\\]</div><div class=\"facit-matte\">\\[546=3\\cdot168+42\\]</div><div class=\"facit-matte\">\\[168=4\\cdot42+0\\]</div><p>Den sista resten som inte är 0 är 42.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{SGD}(714, 546)=42\\).</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
@@ -9131,7 +9131,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd Euklides algoritm. Om en heltalskombination efterfrågas, gå sedan baklänges genom divisionerna.</p>",
+    "ledtrad": "<p>Vilken rest får man när 714 delas med 546? Vilka tal ska sedan delas?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -9148,7 +9148,7 @@ window.BANKMATF1 = [
     "typ": "minsta faktor för delbarhet",
     "poang": "0/2/0",
     "t": "<p>Bestäm det minsta positiva heltalet \\(k\\) så att \\(90k\\) blir delbart med \\(168\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera:</p></li><li><p>\\[90=2\\cdot3^2\\cdot5,\\qquad 168=2^3\\cdot3\\cdot7.\\]</p></li><li><p>För att \\(90k\\) ska vara delbart med \\(168\\) måste produkten innehålla minst faktorerna \\(2^3\\),</p></li><li><p>\\(3\\) och \\(7\\).</p></li><li><p>Talet 90 innehåller redan \\(2\\) och \\(3^2\\), men saknar två extra tvåor och en sjua.</p></li><li><p>Alltså räcker</p></li><li><p>\\[k=2^2\\cdot7=28.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(k=28\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[90=2\\cdot3^2\\cdot5\\]</div><div class=\"facit-matte\">\\[168=2^3\\cdot3\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">Lägg till de faktorer som saknas</p><p>90 har en faktor 2, men 168 kräver tre. 90 saknar också faktorn 7.</p><div class=\"facit-matte\">\\[k=2^2\\cdot7=28\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[90\\cdot28=2520=15\\cdot168\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=28\\).</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Delbarhet, delbarhetsregler och primtalsfaktorisering",
@@ -9162,7 +9162,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera båda talen och jämför vilka primfaktorer som saknas i produkten.</p>",
+    "ledtrad": "<p>Vilka primfaktorer finns i 168 men saknas i 90?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -9178,7 +9178,7 @@ window.BANKMATF1 = [
     "typ": "använda delbarhetsregel för att bestämma okänd siffra",
     "poang": "2/0/0",
     "t": "<p>Talet 582x ska vara delbart med 9. Bestäm siffran \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett tal är delbart med 9 när siffersumman är delbar med 9.</p></li><li><p>De kända siffrorna har summan 15.</p></li><li><p>Därför måste \\(x=3\\) (i intervallet 0–9).</p></li><li><p><strong>Kontroll:</strong> Siffersumman i 5823 är \\(5+8+2+3=18\\), som är delbar med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[5+8+2+x=15+x\\]</div><p>Den närmaste multipeln av 9 är 18.</p><div class=\"facit-matte\">\\[15+x=18\\]</div><div class=\"facit-matte\">\\[x=3\\]</div><p>Nästa multipel är 27, men då blir \\(x=12\\), som inte är en siffra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\).</p></div>",
     "id": "2.345",
     "miniräknare": false,
     "geogebra": false,
@@ -9192,7 +9192,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd delbarhetsregeln för den aktuella divisorn och bestäm vilken siffra som gör villkoret sant.</p>",
+    "ledtrad": "<p>Vad måste gälla för siffersumman?</p>",
     "traningsniva": 2,
     "omrTidigare": [
       "delbarhet"
@@ -9209,7 +9209,7 @@ window.BANKMATF1 = [
     "typ": "identiska paket med största gemensamma delare",
     "poang": "0/2/0",
     "t": "<p>Ett idrottsläger har \\(210\\) bananer, \\(294\\) äpplen och \\(378\\) juicepaket. Man vill göra så många identiska matkassar som möjligt utan att något blir över.</p><p>Hur många matkassar kan göras, och vad innehåller varje kasse?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet kassar måste dela alla tre talen.</p></li><li><p>Vi bestämmer därför</p></li><li><p>\\[\\mathrm{{sgd}}(210,294,378).\\]</p></li><li><p>Först</p></li><li><p>\\[\\mathrm{{sgd}}(210,294)=42.\\]</p></li><li><p>Sedan</p></li><li><p>\\[\\mathrm{{sgd}}(42,378)=42.\\]</p></li><li><p>Alltså kan man göra som mest \\(42\\) kassar.</p></li><li><p>Innehållet i varje kasse blir</p></li><li><p>\\[210/42=5\\text{ bananer},\\quad 294/42=7\\text{ äpplen},\\quad 378/42=9\\text{ juicepaket}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(42\\) matkassar, med \\(5\\) bananer, \\(7\\) äpplen och \\(9\\) juicepaket i varje.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Antalet kassar ska dela alla tre antalen.</p><div class=\"facit-matte\">\\[210=2\\cdot3\\cdot5\\cdot7\\]</div><div class=\"facit-matte\">\\[294=2\\cdot3\\cdot7^2\\]</div><div class=\"facit-matte\">\\[378=2\\cdot3^3\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(210, 294, 378)=2\\cdot3\\cdot7=42\\]</div></li><li><p class=\"facit-rubrik\">Fördela innehållet</p><div class=\"facit-matte\">\\[\\frac{210}{42}=5\\text{ bananer}\\]</div><div class=\"facit-matte\">\\[\\frac{294}{42}=7\\text{ äpplen}\\]</div><div class=\"facit-matte\">\\[\\frac{378}{42}=9\\text{ juicepaket}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 matkassar med 5 bananer, 7 äpplen och 9 juicepaket i varje.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Delbarhet, delbarhetsregler och primtalsfaktorisering",
@@ -9231,7 +9231,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Antalet kassar är SGD av de tre talen. Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+    "ledtrad": "<p>Vad måste gälla för antalet matkassar om inget får bli över?</p>",
     "traningsniva": 3,
     "svarFormat": [
       "numeriskt",
@@ -9290,7 +9290,7 @@ window.BANKMATF1 = [
     "typ": "minsta gemensamma multipel i tidsschema",
     "poang": "0/2/0",
     "t": "<p>Tre sprinklers startar samtidigt. De går sedan igång var 14:e, 18:e respektive 24:e minut.</p><p>Efter hur lång tid går alla tre igång samtidigt nästa gång?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vi söker minsta gemensamma multipel till \\(14\\),</p></li><li><p>\\(18\\) och \\(24\\).</p></li><li><p>Primtalsfaktorisera:</p></li><li><p>\\[14=2\\cdot7,\\qquad 18=2\\cdot3^2,\\qquad 24=2^3\\cdot3.\\]</p></li><li><p>Ta alla primtal med största exponent:</p></li><li><p>\\[\\mathrm{{mgm}}(14,18,24)=2^3\\cdot3^2\\cdot7=504.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: de går igång samtidigt nästa gång efter \\(504\\) minuter, alltså efter \\(8\\) timmar och \\(24\\) minuter.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Tiden ska vara delbar med alla tre intervallen.</p><div class=\"facit-matte\">\\[14=2\\cdot7\\]</div><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[24=2^3\\cdot3\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(14, 18, 24)=2^3\\cdot3^2\\cdot7=504\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 504 minuter, alltså 8 timmar och 24 minuter.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
@@ -9303,7 +9303,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du söker första gången eller minsta tal som är en multipel av samtliga givna tal. Bestäm deras minsta gemensamma multipel.</p>",
+    "ledtrad": "<p>Vad måste gälla för antalet minuter när alla tre går igång samtidigt?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -9320,7 +9320,7 @@ window.BANKMATF1 = [
     "typ": "antal positiva delare",
     "poang": "0/2/0",
     "t": "<p>Hur många positiva delare har talet \\(900\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera:</p></li><li><p>\\[900=9\\cdot100=3^2\\cdot2^2\\cdot5^2=2^2\\cdot3^2\\cdot5^2.\\]</p></li><li><p>En positiv delare kan då skrivas som \\(2^a3^b5^c\\), där</p></li><li><p>\\[a,b,c\\in\\{0,1,2\\}.\\]</p></li><li><p>Det finns alltså 3 val för \\(a\\), 3 val för \\(b\\) och 3 val för \\(c\\).</p></li><li><p>Med multiplikationsprincipen fås</p></li><li><p>\\[3\\cdot3\\cdot3=27.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: talet \\(900\\) har \\(27\\) positiva delare.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[900=2^2\\cdot3^2\\cdot5^2\\]</div></li><li><p class=\"facit-rubrik\">Antalet delare: addera 1 till varje exponent och multiplicera</p><p>En delare har formen \\(2^a\\cdot3^b\\cdot5^c\\), där \\(a\\), \\(b\\) och \\(c\\) är 0, 1 eller 2.</p><div class=\"facit-matte\">\\[(2+1)(2+1)(2+1)=3\\cdot3\\cdot3=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 delare.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Delbarhet, delbarhetsregler och primtalsfaktorisering",
@@ -9333,7 +9333,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera talet. Om talet är \\(p^a q^b\\cdots\\) finns \\((a+1)(b+1)\\cdots\\) positiva delare.</p>",
+    "ledtrad": "<p>Vilka exponenter kan varje primfaktor ha i en delare till 900?</p>",
     "traningsniva": 3,
     "omrTidigare": [
       "delbarhet"
@@ -9379,7 +9379,7 @@ window.BANKMATF1 = [
     "typ": "största möjlig brickstorlek i kontext",
     "poang": "0/2/0",
     "t": "<p>Ett golv är 504 cm långt och 378 cm brett. Det ska täckas med lika stora kvadratiska plattor utan att någon platta kapas.</p><p>Bestäm den största möjliga sidlängden hos plattorna och hur många plattor som behövs.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Plattans sidlängd måste dela både 504 och 378.</p></li><li><p>Den största möjliga sidlängden är därför</p></li><li><p>\\[\\mathrm{{sgd}}(504,378).\\]</p></li><li><p>Med Euklides algoritm:</p></li><li><p>\\[504=378+126,\\qquad 378=3\\cdot126.\\]</p></li><li><div class=\"facit-berakning\"><p>Alltså är</p><div class=\"facit-matte\">\\[\\mathrm{{sgd}}(504,378)=126\\].</div></div></li><li><p>Varje platta blir alltså \\(126\\) cm \\(\\times\\) \\(126\\) cm.</p></li><li><p>Antalet plattor blir</p></li><li><p>\\[\\frac{504}{126}\\cdot\\frac{378}{126}=4\\cdot3=12.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: sidlängden ska vara \\(126\\) cm och det behövs \\(12\\) plattor.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plattans sida ska dela båda måtten</p><p>Vi söker alltså SGD för 504 och 378.</p></li><li><p class=\"facit-rubrik\">Euklides algoritm: fortsätt med divisorn och resten tills resten är 0</p><div class=\"facit-matte\">\\[504=1\\cdot378+126\\]</div><div class=\"facit-matte\">\\[378=3\\cdot126+0\\]</div><p>Den sista resten som inte är 0 är 126. Sidan är alltså 126 cm.</p></li><li><p class=\"facit-rubrik\">Räkna plattorna</p><div class=\"facit-matte\">\\[\\frac{504}{126}=4\\text{ på längden}\\]</div><div class=\"facit-matte\">\\[\\frac{378}{126}=3\\text{ på bredden}\\]</div><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan är 126 cm, och det behövs 12 plattor.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
@@ -9397,7 +9397,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Plattans sida ska dela båda måtten. Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+    "ledtrad": "<p>Vad måste gälla för plattans sida? Hur många plattor får plats längs varje kant?</p>",
     "traningsniva": 3,
     "svarFormat": [
       "numeriskt",
@@ -9445,7 +9445,7 @@ window.BANKMATF1 = [
     "typ": "omvandla från bas 10 till annan bas",
     "poang": "2/0/0",
     "t": "<p>Skriv talet \\(91_{10}\\) i bas 4.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Skriv 91 som en summa av potenser av 4.</p></li><li><p>\\[91=1\\cdot4^3+1\\cdot4^2+2\\cdot4+3.\\]</p></li><li><p>Koefficienterna framför \\(4^3,4^2,4^1,4^0\\) är alltså 1, 1, 2 och 3.</p></li><li><p>Därför är <strong>\\(91_{10}=1123_4\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1123_4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 4</p><p>Potenserna är 64, 16, 4 och 1.</p><div class=\"facit-matte\">\\[91=1\\cdot64+1\\cdot16+2\\cdot4+3\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Läs av siffrorna</p><p>Antalen är 1, 1, 2 och 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1123_4\\).</p></div>",
     "id": "2.34",
     "miniräknare": false,
     "geogebra": false,
@@ -9459,7 +9459,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd platsvärdena i den aktuella basen och kontrollera att varje siffra är mindre än basen.</p>",
+    "ledtrad": "<p>Vilka potenser av 4 är mindre än 91? Hur många av varje behövs?</p>",
     "traningsniva": 2
   },
   {
@@ -9492,7 +9492,7 @@ window.BANKMATF1 = [
     "typ": "omvandla från annan talbas till bas tio",
     "poang": "2/0/0",
     "t": "<p>Omvandla \\(3241_5\\) till ett tal i bas tio.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Använd platsvärdena i den aktuella basen och skriv talet som en summa av baspotenser.</p></li><li><p>Platsvärdena är \\(5^3,5^2,5^1,5^0\\):</p></li><li><p>\\[3241_5=3\\cdot125+2\\cdot25+4\\cdot5+1=\\mathbf{446}_{10}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 446.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje siffra med platsens värde</p><p>Platserna är värda \\(5^3\\), \\(5^2\\), \\(5\\) och \\(1\\).</p><div class=\"facit-matte\">\\[3\\cdot125+2\\cdot25+4\\cdot5+1\\cdot1=375+50+20+1=446\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 446.</p></div>",
     "id": "2.53",
     "miniräknare": false,
     "geogebra": false,
@@ -9506,7 +9506,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplicera varje siffra med basen upphöjd till platsens nummer, räknat från 0 längst till höger, och addera.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i bas fem?</p>",
     "traningsniva": 2
   },
   {
@@ -9516,7 +9516,7 @@ window.BANKMATF1 = [
     "typ": "bestämma okänd siffra i positionssystem",
     "poang": "0/2/0",
     "t": "<p>Talet \\((2x4)_7\\) är lika med 144 i bas tio.</p><p>Bestäm siffran \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[(2x4)_7=2\\cdot49+7x+4=102+7x.\\]</p></li><li><p>Villkoret ger \\(102+7x=144\\), alltså \\(7x=42\\) och <strong>\\(x=6\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talet med platsvärden</p><p>Platserna är värda 49, 7 och 1.</p><div class=\"facit-matte\">\\[2\\cdot49+x\\cdot7+4=102+7x\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen och lös den</p><div class=\"facit-matte\">\\[102+7x=144\\]</div><div class=\"facit-matte\">\\[7x=42\\]</div><div class=\"facit-matte\">\\[x=6\\]</div><p>6 är en tillåten siffra i bas sju.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\).</p></div>",
     "id": "2.353",
     "miniräknare": false,
     "geogebra": false,
@@ -9530,7 +9530,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv talet med platsvärden i den givna basen. Då får du en ekvation där den okända siffran är variabel.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i bas sju? Vilken ekvation får man?</p>",
     "traningsniva": 3
   },
   {
@@ -9540,7 +9540,7 @@ window.BANKMATF1 = [
     "typ": "omvandla från bas tio till bas tre",
     "poang": "2/0/0",
     "t": "<p>Omvandla \\(242_{10}\\) till bas tre.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid basomvandling måste varje siffra tolkas utifrån sin plats och den aktuella basen.</p></li><li><p>Kontrollera särskilt att ingen siffra är lika stor som eller större än basen.</p></li><li><div class=\"facit-berakning\"><p>Den största trepotensen som behövs är</p><div class=\"facit-matte\">\\[3^4=81\\].</div></div></li><li><p>Eftersom</p></li><li><p>\\[242=2\\cdot81+2\\cdot27+2\\cdot9+2\\cdot3+2,\\]</p></li><li><p>blir svaret <strong>\\(22222_3\\)</strong>.</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[2(81+27+9+3+1)=2\\cdot121=242\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(22222_3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 3</p><p>Potenserna är 81, 27, 9, 3 och 1.</p><div class=\"facit-matte\">\\[242=2\\cdot81+2\\cdot27+2\\cdot9+2\\cdot3+2\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Läs av siffrorna</p><p>Alla fem antalen är 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(22222_3\\).</p></div>",
     "id": "2.54",
     "miniräknare": false,
     "geogebra": false,
@@ -9554,7 +9554,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv talet som en summa av potenser av den nya basen. Koefficienterna blir siffrorna i den nya representationen.</p>",
+    "ledtrad": "<p>Vilka potenser av 3 är mindre än 242? Hur många av varje behövs?</p>",
     "traningsniva": 2
   },
   {
@@ -9564,7 +9564,7 @@ window.BANKMATF1 = [
     "typ": "bevisa största talet med givet antal siffror i en bas",
     "poang": "0/2/0",
     "t": "<p>Visa att det största talet med exakt 4 siffror i bas 5 är \\(5^4-1\\) i bas tio.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det största fyrsiffriga talet i bas 5 är \\(4444_5\\).</p></li><li><p>I bas tio är</p></li><li><p>\\[4(5^3+5^2+5+1)=4\\cdot\\frac{5^4-1}{5-1}=5^4-1.\\]</p></li><li><p>Alltså är det största fyrsiffriga talet i bas 5 lika med <strong>\\(5^4-1\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4444_5=4(5^3+5^2+5+1)=5^4-1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv det största talet</p><p>Den största siffran i bas fem är 4. Det största fyrsiffriga talet är därför \\(4444_5\\).</p></li><li><p class=\"facit-rubrik\">Skriv talet med platsvärden</p><div class=\"facit-matte\">\\[4444_5=4\\cdot5^3+4\\cdot5^2+4\\cdot5+4\\]</div></li><li><p class=\"facit-rubrik\">Byt ut 4 mot \\(5-1\\)</p><div class=\"facit-matte\">\\[(5-1)(5^3+5^2+5+1)=(5^4+5^3+5^2+5)-(5^3+5^2+5+1)=5^4-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4444_5=5^4-1\\).</p></div>",
     "id": "2.354",
     "miniräknare": false,
     "geogebra": false,
@@ -9577,7 +9577,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Det största n-siffriga talet i bas b har siffran b-1 på varje position. Skriv summan med potenser av b och förenkla.</p>",
+    "ledtrad": "<p>Vilken är den största siffran i bas fem? Hur ser då det största fyrsiffriga talet ut?</p>",
     "traningsniva": 4
   },
   {
@@ -9611,7 +9611,7 @@ window.BANKMATF1 = [
     "poang": "2/0/0",
     "id": "2.63",
     "t": "<p>Omvandla \\(101101_2\\) till bas tio.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett positionssystem har varje siffra ett platsvärde som är en potens av basen.</p></li><li><p>Multiplicera därför varje siffra med rätt baspotens, med \\(b^0\\) längst till höger, och summera bidragen.</p></li><li><p>Vi använder platsvärdena i bas 2:</p></li><li><p>\\[101101_2=1\\cdot 2^5+0\\cdot 2^4+1\\cdot 2^3+1\\cdot 2^2+0\\cdot 2^1+1\\cdot 2^0.\\]</p></li><li><p>\\[=32+8+4+1=45.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svaret är \\(45_{10}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje siffra med platsens värde</p><p>Platserna är värda 32, 16, 8, 4, 2 och 1.</p><div class=\"facit-matte\">\\[1\\cdot32+0\\cdot16+1\\cdot8+1\\cdot4+0\\cdot2+1\\cdot1=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45.</p></div>",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Talbaser och basomvandling",
@@ -9624,7 +9624,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplicera varje siffra med basen upphöjd till platsens nummer, räknat från 0 längst till höger, och addera.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i bas två?</p>",
     "traningsniva": 1
   },
   {
@@ -9681,7 +9681,7 @@ window.BANKMATF1 = [
     "typ": "bas fyra till bas tio",
     "poang": "2/0/0",
     "t": "<p>Omvandla \\(2312_4\\) till bas tio.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett positionssystem har varje siffra ett platsvärde som är en potens av basen.</p></li><li><p>Multiplicera därför varje siffra med rätt baspotens, med \\(b^0\\) längst till höger, och summera bidragen.</p></li><li><p>\\[2312_4=2\\cdot4^3+3\\cdot4^2+1\\cdot4+2=128+48+4+2=182.\\]</p></li><li><p><strong>\\(182_{10}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 182.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje siffra med platsens värde</p><p>Platserna är värda 64, 16, 4 och 1.</p><div class=\"facit-matte\">\\[2\\cdot64+3\\cdot16+1\\cdot4+2\\cdot1=128+48+4+2=182\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 182.</p></div>",
     "id": "2.83",
     "miniräknare": false,
     "geogebra": false,
@@ -9695,7 +9695,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplicera varje siffra med basen upphöjd till platsens nummer, räknat från 0 längst till höger, och addera.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i bas fyra?</p>",
     "traningsniva": 2
   },
   {
@@ -9705,7 +9705,7 @@ window.BANKMATF1 = [
     "typ": "bas tio till bas två",
     "poang": "2/0/0",
     "t": "<p>Omvandla \\(53_{10}\\) till bas två.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid basomvandling måste varje siffra tolkas utifrån sin plats och den aktuella basen.</p></li><li><p>Kontrollera särskilt att ingen siffra är lika stor som eller större än basen.</p></li><li><div class=\"facit-matte\">\\[53=32+16+4+1=2^5+2^4+2^2+2^0\\].</div></li><li><p>Därför blir siffrorna på platserna \\(2^5,2^4,\\ldots,2^0\\):</p></li><li><p><strong>\\(110101_2\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(110101_2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 2</p><div class=\"facit-matte\">\\[53=32+16+4+1\\]</div></li><li><p class=\"facit-rubrik\">Läs av siffrorna</p><p>Platserna 32, 16, 4 och 1 får siffran 1. Platserna 8 och 2 får siffran 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(110101_2\\).</p></div>",
     "id": "2.84",
     "miniräknare": false,
     "geogebra": false,
@@ -9719,7 +9719,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upprepat med den nya basen och skriv upp resterna. Resterna läst nedifrån och upp ger siffrorna.</p>",
+    "ledtrad": "<p>Vilken är den största tvåpotensen som ryms i 53? Vad är kvar?</p>",
     "traningsniva": 2
   },
   {
@@ -9729,7 +9729,7 @@ window.BANKMATF1 = [
     "typ": "bas åtta till bas tio",
     "poang": "2/0/0",
     "t": "<p>Omvandla \\(745_8\\) till bas tio.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett positionssystem har varje siffra ett platsvärde som är en potens av basen.</p></li><li><p>Multiplicera därför varje siffra med rätt baspotens, med \\(b^0\\) längst till höger, och summera bidragen.</p></li><li><p>\\[745_8=7\\cdot8^2+4\\cdot8+5=448+32+5=485.\\]</p></li><li><p><strong>\\(485_{10}\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 485.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje siffra med platsens värde</p><p>Platserna är värda 64, 8 och 1.</p><div class=\"facit-matte\">\\[7\\cdot64+4\\cdot8+5\\cdot1=448+32+5=485\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 485.</p></div>",
     "id": "2.85",
     "miniräknare": false,
     "geogebra": false,
@@ -9743,7 +9743,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplicera varje siffra med basen upphöjd till platsens nummer, räknat från 0 längst till höger, och addera.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i bas åtta?</p>",
     "traningsniva": 2
   },
   {
@@ -9753,7 +9753,7 @@ window.BANKMATF1 = [
     "typ": "addition i bas fem",
     "poang": "0/2/0",
     "t": "<p>Beräkna \\(243_5+132_5\\) och skriv svaret i bas fem.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid basomvandling måste varje siffra tolkas utifrån sin plats och den aktuella basen.</p></li><li><p>Kontrollera särskilt att ingen siffra är lika stor som eller större än basen.</p></li><li><p>Vi kan räkna i bas tio och omvandla tillbaka:</p></li><li><p>\\[243_5=2\\cdot25+4\\cdot5+3=73,\\qquad132_5=42.\\]</p></li><li><p>Summan är 115.</p></li><li><p>Eftersom \\(115=4\\cdot25+3\\cdot5+0\\) blir</p></li><li><p><strong>\\(430_5\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(430_5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera kolumn för kolumn och växla vid 5</p><div class=\"facit-matte\">\\[\\text{Ental:}\\quad3+2=5=1\\cdot5+0\\]</div><div class=\"facit-matte\">\\[\\text{Femtal:}\\quad4+3+1=8=1\\cdot5+3\\]</div><div class=\"facit-matte\">\\[\\text{Tjugofemtal:}\\quad2+1+1=4\\]</div><p>Skriv 0, 3 och 4. Ettorna är minnessiffror.</p></li><li><p class=\"facit-rubrik\">Kontrollera i bas tio</p><div class=\"facit-matte\">\\[73+42=115=4\\cdot25+3\\cdot5+0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(430_5\\).</p></div>",
     "id": "2.86",
     "miniräknare": false,
     "geogebra": false,
@@ -9765,7 +9765,7 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna som vanligt kolumn för kolumn, men en tiotalsövergång sker när summan når basen, inte 10.</p>",
+    "ledtrad": "<p>Vid vilken summa blir det en minnessiffra i bas fem?</p>",
     "traningsniva": 3,
     "svarFormat": "numeriskt"
   },
@@ -9800,7 +9800,7 @@ window.BANKMATF1 = [
     "typ": "hitta okänd siffra i talbas",
     "poang": "0/2/0",
     "t": "<p>Talet \\(2a3_5\\) är lika med \\(68_{10}\\). Bestäm siffran \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid basomvandling måste varje siffra tolkas utifrån sin plats och den aktuella basen.</p></li><li><p>Kontrollera särskilt att ingen siffra är lika stor som eller större än basen.</p></li><li><p>\\[2a3_5=2\\cdot25+5a+3=53+5a.\\]</p></li><li><p>\\[53+5a=68\\Rightarrow a=3.\\]</p></li><li><p><strong>\\(a=3\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talet med platsvärden</p><p>Platserna är värda 25, 5 och 1.</p><div class=\"facit-matte\">\\[2\\cdot25+a\\cdot5+3=53+5a\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen och lös den</p><div class=\"facit-matte\">\\[53+5a=68\\]</div><div class=\"facit-matte\">\\[5a=15\\]</div><div class=\"facit-matte\">\\[a=3\\]</div><p>3 är en tillåten siffra i bas fem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\).</p></div>",
     "id": "2.117",
     "miniräknare": false,
     "geogebra": false,
@@ -9815,7 +9815,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv talet med platsvärden i den givna basen. Då får du en ekvation där den okända siffran är variabel.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i bas fem? Vilken ekvation får man?</p>",
     "traningsniva": 3
   },
   {
@@ -9825,7 +9825,7 @@ window.BANKMATF1 = [
     "typ": "omvandla från bas tio till annan bas",
     "poang": "2/0/0",
     "t": "<p>Skriv talet 125 i bas 8.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den största åttapotensen under 125 är</p><div class=\"facit-matte\">\\[8^2=64\\].</div></div></li><li><p>\\[125=1\\cdot64+7\\cdot8+5.\\]</p></li><li><p><strong>\\(125_{10}=175_8\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(175_8\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 8</p><p>Potenserna är 64, 8 och 1.</p><div class=\"facit-matte\">\\[125=1\\cdot64+7\\cdot8+5\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Läs av siffrorna</p><p>Antalen är 1, 7 och 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(175_8\\).</p></div>",
     "id": "2.365",
     "miniräknare": false,
     "geogebra": false,
@@ -9837,7 +9837,7 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Skriv talet som en summa av potenser av den nya basen. Koefficienterna blir siffrorna i den nya representationen.</p>",
+    "ledtrad": "<p>Vilka potenser av 8 är mindre än 125? Hur många av varje behövs?</p>",
     "traningsniva": 2,
     "svarFormat": "numeriskt"
   },
@@ -9871,7 +9871,7 @@ window.BANKMATF1 = [
     "typ": "bas tio till bas fem",
     "poang": "2/0/0",
     "t": "<p>Omvandla \\(94_{10}\\) till bas fem.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid basomvandling måste varje siffra tolkas utifrån sin plats och den aktuella basen.</p></li><li><p>Kontrollera särskilt att ingen siffra är lika stor som eller större än basen.</p></li><li><div class=\"facit-matte\">\\[94=3\\cdot25+3\\cdot5+4\\].</div></li><li><p>Därför <strong>\\(334_5\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(334_5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 5 flera gånger och skriv upp resterna</p><div class=\"facit-matte\">\\[94=18\\cdot5+4\\]</div><div class=\"facit-matte\">\\[18=3\\cdot5+3\\]</div><div class=\"facit-matte\">\\[3=0\\cdot5+3\\]</div></li><li><p class=\"facit-rubrik\">Läs resterna nerifrån och upp</p><p>Resterna är 3, 3 och 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(334_5\\).</p></div>",
     "id": "2.138",
     "miniräknare": false,
     "geogebra": false,
@@ -9885,7 +9885,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upprepat med den nya basen och skriv upp resterna. Resterna läst nedifrån och upp ger siffrorna.</p>",
+    "ledtrad": "<p>Vad blir resten när talet delas med 5? Vad händer om kvoten delas igen?</p>",
     "traningsniva": 2
   },
   {
@@ -9895,7 +9895,7 @@ window.BANKMATF1 = [
     "typ": "addition direkt i annan bas",
     "poang": "0/3/0",
     "t": "<span class=\"fig\"><svg width=\"440\" height=\"235\" viewBox=\"0 0 450 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Additionsuppställning för 342 plus 143 i bas fem med minnessiffror\">\n<rect width=\"450\" height=\"240\" fill=\"white\"/>\n<text x=\"60\" y=\"40\" font-size=\"14\" fill=\"#777\">rad för minnessiffror</text>\n\n<text x=\"170\" y=\"96\" font-size=\"24\" text-anchor=\"middle\">3</text><text x=\"170\" y=\"140\" font-size=\"24\" text-anchor=\"middle\">1</text><text x=\"216\" y=\"96\" font-size=\"24\" text-anchor=\"middle\">4</text><text x=\"216\" y=\"140\" font-size=\"24\" text-anchor=\"middle\">4</text><text x=\"262\" y=\"96\" font-size=\"24\" text-anchor=\"middle\">2</text><text x=\"262\" y=\"140\" font-size=\"24\" text-anchor=\"middle\">3</text>\n<text x=\"94\" y=\"140\" font-size=\"24\" text-anchor=\"middle\">+</text>\n<text x=\"304\" y=\"96\" font-size=\"15\" fill=\"#777\">(bas 5)</text>\n<text x=\"304\" y=\"140\" font-size=\"15\" fill=\"#777\">(bas 5)</text>\n<line x1=\"101.0\" y1=\"156\" x2=\"285.0\" y2=\"156\" stroke=\"#333\" stroke-width=\"2.2\"/>\n<text x=\"216\" y=\"196\" font-size=\"24\" text-anchor=\"middle\" fill=\"#bbb\">?</text>\n<text x=\"60\" y=\"222\" font-size=\"14\" fill=\"#777\">I bas 5 sker växling när en kolumn når 5.</text>\n</svg></span><p>Beräkna \\(342_5+143_5\\) genom att räkna direkt i bas 5, alltså utan att gå via bas tio. Kontrollera sedan svaret genom att omvandla båda talen till bas tio.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Uppställningen fungerar som i bas tio, men växlingen sker vid 5 i stället för vid 10.</p></li><li><div class=\"facit-berakning\"><p><strong>Entalskolumnen:</strong></p><div class=\"facit-matte\">\\[2+3=5\\].</div></div></li><li><p>I bas 5 är \\(5=1\\cdot5+0\\), så vi skriver 0 och får 1 i minne.</p></li><li><div class=\"facit-berakning\"><p><strong>Femtalskolumnen:</strong></p><div class=\"facit-matte\">\\[4+4+1=9\\].</div></div></li><li><p>Eftersom \\(9=1\\cdot5+4\\) skriver vi 4 och får 1 i minne.</p></li><li><p><strong>Tjugofemtalskolumnen:</strong> \\(3+1+1=5=1\\cdot5+0\\), så vi skriver 0 och får 1 i minne.</p></li><li><p>Minnessiffran 1 blir en ny siffra längst fram.</p></li><li><p>Alltså</p></li><li><p>\\[342_5+143_5=\\mathbf{1040_5}.\\]</p></li></ol><p><strong>Kontroll via bas tio:</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[342_5=3\\cdot25+4\\cdot5+2=97,\\qquad 143_5=1\\cdot25+4\\cdot5+3=48.\\]</p></li><li><p>Summan är \\(97+48=145\\), och</p></li><li><p>\\[145=1\\cdot125+0\\cdot25+4\\cdot5+0=1040_5.\\]</p></li><li><p>Svaren stämmer överens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(342_5+143_5=1040_5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera kolumn för kolumn och växla vid 5</p><div class=\"facit-matte\">\\[\\text{Ental:}\\quad2+3=5=1\\cdot5+0\\]</div><div class=\"facit-matte\">\\[\\text{Femtal:}\\quad4+4+1=9=1\\cdot5+4\\]</div><div class=\"facit-matte\">\\[\\text{Tjugofemtal:}\\quad3+1+1=5=1\\cdot5+0\\]</div><p>Skriv 0, 4 och 0. Den sista minnessiffran 1 hamnar längst fram, så summan är \\(1040_5\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera i bas tio</p><div class=\"facit-matte\">\\[342_5=3\\cdot25+4\\cdot5+2=97\\]</div><div class=\"facit-matte\">\\[143_5=1\\cdot25+4\\cdot5+3=48\\]</div><div class=\"facit-matte\">\\[1040_5=1\\cdot125+4\\cdot5=145\\]</div><p>Summan \\(97+48=145\\) stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1040_5\\).</p></div>",
     "id": "2.151",
     "miniräknare": false,
     "geogebra": false,
@@ -9908,7 +9908,7 @@ window.BANKMATF1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Räkna kolumnvis i den aktuella basen. Växlingen sker när en kolumn når basens värde, inte 10.</p>",
+    "ledtrad": "<p>Vid vilken summa blir det en minnessiffra i bas fem?</p>",
     "traningsniva": 3,
     "svarFormat": "numeriskt"
   },
@@ -9919,7 +9919,7 @@ window.BANKMATF1 = [
     "typ": "bestämma okänd bas",
     "poang": "0/3/0",
     "t": "<p>Talet \\(143_b\\) är lika med \\(120_{10}\\). Bestäm basen \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Idé:</strong> Skriv talet med platsvärden i basen \\(b\\).</p></li><li><p>Då blir basen den obekanta i en ekvation.</p></li><li><p>\\[143_b=1\\cdot b^2+4\\cdot b+3.\\]</p></li><li><p>Villkoret ger andragradsekvationen</p></li><li><p>\\[b^2+4b+3=120\\ \\Longleftrightarrow\\ b^2+4b-117=0.\\]</p></li><li><p>pq-formeln ger</p></li><li><p>\\[b=-2\\pm\\sqrt{4+117}=-2\\pm11,\\]</p></li><li><p>alltså \\(b=9\\) eller \\(b=-13\\).</p></li><li><p>En bas måste vara ett positivt heltal, så \\(b=-13\\) förkastas.</p></li><li><p>Dessutom måste basen vara större än varje siffra som förekommer i talet; den största siffran här är 4, och \\(9\\gt4\\) fungerar.</p></li><li><p>Alltså är <strong>\\(b=9\\)</strong>.</p></li><li><div class=\"facit-berakning\"><p><strong>Kontroll:</strong></p><div class=\"facit-matte\">\\[143_9=81+36+3=120\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=9\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talet med platsvärden</p><div class=\"facit-matte\">\\[143_b=b^2+4b+3\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[b^2+4b+3=120\\]</div><div class=\"facit-matte\">\\[b^2+4b-117=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln</p><div class=\"facit-matte\">\\[b=-2\\pm\\sqrt{4+117}=-2\\pm11\\]</div><div class=\"facit-matte\">\\[b_1=9\\qquad b_2=-13\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera basen</p><p>Basen är positiv och större än den största siffran, som är 4. Därför förkastas \\(-13\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=9\\).</p></div>",
     "id": "2.152",
     "miniräknare": false,
     "geogebra": false,
@@ -9934,7 +9934,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv talet som ett polynom i basen b. Kom ihåg att basen måste vara ett heltal större än alla siffror som förekommer.</p>",
+    "ledtrad": "<p>Hur skrivs talet med platsvärden när basen är okänd? Vilka baser är möjliga?</p>",
     "traningsniva": 4
   },
   {
@@ -9944,7 +9944,7 @@ window.BANKMATF1 = [
     "typ": "bas tio till bas fem",
     "poang": "2/0/0",
     "t": "<p>Omvandla \\(243_{10}\\) till bas 5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid basomvandling måste varje siffra tolkas utifrån sin plats och den aktuella basen.</p></li><li><p>Kontrollera särskilt att ingen siffra är lika stor som eller större än basen.</p></li><li><div class=\"facit-berakning\"><p>Största fempotensen som ryms är</p><div class=\"facit-matte\">\\[5^3=125\\]:</div></div></li><li><p>\\[243=1\\cdot125+4\\cdot25+3\\cdot5+3.\\]</p></li><li><p>Alltså är <strong>\\(243_{10}=1433_5\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1433_5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med 5 flera gånger och skriv upp resterna</p><div class=\"facit-matte\">\\[243=48\\cdot5+3\\]</div><div class=\"facit-matte\">\\[48=9\\cdot5+3\\]</div><div class=\"facit-matte\">\\[9=1\\cdot5+4\\]</div><div class=\"facit-matte\">\\[1=0\\cdot5+1\\]</div></li><li><p class=\"facit-rubrik\">Läs resterna nerifrån och upp</p><p>Resterna är 1, 4, 3 och 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1433_5\\).</p></div>",
     "id": "2.165",
     "miniräknare": false,
     "geogebra": false,
@@ -9958,7 +9958,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upprepat med den nya basen och skriv upp resterna. Resterna läst nedifrån och upp ger siffrorna.</p>",
+    "ledtrad": "<p>Vad blir resten när talet delas med 5? Vad händer om kvoten delas igen?</p>",
     "traningsniva": 2
   },
   {
@@ -9992,7 +9992,7 @@ window.BANKMATF1 = [
     "typ": "bas tio till bas två",
     "poang": "2/0/0",
     "t": "<p>Omvandla \\(127_{10}\\) till bas två.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid basomvandling måste varje siffra tolkas utifrån sin plats och den aktuella basen.</p></li><li><p>Kontrollera särskilt att ingen siffra är lika stor som eller större än basen.</p></li><li><p>\\(127=64+32+16+8+4+2+1\\), alltså används alla tvåpotenser från \\(2^6\\) till \\(2^0\\).</p></li><li><p><strong>\\(127_{10}=1111111_2\\)</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1111111_2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 2</p><div class=\"facit-matte\">\\[127=64+32+16+8+4+2+1\\]</div></li><li><p class=\"facit-rubrik\">Läs av siffrorna</p><p>Alla sju platserna får siffran 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1111111_2\\).</p></div>",
     "id": "2.168",
     "miniräknare": false,
     "geogebra": false,
@@ -10006,7 +10006,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upprepat med den nya basen och skriv upp resterna. Resterna läst nedifrån och upp ger siffrorna.</p>",
+    "ledtrad": "<p>Vilken tvåpotens ligger närmast 127?</p>",
     "traningsniva": 2
   },
   {
@@ -10040,7 +10040,7 @@ window.BANKMATF1 = [
     "typ": "addition i bas fem",
     "poang": "0/2/0",
     "t": "<p>Beräkna \\(2431_5+1324_5\\) och skriv svaret i bas 5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna från höger och växla när en kolumn når 5:</p></li><li><p>Ental: \\(1+4=5=10_5\\): skriv 0 och minnessiffra 1.</p></li><li><p>Femtal: \\(3+2+1=6=11_5\\): skriv 1 och minnessiffra 1.</p></li><li><p>\\(25\\)-tal: \\(4+3+1=8=13_5\\): skriv 3 och minnessiffra 1.</p></li><li><p>\\(125\\)-tal: \\(2+1+1=4\\).</p></li><li><p>Alltså</p></li></ol><p class=\"facit-svar\"><strong>\\[2431_5+1324_5=4310_5.\\]</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera kolumn för kolumn och växla vid 5</p><div class=\"facit-matte\">\\[\\text{Ental:}\\quad1+4=5=1\\cdot5+0\\]</div><div class=\"facit-matte\">\\[\\text{Femtal:}\\quad3+2+1=6=1\\cdot5+1\\]</div><div class=\"facit-matte\">\\[\\text{Tjugofemtal:}\\quad4+3+1=8=1\\cdot5+3\\]</div><div class=\"facit-matte\">\\[\\text{Hundratjugofemtal:}\\quad2+1+1=4\\]</div><p>Skriv 0, 1, 3 och 4. Ettorna är minnessiffror.</p></li><li><p class=\"facit-rubrik\">Kontrollera i bas tio</p><div class=\"facit-matte\">\\[366+214=580\\]</div><div class=\"facit-matte\">\\[4310_5=4\\cdot125+3\\cdot25+1\\cdot5=580\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4310_5\\).</p></div>",
     "id": "2.170",
     "miniräknare": false,
     "geogebra": false,
@@ -10052,7 +10052,7 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna som vanligt kolumn för kolumn, men en tiotalsövergång sker när summan når basen, inte 10.</p>",
+    "ledtrad": "<p>Vid vilken summa blir det en minnessiffra i bas fem?</p>",
     "traningsniva": 3,
     "svarFormat": "numeriskt"
   },
@@ -10086,7 +10086,7 @@ window.BANKMATF1 = [
     "typ": "okänd siffra i talbas",
     "poang": "0/2/0",
     "t": "<p>I talet \\(3a2_6\\) är \\(a\\) en siffra i bas 6. Man vet att \\(3a2_6=134_{10}\\).</p><p>Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid basomvandling måste varje siffra tolkas utifrån sin plats och den aktuella basen.</p></li><li><p>Kontrollera särskilt att ingen siffra är lika stor som eller större än basen.</p></li><li><p>Värdet i bas tio är</p></li><li><p>\\[3\\cdot6^2+a\\cdot6+2=108+6a+2=110+6a.\\]</p></li><li><p>Sätt detta lika med 134:</p></li><li><p>\\[110+6a=134\\Rightarrow6a=24\\Rightarrow a=4.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(a=4\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talet med platsvärden</p><p>Platserna är värda 36, 6 och 1.</p><div class=\"facit-matte\">\\[3\\cdot36+a\\cdot6+2=110+6a\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen och lös den</p><div class=\"facit-matte\">\\[110+6a=134\\]</div><div class=\"facit-matte\">\\[6a=24\\]</div><div class=\"facit-matte\">\\[a=4\\]</div><p>4 är en tillåten siffra i bas sex.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\).</p></div>",
     "id": "2.171",
     "miniräknare": false,
     "geogebra": false,
@@ -10101,7 +10101,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv talet med platsvärden i den givna basen. Då får du en ekvation där den okända siffran är variabel.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i bas sex? Vilken ekvation får man?</p>",
     "traningsniva": 3
   },
   {
@@ -10134,7 +10134,7 @@ window.BANKMATF1 = [
     "typ": "bestäm okänd bas",
     "poang": "0/2/0",
     "t": "<p>Talet \\(132_b\\) är lika med \\(56_{10}\\). Bestäm basen \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I bas \\(b\\) betyder talet</p></li><li><p>\\[132_b=b^2+3b+2.\\]</p></li><li><p>Alltså</p></li><li><p>\\[b^2+3b+2=56\\Rightarrow b^2+3b-54=0.\\]</p></li><li><p>Faktorisera:</p></li><li><p>\\[(b-6)(b+9)=0.\\]</p></li><li><p>En talbas måste vara positiv och större än den största siffran 3.</p></li><li><p>Därför är <strong>\\(b=6\\)</strong>.</p></li></ol></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talet med platsvärden</p><div class=\"facit-matte\">\\[132_b=b^2+3b+2\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[b^2+3b+2=56\\]</div><div class=\"facit-matte\">\\[b^2+3b-54=0\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera</p><div class=\"facit-matte\">\\[(b-6)(b+9)=0\\]</div><div class=\"facit-matte\">\\[b_1=6\\qquad b_2=-9\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera basen</p><p>Basen är positiv och större än den största siffran, som är 3. Därför förkastas \\(-9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=6\\).</p></div>",
     "id": "2.172",
     "miniräknare": false,
     "geogebra": false,
@@ -10149,7 +10149,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv talet som ett polynom i basen b. Kom ihåg att basen måste vara ett heltal större än alla siffror som förekommer.</p>",
+    "ledtrad": "<p>Hur skrivs talet med platsvärden när basen är okänd? Vilka baser är möjliga?</p>",
     "traningsniva": 3
   },
   {
@@ -10183,7 +10183,7 @@ window.BANKMATF1 = [
     "typ": "subtraktion i bas sex",
     "poang": "0/2/0",
     "t": "<p>Beräkna \\(4312_6-254_6\\) och skriv svaret i bas 6.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett säkert sätt är att kontrollera via bas tio:</p></li><li><p>\\[4312_6=4\\cdot216+3\\cdot36+1\\cdot6+2=980.\\]</p></li><li><p>\\[254_6=2\\cdot36+5\\cdot6+4=106.\\]</p></li><li><div class=\"facit-berakning\"><p>Skillnaden är</p><div class=\"facit-matte\">\\[980-106=874\\].</div></div></li><li><p>Omvandla 874 tillbaka till bas 6:</p></li><li><p>\\[874=4\\cdot216+0\\cdot36+1\\cdot6+4.\\]</p></li></ol><p class=\"facit-svar\"><strong>\\[4312_6-254_6=4014_6.\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera kolumn för kolumn och låna 6</p><div class=\"facit-matte\">\\[\\text{Ental:}\\quad2+6-4=4\\]</div><div class=\"facit-matte\">\\[\\text{Sextal:}\\quad1-1+6-5=1\\]</div><div class=\"facit-matte\">\\[\\text{Trettiosextal:}\\quad3-1-2=0\\]</div><div class=\"facit-matte\">\\[\\text{216-tal:}\\quad4\\]</div><p>Ett lån ger 6 i kolumnen och minskar nästa kolumn med 1.</p></li><li><p class=\"facit-rubrik\">Kontrollera i bas tio</p><div class=\"facit-matte\">\\[980-106=874\\]</div><div class=\"facit-matte\">\\[4014_6=4\\cdot216+1\\cdot6+4=874\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4014_6\\).</p></div>",
     "id": "2.206",
     "miniräknare": false,
     "geogebra": false,
@@ -10195,7 +10195,7 @@ window.BANKMATF1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna kolumn för kolumn. När du lånar från nästa kolumn får du 6, inte 10.</p>",
+    "ledtrad": "<p>Hur mycket får man när man lånar från nästa kolumn i bas sex?</p>",
     "traningsniva": 3,
     "svarFormat": "numeriskt"
   },
@@ -10206,7 +10206,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en viss talbas \\(b\\) gäller att \\(21_b\\cdot3_b=103_b\\).</p><p>Bestäm \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv talen i tiobas:</p><div class=\"facit-matte\">\\[21_b=2b+1\\],</div></div></li><li><p>\\(3_b=3\\) och \\(103_b=b^2+3\\).</p></li><li><p>\\[(2b+1)\\cdot3=b^2+3\\;\\Leftrightarrow\\;6b=b^2\\;\\Leftrightarrow\\;b=6,\\]</p></li><li><p>eftersom \\(b=0\\) inte är en talbas.</p></li><li><p>Siffran 3 är tillåten i basen 6.</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[21_6=13\\],</div></div></li><li><p>\\(13\\cdot3=39\\) och \\(103_6=36+3=39\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med platsvärden</p><div class=\"facit-matte\">\\[21_b=2b+1\\]</div><div class=\"facit-matte\">\\[3_b=3\\]</div><div class=\"facit-matte\">\\[103_b=b^2+3\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen och lös den</p><div class=\"facit-matte\">\\[3(2b+1)=b^2+3\\]</div><div class=\"facit-matte\">\\[6b+3=b^2+3\\]</div><div class=\"facit-matte\">\\[b^2-6b=0\\]</div><div class=\"facit-matte\">\\[b(b-6)=0\\]</div><div class=\"facit-matte\">\\[b_1=0\\qquad b_2=6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera basen</p><p>0 är ingen talbas. I bas sex är siffrorna 0–3 tillåtna.</p><div class=\"facit-matte\">\\[21_6\\cdot3_6=13\\cdot3=39\\]</div><div class=\"facit-matte\">\\[103_6=36+3=39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=6\\).</p></div>",
     "familj": "Talbaser och basomvandling",
     "formaga": [
       "problemlösning",
@@ -10215,7 +10215,7 @@ window.BANKMATF1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Skriv varje tal som ett uttryck i \\(b\\), till exempel \\(103_b=1\\cdot b^2+0\\cdot b+3\\).</p>",
+    "ledtrad": "<p>Hur skrivs varje tal med platsvärden när basen är okänd?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "numeriskt",
@@ -10230,7 +10230,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Skriv talet 2026 i basen 8.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Potenser av 8: 1, 8, 64, 512.</p></li><li><div class=\"facit-matte\">\\[2026=3\\cdot512+490\\],</div></li><li><div class=\"facit-matte\">\\[490=7\\cdot64+42\\],</div></li><li><div class=\"facit-matte\">\\[42=5\\cdot8+2\\].</div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[2026=3752_8\\].</div></div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[3\\cdot512+7\\cdot64+5\\cdot8+2=2026\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3752_8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 8</p><p>Potenserna är 512, 64, 8 och 1.</p><div class=\"facit-matte\">\\[2026=3\\cdot512+490\\]</div><div class=\"facit-matte\">\\[490=7\\cdot64+42\\]</div><div class=\"facit-matte\">\\[42=5\\cdot8+2\\]</div></li><li><p class=\"facit-rubrik\">Läs av siffrorna</p><p>Antalen är 3, 7, 5 och 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3752_8\\).</p></div>",
     "familj": "Talbaser och basomvandling",
     "formaga": [
       "procedur"
@@ -10238,7 +10238,7 @@ window.BANKMATF1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Dela upp talet i potenser av 8, börja med den största som får plats.</p>",
+    "ledtrad": "<p>Vilken är den största potensen av 8 som ryms i 2026? Hur många gånger ryms den?</p>",
     "spel": true,
     "traningsniva": 3,
     "svarstyp": "numeriskt",
@@ -10253,7 +10253,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Hur många siffror har talet \\(2^{100}\\) skrivet i basen 10, och hur många har det skrivet i basen 8?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basen 10: ett positivt heltal \\(N\\) har \\(\\lfloor\\lg N\\rfloor+1\\) siffror.</p></li><li><p>\\(\\lg2^{100}=100\\lg2\\approx30{,}1\\), så det blir 31 siffror.</p></li><li><div class=\"facit-berakning\"><p>Basen 8:</p><div class=\"facit-matte\">\\[2^{100}=2\\cdot2^{99}=2\\cdot8^{33}\\].</div></div></li><li><p>I basen 8 skrivs det som en 2:a följd av 33 nollor, alltså 34 siffror.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 siffror i basen 10 och 34 siffror i basen 8</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basen 10: skriv talet som en potens av 10</p><div class=\"facit-matte\">\\[\\lg2^{100}=100\\cdot\\lg2\\approx30{,}1\\]</div><div class=\"facit-matte\">\\[10^{30}\\lt2^{100}\\lt10^{31}\\]</div><p>\\(10^{30}\\) är det minsta talet med 31 siffror, och \\(10^{31}\\) är det minsta med 32. Därför har \\(2^{100}\\) 31 siffror.</p></li><li><p class=\"facit-rubrik\">Basen 8: skriv talet med en potens av 8</p><div class=\"facit-matte\">\\[2^{100}=2\\cdot2^{99}=2\\cdot(2^3)^{33}=2\\cdot8^{33}\\]</div><p>I basen 8 skrivs talet som en tvåa följd av 33 nollor, alltså 34 siffror.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 siffror i basen 10 och 34 siffror i basen 8.</p></div>",
     "familj": "Talbaser och basomvandling",
     "formaga": [
       "problemlösning",
@@ -10262,7 +10262,7 @@ window.BANKMATF1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Hur många siffror har \\(10^k\\)? Skriv \\(2^{100}\\) med en potens av 8.</p>",
+    "ledtrad": "<p>Hur många siffror har \\(10^k\\) i basen 10? Hur kan \\(2^{100}\\) skrivas med en potens av 8?</p>",
     "spel": true,
     "traningsniva": 5,
     "svarstyp": "flera_delar",
@@ -10285,7 +10285,7 @@ window.BANKMATF1 = [
     "typ": "binärt och decimalt",
     "poang": "3/0/0",
     "t": "<p>Omvandla mellan bas 2 och bas 10.</p><ol type=\"a\"><li>Skriv \\(10111_{\\text{två}}\\) i bas tio.</li><li>Skriv \\(110010_{\\text{två}}\\) i bas tio.</li><li>Skriv 117 i bas två.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[16+0+4+2+1=23\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[32+16+2=50\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[117=64+32+16+4+1=1110101_{\\text{två}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1110101</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera platsvärdena för ettorna</p><p>Platserna är värda 16, 8, 4, 2 och 1.</p><div class=\"facit-matte\">\\[16+4+2+1=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera platsvärdena för ettorna</p><p>Platserna är värda 32, 16, 8, 4, 2 och 1.</p><div class=\"facit-matte\">\\[32+16+2=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 2</p><div class=\"facit-matte\">\\[117=64+32+16+4+1\\]</div></li><li><p class=\"facit-rubrik\">Läs av siffrorna</p><p>Platserna 8 och 2 får siffran 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1110101_{\\text{två}}\\).</p></div></div></div>",
     "id": "2.689",
     "miniräknare": false,
     "geogebra": false,
@@ -10323,8 +10323,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Skriv \\(10111_{\\text{två}}\\) i bas tio.",
         "t": "<p>Omvandla mellan bas 2 och bas 10.</p><p>Skriv \\(10111_{\\text{två}}\\) i bas tio.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[16+0+4+2+1=23\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
-        "ledtrad": "<p>Positionerna har värdena 16, 8, 4, 2 och 1.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera platsvärdena för ettorna</p><p>Platserna är värda 16, 8, 4, 2 och 1.</p><div class=\"facit-matte\">\\[16+4+2+1=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23.</p></div>",
+        "ledtrad": "<p>Vad är varje plats värd?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -10333,8 +10333,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Skriv \\(110010_{\\text{två}}\\) i bas tio.",
         "t": "<p>Omvandla mellan bas 2 och bas 10.</p><p>Skriv \\(110010_{\\text{två}}\\) i bas tio.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[32+16+2=50\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></div>",
-        "ledtrad": "<p>Summera positionsvärdena för ettorna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera platsvärdena för ettorna</p><p>Platserna är värda 32, 16, 8, 4, 2 och 1.</p><div class=\"facit-matte\">\\[32+16+2=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50.</p></div>",
+        "ledtrad": "<p>Vad är varje plats värd? Vilka platser har en etta?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -10343,14 +10343,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Skriv 117 i bas två.",
         "t": "<p>Omvandla mellan bas 2 och bas 10.</p><p>Skriv 117 i bas två.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[117=64+32+16+4+1=1110101_{\\text{två}}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1110101</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 2</p><div class=\"facit-matte\">\\[117=64+32+16+4+1\\]</div></li><li><p class=\"facit-rubrik\">Läs av siffrorna</p><p>Platserna 8 och 2 får siffran 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1110101_{\\text{två}}\\).</p></div>",
         "ledtrad": "<p>Dra av den största tvåpotensen som ryms, och upprepa.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Varje position i bas två är värd en tvåpotens.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i bas två?</p>",
     "traningsniva": 2
   },
   {
@@ -10360,7 +10360,7 @@ window.BANKMATF1 = [
     "typ": "oktalt och hexadecimalt",
     "poang": "3/1/0",
     "t": "<p>Omvandla mellan baserna.</p><ol type=\"a\"><li>Skriv \\(3217_{\\text{åtta}}\\) i bas tio.</li><li>Skriv 230 i bas åtta.</li><li>Skriv \\(\\text{2AB}_{\\text{sexton}}\\) i bas tio.</li><li>Skriv 44 252 i bas sexton.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3\\cdot512+2\\cdot64+1\\cdot8+7=1\\,679\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 679</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(230=3\\cdot64+4\\cdot8+6\\), alltså \\(346_{\\text{åtta}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 346</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>A = 10 och B = 11:</p><div class=\"facit-matte\">\\[2\\cdot256+10\\cdot16+11=683\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 683</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[44\\,252=10\\cdot4\\,096+12\\cdot256+13\\cdot16+12\\].</div></li><li><p>Siffrorna 10, 12, 13, 12 skrivs A, C, D, C: \\(\\text{ACDC}_{\\text{sexton}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ACDC</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje siffra med platsens värde</p><p>Platserna är värda 512, 64, 8 och 1.</p><div class=\"facit-matte\">\\[3\\cdot512+2\\cdot64+1\\cdot8+7\\cdot1=1679\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 679.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 8</p><div class=\"facit-matte\">\\[230=3\\cdot64+4\\cdot8+6\\cdot1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(346_{\\text{åtta}}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje siffra med platsens värde</p><p>Platserna är värda 256, 16 och 1. A är 10 och B är 11.</p><div class=\"facit-matte\">\\[2\\cdot256+10\\cdot16+11\\cdot1=683\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 683.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 16</p><p>Platserna är värda 4 096, 256, 16 och 1.</p><div class=\"facit-matte\">\\[44\\,252=10\\cdot4096+12\\cdot256+13\\cdot16+12\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Byt ut siffrorna 10–15 mot bokstäver</p><p>10 skrivs A, 12 skrivs C och 13 skrivs D.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{ACDC}_{\\text{sexton}}\\).</p></div></div></div>",
     "id": "2.690",
     "miniräknare": false,
     "geogebra": false,
@@ -10402,8 +10402,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Skriv \\(3217_{\\text{åtta}}\\) i bas tio.",
         "t": "<p>Omvandla mellan baserna.</p><p>Skriv \\(3217_{\\text{åtta}}\\) i bas tio.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3\\cdot512+2\\cdot64+1\\cdot8+7=1\\,679\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 679</p></div>",
-        "ledtrad": "<p>Positionerna är värda 512, 64, 8 och 1.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje siffra med platsens värde</p><p>Platserna är värda 512, 64, 8 och 1.</p><div class=\"facit-matte\">\\[3\\cdot512+2\\cdot64+1\\cdot8+7\\cdot1=1679\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 679.</p></div>",
+        "ledtrad": "<p>Vad är varje plats värd i bas åtta?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -10412,7 +10412,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Skriv 230 i bas åtta.",
         "t": "<p>Omvandla mellan baserna.</p><p>Skriv 230 i bas åtta.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(230=3\\cdot64+4\\cdot8+6\\), alltså \\(346_{\\text{åtta}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 346</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 8</p><div class=\"facit-matte\">\\[230=3\\cdot64+4\\cdot8+6\\cdot1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(346_{\\text{åtta}}\\).</p></div>",
         "ledtrad": "<p>Hur många 64:or och 8:or ryms i 230?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -10422,7 +10422,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "Skriv \\(\\text{2AB}_{\\text{sexton}}\\) i bas tio.",
         "t": "<p>Omvandla mellan baserna.</p><p>Skriv \\(\\text{2AB}_{\\text{sexton}}\\) i bas tio.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>A = 10 och B = 11:</p><div class=\"facit-matte\">\\[2\\cdot256+10\\cdot16+11=683\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 683</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera varje siffra med platsens värde</p><p>Platserna är värda 256, 16 och 1. A är 10 och B är 11.</p><div class=\"facit-matte\">\\[2\\cdot256+10\\cdot16+11\\cdot1=683\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 683.</p></div>",
         "ledtrad": "<p>A står för 10 och B för 11.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -10432,14 +10432,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "Skriv 44 252 i bas sexton.",
         "t": "<p>Omvandla mellan baserna.</p><p>Skriv 44 252 i bas sexton.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[44\\,252=10\\cdot4\\,096+12\\cdot256+13\\cdot16+12\\].</div></li><li><p>Siffrorna 10, 12, 13, 12 skrivs A, C, D, C: \\(\\text{ACDC}_{\\text{sexton}}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ACDC</p></div>",
-        "ledtrad": "<p>Dividera upprepat med 16 och skriv resterna 10–15 som bokstäverna A–F.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp talet i potenser av 16</p><p>Platserna är värda 4 096, 256, 16 och 1.</p><div class=\"facit-matte\">\\[44\\,252=10\\cdot4096+12\\cdot256+13\\cdot16+12\\cdot1\\]</div></li><li><p class=\"facit-rubrik\">Byt ut siffrorna 10–15 mot bokstäver</p><p>10 skrivs A, 12 skrivs C och 13 skrivs D.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\text{ACDC}_{\\text{sexton}}\\).</p></div>",
+        "ledtrad": "<p>Hur många 4096:or ryms i talet? Hur skrivs siffrorna 10–15 i bas sexton?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Varje position är värd en potens av basen.</p>",
+    "ledtrad": "<p>Vad är varje plats värd i den givna basen?</p>",
     "traningsniva": 3
   },
   {
@@ -10472,7 +10472,7 @@ window.BANKMATF1 = [
     "typ": "bestämma bas ur ekvation",
     "poang": "0/2/0",
     "t": "<p>Bestäm basen \\(x\\) så att \\(245_x+162_x-427_x=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((2x^2+4x+5)+(x^2+6x+2)-(4x^2+2x+7)=-x^2+8x=0\\iff x=0\\) eller \\(x=8\\).</p></li><li><div class=\"facit-berakning\"><p>Basen måste vara större än den största siffran 7, så</p><div class=\"facit-matte\">\\[x=8\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med platsvärden</p><div class=\"facit-matte\">\\[245_x=2x^2+4x+5\\]</div><div class=\"facit-matte\">\\[162_x=x^2+6x+2\\]</div><div class=\"facit-matte\">\\[427_x=4x^2+2x+7\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen och lös den</p><div class=\"facit-matte\">\\[(2x^2+4x+5)+(x^2+6x+2)-(4x^2+2x+7)=0\\]</div><div class=\"facit-matte\">\\[-x^2+8x=0\\]</div><div class=\"facit-matte\">\\[x(8-x)=0\\]</div><div class=\"facit-matte\">\\[x_1=0\\qquad x_2=8\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera basen</p><p>Basen måste vara större än den största siffran, som är 7. Därför förkastas 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\).</p></div>",
     "id": "2.692",
     "miniräknare": false,
     "geogebra": false,
@@ -10486,7 +10486,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv varje tal som ett polynom i \\(x\\).</p>",
+    "ledtrad": "<p>Hur skrivs varje tal med platsvärden när basen är \\(x\\)? Vilka baser är möjliga?</p>",
     "traningsniva": 3
   },
   {
@@ -10496,7 +10496,7 @@ window.BANKMATF1 = [
     "typ": "minsta bas för tvåsiffrigt tal",
     "poang": "0/2/0",
     "t": "<p>Vilket är det minsta heltal \\(b\\) sådant att 47 kan skrivas med bara två siffror i bas \\(b\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det största tvåsiffriga talet i bas \\(b\\) är \\(b^2-1\\).</p></li><li><div class=\"facit-matte\">\\[b^2-1\\ge47\\iff b\\ge7\\].</div></li><li><div class=\"facit-berakning\"><p>I bas 7 är</p><div class=\"facit-matte\">\\[47=6\\cdot7+5=65_{\\text{sju}}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första talet med tre siffror</p><p>I bas \\(b\\) är \\(100_b=b^2\\). Ett tal med högst två siffror är alltså mindre än \\(b^2\\).</p><div class=\"facit-matte\">\\[b^2\\gt47\\]</div></li><li><p class=\"facit-rubrik\">Pröva baser</p><div class=\"facit-matte\">\\[6^2=36\\lt47\\]</div><div class=\"facit-matte\">\\[7^2=49\\gt47\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[47=6\\cdot7+5=65_7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=7\\).</p></div>",
     "id": "2.693",
     "miniräknare": false,
     "geogebra": false,
@@ -10520,7 +10520,7 @@ window.BANKMATF1 = [
     "typ": "samma tal i två baser",
     "poang": "0/1/2",
     "t": "<p>Talet \\(47\\) i bas \\(a\\) är lika stort som talet \\(74\\) i bas \\(b\\). Vilket är det minsta möjliga värdet på \\(a+b\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffran 7 kräver att båda baserna är minst 8.</p></li><li><div class=\"facit-matte\">\\[4a+7=7b+4\\iff4(a-1)=7(b-1)\\].</div></li><li><p>Alltså \\(a-1=7m\\) och \\(b-1=4m\\).</p></li><li><p>\\(b\\ge8\\) kräver \\(m\\ge2\\), vilket ger \\(a=15\\) och \\(b=9\\).</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[4\\cdot15+7=67=7\\cdot9+4\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med platsvärden</p><div class=\"facit-matte\">\\[4a+7=7b+4\\]</div><p>Siffran 7 finns bara i baser som är minst 8. Både \\(a\\) och \\(b\\) är alltså minst 8.</p></li><li><p class=\"facit-rubrik\">Skriv om ekvationen</p><p>Subtrahera 11 från båda leden och faktorisera.</p><div class=\"facit-matte\">\\[4a-4=7b-7\\]</div><div class=\"facit-matte\">\\[4(a-1)=7(b-1)\\]</div><p>4 och 7 har ingen gemensam faktor. Därför är \\(b-1\\) delbart med 4.</p></li><li><p class=\"facit-rubrik\">Hitta den minsta basen</p><p>Eftersom \\(b-1\\) är minst 7 är det minsta möjliga värdet 8.</p><div class=\"facit-matte\">\\[b=9\\]</div><div class=\"facit-matte\">\\[4(a-1)=7\\cdot8=56\\]</div><div class=\"facit-matte\">\\[a=15\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[4\\cdot15+7=67\\]</div><div class=\"facit-matte\">\\[7\\cdot9+4=67\\]</div><div class=\"facit-matte\">\\[a+b=15+9=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div>",
     "id": "2.694",
     "miniräknare": false,
     "geogebra": false,
@@ -10534,7 +10534,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ställ upp ekvationen i bas tio. Tänk på att siffran 7 måste finnas i båda baserna.</p>",
+    "ledtrad": "<p>Vilken är den minsta bas där siffran 7 finns? Vilken ekvation får man i bas tio?</p>",
     "traningsniva": 5
   },
   {
@@ -10544,7 +10544,7 @@ window.BANKMATF1 = [
     "typ": "tal och siffersumma",
     "poang": "0/2/0",
     "t": "<p>Ett tvåsiffrigt tal är 3 gånger så stort som sin siffersumma. Bestäm talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talet är \\(10A+B\\).</p></li><li><div class=\"facit-matte\">\\[10A+B=3(A+B)\\iff7A=2B\\].</div></li><li><p>Eftersom siffrorna är högst 9 måste \\(A=2\\) och \\(B=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talet med siffrorna \\(A\\) och \\(B\\)</p><p>Talet är \\(10A+B\\), och siffersumman är \\(A+B\\).</p></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[10A+B=3(A+B)\\]</div><div class=\"facit-matte\">\\[7A=2B\\]</div></li><li><p class=\"facit-rubrik\">Hitta siffrorna</p><p>\\(2B\\) är högst 18 och ska vara delbart med 7. Det ger \\(2B=14\\).</p><div class=\"facit-matte\">\\[A=2\\qquad B=7\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[3\\cdot(2+7)=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27.</p></div>",
     "id": "2.695",
     "miniräknare": false,
     "geogebra": false,
@@ -10558,7 +10558,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv talet som \\(10A+B\\).</p>",
+    "ledtrad": "<p>Hur kan ett tvåsiffrigt tal skrivas med sina siffror?</p>",
     "traningsniva": 3
   },
   {
@@ -10568,7 +10568,7 @@ window.BANKMATF1 = [
     "typ": "tal och siffersumma",
     "poang": "0/2/0",
     "t": "<p>Bestäm alla tvåsiffriga tal som är 4 gånger så stora som sin siffersumma.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[10A+B=4(A+B)\\iff6A=3B\\iff B=2A\\].</div></li><li><p>\\(A=1,2,3,4\\) ger 12, 24, 36 och 48.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12, 24, 36 och 48</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talet med siffrorna \\(A\\) och \\(B\\)</p><p>Talet är \\(10A+B\\), och siffersumman är \\(A+B\\).</p></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[10A+B=4(A+B)\\]</div><div class=\"facit-matte\">\\[6A=3B\\]</div><div class=\"facit-matte\">\\[B=2A\\]</div></li><li><p class=\"facit-rubrik\">Hitta siffrorna</p><p>\\(B\\) är högst 9, så \\(A\\) kan vara 1, 2, 3 eller 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12, 24, 36 och 48.</p></div>",
     "id": "2.696",
     "miniräknare": false,
     "geogebra": false,
@@ -10581,7 +10581,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "lösningsmängd",
-    "ledtrad": "<p>Skriv talet som \\(10A+B\\) och lös ekvationen.</p>",
+    "ledtrad": "<p>Hur kan ett tvåsiffrigt tal skrivas med sina siffror?</p>",
     "traningsniva": 3
   },
   {
@@ -35996,7 +35996,7 @@ window.BANKMATF1 = [
     "poang": "2/2/0",
     "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><ol type=\"a\"><li>Hur stor är sannolikheten att hon träffar med alla tio stående skott?</li><li>Hur stor är sannolikheten att hon träffar med alla 20 skott?</li><li>Hur stor är sannolikheten att hon får exakt en bom totalt?</li></ol>",
     "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}83^{10}\\approx0{,}155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}95^{10}\\cdot0{,}83^{10}\\approx0{,}0929\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,29 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter var bommen kommer</p></li><li><p class=\"facit-rubrik\">Fall 1: bommen kommer stående</p><p>Ett av tio skott stående missar. Alla tio skott liggande träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\approx0{,}1903\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: bommen kommer liggande</p><p>Ett av tio skott liggande missar. Alla tio skott stående träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}05\\cdot0{,}95^9\\cdot0{,}83^{10}\\approx0{,}0489\\]</div></li><li><p class=\"facit-rubrik\">Addera fallen</p><div class=\"facit-matte\">\\[P\\approx0{,}1903+0{,}0489\\approx0{,}239\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,9 %.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}83^{10}\\approx0{,}155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,5 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: multiplicera sannolikheterna</p><div class=\"facit-matte\">\\[P=0{,}95^{10}\\cdot0{,}83^{10}\\approx0{,}0929\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,29 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter var bommen kommer</p><p>Bommen kommer antingen stående eller liggande.</p></li><li><p class=\"facit-rubrik\">Fall 1: bommen kommer stående</p><p>Ett av tio skott stående missar. Alla tio skott liggande träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\approx0{,}1903\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: bommen kommer liggande</p><p>Ett av tio skott liggande missar. Alla tio skott stående träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}05\\cdot0{,}95^9\\cdot0{,}83^{10}\\approx0{,}0489\\]</div></li><li><p class=\"facit-rubrik\">Addera fallen</p><div class=\"facit-matte\">\\[P\\approx0{,}1903+0{,}0489\\approx0{,}239\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,9 %.</p></div></div></div>",
     "id": "1.727",
     "miniräknare": true,
     "geogebra": false,
@@ -36058,7 +36058,7 @@ window.BANKMATF1 = [
         "fraga": "Hur stor är sannolikheten att hon får exakt en bom totalt?",
         "t": "<p>En skidskytt träffar 95 % av skotten liggande och 83 % stående. Hon skjuter 10 skott liggande och 10 stående. Skotten är oberoende.</p><p>Hur stor är sannolikheten att hon får exakt en bom totalt?</p>",
         "kgInstruktion": "Du kan svara med ett exakt uttryck, ett decimaltal eller procent. Avrundade svar ska ha minst två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter var bommen kommer</p></li><li><p class=\"facit-rubrik\">Fall 1: bommen kommer stående</p><p>Ett av tio skott stående missar. Alla tio skott liggande träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\approx0{,}1903\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: bommen kommer liggande</p><p>Ett av tio skott liggande missar. Alla tio skott stående träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}05\\cdot0{,}95^9\\cdot0{,}83^{10}\\approx0{,}0489\\]</div></li><li><p class=\"facit-rubrik\">Addera fallen</p><div class=\"facit-matte\">\\[P\\approx0{,}1903+0{,}0489\\approx0{,}239\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,9 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp i fall efter var bommen kommer</p><p>Bommen kommer antingen stående eller liggande.</p></li><li><p class=\"facit-rubrik\">Fall 1: bommen kommer stående</p><p>Ett av tio skott stående missar. Alla tio skott liggande träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}17\\cdot0{,}83^9\\cdot0{,}95^{10}\\approx0{,}1903\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: bommen kommer liggande</p><p>Ett av tio skott liggande missar. Alla tio skott stående träffar.</p><div class=\"facit-matte\">\\[10\\cdot0{,}05\\cdot0{,}95^9\\cdot0{,}83^{10}\\approx0{,}0489\\]</div></li><li><p class=\"facit-rubrik\">Addera fallen</p><div class=\"facit-matte\">\\[P\\approx0{,}1903+0{,}0489\\approx0{,}239\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,9 %.</p></div>",
         "ledtrad": "<p>Dela upp i två fall: bommen kommer stående eller liggande.</p>",
         "niva": "C",
         "poang": "0/2/0",
@@ -36249,7 +36249,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Talet \\(5a38\\) är fyrsiffrigt, där \\(a\\) är en siffra. Bestäm \\(a\\) så att talet är delbart med 9.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffersumman är \\(16+a\\).</p></li><li><p>Den ska vara delbar med 9, och \\(a\\) är en siffra 0–9.</p></li><li><p>\\(16+2=18\\), som är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 9: undersök siffersumman</p><div class=\"facit-matte\">\\[5+a+3+8=16+a\\]</div><p>Den närmaste multipeln av 9 är 18.</p><div class=\"facit-matte\">\\[16+a=18\\]</div><div class=\"facit-matte\">\\[a=2\\]</div><p>Nästa multipel är 27, men då blir \\(a=11\\), som inte är en siffra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\).</p></div>",
     "id": "2.514",
     "miniräknare": false,
     "geogebra": false,
@@ -36260,7 +36260,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Ett tal är delbart med 9 om siffersumman är delbar med 9.</p>",
+    "ledtrad": "<p>Vad måste gälla för siffersumman?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 2,
     "tolerans": 0,
@@ -36279,7 +36279,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm största gemensamma delaren till 90 och 150.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera båda talen och ta de gemensamma faktorerna.</p></li><li><div class=\"facit-matte\">\\[\\mathrm{SGD}(90,150)=30\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[90=2\\cdot3^2\\cdot5\\]</div><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(90, 150)=2\\cdot3\\cdot5=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30.</p></div>",
     "id": "2.515",
     "miniräknare": false,
     "geogebra": false,
@@ -36290,7 +36290,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+    "ledtrad": "<p>Vilka primfaktorer har talen gemensamt?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 30,
     "tolerans": 0,
@@ -36337,8 +36337,8 @@ window.BANKMATF1 = [
     "omr": "delbarhet_primtal",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många positiva delare har talet 72?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera och använd att antalet delare är produkten av (exponent + 1) för varje primfaktor.</p></li><li><p>72 har 12 delare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
+    "t": "<p>Hur många positiva delare har talet \\(N=2^3\\cdot5^2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet delare: addera 1 till varje exponent och multiplicera</p><p>En delare har formen \\(2^a\\cdot5^b\\), där \\(a\\) är 0–3 och \\(b\\) är 0–2.</p><div class=\"facit-matte\">\\[(3+1)(2+1)=4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 delare.</p></div>",
     "id": "2.517",
     "miniräknare": false,
     "geogebra": false,
@@ -36349,7 +36349,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 3,
-    "ledtrad": "<p>Skriv talet som en produkt av primtalspotenser.</p>",
+    "ledtrad": "<p>Vilka exponenter kan varje primfaktor ha i en delare till \\(N\\)?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 12,
     "tolerans": 0,
@@ -36399,7 +36399,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm det minsta positiva heltalet \\(n\\) så att \\(50n\\) är en jämn kvadrat (kvadraten av ett heltal).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera 50.</p></li><li><p>Alla exponenter måste bli jämna, så det saknas en faktor 2.</p></li><li><div class=\"facit-matte\">\\[50\\cdot2=100=10^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[50=2\\cdot5^2\\]</div></li><li><p class=\"facit-rubrik\">I en jämn kvadrat är alla exponenter jämna</p><p>Faktorn 2 har exponenten 1. Det behövs en tvåa till.</p><div class=\"facit-matte\">\\[50\\cdot2=100=10^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=2\\).</p></div>",
     "id": "2.519",
     "miniräknare": false,
     "geogebra": false,
@@ -36410,7 +36410,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "traningsniva": 3,
-    "ledtrad": "<p>Vilken primfaktor förekommer ett udda antal gånger?</p>",
+    "ledtrad": "<p>Vad gäller för exponenterna i en jämn kvadrat? Vilken primfaktor passar inte?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 2,
     "tolerans": 0,
@@ -36429,7 +36429,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många av heltalen 1–100 är delbara med både 6 och 8?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Ett tal är delbart med både 6 och 8 precis när det är delbart med</p><div class=\"facit-matte\">\\[\\mathrm{MGM}(6,8)=24\\].</div></div></li><li><div class=\"facit-matte\">\\[\\lfloor 100/24\\rfloor=4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen är multipler av MGM</p><div class=\"facit-matte\">\\[6=2\\cdot3\\]</div><div class=\"facit-matte\">\\[8=2^3\\]</div><div class=\"facit-matte\">\\[\\text{MGM}(6, 8)=2^3\\cdot3=24\\]</div></li><li><p class=\"facit-rubrik\">Räkna multiplerna</p><p>De multipler av 24 som är högst 100 är 24, 48, 72 och 96.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 tal.</p></div>",
     "id": "2.520",
     "miniräknare": false,
     "geogebra": false,
@@ -36440,7 +36440,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 3,
-    "ledtrad": "<p>Delbart med båda är samma sak som delbart med den minsta gemensamma multipeln.</p>",
+    "ledtrad": "<p>Vilket är det minsta tal som är delbart med både 6 och 8?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 4,
     "tolerans": 0,
@@ -36490,8 +36490,8 @@ window.BANKMATF1 = [
     "omr": "delbarhet_primtal",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Talet \\(4a72\\) är fyrsiffrigt, där \\(a\\) är en siffra. Bestäm \\(a\\) så att talet är delbart med 9.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffersumman är \\(13+a\\).</p></li><li><p>Den ska vara delbar med 9, och \\(a\\) är en siffra 0–9.</p></li><li><p>\\(13+5=18\\), som är delbart med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
+    "t": "<p>Talet \\(4a72\\) är fyrsiffrigt, där \\(a\\) är en siffra. Bestäm \\(a\\) så att talet är delbart med 11.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delbarhet med 11: växla mellan plus och minus</p><div class=\"facit-matte\">\\[4-a+7-2=9-a\\]</div><p>Resultatet ska vara delbart med 11. För siffrorna 0–9 ligger \\(9-a\\) mellan 0 och 9, så resultatet måste vara 0.</p><div class=\"facit-matte\">\\[9-a=0\\]</div><div class=\"facit-matte\">\\[a=9\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[4972=11\\cdot452\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=9\\).</p></div>",
     "id": "2.522",
     "miniräknare": false,
     "geogebra": false,
@@ -36502,9 +36502,9 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Ett tal är delbart med 9 om siffersumman är delbar med 9.</p>",
+    "ledtrad": "<p>Hur ska siffrorna kombineras när man undersöker delbarhet med 11?</p>",
     "svarstyp": "numeriskt",
-    "rättSvar": 5,
+    "rättSvar": 9,
     "tolerans": 0,
     "svarFormat": "numeriskt",
     "spel": true,
@@ -43817,8 +43817,8 @@ window.BANKMATF1 = [
     "omr": "delbarhet_primtal",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många positiva delare har talet 100?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera och använd att antalet delare är produkten av (exponent + 1) för varje primfaktor.</p></li><li><p>100 har 9 delare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
+    "t": "<p>Hur många av de positiva delarna till 100 är jämna tal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[100=2^2\\cdot5^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna de möjliga exponenterna</p><p>En jämn delare har minst en faktor 2. Exponenten för 2 är då 1 eller 2, och exponenten för 5 är 0, 1 eller 2.</p><div class=\"facit-matte\">\\[2\\cdot3=6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><p>Delarna är 2, 4, 10, 20, 50 och 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 delare.</p></div>",
     "id": "2.549",
     "miniräknare": false,
     "geogebra": false,
@@ -43829,9 +43829,9 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 3,
-    "ledtrad": "<p>Skriv talet som en produkt av primtalspotenser.</p>",
+    "ledtrad": "<p>Vilken primfaktor måste finnas i en jämn delare?</p>",
     "svarstyp": "numeriskt",
-    "rättSvar": 9,
+    "rättSvar": 6,
     "tolerans": 0,
     "svarFormat": "numeriskt",
     "spel": true,
@@ -43878,8 +43878,8 @@ window.BANKMATF1 = [
     "omr": "delbarhet_primtal",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm det minsta positiva heltalet \\(n\\) så att \\(12n\\) är en jämn kvadrat (kvadraten av ett heltal).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera 12.</p></li><li><p>Alla exponenter måste bli jämna, så det saknas en faktor 3.</p></li><li><div class=\"facit-matte\">\\[12\\cdot3=36=6^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=3\\)</p></div>",
+    "t": "<p>Bestäm det minsta positiva heltalet \\(n\\) så att \\(540n\\) är en jämn kvadrat (kvadraten av ett heltal).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[540=2^2\\cdot3^3\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">I en jämn kvadrat är alla exponenter jämna</p><p>Faktorerna 3 och 5 har udda exponenter. Det behövs en till av varje.</p><div class=\"facit-matte\">\\[n=3\\cdot5=15\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[540\\cdot15=8100=90^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=15\\).</p></div>",
     "id": "2.551",
     "miniräknare": false,
     "geogebra": false,
@@ -43890,9 +43890,9 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "traningsniva": 3,
-    "ledtrad": "<p>Vilken primfaktor förekommer ett udda antal gånger?</p>",
+    "ledtrad": "<p>Vad gäller för exponenterna i en jämn kvadrat? Vilka primfaktorer passar inte?</p>",
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 15,
     "tolerans": 0,
     "svarFormat": "numeriskt",
     "spel": true,
@@ -44001,8 +44001,8 @@ window.BANKMATF1 = [
     "omr": "delbarhet_primtal",
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Hur många positiva delare har talet 360?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Primtalsfaktorisera:</p><div class=\"facit-matte\">\\[360=2^3\\cdot3^2\\cdot5\\].</div></div></li><li><p>En delare har formen \\(2^a3^b5^c\\) med \\(0\\le a\\le3\\),</p></li><li><p>\\(0\\le b\\le2\\) och \\(0\\le c\\le1\\).</p></li><li><div class=\"facit-berakning\"><p>Antalet delare:</p><div class=\"facit-matte\">\\[(3+1)(2+1)(1+1)=24\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
+    "t": "<p>Vilket är det minsta positiva heltal som har exakt 10 positiva delare?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samband mellan exponenter och antal delare</p><p>Antalet delare fås om man adderar 1 till varje exponent och multiplicerar. Produkten ska bli 10.</p><div class=\"facit-matte\">\\[10=10\\qquad\\text{eller}\\qquad10=5\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">Dela upp i fall efter hur 10 kan skrivas</p><div class=\"facit-matte\">\\[\\text{En primfaktor med exponenten 9:}\\quad2^9=512\\]</div><div class=\"facit-matte\">\\[\\text{Exponenterna 4 och 1:}\\quad2^4\\cdot3=48\\]</div><p>Talet blir minst när det minsta primtalet får den största exponenten.</p></li><li><p class=\"facit-rubrik\">Kontrollera</p><p>Delarna är 1, 2, 3, 4, 6, 8, 12, 16, 24 och 48, alltså 10 stycken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48.</p></div>",
     "familj": "Delbarhet, delbarhetsregler och primtalsfaktorisering",
     "formaga": [
       "procedur",
@@ -44011,11 +44011,11 @@ window.BANKMATF1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Primtalsfaktorisera 360. På hur många sätt kan exponenterna väljas?</p>",
+    "ledtrad": "<p>Hur kan 10 skrivas som en produkt? Vad säger det om exponenterna i primtalsfaktoriseringen?</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
-    "rättSvar": 24,
+    "rättSvar": 48,
     "tolerans": null,
     "typ": "antal delare ur primtalsfaktorisering"
   },
@@ -44026,7 +44026,7 @@ window.BANKMATF1 = [
     "typ": "minsta tal med delbarhetsvillkor",
     "poang": "1/0/0",
     "t": "<p>Bestäm det minsta positiva heltalet \\(x\\) sådant att \\(13\\mid x^2+1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Pröva: \\(x^2+1\\) blir 2, 5, 10, 17, 26 för \\(x=1,\\dots,5\\).</p></li><li><p>26 är det första som är delbart med 13.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva positiva heltal i ordning</p><table><tbody><tr><th>\\(x\\)</th><td>\\(1\\)</td><td>\\(2\\)</td><td>\\(3\\)</td><td>\\(4\\)</td><td>\\(5\\)</td></tr><tr><th>\\(x^2+1\\)</th><td>\\(2\\)</td><td>\\(5\\)</td><td>\\(10\\)</td><td>\\(17\\)</td><td>\\(26\\)</td></tr></tbody></table><p>Det första talet som är delbart med 13 är \\(26=2\\cdot13\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\).</p></div>",
     "id": "2.667",
     "miniräknare": false,
     "geogebra": false,
@@ -44040,7 +44040,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Pröva små värden på \\(x\\).</p>",
+    "ledtrad": "<p>Vad blir \\(x^2+1\\) för små värden på \\(x\\)?</p>",
     "traningsniva": 2
   },
   {
@@ -44050,7 +44050,7 @@ window.BANKMATF1 = [
     "typ": "delare och primfaktorer",
     "poang": "2/0/0",
     "t": "<p>Talet 124 undersöks.</p><ol type=\"a\"><li>Vilket är det största primtal som delar 124?</li><li>Hur många positiva delare större än 1 har 124?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[124=2^2\\cdot31\\].</div></li><li><p>Det största primtalet är 31.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[124=2^2\\cdot31\\].</div></li><li><p>Delarna är 1, 2, 4, 31, 62 och 124.</p></li><li><p>Utom 1 blir det 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 delare</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[124=2^2\\cdot31\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför primfaktorerna</p><p>Primfaktorerna är 2 och 31.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna upp delarna</p><p>Delarna är 1, 2, 4, 31, 62 och 124. Fem av dem är större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 delare.</p></div></div></div>",
     "id": "2.668",
     "miniräknare": false,
     "geogebra": false,
@@ -44084,7 +44084,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "Vilket är det största primtal som delar 124?",
         "t": "<p>Talet 124 undersöks.</p><p>Vilket är det största primtal som delar 124?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[124=2^2\\cdot31\\].</div></li><li><p>Det största primtalet är 31.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[124=2^2\\cdot31\\]</div></li><li><p class=\"facit-rubrik\">Jämför primfaktorerna</p><p>Primfaktorerna är 2 och 31.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31.</p></div>",
         "ledtrad": "<p>Primtalsfaktorisera 124.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -44094,14 +44094,14 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "Hur många positiva delare större än 1 har 124?",
         "t": "<p>Talet 124 undersöks.</p><p>Hur många positiva delare större än 1 har 124?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[124=2^2\\cdot31\\].</div></li><li><p>Delarna är 1, 2, 4, 31, 62 och 124.</p></li><li><p>Utom 1 blir det 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 delare</p></div>",
-        "ledtrad": "<p>Kombinera primfaktorerna på alla sätt.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[124=2^2\\cdot31\\]</div></li><li><p class=\"facit-rubrik\">Räkna upp delarna</p><p>Delarna är 1, 2, 4, 31, 62 och 124. Fem av dem är större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 delare.</p></div>",
+        "ledtrad": "<p>Hur kan primfaktorerna kombineras till delare?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Börja med primtalsfaktoriseringen.</p>",
+    "ledtrad": "<p>Vilka primtal är 124 uppbyggt av?</p>",
     "traningsniva": 2
   },
   {
@@ -44135,7 +44135,7 @@ window.BANKMATF1 = [
     "typ": "göra ett tal till en kub",
     "poang": "0/2/0",
     "t": "<p>Vilket är det minsta positiva heltal som 396 måste multipliceras med för att produkten ska bli en heltalskub?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[396=2^2\\cdot3^2\\cdot11\\].</div></li><li><div class=\"facit-berakning\"><p>I en kub är alla exponenter delbara med 3, så det behövs en faktor 2, en faktor 3 och två faktorer 11:</p><div class=\"facit-matte\">\\[2\\cdot3\\cdot11^2=726\\].</div></div></li><li><div class=\"facit-matte\">\\[396\\cdot726=287\\,496=66^3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 726</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[396=2^2\\cdot3^2\\cdot11\\]</div></li><li><p class=\"facit-rubrik\">I en kub är alla exponenter delbara med 3</p><p>Det behövs en faktor 2, en faktor 3 och två faktorer 11.</p><div class=\"facit-matte\">\\[2\\cdot3\\cdot11^2=726\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[396\\cdot726=287\\,496=66^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 726.</p></div>",
     "id": "2.670",
     "miniräknare": false,
     "geogebra": false,
@@ -44149,7 +44149,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilka exponenter krävs i primtalsfaktoriseringen av en kub?</p>",
+    "ledtrad": "<p>Vad gäller för exponenterna i en heltalskub?</p>",
     "traningsniva": 3
   },
   {
@@ -44159,7 +44159,7 @@ window.BANKMATF1 = [
     "typ": "fyra på varandra följande tal",
     "poang": "1/1/0",
     "t": "<p>Summan av fyra på varandra följande heltal är 210. Vilket av talen är ett primtal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[n+(n+1)+(n+2)+(n+3)=4n+6=210\\iff n=51\\].</div></li><li><p>Talen är 51, 52, 53 och 54.</p></li><li><p>\\(51=3\\cdot17\\), 52 och 54 är jämna, men 53 är ett primtal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 53</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp en ekvation</p><p>Kalla det minsta talet \\(n\\).</p><div class=\"facit-matte\">\\[n+(n+1)+(n+2)+(n+3)=210\\]</div><div class=\"facit-matte\">\\[4n+6=210\\]</div><div class=\"facit-matte\">\\[n=51\\]</div></li><li><p class=\"facit-rubrik\">Undersök talen</p><p>Talen är 51, 52, 53 och 54.</p><p>52 och 54 är jämna, och \\(51=3\\cdot17\\). Inget av primtalen 2, 3, 5 och 7 delar 53.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 53.</p></div>",
     "id": "2.671",
     "miniräknare": false,
     "geogebra": false,
@@ -44173,7 +44173,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ställ upp en ekvation för talen.</p>",
+    "ledtrad": "<p>Hur kan fyra heltal i följd skrivas med en variabel?</p>",
     "traningsniva": 2
   },
   {
@@ -44183,7 +44183,7 @@ window.BANKMATF1 = [
     "typ": "primtalstrippel",
     "poang": "0/1/2",
     "t": "<p>Bestäm alla heltal \\(n\\) sådana att \\(n\\), \\(n+10\\) och \\(n+14\\) alla är primtal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modulo 3: \\(n\\),</p></li><li><p>\\(n+10\\equiv n+1\\) och \\(n+14\\equiv n+2\\).</p></li><li><p>Ett av talen är alltså delbart med 3, och då måste det vara 3 självt.</p></li><li><p>\\(n=3\\) ger 3, 13 och 17, som alla är primtal.</p></li><li><p>\\(n+10=3\\) och \\(n+14=3\\) ger negativa \\(n\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök resten när \\(n\\) delas med 3</p><table><tbody><tr><th>\\(n\\)</th><th>Tal som är delbart med 3</th></tr><tr><td>\\(3k\\)</td><td>\\(n\\)</td></tr><tr><td>\\(3k+1\\)</td><td>\\(n+14=3k+15\\)</td></tr><tr><td>\\(3k+2\\)</td><td>\\(n+10=3k+12\\)</td></tr></tbody></table><p>Ett av de tre talen är alltid delbart med 3. Är det ett primtal måste det vara 3.</p></li><li><p class=\"facit-rubrik\">Pröva vart och ett av fallen</p><div class=\"facit-matte\">\\[n=3:\\quad\\text{talen är 3, 13 och 17, alla primtal}\\]</div><div class=\"facit-matte\">\\[n+10=3:\\quad n=-7\\text{, inte ett primtal}\\]</div><div class=\"facit-matte\">\\[n+14=3:\\quad n=-11\\text{, inte ett primtal}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=3\\).</p></div>",
     "id": "2.672",
     "miniräknare": false,
     "geogebra": false,
@@ -44197,7 +44197,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Undersök talen modulo 3.</p>",
+    "ledtrad": "<p>Vilka rester kan de tre talen ge vid division med 3?</p>",
     "traningsniva": 5
   },
   {
@@ -44207,7 +44207,7 @@ window.BANKMATF1 = [
     "typ": "minsta summa med given produkt",
     "poang": "1/0/0",
     "t": "<p>De positiva heltalen \\(x\\) och \\(y\\) uppfyller \\(xy=100\\). Vilket är det minsta möjliga värdet på \\(x+y\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Faktorparen är (1, 100), (2, 50), (4, 25), (5, 20) och (10, 10).</p></li><li><p>Summan är minst för (10, 10): 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå igenom faktorparen</p><table><tbody><tr><th>\\(x\\)</th><td>\\(1\\)</td><td>\\(2\\)</td><td>\\(4\\)</td><td>\\(5\\)</td><td>\\(10\\)</td></tr><tr><th>\\(y\\)</th><td>\\(100\\)</td><td>\\(50\\)</td><td>\\(25\\)</td><td>\\(20\\)</td><td>\\(10\\)</td></tr><tr><th>\\(x+y\\)</th><td>\\(101\\)</td><td>\\(52\\)</td><td>\\(29\\)</td><td>\\(25\\)</td><td>\\(20\\)</td></tr></tbody></table><p>Summan är minst när båda talen är 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20.</p></div>",
     "id": "2.673",
     "miniräknare": false,
     "geogebra": false,
@@ -44221,7 +44221,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gå igenom alla faktorpar.</p>",
+    "ledtrad": "<p>Vilka par av heltal har produkten 100? När blir summan minst?</p>",
     "traningsniva": 2
   },
   {
@@ -44229,8 +44229,8 @@ window.BANKMATF1 = [
     "omr": "gemensamma_faktorer",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm största gemensamma delaren till 84 och 126.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Primtalsfaktorisera båda talen och ta de gemensamma faktorerna.</p></li><li><div class=\"facit-matte\">\\[\\mathrm{SGD}(84,126)=42\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42</p></div>",
+    "t": "<p>Bestäm största gemensamma delaren till 45 och 56.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[45=3^2\\cdot5\\]</div><div class=\"facit-matte\">\\[56=2^3\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">Jämför faktorerna</p><p>Talen har ingen gemensam primfaktor. Den enda gemensamma delaren är då 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
     "id": "2.555",
     "miniräknare": false,
     "geogebra": false,
@@ -44241,9 +44241,9 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+    "ledtrad": "<p>Har talen någon gemensam primfaktor?</p>",
     "svarstyp": "numeriskt",
-    "rättSvar": 42,
+    "rättSvar": 1,
     "tolerans": 0,
     "svarFormat": "numeriskt",
     "spel": true,
@@ -44259,8 +44259,8 @@ window.BANKMATF1 = [
     "omr": "gemensamma_faktorer",
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två bussar avgår från samma hållplats kl. 07.00. Den ena går var 15:e minut och den andra var 20:e minut. Efter hur många minuter avgår de samtidigt nästa gång?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Det söks den minsta gemensamma multipeln:</p><div class=\"facit-matte\">\\[\\mathrm{MGM}(15,20)=60\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 60 minuter</p></div>",
+    "t": "<p>Två cyklister startar samtidigt och cyklar runt en sjö. Den ena behöver 15 minuter per varv och den andra 20 minuter.</p><p>Efter hur många minuter är de tillbaka vid starten samtidigt för första gången?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Tiden ska vara delbar med båda varvtiderna.</p><div class=\"facit-matte\">\\[15=3\\cdot5\\]</div><div class=\"facit-matte\">\\[20=2^2\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(15, 20)=2^2\\cdot3\\cdot5=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 60 minuter.</p></div>",
     "id": "2.556",
     "miniräknare": false,
     "geogebra": false,
@@ -44270,7 +44270,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vilket är det minsta tal som är en multipel av båda intervallen?</p>",
+    "ledtrad": "<p>Vid vilka tider är var och en av cyklisterna tillbaka vid starten?</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 60,
     "tolerans": 0,
@@ -44290,7 +44290,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Två kugghjul griper in i varandra. Det ena har 48 kuggar och det andra 84. Två markerade kuggar står mot varandra.</p><p>Hur många varv måste det mindre hjulet snurra innan samma två kuggar står mot varandra igen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet kuggpassager måste vara en gemensam multipel av 48 och 84, och den första gången är den minsta gemensamma multipeln.</p></li><li><p>\\(48=2^4\\cdot3\\) och \\(84=2^2\\cdot3\\cdot7\\), så \\(\\text{MGM}=2^4\\cdot3\\cdot7=336\\).</p></li><li><p>Det mindre hjulet snurrar \\(\\frac{336}{48}=7\\) varv.</p></li><li><p>Det större snurrar under tiden \\(\\frac{336}{84}=4\\) varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 varv</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet kuggar ska vara delbart med både 48 och 84</p><p>Lika många kuggar passerar på båda hjulen.</p></li><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[48=2^4\\cdot3\\]</div><div class=\"facit-matte\">\\[84=2^2\\cdot3\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(48, 84)=2^4\\cdot3\\cdot7=336\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till varv för det mindre hjulet</p><div class=\"facit-matte\">\\[\\frac{336}{48}=7\\]</div><p>Det större hjulet snurrar samtidigt \\(\\frac{336}{84}=4\\) hela varv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 varv.</p></div>",
     "familj": "Största gemensamma delare och minsta gemensamma multipel",
     "formaga": [
       "problemlösning",
@@ -44299,7 +44299,7 @@ window.BANKMATF1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Efter hur många kuggpassager har båda hjulen snurrat ett helt antal varv?</p>",
+    "ledtrad": "<p>Efter hur många kuggar har ett hjul snurrat ett helt antal varv?</p>",
     "spel": true,
     "traningsniva": 4,
     "svarstyp": "numeriskt",
@@ -44314,7 +44314,7 @@ window.BANKMATF1 = [
     "typ": "SGD genom primtalsfaktorisering",
     "poang": "4/0/0",
     "t": "<p>Bestäm den största gemensamma delaren genom att primtalsfaktorisera talen.</p><ol type=\"a\"><li>SGD(18, 150)</li><li>SGD(56, 42)</li><li>SGD(238, 510)</li><li>SGD(1 144, 3 146)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[18=2\\cdot3^2\\],</div></li><li><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\].</div></li><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot3=6\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[56=2^3\\cdot7\\],</div></li><li><div class=\"facit-matte\">\\[42=2\\cdot3\\cdot7\\].</div></li><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot7=14\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[238=2\\cdot7\\cdot17\\],</div></li><li><div class=\"facit-matte\">\\[510=2\\cdot3\\cdot5\\cdot17\\].</div></li><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot17=34\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1\\,144=2^3\\cdot11\\cdot13\\],</div></li><li><div class=\"facit-matte\">\\[3\\,146=2\\cdot11^2\\cdot13\\].</div></li><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot11\\cdot13=286\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 286</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot3=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[56=2^3\\cdot7\\]</div><div class=\"facit-matte\">\\[42=2\\cdot3\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot7=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[238=2\\cdot7\\cdot17\\]</div><div class=\"facit-matte\">\\[510=2\\cdot3\\cdot5\\cdot17\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot17=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[1144=2^3\\cdot11\\cdot13\\]</div><div class=\"facit-matte\">\\[3146=2\\cdot11^2\\cdot13\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot11\\cdot13=286\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 286.</p></div></div></div>",
     "id": "2.649",
     "miniräknare": false,
     "geogebra": false,
@@ -44356,8 +44356,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "SGD(18, 150)",
         "t": "<p>Bestäm den största gemensamma delaren genom att primtalsfaktorisera talen.</p><p>SGD(18, 150)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[18=2\\cdot3^2\\],</div></li><li><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\].</div></li><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot3=6\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
-        "ledtrad": "<p>Ta med de primtal som finns i båda, med den lägsta exponenten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot3=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
+        "ledtrad": "<p>Vilka primfaktorer finns i båda talen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -44366,8 +44366,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "SGD(56, 42)",
         "t": "<p>Bestäm den största gemensamma delaren genom att primtalsfaktorisera talen.</p><p>SGD(56, 42)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[56=2^3\\cdot7\\],</div></li><li><div class=\"facit-matte\">\\[42=2\\cdot3\\cdot7\\].</div></li><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot7=14\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div>",
-        "ledtrad": "<p>Primtalsfaktorisera talen. SGD är produkten av de gemensamma primfaktorerna med den minsta exponenten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[56=2^3\\cdot7\\]</div><div class=\"facit-matte\">\\[42=2\\cdot3\\cdot7\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot7=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14.</p></div>",
+        "ledtrad": "<p>Hur många av varje primfaktor finns i båda talen?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -44376,7 +44376,7 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "SGD(238, 510)",
         "t": "<p>Bestäm den största gemensamma delaren genom att primtalsfaktorisera talen.</p><p>SGD(238, 510)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[238=2\\cdot7\\cdot17\\],</div></li><li><div class=\"facit-matte\">\\[510=2\\cdot3\\cdot5\\cdot17\\].</div></li><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot17=34\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[238=2\\cdot7\\cdot17\\]</div><div class=\"facit-matte\">\\[510=2\\cdot3\\cdot5\\cdot17\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot17=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34.</p></div>",
         "ledtrad": "<p>Pröva att dela med 17.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -44386,14 +44386,14 @@ window.BANKMATF1 = [
         "etikett": "d",
         "fraga": "SGD(1 144, 3 146)",
         "t": "<p>Bestäm den största gemensamma delaren genom att primtalsfaktorisera talen.</p><p>SGD(1 144, 3 146)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1\\,144=2^3\\cdot11\\cdot13\\],</div></li><li><div class=\"facit-matte\">\\[3\\,146=2\\cdot11^2\\cdot13\\].</div></li><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot11\\cdot13=286\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 286</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[1144=2^3\\cdot11\\cdot13\\]</div><div class=\"facit-matte\">\\[3146=2\\cdot11^2\\cdot13\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot11\\cdot13=286\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 286.</p></div>",
         "ledtrad": "<p>Pröva att dela med 11 och 13.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>SGD är produkten av de gemensamma primfaktorerna.</p>",
+    "ledtrad": "<p>Vilka primfaktorer finns i båda talen?</p>",
     "traningsniva": 2
   },
   {
@@ -44403,7 +44403,7 @@ window.BANKMATF1 = [
     "typ": "MGM genom primtalsfaktorisering",
     "poang": "3/0/0",
     "t": "<p>Bestäm den minsta gemensamma multipeln genom att primtalsfaktorisera talen.</p><ol type=\"a\"><li>MGM(18, 150)</li><li>MGM(36, 27)</li><li>MGM(81, 245)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[18=2\\cdot3^2\\],</div></li><li><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\].</div></li><li><div class=\"facit-berakning\"><p>MGM:</p><div class=\"facit-matte\">\\[2\\cdot3^2\\cdot5^2=450\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[36=2^2\\cdot3^2\\],</div></li><li><div class=\"facit-matte\">\\[27=3^3\\].</div></li><li><div class=\"facit-berakning\"><p>MGM:</p><div class=\"facit-matte\">\\[2^2\\cdot3^3=108\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 108</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[81=3^4\\],</div></li><li><div class=\"facit-matte\">\\[245=5\\cdot7^2\\].</div></li><li><div class=\"facit-berakning\"><p>Inga gemensamma faktorer:</p><div class=\"facit-matte\">\\[81\\cdot245=19\\,845\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 845</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[2\\cdot3^2\\cdot5^2=450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[36=2^2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[27=3^3\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3^3=108\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 108.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[81=3^4\\]</div><div class=\"facit-matte\">\\[245=5\\cdot7^2\\]</div></li><li><p class=\"facit-rubrik\">Utan gemensamma faktorer är MGM produkten av talen</p><div class=\"facit-matte\">\\[81\\cdot245=19\\,845\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 845.</p></div></div></div>",
     "id": "2.650",
     "miniräknare": true,
     "geogebra": false,
@@ -44441,8 +44441,8 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "MGM(18, 150)",
         "t": "<p>Bestäm den minsta gemensamma multipeln genom att primtalsfaktorisera talen.</p><p>MGM(18, 150)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[18=2\\cdot3^2\\],</div></li><li><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\].</div></li><li><div class=\"facit-berakning\"><p>MGM:</p><div class=\"facit-matte\">\\[2\\cdot3^2\\cdot5^2=450\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450</p></div>",
-        "ledtrad": "<p>Ta med varje primtal med den högsta exponenten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[150=2\\cdot3\\cdot5^2\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[2\\cdot3^2\\cdot5^2=450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450.</p></div>",
+        "ledtrad": "<p>Vilka primfaktorer krävs för att talet ska vara delbart med 18? Och med 150?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -44451,8 +44451,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "MGM(36, 27)",
         "t": "<p>Bestäm den minsta gemensamma multipeln genom att primtalsfaktorisera talen.</p><p>MGM(36, 27)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[36=2^2\\cdot3^2\\],</div></li><li><div class=\"facit-matte\">\\[27=3^3\\].</div></li><li><div class=\"facit-berakning\"><p>MGM:</p><div class=\"facit-matte\">\\[2^2\\cdot3^3=108\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 108</p></div>",
-        "ledtrad": "<p>Primtalsfaktorisera talen. MGM är produkten av alla primfaktorer med den största exponenten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[36=2^2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[27=3^3\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3^3=108\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 108.</p></div>",
+        "ledtrad": "<p>Hur många tvåor och hur många treor krävs?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -44461,14 +44461,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "MGM(81, 245)",
         "t": "<p>Bestäm den minsta gemensamma multipeln genom att primtalsfaktorisera talen.</p><p>MGM(81, 245)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[81=3^4\\],</div></li><li><div class=\"facit-matte\">\\[245=5\\cdot7^2\\].</div></li><li><div class=\"facit-berakning\"><p>Inga gemensamma faktorer:</p><div class=\"facit-matte\">\\[81\\cdot245=19\\,845\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 845</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[81=3^4\\]</div><div class=\"facit-matte\">\\[245=5\\cdot7^2\\]</div></li><li><p class=\"facit-rubrik\">Utan gemensamma faktorer är MGM produkten av talen</p><div class=\"facit-matte\">\\[81\\cdot245=19\\,845\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 845.</p></div>",
         "ledtrad": "<p>Har talen några gemensamma primfaktorer?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>MGM innehåller varje primtal med högsta exponenten.</p>",
+    "ledtrad": "<p>Vilka primfaktorer måste talet ha för att vara delbart med båda?</p>",
     "traningsniva": 2
   },
   {
@@ -44478,7 +44478,7 @@ window.BANKMATF1 = [
     "typ": "SGD och MGM för uttryck",
     "poang": "1/2/0",
     "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><ol type=\"a\"><li>MGM\\((12x, 18x)\\)</li><li>MGM\\((4a^2, 6ab)\\)</li><li>SGD\\((4a^2, 6ab)\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[12x=2^2\\cdot3\\cdot x\\],</div></li><li><div class=\"facit-matte\">\\[18x=2\\cdot3^2\\cdot x\\].</div></li><li><div class=\"facit-berakning\"><p>MGM:</p><div class=\"facit-matte\">\\[2^2\\cdot3^2\\cdot x=36x\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36x\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4a^2=2^2a^2\\],</div></li><li><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\].</div></li><li><div class=\"facit-berakning\"><p>MGM:</p><div class=\"facit-matte\">\\[2^2\\cdot3\\cdot a^2b=12a^2b\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a^2b\\)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot a=2a\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a\\)</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[12x=2^2\\cdot3\\cdot x\\]</div><div class=\"facit-matte\">\\[18x=2\\cdot3^2\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3^2\\cdot x=36x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3\\cdot a^2\\cdot b=12a^2b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a^2b\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma faktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot a=2a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a\\).</p></div></div></div>",
     "id": "2.651",
     "miniräknare": false,
     "geogebra": false,
@@ -44517,7 +44517,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "MGM\\((12x, 18x)\\)",
         "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>MGM\\((12x, 18x)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[12x=2^2\\cdot3\\cdot x\\],</div></li><li><div class=\"facit-matte\">\\[18x=2\\cdot3^2\\cdot x\\].</div></li><li><div class=\"facit-berakning\"><p>MGM:</p><div class=\"facit-matte\">\\[2^2\\cdot3^2\\cdot x=36x\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36x\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[12x=2^2\\cdot3\\cdot x\\]</div><div class=\"facit-matte\">\\[18x=2\\cdot3^2\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3^2\\cdot x=36x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36x\\).</p></div>",
         "ledtrad": "<p>Behandla \\(x\\) som en faktor.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -44527,8 +44527,8 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "MGM\\((4a^2, 6ab)\\)",
         "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>MGM\\((4a^2, 6ab)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4a^2=2^2a^2\\],</div></li><li><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\].</div></li><li><div class=\"facit-berakning\"><p>MGM:</p><div class=\"facit-matte\">\\[2^2\\cdot3\\cdot a^2b=12a^2b\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a^2b\\)</p></div>",
-        "ledtrad": "<p>Ta med varje faktor med högsta exponenten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3\\cdot a^2\\cdot b=12a^2b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a^2b\\).</p></div>",
+        "ledtrad": "<p>Vilken är den högsta exponenten för varje faktor?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
@@ -44537,14 +44537,14 @@ window.BANKMATF1 = [
         "etikett": "c",
         "fraga": "SGD\\((4a^2, 6ab)\\)",
         "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>SGD\\((4a^2, 6ab)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Gemensamt:</p><div class=\"facit-matte\">\\[2\\cdot a=2a\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a\\)</p></div>",
-        "ledtrad": "<p>Ta med de faktorer som finns i båda, med lägsta exponenten.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma faktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot a=2a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a\\).</p></div>",
+        "ledtrad": "<p>Vilka faktorer finns säkert i båda uttrycken?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Variabler behandlas som faktorer.</p>",
+    "ledtrad": "<p>Hur kan variablerna behandlas när uttrycken faktoriseras?</p>",
     "traningsniva": 3
   },
   {
@@ -44554,7 +44554,7 @@ window.BANKMATF1 = [
     "typ": "sambandet SGD·MGM",
     "poang": "0/1/0",
     "t": "<p>Produkten av två positiva heltal är 240 och deras största gemensamma delare är 4.</p><p>Bestäm deras minsta gemensamma multipel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För två positiva heltal gäller</p><div class=\"facit-matte\">\\[\\text{SGD}(a,b)\\cdot\\text{MGM}(a,b)=ab\\].</div></div></li><li><div class=\"facit-matte\">\\[\\text{MGM}=\\dfrac{240}{4}=60\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samband mellan SGD och MGM</p><div class=\"facit-matte\">\\[\\text{SGD}(a, b)\\cdot\\text{MGM}(a, b)=a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">Sätt in och lös ut MGM</p><div class=\"facit-matte\">\\[4\\cdot\\text{MGM}=240\\]</div><div class=\"facit-matte\">\\[\\text{MGM}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60.</p></div>",
     "id": "2.652",
     "miniräknare": false,
     "geogebra": false,
@@ -44600,7 +44600,7 @@ window.BANKMATF1 = [
     "typ": "MGM med klockslag",
     "poang": "1/0/0",
     "t": "<p>Buss 1 stannar vid en hållplats var 10:e minut och buss 17 var 18:e minut. Båda stannar där klockan 12.00. Hur många minuter senare stannar de där samtidigt nästa gång?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[10=2\\cdot5\\],</div></li><li><div class=\"facit-matte\">\\[18=2\\cdot3^2\\].</div></li><li><div class=\"facit-matte\">\\[\\text{MGM}=2\\cdot3^2\\cdot5=90\\].</div></li><li><p>Alltså klockan 13.30.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 minuter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Tiden ska vara delbar med båda intervallen.</p><div class=\"facit-matte\">\\[10=2\\cdot5\\]</div><div class=\"facit-matte\">\\[18=2\\cdot3^2\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(10, 18)=2\\cdot3^2\\cdot5=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 90 minuter, alltså klockan 13.30.</p></div>",
     "id": "2.654",
     "miniräknare": false,
     "geogebra": false,
@@ -44613,7 +44613,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm MGM för 10 och 18.</p>",
+    "ledtrad": "<p>Vad måste gälla för antalet minuter när båda bussarna är vid hållplatsen?</p>",
     "traningsniva": 2
   },
   {
@@ -44670,7 +44670,7 @@ window.BANKMATF1 = [
     "typ": "SGD med tre tal",
     "poang": "0/2/0",
     "t": "<p>En vinhandlare har 403 liter rödvin, 434 liter vitt vin och 465 liter rosévin. Vinet ska fyllas i lika stora dunkar så att alla dunkar blir fulla och ingen dunk innehåller blandat vin. Hur många dunkar behövs som minst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dunkens volym ska vara så stor som möjligt: \\(\\text{SGD}(403,434,465)=31\\) liter.</p></li><li><div class=\"facit-berakning\"><p>Antal dunkar:</p><div class=\"facit-matte\">\\[13+14+15=42\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 dunkar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dunkens volym ska dela alla tre volymerna</p><p>Antalet dunkar blir minst när dunkarna är så stora som möjligt.</p></li><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[403=13\\cdot31\\]</div><div class=\"facit-matte\">\\[434=2\\cdot7\\cdot31\\]</div><div class=\"facit-matte\">\\[465=3\\cdot5\\cdot31\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(403, 434, 465)=31\\]</div></li><li><p class=\"facit-rubrik\">Räkna dunkarna</p><div class=\"facit-matte\">\\[\\frac{403}{31}+\\frac{434}{31}+\\frac{465}{31}=13+14+15=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 dunkar.</p></div>",
     "id": "2.657",
     "miniräknare": false,
     "geogebra": false,
@@ -44684,7 +44684,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Färre dunkar betyder större dunkar. Vilken är den största volym som går jämnt upp i alla tre?</p>",
+    "ledtrad": "<p>Vilken är den största volym som går jämnt upp i alla tre?</p>",
     "traningsniva": 3
   },
   {
@@ -44694,7 +44694,7 @@ window.BANKMATF1 = [
     "typ": "MGM för flera perioder",
     "poang": "1/1/0",
     "t": "<p>Sex klockor ringer samtidigt klockan 12.00. De ringer med 2, 4, 6, 8, 10 respektive 12 sekunders mellanrum. Hur många gånger ringer alla samtidigt efter 12.00 till och med 12.30?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\text{MGM}(2,4,6,8,10,12)=120\\) s.</p></li><li><p>På 30 minuter, 1 800 s, ringer de samtidigt \\(\\dfrac{1\\,800}{120}=15\\) gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 gånger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden ska vara delbar med alla sex intervallen</p><div class=\"facit-matte\">\\[8=2^3\\]</div><div class=\"facit-matte\">\\[10=2\\cdot5\\]</div><div class=\"facit-matte\">\\[12=2^2\\cdot3\\]</div><p>Talen 2, 4 och 6 delar 8 eller 12 och ger inga fler faktorer.</p></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}=2^3\\cdot3\\cdot5=120\\]</div></li><li><p class=\"facit-rubrik\">Räkna gångerna på 30 minuter</p><div class=\"facit-matte\">\\[30\\cdot60=1800\\]</div><div class=\"facit-matte\">\\[\\frac{1800}{120}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 gånger.</p></div>",
     "id": "2.658",
     "miniräknare": false,
     "geogebra": false,
@@ -44708,7 +44708,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm MGM för alla sex tal.</p>",
+    "ledtrad": "<p>Efter hur många sekunder ringer alla sex samtidigt igen?</p>",
     "traningsniva": 3
   },
   {
@@ -44718,7 +44718,7 @@ window.BANKMATF1 = [
     "typ": "MGM för trafikljus",
     "poang": "1/1/0",
     "t": "<p>Tre trafikljus slår om till rött var 48:e, var 72:a respektive var 108:e sekund. Alla slår om till rött samtidigt klockan 08.20.00. Hur många sekunder dröjer det tills det händer igen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[48=2^4\\cdot3\\],</div></li><li><div class=\"facit-matte\">\\[72=2^3\\cdot3^2\\],</div></li><li><div class=\"facit-matte\">\\[108=2^2\\cdot3^3\\].</div></li><li><p>\\(\\text{MGM}=2^4\\cdot3^3=432\\) s, alltså 7 min 12 s (klockan 08.27.12).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 432 sekunder</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Tiden ska vara delbar med alla tre intervallen.</p><div class=\"facit-matte\">\\[48=2^4\\cdot3\\]</div><div class=\"facit-matte\">\\[72=2^3\\cdot3^2\\]</div><div class=\"facit-matte\">\\[108=2^2\\cdot3^3\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(48, 72, 108)=2^4\\cdot3^3=432\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 432 sekunder, alltså 7 minuter och 12 sekunder.</p></div>",
     "id": "2.659",
     "miniräknare": false,
     "geogebra": false,
@@ -44731,7 +44731,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera alla tre talen.</p>",
+    "ledtrad": "<p>Vad måste gälla för antalet sekunder när alla tre slår om samtidigt?</p>",
     "traningsniva": 3
   },
   {
@@ -44741,7 +44741,7 @@ window.BANKMATF1 = [
     "typ": "MGM med förskjutning",
     "poang": "0/2/0",
     "t": "<p>Vilket är det minsta positiva heltal som man ska addera 19 till för att summan ska vara delbar med 28, 36 och 45?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Summan ska vara en multipel av</p><div class=\"facit-matte\">\\[\\text{MGM}(28,36,45)=2^2\\cdot3^2\\cdot5\\cdot7=1\\,260\\].</div></div></li><li><div class=\"facit-berakning\"><p>Minsta talet:</p><div class=\"facit-matte\">\\[1\\,260-19=1\\,241\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 241</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[28=2^2\\cdot7\\]</div><div class=\"facit-matte\">\\[36=2^2\\cdot3^2\\]</div><div class=\"facit-matte\">\\[45=3^2\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(28, 36, 45)=2^2\\cdot3^2\\cdot5\\cdot7=1260\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 19 från summan</p><div class=\"facit-matte\">\\[1260-19=1241\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 241.</p></div>",
     "id": "2.660",
     "miniräknare": false,
     "geogebra": false,
@@ -44765,7 +44765,7 @@ window.BANKMATF1 = [
     "typ": "rest vid division",
     "poang": "0/2/0",
     "t": "<p>Vilket är det minsta tal större än 5 som ger resten 5 vid division med både 167 och 95?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talet minus 5 ska vara delbart med både 167 och 95.</p></li><li><p>Eftersom 167 är ett primtal och \\(95=5\\cdot19\\) är \\(\\text{MGM}=167\\cdot95=15\\,865\\).</p></li><li><div class=\"facit-berakning\"><p>Talet:</p><div class=\"facit-matte\">\\[15\\,865+5=15\\,870\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 870</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Talet minus 5 är delbart med båda talen.</p><p>167 är ett primtal.</p><div class=\"facit-matte\">\\[95=5\\cdot19\\]</div></li><li><p class=\"facit-rubrik\">Utan gemensamma faktorer är MGM produkten av talen</p><div class=\"facit-matte\">\\[\\text{MGM}(167, 95)=167\\cdot95=15\\,865\\]</div></li><li><p class=\"facit-rubrik\">Lägg tillbaka resten</p><div class=\"facit-matte\">\\[15\\,865+5=15\\,870\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 870.</p></div>",
     "id": "2.661",
     "miniräknare": false,
     "geogebra": false,
@@ -44779,7 +44779,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad måste gälla för talet minus 5?</p>",
+    "ledtrad": "<p>Vad gäller för talet minus 5?</p>",
     "traningsniva": 3
   },
   {
@@ -44813,7 +44813,7 @@ window.BANKMATF1 = [
     "typ": "största multipel med villkor",
     "poang": "1/1/0",
     "t": "<p>Vilket är det största fyrsiffriga talet som är delbart med 40, 48 och 60?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\text{MGM}(40,48,60)=240\\].</div></li><li><div class=\"facit-berakning\"><p>Den största multipeln under 10 000:</p><div class=\"facit-matte\">\\[240\\cdot41=9\\,840\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 840</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[40=2^3\\cdot5\\]</div><div class=\"facit-matte\">\\[48=2^4\\cdot3\\]</div><div class=\"facit-matte\">\\[60=2^2\\cdot3\\cdot5\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla primfaktorer med största exponenten</p><div class=\"facit-matte\">\\[\\text{MGM}(40, 48, 60)=2^4\\cdot3\\cdot5=240\\]</div></li><li><p class=\"facit-rubrik\">Hitta den största multipeln under 10 000</p><div class=\"facit-matte\">\\[\\frac{10\\,000}{240}\\approx41{,}7\\]</div><div class=\"facit-matte\">\\[240\\cdot41=9840\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 840.</p></div>",
     "id": "2.663",
     "miniräknare": false,
     "geogebra": false,
@@ -44827,7 +44827,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Talet ska vara en multipel av MGM.</p>",
+    "ledtrad": "<p>Vad måste gälla för ett tal som är delbart med 40, 48 och 60?</p>",
     "traningsniva": 3
   },
   {
@@ -44836,8 +44836,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "SGD för lika förpackningar",
     "poang": "1/1/0",
-    "t": "<p>210 apelsiner, 252 äpplen och 294 päron ska fördelas i kartonger med exakt samma innehåll. Inget får bli över. Hur många kartonger kan det som mest bli?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\text{SGD}(210,252,294)=42\\].</div></li><li><p>Varje kartong får 5 apelsiner, 6 äpplen och 7 päron.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 kartonger</p></div>",
+    "t": "<p>En trekantig park har sidorna 210 m, 252 m och 294 m. Längs sidorna ska det stå lyktstolpar med lika stora mellanrum, och det ska stå en stolpe i varje hörn.</p><p>Hur stort kan mellanrummet som mest vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><p>Avståndet ska dela alla tre sidorna.</p><div class=\"facit-matte\">\\[210=2\\cdot3\\cdot5\\cdot7\\]</div><div class=\"facit-matte\">\\[252=2^2\\cdot3^2\\cdot7\\]</div><div class=\"facit-matte\">\\[294=2\\cdot3\\cdot7^2\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma primfaktorer med minsta exponenten</p><div class=\"facit-matte\">\\[\\text{SGD}(210, 252, 294)=2\\cdot3\\cdot7=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 m.</p></div>",
     "id": "2.664",
     "miniräknare": false,
     "geogebra": false,
@@ -44850,7 +44850,7 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Antalet kartonger ska gå jämnt upp i alla tre antalen.</p>",
+    "ledtrad": "<p>Vad måste gälla för avståndet om det ska stå en stolpe i varje hörn?</p>",
     "traningsniva": 3
   },
   {
@@ -44860,7 +44860,7 @@ window.BANKMATF1 = [
     "typ": "MGM med tre ekvivalenta uttryck",
     "poang": "0/1/1",
     "t": "<p>De positiva heltalen \\(a\\), \\(b\\) och \\(c\\) uppfyller \\(4a=6b=11c\\). Vilket är det minsta möjliga värdet på \\(a+b+c\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det gemensamma värdet är en multipel av 4, 6 och 11.</p></li><li><div class=\"facit-berakning\"><p>Minst:</p><div class=\"facit-matte\">\\[\\text{MGM}(4,6,11)=132\\].</div></div></li><li><div class=\"facit-matte\">\\[a=33\\],</div></li><li><div class=\"facit-matte\">\\[b=22\\],</div></li><li><p>\\(c=12\\), alltså \\(a+b+c=67\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det gemensamma värdet ska vara delbart med 4, 6 och 11</p><p>Kalla det gemensamma värdet \\(N\\). Summan blir minst när \\(N\\) är så litet som möjligt.</p><div class=\"facit-matte\">\\[N=\\text{MGM}(4, 6, 11)=2^2\\cdot3\\cdot11=132\\]</div></li><li><p class=\"facit-rubrik\">Beräkna talen</p><div class=\"facit-matte\">\\[a=\\frac{132}{4}=33\\]</div><div class=\"facit-matte\">\\[b=\\frac{132}{6}=22\\]</div><div class=\"facit-matte\">\\[c=\\frac{132}{11}=12\\]</div></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[a+b+c=33+22+12=67\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67.</p></div>",
     "id": "2.665",
     "miniräknare": false,
     "geogebra": false,
@@ -44884,7 +44884,7 @@ window.BANKMATF1 = [
     "typ": "summa av SGD över delare",
     "poang": "0/0/3",
     "t": "<p>Beräkna \\[\\sum_{n=1}^{2015}\\text{SGD}(n,2015).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\,015=5\\cdot13\\cdot31\\].</div></li><li><p>För varje delare \\(d\\) av 2 015 är \\(\\text{SGD}(n,2015)=d\\) för exakt \\(\\varphi(2015/d)\\) värden på \\(n\\), där \\(\\varphi(m)\\) är antalet tal \\(1,\\dots,m\\) som är relativt prima med \\(m\\).</p></li><li><p>Det ger summan \\(\\prod_p\\left(2p-1\\right)\\) över primfaktorerna: \\((2\\cdot5-1)(2\\cdot13-1)(2\\cdot31-1)=9\\cdot25\\cdot61=13\\,725\\).</p></li><li><p>Kontroll av en del: talen relativt prima med 2 015 är \\(4\\cdot12\\cdot30=1\\,440\\) stycken och bidrar med 1 vardera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 725</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalsfaktorisera</p><div class=\"facit-matte\">\\[2015=5\\cdot13\\cdot31\\]</div><p>SGD är alltid en delare till 2 015. Den kan alltså bara få åtta olika värden.</p></li><li><p class=\"facit-rubrik\">Räkna talen som ger varje värde</p><p>Om SGD är \\(d\\) är \\(n=d\\cdot m\\), där \\(m\\) är högst \\(\\frac{2015}{d}\\) och saknar gemensam faktor med \\(\\frac{2015}{d}\\).</p><p>För \\(d=1\\) får \\(n\\) inte vara delbart med 5, 13 eller 31:</p><div class=\"facit-matte\">\\[2015\\cdot\\frac45\\cdot\\frac{12}{13}\\cdot\\frac{30}{31}=4\\cdot12\\cdot30=1440\\]</div><p>De andra värdena räknas på samma sätt, med de primfaktorer som är kvar.</p><table><tbody><tr><th>SGD</th><th>Antal \\(n\\)</th><th>Bidrag till summan</th></tr><tr><td>\\(1\\)</td><td>\\(4\\cdot12\\cdot30=1\\,440\\)</td><td>\\(1\\,440\\)</td></tr><tr><td>\\(5\\)</td><td>\\(12\\cdot30=360\\)</td><td>\\(1\\,800\\)</td></tr><tr><td>\\(13\\)</td><td>\\(4\\cdot30=120\\)</td><td>\\(1\\,560\\)</td></tr><tr><td>\\(31\\)</td><td>\\(4\\cdot12=48\\)</td><td>\\(1\\,488\\)</td></tr><tr><td>\\(65\\)</td><td>\\(30\\)</td><td>\\(1\\,950\\)</td></tr><tr><td>\\(155\\)</td><td>\\(12\\)</td><td>\\(1\\,860\\)</td></tr><tr><td>\\(403\\)</td><td>\\(4\\)</td><td>\\(1\\,612\\)</td></tr><tr><td>\\(2\\,015\\)</td><td>\\(1\\)</td><td>\\(2\\,015\\)</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Addera bidragen</p><div class=\"facit-matte\">\\[1440+1800+1560+1488+1950+1860+1612+2015=13\\,725\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 725.</p></div>",
     "id": "2.666",
     "miniräknare": false,
     "geogebra": false,
@@ -44897,7 +44897,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Primtalsfaktorisera 2 015. Hur många \\(n\\) ger SGD lika med 1, 5, 13, 31 och så vidare?</p>",
+    "ledtrad": "<p>Vilka värden kan SGD få? Hur många \\(n\\) ger varje värde?</p>",
     "traningsniva": 5
   },
   {

@@ -19345,7 +19345,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Sträckan \\(AB\\) är en diameter i cirkeln, och punkten \\(C\\) ligger på cirkeln. Vinkeln vid \\(A\\) är \\(35^\\circ\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"270\" viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Cirkel där AB är en diameter och C ligger på cirkeln. Vinkeln vid A är 35 grader\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180\" cy=\"140\" r=\"105\" fill=\"#d9ecf2\" fill-opacity=\".2\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><polygon points=\"75.0,140.0 285.0,140.0 215.9,41.3\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><circle cx=\"180.0\" cy=\"140.0\" r=\"3\" fill=\"#172b3a\"/><circle cx=\"75.0\" cy=\"140.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"61.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"285.0\" cy=\"140.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"299.0\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"215.9\" cy=\"41.3\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"209.9\" y=\"29.3\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><path d=\"M96.3 125.1 A26 26 0 0 1 101.0 140.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"122.7\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">35°</text><path d=\"M206.1 48.2 L213.0 58.0 L222.8 51.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.8\"/></svg></div><p>Bestäm vinkeln vid \\(B\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>En vinkel som står på en diameter är rät (Thales sats), så vinkeln vid \\(C\\) är \\(90^\\circ\\).</p>\\[180^\\circ-90^\\circ-35^\\circ=55^\\circ\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(55^\\circ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Randvinkeln över en diameter är rät: \\(\\angle C=90^\\circ\\)</p></li><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[\\angle B=180^\\circ-90^\\circ-35^\\circ=55^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(55^\\circ\\).</p></div>",
   "familj": "Vinklar i en cirkel",
   "formaga": [
     "procedur",
@@ -19361,7 +19361,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 55,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.651",
@@ -19374,7 +19375,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Punkterna \\(A\\), \\(B\\) och \\(C\\) ligger på en cirkel med medelpunkten \\(O\\). Medelpunktsvinkeln \\(AOB\\) är \\(100^\\circ\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"280\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"Cirkel med medelpunkten O, medelpunktsvinkeln AOB är 100 grader och randvinkeln ACB står på samma båge\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180.0\" cy=\"150.0\" r=\"105\" fill=\"#d9ecf2\" fill-opacity=\".2\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"180.0\" y1=\"150.0\" x2=\"99.6\" y2=\"217.5\" stroke=\"#216d87\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"150.0\" x2=\"260.4\" y2=\"217.5\" stroke=\"#216d87\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"45.0\" x2=\"99.6\" y2=\"217.5\" stroke=\"#c2410c\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"45.0\" x2=\"260.4\" y2=\"217.5\" stroke=\"#c2410c\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"180.0\" cy=\"150.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"180.0\" y=\"138.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><circle cx=\"99.6\" cy=\"217.5\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"85.6\" y=\"227.5\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"260.4\" cy=\"217.5\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"274.4\" y=\"227.5\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"180.0\" cy=\"45.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"180.0\" y=\"33.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><path d=\"M199.9 166.7 A26 26 0 0 1 160.1 166.7\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2\"/><text x=\"180.0\" y=\"193.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">100°</text><path d=\"M191.8 70.4 A28 28 0 0 1 168.2 70.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"180.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text></svg></div><p>Bestäm randvinkeln \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>En randvinkel är hälften så stor som medelpunktsvinkeln på samma båge.</p>\\[x=\\frac{100^\\circ}{2}=50^\\circ\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(50^\\circ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Randvinkelsatsen: \\(\\text{randvinkeln}=\\dfrac{\\text{medelpunktsvinkeln}}{2}\\)</p><p>\\(x\\) och \\(\\angle AOB\\) står på samma båge \\(AB\\).</p><div class=\"facit-matte\">\\[x=\\frac{100^\\circ}{2}=50^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50^\\circ\\).</p></div>",
   "familj": "Vinklar i en cirkel",
   "formaga": [
     "procedur"
@@ -19389,7 +19390,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 50,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.652",
@@ -19402,7 +19404,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>En rät linje rör cirkeln i punkten \\(A\\), det vill säga linjen är en tangent. \\(O\\) är cirkelns medelpunkt.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"260\" viewBox=\"0 0 380 260\" role=\"img\" aria-label=\"Cirkel med medelpunkten O och en tangent som rör cirkeln i punkten A\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"80\" fill=\"#d9ecf2\" fill-opacity=\".2\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"109.5\" y1=\"11.6\" x2=\"316.3\" y2=\"185.1\" stroke=\"#c2410c\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"150.0\" x2=\"201.4\" y2=\"88.7\" stroke=\"#216d87\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"136.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">O</text><circle cx=\"201.4\" cy=\"88.7\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"205.4\" y=\"74.7\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><text x=\"330.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#c2410c\">tangent</text></svg></div><p>Bestäm vinkeln mellan radien \\(OA\\) och tangenten.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent är vinkelrät mot radien i tangeringspunkten</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(90^\\circ\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tangent är vinkelrät mot radien i tangeringspunkten: \\(OA\\perp\\) tangenten</p><p>Det gäller alla tangenter till en cirkel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(90^\\circ\\).</p></div>",
   "familj": "Vinklar i en cirkel",
   "formaga": [
     "begrepp"
@@ -19417,7 +19419,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 90,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.653",
@@ -19431,7 +19434,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "t": "<p>En tomt har formen av en rektangel som är 10 m lång och 6 m bred, där ett hörn på 4 m gånger 3 m saknas.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"250\" viewBox=\"0 0 380 250\" role=\"img\" aria-label=\"L-formad tomt: en rektangel 10 m gånger 6 m där ett hörn på 4 m gånger 3 m saknas\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,40 280,40 280,112 184,112 184,184 40,184\" fill=\"#bbf7d0\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><polygon points=\"184,112 280,112 280,184 184,184\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><text x=\"160.0\" y=\"30.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">10 m</text><text x=\"26.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">6 m</text><text x=\"232.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">4 m</text><text x=\"292.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#216d87\" font-weight=\"bold\">3 m</text></svg></div><p>Bestäm tomtens area.</p>",
   "kgInstruktion": "Svara i m².",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela rektangeln minus hörnet som saknas</p><div class=\"facit-matte\">\\[10\\cdot6-4\\cdot3=60-12=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 m²</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\) för hela rektangeln</p><div class=\"facit-matte\">\\[10\\cdot6=60\\]</div></li><li><p class=\"facit-rubrik\">Hörnet som saknas</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li><li><p class=\"facit-rubrik\">Tomten är rektangeln minus hörnet</p><div class=\"facit-matte\">\\[60-12=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 m².</p></div>",
   "familj": "Areor i sammansatta figurer",
   "formaga": [
     "procedur"
@@ -19446,7 +19449,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 48,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.654",
@@ -19459,7 +19463,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Parallellogrammet \\(ABCD\\) har arean 30 cm². Diagonalen \\(AC\\) delar det i två trianglar.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\" role=\"img\" aria-label=\"Parallellogram ABCD med diagonalen AC\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60,180 260,180 320,50 120,50\" fill=\"#d9ecf2\" fill-opacity=\".45\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><polygon points=\"60,180 260,180 320,50\" fill=\"#fbe3d6\" fill-opacity=\".7\" stroke=\"none\"/><line x1=\"60.0\" y1=\"180.0\" x2=\"320.0\" y2=\"50.0\" stroke=\"#c2410c\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"180.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"48.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"260.0\" cy=\"180.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"274.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"320.0\" cy=\"50.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"332.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"120.0\" cy=\"50.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"104.0\" y=\"40.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text></svg></div><p>Bestäm arean av den färgade triangeln \\(ABC\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>En diagonal delar ett parallellogram i två kongruenta trianglar, och de har lika stor area.</p>\\[\\frac{30}{2}=15\\ \\text{cm}^2\\]<p class=\"facit-svar\"><strong>Svar:</strong> 15 cm².</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen \\(AC\\) delar parallellogrammet i två lika stora trianglar</p><p>Trianglarna \\(ABC\\) och \\(CDA\\) har samma sidor och därför samma area.</p><div class=\"facit-matte\">\\[A_{ABC}=\\frac{30}{2}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm².</p></div>",
   "familj": "Areor i sammansatta figurer",
   "formaga": [
     "begrepp",
@@ -19475,7 +19479,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 15,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.655",
@@ -19488,7 +19493,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Triangeln är likbent: de två benen är lika långa. Toppvinkeln är \\(40^\\circ\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"240\" viewBox=\"0 0 380 240\" role=\"img\" aria-label=\"Likbent triangel där toppvinkeln är 40 grader och basvinklarna är x\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"190.0,30.0 80.0,210.0 300.0,210.0\" fill=\"#d9ecf2\" fill-opacity=\".4\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><path d=\"M205.6 55.6 A30 30 0 0 1 174.4 55.6\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"190.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">40°</text><path d=\"M93.6 187.8 A26 26 0 0 1 106.0 210.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"118.4\" y=\"193.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><path d=\"M274.0 210.0 A26 26 0 0 1 286.4 187.8\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"261.6\" y=\"193.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text><line x1=\"129.0\" y1=\"116.0\" x2=\"139.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"251.0\" y1=\"116.0\" x2=\"241.0\" y2=\"124.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></div><p>Bestäm basvinkeln \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Basvinklarna i en likbent triangel är lika stora och vinkelsumman är \\(180^\\circ\\).</p>\\[x=\\frac{180^\\circ-40^\\circ}{2}=70^\\circ\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(70^\\circ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basvinklarna i en likbent triangel är lika stora</p></li><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[40^\\circ+2x=180^\\circ\\]</div><div class=\"facit-matte\">\\[2x=140^\\circ\\]</div><div class=\"facit-matte\">\\[x=70^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(70^\\circ\\).</p></div>",
   "familj": "Vinklar i deltrianglar",
   "formaga": [
     "procedur"
@@ -19503,7 +19508,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 70,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.656",
@@ -19516,7 +19522,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Tre av vinklarna i en fyrhörning är \\(85^\\circ\\), \\(95^\\circ\\) och \\(110^\\circ\\).</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"240\" viewBox=\"0 0 380 240\" role=\"img\" aria-label=\"Fyrhörning med vinklarna 85, 95, 110 grader och x\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,190.0 300.0,200.0 320.0,60.0 110.0,40.0\" fill=\"#d9ecf2\" fill-opacity=\".4\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><path d=\"M67.6 167.2 A24 24 0 0 1 84.0 191.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"94.6\" y=\"171.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">85°</text><path d=\"M276.0 199.0 A24 24 0 0 1 303.4 176.2\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"273.1\" y=\"172.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">95°</text><path d=\"M316.6 83.8 A24 24 0 0 1 296.1 57.7\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"287.0\" y=\"91.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">110°</text><path d=\"M133.9 42.3 A24 24 0 0 1 102.4 62.8\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"132.9\" y=\"80.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text></svg></div><p>Bestäm den fjärde vinkeln \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vinkelsumman i en fyrhörning är \\(360^\\circ\\).</p>\\[x=360^\\circ-85^\\circ-95^\\circ-110^\\circ=70^\\circ\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(70^\\circ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en fyrhörning: \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=360^\\circ-85^\\circ-95^\\circ-110^\\circ\\]</div><div class=\"facit-matte\">\\[x=70^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(70^\\circ\\).</p></div>",
   "familj": "Vinklar i deltrianglar",
   "formaga": [
     "procedur"
@@ -19531,7 +19537,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 70,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.657",
@@ -19544,7 +19551,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Två parallella linjer skärs av en tredje linje.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"250\" viewBox=\"0 0 380 250\" role=\"img\" aria-label=\"Två parallella linjer skärs av en linje. Vinkeln 65 grader och x är alternatvinklar\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"350.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"180.0\" x2=\"350.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"20.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#216d87\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M314.3 74.6 L322.0 70.0 L314.3 65.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.2\"/><path d=\"M314.3 184.6 L322.0 180.0 L314.3 175.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.2\"/><path d=\"M180.6 70.0 A22 22 0 0 1 169.5 89.1\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"189.7\" y=\"93.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">65°</text><path d=\"M199.4 180.0 A22 22 0 0 1 210.5 160.9\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"188.6\" y=\"165.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text></svg></div><p>Bestäm vinkeln \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vinklarna är alternatvinklar vid parallella linjer, och sådana är lika stora.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=65^\\circ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alternatvinklar vid parallella linjer är lika stora: \\(x=65^\\circ\\)</p><p>Vinklarna ligger på var sin sida om den skärande linjen, mellan de parallella linjerna.</p><div class=\"facit-matte\">\\[x=65^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=65^\\circ\\).</p></div>",
   "familj": "Vinklar i deltrianglar",
   "formaga": [
     "begrepp"
@@ -19559,7 +19566,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 65,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.658",
@@ -19572,7 +19580,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Linjerna med pilmarkeringar är parallella. En tredje linje skär dem båda.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"250\" viewBox=\"0 0 380 250\" role=\"img\" aria-label=\"Två parallella linjer skärs av en linje. Vinkeln x ligger bredvid en vinkel som motsvarar 65 grader\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"350.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"180.0\" x2=\"350.0\" y2=\"180.0\" stroke=\"#172b3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"20.0\" x2=\"250.0\" y2=\"230.0\" stroke=\"#216d87\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M314.3 74.6 L322.0 70.0 L314.3 65.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.2\"/><path d=\"M314.3 184.6 L322.0 180.0 L314.3 175.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.2\"/><path d=\"M180.6 70.0 A22 22 0 0 1 169.5 89.1\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"189.7\" y=\"93.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">65°</text><path d=\"M210.5 160.9 A22 22 0 0 1 243.4 180.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"240.5\" y=\"152.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\">x</text></svg></div><p>Bestäm \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vid den nedre linjen är vinkeln närmast \\(x\\) också \\(65^\\circ\\), eftersom den är likbelägen med den givna vinkeln. Tillsammans bildar \\(x\\) och den vinkeln en rak vinkel.</p>\\[x=180^\\circ-65^\\circ=115^\\circ\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(x=115^\\circ\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likbelägna vinklar vid parallella linjer är lika stora</p><p>Vid den nedre linjen är vinkeln intill \\(x\\) också \\(65^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sidovinklar: \\(x+65^\\circ=180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-65^\\circ=115^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=115^\\circ\\).</p></div>",
   "familj": "Vinklar i deltrianglar",
   "formaga": [
     "procedur",
@@ -19588,7 +19596,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 115,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.659",
@@ -19601,7 +19610,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>I en rund trädgård korsar två raka gångar varandra. Du vet hur långa tre av de fyra delarna är och vill räkna ut den fjärde.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"345\" viewBox=\"0 0 360 345\" role=\"img\" aria-label=\"Rund trädgård med två raka gångar som korsar varandra\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"343\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180\" cy=\"172\" r=\"130\" fill=\"#d9ecf2\" fill-opacity=\".25\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><line x1=\"62.2\" y1=\"226.9\" x2=\"308.0\" y2=\"149.4\" stroke=\"#216d87\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"135.5\" y1=\"49.8\" x2=\"202.6\" y2=\"300.0\" stroke=\"#c2410c\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"173.6\" cy=\"191.8\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"191.1\" y=\"207.4\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">P</text><circle cx=\"62.2\" cy=\"226.9\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"42.2\" y=\"242.2\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"308.0\" cy=\"149.4\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"329.7\" y=\"151.6\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><circle cx=\"135.5\" cy=\"49.8\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"128.0\" y=\"35.2\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><circle cx=\"202.6\" cy=\"300.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"206.4\" y=\"327.7\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text><text x=\"112.2\" y=\"196.3\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">12 m</text><text x=\"235.1\" y=\"157.5\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">15 m</text><text x=\"183.8\" y=\"118.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">10 m</text><text x=\"202.6\" y=\"247.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">?</text></svg></div><p>Ange vilken sats som är enklast att använda.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Gångarna är kordor som skär varandra i cirkeln. Kordasatsen ger \\(12\\cdot15=10\\cdot x\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> Kordasatsen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gångarna är kordor som skär varandra i cirkeln</p></li><li><p class=\"facit-rubrik\">Kordasatsen: \\(AP\\cdot PB=CP\\cdot PD\\)</p><p>Med de tre kända delarna i figuren blir det</p><div class=\"facit-matte\">\\[12\\cdot15=10\\cdot x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kordasatsen</p></div>",
   "familj": "Välj en geometrisk sats",
   "formaga": [
     "begrepp"
@@ -19636,7 +19645,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Den handlar om vinklar, men här söks en längd."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.660",
@@ -19649,7 +19659,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>En stege lutar mot en lodrät vägg. Du vet hur högt upp på väggen stegen når och hur långt från väggen foten står. Du vill veta hur lång stegen är.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"260\" viewBox=\"0 0 300 260\" role=\"img\" aria-label=\"Stege mot vägg som bildar en rätvinklig triangel med väggen och marken\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"70.0,220.0 70.0,50.0 252.0,220.0\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#172b3a\" stroke-width=\"2.4\"/><path d=\"M70.0 207.0 L83.0 207.0 L83.0 220.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.8\"/><text x=\"27.6\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">4,0 m</text><text x=\"161.0\" y=\"243.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">1,5 m</text><text x=\"180.1\" y=\"119.5\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\">?</text></svg></div><p>Ange vilken sats du ska använda.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Väggen, marken och stegen bildar en rätvinklig triangel där stegen är hypotenusan.</p><p class=\"facit-svar\"><strong>Svar:</strong> Pythagoras sats.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väggen och marken bildar en rät vinkel</p><p>Stegen, väggen och marken bildar en rätvinklig triangel där stegen är hypotenusan.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><p>Med höjden på väggen och avståndet till foten som kateter får du stegens längd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pythagoras sats</p></div>",
   "familj": "Välj en geometrisk sats",
   "formaga": [
     "begrepp"
@@ -19684,7 +19694,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Det finns ingen sträcka parallell med en triangelsida."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.661",
@@ -19697,7 +19708,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>En rektangel har alla fyra hörnen på en cirkel med radien 5 cm.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"280\" viewBox=\"0 0 360 280\" role=\"img\" aria-label=\"Rektangel med alla hörn på en cirkel med radien 5 cm. Diagonalen går genom medelpunkten\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"180.0\" cy=\"140.0\" r=\"100\" fill=\"#d9ecf2\" fill-opacity=\".2\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><polygon points=\"261.9,82.6 261.9,197.4 98.1,197.4 98.1,82.6\" fill=\"#d9ecf2\" fill-opacity=\".35\" stroke=\"#216d87\" stroke-width=\"2.4\"/><line x1=\"261.9\" y1=\"82.6\" x2=\"98.1\" y2=\"197.4\" stroke=\"#c2410c\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"180.0\" cy=\"140.0\" r=\"3\" fill=\"#172b3a\"/><line x1=\"180.0\" y1=\"140.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"172.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">5 cm</text></svg></div><p>Bestäm rektangelns diagonal.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Rektangelns hörn är räta vinklar på cirkeln, så diagonalen står mot en rät randvinkel och är en diameter.</p>\\[d=2\\cdot5=10\\ \\text{cm}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 10 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns hörn är räta vinklar med spetsen på cirkeln</p><p>En rät randvinkel står på en diameter, så rektangelns diagonal är en diameter.</p></li><li><p class=\"facit-rubrik\">Diametern: \\(d=2r\\)</p><div class=\"facit-matte\">\\[d=2\\cdot5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm.</p></div>",
   "familj": "Längder i en cirkel",
   "formaga": [
     "begrepp",
@@ -19713,7 +19724,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 10,
-  "tolerans": 1e-09
+  "tolerans": 1e-09,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.662",
@@ -42166,7 +42178,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "inskriven kvadrat i rätvinklig triangel",
     "t": "<p>I den rätvinkliga triangeln \\(ABC\\) är en kvadrat \\(AEFD\\) inritad. Hörnet \\(F\\) ligger på \\(BC\\). Sträckan \\(BE\\) är 9 cm och sträckan \\(CD\\) är 4 cm. Bestäm kvadratens area.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Rätvinklig triangel ABC med rät vinkel vid A. En grå kvadrat AEFD har hörnet F på BC. BE = 9 cm och CD = 4 cm.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"62.0,232.0 172.4,232.0 172.4,121.6 62.0,121.6\" fill=\"#7a8794\" fill-opacity=\"0.35\"/><polygon points=\"62.0,232.0 338.0,232.0 62.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"62.0,232.0 172.4,232.0 172.4,121.6 62.0,121.6\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"75.0,232.0 75.0,219.0 62.0,219.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"255.2\" y=\"253.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">9 cm</text><text x=\"37.2\" y=\"89.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4 cm</text><text x=\"50.4\" y=\"246.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"352.2\" y=\"241.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"53.3\" y=\"40.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"178.1\" y=\"250.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text><text x=\"180.5\" y=\"114.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">F</text><text x=\"48.7\" y=\"119.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Inför en beteckning för kvadratens sida</p><p>Kalla kvadratens sida \\(x\\) cm. Då är \\(EF=DF=x\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Hitta två likformiga trianglar</p><p>Trianglarna \\(EBF\\) och \\(DFC\\) har var sin rät vinkel, och \\(EB\\parallel DF\\) och \\(EF\\parallel DC\\). Vinklarna är alltså lika, och trianglarna är likformiga.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Ställ upp proportionen</p><div class=\"facit-matte\">\\[\\frac{EF}{EB}=\\frac{DC}{DF}\\quad\\Rightarrow\\quad\\frac{x}{9}=\\frac{4}{x}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Lös ut x² – det är arean</p><div class=\"facit-matte\">\\[x^2=9\\cdot4=36\\]</div><p>Kvadratens area är \\(x^2\\), så man behöver inte räkna ut \\(x\\).</p></div><p class=\"facit-svar\"><strong>Svar:</strong> 36 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla kvadratens sida \\(x\\)</p><p>Då är \\(EF=DF=x\\).</p></li><li><p class=\"facit-rubrik\">Trianglarna \\(EBF\\) och \\(DFC\\) är likformiga</p><p>Båda har en rät vinkel, och \\(EB\\parallel DF\\) och \\(EF\\parallel DC\\) ger lika vinklar.</p></li><li><p class=\"facit-rubrik\">Motsvarande sidor: \\(\\dfrac{EF}{EB}=\\dfrac{DC}{DF}\\)</p><div class=\"facit-matte\">\\[\\frac{x}{9}=\\frac{4}{x}\\]</div><div class=\"facit-matte\">\\[x^2=9\\cdot4=36\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens area är \\(x^2\\)</p><p>Du behöver inte räkna ut \\(x\\).</p><div class=\"facit-matte\">\\[A=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 cm².</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "problemlösning",
@@ -42178,12 +42190,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Leta efter två likformiga trianglar utanför kvadraten. Kvadratens area är x², så du behöver inte räkna ut x.</p>",
+    "ledtrad": "<p>Leta efter två likformiga trianglar utanför kvadraten. Kvadratens area är \\(x^2\\), så du behöver inte räkna ut \\(x\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 36,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2048",
@@ -42198,7 +42211,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "cirkel som tangerar axlarna och en mindre cirkel",
     "t": "<p>En cirkel med radien 10 cm tangerar de positiva koordinataxlarna. Den tangerar också en mindre cirkel som har sin medelpunkt i origo. Bestäm den mindre cirkelns radie.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 320\" role=\"img\" aria-label=\"En stor cirkel med radien 10 cm som tangerar x-axeln och y-axeln. En mindre cirkel med medelpunkt i origo tangerar den stora cirkeln.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"193.8\" cy=\"146.2\" r=\"78.6\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><circle cx=\"115.2\" cy=\"224.8\" r=\"32.6\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"2\"/><line x1=\"68.0\" y1=\"224.8\" x2=\"292.0\" y2=\"224.8\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"115.2\" y1=\"272.0\" x2=\"115.2\" y2=\"48.0\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"193.8\" y1=\"146.2\" x2=\"193.8\" y2=\"224.8\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"115.2\" y1=\"224.8\" x2=\"193.8\" y2=\"146.2\" stroke=\"#7a8794\" stroke-width=\"2\" stroke-dasharray=\"3 4\"/><text x=\"222.3\" y=\"190.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">10 cm</text><circle cx=\"193.8\" cy=\"146.2\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"103.2\" y=\"242.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">O</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Bestäm den stora cirkelns medelpunkt</p><p>Den stora cirkeln tangerar båda axlarna och har radien 10 cm. Medelpunkten ligger därför 10 cm från varje axel, i \\((10,\\ 10)\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna avståndet från origo till medelpunkten</p><div class=\"facit-matte\">\\[\\sqrt{10^2+10^2}=\\sqrt{200}=10\\sqrt2\\approx14{,}142\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Dra bort den stora cirkelns radie</p><p>Längs sträckan från origo till medelpunkten är först den lilla cirkelns radie \\(r\\) och sedan den stora cirkelns radie 10 cm:</p><div class=\"facit-matte\">\\[r=10\\sqrt2-10\\approx4{,}14\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 4,14 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den stora cirkelns medelpunkt är \\((10,10)\\)</p><p>Den tangerar båda axlarna och har radien 10 cm, så medelpunkten ligger 10 cm från varje axel.</p></li><li><p class=\"facit-rubrik\">Avståndsformeln från origo till \\((10,10)\\)</p><div class=\"facit-matte\">\\[\\sqrt{10^2+10^2}=\\sqrt{200}\\]</div><div class=\"facit-matte\">\\[\\sqrt{200}=10\\sqrt2\\approx14{,}142\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är \\(r+10\\), där \\(r\\) är den lilla radien</p><p>Sträckan från origo går först genom den lilla cirkeln och sedan genom den stora.</p><div class=\"facit-matte\">\\[r=10\\sqrt2-10\\approx4{,}14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,14 cm.</p></div>",
     "familj": "Radier, kordor och tangenter",
     "formaga": [
       "problemlösning",
@@ -42215,7 +42228,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 4.14,
     "tolerans": 0.005,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2049",
@@ -42230,7 +42244,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "kvadrat minus kvartscirkel",
     "t": "<p>Figuren visar en kvadrat med sidan 8 cm. En kvartscirkel med radien 8 cm har sin medelpunkt i kvadratens nedre vänstra hörn. Bestäm arean av det skuggade området utanför kvartscirkeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"En kvadrat med sidan 8 cm. En kvartscirkel med medelpunkt i nedre vänstra hörnet. Området i övre högra hörnet utanför bågen är skuggat.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"108.0,48.0 115.2,48.1 122.4,48.6 129.6,49.3 136.8,50.3 143.9,51.5 151.0,53.1 157.9,54.9 164.9,57.0 171.7,59.4 178.4,62.0 185.0,64.9 191.5,68.1 197.9,71.5 204.1,75.1 210.2,79.0 216.2,83.1 221.9,87.5 227.5,92.1 232.9,96.9 238.1,101.9 243.1,107.1 247.9,112.5 252.5,118.1 256.9,123.8 261.0,129.8 264.9,135.9 268.5,142.1 271.9,148.5 275.1,155.0 278.0,161.6 280.6,168.3 283.0,175.1 285.1,182.1 286.9,189.0 288.5,196.1 289.7,203.2 290.7,210.4 291.4,217.6 291.9,224.8 292.0,232.0 292.0,48.0\" fill=\"#2f6fca\" fill-opacity=\"0.3\"/><polyline points=\"292.0,232.0 292.0,229.6 291.9,227.2 291.9,224.8 291.7,222.4 291.6,220.0 291.4,217.6 291.2,215.2 291.0,212.8 290.7,210.4 290.4,208.0 290.1,205.6 289.7,203.2 289.3,200.8 288.9,198.5 288.5,196.1 288.0,193.7 287.5,191.4 286.9,189.0 286.3,186.7 285.7,184.4 285.1,182.1 284.4,179.7 283.7,177.4 283.0,175.1 282.2,172.9 281.4,170.6 280.6,168.3 279.8,166.1 278.9,163.8 278.0,161.6 277.1,159.4 276.1,157.2 275.1,155.0 274.1,152.8 273.0,150.6 271.9,148.5 270.8,146.3 269.7,144.2 268.5,142.1 267.3,140.0 266.1,137.9 264.9,135.9 263.6,133.8 262.3,131.8 261.0,129.8 259.6,127.8 258.3,125.8 256.9,123.8 255.4,121.9 254.0,120.0 252.5,118.1 251.0,116.2 249.5,114.3 247.9,112.5 246.3,110.7 244.7,108.9 243.1,107.1 241.5,105.3 239.8,103.6 238.1,101.9 236.4,100.2 234.7,98.5 232.9,96.9 231.1,95.3 229.3,93.7 227.5,92.1 225.7,90.5 223.8,89.0 221.9,87.5 220.0,86.0 218.1,84.6 216.2,83.1 214.2,81.7 212.2,80.4 210.2,79.0 208.2,77.7 206.2,76.4 204.1,75.1 202.1,73.9 200.0,72.7 197.9,71.5 195.8,70.3 193.7,69.2 191.5,68.1 189.4,67.0 187.2,65.9 185.0,64.9 182.8,63.9 180.6,62.9 178.4,62.0 176.2,61.1 173.9,60.2 171.7,59.4 169.4,58.6 167.1,57.8 164.9,57.0 162.6,56.3 160.3,55.6 157.9,54.9 155.6,54.3 153.3,53.7 151.0,53.1 148.6,52.5 146.3,52.0 143.9,51.5 141.5,51.1 139.2,50.7 136.8,50.3 134.4,49.9 132.0,49.6 129.6,49.3 127.2,49.0 124.8,48.8 122.4,48.6 120.0,48.4 117.6,48.3 115.2,48.1 112.8,48.1 110.4,48.0 108.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><polygon points=\"108.0,232.0 292.0,232.0 292.0,48.0 108.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"200.0\" y=\"253.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">8 cm</text><text x=\"316.8\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">8 cm</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Skuggat område = kvadrat minus kvartscirkel</p><p>Kvartscirkeln har radien 8 cm, lika med kvadratens sida.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna båda areorna</p><div class=\"facit-matte\">\\[\\begin{gathered}A_{\\text{kvadrat}}=8^2=64\\\\A_{\\text{kvart}}=\\frac{\\pi\\cdot8^2}{4}=16\\pi\\approx50{,}27\\end{gathered}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Ta skillnaden</p><div class=\"facit-matte\">\\[64-16\\pi\\approx13{,}7\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 13,7 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[8^2=64\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\), en fjärdedel</p><div class=\"facit-matte\">\\[\\frac{\\pi\\cdot8^2}{4}=16\\pi\\]</div><div class=\"facit-matte\">\\[16\\pi\\approx50{,}27\\]</div></li><li><p class=\"facit-rubrik\">Det skuggade området är kvadraten minus kvartscirkeln</p><div class=\"facit-matte\">\\[64-16\\pi\\approx13{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,7 cm².</p></div>",
     "familj": "Areor i sammansatta figurer",
     "formaga": [
       "procedur",
@@ -42247,7 +42261,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 13.7,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2050",
@@ -42261,7 +42276,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "största hage mot en vägg",
     "t": "<p>Med 40 m staket ska en rektangulär hage byggas mot en lång vägg, så att staketet bara behövs på tre sidor. Hur stor area kan hagen som mest få?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"En rektangulär hage mot en lång vägg. Staketet går längs de tre sidor som inte ligger mot väggen och är totalt 40 m.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"78.4,64.4 78.4,155.6 321.6,155.6 321.6,64.4\" fill=\"#7a8794\" fill-opacity=\"0.15\"/><line x1=\"48.0\" y1=\"64.4\" x2=\"352.0\" y2=\"64.4\" stroke=\"#7a8794\" stroke-width=\"7\"/><line x1=\"78.4\" y1=\"64.4\" x2=\"78.4\" y2=\"155.6\" stroke=\"#2f6fca\" stroke-width=\"3\"/><line x1=\"78.4\" y1=\"155.6\" x2=\"321.6\" y2=\"155.6\" stroke=\"#2f6fca\" stroke-width=\"3\"/><line x1=\"321.6\" y1=\"155.6\" x2=\"321.6\" y2=\"64.4\" stroke=\"#2f6fca\" stroke-width=\"3\"/><text x=\"200.0\" y=\"52.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">vägg</text><text x=\"200.0\" y=\"177.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">staket, totalt 40 m</text><text x=\"200.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">hage</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Teckna sidorna med en variabel</p><p>Låt de två sidorna vinkelrätt mot väggen vara \\(x\\) m. Staketet räcker då till \\(40-2x\\) m längs väggen.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Teckna arean som en andragradsfunktion</p><div class=\"facit-matte\">\\[A(x)=x(40-2x)=-2x^2+40x\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Maximum ligger mitt mellan nollställena</p><p>\\(A(x)=0\\) när \\(x=0\\) och \\(x=20\\). Symmetrilinjen är \\(x=10\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna största arean</p><div class=\"facit-matte\">\\[A(10)=10\\cdot(40-20)=200\\]</div><p>Hagen blir 10 m bred och 20 m lång.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> 200 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla sidorna mot väggen \\(x\\)</p><p>Staketet räcker då till \\(40-2x\\) m längs väggen.</p></li><li><p class=\"facit-rubrik\">Arean som andragradsfunktion: \\(A(x)=x(40-2x)\\)</p><div class=\"facit-matte\">\\[A(x)=-2x^2+40x\\]</div></li><li><p class=\"facit-rubrik\">Största värdet ligger mitt mellan nollställena</p><div class=\"facit-matte\">\\[x=0\\ \\text{och}\\ x=20\\]</div><div class=\"facit-matte\">\\[x=\\frac{0+20}{2}=10\\]</div></li><li><p class=\"facit-rubrik\">Största arean</p><div class=\"facit-matte\">\\[A(10)=10\\cdot(40-20)=200\\]</div><p>Hagen blir 10 m bred och 20 m lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 m².</p></div>",
     "familj": "Största och minsta area",
     "formaga": [
       "problemlösning",
@@ -42278,7 +42293,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 200,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2051",
@@ -42292,7 +42308,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "halva toppvinkeln i likbent triangel",
     "t": "<p>I triangeln \\(ABC\\) är \\(AB=AC\\) och vinkeln \\(B\\) är \\(64^\\circ\\). Bisektrisen till vinkeln \\(A\\) skär \\(BC\\) i punkten \\(D\\). Bestäm vinkeln \\(BAD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Likbent triangel ABC med AB = AC och basvinkeln 64 grader vid B. Bisektrisen från A når BC i D.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"200.0,48.0 110.3,232.0 289.7,232.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"200.0\" y1=\"48.0\" x2=\"200.0\" y2=\"232.0\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><path d=\"M 122.5 206.8 A 28 28 0 0 1 138.3 232.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"146.7\" y=\"214.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">64°</text><path d=\"M 184.2 80.4 A 36 36 0 0 0 200.0 84.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"188.5\" y=\"102.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">?</text><text x=\"200.0\" y=\"38.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"96.9\" y=\"243.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"303.1\" y=\"243.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"200.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Likbent triangel ger lika basvinklar</p><p>\\(AB=AC\\), så \\(\\angle C=\\angle B=64^\\circ\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna toppvinkeln med vinkelsumman</p><div class=\"facit-matte\">\\[\\angle A=180^\\circ-2\\cdot64^\\circ=52^\\circ\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Bisektrisen delar vinkeln mitt itu</p><div class=\"facit-matte\">\\[\\angle BAD=\\frac{52^\\circ}{2}=26^\\circ\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(26^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basvinklarna är lika: \\(AB=AC\\) ger \\(\\angle C=\\angle B\\)</p><div class=\"facit-matte\">\\[\\angle C=64^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[\\angle A=180^\\circ-2\\cdot64^\\circ=52^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Bisektrisen halverar vinkeln \\(A\\)</p><div class=\"facit-matte\">\\[\\angle BAD=\\frac{52^\\circ}{2}=26^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(26^\\circ\\).</p></div>",
     "familj": "Vinklar i deltrianglar",
     "formaga": [
       "begrepp",
@@ -42304,12 +42320,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilken vinkel har triangeln vid C? Räkna sedan ut vinkeln A.</p>",
+    "ledtrad": "<p>Vilken vinkel har triangeln vid \\(C\\)? Räkna sedan ut vinkeln \\(A\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 26,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2052",
@@ -42323,7 +42340,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "välja sats för skärande kordor",
     "t": "<p>I triangeln \\(ABC\\) vet du vinklarna vid \\(A\\) och \\(B\\). Du vill bestämma yttervinkeln vid \\(C\\) direkt, utan att först räkna ut vinkeln vid \\(C\\). Ange vilken sats du använder.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Triangeln ABC där sidan BC är förlängd förbi C. Vinklarna vid A och B är kända, och yttervinkeln vid C är markerad med ett frågetecken.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"95.7\" y1=\"200.0\" x2=\"264.3\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"264.3\" y1=\"200.0\" x2=\"163.4\" y2=\"91.8\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"163.4\" y1=\"91.8\" x2=\"95.7\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"163.4\" y1=\"91.8\" x2=\"115.1\" y2=\"40.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M 116.7 200.0 A 21 21 0 0 0 106.9 182.2\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><path d=\"M 236.3 200.0 A 28 28 0 0 1 245.2 179.5\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"1.8\"/><path d=\"M 148.3 75.7 A 22 22 0 0 0 151.7 110.4\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><circle cx=\"95.7\" cy=\"200.0\" r=\"3.5\" fill=\"#172b3a\"/><circle cx=\"264.3\" cy=\"200.0\" r=\"3.5\" fill=\"#172b3a\"/><circle cx=\"163.4\" cy=\"91.8\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"85.4\" y=\"215.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"276.9\" y=\"213.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"164.7\" y=\"81.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"130.6\" y=\"185.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">58°</text><text x=\"221.5\" y=\"186.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">47°</text><text x=\"131.2\" y=\"99.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">?</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Vilken sats handlar om en yttervinkel?</p><p>Yttervinkelsatsen: en yttervinkel i en triangel är lika med summan av de två inre vinklar som inte ligger intill den.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Därför behövs inte vinkeln vid C</p><p>Med vinklarna i figuren blir yttervinkeln \\(58^\\circ+47^\\circ=105^\\circ\\) direkt.</p></div><p class=\"facit-svar\"><strong>Svar:</strong> Yttervinkelsatsen</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yttervinkelsatsen: yttervinkeln \\(=\\angle A+\\angle B\\)</p><p>En yttervinkel i en triangel är lika med summan av de två inre vinklar som inte ligger intill den.</p></li><li><p class=\"facit-rubrik\">Vinkeln vid \\(C\\) behövs inte</p><div class=\"facit-matte\">\\[58^\\circ+47^\\circ=105^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Yttervinkelsatsen</p></div>",
     "familj": "Välj en geometrisk sats",
     "formaga": [
       "begrepp"
@@ -42359,7 +42376,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Den gäller sidlängder i rätvinkliga trianglar."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.2061",
@@ -50826,7 +50844,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "antal kakelplattor på ett golv",
     "t": "<p>Ett badrumsgolv är en rektangel som är 4,2 m lång och 2,7 m bred. Det ska täckas med kvadratiska klinkerplattor med sidan 30 cm. Hur många plattor behövs, om inga plattor behöver kapas?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Ett rektangulärt golv som är 4,2 m långt och 2,7 m brett. En kvadratisk platta med sidan 30 cm är markerad i ett hörn, och en rad och en kolumn plattor antyds.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"95.8,182.0 110.7,182.0 110.7,167.1 95.8,167.1\" fill=\"#d9622b\" fill-opacity=\"0.5\"/><polygon points=\"95.8,182.0 304.2,182.0 304.2,48.0 95.8,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"110.7\" y1=\"182.0\" x2=\"110.7\" y2=\"48.0\" stroke=\"#7a8794\" stroke-width=\"1\"/><line x1=\"95.8\" y1=\"167.1\" x2=\"304.2\" y2=\"167.1\" stroke=\"#7a8794\" stroke-width=\"1\"/><text x=\"200.0\" y=\"203.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4,2 m</text><text x=\"332.7\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2,7 m</text><text x=\"129.2\" y=\"158.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">30 cm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna i samma enhet</p><p>Golvet är 420 cm långt och 270 cm brett. Plattan har sidan 30 cm.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Hur många plattor får plats längs varje sida?</p><div class=\"facit-matte\">\\[\\frac{420}{30}=14,\\qquad\\frac{270}{30}=9\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Multiplicera antalet i varje riktning</p><div class=\"facit-matte\">\\[14\\cdot9=126\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Kontrollera med areorna</p><p>Golvet är \\(42\\cdot27=1134\\) dm² och en platta är \\(3\\cdot3=9\\) dm². \\(1134/9=126\\).</p></div><p class=\"facit-svar\"><strong>Svar:</strong> 126 plattor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna i centimeter</p><div class=\"facit-matte\">\\[4{,}2\\ \\text{m}=420\\ \\text{cm}\\]</div><div class=\"facit-matte\">\\[2{,}7\\ \\text{m}=270\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Antal plattor längs varje sida</p><div class=\"facit-matte\">\\[\\frac{420}{30}=14\\]</div><div class=\"facit-matte\">\\[\\frac{270}{30}=9\\]</div></li><li><p class=\"facit-rubrik\">Antal plattor: rader gånger kolumner</p><div class=\"facit-matte\">\\[14\\cdot9=126\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med areorna: \\(\\dfrac{A_{\\text{golv}}}{A_{\\text{platta}}}\\)</p><div class=\"facit-matte\">\\[\\frac{420\\cdot270}{30\\cdot30}=126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126 plattor.</p></div>",
     "familj": "Areor i sammansatta figurer",
     "formaga": [
       "procedur",
@@ -50842,7 +50860,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "rättSvar": 126,
     "tolerans": 0,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2097",
@@ -50856,7 +50875,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "vinkeln i nocken på ett sadeltak",
     "t": "<p>Ett sadeltak sett från gaveln är en likbent triangel. Taket lutar \\(35^\\circ\\) mot det vågräta på båda sidor. Bestäm vinkeln \\(x\\) i nocken, högst upp.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"En likbent triangel som visar ett sadeltak från gaveln. Vinklarna vid takfötterna är 35 grader och vinkeln x i nocken är okänd.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"48.0,163.2 352.0,163.2 200.0,56.8\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 82.0 163.2 A 34 34 0 0 0 75.9 143.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"94.7\" y=\"153.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">35°</text><path d=\"M 324.1 143.7 A 34 34 0 0 0 318.0 163.2\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"305.3\" y=\"153.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">35°</text><path d=\"M 178.7 71.7 A 26 26 0 0 0 221.3 71.7\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"200.0\" y=\"102.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Taket och vinden bildar en triangel</p><p>Båda vinklarna vid takfötterna är \\(35^\\circ\\), och vinkelsumman i en triangel är \\(180^\\circ\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna vinkeln i nocken</p><div class=\"facit-matte\">\\[x=180^\\circ-2\\cdot35^\\circ=110^\\circ\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(110^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Takets båda vinklar vid takfötterna är \\(35^\\circ\\)</p></li><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-2\\cdot35^\\circ=110^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(110^\\circ\\).</p></div>",
     "familj": "Vinklar i deltrianglar",
     "formaga": [
       "procedur",
@@ -50873,7 +50892,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 110,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2098",
@@ -50887,7 +50907,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "area av en drake ur diagonalerna",
     "t": "<p>En drake har formen av en fyrhörning vars diagonaler är vinkelräta mot varandra. Diagonalerna är 60 cm och 90 cm. Bestäm drakens area.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"En drakformad fyrhörning med vinkelräta diagonaler. Den vågräta diagonalen är 60 cm och den lodräta 90 cm.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"200.0,48.0 261.3,99.1 200.0,232.0 138.7,99.1\" fill=\"#2f6fca\" fill-opacity=\"0.15\"/><polygon points=\"200.0,48.0 261.3,99.1 200.0,232.0 138.7,99.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"138.7\" y1=\"99.1\" x2=\"261.3\" y2=\"99.1\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"200.0\" y1=\"48.0\" x2=\"200.0\" y2=\"232.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"213.0,99.1 213.0,86.1 200.0,86.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"177.2\" y=\"95.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">60 cm</text><text x=\"223\" y=\"198.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">90 cm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Dela draken längs den vågräta diagonalen</p><p>Det ger två trianglar med basen 60 cm. Deras höjder \\(h_1\\) och \\(h_2\\) är tillsammans den lodräta diagonalen: \\(h_1+h_2=90\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Lägg ihop trianglarnas areor</p><div class=\"facit-matte\">\\[\\frac{60\\cdot h_1}{2}+\\frac{60\\cdot h_2}{2}=\\frac{60\\cdot(h_1+h_2)}{2}=\\frac{60\\cdot90}{2}=2700\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2 700 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela draken längs diagonalen på 60 cm</p><p>Det ger två trianglar med basen 60 cm. Deras höjder är tillsammans den andra diagonalen: \\(h_1+h_2=90\\).</p></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\) för båda trianglarna</p><div class=\"facit-matte\">\\[\\frac{60\\cdot h_1}{2}+\\frac{60\\cdot h_2}{2}=\\frac{60(h_1+h_2)}{2}\\]</div><div class=\"facit-matte\">\\[\\frac{60\\cdot90}{2}=2700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 700 cm².</p></div>",
     "familj": "Areor i sammansatta figurer",
     "formaga": [
       "procedur",
@@ -50904,7 +50924,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 2700,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2099",
@@ -50919,7 +50940,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "omkretsen av en löparbana",
     "t": "<p>En löparbana består av två raka sträckor på 100 m och två halvcirklar. Avståndet mellan de raka sträckorna är 60 m. Hur lång är ett varv längs banans innerkant?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 220\" role=\"img\" aria-label=\"En löparbana med två raka sträckor på 100 m och två halvcirklar i ändarna. Avståndet mellan raksträckorna är 60 m.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"303.3,172.0 308.2,171.8 313.0,171.2 317.8,170.3 322.5,169.0 327.1,167.3 331.5,165.2 335.7,162.9 339.8,160.2 343.6,157.1 347.2,153.8 350.5,150.3 353.5,146.4 356.2,142.4 358.6,138.1 360.6,133.7 362.3,129.2 363.6,124.5 364.6,119.7 365.1,114.9 365.3,110.0 365.1,105.1 364.6,100.3 363.6,95.5 362.3,90.8 360.6,86.3 358.6,81.9 356.2,77.6 353.5,73.6 350.5,69.7 347.2,66.2 343.6,62.9 339.8,59.8 335.7,57.1 331.5,54.8 327.1,52.7 322.5,51.0 317.8,49.7 313.0,48.8 308.2,48.2 303.3,48.0 96.7,48.0 91.8,48.2 87.0,48.8 82.2,49.7 77.5,51.0 72.9,52.7 68.5,54.8 64.3,57.1 60.2,59.8 56.4,62.9 52.8,66.2 49.5,69.7 46.5,73.6 43.8,77.6 41.4,81.9 39.4,86.3 37.7,90.8 36.4,95.5 35.4,100.3 34.9,105.1 34.7,110.0 34.9,114.9 35.4,119.7 36.4,124.5 37.7,129.2 39.4,133.7 41.4,138.1 43.8,142.4 46.5,146.4 49.5,150.3 52.8,153.8 56.4,157.1 60.2,160.2 64.3,162.9 68.5,165.2 72.9,167.3 77.5,169.0 82.2,170.3 87.0,171.2 91.8,171.8 96.7,172.0\" fill=\"#7a8794\" fill-opacity=\"0.15\"/><polyline points=\"303.3,172.0 305.0,172.0 306.6,171.9 308.2,171.8 309.8,171.7 311.4,171.5 313.0,171.2 314.6,171.0 316.2,170.6 317.8,170.3 319.4,169.9 320.9,169.4 322.5,169.0 324.0,168.4 325.6,167.9 327.1,167.3 328.6,166.6 330.0,166.0 331.5,165.2 332.9,164.5 334.3,163.7 335.7,162.9 337.1,162.0 338.5,161.1 339.8,160.2 341.1,159.2 342.4,158.2 343.6,157.1 344.8,156.1 346.0,155.0 347.2,153.8 348.3,152.7 349.4,151.5 350.5,150.3 351.5,149.0 352.5,147.7 353.5,146.4 354.4,145.1 355.3,143.8 356.2,142.4 357.0,141.0 357.8,139.6 358.6,138.1 359.3,136.7 360.0,135.2 360.6,133.7 361.2,132.2 361.8,130.7 362.3,129.2 362.8,127.6 363.2,126.0 363.6,124.5 364.0,122.9 364.3,121.3 364.6,119.7 364.8,118.1 365.0,116.5 365.1,114.9 365.2,113.2 365.3,111.6 365.3,110.0 365.3,108.4 365.2,106.8 365.1,105.1 365.0,103.5 364.8,101.9 364.6,100.3 364.3,98.7 364.0,97.1 363.6,95.5 363.2,94.0 362.8,92.4 362.3,90.8 361.8,89.3 361.2,87.8 360.6,86.3 360.0,84.8 359.3,83.3 358.6,81.9 357.8,80.4 357.0,79.0 356.2,77.6 355.3,76.2 354.4,74.9 353.5,73.6 352.5,72.3 351.5,71.0 350.5,69.7 349.4,68.5 348.3,67.3 347.2,66.2 346.0,65.0 344.8,63.9 343.6,62.9 342.4,61.8 341.1,60.8 339.8,59.8 338.5,58.9 337.1,58.0 335.7,57.1 334.3,56.3 332.9,55.5 331.5,54.8 330.0,54.0 328.6,53.4 327.1,52.7 325.6,52.1 324.0,51.6 322.5,51.0 320.9,50.6 319.4,50.1 317.8,49.7 316.2,49.4 314.6,49.0 313.0,48.8 311.4,48.5 309.8,48.3 308.2,48.2 306.6,48.1 305.0,48.0 303.3,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><polyline points=\"96.7,48.0 95.0,48.0 93.4,48.1 91.8,48.2 90.2,48.3 88.6,48.5 87.0,48.8 85.4,49.0 83.8,49.4 82.2,49.7 80.6,50.1 79.1,50.6 77.5,51.0 76.0,51.6 74.4,52.1 72.9,52.7 71.4,53.4 70.0,54.0 68.5,54.8 67.1,55.5 65.7,56.3 64.3,57.1 62.9,58.0 61.5,58.9 60.2,59.8 58.9,60.8 57.6,61.8 56.4,62.9 55.2,63.9 54.0,65.0 52.8,66.2 51.7,67.3 50.6,68.5 49.5,69.7 48.5,71.0 47.5,72.3 46.5,73.6 45.6,74.9 44.7,76.2 43.8,77.6 43.0,79.0 42.2,80.4 41.4,81.9 40.7,83.3 40.0,84.8 39.4,86.3 38.8,87.8 38.2,89.3 37.7,90.8 37.2,92.4 36.8,94.0 36.4,95.5 36.0,97.1 35.7,98.7 35.4,100.3 35.2,101.9 35.0,103.5 34.9,105.1 34.8,106.8 34.7,108.4 34.7,110.0 34.7,111.6 34.8,113.2 34.9,114.9 35.0,116.5 35.2,118.1 35.4,119.7 35.7,121.3 36.0,122.9 36.4,124.5 36.8,126.0 37.2,127.6 37.7,129.2 38.2,130.7 38.8,132.2 39.4,133.7 40.0,135.2 40.7,136.7 41.4,138.1 42.2,139.6 43.0,141.0 43.8,142.4 44.7,143.8 45.6,145.1 46.5,146.4 47.5,147.7 48.5,149.0 49.5,150.3 50.6,151.5 51.7,152.7 52.8,153.8 54.0,155.0 55.2,156.1 56.4,157.1 57.6,158.2 58.9,159.2 60.2,160.2 61.5,161.1 62.9,162.0 64.3,162.9 65.7,163.7 67.1,164.5 68.5,165.2 70.0,166.0 71.4,166.6 72.9,167.3 74.4,167.9 76.0,168.4 77.5,169.0 79.1,169.4 80.6,169.9 82.2,170.3 83.8,170.6 85.4,171.0 87.0,171.2 88.6,171.5 90.2,171.7 91.8,171.8 93.4,171.9 95.0,172.0 96.7,172.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><line x1=\"96.7\" y1=\"172.0\" x2=\"303.3\" y2=\"172.0\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><line x1=\"96.7\" y1=\"48.0\" x2=\"303.3\" y2=\"48.0\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><line x1=\"303.3\" y1=\"172.0\" x2=\"303.3\" y2=\"48.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"200.0\" y=\"161.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">100 m</text><text x=\"278.5\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">60 m</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">De två halvcirklarna blir en hel cirkel</p><p>Halvcirklarnas diameter är avståndet mellan de raka sträckorna, 60 m. Tillsammans är de en cirkel med omkretsen \\(\\pi\\cdot60\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Lägg ihop raksträckor och kurvor</p><div class=\"facit-matte\">\\[2\\cdot100+\\pi\\cdot60\\approx200+188{,}5=388{,}5\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 388,5 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två halvcirklarna blir en hel cirkel med diametern 60 m</p></li><li><p class=\"facit-rubrik\">Cirkelns omkrets: \\(O=\\pi d\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot60\\approx188{,}5\\]</div></li><li><p class=\"facit-rubrik\">Raksträckor och kurvor</p><div class=\"facit-matte\">\\[2\\cdot100+188{,}5=388{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 388,5 m.</p></div>",
     "familj": "Areor i sammansatta figurer",
     "formaga": [
       "procedur",
@@ -50936,7 +50957,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 388.5,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2100",
@@ -50951,7 +50973,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "glasarea i ett fönster med halvcirkel",
     "t": "<p>Ett fönster består av en rektangel som är 1,2 m bred och 1,4 m hög, med en halvcirkel ovanpå. Halvcirkelns diameter är lika med fönstrets bredd. Bestäm glasytans area.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Ett fönster format som en rektangel, 1,2 m bred och 1,4 m hög, med en halvcirkel ovanpå.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"138.8,252.0 261.2,252.0 261.2,109.2 261.2,109.2 260.9,102.8 259.9,96.5 258.2,90.3 255.9,84.3 253.0,78.6 249.5,73.2 245.5,68.2 241.0,63.7 236.0,59.7 230.6,56.2 224.9,53.3 218.9,51.0 212.7,49.3 206.4,48.3 200.0,48.0 193.6,48.3 187.3,49.3 181.1,51.0 175.1,53.3 169.4,56.2 164.0,59.7 159.0,63.7 154.5,68.2 150.5,73.2 147.0,78.6 144.1,84.3 141.8,90.3 140.1,96.5 139.1,102.8 138.8,109.2 138.8,109.2\" fill=\"#2f6fca\" fill-opacity=\"0.12\"/><polyline points=\"261.2,109.2 261.2,107.6 261.1,106.0 261.0,104.4 260.9,102.8 260.7,101.2 260.4,99.6 260.2,98.0 259.9,96.5 259.5,94.9 259.1,93.4 258.7,91.8 258.2,90.3 257.7,88.8 257.1,87.3 256.5,85.8 255.9,84.3 255.2,82.9 254.5,81.4 253.8,80.0 253.0,78.6 252.2,77.2 251.3,75.9 250.4,74.5 249.5,73.2 248.6,71.9 247.6,70.7 246.5,69.5 245.5,68.2 244.4,67.1 243.3,65.9 242.1,64.8 241.0,63.7 239.7,62.7 238.5,61.6 237.3,60.6 236.0,59.7 234.7,58.8 233.3,57.9 232.0,57.0 230.6,56.2 229.2,55.4 227.8,54.7 226.3,54.0 224.9,53.3 223.4,52.7 221.9,52.1 220.4,51.5 218.9,51.0 217.4,50.5 215.8,50.1 214.3,49.7 212.7,49.3 211.2,49.0 209.6,48.8 208.0,48.5 206.4,48.3 204.8,48.2 203.2,48.1 201.6,48.0 200.0,48.0 198.4,48.0 196.8,48.1 195.2,48.2 193.6,48.3 192.0,48.5 190.4,48.8 188.8,49.0 187.3,49.3 185.7,49.7 184.2,50.1 182.6,50.5 181.1,51.0 179.6,51.5 178.1,52.1 176.6,52.7 175.1,53.3 173.7,54.0 172.2,54.7 170.8,55.4 169.4,56.2 168.0,57.0 166.7,57.9 165.3,58.8 164.0,59.7 162.7,60.6 161.5,61.6 160.3,62.7 159.0,63.7 157.9,64.8 156.7,65.9 155.6,67.1 154.5,68.2 153.5,69.5 152.4,70.7 151.4,71.9 150.5,73.2 149.6,74.5 148.7,75.9 147.8,77.2 147.0,78.6 146.2,80.0 145.5,81.4 144.8,82.9 144.1,84.3 143.5,85.8 142.9,87.3 142.3,88.8 141.8,90.3 141.3,91.8 140.9,93.4 140.5,94.9 140.1,96.5 139.8,98.0 139.6,99.6 139.3,101.2 139.1,102.8 139.0,104.4 138.9,106.0 138.8,107.6 138.8,109.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><polygon points=\"138.8,252.0 261.2,252.0 261.2,109.2 138.8,109.2\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"200.0\" y=\"241.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,2 m</text><text x=\"289.7\" y=\"185.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,4 m</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Dela fönstret i en rektangel och en halvcirkel</p><div class=\"facit-matte\">\\[A_{\\text{rektangel}}=1{,}2\\cdot1{,}4=1{,}68\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Halvcirkelns radie är halva bredden</p><p>Radien är 0,6 m.</p><div class=\"facit-matte\">\\[A_{\\text{halvcirkel}}=\\frac{\\pi\\cdot0{,}6^2}{2}\\approx0{,}565\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[1{,}68+0{,}565\\approx2{,}25\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 2,25 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[1{,}2\\cdot1{,}4=1{,}68\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\), halva cirkeln med \\(r=0{,}6\\)</p><div class=\"facit-matte\">\\[\\frac{\\pi\\cdot0{,}6^2}{2}\\approx0{,}565\\]</div></li><li><p class=\"facit-rubrik\">Glasytan är rektangeln plus halvcirkeln</p><div class=\"facit-matte\">\\[1{,}68+0{,}565\\approx2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,25 m².</p></div>",
     "familj": "Areor i sammansatta figurer",
     "formaga": [
       "procedur",
@@ -50968,7 +50990,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 2.25,
     "tolerans": 0.005,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2101",
@@ -50983,7 +51006,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "får en bräda plats snett genom en dörr",
     "t": "<p>En dörröppning är 2,0 m hög och 0,9 m bred. Ett tunt, 2,3 m långt skivmaterial ska föras rakt igenom öppningen och hela tiden hållas parallellt med dörren, snett från ett hörn till det motsatta. Skivan får inte lutas bakåt genom dörren. Avgör om det går. Motivera ditt svar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"En rektangulär dörröppning, 2,0 m hög och 0,9 m bred, med diagonalen streckad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"154.1,252.0 245.9,252.0 245.9,48.0 154.1,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"154.1\" y1=\"252.0\" x2=\"245.9\" y2=\"48.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"200.0\" y=\"241.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">0,9 m</text><text x=\"274.4\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2,0 m</text></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Den längsta sträckan i en rektangel är diagonalen</p><p>Skivan får plats i dörrens plan bara om den är högst lika lång som öppningens diagonal.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna diagonalen med Pythagoras sats</p><div class=\"facit-matte\">\\[d=\\sqrt{2{,}0^2+0{,}9^2}=\\sqrt{4{,}81}\\approx2{,}19\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Jämför med skivans längd</p><p>\\(2{,}19\\ \\text{m}<2{,}3\\ \\text{m}\\). Skivan är för lång för att föras igenom parallellt med dörren. (Lutar man den bakåt genom dörren går den in, men det tillåter inte uppgiften.)</p></div><p class=\"facit-svar\"><strong>Svar:</strong> Nej, diagonalen är bara ungefär 2,19 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den längsta sträckan i en rektangel är diagonalen</p><p>Skivan får plats i dörrens plan bara om den högst är lika lång som diagonalen.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{2{,}0^2+0{,}9^2}\\]</div><div class=\"facit-matte\">\\[d=\\sqrt{4{,}81}\\approx2{,}19\\]</div></li><li><p class=\"facit-rubrik\">Jämför: \\(2{,}19\\ \\text{m}<2{,}3\\ \\text{m}\\)</p><p>Skivan är för lång för att föras igenom parallellt med dörren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, diagonalen är bara cirka 2,19 m.</p></div>",
     "familj": "Välj en geometrisk sats",
     "formaga": [
       "problemlösning",
@@ -51006,12 +51029,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "kommentar": "Man kan inte lägga ihop höjd och bredd. Den längsta sträckan är diagonalen."
       },
       {
-        "txt": "Ja, diagonalen är ungefär 2,4 m.",
+        "txt": "Ja, diagonalen är cirka 2,4 m.",
         "ratt": false,
-        "kommentar": "Räkna igen: √(4 + 0,81) ≈ 2,19."
+        "kommentar": "Räkna igen: \\(\\sqrt{4+0{,}81}\\approx2{,}19\\)."
       },
       {
-        "txt": "Nej, diagonalen är bara ungefär 2,19 m.",
+        "txt": "Nej, diagonalen är bara cirka 2,19 m.",
         "ratt": true,
         "kommentar": "Pythagoras sats ger diagonalen."
       },
@@ -51020,7 +51043,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "Skivan är tunn, så det är längden som avgör."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2102",
@@ -51034,7 +51058,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "avstånd med linjal och utsträckt arm",
     "t": "<p>Elsa håller en linjal lodrätt på armlängds avstånd, 60 cm från ögat. En person som är 1,8 m lång täcks exakt av 2 cm på linjalen. Hur långt bort står personen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 432 230\" role=\"img\" aria-label=\"Skiss, inte skalenlig. Synlinjer från ögat till personens huvud och fötter passerar linjalens ändar. Linjalen är 60 cm från ögat och 2 cm av den täcker personen som är 1,8 m lång.\" style=\"width:100%;max-width:432px\"><rect x=\"1\" y=\"1\" width=\"430\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"81.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"40.0\" y1=\"115.0\" x2=\"380.0\" y2=\"149.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"134.4\" y1=\"105.6\" x2=\"134.4\" y2=\"124.4\" stroke=\"#2f6fca\" stroke-width=\"4\"/><line x1=\"380.0\" y1=\"81.0\" x2=\"380.0\" y2=\"149.0\" stroke=\"#172b3a\" stroke-width=\"4\"/><circle cx=\"40.0\" cy=\"115.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"40.0\" y=\"137.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">öga</text><text x=\"134.4\" y=\"97.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2 cm</text><text x=\"388.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,8 m</text><text x=\"87.2\" y=\"144.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">60 cm</text><text x=\"257.2\" y=\"171.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">?</text></svg></span><p>(Figuren är inte skalenlig.)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Synlinjerna ger två likformiga trianglar</p><p>Båda trianglarna har spetsen i ögat. Den lilla har linjalbiten som sida och den stora har personen.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Bestäm skalan i samma enhet</p><div class=\"facit-matte\">\\[\\frac{180\\ \\text{cm}}{2\\ \\text{cm}}=90\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Avståndet förstoras lika mycket</p><div class=\"facit-matte\">\\[90\\cdot60\\ \\text{cm}=5400\\ \\text{cm}=54\\ \\text{m}\\]</div></div><p>Avrundat till en värdesiffra blir avståndet 50 m.</p><p class=\"facit-svar\"><strong>Svar:</strong> 54 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synlinjerna ger två likformiga trianglar: \\(\\dfrac{\\text{avstånd}}{60}=\\dfrac{180}{2}\\)</p><p>Den lilla har linjalbiten som sida och den stora har personen.</p></li><li><p class=\"facit-rubrik\">Skalan i samma enhet</p><div class=\"facit-matte\">\\[\\frac{180\\ \\text{cm}}{2\\ \\text{cm}}=90\\]</div></li><li><p class=\"facit-rubrik\">Avståndet förstoras lika mycket</p><div class=\"facit-matte\">\\[90\\cdot60\\ \\text{cm}=5400\\ \\text{cm}\\]</div><div class=\"facit-matte\">\\[5400\\ \\text{cm}=54\\ \\text{m}\\]</div><p>Avrundat till en värdesiffra blir avståndet 50 m, och det svaret godtas också.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54 m.</p></div>",
     "familj": "Bevis och tillämpningar med likformighet",
     "formaga": [
       "procedur"
@@ -51050,8 +51074,14 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 54,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
-  ,"svarTabell":[[50]]},
+    "svarEnhet": "m",
+    "svarTabell": [
+      [
+        50
+      ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.2103",
     "kap": 3,
@@ -51065,7 +51095,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "del av pizzakartong som pizzan inte täcker",
     "t": "<p>En rund pizza med diametern 30 cm ligger i en kvadratisk kartong med sidan 32 cm. Hur stor del av kartongens botten täcks inte av pizzan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"En kvadratisk kartong med sidan 32 cm och en rund pizza med diametern 30 cm i mitten. Ytan utanför pizzan är grå.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"118.0,212.0 282.0,212.0 282.0,48.0 118.0,48.0\" fill=\"#7a8794\" fill-opacity=\"0.35\"/><polygon points=\"276.9,130.0 276.6,123.3 275.7,116.7 274.3,110.1 272.2,103.7 269.7,97.5 266.6,91.6 263.0,85.9 258.9,80.6 254.4,75.6 249.4,71.1 244.1,67.0 238.4,63.4 232.5,60.3 226.3,57.8 219.9,55.7 213.3,54.3 206.7,53.4 200.0,53.1 193.3,53.4 186.7,54.3 180.1,55.7 173.7,57.8 167.5,60.3 161.6,63.4 155.9,67.0 150.6,71.1 145.6,75.6 141.1,80.6 137.0,85.9 133.4,91.6 130.3,97.5 127.8,103.7 125.7,110.1 124.3,116.7 123.4,123.3 123.1,130.0 123.4,136.7 124.3,143.3 125.7,149.9 127.8,156.3 130.3,162.5 133.4,168.4 137.0,174.1 141.1,179.4 145.6,184.4 150.6,188.9 155.9,193.0 161.6,196.6 167.5,199.7 173.7,202.2 180.1,204.3 186.7,205.7 193.3,206.6 200.0,206.9 206.7,206.6 213.3,205.7 219.9,204.3 226.3,202.2 232.5,199.7 238.4,196.6 244.1,193.0 249.4,188.9 254.4,184.4 258.9,179.4 263.0,174.1 266.6,168.4 269.7,162.5 272.2,156.3 274.3,149.9 275.7,143.3 276.6,136.7 276.9,130.0\" fill=\"#ffffff\" fill-opacity=\"1\"/><circle cx=\"200.0\" cy=\"130.0\" r=\"76.9\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"2\"/><polygon points=\"118.0,212.0 282.0,212.0 282.0,48.0 118.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"123.1\" y1=\"130.0\" x2=\"276.9\" y2=\"130.0\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"200.0\" y=\"201.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">32 cm</text><text x=\"200.0\" y=\"122.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">30 cm</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Område som inte täcks = kvadrat minus cirkel</p><div class=\"facit-matte\">\\[A_{\\text{kvadrat}}=32^2=1024\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Pizzans radie är halva diametern</p><p>Radien är 15 cm.</p><div class=\"facit-matte\">\\[A_{\\text{pizza}}=\\pi\\cdot15^2=225\\pi\\approx706{,}9\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Ta skillnaden</p><div class=\"facit-matte\">\\[1024-225\\pi\\approx317{,}1\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 317,1 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[32^2=1024\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\) med \\(r=15\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot15^2=225\\pi\\approx706{,}9\\]</div></li><li><p class=\"facit-rubrik\">Ytan utan pizza är kvadraten minus cirkeln</p><div class=\"facit-matte\">\\[1024-225\\pi\\approx317{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 317,1 cm².</p></div>",
     "familj": "Areor i sammansatta figurer",
     "formaga": [
       "procedur",
@@ -51082,7 +51112,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 317.1,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2104",
@@ -51097,7 +51128,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "sträcka som minutvisarens spets går",
     "t": "<p>Minutvisaren på en väggklocka är 12 cm lång. Hur lång sträcka går visarens spets på 20 minuter?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"En klocka med minutvisaren som har vridit sig från 12 till 4 på 20 minuter. Visaren är 12 cm lång och spetsens väg är markerad som en båge.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"200.0\" cy=\"130.0\" r=\"82.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><polyline points=\"267.6,169.0 268.3,167.9 269.0,166.7 269.6,165.5 270.2,164.2 270.8,163.0 271.3,161.8 271.9,160.5 272.4,159.3 272.9,158.0 273.4,156.7 273.8,155.4 274.3,154.1 274.7,152.8 275.1,151.5 275.4,150.2 275.8,148.9 276.1,147.6 276.4,146.2 276.7,144.9 276.9,143.6 277.1,142.2 277.3,140.9 277.5,139.5 277.7,138.2 277.8,136.8 277.9,135.4 278.0,134.1 278.0,132.7 278.1,131.4 278.1,130.0 278.1,128.6 278.0,127.3 278.0,125.9 277.9,124.6 277.8,123.2 277.7,121.8 277.5,120.5 277.3,119.1 277.1,117.8 276.9,116.4 276.7,115.1 276.4,113.8 276.1,112.4 275.8,111.1 275.4,109.8 275.1,108.5 274.7,107.2 274.3,105.9 273.8,104.6 273.4,103.3 272.9,102.0 272.4,100.7 271.9,99.5 271.3,98.2 270.8,97.0 270.2,95.8 269.6,94.5 269.0,93.3 268.3,92.1 267.6,91.0 266.9,89.8 266.2,88.6 265.5,87.5 264.7,86.3 264.0,85.2 263.2,84.1 262.4,83.0 261.5,81.9 260.7,80.9 259.8,79.8 258.9,78.8 258.0,77.7 257.1,76.7 256.2,75.8 255.2,74.8 254.2,73.8 253.3,72.9 252.3,72.0 251.2,71.1 250.2,70.2 249.1,69.3 248.1,68.5 247.0,67.6 245.9,66.8 244.8,66.0 243.7,65.3 242.5,64.5 241.4,63.8 240.2,63.1 239.0,62.4 237.9,61.7 236.7,61.0 235.5,60.4 234.2,59.8 233.0,59.2 231.8,58.7 230.5,58.1 229.3,57.6 228.0,57.1 226.7,56.6 225.4,56.2 224.1,55.7 222.8,55.3 221.5,54.9 220.2,54.6 218.9,54.2 217.6,53.9 216.2,53.6 214.9,53.3 213.6,53.1 212.2,52.9 210.9,52.7 209.5,52.5 208.2,52.3 206.8,52.2 205.4,52.1 204.1,52.0 202.7,52.0 201.4,51.9 200.0,51.9\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"4\"/><line x1=\"200.0\" y1=\"130.0\" x2=\"200.0\" y2=\"51.9\" stroke=\"#7a8794\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"200.0\" y1=\"130.0\" x2=\"267.6\" y2=\"169.0\" stroke=\"#172b3a\" stroke-width=\"3.5\"/><text x=\"246.0\" y=\"133.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">12 cm</text><circle cx=\"200.0\" cy=\"130.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"200.0\" y=\"43.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">12</text><text x=\"279.6\" y=\"179.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Hur stor del av ett varv?</p><p>Minutvisaren går ett varv på 60 minuter. 20 minuter är \\(\\frac{20}{60}=\\frac13\\) varv.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna en tredjedel av omkretsen</p><div class=\"facit-matte\">\\[\\frac{2\\pi\\cdot12}{3}=8\\pi\\approx25{,}1\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 25,1 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel av ett varv</p><div class=\"facit-matte\">\\[\\frac{20}{60}=\\frac13\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns omkrets: \\(O=2\\pi r\\), en tredjedel</p><div class=\"facit-matte\">\\[\\frac{2\\pi\\cdot12}{3}=8\\pi\\]</div><div class=\"facit-matte\">\\[8\\pi\\approx25{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,1 cm.</p></div>",
     "familj": "Radier, kordor och tangenter",
     "formaga": [
       "procedur"
@@ -51113,7 +51144,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 25.1,
     "tolerans": 0.05,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2105",
@@ -51127,7 +51159,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "vinkel mellan sida och diagonal i regelbunden femhörning",
     "t": "<p>I den regelbundna femhörningen \\(ABCDE\\) är varje vinkel \\(108^\\circ\\). Diagonalerna \\(AC\\) och \\(AD\\) är dragna. Bestäm vinkeln \\(x=\\angle ACD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"En regelbunden femhörning ABCDE med diagonalerna AC och AD. Vinkeln vid B är 108 grader och vinkeln x mellan CA och CD är markerad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"112.5,196.9 220.7,232.0 287.5,140.0 220.7,48.0 112.5,83.1\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"112.5\" y1=\"196.9\" x2=\"287.5\" y2=\"140.0\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><line x1=\"112.5\" y1=\"196.9\" x2=\"220.7\" y2=\"48.0\" stroke=\"#2f6fca\" stroke-width=\"2.5\"/><path d=\"M 195.9 224.0 A 26 26 0 0 1 235.9 211.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"208.0\" y=\"198.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">108°</text><path d=\"M 255.2 150.5 A 34 34 0 0 1 267.5 112.5\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"240.9\" y=\"129.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><text x=\"100.4\" y=\"210.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"225.3\" y=\"251.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"302.5\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">C</text><text x=\"225.3\" y=\"38.7\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">D</text><text x=\"100.4\" y=\"79.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">E</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Triangeln ABC är likbent</p><p>\\(AB=BC\\) eftersom femhörningen är regelbunden. Toppvinkeln vid \\(B\\) är \\(108^\\circ\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna basvinkeln BCA</p><div class=\"facit-matte\">\\[\\angle BCA=\\frac{180^\\circ-108^\\circ}{2}=36^\\circ\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Dra bort den från hela vinkeln vid C</p><p>Hela vinkeln \\(BCD\\) är \\(108^\\circ\\), och diagonalen \\(AC\\) delar den.</p><div class=\"facit-matte\">\\[x=108^\\circ-36^\\circ=72^\\circ\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(72^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln \\(ABC\\) är likbent</p><p>\\(AB=BC\\) i en regelbunden femhörning, och toppvinkeln vid \\(B\\) är \\(108^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Basvinkeln med vinkelsumman</p><div class=\"facit-matte\">\\[\\angle BCA=\\frac{180^\\circ-108^\\circ}{2}=36^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Hela vinkeln vid \\(C\\) är \\(108^\\circ\\)</p><div class=\"facit-matte\">\\[x=108^\\circ-36^\\circ=72^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(72^\\circ\\).</p></div>",
     "familj": "Vinklar i deltrianglar",
     "formaga": [
       "problemlösning",
@@ -51139,12 +51171,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Börja med vinkeln BCA i den likbenta triangeln ABC. Vinkeln vid C är 108° totalt.</p>",
+    "ledtrad": "<p>Börja med vinkeln \\(BCA\\) i den likbenta triangeln \\(ABC\\). Vinkeln vid \\(C\\) är \\(108^\\circ\\) totalt.</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 72,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2106",
@@ -51158,7 +51191,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "rektangel i cirkel med givet sidförhållande",
     "t": "<p>En rektangel har alla fyra hörnen på en cirkel med radien 10 cm. Rektangelns sidor förhåller sig som \\(3:4\\). Bestäm rektangelns area.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" role=\"img\" aria-label=\"En rektangel med sidorna i förhållandet 3 : 4 inskriven i en cirkel. Radien 10 cm är dragen från medelpunkten till ett hörn.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"100.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"80.0,190.0 240.0,190.0 240.0,70.0 80.0,70.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"160.0\" y1=\"130.0\" x2=\"240.0\" y2=\"70.0\" stroke=\"#d9622b\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"190.0\" y=\"94.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">10 cm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Diagonalen är en diameter</p><p>Rektangelns hörn är räta. En rät randvinkel står på en diameter, så diagonalen är \\(2\\cdot10=20\\) cm.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Teckna sidorna med förhållandet 3 : 4</p><p>Kalla sidorna \\(3k\\) och \\(4k\\). Pythagoras sats:</p><div class=\"facit-matte\">\\[(3k)^2+(4k)^2=20^2\\ \\Rightarrow\\ 25k^2=400\\ \\Rightarrow\\ k=4\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna sidorna och arean</p><p>Sidorna är \\(12\\) cm och \\(16\\) cm.</p><div class=\"facit-matte\">\\[12\\cdot16=192\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 192 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är en diameter</p><p>En rät randvinkel står på en diameter.</p><div class=\"facit-matte\">\\[d=2\\cdot10=20\\]</div></li><li><p class=\"facit-rubrik\">Kalla sidorna \\(3k\\) och \\(4k\\). Pythagoras sats</p><div class=\"facit-matte\">\\[(3k)^2+(4k)^2=20^2\\]</div><div class=\"facit-matte\">\\[25k^2=400\\]</div><div class=\"facit-matte\">\\[k^2=16\\]</div><div class=\"facit-matte\">\\[k=4\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div><div class=\"facit-matte\">\\[4\\cdot4=16\\]</div><div class=\"facit-matte\">\\[A=12\\cdot16=192\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 192 cm².</p></div>",
     "familj": "Radier, kordor och tangenter",
     "formaga": [
       "problemlösning",
@@ -51170,12 +51203,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Hur lång är rektangelns diagonal? Kalla sidorna 3k och 4k.</p>",
+    "ledtrad": "<p>Hur lång är rektangelns diagonal? Kalla sidorna \\(3k\\) och \\(4k\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 192,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2107",
@@ -54377,7 +54411,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "area av en gång runt en rabatt",
     "t": "<p>En rektangulär trädgård är 12 m lång och 8 m bred. Längs kanten, innanför staketet, går en grusgång som är 1,5 m bred. Hur stor är grusgångens area?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" role=\"img\" aria-label=\"En rektangulär trädgård, 12 m gånger 8 m, med en grå grusgång som är 1,5 m bred längs kanten och en grön gräsyta i mitten.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"92.0,192.0 308.0,192.0 308.0,48.0 92.0,48.0\" fill=\"#7a8794\" fill-opacity=\"0.35\"/><polygon points=\"119.0,165.0 281.0,165.0 281.0,75.0 119.0,75.0\" fill=\"#2e8b57\" fill-opacity=\"0.35\"/><polygon points=\"92.0,192.0 308.0,192.0 308.0,48.0 92.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"119.0,165.0 281.0,165.0 281.0,75.0 119.0,75.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"200.0\" y=\"213.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">12 m</text><text x=\"329.1\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">8 m</text><text x=\"200.0\" y=\"66.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1,5 m</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Grusgång = hela trädgården minus gräsytan</p><div class=\"facit-matte\">\\[A_{\\text{trädgård}}=12\\cdot8=96\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Gången tar 1,5 m på båda sidor</p><p>Gräsytan i mitten blir \\(12-2\\cdot1{,}5=9\\) m lång och \\(8-2\\cdot1{,}5=5\\) m bred.</p><div class=\"facit-matte\">\\[A_{\\text{gräs}}=9\\cdot5=45\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Ta skillnaden</p><div class=\"facit-matte\">\\[96-45=51\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 51 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\) för hela trädgården</p><div class=\"facit-matte\">\\[12\\cdot8=96\\]</div></li><li><p class=\"facit-rubrik\">Gräsytan: gången tar 1,5 m på båda sidor</p><div class=\"facit-matte\">\\[12-2\\cdot1{,}5=9\\]</div><div class=\"facit-matte\">\\[8-2\\cdot1{,}5=5\\]</div><div class=\"facit-matte\">\\[9\\cdot5=45\\]</div></li><li><p class=\"facit-rubrik\">Grusgången är trädgården minus gräsytan</p><div class=\"facit-matte\">\\[96-45=51\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 51 m².</p></div>",
     "familj": "Areor i sammansatta figurer",
     "formaga": [
       "procedur",
@@ -54394,7 +54428,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 51,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2157",
@@ -54408,7 +54443,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "vinkeln mellan visarna klockan fem",
     "t": "<p>Bestäm den minsta vinkeln mellan timvisaren och minutvisaren när klockan är exakt 5.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"En urtavla där klockan är 5. Minutvisaren pekar på 12 och timvisaren på 5. Vinkeln x mellan dem är markerad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"200.0\" cy=\"130.0\" r=\"82.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"130.0\" x2=\"200.0\" y2=\"71.0\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><line x1=\"200.0\" y1=\"130.0\" x2=\"224.6\" y2=\"172.6\" stroke=\"#172b3a\" stroke-width=\"4.5\"/><path d=\"M 200.0 104.0 A 26 26 0 0 1 213.0 152.5\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"239.6\" y=\"124.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">x</text><circle cx=\"200.0\" cy=\"130.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"235.3\" y=\"73.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">1</text><text x=\"261.1\" y=\"99.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">2</text><text x=\"270.5\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">3</text><text x=\"261.1\" y=\"170.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">4</text><text x=\"235.3\" y=\"196.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">5</text><text x=\"200.0\" y=\"205.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">6</text><text x=\"164.7\" y=\"196.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">7</text><text x=\"138.9\" y=\"170.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">8</text><text x=\"129.5\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">9</text><text x=\"138.9\" y=\"99.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">10</text><text x=\"164.7\" y=\"73.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">11</text><text x=\"200.0\" y=\"64.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7a8794\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">12</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Vinkeln mellan två siffror bredvid varandra</p><div class=\"facit-matte\">\\[\\frac{360^\\circ}{12}=30^\\circ\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna stegen från 12 till 5</p><p>Minutvisaren pekar på 12 och timvisaren på 5. Det är fem steg:</p><div class=\"facit-matte\">\\[5\\cdot30^\\circ=150^\\circ\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Välj den minsta vinkeln</p><p>Åt andra hållet är vinkeln \\(360^\\circ-150^\\circ=210^\\circ\\). Den minsta är \\(150^\\circ\\).</p></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(150^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln mellan två siffror bredvid varandra</p><div class=\"facit-matte\">\\[\\frac{360^\\circ}{12}=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Fem steg från 12 till 5: \\(5\\cdot30^\\circ\\)</p><div class=\"facit-matte\">\\[5\\cdot30^\\circ=150^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den minsta vinkeln</p><p>Åt andra hållet är vinkeln \\(360^\\circ-150^\\circ=210^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(150^\\circ\\).</p></div>",
     "familj": "Vinklar i deltrianglar",
     "formaga": [
       "procedur",
@@ -54425,7 +54460,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 150,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2158",
@@ -54440,7 +54476,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "hur långt en duk hänger ut i hörnen",
     "t": "<p>Ett runt bord har diametern 1,2 m. En kvadratisk duk är precis så stor att bordets kant når mitten av dukens alla sidor. Hur långt är det från bordskanten ut till ett av dukens hörn, mätt längs dukens diagonal?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"En kvadratisk duk med ett runt bord inuti som når mitten av dukens sidor. Längs diagonalen från medelpunkten är bordets radie 0,6 m markerad, och sträckan från bordskanten till dukens hörn är markerad med frågetecken.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"118.0,212.0 282.0,212.0 282.0,48.0 118.0,48.0\" fill=\"#d9622b\" fill-opacity=\"0.15\"/><circle cx=\"200.0\" cy=\"130.0\" r=\"82.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2\"/><polygon points=\"118.0,212.0 282.0,212.0 282.0,48.0 118.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"200.0\" y1=\"130.0\" x2=\"258.0\" y2=\"72.0\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"258.0\" y1=\"72.0\" x2=\"282.0\" y2=\"48.0\" stroke=\"#d9622b\" stroke-width=\"3\"/><circle cx=\"200.0\" cy=\"130.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"223.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f6fca\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">0,6 m</text><text x=\"285\" y=\"72\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">?</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Dukens sida är lika med bordets diameter</p><p>Bordskanten når mitten av dukens sidor, så dukens sida är 1,2 m. Avståndet från mitten till sidan är bordets radie, 0,6 m.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Avståndet från mitten till ett hörn</p><p>Det är halva diagonalen. Pythagoras sats med kateterna 0,6 m:</p><div class=\"facit-matte\">\\[\\sqrt{0{,}6^2+0{,}6^2}=0{,}6\\sqrt2\\approx0{,}849\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Dra bort bordets radie</p><div class=\"facit-matte\">\\[0{,}849-0{,}6\\approx0{,}25\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 0,25 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dukens sida är bordets diameter</p><p>Avståndet från mitten till dukens sida är bordets radie, 0,6 m.</p></li><li><p class=\"facit-rubrik\">Halva diagonalen med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[\\sqrt{0{,}6^2+0{,}6^2}=0{,}6\\sqrt2\\]</div><div class=\"facit-matte\">\\[0{,}6\\sqrt2\\approx0{,}849\\]</div></li><li><p class=\"facit-rubrik\">Dra bort bordets radie</p><div class=\"facit-matte\">\\[0{,}849-0{,}6\\approx0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25 m.</p></div>",
     "familj": "Längder i en cirkel",
     "formaga": [
       "problemlösning",
@@ -54457,7 +54493,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 0.25,
     "tolerans": 0.005,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2159",
@@ -54471,7 +54508,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "area av en husgavel",
     "t": "<p>Den övre delen av en husgavel är en likbent triangel. Basen är 10 m och de två lika långa sidorna är 13 m. Gaveln ska målas. Bestäm triangelns area.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"En likbent triangel som visar en gavel med basen 10 m och de lika långa sidorna 13 m. Höjden mot basen är streckad.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"131.7,212.0 268.3,212.0 200.0,48.0\" fill=\"#d9622b\" fill-opacity=\"0.15\"/><polygon points=\"131.7,212.0 268.3,212.0 200.0,48.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"200.0\" y1=\"48.0\" x2=\"200.0\" y2=\"212.0\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><polyline points=\"187.0,212.0 187.0,199.0 200.0,199.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"200.0\" y=\"233.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">10 m</text><text x=\"141.9\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">13 m</text><text x=\"258.1\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">13 m</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Höjden delar den likbenta triangeln i två rätvinkliga</p><p>Höjden träffar basens mitt. Kateten blir \\(10/2=5\\) m och hypotenusan 13 m.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna höjden med Pythagoras sats</p><div class=\"facit-matte\">\\[h=\\sqrt{13^2-5^2}=\\sqrt{144}=12\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Räkna triangelns area</p><div class=\"facit-matte\">\\[A=\\frac{10\\cdot12}{2}=60\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 60 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden delar den likbenta triangeln i två rätvinkliga</p><div class=\"facit-matte\">\\[\\frac{10}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(h^2+5^2=13^2\\)</p><div class=\"facit-matte\">\\[h=\\sqrt{169-25}\\]</div><div class=\"facit-matte\">\\[h=\\sqrt{144}=12\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{10\\cdot12}{2}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m².</p></div>",
     "familj": "Areor i sammansatta figurer",
     "formaga": [
       "problemlösning",
@@ -54488,7 +54525,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 60,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2160",
@@ -54503,7 +54541,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "typ": "sträcka ett hjul rullar på tio varv",
     "t": "<p>Ett cykelhjul har radien 30 cm. Hur långt rullar cykeln när hjulet snurrar 10 varv utan att slira?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 180\" role=\"img\" aria-label=\"Ett cykelhjul med radien 30 cm på marken. Bredvid är sträckan för ett varv utmärkt, lika lång som hjulets omkrets.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"78.8\" cy=\"90.0\" r=\"39.6\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"26.0\" y1=\"129.6\" x2=\"354.0\" y2=\"129.6\" stroke=\"#7a8794\" stroke-width=\"2\"/><line x1=\"78.8\" y1=\"129.6\" x2=\"327.6\" y2=\"129.6\" stroke=\"#d9622b\" stroke-width=\"4\"/><line x1=\"78.8\" y1=\"90.0\" x2=\"78.8\" y2=\"50.4\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"78.8\" cy=\"90.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"84\" y=\"45\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#172b3a\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">30 cm</text><text x=\"203.2\" y=\"149.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">ett varv = omkretsen</text></svg></span>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Ett varv rullar lika långt som omkretsen</p><div class=\"facit-matte\">\\[2\\pi\\cdot30=60\\pi\\approx188{,}5\\ \\text{cm}\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Multiplicera med antalet varv</p><div class=\"facit-matte\">\\[10\\cdot60\\pi=600\\pi\\approx1885\\ \\text{cm}\\approx18{,}85\\ \\text{m}\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 18,85 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns omkrets: \\(O=2\\pi r\\): ett varv</p><div class=\"facit-matte\">\\[2\\pi\\cdot30=60\\pi\\]</div><div class=\"facit-matte\">\\[60\\pi\\approx188{,}5\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Tio varv</p><div class=\"facit-matte\">\\[10\\cdot60\\pi=600\\pi\\]</div><div class=\"facit-matte\">\\[600\\pi\\approx1885\\ \\text{cm}\\]</div><div class=\"facit-matte\">\\[1885\\ \\text{cm}\\approx18{,}85\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18,85 m.</p></div>",
     "familj": "Längder i en cirkel",
     "formaga": [
       "procedur"
@@ -54519,7 +54557,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "rättSvar": 18.85,
     "tolerans": 0.005,
     "svarFormat": "numeriskt",
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2161",
@@ -54533,7 +54572,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "kvadrat inskriven i en cirkel",
     "t": "<p>En kvadrat har alla fyra hörnen på en cirkel med radien 7 cm. Bestäm kvadratens area.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" role=\"img\" aria-label=\"En kvadrat inskriven i en cirkel. Radien 7 cm är dragen från medelpunkten till ett hörn.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"100.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"89.3,200.7 230.7,200.7 230.7,59.3 89.3,59.3\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"160.0\" y1=\"130.0\" x2=\"230.7\" y2=\"59.3\" stroke=\"#d9622b\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><circle cx=\"160.0\" cy=\"130.0\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"185.4\" y=\"88.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">7 cm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Diagonalen är en diameter</p><p>Kvadratens diagonal går genom cirkelns medelpunkt och är \\(2\\cdot7=14\\) cm.</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Pythagoras sats med sidan s</p><div class=\"facit-matte\">\\[s^2+s^2=14^2\\ \\Rightarrow\\ 2s^2=196\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Arean är s²</p><div class=\"facit-matte\">\\[s^2=\\frac{196}{2}=98\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> 98 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens diagonal är en diameter</p><div class=\"facit-matte\">\\[d=2\\cdot7=14\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats med sidan \\(s\\)</p><div class=\"facit-matte\">\\[s^2+s^2=14^2\\]</div><div class=\"facit-matte\">\\[2s^2=196\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[s^2=\\frac{196}{2}=98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98 cm².</p></div>",
     "familj": "Längder i en cirkel",
     "formaga": [
       "problemlösning",
@@ -54545,12 +54584,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Kvadratens diagonal är en diameter i cirkeln. Arean är s².</p>",
+    "ledtrad": "<p>Kvadratens diagonal är en diameter i cirkeln. Arean är \\(s^2\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 98,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2162",
@@ -54564,7 +54604,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/1/0",
     "typ": "två radier, rät vinkel och vinkel vid punkt på korda",
     "t": "<p>Triangeln \\(ABM\\) har hörnen \\(A\\) och \\(B\\) på en cirkel med medelpunkten \\(M\\). Punkten \\(P\\) ligger på sträckan \\(AB\\) så att vinkeln \\(AMP\\) är rät. Vinkeln \\(MPB\\) är \\(115^\\circ\\). Bestäm vinkeln \\(v=\\angle BMP\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 380\" role=\"img\" aria-label=\"En cirkel med medelpunkten M. Triangeln ABM har A och B på cirkeln. Punkten P ligger på AB och vinkeln AMP är rät. Vinkeln MPB är 115 grader och vinkeln BMP är v.\" style=\"width:100%;max-width:400px\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"378\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"200.0\" cy=\"190.0\" r=\"142.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"342.0,190.0 108.7,81.2 200.0,190.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"200.0\" y1=\"190.0\" x2=\"200.0\" y2=\"123.8\" stroke=\"#172b3a\" stroke-width=\"2\"/><polyline points=\"213.0,190.0 213.0,177.0 200.0,177.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><path d=\"M 200.0 141.8 A 18 18 0 0 1 183.7 116.2\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"166.2\" y=\"128.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">115°</text><path d=\"M 185.9 173.1 A 22 22 0 0 1 200.0 168.0\" fill=\"none\" stroke=\"#d9622b\" stroke-width=\"1.8\"/><text x=\"187.3\" y=\"161.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9622b\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">v</text><circle cx=\"342.0\" cy=\"190.0\" r=\"3.5\" fill=\"#172b3a\"/><circle cx=\"108.7\" cy=\"81.2\" r=\"3.5\" fill=\"#172b3a\"/><circle cx=\"200.0\" cy=\"190.0\" r=\"3.5\" fill=\"#172b3a\"/><circle cx=\"200.0\" cy=\"123.8\" r=\"3.5\" fill=\"#172b3a\"/><text x=\"356.2\" y=\"199.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">A</text><text x=\"96.0\" y=\"78.3\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">B</text><text x=\"214.0\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">M</text><text x=\"214.0\" y=\"117.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" paint-order=\"stroke\">P</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Två radier ger en likbent triangel</p><p>\\(MA=MB\\), så vinklarna vid \\(A\\) och \\(B\\) i triangeln \\(ABM\\) är lika stora. Kalla dem \\(a\\).</p></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Sidovinkel till 115°</p><div class=\"facit-matte\">\\[\\angle APM=180^\\circ-115^\\circ=65^\\circ\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Vinkelsumman i triangeln AMP</p><p>Vinkeln vid \\(M\\) är rät:</p><div class=\"facit-matte\">\\[a=180^\\circ-90^\\circ-65^\\circ=25^\\circ\\]</div></div><div class=\"facit-stycke\"><p class=\"facit-rubrik\">Vinkelsumman i triangeln BMP</p><p>Vinkeln vid \\(B\\) är också \\(a=25^\\circ\\):</p><div class=\"facit-matte\">\\[v=180^\\circ-25^\\circ-115^\\circ=40^\\circ\\]</div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(40^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två radier ger en likbent triangel: \\(MA=MB\\)</p><p>Vinklarna vid \\(A\\) och \\(B\\) i triangeln \\(ABM\\) är lika stora. Kalla dem \\(a\\).</p></li><li><p class=\"facit-rubrik\">Sidovinkel till \\(115^\\circ\\)</p><div class=\"facit-matte\">\\[\\angle APM=180^\\circ-115^\\circ=65^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i triangeln \\(AMP\\) med rät vinkel vid \\(M\\)</p><div class=\"facit-matte\">\\[a=180^\\circ-90^\\circ-65^\\circ=25^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i triangeln \\(BMP\\)</p><div class=\"facit-matte\">\\[v=180^\\circ-25^\\circ-115^\\circ=40^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40^\\circ\\).</p></div>",
     "familj": "Vinklar i en cirkel",
     "formaga": [
       "problemlösning",
@@ -54576,12 +54616,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Vilka sidor i triangeln ABM är lika långa? Börja med triangeln AMP.</p>",
+    "ledtrad": "<p>Vilka sidor i triangeln \\(ABM\\) är lika långa? Börja med triangeln \\(AMP\\).</p>",
     "svarstyp": "numeriskt",
     "rättSvar": 40,
     "tolerans": 0,
     "svarFormat": "numeriskt",
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.2163",

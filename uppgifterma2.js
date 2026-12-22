@@ -72530,7 +72530,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar grafen till \\(f(x)=x^2+2x-8\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 340\" width=\"380\" height=\"340\" role=\"img\" aria-label=\"Grafen till en uppåtvänd parabel som skär x-axeln i två punkter\" style=\"max-width:100%;height:auto\"><title>Grafen till en uppåtvänd parabel som skär x-axeln i två punkter</title><rect width=\"380\" height=\"340\" fill=\"#fff\"/><line x1=\"63.6\" y1=\"300.0\" x2=\"63.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"300.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"300.0\" x2=\"133.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"168.9\" y1=\"300.0\" x2=\"168.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"300.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"239.1\" y1=\"300.0\" x2=\"239.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"274.2\" y1=\"300.0\" x2=\"274.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"300.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"344.4\" y1=\"300.0\" x2=\"344.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"300.0\" x2=\"362.0\" y2=\"300.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"268.7\" x2=\"362.0\" y2=\"268.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"237.3\" x2=\"362.0\" y2=\"237.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.0\" x2=\"362.0\" y2=\"206.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"174.7\" x2=\"362.0\" y2=\"174.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"143.3\" x2=\"362.0\" y2=\"143.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"112.0\" x2=\"362.0\" y2=\"112.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"80.7\" x2=\"362.0\" y2=\"80.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"49.3\" x2=\"362.0\" y2=\"49.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"143.3\" x2=\"363.0\" y2=\"143.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,143.3 363.0,147.4 363.0,139.3\" fill=\"#203746\"/><line x1=\"239.1\" y1=\"300.0\" x2=\"239.1\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"239.1,8.0 243.2,17.0 235.1,17.0\" fill=\"#203746\"/><line x1=\"63.6\" y1=\"139.3\" x2=\"63.6\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"63.6\" y=\"161.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><line x1=\"98.7\" y1=\"139.3\" x2=\"98.7\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.7\" y=\"161.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"133.8\" y1=\"139.3\" x2=\"133.8\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"133.8\" y=\"161.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"168.9\" y1=\"139.3\" x2=\"168.9\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"168.9\" y=\"161.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"204.0\" y1=\"139.3\" x2=\"204.0\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"161.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"239.1\" y1=\"139.3\" x2=\"239.1\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.2\" y1=\"139.3\" x2=\"274.2\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"274.2\" y=\"161.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"309.3\" y1=\"139.3\" x2=\"309.3\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"161.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"344.4\" y1=\"139.3\" x2=\"344.4\" y2=\"147.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"344.4\" y=\"161.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"235.1\" y1=\"300.0\" x2=\"243.1\" y2=\"300.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"304.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−10</text><line x1=\"235.1\" y1=\"268.7\" x2=\"243.1\" y2=\"268.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"273.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−8</text><line x1=\"235.1\" y1=\"237.3\" x2=\"243.1\" y2=\"237.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"241.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><line x1=\"235.1\" y1=\"206.0\" x2=\"243.1\" y2=\"206.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"210.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"235.1\" y1=\"174.7\" x2=\"243.1\" y2=\"174.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"179.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"235.1\" y1=\"143.3\" x2=\"243.1\" y2=\"143.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"235.1\" y1=\"112.0\" x2=\"243.1\" y2=\"112.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"116.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"235.1\" y1=\"80.7\" x2=\"243.1\" y2=\"80.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"85.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"235.1\" y1=\"49.3\" x2=\"243.1\" y2=\"49.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"53.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"235.1\" y1=\"18.0\" x2=\"243.1\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"231.1\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"370.0\" y=\"134.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"248.1\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"60.5,22.6 61.8,27.4 63.1,32.1 64.4,36.8 65.8,41.4 67.1,46.0 68.4,50.6 69.7,55.1 71.0,59.6 72.3,64.0 73.6,68.4 75.0,72.7 76.3,77.0 77.6,81.3 78.9,85.5 80.2,89.7 81.6,93.8 82.9,97.9 84.2,101.9 85.5,105.9 86.8,109.8 88.1,113.7 89.4,117.6 90.8,121.4 92.1,125.2 93.4,128.9 94.7,132.6 96.0,136.2 97.4,139.8 98.7,143.3 100.0,146.8 101.3,150.3 102.6,153.7 103.9,157.1 105.2,160.4 106.6,163.7 107.9,166.9 109.2,170.1 110.5,173.3 111.8,176.4 113.2,179.4 114.5,182.5 115.8,185.4 117.1,188.4 118.4,191.3 119.7,194.1 121.1,196.9 122.4,199.6 123.7,202.4 125.0,205.0 126.3,207.6 127.6,210.2 128.9,212.8 130.3,215.2 131.6,217.7 132.9,220.1 134.2,222.4 135.5,224.8 136.8,227.0 138.2,229.3 139.5,231.4 140.8,233.6 142.1,235.7 143.4,237.7 144.8,239.7 146.1,241.7 147.4,243.6 148.7,245.5 150.0,247.3 151.3,249.1 152.7,250.8 154.0,252.5 155.3,254.2 156.6,255.8 157.9,257.3 159.2,258.9 160.6,260.3 161.9,261.8 163.2,263.2 164.5,264.5 165.8,265.8 167.1,267.1 168.4,268.3 169.8,269.4 171.1,270.6 172.4,271.6 173.7,272.7 175.0,273.7 176.3,274.6 177.7,275.5 179.0,276.4 180.3,277.2 181.6,278.0 182.9,278.7 184.2,279.4 185.6,280.0 186.9,280.6 188.2,281.2 189.5,281.7 190.8,282.1 192.1,282.5 193.5,282.9 194.8,283.3 196.1,283.5 197.4,283.8 198.7,284.0 200.1,284.1 201.4,284.2 202.7,284.3 204.0,284.3 205.3,284.3 206.6,284.2 207.9,284.1 209.3,284.0 210.6,283.8 211.9,283.5 213.2,283.3 214.5,282.9 215.9,282.5 217.2,282.1 218.5,281.7 219.8,281.2 221.1,280.6 222.4,280.0 223.8,279.4 225.1,278.7 226.4,278.0 227.7,277.2 229.0,276.4 230.3,275.5 231.6,274.6 233.0,273.7 234.3,272.7 235.6,271.6 236.9,270.6 238.2,269.4 239.6,268.3 240.9,267.1 242.2,265.8 243.5,264.5 244.8,263.2 246.1,261.8 247.4,260.3 248.8,258.9 250.1,257.3 251.4,255.8 252.7,254.2 254.0,252.5 255.4,250.8 256.7,249.1 258.0,247.3 259.3,245.5 260.6,243.6 261.9,241.7 263.2,239.7 264.6,237.7 265.9,235.7 267.2,233.6 268.5,231.4 269.8,229.3 271.1,227.0 272.5,224.8 273.8,222.4 275.1,220.1 276.4,217.7 277.7,215.2 279.1,212.8 280.4,210.2 281.7,207.6 283.0,205.0 284.3,202.4 285.6,199.6 286.9,196.9 288.3,194.1 289.6,191.3 290.9,188.4 292.2,185.4 293.5,182.5 294.9,179.4 296.2,176.4 297.5,173.3 298.8,170.1 300.1,166.9 301.4,163.7 302.8,160.4 304.1,157.1 305.4,153.7 306.7,150.3 308.0,146.8 309.3,143.3 310.6,139.8 312.0,136.2 313.3,132.6 314.6,128.9 315.9,125.2 317.2,121.4 318.6,117.6 319.9,113.7 321.2,109.8 322.5,105.9 323.8,101.9 325.1,97.9 326.4,93.8 327.8,89.7 329.1,85.5 330.4,81.3 331.7,77.0 333.0,72.7 334.4,68.4 335.7,64.0 337.0,59.6 338.3,55.1 339.6,50.6 340.9,46.0 342.2,41.4 343.6,36.8 344.9,32.1 346.2,27.4 347.5,22.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Läs av funktionens nollställen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena är där grafen skär \\(x\\)-axeln</p><p>Grafen skär \\(x\\)-axeln när \\(x=-4\\) och \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: \\(f(-4)\\) och \\(f(2)\\)</p><div class=\"facit-matte\">\\[f(-4)=16-8-8=0,\\qquad f(2)=4+4-8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=-4\\) och \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena är där grafen skär \\(x\\)-axeln</p><p>Grafen skär \\(x\\)-axeln när \\(x=-4\\) och \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: sätt in i \\(f(x)=x^2+2x-8\\)</p><div class=\"facit-matte\">\\[f(-4)=16-8-8=0\\]</div><div class=\"facit-matte\">\\[f(2)=4+4-8=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=-4\\) och \\(x=2\\).</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "begrepp"
@@ -72561,7 +72561,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Nollställena är de \\(x\\)-värden där \\(f(x)=0\\). Var skär grafen \\(x\\)-axeln?</p>",
-    "tillagd": "ma2 andragradsfunktioner 2026-12-09"
+    "tillagd": "ma2 andragradsfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1647",
@@ -72732,7 +72733,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "t": "<p>En andragradsfunktion har nollställena \\(x=-3\\) och \\(x=7\\). Bestäm symmetrilinjen.</p>",
     "kgInstruktion": "Ange \\(x\\)-värdet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{-3+7}{2}=\\frac42=2\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Grafen är spegelsymmetrisk kring linjen \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Symmetrilinjen är \\(x=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{-3+7}{2}\\]</div><div class=\"facit-matte\">\\[=\\frac{4}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Båda nollställena ligger 5 steg från \\(x=2\\)</p><div class=\"facit-matte\">\\[2-(-3)=5\\]</div><div class=\"facit-matte\">\\[7-2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Symmetrilinjen är \\(x=2\\).</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "procedur"
@@ -72748,7 +72749,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Symmetrilinjen ligger mitt emellan nollställena. Vilket tal ligger mitt emellan \\(-3\\) och 7?</p>",
-    "tillagd": "ma2 andragradsfunktioner 2026-12-09"
+    "tillagd": "ma2 andragradsfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1652",
@@ -72762,7 +72764,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Funktionen är \\(f(x)=3(x+4)(x-1{,}5)\\). Ange nollställena.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(a\\cdot b=0\\) när \\(a=0\\) eller \\(b=0\\)</p><div class=\"facit-matte\">\\[x+4=0\\quad\\text{eller}\\quad x-1{,}5=0\\]</div></li><li><p class=\"facit-rubrik\">Lös båda</p><div class=\"facit-matte\">\\[x=-4\\quad\\text{eller}\\quad x=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 3</p><p>Faktorn 3 kan aldrig bli 0 och påverkar inte nollställena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=-4\\) och \\(x=1{,}5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(3(x+4)(x-1{,}5)=0\\)</p><p>En produkt är 0 när någon av faktorerna är 0. Faktorn 3 kan aldrig bli 0.</p></li><li><p class=\"facit-rubrik\">Sätt varje parentes lika med 0</p><div class=\"facit-matte\">\\[x+4=0\\ \\text{ger}\\ x=-4\\]</div><div class=\"facit-matte\">\\[x-1{,}5=0\\ \\text{ger}\\ x=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nollställena är \\(x=-4\\) och \\(x=1{,}5\\).</p></div>",
     "familj": "Bestämma andragradsfunktion från nollställen",
     "formaga": [
       "procedur"
@@ -72793,7 +72795,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>När är en produkt lika med noll? Sätt varje parentes lika med noll.</p>",
-    "tillagd": "ma2 andragradsfunktioner 2026-12-09"
+    "tillagd": "ma2 andragradsfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1653",
@@ -72807,7 +72810,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken funktion har nollställena \\(x=2\\) och \\(x=-5\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena \\(x_1\\) och \\(x_2\\) ger \\(f(x)=a(x-x_1)(x-x_2)\\)</p><p>Med \\(x_1=2\\) och \\(x_2=-5\\) blir faktorerna \\(x-2\\) och \\(x-(-5)=x+5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f(2)=0\\cdot7=0,\\qquad f(-5)=(-7)\\cdot0=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x-2)(x+5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena \\(x_1\\) och \\(x_2\\) ger \\(f(x)=a(x-x_1)(x-x_2)\\)</p><p>Med \\(x_1=2\\) och \\(x_2=-5\\) blir faktorerna \\(x-2\\) och \\(x-(-5)=x+5\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: båda faktorerna blir 0</p><div class=\"facit-matte\">\\[f(2)=0\\cdot7=0\\]</div><div class=\"facit-matte\">\\[f(-5)=(-7)\\cdot0=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=(x-2)(x+5)\\)</p></div>",
     "familj": "Bestämma andragradsfunktion från nollställen",
     "formaga": [
       "begrepp"
@@ -72844,7 +72847,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Vilken faktor blir noll när \\(x=2\\)? Vilken blir noll när \\(x=-5\\)?</p>",
-    "tillagd": "ma2 andragradsfunktioner 2026-12-09"
+    "tillagd": "ma2 andragradsfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1654",
@@ -72939,7 +72943,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen till \\(f(x)=x^2+c\\) går genom punkten \\((4,\\ 6)\\). Bestäm \\(c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) och \\(f(x)=6\\)</p><div class=\"facit-matte\">\\[4^2+c=6\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(c\\)</p><div class=\"facit-matte\">\\[16+c=6\\quad\\Rightarrow\\quad c=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=-10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) och \\(f(x)=6\\)</p><div class=\"facit-matte\">\\[4^2+c=6\\]</div><div class=\"facit-matte\">\\[16+c=6\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(c\\)</p><div class=\"facit-matte\">\\[c=6-16=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c=-10\\)</p></div>",
     "familj": "Parameterfamiljer av andragradsfunktioner",
     "formaga": [
       "procedur"
@@ -72955,7 +72959,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Sätt in punktens koordinater i \\(f(x)=x^2+c\\) och lös ut \\(c\\).</p>",
-    "tillagd": "ma2 andragradsfunktioner 2026-12-09"
+    "tillagd": "ma2 andragradsfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1657",
@@ -73020,7 +73025,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm koordinaterna för minimipunkten till \\(f(x)=x^2-10x+21\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=5\\pm\\sqrt{25-21}=5\\pm2\\\\&x_1=3,\\qquad x_2=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{3+7}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Minsta värdet \\(f(5)\\)</p><div class=\"facit-matte\">\\[f(5)=25-50+21=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkten är \\((5,\\ -4)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: \\(x^2-10x+21=0\\)</p><p>Pq-formeln med \\(p=-10\\) och \\(q=21\\).</p><div class=\"facit-matte\">\\[x=5\\pm\\sqrt{25-21}\\]</div><div class=\"facit-matte\">\\[x=5\\pm2\\]</div><p>Nollställena är \\(x=3\\) och \\(x=7\\).</p></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{3+7}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Minsta värdet \\(f(5)\\)</p><div class=\"facit-matte\">\\[f(5)=25-50+21=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimipunkten är \\((5,\\ -4)\\).</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "procedur"
@@ -73051,7 +73056,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "\\(x\\)",
       "\\(y\\)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1659",
@@ -73065,7 +73071,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm det största värdet av \\(f(x)=-x^2+4x+12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: \\(-x^2+4x+12=0\\) ger \\(x^2-4x-12=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=2\\pm\\sqrt{4+12}=2\\pm4\\\\&x_1=-2,\\qquad x_2=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{-2+6}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Största värdet \\(f(2)\\)</p><div class=\"facit-matte\">\\[f(2)=-4+8+12=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 16.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställen: \\(-x^2+4x+12=0\\)</p><p>Multiplicera med \\(-1\\).</p><div class=\"facit-matte\">\\[x^2-4x-12=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=-4\\) och \\(q=-12\\).</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+12}\\]</div><div class=\"facit-matte\">\\[x=2\\pm4\\]</div><p>Nollställena är \\(x=-2\\) och \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Symmetrilinjen ligger mitt mellan nollställena: \\(x=\\frac{x_1+x_2}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{-2+6}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Största värdet \\(f(2)\\)</p><div class=\"facit-matte\">\\[f(2)=-4+8+12=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det största värdet är 16.</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "procedur"
@@ -73081,7 +73087,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Multiplicera med \\(-1\\) och lös \\(f(x)=0\\) med pq-formeln. Var mellan nollställena finns det största värdet?</p>",
-    "tillagd": "ma2 andragradsfunktioner 2026-12-09"
+    "tillagd": "ma2 andragradsfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1660",
@@ -73095,7 +73102,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>För vilka \\(x\\) har \\(f(x)=x^2+3x-4\\) värdet 14?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f(x)=14\\) och samla allt i ett led</p><div class=\"facit-matte\">\\[x^2+3x-4=14\\quad\\Rightarrow\\quad x^2+3x-18=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\frac p2\\pm\\sqrt{\\left(\\frac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-1{,}5\\pm\\sqrt{2{,}25+18}=-1{,}5\\pm4{,}5\\\\&x_1=-6,\\qquad x_2=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=3\\)</p><div class=\"facit-matte\">\\[9+9-4=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\) och \\(x=3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(f(x)=14\\) och samla allt i ett led</p><div class=\"facit-matte\">\\[x^2+3x-4=14\\]</div><div class=\"facit-matte\">\\[x^2+3x-18=0\\]</div></li><li><p class=\"facit-rubrik\">Pq-formeln: \\(x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><p>Här är \\(p=3\\) och \\(q=-18\\).</p><div class=\"facit-matte\">\\[x=-1{,}5\\pm\\sqrt{2{,}25+18}\\]</div><div class=\"facit-matte\">\\[x=-1{,}5\\pm4{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=-6\\)</p><div class=\"facit-matte\">\\[36-18-4=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\) och \\(x=3\\).</p></div>",
     "familj": "Egenskaper och funktionsvärden",
     "formaga": [
       "procedur"
@@ -73126,7 +73133,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Sätt \\(x^2+3x-4=14\\) och flytta över 14 så att högerledet blir 0.</p>",
-    "tillagd": "ma2 andragradsfunktioner 2026-12-09"
+    "tillagd": "ma2 andragradsfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1661",
@@ -73140,7 +73148,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En andragradsfunktion har nollställena \\(x=-2\\) och \\(x=3\\), och grafen går genom \\((0,\\ 12)\\). Skriv funktionen på formen \\(f(x)=ax^2+bx+c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena \\(x_1\\) och \\(x_2\\) ger \\(f(x)=a(x-x_1)(x-x_2)\\)</p><div class=\"facit-matte\">\\[f(x)=a(x+2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(a\\) med \\(f(0)=12\\)</p><div class=\"facit-matte\">\\[a\\cdot2\\cdot(-3)=12\\quad\\Rightarrow\\quad-6a=12\\quad\\Rightarrow\\quad a=-2\\]</div></li><li><p class=\"facit-rubrik\">Utveckla</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(x)=-2(x^2-3x+2x-6)\\\\&=-2(x^2-x-6)=-2x^2+2x+12\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2x^2+2x+12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollställena \\(x_1\\) och \\(x_2\\) ger \\(f(x)=a(x-x_1)(x-x_2)\\)</p><div class=\"facit-matte\">\\[f(x)=a(x+2)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(a\\) med \\(f(0)=12\\)</p><div class=\"facit-matte\">\\[a\\cdot2\\cdot(-3)=12\\]</div><div class=\"facit-matte\">\\[-6a=12\\]</div><div class=\"facit-matte\">\\[a=-2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera parenteserna</p><div class=\"facit-matte\">\\[(x+2)(x-3)\\]</div><div class=\"facit-matte\">\\[=x^2-3x+2x-6\\]</div><div class=\"facit-matte\">\\[=x^2-x-6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(-2\\)</p><div class=\"facit-matte\">\\[f(x)=-2x^2+2x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=-2x^2+2x+12\\)</p></div>",
     "familj": "Bestämma andragradsfunktion från nollställen",
     "formaga": [
       "procedur"
@@ -73156,7 +73164,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Börja med \\(f(x)=a(x+2)(x-3)\\). Sätt in \\(x=0\\) för att bestämma \\(a\\).</p>",
-    "tillagd": "ma2 andragradsfunktioner 2026-12-09"
+    "tillagd": "ma2 andragradsfunktioner 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1662",

@@ -29228,7 +29228,7 @@ window.BANK2 = [
     "typ": "beräkna en galax flykthastighet med Hubbles lag, ur text, sökt flykthastighet",
     "poang": "(2/0/0)",
     "t": "<p>En galax befinner sig 340 Mpc från jorden. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Beräkna med vilken fart galaxen rör sig bort från oss.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot340=23800\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 23 800 km/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen ligger 340 Mpc bort. Vi söker farten bort från oss.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc).</p><div class=\"facit-matte\">\\[v=70\\,\\frac{\\mathrm{km}}{\\mathrm{s\\cdot Mpc}}\\cdot 340\\,\\mathrm{Mpc}\\]</div><div class=\"facit-matte\">\\[v=23\\,800\\,\\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 23 800 km/s.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -37757,7 +37757,7 @@ window.BANK2 = [
     "typ": "bestäm galaxavstånd med Hubbles lag",
     "poang": "(2/0/0)",
     "t": "<p>En galax rör sig bort från oss med farten 3500 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet till galaxen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{3500}{70}=50\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 50 Mpc.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen rör sig bort från oss med farten 3 500 km/s. Vi söker avståndet till galaxen.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc). Vi delar därför farten med 70 km/s per Mpc.</p><div class=\"facit-matte\">\\[d=\\frac{v}{H_0}\\]</div><div class=\"facit-matte\">\\[d=\\frac{3\\,500\\,\\mathrm{km/s}}{70\\,\\mathrm{km/(s\\cdot Mpc)}}=50\\,\\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 50 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
     "formaga": [
@@ -37786,7 +37786,7 @@ window.BANK2 = [
     "typ": "bestäm galaxavstånd med Hubbles lag",
     "poang": "(2/0/0)",
     "t": "<p>Ljuset från en avlägsen galax visar att den rör sig bort från oss med farten 14 000 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc). Uppskatta hur långt bort galaxen ligger.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{14000}{70}=200\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 200 Mpc.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen rör sig bort från oss med farten 14 000 km/s. Vi söker avståndet till galaxen.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc). Vi delar därför farten med 70 km/s per Mpc.</p><div class=\"facit-matte\">\\[d=\\frac{v}{H_0}\\]</div><div class=\"facit-matte\">\\[d=\\frac{14\\,000\\,\\mathrm{km/s}}{70\\,\\mathrm{km/(s\\cdot Mpc)}}=200\\,\\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 200 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
     "formaga": [
@@ -37815,7 +37815,7 @@ window.BANK2 = [
     "typ": "bestäm recessionsfart med Hubbles lag",
     "poang": "(1/2/0)",
     "t": "<p>En galax uppskattas ligga 180 Mpc bort. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Med vilken fart rör sig galaxen bort från oss enligt Hubbles lag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot180=12600\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 12 600 km/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen ligger 180 Mpc bort. Vi söker farten bort från oss.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc).</p><div class=\"facit-matte\">\\[v=70\\,\\frac{\\mathrm{km}}{\\mathrm{s\\cdot Mpc}}\\cdot 180\\,\\mathrm{Mpc}\\]</div><div class=\"facit-matte\">\\[v=12\\,600\\,\\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 12 600 km/s.</p></div>",
     "familj": "Hubbles lag",
     "familjNyckel": "kosmologi__hubbles_lag_och_rodforskjutning",
     "formaga": [
@@ -46450,7 +46450,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Hubblekonstanten är \\(70\\) km/(s·Mpc). En galax ligger 90 Mpc bort.</p><p>Med vilken fart rör sig galaxen bort från oss enligt Hubbles lag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot90=6300\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 6 300 km/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen ligger 90 Mpc bort. Vi söker farten bort från oss.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc).</p><div class=\"facit-matte\">\\[v=70\\,\\frac{\\mathrm{km}}{\\mathrm{s\\cdot Mpc}}\\cdot 90\\,\\mathrm{Mpc}\\]</div><div class=\"facit-matte\">\\[v=6\\,300\\,\\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 6 300 km/s.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -46477,7 +46477,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>En galax rör sig bort från oss med farten 7000 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{7000}{70}=100\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 100 Mpc.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen rör sig bort från oss med farten 7 000 km/s. Vi söker avståndet till galaxen.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc). Vi delar därför farten med 70 km/s per Mpc.</p><div class=\"facit-matte\">\\[d=\\frac{v}{H_0}\\]</div><div class=\"facit-matte\">\\[d=\\frac{7\\,000\\,\\mathrm{km/s}}{70\\,\\mathrm{km/(s\\cdot Mpc)}}=100\\,\\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 100 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -50772,7 +50772,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Galaxhopen i Jungfrun (Virgohopen) är den närmaste stora galaxhopen. Den ligger cirka 16,5 Mpc bort. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Med vilken fart rör sig hopen bort från oss enligt Hubbles lag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot16{,}5\\approx1\\,160\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1 200 km/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxhopen ligger 16,5 Mpc bort. Vi söker farten bort från oss.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc).</p><div class=\"facit-matte\">\\[v=70\\,\\frac{\\mathrm{km}}{\\mathrm{s\\cdot Mpc}}\\cdot 16{,}5\\,\\mathrm{Mpc}\\]</div><div class=\"facit-matte\">\\[v=1\\,155\\,\\mathrm{km/s}\\]</div><p>Avrunda 1 155 km/s till två värdesiffror. Det ger 1 200 km/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1 200 km/s</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -50800,7 +50800,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Komahopen är en stor galaxhop cirka 100 Mpc från oss. Hubblekonstanten är 70 km/(s·Mpc).</p><p>Hur snabbt avlägsnar sig Komahopen enligt Hubbles lag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot100=7\\,000\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 000 km/s</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxhopen ligger 100 Mpc bort. Vi söker farten bort från oss.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc).</p><div class=\"facit-matte\">\\[v=70\\,\\frac{\\mathrm{km}}{\\mathrm{s\\cdot Mpc}}\\cdot 100\\,\\mathrm{Mpc}\\]</div><div class=\"facit-matte\">\\[v=7\\,000\\,\\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 000 km/s</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -50828,7 +50828,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Använd Hubblekonstanten \\(H_0=70\\,\\mathrm{km/s/Mpc}\\). En galax ligger 450 Mpc bort.</p><p>Med vilken fart rör sig galaxen bort från oss enligt Hubbles lag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><div class=\"facit-matte\">\\[v=70\\cdot450=31500\\ \\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 31 500 km/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen ligger 450 Mpc bort. Vi söker farten bort från oss.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc).</p><div class=\"facit-matte\">\\[v=70\\,\\frac{\\mathrm{km}}{\\mathrm{s\\cdot Mpc}}\\cdot 450\\,\\mathrm{Mpc}\\]</div><div class=\"facit-matte\">\\[v=31\\,500\\,\\mathrm{km/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Galaxen rör sig bort från oss med farten 31 500 km/s.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -50855,7 +50855,7 @@ window.BANK2 = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En galax rör sig bort från oss med farten 9100 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet till galaxen med Hubbles lag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{9100}{70}=130\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 130 Mpc.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen rör sig bort från oss med farten 9 100 km/s. Vi söker avståndet till galaxen.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc). Vi delar därför farten med 70 km/s per Mpc.</p><div class=\"facit-matte\">\\[d=\\frac{v}{H_0}\\]</div><div class=\"facit-matte\">\\[d=\\frac{9\\,100\\,\\mathrm{km/s}}{70\\,\\mathrm{km/(s\\cdot Mpc)}}=130\\,\\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 130 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"
@@ -50882,7 +50882,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>Spektrallinjerna från en avlägsen galax visar att den rör sig bort från oss med farten 21 000 km/s. Hubblekonstanten är \\(70\\) km/(s·Mpc).</p><p>Uppskatta avståndet till galaxen med Hubbles lag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{21000}{70}=300\\ \\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 300 Mpc.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Galaxen rör sig bort från oss med farten 21 000 km/s. Vi söker avståndet till galaxen.</p></li><li><p class=\"facit-rubrik\">Hubbles lag: \\(v=H_0d\\)</p><p>Enligt Hubbles lag ökar farten med 70 km/s för varje megaparsec (Mpc). Vi delar därför farten med 70 km/s per Mpc.</p><div class=\"facit-matte\">\\[d=\\frac{v}{H_0}\\]</div><div class=\"facit-matte\">\\[d=\\frac{21\\,000\\,\\mathrm{km/s}}{70\\,\\mathrm{km/(s\\cdot Mpc)}}=300\\,\\mathrm{Mpc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet till galaxen är 300 Mpc.</p></div>",
     "familj": "Hubbles lag",
     "formaga": [
       "procedur"

@@ -34256,7 +34256,7 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna banradien för en jon i en masspektrometers magnetfält, ur text, sökt radie",
     "poang": "(2/0/0)",
-    "t": "<p>I en masspektrometer rör sig en enkeljoniserad jon med massan 3,32·10<sup>−26</sup> kg och farten 1,5·10<sup>5</sup> m/s vinkelrätt mot ett magnetfält på 0,45 T. Jonen är positiv.</p><p>Bestäm radien hos jonens cirkelbana.</p>",
+    "t": "<p>En positiv jon i en masspektrometer har laddningen +e och massan 3,32·10<sup>−26</sup> kg. Den rör sig med farten 1,5·10<sup>5</sup> m/s vinkelrätt mot ett magnetfält på 0,45 T.</p><p>Vilken radie har jonens cirkelbana?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den magnetiska kraften är centripetalkraften: \\(evB=\\dfrac{mv^2}{r}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\frac{mv}{eB}=\\frac{3{,}32\\cdot10^{-26}\\cdot1{,}5\\cdot10^5}{1{,}602\\cdot10^{-19}\\cdot0{,}45}\\approx0{,}069\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 6,9 cm.</p></div>",
     "familj": "Hastighetsfilter och masspektrometer",
     "formaga": [
@@ -36323,7 +36323,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "vinkel ur kraft",
     "poang": "(1/1/0)",
-    "t": "<p>En proton med farten \\(2{,}4\\cdot10^6\\) m/s rör sig i vinkeln \\(\\alpha\\) mot ett magnetfält med flödestätheten 2,5 T och påverkas av kraften \\(4{,}8\\cdot10^{-13}\\) N. Bestäm \\(\\alpha\\).</p>",
+    "t": "<p>En proton rör sig med farten \\(2{,}4\\cdot10^6\\) m/s i ett magnetfält på 2,5 T. Den magnetiska kraften är \\(4{,}8\\cdot10^{-13}\\) N. Hur stor är den spetsiga vinkeln \\(\\alpha\\) mellan hastigheten och fältet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Magnetisk kraft på en laddning: \\(F=evB\\sin\\alpha\\), lös ut \\(\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\sin\\alpha=\\frac{4{,}8\\cdot10^{-13}}{1{,}602\\cdot10^{-19}\\cdot2{,}4\\cdot10^6\\cdot2{,}5}\\approx0{,}499\\]</div><div class=\"facit-matte\">\\[\\alpha\\approx30^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln α är 30°.</p></div>",
     "id": "3.317",
     "miniräknare": true,
@@ -36987,7 +36987,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "jon accelereras och böjs av",
     "poang": "(1/2/0)",
-    "t": "<p>En heliumjon med laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg accelereras från stillastående med spänningen 2,7 kV och skickas vinkelrätt in i ett magnetfält med flödestätheten 0,340 T.</p><ol type=\"a\"><li>Vilken fart får jonen?</li><li>Hur stor blir banradien?</li><li>Hur lång tid tar ett varv?</li></ol>",
+    "t": "<p>En heliumjon har laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg. Den accelereras från stillastående genom spänningen 2,7 kV. Sedan går den vinkelrätt in i ett magnetfält på 0,340 T.</p><ol type=\"a\"><li>Vilken fart får jonen?</li><li>Hur stor blir radien i jonens cirkelbana?</li><li>Hur lång tid tar ett varv?</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(qU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><p>Laddningen är \\(2e\\).</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot2\\cdot1{,}602\\cdot10^{-19}\\cdot2700}{6{,}64\\cdot10^{-27}}}\\approx5{,}10\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Jonens fart är 5,1·10⁵ m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den magnetiska kraften är centripetalkraften: \\(qvB=\\dfrac{mv^2}{r}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\frac{mv}{qB}=\\frac{6{,}64\\cdot10^{-27}\\cdot5{,}10\\cdot10^5}{2\\cdot1{,}602\\cdot10^{-19}\\cdot0{,}340}\\approx0{,}031\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Banradien är 0,031 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den magnetiska kraften är centripetalkraften: \\(qvB=\\dfrac{mv^2}{r}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\frac{mv}{qB}=\\frac{6{,}64\\cdot10^{-27}\\cdot5{,}10\\cdot10^5}{2\\cdot1{,}602\\cdot10^{-19}\\cdot0{,}340}\\approx0{,}0311\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Omloppstiden: \\(T=\\dfrac{2\\pi r}{v}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi\\cdot0{,}0311}{5{,}10\\cdot10^5}\\approx3{,}8\\cdot10^{-7}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett varv tar 3,8·10⁻⁷ s.</p></div></div></div>",
     "id": "3.333",
     "miniräknare": true,
@@ -37026,12 +37026,12 @@ window.BANK2 = [
       "s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En heliumjon med laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg accelereras från stillastående med spänningen 2,7 kV och skickas vinkelrätt in i ett magnetfält med flödestätheten 0,340 T.</p>",
+    "spelIntro": "<p>En heliumjon har laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg. Den accelereras från stillastående genom spänningen 2,7 kV. Sedan går den vinkelrätt in i ett magnetfält på 0,340 T.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Vilken fart får jonen?",
-        "t": "<p>En heliumjon med laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg accelereras från stillastående med spänningen 2,7 kV och skickas vinkelrätt in i ett magnetfält med flödestätheten 0,340 T.</p><p>Vilken fart får jonen?</p>",
+        "t": "<p>En heliumjon har laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg. Den accelereras från stillastående genom spänningen 2,7 kV. Sedan går den vinkelrätt in i ett magnetfält på 0,340 T.</p><p>Vilken fart får jonen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(qU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><p>Laddningen är \\(2e\\).</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot2\\cdot1{,}602\\cdot10^{-19}\\cdot2700}{6{,}64\\cdot10^{-27}}}\\approx5{,}10\\cdot10^5\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonens fart är 5,1·10⁵ m/s.</p></div>",
         "ledtrad": "<p>Vilken energi får jonen av spänningen? Vilken laddning har den?</p>",
         "niva": "E",
@@ -37040,8 +37040,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "fraga": "Hur stor blir banradien?",
-        "t": "<p>En heliumjon med laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg accelereras från stillastående med spänningen 2,7 kV och skickas vinkelrätt in i ett magnetfält med flödestätheten 0,340 T.</p><p>Jonens fart är \\(5{,}1\\cdot10^5\\) m/s.</p><p>Hur stor blir banradien?</p>",
+        "fraga": "Hur stor blir radien i jonens cirkelbana?",
+        "t": "<p>En heliumjon har laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg. Den accelereras från stillastående genom spänningen 2,7 kV. Sedan går den vinkelrätt in i ett magnetfält på 0,340 T.</p><p>Jonens fart är \\(5{,}1\\cdot10^5\\) m/s.</p><p>Hur stor blir radien i jonens cirkelbana?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(qU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><p>Laddningen är \\(2e\\).</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot2\\cdot1{,}602\\cdot10^{-19}\\cdot2700}{6{,}64\\cdot10^{-27}}}\\approx5{,}10\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Den magnetiska kraften är centripetalkraften: \\(qvB=\\dfrac{mv^2}{r}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\frac{mv}{qB}=\\frac{6{,}64\\cdot10^{-27}\\cdot5{,}10\\cdot10^5}{2\\cdot1{,}602\\cdot10^{-19}\\cdot0{,}340}\\approx0{,}031\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Banradien är 0,031 m.</p></div>",
         "ledtrad": "<p>Vilken fart har jonen? Vilken kraft håller den i cirkelbanan?</p>",
         "niva": "C",
@@ -37051,7 +37051,7 @@ window.BANK2 = [
       {
         "etikett": "c",
         "fraga": "Hur lång tid tar ett varv?",
-        "t": "<p>En heliumjon med laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg accelereras från stillastående med spänningen 2,7 kV och skickas vinkelrätt in i ett magnetfält med flödestätheten 0,340 T.</p><p>Hur lång tid tar ett varv?</p>",
+        "t": "<p>En heliumjon har laddningen \\(+2e\\) och massan \\(6{,}64\\cdot10^{-27}\\) kg. Den accelereras från stillastående genom spänningen 2,7 kV. Sedan går den vinkelrätt in i ett magnetfält på 0,340 T.</p><p>Hur lång tid tar ett varv?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(qU=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><p>Laddningen är \\(2e\\).</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot2\\cdot1{,}602\\cdot10^{-19}\\cdot2700}{6{,}64\\cdot10^{-27}}}\\approx5{,}10\\cdot10^5\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Den magnetiska kraften är centripetalkraften: \\(qvB=\\dfrac{mv^2}{r}\\), lös ut \\(r\\)</p><div class=\"facit-matte\">\\[r=\\frac{mv}{qB}=\\frac{6{,}64\\cdot10^{-27}\\cdot5{,}10\\cdot10^5}{2\\cdot1{,}602\\cdot10^{-19}\\cdot0{,}340}\\approx0{,}0311\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Omloppstiden: \\(T=\\dfrac{2\\pi r}{v}\\)</p><div class=\"facit-matte\">\\[T=\\frac{2\\pi\\cdot0{,}0311}{5{,}10\\cdot10^5}\\approx3{,}8\\cdot10^{-7}\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett varv tar 3,8·10⁻⁷ s.</p></div>",
         "ledtrad": "<p>Hur stor är banradien? Hur långt rör sig jonen på ett varv?</p>",
         "niva": "C",

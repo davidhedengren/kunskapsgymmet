@@ -31206,7 +31206,7 @@ window.BANK2 = [
     "niva": "C",
     "typ": "friktionstal ur glidsträcka",
     "poang": "(0/2/0)",
-    "t": "<p>En kloss med massan 0,50 kg pressas mot en horisontell fjäder (100 N/m) så att den trycks ihop 0,20 m och släpps. Klossen glider 1,00 m från startpunkten innan den stannar. Bestäm friktionstalet.</p>",
+    "t": "<p>Du trycker en kloss som väger 0,50 kg mot en horisontell fjäder med fjäderkonstanten 100 N/m. När fjädern är hoptryckt 0,20 m släpper du klossen. Den glider totalt 1,00 m innan den stannar. Hur stort är glidfriktionstalet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin i en fjäder: \\(E=\\dfrac{kx^2}{2}\\)</p><div class=\"facit-matte\">\\[E=\\frac{100\\cdot0{,}20^2}{2}=2{,}0\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Energin blir friktionsarbete: \\(E=\\mu mg\\cdot s\\)</p><div class=\"facit-matte\">\\[\\mu=\\frac{E}{mgs}\\]</div><div class=\"facit-matte\">\\[\\mu=\\frac{2{,}0}{0{,}50\\cdot9{,}82\\cdot1{,}00}\\approx0{,}41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friktionstalet är 0,41.</p></div>",
     "id": "2.462",
     "miniräknare": true,

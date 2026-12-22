@@ -220299,7 +220299,7 @@ window.BANK = [
   "niva": "C",
   "typ": "addera två krafter i olika vinklar via komposanter, ur text, sökta komposanter och storlek",
   "poang": "(0/1/0)",
-  "t": "<p>Två hästar drar en timmerstock med var sin kätting. Sett ovanifrån drar den ena med 400 N riktad 30° ovanför x-axeln och den andra med 300 N riktad 20° under x-axeln.</p><p>Bestäm resultantens komposanter och storlek.</p>",
+  "t": "<p>Två hästar drar en timmerstock med var sin kätting. Uppifrån sett drar den ena hästen med 400 N i en riktning 30° ovanför x-axeln. Den andra drar med 300 N i en riktning 20° under x-axeln.</p><p>Beräkna resultantens x- och y-komposanter. Hur stor är resultanten?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komposanter: \\(F_x=F\\cos\\alpha\\) och \\(F_y=F\\sin\\alpha\\) för båda krafterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_1=(400\\cos30^\\circ,\\ 400\\sin30^\\circ)\\\\&F_2=(300\\cos20^\\circ,\\ -300\\sin20^\\circ)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vektoraddition komposantvis: lägg ihop \\(x\\)-komposanterna till \\(R_x\\) och \\(y\\)-komposanterna till \\(R_y\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&R_x=346{,}4+281{,}9\\approx628{,}3\\ \\mathrm N\\\\&R_y=200-102{,}6\\approx97{,}4\\ \\mathrm N\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(R=\\sqrt{R_x^2+R_y^2}\\)</p><div class=\"facit-matte\">\\[R=\\sqrt{628{,}3^2+97{,}4^2}\\approx635{,}8\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rₓ ≈ 628,3 N, Rᵧ ≈ 97,4 N och R ≈ 635,8 N.</p></div>",
   "familj": "Resultantbestämning med trigonometri",
   "formaga": [

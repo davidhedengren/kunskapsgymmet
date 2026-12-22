@@ -6127,7 +6127,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+    "ledtrad": "<p>Var i svängningen är farten störst? Vad bestämmer hur stor den blir?</p>",
     "traningsniva": 2,
     "svarEnhet": "m",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -6827,7 +6827,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(T=\\dfrac1f\\).</p>",
+    "ledtrad": "<p>Vilken period har svängningen? Hur hör den ihop med massan och fjäderkonstanten?</p>",
     "traningsniva": 2,
     "svarEnhet": "N/m",
     "familjNyckel": "svangningar__fjaderoscillatorn"
@@ -8219,7 +8219,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(v_{max}=A\\omega\\).</p>",
+    "ledtrad": "<p>Var i svängningen är farten störst? Vad bestämmer hur stor den blir?</p>",
     "traningsniva": 2,
     "svarEnhet": "m",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -8377,7 +8377,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+    "ledtrad": "<p>Hur många m/s² är den största accelerationen? Var i svängningen är den störst?</p>",
     "traningsniva": 2,
     "svarEnhet": "m",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -8470,7 +8470,7 @@ window.BANK2 = [
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(\\omega=2\\pi f\\).</p>",
+    "ledtrad": "<p>Hur stor är amplituden om det är 3,00 mm mellan vändlägena? Vad blir vinkelhastigheten?</p>",
     "traningsniva": 2,
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
   },
@@ -8628,7 +8628,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(a=-\\omega^2y\\).</p>",
+    "ledtrad": "<p>Hur hör accelerationen ihop med elongationen? Vad betyder minustecknet?</p>",
     "traningsniva": 2,
     "svarEnhet": "Hz",
     "familjNyckel": "svangningar__amplitud_period_fart_och_acceleration"
@@ -18780,7 +18780,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(B=\\dfrac{\\mu_0I}{2\\pi a}\\).</p>",
+    "ledtrad": "<p>Hur beror flödestätheten kring en rak ledare på strömmen och avståndet?</p>",
     "traningsniva": 1,
     "svarEnhet": "T",
     "familjNyckel": "orsted__magnetfalt_kring_raka_ledare"
@@ -18884,7 +18884,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(B=\\dfrac{\\mu_0I}{2\\pi a}\\).</p>",
+    "ledtrad": "<p>Hur beror flödestätheten kring en rak ledare på strömmen och avståndet?</p>",
     "traningsniva": 1,
     "svarEnhet": "T",
     "familjNyckel": "orsted__magnetfalt_kring_raka_ledare"
@@ -19555,7 +19555,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(F=BIl\\).</p>",
+    "ledtrad": "<p>Vilka tre storheter bestämmer kraften på en ledare som ligger vinkelrätt mot fältet?</p>",
     "traningsniva": 1,
     "svarEnhet": "N",
     "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare"
@@ -19689,7 +19689,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(F=BIl\\sin\\alpha\\).</p>",
+    "ledtrad": "<p>Hur ändras kraften när ledningen inte är vinkelrät mot fältet?</p>",
     "traningsniva": 2,
     "svarEnhet": "N",
     "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare"
@@ -24321,7 +24321,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "typ": "beräkna avstånd från föremålets diameter och synvinkel, ur figur, sökt tre avstånd",
-    "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><ol type=\"a\"><li>Synvinkeln är 2,0°.</li><li>Synvinkeln är 2,0 bågminuter.</li><li>Synvinkeln är 2,0 bågsekunder.</li></ol>",
+    "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><ol type=\"a\"><li>Synvinkeln är 2,0°. Svara i meter.</li><li>Synvinkeln är 2,0 bågminuter. Svara i kilometer.</li><li>Synvinkeln är 2,0 bågsekunder. Svara i kilometer.</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan2{,}0^\\circ}\\approx17\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 17 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågminut är \\(\\dfrac{1}{60}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{2{,}0}{60}\\approx0{,}0333^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan0{,}0333^\\circ}\\approx1030\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,03 km.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågsekund är \\(\\dfrac{1}{3600}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{2{,}0}{3600}\\approx5{,}556\\cdot10^{-4}{}^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan(5{,}556\\cdot10^{-4}{}^\\circ)}\\approx61900\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 61,9 km.</p></div></div></div>",
     "familj": "Synvinkel, parallax och avståndsenheter",
     "formaga": [
@@ -24349,27 +24349,27 @@ window.BANK2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0°.</p>",
+        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0°. Svara i meter.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan2{,}0^\\circ}\\approx17\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 17 m.</p></div>",
         "ledtrad": "<p>Hur hör vinkeln ihop med diametern och avståndet?</p>",
         "niva": "E",
-        "fraga": "Synvinkeln är 2,0°."
+        "fraga": "Synvinkeln är 2,0°. Svara i meter."
       },
       {
         "etikett": "b",
-        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0 bågminuter.</p>",
+        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0 bågminuter. Svara i kilometer.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågminut är \\(\\dfrac{1}{60}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{2{,}0}{60}\\approx0{,}0333^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan0{,}0333^\\circ}\\approx1030\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 1,03 km.</p></div>",
         "ledtrad": "<p>Hur många grader är en bågminut?</p>",
         "niva": "E",
-        "fraga": "Synvinkeln är 2,0 bågminuter."
+        "fraga": "Synvinkeln är 2,0 bågminuter. Svara i kilometer."
       },
       {
         "etikett": "c",
-        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0 bågsekunder.</p>",
+        "t": "<p>En drönarkamera ser en cirkelformad landningsmarkering med diametern 0,60 m.</p><span class=\"fig bred\"><svg viewBox=\"26.743 36.367 439.771 153.633\" width=\"620\" height=\"217\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"En observatör ser en cirkelformad markering under synvinkeln alfa.\"><title>En observatör ser en cirkelformad markering under synvinkeln alfa.</title><circle cx=\"54\" cy=\"94\" r=\"8\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"45\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"94\" x2=\"446\" y2=\"143\" stroke=\"#5C575E\" stroke-width=\"1.8\"/><line x1=\"446\" y1=\"45\" x2=\"446\" y2=\"143\" stroke=\"#B43123\" stroke-width=\"4\"/><path d=\"M112 88 A58 58 0 0 1 112 100\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2\"/><text x=\"120\" y=\"80\" font-family=\"IBM Plex Mono\" font-size=\"15\" fill=\"#2A5D9E\">α</text><line x1=\"72\" y1=\"164\" x2=\"436\" y2=\"164\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"72\" y1=\"158\" x2=\"72\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><line x1=\"436\" y1=\"158\" x2=\"436\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"254\" y=\"184\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#5C575E\">avstånd d</text><text x=\"388\" y=\"98\" font-family=\"IBM Plex Mono\" font-size=\"13\" fill=\"#B43123\" text-anchor=\"end\">diameter D</text></svg></span><p>Hur långt är det från kameran till markeringen?</p><p>Synvinkeln är 2,0 bågsekunder. Svara i kilometer.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bågsekund är \\(\\dfrac{1}{3600}\\) grad</p><div class=\"facit-matte\">\\[\\alpha=\\frac{2{,}0}{3600}\\approx5{,}556\\cdot10^{-4}{}^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Synvinkel: \\(\\tan\\alpha=\\dfrac{D}{d}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[d=\\frac{0{,}60}{\\tan(5{,}556\\cdot10^{-4}{}^\\circ)}\\approx61900\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 61,9 km.</p></div>",
         "ledtrad": "<p>Hur många grader är en bågsekund?</p>",
         "niva": "E",
-        "fraga": "Synvinkeln är 2,0 bågsekunder."
+        "fraga": "Synvinkeln är 2,0 bågsekunder. Svara i kilometer."
       }
     ],
     "svarFormat": [
@@ -33677,7 +33677,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(E=\\dfrac Ud\\).</p>",
+    "ledtrad": "<p>Hur ändras fältstyrkan om spänningen ökar? Om avståndet mellan plattorna ökar?</p>",
     "traningsniva": 1,
     "svarEnhet": "V/m",
     "familjNyckel": "elektriska_falt__elektrisk_kraft_och_faltstyrka"
@@ -33729,7 +33729,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(U=Ed\\).</p>",
+    "ledtrad": "<p>Vilken fältstyrka har åskmolnet när blixten uppstår? Hur hör den ihop med spänningen?</p>",
     "traningsniva": 1,
     "svarEnhet": "V",
     "familjNyckel": "elektriska_falt__elektrisk_kraft_och_faltstyrka"
@@ -36302,7 +36302,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(F=qvB\\sin\\alpha\\).</p>",
+    "ledtrad": "<p>Hur beror kraften på farten och på vinkeln mot fältet? Vilken storhet är okänd?</p>",
     "traningsniva": 3,
     "svarEnhet": "m/s",
     "familjNyckel": "laddade_partiklar__magnetisk_kraft_och_banradie"
@@ -36530,7 +36530,7 @@ window.BANK2 = [
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>\\(qvB=\\dfrac{mv^2}{r}\\).</p>",
+    "ledtrad": "<p>Vilken kraft håller kvar protonen i cirkelbanan? Vilken storhet är okänd?</p>",
     "traningsniva": 2,
     "familjNyckel": "laddade_partiklar__magnetisk_kraft_och_banradie"
   },
@@ -39441,7 +39441,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(v=f\\lambda\\).</p>",
+    "ledtrad": "<p>Hur hör våglängden ihop med frekvensen och ljudets hastighet?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "vagrorelser__vaghastighet_och_vagens_form"
@@ -39802,7 +39802,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(v=f\\lambda\\).</p>",
+    "ledtrad": "<p>Blir frekvensen högre eller lägre när våglängden minskar?</p>",
     "traningsniva": 1,
     "svarEnhet": "Hz",
     "familjNyckel": "vagrorelser__vaghastighet_och_vagens_form"
@@ -40601,7 +40601,7 @@ window.BANK2 = [
         "fraga": "Vilken våglängd har grundtonen?",
         "t": "<p>En sträng är 42 cm lång mellan fästpunkterna och har grundtonen 175 Hz.</p><p>Vilken våglängd har grundtonen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pipa öppen i båda ändar (och sträng): grundtonen har \\(l=\\frac\\lambda2\\)</p><div class=\"facit-matte\">\\[\\lambda=2l=2\\cdot0{,}42=0{,}84\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,84 m</p></div>",
-        "ledtrad": "<p>\\(l=\\dfrac\\lambda2\\).</p>",
+        "ledtrad": "<p>Hur stor del av en våglängd får plats på strängen i grundtonen?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
@@ -40611,13 +40611,13 @@ window.BANK2 = [
         "fraga": "Vilken hastighet har vågorna i strängen?",
         "t": "<p>En sträng är 42 cm lång mellan fästpunkterna och har grundtonen 175 Hz.</p>Våglängden är 0,84 m.<p>Vilken hastighet har vågorna i strängen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=175\\cdot0{,}84=147\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 147 m/s</p></div>",
-        "ledtrad": "<p>\\(v=f\\lambda\\).</p>",
+        "ledtrad": "<p>Vilken våglängd har grundtonen? Hur hör den ihop med frekvensen och hastigheten?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(v=f\\lambda\\).</p>",
+    "ledtrad": "<p>Hur stor del av en våglängd får plats på strängen i grundtonen?</p>",
     "traningsniva": 1,
     "familjNyckel": "staende_vagor__noder_bukar_och_overtoner_pa_en_strang"
   },
@@ -46740,7 +46740,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(B=\\dfrac{\\mu_0NI}{2r}\\).</p>",
+    "ledtrad": "<p>Vilka enheter ska strömmen och radien ha i formeln?</p>",
     "traningsniva": 1,
     "svarEnhet": "T",
     "familjNyckel": "spolar__magnetfalt_i_en_spole"
@@ -49186,7 +49186,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(n=1\\).</p>",
+    "ledtrad": "<p>Vilken ordning har maximumet? Vilken storhet är okänd i gitterekvationen?</p>",
     "traningsniva": 1,
     "svarEnhet": "µm",
     "familjNyckel": "vagrorelselara__gitterekvationen"
@@ -49450,7 +49450,7 @@ window.BANK2 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(\\sin\\alpha_n=n\\cdot\\dfrac\\lambda d\\).</p>",
+    "ledtrad": "<p>Vad är lika för de två maximumen? Hur mycket större blir sinus för vinkeln i tredje ordningen?</p>",
     "traningsniva": 2,
     "svarEnhet": "°",
     "familjNyckel": "vagrorelselara__gitterekvationen"
@@ -49542,7 +49542,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(d\\sin\\alpha=\\lambda\\).</p>",
+    "ledtrad": "<p>Vad blir kvar av våglängden när spaltavståndet är 20 våglängder?</p>",
     "traningsniva": 2,
     "svarEnhet": "°",
     "familjNyckel": "vagrorelselara__interferens_i_dubbelspalt"
@@ -49738,7 +49738,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(n=2\\).</p>",
+    "ledtrad": "<p>Hur stor är gitterkonstanten? Vilken ordning har maximumet?</p>",
     "traningsniva": 2,
     "svarEnhet": "nm",
     "familjNyckel": "vagrorelselara__gitterekvationen"
@@ -52030,7 +52030,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(\\lambda=\\dfrac{h}{mv}\\).</p>",
+    "ledtrad": "<p>Hur hör våglängden ihop med elektronens rörelsemängd?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "de_broglie__materievagor"
@@ -52610,7 +52610,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(P=e\\sigma AT^4\\).</p>",
+    "ledtrad": "<p>Vilken temperatur har kroppen i kelvin? Vad betyder emissionstalet?</p>",
     "traningsniva": 1,
     "svarEnhet": "W",
     "familjNyckel": "temperaturstralning__stefanboltzmanns_lag"
@@ -53640,7 +53640,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(c=f\\lambda\\).</p>",
+    "ledtrad": "<p>Vilken hastighet har ljuset? Hur hör den ihop med våglängden och frekvensen?</p>",
     "traningsniva": 1,
     "svarEnhet": "Hz",
     "familjNyckel": "em_vagor__vaglangd_och_frekvens"
@@ -53666,7 +53666,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(c=f\\lambda\\).</p>",
+    "ledtrad": "<p>Hur lång är en hel våglängd?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "em_vagor__spektrum_och_tillampningar"
@@ -53692,7 +53692,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(t=\\dfrac sc\\).</p>",
+    "ledtrad": "<p>Hur snabbt går en radiosignal?</p>",
     "traningsniva": 1,
     "svarEnhet": "s",
     "familjNyckel": "em_vagor__spektrum_och_tillampningar"
@@ -54133,7 +54133,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(v=\\dfrac cn\\).</p>",
+    "ledtrad": "<p>Går ljuset snabbare eller långsammare i vatten än i vakuum? Hur mycket?</p>",
     "traningsniva": 1,
     "svarEnhet": "µs",
     "familjNyckel": "straloptik__snells_brytningslag"
@@ -54839,7 +54839,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\).</p>",
+    "ledtrad": "<p>Vilken vinkel och vilket brytningsindex hör till oljan? Vilken storhet är okänd?</p>",
     "traningsniva": 2,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -55025,7 +55025,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\).</p>",
+    "ledtrad": "<p>Vilket brytningsindex har luft? Vilken storhet är okänd i brytningslagen?</p>",
     "traningsniva": 1,
     "familjNyckel": "straloptik__snells_brytningslag"
   },
@@ -56123,7 +56123,7 @@ window.BANK2 = [
         "traningsniva": 1
       }
     ],
-    "ledtrad": "<p>\\(f=\\dfrac1T\\).</p>",
+    "ledtrad": "<p>Hur lång tid tar en enda svängning?</p>",
     "traningsniva": 1,
     "familjNyckel": "pendlar__pendelns_period"
   },
@@ -57239,7 +57239,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(E_0=hf_0\\).</p>",
+    "ledtrad": "<p>Hur stor energi har en foton med precis gränsfrekvensen?</p>",
     "traningsniva": 1,
     "svarEnhet": "eV",
     "familjNyckel": "ljus_partikelstrom__fotoelektrisk_effekt"
@@ -57464,7 +57464,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(E=\\dfrac{hc}{\\lambda}\\).</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Vilken storhet är okänd?</p>",
     "traningsniva": 1,
     "svarEnhet": "m",
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
@@ -57779,7 +57779,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(E\\sim f\\).</p>",
+    "ledtrad": "<p>Hur många gånger högre frekvens har FM-sändaren? Vad betyder det för fotonernas energi?</p>",
     "traningsniva": 2,
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
   },
@@ -58250,7 +58250,7 @@ window.BANK2 = [
       "modellering"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>\\(E=\\dfrac{hc}\\lambda\\).</p>",
+    "ledtrad": "<p>Hur hör en fotons energi ihop med våglängden? Hur räknar du om till elektronvolt?</p>",
     "traningsniva": 1,
     "svarEnhet": "eV",
     "familjNyckel": "ljus_partikelstrom__fotonens_energi"
